@@ -1,5 +1,11 @@
 # Widget de révision des chapitres et sections
 
+> Update, 24 November 2026: the current initial assessment and proposed FR/IT
+> review adaptation are documented in
+> [Learning material review: initial assessment](LEARNING_MATERIAL_REVIEW_INITIAL_ASSESSMENT.md).
+> The dedicated-instance alternative is a proposal, not an implemented change.
+> This earlier document retains the historical widget and release context.
+
 État examiné le 12 octobre 2026. Ce document concerne le contenu pédagogique,
 pas les campagnes de révision des questions ni la revue des dessins.
 

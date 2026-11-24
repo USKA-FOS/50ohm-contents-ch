@@ -20,6 +20,8 @@ contextual support, or a candidate for later cleanup.
 | [CANONICAL_LINK_REVIEW.md](./CANONICAL_LINK_REVIEW.md) | current canonical link inventory, language alignment rules, target categories, and link-check commands | current reference |
 | [CANONICAL_USE_CASES_AND_WORKFLOWS.md](./CANONICAL_USE_CASES_AND_WORKFLOWS.md) | authoritative description of current use cases and workflows | current reference |
 | [DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md) | entry point and status index for documentation | current reference |
+| [LEARNING_MATERIAL_REVIEW_INITIAL_ASSESSMENT.md](./LEARNING_MATERIAL_REVIEW_INITIAL_ASSESSMENT.md) | 24 November baseline of German learning-material review, FR/IT adaptation options, import constraints and unresolved decisions; analysis only | current reference |
+| [REVIEW_WORKFLOW_RELEASE_AND_MULTILINGUAL_DESIGN.md](./REVIEW_WORKFLOW_RELEASE_AND_MULTILINGUAL_DESIGN.md) | earlier widget assessment and default review-control suppression in Swiss releases | contextual |
 | [DRAWING_TEXT_LOCALIZATION_WORKFLOW.md](./DRAWING_TEXT_LOCALIZATION_WORKFLOW.md) | reference for extracting, reviewing, importing, rendering, and auditing visible text embedded in drawing TeX assets | current reference |
 | [PHOTO_EMBEDDED_TEXT_LOCALIZATION.md](./PHOTO_EMBEDDED_TEXT_LOCALIZATION.md) | proposed workflow for converting German-labelled raster photos into localized TeX/SVG drawing assets | current reference |
 | [SITE_LINK_LOCALIZATION_REVIEW.md](./SITE_LINK_LOCALIZATION_REVIEW.md) | historical generated-site link inventory, retained for rendered-site diagnostics | contextual |
