@@ -57,3 +57,16 @@ Current migration state:
   pages unchanged;
 - if a new generated page or fragment introduces visible text, that text must
   be added here rather than directly to the generator.
+
+## Course titles and language selection
+
+Each language's `labels.json` supplies `course_titles`, an object with the
+existing edition keys `A`, `NE` and `NEA`. The titles are content resources;
+they are not stored in the generator's Python entry point.
+
+The shared header template uses the generator's `languages` context instead
+of a fixed language list. The Swiss wrapper stages all three resource
+languages; another deployment can set `language`, `default_language` and
+`languages` explicitly in its generator configuration. The generator discovers
+resource language directories when `languages` is omitted. These changes do
+not rename editions, modify course composition or change translated texts.

@@ -53,5 +53,6 @@
   "release_label": "Version",
   "feedback_button": "Signaler une erreur ou un problème",
   "beta_warning_aria": "Afficher l’avertissement relatif à la version bêta",
-  "beta_disclaimer": "Cette version bêta n’a pas encore été entièrement vérifiée. Les informations doivent donc être utilisées avec prudence. Les erreurs et problèmes peuvent être signalés au moyen du bouton prévu à cet effet."
+  "beta_disclaimer": "Cette version bêta n’a pas encore été entièrement vérifiée. Les informations doivent donc être utilisées avec prudence. Les erreurs et problèmes peuvent être signalés au moyen du bouton prévu à cet effet.",
+  "course_titles": {"A": "Cours de mise à niveau vers HB9", "NE": "Cours débutant HB3", "NEA": "Cours complet HB3 et HB9"}
 }
