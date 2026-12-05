@@ -12,16 +12,22 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Extract IDENT from issue title
+      - name: Extract language and IDENT
         id: extract
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          LABELS: ${{ join(github.event.issue.labels.*.name, ' ') }}
         shell: bash
         run: |
-          title="${{ github.event.issue.title }}"
-
-          if [[ "$title" =~ ^\[Review-Feedback\]\ ([A-Za-z0-9_-]+)\.md ]]; then
-            ident="${BASH_REMATCH[1]}"
-            printf 'ident=%s\n' "$ident" >> "$GITHUB_OUTPUT"
+          lang=de
+          if [[ " $LABELS " =~ \ lang:([a-z]{2})\  ]]; then
+            lang="${BASH_REMATCH[1]}"
           fi
+          if [[ "$TITLE" =~ ^\[Review-Feedback\]\ (([a-z]{2})/)?([A-Za-z0-9_-]+)\.md ]]; then
+            [[ -n "${BASH_REMATCH[2]}" ]] && lang="${BASH_REMATCH[2]}"
+            printf 'ident=%s\n' "${BASH_REMATCH[3]}" >> "$GITHUB_OUTPUT"
+          fi
+          printf 'lang=%s\n' "$lang" >> "$GITHUB_OUTPUT"
 
       - name: Comment on issue
         if: steps.extract.outputs.ident != ''
@@ -29,11 +35,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           IDENT: ${{ steps.extract.outputs.ident }}
+          LANG_CODE: ${{ steps.extract.outputs.lang }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
-        shell: bash
         run: |
-          body=$(printf 'Backlink:\nhttps://50ohm.uska.ch/50ohm_review_de/NEA_%s.html' "$IDENT")
-
-          gh issue comment "$ISSUE_NUMBER" \
-            --repo "$GH_REPO" \
-            --body "$body"
+          body=$(printf 'Backlink:\nhttps://50ohm.uska.ch/50ohm_review/%s/NEA_%s.html' "$LANG_CODE" "$IDENT")
+          gh issue comment "$ISSUE_NUMBER" --repo "$GH_REPO" --body "$body"
