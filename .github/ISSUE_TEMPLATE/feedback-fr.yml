@@ -1,0 +1,27 @@
+name: Retour de révision (FR)
+description: Signaler une modification ou proposer une amélioration
+title: "[Review-Feedback] fr/"
+labels: ["review-feedback"]
+body:
+  - type: dropdown
+    id: anliegen
+    attributes:
+      label: Quel est le sujet ?
+      description: Sélectionnez la catégorie appropriée
+      options:
+        - Texte à remplacer dans une image
+        - Image à remplacer entièrement
+        - Proposition de titre plus concis
+        - Amélioration possible / signalement au DARC
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails
+      description: Décrivez la modification proposée aussi précisément que possible
+      placeholder: Texte à remplacer dans une image, image de remplacement, proposition de titre ou autres informations
+    validations:
+      required: true

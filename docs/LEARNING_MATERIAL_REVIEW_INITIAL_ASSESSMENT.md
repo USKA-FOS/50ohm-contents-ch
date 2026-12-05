@@ -204,3 +204,38 @@ build or deployment was performed as part of this assessment.
 The local workflow-tool `docs/PROTOTYPE_ASSESSMENT.md` is historical context
 about direct canonical integration. Its broader redesign recommendations are
 not requirements for the simpler branch/export adapter proposed here.
+
+## Review-site publication prerequisites
+
+The target URL layout is `/50ohm_review/<language>/`, with independent output
+and status files for each language. Deploy generated pages and
+`generator_status.json` into the same language directory: the status widget
+loads that filename relative to the page. Scope every `rsync --delete` to one
+language directory, never the parent containing all review sites.
+
+The feedback button uses `.github/ISSUE_TEMPLATE/feedback-<language>.yml`
+and prefixes the Issue title with the language and Markdown filename.
+The DE/FR/IT forms retain the existing categories, field identifiers and
+`review-feedback` label. Publish the new forms on the content repository's
+default branch before activating the new links. Keep `feedback.yml` available
+for older published pages. Preparing these files does not create Issues or
+change the server configuration.
+
+Do not treat these presentation and feedback changes as a complete multilingual
+review deployment. Language-specific editing branches, tracking state,
+comparison files and audited canonical import still require the adaptations
+described above.
+
+The comparison reference directory is named `original`. The deployment must
+serve both `/50ohm-diff-worktrees/<language>/original/contents/sections/` and
+`/50ohm-diff-worktrees/<language>/review/contents/sections/`. This is a server
+publication prerequisite, not a directory created by the generator. Updating
+the template alone does not migrate existing server paths.
+
+Workflow widgets use `/review_workflow/<language>/api/widget/<section>` and
+`/review_workflow/<language>/api/chapter-widget/<chapter>`. Editing links target
+`review/<language>/main`. The local workflow tool supports a configured
+`root_path` and returns `request.base_url` in widget HTML for subsequent
+requests. Deployment must preserve the language prefix in that URL and isolate
+language states and sessions. Generator URL changes do not implement this
+service deployment or migrate its database.

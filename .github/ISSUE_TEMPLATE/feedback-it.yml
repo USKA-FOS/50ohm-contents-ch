@@ -1,0 +1,27 @@
+name: Segnalazione di revisione (IT)
+description: Segnalare modifiche o proporre miglioramenti
+title: "[Review-Feedback] it/"
+labels: ["review-feedback"]
+body:
+  - type: dropdown
+    id: anliegen
+    attributes:
+      label: Qual è l'argomento?
+      description: Seleziona la categoria appropriata
+      options:
+        - Testo da sostituire in un'immagine
+        - Immagine da sostituire interamente
+        - Proposta di titolo più conciso
+        - Possibile miglioramento / segnalazione al DARC
+        - Altro
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Dettagli
+      description: Descrivi la modifica proposta nel modo più preciso possibile
+      placeholder: Testo da sostituire in un'immagine, immagine sostitutiva, proposta di titolo o altre informazioni
+    validations:
+      required: true
