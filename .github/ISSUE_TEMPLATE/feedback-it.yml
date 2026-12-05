@@ -1,6 +1,6 @@
 name: Segnalazione di revisione (IT)
 description: Segnalare modifiche o proporre miglioramenti
-title: "[Review-Feedback] it/"
+title: "[Review-Feedback]:"
 labels: ["review-feedback", "lang:it"]
 body:
   - type: dropdown
