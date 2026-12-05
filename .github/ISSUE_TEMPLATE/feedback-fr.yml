@@ -1,7 +1,7 @@
 name: Retour de révision (FR)
 description: Signaler une modification ou proposer une amélioration
 title: "[Review-Feedback] fr/"
-labels: ["review-feedback"]
+labels: ["review-feedback", "lang:fr"]
 body:
   - type: dropdown
     id: anliegen

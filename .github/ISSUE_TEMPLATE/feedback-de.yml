@@ -1,7 +1,7 @@
 name: Review-Feedback (DE)
 description: Melde Änderungen oder Verbesserungsvorschläge
 title: "[Review-Feedback] de/"
-labels: ["review-feedback"]
+labels: ["review-feedback", "lang:de"]
 body:
   - type: dropdown
     id: anliegen
