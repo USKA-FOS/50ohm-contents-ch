@@ -3,6 +3,7 @@
   "output": "./build",
   "language": "it",
   "languages": [
+    "de",
     "fr",
     "it"
   ],
