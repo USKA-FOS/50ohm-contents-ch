@@ -9,8 +9,11 @@ Wenn man über Frequenzbereiche spricht wird die gerundete Wellenlänge ($\lambd
 <margin>
 Wie man das umrechnet haben wir in anderen Abschnitten schon gesehen.
 
-$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad\quad\quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
+$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 </margin>
+
+
+
 
 Hier kommt jetzt nochmal die Tabelle aus [sec:frequenzspektrum] ins Spiel. In der Tabelle wir der Bezug von der Frequenz zu den Metern bereits aufgeführt.
 
