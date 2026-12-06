@@ -1,4 +1,4 @@
-Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Beschreiben von Verhältnissen kennengelernt und gesehen, dass eine Leistungsänderung von $\qty{3}{\dB}$ einem Leistungsverhältnis von $\num{2}$ entspricht. In der Formelsammlung finden wir die Tabelle [ref:a_dezibel_leistungsverhältnisse], welche weitere wichtige Entsprechungen beinhaltet.
+Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Beschreiben von Verhältnissen kennengelernt und gesehen, dass eine Leistungsänderung von $\qty{3}{\dB}$ einem Leistungsverhältnis von $\num{2}$ entspricht. In der Formelsammlung finden wir die Tabelle [ref:a_dezibel_leistungsfaktoren], welche weitere wichtige Entsprechungen beinhaltet. 
 
 <margin>
 | c:dB | c:≈ Leistungsverhältnis |
@@ -15,7 +15,7 @@ Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Besc
 | $6$ | $\num{4}$ |
 | $10$ | $\num{10}$ |
 | $20$ | $\num{100}$ |
-[table:a_dezibel_leistungsverhältnisse:Wichtige Leistungsverhältnisse in $\unit{\dB}$]
+[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsverhältnisse in $\unit{\dB}$]
 </margin>
 
 Die Formelsammlung gibt für das Umrechnen eines Leistungsverhältnisses in $\unit{\dB}$ folgende Formel an, welche wir auch schonmal im Abschnitt [sec:dezibel_1] kennen gelernt haben. Das Verhältnis $g$ zweier Leistungen $P_1$ und $P_2$ in $\unit{\dB}$ ist:
@@ -58,7 +58,7 @@ $p = 10\cdot \log_{10}\left(\frac{P}{P_0}\right)\unit{\dB}$
 
 Diese Bezugsgröße kann zum Beispiel eine Leistung von $\qty{1}{\milli\watt}$ sein. In diesem Fall erhält der Dezibelwert einen entsprechenden Zusatz: Bezieht sich der Pegel auf $\qty{1}{\milli\watt}$, spricht man von $\unit{\dBm}$. Dadurch ist eindeutig festgelegt, auf welchen absoluten Leistungswert sich der Dezibelpegel bezieht.
 
-Trifft man beispielsweise auf die Angabe „Der Sender hat eine Ausgangsleistung von $\qty{20}{\dBm}$“, lässt sich dieser Wert leicht in Milliwatt umrechnen. Ein Pegel von $\qty{20}{\dB}$ entspricht einem Leistungsverhältnis von $100$ (also zwei Nullen). Dieser Faktor wird mit der Bezugsgröße von $\qty{1}{\milli\watt}$ multipliziert:
+Trifft man beispielsweise auf die Angabe „Der Sender hat eine Ausgangsleistung von $\qty{20}{\dBm}$“, lässt sich dieser Wert leicht in Milliwatt umrechnen. Ein Pegel von $\qty{20}{\dB}$ entspricht einem Leistungsfaktor von $100$ (also zwei Nullen). Dieser Faktor wird mit der Bezugsgröße von $\qty{1}{\milli\watt}$ multipliziert:
 
 $ P = 100 \cdot \qty{1}{\milli\watt} = \qty{100}{\milli\watt}$
 
