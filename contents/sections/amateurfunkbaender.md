@@ -32,6 +32,11 @@ In der Tabelle [ref:n_funkwellen_baender] finden sich beispielsweise drei Amateu
 [table:n_funkwellen_baender:Drei Amateurfunkbänder, die für beide Klassen freigegeben sind]
 </margin>
 
+<law>
+Die Bezeichngen dieser Bänder sind in den ITU RR Appendix 3 definiert.
+</law>
+%Todo EXR: Link zu RR zufügen
+
 %übernommen von 2.11
 An der Prüfung muss man nur die sehr häufig genutzen Bänder, den jeweiligen Frequenzbereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.
 [question:BC101]
