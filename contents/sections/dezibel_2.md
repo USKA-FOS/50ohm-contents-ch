@@ -58,7 +58,7 @@ $p = 10\cdot \log_{10}\left(\frac{P}{P_0}\right)\unit{\dB}$
 
 Diese Bezugsgröße kann zum Beispiel eine Leistung von $\qty{1}{\milli\watt}$ sein. In diesem Fall erhält der Dezibelwert einen entsprechenden Zusatz: Bezieht sich der Pegel auf $\qty{1}{\milli\watt}$, spricht man von $\unit{\dBm}$. Dadurch ist eindeutig festgelegt, auf welchen absoluten Leistungswert sich der Dezibelpegel bezieht.
 
-Trifft man beispielsweise auf die Angabe „Der Sender hat eine Ausgangsleistung von $\qty{20}{\dBm}$“, lässt sich dieser Wert leicht in Milliwatt umrechnen. Ein Pegel von $\qty{20}{\dB}$ entspricht einem Leistungsfaktor von $100$ (also zwei Nullen). Dieser Faktor wird mit der Bezugsgröße von $\qty{1}{\milli\watt}$ multipliziert:
+Trifft man beispielsweise auf die Angabe „Der Sender hat eine Ausgangsleistung von $\qty{20}{\dBm}$“, lässt sich dieser Wert leicht in Milliwatt umrechnen. Ein Pegel von $\qty{20}{\dB}$ entspricht einem Leistungsverhältnis von $100$ (also zwei Nullen). Dieser Faktor wird mit der Bezugsgröße von $\qty{1}{\milli\watt}$ multipliziert:
 
 $ P = 100 \cdot \qty{1}{\milli\watt} = \qty{100}{\milli\watt}$
 
