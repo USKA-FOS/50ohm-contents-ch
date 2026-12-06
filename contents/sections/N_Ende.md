@@ -220,7 +220,19 @@ $g &= 10 \cdot 2 \cdot \log_{10}\left(\frac{U_1}{U_2}\right) \\$
 $g &= 20 \cdot \log_{10}\left(\frac{U_1}{U_2}\right)$
 
 
+
+<margin>
+Test für lange Formel in marginale
+
+$W = P \cdot t = \frac{U^2}{R} \cdot t = \qty{1}{\watt} \cdot \qty{1}{\hour}= \qty{1}{\watt\hour}$
+  
+</margin>
+
 ---
+.
+.
+.
+.
 AB
 
 HIER
