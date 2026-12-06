@@ -24,7 +24,7 @@ Setzen wir die Wellenlänge von 2,06 m in die erste Formel ein, dann kommt die u
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}{\mega\hertz}$
 
 
-Genauso funktioniert es andersherum. Wollen wir die Wellenlänge der Frequenz $\qty{145,3}{\mega\hertz}$ berechnen, dann setzen wir diese in die zweite Formel ein und lösen dann:
+Genauso funktioniert es andersherum. Wollen wir die Wellenlänge der Frequenz $\qty{145,3}{\mega\hertz}$ berechnen, setzen wir diese in die zweite Formel ein und lösen dann:
 
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{145,3}{\mega\hertz}} \approx \qty{2,06}{\meter}$
 
