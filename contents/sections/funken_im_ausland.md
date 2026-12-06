@@ -1,7 +1,7 @@
 Mit einer Amateurfunkzulassung ist es unter bestimmten Voraussetzungen möglich, auch im Ausland Funkbetrieb aufzunehmen. Dazu haben viele Staaten ein Abkommen geschlossen, welches Funkbetrieb bei vorübergehendem Aufenthalt im Ausland und die gegenseitige Anerkennung von Amateurfunkzeugnissen regelt.
 Das Abkommen wurde durch die Mitgliedsstaaten der *Europäischen Konferenz der Verwaltungen für Post und Telekommunikation* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT) ausgearbeitet.
 
-Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_cept_empfehlungen] genannten Empfehlungen. Keine Sorge, die einzelnen Empfehlungen muss man nicht auswendig lernen. In der Prüfung reicht es, die wichtigsten Regelungen zu kennen.
+Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_cept_empfehlungen] genannten Empfehlungen. Keine Sorge, die einzelnen Empfehlungen muss man nicht auswendig lernen. An der Prüfung reicht es, die wichtigsten Regelungen zu kennen.
 
 <margin>
 | l: CEPT-Empfehlung | X: Erläuterung |
@@ -18,11 +18,10 @@ Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_ce
 
 Nicht alle Mitgliedsstaaten der CEPT setzen die Regelungen zum Amateurfunk auch um. Amateurfunkbetrieb darf daher nur in den Staaten durchgeführt werden, welche die CEPT-Regelungen auch anwenden. Man darf dort keinen festen Wohnsitz haben und sich nur vorübergehend für bis zu 3 Monaten dort aufhalten.
 
-% Bittet die USKA etwas ähnliches?
+
 <tip>
 In der [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferat kann für jedes Land nachgeschlagen werden, welche Regelungen dort genau gelten und zu beachten sind.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
 </tip>
 
 [question:VB106]
