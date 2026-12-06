@@ -34,7 +34,7 @@ Man muss wissen, dass es Staaten gibt, die dieser Konferenz nicht angehören, ab
 
 ---
 
-Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix gekennzeichnet werden. Nehmen wir beispielsweise an, die Funkamateure mit den Rufzeichen HB3YPA und HB9EVT reisen nach Deutschland und wollen dort funken. Abhängig von der Klasse muss in der Schweiz ein anderer Präfix verwendet werden, DO für die HB3er und DL für die HB9er. In Deutschland müssen die beiden Funkamateure also die Rufzeichen DO/HB3YPA bzw. DL/HB9EVT verwenden. In anderen Ländern gibt es ähnliche Regelungen. Welcher Präfix jeweils verwendet werden muss, ist von Land zu Land unterschiedlich. 
+Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix gekennzeichnet werden. Nehmen wir beispielsweise an, die Funkamateure mit den Rufzeichen HB3YPA und HB9EVT reisen nach Deutschland und wollen dort funken. Abhängig von der Klasse muss in Deutschland ein anderer Präfix verwendet werden, DO für die HB3er und DL für die HB9er. In Deutschland müssen die beiden Funkamateure also die Rufzeichen DO/HB3YPA bzw. DL/HB9EVT verwenden. In anderen Ländern gibt es ähnliche Regelungen. Welcher Präfix jeweils verwendet werden muss, ist von Land zu Land unterschiedlich. 
 
 
 <attention>
