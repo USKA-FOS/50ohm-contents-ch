@@ -1,11 +1,11 @@
 <left>
-* Bereich, wo die *Bodenwelle nicht mehr* hingelangt
-* Und die *Raumwelle noch nicht* hingelangt
-* Abhängig vom Reflexionswinkel der Raumwelle
-* Funkstationen in der Toten Zone können mich nicht hören
+* Zona in cui l'*onda di terra* non arriva più
+* E l'*onda spaziale* non è ancora arrivata
+* Dipende dall'angolo di riflessione dell'onda spaziale
+* Le stazioni radio nella zona morta non possono sentirmi
 </left>
 <right>
-[picture:741:e_tote_zone:Tote Zone]
+[picture:741:e_tote_zone:Zona morta]
 </right>
 
 ---

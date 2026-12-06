@@ -1,19 +1,19 @@
-Der Antrag auf ein DE-Kennzeichen wird mit dem dafür vorgesehenen Formblatt gestellt. Bei einer DE-Prüfung bestätigt die Prüfungskommission das Ergebnis. Eine Kopie der Prüfungsunterlagen oder einer Amateurfunkgenehmigung wird nur auf besondere Anforderung beigefügt.
+La richiesta per un nominativo DE viene presentata compilando l’apposito modulo. In caso di esame DE, la commissione d’esame conferma l’esito. Una copia della documentazione d’esame o dell’autorizzazione per radioamatori viene allegata solo su richiesta specifica.
 
-Für eine zügige Bearbeitung sind insbesondere wichtig:
+Per una rapida elaborazione sono particolarmente importanti:
 
-* vollständiger Name in der gewünschten Schreibweise
-* DARC- oder VFDB-Mitgliedsnummer
-* Ortsverband und DOK
-* gegebenenfalls gewünschte Suffixkombination
-* Bestätigung der erfüllten Voraussetzung
+* nome completo nella grafia desiderata
+* numero di socio DARC o VFDB
+* sezione locale e DOK
+* eventuali combinazioni di suffisso desiderate
+* conferma del soddisfacimento dei requisiti
 
-Die in den aktuellen DARC-Regularien genannte Antragsgebühr beträgt 5 Euro. Da Gebühren, Kontodaten und Zuständigkeiten geändert werden können, werden sie vor dem Antrag auf der aktuellen [DARC-SWL-Seite](https://50ohm.de/swl/) oder beim Ortsverbandsvorsitzenden geprüft.
+La tassa di richiesta indicata nei regolamenti DARC attuali ammonta a 5 euro. Poiché le tasse, i dati bancari e le competenze possono subire modifiche, prima della presentazione della domanda è necessario verificarli sulla pagina [SWL del DARC](https://50ohm.de/swl/) aggiornata o presso il presidente della sezione locale.
 
-Nach Erhalt der Urkunde sollte das neue DE-Kennzeichen dem Ortsverbandsvorsitzenden und dem QSL-Manager des Ortsverbandes mitgeteilt werden. Nur so können eingehende QSL-Karten zuverlässig zugeordnet werden. Auch Änderungen von Anschrift oder Ortsverband werden der DARC-Geschäftsstelle zeitnah gemeldet.
+Dopo aver ricevuto il certificato, il nuovo nominativo DE deve essere comunicato al presidente della sezione locale e al responsabile QSL della sezione. Solo così le cartoline QSL in arrivo possono essere assegnate in modo affidabile. Anche eventuali cambi di indirizzo o di sezione devono essere segnalati tempestivamente alla segreteria del DARC.
 
 <tip>
-Lehrgänge können die Anträge nach Absprache mit der Vergabestelle gesammelt vorbereiten. Dann lassen sich die Urkunden häufig gemeinsam überreichen.
+I corsi possono preparare le domande in forma collettiva, previa accordo con l’ufficio competente. In questo modo, i certificati possono spesso essere consegnati contemporaneamente.
 </tip>
 
-Die QSL-Vermittlung verbindet die örtlichen QSL-Manager mit den Vermittlungsbüros anderer Amateurfunkverbände. Karten werden nach Präfixen vorsortiert; Rückantworten aus dem Ausland brauchen deshalb Geduld.
+La mediazione QSL collega i responsabili QSL locali con gli uffici di mediazione di altre associazioni di radioamatori. Le cartoline vengono preordinate per prefissi; per questo motivo, le risposte dall’estero possono richiedere pazienza.

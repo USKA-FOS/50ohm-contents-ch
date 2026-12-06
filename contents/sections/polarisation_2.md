@@ -1,57 +1,57 @@
-Wir haben bereits gelernt, dass eine Antenne  vertikal oder horizontal polarisiert sein kann. Das erkennt man bei den meisten Antennenbauformen daran, dass die Antennen-Elemente senkrecht (vertikal) oder waagerecht (horizontal) ausgerichtet sind. Konkrete Antennenformen werden an der Prüfung abgefragt.
+Abbiamo già imparato che un'antenna può essere polarizzata verticalmente o orizzontalmente. Nella maggior parte delle tipologie di costruzione delle antenne, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati perpendicolarmente (verticalmente) o parallelamente (orizzontalmente) al suolo. Nelle prove d'esame vengono richieste forme concrete di antenne.
 
 [question:EB309]
 
-Die Antennenelemente dieser Antenne sind parallel zum Erdboden. Sie entsprechen der elektrischen Feldkomponente. Also handelt es sich um eine horizontal polarisierte Antenne.
+Gli elementi dell'antenna di questa antenna sono paralleli alla superficie terrestre. Essi corrispondono alla componente del campo elettrico. Quindi si tratta di un'antenna a polarizzazione orizzontale.
 
 [question:EB310]
 
-Die Antennenelemente dieser Antenne sind senkrecht zum Erdboden. Sie entsprechen der elektrischen Feldkomponente. Also handelt es sich um eine vertikal polarisierte Antenne.
+Gli elementi dell'antenna di questa antenna sono perpendicolari alla superficie terrestre. Essi corrispondono alla componente del campo elettrico. Quindi si tratta di un'antenna a polarizzazione verticale.
 
 ---
 
-Dass die Polarisationsrichtung oft mit der geometrischen Anordnung der Antennenelemente übereinstimmt liegt daran, dass meistens Antennen eingesetzt werden, bei denen die Leiteranordnung geometrisch mit der Richtung des elektrischen Feldes übereinstimmt. Die Angabe "horizontal" oder "vertikal" bezieht sich nämlich vereinbarungsgemäß auf die Ausrichtung des elektrischen Feldes und nicht auf die Ausrichtung des magnetischen Feldanteils.
+Il fatto che la direzione di polarizzazione spesso coincida con la disposizione geometrica degli elementi dell'antenna dipende dal fatto che generalmente vengono utilizzate antenne in cui la disposizione dei conduttori corrisponde geometricamente alla direzione del campo elettrico. La designazione «orizzontale» o «verticale» si riferisce, per convenzione, all'orientamento del campo elettrico e non a quello della componente del campo magnetico.
 
 <indepth>
-Die einfache Merkregel, dass geometrisch vertikal angeordnete Antennen vertikal polarisieren und horizontal angeordnete Antennen horizontal polarisieren stimmt *nicht im Allgemeinen*. So weist beispielsweise eine horizontal liegende Magnetic-Loop-Antenne eine vertikale Polarisation auf und eine vertikal liegende Magnetic-Loop entsprechend eine horizontale Polarisation. Bei einer Ganzwellenschleifenantenne (z.B. Delta-Loop) hingegen hängt die Polarisationsrichtung von der Positionierung der Einspeisung ab. Bei Dipol- und Yagi-Uda-Antennen kann man die Polarisation aber anhand der mechanischen Ausrichtung der Drähte erkennen, da sich in dieser Richtung auch das elektrische Feld ausbildet.
+La semplice regola pratica secondo cui le antenne disposte geometricamente in verticale polarizzano verticalmente e quelle disposte orizzontalmente polarizzano orizzontalmente *non è valida in generale*. Ad esempio, un'antenna a loop magnetico posizionata orizzontalmente presenta una polarizzazione verticale, mentre una loop magnetico posizionata verticalmente presenta una polarizzazione orizzontale. Per un'antenna a loop a onda intera (ad esempio una Delta-Loop), invece, la direzione di polarizzazione dipende dalla posizione del punto di alimentazione. Per le antenne a dipolo e Yagi-Uda, invece, si può riconoscere la polarizzazione in base all'orientamento meccanico dei fili, poiché in questa direzione si forma anche il campo elettrico.
 </indepth>
 
 [question:EG222]
 
-Die Bezugsebene der Polarisation ist bei terrestrischen Funkstellen stets die Erdoberfläche. Maßgebend für die Angabe der Polarisation ist die Ausrichtung des elektrischen Feldes.
+Il piano di riferimento della polarizzazione per stazioni radio terrestri è sempre la superficie terrestre. Per la designazione della polarizzazione è determinante l'orientamento della componente del campo elettrico.
 
 [question:EB305]
 
-Der hier vorkommende Poynting-Vektor ist ein Vektor, der sowohl auf der elektrischen als auch der magnetischen Feldkomponente senkrecht steht, also in Ausbreitungsrichtung zeigt. Für die Feststellung der Polarisation ist aber die Ausrichtung der *elektrischen Feldkomponente* maßgeblich.
+Il vettore di Poynting presente qui è un vettore perpendicolare sia alla componente del campo elettrico che a quella magnetica, quindi punta nella direzione di propagazione. Tuttavia, per determinare la polarizzazione è determinante l'orientamento della *componente del campo elettrico*.
 
 ---
 
 [question:EB306]
 
 <margin>
-[picture:886:e_funkhorizont:Horizontale Polarisation]
+[picture:886:e_funkhorizont:Polarizzazione orizzontale]
 </margin>
 
-Die elektrische Feldkomponente ist parallel zum Erdboden, also handelt es sich um eine horizontale Polarisation. Nebenbei: der Richtungspfeil "S" zeigt in Ausbreitungsrichtung, es handelt sich um den Poynting-Vektor.
+La componente del campo elettrico è parallela alla superficie terrestre, quindi si tratta di una polarizzazione orizzontale. A margine: la freccia direzionale «S» indica la direzione di propagazione, si tratta del vettore di Poynting.
 
 ---
 
 [question:EB307]
 
-Hier ist die magnetische Feldkomponente parallel zur Erdoberfläche. Die elektrische Feldkomponente steht darauf senkrecht, also handelt es sich um eine vertikale Polarisation. 
+Qui la componente del campo magnetico è parallela alla superficie terrestre. La componente del campo elettrico è perpendicolare ad essa, quindi si tratta di una polarizzazione verticale.
 
 <margin>
-[picture:936:e_funkhorizont:Vertikale Polarisation]
+[picture:936:e_funkhorizont:Polarizzazione verticale]
 </margin>
 
 ---
 
-In den bisherigen Beispielen waren die elektrischen und magnetischen Feldkomponenten *zeitlich* in Phase (ihre Sinusschwingungen haben ihre Nulldurchgänge zur selben Zeit). Dennoch stehen sie *räumlich* senkrecht aufeinander. 
+Negli esempi precedenti, le componenti del campo elettrico e magnetico erano in fase *temporalmente* (le loro oscillazioni sinusoidali hanno i passaggi per lo zero nello stesso momento). Tuttavia, sono perpendicolari tra loro *nello spazio*.
 
-Wir können aber die elektrische Feldkomponente  auch so erzeugen, dass sich ihre Ausrichtung im Raum zeitlich ändert, zum Beispiel, indem man zwei senkrecht auf einander stehende Dipole verwendet. Wenn diese Dipole in Ausbreitungsrichtung eine Viertelwellenlänge voneinander entfernt sind und in gleicher Phase gespeist werden, dreht sich die abgestrahlte elektrische Feldkomponente zeitlich kreisförmig im Raum. Wir können auch zwei senkrecht auf einander stehende Dipole verwenden, die in derselben Ebene befinden. Speisen wir diese Dipole mit zwei sinusförmigen Signalen, die zeitlich um 90° gegen einander verschoben sind, ergibt sich dasselbe Bild. Die magnetische Feldkomponente steht immer noch und zu jeder Zeit senkrecht auf der elektrischen, sie dreht sich also ebenfalls im Raum. Diese Wellen nennt man *zirkuar polarisiert*.
+Possiamo però generare la componente del campo elettrico in modo che la sua direzione nello spazio cambi nel tempo, ad esempio utilizzando due dipoli perpendicolari tra loro. Se questi dipoli sono distanziati di un quarto di lunghezza d'onda nella direzione di propagazione e alimentati in fase, la componente elettrica irradiata ruota circolarmente nel tempo nello spazio. Possiamo anche utilizzare due dipoli perpendicolari tra loro che si trovano sullo stesso piano. Se alimentiamo questi dipoli con due segnali sinusoidali sfasati temporalmente di 90°, otteniamo la stessa immagine. La componente del campo magnetico rimane sempre perpendicolare a quella elettrica e si muove anch'essa nello spazio. Queste onde vengono chiamate *polarizzate circolarmente*.
 
 <margin>
-[picture:935:e_funkhorizont:Zirkulare Polarisation]
+[picture:935:e_funkhorizont:Polarizzazione circolare]
 </margin>
 
 [question:EB308]

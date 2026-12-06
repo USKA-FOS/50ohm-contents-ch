@@ -1,26 +1,26 @@
 <left>
-[photo:127:n_linkstrecken_db0fc:Wartungsarbeiten am HAMNET-Knoten DB0FC, im Vordergrund die Richtantenne für die Linkstrecke zu DB0BWL]
+[photo:127:n_linkstrecken_db0fc:Manutenzione al nodo HAMNET DB0FC, in primo piano l’antenna direzionale per il collegamento radio verso DB0BWL]
 </left>
 <right>
-* Fest eingerichtete Funkverbindung zwischen zwei Amateurfunkstellen
-* Automatisch arbeitende Station
-* Benötigt eigene Zulassung mit Rufzeichen durch das BAKOM 
+* Collegamento radio fisso tra due stazioni radioamatoriali
+* Stazione che opera in modo automatico
+* Richiede una propria autorizzazione con nominativo da parte dell’UFCOM
 </right>
 <note>
-* z.B. zwischen Relaisfunkstellen oder HAMNET-Knoten
+* Ad esempio tra stazioni di relè o nodi HAMNET
 </note>
 
 ---
-* Überträgt in der Regel Daten
-* Kann als analoge Brücke zwischen Relais dienen
-* Arbeitet meistens im $\unit{\giga\hertz}$-Bereich des Amateurfunk-Spektrums
-* Bilden zusammen das HAMNET (Highspeed Amateurradio Multimedia NETwork)
+* Trasmette generalmente dati
+* Può fungere da ponte analogico tra stazioni di relè
+* Opera generalmente nella gamma delle $\unit{\giga\hertz}$ dello spettro radioamatoriale
+* Insieme formano il HAMNET (Highspeed Amateurradio Multimedia NETwork)
 
 <note>
-* Teilweise WLAN-Router, bei denen die Frequenz etwas verändert wurde, um im Afu-$\qty{2,4}{\giga\hertz}$ oder $\qty{5}{\giga\hertz}$ zu arbeiten
-* Höhere $\unit{\giga\hertz}$-Bänder mit mehr Bandbreite sind im Aufbau
-* Mehr als $\qty{100}{\kilo\meter}$ Linkstrecken möglich
-* Eventuell einen Blick auf die [HamnetDB-Karte](https://hamnetdb.net/map.cgi) werfen
+* In alcuni casi router Wi-Fi modificati per operare nelle bande a $\qty{2,4}{\giga\hertz}$ o $\qty{5}{\giga\hertz}$ del radioamatore
+* Sono in fase di sviluppo bande a $\unit{\giga\hertz}$ superiori con maggiore larghezza di banda
+* Possibili collegamenti radio oltre $\qty{100}{\kilo\meter}$
+* Si consiglia di consultare la [mappa HamnetDB](https://hamnetdb.net/map.cgi)
 </note>
 
 ---

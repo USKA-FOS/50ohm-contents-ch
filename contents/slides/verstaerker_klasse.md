@@ -1,89 +1,87 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* *Verstärkerklasse A*: Kann das gesamte Signal verstärken
-* *Verstärkerklasse B*: Das halbe Signal wird gut verstärkt
-* *Verstärkerklasse A/B*: Kombination aus A und B mit Verstärkung von etwas mehr als dem halben Signal
-* *Verstärkerklasse C*: Weniger als das halbe Signal wird gut verstärkt
+* *Classe A*: può amplificare l’intero segnale
+* *Classe B*: viene amplificato bene solo il segnale per metà
+* *Classe A/B*: combinazione tra A e B con amplificazione di poco più della metà del segnale
+* *Classe C*: viene amplificato bene solo meno della metà del segnale
 
 <fragment>
-Die Verstärkerklassen werden durch die Wahl des Arbeitspunktes bestimmt
+Le classi di amplificazione vengono determinate dalla scelta del punto di funzionamento
 </fragment>
 
 <note>
-Die Buchstabenbezeichnungen gehen auf eine frühe systematische Klassifizierung von Röhren- und Transistorverstärker zurück
+La denominazione con lettere risale a una prima classificazione sistematica di amplificatori a valvole e a transistor
 </note>
 ---
 <left>
 [picture:377:a_kennlinien_transistor_arbeitspunkt:Kennlinie eines Transistors mit Arbeitspunkten]
 </left>
 <right>
-* Transistorkennlinie zeigt den Zusammenhang zwischen Eingangssignal und Ausgangssignal
-* Basis-Emitter- oder Gate-Source-Spannung und Kollektor- oder Drainstrom
-* In linearen Bereichen ist die Änderung proportional
-* Andere Bereiche sind nichtliniear
+* La curva caratteristica del transistor mostra la relazione tra segnale di ingresso e segnale di uscita
+* Tensione base-emettitore o gate-source e corrente di collettore o drain
+* Nelle zone lineari la variazione è proporzionale
+* Altre zone sono non lineari
 </right>
 ---
-### Arbeitspunkt
+### Punto di funzionamento
 
-* Optimaler Betrieb bei optimaler Wahl des Arbeitspunktes auf der Kennlinie
-* Arbeitspunkt wird durch die Vorspannung an Basis oder Gate festgelegt
-* Verstärkung wirkt dann um den gewünschten Arbeitspunkt herum
+* Funzionamento ottimale con scelta ottimale del punto di funzionamento sulla curva caratteristica
+* Il punto di funzionamento viene determinato dalla tensione di polarizzazione alla base o al gate
+* L’amplificazione agisce quindi intorno al punto di funzionamento desiderato
 
 ---
-### Ruhestrom
+### Corrente di riposo
 
-* Ruhestrom ergibt sich duch die Wahl des Arbeitspunktes
-* Fließt auch ohne Eingangssignal
-* Beeinflusst die Effizienz eines Verstärkers
-* Erhöht thermische Verlustleistung
-* Verringert Wirkungsgrad
+* La corrente di riposo deriva dalla scelta del punto di funzionamento
+* Scorre anche in assenza di segnale di ingresso
+* Influenza l’efficienza di un amplificatore
+* Aumenta la potenza dissipata termicamente
+* Riduce il rendimento
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 ### AP1
 <left>
 [picture:377:a_kennlinien_transistor_arbeitspunkt:Kennlinie eines Transistors mit Arbeitspunkten]  
 </left>
 <right>
-* C-Betrieb des Verstärkers
-* ohne Vorspannung
-* Ruhestrom null
-* Wirkungsgrad ca. $\qtyrange{80}{87}{\percent}$
-* hoher Oberwellenanteil
+* Funzionamento in classe C dell’amplificatore
+* Senza polarizzazione
+* Corrente di riposo nulla
+* Rendimento circa $\qtyrange{80}{87}{\percent}$
+* Alto contenuto di armoniche
 </right>
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 ### AP2
 <left>
 [picture:377:a_kennlinien_transistor_arbeitspunkt:Kennlinie eines Transistors mit Arbeitspunkten]  
 </left>
 <right>
-* B-Betrieb des Verstärkers
-* Geringe Vorspannung bis zum Einsetzen des Kollektorstroms
-* Ruhestrom fast null (gering)
-* Wirkungsgrad bis zu $\qty{80}{\percent}$
-* geringer Oberwellenanteil
+* Funzionamento in classe B dell’amplificatore
+* Polarizzazione ridotta fino all’insorgere della corrente di collettore
+* Corrente di riposo quasi nulla (minima)
+* Rendimento fino a $\qty{80}{\percent}$
+* Basso contenuto di armoniche
 </right>
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 ### AP3
 <left>
 [picture:377:a_kennlinien_transistor_arbeitspunkt:Kennlinie eines Transistors mit Arbeitspunkten]  
 </left>
 <right>
-* A/B-Betrieb des Verstärkers
-* Höhere Vorspannung als im B-Betrieb, jedoch geringer als im A-Betrieb
-* Ruhestrom größer als im B-Betrieb, aber deutlich geringer als im A-Betrieb
-* Wirkungsgrad zwischen $\qty{50}{\percent}$ bis $\qty{80}{\percent}$
-* geringer Oberwellenanteil
+* Funzionamento in classe A/B dell’amplificatore
+* Polarizzazione più alta che in classe B, ma inferiore a quella in classe A
+* Corrente di riposo maggiore che in classe B, ma nettamente inferiore a quella in classe A
+* Rendimento tra $\qty{50}{\percent}$ e $\qty{80}{\percent}$
+* Basso contenuto di armoniche
 </right>
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 ### AP4
 <left>
 [picture:377:a_kennlinien_transistor_arbeitspunkt:Kennlinie eines Transistors mit Arbeitspunkten]  
 </left>
 <right>
-* A-Betrieb des Verstärkers
-* Höhe der Vorspannung so gewählt, dass der Ruhestrom ca. $\qty{50}{\percent}$ des maximal zulässigen Wertes erreicht
-* Wirkungsgrad ca. $\qty{40}{\percent}$
-* sehr geringer Oberwellenanteil
+* Funzionamento in classe A dell’amplificatore
+* La polarizzazione è scelta in modo che la corrente di riposo raggiunga circa il $\qty{50}{\percent}$ del valore massimo consentito
+* Rendimento circa $\qty{40}{\percent}$
+* Contenuto di armoniche molto basso
 </right>
 ---
 [question:AD416]
@@ -94,20 +92,20 @@ Die Buchstabenbezeichnungen gehen auf eine frühe systematische Klassifizierung 
 ---
 [question:AD421]
 ---
-### Ausgangsleistung
+### Potenza d’uscita
 
-* Bei Kenntnis des Arbeitspunkt ist der Wirkungsgrad bekannt
-* Gleichspannungsleistung ausrechnen
-* Ausgangsleistung ist das Produkt aus Gleichspannungsleistung und Wirkungsgrad
+* Conoscendo il punto di funzionamento, il rendimento è noto
+* Calcolare la potenza in corrente continua
+* La potenza d’uscita è il prodotto tra la potenza in corrente continua e il rendimento
 
 ---
 [question:AD424]
 ---
-#### Lösungsweg
-* gegeben: $U=\qty{50}{\volt}$
-* gegeben: $I = \qty{2}{\ampere}$
-* gegeben: $\eta_\text{A} \approx \qty{40}{\percent}$
-* gesucht: $P_\text{ab}$
+#### Procedimento
+* dato: $U=\qty{50}{\volt}$
+* dato: $I = \qty{2}{\ampere}$
+* dato: $\eta_\text{A} \approx \qty{40}{\percent}$
+* cercato: $P_\text{ab}$
 
 <fragment>
 $P_\text{zu} = U \cdot I = \qty{50}{\volt} \cdot \qty{2}{\ampere} = \qty{100}{\watt}$
@@ -118,11 +116,11 @@ $\eta_\text{A} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ---
 [question:AD425]
 ---
-#### Lösungsweg
-* gegeben: $U=\qty{50}{\volt}$
-* gegeben: $I = \qty{2}{\ampere}$
-* gegeben: $\eta_\text{C} \approx \qty{85}{\percent}$
-* gesucht: $P_\text{ab}$
+#### Procedimento
+* dato: $U=\qty{50}{\volt}$
+* dato: $I = \qty{2}{\ampere}$
+* dato: $\eta_\text{C} \approx \qty{85}{\percent}$
+* cercato: $P_\text{ab}$
 
 <fragment>
 $P_\text{zu} = U \cdot I = \qty{50}{\volt} \cdot \qty{2}{\ampere} = \qty{100}{\watt}$
@@ -135,11 +133,11 @@ $\eta_\text{C} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ---
 [question:AD417]
 ---
-### SSB-Betrieb
+### Funzionamento SSB
 
-* Lineare Verstärkung wird benötigt
-* Verstärkung im A-, A/B- oder B-Betrieb
-* Bei Übersteuerung kommt es zu Verzerrungen des Signals $\rightarrow$ Splatter auf benachbarten Frequenzen
+* È necessaria un’amplificazione lineare
+* Amplificazione in classe A, A/B o B
+* In caso di sovraeccitazione si verificano distorsioni del segnale $\rightarrow$ splatter su frequenze adiacenti
 
 ---
 [question:AD422]
@@ -148,11 +146,11 @@ $\eta_\text{C} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ---
 [question:AD423]
 ---
-### C-Betrieb
+### Classe C
 
-* Nichtlinearer Betriebspunkt erzeugt Oberwellen
-* Müssen anschließend durch Filterung unterdrückt werden
-* Abschirmung durch ein Metallgehäuse
+* Il punto di funzionamento non lineare genera armoniche
+* Devono essere attenuate tramite filtraggio
+* Schermatura tramite un involucro metallico
 
 ---
 [question:AF402]

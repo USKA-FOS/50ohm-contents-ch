@@ -1,38 +1,38 @@
-Zur Reduzierung der maximalen Bandbreite eines ausgestrahlten SSB-Signals und effizienten Nutzung des vorhandenen Frequenzspektrums, sollte die maximale NF-Modulationsbandbreite eines SSB-Signals nicht mehr als $\qty{2,7}{\kilo\hertz}$ betragen. Dies ermöglicht einen minimalen Abstand zwischen SSB-Signalen von $\qty{3}{\kilo\hertz}$, für störungsfreien Betrieb.
+Per ridurre la larghezza di banda massima di un segnale SSB trasmesso e utilizzare in modo efficiente lo spettro di frequenza disponibile, la larghezza di banda massima del segnale BF di un segnale SSB non dovrebbe superare $\qty{2,7}{\kilo\hertz}$. Ciò consente una distanza minima tra i segnali SSB di $\qty{3}{\kilo\hertz}$, per un funzionamento senza interferenze.
 
 [question:AE208]
 [question:AE209]
 
-Wird ein SSB-Signal im Modulator des Senders übersteuert, so entstehen hierbei Verzerrungen, die zu Nebenaussendungen führen. Diese Nebenaussendungen werden umgangssprachlich auch als "Splatter" bezeichnet und können benachbarte Aussendungen stören, da die Bandbreite des Sendesignals in diesem Fall die geforderten $\qty{2,7}{\kilo\hertz}$ überschreitet.
+Se un segnale SSB viene sovramodulato nel modulatore del trasmettitore, si generano distorsioni che portano a emissioni parassite. Queste emissioni parassite sono comunemente chiamate «splatter» e possono disturbare le trasmissioni adiacenti, poiché in questo caso la larghezza di banda del segnale del trasmettitore supera i $\qty{2,7}{\kilo\hertz}$ richiesti.
 [question:AE205]
 
-Die Sprache jedes Menschen hat ein individuelles Frequenzspektrum. Für die bestmögliche Verständlichkeit bei SSB-Aussendungen sollten Sprachfrequenzen im höheren Bereich angehoben werden und in tieferen Frequenzbereichen abgeschwächt werden. Hierfür dient ein Equalizer im Mikrofonverstärker des Senders, der eine individuelle Einstellung des Frequenzgangs des Modulationssignals ermöglicht. Hierdurch wird der Frequenzgang des Mikrofons optimal auf den jeweiligen Operator angepasst.
+La voce di ogni persona ha uno spettro di frequenza individuale. Per ottenere la migliore comprensibilità possibile nelle trasmissioni SSB, le frequenze vocali nella gamma alta devono essere enfatizzate e quelle nella gamma bassa attenuate. A questo scopo, un equalizzatore nel preamplificatore del microfono del trasmettitore consente di regolare individualmente la risposta in frequenza del segnale di modulazione. In questo modo, la risposta in frequenza del microfono viene ottimizzata per l’operatore.
 [question:AE213]
 
 ---
 
-Um die Hüllkurvenform eines SSB-Senders bzgl. Qualität und Linearität beurteilen zu können kann ein Zweiton-Signal zur Modulation des SSB-Senders verwendet werden. Hierbei wird der SSB-Sender mit einem NF-Signal moduliert, das aus zwei überlagerten NF-Frequenzen besteht. Diese NF-Frequenzen dürfen in keinem ganzzahligen Verhältnis zueinander stehen. Durch die Überlagerung entstehen in der ausgesendeten HF Maxima und Minima (Nulldurchgänge) des HF-Signals. Zur Modulation können z.B. ein $\qty{700}{\hertz}$ und ein $\qty{1200}{\hertz}$ Ton verwendet werden. Hieraus ergibt sich bei Messung des HF-Signals mittels eines Oszilloskops (an einem Lastwiderstand) eine Schwebung der HF von $\qty{500}{\hertz}$, die im Idealfall sinusförmig sein sollte. Das Zweiton-Signal ermöglicht auch die Messung der Hüllkurvenleistung (PEP) eines SSB-Senders mittels Darstellung der Kurvenform auf dem Oszilloskop.
+Per valutare la qualità e la linearità della forma dell’inviluppo di un trasmettitore SSB, è possibile utilizzare un segnale a due toni per la modulazione. In questo caso, il trasmettitore SSB viene modulato con un segnale BF composto da due frequenze BF sovrapposte. Queste frequenze BF non devono essere in rapporto intero tra loro. La sovrapposizione genera nel segnale RF trasmesso massimi e minimi (passaggi per zero) del segnale HF. Per la modulazione possono essere utilizzati, ad esempio, un tono di $\qty{700}{\hertz}$ e uno di $\qty{1200}{\hertz}$. Misurando il segnale HF con un oscillogramma (su una resistenza di carico), si ottiene una battimento dell’HF di $\qty{500}{\hertz}$, che idealmente dovrebbe essere sinusoidale. Il segnale a due toni consente anche di misurare la potenza d’inviluppo (PEP) di un trasmettitore SSB visualizzando la forma d’onda sull’oscilloscopio.
 
 [question:AI304]
 
 <margin>
-[picture:1092:a_ssb_zweiton:Zweiton-Signal zur Beurteilung der Hüllkurvenform eines SSB-Senders]
+[picture:1092:a_ssb_zweiton:Segnale a due toni per la valutazione della forma dell’inviluppo di un trasmettitore SSB]
 </margin>
 
-Die Abbildung [ref:a_ssb_zweiton] zeigt in 1. ein Eintonsignal, also einen einfachen sinusförmigen NF-Ton. In 2. und 3. ist dargestellt, wie dieses Eintonsignal bei AM beziehungsweise SSB auf die HF umgesetzt wird. Das SSB-Signal in 3. besteht aus einer einzelnen HF-Komponente mit konstanter Amplitude und erscheint damit wie ein unmodulierter HF-Träger auf einer gegenüber dem unterdrückten Träger verschobenen Frequenz. An einem solchen Eintonsignal lassen sich die Qualität und Linearität eines SSB-Senders jedoch nur eingeschränkt beurteilen; insbesondere treten keine aussagekräftigen Intermodulationsprodukte zwischen mehreren Nutzsignalen auf.
+La figura [ref:a_ssb_zweiton] mostra in 1. un segnale a un tono, cioè un semplice tono BF sinusoidale. Nei punti 2. e 3. è illustrato come questo segnale a un tono viene convertito in HF in AM o SSB. Il segnale SSB al punto 3. consiste di una singola componente HF con ampiezza costante e appare quindi come una portante HF non modulata su una frequenza spostata rispetto alla portante soppressa. Tuttavia, con un segnale a un tono è possibile valutare solo in modo limitato la qualità e la linearità di un trasmettitore SSB; in particolare, non compaiono prodotti di intermodulazione significativi tra più segnali utili.
 
-In 4. ist ein Zweiton-Nutzsignal zu sehen, das aus der Überlagerung zweier Sinustöne mit $\qty{700}{\hertz}$ und $\qty{1200}{\hertz}$ besteht. In 5. und 6. wird gezeigt, wie dieses Zweitonsignal bei AM beziehungsweise SSB auf die HF umgesetzt wird. Beim SSB-Zweitonsignal in 6. entstehen zwei HF-Komponenten im Abstand von $\qty{500}{\hertz}$. Durch deren Überlagerung entsteht eine periodische Schwebung der HF-Hüllkurve mit der Differenzfrequenz von $\qty{500}{\hertz}$. Diese Hüllkurve ermöglicht die Messung der Spitzen-Hüllkurvenleistung (PEP) und dient gleichzeitig zur Beurteilung der Linearität des Senders, da Nichtlinearitäten zu zusätzlichen Intermodulationsprodukten im Spektrum führen.
+Al punto 4. è visibile un segnale utile a due toni, costituito dalla sovrapposizione di due toni sinusoidali di $\qty{700}{\hertz}$ e $\qty{1200}{\hertz}$. Nei punti 5. e 6. viene mostrato come questo segnale a due toni viene convertito in HF in AM o SSB. Nel segnale SSB a due toni al punto 6. si generano due componenti HF distanziate di $\qty{500}{\hertz}$. La loro sovrapposizione crea un battimento periodico dell’inviluppo HF con la frequenza di differenza di $\qty{500}{\hertz}$. Questo inviluppo consente di misurare la potenza di picco dell’inviluppo (PEP) e di valutare al contempo la linearità del trasmettitore, poiché le non linearità portano a prodotti di intermodulazione aggiuntivi nello spettro.
 
 [question:AE207]
 
-Für die folgenden Aufgaben muss die Senderausgangsleistung als Spitzen-Hüllkurvenleistung (PEP) bestimmt werden. Die PEP beschreibt die effektive Leistung, die der Sender während der Spitze der Modulationshüllkurve abgibt. Sie bezieht sich also nicht auf die mittlere Leistung über die gesamte Modulation, sondern auf den Leistungswert im Maximum der Hüllkurve, wie in Abbildung [ref:a_pep_hüllkurve] dargestellt. Die Spitzenspannung zur Berechnung der Effektivleistung kann man im Oszillogramm ablesen. Dabei muss man auf das Tastkopfverhältnis achten.
+Per i seguenti esercizi, la potenza di uscita del trasmettitore deve essere determinata come potenza di picco dell’inviluppo (PEP). La PEP descrive la potenza effettiva che il trasmettitore eroga durante il picco dell’inviluppo di modulazione. Essa non si riferisce quindi alla potenza media su tutta la modulazione, ma al valore di potenza al massimo dell’inviluppo, come mostrato nella figura [ref:a_pep_hüllkurve]. La tensione di picco per il calcolo della potenza efficace può essere letta nell’oscillogramma. In questo caso, occorre prestare attenzione al rapporto della sonda di misura.
 
 <margin>
-[picture:875:a_pep_hüllkurve:Modulationshüllkurve zur Leistungsberechnung]
+[picture:875:a_pep_hüllkurve:Inviluppo di modulazione per il calcolo della potenza]
 </margin>
 
-% Tastkopf 1:1 PEP
+% Sonda 1:1 PEP
 [question:AI305]
 
-% Tastkopf 10:1 PEP
+% Sonda 10:1 PEP
 [question:AI306]

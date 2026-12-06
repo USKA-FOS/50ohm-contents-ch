@@ -1,41 +1,41 @@
-In diesem Kapitel werden Grundlagen über Linkstrecken und zugehörige Vorschriften für den Betrieb behandelt. Eine erweiterte Behandlung technischer Aspekte erfolgt im Kapitel [sec:paketvermittelte_netzwerke].
+In questo capitolo vengono trattate le basi sui collegamenti radio permanenti e le relative normative per il funzionamento. Un trattamento esteso degli aspetti tecnici avviene nel capitolo [sec:paketvermittelte_netzwerke].
 
-Eine Linkstrecke ist eine fest eingerichtete Funkverbindung, die der Vernetzung von Amateurfunkstellen, beispielsweise Relais, Digipeatern oder HAMNET-Knoten, dient. Linkstrecken können Bestandteil unbedienter Amateurfunkanlagen sein. Der Betrieb solcher Anlagen ist dem BAKOM entsprechend den geltenden [Vorschriften](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) zu melden. Für eine unbediente Amateurfunkanlage ist ein Amateurfunkrufzeichen der Kategorie HB9 erforderlich. Der technische Leiter muss während des Betriebs permanent erreichbar sein. Das Bild [ref:n_linkstrecken_HB9AK-14] zeigt eine Antennenanlage auf dem Titlis auf 2992 Meter über Meer. An solchen Standorten wie im Bild [ref:n_linkstrecken_HB9AK] herrschen anspruchsvolle Wetterbedingungen. Eine genaue und stabile Ausrichtung auf die zu erreichende Gegenstation wird im Bild [ref:n_linkstrecken_HB9] vorbereitet.
+Un collegamento radio permanente è un collegamento radio stabilito in modo fisso, che serve per interconnettere stazioni radioamatoriali, ad esempio relè, digipeater o nodi HAMNET. I collegamenti radio permanenti possono far parte di impianti radioamatoriali non presidiati. L'esercizio di tali impianti deve essere comunicato all'UFCOM secondo le [normative](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) vigenti. Per un impianto radioamatoriale non presidiato è necessario un nominativo radioamatoriale della categoria HB9. Il responsabile tecnico deve essere permanentemente raggiungibile durante il funzionamento. L'immagine [ref:n_linkstrecken_HB9AK-14] mostra un sistema di antenne sul Titlis a 2992 metri sul livello del mare. In località come nell'immagine [ref:n_linkstrecken_HB9AK] prevalgono condizioni meteorologiche impegnative. Un allineamento preciso e stabile verso la stazione corrispondente da raggiungere viene preparato nell'immagine [ref:n_linkstrecken_HB9].
 
 <margin>
-%[photo:127:n_linkstrecken_db0fc:Wartungsarbeiten am HAMNET-Knoten DB0FC, im Vordergrund die Richtantenne %für die Linkstrecke zu DB0BWL]
+%[photo:127:n_linkstrecken_db0fc:Operazioni di manutenzione al nodo HAMNET DB0FC, in primo piano l'antenna direzionale %per il collegamento radio permanente verso DB0BWL]
 %
-[photo:1001:n_linkstrecken_HB9AK-14:Standort Titlis Anlage der SWISS-ARTG, Versuche mit 10 m-Antennen; oben Peter HB9PAE, unten Martin HB9AUR] 
+[photo:1001:n_linkstrecken_HB9AK-14:Sede Titlis impianto della SWISS-ARTG, esperimenti con antenne da 10 m; sopra Peter HB9PAE, sotto Martin HB9AUR]
 
-[photo:1002:n_linkstrecken_HB9AK:Hochgebirgsanlagen müssen harschen Umweltbedingen standhalten]
+[photo:1002:n_linkstrecken_HB9AK:Impianti in alta montagna devono resistere a condizioni ambientali severe]
 
-[photo:1003:n_linkstrecken_HB9:Standort Titlis Anlage der SWISS-ARTG, Dieter HB9CJD am Einrichten des HAMNET-Links nach HB9BA (Weissenstein), ein 85 cm Spiegel für 5 GHz]
+[photo:1003:n_linkstrecken_HB9:Sede Titlis impianto della SWISS-ARTG, Dieter HB9CJD durante la configurazione del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio di 85 cm per 5 GHz]
 </margin>
 
-%TODO ARK: im Text auf die Bilder bezugnehmen!
-%TODO ARK: Beim Titlisbild, 1001, den linken, schwarzen Rand abschneiden! 
-%TODO ARK: Eines der Bilder in den Abschnitt 16.11 Paketvermittelte Netzwerke verschieben!  
+%TODO ARK: nel testo fare riferimento alle immagini!
+%TODO ARK: Nell'immagine del Titlis, 1001, tagliare il bordo nero sinistro!
+%TODO ARK: Spostare una delle immagini nella sezione 16.11 Reti a commutazione di pacchetto!
 
 <law>
-- Ausführliche "Erläuternde Angaben zum Amateurfunkdienst" findet man im [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) des BAKOM.
+- Le «Spiegazioni dettagliate sul servizio di radioamatore» si trovano nel [Manuale del radioamatore](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) dell'UFCOM.
 
-- Direktlink zur Meldung sogenannter "Spezieller Frequenznutzungen" ans BAKOM im [eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+- Link diretto per la comunicazione delle cosiddette «Utilizzazioni speciali di frequenza» all'UFCOM in [eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 </law>
 
-Linkstrecken können digitale Daten übertragen oder als analoge Brücke zwischen Relais dienen. Linkstrecken arbeiten häufig im $\unit{\giga\hertz}$-Bereich des Amateurfunkspektrums. Mehrere miteinander verbundene Linkstrecken können beispielsweise das HAMNET (Highspeed Amateurradio Multimedia NETwork) aufbauen, ein von Funkamateuren betriebenes IP-Datennetz.
+I collegamenti radio permanenti possono trasmettere dati digitali o fungere da ponte analogico tra relè. I collegamenti radio permanenti operano frequentemente nella banda dei $\unit{\giga\hertz}$ dello spettro radioamatoriale. Più collegamenti radio permanenti interconnessi possono ad esempio costituire l'HAMNET (Highspeed Amateurradio Multimedia NETwork), una rete di dati IP gestita da radioamatori.
 
 [question:NE405]
 
 <indepth>
-*Linkberechnung*
+*Calcolo del collegamento*
 
-Mit einem [Linkberechnungstool](http://ham.remote-area.net/linktool/index.php) lässt sich beurteilen, ob eine Richtfunkverbindung zwischen zwei Standorten technisch möglich ist. Es berücksichtigt unter anderem Frequenz, Entfernung, Sendeleistung, Antennengewinne, Kabelverluste und das *Geländeprofil* zwischen den Standorten. Das Tool berechnet unter anderem Freiraumdämpfung, Empfangsleistung und Linkreserve und unterstützt damit die Planung von Richtfunk- und HAMNET-Verbindungen.
+Con un [tool di calcolo del collegamento](http://ham.remote-area.net/linktool/index.php) è possibile valutare se un collegamento radio direzionale tra due sedi è tecnicamente possibile. Considera, tra l'altro, frequenza, distanza, potenza di trasmissione, guadagni delle antenne, perdite del cavo e il *profilo del terreno* tra le sedi. Il tool calcola, tra l'altro, l'attenuazione nello spazio libero, la potenza di ricezione e la riserva del collegamento, supportando così la pianificazione di collegamenti radio direzionali e HAMNET.
 
-Für eine zuverlässige Richtfunkverbindung ist neben der direkten Sichtverbindung auch eine möglichst freie Fresnelzone wichtig. Die Fresnelzone bezeichnet einen räumlichen Bereich um die direkte Verbindungslinie, in dem Hindernisse die Funkübertragung durch Beugung und zusätzliche Dämpfung beeinträchtigen können.
+Per un collegamento radio direzionale affidabile, oltre alla linea di vista diretta, è importante anche una zona di Fresnel il più possibile libera. La zona di Fresnel indica un'area spaziale attorno alla linea di collegamento diretta, in cui ostacoli possono compromettere la trasmissione radio per diffrazione e attenuazione aggiuntiva.
 </indepth>
 
-% Änderungen 
-% Echolink entfernt, es gehört zu Relais.
-% Beschreibungen zu den Links erstellt bzw. ergänzt 
-% Linkberechnungstool beschrieben, wozu es dient.
+% Modifiche
+% Echolink rimosso, appartiene ai relè.
+% Descrizioni dei collegamenti create o integrate
+% Tool di calcolo del collegamento descritto, a cosa serve.

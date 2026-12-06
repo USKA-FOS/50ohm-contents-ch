@@ -1,25 +1,25 @@
-Wir haben bereits gelernt, dass man unter elektrischem Strom die Bewegung von Ladungen versteht. Im Abschnitt [sec:stromkreis] haben wir dazu auch die Stromrichtung kennengelernt. Dabei handelt es sich genau genommen um eine Definition: Der Strom fließt von Plus nach Minus. Diese Definition bezeichnet man als *technische Stromrichtung*. Betrachtet man jedoch die Physik etwas genauer, zeigt sich, dass sich die eigentlichen Ladungsträger – nämlich die Elektronen – in die entgegengesetzte Richtung bewegen.
+Abbiamo già imparato che per corrente elettrica si intende il movimento di cariche. Nella sezione [sec:stromkreis] abbiamo anche conosciuto la direzione della corrente. In realtà, si tratta di una definizione: la corrente scorre dal polo positivo a quello negativo. Questa definizione è chiamata *verso convenzionale della corrente*. Tuttavia, esaminando più da vicino la fisica, si scopre che i veri portatori di carica – cioè gli elettroni – si muovono nella direzione opposta.
 
 <margin>
-[picture:1002:a_physikalische_stromrechnung:Technische und physikalische Stromrichtung]
+[picture:1002:a_physikalische_stromrechnung:Verso convenzionale e verso fisico della corrente]
 </margin>
 
-Stromkreise baut man fast immer mit metallischen Leitern auf, zum Beispiel mit Drähten aus Kupfer. Die negativ geladenen Elektronen ($e^{-}$), die sich darin bewegen, werden vom Minuspol der Spannungsquelle abgestoßen und vom Pluspol angezogen. Diese Bewegungsrichtung der Ladungsträger nennt man *physikalische Stromrichtung*. Sie verläuft in Metallen von Minus nach Plus.
+I circuiti elettrici sono quasi sempre costruiti con conduttori metallici, ad esempio con fili di rame. Gli elettroni caricati negativamente ($e^{-}$) che si muovono al loro interno vengono respinti dal polo negativo della sorgente di tensione e attratti dal polo positivo. Questa direzione di movimento dei portatori di carica è chiamata *verso fisico della corrente*. Nei metalli, essa va dal negativo al positivo.
 
 <indepth>
-In den meisten Stromkreisen werden die Ladungen durch negativ geladene Elektronen transportiert. Das gilt für alle Metalle. In leitfähigen Flüssigkeiten kommt es auch vor, dass positive Ionen die Ladungen tragen. Dann stimmt die physikalische Stromrichtung mit der technischen überein.
+Nella maggior parte dei circuiti elettrici, le cariche sono trasportate da elettroni caricati negativamente. Questo vale per tutti i metalli. Nei liquidi conduttivi può anche accadere che ioni positivi trasportino le cariche. In tal caso, il verso fisico della corrente coincide con quello convenzionale.
 </indepth>
 
 <indepth>
-Die Ladung $e$ eines Elektrons beträgt $e = -1.602\,176\,634 \cdot 10^{-19}\ \mathrm{C}$.
+La carica $e$ di un elettrone è $e = -1.602\,176\,634 \cdot 10^{-19}\ \mathrm{C}$.
 
-1 Coulomb ist die elektrische Ladung, die innerhalb einer Sekunde durch den Querschnitt eines Leiters transportiert wird, in dem ein elektrischer Strom der Stärke von einem Ampère fliesst:
+1 Coulomb è la carica elettrica che attraversa la sezione trasversale di un conduttore in un secondo, quando in esso scorre una corrente elettrica di intensità pari a un ampere:
 
 $$1\ \mathrm{C} = 1\ \mathrm{A} \cdot 1\ \mathrm{s} = 1\ \mathrm{As}$$
 
-Das Coulomb wird daher auch als **Amperesekunde (As)** bezeichnet.
+Il Coulomb è quindi anche chiamato **amperesecondo (As)**.
 
-Vergleiche dazu die zur Kennzeichnung der Batteriekapazität übliche **Amperestunde (Ah)**:
+Confrontalo con l'**ampereora (Ah)**, comunemente usata per indicare la capacità della batteria:
 
 $$1\ \mathrm{Ah} = 3600\ \mathrm{As} = 3600\ \mathrm{C}$$
 </indepth>

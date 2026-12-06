@@ -1,30 +1,30 @@
-Wie wir bereits im Abschnitt [sec:fm_2] gelernt haben, befindet sich bei der Frequenzmodulation die Information des modulierenden Signals nicht in der Amplitude, sondern nur in der Frequenzänderung des Trägersignals. Daher müssen nur die Nulldurchgänge des Trägersignals im Empfänger ausgewertet werden. 
+Come abbiamo già imparato nella sezione [sec:fm_2], nella modulazione di frequenza l'informazione del segnale modulante non si trova nell'ampiezza, ma solo nella variazione di frequenza del segnale portante. Pertanto, nel ricevitore devono essere valutati solo gli attraversamenti dello zero del segnale portante.
 
-Amplitudenschwankungen werden durch einen Begrenzerverstärker hierbei ausgeblendet. Daher ist Frequenzmodulation systembedingt unempfindlich gegenüber impulsförmigen Störungen der Amplitude, die z.B. durch Zündfunken, Elektromotoren o.ä. hervorgerufen werden. FM eignet sich daher gut für den Betrieb in Kraftfahrzeugen.
+Le fluttuazioni di ampiezza vengono mascherate da un amplificatore limitatore. Per questo motivo, la modulazione di frequenza è intrinsecamente insensibile ai disturbi impulsivi dell'ampiezza, causati ad esempio da scintille d'accensione, motori elettrici o simili. La FM è quindi adatta per l'uso in veicoli a motore.
 
 [question:AE302]
 
-Jetzt werden wir uns anschauen, wie Frequenzmodulation in einem Sender erzeugt werden kann und wie die Bandbreite eines FM-Signals berechnet werden kann.
+Ora vedremo come la modulazione di frequenza può essere generata in un trasmettitore e come può essere calcolata la larghezza di banda di un segnale FM.
 
 ---
 
-Durch Änderung der Kapazität des frequenzbestimmenden Kondensators innerhalb eines Oszillators kann Frequenzmodulation erzeugt werden (vgl. [ref:fm_modulation_schaltung]). Beispielsweise kann mittels einer Kapazitätsdiode, die in Serie zu einem Schwingkreis oder Quarz liegt, Frequenzmodulation erzeugt werden. Die Amplitude der Niederfrequenz (NF), welche z.B. durch ein Mikrofon erzeugt wird, das an der Kapazitätsdiode anliegt, bestimmt hierbei direkt die Frequenzänderung des Oszillators.
+La modulazione di frequenza può essere generata modificando la capacità del condensatore che determina la frequenza all'interno di un oscillatore (cfr. [ref:fm_modulation_schaltung]). Ad esempio, utilizzando un diodo a capacità variabile in serie a un circuito oscillante o a un cristallo di quarzo, si può generare modulazione di frequenza. L'ampiezza del segnale in bassa frequenza (BF), generato ad esempio da un microfono collegato al diodo a capacità variabile, determina direttamente la variazione di frequenza dell'oscillatore.
 
 [question:AE303]
 
 <margin>
-[picture:155:fm_modulation_schaltung:Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
+[picture:155:fm_modulation_schaltung:Semplice circuito per la modulazione di frequenza di un oscillatore con diodo a capacità variabile]
 </margin>
 
-Die Modulationsfrequenz beeinflusst hierbei, wie häufig sich die Frequenz des Oszillators ändert.
+La frequenza di modulazione influenza la frequenza con cui cambia la frequenza dell'oscillatore.
 
 [question:AE301]
 
-Im Abschnitt [sec:fm_2] haben wir bereits den *Frequenzhub* kennengelernt. Er gibt an, um welchen Betrag die momentane Frequenz des FM-Signals durch das modulierende Signal gegenüber der Trägerfrequenz ausgelenkt wird. Je größer die Amplitude des modulierenden Signals ist, desto größer ist auch diese Frequenzauslenkung.
+Nella sezione [sec:fm_2] abbiamo già conosciuto la *deviazione di frequenza portante*. Essa indica di quanto la frequenza istantanea del segnale FM viene spostata rispetto alla frequenza portante dal segnale modulante. Maggiore è l'ampiezza del segnale modulante, maggiore è questa deviazione di frequenza.
 
-Bei der Demodulation im FM-Empfänger wird diese Frequenzauslenkung wieder in eine entsprechende Amplitude des demodulierten Signals umgesetzt. Ein größerer Frequenzhub führt daher bei ansonsten gleichen Bedingungen zu einer größeren Amplitude des demodulierten NF-Signals.
+Nella demodulazione nel ricevitore FM, questa deviazione di frequenza viene nuovamente convertita in una corrispondente ampiezza del segnale demodulato. Una deviazione di frequenza maggiore porta quindi, a parità di altre condizioni, a un'ampiezza maggiore del segnale BF demodulato.
 
-Ein größerer Frequenzhub vergrößert die benötigte Bandbreite des FM-Signals. Werden die vorgesehenen Werte überschritten, kann das ausgesendete Signal dadurch in benachbarte Kanäle hineinreichen und so Nachbarkanalstörungen verursachen.
+Una deviazione di frequenza maggiore aumenta la larghezza di banda richiesta del segnale FM. Se i valori previsti vengono superati, il segnale emesso può estendersi nei canali adiacenti, causando così interferenze sui canali adiacenti.
 
 [question:AE305]
 [question:AE306]
@@ -33,15 +33,15 @@ Ein größerer Frequenzhub vergrößert die benötigte Bandbreite des FM-Signals
 
 ---
 
-Genau genommen wird die belegte Bandbreite einer FM-Aussendung nicht nur durch den Hub, sondern auch durch die maximale Modulationsfrequenz bestimmt (vgl. Abbildung [ref:fm_modulation]). In erster Näherung kann für kleinen Hub und niedrige Modulationsfrequenz die Carson-Formel angewendet werden. Sie gibt an, in welcher Bandbreite sich $\qty{99}{\percent}$ der Sendeleistung befinden.
+In senso stretto, la larghezza di banda occupata da un'emissione FM non è determinata solo dalla deviazione, ma anche dalla massima frequenza di modulazione (cfr. figura [ref:fm_modulation]). In prima approssimazione, per deviazioni piccole e basse frequenze di modulazione, può essere applicata la formula di Carson. Essa indica in quale larghezza di banda si trova il $\qty{99}{\percent}$ della potenza di trasmissione.
 
 $B\approx2 \cdot \left(\Delta f_{\textrm{T}} + f_{\textrm{mod max}} \right)$
 
 <margin>
-[picture:910:fm_modulation:Bandbreite Frequenzmodulation]
+[picture:910:fm_modulation:Larghezza di banda modulazione di frequenza]
 </margin>
 
-Mittels der Carson-Formel lässt sich bei bekannten Werten für Hub und Modulationsfrequenz die belegte Bandbreite einer FM-Aussendung berechnen. Durch geeignetes Umstellen der Formel können auch jeweils die anderen Größen berechnet werden.
+Utilizzando la formula di Carson, con valori noti per la deviazione e la frequenza di modulazione, è possibile calcolare la larghezza di banda occupata da un'emissione FM. Riorganizzando opportunamente la formula, è possibile calcolare anche le altre grandezze.
 
 [question:AE309]
 [question:AE308]

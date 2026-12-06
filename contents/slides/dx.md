@@ -1,13 +1,13 @@
-* Funkverbindung über große Entfernung
-* DX $\rightarrow$ "long distance" (aus Morsetelegrafie)
-* Unterscheidung zwischen Kurzwelle und UKW
+* Collegamento radio su lunghe distanze
+* DX $\rightarrow$ «long distance» (dal codice Morse)
+* Distinzione tra onde corte e VHF/UHF
 
 ---
 
-## DX Kurzwelle
+## DX in onde corte
 <left>
-* Kontakt mit Funkamateuren von einem anderen Kontinent
-* Funkamateure vom selben Kontinent sollten nicht antworten
+* Contatto con radioamatori di un altro continente
+* I radioamatori dello stesso continente non dovrebbero rispondere
 </left>
 <right>
 <qso>
@@ -20,23 +20,23 @@ CQ DX
 ---
 [question:BE114]
 <note>
-HB9AFN ist eine Station aus der Schweiz
+HB9AFN è una stazione della Svizzera
 </note>
 
 ---
 [question:BB105]
 <note>
-80m Band ist in der Nacht offen für DX-Verbindungen (Raumwelle statt Bodenwelle)
+La banda dei 80m è aperta di notte per i collegamenti DX (onda spaziale invece di onda di terra)
 </note>
 
 ---
 
-## DX auf VHF/UHF
-* Andere Kontinente erreicht man darüber nur sehr selten
-* Deshalb Funkkontakte in erkennbar einigen hundert Kilometern Entfernung
+## DX su VHF/UHF
+* Su queste bande raramente si raggiungono altri continenti
+* Pertanto, i contatti radio avvengono solitamente a poche centinaia di chilometri di distanza
 
 <note>
-Erkennbarkeit möglich über Länderkenner, Locator oder Rufzeichendatenbanken mit QTH
+La riconoscibilità è possibile tramite prefissi nazionali, locatori o database di indicativi con località (QTH)
 </note>
 
 ---
@@ -45,68 +45,68 @@ Erkennbarkeit möglich über Länderkenner, Locator oder Rufzeichendatenbanken m
 [question:BE109]
 ---
 
-## Gezielter CQ-Ruf
+## Chiamata CQ mirata
 <left>
-* Für Verbindungen in ein spezielles Land
-* Landeskenner beim CQ-Ruf einsetzen
+* Per collegamenti verso un paese specifico
+* Utilizzare il prefisso nazionale nella chiamata CQ
 </left>
 <right>
 <qso>
 CQ VK/ZL
 </qso>
 <fragment>
-Rufe Stationen in Australien oder Neuseeland
+Chiamare stazioni in Australia o Nuova Zelanda
 </fragment>
 </right>
 
 ---
 [question:BE110]
 <note>
-4U1ITU ist eine spezielle Station der ITU aus Genf
+4U1ITU è una stazione speciale dell’ITU da Ginevra
 </note>
 
 ---
 [question:BE113]
 ---
 
-## Englische Sprache
-* Internationale Verbindungen werden in der Regel in Englisch geführt
-* Antwort auf Englisch geben
+## Lingua inglese
+* I collegamenti internazionali vengono generalmente condotti in inglese
+* Rispondere in inglese
 
 <note>
-Es kann sich später im Gespräch immer noch auf eine andere Sprache geeinigt werden
+Nel prosieguo della conversazione è possibile accordarsi su un’altra lingua
 </note>
 
 ---
 [question:BE104]
 ---
 
-## Unbeantworteter CQ DX
-* Bleibt ein CQ DX Ruf lange Zeit unbeantwortet
-* Empfehlung: Wechseln auf normalen CQ Ruf
-* Kontakt zu Stationen aus der Umgebung aufnehmen
+## Chiamata CQ DX senza risposta
+* Se una chiamata CQ DX rimane a lungo senza risposta
+* Consigliato: passare a una chiamata CQ normale
+* Stabilire un contatto con stazioni della zona circostante
 
 ---
 
-## DX-Pedition
-* Von besonderen Flecken der Erde DX-Funkaktivitäten durchführen
-* Meistens an den entlegensten Orten der Welt
-* Wird als "DX-Pedition" bezeichnet
+## Spedizione DX
+* Attività radioamatoriali DX da luoghi particolari della Terra
+* Solitamente in località remote del pianeta
+* Viene definita «spedizione DX»
 
 <note>
-* Bestimmte Regionen haben eigene Präfixe
-* z.B. von seltenen Inseln, unerschlossenen Regionen oder Länder mit geringer Funkaktivität
+* Alcune regioni hanno prefissi propri
+* Ad esempio, isole remote, regioni inesplorate o paesi con scarsa attività radio
 </note>
 
 ---
 [question:BE312]
 ---
 
-## Gründe für eine DX-Pedition
-* Es gibt Diplomprogramme, bei denen mit unterschiedlichen Ländern gearbeitet werden muss
-* Dafür benötigt man nachweislich Funkverbindungen mit 100 unterschiedlichen Ländern
-* Mit DX-Peditionen können fehlende Länder ergänzt werden
+## Motivi per una spedizione DX
+* Esistono programmi di diplomi che richiedono collegamenti con diversi paesi
+* Per questi è necessario dimostrare collegamenti radio con 100 paesi diversi
+* Con le spedizioni DX è possibile integrare i paesi mancanti
 
 <note>
-z.B. DX Century Club (DXCC)
+Ad esempio, il DX Century Club (DXCC)
 </note>

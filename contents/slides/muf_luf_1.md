@@ -1,26 +1,24 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und neue Fragen EH220 und EH221 dazugefügt
-
-## Maximal Usable Frequency (MUF)
+## Frequenza massima utilizzabile (MUF)
 
 <left>
-* Höchste zwischen zwei Orten verwendbare Frequenz
-* Ist abhängig vom Abstrahlwinkel der Antenne
-* Und der kritischen Frequenz der Ionosphäre
+* Frequenza massima utilizzabile tra due punti
+* Dipende dall'angolo di irradiazione dell'antenna
+* E dalla frequenza critica della ionosfera
 </left>
 <right>
-[picture:870:e_muf_winkel:Die Winkel zur Berechnung der MUF]
+[picture:870:e_muf_winkel:Gli angoli per il calcolo della MUF]
 </right>
 ---
-### Berechnung der MUF
+### Calcolo della MUF
 
 $\mathrm{MUF} \approx \dfrac{f_c}{\sin(\alpha)}$
 
-$\alpha$ ist der Abstrahlwinkel der Antenne zum Boden
-$f_c$ ist die kritische Frequenz bei der senkrecht auf die Ionosphäre auftretende Funkstrahlen von den Regionen gebrochen werden $\rightarrow$ bei stärkerer Ionisation einer Region steigt die kritische Frequenz
+$\alpha$ è l'angolo di irradiazione dell'antenna rispetto al suolo
+$f_c$ è la frequenza critica alla quale i segnali radio che incidono perpendicolarmente sulla ionosfera vengono rifratti $\rightarrow$ con una maggiore ionizzazione di una regione, la frequenza critica aumenta
 
 <note>
 * sin(α) = 1 → MUF = f_c
-* Für HB3: keine Berechnung, nur Verständnisfragen
+* Nella classe E non è richiesto il calcolo, solo domande di comprensione
 </note>
 
 ---
@@ -30,21 +28,14 @@ $f_c$ ist die kritische Frequenz bei der senkrecht auf die Ionosphäre auftreten
 ---
 [question:EH206]
 ---
-## Lowest Usable Frequency (LUF)
+## Frequenza minima utilizzabile (LUF)
 
 <left>
-* Abhängig von der Ionisierung in der D-Schicht
-* Je weniger Dämpfung in der D-Schicht, umso mehr tiefere Funkwellen können diese Schicht durchdringen und an den höheren Schichten reflektieren
+* Dipende dalla ionizzazione nello strato D
+* Minore è l'attenuazione nello strato D, più onde radio a bassa frequenza possono attraversarlo e riflettersi negli strati superiori
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre]
+[picture:731:e_atmosphaeren_schichten:Strati dell'atmosfera rilevanti per il radioamatoriale]
 </right>
 ---
 [question:EH209]
-
----
-[question:EH220]
-
----
-[question:EH221]
-

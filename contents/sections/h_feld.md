@@ -1,63 +1,61 @@
-[index:Magnetfeld] [index:magnetisches Feld]
-
-Im Jahre 1820 beobachtete der dänische Physiker Hans Christian Ørsted, dass eine Kompassnadel abgelenkt wird, wenn in einem nahe gelegenen Draht ein elektrischer Strom fliesst. Dieser zunächst bei Gleichstrom beobachtete Effekt liefert die Grundlage für Elektromagneten und Elektromotoren. Man kann ihn mit Hilfe von magnetischen Feldlinien beschreiben - beispielsweise richtet sich eine Kompassnadel entlang dieser Feldlinien aus.
+Nel 1820, il naturalista danese Hans Christian Oersted osservò che una bussola posizionata sul tavolo veniva deviata quando si faceva passare una corrente in un filo nelle vicinanze. Questo effetto, inizialmente osservato per una corrente continua, fornisce le basi per gli elettromagneti e i motori elettrici. Può essere descritto con l'ausilio delle linee di campo magnetico: ad esempio, un ago magnetico si allinea lungo queste linee di campo.
 
 ---
 
-Die magnetischen Feldlinien um einen stromdurchflossenen Leiter sind stets in sich geschlossen. Fließt ein konstanter Gleichstrom durch einen geraden, gestreckten Leiter, so verlaufen diese magnetischen Feldlinien in Form konzentrischer Kreise um den Leiter herum, wie in Abbildung [ref:e_konzentrisch] gezeigt.
+Le linee di campo magnetico intorno a un conduttore percorso da corrente sono sempre chiuse su sé stesse. Se una corrente continua costante attraversa un conduttore rettilineo, queste linee di campo magnetico si dispongono sotto forma di cerchi concentrici intorno al conduttore, come mostrato nella figura [ref:e_konzentrisch].
 
 [question:EB201]
 
 <margin>
-[picture:833:e_konzentrisch:Konzentrische magnetische Feldlinien um einen stromdurchflossenen Leiter]
+[picture:833:e_konzentrisch:Linee di campo magnetico concentriche intorno a un conduttore percorso da corrente]
 </margin>
 
 ---
 
-Die sogenannte *magnetische Feldstärke* hängt sowohl vom erzeugenden Strom $I$ als auch dem Abstand zum Leiter $r$ ab. Für einen sehr langen geraden Leiter im Vakuum gilt:
+La cosiddetta *intensità di campo magnetico* dipende sia dalla corrente generatrice $I$ che dalla distanza dal conduttore $r$. Per un conduttore rettilineo molto lungo nel vuoto vale:
 
 $H(r) = \frac{I}{2\cdot\pi\cdot r}$
 
 <unit>
-Aus dieser Gleichung können wir direkt die Einheit der magnetischen Feldstärke ableiten, nämlich $\unit{\ampere\per\meter}$. 
+Da questa equazione possiamo derivare direttamente l'unità di misura dell'intensità di campo magnetico, ovvero $\unit{\ampere\per\meter}$. 
 </unit>
 
 [question:EA104]
 
 ---
 
-Im Inneren einer Zylinderspule ergibt sich im Gegensatz zu einem geraden Leiter ein anderes Bild, weil ja jetzt der stromdurchflossene Leiter nicht gerade, sondern schraubenförmig aufgewickelt ist. Ist die Zylinderspule im Vergleich zu ihrem Durchmesser sehr lang, ergibt sich im Inneren eine lineare Form der Feldlinien, deren Feldstärke überall annähernd gleich ist (also eine konstante magnetische Feldstärke über den Querschnitt der Spule). Ein solches Feld bezeichnen wir als *homogenes magnetisches Feld*. Den Begriff hatten wir schon beim homogenen elektrischen Feld im Innern eines Plattenkondensators kennengelernt.
+All'interno di una bobina cilindrica, a differenza di un conduttore rettilineo, si ottiene un'immagine diversa, poiché il conduttore percorso da corrente non è rettilineo, ma avvolto a spirale. Se la bobina cilindrica è molto lunga rispetto al suo diametro, all'interno si ottiene una forma lineare delle linee di campo, la cui intensità è anche costante (ovvero un'intensità di campo magnetico costante su tutta la sezione della bobina). Un tale campo viene definito *campo magnetico omogeneo*. Avevamo già incontrato questo concetto nel caso del campo elettrico omogeneo all'interno di un condensatore a piastre.
 
 <margin>
-[picture:882:e_h_feld_spule:Magnetische Feldlinien in einer Zylinderspule]
+[picture:882:e_h_feld_spule:Linee di campo magnetico in una bobina cilindrica]
 </margin>
 
 [question:EB202]
 
-Dabei ist zu beachten, dass sich die magnetischen Feldlinien bei einer Zylinderspule auch außerhalb der Spule schließen. Dadurch entsteht ein sogenanntes Streufeld. Dieses *Streufeld* lässt sich verringern, indem man die Zylinderspule entlang ihrer Längsachse zu einem Kreis (oder "Toroid") formt, wie es beispielsweise bei einer Ringkernspule der Fall ist (vgl. Abbildung [ref:e_ringkern]). In diesem Fall können sich die magnetischen Feldlinien vollständig im Inneren der Spule schließen.
+È importante notare che le linee di campo magnetico di una bobina cilindrica si chiudono anche all'esterno della bobina. In questo modo si forma un cosiddetto *campo di dispersione*. Questo campo di dispersione può essere ridotto dando alla bobina cilindrica una forma circolare (o «toroidale») lungo il suo asse longitudinale, come nel caso di una bobina a nucleo anulare (cfr. figura [ref:e_ringkern]). In questo caso, le linee di campo magnetico possono chiudersi completamente all'interno della bobina.
 
 <margin>
-[picture:40:e_ringkern:Ringkernspule]
+[picture:40:e_ringkern:Bobina a nucleo anulare]
 </margin>
 
 [question:EB203]
 
-Für diese Prüfungsfrage berechnen wir zunächst den mittleren Umfang eines Rings mit mittlerem Durchmesser $d$. In der Aufgabe ist $d=\qty{2,6}{\centi\meter}$. Dabei ist die Einheit zu beachten -- am besten, wir gehen auf die Grundeinheit $\unit{\meter}$ zurück.
+Per questa domanda d'esame calcoliamo prima la circonferenza media di un anello con diametro medio $d$. Nel problema è $d=\qty{2,6}{\centi\meter}$. Fate attenzione all'unità di misura: è meglio convertirla nell'unità fondamentale $\unit{\meter}$.
 
-Der mittlere Umfang ($l_m$) ergibt sich aus folgender Beziehung:
+La circonferenza media ($l_m$) si ottiene dalla seguente relazione:
 
 $l_m = \pi \cdot d = \pi\cdot \qty{0,026}{\meter} = \qty{0,082}{\meter}$
 
-Das Magnetfeld wird bei $N$ Windungen durch einen Strom erzeugt, der $N$-mal so groß ist, wie der im Leiter fließende Strom $I$. Daher gilt für die magnetische Feldstärke $H$ gemäss der Formelsammlung:
+Il campo magnetico viene generato da $N$ spire da una corrente che è $N$ volte maggiore della corrente $I$ che fluisce nel conduttore. Pertanto, per l'intensità di campo magnetico $H$ vale, secondo la raccolta di formule:
 
 $H = \frac{N\cdot I}{l_m} = \frac{6 \cdot \qty{2,5}{\ampere}}{\qty{0,082}{\meter}} = \qty{183}{\ampere\per\meter}$
-  
+
 ---
 
-Die Betrachtungen zum magnetischen Feld gelten auch für Wechselstrom. Im Abschnitt zum elektromagnetischen Feld werden wir uns noch näher damit beschäftigen. In einer Antenne fließt ein Wechselstrom, der wiederum ein zeitlich variierendes Magnetfeld zur Folge hat. Wie bereits besprochen, sind magnetische Feldlinien stets in sich geschlossen, vgl. Abbildung [ref:e_vertikalantenne_magnetfeld]. Daraus ergibt sich bereits die richtige Antwort auf diese Frage.
-  
+Le considerazioni sul campo magnetico valgono anche per la corrente alternata. Nel paragrafo sul campo elettromagnetico approfondiremo ulteriormente questo aspetto. In un'antenna scorre una corrente alternata, che a sua volta genera un campo magnetico variabile nel tempo. Come già discusso, le linee di campo magnetico sono sempre chiuse su sé stesse, cfr. figura [ref:e_vertikalantenne_magnetfeld]. Da ciò deriva già la risposta corretta a questa domanda.
+
 <margin>
-[picture:883:e_vertikalantenne_magnetfeld:Magnetfeld an einer Vertikalantenne]
+[picture:883:e_vertikalantenne_magnetfeld:Campo magnetico in un'antenna verticale]
 </margin>
 
 [question:EB206]

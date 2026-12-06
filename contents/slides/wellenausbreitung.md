@@ -1,14 +1,14 @@
 <left>
-Je nach Frequenz breitet sich eine Funkwelle anders über unseren Planeten aus.
-[picture:731:n_ionosphäre:Ionosphäre, Troposphäre und Sporadic-E]
+A seconda della frequenza, un'onda radio si propaga sul nostro pianeta in modo diverso.
+[picture:731:n_ionosphäre:Ionosfera, troposfera ed E sporadico]
 </left>
 <right>
-* Der Funkhorizont, der etwas weiter geht als der sichtbare Horizont (VHF, UHF und höher)
-* Überreichweiten durch Wetterereignisse in der Troposphäre (VHF, UHF und höher)
-* Besondere Überreichweiten durch Sporadic-E (VHF, UHF)
-* Die Raumwelle durch Brechung an der Ionosphäre (Kurzwelle)
+* L'orizzonte radio, che si estende leggermente oltre l'orizzonte visibile (VHF, UHF e frequenze più alte)
+* Portate eccezionali dovute a fenomeni meteorologici nella troposfera (VHF, UHF e frequenze più alte)
+* Portate eccezionali particolari tramite E sporadico (VHF, UHF)
+* L'onda spaziale tramite rifrazione nella ionosfera (onde corte)
 </right>
 <note>
-* Die Begriffe werden auf den nächsten Folien eingehend erklärt
-* Die Tiefe ist ausreichend für die Prüfung
+* I concetti verranno spiegati in dettaglio nelle prossime diapositive
+* La profondità è sufficiente per l'esame
 </note>

@@ -1,22 +1,22 @@
-## Hohe Spannungen an Sendeantennen
+## Tensioni elevate su antenne trasmittenti
 
 <left>
-[picture:851:a_spannungsbauch:Wie beim klassischen Dipol bilden sich bei der endgespeisten Halbwellenantenne an beiden Enden Spannungsbäuche. Dort ist eine Berührung besonders gefährlich]
+[picture:851:a_spannungsbauch:Come nel classico dipolo, anche nell’antenna a mezz’onda alimentata all’estremità si formano creste di tensione a entrambe le estremità. Il contatto in questi punti è particolarmente pericoloso]
 </left>
 <right>
-* Die Spannungen sind ungleich verteilt
-* Beim klassischen Dipol bilden sich an beiden Enden Spannungsbäuche mit hohen Spannungen, die selbst bei geringen Sendeleistungen (wenige Watt) eine erhebliche Verletzungsgefahr darstellen
+* Le tensioni sono distribuite in modo disomogeneo
+* Nel classico dipolo si formano creste di tensione ad entrambe le estremità con valori elevati, che rappresentano un pericolo di lesioni anche con potenze di trasmissione ridotte (pochi watt)
 </right>
 
 ---
-## Abhängigkeit von Antennentyp und Sicherheit
+## Dipendenza dal tipo di antenna e sicurezza
 
 <left>
-[picture:852:a_spannungsbauch_multiband:Eine endgespeiste Halbwellenantenne für das $\qty{80}{\meter}$-Band kann ohne Probleme auch für das $\qty{20}{\meter}$-Band genutzt werden. In diesem Fall bilden sich mehrere Spannungsbäuche aus. Deshalb ist Verletzungsgefahr nicht nur an den Antennenenden besonders hoch, das ist sie auch bei den Spannungsbäuchen dazwischen.]
+[picture:852:a_spannungsbauch_multiband:Un’antenna a mezz’onda alimentata all’estremità per la banda degli 80 metri può essere utilizzata senza problemi anche per la banda dei 20 metri. In questo caso si formano più creste di tensione. Pertanto, il pericolo di lesioni non è elevato solo alle estremità dell’antenna, ma anche nei punti intermedi delle creste di tensione.]
 </left>
 <right>
-* Der Ort der Spannungsbäuche hängt vom Antennentyp ab (z. B. Monobandantenne, Mehrbandantenne).
-* *Eine Sendeantenne in Betrieb berührt man nicht!*
+* La posizione delle creste di tensione dipende dal tipo di antenna (ad esempio, antenna a banda singola, antenna multibanda).
+* *Non toccare mai un’antenna trasmittente in funzione!*
 </right>
 
 ---

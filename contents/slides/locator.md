@@ -1,51 +1,51 @@
-## Problemstellung
+## Problema
 
-* Standort mitteilen, z.B. für Entfernungsmessungen
-* Es ist nicht immer eine Stadt in der Nähe
-* GPS-Koordinaten sind zu lang
-* Oft ist ein ungefährer Standort ausreichend
+* Comunicare la posizione, ad esempio per misurazioni di distanza
+* Non sempre c'è una città nelle vicinanze
+* Le coordinate GPS sono troppo lunghe
+* Spesso è sufficiente una posizione approssimativa
 
 ---
 
-## Maidenhead-Locator
+## Locator Maidenhead
 
 <left>
-* Erdoberfläche wird in $\num{18662400}$ Kästchen eingeteilt
-* Ein Kästchen entspricht in Deutschland grob einer Genauigkeit von $\qty{5}{\kilo\meter}\times\qty{5}{\kilo\meter}$
-* Diese Kästchen werden Subsquares genannt
-* Übergeordnet sind Squares und Fields
+* La superficie terrestre viene suddivisa in $\num{18662400}$ quadrati
+* In Germania, un quadrato corrisponde approssimativamente a una precisione di $\qty{5}{\kilo\meter}\times\qty{5}{\kilo\meter}$
+* Questi quadrati vengono chiamati Subsquares
+* A un livello superiore ci sono Squares e Fields
 </left>
 <right>
-[photo:4:n_locator_welt:Maidenhead-Locator weltweit. Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
+[photo:4:n_locator_welt:Locator Maidenhead a livello mondiale. Dati cartografici © OpenStreetMap contributors, SRTM. Rappresentazione cartografica © OpenTopoMap (CC-BY-SA)]
 </right>
 
 <note>
-* nach der *Stadt Maidenhead* benannt, die westlich von London im Vereinigten Königreich liegt.
-* Dort fand 1980 eine Fachkonferenz der IARU statt, die das zuvor genutzte QRA-Locator-System reformierte.
+* Prende il nome dalla città di *Maidenhead*, situata a ovest di Londra nel Regno Unito.
+* Nel 1980, in questa città si tenne una conferenza specialistica dell'IARU che riformò il precedente sistema di localizzazione QRA-Locator.
 </note>
 
 ---
-[photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
+[photo:2:n_locator_jo:Il campo JO del sistema Maidenhead-Locator. Dati cartografici © OpenStreetMap contributors, SRTM. Rappresentazione cartografica © OpenTopoMap (CC-BY-SA)]
 
 <note>
-Es sind die Squares des Feldes JO gezeigt
+Vengono mostrati i Squares del campo JO
 </note>
 
---- style="font-size: 0.7em;"
-## Stufen des Maidenhead Locators
+--- style=«font-size: 0.7em;»
+## Livelli del Maidenhead Locator
 
-| X: Bezeichnung | l: Übersetzung | l: Alternative Bez. | c: | c: z.B. |
-| Field | Feld | Größtfeld | AA-RR | JO |
-| Square | Quadrat | Großfeld | 00-99 | 41 |
-| Subsquare | Unter-Quadrat | Kleinfeld | AA-XX | RG |
-[table:n_locator_stufen:Die einzelnen Stufen des Maidenhead-Locators]
+| X: Denominazione | l: Traduzione | l: Denominazione alternativa | c: | c: Esempio |
+| Field | Campo | Campo principale | AA-RR | JO |
+| Square | Quadrato | Campo grande | 00-99 | 41 |
+| Subsquare | Sotto-quadrato | Campo piccolo | AA-XX | RG |
+[table:n_locator_stufen:I singoli livelli del Maidenhead-Locator]
 
 <fragment>
-Daraus ergibt sich dann zum Beispiel *JO41RG* für die DARC Geschäftsstelle in Baunatal bei Kassel
+Da questo si ottiene, ad esempio, *JO41RG* per la sede del DARC a Baunatal, vicino a Kassel
 </fragment>
 <note>
-* Noch kleinere Felder sind möglich
-* [Interaktive Karte](https://f5len.org/tools/locator/)
+* Sono possibili quadrati ancora più piccoli
+* [Carta interattiva](https://f5len.org/tools/locator/)
 </note>
 
 ---

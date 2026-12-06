@@ -1,14 +1,14 @@
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
-## Antennencharakteristik und Richtwirkung
+## Caratteristiche delle antenne e direttività
 
 <left>
-[picture:264:a_strahlungscharakteristik_dipol_richt:Strahlungscharakteristik einer Richtantenne zu einem Dipol]
-* Das *Vor-/Rück-Verhältnis* beschreibt, wie viel besser in Hauptstrahlrichtung gesendet und empfangen wird.
+[picture:264:a_strahlungscharakteristik_dipol_richt:Caratteristica di radiazione di un'antenna direzionale rispetto a un dipolo]
+* Il *rapporto avanti/indietro* descrive quanto è migliore la trasmissione e la ricezione nella direzione principale rispetto alle altre direzioni.
 </left>
 <right>
-* Richtantennen senden und empfangen auch in Rückwärtsrichtung – ein unerwünschter Effekt.  
-* Der Antennengewinn bezieht sich nur auf die Hauptstrahlrichtung (im Vergleich zu einem Dipol oder isotropen Strahler).  
+* Le antenne direzionali trasmettono e ricevono anche nella direzione opposta – un effetto indesiderato.
+* Il guadagno d'antenna si riferisce solo alla direzione principale (rispetto a un dipolo o a un radiatore isotropico).
 </right>
 
 ---
@@ -21,13 +21,13 @@
 
 ---
 
-### Vor-/Rück-Verhältnis in Dezibel
+### Rapporto avanti/indietro in decibel
 
 <left>
-[picture:263:a_strahlungscharakteristik_richt:Strahlungscharakteristik einer Richtantenne]
+[picture:263:a_strahlungscharakteristik_richt:Caratteristica di radiazione di un'antenna direzionale]
 </left>
 <right>
-* Das Vor-/Rück-Verhältnis wird häufig in Dezibel angegeben.
+* Il rapporto avanti/indietro viene spesso espresso in decibel.
 </right>
 
 ---
@@ -35,28 +35,28 @@
 [question:AG217]
 
 ---
-#### Lösungsweg
-* gegeben: $P_R = \qty{0,6}{\watt}$
-* gegeben: $P_V = \qty{15}{\watt}$
-* gesucht: $\frac{Vor}{Rück}$
+#### Procedimento di soluzione
+* dati: $P_R = \qty{0,6}{\watt}$
+* dati: $P_V = \qty{15}{\watt}$
+* richiesto: $\frac{Avanti}{Indietro}$
 
 <fragment>
-$\begin{split}\frac{Vor}{Rück} &= 10 \cdot \log_{10}{\left(\frac{P_V}{P_R}\right)} \unit{\dB}\\ &= 10 \cdot \log_{10}{\left(\frac{\qty{15}{\watt}}{\qty{0,6}{\watt}}\right)} \unit{\dB}\\ &= \qty{14}{\dB}\end{split}$
+$\begin{split}\frac{Avanti}{Indietro} &= 10 \cdot \log_{10}{\left(\frac{P_V}{P_R}\right)} \unit{\dB}\\ &= 10 \cdot \log_{10}{\left(\frac{\qty{15}{\watt}}{\qty{0,6}{\watt}}\right)} \unit{\dB}\\ &= \qty{14}{\dB}\end{split}$
 </fragment>
 
 ---
 
 [question:AG215]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $g_D= \qty{10}{\dB}$
-* gegeben: $\frac{Vor}{Rück} = \qty{20}{\dB}$
+* dati: $g_D= \qty{10}{\dB}$
+* dati: $\frac{Avanti}{Indietro} = \qty{20}{\dB}$
 </left>
 <right>
-* gegeben: $P_S = \qty{100}{\watt}$
-* gesucht: $P_R$
+* dati: $P_S = \qty{100}{\watt}$
+* richiesto: $P_R$
 </right>
 
 <left>
@@ -73,15 +73,15 @@ $\begin{split}\qty{20}{\dB} &= 10 \cdot \log_{10}{\left(\frac{P_V}{P_R}\right)} 
 
 [question:AG216]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $g_D= \qty{15}{\dB}$
-* gegeben: $\frac{Vor}{Rück} = \qty{25}{\dB}$
+* dati: $g_D= \qty{15}{\dB}$
+* dati: $\frac{Avanti}{Indietro} = \qty{25}{\dB}$
 </left>
 <right>
-* gegeben: $P_S = \qty{6}{\watt}$
-* gesucht: $P_R$
+* dati: $P_S = \qty{6}{\watt}$
+* richiesto: $P_R$
 </right>
 
 <left>
@@ -99,15 +99,15 @@ $\begin{split}\qty{25}{\dB} &= 10 \cdot \log_{10}{\left(\frac{P_V}{P_R}\right)} 
 
 [question:AG218]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $U_V = \qty{300}{\micro\volt\per\meter}$
-* gegeben: $U_R = \qty{20}{\micro\volt\per\meter}$
+* dati: $U_V = \qty{300}{\micro\volt\per\meter}$
+* dati: $U_R = \qty{20}{\micro\volt\per\meter}$
 </left>
 <right>
-* gegeben: $U_D = \qty{128}{\micro\volt\per\meter}$
-* gesucht: $g_D$, $\frac{Vor}{Rück}$
+* dati: $U_D = \qty{128}{\micro\volt\per\meter}$
+* richiesto: $g_D$, $\frac{Avanti}{Indietro}$
 </right>
 
 <left>
@@ -117,6 +117,6 @@ $\begin{split}g_D &= 20 \cdot \log_{10}{\left(\frac{U_V}{U_D}\right)} \unit{\dB}
 </left>
 <right>
 <fragment>
-$\begin{split}\frac{Vor}{Rück} &= 20 \cdot \log_{10}{\left(\frac{U_V}{U_R}\right)} \unit{\dB}\\ &= 20 \cdot \log_{10}{\left(\frac{\qty{300}{\micro\volt\per\meter}}{\qty{20}{\micro\volt\per\meter}}\right)}\\ &= \qty{23,5}{\dB}\end{split}$
+$\begin{split}\frac{Avanti}{Indietro} &= 20 \cdot \log_{10}{\left(\frac{U_V}{U_R}\right)} \unit{\dB}\\ &= 20 \cdot \log_{10}{\left(\frac{\qty{300}{\micro\volt\per\meter}}{\qty{20}{\micro\volt\per\meter}}\right)}\\ &= \qty{23,5}{\dB}\end{split}$
 </fragment>
 </right>

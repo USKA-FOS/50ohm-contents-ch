@@ -1,73 +1,73 @@
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Verstärkerschaltungen von Bipolartransistoren werden nach dem Anschluss benannt, der vom Eingangs- und Ausgangssignal durchflossen wird
-* Oder andersrum: Der Anschluss, an dem weder Eingang noch Ausgang direkt angeschlossen sind
+* I circuiti amplificatori con transistor bipolari vengono denominati in base al terminale attraversato dal segnale di ingresso e di uscita
+* O, in alternativa: il terminale a cui né l'ingresso né l'uscita sono direttamente collegati
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Eingangssignal: Quelle $\rightarrow$ Basis $\rightarrow$ Kollektor $\rightarrow$ Versorgungspannung $\rightarrow$ Quelle
-* Ausgangsignal: Kollektor $\rightarrow$ Last $\rightarrow$ Versorgungsspannung $\rightarrow$ Kollektor
+* Segnale di ingresso: sorgente $\rightarrow$ base $\rightarrow$ collettore $\rightarrow$ tensione di alimentazione $\rightarrow$ sorgente
+* Segnale di uscita: collettore $\rightarrow$ carico $\rightarrow$ tensione di alimentazione $\rightarrow$ collettore
 </right>
 ---
 [question:AD401]
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Transistor benötigt definierten Arbeitspunkt (BIAS)
-* Wird durch den Spannungsteiler an der Basis festgelegt
-</right>
---- 
-<left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
-</left>
-<right>
-* Der Emitterwiderstand erzeugt eine Spannung, wenn Strom durch den Transistor fließt.
-* Der Strom fließt vom Emitter durch den Widerstand zur Masse.
-* Je mehr Strom fließt, desto höher wird die Spannung am Emitter.
+* Il transistor necessita di un punto di funzionamento definito (BIAS)
+* Viene stabilito tramite il partitore di tensione sulla base
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Die Emitterspannung bremst den Stromfluss und verhindert starke Schwankungen.
-* Temperaturänderungen beeinflussen den Transistor weniger.
-* $\rightarrow$ Der Transistor bleibt zuverlässig und arbeitet gleichmäßig.
+* La resistenza di emettitore genera una tensione quando la corrente attraversa il transistor.
+* La corrente fluisce dall'emettitore attraverso la resistenza verso massa.
+* Maggiore è la corrente, maggiore è la tensione sull'emettitore.
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Ein- und Auskopplung der Signale an Basis und Emitter über *Koppelkondensatoren*
-* Halten Gleichspannungsanteile von der Verstärkerstufe fern
-* Arbeitspunkt wird stabilisiert
+* La tensione di emettitore rallenta il flusso di corrente e impedisce forti oscillazioni.
+* Le variazioni di temperatura influenzano meno il transistor.
+* $\rightarrow$ Il transistor rimane affidabile e funziona in modo uniforme.
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Abblockkondensator in der Betriebsspannung führt unerwünschte HF- und NF-Signale auf Masse ab
-* Rückkopplungseffekte in der Stufe und auf die Versorungsspannung werden vermieden
-* Kollektor wird auf Masse gelegt $\rightarrow$ Ausgang ist auf gleichem Potenzial wie Eingang
+* Ingresso e uscita dei segnali sulla base e sull'emettitore tramite *condensatori di accoppiamento*
+* Mantengono lontani dalla fase di amplificazione i componenti in corrente continua
+* Il punto di funzionamento viene stabilizzato
 </right>
 ---
 <left>
-[picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Phasenverschiebung ist $\qty{0}{\degree}$
-* Eingangsimpedanz relativ hoch
-* $\rightarrow$ Spannungsverstärkung ca. $\num{0,9}$ bis $\num{0,98}$ (immer etwas kleiner als $1$)
-* Ausgangsimpedanz sehr niedrig gegenüber Eingangsimpedanz
+* Il condensatore di disaccoppiamento sulla tensione di servizio devia verso massa i segnali indesiderati in HF e BF
+* Si evitano effetti di retroazione nella fase e sulla tensione di alimentazione
+* Il collettore viene collegato a massa $\rightarrow$ l'uscita è allo stesso potenziale dell'ingresso
+</right>
+---
+<left>
+[picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
+</left>
+<right>
+* Lo sfasamento è $\qty{0}{\degree}$
+* L'impedenza di ingresso è relativamente alta
+* $\rightarrow$ Il guadagno di tensione è circa $\num{0,9}$ fino a $\num{0,98}$ (sempre leggermente inferiore a $1$)
+* L'impedenza di uscita è molto bassa rispetto a quella di ingresso
 </right>
 
 ---
@@ -77,13 +77,13 @@
 ---
 [question:AD403]
 ---
-### Pufferstufe
+### Stadio buffer
 
-* Häufig Anwendung als Pufferstufe zwischen Oszillator und weiteren Schaltungsteilen
-* Belastet den Oszillator hochohmig
-* $\rightarrow$ Weniger Strom vom Oszillator
-* $\rightarrow$ Entkopplung
-* $\rightarrow$ Bessere Frequenzstabilisierung des Oszillators
+* Spesso utilizzato come stadio buffer tra oscillatore e altre parti del circuito
+* Carica l'oscillatore con un'impedenza elevata
+* $\rightarrow$ Minor corrente prelevata dall'oscillatore
+* $\rightarrow$ Disaccoppiamento
+* $\rightarrow$ Migliore stabilità di frequenza dell'oscillatore
 
 ---
 [question:AD404]

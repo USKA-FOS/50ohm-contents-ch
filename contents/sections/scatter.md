@@ -1,27 +1,27 @@
-Der Begriff *Scatter* wird zusammenfassend für verschiedene besondere Formen der Reflexion und Streuung eines Funksignals benutzt, durch die größere Entfernungen überbrückt werden können.
+Il termine *Scatter* viene utilizzato come termine collettivo per varie forme particolari di riflessione e diffusione di un segnale radio, attraverso le quali è possibile coprire distanze maggiori.
 
-Bei *Regenscatter* (*Rainscatter*) werden Wellen an Regentropfen gestreut (wer nachlesen möchte: physikalisch ist das eine Rayleigh-Streuung). Weil hier die Tropfengröße zur Wellenlänge passen muss, erzielt man damit im $\qty{6}{\centi\meter}$ und $\qty{3}{\centi\meter}$-Band (bei $\qty{5,7}{\giga\hertz}$ und $\qty{10}{\giga\hertz}$) die besten Ergebnisse. Gestreut wird dabei in alle Richtungen, d.h. man richtet die Antenne üblichweise auf die Regenwolke aus und nicht auf den Standort der Gegenstation. CW und SSB Signale haben dabei häufig einen rauen Ton, ähnlich der Ausbreitung über Aurora.
+Nel *Regenscatter* (*Rainscatter*) le onde vengono diffuse dalle gocce di pioggia (chi vuole approfondire: fisicamente si tratta di una diffusione di Rayleigh). Poiché qui la dimensione delle gocce deve corrispondere alla lunghezza d’onda, si ottengono i migliori risultati nelle bande dei $\qty{6}{\centi\meter}$ e dei $\qty{3}{\centi\meter}$ (a $\qty{5,7}{\giga\hertz}$ e $\qty{10}{\giga\hertz}$). La diffusione avviene in tutte le direzioni, cioè solitamente si orienta l'antenna verso la nube di pioggia e non verso la posizione della stazione corrispondente. I segnali CW e SSB hanno spesso un tono ruvido, simile alla propagazione tramite aurora.
 
 [question:AH311]
 
-Auf der Kurzwelle kann der Bereich in der Ionosphäre, der die Raumwelle zur Erde hin bricht, sehr dynamisch sein, vor allem während der Dämmerung. Dadurch können Teile des Signals auch zur Seite und sogar zurück Richtung Sender gestreut werden. Das bezeichnet man als *Backscatter*. Solche Signale haben typischerweise eine sehr stark und schnell schwankende Signalstärke (*Flatterfading*).
+Nelle onde corte, la regione della ionosfera che rifrange l'onda spaziale verso la terra può essere molto dinamica, specialmente durante il crepuscolo. Di conseguenza, parti del segnale possono essere diffuse anche lateralmente e persino indietro verso il trasmettitore. Questo viene chiamato *Backscatter*. Tali segnali hanno tipicamente un'intensità del segnale che varia molto intensamente e rapidamente (*fading fluttuante*).
 
 [question:AH223]
 
 <margin>
-% Photo by DC2CB:
-[photo:331:a_regenscatter:$\qty{10}{\giga\hertz}$ Regenscatter (DL4M Juni 2025)]
+% Foto di DC2CB:
+[photo:331:a_regenscatter:$\qty{10}{\giga\hertz}$ Regenscatter (DL4M giugno 2025)]
 </margin>
 
 
 ---
 
-%TODO: bzw. Anekdote von COVID Lockdown, von wem ist dieser Kommentar? Wie lautet die Anekdote.
+%TODO: ovvero aneddoto del lockdown COVID, di chi è questo commento? Come si sviluppa l'aneddoto.
 
-Schließlich kann man sich auf VHF, UHF und SHF noch von ganz anderer Seite Hilfe holen, um über den Horizont hinaus zu senden, nämlich per *Aircraft-Scatter*: Hier dienen Flugzeuge als kurzzeitige Reflektoren, wenn sie sich auf oder in der Nähe der Verbindungslinie zwischen Sender und Empfänger befinden. Durch die schnelle Bewegung des Flugzeugs sind solche Verbindungsmöglichkeiten recht kurz, so dass eine schnelle QSO-Abwicklung gefragt ist. 
+Infine, su VHF, UHF e SHF si può ottenere aiuto da un'altra parte per trasmettere oltre l'orizzonte, cioè tramite *Aircraft-Scatter*: qui gli aerei fungono da riflettori temporanei quando si trovano sulla linea di collegamento o vicino ad essa tra trasmettitore e ricevitore. A causa del rapido movimento dell'aereo, tali possibilità di collegamento sono piuttosto brevi, quindi è richiesto un rapido svolgimento del QSO.
 
 <indepth>
-Spitzfindigkeit: Obwohl *Aircraft-Scatter* als "Scatter" bezeichnet, ist das physikalisch übrigens keine Streuung, sondern eine Reflexion.
+Pignoleria: sebbene *Aircraft-Scatter* sia chiamato «Scatter», fisicamente non è una diffusione, ma una riflessione.
 </indepth>
 
 [question:AH310]

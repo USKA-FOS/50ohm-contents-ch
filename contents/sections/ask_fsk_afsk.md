@@ -1,21 +1,21 @@
-Genauso wie es verschiedene analoge Modulationsverfahren (z. B. FM, AM, SSB) gibt, gibt es auch verschiedene digitale Modulationsverfahren. Die grundlegenden Möglichkeiten, ein Signal zu modulieren, also auf einen Hochfrequenzträger aufzuprägen, sind dieselben: Veränderung der Amplitude, der Frequenz oder der Phase des Trägers.
+Allo stesso modo in cui esistono diversi metodi di modulazione analogica (ad esempio FM, AM, SSB), esistono anche diversi metodi di modulazione digitale. Le possibilità fondamentali per modulare un segnale, cioè sovrapporlo a una portante ad alta frequenza, sono le stesse: variazione dell'ampiezza, della frequenza o della fase della portante.
 
-Bei der Amplitudenumtastung (Amplitude Shift Keying, ASK) wird im einfachsten Fall zwischen zwei Amplituden gewechselt. Dabei kann eine kleine Amplitude für ein Bit mit dem Wert $\num{0}$ und eine große Amplitude für ein Bit mit dem Wert $\num{1}$ stehen, wie in Abbildung [ref:e_ask] dargestellt. Es kann aber auch genau andersherum sein. Oftmals, beispielsweise bei CW, wird einfach zwischen aus- und eingeschaltetem Träger unterschieden. Dieser Sonderfall der ASK wird als On-Off-Keying (OOK) bezeichnet. Später zeigen wir noch Verfahren, bei denen zwischen mehr als zwei verschiedenen Amplituden umgeschaltet wird.
+Nella modulazione a spostamento di ampiezza (Amplitude Shift Keying, ASK), nel caso più semplice si passa tra due ampiezze. In questo caso, un'ampiezza piccola può rappresentare un bit con valore $\num{0}$ e un'ampiezza grande un bit con valore $\num{1}$, come mostrato nella figura [ref:e_ask]. Tuttavia, può anche essere il contrario. Spesso, ad esempio nel CW, si distingue semplicemente tra portante spenta e accesa. Questo caso speciale dell'ASK è chiamato On-Off-Keying (OOK). In seguito presenteremo anche metodi in cui si passa tra più di due ampiezze diverse.
 
 [question:EE406]
 
 <margin>
-[picture:700:e_ask:Amplitudenumtastung (Amplitude-shift Keying)]
+[picture:700:e_ask:Modulazione a spostamento di ampiezza (Amplitude-shift Keying)]
 </margin>
 
 ---
 
-Bei der Frequenzumtastung (Frequency Shift Keying, FSK) wechselt der Sender anstelle der Amplituden zwischen bestimmten Frequenzen, wie in Abbildung [ref:e_fsk] dargestellt.
+Nella modulazione a spostamento di frequenza (Frequency Shift Keying, FSK) il trasmettitore, invece delle ampiezze, passa tra determinate frequenze, come mostrato nella figura [ref:e_fsk].
 
 <margin>
-[picture:703:e_fsk:Frequenzumtastung (Frequency-shift Keying)]
+[picture:703:e_fsk:Modulazione a spostamento di frequenza (Frequency-shift Keying)]
 </margin>
-  
-Die festgelegten Amplituden und Frequenzen zwischen denen umgeschaltet wird, werden als "Symbole" bezeichnet.
+
+Le ampiezze e le frequenze prestabilite tra cui si passa vengono chiamate «simboli».
 
 [question:EE407]

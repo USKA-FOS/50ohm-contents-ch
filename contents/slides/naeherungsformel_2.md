@@ -1,36 +1,36 @@
-## Sicherheitsabstand: Fernfeldberechnung (ohne Kabeldämpfung)
+## Distanza di sicurezza: calcolo del campo lontano (senza attenuazione del cavo)
 
-* Bei ortsfesten Amateurfunkanlagen wird der Sicherheitsabstand mittels Fernfeldformel ermittelt
+* Per gli impianti radioamatoriali fissi, la distanza di sicurezza viene determinata mediante la formula del campo lontano
 
 <fragment>
 $d=\dfrac{\sqrt{30\,\Omega\cdot P_A\cdot G_i}}{E}$
 </fragment>
 
---- style="font-size: 0.7em;"
-#### Zusatzinformation zu Modulationsverfahren in der Sicherheitsabstandberechnung
+--- style=«font-size: 0.7em;»
+#### Informazioni aggiuntive sui metodi di modulazione nel calcolo della distanza di sicurezza
 
-* Bei der Anzeige einer ortsfesten Amateurfunkanlage (nach § 9, BEMFV) muss der Umrechnungsfaktor $\textrm{Faktor}_\textrm{FmodPers}$ eingetragen werden
-* Dieser Faktor wandelt die angegebene Spitzenleistung (PEP) in die mittlere Leistung um, welche in der Fernfeldformel zur Berechnung des Sicherheitsabstands verwendet wird
-* Die meisten Modulationsverfahren haben hierbei den Faktor $\num{1}$
-* ATV: Faktor $\num{0,38}$
+* Nella visualizzazione di un impianto radioamatoriale fisso (ai sensi del § 9, BEMFV) deve essere inserito il fattore di conversione $\textrm{Fattore}_\textrm{FmodPers}$
+* Questo fattore converte la potenza di picco (PEP) indicata nella potenza media, che viene utilizzata nella formula del campo lontano per il calcolo della distanza di sicurezza
+* La maggior parte dei metodi di modulazione ha un fattore pari a $\num{1}$
+* ATV: fattore $\num{0,38}$
 
 <note>
-DIN EN 50413, für Amateurfunk relevant nur ATV mit $\num{0,38}$ und SATV mit $\num{0,54}$
+DIN EN 50413, rilevante per il radioamatore solo per ATV con $\num{0,38}$ e SATV con $\num{0,54}$
 </note>
 
 ---
 
 [question:AK106]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{28}{\volt\per\meter}$
-* gegeben: $P_S = P_A = \qty{100}{\watt}$
+* dati: $E = \qty{28}{\volt\per\meter}$
+* dati: $P_S = P_A = \qty{100}{\watt}$
 </left>
 <right>
-* gegeben: $G_i = 1,64$
-* gesucht: $d$
+* dati: $G_i = 1,64$
+* cercato: $d$
 </right>
 
 <fragment>
@@ -38,8 +38,8 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ \Righta
 </fragment>
 
 ---
-## Sicherheitsabstand: Berücksichtigung der Kabeldämpfung
-* Zuerst wird die effektive isotrope Strahlungsleistung (EIRP) berechnet  
+## Distanza di sicurezza: considerazione dell'attenuazione del cavo
+* Inizialmente viene calcolata la potenza isotropa irradiata efficace (EIRP)
 
 <fragment>
 $P_\text{EIRP} = P_S\cdot10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
@@ -49,16 +49,16 @@ $P_\text{EIRP} = P_S\cdot10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
 
 [question:AK108]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{28}{\volt\per\meter}$
-* gegeben: $P_S = \qty{300}{\watt}$
-* gegeben: $a = \qty{0,5}{\dB}$
+* dati: $E = \qty{28}{\volt\per\meter}$
+* dati: $P_S = \qty{300}{\watt}$
+* dati: $a = \qty{0,5}{\dB}$
 </left>
 <right>
-* gegeben: $g_d = \qty{0}{\dBd}$
-* gesucht: $d$
+* dati: $g_d = \qty{0}{\dBd}$
+* cercato: $d$
 </right>
 
 <fragment>
@@ -76,16 +76,16 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow 
 
 [question:AK109]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{28}{\volt\per\meter}$
-* gegeben: $P_S = \qty{700}{\watt}$
-* gegeben: $a = \qty{0,5}{\dB}$
+* dati: $E = \qty{28}{\volt\per\meter}$
+* dati: $P_S = \qty{700}{\watt}$
+* dati: $a = \qty{0,5}{\dB}$
 </left>
 <right>
-* gegeben: $g_d = \qty{0}{\dBd}$
-* gesucht: $d$
+* dati: $g_d = \qty{0}{\dBd}$
+* cercato: $d$
 </right>
 
 <fragment>
@@ -103,16 +103,16 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow 
 
 [question:AK110]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{28}{\volt\per\meter}$
-* gegeben: $P_S = \qty{75}{\watt}$
-* gegeben: $a = \qty{1,5}{\dB}$
+* dati: $E = \qty{28}{\volt\per\meter}$
+* dati: $P_S = \qty{75}{\watt}$
+* dati: $a = \qty{1,5}{\dB}$
 </left>
 <right>
-* gegeben: $g_d = \qty{11,5}{\dBd}$
-* gesucht: $d$
+* dati: $g_d = \qty{11,5}{\dBd}$
+* cercato: $d$
 </right>
 
 <fragment>
@@ -130,16 +130,16 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow 
 
 [question:AK111]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{28}{\volt\per\meter}$
-* gegeben: $P_S = \qty{100}{\watt}$
-* gegeben: $a = \qty{1,5}{\dB}$
+* dati: $E = \qty{28}{\volt\per\meter}$
+* dati: $P_S = \qty{100}{\watt}$
+* dati: $a = \qty{1,5}{\dB}$
 </left>
 <right>
-* gegeben: $g_d = \qty{10,5}{\dBd}$
-* gesucht: $d$
+* dati: $g_d = \qty{10,5}{\dBd}$
+* cercato: $d$
 </right>
 
 <fragment>
@@ -157,16 +157,16 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow 
 
 [question:AK112]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $E = \qty{61}{\volt\per\meter}$
-* gegeben: $P_S = \qty{40}{\watt}$
-* gegeben: $a = \qty{2}{\dB}$
+* dati: $E = \qty{61}{\volt\per\meter}$
+* dati: $P_S = \qty{40}{\watt}$
+* dati: $a = \qty{2}{\dB}$
 </left>
 <right>
-* gegeben: $g_d = \qty{18}{\dBd}$
-* gesucht: $d$
+* dati: $g_d = \qty{18}{\dBd}$
+* cercato: $d$
 </right>
 
 <fragment>

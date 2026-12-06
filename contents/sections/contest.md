@@ -1,32 +1,29 @@
-%Bei der Bearbeitung beachten, dass BE116 reaktiviert wird, bzw zurückkommt, bzw bleibt. (wurde versehentlich gelöscht)
-
-Im Amateurfunk finden auch Wettbewerbe statt, die als *Contest* bezeichnet werden. Zusammenfassend gesagt, ist es das Ziel jedes Contests, möglichst viele Funkverbindungen in einer begrenzten Zeit herzustellen. Conteste dienen dem sportlichen Wettkampf, aber auch dazu, die eigene Amateurfunkstation und Betriebsabwicklung zu verbessern. Jeder Contest unterliegt Regeln, die der Veranstalter in einer *Ausschreibung* festlegt.
+Nel radioamatoriale si svolgono anche delle competizioni chiamate *contest*. In sintesi, l’obiettivo di ogni contest è stabilire il maggior numero possibile di collegamenti radio in un tempo limitato. I contest servono sia per la competizione sportiva sia per migliorare la propria stazione radioamatoriale e le procedure operative. Ogni contest è regolato da norme che l’organizzatore definisce in un *bando*.
 
 <indepth>
-Conteste finden auf verschiedenen Bändern und in diversen Übertragungsverfahren statt. Je nach Ausschreibung kann man alle teilnehmenden oder nur bestimmte Stationen kontaktieren. Bei manchen Contesten bringen bestimmte Stationen, z. B. aus einem speziellen Land oder Region, mehr Punkte. Bei anderen Contesten, wie beim Fieldday-Contest der IARU Region 1, kommt man nur mit einer Portabelstation in die Wertung.
+I contest si svolgono su diverse bande e con vari metodi di trasmissione. A seconda del bando, è possibile contattare tutte le stazioni partecipanti o solo alcune specifiche. In alcuni contest, determinate stazioni, ad esempio provenienti da un paese o una regione particolare, assegnano più punti. In altri, come il Fieldday-Contest della regione 1 dell’IARU, si può essere valutati solo con una stazione portatile.
 </indepth>
 
 ---
 
-Anrufe im Rahmen eines Contests enthalten immer den Hinweis "Contest" bzw. in Telegrafie "Test". Daran ist sofort zu erkennen, dass die rufende Station an einem Contest teilnimmt. Nimmt beispielsweise HB9HQ portabel am beliebten Fieldday-Contest in Telegrafie teil, könnte sein Ruf "CQ FD HB9HQ/P TEST" lauten.
+Le chiamate durante un contest includono sempre l’indicazione «Contest» o, in telegrafia, «Test». Questo permette di riconoscere immediatamente che la stazione che chiama sta partecipando a un contest. Ad esempio, se DD4UQ partecipa in telegrafia al popolare Fieldday-Contest con una stazione portatile, la sua chiamata potrebbe essere «CQ FD DD4UQ/P TEST».
 
 <indepth>
-In der Telegrafie bedeutet *TEST* nicht, dass jemand einen Versuch durchführt, also beispielsweise seine Antenne testet, sondern es steht für die Teilnahme an einem Contest.
+In telegrafia, *TEST* non indica che qualcuno stia effettuando un test, ad esempio della propria antenna, ma che sta partecipando a un contest.
 </indepth>
 
 [question:BE301]
 [question:BE116]
 
-Es ist wichtig, vor der Teilnahme an einem Contest die Ausschreibung zu lesen. Darin finden sich wichtige Angaben zum Zeitraum und die zu nutzenden Frequenzbereiche sowie darüber, welche Informationen in jeder Verbindung ausgetauscht werden müssen. Ein Contest könnte beispielsweise den Austausch von Rufzeichen, Rapport und Maidenhead-Locator verlangen, während ein anderer Contest neben Rufzeichen und Rapport eine fortlaufende Nummer oder das Alter verlangt.
+Prima di partecipare a un contest, è fondamentale leggere il bando. Al suo interno si trovano informazioni importanti sul periodo di svolgimento, le bande di frequenza da utilizzare e i dati da scambiare in ogni collegamento. Un contest potrebbe richiedere lo scambio di nominativo, rapporto e locator Maidenhead, mentre un altro potrebbe richiedere, oltre a nominativo e rapporto, un numero progressivo o l’età del partecipante.
 
-In der Ausschreibung ist auch festgelegt, nach welchen Regeln die Teilnehmer hinterher bewertet werden, um den Gewinner und eine Rangliste zu ermitteln. Werden die Regeln nicht eingehalten, wird also z. B. zur falschen Zeit oder im falschen Frequenzbereich gesendet oder werden nicht alle geforderten Informationen ausgetauscht, können die entsprechenden Verbindungen nicht gewertet werden oder es kommt zum Punktabzug.
+Nel bando sono anche definite le regole di valutazione dei partecipanti per determinare il vincitore e la classifica. Se le regole non vengono rispettate, ad esempio se si trasmette al di fuori dell’orario o della banda consentita o se non si scambiano tutte le informazioni richieste, i collegamenti corrispondenti non verranno valutati o potrebbero subire una penalizzazione.
 
-Jede Funkverbindung und der Austausch der Informationen sollte im Contest so kurz wie möglich gehalten werden, damit in der vorgegebenen Zeit so viele Verbindungen wie möglich erreicht werden können.
+Ogni collegamento radio e lo scambio delle informazioni dovrebbero essere il più brevi possibile per massimizzare il numero di collegamenti nel tempo a disposizione.
 
 [question:BE303]
 [question:BE302]
 
-Eine Besonderheit gibt es, wenn man an einem *Sprint Contest* teilnimmt. Bei diesem darf man nicht auf einer Frequenz verweilen. Nachdem man CQ gerufen und eine Funkverbindung durchgeführt hat, muss man die Frequenz der Station überlassen, die einem geantwortet hat. Man selber muss sich eine neue freie Frequenz suchen, um wieder CQ zu rufen oder man antwortet auf andere Stationen. 
+Una particolarità riguarda la partecipazione a un *Sprint Contest*. In questo caso, non si può rimanere su una stessa frequenza. Dopo aver chiamato CQ e aver effettuato un collegamento, si deve lasciare la frequenza alla stazione che ha risposto. A questo punto, occorre cercare una nuova frequenza libera per chiamare nuovamente CQ o rispondere ad altre stazioni.
 
-%[question:BE304]
-%ARK: Als gelöschte Frage auskommentiert. Aus meiner Sicht wäre eine Löschung nicht nötig.
+[question:BE304]

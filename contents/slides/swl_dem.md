@@ -1,35 +1,35 @@
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-# Deutscher Empfangsmeister
+# Maestro ricevitore tedesco
 
 <right>
-Der **Deutsche Empfangsmeister (DEM)** ist eine Auszeichnung des DARC für langjährige und vielseitige Tätigkeit als Empfangsamateur.
+Il **Maestro ricevitore tedesco (DEM)** è un riconoscimento assegnato dal DARC per attività pluriennali e poliedriche come radioamatore ricevente.
 </right>
 <left>
-[photo:349:swl_dem_urkunde:Urkunde Deutscher Empfangsmeister in Gold]
+[photo:349:swl_dem_urkunde:Attestato Maestro ricevitore tedesco in oro]
 </left>
 
 ---
 
-# DEM in Bronze
+# DEM in bronzo
 
-Zu den Voraussetzungen gehören unter anderem:
+Tra i requisiti figurano, tra l’altro:
 
-- Mitgliedschaft im DARC oder VFDB
-- mindestens ein Jahr SWL-Tätigkeit
-- ein DE-Kennzeichen
-- Empfangsmöglichkeiten auf fünf Amateurfunkbändern
-- das DLD-SWL 100
-- die geforderten bestätigten Empfangsberichte
+- Iscrizione al DARC o VFDB
+- almeno un anno di attività SWL
+- un nominativo DE
+- possibilità di ricezione su cinque bande radioamatoriali
+- il DLD-SWL 100
+- le conferme di ricezione richieste
 
 ---
 
-# Weitere Stufen
+# Altre classi
 
-Für DEM in Silber und Gold steigen die Anforderungen an Dauer, Diplome und bestätigte Empfangsberichte.
+Per il DEM in argento e oro aumentano i requisiti relativi a durata, diplomi e conferme di ricezione.
 
-Empfangsmeister erhalten ein Kennzeichen aus einem **DE0-Bereich**.
+I maestri riceventi ricevono un nominativo appartenente a un **settore DE0**.
 
-Die aktuellen Bedingungen findest du unter:
+Le condizioni attuali sono disponibili al seguente indirizzo:
 
 [50ohm.de/swl](https://50ohm.de/swl/)

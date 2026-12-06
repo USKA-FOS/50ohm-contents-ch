@@ -1,39 +1,37 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Alle Fragen vorhanden, aber in anderer Reihenfolge
-
-* Oszillatoren erzeugen eine Wechselspannung
-* Es gibt verschiedene Methoden
+* Gli oscillatori generano una tensione alternata
+* Esistono diversi metodi
 
 ---
 
-## LC-Oszillator
+## Oscillatore LC
 <left>
-* Schwingungserzeugung mit Spule und Kondensator als Schwingkreis
-* Ein aufgeladener Kondensator entlädt sich an der Spule
-* Eine aufgeladene Spule entlädt sich am Kondensator
-* Je nach Wert der Bauteile in einer bestimmten Frequenz
+* Generazione di oscillazioni tramite circuito oscillante composto da bobina e condensatore
+* Un condensatore carico si scarica sulla bobina
+* Una bobina carica si scarica sul condensatore
+* A seconda dei valori dei componenti, a una determinata frequenza
 </left>
 <right>
-[picture:755:e_parallelschwingkreis_cl:Parallelschwingkreis aus Kondensator und Spule]
+[picture:755:e_parallelschwingkreis_cl:Circuito oscillante parallelo composto da condensatore e bobina]
 </right>
 <note>
-* Der Schwingkreis ist ein ganz wichtiges Thema!
-* Die Resonanzfrequenz f<sub>0</sub> aus der Formelsammlung ist HB9-Stoff
+* Il circuito oscillante è un argomento molto importante!
+* La frequenza di risonanza $f_0$ dalla raccolta di formule è materia per la classe A
 </note>
 
 ---
 [question:ED501]
 ---
 
-### Temperaturstabilität
+### Stabilità in temperatura
 <left>
-* Die passiven Bauelemente haben bei veränderlicher Temperatur unterschiedliche Werte
+* I componenti passivi variano i loro valori al variare della temperatura
 </left>
 <right>
-* Höhere Frequenz bei *kleinerer* Kapazität oder Induktivität
-* Niedrigere Frequenz bei *höherer* Kapazität oder Induktivität
+* Frequenza più alta con capacità o induttanza più *bassa*
+* Frequenza più bassa con capacità o induttanza più *alta*
 </right>
 <note>
-* Das ließe sich wunderbar an der Formel für f<sub>0</sub> erklären, was aber noch nicht bekannt ist
+* Questo potrebbe essere spiegato molto bene con la formula di $f_0$, ma non è ancora nota
 </note>
 
 ---
@@ -48,14 +46,14 @@
 [question:EF304]
 
 ---
-## Quarz-Oszillator
-* Schwingungserzeugung mit Quarz (Siliziumdioxid $SiO_2$)
-* Umgekehrter Piezoelektrischer Effekt an einem Quarzkristall
-* Quarz wird mit einem (schlechten) LC-Oszillator zum stabilen Schwingen angeregt
-* Bessere Frequenzstabilität
+## Oscillatore al quarzo
+* Generazione di oscillazioni con quarzo (biossido di silicio $SiO_2$)
+* Effetto piezoelettrico inverso su un cristallo di quarzo
+* Il quarzo viene eccitato a oscillare in modo stabile con un (scadente) oscillatore LC
+* Migliore stabilità di frequenza
 
 <note>
-Im Englischen mit t: Quartz
+In inglese si scrive con la t: Quartz
 </note>
 
 ---
@@ -64,9 +62,9 @@ Im Englischen mit t: Quartz
 [question:ED507]
 
 ---
-## Abstrahlung
-* Vermeiden
-* Abschirmung durch Metallgehäuse
+## Radiazione
+* Da evitare
+* Schermatura tramite custodia metallica
 
 ---
 [question:EF207]

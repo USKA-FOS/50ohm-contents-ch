@@ -1,12 +1,12 @@
-Idealerweise sind die Ströme durch den Innen- und Außenleiter eines Koaxialkabels genau gleich groß und in der Richtung entgegengesetzt. Deren Summe ist also Null und man spricht dann von einem reinen *Gegentaktsignal*. Genau dann treten keine Mantelwellen auf.
+Idealmente, le correnti che attraversano il conduttore interno e quello esterno di un cavo coassiale sono esattamente uguali in ampiezza e opposte in direzione. La loro somma è quindi nulla e si parla in questo caso di un segnale *a onda inversa pura*. Solo in questo caso non si generano correnti sulla calza.
 
-Ist die Summe des Signals hingegen ungleich Null, dann ist ein sogenanntes *Gleichtaktsignal* vorhanden. Der Gleichtaktanteil eines Stroms im Koaxialkabel fließt stets auf der Außenseite des Außenleiters und ist damit ein Mantelstrom mit zugehöriger Mantelwelle um das Koaxialkabel herum.
+Se invece la somma del segnale non è nulla, allora è presente un segnale *a onda diretta*. La componente a onda diretta di una corrente in un cavo coassiale fluisce sempre sulla superficie esterna del conduttore esterno e costituisce quindi una corrente sulla calza con un’onda associata che si propaga intorno al cavo coassiale.
 
 [question:AG425]
 
-Dass ein um einen Ferritkern gewickeltes Koaxialkabel zur Unterdrückung von Mantelwellen geeignet sind, haben wir bereits gelernt. Dies ist eine Form der sogenannten *stromkompensierten Drossel*.
+Abbiamo già imparato che un cavo coassiale avvolto intorno a un nucleo di ferrite è adatto a sopprimere le correnti sulla calza. Questa è una forma di *induttanza di modo comune*.
 
-Eine Drossel ist eine Spule, die hochfrequente Ströme blockieren soll. Die stromkompensierte Drossel ist eine Bauform der Drosselspule, bei der zwei getrennte Wicklungen auf den selben Magnetkern gewickelt werden. Hierbei wird die stromkompensierte Drossel so beschaltet, dass Gegentaktsignale, d. h. Signale bei denen der Strom in der einen Wicklung genau entgegengesetzt der anderen Wicklung sind und ansonsten die gleiche Größe aufweisen, kein Magnetfeld in den Kern induzieren. Die stromkompensierte Drossel lässt also Gegentaktsignale ungehindert hindurch. Gleichtaktanteile jedoch, also z. B. Ströme die nur auf dem Außenleiter und damit nur in einer Wicklung fließen, werden durch die Induktivität blockiert.
+Una bobina d’arresto è una bobina che serve a bloccare le correnti ad alta frequenza. L’induttanza di modo comune è una variante costruttiva della bobina d’arresto in cui due avvolgimenti separati sono avvolti sullo stesso nucleo magnetico. In questo caso, l’induttanza di modo comune è collegata in modo che i segnali a onda inversa, cioè i segnali in cui la corrente in un avvolgimento è esattamente opposta a quella nell’altro avvolgimento e ha la stessa ampiezza, non inducano un campo magnetico nel nucleo. L’induttanza di modo comune lascia quindi passare senza ostacoli i segnali a onda inversa. Le componenti a onda diretta, invece, ad esempio le correnti che fluiscono solo sul conduttore esterno e quindi solo in un avvolgimento, vengono bloccate dall’induttanza.
 
 [question:AG426]
 
@@ -16,36 +16,36 @@ Eine Drossel ist eine Spule, die hochfrequente Ströme blockieren soll. Die stro
 
 ---
 
-Eine Alternative zur stromkompensierten Drossel stellt ein HF-Trenntrafo dar. Da die Primär- und die Sekundärwicklung nicht miteinander verbunden sind, muss ein Strom der an einem Pol in den Trenntrafo hineinfließt (zumindest näherungsweise) auch in gleicher Größe aus dem anderen Pol wieder hinausfließen. Ein Gleichtaktanteil ist damit ausgeschlossen.
+Un’alternativa all’induttanza di modo comune è un trasformatore di separazione HF. Poiché gli avvolgimenti primario e secondario non sono collegati tra loro, una corrente che entra in un polo del trasformatore di separazione deve (almeno approssimativamente) uscire dall’altro polo con la stessa ampiezza. Una componente a onda diretta è quindi esclusa.
 
 <indepth>
-Da zwischen den Windungen der Spule eines Trenntrafos eine Kapazität entsteht und die Spule auch eine Kapazität gegenüber der anderen Spule ausbildet, unterdrückt auch ein Trenntrafo den Gleichtaktanteil eines Signals nicht vollständig.
+Poiché tra le spire della bobina di un trasformatore di separazione si forma una capacità e la bobina sviluppa anche una capacità rispetto all’altro avvolgimento, un trasformatore di separazione non sopprime completamente la componente a onda diretta di un segnale.
 </indepth>
 
 [question:AJ115]
 
-Wenn ein Koaxialkabel frei von HF-Gleichtaktsignalen ist, dann weist der Außenleiter keine hochfrequente Spannung gegenüber der Erde auf. Dies liegt daran, dass sich bei einem Gegentaktsignal, also entgegengesetzten Strömen im Innen- und Außenleiter, ein elektrisches Feld ausschließlich zwischen Innen- und Außenleiter ausbildet. Von außen betrachtet heben sich die Wirkungen der beiden Ströme auf, da sie in der Summe Null ergeben. Das Vorhandensein von Mantelwellen hängt also unmittelbar mit dem Vorhandensein von HF-Spannungen auf dem Außenleiter zusammen.
+Se un cavo coassiale è privo di segnali HF a onda diretta, il conduttore esterno non presenta alcuna tensione ad alta frequenza rispetto a terra. Questo perché, in un segnale a onda inversa (correnti opposte nel conduttore interno ed esterno), un campo elettrico si forma esclusivamente tra il conduttore interno e quello esterno. Da un punto di vista esterno, gli effetti delle due correnti si annullano perché la loro somma è nulla. La presenza di correnti sulla calza è quindi direttamente correlata alla presenza di tensioni HF sul conduttore esterno.
 
-Genau solche Spannungen am Außenleiter entstehen z. B., wenn wir eine symmetrische Antenne an das Kabel anschließen, denn am Speisepunkt weist jeder Dipolschenkel eine Spannung gegenüber Erde auf. Verbinden wir die Schenkel jeweils mit einem Leiter des Koaxialkabels, so wird auch der Außenleiter eine Spannung gegenüber Erde aufweisen.
+Tali tensioni sul conduttore esterno si verificano, ad esempio, quando colleghiamo un’antenna simmetrica al cavo, poiché in corrispondenza del punto di alimentazione ogni ramo del dipolo presenta una tensione rispetto a terra. Se colleghiamo i rami rispettivamente ai due conduttori del cavo coassiale, anche il conduttore esterno presenterà una tensione rispetto a terra.
 
-Gut geerdete Antennen hingegen, z. B. eine Groundplane Antenne mit vielen gut abgestimmten oder vergrabenen Radialen, weisen am Speisepunkt der Radiale eine Spannung von nahezu Null gegenüber der Erde auf. Schlecht geerdete Groundplane-Antennen hingegen können anfällig für Mantelwellen sein.
+Le antenne ben messe a terra, invece, ad esempio un’antenna groundplane con molti radiali ben accordati o interrati, presentano al punto di alimentazione dei radiali una tensione quasi nulla rispetto a terra. Le antenne groundplane mal messe a terra, invece, possono essere suscettibili alle correnti sulla calza.
 
-Eine weitere Möglichkeit, wie Mantelwellen entstehen können, ist durch kontaktlose Einkopplung in den Koax-Schirm. Führt man beispielsweise ein Speisekabel parallel zu einem Dipolschenkel, so entsteht eine Kopplung über das elektromagnetische Nahfeld der Antenne.
+Un’altra possibile causa di correnti sulla calza è l’accoppiamento senza contatto nel schermo del coassiale. Se, ad esempio, un cavo di alimentazione viene fatto correre parallelamente a un ramo di un dipolo, si verifica un accoppiamento tramite il campo elettromagnetico vicino dell’antenna.
 
 [question:AG427]
 
-Bei vollständig symmetrischen Antennen kann ein sogenannter Spannungsbalun eingesetzt werden, um die Ströme im Koaxkabel zu symmetrieren. Eine beliebte Bauform ist ein Spartransformator, bei dem das Koaxialkabel in der Mitte und am Ende einer Spule angeschlossen wird, und die Antenne mit den beiden Enden der Spule verbunden wird.
+Per le antenne completamente simmetriche, può essere utilizzato un bilanciatore di tensione per simmetrizzare le correnti nel cavo coassiale. Una forma costruttiva molto diffusa è un autotrasformatore in cui il cavo coassiale viene collegato al centro e alla fine di una bobina, mentre l’antenna viene collegata ai due estremi della bobina.
 
-% TODO: Bild Spannungsbalun / Spartransformator
+% TODO: Immagine bilanciatore di tensione / autotrasformatore
 
-Bei dieser Bauform kommt es neben der gewünschten Symmetrierung zusätzlich zu einer Verdoppelung der Spannung ($ü = 2$) sowie einer entsprechenden Halbierung des Stroms, was einer 1:4 Impedanztransformation entspricht, d. h. an ein $\qty{50}{\ohm}$ Koaxialkabel ist eine Antenne mit einem Speisewiderstand von möglichst $\qty{200}{\ohm}$ anzuschließen.
+In questa configurazione, oltre alla simmetrizzazione desiderata, si verifica anche un raddoppio della tensione ($r = 2$) e una conseguente dimezzamento della corrente, che corrisponde a una trasformazione di impedenza 1:4, cioè a un cavo coassiale da $\qty{50}{\ohm}$ va collegata un’antenna con un’impedenza di alimentazione di $\qty{200}{\ohm}$.
 
 [question:AG421]
 [question:AG422]
 
-Diese Bauform ist jedoch nur geeignet Mantelwellen zu unterdrücken, wenn sich die angeschlossene Antenne tatsächlich symmetrisch verhält und sie nicht aufgrund von Umgebungseinflüssen asymmetrisch belastet wird.
+Questa configurazione è tuttavia adatta a sopprimere le correnti sulla calza solo se l’antenna collegata si comporta effettivamente in modo simmetrico e non viene caricata in modo asimmetrico a causa di influenze ambientali.
 
-Allen Bauteilen, die der Unterdrückung von Mantelwellen dienen, ist gemein, dass dennoch eine "kontaktlose" Einkopplung über die elektromagnetischen Nahfelder der Antennen direkt auf den Koaxschirm, also hinter der Mantelwellensperre, erfolgen kann. Hier kann z. B. eine weitere, zusätzliche Mantelwellensperre mit etwas Entfernung zur Antenne helfen.
+Tutti i componenti che servono a sopprimere le correnti sulla calza hanno in comune il fatto che può comunque verificarsi un accoppiamento «senza contatto» tramite i campi elettromagnetici vicini dell’antenna direttamente sullo schermo del coassiale, cioè dopo l’induttanza di modo comune. In questo caso, può essere utile un’ulteriore induttanza di modo comune posizionata a una certa distanza dall’antenna.
 
 [question:AG428]
 [question:AG429]

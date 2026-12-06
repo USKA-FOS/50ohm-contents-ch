@@ -1,7 +1,7 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questo testo alternativo non è stato ancora verificato.
 
-1) Kurze Zusammenfassung:
-Ein analoges Oszilloskop zeigt auf einem blauen Gitter zwei phasenverschobene Sinuskurven mit den Beschriftungen „U“ und „I“, daneben sind diverse Bedienelemente und ein BNC‑Eingang sichtbar.
+1) Riassunto breve:
+Un oscilloscopio analogico mostra su una griglia blu due sinusoidi sfasate, etichettate con "U" e "I"; accanto sono visibili vari elementi di comando e un ingresso BNC.
 
-2) Detaillierte Beschreibung:
-Das Gerät ist beige/grau, links die rechteckige Bildröhre mit blauem Graticule. Auf dem Schirm verlaufen zwei helle, cyanfarbene Sinuskurven mit gleicher Amplitude; über den Kurven stehen die Buchstaben „U“ (links) und „I“ (rechts). Eine schwarze horizontale Linie mit Pfeil nach rechts trägt die Beschriftung „t“. Unterhalb des Bildschirms steht in kleiner Schrift „U eilt I um 90 Grad voraus!“. Rechts neben dem Schirm befindet sich ein Bedienfeld mit Drehknöpfen, Schaltern und Tastern; gut lesbar sind u. a. „Y-POS. I“, „CH.1“ mit einem Kippschalter „AC / GD / DC“, sowie unten ein Anschlussfeld „INPUT 1 MΩ 25 pF“ mit BNC-Buchse. Unter dem Schirm sind weitere Regler mit Beschriftungen wie „FOCUS“, „INTEN“, „CAL 0.2V / 2V“ und ein Bereich „COMPONENT TESTER“. Die Front enthält mehrere Skalenringe, Kippschalter und farbige Tasten, insgesamt deutet alles auf ein klassisches, analoges Messgerät.
+2) Descrizione dettagliata:
+L'apparecchio è beige/grigio; a sinistra si trova il tubo catodico rettangolare con una griglia blu. Sullo schermo si sviluppano due sinusoidi luminose color ciano, con la stessa ampiezza; sopra le curve sono indicate le lettere "U" (a sinistra) e "I" (a destra). Una linea nera orizzontale con una freccia verso destra reca la scritta "t". Sotto lo schermo, in caratteri piccoli, si legge "U eilt I um 90 Grad voraus!" (U è in anticipo di 90° rispetto a I). A destra dello schermo si trova un pannello di comando con manopole, interruttori e pulsanti; sono chiaramente leggibili, tra gli altri, "Y-POS. I", "CH.1" con un interruttore a levetta "AC / GD / DC", nonché, in basso, un campo di connessione "INPUT 1 MΩ 25 pF" con una presa BNC. Sotto lo schermo si trovano ulteriori regolatori con etichette come "FOCUS", "INTEN", "CAL 0.2V / 2V" e una sezione "COMPONENT TESTER". Il pannello frontale contiene diversi anelli graduati, interruttori a levetta e pulsanti colorati; nel complesso, tutto indica un classico apparecchio di misura analogico.

@@ -1,29 +1,29 @@
-Mit der Abkürzung DX verstehen Funkamateure eine Funkverbindung über eine große Entfernung. DX steht für "long distance" und stammt ursprünglich aus der Morsetelegrafie. Bei DX muss man zwischen Kurzwelle und UKW unterscheiden.
+Con l'abbreviazione DX, i radioamatori intendono un collegamento radio su una grande distanza. DX sta per «long distance» e proviene originariamente dalla telegrafia Morse. Con il DX, bisogna distinguere tra onde corte e VHF/UHF.
 
-Ruft eine Station auf den Bändern der Kurzwelle "CQ DX", dann möchte sie Kontakt mit Funkamateuren von einem anderen Kontinent aufnehmen. Funkamateure vom selben Kontinent sollten diesen allgemeinen Anruf nicht beantworten oder darauf reagieren. 
+Se una stazione chiama «CQ DX» sulle bande delle onde corte, desidera contattare radioamatori da un altro continente. I radioamatori dello stesso continente non dovrebbero rispondere a questa chiamata generale o reagirvi.
 
 [question:BB103]
 [question:BE114]
 [question:BB105]
 
-Auf höheren Frequenzen erreicht man von der Schweiz aus andere Kontinente äußerst selten. Deswegen werden hier DX-Verbindungen anders definiert als auf der Kurzwelle. Auf VHF und UHF möchte man mit einem DX-Anruf andere Stationen kontaktieren, die erkennbar einige hundert Kilometer entfernt sind. 
+Sulle frequenze più alte, raggiungere altri continenti dalla Svizzera è estremamente raro. Pertanto, qui i collegamenti DX sono definiti diversamente rispetto alle onde corte. Su VHF e UHF, con una chiamata DX si desidera contattare altre stazioni che sono chiaramente distanti alcune centinaia di chilometri.
 
 [question:BB104]
 [question:BE109]
 
-Möchte man ein spezielles Land erreichen, kann anstelle von "CQ DX" auch gezielt nach dem gesuchten Landeskenner gerufen werden. So kann ein CQ-Ruf "CQ VK/ZL" lauten, um Stationen aus Australien oder Neuseeland zu rufen.
-% "CQ VK/ZL" falls BE110 angepasst wird
+Se si desidera raggiungere un paese specifico, invece di «CQ DX» si può chiamare direttamente il prefisso nazionale cercato. Ad esempio, una chiamata CQ potrebbe essere «CQ VK/ZL» per chiamare stazioni dall'Australia o dalla Nuova Zelanda.
+% "CQ VK/ZL" se BE110 viene adattata
 [question:BE110]
 [question:BE113]
 
-Wer internationale Verbindungen sucht, ruft in aller Regel in englischer Sprache. Entsprechend sollte auch eine Antwort in Englisch erfolgen. HB9KW könnte beispielsweise einen englischsprachigen CQ-Ruf von EA6VQ mit "EA6VQ, this is HB9KW calling you" beantworten.
-% YPA: mit der Änderung der Frage funktioniert der Inhalt nicht mehr. Diese Fragen müsste in jede Landessprache geändert werden. Auch der Inhalt müsste immer angepasst werden. Ist das sinnvoll? Antrag: zurück zum Original (mit HB-Call)
+Chi cerca collegamenti internazionali, di solito chiama in lingua inglese. Di conseguenza, anche la risposta dovrebbe essere in inglese. Ad esempio, HB9KW potrebbe rispondere a una chiamata CQ in inglese di EA6VQ con «EA6VQ, this is HB9KW calling you».
+% YPA: con la modifica della domanda il contenuto non funziona più. Queste domande dovrebbero essere cambiate in ogni lingua nazionale. Anche il contenuto dovrebbe essere sempre adattato. Ha senso? Proposta: tornare all'originale (con chiamata HB)
 [question:BE104]
 
-Wenn man feststellt, dass der eigene "CQ DX"-Ruf lange Zeit unbeantwortet bleibt, wäre es eine gute Möglichkeit, einfach auf einen normalen CQ-Ruf zu wechseln und Kontakt zu Stationen aus der Umgebung aufzunehmen.
+Se si nota che la propria chiamata «CQ DX» rimane a lungo senza risposta, sarebbe una buona idea passare semplicemente a una normale chiamata CQ e stabilire contatti con stazioni della zona.
 
-Es gibt auch ambitionierte Funkamateure, die mit DX-Aktivitäten besondere Flecken der Erde aktivieren möchten. Eine Gruppe von Funkamateuren setzt sich als Ziel, seltene Inseln, unerschlossene Regionen oder Länder mit einer geringen Funkaktivität zu aktivieren. Dieses Abenteuer oder diese Expedition wird unter Funkamateuren als *DX-Pedition* bezeichnet. Diese seltenen Stationen sind meistens an den entlegensten Orten der Welt zu finden. 
+Ci sono anche radioamatori ambiziosi che desiderano attivare luoghi speciali della terra con attività DX. Un gruppo di radioamatori si pone l'obiettivo di attivare isole rare, regioni inesplorate o paesi con una bassa attività radio. Questa avventura o spedizione è chiamata *DX-Pedition* tra i radioamatori. Queste stazioni rare si trovano solitamente nei luoghi più remoti del mondo.
 
 [question:BE312]
 
-Wieso aktiviert man solche besondere Orte? Es gibt Diplomprogramme, bei denen die unterschiedlichen Länder gearbeitet werden müssen, und es gibt den sogenannten *DX Century Club* (DXCC). Um in diesem Club aufgenommen zu werden, benötigt man nachweislich bestätigte Funkverbindungen mit mindestens 100 unterschiedlichen Ländern. Mit den Aktivierungen können Funkamateure ihre noch fehlenden Länder in ihrer Liste ergänzen. 
+Perché si attivano questi luoghi speciali? Esistono programmi di diploma in cui devono essere lavorati i diversi paesi, e c'è il cosiddetto *DX Century Club* (DXCC). Per essere ammessi in questo club, sono necessari collegamenti radio confermati con almeno 100 paesi diversi. Con le attivazioni, i radioamatori possono aggiungere i paesi ancora mancanti alla loro lista.

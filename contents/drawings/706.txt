@@ -1,25 +1,25 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questa descrizione alternativa non è stata ancora verificata.
 
-Kurzfassung: Netzwerk-Blockdiagramm mit zwei als „Router“ beschrifteten Routersymbolen, den Bereichen „Server-netz“, „internes Netz“ und „Internet-anschluss“, einem Laptop und mehreren orange/blauen Zahlenblöcken an den Verbindungen.
+Sintesi: <i>diagramma a blocchi</i> di una rete con due simboli di router etichettati come "Router", le sezioni "rete server", "rete interna" e "connessione a Internet", un laptop e diversi blocchetti numerici arancioni/blu sulle connessioni.
 
-Detailbeschreibung:
-- Oben mittig befindet sich eine Wolke mit der Beschriftung „Server-netz“. Links und rechts führt jeweils eine horizontale Leitung zu einem runden Routersymbol (Kreis mit vier Pfeilen nach oben, rechts, unten, links), beide mit der Textbeschriftung „Router“.
-- Links unten ist eine Wolke mit der Beschriftung „internes Netz“, die über eine senkrechte Leitung mit dem linken Router verbunden ist. Rechts neben dieser Wolke steht ein Laptop, per kurzer horizontaler Linie mit der Wolke verbunden.
-- Rechts unten steht der Text „Internet-anschluss“, von dem eine senkrechte Leitung nach oben zum rechten Router führt.
+Descrizione dettagliata:
+- In alto al centro si trova una nuvola con l'etichetta "rete server". A sinistra e a destra partono rispettivamente due linee orizzontali che portano a un simbolo circolare di router (cerchio con quattro frecce dirette verso l'alto, destra, basso, sinistra), entrambi etichettati come "Router".
+- In basso a sinistra si trova una nuvola con l'etichetta "rete interna", collegata tramite una linea verticale al router di sinistra. Accanto a questa nuvola, sulla destra, è presente un laptop collegato alla nuvola tramite una breve linea orizzontale.
+- In basso a destra si trova il testo "connessione a Internet", da cui parte una linea verticale verso l'alto che raggiunge il router di destra.
 
-Zahlenblöcke (jeweils zwei Reihen mit vier kleinen Kästchen; Orange und Blau):
-- An der oberen Leitung zwischen linkem Router und „Server-netz“:
-  - obere Reihe: Orange „141“, Orange „17“, Orange „5“, Blau „18“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
-- An der senkrechten Leitung zwischen linkem Router und „internes Netz“:
-  - obere Reihe: Orange „10“, Orange „33“, Orange „0“, Blau „1“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „0“, Blau „0“
-- Neben dem Laptop (an der Verbindung zum „internes Netz“):
-  - obere Reihe: Orange „10“, Orange „33“, Orange „0“, Blau „100“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „0“, Blau „0“
-- An der oberen Leitung zwischen rechtem Router und „Server-netz“:
-  - obere Reihe: Orange „141“, Orange „17“, Orange „5“, Blau „1“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
-- An der senkrechten Leitung zwischen rechtem Router und „Internet-anschluss“:
-  - obere Reihe: Orange „46“, Orange „142“, Orange „171“, Blau „229“
-  - untere Reihe: Orange „255“, Orange „255“, Orange „255“, Blau „0“
+Blocchetti numerici (ognuno composto da due file con quattro piccoli riquadri; arancione e blu):
+- Sulla linea superiore tra il router di sinistra e la "rete server":
+  - fila superiore: arancione "141", arancione "17", arancione "5", blu "18"
+  - fila inferiore: arancione "255", arancione "255", arancione "255", blu "0"
+- Sulla linea verticale tra il router di sinistra e la "rete interna":
+  - fila superiore: arancione "10", arancione "33", arancione "0", blu "1"
+  - fila inferiore: arancione "255", arancione "255", arancione "0", blu "0"
+- Accanto al laptop (sulla connessione alla "rete interna"):
+  - fila superiore: arancione "10", arancione "33", arancione "0", blu "100"
+  - fila inferiore: arancione "255", arancione "255", arancione "0", blu "0"
+- Sulla linea superiore tra il router di destra e la "rete server":
+  - fila superiore: arancione "141", arancione "17", arancione "5", blu "1"
+  - fila inferiore: arancione "255", arancione "255", arancione "255", blu "0"
+- Sulla linea verticale tra il router di destra e la "connessione a Internet":
+  - fila superiore: arancione "46", arancione "142", arancione "171", blu "229"
+  - fila inferiore: arancione "255", arancione "255", arancione "255", blu "0"

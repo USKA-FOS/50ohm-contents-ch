@@ -1,12 +1,12 @@
-## Trap-Dipole
+## Dipolo con trappole
 
 <left>
 [picture:234:a_traps_allgemein:Zweiband-Dipolantenne mit Traps]
-Trap als Parallelschwingkreis aus Kondensator und Spule
+Trappola come circuito oscillante parallelo costituito da condensatore e bobina
 </left>
 <right>
-* Multibandantennen sind so konstruiert, dass sie auf mehreren Frequenzbändern resonant sind.
-* Ein Trap wird in einen Dipol eingefügt, um einen zusätzlichen Frequenzbereich zu erschließen.
+* Le antenne multibanda sono progettate per essere in risonanza su più bande di frequenza.
+* Una trappola viene inserita in un dipolo per consentire l’accesso a una banda di frequenza aggiuntiva.
 </right>
 
 ---
@@ -14,12 +14,12 @@ Trap als Parallelschwingkreis aus Kondensator und Spule
 [picture:234:a_traps_allgemein:Zweiband-Dipolantenne mit Traps]
 </left>
 <right>
-* Bei seiner Resonanz wirkt der Trap als Sperrkreis, der den Stromfluss blockiert und den Dipol elektrisch begrenzt.
-* Bei Anregung mit tieferer Frequenz schwingt hingegen der gesamte Dipol.
+* Alla sua frequenza di risonanza, la trappola funziona come circuito trappola, bloccando il flusso di corrente e limitando elettricamente il dipolo.
+* Se eccitata con una frequenza inferiore, oscilla invece l’intero dipolo.
 </right>
 
 ---
-## Trap-Dipol ausprobieren
+## Prova il dipolo con trappole
 
 [include:applet_traps]
 
@@ -28,22 +28,22 @@ Trap als Parallelschwingkreis aus Kondensator und Spule
 ---
 [question:AG110]
 ---
-## Einfluss hoher Frequenzen
+## Influenza delle frequenze elevate
 
-* Frequenzen oberhalb der Resonanz des Traps können den Schwingkreis passieren.
-* Der überwiegend wirkende Kondensator verkürzt dadurch die Antenne leicht – die Spule spielt hier eine untergeordnete Rolle.
+* Le frequenze superiori alla risonanza della trappola possono attraversare il circuito oscillante.
+* Il condensatore, che in questo caso prevale, accorcia leggermente l’antenna: la bobina ha un ruolo secondario.
 
 ---
 [question:AG113]
 ---
-## Sperrwirkung im Resonanzfall
+## Effetto di blocco in condizioni di risonanza
 
 <left>
 [picture:235:a_traps_40m:Zweiband-Dipolantenne mit Trap für das 40m-Band]
 </left>
 <right>
-* Wird ein Trap-Dipol bei der Resonanzfrequenz eines der Traps betrieben, wirkt dieser wie ein Sperrkreis.
-* Dadurch fließt nahezu kein Strom, und der Dipol verhält sich, als ob er an dieser Stelle endet.
+* Se un dipolo con trappole viene utilizzato alla frequenza di risonanza di una delle trappole, questa funziona come circuito trappola.
+* Di conseguenza, la corrente non fluisce quasi per nulla e il dipolo si comporta come se terminasse in quel punto.
 </right>
 
 ---
@@ -51,27 +51,27 @@ Trap als Parallelschwingkreis aus Kondensator und Spule
 ---
 [question:AG116]
 ---
-## Elektrische Verlängerung bei niedrigen Frequenzen
+## Allungamento elettrico alle basse frequenze
 
 <left>
 [picture:235:a_traps_40m:Zweiband-Dipolantenne mit Trap für das 40m-Band]
 </left>
 <right>
-* Bei Frequenzen unterhalb der Resonanz fließt nur wenig Strom durch den Kondensator.
-* Die Wirkung der Spule dominiert und führt zu einer elektrischen Verlängerung der Antenne.
+* Alle frequenze inferiori alla risonanza, solo una piccola corrente fluisce attraverso il condensatore.
+* L’effetto della bobina prevale e determina un allungamento elettrico dell’antenna.
 </right>
 
 ---
 [question:AG111]
 ---
-## Mehrere Traps für erweiterte Resonanzen
+## Più trappole per risonanze estese
 
 <left>
 [picture:237:a_traps_mehrband:Dreiband-Dipolantenne mit Traps]
 </left>
 <right>
-* Durch Einbau mehrerer Traps wird der innere Schwingkreis auf die höchste Frequenz und der nächstäußere auf eine niedrigere Frequenz abgestimmt.
-* So lassen sich mehrere Resonanzen im selben Dipol realisieren.
+* Inserendo più trappole, il circuito oscillante interno viene sintonizzato sulla frequenza più alta e quello successivo su una frequenza più bassa.
+* In questo modo è possibile ottenere più risonanze nello stesso dipolo.
 </right>
 
 ---

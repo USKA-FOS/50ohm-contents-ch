@@ -1,10 +1,13 @@
 % Umlaufzeit eines Satelliten in Abhängigkeit von der Bahnhöhe
+% Benötigt: pgfplots, tikz
+
+
 \begin{tikzpicture}
 \begin{axis}[
     width=15cm,
     height=9cm,
-    xlabel={Höhe der Umlaufbahn über der Erde $h$ [km]},
-    ylabel={Umlaufzeit $T$ [h]},
+    xlabel={altezza dell’orbita sopra la Terra $h$ [km]},
+    ylabel={periodo orbitale $T$ [h]},
     xmin=0, xmax=50000,
     ymin=0, ymax=25,
     xtick={0,10000,20000,30000,40000,50000},
@@ -14,7 +17,7 @@
     major grid style={gray!30},
     tick label style={font=\small},
     label style={font=\small},
-    title={Umlaufzeit eines Satelliten in Abhängigkeit der Bahnhöhe},
+    title={periodo orbitale di un satellite in funzione dell’altitudine orbitale},
     title style={font=\bfseries},
 ]
 
@@ -49,9 +52,10 @@ coordinates {(20200,{2*pi*sqrt((6371+20200)^3/398600.4418)/3600})};
 \addplot[only marks, mark=*, mark size=2pt]
 coordinates {(35786,{2*pi*sqrt((6371+35786)^3/398600.4418)/3600})};
 
-\node[anchor=north west, align=left, font=\small] at
-(axis cs:36800,23.2)
-{geostationär:\\ $h=35\,786$ km\\ $T\approx23{,}93$ h};
+\node[anchor=west, font=\small] at
+(axis cs:36500,21.0)
+{geostazionario: $h=35\,786$ km,\quad $T\approx23{,}93$ h};
 
 \end{axis}
 \end{tikzpicture}
+

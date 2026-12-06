@@ -1,50 +1,50 @@
-Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
+I gruppi Q sono qualcosa di speciale nel mondo delle radiocomunicazioni. Furono definiti molto presto e sono quindi profondamente radicati in molti servizi radio, non solo nel radioamatoriale. Furono creati principalmente per trasmettere in modo rapido e semplice termini che si ripetono frequentemente.
 
-Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst.
+Il regolamento internazionale più importante per la radio è il regolamento delle radiocomunicazioni (RR). I gruppi Q sono stati definiti lì, ma il radioamatoriale li ha in parte adattati alle proprie esigenze.
 
-Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie können als Frage, als Antwort oder als Aufforderung genutzt werden.
+Tutti i gruppi Q sono composti da 3 caratteri e iniziano sempre con la lettera Q. Possono essere utilizzati come domanda, risposta o richiesta.
 
-Oft ist es möglich, ein Fragezeichen anzuhängen und damit aus einer Aussage eine Frage zu machen. Während beispielsweise "QRV" bedeutet, dass man empfangsbereit ist, stellt "QRV?" der Gegenstation die Frage, ob diese empfangsbereit ist.
+Spesso è possibile aggiungere un punto interrogativo per trasformare un'affermazione in una domanda. Ad esempio, mentre «QRV» significa che si è pronti a ricevere, «QRV?» chiede alla stazione corrispondente se questa è pronta a ricevere.
 
-Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise muss nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin".
+In alcuni gruppi Q è necessario fornire un'informazione concreta. Ad esempio, dopo «QTH», che significa «La mia posizione è...», deve essere trasmessa l'indicazione del luogo. Un uso corretto sarebbe quindi, ad esempio, «QTH Milano».
 
 [question:VA407]
 
-Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
+Di seguito trattiamo tutti i gruppi Q che compaiono nell'esame, forniamo suggerimenti mnemonici e spieghiamo anche l'uso abituale nel radioamatoriale quando questo si discosta dal significato originale. Nella tabella [ref:n_q_gruppen] queste informazioni sono riassunte in modo compatto.
 
-* QRV: Ich bin bereit (ich bin *v*orbereitet)
-* QRM: Störung, bzw. als Frage: Werden Sie gestört? Werden Sie durch "*M*enschengemachte" Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. eine Photovoltaikanlage oder eine Sendung durch einen Funkamateur auf einer benachbarten Frequenz.
-* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Berlin" soviel wie "Mein Standort ist Berlin".
+* QRV: Sono pronto (sono *v*orbereito)
+* QRM: Disturbo, o come domanda: Siete disturbati? Siete disturbati da disturbi *m*an-made? Con questo si intendono disturbi causati da persone o da apparecchiature gestite da persone, ad esempio un impianto fotovoltaico o una trasmissione da parte di un radioamatore su una frequenza adiacente.
+* QTH: La mia posizione («*H*ome») è ..., ad esempio «QTH Milano» significa «La mia posizione è Milano».
 
 [question:BB204]
 
-* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT".
-* QRZ?: Damit fragt man, wer einen gerufen hat (Aufforderung an die Gegenstation: bitte nenne das Rufzeichen ein *z*weites Mal)
-* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (alles ge*l*oggt?)
- 
+* QRT: Interrompete la trasmissione (*t*erminate = terminare)! Nel quotidiano del radioamatoriale molti radioamatori concludono la loro emissione con l'indicazione «faccio QRT».
+* QRZ?: Con questo si chiede chi ha chiamato (richiesta alla stazione corrispondente: per favore ripetete il nominativo una *z*volta)
+* QSL: significa conferma di ricezione o come domanda: Richiesta di conferma di ricezione (tutto *l*ogato?)
+
 [question:BB203]
 
-"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
+«QRZ?» in realtà sta per la domanda «Da chi sono stato chiamato?». Tuttavia, sulle bande radioamatoriali lo si sente più spesso invece di «CQ». Questo accade solitamente in un cosiddetto «Pile Up», quando molte stazioni cercano di contattare una stazione molto richiesta. Dopo aver «lavorato» un chiamante, la stazione richiesta invia brevemente «QRZ?» per richiamare altre stazioni.
 
 [question:BE115]
 
-* QRO: steht für gr*o*ße Leistung. Beziehungsweise als Frage: Soll ich die Sendeleistung erhöhen? Leichter merken kann man sich das vielleicht mit: "Soll ich noch ein paar Watt *o*bendrauf legen?"
-* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?"
-* QRX: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt *X* wieder rufen?
+* QRO: sta per potenza *o*rmai grande. Oppure come domanda: Devo aumentare la potenza di trasmissione? Forse è più facile ricordarlo così: «Devo aggiungere ancora qualche watt *o*ltre?»
+* QSO: Nel quotidiano l'abbreviazione viene usata per indicare un collegamento radio. Questa è un'interpretazione libera ma abituale. In realtà «QSO?» significa: «Potete stabilire un collegamento radio diretto con ...?»
+* QRX: Vi richiamerò. Come domanda (QRX?): Quando mi richiamerete? Mi richiamerete al momento *X*?
 
 [question:BB202]
 
 <margin>
-Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Regel weniger als $\qty{5}{\watt}$ - möglichst große Distanzen zu überbrücken. Dabei spricht man nach der gleich lautenden Q-Gruppe von *QRP-Betrieb*. Telegrafie mittels CW oder digitalen Übertragungsverfahren ist für QRP-Betrieb besonders gut geeignet.
+Alcuni radioamatori cercano di coprire grandi distanze con una potenza di trasmissione particolarmente bassa, di solito inferiore a $\qty{5}{\watt}$. In questo caso si parla, secondo il corrispondente gruppo Q, di *operatività QRP*. La telegrafia tramite CW o i metodi di trasmissione digitali sono particolarmente adatti per l'operatività QRP.
 </margin>
 
-* QRP: Selbst wenn man sich erst seit kurzem mit dem Amateurfunk befasst, hat man den Begriff "QRP" vielleicht schon gehört. Wenn wir von QRP-Geräten oder QRP-Verbindungen reden, meinen wir Geräte beziehungsweise Funkverbindungen mit kleiner Sendeleistung. Der ursprüngliche Sinn ist naheliegend. "QRP" ist die Aufforderung, die Sendeleistung zu verringern.
+* QRP: Anche se ci si occupa di radioamatoriale da poco tempo, si sarà probabilmente già sentita la parola «QRP». Quando parliamo di apparecchiature QRP o collegamenti QRP, intendiamo apparecchiature o collegamenti radio con bassa potenza di trasmissione. Il significato originale è ovvio. «QRP» è la richiesta di ridurre la potenza di trasmissione.
 
 [question:BB205]
 
-* QRN: Atmosphärische Störungen. *N*atürliche Störungen ist eine gute Gedächtnisstütze und eine gute Abgrenzung zu QRM, den menschengemachten Störungen.
-* QSB: bedeutet Fading beziehungsweise schwankende Zeichen. Denke an "*b*ergauf und *b*ergab".
-* QSY: Frequenzwechsel, "Change Frequenc*y*"
+* QRN: Disturbi atmosferici. *N*aturali è un buon aiuto mnemonico e una buona distinzione rispetto a QRM, i disturbi di origine umana.
+* QSB: significa fading o segni fluttuanti. Pensate a *s*ali e *s*cendi.
+* QSY: Cambio di frequenza, «Change Frequenc*y*»
 
 [question:BB201]
 [question:BB207]
@@ -53,19 +53,19 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 [question:BE107]
 
 <webmargin>
-| l: | l: Bedeutung | X: Merkhilfe |
-| QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRM | Ich werde gestört | *M*enschengemachte Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
-| QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
-| QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
-| QRV | Ich bin bereit | *v*orbereitet |
-| QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
-| QRZ? | Wer hat mich gerufen? | Bitte nenne das Rufzeichen ein *z*weites Mal! |
-| QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
-| QSO? | Erreichen Sie Station ... ? |  |
-| QSY | Frequenzwechsel | Change Frequenc*y* |
-| QTH | Mein Standort | *H*ome, *H*eimat |
-[table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
+| l: | l: Significato | X: Suggerimento mnemonico |
+| QRN | Disturbi atmosferici | Disturbo *n*aturale |
+| QRM | Sono disturbato | Disturbo *m*an-made |
+| QRO | Aumentate la potenza di trasmissione! | Aggiungere qualche watt *o*ltre |
+| QRP | Riducete la potenza di trasmissione! | *P*iano (dolce, silenzioso), *P*ssst! |
+| QRT | Interrompete la trasmissione! | *T*erminate (Terminare) |
+| QRV | Sono pronto | *v*orbereito |
+| QRX? | Quando mi richiamerete? | Momento *X* |
+| QRZ? | Chi mi ha chiamato? | Per favore ripetete il nominativo una *z*volta! |
+| QSB | Fading, fluttuazioni | *S*ali e *s*cendi |
+| QSL | Confermo la ricezione | Ho *l*ogato |
+| QSO? | Raggiungete la stazione ... ? |  |
+| QSY | Cambio di frequenza | Change Frequenc*y* |
+| QTH | La mia posizione | *H*ome, *H*eimat |
+[table:n_q_gruppen:Tutti i gruppi Q rilevanti per l'esame in una panoramica con suggerimenti mnemonici]
 </webmargin>

@@ -1,24 +1,24 @@
-Mit dem Wissen über Reihen- und Parallelschaltungen können wir nun auch komplexere Widerstandsnetzwerke analysieren. Die folgenden Aufgaben dienen ausschließlich der Übung in der Analyse und Berechnung solcher Widerstandsschaltungen und haben in der Praxis – zumindest in der hier dargestellten Form – kaum Bedeutung.
+Con le conoscenze sulle connessioni in serie e in parallelo, possiamo ora analizzare anche reti di resistenze più complesse. Gli esercizi seguenti servono esclusivamente per esercitarsi nell'analisi e nel calcolo di tali circuiti di resistenze e, almeno nella forma qui presentata, hanno scarsa rilevanza pratica.
 
-Dennoch lassen sich diese Aufgaben sehr einfach systematisch lösen, indem zunächst eindeutig erkennbare Reihen- oder Parallelschaltungen schrittweise zu einem Gesamtwiderstand zusammengefasst werden. Die Widerstandswerte sind dabei bewusst so gewählt, dass sich die Lösung ohne Taschenrechner vollständig im Kopf ermitteln lässt. Man muss lediglich wissen, dass sich bei zwei gleich großen Widerständen, die parallel geschaltet sind, der Gesamtwiderstand halbiert.
+Tuttavia, questi esercizi possono essere risolti in modo molto semplice e sistematico, riassumendo passo dopo passo le connessioni chiaramente riconoscibili in serie o in parallelo in una resistenza totale. I valori delle resistenze sono stati scelti appositamente in modo che la soluzione possa essere determinata completamente a mente senza l'uso di una calcolatrice. Bisogna solo sapere che, se due resistenze di uguale valore sono collegate in parallelo, la resistenza totale si dimezza.
 
 [question:ED115]
 
-Lösen wir exemplarisch die erste Prüfungsaufgabe in Abbildung [ref:e_widerstandsnetzwerk_schritt0]. Im Schritt 1 fassen wir die Reihenschaltungen der $\qty{100}{\ohm}$-Widerstände zusammen. Diese ergeben jeweils $\qty{200}{\ohm}$-Widerstände, wie in Abbildung [ref:e_widerstandsnetzwerk_schritt1] gezeigt.
+Risolviamo ad esempio il primo esercizio d'esame nella figura [ref:e_widerstandsnetzwerk_schritt0]. Nel passo 1 riassumiamo le connessioni in serie delle resistenze da $\qty{100}{\ohm}$. Queste danno origine a resistenze da $\qty{200}{\ohm}$, come mostrato nella figura [ref:e_widerstandsnetzwerk_schritt1].
 
-Im Schritt 2 fassen wir nun die Parallelschaltungen zusammen. Da hier zwei $\qty{200}{\ohm}$-Widerstände parallel geschaltet sind, halbiert sich der Widerstandswert auf $\qty{100}{\ohm}$, wie in Abbildung [ref:e_widerstandsnetzwerk_schritt2] dargestellt.
+Nel passo 2 riassumiamo ora le connessioni in parallelo. Poiché qui due resistenze da $\qty{200}{\ohm}$ sono collegate in parallelo, il valore della resistenza si dimezza a $\qty{100}{\ohm}$, come illustrato nella figura [ref:e_widerstandsnetzwerk_schritt2].
 
-Im letzten Schritt 3 addieren wir alle verbleibenden Widerstandswerte der Reihenschaltung. Daraus ergibt sich ein Gesamtwiderstand von $\qty{550}{\ohm}$ wie in den Abbildungen [ref:e_widerstandsnetzwerk_schritt2] und [ref:e_widerstandsnetzwerk_schritt3] gezeigt.
+Nell'ultimo passo 3 sommiamo tutti i valori di resistenza rimanenti della connessione in serie. Ne risulta una resistenza totale di $\qty{550}{\ohm}$, come mostrato nelle figure [ref:e_widerstandsnetzwerk_schritt2] e [ref:e_widerstandsnetzwerk_schritt3].
 
 <margin>
-[picture:306:e_widerstandsnetzwerk_schritt0:Schritt 0 - Ausgangsschaltung]
-[picture:816:e_widerstandsnetzwerk_schritt1:Schritt 1 - Reihenschaltungen zusammengefasst]
-[picture:817:e_widerstandsnetzwerk_schritt2:Schritt 2 - Parallelschaltungen zusammengefasst]
-[picture:818:e_widerstandsnetzwerk_schritt3:Schritt 3 - Reihenschaltung zusammengefasst]
+[picture:306:e_widerstandsnetzwerk_schritt0:Passo 0 - Circuito di partenza]
+[picture:816:e_widerstandsnetzwerk_schritt1:Passo 1 - Connessioni in serie riassunte]
+[picture:817:e_widerstandsnetzwerk_schritt2:Passo 2 - Connessioni in parallelo riassunte]
+[picture:818:e_widerstandsnetzwerk_schritt3:Passo 3 - Connessione in serie riassunta]
 </margin>
 
 <indepth>
-Der so berechnete Gesamtwiderstand wird oft auch als *Ersatzwiderstand* bezeichnet, weil sich die gesamte Schaltung durch den Ersatzwiderstand ersetzen lässt.
+La resistenza totale così calcolata viene spesso chiamata anche *resistenza equivalente*, perché l'intero circuito può essere sostituito con la resistenza equivalente.
 </indepth>
 
 [question:ED116]

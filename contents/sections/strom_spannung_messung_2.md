@@ -1,17 +1,17 @@
-Wir haben bereits Strom- und Spannungsmessgeräte und ihre Schaltsymbole kennengelernt. Ein Strom- oder Spannungsmessung soll den Stromkreis möglichst wenig beeinflussen, da der eigentliche Betrieb normalerweise ohne die entsprechenden Messgeräte erfolgt. Dazu besitzen Strom- und Spannungsmessgeräte unterschiedlich hohe *Innenwiderstände*. Der Innenwiderstand gibt an, wie stark der Stromfluss durch das Messgerät begrenzt wird und entspricht im Prinzip einem normalen Widerstand. Der Innenwiderstand wird ebenfalls in Ohm angegeben.
+Abbiamo già imparato a conoscere gli amperometri, i voltmetri e i loro simboli circuitali. Una misurazione di corrente o tensione deve influenzare il circuito il meno possibile, poiché il funzionamento normale avviene solitamente senza i corrispondenti strumenti di misura. Per questo motivo, gli amperometri e i voltmetri possiedono *resistenze interne* di valore diverso. La resistenza interna indica quanto il flusso di corrente viene limitato dallo strumento di misura e corrisponde in linea di principio a una normale resistenza. La resistenza interna viene espressa anch'essa in ohm.
 
 <margin>
-[picture:238:e_strom_spannung_messung:Gleichzeitige Strom- und Spannungsmessung]
+[picture:238:e_strom_spannung_messung:Misurazione contemporanea di corrente e tensione]
 </margin>
 
 ---
 
-Ein Strommessgerät wird in Serie / Reihe zu dem zu vermessenden Bauteil, z.B. einem Widerstand, geschaltet. Durch das Bauteil fließt also dieselbe Stromstärke wie durch das Messgerät. Damit der Stromfluss möglichst wenig durch das Messgerät beeinflußt wird, besitzt das Strommessgerät einen *geringen* Innenwiderstand.
+Un amperometro viene collegato in serie al componente da misurare, ad esempio una resistenza. Attraverso il componente fluisce quindi la stessa intensità di corrente che attraversa lo strumento di misura. Affinché il flusso di corrente sia influenzato il meno possibile dallo strumento di misura, l'amperometro possiede una *bassa* resistenza interna.
 
-Im Gegensatz dazu haben Spannungsmesser einen *hohen* Innenwiderstand. Das Messgerät wird parallel in den Stromkreis eingebaut. Es verbindet damit zwei unterschiedliche Punkte im Stromkreis. Die angezeigte Spannung ist nun ein Maß für die Stärke der Ladungstrennung zwischen diesen zwei Punkten. Ein Stromfluss über diesen Parallelzweig würde die Ladungstrennung aber gerade wieder abbauen und dies wird durch den hohen Innenwiderstand verhindert.
+Al contrario, i voltmetri hanno una *alta* resistenza interna. Lo strumento viene inserito in parallelo nel circuito. Esso collega quindi due punti diversi nel circuito. La tensione indicata è ora una misura dell'entità della separazione di carica tra questi due punti. Un flusso di corrente attraverso questo ramo parallelo ridurrebbe proprio la separazione di carica, ma ciò viene impedito dalla resistenza interna elevata.
 
 <indepth>
-Idealerweise hätte ein Strommessgerät einen Widerstand von $\qty{0}{\ohm}$ und ein Spannungsmessgerät einen Widerstand von $\qty{\infty}{\ohm}$. In der Praxis ist das jedoch nicht erreichbar. Genau damit beschäftigen wir uns im Kapitel [sec:strom_spannung_messung_3] noch etwas genauer.
+Idealmente, un amperometro avrebbe una resistenza di $\qty{0}{\ohm}$ e un voltmetro una resistenza di $\qty{\infty}{\ohm}$. In pratica, tuttavia, questo non è raggiungibile. Proprio questo aspetto verrà approfondito nel capitolo [sec:strom_spannung_messung_3].
 </indepth>
 
 [question:EI101]

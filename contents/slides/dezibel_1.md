@@ -1,85 +1,85 @@
---- style="font-size: 0.7em;"
-## Dezibel einfach erklärt
+--- style=«font-size: 0.7em;»
+## Decibel spiegato semplicemente
 
-| l:Was | r:Leistung in $\unit{\milli\watt}$ |
-| effektive Leistung EME-Station | 100 000 000 | 
-| Standard Transceiver | 100 000 |
-| Kleine Handfunke | 1 000 |
-| Lautsprechersignal (Zimmerlautstärke) | 100 |
-| Kopfhörersignal | 1 |
-| Lautes KW-Signal | 0,000 001 |
-| Leises KW-Signal (Antenneneingang RX) | 0,000 000 000 001 |
-[table:e_dezibel_leistungen_mw:Leistungen in $\unit{\milli\watt}$]
+| l:Cosa | r:Potenza in $\unit{\milli\watt}$ |
+| potenza effettiva stazione EME | 100 000 000 | 
+| trasmettitore-ricevitore standard | 100 000 |
+| piccola radio portatile | 1 000 |
+| segnale altoparlante (volume ambiente) | 100 |
+| segnale cuffie | 1 |
+| segnale forte OC | 0,000 001 |
+| segnale debole OC (ingresso antenna RX) | 0,000 000 000 001 |
+[table:e_dezibel_leistungen_mw:Potenze in $\unit{\milli\watt}$]
 
-Wer mit diesen Zahlen umgeht, fängt automatisch an, die Nullen zu zählen.
+Chi lavora con questi numeri inizia automaticamente a contare gli zeri.
 
---- style="font-size: 0.7em;"
-Wir zählen die Nullen (und nennen das Ergebnis "Bel")
+--- style=«font-size: 0.7em;»
+Contiamo gli zeri (e chiamiamo il risultato «Bel»)
 
-| l:Was | r:Leistung in $\unit{\milli\watt}$ | r:Bel |
-| effektive Leistung EME-Station | 100 000 000 | 8 |
-| Standard Transceiver | 100 000 | 5 |
-| Kleine Handfunke | 1 000 | 3 |
-| Lautsprechersignal (Zimmerlautstärke) | 100 | 2 |
-| Kopfhörersignal | 1 | 0 |
-| Lautes KW-Signal | 0,000 001 | -6 |
-| Leises KW-Signal (Antenneneingang RX) | 0,000 000 000 001 | -12 |
-[table:e_dezibel_leistungen_bel:Leistungen in $\unit{\milli\watt}$ und Bel]
+| l:Cosa | r:Potenza in $\unit{\milli\watt}$ | r:Bel |
+| potenza effettiva stazione EME | 100 000 000 | 8 |
+| trasmettitore-ricevitore standard | 100 000 | 5 |
+| piccola radio portatile | 1 000 | 3 |
+| segnale altoparlante (volume ambiente) | 100 | 2 |
+| segnale cuffie | 1 | 0 |
+| segnale forte OC | 0,000 001 | -6 |
+| segnale debole OC (ingresso antenna RX) | 0,000 000 000 001 | -12 |
+[table:e_dezibel_leistungen_bel:Potenze in $\unit{\milli\watt}$ e Bel]
 
 <note>
-Nach Alexander Graham Bell
+In onore di Alexander Graham Bell
 </note>
---- style="font-size: 0.7em;"
-$\unit{\dBm}$ = Dezibel bezogen auf $\unit{\milli\watt}$
+--- style=«font-size: 0.7em;»
+$\unit{\dBm}$ = Decibel riferiti a $\unit{\milli\watt}$
 
-| l:Was | r:Leistung in $\unit{\milli\watt}$ | r:Bel | r:$\unit{\dBm}$ |
-| effektive Leistung EME-Station | 100 000 000 | 8 | 80 |
-| Standard Transceiver | 100 000 | 5 | 50 |
-| Kleine Handfunke | 1 000 | 3 | 30 |
-| Lautsprechersignal (Zimmerlautstärke) | 100 | 2 | 20 |
-| Kopfhörersignal | 1 | 0 | 0 |
-| Lautes KW-Signal | 0,000 001 | -6 | -60 |
-| Leises KW-Signal (Antenneneingang RX) | 0,000 000 000 001 | -12 | -120 |
-[table:e_dezibel_leistungen_bel:Leistungen in $\unit{\milli\watt}$ und Bel]
+| l:Cosa | r:Potenza in $\unit{\milli\watt}$ | r:Bel | r:$\unit{\dBm}$ |
+| potenza effettiva stazione EME | 100 000 000 | 8 | 80 |
+| trasmettitore-ricevitore standard | 100 000 | 5 | 50 |
+| piccola radio portatile | 1 000 | 3 | 30 |
+| segnale altoparlante (volume ambiente) | 100 | 2 | 20 |
+| segnale cuffie | 1 | 0 | 0 |
+| segnale forte OC | 0,000 001 | -6 | -60 |
+| segnale debole OC (ingresso antenna RX) | 0,000 000 000 001 | -12 | -120 |
+[table:e_dezibel_leistungen_bel:Potenze in $\unit{\milli\watt}$ e Bel]
 
 <note>
-* Faktor 10
-* dezi wie in dezimeter
+* Fattore 10
+* deci come in decimetro
 </note>
 ---
-### Leistungsverstärkung
+### Guadagno di potenza
 
-*Empfänger*
-* Eingangssignal: $\qty{0,000000000001}{\milli\watt}$
-* Ausgangssignal: $\qty{100}{\milli\watt}$
-* Benötigte Verstärkung: $\num{100000000000000}$
+*Ricevitore*
+* Segnale di ingresso: $\qty{0,000000000001}{\milli\watt}$
+* Segnale di uscita: $\qty{100}{\milli\watt}$
+* Guadagno richiesto: $\num{100000000000000}$
  
-*Sender*
-* Frequenzerzeugende Stufe (Oszillator): $\qty{10}{\milli\watt}$
-* Ausgangssignal: $\qty{100000}{\milli\watt}$
-* Benötigte Verstärkung: $\num{10000}$
+*Trasmettitore*
+* Stadio generatore di frequenza (oscillatore): $\qty{10}{\milli\watt}$
+* Segnale di uscita: $\qty{100000}{\milli\watt}$
+* Guadagno richiesto: $\num{10000}$
  
 ---
-### Leistungsverstärkung mit dB
-*Empfänger*
-* Eingangssignal: $\qty{0,000000000001}{\milli\watt} = \qty{-120}{\dBm}$
-* Ausgangssignal: $\qty{100}{\milli\watt} = \qty{20}{\dBm}$
-* Benötigte Verstärkung: $\num{100000000000000} = \qty{140}{\dB}$
+### Guadagno di potenza con dB
+*Ricevitore*
+* Segnale di ingresso: $\qty{0,000000000001}{\milli\watt} = \qty{-120}{\dBm}$
+* Segnale di uscita: $\qty{100}{\milli\watt} = \qty{20}{\dBm}$
+* Guadagno richiesto: $\num{100000000000000} = \qty{140}{\dB}$
  
-*Sender*
-* Frequenzerzeugende Stufe (Oszillator): $\qty{10}{\milli\watt} = \qty{10}{\dBm}$
-* Ausgangssignal: $\qty{100000}{\milli\watt} = \qty{50}{\dBm}$
-* Benötigte Verstärkung: $\num{10000} = \qty{40}{\dB}$
+*Trasmettitore*
+* Stadio generatore di frequenza (oscillatore): $\qty{10}{\milli\watt} = \qty{10}{\dBm}$
+* Segnale di uscita: $\qty{100000}{\milli\watt} = \qty{50}{\dBm}$
+* Guadagno richiesto: $\num{10000} = \qty{40}{\dB}$
 
 <note>
-* Differenz ist die Verstärkung
-* Verstärkung ist ein Faktor und nicht auf das $\unit{mW}$ bezogen, deshalb nur $\unit{\dB}$
+* La differenza è il guadagno
+* Il guadagno è un fattore e non riferito a $\unit{\milli\watt}$, per questo solo $\unit{\dB}$
 </note>
 
---- style="font-size: 0.7em;"
-## Wichtige Leistungsfaktoren
+--- style=«font-size: 0.7em;»
+## Fattori di potenza importanti
 
-| c:$\unit{dB}$ | c:≈ Leistungsfaktor |
+| c:$\unit{dB}$ | c:≈ Fattore di potenza |
 | $0$ | $1$ |
 | $1,5$ | $\sqrt{2} = 1,41$ |
 | $2,15$ | $1,64$ |
@@ -88,22 +88,22 @@ $\unit{\dBm}$ = Dezibel bezogen auf $\unit{\milli\watt}$
 | $6$ | $4$ |
 | $10$ | $10$ |
 | $20$ | $100$ |
-[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\unit{\dB}$]
+[table:e_dezibel_leistungsfaktoren:Fattori di potenza importanti in $\unit{\dB}$]
 
 <note>
-* Erinnerung: 1,64 ist der Faktor zwischen Dipol und isotropen Kugelstrahler
+* Ricordo: 1,64 è il fattore tra dipolo e radiatore sferico isotropo
 </note>
 
 ---
-### Berechnung mit Taschenrechner
+### Calcolo con la calcolatrice
 
-Ältere Modelle
-* Faktor-Wert $\rightarrow$ *log*-Taste $\rightarrow\times 10 \rightarrow\unit{\dB}$
-* $\unit{\dB}$-Wert $\rightarrow\div 10 \rightarrow$ *$10^x$*-Taste $\rightarrow$ Faktor
+Modelli più vecchi
+* Valore del fattore $\rightarrow$ tasto *log* $\rightarrow\times 10 \rightarrow\unit{\dB}$
+* Valore in $\unit{\dB}$ $\rightarrow\div 10 \rightarrow$ tasto *$10^x$* $\rightarrow$ Fattore
 
-Neuere Modelle
-* *log*-Taste $\rightarrow$ Faktor-Wert $\rightarrow$ *)*-Taste $\rightarrow\times 10 \rightarrow$ *=*-Taste $\rightarrow\unit{\dB}$
-* *$10^x$*-Taste $\rightarrow$ $\unit{\dB}$-Wert $\rightarrow \div 10 \rightarrow$ *=*-Taste $\rightarrow$ Faktor
+Modelli più recenti
+* tasto *log* $\rightarrow$ Valore del fattore $\rightarrow$ tasto *)* $\rightarrow\times 10 \rightarrow$ tasto *=* $\rightarrow\unit{\dB}$
+* tasto *$10^x$* $\rightarrow$ Valore in $\unit{\dB}$ $\rightarrow \div 10 \rightarrow$ tasto *=* $\rightarrow$ Fattore
 
 ---
 [question:EA107]

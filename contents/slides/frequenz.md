@@ -1,20 +1,18 @@
-%ARK: Grundhelvetisierung durchgeführt und Frage VD723 entfernt, da nicht auf der Webseite verwendet
+## Tensione alternata
 
-## Wechselspannung
-
-* Die Wechselspannung im Stromnetz schwingt 50 mal in der Sekunde
-* Die Anzahl der Schwingungen pro Sekunde nennt man Frequenz
-* Die Einheit ist Hertz mit der Abkürzung $\unit{\hertz}$
-* $\qty{1}{\hertz}\rightarrow$ 1 Schwingung pro Sekunde
-* Das Stromnetz hat eine Frequenz von $\qty{50}{\hertz}$
+* La tensione alternata nella rete elettrica oscilla 50 volte al secondo
+* Il numero di oscillazioni al secondo si chiama frequenza
+* L’unità di misura è l’hertz, con l’abbreviazione $\unit{\hertz}$
+* $\qty{1}{\hertz}\rightarrow$ 1 oscillazione al secondo
+* La rete elettrica ha una frequenza di $\qty{50}{\hertz}$
 
 ---
-## Einheit Hertz
+## Unità di misura: hertz
 
-* Misst die Frequenz
-* $\qty{1}{\hertz}\rightarrow$ 1 Schwingung pro Sekunde
-* Benannt nach dem deutschen Physiker Heinrich Rudolf Hertz
-* Erzeugte im Jahr 1886 als erster Mensch elektromagnetische Wellen und konnte sie nachweisen
+* Misura la frequenza
+* $\qty{1}{\hertz}\rightarrow$ 1 oscillazione al secondo
+* Prende il nome dal fisico tedesco Heinrich Rudolf Hertz
+* Nel 1886 riuscì per la prima volta a produrre e dimostrare onde elettromagnetiche
 
 <fragment>
 $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
@@ -27,21 +25,21 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 [question:NA207]
 ---
 
-## Hohe Schwingungen
+## Oscillazioni elevate
 
-* Im Funk wird mit viel höheren Schwingungen gearbeitet
-* z.B. $\qty{144000000}{\hertz}$
-* Abkürzung: $\qty{144}{\mega\hertz}$ (Megahertz)
-* Einheitenvorzeichen "$\unit{\mega\,}$" vor "$\unit{\hertz}$" gesetzt
-* Der Wert wird mit einer Million multipliziert
+* Nelle comunicazioni radio si utilizzano oscillazioni molto più elevate
+* Ad esempio: $\qty{144000000}{\hertz}$
+* Abbreviazione: $\qty{144}{\mega\hertz}$ (megahertz)
+* Il prefisso dell’unità di misura «$\unit{\mega\,}$» viene anteposto a «$\unit{\hertz}$»
+* Il valore viene moltiplicato per un milione
 
 ---
 
-| l: Bezeichnung | r: Abkürzung | r: Wert |
-| 1 Kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
-| 1 Megahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
-| 1 Gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
-[table:n_frequenz_einheitenvorzeichen:Kurzschreibweise für große Frequenzen]
+| l: Denominazione | r: Abbreviazione | r: Valore |
+| 1 kilohertz | $\qty{1}{\kilo\hertz}$ | $\qty{1000}{\hertz}$ |
+| 1 megahertz | $\qty{1}{\mega\hertz}$ | $\qty{1000000}{\hertz}$ |
+| 1 gigahertz | $\qty{1}{\giga\hertz}$ | $\qty{1000000000}{\hertz}$ |
+[table:n_frequenz_einheitenvorzeichen:Scrittura abbreviata per frequenze elevate]
 
 ---
 
@@ -49,32 +47,30 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 
 ---
 
-## Frequenzen HB3-Konzession
+## Frequenze classe N
 
-Mit der HB3-Konzession dürfen fünf Frequenzbereiche verwendet werden
-* $\qty{1.81}{\mega\hertz}$ bis $\qty{2.00}{\mega\hertz}$
-* $\qty{3.5}{\mega\hertz}$ bis $\qty{3.8}{\mega\hertz}$
-* $\qty{21.0}{\mega\hertz}$ bis $\qty{21.45}{\mega\hertz}$
-* $\qty{144}{\mega\hertz}$ bis $\qty{146}{\mega\hertz}$
-* $\qty{430}{\mega\hertz}$ bis $\qty{440}{\mega\hertz}$
+Nella classe N è consentito utilizzare tre bande di frequenza:
+* $\qty{28}{\mega\hertz}$ fino a $\qty{29,7}{\mega\hertz}$
+* $\qty{144}{\mega\hertz}$ fino a $\qty{146}{\mega\hertz}$
+* $\qty{430}{\mega\hertz}$ fino a $\qty{440}{\mega\hertz}$
 
 <fragment>
-Für die HB9-Konzession kommen weitere Frequenzbereiche dazu
+Nella classe E e A sono previste ulteriori bande di frequenza
 </fragment>
 
 ---
 
-%[question:VD723]
+[question:VD723]
 
 ---
 
-## Oszillator
+## Oscillatore
 
-* Ein Oszillator erzeugt elektrische Schwingungen in einem Funkgerät
-* Beim Senden werden die Schwingungen auf die Antenne geleitet und als Funkwellen abgestrahlt
+* Un oscillatore genera oscillazioni elettriche in un apparecchio radio
+* Durante la trasmissione, le oscillazioni vengono inviate all’antenna e irradiate come onde radio
 
 <note>
-Lateinisch "oscillare": schaukeln
+Dal latino «oscillare»: dondolare
 </note>
 
 ---
@@ -83,15 +79,15 @@ Lateinisch "oscillare": schaukeln
 
 ---
 
-## Frequenzmessung
+## Misurazione della frequenza
 
 <left>
-[photo:150:frequenz_frequenzzaehler:Frequenzzähler, der $\qty{29,6}{\mega\hertz}$ misst]
+[photo:150:frequenz_frequenzzaehler:Frequenzimetro che misura $\qty{29,6}{\mega\hertz}$]
 </left>
 <right>
-* Beim Senden soll eine genaue Frequenz verwendet werden
-* Die Messung erfolgt mit einem Frequenzzähler
-* Beim Bau zum Abgleich der Anzeige am Funkgerät
+* Durante la trasmissione è necessario utilizzare una frequenza precisa
+* La misurazione viene effettuata con un frequenzimetro
+* Durante la costruzione, per la taratura della visualizzazione sull’apparecchio radio
 </right>
 
 ---

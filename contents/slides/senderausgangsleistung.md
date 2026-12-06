@@ -1,31 +1,34 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Frage EJ209 stehen gelassen, obwohl sie auf der Webseite nicht vorkommt, da sie schon passt.
-
-* Verpflichtung von Funkamateuren die Leistungsgrenzwerte ihrer Funkanlage einzuhalten
-* Auf vielen Amateurfunkbändern gilt eine *maximale Senderausgangsleistung* (*PEP*, Peak-Envelope-Power) als Grenzwert
-* Auch unerwünschte Aussendungen sind von Bedeutung
+* Obbligo per i radioamatori di rispettare i valori limite di potenza del proprio impianto radio
+* Su molte bande radioamatoriali vige un limite di *potenza massima di uscita del trasmettitore* (*PEP*, Peak-Envelope-Power)
+* Anche le emissioni indesiderate sono rilevanti
 
 ---
-### Messung von unerwünschten Aussendungen
+### Misurazione delle emissioni indesiderate
 
-* Am Senderausgang
-* Unter Einbeziehung von Stehwellenmessgerät, Anpassgerät(e), Tiefpassfilter etc.
-* Messung von unerwünschten Aussendungen, die die Antenne erreichen können
+* All’uscita del trasmettitore
+* Inclusi misuratore di ROS, adattatori, filtro passa-basso, ecc.
+* Misurazione delle emissioni indesiderate che possono raggiungere l’antenna
 
 ---
 [question:EJ209]
 ---
-### Messung der Senderausgangsleistung
+### Misurazione della potenza di uscita del trasmettitore
 
-* Direkt am Senderausgang
-* Ohne Zusatzgeräte, Filter oder Kabel
-* Bei SSB $\rightarrow$ mit Modulation
-* Ein- oder Zweitonaussteuerung, aber keine Sprache
-* Messung der maximalen *Hüllkurvenleistung* (PEP)
-* Spitzenleistung des Senders bei maximaler Aussteuerung
-* Leistung bei der höchsten Spitze einer Hochfrequenzschwingung
+* Direttamente all’uscita del trasmettitore
+* Senza dispositivi aggiuntivi, filtri o cavi
+* Per SSB $\rightarrow$ con modulazione
+* Eccitazione con uno o due toni, ma senza voce
+* Misurazione della massima *potenza d’inviluppo* (PEP)
+* Potenza di picco del trasmettitore a massima eccitazione
+* Potenza al picco più alto di un’oscillazione ad alta frequenza
+
+<note>
+* La voce varia
+* Rilevante per le classi E e A, poiché la loro potenza massima consentita nell’allegato 1 dell’AFuV è indicata in PEP
+</note>
 
 ---
-[picture:875:e_senderausgangsleisung_2:Höchste Spitze der Modulationshüllkurve]
+[picture:875:e_senderausgangsleisung_2:Picco più alto dell’inviluppo della modulazione]
 ---
 [question:EF401]
 ---
@@ -33,9 +36,9 @@
 ---
 [question:EB501]
 ---
-## Mittlere Leistung
+## Potenza media
 
-* Durchschnittliche Leistung eines Senders
+* Potenza media di un trasmettitore
 
 ---
 [question:EB502]

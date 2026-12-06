@@ -1,45 +1,45 @@
 <margin>
-[picture:804:mischer_linear_vs_nichtlinear:Linearer Widerstand und nichtlineare Diode]
+[picture:804:mischer_linear_vs_nichtlinear:Resistenza lineare e diodo non lineare]
 </margin>
 
 
-Bauelemente und Baugruppen können sich *linear* oder *nichtlinear* verhalten. Bei einem linearen Bauelement folgt die Ausgangsgröße der Eingangsgröße nach einem festen Zusammenhang. Ein idealer Widerstand besitzt beispielsweise eine lineare Kennlinie. Die Kennlinie einer Diode ist dagegen nichtlinear (vgl. [ref:mischer_linear_vs_nichtlinear]).
+I componenti e i moduli possono comportarsi in modo *lineare* o *non lineare*. In un componente lineare, la grandezza di uscita segue quella di ingresso secondo una relazione fissa. Una resistenza ideale, ad esempio, ha una caratteristica lineare. La caratteristica di un diodo, invece, è non lineare (cfr. [ref:mischer_linear_vs_nichtlinear]).
 
-Für einen Mischprozess reicht ein rein lineares Verhalten nicht aus. Werden mehrere Signale durch eine lineare Schaltung übertragen, können sie zwar verstärkt, abgeschwächt oder miteinander addiert werden, sie beeinflussen sich dabei jedoch nicht gegenseitig. Es entstehen dadurch keine neuen Frequenzanteile.
+Per un processo di miscelazione, un comportamento puramente lineare non è sufficiente. Se più segnali vengono trasmessi attraverso un circuito lineare, possono essere amplificati, attenuati o sommati tra loro, ma non si influenzano reciprocamente. Non si generano quindi nuove componenti di frequenza.
 
-Damit eine Mischung stattfinden kann, müssen die Eingangssignale miteinander verknüpft werden. Dies kann beispielsweise durch die nichtlineare Kennlinie einer Diode oder eines Transistors geschehen. Eine weitere häufig verwendete Möglichkeit besteht darin, das Eingangssignal mit Hilfe des Oszillatorsignals schnell ein- und auszuschalten beziehungsweise umzupolen. Auch ein solcher Schaltvorgang ist kein linearer Vorgang und bewirkt, dass beide Signale miteinander verknüpft werden.
+Affinché avvenga una miscelazione, i segnali di ingresso devono essere combinati tra loro. Questo può avvenire, ad esempio, grazie alla caratteristica non lineare di un diodo o di un transistor. Un'altra possibilità molto utilizzata consiste nell'accendere e spegnere rapidamente il segnale di ingresso, o invertirne la polarità, mediante il segnale dell'oscillatore. Anche questa operazione di commutazione non è un processo lineare e provoca la combinazione dei due segnali.
 
-Genau diese Eigenschaft wird in einem Mischer gezielt ausgenutzt. Deshalb arbeiten Mischstufen mit nichtlinearen Bauelementen oder mit Schaltungen, in denen Transistoren oder Dioden durch das Oszillatorsignal geschaltet werden.
-In der Praxis bilden sich jedoch auch viele unerwünschte Mischprodukte höherer Ordnung, die durch technische Maßnahmen wie Filterung gezielt unterdrückt werden müssen.
+È proprio questa proprietà che viene sfruttata intenzionalmente in un mixer. Per questo motivo, gli stadi di miscelazione funzionano con componenti non lineari o con circuiti in cui transistor o diodi vengono commutati dal segnale dell'oscillatore.
+In pratica, tuttavia, si formano anche molti prodotti di miscelazione indesiderati di ordine superiore, che devono essere soppressi intenzionalmente mediante misure tecniche come la filtrazione.
 
 [question:AF212]
 
-Ziel eines Mischers ist, dass an dessen Ausgang idealerweise nur die gewünschten Mischprodukte erscheinen und unerwünschte Mischprodukte sowie die Eingangssignale maximal unterdrückt werden.
+L'obiettivo di un mixer è che, alla sua uscita, appaiano idealmente solo i prodotti di miscelazione desiderati, mentre i prodotti indesiderati e i segnali di ingresso vengano soppressi al massimo.
 
-Am besten erreicht man dieses Ziel mit Hilfe eines sog. Balancemischers. Dieser ist mit 4 Dioden oder Transistoren in Ringschaltung aufgebaut [ref:mischer_ringmischer]. Durch seinen damit symmetrischen Aufbau werden die Eingangssignale im Ausgang maximal unterdrückt. Andere Mischerbauformen wie z.B. Doppeldiodenmischer, Dualtransistormischer sowie additive Diodenmischer leiten durch ihren unsymmetrischen Aufbau immer auch eines der Eingangssignale auf den Ausgang durch.
+Questo obiettivo si raggiunge al meglio con un cosiddetto miscelatore bilanciato. Esso è realizzato con 4 diodi o transistor collegati a formare un anello [ref:mischer_ringmischer]. Grazie alla sua struttura simmetrica, i segnali di ingresso vengono soppressi al massimo all'uscita. Altre tipologie di mixer, come ad esempio il mixer a diodi doppi, il mixer a transistor duali o il mixer a diodi additivi, a causa della loro struttura asimmetrica, trasmettono sempre uno dei segnali di ingresso all'uscita.
 
 <indepth>
-Funktionsweise eines Ringmischers:
+Funzionamento di un mixer ad anello:
 
-Der Lokal-Oszillator ($U_2$ im Schaubild) schaltet immer zwei gegenüberliegende Dioden während einer Halbwelle leitend, während die beiden anderen Dioden gesperrt sind. In der nächsten Halbwelle des Lokal-Oszillators kehren sich die Verhältnisse genau um. Hierfür muss die Amplitude des Lokal-Oszillators ($U_2$) ausreichend hoch sein, damit die Dioden während der positiven und negativen Halbwellen ausreichend durchgesteuert werden können.
+L'oscillatore locale ($U_2$ nel diagramma) commuta sempre due diodi opposti in conduzione durante una semionda, mentre gli altri due diodi sono bloccati. Nella semionda successiva dell'oscillatore locale, le condizioni si invertono esattamente. Per questo motivo, l'ampiezza dell'oscillatore locale ($U_2$) deve essere sufficientemente elevata affinché i diodi possano essere portati in conduzione durante le semionde positive e negative.
 
-Hierdurch arbeitet der Diodenring als Polwender für das am Eingang anliegende Signal ($U_1$).
-Zum erreichen eines guten Mischergebnisses bezüglich unerwünschter Mischprodukte und Unterdrückung des Eingangssignals muss dessen Amplitude deutlich kleiner sein als die Amplitude des Lokal-Oszillators.
-Optimale Werte werden durch sog. High-Level-Ringmischer erreicht, deren LO-Eingangspegel im Bereich von bis zu $\qty{10}{\milli\watt}$ liegen können.
+In questo modo, il ring di diodi funziona come un invertitore di polarità per il segnale applicato all'ingresso ($U_1$).
+Per ottenere un buon risultato di miscelazione in termini di prodotti indesiderati e soppressione del segnale di ingresso, la sua ampiezza deve essere notevolmente inferiore a quella dell'oscillatore locale.
+Valori ottimali si ottengono con i cosiddetti mixer ad anello ad alto livello, la cui potenza di ingresso dell'oscillatore locale può arrivare fino a $\qty{10}{\milli\watt}$.
 
 <webonly>
 [include:applet_ringmodulator]
 </webonly>
 <latexonly>
-[picture:805:mischer_ringmischer:Balancemischer, Ringmischer oder auch Ringmodulator]
+[picture:805:mischer_ringmischer:Miscelatore bilanciato, mixer ad anello o anche modulatore ad anello]
 </latexonly>
 </indepth>
 
 <tip>
-Wichtig ist, dass man den Ringmischer von der Schaltung eines Dioden-Gleichrichters, welcher sehr ähnlich aussieht, dadurch unterscheiden kann, dass die Dioden beim Ringmischer hintereinander als Ring geschaltet sind (Kathode jeweils mit folgender Anode der folgenden Diode verbunden). Beim Gleichrichter hingegen sind immer 2 Kathoden und 2 Anoden verbunden.
+È importante distinguere il mixer ad anello dal circuito di un raddrizzatore a diodi, che appare molto simile, poiché nei mixer ad anello i diodi sono collegati in serie a formare un anello (il catodo di ciascun diodo è collegato all'anodo del diodo successivo). Nel raddrizzatore, invece, sono sempre collegati 2 catodi e 2 anodi.
 </tip>
-  
-Der Balancemischer, der auch als Ringmischer oder Ringmodulator bezeichnet wird, ist am besten geeignet um unerwünschte Ausgangssignale zu unterdrücken.
+
+Il miscelatore bilanciato, chiamato anche mixer ad anello o modulatore ad anello, è il più adatto per sopprimere i segnali di uscita indesiderati.
 
 [question:AF213]
 [question:AF214]

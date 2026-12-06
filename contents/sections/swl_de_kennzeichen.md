@@ -1,20 +1,20 @@
-Ein *DE-Kennzeichen* [index:DE-Kennzeichen] identifiziert eine geprüfte deutsche Empfangsstation innerhalb von DARC und VFDB. Es besteht aus dem Präfix *DE*, einer Ziffer und drei Buchstaben, zum Beispiel *DE1SWL*.
+Un *nominativo DE* [index:DE-Kennzeichen] identifica una stazione ricevente tedesca certificata all’interno di DARC e VFDB. È composto dal prefisso *DE*, una cifra e tre lettere, ad esempio *DE1SWL*.
 
 <margin>
-| l: Bereich | X: Verwendung |
-| DE0AAA bis DE0PZZ | Deutscher Empfangsmeister |
-| DE0QAA bis DE0QZZ | Ausbildungsempfangsstationen in Ortsverbänden und Schulen |
-| DE0RAA bis DE0ZZZ | Deutscher Empfangsmeister |
-| DE1AAA bis DE9ZZZ | Kurzwellenhörer |
-[table:swl_de_kennzeichen_bereiche:Bereiche des DE-Kennzeichensystems]
+| l: Area | X: Utilizzo |
+| DE0AAA a DE0PZZ | Maestro Ricevitore Tedesco |
+| DE0QAA a DE0QZZ | Stazioni riceventi di formazione nelle sezioni locali e nelle scuole |
+| DE0RAA a DE0ZZZ | Maestro Ricevitore Tedesco |
+| DE1AAA a DE9ZZZ | Ascoltatore di onde corte  |
+[table:swl_de_kennzeichen_bereiche:Aree del sistema di nominativi DE]
 </margin>
 
-Das Kennzeichen wird von der DARC-Geschäftsstelle auf Antrag vergeben, in einer Urkunde dokumentiert und ist nicht übertragbar. Erst nach Erhalt der Urkunde darf es verwendet werden.
+Il nominativo viene assegnato dalla segreteria del DARC su richiesta, documentato in un attestato e non è trasferibile. Può essere utilizzato solo dopo aver ricevuto l’attestato.
 
-Für ein persönliches Wunschkennzeichen können drei Buchstaben vorgeschlagen werden. Ein Anspruch darauf besteht nicht. Die Vergabe richtet sich nach Verfügbarkeit und Vergabeschlüssel.
+Per un nominativo personale desiderato possono essere proposte tre lettere. Non esiste un diritto a ottenerlo. L’assegnazione dipende dalla disponibilità e dalla chiave di assegnazione.
 
 <attention>
-Ein DE-Kennzeichen ist weltweit eindeutig, aber kein Amateurfunkrufzeichen und keine Erlaubnis zum Senden.
+Un nominativo DE è univoco a livello mondiale, ma non è un nominativo radioamatoriale né un’autorizzazione alla trasmissione.
 </attention>
 
-Voraussetzung für die Zuteilung ist grundsätzlich eine Mitgliedschaft im DARC oder VFDB und eine der vorgesehenen Qualifikationen: bestandene DE-Prüfung, Titel Deutscher Empfangsmeister oder vorhandene Amateurfunkgenehmigung. Beim Ausscheiden aus dem Verein erlischt die Zuteilung.
+I requisiti per l’assegnazione sono generalmente l’iscrizione al DARC o al VFDB e una delle qualifiche previste: superamento dell’esame DE, titolo di Maestro Ricevitore Tedesco o possesso di un’autorizzazione radioamatoriale. All’uscita dall’associazione, l’assegnazione decade.

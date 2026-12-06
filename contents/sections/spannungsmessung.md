@@ -1,42 +1,41 @@
-Spannungen kann man mit einem Messgerät ermitteln. Dabei ist es sehr wichtig, das Messgerät richtig einzustellen und an den richtigen Stellen zu messen. Spannungen misst man mit einem Spannungsmessgerät. Da Spannungen in *Volt* ($\unit{V}$) gemessen werden, ist das Schaltsymbol für ein Spannungsmessgerät ein Kreis mit einem V, wie in Abbildung [ref:n_messgeraete_symbol_spannungsmessgerät] gezeigt.
+Le tensioni possono essere determinate con un apparecchio di misura. È fondamentale impostare correttamente lo strumento e misurare nei punti giusti. Le tensioni si misurano con un voltmetro. Poiché le tensioni vengono misurate in *volt* ($\unit{V}$), il simbolo elettrico di un voltmetro è un cerchio con una V, come mostrato nella figura [ref:n_messgeraete_symbol_spannungsmessgerät].
 
 <margin>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo elettrico del voltmetro]
 </margin>
 
 ---
 
-Eine Spannung misst man immer zwischen zwei Punkten. Wenn man die Spannung messen möchte, die an einem Bauteil anliegt, dann schließt man das Messgerät parallel zu diesem Bauteil an. Das heißt, einer der Messpunkte ist auf der einen Seite des Bauteils und der andere Messpunkt auf der anderen Seite des Bauteils. Wenn man z. B. die Spannung einer Batterie messen möchte, muss das Messgerät, wie in der Abbildung [ref:n_messgeraete_spannungsmessung] gezeigt, direkt am Pluspol und am Minuspol der Batterie angeschlossen werden.
+Una tensione si misura sempre tra due punti. Se si vuole misurare la tensione presente ai capi di un componente, si collega lo strumento in parallelo a tale componente. Ciò significa che un punto di misura è su un lato del componente e l'altro punto di misura sull'altro lato. Se, ad esempio, si vuole misurare la tensione di una batteria, il voltmetro deve essere collegato direttamente al polo positivo e al polo negativo della batteria, come mostrato nella figura [ref:n_messgeraete_spannungsmessung].
+
 
 <margin>
-[picture:620:n_messgeraete_spannungsmessung:Spannungsmessung]
+[picture:620:n_messgeraete_spannungsmessung:Misurazione della tensione]
 </margin>
 
 <margin>
-[photo:11:n_messgeraete_multimeter:Multimeter]
+[photo:11:n_messgeraete_multimeter:Multimetro]
 </margin>
-  
+
 <webtip>
-Meistens verwendet man für Messungen ein Multimeter. Das ist ein kombiniertes Messgerät, um Spannungen, Ströme und auch andere Größen wie beispielsweise Widerstände zu messen. Wenn man an einer Schaltung etwas messen möchte, muss man sich vorher im Klaren darüber sein, welche Größe man eigentlich beobachten möchte, um das Multimeter richtig einstellen zu können.
+Nella maggior parte dei casi, per le misurazioni si utilizza un multimetro. Si tratta di uno strumento combinato per misurare tensioni, correnti e altre grandezze come, ad esempio, le resistenze. Prima di misurare in un circuito, è necessario sapere quale grandezza si intende osservare per impostare correttamente il multimetro.
 
-Bevor man mit dem Messen anfangen kann, müssen die beiden Messleitungen an das Messgerät angeschlossen werden. Obwohl sich dies einfach anhört, muss man aufpassen. Meistens haben Multimeter drei oder sogar vier Anschlüsse für Messleitungen. Der gemeinsame Anschluss, in den auf jeden Fall eine Messleitung kommt, ist in der Regel mit "COM" (englisch "common") gekennzeichnet. Hier schließt man üblicherweise die schwarze Messleitung an. Die rote kommt bei der Spannungsmessung in den Anschluss, der meist mit "V" gekennzeichnet ist.
+Prima di iniziare a misurare, è necessario collegare i due cavi di misura allo strumento. Sebbene sembri semplice, occorre fare attenzione. La maggior parte dei multimetri dispone di tre o addirittura quattro connettori per i cavi di misura. Il connettore comune, in cui va inserito almeno un cavo di misura, è solitamente contrassegnato con «COM» (dall'inglese «common»). Qui si collega di norma il cavo nero. Il rosso va nel connettore contrassegnato con «V» in caso di misurazione della tensione.
 
-Um Spannungen zu messen, ist am Messgerät die Spannungsmessung auszuwählen. Möchte man Wechselspannung messen, ist bei vielen Multimetern "V ~" auszuwählen, für Gleichspannung hingegen "V =".
+Per misurare le tensioni, occorre selezionare la modalità di misurazione della tensione. Se si vuole misurare una tensione alternata, nella maggior parte dei multimetri si deve selezionare «V ~», mentre per la tensione continua «V =».
 
-Die meisten Multimeter verfügen über unterschiedliche Messbereiche für kleine und große Spannungen. Da vor dem Messen meist unklar ist, welche Größenordnung zu erwarten ist, sollte man am Anfang immer den größtmöglichen Messbereich wählen, um dem Gerät keinen Schaden zuzufügen. Je nach angezeigtem Messwert wird anschließend auf einen Messbereich für kleinere Werte umgeschaltet.
+La maggior parte dei multimetri dispone di diverse portate per tensioni piccole e grandi. Poiché prima della misurazione non è noto l'ordine di grandezza atteso, all'inizio si dovrebbe sempre scegliere la portata massima possibile per evitare di danneggiare lo strumento. In base al valore misurato visualizzato, si passa poi a una portata per valori inferiori.
 
-Verwechselt man Strom- und Spannungsmessung oder überschreitet die Messbereichseinstellung, kann das Messgerät einen Schaden erleiden. Vor der Messung sollte man außerdem an das denken, was wir zu Gefahren von elektrischem Strom gelernt haben: Wechselspannungen größer $\qty{50}{\volt}$ und Gleichspannungen größer $\qty{120}{\volt}$ können lebensgefährlich sein!
+Se si confondono la misurazione della corrente e della tensione o si supera la portata impostata, lo strumento di misura può subire danni. Prima della misurazione, occorre inoltre tenere presente quanto appreso sul pericolo della corrente elettrica: le tensioni alternata superiori a $\qty{50}{\volt}$ e quelle continue superiori a $\qty{120}{\volt}$ possono essere letali!
 </webtip>
 
 
-[question:NI101] 
+[question:NI101]
 [question:NI103]
 
-Wie wir bereits im Kapitel Strom- und Spannungsversorgung gelernt haben, kann man mehrere Batterien in Serie schalten, um eine höhere Spannung zu erhalten. Dazu wird der Pluspol der einen Batterie mit dem Minuspol der anderen Batterie verbunden. Die beiden Einzelspannungen der Batterie addieren sich dann. Schaltet man hingegen zwei Batterien so in Reihe, dass gleiche Pole miteinander verbunden sind, dann subtrahieren sich die Spannungen. Falls beide Batterien die gleiche Spannung haben, wird man keine Spannung, also $\qty{0}{\volt}$, messen.
+Come abbiamo già appreso nel capitolo sull'alimentazione elettrica, è possibile collegare più batterie in serie per ottenere una tensione più elevata. A tale scopo, il polo positivo di una batteria viene collegato al polo negativo dell'altra. Le tensioni singole delle batterie si sommano. Se invece si collegano due batterie in modo che i poli uguali siano tra loro collegati, le tensioni si sottraggono. Se le due batterie hanno la stessa tensione, si misurerà una tensione pari a $\qty{0}{\volt}$.
 
 
 [question:NB205]
 
-
 [question:NB206]
-

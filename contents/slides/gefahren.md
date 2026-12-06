@@ -1,7 +1,7 @@
-* Stromschlag vermeiden!
-* An anerkannte Regeln der Technik halten
-* Vom Verband der Elektrotechnik Elektronik und Informationstechnik e. V. (VDE)
-* Schutz von Menschen, Tieren und Sachen
+* Evitare scosse elettriche!
+* Rispettare le norme tecniche riconosciute
+* Secondo l’Associazione tedesca di ingegneria elettrica, elettronica e tecnologie dell’informazione (VDE)
+* Protezione di persone, animali e cose
 
 ---
 
@@ -9,16 +9,16 @@
 
 ---
 
-## Gefährliche Spannung
+## Tensione pericolosa
 
-* Wechselspannung (AC) über $\qty{50}{\volt}$
-* Gleichspannung (DC) über $\qty{120}{\volt}$
-* Darunter kommt es zu keinen lebensbedrohlichen Beeinträchtigungen des menschlichen Körpers
+* Tensione alternata (AC) superiore a $\qty{50}{\volt}$
+* Tensione continua (DC) superiore a $\qty{120}{\volt}$
+* Al di sotto di questi valori non si verificano danni gravi per l’organismo umano
 
 <note>
-* Der Grund für unterschiedliche Werte hängt mit den unterschiedlichen Auswirkungen auf den Körper zusammen
-* Wechselspannung kann den Herzrhythmus beeinflussen
- * Gleichspannung führt eher zu Verbrennungen
+* La ragione dei valori diversi è dovuta agli effetti differenti sul corpo umano
+* La tensione alternata può influenzare il ritmo cardiaco
+* La tensione continua provoca più facilmente ustioni
 </note>
 
 ---
@@ -27,44 +27,44 @@
 
 ---
 
-## Stromunfälle
+## Incidenti da corrente elettrica
 
 <left>
-* Abhängig von Stromstärke und Dauer des Stromflusses
-* Weg durch den Körper
-* Ab $\qty{30}{\milli\ampere}$ lebensgefährliche Schäden
+* Dipendono dall’intensità di corrente e dalla durata del flusso di corrente
+* Percorso attraverso il corpo
+* Da $\qty{30}{\milli\ampere}$ in su, danni potenzialmente letali
 </left>
 <right>
-[picture:681:n_fehlerstrom:Stromschlag / Körperdurchströmung]
+[picture:681:n_fehlerstrom:Scossa elettrica / passaggio di corrente attraverso il corpo]
 </right>
 
 ---
 
-### Auswirkungen auf den Körper
+### Effetti sul corpo umano
 
-* *Herzrhythmusstörungen*, Herzkammerflimmern oder Herzstillstand, insbesondere bei einem Stromweg im Brustbereich
-* *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms
-* *Verkrampfen der Muskulatur*
-* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenden Schreck oder eine Muskelverkrampfung
-* Zusätzlich *(Stör-)Lichtbogen* mit hellem Leuchten über die Luft möglich
+* *Aritmie cardiache*, fibrillazione ventricolare o arresto cardiaco, in particolare se il percorso della corrente attraversa il torace
+* *Ustioni*, solitamente nei punti di ingresso e uscita della corrente elettrica
+* *Contrattura dei muscoli*
+* *Incidenti secondari* come una caduta, causata dallo spavento o dalla contrattura muscolare
+* Inoltre possibile *arco elettrico (di disturbo)* con intensa emissione luminosa attraverso l’aria
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### 5 Sicherheitsregeln in der Elektrotechnik
+### 5 regole di sicurezza nell’elettrotecnica
 
-1. *Freischalten*, z. B. Gerät ausschalten
-2. *Gegen Wiedereinschalten sichern*, z. B.  Stecker ziehen
-3. *Spannungsfreiheit feststellen*, z. B. mit einem Multimeter messen
-4. *Erden und Kurzschließen*, z. B. das Gehäuse und Zuleitungen erden
-5. *Benachbarte, unter Spannung stehende Teile abdecken oder abschranken* (findet bei einzelnen Geräten meist keine Anwendung)
+1. *Messa fuori tensione*, ad es. spegnere l’apparecchio
+2. *Proteggere contro il reinserimento*, ad es. staccare la spina
+3. *Verificare l’assenza di tensione*, ad es. misurare con un multimetro
+4. *Messa a terra e cortocircuito*, ad es. mettere a terra l’involucro e i cavi di alimentazione
+5. *Coprire o schermare le parti adiacenti sotto tensione* (di solito non applicabile ai singoli apparecchi)
 
 ---
 
-### Gefahr beim Öffnen von Geräten
+### Pericolo nell’apertura di apparecchi
 
-* Kondensatoren können hohe Spannungen speichern
-* Es können in abgeschalteten Geräten noch gefährliche Spannungen anliegen
-* Beim Öffnen von Geräten erfahrenen Funkamateur oder Elektrofachkraft zu Hilfe holen
+* I condensatori possono accumulare alte tensioni
+* Negli apparecchi spenti possono ancora essere presenti tensioni pericolose
+* Quando si aprono apparecchi, rivolgersi a un radioamatore esperto o a un elettricista specializzato
 
 ---
 
@@ -76,17 +76,16 @@
 
 ---
 
-### Erste Hilfe
+### Primo soccorso
 
-* In den ersten Minuten entscheidend für die Schwere der Unfallfolgen
-* Unbedingt Arzt aufsuchen
-* Herzrhythmusstörungen und Herzkammerflimmern können Stunden nach dem Unfall auftreten
+* I primi minuti sono decisivi per la gravità delle conseguenze dell’incidente
+* Consultare assolutamente un medico
+* Aritmie cardiache e fibrillazione ventricolare possono manifestarsi anche ore dopo l’incidente
 
 <note>
-Der Arzt kann mit einem Elektrokardiogramm (EKG) den Herzschlag überprüfen
+Il medico può verificare il battito cardiaco con un elettrocardiogramma (ECG)
 </note>
 
 ---
 
 [question:NK304]
-

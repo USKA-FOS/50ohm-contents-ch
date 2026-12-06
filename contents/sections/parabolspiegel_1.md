@@ -1,19 +1,19 @@
-Die sogenannten *Mikrowellen* haben nichts mit dem Einheitenvorsatz "Mikro-" zu tun, sondern Mikrowellen bezeichnen elektromagnetische Wellen mit Frequenzen zwischen ca. $\qty{1}{\giga\hertz}$ und etwa $\qty{300}{\giga\hertz}$. Die Wellenlänge von Mikrowellen entspricht also Millimetern bis zu wenigen Dezimetern.
+Le cosiddette *microonde* non hanno nulla a che fare con il prefisso del Sistema Internazionale «micro-», ma indicano onde elettromagnetiche con frequenze comprese tra circa $\qty{1}{\giga\hertz}$ e circa $\qty{300}{\giga\hertz}$. La lunghezza d’onda delle microonde corrisponde quindi a millimetri fino a pochi decimetri.
 
 <margin>
-[picture:850:e_parabolspiegel_funktion:Funktionsweise eines Parabolspiegels]
+[picture:850:e_parabolspiegel_funktion:Funzionamento di un riflettore parabolico]
 </margin>
 
 ---
 
-Bei diesen Wellenlängen eignet sich die Bauform eines Parabolspiegels besonders. Hierbei macht man sich zu Nutze, dass eine parabolisch geformte Metalloberfläche (oder ein hinreichend engmaschiges Gitter) für parallel einfallende Wellen wie ein Spiegel wirkt, diese jedoch aufgrund der Krümmung des Spiegels in einem Punkt vor dem Spiegel bündelt
+A queste lunghezze d’onda, la forma costruttiva di un riflettore parabolico è particolarmente adatta. In questo caso si sfrutta il fatto che una superficie metallica di forma parabolica (o una griglia sufficientemente fitta) agisce come uno specchio per le onde incidenti in modo parallelo, ma a causa della curvatura dello specchio le concentra in un punto davanti allo specchio.
 
 <indepth>
-Unter einer *Parabel* versteht man in der Mathematik eine Kurve, also den Graphen, der durch eine quadratische Gleichung (z. B. $y = x^2$) beschrieben wird. Ein Paraboloid ist die Oberfläche, die sich durch Rotation einer solchen Parabel ergibt.
+In matematica, con *parabola* si intende una curva, cioè il grafico descritto da un'equazione quadratica (ad esempio $y = x^2$). Un paraboloide è la superficie che si ottiene ruotando una tale parabola.
 </indepth>
 
 [question:EG113]
 
-Nur im idealisierten Modell der Strahlenoptik (also wenn sich die elektromagnetische Welle wie ein Bündel aus Strahlen verhalten würde) kommt es zu einer Konzentration in genau einem Punkt vor dem Spiegel. Tatsächlich ist die Bündelung jedoch nicht perfekt, da es aufgrund der Welleneigenschaften zu Beugungseffekten kommt. Wie stark diese Abweichung vom idealen Strahlenmodell ist, hängt von der Größe der Schüssel ab. Je größer die Schüssel im Verhältnis zur Wellenlänge, umso besser die Richtwirkung. Eine sinnvolle Richtwirkung erreichen Parabolspiegel nur dann, wenn ihr Durchmesser einige Wellenlängen oder mehr beträgt, z. B. fünf.
+Solo nel modello idealizzato dell'ottica geometrica (ovvero quando l'onda elettromagnetica si comporta come un fascio di raggi) si ha una concentrazione in un punto esatto davanti allo specchio. In realtà, la focalizzazione non è perfetta, poiché a causa delle proprietà ondulatorie si verificano fenomeni di diffrazione. L'entità di questa deviazione dal modello ideale dei raggi dipende dalla dimensione della parabola. Maggiore è il diametro della parabola in rapporto alla lunghezza d’onda, migliore è la direttività. Un riflettore parabolico raggiunge una direttività significativa solo se il suo diametro è pari ad alcune lunghezze d’onda o più, ad esempio cinque.
 
 [question:EG114]

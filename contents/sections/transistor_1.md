@@ -1,21 +1,21 @@
-Ein altes Funkersprichwort sagt, dass der beste Hochfrequenzverstärker die Antenne ist. In den ersten Jahren der Funktechnik war sie der einzige "Verstärker", verstärkende Elektronik gab es nicht. 1907 kam dann die Elektronenröhre - ein sehr erfolgreiches Bauelement, aber doch recht groß und wenig effizient. Bereits seit den zwanziger Jahren träumte die Wissenschaft von Bauelementen ähnlicher Funktion, bei der aber alles im Inneren eines Festkörpers (Halbleiters) abläuft, nicht im Vakuum. Das erste Bauelement, bei dem das auch praktisch gelang, war 1947/1948 der *Bipolartransistor*, der auch Gegenstand der Prüfungsfragen ist.
+Un antico detto tra radioamatori recita che il miglior amplificatore ad alta frequenza è l'antenna. Nei primi anni della tecnologia radio, essa era l’unico «amplificatore» disponibile, poiché non esistevano ancora componenti elettronici amplificatori. Nel 1907 arrivò la valvola termoionica: un componente molto efficace, ma piuttosto ingombrante e poco efficiente. Già dagli anni Venti, la scienza sognava componenti con funzioni simili, ma con tutto il processo che avveniva all’interno di un solido (semiconduttore) e non nel vuoto. Il primo componente in cui ciò riuscì fu, nel 1947/1948, il *transistor bipolare*, che è anche oggetto di domande d’esame.
 
 [question:EC602]
 
 <indepth>
-Der *Bipolartransistor* wird im Englischen auch BJT: Bipolar Junction Transistor, dt. bipolarer Sperrschicht-Transistor genannt.
+Il *transistor bipolare* in inglese è chiamato anche BJT (Bipolar Junction Transistor), in tedesco bipolarer Sperrschicht-Transistor.
 </indepth>
 
-Die ideale Funktion aller Transistortypen, und auch der Elektronenröhre, ist die einer *spannungsgesteuerten Stromquelle*: mit einer möglichst kleinen Spannungsänderung am Eingang soll eine möglichst große Stromänderung am Ausgang bewirkt werden.
+La funzione ideale di tutti i tipi di transistor, inclusa la valvola termoionica, è quella di una *sorgente di corrente controllata in tensione*: con una piccola variazione di tensione all’ingresso si deve ottenere una grande variazione di corrente all’uscita.
 
-Der Bipolartransistor hat drei Anschlüsse, die Emitter, Basis und Kollektor genannt werden. Der Emitter sendet Ladungsträger in die Basis - beim NPN-Bipolartransistor sind das *Elektronen*, beim PNP-Bipolartransistor Defektelektronen, auch *Löcher* genannt. Die Physik hinter diesen Begriffen werden wir erst im Abschnitt [sec:transistor_2] besprechen. Diese Ladungsträger durchqueren die Basis und werden vom Kollektor wieder aufgesammelt. 
+Il transistor bipolare ha tre terminali, chiamati emettitore, base e collettore. L’emettitore emette portatori di carica nella base: nel transistor NPN si tratta di *elettroni*, nel transistor PNP di lacune (*Löcher* in tedesco). La fisica alla base di questi concetti verrà discussa solo durante il corso per la classe A. Questi portatori attraversano la base e vengono raccolti dal collettore.
 
 ---
 
-Die Abbildung [ref:e_npn_pnp_symbol] zeigt die Schaltzeichen von NPN- und PNP-Transistoren. Die Emitterelektrode erkennen wir an einem Pfeil, der beim PNP-Transistor zur Basis hin und beim NPN-Transistor von der Basis weg zeigt. 
+La figura [ref:e_npn_pnp_symbol] mostra i simboli di circuito dei transistor NPN e PNP. L’elettrodo di emettitore è riconoscibile grazie a una freccia: nel transistor PNP è diretta verso la base, mentre nel transistor NPN è diretta lontano dalla base.
 
 <margin>
-[picture:864:e_npn_pnp_symbol:Symbole NPN und PNP Transistor]
+[picture:864:e_npn_pnp_symbol:Simboli di circuito NPN e PNP]
 </margin>
 
 [question:EC605]
@@ -26,14 +26,14 @@ Die Abbildung [ref:e_npn_pnp_symbol] zeigt die Schaltzeichen von NPN- und PNP-Tr
 
 ---
 
-Bipolartransistoren sind aus zwei Dioden zusammengesetzt - der Emitter-Basis- und Basis-Kollektor-Diode.
-Im aktiven Betrieb ist die Emitter-Basis-Diode stets in Flussrichtung geschaltet. Beim NPN-Transistor muss dabei das Potential an der Basis positiver sein als das des Emitters, beim PNP-Transistor negativer. Die Basis-Kollektor-Diode ist in Sperrrichtung gepolt. Dazu ist das Kollektorpotential beim NPN-Transistor positiver als die Basis zu wählen, beim PNP-Transistor negativer.
+I transistor bipolari sono composti da due diodi: il diodo emettitore-base e il diodo base-collettore. 
+Durante il funzionamento attivo, il diodo emettitore-base è sempre polarizzato in direzione di conduzione. Nel transistor NPN il potenziale della base deve essere positivo rispetto a quello dell’emettitore, mentre nel transistor PNP deve essere negativo. Il diodo base-collettore è invece polarizzato in polarizzazione inversa. Per questo, nel transistor NPN il potenziale del collettore deve essere positivo rispetto alla base, mentre nel transistor PNP deve essere negativo.
 
 <tip>
-Die Transistorfunktion stellt sich aber nur ein, wenn die Basiszone zwischen Emitter und Kollektor maximal wenige Mikrometer breit ist. Also können wir keinen Transistor erzeugen, indem wir zwei separate Dioden aneinander löten.
+La funzione del transistor si attiva solo se la zona di base tra emettitore e collettore è larga al massimo pochi micrometri. Quindi non è possibile costruire un transistor semplicemente saldando due diodi separati.
 </tip>
 
-Die minimale Spannung am Emitter-Basis-Übergang hängt vom verwendeten Halbleiter ab. Bei einem Silizium-NPN-Transistor muss die Basis etwa $\qty{0,6}{\volt}$ positiver als der Emitter sein, beim Silizium-PNP-Transistor etwa $\qty{0,6}{\volt}$ negativer. Diese Spannung wird als Basis-Emitter-Spannung $U_\mathrm{BE}$ bezeichnet.
+La tensione minima al giunto emettitore-base dipende dal semiconduttore utilizzato. In un transistor NPN al silicio, la base deve essere circa $\qty{0,6}{\volt}$ più positiva dell’emettitore, mentre nel transistor PNP al silicio deve essere circa $\qty{0,6}{\volt}$ più negativa. Questa tensione è chiamata tensione base-emettitore $U_\mathrm{BE}$.
 
 [question:EC610]
 [question:EC612]
@@ -44,63 +44,80 @@ Die minimale Spannung am Emitter-Basis-Übergang hängt vom verwendeten Halbleit
 ---
 
 <margin>
-[picture:863:e_npn_i_u:Ströme und Spannungen an einem NPN-Transistor]
+[picture:863:e_npn_i_u:Correnti e tensioni in un transistor NPN]
 </margin>
 
 ---
 
-Die Ströme und Spannungen an einem NPN-Transistor sind in der Abbildung [ref:e_npn_i_u] dargestellt. Die Basis-Emitter-Spannung $U_\mathrm{BE}$ kennen wir bereits. Ebenso gibt es noch die Kollektor-Basis-Spannung $U_\mathrm{CB}$ und die Kollektor-Emitter-Spannung $U_\mathrm{CE}$. Der Kollektorstrom $I_\mathrm{C}$ hängt exponentiell von der Basis-Emitter-Spannung ab:
+Le correnti e le tensioni in un transistor NPN sono illustrate nella figura [ref:e_npn_i_u]. Abbiamo già incontrato la tensione base-emettitore $U_\mathrm{BE}$. Esistono anche la tensione collettore-base $U_\mathrm{CB}$ e la tensione collettore-emettitore $U_\mathrm{CE}$. La corrente di collettore $I_\mathrm{C}$ dipende esponenzialmente dalla tensione base-emettitore:
+
 
 $I_\mathrm{C} = I_\mathrm{S}\ e^{\frac{U_\mathrm{BE}}{U_\mathrm{T}}}$
 
-$U_\mathrm{T}$ ist bei Raumtemperatur etwa $\qty{26}{\milli\volt}$.
+
+A temperatura ambiente, $U_\mathrm{T}$ è circa $\qty{26}{\milli\volt}$.
+
 
 <indepth>
-$I_\mathrm{S}$ bezeichnet den sogenannten Sättigungs-Sperrstrom eines Bipolartransistors. Er ist ein charakteristischer Bauteilparameter und steht in engem Zusammenhang mit der Emitter-Basis-Diode. Dabei handelt es sich um einen sehr kleinen Leckstrom, der auch dann durch den Transistor fließt, wenn die Basis-Emitter-Strecke nicht leitend ist.
+$I_\mathrm{S}$ indica la cosiddetta corrente di saturazione inversa di un transistor bipolare. È un parametro caratteristico del componente e dipende strettamente dal diodo emettitore-base. Si tratta di una corrente di perdita molto piccola che fluisce attraverso il transistor anche quando il giunto base-emettitore non è in conduzione.
 </indepth>
 
-Der Basisstrom $I_\mathrm{B}$ hat in weiten Betriebsbereichen die gleiche Spannungsabhängig wie der Kollektorstrom, sodass das Verhältnis von Kollektorstrom und Basisstrom konstant ist:
+La corrente di base $I_\mathrm{B}$ ha, in ampi intervalli di funzionamento, la stessa dipendenza dalla tensione della corrente di collettore, per cui il rapporto tra corrente di collettore e corrente di base è costante:
+
 
 $\frac{I_\mathrm{C}}{I_\mathrm{B}} = B$
 
-*$B$* ist die Stromverstärkung (genau genommen die Stromverstärkung in Emitterschaltung). Es ist oft praktischer, sich den Transistor als ein stromgesteuertes Bauelement vorzustellen, auch wenn das physikalisch nicht so ist. Die Stromverstärkung beträgt in praktischen Transistoren $50 \dots 350$.
+
+*$B$* è il rapporto di corrente (più precisamente, il rapporto di corrente nella configurazione a emettitore comune). Spesso è più pratico considerare il transistor come un componente controllato in corrente, anche se fisicamente non è così. Il rapporto di corrente nei transistor pratici è compreso tra $50$ e $350$.
 
 <tip>
-Für die Stromsteuerung des Bipolartransistors gibt es eine uralte Analogie, bei der ein großer und ein kleiner Wasserkanal, ein Wehr im großen Kanal und eine Steuerklappe eine Rolle spielen. Die Älteren unter uns kennen das vielleicht noch aus dem "Kleinen Radiomann" des Kosmos-Verlags ...
-  
-[picture:835:e_transistor_wehr_geschlossen:Steuerkanal schließt Wehr komplett]
-  
-Zunächst fließt kein Wasser im kleinen Kanal. Das Wehr im großen Kanal ist geschlossen, daher fließt dort auch kein Wasser.
-  
-[picture:837:e_transistor_wehr_halb_offen:Steuerkanal öffnet Wehr halb]
+Per il controllo in corrente del transistor bipolare esiste un’analogia molto antica, che paragona un grande e un piccolo canale d’acqua, una diga nel canale grande e una valvola di controllo. Forse i più anziani tra noi la ricordano ancora dal «Piccolo radiomane» della casa editrice Kosmos...
 
-Dann beginnt Wasser im kleinen Kanal zu fließen, dem Steuerkanal. Das Wasser hebt die Klappe an, die wiederum das Wehr betätigt - auch im Hauptkanal beginnt, Wasser zu fließen.
-  
-[picture:836:e_transistor_wehr_geoeffnet:Steuerkanal öffnet Wehr komplett]
+[picture:835:e_transistor_wehr_geschlossen:Il canale di controllo chiude completamente la diga]
 
-Jetzt fließt mehr Wasser im Steuerkanal, die Klappe wird weiter angehoben, das Wehr im Hauptkanal öffnet komplett.
+
+Inizialmente non scorre acqua nel piccolo canale. La diga nel canale grande è chiusa, quindi non scorre acqua nemmeno lì.
+
+
+[picture:837:e_transistor_wehr_halb_offen:Il canale di controllo apre la diga a metà]
+
+
+Poi inizia a scorrere acqua nel piccolo canale, il canale di controllo. L’acqua solleva la valvola, che a sua volta aziona la diga: anche nel canale principale inizia a scorrere acqua.
+
+
+[picture:836:e_transistor_wehr_geoeffnet:Il canale di controllo apre completamente la diga]
+
+
+Ora scorre più acqua nel canale di controllo, la valvola si solleva ulteriormente e la diga nel canale principale si apre completamente.
 </tip>
 
 [question:EC603]
 
-Der Emitterstrom $I_E$ ist die Summe aus Kollektorstrom und Basisstrom:
+
+La corrente di emettitore $I_\mathrm{E}$ è la somma della corrente di collettore e della corrente di base:
+
 
 $I_\mathrm{E} = I_\mathrm{C} + I_\mathrm{B}$
 
+
 [question:EC611]
 
-Der Spannungsarbeitspunkt von Transistoren wird meist über die Kollektor-Emitter-Spannung angegeben:
+
+Il punto di lavoro in tensione dei transistor viene solitamente indicato tramite la tensione collettore-emettitore:
+
 
 $U_\mathrm{CE} = U_\mathrm{CB} + U_\mathrm{BE}$
 
-Neben den hier überwiegend behandelten Bipolartransistoren gibt es vor allem auch *Feldeffekttransistoren*, die physikalisch anders funktionieren, aber nach außen die selbe Grundfunktion (spannungsgesteuerte Stromquelle) haben. In Form der MOSFETs beherrschen sie unsere Elektronik, denn sie sind millionen- bis milliardenfach in den integrierten Schaltkreisen der Digitalelektronik enthalten.
+
+Oltre ai transistor bipolari, trattati prevalentemente qui, esistono soprattutto i *transistor a effetto di campo*, che funzionano fisicamente in modo diverso ma che, all’esterno, hanno la stessa funzione di base (sorgente di corrente controllata in tensione). Sotto forma di MOSFET, dominano la nostra elettronica, poiché sono presenti in milioni o miliardi nei circuiti integrati dell’elettronica digitale.
 
 <indepth>
-MOSFET steht für *metal-oxide-semiconductor field effect transistor*, dt. Metall-Oxid-Halbleiter-Feldeffekttransistor
+MOSFET sta per *metal-oxide-semiconductor field effect transistor*, in tedesco Metall-Oxid-Halbleiter-Feldeffekttransistor.
 </indepth>
 
 [question:EC604]
 
-Transistoren können nicht nur als Verstärker, sondern auch als (Strom-)Schalter (Strom an/aus) oder auch, bei kleinen Spannungen am Ausgang, als steuerbarer Widerstand eingesetzt werden. Die letzte Funktion wird vor allem mit Feldeffekttransistoren umgesetzt.
+
+I transistor possono essere utilizzati non solo come amplificatori, ma anche come interruttori (corrente acceso/spento) o, con piccole tensioni in uscita, come resistenza controllabile. Quest’ultima funzione è implementata soprattutto con i transistor a effetto di campo.
 
 [question:EC601]

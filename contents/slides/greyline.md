@@ -1,37 +1,37 @@
-* Übergang zwischen Tag- und Nacht
-* Für den Kurzwellenfunk interessant
+* Transizione tra giorno e notte
+* Interessante per la radio in onde corte
 
 ---
 [include:greyline]
 
 <note>
-Weltkarte mit aktueller Greyline
+Mappa mondiale con la Greyline attuale
 </note>
 
 ---
 
 <left>
-Tag zu Nacht
-* D-Region wird abgebaut
-* E-Region kann noch vorhanden sein
-* $F_1$-Region baut langsam ab
-* $F_2$-Region bleibt geschwächt bestehen
+Giorno verso notte
+* Lo strato D viene smantellato
+* Lo strato E può ancora essere presente
+* Lo strato $F_1$ si smonta lentamente
+* Lo strato $F_2$ rimane indebolito
 </left>
 <right>
-Nacht zu Tag
-* D-Region baut erst auf, wenn Sonne in unteren Regionen angekommen
-* E-Region baut sich langsam auf
-* $F_1$-Region vor E- und D-Region aufgebaut
-* $F_2$-Region wird wieder stärker
+Notte verso giorno
+* Lo strato D si forma solo quando il sole raggiunge le regioni inferiori
+* Lo strato E si forma lentamente
+* Lo strato $F_1$ si forma prima dello strato E e D
+* Lo strato $F_2$ diventa nuovamente più forte
 </right>
 
 ---
 ## Greyline-DX
 
-* Kurzwellen werden an der schwachen D-Region flach gebrochen und weniger gedämpft
-* Die gebrochenen Kurzwellen werden in der F-Region flach reflektiert
-* Hohe Skip-Distanz
-* *Greyline-DX* oder *Twilight-DX*
+* Le onde corte vengono rifratte in modo piatto dallo strato D debole e subiscono meno attenuazione
+* Le onde corte riflesse vengono riflesse in modo piatto dallo strato F
+* Alta distanza di salto
+* *Greyline-DX* o *Twilight-DX*
 
 ---
 [question:EH213]

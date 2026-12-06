@@ -1,26 +1,26 @@
-Wir haben im Abschnitt [sec:am] gelernt, dass zusätzlich zum Träger zwei Seitenbänder vorhanden sind. Diese werden unteres bzw. oberes Seitenband genannt. Wie in Abbildung [ref:n_seitenband_2] zu sehen ist, befindet sich das "untere Seitenband" in der Frequenz unterhalb des Trägers und das "obere Seitenband" oberhalb. Im Englischen wird von "lower sideband" (LSB) für das untere und "upper sideband" (USB) für das obere Seitenband gesprochen. 
+Abbiamo imparato nella sezione [sec:am] che oltre alla portante sono presenti due bande laterali. Queste sono chiamate banda laterale inferiore e banda laterale superiore. Come si vede nella figura [ref:n_seitenband_2], la «banda laterale inferiore» si trova in frequenza al di sotto della portante e la «banda laterale superiore» al di sopra. In inglese si parla di «lower sideband» (LSB) per la banda inferiore e «upper sideband» (USB) per la banda superiore.
 
 <margin>
-[picture:482:n_seitenband_2:Amplitudenmodulation, Träger mit unterem (a) und oberem (b) Seitenband]
+[picture:482:n_seitenband_2:Modulazione di ampiezza, portante con banda laterale inferiore (a) e superiore (b)]
 </margin>
 
 <attention>
-Die gebräuchliche Abkürzung *USB* steht nicht für das untere Seitenband, sondern entsprechend der englischsprachigen Bezeichnung für das *obere Seitenband*!
+L'abbreviazione comune *USB* non sta per la banda laterale inferiore, ma corrisponde alla denominazione in lingua inglese per la *banda laterale superiore*!
 </attention>
 
-Bemerkenswert ist, dass sich die gesamte Information des Modulationssignals komplett in den Seitenbändern befindet, und zwar identisch gespiegelt im unteren und oberen Seitenband. Der Träger selbst enthält gar keine Information! Eigentlich reicht es also, nur ein Seitenband auszusenden und auf den Träger und das andere Seitenband zu verzichten. Genau so wird es bei der Einseitenbandmodulation gemacht. Gebräuchlicher ist dafür die englische Bezeichnung single-sideband modulation, kurz *SSB*. Diese kann technisch beispielsweise dadurch realisiert werden, dass der Träger während der Modulation unterdrückt wird und man das gewünschte Seitenband ausfiltert.
+È notevole che l'intera informazione del segnale modulante si trovi completamente nelle bande laterali, e precisamente identica e speculare nella banda laterale inferiore e superiore. La portante stessa non contiene alcuna informazione! In realtà, quindi, basterebbe emettere solo una banda laterale e rinunciare alla portante e all'altra banda laterale. È esattamente così che si fa nella modulazione a banda laterale unica. Per questo è più comune la denominazione inglese single-sideband modulation, abbreviata *SSB*. Questa può essere realizzata tecnicamente, ad esempio, sopprimendo la portante durante la modulazione e filtrando la banda laterale desiderata.
 
-Der Vorteil von SSB ist, dass keine Sendeleistung für den eigentlich überflüssigen Träger und das zweite Seitenband "verschwendet" wird. Stattdessen kann die gesamte Sendeleistung für die Übertragung der Information genutzt werden.
+Il vantaggio della SSB è che non viene «sprecata» potenza di trasmissione per la portante, in realtà superflua, e per la seconda banda laterale. Invece, l'intera potenza di trasmissione può essere utilizzata per la trasmissione dell'informazione.
 
 ---
 
-Je nachdem welches Seitenband ausgesendet wird, bezeichnet man das Übertragungsverfahren als LSB oder USB. Bei LSB wird nur das untere Seitenband und bei USB wird nur das obere Seitenband ausgesendet. Die Auswahl des Seitenbands wird am Transceiver getroffen.
+A seconda di quale banda laterale viene emessa, si designa il metodo di trasmissione come LSB o USB. Con LSB viene emessa solo la banda laterale inferiore e con USB viene emessa solo la banda laterale superiore. La selezione della banda laterale viene effettuata sul trasmettitore-ricevitore.
 
 <webmargin>
-[picture:743:n_seitenband_3:Seitenbänder bei AM, LSB und USB im Vergleich]
+[picture:743:n_seitenband_3:Bande laterali in AM, LSB e USB a confronto]
 </webmargin>
 
-Bei SSB kommt es in Sprechpausen quasi zu keiner Aussendung mehr, da der Träger ja unterdrückt wird. Die bei SSB belegte Bandbreite entspricht der Bandbreite des aufmodulierten Signals. Bei den Beispielen für SSB in [ref:n_seitenband_3] also $\qty{2700}{\hertz}$ und somit etwas weniger als die Hälfte der Bandbreite von AM.
+Con la SSB, durante le pause di parola praticamente non c'è più emissione, poiché la portante è soppressa. La larghezza di banda occupata nella SSB corrisponde alla larghezza di banda del segnale modulato. Negli esempi per SSB in [ref:n_seitenband_3] sono quindi $\qty{2700}{\hertz}$ e dunque un po' meno della metà della larghezza di banda dell'AM.
 
 [question:NE203]
 

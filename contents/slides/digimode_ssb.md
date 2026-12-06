@@ -1,28 +1,26 @@
-%ARK: Grundhelvetisierung durchgeführt 
+## Larghezza di banda dei modi digitali
 
-## Bandbreite von Digimodes
-
-* Im Gegensatz zur Sprache benötigen viele Digimodes weniger Bandbreite
-* Z.B. BPSK31 mit $\qty{31,25}{\hertz}$ oder FT8 mit $\qty{50}{\hertz}$
-* Die erzeugten Töne werden in SSB moduliert
-* Die Bandbreite des ausgestrahlten Signals bleibt dabei gleich
+* A differenza della voce, molti modi digitali richiedono una larghezza di banda inferiore
+* Ad esempio, BPSK31 con $\qty{31,25}{\hertz}$ o FT8 con $\qty{50}{\hertz}$
+* I toni generati vengono modulati in SSB
+* La larghezza di banda del segnale trasmesso rimane invariata
 
 ---
 [question:EE403]
 ---
 [question:EE402]
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Empfang von Digimodes
+## Ricezione dei modi digitali
 
 <left>
-* Beim Empfang von SSB können in der üblichen Bandbreite von $\qty{2,4}{\kilo\hertz}$ mehrere schmalbandige Digimodes empfangen werden
-* FT8: $\frac{\qty{2400}{\hertz}}{\qty{50}{\hertz}}$ = max. $\num{48}$ Signale
-* BPSK31: $\frac{\qty{2400}{\hertz}}{\qty{31,25}{\hertz}}$ = max. $\num{76}$ Signale
-* Am Computer wird dann das gewünschte Digimode-Signal selektiert
+* Durante la ricezione in SSB, all'interno della consueta larghezza di banda di $\qty{2,4}{\kilo\hertz}$ possono essere ricevuti diversi segnali digitali a banda stretta
+* FT8: $\frac{\qty{2400}{\hertz}}{\qty{50}{\hertz}}$ = max. $\num{48}$ segnali
+* BPSK31: $\frac{\qty{2400}{\hertz}}{\qty{31,25}{\hertz}}$ = max. $\num{76}$ segnali
+* Sul computer viene poi selezionato il segnale del modo digitale desiderato
 </left>
 <right>
-[picture:718:e_digimode_ssb_ft8_wasserfall:Wasserfalldiagramm vom Empfang von mehreren Digimode-Signalen innerhalb der SSB-Bandbreite von $\qty{2,4}{\kilo\hertz}$. Jede Spalte ist die Übertragung eines anderen Signals]
+[picture:718:e_digimode_ssb_ft8_wasserfall:Diagramma a cascata della ricezione di più segnali in modo digitale all'interno della larghezza di banda SSB di $\qty{2,4}{\kilo\hertz}$. Ogni colonna rappresenta la trasmissione di un segnale diverso]
 </right>
 
 ---
@@ -32,20 +30,20 @@
 ## SSTV
 
 <left>
-* *Slow-Scan Television* ist die Übertragung von Standbildern mittels Digimodes
-* Zeilenweise Übertragung von Bildern
-* Verschiedene Verfahren mit verschiedenen Auflösungen und Übertragungsgeschwindigkeiten
-* Bandbreite unter $\qty{3}{\kilo\hertz}$ und in Kurzwellenbändern nutzbar
+* *Slow-Scan Television* è la trasmissione di immagini fisse tramite modi digitali
+* Trasmissione riga per riga delle immagini
+* Diversi metodi con diverse risoluzioni e velocità di trasmissione
+* Larghezza di banda inferiore a $\qty{3}{\kilo\hertz}$ e utilizzabile nelle bande delle onde corte
 </left>
 <right>
-[photo:84:e_digimode_ssb_sstv:Bestätigung einer SSTV Verbindung an F1BIB von ON1GA mit dem RST 575 und zusätzlich dem ursprünglich empfangenen Bild]
+[photo:84:e_digimode_ssb_sstv:Conferma di una connessione SSTV con F1BIB da parte di ON1GA con RST 575 e, in aggiunta, l'immagine ricevuta originariamente]
 </right>
 
 ---
 ## ATV
-* *Amateur Television* ist die Übertragung von Bewegtbildern
-* Benötigt mehrere MHz Bandbreite ($\qty{6}{\mega\hertz}$ und mehr)
-* Deshalb nur ab $\qty{70}{\centi\meter}$-Band aufwärts nutzbar
+* *Amateur Television* è la trasmissione di immagini in movimento
+* Richiede una larghezza di banda di diversi MHz ($\qty{6}{\mega\hertz}$ e oltre)
+* Per questo motivo è utilizzabile solo a partire dalla banda dei $\qty{70}{\centi\meter}$ in su
 
 ---
 [question:EE415]

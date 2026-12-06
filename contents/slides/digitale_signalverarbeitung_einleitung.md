@@ -1,36 +1,35 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-* Im Bereich der Funktechnik spricht man bei Geräten, die mittels digitaler Signalverarbeitung arbeiten von sogenannten SDR-Geräten.
-* *SDR* steht dabei  für Software Defined Radio.
-* In diesen Geräten ist zumindest ein Teil der Signalverarbeitung in Software realisiert.
-* Dieses hat einen Kostenvorteil und bringt eine große Flexibilität mit sich.
+* Nel campo della tecnica radio, i dispositivi che operano mediante elaborazione digitale del segnale sono detti dispositivi SDR.
+* *SDR* sta per Software Defined Radio.
+* In questi dispositivi almeno una parte dell’elaborazione del segnale è implementata tramite software.
+* Questo comporta un vantaggio in termini di costi e offre una grande flessibilità.
 
 ---
 [question:EF603]
 ---
-## A/D-Umsetzer
+## Convertitore analogico-digitale
 
-* Damit die Daten digital verarbeitet werden können, müssen sie zunächst digitalisiert werden.
-* Dazu wird das analoge Signal mittels eines Analog-Digital Umsetzers (A/D-Umsetzer) in digitale Werte umgesetzt.
+* Affinché i dati possano essere elaborati in modo digitale, devono essere prima digitalizzati.
+* A questo scopo, il segnale analogico viene convertito in valori digitali tramite un convertitore analogico-digitale (A/D).
 
 ---
 <left>
-* Hierbei wird das analoge Signal in festen Zeitintervallen abgetastet und in einem digitalen Wertebereich (z.B. von $\num{-128}$ bis $\num{+127}$) abgebildet.
-* Die einzelnen gemessenen Signalwerte werden als Samples (Proben) bezeichnet.
+* In questo processo, il segnale analogico viene campionato a intervalli di tempo fissi e mappato in un intervallo di valori digitali (ad esempio da $\num{-128}$ a $\num{+127}$).
+* I singoli valori misurati del segnale sono detti samples (campioni).
 </left>
 <right>
-[picture:411:e_digitale_signalverarbeitung:Einfache Darstellung einer Sinuswelle aus $\num{16}$ Samples und $\num{7}$ Werten]
+[picture:411:e_digitale_signalverarbeitung:Rappresentazione semplificata di un’onda sinusoidale composta da $\num{16}$ campioni e $\num{7}$ valori]
 </right>
 <note>
-* Mehr dazu folgt im HB9-Kurs
+* Maggiori dettagli nella classe A
 </note>
 
 ---
 [question:EF602]
 ---
-## D/A-Umsetzer
+## Convertitore digitale-analogico
 
-* Nach der digitalen Verarbeitung des Signals wird es in einem Digital-Analog-Umsetzer (D/A-Umsetzer) wieder in ein analoges Signal verwandelt.
+* Dopo l’elaborazione digitale del segnale, questo viene riconvertito in un segnale analogico tramite un convertitore digitale-analogico (D/A).
+
 
 ---
 [question:EF601]

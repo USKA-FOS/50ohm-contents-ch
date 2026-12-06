@@ -1,12 +1,12 @@
-Ein Low Noise Block Converter (LNB) wird häufig bei der Verarbeitung von hohen Frequenzen im $\unit{\giga\hertz}$-Bereich beim Amateurfunkverkehr über Satelliten verwendet. Abbildung [ref:a_lnb] zeigt eine mögliche Implementierung einer QO-100-Station. Hierbei wird die sehr hohe Empfangsfrequenz, die typischerweise durch einen SAT-Spiegel empfangen wird, bereits direkt im LNB auf eine deutlich niedrigere Frequenz heruntergemischt, um hohe Kabelverluste, die bei hohen Frequenzen auftreten würden, zu vermeiden.
+Un Low Noise Block Converter (LNB) viene spesso utilizzato nell'elaborazione di frequenze elevate nell'intervallo dei $\unit{\giga\hertz}$ nel traffico radioamatoriale via satellite. La figura [ref:a_lnb] mostra una possibile implementazione di una stazione QO-100. In questo caso, la frequenza di ricezione molto elevata, tipicamente ricevuta tramite un riflettore parabolico SAT, viene già convertita verso il basso a una frequenza notevolmente inferiore direttamente nell'LNB, per evitare elevate perdite del cavo che si verificherebbero a frequenze elevate.
 
 <margin>
-[picture:1094:a_lnb:LNB (blau) und Bias-T (rot) in einem QO-100 Transceiver]
+[picture:1094:a_lnb:LNB (blu) e Bias-T (rosso) in un trasmettitore-ricevitore QO-100]
 </margin>
 
 [question:AF230]
 
-Bei einem LNB handelt es sich um eine aktive Komponente, welche eine Spannungsversorgung benötigt. Diese erfolgt meist direkt über das Koaxialkabel, welches zum LNB führt. Hierfür wird in der Empfangsstelle ein sog. Bias-T in das Koaxialkabel eingebaut. Seine Aufgabe ist die Gleichspannungsversorgung des LNBs sowie die Trennung der Gleichspannung vom HF-Signal im weiteren Signalweg hin zum Empfänger.
-Ein LNB kann entweder horizontal oder vertikal polarisierte Signale empfangen. Die Umschaltung zwischen den beiden Polarisationsrichtungen erfolgt hierbei über die Höhe der Betriebsspannung mit welcher das LNB versorgt wird. Übliche Werte sind hier z.B. $\qty{12}{\volt}$ und $\qty{18}{\volt}$.
+Un LNB è un componente attivo che richiede un'alimentazione elettrica. Questa viene solitamente fornita direttamente tramite il cavo coassiale che porta all'LNB. A tale scopo, nella stazione di ricezione viene inserito nel cavo coassiale un cosiddetto Bias-T. Il suo compito è fornire l'alimentazione in corrente continua all'LNB e separare la tensione continua dal segnale ad alta frequenza nel percorso del segnale verso il ricevitore.
+Un LNB può ricevere segnali sia polarizzati orizzontalmente che verticalmente. La commutazione tra le due direzioni di polarizzazione avviene tramite la tensione di servizio con cui viene alimentato l'LNB. I valori tipici sono ad esempio $\qty{12}{\volt}$ e $\qty{18}{\volt}$.
 
 [question:AF231]

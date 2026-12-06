@@ -1,29 +1,29 @@
 <left>
-[picture:946:Vollwegleichrichter D1 D2:Vollweggleichrichtung mit zwei Dioden]
-Transformator mit Mittelanzapfung und zwei Dioden
+[picture:946:Vollwegleichrichter D1 D2:Raddrizzamento a onda intera con due diodi]
+Trasformatore con presa centrale e due diodi
 </left>
 <right>
-* Positive Halbwelle an oberer Wicklung gegenüber Mittelanzapfung $\rightarrow D_1$ leitet
-* An $D_2$ liegt zu diesem Zeitpunkt eine negative Halbwelle an $\rightarrow$ sperrt
+* Semi-onda positiva sul avvolgimento superiore rispetto alla presa centrale $\rightarrow D_1$ conduce
+* Sul $D_2$ in questo momento è presente una semi-onda negativa $\rightarrow$ blocca
 </right>
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 [include:applet_gleichrichter_1]
 
 ---
 [question:AD307]
 ---
-### Negative Ausgangsspannung
+### Tensione d’uscita negativa
 
-* Anoden sind an den Ausgang angeschlossen
-* Gleichspannung wird gegenüber der Mittelanzapfung negativ
-* Halbwellen befinden sich unterhalb der Nulllinie
+* Gli anodi sono collegati all’uscita
+* La tensione continua viene generata rispetto alla presa centrale in modo negativo
+* Le semi-onde si trovano sotto la linea dello zero
 
 ---
 [question:AD308]
 ---
-### Grundfrequenz
+### Frequenza fondamentale
 
-Nach der Gleichrichtung existiert eine pulsierende Gleichspannung mit doppelter Frequenz zur Eingangsspannung.
+Dopo la raddrizzazione esiste una tensione continua pulsante con frequenza doppia rispetto alla tensione d’ingresso.
 
 ---
 [question:AD310]

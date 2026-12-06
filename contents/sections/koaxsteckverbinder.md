@@ -1,27 +1,27 @@
-Zur Verbindung von Koaxialkabeln kommen spezielle *Koaxialsteckverbinder* zum Einsatz. Sie bestehen genauso wie Koaxialkabel aus einem Innen- und Außenleiter. Man unterscheidet die Steckverbinder in zwei Teile, den männlichen Stecker und die weibliche Kupplung:
-* Stecker (männlich), bei dem ein Kontaktstift nach außen weist
-* Kupplung (weiblich) mit einer nach innen weisenden Kontaktöffnung
+Per collegare i cavi coassiali si utilizzano *connettori coassiali* speciali. Come i cavi coassiali, anche questi connettori sono costituiti da un conduttore interno ed esterno. I connettori si distinguono in due parti: la spina (maschio) e la presa (femmina):
+* Spina (maschio), in cui un perno di contatto sporge verso l’esterno
+* Presa (femmina) con un’apertura di contatto rivolta verso l’interno
 
 <indepth>
-Eine in ein Gerät eingebaute Kupplung wird als *Buchse* und ein eingebauter Stecker als *Einbaustecker* bezeichnet.
+Una presa installata in un apparecchio viene chiamata *bocchettone* e una spina installata viene chiamata *spina da incasso*.
 </indepth>
 
 <attention>
-Koaxialsteckverbinder sind empfindlich und dürfen nicht beschädigt sein. Es sollte darauf geachtet werden, Koaxialstecker immer sorgfältig und fest anzuschrauben!
+I connettori coassiali sono delicati e non devono essere danneggiati. È importante assicurarsi di avvitare sempre con cura e saldamente i connettori coassiali!
 </attention>
 
-Das metallische Außengehäuse des Koaxialsteckers bzw. der Koaxialkupplung wird mit dem Außenleiter des Koaxialkabels (Abschirmgeflecht, -folie) verbunden. Ebenso werden die Innenleiter von Steckverbinder und Koaxialkabel miteinander verbunden. Die Verbindungen werden gut leitend hergestellt, meist durch Löten oder Crimpen (Verpressen).
+Il contenitore metallico esterno del connettore coassiale o della presa coassiale viene collegato al conduttore esterno del cavo coassiale (treccia di schermatura, lamina di schermatura). Allo stesso modo, i conduttori interni del connettore e del cavo coassiale vengono collegati tra loro. I collegamenti vengono realizzati in modo ben conduttivo, solitamente mediante saldatura o crimpatura (pressatura).
 
 ---
 
-Einige im Amateurfunk häufiger anzutreffende Koaxialsteckverbinder müssen für die Prüfung an ihrer Bauform erkannt werden. Daher gehen wir in den nächsten Abschnitten auf folgende vier Steckverbinder näher ein:
+Alcuni connettori coassiali comunemente utilizzati nel radioamatoriale devono essere riconosciuti dalla loro forma per l’esame. Pertanto, nei prossimi paragrafi approfondiremo i seguenti quattro connettori:
 * PL
 * N
 * BNC
 * SMA
 
 <indepth>
-Da Koaxialkabel *unterschiedliche Kabeldurchmesser* aufweisen, muss drauf geachtet werden, einen zum Kabeldurchmesser passenden Steckverbinder zu verwenden. Nicht jeder Steckverbinder passt zu allen Kabelstärken und einige Steckverbinder sind in unterschiedlichen Ausführungen für verschiedene Kabeldurchmesser erhältlich. 
+Poiché i cavi coassiali hanno *diametri diversi*, è importante utilizzare un connettore adatto al diametro del cavo. Non tutti i connettori sono compatibili con tutti i diametri dei cavi e alcuni connettori sono disponibili in diverse versioni per diversi diametri dei cavi.
 </indepth>
 
-Welcher Steckverbinder für einen bestimmten Einsatzzweck gewählt wird, hängt insbesondere vom genutzten Frequenzbereich und der Sendeleistung, aber auch vom verwendeten Kabeltyp ab. Steckverbinder sollten den gleichen *Wellenwiderstand* wie das Koaxialkabel haben, um unerwünschte Reflexionen zu vermeiden.
+La scelta del connettore da utilizzare per un’applicazione specifica dipende in particolare dalla banda di frequenza e dalla potenza di trasmissione utilizzate, ma anche dal tipo di cavo impiegato. I connettori dovrebbero avere la stessa *impedenza caratteristica* del cavo coassiale per evitare riflessioni indesiderate.

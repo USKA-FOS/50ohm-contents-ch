@@ -1,46 +1,46 @@
-## Display und Bedienung
+## Display e comandi
 
-[photo:95:swl_bedienung_display:Display mit Frequenzanzeige, Modulationsart, Spektrum und Wasserfalldiagramm]
+[photo:95:swl_bedienung_display:Display con indicazione di frequenza, tipo di modulazione, spettro e diagramma a cascata]
 
 <note>
-Die Teilnehmenden zunächst selbst benennen lassen, was sie auf dem Display erkennen. Sichtbar sind unter anderem USB, die Frequenz, das S-Meter, das Spektrum und darunter der Wasserfall.
+Far descrivere inizialmente ai partecipanti ciò che riconoscono sul display. Sono visibili, tra l’altro, USB, la frequenza, l’S-metro, lo spettro e sotto di esso la cascata.
 </note>
 
 ---
 
-### Wichtige Anzeigen
+### Indicazioni importanti
 
-* eingestellte Frequenz
-* gewählte Modulationsart, beispielsweise USB
-* S-Meter für die Signalstärke
-* Amplitudenspektrum
-* Wasserfalldiagramm
+* Frequenza impostata
+* Tipo di modulazione scelto, ad esempio USB
+* S-metro per l’intensità del segnale
+* Spettro di ampiezza
+* Diagramma a cascata
 
 <note>
-Die genaue Bedeutung des S-Meters folgt später zusammen mit dem RST-Rapport.
+Il significato preciso dell’S-metro verrà spiegato in seguito insieme al rapporto RST.
 </note>
 
 ---
 
-### Spektrum und Wasserfall
+### Spettro e diagramma a cascata
 
 <left>
-#### Amplitudenspektrum
+#### Spettro di ampiezza
 
-* waagerecht: Frequenzbereich
-* senkrecht: Signalstärke
-* hohe Spitzen weisen auf starke Signale hin
+* Orizzontale: banda di frequenza
+* Verticale: intensità del segnale
+* Picchi elevati indicano segnali forti
 </left>
 <right>
-#### Wasserfalldiagramm
+#### Diagramma a cascata
 
-* ergänzt den zeitlichen Verlauf
-* neue Signale erscheinen oben
-* ältere Signale wandern nach unten
+* Completa l’andamento temporale
+* I nuovi segnali appaiono in alto
+* I segnali più vecchi scendono verso il basso
 </right>
 
 <note>
-Der Wasserfall macht auch kurze Signale oder gerade beendete Aussendungen sichtbar.
+La cascata rende visibili anche segnali brevi o trasmissioni appena terminate.
 </note>
 
 ---
@@ -49,14 +49,14 @@ Der Wasserfall macht auch kurze Signale oder gerade beendete Aussendungen sichtb
 
 ---
 
-### Abstimmen und filtern
+### Sintonizzazione e filtraggio
 
-* Mit dem *VFO* wird die Empfangsfrequenz eingestellt
-* Bei SSB wird fein abgestimmt, bis die Sprache natürlich klingt
-* Filter begrenzen den empfangenen Frequenzbereich
-* Die HF-Verstärkung beeinflusst die Empfindlichkeit
-* Die Lautstärke verändert nur das Audiosignal
+* Con il *VFO* si imposta la frequenza di ricezione
+* Con la SSB si sintonizza finemente finché la voce suona naturale
+* I filtri limitano la banda di frequenza ricevuta
+* Il guadagno RF influisce sulla sensibilità
+* Il volume modifica solo il segnale audio
 
 <fragment>
-Beim Lernen immer nur eine Einstellung ändern und ihre Wirkung beobachten.
+Durante l’apprendimento, modificare solo un’impostazione alla volta e osservarne l’effetto.
 </fragment>

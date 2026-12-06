@@ -1,28 +1,26 @@
-%ARK: Grundhelvetisierung ausgeführt 
-
-## Homogenes elektrisches Feld
+## Campo elettrico omogeneo
 
 <left>
-* In einem Kondensator wird elektrische Energie gespeichert
-* Die einfachste Art eines Kondensators ist der *Plattenkondensator*
+* In un condensatore viene immagazzinata energia elettrica
+* Il tipo più semplice di condensatore è il *condensatore a piastre*
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
+[picture:881:e_kondensator_homogenes_feld:Campo omogeneo in un condensatore a piastre]
 </right>
 
 ---
 <left>
-* An zwei elektrisch leitenden Platten wird jeweils der Plus- und Minus-Pol angeschlossen
-* Zwischen den Platten baut sich ein homogenes elektrisches Feld (*E-Feld*) auf
-* Elektrische Feldstärke: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
-* Mit $d$ als Abstand der Platten
+* Alle due piastre elettricamente conduttrici viene collegato rispettivamente il polo positivo e negativo
+* Tra le piastre si forma un campo elettrico omogeneo (*campo E*)
+* Intensità del campo elettrico: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
+* Con $d$ come distanza tra le piastre
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
+[picture:881:e_kondensator_homogenes_feld:Campo omogeneo in un condensatore a piastre]
 </right>
 <note>
-* homogen Feld: gleichgerichtetes Feld, da alle Feldlinien in gleicher Richtung verlaufen
-* Die Kapazität wird erst im Kurs für HB9 berechnet
+* Campo omogeneo: campo uniformemente diretto, poiché tutte le linee di campo sono parallele
+* La capacità viene calcolata solo nel corso A
 </note>
 
 ---
@@ -32,44 +30,44 @@
 ---
 [question:EB102]
 ---
-## Wickelkondensator
+## Condensatore avvolto
 
 <left>
-* Bei einem Wickelkondensator wird zwischen den beiden Platten als Metallbeläge ein Isolator als *Dielektrikum* eingebracht
-* Vorteile: platzsparend und größere Plattenfläche möglich
+* In un condensatore avvolto tra le due piastre come rivestimenti metallici viene inserito un *materiale dielettrico/isolante*
+* Vantaggi: risparmio di spazio e possibilità di avere una superficie di piastre maggiore
 </left>
 <right>
-[picture:49:e_wickelkondensator:Schematische Darstellung eines Wickelkondensators]
+[picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore avvolto]
 </right>
 ---
 [question:EB103]
 ---
 [question:EB104]
---- style="font-size: 0.7em;"
-### Lösungsweg
+--- style=«font-size: 0.7em;»
+### Procedimento di soluzione
 
-Der Trick ist hier, dass die Durchschlagsfestigkeit die elektrische Feldstärke $E$ ist.
+Il trucco qui è che la rigidità dielettrica corrisponde all'intensità del campo elettrico $E$.
 
-* Gegeben: $d = \qty{0,15}{\milli\meter}$ und $E = \qty{400}{\kilo\volt\per\centi\meter}$
-* Gesucht: $U$
-* Lösung:
+* Dati: $d = \qty{0,15}{\milli\meter}$ e $E = \qty{400}{\kilo\volt\per\centi\meter}$
+* Ricercato: $U$
+* Soluzione:
 
 $E = \frac{U}{d} \Rightarrow U = E\cdot d$
 $U = 400 \cdot \frac{\qty{10^3}{\volt}}{\qty{10^{-2}}{\meter}}\cdot \qty{0,15e-3}{\meter}$
 $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 
 ---
-## Vertikalantenne
+## Antenna verticale
 
 <left>
-* An einer Antenne entstehen ebenso elektrische Feldlinien
-* Die Feldlinien einer Vertikalantenne verlaufen vom "positiven Ende" zur Erde
+* Anche in un'antenna si formano linee di campo elettriche
+* Le linee di campo di un'antenna verticale vanno dall'estremità «positiva» alla terra
 </left>
 <right>
-[picture:884:e_feldlinien_vertikalantenne:Feldlinien an einer Vertikalantenne]
+[picture:884:e_feldlinien_vertikalantenne:Linee di campo in un'antenna verticale]
 </right>
 <note>
-* Für die HB3-Prüfung reicht die Erkennung aus
+* Per il corso E è sufficiente la semplice conoscenza
 </note>
 ---
 [question:EB105]

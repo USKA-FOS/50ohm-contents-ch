@@ -1,6 +1,6 @@
-Antennenanlagen erhöhen in der Regel nicht die Wahrscheinlichkeit, dass ein Blitz einschlägt, aber wenn er einschlägt wird vermutlich eine vorhandene exponierte Antenne das Ziel sein. Deshalb müssen Antennenanlagen auf oder an Gebäuden geerdet bzw. in ein vorhandenes Blitzschutzsystem integriert werden.
+Gli impianti di antenna di solito non aumentano la probabilità che un fulmine colpisca l'edificio, ma se un fulmine cade, è probabile che un'antenna esposta diventi il bersaglio. Per questo motivo, gli impianti di antenna su o vicino agli edifici devono essere messi a terra o integrati in un impianto di protezione contro i fulmini esistente.
 
-Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit der Schutz erhalten bleibt, muss man wissen was man tut. Änderungen müssen deshalb Fachleute vornehmen. Soll eine Verbindung mit einer vorhanden Blitzschutzanlage hergestellt werden, ist dies mit einer *Blitzschutz-Fachperson* zu besprechen und nach deren Vorgabe installieren zu lassen.
+Un impianto di protezione contro i fulmini protegge l'edificio dai fulmini. Affinché la protezione sia efficace, è necessario sapere cosa si sta facendo. Eventuali modifiche devono quindi essere effettuate da professionisti. Se si desidera collegare un impianto di antenna a un impianto di protezione contro i fulmini esistente, è necessario discuterne con un *esperto di protezione contro i fulmini* e installarlo secondo le sue indicazioni.
 
 [question:EK211]
 [question:EK209]
@@ -9,23 +9,23 @@ Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit 
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Elektrofachpersonen die über eine entsprechende Ausbildung verfügen vorgenommen werden!
+I lavori su un impianto di protezione contro i fulmini e il collegamento di compensazione del potenziale e messa a terra devono essere eseguiti solo se si sa esattamente cosa si sta facendo. Pertanto, possono essere effettuati esclusivamente da persone qualificate con una formazione appropriata!
 </danger>
 
-% TODO: Muss es ersetzt werden. Vergleichbares von electrosuisse wird noch gesucht. 
+% TODO: Deve essere sostituito. Si sta cercando un contenuto comparabile di electrosuisse.
 <indepth>
-Der VDE hat einen [Leitfaden zum Schutz von Funkanlagen auf Gebäuden bei Blitzschlag](https://50ohm.de/vde-blitz) veröffentlicht.
+Il VDE ha pubblicato una [guida per la protezione degli impianti radio su edifici in caso di fulmini](https://50ohm.de/vde-blitz).
 </indepth>
 
 ---
 
-Häufig geht ein Blitz nur in der Nähe unserer Station nieder. Das ist weniger schlimm als ein direkter Einschlag, aber auch das reicht, um große Schäden anzurichten (vgl. Abbildung [ref:e_ueberspannung_blitz]). Deshalb ist Blitzschutz ein wichtiges Thema für uns Funkamateure. 
+Spesso un fulmine cade nelle vicinanze della nostra stazione. Questo è meno grave di un impatto diretto, ma può comunque causare danni considerevoli (cfr. figura [ref:e_ueberspannung_blitz]). Per questo motivo, la protezione contro i fulmini è un tema importante per noi radioamatori.
 
 <margin>
-[photo:191:e_ueberspannung_blitz:Durch Überspannung völlig zerstörter Kondensator in einem Netzteil. Ursache war ein Blitzeinschlag in der Nähe der Station. Hier kam die Überspannung über das Stromnetz.]
+[photo:191:e_ueberspannung_blitz:Condensatore completamente distrutto da una sovratensione in un alimentatore. La causa è stata la caduta di un fulmine nelle vicinanze della stazione. In questo caso, la sovratensione è arrivata attraverso la rete elettrica.]
 </margin>
 
-Wie können wir unsere Geräte vor Überspannungen durch Blitze schützen? Es gibt Blitzschutz-Zwischenstecker für Koaxkabel, die mittels einer Gasentladungsröhre Überspannungen ableiten oder man kann die Antennenzuleitung nach dem Funkbetrieb direkt erden. In beiden Fällen braucht man eine Erdungsleitung (massiver Draht, keine Litze) deren Querschnitt den Electrosuisse-Vorgaben entspricht. Jede vorhandene Gebäudeerdung kann genutzt werden.
+Come possiamo proteggere i nostri apparecchi dalle sovratensioni causate dai fulmini? Esistono prese intermedie di protezione contro i fulmini per cavi coassiali, che scaricano le sovratensioni tramite un tubo a scarica a gas, oppure si può mettere a terra il cavo di antenna dopo l'uso. In entrambi i casi è necessario un conduttore di messa a terra (filo massiccio, non a trefoli) la cui sezione trasversale corrisponda alle specifiche di Electrosuisse. Si può utilizzare qualsiasi messa a terra dell'edificio esistente.
 
 
 [question:EK216]
@@ -33,4 +33,4 @@ Wie können wir unsere Geräte vor Überspannungen durch Blitze schützen? Es gi
 [question:EK210]
 
 
-% Querschnitte aus Zeile 22 entfernt: wegen aufwändiger Formatierung aber nicht gelöscht (falls trotzdem wieder gebraucht wird). (Kupfer $\qty{16}{\milli\meter\squared}$, Alu $\qty{25}{\milli\meter\squared}$, Stahl $\qty{50}{\milli\meter\squared}$)
+% Sezioni trasversali dalla riga 22 rimosse: a causa della formattazione complessa ma non eliminate (in caso di bisogno futuro). (rame $\qty{16}{\milli\meter\squared}$, alluminio $\qty{25}{\milli\meter\squared}$, acciaio $\qty{50}{\milli\meter\squared}$)

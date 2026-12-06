@@ -1,26 +1,26 @@
-Im Abschnitt [sec:langer_kurzer_weg_1] haben wir das Konzept des kurzen und langen Weges bereits kennengelernt. Hier möchten wir dieses Thema noch etwas vertiefen. Eine geradlinige Verbindung zwischen zwei Orten auf einer Kugel verläuft immer entlang des Großkreises. Der kurze und der lange Weg zum anderen Ort unterscheiden sich in der Richtung daher um genau $\qty{180}{\degree}$. Abbildung [ref:a_langer_kurzer_weg] zeigt den Großkreis auf der Erdkugel – in Blau den kurzen Weg und in Rot den langen Weg, der einmal vollständig um den Globus herumführt.
+Nella sezione [sec:langer_kurzer_weg_1] abbiamo già affrontato il concetto del percorso breve e lungo. Nel corso per HB9 vogliamo approfondire ulteriormente questo argomento. Una connessione rettilinea tra due posizioni su una sfera segue sempre il cerchio massimo. Le direzioni del percorso breve e di quello lungo verso l'altra posizione differiscono quindi esattamente di $\qty{180}{\degree}$. La figura [ref:a_langer_kurzer_weg] mostra il cerchio massimo sulla sfera terrestre – in blu il percorso breve e in rosso il percorso lungo, che conduce una volta completamente intorno al globo.
 
 [question:AH216]
 
 <margin>
-[picture:867:a_langer_kurzer_weg:Langer und kurzer Weg auf einer Kugel]
+[picture:867:a_langer_kurzer_weg:Percorso lungo e breve su una sfera]
 </margin>
 
 ---
 
-Für Richtantennen (engl. Beams) gibt es sogenannte Beam-Karten, die die Wege aller möglichen Großkreise für einen bestimmten Startpunkt darstellen. Dabei handelt es sich um eine mittabstandstreue Azimutalprojektion, also eine Projektion des Erdballs auf eine Scheibe, in der sowohl die Entfernung als auch die Richtung jedes Punktes zum Kartenmittelpunkt exakt wiedergegeben werden. Der Funkamateur nutzt diese Kartendarstellung, um seine Richtantenne in die richtige Richtung zu drehen. Der angegebene Winkel entspricht dabei dem Winkel, der auch auf den typischen Rotorsteuerungen angezeigt wird. Abbildung [ref:a_beam_karte] zeigt eine solche Beam-Karte mit Berlin als Standort der Amateurfunkstation. Dass die Darstellung vom Standort der Station abhängt, erkennt man in Abbildung [ref:a_beam_karte_sydney], die eine Beam-Karte für Sydney in Australien darstellt.
+Per le antenne direzionali (inglese: Beams) esistono le cosiddette mappe di fascio (beam charts), che rappresentano i percorsi di tutti i possibili cerchi massimi per un determinato punto di partenza. Si tratta di una proiezione azimutale equidistante, cioè una proiezione del globo terrestre su un disco, in cui sia la distanza che la direzione di ogni punto rispetto al centro della mappa sono riprodotte esattamente. Il radioamatore utilizza questa rappresentazione cartografica per orientare la sua antenna direzionale nella giusta direzione. L'angolo indicato corrisponde all'angolo che viene visualizzato anche sui tipici controlli dei rotori. La figura [ref:a_beam_karte] mostra una tale mappa di fascio con Berlino come posizione della stazione radioamatoriale. Che la rappresentazione dipenda dalla posizione della stazione si riconosce nella figura [ref:a_beam_karte_sydney], che mostra una mappa di fascio per Sydney in Australia.
 
 <margin>
-[picture:1000:a_beam_karte:Beamkarte mit Berlin als Standort der Amateurfunkstation]
+[picture:1000:a_beam_karte:Mappa di fascio con Berlino come posizione della stazione radioamatoriale]
 </margin>
 
 <margin>
-[picture:1001:a_beam_karte_sydney:Beamkarte mit Sydney als Standort der Amateurfunkstation]
+[picture:1001:a_beam_karte_sydney:Mappa di fascio con Sydney come posizione della stazione radioamatoriale]
 </margin>
 
-Wie in Abbildung [ref:a_beam_karte] dargestellt, beträgt die Entfernung von Berlin nach Australien auf dem kurzen Weg über Ostasien rund $\qty{16000}{\kilo\meter}$ bei einem Azimut von etwa $\qty{75}{\degree}$. Wählt man hingegen den langen Weg, so richtet man die Antenne auf $\qty{255}{\degree}$ aus und überbrückt dabei fast $\qty{24000}{\kilo\meter}$ – der Signalweg führt dann über Südamerika und den Südpazifik.
+Come mostrato nella figura [ref:a_beam_karte], la distanza dalla Germania all'Australia sul percorso breve attraverso l'Asia orientale è di circa $\qty{16000}{\kilo\meter}$ con un azimut di circa $\qty{75}{\degree}$. Se si sceglie invece il percorso lungo, si orienta l'antenna su $\qty{255}{\degree}$ coprendo quasi $\qty{24000}{\kilo\meter}$ – il percorso del segnale conduce quindi attraverso il Sud America e il Pacifico meridionale.
 
-Obwohl Abbildung [ref:a_beam_karte] nicht für Chiasso, sondern für Berlin erstellt wurde, lassen sich damit die folgenden Fragen grob beantworten. Wer es ganz genau will, findet im Internet Quellen, um eine Beamkarte für den eigenen Standort zu erstellen. In der Prüfung steht leider keine Beam-Karte als Hilfsmittel zur Verfügung. Wir empfehlen daher, sich die ungefähren Winkel der Kontinente einzuprägen – das ist auch später für den Funkbetrieb auf Kurzwelle hilfreich.
+Sebbene la figura [ref:a_beam_karte] non sia stata creata per Francoforte sul Meno, ma per Berlino, con essa si può rispondere approssimativamente alle seguenti domande. Anche per una posizione in Svizzera la figura [ref:a_beam_karte] dovrebbe essere utilizzabile. Chi vuole essere molto preciso trova su Internet fonti per creare una mappa di fascio per la propria posizione. Nell'esame purtroppo non è disponibile una mappa di fascio come ausilio. Raccomandiamo quindi di memorizzare gli angoli approssimativi dei continenti – questo è utile anche successivamente per il funzionamento radio in onde corte.
 
 [question:AH217]
 [question:AH218]

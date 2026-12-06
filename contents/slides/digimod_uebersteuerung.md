@@ -1,30 +1,30 @@
 <left>
-* Zu starkes Audiosignal am Eingang eines Senders $\rightarrow$ Oberschwingungen
-* Links ist in Gelb das erwünschte Signal
-* Rechts davon die unerwünschten Oberschwingungen
+* Un segnale audio troppo forte all'ingresso di un trasmettitore $\rightarrow$ armoniche
+* A sinistra è mostrato in giallo il segnale desiderato
+* A destra le armoniche indesiderate
 </left>
 <right>
-[picture:720:uebersteuerung_ft8:Ein übersteuertes FT8-Signal, ganz links das erwünschte, rechts davon die unerwünschten Oberschwingungen]
+[picture:720:uebersteuerung_ft8:Un segnale FT8 sovraeccitato, a sinistra il segnale desiderato, a destra le armoniche indesiderate]
 </right>
 
 ---
 
-* Zu Verzerrungen durch Übersteuerung kann es auch im Sendeverstärker kommen
-* Um das zu verhindern, verfügen viele Funkgeräte über eine automatische Pegelregelung (englisch: Automatic Level Control, ALC) $\rightarrow$ regelt Verstärkung automatisch runter
-* Bei digitalen Übertragungsverfahren kann die ALC jedoch Problemen führen
-* Das Signal könnte je nach Lautstärke oder Frequenz die ALC zu verschiedenen Zeitpunkten unterschiedlich stark auslösen $\rightarrow$ Amplitude wird unerwünscht verändert
+* Le distorsioni dovute a sovraeccitazione possono verificarsi anche nell'amplificatore di trasmissione
+* Per evitarlo, molti trasmettitori-ricevitori dispongono di una regolazione automatica del livello (in inglese: Automatic Level Control, ALC) $\rightarrow$ regola automaticamente il guadagno verso il basso
+* Tuttavia, nei sistemi di trasmissione digitali l'ALC può causare problemi
+* Il segnale, a seconda del volume o della frequenza, potrebbe attivare l'ALC in momenti diversi con intensità variabile $\rightarrow$ l'ampiezza viene modificata in modo indesiderato
 
 <note>
-Das heißt, unser eigentliches Nutzsignal wird zusätzlich amplitudenmoduliert. Dadurch entstehen weitere Frequenzanteile, die als Nebenaussendungen ausgestrahlt werden.
+Ciò significa che il nostro segnale utile viene ulteriormente modulato in ampiezza. Di conseguenza, si generano ulteriori componenti di frequenza che vengono irradiate come emissioni parassite.
 </note>
 
 ---
 
-* ALC-Probleme hängen von verschiedenen Faktoren ab
-* Übertragungsverfahren
-* Umsetzung der ALC im Transceiver (Reaktions- und Haltezeit)
-* Anzeige der ALC im Transceiver
-* $\rightarrow$ greift die ALC nicht ein, erzeugt sie keine Probleme
+* I problemi dell'ALC dipendono da diversi fattori
+* Sistema di trasmissione
+* Implementazione dell'ALC nel trasmettitore-ricevitore (tempo di reazione e di mantenimento)
+* Visualizzazione dell'ALC nel trasmettitore-ricevitore
+* $\rightarrow$ se l'ALC non interviene, non crea problemi
 
 ---
 [question:EJ218]
@@ -34,4 +34,3 @@ Das heißt, unser eigentliches Nutzsignal wird zusätzlich amplitudenmoduliert. 
 
 ---
 [question:EJ219]
-

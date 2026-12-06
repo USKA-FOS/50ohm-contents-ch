@@ -1,86 +1,73 @@
-Im Kapitel [sec:antennengewinn] haben wir bereits den isotropen Strahler (vgl. Abbildung [ref:e_Kugelstrahler]) kennengelernt. Der isotrope Strahler ist keine reale Antenne, er ist ein physikalisches Modell für einen Strahler, der die Energie in alle Richtungen des Raumes gleichmäßig abstrahlt. 
-
-Die äquivalente isotrope Strahlungsleistung (EIRP) einer realen Antenne bezieht sich auf den isotropen Strahler. Mit anderen Worten, die Strahlungsleistung einer realen Antenne wird mit der Strahlungsleistung des isotropen Strahlers verglichen. Für die abgestrahlte Leistung ist nur die Energie relevant, die tatsächlich an der Antenne ankommt. Durch Kabeldämpfung etc. kann die Leistung des Senders in der realen Welt nicht vollständig der Antenne zugeführt werden. Diese verlorene Leistung darf nicht in die Berechnung der Stahlungsleistung eingehen. Der Antennengewinn in der Vorzugsrichtung ist natürlich Teil der Rechnung. In Formeln bedeutet das:
-
-$P_\mathrm{EIRP} = (P_\mathrm{Sender} - P_\mathrm{Verluste}) \cdot G_\mathrm{Antenne}$
-
-Wobei $G_\mathrm{Antenne}$ hier den Antennengewinn darstellt. EIRP also ist das Produkt aus der Leistung, die unmittelbar der Antenne zugeführt wird, und ihrem Gewinn in einer Richtung, bezogen auf den isotropen Strahler.
-
+Nel capitolo [sec:antennengewinn] abbiamo già incontrato il radiatore isotropico (cfr. figura [ref:e_Kugelstrahler]). Il radiatore isotropico non è un’antenna reale, bensì un modello fisico di un radiatore che distribuisce l’energia in modo uniforme in tutte le direzioni dello spazio. 
+La potenza isotropica equivalente irradiata (EIRP) di un’antenna reale si riferisce al radiatore isotropico. In altre parole, la potenza irradiata di un’antenna reale viene confrontata con la potenza irradiata del radiatore isotropico. Per la potenza irradiata conta solo l’energia che effettivamente giunge all’antenna. A causa delle perdite del cavo ecc., la potenza del trasmettitore nella realtà non può essere completamente trasferita all’antenna. Tale potenza persa non deve essere inclusa nel calcolo della potenza irradiata. Il guadagno d’antenna nella direzione preferenziale fa invece parte del calcolo. In formule, ciò si esprime come segue:$P_\mathrm{EIRP} = (P_\mathrm{trasmettitore} - P_\mathrm{perdite}) \cdot G_\mathrm{antenna}$
+dove $G_\mathrm{antenna}$ rappresenta il guadagno d’antenna. L’EIRP è quindi il prodotto tra la potenza effettivamente fornita all’antenna e il suo guadagno in una direzione, riferito al radiatore isotropico.
 <margin>
-[picture:751:e_Kugelstrahler:Isotroper Strahler in der Mitte einer Kugel, der an allen Stellen der Kugeloberfläche die gleiche Strahlungsleistung erzeugt]
+
+[picture:751:e_Kugelstrahler:Radiatore isotropico al centro di una sfera, che genera la stessa potenza irradiata in tutti i punti della superficie sferica]
 </margin>
-
 <tip>
-Vor der Prüfung sollte man sich gut mit seinem Taschenrechner vertraut machen. Die Berechnungen und die Formeln bei den verschiedenen Fragen sollten immer wieder geübt werden, damit man das Gerät und die Rechenschritte in der Prüfung sicher beherrscht.
+Prima dell’esame è bene familiarizzare con la propria calcolatrice. Le formule e i calcoli richiesti per le diverse domande d’esame vanno esercitati più volte, in modo da padroneggiare con sicurezza lo strumento e i passaggi di calcolo durante la prova.
 </tip>
-
 [question:EG501]
 
-Bei der nächsten Frage ist unbedingt auf die Rechenzeichen zu achten. Die Verluste werden von der Sendeleistung *subtrahiert* und danach mit dem Gewinnfaktor ($G_\mathrm{Antenne}$) *multipliziert*. Da die EIRP berechnet werden soll, muss der Bezug auf den isotropen Strahler erfolgen.
+Nella domanda successiva, è fondamentale prestare attenzione ai segni delle operazioni. Le perdite vengono *sottratte* dalla potenza di trasmissione e poi *moltiplicate* per il fattore di guadagno ($G_\mathrm{antenna}$). Poiché si deve calcolare l'EIRP, il riferimento deve essere fatto rispetto al radiatore isotropico.
 
 [question:EG502]
 
 ---
 
-Im Kapitel zu Dezibel [sec:dezibel_1] haben wir gelernt, dass es sinnvoll ist, mit dB-Werten zu rechnen, da sich viele Berechnungen dadurch deutlich vereinfachen. Verstärkungen und Dämpfungen lassen sich in Dezibel einfach addieren beziehungsweise subtrahieren. Abbildung [ref:e_verstaerkung_daempfung] zeigt eine Funkanlage mit mehreren Verstärkungs- und Dämpfungsgliedern. Die Gesamtverstärkung dieser Anlage ergibt sich durch Addition der einzelnen Beiträge zu $\qty{-2}{\dB} + \qty{6}{\dB} - \qty{3}{\dB} + \qty{2}{\dB} = \qty{3}{\dB}$, was einem Leistungsfaktor von $\num{2}$ entspricht.
+Nel capitolo sui decibel [sec:dezibel_1] abbiamo imparato che è utile operare con valori in dB, poiché molte operazioni di calcolo si semplificano notevolmente. Gli amplificatori e gli attenuatori possono essere sommati o sottratti semplicemente in decibel. La figura [ref:e_verstaerkung_daempfung] mostra un impianto radio con diversi stadi di amplificazione e attenuazione. Il guadagno totale di questo impianto si ottiene sommando i singoli contributi: $\qty{-2}{\dB} + \qty{6}{\dB} - \qty{3}{\dB} + \qty{2}{\dB} = \qty{3}{\dB}$, che corrisponde a un fattore di potenza di $\num{2}$.
 
 <margin>
-[picture:439:e_verstaerkung_daempfung:Verstärkungen und Dämpfungen in einer Funkanlage]
+[picture:439:e_verstaerkung_daempfung:Amplificazioni e attenuazioni in un impianto radio]
 </margin>
 
 ---
 
-Die folgenden Fragen erfordern die Berechnung der EIRP. Hierfür kann entweder direkt eine Formel verwendet werden, oder die Aufgaben lassen sich – mit etwas Übung – vollständig im Kopf lösen. Im Folgenden möchten wir daher meist beide Vorgehensweisen aufzeigen.
+Le domande seguenti richiedono il calcolo dell'EIRP. A tal fine, si può utilizzare direttamente una formula oppure, con un po' di pratica, risolvere i problemi completamente a mente. In seguito, mostreremo quindi generalmente entrambi i metodi.
 
-Die Formel zur Berechnung der EIRP ergibt sich aus der Formelsammlung und lautet:
+La formula per il calcolo dell'EIRP si ricava dalla raccolta di formule ed è la seguente:
 
-$P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}}$
-
-Dabei ist $g_i$ der Antennengewinn bezogen auf den isotropen Strahler, während $a$ die Dämpfung durch Kabel und Anpassgeräte beschreibt.
+$P_\mathrm{EIRP} = P_\mathrm{trasmettitore} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}}$
 
 <indepth>
-Man erhält die Formel für $P_\mathrm{EIRP}$, indem man die Gewinnformel aus der Formelsammlung entsprechend umstellt:
+Si ottiene la formula per $P_\mathrm{EIRP}$ riarrangiando opportunamente la formula del guadagno presente nella raccolta di formule:
   
 $g = 10 \cdot \log_{10}\left(\frac{P_2}{P_1}\right) \unit{\dB}$
   
-Da zusätzlich eine Dämpfung $a$ berücksichtigt werden muss, wird diese vom Antennengewinn abgezogen. Für $P_1$ setzen wir die Senderleistung $P_\mathrm{Sender}$ ein, da sie die Eingangsleistung darstellt, und für $P_2$ entsprechend $P_\mathrm{EIRP}$, da dies die resultierende Ausgangsleistung ist.
+Poiché deve essere considerata anche un’attenuazione $a$, questa viene sottratta dal guadagno d'antenna. Per $P_1$ inseriamo la potenza d’ingresso $P_\mathrm{Sender}$, poiché rappresenta la potenza d’ingresso, e per $P_2$ la potenza d’uscita $P_\mathrm{EIRP}$, poiché questa è la potenza d’uscita risultante.
 
 $g-a = 10 \cdot \log_{10}\left(\frac{P_\mathrm{EIRP}}{P_\mathrm{Sender}}\right) \unit{\dB} \quad\quad\quad | : \qty{10}{\dB}$
   
-Wir teilen auf beiden Seiten durch $\qty{10}{\dB}$:
+Dividiamo entrambi i membri per $\qty{10}{\dB}$:
   
 $\frac{g-a}{\qty{10}{\dB}} = \log_{10}\left(\frac{P_\mathrm{EIRP}}{P_\mathrm{Sender}}\right) \quad\quad\quad | 10^x$
   
-Danach wenden wir auf beiden Seiten $10^x$ an um den Logarithmus aufzulösen:
+Applichiamo poi $10^x$ a entrambi i membri per risolvere il logaritmo:
   
 $10^{\frac{g-a}{\qty{10}{\dB}}} = \frac{P_\mathrm{EIRP}}{P_\mathrm{Sender}} \quad\quad\quad | \cdot P_\mathrm{Sender}$
   
-Durch Multiplikation von $P_\mathrm{Sender}$ ergibt sich die benötigte Formel:
+Moltiplicando per $P_\mathrm{Sender}$ si ottiene la formula necessaria:
   
 $P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}}$
 </indepth>
 
+In questo caso $g_i$ è il guadagno d'antenna riferito al radiatore isotropico, mentre $a$ descrive l’attenuazione dovuta ai cavi e ai dispositivi di adattamento.
 
 [question:EG503]
 
-Der erste Rechenweg nutzt die oben angesprochene Formel. Da es keine Leistungsverluste gibt ist die Dämpfung $a=0$ und die Formel vereinfacht sich zu: 
+Il primo metodo di calcolo utilizza la formula sopra menzionata. Poiché non ci sono perdite di potenza, l'attenuazione è $a=0$ e la formula si semplifica in: 
 
-$P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}}= \qty{250}{\milli\watt} \cdot 10^{\frac{\qty{26}{\dBi}}{\qty{10}{\dB}}}= \qty{250}{\milli\watt} \cdot 398 \approx \qty{100}{\watt}$
+$P_\mathrm{EIRP} = P_\mathrm{trasmettitore} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}}= \qty{250}{\milli\watt} \cdot 10^{\frac{\qty{26}{\dBi}}{\qty{10}{\dB}}}= \qty{250}{\milli\watt} \cdot 398 \approx \qty{100}{\watt}$
 
 ---
 
-Der zweite mögliche Rechenweg nutzt die Tatsache, dass man dB-Werte "zerlegen" kann. In der Frage beträgt der Antennengewinn $g = \qty{26}{\dBi}$. In der Formelsammlung findet sich in Tabelle [ref:e_dezibel_leistungsfaktoren] eine Übersicht über Leistungsfaktoren für wichtige dB-Werte. Für $\qty{26}{\dB}$ gibt es dort keinen direkten Eintrag. Da sich Pegel in Dezibel jedoch addieren lassen, kann man den Wert sinnvoll aufteilen:
+Il secondo metodo di calcolo possibile sfrutta il fatto che i valori in dB possono essere «scomposti». Nel quesito il guadagno d'antenna è $g = \qty{26}{\dBi}$. Nella raccolta di formule, nella tabella [ref:e_dezibel_leistungsfaktoren] si trova una panoramica dei fattori di potenza per valori dB importanti. Per $\qty{26}{\dB}$ non esiste un valore diretto. Tuttavia, poiché i livelli in decibel possono essere sommati, è possibile suddividere il valore in modo significativo:
 
 $\qty{26}{\dBi} = \qty{20}{\dBi} + \qty{6}{\dB}$
 
-Für $\qty{20}{\dB}$ ist in der Tabelle ein Leistungsfaktor von $\num{100}$ angegeben, für $\qty{6}{\dB}$ ein Faktor von $\num{4}$. Damit lässt sich die äquivalente isotrope Strahlungsleistung sehr einfach berechnen:
-
-$P_\mathrm{EIRP} = \qty{250}{\milli\watt} \cdot 100 \cdot 4 = \qty{100}{\watt}$
-
-Die richtige Antwort ist also $\qty{100}{\watt}$ EIRP.
-
 <margin>
-| c:dB | c:≈ Leistungsfaktor |
+| c: dB | c: ≈ fattore di potenza |
 | $\num{0}$ | $\num{1}$ |
 | $\num{1,5}$ | $\sqrt{2} = 1,41$ |
 | $\num{2,15}$ | $\num{1,64}$ |
@@ -89,120 +76,103 @@ Die richtige Antwort ist also $\qty{100}{\watt}$ EIRP.
 | $\num{6}$ | $\num{4}$ |
 | $\num{10}$ | $\num{10}$ |
 | $\num{20}$ | $\num{100}$ |
-[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in dB]
+[table:e_dezibel_leistungsfaktoren:Fattori di potenza importanti in dB]
 </margin>
 
 <tip>
-Weitere oft nützliche Dezibelwerte findet man im Kapitel [sec:dezibel_1].
+Altri valori in decibel spesso utili si trovano nel capitolo [sec:dezibel_1].
 </tip>
 
+Per $\qty{20}{\dB}$ la tabella indica un fattore di potenza di $\num{100}$, mentre per $\qty{6}{\dB}$ un fattore di $\num{4}$. Con questi dati è possibile calcolare molto semplicemente la potenza isotropica equivalente irradiata:
 
+$P_\mathrm{EIRP} = \qty{250}{\milli\watt} \cdot 100 \cdot 4 = \qty{100}{\watt}$
 
-Bei der nächsten Frage können wir genauso vorgehen wie bei der vorhergehenden Frage. 
+La risposta corretta è quindi $\qty{100}{\watt}$ EIRP.
+
+Per la domanda successiva possiamo procedere allo stesso modo della domanda precedente.
 
 [question:EG504]
 
 ---
 
-Für viele Funkamateure ist es schwierig den notwendigen Sicherheitsabstand bei einer Sendeleistung von z.B. $\qty{100}{\watt}$ einzuhalten. Der QRP-Betrieb ist in diesen Fällen eine Lösung. Auch bei einem nicht-QRP-Gerät kann man die Ausgangsleistung auf einen bestimmten Wert reduzieren, wie in Abbildung [ref:e_ausgangsleistung_ic] dargestellt.
+Per molti radioamatori è difficile rispettare la distanza di sicurezza necessaria con una potenza di trasmissione di, ad esempio, $\qty{100}{\watt}$. In questi casi, il funzionamento QRP rappresenta una soluzione. Anche con un apparecchio non QRP, è possibile ridurre la potenza d’uscita a un valore specifico, come illustrato nella figura [ref:e_ausgangsleistung_ic].
 
 <margin>
-[photo:229:e_ausgangsleistung_ic:Bei vielen Transeiver lässt sich die Ausgangsleistung stufenlos, oder wie hier beim IC-705 in kleinen Schritten einstellen.]
+[photo:229:e_ausgangsleistung_ic:In molti ricetrasmettitori la potenza d’uscita può essere regolata in modo continuo o, come in questo caso con l’IC-705, in piccoli passi.]
 </margin>
 
 [question:EG511]
 
-Die in dieser Frage angegebene Vertikalantenne hat einen Gewinn von $g=\qty{5,15}{\dBi}$, die Kabelverluste werden vernachlässigt d.h. $a = 0$. Hätte die Antenne keinen Gewinn ($\qty{0}{\dBi}$) müsste die Sendeleistung einfach auf maximal $\qty{10}{\watt}$ beschränkt werden. Die Strahlungsleistung wäre dann nur $\qty{10}{\watt}$ EIRP. Da aber ein Antennengewinn von $\qty{5,15}{\dBi}$ vorhanden ist, muss die Sendeleistung entsprechend abgesenkt werden. Die Sendeleistung muss mindesten $\qty{5,15}{\dB}$ geringer als $\qty{10}{\watt}$ sein.
+L’antenna verticale indicata in questa domanda ha un guadagno $g=\qty{5,15}{\dBi}$, mentre le perdite del cavo vengono trascurate, cioè $a = 0$. Se l’antenna non avesse guadagno ($\qty{0}{\dBi}$), la potenza di trasmissione dovrebbe essere semplicemente limitata a un massimo di $\qty{10}{\watt}$. La potenza irradiata sarebbe quindi solo $\qty{10}{\watt}$ EIRP. Tuttavia, poiché è presente un guadagno d’antenna di $\qty{5,15}{\dBi}$, la potenza di trasmissione deve essere ridotta di conseguenza. La potenza di trasmissione deve essere almeno $\qty{5,15}{\dB}$ inferiore a $\qty{10}{\watt}$.
 
-Auch hier gibt es wieder zwei mögliche Rechenwege. Beginnen wir mit dem Weg über die bekannte Formel. In dieser Aufgabe ist jedoch nicht die Strahlungsleistung $P_\mathrm{EIRP}$ gesucht, sondern die Sendeleistung $P_\mathrm{Sender}$. Daher müssen wir die Formel entsprechend umstellen:
+Anche in questo caso ci sono due possibili metodi di calcolo. Iniziamo con il metodo basato sulla formula nota. Tuttavia, in questo esercizio non si cerca la potenza irradiata $P_\mathrm{EIRP}$, ma la potenza di trasmissione $P_\mathrm{Sender}$. Pertanto, dobbiamo modificare la formula di conseguenza:
 
 $P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_i-a}{\qty{10}{\dB}}} \quad\quad\quad | : 10^{\frac{g_i-a}{\qty{10}{\dB}}}$
 
-So ergibt sich:
-
-$ P_\mathrm{Sender} = \frac{P_\mathrm{EIRP}}{10^{\frac{g_i-a}{\qty{10}{\dB}}}} $
-
-Wir setzen die Werte ein:
-
-$ P_\mathrm{Sender} = \frac{\qty{10}{\watt}}{10^{\frac{\qty{5,15}{\dBi}}{\qty{10}{\dB}}}} = \frac{\qty{10}{\watt}}{3,27} \approx \qty{3,05}{\watt} $
-
-Die Berechnung mit dem Taschenrechner ergibt $\qty{3,05}{\watt}$. Mit einer Begrenzung auf $\qty{3}{\watt}$ hält man den Grenzwert von kleiner $\qty{10}{\watt}$ EIRP ein.
-
-Der zweite Rechenweg geht wieder über die Zerlegung der dB-Werte. Schaut man sich den Wert $g=\qty{5,15}{\dBi}$ an so erkennt man, dass man diesen Wert in 
-
-$\qty{5,15}{\dBi} = \qty{3}{\dBi} + \qty{2,15}{\dB}$
-
-zerlegen kann. In der Tabelle [ref:e_dezibel_leistungsfaktoren] findet man den Faktor für $\qty{2,15}{\dB}$ als $\num{1,64}$. Somit ergibt sich für die maximale Sendeleistung:
-
-$P_\mathrm{Sender} = \frac{\qty{10}{\watt}}{2\cdot 1,64} = \frac{\qty{10}{\watt}}{3,28} \approx \qty{3}{\watt}$
-
-Wie zu erwarten kommen wir hier zum gleichen Ergebnis. Mit $\qty{3}{\watt}$ ist man auf der sicheren Seite.
-
-Die nächste Frage könnte man wieder mit der Formelsammlung lösen, in dem man für $a=\qty{1}{\dB}$ einsetzt, aber es geht ganz einfach im Kopf. 
+Ne risulta:$ P_\mathrm{trasmettitore} = \frac{P_\mathrm{EIRP}}{10^{\frac{g_i-a}{\qty{10}{\dB}}}} $Inseriamo i valori:$ P_\mathrm{trasmettitore} = \frac{\qty{10}{\watt}}{10^{\frac{\qty{5,15}{\dBi}}{\qty{10}{\dB}}}} = \frac{\qty{10}{\watt}}{3,27} \approx \qty{3,05}{\watt} $Il calcolo con la calcolatrice fornisce $\qty{3,05}{\watt}$. Con una limitazione a $\qty{3}{\watt}$ si rispetta il limite di meno di $\qty{10}{\watt}$ di EIRP.Il secondo metodo di calcolo procede nuovamente tramite la scomposizione dei valori in dB. Osservando il valore $g=\qty{5,15}{\dBi}$, si nota che è possibile scomporlo in$\qty{5,15}{\dBi} = \qty{3}{\dBi} + \qty{2,15}{\dB}$nella tabella [ref:e_dezibel_leistungsfaktoren] si trova il fattore per $\qty{2,15}{\dB}$ pari a $\num{1,64}$. Quindi, per la potenza di trasmissione massima si ottiene:$P_\mathrm{trasmettitore} = \frac{\qty{10}{\watt}}{2\cdot 1,64} = \frac{\qty{10}{\watt}}{3,28} \approx \qty{3}{\watt}$Come previsto, si giunge allo stesso risultato. Con $\qty{3}{\watt}$ si è al sicuro.La domanda successiva potrebbe essere risolta di nuovo con la raccolta di formule, sostituendo $a=\qty{1}{\dB}$, ma si può fare molto semplicemente a mente. 
 
 [question:EG505]
 
-Wie ganz am Anfang des Abschnitts beschrieben, wird für die Strahlungsleistung EIRP der Antennengewinn ($\qty{11}{\dBi}$) und die Leistung berücksichtigt, die tatsächlich an der Antenne ankommt. Die Sendeleistung wird durch das Kabel um $\qty{1}{\dB}$ gedämpft, das gesamte Antennensystem hat real einen Gewinn von $\qty{10}{\dBi}$. In unserer Tabelle [ref:e_dezibel_leistungsfaktoren] in der Formelsammlung wird für $\qty{10}{\dB}$ der Faktor $\num{10}$ angegeben. Aus der Sendeleistung von $\qty{100}{\watt}$ wird eine Strahlungsleistung von $\qty{1000}{\watt}$.
+Come descritto all'inizio del paragrafo, per calcolare la potenza irradiata EIRP si tiene conto del guadagno d'antenna ($\qty{11}{\dBi}$) e della potenza che effettivamente arriva all'antenna. La potenza di trasmissione viene attenuata di $\qty{1}{\dB}$ dal cavo, mentre l'intero sistema d'antenna ha un guadagno reale di $\qty{10}{\dBi}$. Nella nostra tabella [ref:e_dezibel_leistungsfaktoren] nella raccolta di formule, per $\qty{10}{\dB}$ è indicato il fattore $\num{10}$. Da una potenza di trasmissione di $\qty{100}{\watt}$ si ottiene quindi una potenza irradiata di $\qty{1000}{\watt}$.
 
-Für die nächste Frage muss man darauf achten, dass eine Dipol-Antenne verwendet wird. Auch sie kann ganz einfach im Kopf gerechnet werden.
+Per la domanda successiva occorre considerare che viene utilizzata un'antenna dipolo. Anche in questo caso il calcolo può essere fatto molto semplicemente a mente.
 
 [question:EG506]
 
-Der Gewinn einer Dipol-Antenne gegenüber dem Kugelstrahler beträgt $\qty{2,15}{\dB}$. Dies entspricht dem Faktor von $\num{1,64}$. Dies steht auch in der Formelsammlung:
+Il guadagno di un'antenna dipolo rispetto al radiatore sferico è di $\qty{2,15}{\dB}$. Questo corrisponde a un fattore di $\num{1,64}$. Questo valore è riportato anche nella raccolta di formule:
 
 $P_\mathrm{EIRP} = P_\mathrm{ERP} + \qty{2,15}{\dB}$
 
-bzw. als Faktor:
+ovvero come fattore:
 
 $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
 
-Wobei $P_\mathrm{ERP}$ die Strahlungsleistung bezogen auf den Dipol darstellt. 
+dove $P_\mathrm{ERP}$ rappresenta la potenza irradiata riferita al dipolo. 
 
-Der Gewinn des Dipols beträgt $\qty{2,15}{\dBi}$, das entspricht hier exakt der Kabeldämpfung in der Frage. Beiden gleichen sich damit aus. Die Dipolantenne strahlt $\qty{75}{\watt}$ EIRP ab.
+Il guadagno del dipolo è di $\qty{2,15}{\dBi}$, che in questo caso corrisponde esattamente all’attenuazione del cavo nella domanda. Entrambi si compensano quindi a vicenda. L’antenna dipolo irradia una potenza isotropica equivalente irradiata (EIRP) di $\qty{75}{\watt}$.
 
-In der nächsten Frage ist auch wieder ein Dipol als Antenne vorgegeben. 
+Nella domanda successiva è nuovamente prevista un’antenna dipolo come antenna.
 
 [question:EG507]
 
-Gesucht ist die äquivalente isotrope Strahlungsleistung $P_\mathrm{EIRP}$. Zunächst muss die Kabeldämpfung berücksichtigt werden. Eine Dämpfung von $\qty{10}{\dB}$ entspricht einem Leistungsverhältnis von $\num{0,1}$. Mit diesem Dämpfungsfaktor sowie dem Antennengewinnfaktor des Dipols von $\num{1,64}$ lässt sich die Strahlungsleistung anschließend berechnen.
+Si ricerca la potenza isotropica equivalente irradiata $P_\mathrm{EIRP}$. Inizialmente occorre considerare l’attenuazione del cavo. Un’attenuazione di $\qty{10}{\dB}$ corrisponde a un rapporto di potenza di $\num{0,1}$. Con questo fattore di attenuazione e il fattore di guadagno dell’antenna dipolo di $\num{1,64}$, la potenza irradiata può essere calcolata successivamente.
 
 $P_\mathrm{EIRP} = \qty{100}{\watt} \cdot 0,1 \cdot 1,64 = \qty{16,4}{\watt}$
 
+Per la domanda successiva, nella raccolta di formule si trova direttamente una formula applicabile. Poiché abbiamo un’antenna direzionale il cui guadagno è indicato rispetto al dipolo (ERP), per il calcolo di $P_\mathrm{EIRP}$ occorre aggiungere $\qty{2,15}{\dB}$:
 
-Für die nächste Frage findet sich in der Formelsammlung auch direkt eine anwendbare Formel. Da wir eine Richtantenne haben deren Gewinn auf den Dipol angegeben ist (ERP) muss für die Berechnung von $P_\mathrm{EIRP}$ noch $\qty{2,15}{\dB}$ addiert werden:
-
-$P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+$P_\mathrm{EIRP} = P_\mathrm{trasmettitore} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
 
 [question:EG508]
 
 ---
 
-Durch Einsetzen in die Formel kann man die Frage schnell lösen. Es geht aber auch hier im Kopf. Rechnen wir den Gesamtgewinn des Systems aus und zerlegen das wieder entsprechend:
+Inserendo i valori nella formula si può risolvere rapidamente la domanda. Tuttavia, è possibile farlo anche mentalmente. Calcoliamo il guadagno totale del sistema e lo scomponiamo di conseguenza:
 
 $\qty{-2}{\dB} + \qty{5}{\dB} + \qty{2,15}{\dB} = \qty{3}{\dB} + \qty{2,15}{\dB}$ 
 
-Nun können wir die Faktoren wieder aus der Tabelle ablesen:
+Ora possiamo leggere di nuovo i fattori dalla tabella:
 
 $P_\mathrm{EIRP} = \qty{5}{\watt} \cdot 2 \cdot 1,64 = \qty{16,4}{\watt}$
 
-Auch die nächste Frage kann genauso gelöst werden. Man muss nur darauf achten, dass der Gewinn bezogen auf den Dipol gegeben ist. 
+Anche il prossimo quesito può essere risolto allo stesso modo. Bisogna solo fare attenzione che il guadagno sia riferito al dipolo.
 
 [question:EG509]
 
-Wir rechnen wieder den Gesamtgewinn aus und zerlegen:
+Calcoliamo di nuovo il guadagno totale e scomponiamolo:
 
 $\qty{-1}{\dB} + \qty{11}{\dB} + \qty{2,15}{\dB} = \qty{10}{\dB} + \qty{2,15}{\dB}$ 
 
-Nun können wir die Faktoren wieder aus der Tabelle ablesen:
+Ora possiamo leggere di nuovo i fattori dalla tabella:
 
 $P_\mathrm{EIRP} = \qty{0,6}{\watt} \cdot 10 \cdot 1,64 = \qty{9,8}{\watt}$
 
-In der nächsten Frage ist eine Antenne mit einem Gewinn von $\qty{0}{\dB}$ auf den Dipol bezogen angegeben. Das bedeutet nichts anderes als, dass es sich bei dieser Antenne um einen Dipol handelt. 
+Nel prossimo quesito è indicata un'antenna con un guadagno di $\qty{0}{\dB}$ riferito al dipolo. Ciò non significa altro che si tratta di un dipolo.
 
 [question:EG510]
 
-Hier kann wieder die Formel aus der Formelsammlung verwendet werden:
+Qui si può nuovamente utilizzare la formula dalla raccolta di formule:
 
 $P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}} = \qty{8,5}{\watt} \cdot 10^{\frac{\qty{0}{\dB}-\qty{1,5}{\dB}+\qty{2,15}{\dB}}{\qty{10}{\dB}}} = \qty{9,9}{\watt}$
 
-Im Kopf kann man es auch überschlagen: Rechnet man wieder den Gesamtgewinn des Systems aus, so beträgt dieser nur $\qty{0,65}{\dB}$, also nicht einmal $\qty{1}{\dB}$. $\qty{1}{\dB}$ entspricht, laut unserer Tabelle [ref:e_dezibel_leistungsfaktoren], einem Faktor von $\num{1,26}$. Der Zielwert muss also zwischen $\qty{8,5}{\watt}$ und $\qty{10,71}{\watt}$ liegen. Nur die $\qty{9,9}{\watt}$ kommen also in Frage.
+A mente si può approssimare: se si calcola il guadagno totale del sistema, questo risulta essere solo $\qty{0,65}{\dB}$, quindi meno di $\qty{1}{\dB}$. Secondo la nostra tabella [ref:e_dezibel_leistungsfaktoren], $\qty{1}{\dB}$ corrisponde a un fattore di $\num{1,26}$. Il valore obiettivo deve quindi essere compreso tra $\qty{8,5}{\watt}$ e $\qty{10,71}{\watt}$. Solo i $\qty{9,9}{\watt}$ sono quindi possibili.

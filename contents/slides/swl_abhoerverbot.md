@@ -1,15 +1,15 @@
-# Was darfst du hören?
+# Cosa puoi ascoltare?
 
-Du darfst Funksendungen empfangen, die bestimmt sind für:
+Puoi ricevere le emissioni radio che sono destinate a:
 
-- dich als Betreiber der Funkanlage
-- Funkamateure
-- die Allgemeinheit
-- einen unbestimmten Personenkreis
+- te come operatore dell’impianto radio
+- i radioamatori
+- il pubblico generale
+- un pubblico indeterminato
 
 <note>
 
-Die rechtliche Grundlage ist § 5 TDDDG.
+La base giuridica è il § 5 TDDDG.
 
 </note>
 
@@ -19,11 +19,11 @@ Die rechtliche Grundlage ist § 5 TDDDG.
 
 ---
 
-# Nicht für dich bestimmt
+# Non destinate a te
 
-Nachrichten, die weder für Funkamateure noch für die Allgemeinheit oder einen unbestimmten Personenkreis bestimmt sind, darfst du nicht gezielt empfangen.
+Non puoi ricevere intenzionalmente messaggi che non sono destinati né ai radioamatori né al pubblico generale né a un pubblico indeterminato.
 
-Auch das Verwerten oder Weitergeben solcher Nachrichten ist unzulässig.
+Anche l’utilizzo o la divulgazione di tali messaggi è vietato.
 
 ---
 
@@ -31,14 +31,14 @@ Auch das Verwerten oder Weitergeben solcher Nachrichten ist unzulässig.
 
 ---
 
-# Versehentlich mitgehört?
+# Ascolto accidentale?
 
-Hast du eine nicht für dich bestimmte Nachricht unbeabsichtigt empfangen, gilt:
+Se hai ricevuto accidentalmente un messaggio non destinato a te, vale quanto segue:
 
-- Inhalt geheim halten
-- auch die Tatsache des Empfangs nicht weitergeben
+- mantenere segreto il contenuto
+- non divulgare nemmeno il fatto di averlo ricevuto
 
-Ausnahmen gelten insbesondere bei Notrufen und Katastrophenfällen.
+Fanno eccezione i casi di SOS e di emergenze.
 
 ---
 
@@ -46,12 +46,12 @@ Ausnahmen gelten insbesondere bei Notrufen und Katastrophenfällen.
 
 ---
 
-# Sicher auf der richtigen Seite
+# Sicuro di essere dalla parte giusta
 
-Konzentriere dich beim Empfang auf:
+Concentrati nella ricezione su:
 
-- Amateurfunkverkehr
-- Rundfunkaussendungen
-- andere ausdrücklich öffentliche Signale
+- traffico radioamatoriale
+- trasmissioni radiofoniche
+- altri segnali esplicitamente pubblici
 
-Private oder nichtöffentliche Nachrichten werden weder aufgezeichnet noch weitererzählt.
+I messaggi privati o non pubblici non vengono registrati né diffusi.

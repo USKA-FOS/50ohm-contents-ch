@@ -1,39 +1,39 @@
-Ein Oszilloskop ist ein Spannungsmessgerät, das den zeitlichen Verlauf von Spannungen visualisieren kann. Genau wie andere Spannungsmessgeräte besitzen Oszilloskope einen hohen Innenwiderstand. Meist lassen sich zwei oder mehr Spannungen gleichzeitig messen. Das Gerät in Abbildung [ref:e_oszilloskop_digital] ist beispielsweise so eingestellt, dass sich zwei Signale den Bildschirm teilen.
+Un oscilloscopio è un voltmetro che può visualizzare l’andamento temporale delle tensioni. Come altri voltmetri, gli oscilloscopi hanno un’elevata resistenza interna. Spesso è possibile misurare due o più tensioni contemporaneamente. L’apparecchio mostrato in figura [ref:e_oszilloskop_digital], ad esempio, è impostato in modo che due segnali condividano lo schermo.
 
 <margin>
-[photo:212:e_oszilloskop_digital: Oszilloskop mit zahlreichen Zusatzfunktionen]
+[photo:212:e_oszilloskop_digital: Oscilloscopio con numerose funzioni aggiuntive]
 </margin>
 
-Betrachten wir die Anzeige des Oszilloskops in Abbildung [ref:e_oszilloskop_bildschirmfoto_sinus] nun etwas genauer. Mit einem Oszilloskop lassen sich beispielsweise die Kenngrößen einer sinusförmigen Wechselspannung ($T$, $\hat{U}$, $U_\text{SS}$ und $U_\text{eff}$) bestimmen. Neben dem Signalverlauf werden eine Zeit- und eine Spannungsangabe eingeblendet – im Beispiel $\qty{50,0}{\nano\second}$ und $\qty{500}{\milli\volt}$. Das bedeutet, dass ein Kästchen in horizontaler Richtung 50 Nanosekunden und in vertikaler Richtung 500 Millivolt entspricht. Diese Kästchen werden oft als Divisionen oder Skalenteile bezeichnet, daher auch die Schreibweise $\qty{500}{\milli\volt\per\oszidiv}$.
+Analizziamo ora più in dettaglio la visualizzazione dell’oscilloscopio nella figura [ref:e_oszilloskop_bildschirmfoto_sinus]. Con un oscilloscopio è possibile determinare, ad esempio, i parametri caratteristici di una tensione alternata sinusoidale (T, Ū, U<sub>SS</sub> e U<sub>eff</sub>). Oltre all’andamento del segnale, vengono visualizzate anche le indicazioni di tempo e tensione – nell’esempio 50,0 ns e 500 mV. Ciò significa che una casella in direzione orizzontale corrisponde a 50 nanosecondi e in direzione verticale a 500 millivolt. Queste caselle sono spesso chiamate divisioni o divisioni della scala, da cui anche la notazione 500 mV/div.
 
 <margin>
-[photo:214:e_oszilloskop_bildschirmfoto_sinus:eine sinusförmige Spannung, dargestellt auf einem digitalen Oszilloskop]
+[photo:214:e_oszilloskop_bildschirmfoto_sinus: Una tensione sinusoidale visualizzata su un oscilloscopio digitale]
 </margin>
 
 ---
 
-Wir können uns das als Koordinatensystem vorstellen und die Periodendauer ($T$) und die Amplitude ($\hat{U}$) ablesen. Im Beispiel ist eine Periode 5 Kästchen oder Skalenteile lang. Multipliziert mit $\qty{50,0}{\nano\second}$ pro Skalenteil ergibt das die Periodendauer $\qty{250,0}{\nano\second}$. Die Amplitude, also die größte Abweichung von der Nulllage, beträgt $\qty{1500}{\milli\volt}$ oder $\qty{1,5}{\volt}$, denn sie ist 3 Skaltenteile hoch und jeder Teil entspricht $\qty{500}{\milli\volt}$. 
+Possiamo immaginarlo come un sistema di coordinate e leggere la durata del periodo (T) e l’ampiezza (Ū). Nell’esempio, un periodo è lungo 5 caselle o divisioni della scala. Moltiplicando per 50,0 ns per divisione della scala si ottiene la durata del periodo di 250,0 ns. L’ampiezza, cioè la massima deviazione dalla posizione zero, è di 1500 mV o 1,5 V, poiché è alta 3 divisioni della scala e ogni divisione corrisponde a 500 mV.
 
 [question:EI301]
 
 <tip>
-Für einfache Messungen haben viele digitale Oszilloskope eine AUTO-Taste. Wenn man sie drückt, werden einige Einstellungen automatisch vorgenommen und meistens erscheint ein stehendes Bild der angelegten Signale. Die Anzeige lässt ich in der Waagerechten verschieben. Ein Drehknopf mit dieser Funktion ist oft mit X-Position beschriftet. Zum Ablesen der Periodendauer schiebt man einen markanten Punkt wie einen Nulldurchgang auf eine senkrechte Linie des Gitters und zählt, wie viele Skalenteile einer Periode entsprechen.
+Per misurazioni semplici, molti oscilloscopi digitali dispongono di un tasto AUTO. Premendolo, alcune impostazioni vengono regolate automaticamente e di solito appare un’immagine stabile dei segnali applicati. La visualizzazione può essere spostata orizzontalmente. Un pulsante di regolazione con questa funzione è spesso etichettato come posizione X. Per leggere la durata del periodo, si sposta un punto caratteristico come un passaggio per lo zero su una linea verticale della griglia e si contano le divisioni della scala corrispondenti a un periodo.
 </tip>
- 
+
 ---
 
-Sobald die Periodendauer einer Schwingung bekannt ist, lässt sich daraus auch die Frequenz bestimmen. Im Abschnitt [sec:amplitude_periode] haben wir bereits den qualitativen Zusammenhang kennengelernt: Die Frequenz gibt die Zahl der Schwingungen pro Sekunde an. Beträgt die Periodendauer eine Sekunde, so ergibt sich eine Frequenz von $\qty{1}{\hertz}$. Halbieren wir die Periodendauer auf eine halbe Sekunde, passen zwei Schwingungen in eine Sekunde – die Frequenz liegt dann bei $\qty{2}{\hertz}$.
+Non appena si conosce la durata del periodo di un’oscillazione, è possibile determinare anche la frequenza. Nel corso N abbiamo già imparato la relazione qualitativa: la frequenza indica il numero di oscillazioni al secondo. Se la durata del periodo è di un secondo, si ottiene una frequenza di 1 Hz. Se dimezziamo la durata del periodo a mezzo secondo, due oscillazioni si adattano a un secondo – la frequenza è allora di 2 Hz.
 
-Hier betrachten wir diesen Zusammenhang nun als Formel:
-  
-$f=\dfrac{1}{T} \qquad \text{oder} \qquad T=\dfrac{1}{f}$
+Nel corso E consideriamo ora questa relazione come formula:
 
-Die Frequenz in Hertz ist der Kehrwert der Periodendauer in Sekunden.
+f = 1/T oppure T = 1/f
 
-Das Signal in Abbildung [ref:e_oszilloskop_bildschirmfoto_sinus] hat also die Frequenz
+La frequenza in hertz è il reciproco della durata del periodo in secondi.
 
-$f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$
- 
+Il segnale nella figura [ref:e_oszilloskop_bildschirmfoto_sinus] ha quindi la frequenza
+
+f = 1/250 ns = 4 MHz.
+
 [question:EB408]
 [question:EB409]
 [question:EB411]
@@ -42,15 +42,15 @@ $f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$
 
 ---
 
-Manchmal werden Signale ungewollt verformt. Das geschieht zum Beispiel, wenn in einen Verstärker eine zu hohe Eingangsspannung eingespeist wird. Man sagt dann, der Verstärker ist übersteuert und sein Ausgangssignal verzerrt. Starke Verzerrungen wie in Abbildung [ref:e_oszilloskop_verzerrt] kann man mit einem Oszilloskop erkennen. Für die Beurteilung von Audio-Signalen im Amateurfunk reicht das meistens aus.
+A volte i segnali vengono deformati involontariamente. Questo accade, ad esempio, quando in un amplificatore viene immessa una tensione d’ingresso troppo elevata. In tal caso si dice che l’amplificatore è sovramodulato e il suo segnale di uscita risulta distorto. Distorsioni marcate come quella mostrata nella figura [ref:e_oszilloskop_verzerrt] possono essere rilevate con un oscilloscopio. Per la valutazione dei segnali audio nel radioamatoriale questo di solito è sufficiente.
 
 <margin>
-[photo:215:e_oszilloskop_verzerrt:sinusförmiges Eingangssignal (oben) und verzerrtes Ausgangsignal eines übersteuerten Verstärkers]
+[photo:215:e_oszilloskop_verzerrt: Segnale d’ingresso sinusoidale (in alto) e segnale di uscita distorto di un amplificatore sovramodulato]
 </margin>
 
 <indepth>
-Ob ein Hochfrequenzsignal frei von Verzerrungen ist, die andere Frequenzbereiche beeinträchtigen, kann man mit einem Oszilloskop nicht gut genug einschätzen. Dafür ist ein Spektrum-Analysator das richtige Messgerät.
+Se un segnale ad alta frequenza è privo di distorsioni che potrebbero compromettere altre bande di frequenza, non è possibile valutarlo adeguatamente con un oscilloscopio. Per questo scopo, lo strumento di misura corretto è un analizzatore di spettro.
 </indepth>
 
-% EI304 NF-Verzerrungen 
+% EI304 Distorsioni BF
 [question:EI304]

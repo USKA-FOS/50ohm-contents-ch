@@ -1,12 +1,12 @@
 <left>
- [picture:732:n_ionosphaere:Brechung an der Ionosphäre]
+ [picture:732:n_ionosphaere:Rifrazione nella *ionosfera*]
 </left>
 <right>
-* Im oberen Teil der Erdatmosphäre
-* Hat großen Einfluss im Kurzwellenbereich
-* Sonnenstrahlung erzeugt elektrisch geladene Teilchen
-* Funkwellen werden daran gebrochen (refraktiert) $\rightarrow$ Raumwelle
-* Weltweite Funkverbindungen möglich
+* Nella parte superiore dell'atmosfera terrestre
+* Ha grande influenza nella gamma delle onde corte
+* La radiazione solare genera particelle elettricamente cariche
+* Le onde radio vengono rifratte (rifratte) $\rightarrow$ onda spaziale
+* Possibili collegamenti radio a livello mondiale
 </right>
 
 ---
@@ -15,31 +15,31 @@
 [question:NH102]
 ---
 
-## Sonnenzyklus
+## Ciclo solare
 
 <left>
-[picture:729:n_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährige Sonnenzyklus schwankt]
+[picture:729:n_ionosphaere_sonnenflecken:Il numero delle macchie solari, che varia nel ciclo solare undicennale]
 </left>
 <right>
-* Ausbreitungsbedingungen wechseln täglich und nach Jahreszeit
-* Sonnenflecken haben einen großen Einfluss
-* Alle 11 Jahre treten starke Sonnenflecken auf
-* Mehr elektromagnetische Strahlung und Materie in der Ionosphäre
+* Le condizioni di propagazione cambiano quotidianamente e stagionalmente
+* Le macchie solari hanno una grande influenza
+* Ogni 11 anni si verificano forti macchie solari
+* Maggiore radiazione elettromagnetica e materia nell'ionosfera
 </right>
 
 ---
 [question:NH201]
 ---
 
-## Tote Zone
+## Zona morta
 
 <left>
-[picture:741:n_ionosphaere_tote_zone:Die Tote Zone, die für die Bodenwelle zu nah und für die Raumwelle zu weit weg ist.]
+[picture:741:n_ionosphaere_tote_zone:La zona morta, che per l'*onda di terra* è troppo vicina e per l'*onda spaziale* troppo lontana.]
 </left>
 <right>
-* Auf Kurzwelle kann es zu einer *Toten Zone* kommen
-* Für die Bodenwelle zu weit – für die Raumwelle zu nah
-* Nur eine Seite einer Funkverbindung hörbar
+* Nelle onde corte può verificarsi una *zona morta*
+* Troppo lontana per l'onda di terra – troppo vicina per l'onda spaziale
+* Solo un lato di un collegamento radio udibile
 </right>
 
 ---

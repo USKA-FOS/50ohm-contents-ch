@@ -1,29 +1,26 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-%ARK: Allenfalls noch Fotos zu helvetisieren 
-
 <left>
-* Nachweis darüber, dass eine Funkverbindung tatsächlich stattgefunden hat
-* Dienen als Beleg bei der Beantragung von Amateurfunk-Diplomen
-* Q-Gruppe QSL mit "ich bestätige den Empfang"
+* Prova che un collegamento radio sia effettivamente avvenuto
+* Serve come documento per la richiesta di diplomi radioamatoriali
+* Gruppo Q QSL con «confermo la ricezione»
 </left>
 <right>
-[photo:12:n_qsl_karten_vorderseite:Gemeinsame QSL-Karte von DL4EAX und DM4EAX (Vorderseite)]
+[photo:12:n_qsl_karten_vorderseite:Cartolina QSL comune di DL4EAX e DM4EAX (fronte)]
 
-[photo:61:n_qsl_karten_rueckseite:Gemeinsame QSL-Karte von DL4EAX und DM4EAX (Rückseite)]
+[photo:61:n_qsl_karten_rueckseite:Cartolina QSL comune di DL4EAX e DM4EAX (retro)]
 </right>
 <note>
-* Diplom als Zertifikat über gewisses Funkkönnen
-* Es gibt sehr viele Diplome, oftmals von Amateurfunkvereinigungen
+* Diploma come certificato di una certa abilità radioamatoriale
+* Esistono molti diplomi, spesso emessi da associazioni radioamatoriali
 </note>
 
 ---
 
 <left>
-[photo:60:n_dx_urkunde_dxcc_dm4eax:Urkunde des DX Century Clubs]
+[photo:60:n_dx_urkunde_dxcc_dm4eax:Diploma del DX Century Club]
 </left>
 <right>
-* Bekanntes Diplom: *DX Century Club* der amerikanischen ARRL
-* Nachweis von Verbindungen mit 100 unterschiedlichen Ländern
+* Diploma noto: *DX Century Club* dell'ARRL americana
+* Attesta collegamenti con 100 paesi diversi
 </right>
 
 ---
@@ -31,62 +28,62 @@
 
 ---
 
-## Angaben
+## Dati necessari
 
-[photo:62:n_qsl_karten_rueckseite_2:Beispiel für eine QSL-Karte, ausgestellt von DL4EAX zur Bestätigung einer Verbindung mit der Station JA1EBV]
+[photo:62:n_qsl_karten_rueckseite_2:Esempio di cartolina QSL emessa da DL4EAX per confermare un collegamento con la stazione JA1EBV]
 
 ---
 
-Eine QSL-Karte sollte mindestens folgende Angaben enthalten:
-* Datum
-* Uhrzeit in UTC
-* Eigenes Rufzeichen
-* Rufzeichen der Gegenstation
-* Genutzte Frequenz oder Frequenzband
-* Verwendetes Übertragungsverfahren
-* Gegebener Rapport
-* Eine Unterschrift ist seit einigen Jahren nicht mehr notwendig
+Una cartolina QSL dovrebbe contenere almeno i seguenti dati:
+* Data
+* Ora in UTC
+* Proprio nominativo
+* Nominativo della stazione corrispondente
+* Frequenza o banda utilizzata
+* Metodo di modulazione impiegato
+* Rapporto fornito
+* La firma non è più necessaria da alcuni anni
 
 ---
 
 [question:BG105]
 
 ---
-## Vermittlung von QSL-Karten
+## Inoltro delle cartoline QSL
 
-* Über teilnehmende Amateurfunkverbände in den Ländern
-* via Vermittlungsbüro - international "Bureau"
-* Weltweites alternatives Postnetz
-* In der Schweiz bietet das die USKA für Mitglieder kostenlos an
+* Tramite le associazioni radioamatoriali partecipanti nei vari paesi
+* tramite ufficio di smistamento internazionale detto «Bureau»
+* Rete postale alternativa mondiale
+* In Germania il servizio è offerto gratuitamente dal DARC e.V. per i membri
 
 <note>
-* Austausch von QSL-Karten zwischen den Managern findet oftmals auf Veranstaltungen statt
-* Es gibt abenteuerliche Wege, wie die Karten zugestellt werden
+* Lo scambio di cartoline QSL tra i gestori avviene spesso durante eventi
+* Esistono modi avventurosi per recapitare le cartoline
 </note>
 
-%---
+---
 
-%* DARC QSL-Service: automatischer Druck und Versand aus dem hochgeladenen elektronischen Logbuch
-%* Bildmotiv frei wählbar und jederzeit änderbar
-%* Für DARC-Mitglieder deutlich vergünstigt
+* Servizio QSL del DARC: stampa e spedizione automatica dal diario di log elettronico caricato
+* Motivo dell'immagine liberamente selezionabile e modificabile in qualsiasi momento
+* Per i membri del DARC notevolmente scontato
 
 ---
 
 ## Short Wave Listener (SWL)
 
-* Rufzeichen mit Präfix HE9
-* werden nicht vom BAKOM, sondern von der USKA vergeben
-* sogenannte *Empfangsrufzeichen* (short wave listener)
+* Nominativo con prefisso DE
+* Non rilasciato dall'Agenzia federale delle reti, ma dal DARC
+* cosiddetto *contrassegno di ascolto* (short wave listener)
 
 ---
 
-## Callbooks
+## Elenchi dei nominativi
 
-* Adressen in internationalen Amateurfunk-Rufzeichenlisten (Callbook)
-* Oder im Internet, QRZ.COM
-* Es gibt "QSL-Manager", die für andere Stationen den Versand übernehmen
-  * QSL-Manager kommen oft bei DX-Peditionen zum Einsatz
-  * Im via-Feld der QSL-Karte eintragen und die eigene Karte über diesen QSL-Manager schicken
+* Indirizzi negli elenchi internazionali dei nominativi radioamatoriali (Callbook)
+* Oppure su Internet
+* Esistono «gestori QSL» che si occupano dell'inoltro per altre stazioni
+  * I gestori QSL vengono spesso impiegati durante spedizioni DX
+  * Inserire nel campo via della cartolina QSL e inviare la propria cartolina tramite questo gestore
 
 ---
 [question:BG110]
@@ -95,34 +92,34 @@ Eine QSL-Karte sollte mindestens folgende Angaben enthalten:
 [question:BG109]
 
 ---
-## Elektronische QSL-Karten
+## Cartoline QSL elettroniche
 
-* Papierlose Alternativen
-  * Bekannt: eQSL, LoTW, QRZ
-* Elektronische Logbücher lassen sich hochladen
-* Nur wenige Plattformen werden für Diplome anerkannt
+* Alternative senza carta
+  * Conosciute: eQSL, LoTW
+* I diari di log elettronici possono essere caricati
+* Solo poche piattaforme sono riconosciute per i diplomi
 
 ---
 [question:BG111]
 
 ---
-## Uhrzeit auf QSL-Karten
+## Ora sulle cartoline QSL
 
-* Genauso wie im Logbuch stets in UTC eintragen
-* Hilft dem Empfänger, die Verbindung im eigenen Logbuch leichter wiederzufinden
-* Winterzeit: UTC = MEZ $-$ 1 Stunde
-* Sommerzeit: UTC = MESZ $-$ 2 Stunden
+* Indicare sempre in UTC, come nel diario di log
+* Aiuta il ricevente a ritrovare più facilmente il collegamento nel proprio diario
+* Ora invernale: UTC = CET $-$ 1 ora
+* Ora estiva: UTC = CEST $-$ 2 ore
 
 <note>
-* Uhrzeit möglichst präzise eintragen
-* Manche Diplome erkennen die QSL-Karte nicht an, wenn die Uhrzeit um mehrere Minuten vom Logbuch des Antragstellers abweicht
+* Indicare l'ora il più precisamente possibile
+* Alcuni diplomi non riconoscono la cartolina QSL se l'ora differisce di diversi minuti rispetto al diario di log del richiedente
 </note>
 
-%---
-%[question:BG106]
+---
+[question:BG106]
 
-%---
-%[question:BG107]
+---
+[question:BG107]
 
-%---
-%[question:BG108]
+---
+[question:BG108]

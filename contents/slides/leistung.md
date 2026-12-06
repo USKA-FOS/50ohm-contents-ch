@@ -1,13 +1,13 @@
-* Elektrische Geräte haben eine Leistungsaufnahme angegeben
-* Beispiele: LED-Leuchtmittel $\qty{7}{\watt}$, Staubsauger $\qty{425}{\watt}$
-* An jedem Widerstand wird elektrische Leistung umgesetzt
-* Strom fließt durch einen Widerstand $\rightarrow$ Umwandlung von elektrischer Energie in thermische Energie
-* Je größer der Strom, desto mehr Wärme
+* Gli apparecchi elettrici hanno un consumo di potenza indicato
+* Esempi: fonte luminosa LED $\qty{7}{\watt}$, aspirapolvere $\qty{425}{\watt}$
+* In ogni resistenza viene dissipata potenza elettrica
+* La corrente che fluisce attraverso una resistenza $\rightarrow$ conversione di energia elettrica in energia termica
+* Maggiore è la corrente, maggiore è il calore prodotto
 
 ---
 
-* Elektrische Leistung: Wie viel elektrische Energie in einer gewissen Zeit umgesetzt wird
-* Einheit der Leistung $P$ ist Watt ($\unit{\watt}$)
+* Potenza elettrica: quantità di energia elettrica convertita in un certo intervallo di tempo
+* L'unità di misura della potenza $P$ è il watt ($\unit{\watt}$)
 
 ---
 
@@ -18,9 +18,9 @@
 [question:NA210]
 ---
 
-## Berechnung der Leistung
+## Calcolo della potenza
 
-Abhängig von Strom und Spannung
+Dipendente da corrente e tensione
 
 $ P = U \cdot I $
 $ U = \dfrac{P}{I} $

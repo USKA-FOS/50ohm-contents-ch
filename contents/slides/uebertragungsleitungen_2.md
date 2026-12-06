@@ -1,71 +1,71 @@
-## Wellenwiderstand
+## Impedenza caratteristica
 
-* Unabhängig von der Länge der Leitung
-* Unabhängig von den an die Leitung angeschlossenen Geräten
-* Abhängig vom Querschnittsaufbau (Leiter, ggf. Dielektrikum)
-* Im Bereich der Hochfrequenz ist der Wellenwiderstand weitgehend konstant
+* Indipendente dalla lunghezza della linea
+* Indipendente dai dispositivi collegati alla linea
+* Dipendente dalla struttura della sezione trasversale (conduttore, eventualmente materiale dielettrico)
+* Nell’ambito dell’alta frequenza, l’impedenza caratteristica è in gran parte costante
 
 ---
 [question:EG301]
 ---
-## Leitungen
+## Linee di alimentazione
 
 <left>
-* Paralleldraht-Speiseleitung
-* Koaxialkabel
+* Linea di alimentazione bifilare
+* Cavo coassiale
 </left>
 <right>
-* Das Koaxialkabel vermeidet unerwünschte Abstrahlung
-* Unerwünschte Abstrahlungen können durch *Mantelwellen* auftreten
-* Mantelwellen lassen sich durch Mantelwellensperren unterdrücken
+* Il cavo coassiale evita irradiazioni indesiderate
+* Irradiazioni indesiderate possono verificarsi a causa delle *correnti sulla calza*
+* Le correnti sulla calza possono essere soppresse mediante filtri per correnti sulla calza
 </right>
 <note>
-* Mehr zu Mantelwellen später
+* Maggiori informazioni sulle correnti sulla calza in seguito
 </note>
 ---
 [question:EG302]
 ---
-## Einkopplungen
+## Accoppiamenti indesiderati
 
-* Kabel, die direkt neben Koaxialkabel verlegt werden, können Einkopplungen erfahren
-* Dadurch gelangt Hochfrequenz beispielsweise ins Stromnetz
-* Und Leistung zur Antenne geht verloren
+* Cavi posizionati direttamente accanto a cavi coassiali possono subire accoppiamenti indesiderati
+* Di conseguenza, l’alta frequenza può penetrare, ad esempio, nella rete elettrica
+* E si perdono potenza verso l’antenna
 
 ---
 [question:EG306]
 ---
-### Unsymmetrische Speiseleitung
+### Linea di alimentazione asimmetrica
 
 <left>
-[photo:65:e_uebertragungsleitungen_koaxialkabel:Geöffnetes Koaxialkabel aus Mantel, Schirmung, Dielektrikum und Innenleiter]
+[photo:65:e_uebertragungsleitungen_koaxialkabel:Sezione di un cavo coassiale aperto che mostra calza, schermatura, materiale dielettrico e conduttore interno]
 </left>
 <right>
-* Wie bei Antennen, ist eine Speiseleitung unsymmetrisch, wenn unterschiedliche Spannungen anliegen
-* Beim Koaxialkabel sind die beiden Leiter unterschiedlich geformt
-* Der Schirm weist gegenüber der Erde keine Spannung auf
+* Come nelle antenne, una linea di alimentazione è asimmetrica quando sono presenti tensioni diverse
+* Nel cavo coassiale i due conduttori hanno forme diverse
+* La calza non presenta tensione rispetto a terra
 </right>
 
 ---
 [question:EG304]
 ---
-## Spannungsfestigkeit
+## Tenuta in tensione
 
-* Im Koaxialkabel treten im Dielektrikum Verluste auf
-* Es kann bei hohen Spannungen zu einem Durchschlag kommen
+* Nel cavo coassiale si verificano perdite nel materiale dielettrico
+* A tensioni elevate può verificarsi una scarica disruptiva
 
 ---
 [question:EG305]
 ---
-## Koaxialstecker
+## Connettori coassiali
 
 <left>
-[photo:73:e_uebertragungsleitungen_n_stecker_buchse:N-Buchse und N-Stecker]
+[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Connettore e presa tipo N]
 </left>
 <right>
-* *N-Stecker*: für niedrige und hohe Frequenz und hohe Leistung
-* *BNC-Stecker*: für niedrige und hohe Frequenz und geringe Leistung
-* *SMA-Stecker*: für hohe Frequenz und geringe Leistung
-* *UHF/PL-Stecker*: für niedrige Frequenz und hohe Leistung
+* *Connettore N*: per bassa e alta frequenza e alta potenza
+* *Connettore BNC*: per bassa e alta frequenza e bassa potenza
+* *Connettore SMA*: per alta frequenza e bassa potenza
+* *Connettore UHF/PL*: per bassa frequenza e alta potenza
 </right>
 
 ---

@@ -1,42 +1,42 @@
 <left>
-[picture:938:a_photoelement:Schaltzeichen Photoelement (Solarzelle)]
-[picture:958:monokristalline Silizium Solarzelle:Aufbau einer monokristallinen Silizium Solarzelle]
+[picture:938:a_photoelement:Simbolo di circuito di un fotoelemento (cella solare)]
+[picture:958:monokristalline Silizium Solarzelle:Struttura di una cella solare monocrstallina in silicio]
 </left>
 <right>
-* Solarzelle wandelt optische Strahlungsenergie in elektrische Energie um
-* Grundsätzlicher Aufbau wie in einer Diode
-* Durch die Strahlungsenergie werden Elektronen freigesetzt
-* Bei Anschluss eines elektrischen Verbrauchers können diese fließen
+* La cella solare converte l'energia radiante ottica in energia elettrica
+* Struttura di base simile a quella di un diodo
+* L'energia radiante libera elettroni
+* Collegando un utilizzatore elettrico, questi possono fluire
 </right>
 ---
 [question:AB212]
---- style="font-size: 0.7em;"
-### Kenngrößen von Solarzellen
-| l: Bezeichnung       | c: Abkürzung  | X: Erklärung   |
-| Leerlaufspannung | ${U}_{OC}$ |Ist die Spannung, die ohne Last bei voller Sonneneinstrahlung anliegt. |
-| Kurzschlussstrom | ${I}_{SC}$  |Ist der Strom, welcher bei einem Kurzschluss am Ausgang, bei voller Sonneneinstrahlung, fließen wird.| 
-[table:a_solarzelle:Kenngrößen von Solarzellen]
+--- style=«font-size: 0.7em;»
+### Parametri caratteristici delle celle solari
+| l: Denominazione       | c: Abbreviazione  | X: Spiegazione   |
+| Tensione a vuoto | ${U}_{OC}$ | È la tensione presente ai morsetti senza carico, con irradiazione solare completa. |
+| Corrente di cortocircuito | ${I}_{SC}$  | È la corrente che fluisce in caso di cortocircuito all'uscita, con irradiazione solare completa.| 
+[table:a_solarzelle:Parametri caratteristici delle celle solari]
 ---
-### Zusammenschaltung von Solarzellen
+### Collegamento di celle solari
 
 <left>
-[picture:949:Solarmodul mit Zellen:Solarzellenverbund in einem Solarmodul]
+[picture:949:Solarmodul mit Zellen:Collegamento di celle solari in un modulo solare]
 </left>
 <right>
-Bei Reihen- und Parallelschaltung verändern sich Klemmenspannung und der maximale Laststrom
+In collegamento in serie e in parallelo, la tensione ai morsetti e la corrente massima di carico variano
 </right>
 <note>
-Analog zur Reihen- und Parallelschaltung von Akkus bzw. Spannungsquellen
+Analogamente al collegamento in serie e in parallelo di accumulatori o sorgenti di tensione
 </note>
 
 ---
 [question:AD301]
 ---
-#### Lösungsweg
-* gegeben: $U_0 = \qty{0,6}{\volt}$
-* gegeben: $I_k = \qty{1}{\ampere}$
-* gegeben: $N_R = 30, N_P = 4$
-* gesucht: $U_{0,\mathrm{ges}}, I_{k,\mathrm{ges}}$
+#### Procedimento di soluzione
+* dati: $U_0 = \qty{0,6}{\volt}$
+* dati: $I_k = \qty{1}{\ampere}$
+* dati: $N_R = 30, N_P = 4$
+* richiesto: $U_{0,\mathrm{ges}}, I_{k,\mathrm{ges}}$
 
 <fragment>
 $U_{0,\mathrm{ges}} = N_R \cdot U_0 = 30 \cdot \qty{0,6}{\volt} = \qty{18}{\volt}$

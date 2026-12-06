@@ -1,12 +1,6 @@
-[index:NISV]
+Per la visualizzazione di un impianto radioamatoriale fisso, le distanze di protezione delle persone necessarie possono essere determinate con diversi metodi. Oltre al calcolo del campo lontano descritto sopra, sono ammessi anche misurazioni e simulazioni. I valori limite usuali per questo scopo li abbiamo già imparati nella classe E.
 
-Bei der Anzeige einer ortsfesten Amateurfunkanlage können die erforderlichen Personenschutzabstände mit verschiedenen Verfahren ermittelt werden. Neben der oben beschriebenen Fernfeldberechnung sind auch Messungen und Simulationen zulässig. Die dafür üblichen Grenzwerte haben wir bereits im Abschnitt [sec:personenschutzabstand_2] kennengelernt. 
-
-Da sich Messungen und Simulationen in einer schriftlichen Prüfung nur schwer sinnvoll abfragen lassen, beschränken sich die folgenden Prüfungsfragen auf Berechnungen mit der Näherungsformel. Bei allen Aufgaben ist die dafür erforderliche Bedingung $d > \frac{\lambda}{2\pi}$ erfüllt. Die Überprüfung dieser Bedingung wurde bereits in den Fragen zu den Abschnitten [sec:personenschutzabstand] und [sec:personenschutzabstand_2] behandelt. Versuche nun, die folgenden Aufgaben mithilfe der Näherungsformel aus dem vorherigen Kapitel zu lösen.
-
-<law>
-Die gesetzlichen Vorgaben der *N*icht *I*onisierenden *S*trahlungs *V*erordnung (**NISV**) wird im Abschnitt [sec:effektive_strahlungsleistung_erp_1] behandelt. 
-</law>
+Poiché misurazioni e simulazioni sono difficilmente verificabili in modo significativo in un esame scritto, le domande d’esame seguenti si limitano a calcoli con la formula approssimativa. In tutti i quesiti è soddisfatta la condizione necessaria $d > \frac{\lambda}{2\pi}$. La verifica di questa condizione è già stata trattata nelle domande della classe E. Prova ora a risolvere i seguenti quesiti utilizzando la formula approssimativa del capitolo precedente.
 
 ---
 
@@ -18,18 +12,22 @@ Die gesetzlichen Vorgaben der *N*icht *I*onisierenden *S*trahlungs *V*erordnung 
 [question:AK112]
 
 <indepth>
-**Einfluss des Modulationsverfahrens**
+Perché in questa sezione si fa riferimento ai metodi di modulazione RTTY e FM?
+Nella visualizzazione di un impianto radioamatoriale fisso (ai sensi del § 9 BEMFV), nella configurazione va inserito il fattore di conversione $\textrm{Faktor}_\textrm{FmodPers}$.
 
-Bei der Berechnung des Personenschutzabstands muss die für das jeweilige Modulationsverfahren massgebende Sendeleistung berücksichtigt werden. Die Spitzenleistung bei der Modulation (PEP) entspricht nicht bei jedem Modulationsverfahren der mittleren Sendeleistung.
+Con questo fattore, la potenza di picco (PEP) indicata viene convertita nella potenza media $P$. La potenza così corretta può essere utilizzata nella formula del campo lontano per calcolare la distanza di protezione delle persone.
 
-Bei RTTY und FM kann für die Berechnung mit der vollen angegebenen Sendeleistung gerechnet werden. Bei anderen Betriebsarten kann eine Umrechnung erforderlich sein.
-Für die Schweiz sind die geltenden Anforderungen der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) massgebend. Die Berechnung muss sicherstellen, dass die entsprechenden Immissionsgrenzwerte eingehalten werden.
+RTTY e FM hanno il fattore $\num{1}$, come la maggior parte dei metodi di modulazione.
 </indepth>
+
+Nel § 8 BEMFV è stabilito, tra l’altro, che la distanza di sicurezza legata al sito deve trovarsi all’interno dell’area controllabile. Spesso questa distanza è definita dalle condizioni locali e non può essere modificata. In questi casi, la potenza massima di trasmissione deve essere adattata.
 
 [question:AK107]
 
-Bei den drei nächsten Fragen ist die Vorgehensweise mehr oder weniger gleich. Für die Berechnung der elektrischen Feldstärke wird Leistung am Speisepunkt der Antenne, der Gewinnfaktor und die Entfernung gebraucht.
+Nelle prossime tre domande, la procedura è più o meno la stessa. Per il calcolo dell’intensità di campo elettrica sono necessari la potenza al punto di alimentazione dell’antenna, il fattore di guadagno e la distanza.
 
 [question:AK113]
+
 [question:AK114]
+
 [question:AK115]

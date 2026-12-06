@@ -1,21 +1,21 @@
-Es ist natürlich auch geregelt, was eigentlich genau als Amateurfunkstelle bezeichnet wird. Dazu schauen wir uns aber zuerst an, wie der Begriff Funkstelle international definiert wird. Die Radio Regulations (RR) legen fest, dass eine Funkstelle nicht nur aus dem Empfänger und dem Sender an einem Ort besteht, sondern auch jede Zusatzeinrichtung dazugehört, die zum Betrieb erforderlich ist.
+Naturalmente, è anche regolamentato cosa si intende esattamente per stazione di radioamatore. Per questo, prima di tutto, diamo un'occhiata a come il termine stazione radio viene definito a livello internazionale. Le Radio Regulations (RR) stabiliscono che una stazione radio non consiste solo del ricevitore e del trasmettitore in una posizione, ma include anche tutte le apparecchiature aggiuntive necessarie per il suo funzionamento.
 
 [question:VA201]
 
-Die allgemeine Definition einer Funkstelle der Radio Regulations (RR) gilt auch für Amateurfunkstellen. Die Radio Regulations legen daher die Amateurfunkstelle ganz einfach als "eine Funkstelle des Amateurfunkdienstes" fest.
+La definizione generale di stazione radio delle Radio Regulations (RR) si applica anche alle stazioni di radioamatore. Le Radio Regulations definiscono quindi la stazione di radioamatore semplicemente come «una stazione radio del servizio di radioamatore».
 
 [question:VA202]
 
-Für die nationale Definition der Amateurfunkstelle vergleichen wir wieder das Amateurfunkgesetz (AFuG), und zwar § 2 Absatz 3:
+Per la definizione nazionale di stazione di radioamatore, confrontiamo nuovamente la legge sul radioamatore (AFuG), in particolare il § 2 comma 3:
 
-"Im Sinne dieses Gesetzes ist ... eine Amateurfunkstelle eine Funkstelle, die aus einer oder mehreren Sendefunkanlagen und Empfangsfunkanlagen einschließlich der Antennenanlagen und der zu ihrem Betrieb erforderlichen Zusatzeinrichtungen besteht und die auf mindestens einer der im Frequenznutzungsplan für den Amateurfunkdienst ausgewiesenen Frequenzen betrieben werden kann."
+«Ai sensi della presente legge, ... una stazione di radioamatore è una stazione radio composta da una o più apparecchiature trasmittenti e riceventi, incluse le antenne e le apparecchiature aggiuntive necessarie per il loro funzionamento, che può essere utilizzata su almeno una delle frequenze designate nel piano di utilizzo delle frequenze per il servizio di radioamatore.»
 
-Die Definition einer Amateurfunkstelle ist uns bereits bei den Radio Regulations (RR) begegnet. Auch hier gibt es keine grundsätzlichen Unterschiede zu unserem Amateurfunkgesetz (AFuG). Eine Amateurfunkstelle besteht aus einer oder mehreren Sende- und Empfangsfunkanlagen einschließlich der Antennenanlagen und der zu ihrem Betrieb erforderlichen Zusatzeinrichtungen. Die Funkstelle muss auf mindestens einer Amateurfunkfrequenz betrieben werden können.
+La definizione di stazione di radioamatore ci è già nota dalle Radio Regulations (RR). Anche qui non ci sono differenze fondamentali rispetto alla nostra legge sul radioamatore (AFuG). Una stazione di radioamatore consiste in una o più apparecchiature trasmittenti e riceventi, incluse le antenne e le apparecchiature aggiuntive necessarie per il loro funzionamento. La stazione deve poter essere utilizzata su almeno una frequenza di radioamatore.
 
 [question:VC103]
 
-Bemerkenswerterweise wird an keiner Stelle im deutschen Amateurfunkrecht auf den Inhalt von Aussendungen eingegangen. Hier unterstellt der Gesetzgeber einen verantwortungsvollen Umgang der Funkamateure untereinander. International sieht das allerdings anders aus: Nach den Radio Regulations (RR) soll der Inhalt bei internationalen Verbindungen auf Amateurfunkthemen und Bemerkungen persönlicher Art beschränkt werden. Diese Vorgabe wurde nicht in das deutsche Recht übernommen. Für unsere Funkpartner in anderen Staaten kann es aber sehr wohl entsprechende nationale Vorschriften geben. Dies müssen wir beachten.
+È degno di nota che nel diritto tedesco del radioamatore non si faccia mai riferimento al contenuto delle trasmissioni. In questo caso, il legislatore presuppone un comportamento responsabile tra i radioamatori. A livello internazionale, tuttavia, la situazione è diversa: secondo le Radio Regulations (RR), il contenuto dei collegamenti internazionali dovrebbe essere limitato a temi di radioamatore e a osservazioni di carattere personale. Questa indicazione non è stata recepita nella normativa tedesca. Tuttavia, per i nostri partner radio in altri Stati potrebbero esserci regolamentazioni nazionali corrispondenti che dobbiamo rispettare.
 
-Es muss auch stets klar sein, dass der Inhalt einer Funkverbindung von jedem mitgehört werden kann und darf. Alle Äußerungen sind öffentlich gesprochene Worte. Daher sollte man sich bewusst ausdrücken und stets fair und höflich bleiben. Im Gegensatz dazu ist das nicht öffentlich gesprochene Wort besonders geschützt, worauf wir noch eingehen werden.
+È inoltre fondamentale che sia chiaro che il contenuto di un collegamento radio può essere ascoltato e deve essere ascoltato da chiunque. Tutte le affermazioni sono parole pronunciate pubblicamente. Pertanto, è importante esprimersi in modo consapevole e rimanere sempre corretti e cortesi. Al contrario, le parole pronunciate in modo non pubblico sono particolarmente protette, come approfondiremo in seguito.
 
 [question:VA302]

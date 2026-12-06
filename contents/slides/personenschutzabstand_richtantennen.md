@@ -1,22 +1,21 @@
-## Winkeldämpfung bei Richtantennen
+## Attenuazione angolare nelle antenne direttive
 <left>
-[picture:950:a_richtantenne_personenschutz:In einem Winkel von $\qty{40}{\degree}$ unterhalb der Achse der Hauptstrahlungskeule ist die Strahlungsleistung $\qty{6}{\dB}$ geringer als bei dem Winkel $\qty{0}{\degree}$.]
+[picture:950:a_richtantenne_personenschutz:Ad un angolo di $\qty{40}{\degree}$ sotto l'asse del lobo principale di irradiazione, la potenza irradiata è inferiore di $\qty{6}{\dB}$ rispetto all'angolo di $\qty{0}{\degree}$.]
 </left>
 <right>
-* In der Mitte der Strahlungskeule wird die maximale Leistung abgestrahlt; in anderen Richtungen (z. B. $\qty{40}{\degree}$ unterhalb) ist sie um $\qty{6}{\dB}$ (Faktor $\num{0,25}$) geringer  
+* Al centro del lobo di irradiazione viene irradiata la potenza massima; in altre direzioni (ad es. $\qty{40}{\degree}$ sotto) è inferiore di $\qty{6}{\dB}$ (fattore $\num{0,25}$)
 </right>
 ---
-* Wird nur ein Viertel der maximalen Strahlungsleistung angesetzt, so reduziert sich der Sicherheitsabstand um den Faktor $ \sqrt{1/4}=1/2 $  
-* Formel: $ E=\dfrac{\sqrt{\qty{30}{\ohm} \cdot P_\textrm{EIRP}}}{d} $ umgestellt zu $ d=\dfrac{\sqrt{\qty{30}{\ohm} \cdot P_\textrm{EIRP}}}{E} $  
-* Beispiel: Ein Sicherheitsabstand von $\qty{20}{\meter}$ verringert sich auf $\qty{10}{\meter}$ bei 1/4 der Strahlungsleistung
+* Se si considera solo un quarto della potenza irradiata massima, la distanza di sicurezza si riduce di un fattore $ \sqrt{1/4}=1/2 $
+* Formula: $ E=\dfrac{\sqrt{\qty{30}{\ohm} \cdot P_\textrm{EIRP}}}{d} $ riorganizzata in $ d=\dfrac{\sqrt{\qty{30}{\ohm} \cdot P_\textrm{EIRP}}}{E} $
+* Esempio: Una distanza di sicurezza di $\qty{20}{\meter}$ si riduce a $\qty{10}{\meter}$ con 1/4 della potenza irradiata
 
 ---
 [question:AK105]
 
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* Bei Sicherheitsabständen ist die dort befindliche elektrische Feldstärke $E$ in $\unit{\volt\per\meter}$ entscheidend.
-* An der zweiten Position liegt eine um $\qty{6}{\dB}$ geringere Spannung vor, also die halbe Spannung
-* Dadurch kann der Sicherheitsabstand um die Hälfte von $\qty{20}{\meter}$ auf $\qty{10}{\meter}$ verringert werden
-
+* Nelle distanze di sicurezza, è determinante l'intensità del campo elettrico $E$ in $\unit{\volt\per\meter}$ presente in quel punto.
+* In una seconda posizione, la tensione è inferiore di $\qty{6}{\dB}$, quindi la metà della tensione
+* Di conseguenza, la distanza di sicurezza può essere ridotta della metà, da $\qty{20}{\meter}$ a $\qty{10}{\meter}$

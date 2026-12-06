@@ -1,22 +1,22 @@
-Das *SWL-Logbuch* [index:Logbuch] ist das Gedächtnis der Empfangsstation. Es kann auf Papier, in einer Tabellenkalkulation oder mit einer speziellen Logbuchsoftware geführt werden.
+Il *libro di stazione per radioascolto* [index:Logbuch] è la memoria della stazione ricevente. Può essere tenuto su carta, in un foglio di calcolo o con un apposito software per log.
 
-Mindestens folgende Angaben sind sinnvoll:
+È consigliabile almeno registrare le seguenti informazioni:
 
-* Datum und Uhrzeit in UTC
-* Rufzeichen der gehörten Station
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Übertragungsverfahren
-* Empfangsrapport
+* Data e ora in UTC
+* Nominativo  della stazione ascoltata
+* Nominativo della stazione corrispondente 
+* Frequenza  o banda 
+* Modalità di trasmissione
+* Rapporto di ricezione
 
-Zusätzlich können Empfänger, Antenne, eigener Standort, Störungen und besondere Ausbreitungsbedingungen notiert werden.
+Inoltre, è possibile annotare il ricevitore, l’antenna , la propria posizione, eventuali disturbi e condizioni particolari di propagazione.
 
 <attention>
-Für einen SWL-Bericht genügt nicht nur das Rufzeichen einer Station. Auch die Gegenstation muss eindeutig gehört und eingetragen werden, damit der Empfänger der QSL-Karte den Bericht in seinem Logbuch prüfen kann.
+Per un rapporto di ascolto SWL non è sufficiente il solo nominativo di una stazione. Anche la stazione corrispondente deve essere udita chiaramente e registrata, affinché il destinatario della QSL possa verificare il rapporto nel proprio log.
 </attention>
 
-Alle Zeiten werden in *UTC* geführt. In Deutschland gilt im Winter UTC = MEZ minus 1 Stunde, im Sommer UTC = MESZ minus 2 Stunden.
+Tutti gli orari vengono registrati in *UTC*. In Germania, in inverno UTC = CET meno 1 ora, in estate UTC = CEST meno 2 ore.
 
 <tip>
-Notiere die Daten während des QSOs. Nachträgliches Ergänzen aus dem Gedächtnis führt leicht zu falschen Rufzeichen oder Uhrzeiten.
+Annota i dati durante il QSO. Completare in un secondo momento a memoria porta facilmente a nominativi o orari errati.
 </tip>

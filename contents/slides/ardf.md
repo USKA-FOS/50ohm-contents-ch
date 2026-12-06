@@ -1,39 +1,34 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-%     Mobilfuchsjagd entfernt, da es kaum noch gemacht wird 
+### Caccia alla volpe (ARDF)
 
-### Fuchsjagd (ARDF)
-
-* Eine weitere Art von Wettbewerb ist das Amateur Radio Direction Finding (ARDF).
-* Die „Füchse“ sind kleine versteckte Sender, die von den Teilnehmern mittels Peilempfängern gefunden und zu Fuß angelaufen werden müssen.
-* Die Füchse senden im zeitlichem Wechsel jeweils ein anderes der folgende Rufzeichen in CW-Morsetelegrafie aus: MO, MOE, MOI, MOS, MOH oder MO5.
-* Gewonnen hat, wer als Erster alle Füchse gefunden hat und den Zielpunkt erreicht
+* Un’altra tipologia di gara è il Direction Finding radioamatoriale (ARDF).
+* Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono trovare e raggiungere a piedi utilizzando ricevitori di direzione.
+* Le volpi trasmettono, a turno, uno dei seguenti nominativi in telegrafia Morse CW: MO, MOE, MOI, MOS, MOH o MO5.
+* Vince chi trova per primo tutte le volpi e raggiunge il punto di arrivo.
 
 ---
-#### Rufzeichen der Fuchsjagdsender
+#### Nominativi dei trasmettitori delle volpi
 
 <left>
-| l: Rufzeichen | l: Morse-Code |
+| l: Nominativo | l: Codice Morse |
 | MO | [morse:mo] |
 | MOE | [morse:moe] |
 | MOI | [morse:moi] |
 | MOS | [morse:mos] |
 | MOH | [morse:moh] |
 | MO5 | [morse:mo5] |
-[table:ardf_morse_code:Rufzeichen der Fuchsjagdsender]
+[table:ardf_morse_code:Nominativi dei trasmettitori delle volpi]
 </left>
 
 <right>
-[photo:190:n_ardf_fuchs:ARDF-Fuchs im Wald mit Wimpel und Zeitnehmer]
+[photo:190:n_ardf_fuchs:Volpe ARDF nel bosco con bandierina e cronometrista]
 </right>
 <note>
-* Keine Morsekenntnisse nötig: Es werden nur lange Töne (M, O) bzw. nur kurze Töne (E, I, S, H, 5) verwendet, langsam genug zum Mitzählen
-%* Variante *Mobilfuchsjagd*: Füchse werden aus Motorfahrzeugen heraus gesucht
+* Non sono necessarie conoscenze di Morse: vengono trasmessi solo toni lunghi (M, O) o brevi (E, I, S, H, 5), abbastanza lentamente da poter essere contati.
+* Variante *Caccia alla volpe mobile*: le volpi vengono cercate a bordo di autoveicoli.
 </note>
 
-%---
-%[question:BE313]
-%
-%---
-%[question:BD109]
-Zum Peilen gibt es keine Prüfungsfragen.
-Dennoch ist es interessant, auch diesen Aspekt des Amateurfunks zu kennen.
+---
+[question:BE313]
+
+---
+[question:BD109]

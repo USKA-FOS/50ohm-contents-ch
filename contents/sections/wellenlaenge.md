@@ -1,26 +1,26 @@
-Den Abstand zwischen zwei Wellenbergen bzw. zwei Wellentälern nennt man Wellenlänge [index:Wellenlänge]. Die Wellenlänge ist abhängig von der Frequenz. Je größer die Frequenz, desto kleiner die Wellenlänge. Die Wellenlänge wird mit dem griechischen Buchstaben $\lambda$ (Lambda) bezeichnet und üblicherweise in Meter ($\unit{\meter}$) angegeben.
+La distanza tra due creste d'onda o due valli d'onda si chiama lunghezza d'onda [index:Wellenlänge]. La lunghezza d'onda dipende dalla frequenza. Più grande è la frequenza, più piccola è la lunghezza d'onda. La lunghezza d'onda è indicata con la lettera greca $\lambda$ (Lambda) e solitamente espressa in metri ($\unit{\meter}$).
 
 [question:NB403]
 [question:NA205]
 
-Der Zusammenhang zwischen der Frequenz und der Wellenlänge ergibt sich aus der Lichtgeschwindigkeit von $\qty{300000}{\kilo\meter\per\second}$. Eine Welle mit einer Frequenz von $\qty{1}{\hertz}$ breitet sich $\qty{300000}{\kilo\meter}$ aus, bevor auf einen Wellenberg ein weiterer Wellenberg folgt. Eine Welle mit einer Frequenz von $\qty{1000}{\hertz}$ breitet sich nur $\qty{300}{\kilo\meter}$ aus, bevor auf einen Wellenberg wieder ein Wellenberg folgt. Bei $\qty{1000000}{\hertz}$ also $\qty{1}{\mega\hertz}$ sind es nur noch $\qty{300}{\meter}$.
+La relazione tra frequenza e lunghezza d'onda deriva dalla velocità della luce di $\qty{300000}{\kilo\meter\per\second}$. Un'onda con una frequenza di $\qty{1}{\hertz}$ si propaga per $\qty{300000}{\kilo\meter}$ prima che a una cresta segua un'altra cresta. Un'onda con una frequenza di $\qty{1000}{\hertz}$ si propaga solo per $\qty{300}{\kilo\meter}$ prima che a una cresta segua di nuovo una cresta. A $\qty{1000000}{\hertz}$, cioè $\qty{1}{\mega\hertz}$, sono solo $\qty{300}{\meter}$.
 
-Daraus ergeben sich folgende Formeln, mit denen sich leicht zwischen Frequenz $f$ (in $\unit{\mega\hertz}$) und Wellenlänge $\lambda$ (in Metern) umrechnen lässt:
+Da ciò derivano le seguenti formule, con le quali è facile convertire tra frequenza $f$ (in $\unit{\mega\hertz}$) e lunghezza d'onda $\lambda$ (in metri):
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad\quad\quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 % Satz nur stehen lassen, wenn FS angepasst. "Die beiden Formeln finden sich auch in der Formelsammlung, die bei der Prüfung als Hilfsmittel vorliegt."
 
-Teilt man also 300 durch die Wellenlänge in Metern, erhält man die Frequenz in $\unit{\mega\hertz}$. Und genauso andersherum: Teilt man 300 durch die Frequenz in $\unit{\mega\hertz}$, erhält man die Wellenlänge in Metern.
+Quindi, dividendo 300 per la lunghezza d'onda in metri, si ottiene la frequenza in $\unit{\mega\hertz}$. E allo stesso modo viceversa: dividendo 300 per la frequenza in $\unit{\mega\hertz}$, si ottiene la lunghezza d'onda in metri.
 
 
 
-Genauso funktioniert es andersherum. Setzen wir die Wellenlänge von 2,06 m in die erste Formel ein, dann kommt die ursprüngliche Frequenz heraus:
+Funziona allo stesso modo anche al contrario. Inserendo la lunghezza d'onda di 2,06 m nella prima formula, si ottiene la frequenza originale:
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}{\mega\hertz}$
 
 
-Wollen wir also beispielsweise die Wellenlänge der Frequenz $\qty{145,3}{\mega\hertz}$ berechnen, dann setzen wir diese in die zweite Formel ein und lösen dann:
+Se vogliamo ad esempio calcolare la lunghezza d'onda della frequenza $\qty{145,3}{\mega\hertz}$, inseriamo questo valore nella seconda formula e risolviamo:
 
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{145,3}{\mega\hertz}} \approx \qty{2,06}{\meter}$
 
@@ -30,10 +30,10 @@ $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} = \dfrac{300}{\qty{
 
 ---
 <margin>
-Die gerundete Wellenlänge wird übrigens häufig verwendet, wenn man über Frequenzbereiche spricht. Mehr dazu dann in [sec:amateurfunkbaender].
+La lunghezza d'onda arrotondata viene spesso utilizzata quando si parla di bande di frequenza. Ne parleremo meglio poi in [sec:amateurfunkbaender].
 </margin>
 
-Die beiden folgenden Fragen lassen sich leicht mit den eben vorgestellten Formeln lösen.
+Le due domande seguenti possono essere facilmente risolte con le formule appena presentate.
 
 [question:NB302]
 [question:NB303]

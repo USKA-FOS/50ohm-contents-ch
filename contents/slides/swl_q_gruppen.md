@@ -1,35 +1,35 @@
-## Q-Gruppen
+## Gruppi Q
 
-* bestehen aus drei Buchstaben und beginnen mit *Q*
-* wurden für die schnelle Telegrafie entwickelt
-* werden heute auch im Sprechfunk verwendet
-* mit Fragezeichen meist eine Frage, ohne Fragezeichen eine Aussage oder Aufforderung
+* sono composti da tre lettere e iniziano con *Q*
+* sono stati sviluppati per la telegrafia rapida
+* oggi vengono utilizzati anche nella radiotelefonia
+* con il punto interrogativo di solito una domanda, senza punto interrogativo un'affermazione o una richiesta
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Wichtige Q-Gruppen
+### Gruppi Q importanti
 
-| l: Gruppe | X: Bedeutung |
-| QRM | Ich werde durch andere Stationen gestört |
-| QRN | Ich werde durch atmosphärische Störungen beeinträchtigt |
-| QRO? | Soll ich die Sendeleistung erhöhen? |
-| QRT | Stellen Sie die Übermittlung ein |
-| QRV | Ich bin bereit |
+| l: Gruppo | X: Significato |
+| QRM | Sono disturbato da altre stazioni |
+| QRN | Sono disturbato da disturbi atmosferici |
+| QRO? | Devo aumentare la potenza di trasmissione? |
+| QRT | Interrompa la trasmissione |
+| QRV | Sono pronto |
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Weitere wichtige Q-Gruppen
+### Altri gruppi Q importanti
 
-| l: Gruppe | X: Bedeutung |
-| QRX? | Wann werden Sie mich wieder rufen? |
-| QRZ? | Von wem werde ich gerufen? |
-| QSB? | Schwankt die Stärke meiner Zeichen? |
-| QSL? | Können Sie den Empfang bestätigen? |
-| QSO? | Können Sie mit einer bestimmten Station verkehren? |
-| QTH | Mein Standort ist ... |
+| l: Gruppo | X: Significato |
+| QRX? | Quando mi richiamerà? |
+| QRZ? | Da chi sono chiamato? |
+| QSB? | La mia intensità del segnale oscilla? |
+| QSL? | Può confermare la ricezione? |
+| QSO? | Può comunicare con una stazione specifica? |
+| QTH | La mia posizione è ... |
 
 <note>
-Merkhilfe: QRM ist eine menschengemachte Störung, QRN eine natürliche Störung und bei QSB geht die Signalstärke bergauf und bergab.
+Aiuto mnemonico: QRM è un disturbo di origine umana, QRN è un disturbo naturale e con QSB l'intensità del segnale va su e giù.
 </note>
 
 ---

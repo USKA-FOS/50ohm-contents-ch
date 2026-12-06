@@ -1,56 +1,56 @@
-## Sampling und Quantisierung
+## Campionamento e quantizzazione
 
-Bei der Digitalisierung eines analogen Signals müssen zwei Eigenschaften betrachtet werden:
+Quando si digitalizza un segnale analogico, è necessario considerare due proprietà:
 
-* **Wann** wird das Signal gemessen?
-  * Sampling
-  * zeitkontinuierlich → zeitdiskret
-* **Wie genau** wird der gemessene Wert dargestellt?
-  * Quantisierung
-  * wertkontinuierlich → wertdiskret
+* **Quando** viene misurato il segnale?
+  * Campionamento
+  * a tempo continuo → a tempo discreto
+* **Quanto precisamente** viene rappresentato il valore misurato?
+  * Quantizzazione
+  * a valori continui → a valori discreti
 
 <note>
-Sampling und Quantisierung sind zwei unterschiedliche Schritte.
+Campionamento e quantizzazione sono due passaggi distinti.
 
-Beim Sampling wird die Zeitachse diskretisiert: Wir betrachten das Signal nur noch zu bestimmten Abtastzeitpunkten.
+Nel campionamento viene discretizzata l'asse temporale: il segnale viene considerato solo in determinati istanti di campionamento.
 
-Bei der Quantisierung wird dagegen die Wertachse diskretisiert: Ein gemessener Wert wird einer von endlich vielen möglichen Stufen zugeordnet.
+Nella quantizzazione, invece, viene discretizzato l'asse dei valori: un valore misurato viene assegnato a uno di un numero finito di livelli possibili.
 </note>
 
 ---
 
-## Analoges Signal
+## Segnale analogico
 
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Segnale a valori e tempo continui]
 
-* Zu jedem beliebigen Zeitpunkt ist ein Signalwert vorhanden
-* Der Signalwert kann beliebige Zwischenwerte annehmen
-* Ein ideales analoges Signal ist daher *zeit-* und *wertkontinuierlich*
+* In qualsiasi istante è presente un valore del segnale
+* Il valore del segnale può assumere qualsiasi valore intermedio
+* Un segnale analogico ideale è quindi *a tempo e a valori continui*
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Sampling
+## Campionamento
 
 <left>
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Segnale a valori e tempo continui]
 </left>
 <right>
-[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und Zeitdiskretes Signal]
+[picture:409:a_wertkont_zeitdisk:Segnale a valori continui e tempo discreto]
 </right>
 
 <fragment>
-* Das Signal wird nur zu bestimmten Zeitpunkten abgetastet
-* Die einzelnen Abtastwerte heißen *Samples*
-* Aus einem zeitkontinuierlichen Signal wird ein *zeitdiskretes* Signal
-* Die Werte selbst können zunächst weiterhin beliebige Werte annehmen
+* Il segnale viene campionato solo in determinati istanti di tempo
+* I singoli valori di campionamento sono chiamati *campioni*
+* Da un segnale a tempo continuo si ottiene un segnale *a tempo discreto*
+* I valori stessi possono inizialmente assumere ancora qualsiasi valore
 </fragment>
 
 <note>
-Beim idealisierten Sampling verändert sich zunächst nur die Zeitachse.
+Nel campionamento idealizzato, inizialmente viene modificata solo l'asse temporale.
 
-Vor dem Sampling ist das Signal zu jedem Zeitpunkt definiert. Danach liegen nur noch zu bestimmten Abtastzeitpunkten Werte vor.
+Prima del campionamento, il segnale è definito in ogni istante. Successivamente, sono disponibili valori solo in determinati istanti di campionamento.
 
-Die einzelnen Samplewerte müssen an dieser Stelle noch nicht quantisiert sein. Deshalb ist das Signal rechts zeitdiskret, aber noch wertkontinuierlich.
+I singoli valori dei campioni non devono ancora essere quantizzati in questa fase. Pertanto, il segnale a destra è a tempo discreto, ma ancora a valori continui.
 </note>
 
 ---
@@ -63,16 +63,16 @@ Die einzelnen Samplewerte müssen an dieser Stelle noch nicht quantisiert sein. 
 
 ---
 
-## Sampling
+## Campionamento
 
-* Der Vorgang der zeitlichen Abtastung wird als *Sampling* bezeichnet
-* Die einzelnen Abtastwerte heißen *Samples*
-* Zwischen zwei Samples kann sich das analoge Signal weiter verändern
+* Il processo di campionamento temporale è chiamato *campionamento*
+* I singoli valori di campionamento sono chiamati *campioni*
+* Tra due campioni, il segnale analogico può continuare a variare
 
 <fragment>
-Sampling bedeutet somit:
+Il campionamento significa quindi:
 
-**zeitkontinuierlich → zeitdiskret**
+**a tempo continuo → a tempo discreto**
 </fragment>
 
 ---
@@ -81,25 +81,25 @@ Sampling bedeutet somit:
 
 ---
 
-## Samplingrate
+## Frequenza di campionamento
 
-* Die *Samplingrate* oder *Abtastrate* gibt an, wie viele Samples pro Zeiteinheit aufgenommen werden
-* Einheit: Samples pro Sekunde
+* La *frequenza di campionamento* o *Abtastrate* indica quante campioni vengono acquisiti per unità di tempo
+* Unità: campioni per secondo
 
 <fragment>
-Beispiel Audio-CD:
+Esempio CD audio:
 
-$\num{44100}$ Samples pro Sekunde
+$\num{44100}$ campioni per secondo
 
-entsprechen
+corrispondono a
 
 $\qty{44,1}{\kilo\sps}$
 </fragment>
 
 <note>
-Je höher die Samplingrate ist, desto kleiner ist der zeitliche Abstand zwischen zwei aufeinanderfolgenden Samples.
+Più alta è la frequenza di campionamento, minore è l'intervallo temporale tra due campioni consecutivi.
 
-Welche Samplingrate mindestens erforderlich ist, behandeln wir anschließend beim Abtasttheorem.
+Quale frequenza di campionamento sia necessaria almeno, verrà trattato successivamente con il teorema di campionamento.
 </note>
 
 ---
@@ -108,46 +108,46 @@ Welche Samplingrate mindestens erforderlich ist, behandeln wir anschließend bei
 
 ---
 
-## Quantisierung
+## Quantizzazione
 
-* Analoge Signalwerte können beliebige Zwischenwerte annehmen: *wertkontinuierlich*
-* Digital stehen nur endlich viele mögliche Werte zur Verfügung: *wertdiskret*
-* Ein Messwert muss einer der verfügbaren Stufen zugeordnet werden
+* I valori dei segnali analogici possono assumere qualsiasi valore intermedio: *a valori continui*
+* In digitale sono disponibili solo un numero finito di valori possibili: *a valori discreti*
+* Un valore misurato deve essere assegnato a uno dei livelli disponibili
 
 <fragment>
-Diesen Vorgang bezeichnet man als *Quantisierung*.
+Questo processo è chiamato *quantizzazione*.
 </fragment>
 
 <note>
-Nach dem Sampling wissen wir, zu welchen Zeitpunkten wir das Signal betrachten.
+Dopo il campionamento, sappiamo in quali istanti considerare il segnale.
 
-Nun müssen wir noch entscheiden, mit welchem digitalen Zahlenwert der jeweils gemessene analoge Wert dargestellt werden soll.
+Ora dobbiamo decidere con quale valore numerico digitale rappresentare il valore analogico misurato.
 
-Liegt der tatsächliche Wert zwischen zwei möglichen Stufen, wird er einer geeigneten Stufe zugeordnet.
+Se il valore effettivo si trova tra due livelli possibili, viene assegnato a un livello appropriato.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Wertkontinuierlich und wertdiskret
+## A valori continui e a valori discreti
 
 <left>
-[picture:410:a_wertdisk_zeitkont:Wertdiskretes und Zeitkontinuierliches Signal]
+[picture:410:a_wertdisk_zeitkont:Segnale a valori discreti e tempo continuo]
 </left>
 <right>
-[picture:411:a_wertdisk_zeitdisk:Wert- und Zeitdiskretes Signal]
+[picture:411:a_wertdisk_zeitdisk:Segnale a valori e tempo discreti]
 </right>
 
-* Links: Werte sind bereits diskret, die Zeit ist noch kontinuierlich
-* Rechts: Werte und Zeit sind diskret
+* A sinistra: i valori sono già discreti, il tempo è ancora continuo
+* A destra: valori e tempo sono discreti
 
 <fragment>
-Durch die Kombination von **Sampling und Quantisierung** entsteht die digitale Darstellung eines analogen Signals.
+Combinando **campionamento e quantizzazione** si ottiene la rappresentazione digitale di un segnale analogico.
 </fragment>
 
 <note>
-Die linke Darstellung dient vor allem dazu zu zeigen, dass Zeitdiskretheit und Wertdiskretheit zwei unabhängige Eigenschaften sind.
+La rappresentazione a sinistra serve principalmente a mostrare che la discrezione temporale e quella dei valori sono due proprietà indipendenti.
 
-Für die Digitalisierung besonders wichtig ist die rechte Darstellung: Nach Sampling und Quantisierung liegen nur noch einzelne Samples vor, die zusätzlich nur endlich viele mögliche Werte annehmen können.
+Per la digitalizzazione è particolarmente importante la rappresentazione a destra: dopo il campionamento e la quantizzazione, sono disponibili solo singoli campioni che possono assumere solo un numero finito di valori possibili.
 </note>
 
 ---
@@ -164,28 +164,28 @@ Für die Digitalisierung besonders wichtig ist die rechte Darstellung: Nach Samp
 
 ---
 
-## Praktisches Beispiel: Dimmer vs. Stufenschalter
+## Esempio pratico: Dimmer vs. interruttore a gradini
 
-* Ein analoger Dimmer erlaubt feine, stufenlose Helligkeitseinstellungen  
-* Ein Stufenschalter (z. B. $\num{5}$ Stufen) ermöglicht nur feste Helligkeitswerte – Zwischenstufen sind nicht möglich
-* Quantisierung: Auswahl der nächstpassenden Stufe, um den analogen Wert abzubilden
+* Un dimmer analogico consente regolazioni fini e senza gradini della luminosità
+* Un interruttore a gradini (ad esempio $\num{5}$ gradini) permette solo valori di luminosità fissi – non sono possibili valori intermedi
+* Quantizzazione: selezione del gradino più adatto per rappresentare il valore analogico
 
 ---
-## Zusammenfassung
+## Riepilogo
 
 <left>
 [include:quantisierung_und_sampling]
 </left>
 <right>
-* Sampling bestimmt, **wann** ein Wert betrachtet wird
-* Quantisierung bestimmt, **welcher digitale Wert** daraus wird
-* Erst beide Schritte zusammen ergeben ein zeit- und wertdiskretes Signal
+* Il campionamento determina **quando** viene considerato un valore
+* La quantizzazione determina **quale valore digitale** ne risulta
+* Solo entrambi i passaggi insieme danno origine a un segnale a tempo e a valori discreti
 </right>
 
 <note>
-Mit dem Applet können Sampling und Quantisierung gemeinsam betrachtet werden.
+Con l'applet è possibile osservare insieme campionamento e quantizzazione.
 
-Die Samplingrate beeinflusst den zeitlichen Abstand der Samples. Die Quantisierung bestimmt dagegen, welche möglichen Werte die Samples annehmen können.
+La frequenza di campionamento influisce sull'intervallo temporale tra i campioni. La quantizzazione, invece, determina quali valori possibili possono assumere i campioni.
 
-Damit lassen sich die beiden zunächst unabhängigen Schritte noch einmal gemeinsam nachvollziehen.
+In questo modo, i due passaggi inizialmente indipendenti possono essere compresi insieme.
 </note>

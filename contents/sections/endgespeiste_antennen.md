@@ -1,31 +1,31 @@
-Anstatt in der Mitte kann man das Antennenkabel auch an einem Ende des Dipols anschließen [ref:n_antennenformen_schaltbild_endfed]. Diese Antenne bezeichnet man dann als *Endgespeiste Antenne* oder auch kurz *End-Fed*.
+Invece che al centro, è possibile collegare il cavo dell’antenna a un’estremità del dipolo [ref:n_antennenformen_schaltbild_endfed]. In questo caso, l’antenna viene chiamata *antenna a alimentazione terminale* o, in breve, *End-Fed*.
 
 <margin>
-[picture:615:n_antennenformen_schaltbild_endfed:Schaltbild einer endgespeisten Antenne]
+[picture:615:n_antennenformen_schaltbild_endfed:Schema di un’antenna a alimentazione terminale]
 </margin>
 
-Eine häufige Bauform ist der endgespeiste Halbwellendipol. Die Länge des Drahtes beträgt dann $\lambda / 2$, entsprechend der Gesamtlänge des normalen Halbwellendipols. Damit die Antenne funktioniert, muss ein spezielles Anpassglied verwendet werden. 
+Una forma costruttiva comune è il dipolo a semionda a alimentazione terminale. La lunghezza del filo è quindi di $\lambda / 2$, corrispondente alla lunghezza totale del normale dipolo a semionda. Affinché l’antenna funzioni, è necessario utilizzare un apposito adattatore d’impedenza.
 
 <indepth>
-% TODO: Editionsspezifisch machen
-Das *Anpassglied* ist erforderlich, da die Antenne im Gegensatz zu den bisher vorgestellten Antennen nicht über den richtigen Speisewiderstand verfügt. 
-Was das ist, behandeln wir im weiteren Verlauf dieses Kapitels. Wie ein Anpassglied funktioniert, wird in den Abschnitten [sec:strom_spannung_speisung_1] und [sec:antennenformen_2] erklärt.
+% TODO: Specifico per edizione
+L’*adattatore d’impedenza* è necessario perché, a differenza delle antenne presentate finora, questa antenna non dispone dell’impedenza di alimentazione corretta.
+Ciò che è e come funziona verrà trattato nel prosieguo di questo capitolo. Il funzionamento di un adattatore d’impedenza viene spiegato nel corso per la classe E.
 </indepth>
 
 <indepth>
-Die End-Fed ist eine beliebte Antennenbauform. Sie hat den Vorteil, dass der Anschluss der Speiseleitung nicht am Mittelpunkt, sondern an einem der Enden erfolgt.
+L’End-Fed è una forma costruttiva di antenna molto diffusa. Il suo vantaggio principale consiste nel fatto che il collegamento della linea di alimentazione non avviene al centro, ma a una delle estremità.
 </indepth>
 
 <indepth>
-Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja gelernt, dass eine Antenne immer aus zwei Teilen besteht. Bei der endgespeisten Antenne wird oft ein Teil der Speiseleitung als Gegengewicht genutzt. Das kann jedoch zu Störungen bei elektrischen Geräten und auch in der eigenen Funkanlage führen. Solche Störungen können beispielsweise durch ein $\lambda / 4$-langes Radial als Gegengewicht, eine gute Verbindung zur Erde und Verwendung einer Mantelwellensperre vermieden werden.
+Dov’è il *contrappeso nell’antenna End-Fed*? Abbiamo imparato che un’antenna è sempre composta da due parti. Nell’antenna a alimentazione terminale, spesso una parte della linea di alimentazione viene utilizzata come contrappeso. Tuttavia, ciò può causare interferenze con dispositivi elettrici e anche all’interno della propria stazione radio. Tali interferenze possono essere evitate utilizzando un radiale lungo $\lambda / 4$ come contrappeso, un buon collegamento a terra e l’impiego di un’induttanza di modo comune.
 </indepth>
 
 [question:NG107]
 
-Im Kurzwellenbereich werden oft besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*.  Im VHF/UHF-Bereich werden üblicherweise keine Langdrahtantennen benutzt.
+Nelle bande delle onde corte vengono spesso utilizzate antenne a alimentazione terminale particolarmente lunghe. Un’antenna a alimentazione terminale il cui filo supera $\lambda$ di lunghezza viene chiamata *antenna a filo lungo*. Nelle bande VHF/UHF, di norma non vengono utilizzate antenne a filo lungo.
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
+Il termine *antenna a filo lungo* viene talvolta usato in modo errato anche per indicare il dipolo a semionda a alimentazione terminale, sebbene questo sia più corto di $\lambda$.
 </indepth>
 
 [question:NG109]

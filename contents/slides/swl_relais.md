@@ -1,26 +1,26 @@
-## Relaisfunkstellen
+## Stazioni relè
 
 <left>
-[picture:648:swl_relais_aufbau:Schematische Darstellung einer Relaisfunkstelle mit zwei Nutzern]
+[picture:648:swl_relais_aufbau:Rappresentazione schematica di una stazione relè con due utenti]
 </left>
 <right>
-* empfangen auf einer Eingabefrequenz
-* senden das Signal auf einer anderen Ausgabefrequenz wieder aus
-* vergrößern die Reichweite mobiler und portabler Stationen
-* arbeiten häufig in FM auf 2 m und 70 cm
+* ricevono su una frequenza di ingresso
+* ritrasmettono il segnale su una frequenza di uscita diversa
+* aumentano la portata di stazioni mobili e portatili
+* operano spesso in FM su 2 m e 70 cm
 </right>
 
 ---
 
-### Relais hören
+### Ascoltare le stazioni relè
 
-* Ein SWL hört normalerweise die Ausgabefrequenz
-* Dort sind alle Stationen der Funkrunde zu hören
-* Das S-Meter zeigt hauptsächlich die Signalstärke des Relais am eigenen Standort
-* Bei einer Relaisverbindung wird deshalb nur die Lesbarkeit *R* beurteilt
+* Un SWL ascolta normalmente la frequenza di uscita
+* In questa frequenza si sentono tutte le stazioni della ruota radio
+* L’S-metro mostra principalmente l’intensità del segnale del relè nel proprio punto di ascolto
+* In una connessione relè si valuta quindi solo la leggibilità *R*
 
 <note>
-Eine nahe Relaisfunkstelle eignet sich wegen der meist starken Signale und regelmäßig wiederholten Rufzeichen gut für erste Hörübungen.
+Una stazione relè vicina, grazie ai segnali generalmente forti e ai nominativi ripetuti regolarmente, si presta bene per esercitarsi nell’ascolto.
 </note>
 
 ---

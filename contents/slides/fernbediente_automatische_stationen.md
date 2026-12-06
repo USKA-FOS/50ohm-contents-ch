@@ -1,63 +1,38 @@
-## Normalerweise
-* Funkamateur bedient seine Station selbst vor Ort
-* Bestimmt Frequenz, Zeitpunkt und Dauer der Aussendungen
+## Normalmente
+* Il radioamatore deve operare la stazione in modo presidiato
+* Le trasmissioni possono avvenire solo sotto supervisione
+* Direttamente presso l'impianto trasmittente o indirettamente tramite una stazione remota
 
 <fragment>
-Daneben: Fernbediente und unbediente Stationen
+Eccezione: stazioni telecomandate e automatiche
 </fragment>
 
 ---
 
-## Fernbediente Station
-* Remotestation an einem anderen Ort
-* Bedienung aus der Ferne, z. B. über das Internet
-* Funkamateur bestimmt weiterhin selbst, wann gesendet wird
+## Stazione ripetitrice
+* Consente collegamenti radio tra radioamatori che non possono raggiungersi direttamente
+* Ritrasmette su un'altra frequenza tutto ciò che riceve su una determinata frequenza
 
 <note>
-Mehr dazu im Abschnitt Remotestationen
+Maggiori dettagli nel prossimo paragrafo
 </note>
 
 ---
 
-## Unbediente Station: Relais
-* Arbeitet selbsttätig
-* Ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können
-* Sendet alles, was sie auf einer Frequenz empfängt, auf einer anderen wieder aus
-
-<note>
-Mehr dazu im nächsten Abschnitt
-</note>
+## Baliza
+* Trasmette sempre lo stesso segnale
+* A intervalli regolari
+* Spesso solo il nominativo
+* Per lo studio delle condizioni di propagazione
 
 ---
 
-## Unbediente Station: Bake
-* Sendet immer das Gleiche
-* In regelmässigen Abständen
-* Oftmals nur das Rufzeichen
-* Zur Beobachtung der Ausbreitungsbedingungen
+## Requisito
+* È necessario un nominativo assegnato per stazioni telecomandate o automatiche
+* La posizione viene indicata nel certificato di assegnazione
+* La stazione è vincolata a questa posizione
 
 ---
-
-## Meldepflicht
-* Meldung an das BAKOM vor der Inbetriebnahme (eGov)
-* Fernbediente Station: Standort sowie Name und Rufzeichen des technischen Leiters angeben
-
-<note>
-BAKOM-Merkblatt Amateurfunk 1.3 (unbediente Stationen) und 1.7 (fernbediente Stationen)
-</note>
-
+[question:VD501]
 ---
-
-## Wer darf betreiben?
-* Fernbediente Station: auch Einzelpersonen
-* Unbediente Station (Relais, Bake): nur Amateurfunkvereine
-
-<note>
-BAKOM-Merkblatt Amateurfunk 1.3 (unbediente Stationen) und 1.7 (fernbediente Stationen)
-</note>
-
-% VD501/VD502 (DE-Recht: Rufzeichenzuteilung für einzelnen Funkamateur) deaktiviert, bis eine CH-Fassung existiert.
-% ---
-% [question:VD501]
-% ---
-% [question:VD502]
+[question:VD502]

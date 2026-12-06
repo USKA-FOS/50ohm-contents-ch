@@ -1,13 +1,13 @@
 <left>
-[picture:633:a_mantelwellen:Skin-Effekt in einem Leiter]
+[picture:633:a_mantelwellen:Effetto pelle in un conduttore]
 </left>
 <right>
-* Ohmsche Verluste im Metall tragen zusätzlich zu Verlusten in Speiseleitungen bei
-* Mit steigender Frequenz fließt der Strom vermehrt an der Leiteroberfläche – ein Effekt, der als *Skineffekt* bezeichnet wird
-* Der Skineffekt führt zu einer Zunahme der ohmschen Verluste
+* Le perdite ohmiche nel metallo contribuiscono alle perdite nelle linee di alimentazione
+* All'aumentare della frequenza, la corrente fluisce sempre più sulla superficie del conduttore – un effetto noto come *effetto pelle*
+* L'effetto pelle porta a un aumento delle perdite ohmiche
 </right>
 <note>
-Die *Ursache des Skineffekts* liegt darin, dass elektromagnetische Felder hoher Frequenz nicht tief in einen metallischen Leiter eindringen können, da sie induzierte Gegenströme hervorrufen. Bei idealen Leitern bliebe das Innere feldfrei, und der Strom würde ausschließlich auf der Oberfläche fließen.
+La *causa dell'effetto pelle* risiede nel fatto che i campi elettromagnetici ad alta frequenza non possono penetrare in profondità in un conduttore metallico, poiché generano correnti indotte di segno opposto. Nei conduttori ideali, l'interno rimarrebbe privo di campo e la corrente fluirebbe esclusivamente sulla superficie.
 </note>
 
 ---

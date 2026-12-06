@@ -1,33 +1,33 @@
-%YPA: Welche Rufzeichen wollen wir verwenden für das QSO Beispiel?
-%YPA: heisst es Anruf? Nicht Aufruf?
+%YPA: Quali nominativi [index:nominativo] vogliamo utilizzare per l'esempio di QSO?
+%YPA: si dice "chiamata"? Non "appello"?
 
-Funkverbindungen [index:Funkverbindung] finden meist wechselseitig auf einer Frequenz statt. D. h. eine Station sendet, während die andere Station hört. Wenn beide gleichzeitig senden, hört keine von beiden. Daher ist es wichtig, dass eine gewisse Ordnung beim Ablauf einer Funkverbindung, der sogenannten Betriebsabwicklung [index:Betriebsabwicklung], herrscht.
+I collegamenti radio [index:collegamento radio] avvengono solitamente in modo bidirezionale su una stessa frequenza. Ovvero, una stazione trasmette mentre l'altra ascolta. Se entrambe trasmettono contemporaneamente, nessuna delle due riceve. Pertanto, è importante che vi sia una certa ordine nello svolgimento di un collegamento radio, detto anche gestione operativa [index:gestione operativa].
 
-Bei vielen Funkdiensten ist die Betriebsabwicklung ganz genau vorgeschrieben, z. B. im Flugfunk, bei der Polizei, der Feuerwehr oder den Rettungsdiensten. Im Amateurfunk gibt es keine verpflichtenden Vorgaben zur Betriebsabwicklung. Es muss nur das Rufzeichen ordnungsgemäss genannt werden. Aber auch im Amateurfunk ergibt es Sinn, wenn man sich an der üblichen Betriebsabwicklung orientiert und die geläufigen Abkürzungen kennt. Daher gibt es auch einen eigenen Prüfungsteil "Betriebliche Kenntnisse".
+Nei molti servizi radio la gestione operativa è strettamente regolamentata, ad esempio nel radiofonia aeronautica, nella polizia, nei vigili del fuoco o nei servizi di soccorso. Nel radioamatoriale [index:radioamatoriale] non esistono prescrizioni vincolanti per la gestione operativa. È sufficiente menzionare correttamente il nominativo. Tuttavia, anche nel radioamatoriale è utile seguire le consuetudini di gestione operativa e conoscere le abbreviazioni più diffuse. Per questo esiste anche una specifica parte d'esame denominata «conoscenze operative».
 
-Alle Funkamateure nutzen die zur Verfügung stehenden Frequenzen gemeinsam. Es gilt hier das Prinzip: Wer zuerst kommt, mahlt zuerst. Daher sollte man, bevor eine Funkverbindung begonnen wird, erst einige Zeit hören, ob die Frequenz nicht schon von einer anderen Station verwendet wird. Um ganz sicherzugehen, sollte dann noch zwei- bis dreimal kurz gefragt werden, ob die Frequenz frei ist.
+Tutti i radioamatori utilizzano le frequenze disponibili in comune. Vale il principio: chi arriva prima, macina prima. Pertanto, prima di iniziare un collegamento radio, si dovrebbe ascoltare per un po' di tempo se la frequenza non sia già utilizzata da un'altra stazione. Per essere sicuri, si dovrebbe poi chiedere brevemente per due o tre volte se la frequenza è libera.
 
 <qso>
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-CQ CQ hier ist HB9RW mit einem allgemeinen Anruf, hier ist HB9RW und hört.
-> HB9RW hier ist HB9CN bitte kommen
+È libera questa frequenza? HB9RW
+> *(nessuna risposta)*
+È libera questa frequenza? HB9RW
+> *(nessuna risposta)*
+CQ CQ qui è HB9RW con una chiamata generale, qui HB9RW e ascolto.
+> HB9RW qui è HB9CN, prego rispondere
 </qso>
 
-Wenn darauf keine Antwort folgt, kann davon ausgegangen werden, dass die Frequenz nicht belegt ist. Jetzt kann man selber eine Funkverbindung beginnen. Wie beim Telefon nennt sich das Anruf [index:Anruf]. Grundsätzlich gibt es zwei Möglichkeiten, den allgemeinen Anruf und den gezielten Anruf:
+Se non si riceve risposta, si può presumere che la frequenza non sia occupata. Ora si può iniziare un collegamento radio. Come al telefono, questa azione si chiama chiamata . In linea di principio, esistono due modalità di chiamata: la chiamata generale e la chiamata mirata.
 
-* Mit einem *allgemeinen* Anruf [index:Anruf:Allgemein] fordert man *alle* Stationen, die einen hören können, zur Antwort auf. Die internationale betriebliche Abkürzung für den allgemeinen Anruf ist CQ. Wird CQ englisch ausgesprochen (etwa "si-kju"), dann klingt es genauso wie "seek you" (etwa "sik-ju"), also "suche dich". Im deutschsprachigen Funkverkehr wird anstelle von CQ auch die Floskel "Allgemeiner Anruf" verwendet.
-* Bei einem *gezielten* Anruf [index:Anruf:Gezielt] hingegen möchte man die Antwort *einer bestimmten* Station.
+* Con una *chiamata generale* [index:chiamata:Generale] si invita *tutte* le stazioni che possono ricevere a rispondere. L'abbreviazione internazionale per la chiamata generale è CQ. Se CQ viene pronunciato in inglese (ad esempio «si-kju»), suona come «seek you» (circa «sik-ju»), cioè «ti cerco». Nel traffico radiofonico in lingua tedesca, invece di CQ si usa anche la locuzione «chiamata generale».
+* Con una *chiamata mirata* [index:chiamata:Mirata] invece si desidera la risposta *di una stazione specifica*.
 
 ---
 
-Die Antwort erfolgt bei allgemeinen und gezielten Anrufen auf die gleiche Art. Man nennt erst das Rufzeichen der anrufenden Station und dann das eigene Rufzeichen.
+La risposta, sia per chiamate generali che mirate, avviene nello stesso modo. Si menziona prima il nominativo della stazione che ha effettuato la chiamata e poi il proprio nominativo.
 
 <qso>
-HB9CN von HB9RW bitte kommen
-> HB9RW hier ist HB9CN
+HB9CN da HB9RW, prego rispondere
+> HB9RW qui è HB9CN
 </qso>
 
 [question:BB102]
@@ -37,25 +37,25 @@ HB9CN von HB9RW bitte kommen
 
 ---
 
-Es kann vorkommen, dass man einen Anruf nicht ganz mitbekommt, aber Teile des eigenen Rufzeichens hört und sich nicht sicher ist, ob man gemeint war. In einem solchen Fall sollte einfach nachgefragt werden, ob man gemeint war.
+Può capitare di non afferrare completamente una chiamata, ma di udire solo alcune parti del proprio nominativo e non essere sicuri di essere stati chiamati. In tal caso, è opportuno chiedere semplicemente se si era stati chiamati.
 
 <qso>
-H*(krschkrsch)*RW von HB9CN, bitte kommen
-> Hier ist HB9RW, wurde ich gerufen?
+H*(krschkrsch)*RW da HB9CN, prego rispondere
+> Qui è HB9RW, sono stato chiamato?
 </qso>
 
 [question:BE103]
 
 ---
 
-Nach einer Funkverbindung (oft als QSO bezeichnet) wird die Frequenz immer der Station überlassen, die den Anruf gestartet hat. Die Frequenz *gehört* quasi dem Rufer. Unabhängig davon ob er einen allgemeinen oder gezielten Anruf gemacht hat.
+Dopo un collegamento radio (spesso indicato come QSO), la frequenza viene sempre lasciata alla stazione che ha iniziato la chiamata. La frequenza *appartiene* per così dire al chiamante. Indipendentemente dal fatto che abbia effettuato una chiamata generale o mirata.
 
 <indepth>
-*QSO* ist eine Abkürzung, die ursprünglich aus der Morsetelegrafie stammt und "ich habe direkten Kontakt zu Station X" bedeutet. Daran angelehnt, sprechen Funkamateure oftmals von einem QSO, wenn sie eine erfolgreiche Funkverbindung meinen.
+*QSO* è un'abbreviazione originariamente derivata dal telegrafo Morse e significa «ho un contatto diretto con la stazione X». In analogia a ciò, i radioamatori spesso parlano di QSO quando intendono un collegamento radio andato a buon fine.
 </indepth>
 
 ---
 [question:BE108]
 <indepth>
-Möglicherweise hat während des QSO eine andere Station reingerufen, die mit einem sprechen will. Auch dann soll die Frequenz für die ursprünglich rufende Station frei gemacht werden. Davor kann man sich aber mit dem "Reinrufer" noch kurz auf eine andere Frequenz verständigen.
+Durante un QSO potrebbe essere intervenuta un'altra stazione che vuole parlare con voi. Anche in questo caso, la frequenza deve essere lasciata libera alla stazione che ha iniziato originariamente la chiamata. Prima di ciò, tuttavia, si può accordarsi brevemente con la stazione intervenuta su un'altra frequenza.
 </indepth>

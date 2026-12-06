@@ -1,50 +1,50 @@
-## Erregerantennen im Parabolspiegel
+## Antenne di eccitazione in un riflettore parabolico
 <left>
-[picture:850:a_parabolspiegel_schnitt:Schnitt durch einen Parabolspiegel mit Antenne]
+[picture:850:a_parabolspiegel_schnitt:Sezione di un riflettore parabolico con antenna]
 </left>
 <right>
-* Im Punkt vor dem Parabolspiegel werden die Erregerantennen platziert
-* Helixantennen, die eine zirkulare Polarisation erzeugen, eignen sich besonders für den Mikrowellenbereich
+* Le antenne di eccitazione vengono posizionate nel punto focale davanti al riflettore parabolico
+* Le antenne elicoidali, che generano una polarizzazione circolare, sono particolarmente adatte per la gamma delle microonde
 </right>
 
 ---
-## Hornstrahler und Hohlleiter
+## Antenna a tromba e guide d'onda
 <left>
-Bild eines Hornstrahlers folgt
+Immagine di un'antenna a tromba in seguito
 </left>
 <right>
-* Hornstrahler können mit einem Hohlleiter gespeist werden
-* In Hohlleitern, also Metallrohren, wird die Mikrowellenenergie durch Reflexion an den Außenwänden geführt
+* Le antenne a tromba possono essere alimentate tramite una guida d'onda
+* Nelle guide d'onda, cioè tubi metallici, l'energia a microonde viene guidata tramite riflessione sulle pareti esterne
 </right>
 
 ---
-## Hohlleiter im Detail
+## Guide d'onda in dettaglio
 
-* Hohlleiter leiten Mikrowellen, indem sie diese an ihren metallischen Außenwänden reflektieren
-* Dadurch gelangt die Welle in ein Horn, aus dem sie abgestrahlt oder in den Hohlleiter eingespeist wird
+* Le guide d'onda guidano le microonde riflettendole sulle loro pareti metalliche esterne
+* In questo modo l'onda viene indirizzata verso un'antenna a tromba, da cui viene irradiata o immessa nella guida d'onda
 
 ---
 [question:AG225]
 ---
-## Gewinn eines Parabolspiegels
+## Guadagno di un riflettore parabolico
 
 $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}$
 
-* Berechnung mit der Formel in der Formelsammlung
-* Abhängig vom Durchmesser
-* Üblicherweise sehr hoher Gewinn
+* Calcolo con la formula nella raccolta di formule
+* Dipendente dal diametro
+* Solitamente guadagno molto elevato
 
 ---
 [question:AG226]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $d = \qty{30}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* dati: $d = \qty{30}{\centi\meter}$
+* dati: $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{5,7}{\giga\hertz}$
-* gesucht: $g_i$
+* dati: $f = \qty{5,7}{\giga\hertz}$
+* richiesto: $g_i$
 </right>
 
 <fragment>
@@ -56,14 +56,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG227]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $d = \qty{80}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* dati: $d = \qty{80}{\centi\meter}$
+* dati: $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{5,7}{\giga\hertz}$
-* gesucht: $g_i$
+* dati: $f = \qty{5,7}{\giga\hertz}$
+* richiesto: $g_i$
 </right>
 
 <fragment>
@@ -75,14 +75,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG228]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $d = \qty{80}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* dati: $d = \qty{80}{\centi\meter}$
+* dati: $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{10,4}{\giga\hertz}$
-* gesucht: $g_i$
+* dati: $f = \qty{10,4}{\giga\hertz}$
+* richiesto: $g_i$
 </right>
 
 <fragment>
@@ -94,14 +94,14 @@ $\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\
 ---
 [question:AG229]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $d = \qty{120}{\centi\meter}$
-* gegeben: $\eta_{eff} = 1$
+* dati: $d = \qty{120}{\centi\meter}$
+* dati: $\eta_{eff} = 1$
 </left>
 <right>
-* gegeben: $f = \qty{10,4}{\giga\hertz}$
-* gesucht: $g_i$
+* dati: $f = \qty{10,4}{\giga\hertz}$
+* richiesto: $g_i$
 </right>
 
 <fragment>

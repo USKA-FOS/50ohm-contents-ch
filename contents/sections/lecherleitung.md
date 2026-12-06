@@ -1,42 +1,41 @@
-Eine sogenannte *Lecherleitung* besteht aus zwei parallelen Leitern, auf denen sich durch die Überlagerung von hin- und rücklaufender Welle stehende HF-Wellen ausbilden. Sie kann am Ende entweder offen (vgl. Abbildung [ref:a_lecherleitung_offen]) oder kurzgeschlossen (vgl. Abbildung [ref:a_lecherleitung_kurzgeschlossen]) sein. In beiden Fällen entstehen charakteristische Strom- und Spannungsverteilungen, die beispielsweise zur Bestimmung der Wellenlänge genutzt werden können.
+Una cosiddetta *linea di Lecher* è costituita da due conduttori paralleli su cui, per sovrapposizione di onda diretta e onda riflessa, si formano onde stazionarie ad alta frequenza. Essa può terminare sia in circuito aperto (cfr. figura [ref:a_lecherleitung_offen]) che in corto circuito (cfr. figura [ref:a_lecherleitung_kurzgeschlossen]). In entrambi i casi si generano distribuzioni caratteristiche di corrente e tensione, che possono essere utilizzate, ad esempio, per determinare la lunghezza d’onda λ.
 
 <margin>
-[picture:1112:a_lecherleitung_offen:Lecherleitung mit offenem Ende]
+[picture:1112:a_lecherleitung_offen:Linea di Lecher con estremità aperta]
 </margin>
 
-Bei einer am Ende *offenen* Lecherleitung kann am Leitungsende kein Strom fließen. Dort befindet sich daher ein Stromminimum und gleichzeitig ein Spannungsmaximum. Aus dem Ohmschen Gesetz
+In una linea di Lecher con estremità *aperta* non può scorrere corrente al termine della linea. In quel punto si trova quindi un minimo di corrente e contemporaneamente un massimo di tensione. Dal teorema di Ohm
 
 $R=\frac{U}{I}$
 
-folgt, dass das Verhältnis von Spannung zu Strom an dieser Stelle idealisiert unendlich groß wird, also $R=\infty$. Strom und Spannung sind entlang der Leitung räumlich um $\frac{\lambda}{4}$ gegeneinander verschoben. Im Abstand von $\frac{\lambda}{4}$ vom offenen Leitungsende befindet sich daher ein Strommaximum und gleichzeitig ein Spannungsminimum. Da dort die Spannung idealisiert gegen null geht, ergibt sich nach dem Ohmschen Gesetz entsprechend $R=0$. Nach jeweils weiteren $\frac{\lambda}{4}$ wechseln sich Strommaximum und Spannungsmaximum ab. Nach einer Strecke von $\frac{\lambda}{2}$ liegt wieder die gleiche Strom- und Spannungsverteilung vor, wie in Abbildung [ref:a_lecherleitung_offen] dargestellt.
+si deduce che il rapporto tra tensione e corrente in questo punto diventa idealmente infinito, cioè $R=\infty$. La corrente e la tensione sono spostate spazialmente lungo la linea di $\frac{\lambda}{4}$. A una distanza di $\frac{\lambda}{4}$ dall’estremità aperta della linea si trova quindi un massimo di corrente e contemporaneamente un minimo di tensione. Poiché in quel punto la tensione idealmente tende a zero, secondo il teorema di Ohm si ottiene $R=0$. Dopo ulteriori $\frac{\lambda}{4}$, i massimi di corrente e tensione si alternano. Dopo una distanza di $\frac{\lambda}{2}$, la distribuzione di corrente e tensione è identica a quella rappresentata nella figura [ref:a_lecherleitung_offen].
 
 ---
 
-Bei einer am Ende *kurzgeschlossenen* Lecherleitung können die beiden Leiter am Leitungsende keine unterschiedliche Spannung besitzen. Dort gilt daher $U=0$. Es befindet sich dort ein Spannungsminimum und gleichzeitig ein Strommaximum. Mit $R=\frac{U}{I}$ folgt damit idealisiert $R=0$. Im Abstand von $\frac{\lambda}{4}$ vom Kurzschluss befindet sich dagegen ein Spannungsmaximum und gleichzeitig ein Stromminimum. Da der Strom dort idealisiert gegen null geht, wird das Verhältnis $\frac{U}{I}$ sehr groß und es gilt idealisiert $R=\infty$. Auch bei der kurzgeschlossenen Lecherleitung wechseln sich Strom- und Spannungsmaxima nach jeweils $\frac{\lambda}{4}$ ab. Nach einer Strecke von $\frac{\lambda}{2}$ liegt wieder die gleiche Strom- und Spannungsverteilung vor, wie in Abbildung [ref:a_lecherleitung_kurzgeschlossen] dargestellt.
-
+In una linea di Lecher con estremità *in corto circuito* i due conduttori non possono avere una tensione diversa al termine della linea. In quel punto vale quindi $U=0$. Si trova quindi un minimo di tensione e contemporaneamente un massimo di corrente. Con $R=\frac{U}{I}$ ne consegue idealmente $R=0$. A una distanza di $\frac{\lambda}{4}$ dal corto circuito si trova invece un massimo di tensione e contemporaneamente un minimo di corrente. Poiché in quel punto la corrente idealmente tende a zero, il rapporto $\frac{U}{I}$ diventa molto grande e idealmente vale $R=\infty$. Anche nella linea di Lecher in corto circuito, i massimi di corrente e tensione si alternano dopo ogni $\frac{\lambda}{4}$. Dopo una distanza di $\frac{\lambda}{2}$, la distribuzione di corrente e tensione è identica a quella rappresentata nella figura [ref:a_lecherleitung_kurzgeschlossen].
 
 <margin>
-[picture:1111:a_lecherleitung_kurzgeschlossen:Lecherleitung mit kurzgeschlossenem Ende]
+[picture:1111:a_lecherleitung_kurzgeschlossen:Linea di Lecher con estremità in corto circuito]
 </margin>
 
-Welche Frequenz sich auf einer Lecherleitung als Resonanz ausbildet, hängt im Wesentlichen von ihrer Länge ab. Ändert sich die Leitungslänge, ändert sich damit auch die Resonanzfrequenz.
+La frequenza che si forma come risonanza su una linea di Lecher dipende essenzialmente dalla sua lunghezza. Se la lunghezza della linea cambia, anche la frequenza di risonanza cambia.
 
 [question:AG320]
 
-Bei einer Leitungslänge von $\frac{\lambda}{2}$ wiederholt sich die Strom- und Spannungsverteilung vollständig. Eine Lastimpedanz am Leitungsende erscheint daher am Leitungseingang wieder mit demselben Wert.
+Con una lunghezza della linea pari a $\frac{\lambda}{2}$, la distribuzione di corrente e tensione si ripete completamente. Un carico con impedenza all’estremità della linea appare quindi all’ingresso della linea con lo stesso valore.
 
-Ein besonders wichtiger Spezialfall ergibt sich, wenn die Lecherleitung bei der betrachteten Frequenz eine elektrische Länge von genau $\frac{\lambda}{4}$ besitzt. Wie wir an den Strom- und Spannungsverteilungen gesehen haben, vertauschen sich über eine Strecke von $\frac{\lambda}{4}$ ein Strommaximum und ein Spannungsmaximum miteinander. Dadurch wird auch eine hohe Impedanz in eine niedrige Impedanz und umgekehrt transformiert.
+Un caso particolare molto importante si verifica quando la linea di Lecher, alla frequenza considerata, ha una lunghezza elettrica esattamente pari a $\frac{\lambda}{4}$. Come abbiamo visto dalle distribuzioni di corrente e tensione, su una distanza di $\frac{\lambda}{4}$ un massimo di corrente e un massimo di tensione si scambiano tra loro. In questo modo, un’impedenza elevata viene trasformata in un’impedenza bassa e viceversa.
 
-Bei einer am Ende *offenen* $\frac{\lambda}{4}$-Leitung ist die Impedanz am Leitungsende idealisiert unendlich groß. Nach einer Strecke von $\frac{\lambda}{4}$ befindet sich am Leitungseingang dagegen ein Spannungsminimum und ein Strommaximum. Die Eingangsimpedanz ist daher nahezu null ($Z_\mathrm{in} \approx \qty{0}{\ohm}$). Ein offenes Leitungsende wird durch eine $\frac{\lambda}{4}$ lange Leitung also näherungsweise in einen Kurzschluss transformiert.
+In una linea di $\frac{\lambda}{4}$ con estremità *aperta*, l’impedenza all’estremità della linea è idealmente infinita. Dopo una distanza di $\frac{\lambda}{4}$, all’ingresso della linea si trova invece un minimo di tensione e un massimo di corrente. L’impedenza di ingresso è quindi quasi nulla ($Z_\mathrm{in} \approx \qty{0}{\ohm}$). Un’estremità aperta della linea viene quindi trasformata approssimativamente in un corto circuito da una linea di lunghezza $\frac{\lambda}{4}$.
 
 ---
 
 [question:AG411]
 
-Umgekehrt besitzt eine am Ende *kurzgeschlossene* Leitung am Leitungsende die Impedanz $\qty{0}{\ohm}$. Nach einer Strecke von $\frac{\lambda}{4}$ liegt am Leitungseingang ein Spannungsmaximum und ein Stromminimum vor. Die Eingangsimpedanz wird dort daher sehr groß ($Z_\mathrm{in} \rightarrow \infty$). Ein Kurzschluss am Leitungsende wird durch eine $\frac{\lambda}{4}$ lange Leitung somit näherungsweise in einen Leerlauf transformiert.
+Viceversa, una linea con estremità *in corto circuito* ha all’estremità dell’impedenza $\qty{0}{\ohm}$. Dopo una distanza di $\frac{\lambda}{4}$, all’ingresso della linea si trova un massimo di tensione e un minimo di corrente. L’impedenza di ingresso diventa quindi molto grande ($Z_\mathrm{in} \rightarrow \infty$). Un corto circuito all’estremità della linea viene quindi trasformato approssimativamente in un circuito aperto da una linea di lunghezza $\frac{\lambda}{4}$.
 
 <indepth>
-Das Verhalten einer $\frac{\lambda}{4}$-Leitung lässt sich auch mit Schwingkreisen vergleichen. Eine offene $\frac{\lambda}{4}$-Leitung besitzt am Eingang eine sehr kleine Impedanz und verhält sich dort ähnlich wie ein *Reihenschwingkreis in Resonanz*. Eine kurzgeschlossene $\frac{\lambda}{4}$-Leitung besitzt am Eingang dagegen eine sehr große Impedanz und verhält sich ähnlich wie ein *Parallelschwingkreis in Resonanz*.
+Il comportamento di una linea $\frac{\lambda}{4}$ può essere paragonato anche a quello dei circuiti risonanti. Una linea $\frac{\lambda}{4}$ aperta ha all’ingresso un’impedenza molto bassa e si comporta in modo simile a un *circuito risonante serie in risonanza*. Una linea $\frac{\lambda}{4}$ in corto circuito ha invece all’ingresso un’impedenza molto alta e si comporta in modo simile a un *circuito risonante parallelo in risonanza*.
 </indepth>
 
-Im nächsten Abschnitt [sec:impedanztransformation] betrachten wir, wie sich mit Hilfe von $\frac{\lambda}{4}$-Leitungen gezielt Impedanztransformationen durchführen lassen.
+Nel prossimo paragrafo esamineremo come sia possibile effettuare trasformazioni di impedenza mirate con l’aiuto di linee $\frac{\lambda}{4}$.

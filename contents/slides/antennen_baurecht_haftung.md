@@ -1,14 +1,14 @@
 <left>
-[photo:83:n_antennen_hausdach:Antennenanlage für KW, VHF und UHF auf einem Hausdach]
+[photo:83:n_antennen_hausdach:Impianto di antenne per OC, VHF e UHF su un tetto di casa]
 </left>
 <right>
-* Baurechtliche Bestimmungen des Bundeslandes
-* Höhe, Abstände zu Nachbargrundstücken, Windlast, etc.
-* Es haftet der Eigentümer oder Betreiber der Antennenanlage
+* Normative edilizie del cantone
+* Altezza, distanze dai fondi confinanti, carico del vento, ecc.
+* È responsabile il proprietario o l’operatore dell’impianto di antenna
 </right>
 <note>
-* Beim örtlichen Bauamt nachfragen
-* In der DARC-Mitgliedschaft ist eine Haftpflichtversicherung für Antennenanlagen des Mitglieds enthalten (solange sie vorschriftsmäßig aufgebaut sind)
+* Informarsi presso l’ufficio edilizio locale
+* Con l’iscrizione al DARC è inclusa un’assicurazione di responsabilità civile per impianti di antenna del socio (purché siano installati a regola d’arte)
 </note>
 
 ---

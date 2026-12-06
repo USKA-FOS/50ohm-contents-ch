@@ -1,29 +1,29 @@
-## Elektrische Sicherheit
+## Sicurezza elettrica
 
-* Netzgeräte, Steckdosenleisten und Zuleitungen müssen unbeschädigt sein
-* Leitungen und Netzgeräte müssen für den vorgesehenen Strom geeignet sein
-* Reparaturen an netzspannungsführenden Geräten gehören in fachkundige Hände
-* Vor Arbeiten das Gerät ausschalten und von der Stromversorgung trennen
+* Gli alimentatori, le ciabatte e i cavi di alimentazione devono essere integri
+* I cavi e gli alimentatori devono essere adatti alla corrente prevista
+* Le riparazioni su apparecchi sotto tensione devono essere eseguite solo da personale qualificato
+* Prima di qualsiasi intervento, spegnere l'apparecchio e scollegarlo dall'alimentazione elettrica
 
 ---
 
-### Feinsicherungen
+### Fusibili miniatura
 
 <left>
-* schützen bei Kurzschluss oder Überlastung
-* unterbrechen im Fehlerfall den Stromfluss
-* dürfen niemals überbrückt werden
+* proteggono in caso di cortocircuito o sovraccarico
+* interrompono il flusso di corrente in caso di guasto
+* non devono mai essere bypassati
 </left>
 <right>
-[photo:88:swl_elektrische_sicherheit_feinsicherungen:Feinsicherungen]
+[photo:88:swl_elektrische_sicherheit_feinsicherungen:Fusibili miniatura]
 </right>
 
 <fragment>
-Ersatz nur mit gleichem Nennstrom und gleicher Auslösecharakteristik.
+Sostituire solo con fusibili dello stesso valore nominale e della stessa caratteristica di intervento.
 </fragment>
 
 <note>
-Löst eine neue Sicherung erneut aus, muss die Ursache gesucht werden. Ein höherer Sicherungswert kann Leitungen und Bauteile überhitzen lassen.
+Se un nuovo fusibile scatta nuovamente, è necessario individuare la causa. Un valore nominale più alto può surriscaldare i cavi e i componenti.
 </note>
 
 ---
@@ -32,13 +32,13 @@ Löst eine neue Sicherung erneut aus, muss die Ursache gesucht werden. Ein höhe
 
 ---
 
-### Akkus, Kabel und Gewitter
+### Accumulatori, cavi e fulmini
 
-* Akkus nur mit einem geeigneten Ladegerät laden
-* beschädigte oder aufgeblähte Akkus nicht weiter benutzen
-* Kabel stolperfrei und ohne mechanische Belastung verlegen
-* Außenantennen bei Gewitter nicht benutzen
+* Caricare gli accumulatori solo con un caricabatterie adatto
+* Non utilizzare accumulatori danneggiati o gonfi
+* Stendere i cavi senza pericolo di inciampo e senza sollecitazioni meccaniche
+* Non utilizzare antenne esterne durante i temporali
 
 <note>
-Antennenleitungen nur rechtzeitig vor einem Gewitter und nur dann trennen, wenn dies gefahrlos möglich ist.
+Scollegare le linee dell'antenna solo tempestivamente prima di un temporale e solo se ciò può essere fatto in sicurezza.
 </note>

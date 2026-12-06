@@ -1,24 +1,24 @@
-### Sinusförmige Wechselspannung
+### Tensione alternata sinusoidale
 <left>
-[picture:878:a_phasenwinkel_zeit:Phasenwinkel in Grad und Bogenmaß oder Periodendauerangabe]
+[picture:878:a_phasenwinkel_zeit:Angolo di fase in gradi e radianti o indicazione del periodo]
 </left>
 <right>
-* Erzeugung durch drehende Spule in einem Magnetfeld
-* Für eine Umdrehung wird eine bestimmte Zeit benötigt
-* Zu jedem Zeitpunkt steht die Spule in einem bestimmten Winkel $\rightarrow$ *Phasenwinkel*
+* Generazione tramite bobina in rotazione all'interno di un campo magnetico
+* Per una rotazione completa è necessario un determinato tempo
+* In ogni istante la bobina si trova in un determinato angolo → *angolo di fase*
 </right>
 ---
 [question:AB302]
 ---
-### Phasenverschiebung
+### Sfasamento
 
 <left>
-[picture:208:a_phasenverschiebung:Phasenverschiebung zwischen zwei Sinus-Signalen]
+[picture:208:a_phasenverschiebung:Sfasamento tra due segnali sinusoidali]
 </left>
 <right>
-* Phasenverschiebung beschreibt den zeitlichen Versatz zwischen zwei periodischen Signalen gleicher Frequenz
-* Sie wird meist in Grad (°) oder Radiant angegeben
-* Eine Phasenverschiebung von Strom und Spannung kann z. B. durch Bauteile wie Kondensatoren oder Spulen entstehen
+* Lo sfasamento descrive lo scostamento temporale tra due segnali periodici della stessa frequenza
+* Viene espresso solitamente in gradi (°) o radianti
+* Uno sfasamento tra corrente e tensione può essere causato, ad esempio, da componenti come condensatori o bobine
 </right>
 
 ---

@@ -1,18 +1,18 @@
-Wie wir bei der $5/8 \lambda$-Antenne gesehen haben, werden Drahtlängen nicht immer so gewählt, dass sie von sich aus resonant sind. Grundsätzlich können Antennen beliebige Längen aufweisen, sofern man diese entsprechend an die Speiseleitung anpasst. Dies kann z.B. durch ein Anpassgerät bzw. Tuner erfolgen.
+Come abbiamo visto per l’antenna a $5/8 \lambda$, le lunghezze dei fili non sono sempre scelte in modo che siano naturalmente risonanti. In linea di principio, le antenne possono avere lunghezze arbitrarie, purché vengano adattate alla linea di alimentazione. Questo può essere fatto, ad esempio, con un adattatore o un tuner.
 
 [question:EG102]
 
 ---
 
 <margin>
-[picture:562:e_antenne_laenge_resonanz:Ein Faltdipol]
+[picture:562:e_antenne_laenge_resonanz:Un dipolo ripiegato]
 </margin>
 
-Der Faltdipol stellt im Prinzip eine plattgedrückte Ganzwellenschleife dar. Die Gesamtlänge des Drahtes beträgt also genau eine Wellenlänge.
+Il dipolo ripiegato rappresenta in pratica un loop a onda intera schiacciato. La lunghezza totale del filo è quindi esattamente una lunghezza d’onda.
 
 [question:EG110]
 
-Die folgende Frage lässt sich leicht mit der Formelsammlung beantworten, in dem man die Frequenz in die Wellenlänge umrechnet und mit dem Faktor $\frac{5}{8}$ multipliziert.
+La domanda seguente può essere facilmente risposta con la raccolta di formule, convertendo la frequenza in lunghezza d’onda e moltiplicandola per il fattore $\frac{5}{8}$.
 
 [question:EG109]
 

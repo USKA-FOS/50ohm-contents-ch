@@ -1,14 +1,14 @@
 
-Bei jeder Umschaltung zwischen zwei Symbolen wird die Amplitude, Frequenz oder Phase eines Trägers geändert. Dabei entstehen Seitenbänder. Diesen Effekt kennen wir bereits aus der analogen Modulation. Je schneller Amplitude, Frequenz oder Phase verändert werden, umso breitbandiger wird das erzeugte Signal.
+Ad ogni commutazione tra due simboli, l’ampiezza, la frequenza o la fase di una portante vengono modificate. In questo modo si generano bande laterali. Questo effetto è già noto dalla modulazione analogica. Più rapida è la variazione di ampiezza, frequenza o fase, più ampio diventa il segnale generato.
 
-%Aus diesem Grunde vermeidet man ein schlagartiges Umschalten, da solche steilen Flanken unerwünscht viel Bandbreite belegen.
+%Per questo motivo si evita una commutazione brusca, poiché tali transizioni ripide occupano una larghezza di banda indesideratamente ampia.
 
 [question:AE415]
 
-Dieses Phänomen ist auch aus der Morsetelegrafie bekannt: Es entstehen sogenannte Tastklicks, wenn beim Drücken bzw. Loslassen der Morsetaste der Hochfrequenzträger plötzlich ein- bzw. ausgeschaltet wird. Diese Tastklicks stellen breitbandige Störungen dar, die andere Funkverbindungen beeinträchtigen können. Damit keine Tastklicks auftreten, wird schlagartiges Umschalten vermieden.
+Questo fenomeno è noto anche nella telegrafia Morse: si generano i cosiddetti clic di manipolazione quando, premendo o rilasciando il tasto Morse, la portante ad alta frequenza viene accesa o spenta improvvisamente. Questi clic rappresentano disturbi a banda larga che possono compromettere altre comunicazioni radio. Per evitare l’insorgere di clic di manipolazione, si evita una commutazione brusca.
 
 [question:AJ221]
 [question:AJ220]
 [question:AE214]
 
-Darüber hinaus spielt für die Bandbreite auch die Symbolrate eine Rolle: Je häufiger zwischen verschiedenen Symbolen umgeschaltet wird, um so größer ist die Bandbreite.
+Inoltre, la larghezza di banda dipende anche dalla velocità di simbolo: più frequentemente si commuta tra simboli diversi, maggiore è la larghezza di banda.

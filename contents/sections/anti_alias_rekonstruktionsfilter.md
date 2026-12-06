@@ -1,57 +1,57 @@
-Bei der A/D- und D/A-Umsetzung werden analoge und digitale Signalverarbeitung miteinander verbunden. Dabei werden sowohl vor dem A/D-Umsetzer als auch nach dem D/A-Umsetzer analoge Filter benötigt. Die Abbildung [ref:a_adc_dac_filter] zeigt die gesamte Signalkette. Auf der Eingangsseite befindet sich vor dem A/D-Umsetzer ein *Anti-Aliasing-Filter*. Es begrenzt den Frequenzbereich des analogen Eingangssignals, bevor dieses abgetastet wird. Nach der digitalen Signalverarbeitung erzeugt der D/A-Umsetzer wieder ein analoges Signal. Ein nachgeschaltetes *Rekonstruktionsfilter* entfernt dabei unerwünschte hochfrequente Signalanteile. Warum beide Filter benötigt werden, betrachten wir in dem folgenden Abschnitt.
+Nella conversione A/D e D/A, l'elaborazione analogica e digitale del segnale vengono combinate. In questo processo, sono necessari filtri analogici sia prima del convertitore analogico che dopo del convertitore digitale. La figura [ref:a_adc_dac_filter] mostra l'intera catena del segnale. Sul lato di ingresso, prima del convertitore analogico, si trova un *filtro anti-aliasing*. Esso limita la banda di frequenza del segnale di ingresso analogico prima che questo venga campionato. Dopo l'elaborazione digitale del segnale, il convertitore digitale genera nuovamente un segnale analogico. Un *filtro di ricostruzione* posto a valle rimuove le componenti di segnale ad alta frequenza indesiderate. Perché entrambi i filtri sono necessari, lo esamineremo nella sezione seguente.
 
 <margin>
-[picture:1131:a_adc_dac_filter:A/D- und D/A-Umsetzung mit Anti-Aliasing- und Rekonstruktionsfilter]
+[picture:1131:a_adc_dac_filter:Conversione A/D e D/A con filtro anti-aliasing e filtro di ricostruzione]
 </margin>
 
 ---
 
-Aus der Lektion zum Abtasttheorem im Abschnitt [sec:abtasttheorem] wissen wir, dass ein Signal mit einer ausreichend hohen Abtastrate abgetastet werden muss. Für ein Signal mit der höchsten zu erfassenden Frequenz $f_\mathrm{max}$ muss die Abtastrate größer als $2\cdot f_\mathrm{max}$ sein.
+Dalla lezione sul teorema di campionamento nella sezione [sec:abtasttheorem] sappiamo che un segnale deve essere campionato con una frequenza di campionamento sufficientemente alta. Per un segnale con la frequenza massima da acquisire $f_\mathrm{max}$, la frequenza di campionamento deve essere maggiore di $2\cdot f_\mathrm{max}$.
 
-Über eine Antenne empfangen wir jedoch in der Regel viele unterschiedliche Signale – auch solche mit Frequenzen oberhalb des Frequenzbereichs, den wir eigentlich verarbeiten wollen. Treffen solche Signalanteile auf den A/D-Umsetzer, obwohl dessen Abtastrate für diese Frequenzen nicht ausreichend ist, können sie im digitalen Signal als andere, tatsächlich nicht vorhandene Frequenzen erscheinen. Diese werden als *Aliase* bezeichnet.
+Tuttavia, tramite un'antenna riceviamo generalmente molti segnali diversi – anche quelli con frequenze al di sopra della banda di frequenza che vogliamo effettivamente elaborare. Se tali componenti di segnale raggiungono il convertitore analogico, anche se la sua frequenza di campionamento per queste frequenze non è sufficiente, possono apparire nel segnale digitale come altre frequenze, in realtà non presenti. Queste vengono chiamate *alias*.
 
-Um dies zu verhindern, wird vor dem Eingang des A/D-Umsetzers ein *Anti-Aliasing-Filter* eingesetzt. Dabei handelt es sich je nach Anwendung beispielsweise um einen Tiefpass- oder Bandpassfilter. Ein Bandpassfilter könnte z. B. für Sprache verwendet werden. Das Filter muss unerwünschte Signalanteile, die beim Sampling zu Aliasing führen könnten, ausreichend unterdrücken. Insbesondere dürfen Frequenzanteile oberhalb der halben Samplingfrequenz nicht ungehindert zum A/D-Umsetzer gelangen.
+Per evitare ciò, viene utilizzato un *filtro anti-aliasing* prima dell'ingresso del convertitore analogico. A seconda dell'applicazione, si tratta ad esempio di un filtro passa-basso o passa-banda. Un filtro passa-banda potrebbe essere utilizzato, ad esempio, per la voce. Il filtro deve sopprimere sufficientemente le componenti di segnale indesiderate che potrebbero causare aliasing durante il campionamento. In particolare, le componenti di frequenza al di sopra della metà della frequenza di campionamento non devono raggiungere il convertitore analogico senza ostacoli.
 
 [question:AF622]
 [question:AF623]
 
 <indepth>
-Ein anschauliches Beispiel für *Aliasing* begegnet uns auch im Alltag bei digitalen Bildern. Fotografiert man mit einer Kamera sehr feine, regelmäßig wiederkehrende Strukturen, beispielsweise ein engmaschiges Gitter, einen Stoff mit feinen Streifen oder ein Fliegengitter, können im Bild plötzlich größere Muster entstehen, die im Original gar nicht vorhanden sind. Diese werden als *Moiré-Muster* bezeichnet.
+Un esempio illustrativo di *aliasing* lo incontriamo anche nella vita quotidiana con le immagini digitali. Se si fotografano strutture molto fini e regolarmente ripetute con una fotocamera, ad esempio una griglia a maglie strette, un tessuto con strisce sottili o una zanzariera, nell'immagine possono apparire improvvisamente motivi più grandi che nell'originale non erano affatto presenti. Questi sono chiamati *motivi moiré*.
 
-Die Ursache ist ähnlich wie beim Abtasten eines elektrischen Signals. Ein Kamerasensor kann ein Bild nicht an beliebig vielen Stellen erfassen, sondern besitzt nur eine endliche Anzahl von Bildpunkten. Ist eine Struktur feiner als die räumliche Auflösung des Sensors, wird sie nicht mehr eindeutig abgetastet. Aus der eigentlich vorhandenen feinen Struktur kann dadurch scheinbar eine andere, gröbere Struktur entstehen.
+La causa è simile al campionamento di un segnale elettrico. Un sensore di fotocamera non può acquisire un'immagine in un numero arbitrario di punti, ma ha solo un numero finito di pixel. Se una struttura è più fine della risoluzione spaziale del sensore, non viene più campionata in modo univoco. Dalla struttura fine effettivamente presente può così apparentemente emergere un'altra struttura più grossolana.
 
-Beim A/D-Umsetzer geschieht das gleiche Prinzip auf der Zeitachse: Wird eine zu hohe Signalfrequenz mit einer zu niedrigen Samplingrate abgetastet, erscheint im digitalisierten Signal eine andere, niedrigere Frequenz, die ursprünglich gar nicht vorhanden war.
+Nel convertitore analogico avviene lo stesso principio sull'asse del tempo: se una frequenza di segnale troppo alta viene campionata con una frequenza di campionamento troppo bassa, nel segnale digitalizzato appare un'altra frequenza più bassa, che originariamente non era affatto presente.
 
-Ein Moiré-Muster kann daher als sichtbares Beispiel dafür betrachtet werden, wie durch eine unzureichende Abtastung neue, scheinbare Strukturen entstehen.
+Un motivo moiré può quindi essere considerato un esempio visibile di come, attraverso un campionamento insufficiente, possano emergere nuove strutture apparenti.
 
-% TODO: Bild besorgen
+% TODO: Immagine da procurarsi
 %<margin>
-%[picture:XXXX:a_moire:Moiré-Muster als Beispiel für räumliches Aliasing]
+%[picture:XXXX:a_moire:Motivo moiré come esempio di aliasing spaziale]
 %</margin>
 </indepth>
 
 ---
 
-Der A/D-Umsetzer benötigt außerdem einen Taktgenerator, den man auch als Abtasttaktgenerator bezeichnet. Dieser legt fest, zu welchen Zeitpunkten das Eingangssignal abgetastet wird und bestimmt damit die Samplingrate. Die Samplingrate kann fest eingestellt sein oder beispielsweise durch einen Mikrocontroller gesteuert werden.
+Il convertitore analogico necessita inoltre di un generatore di clock, chiamato anche generatore di clock di campionamento. Questo determina in quali istanti il segnale di ingresso viene campionato e definisce quindi la frequenza di campionamento. La frequenza di campionamento può essere fissata o, ad esempio, controllata da un microcontrollore.
 
 <margin>
-[picture:1132:a_anit_alias:Anti-Aliasing-Filter, A/D-Umsetzer und Taktgenerator]
+[picture:1132:a_anit_alias:Filtro anti-aliasing, convertitore analogico e generatore di clock]
 </margin>
 
 [question:AF620]
 
 ---
 
-Auf der anderen Seite der digitalen Signalverarbeitung übernimmt der D/A-Umsetzer den umgekehrten Vorgang. Er setzt die digitalen Samples wieder in analoge Spannungswerte um. Da die einzelnen Werte nur in festen zeitlichen Abständen ausgegeben werden, entsteht am Ausgang des D/A-Umsetzers zunächst kein ideal glatter Signalverlauf.
+Dall'altro lato dell'elaborazione digitale del segnale, il convertitore digitale svolge il processo inverso. Converte i campioni digitali nuovamente in valori di tensione analogici. Poiché i singoli valori vengono emessi solo a intervalli di tempo fissi, inizialmente all'uscita del convertitore digitale non si forma un andamento del segnale idealmente liscio.
 
-Durch die zeitdiskrete Ausgabe entstehen neben dem gewünschten Nutzsignal auch unerwünschte höherfrequente Signalanteile (z.B. in Abbildung [ref:a_adc_4bit], die schnellen Übergänge zwischen den diskreten Werten des Ausgangssignals enthalten die hohen Frequenzanteile). Um diese zu unterdrücken, wird hinter dem D/A-Umsetzer ein *Rekonstruktionsfilter* eingesetzt. Auch hierbei kann je nach Anwendung beispielsweise ein Tiefpass- oder Bandpassfilter verwendet werden.
+A causa dell'emissione a tempo discreto, oltre al segnale utile desiderato, si generano anche componenti di segnale ad alta frequenza indesiderate (ad esempio nella figura [ref:a_adc_4bit], le rapide transizioni tra i valori discreti del segnale di uscita contengono le componenti ad alta frequenza). Per sopprimerle, viene utilizzato un *filtro di ricostruzione* dopo il convertitore digitale. Anche qui, a seconda dell'applicazione, può essere utilizzato ad esempio un filtro passa-basso o passa-banda.
 
-Das Rekonstruktionsfilter lässt den gewünschten Nutzfrequenzbereich passieren und unterdrückt die unerwünschten höherfrequenten Signalanteile des D/A-Umsetzers. Dadurch entsteht am Ausgang wieder ein möglichst sauberes analoges Signal (vgl. Abbildung [ref:a_adc_12bit], das Rekonstruktionsfilter glättet das Signal).
+Il filtro di ricostruzione lascia passare la banda di frequenza utile desiderata e sopprime le componenti di segnale ad alta frequenza indesiderate del convertitore digitale. In questo modo, all'uscita si forma nuovamente un segnale analogico il più pulito possibile (cfr. figura [ref:a_adc_12bit], il filtro di ricostruzione leviga il segnale).
 
 [question:AF624]
 [question:AF625]
 
 <margin>
-[picture:300:a_adc_4bit:Signal vor dem Rekonstruktionsfilter]
-[picture:299:a_adc_12bit:Signal nach dem Rekonstruktionsfilter]
+[picture:300:a_adc_4bit:Segnale prima del filtro di ricostruzione]
+[picture:299:a_adc_12bit:Segnale dopo il filtro di ricostruzione]
 </margin>

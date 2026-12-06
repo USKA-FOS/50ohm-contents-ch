@@ -1,19 +1,19 @@
-Das *Deutschland-Diplom-SWL* (DLD-SWL) ist eine offizielle Auszeichnung des DARC für Höramateure. Grundlage sind bestätigte Hörberichte von Amateurfunkstationen mit unterschiedlichen DOKs.
+Il *Deutschland-Diplom-SWL* (DLD-SWL) è un riconoscimento ufficiale del DARC per radioamatori SWL. Si basa su rapporti di ascolto confermati da stazioni di radioamatori con diversi DOK.
 
 <margin>
-[photo:350:DLD-SWL:Deutschland-Diplom-SWL]
+[photo:350:DLD-SWL:Diploma DLD-SWL della Germania]
 </margin>
 
-Der *DOK* ist die Distrikts-Ortsverbands-Kennziffer eines DARC- oder VFDB-Ortsverbandes. Jede wertbare Station vergibt nur den bei der QSL-Vermittlung registrierten DOK. Sonder-DOKs können nach den jeweils gültigen Diplomregeln ebenfalls zählen.
+Il *DOK* è la sigla del distretto locale di un’associazione locale DARC o VFDB. Ogni stazione valutabile assegna solo il DOK registrato durante la gestione delle QSL. Anche i DOK speciali possono essere conteggiati secondo le regole vigenti per i diplomi.
 
-Für das DLD-SWL 100 werden Bestätigungen von 100 verschiedenen DOKs benötigt. Für jeweils 100 weitere DOKs kann eine höhere Klasse bis zum DLD-SWL 1000 beantragt werden. Je nach Variante können Wertungen für einzelne Bänder, mehrere Bänder oder bestimmte Betriebsarten geführt werden.
+Per ottenere il DLD-SWL 100 sono necessarie conferme da 100 DOK diversi. Per ogni 100 DOK aggiuntivi è possibile richiedere una classe superiore fino al DLD-SWL 1000. A seconda della variante, possono essere considerate valutazioni per bande singole, multiple o per specifiche modalità operative.
 
 <attention>
-Diplomregeln können aktualisiert werden. Vor dem Sammeln und vor dem Antrag gelten die aktuellen [Bestimmungen](https://50ohm.de/dld/) des DARC.
+Le regole dei diplomi possono essere aggiornate. Prima di iniziare la raccolta e la richiesta, si applicano le [norme attuali](https://50ohm.de/dld/) del DARC.
 </attention>
 
-Ein sorgfältiges Logbuch hilft, doppelte DOKs zu erkennen und fehlende Bestätigungen gezielt zu sammeln. Auf den QSL-Karten müssen die für die Wertung erforderlichen Angaben eindeutig lesbar sein.
+Un registro accurato aiuta a identificare DOK duplicati e a raccogliere in modo mirato le conferme mancanti. Sulle QSL devono essere chiaramente leggibili le informazioni necessarie per la valutazione.
 
 <tip>
-Das DLD-SWL ist nicht nur ein Sammelziel: Es motiviert dazu, unterschiedliche Bänder und Ausbreitungsbedingungen praktisch kennenzulernen.
+Il DLD-SWL non è solo un obiettivo di raccolta: motiva a conoscere in modo pratico bande e condizioni di propagazione diverse.
 </tip>

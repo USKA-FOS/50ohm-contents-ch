@@ -1,19 +1,4 @@
 
-Damit der Empfänger sich auf den Beginn der Sendung einstellen kann und weiß, ab wo das Signal zu dekodieren ist, erfolgt bei den meisten Verfahren vorab eine Synchronisierung. Somit sind sich Sender und Empfänger einig und die zeitliche Übereinstimmung ist hergestellt.
-
-<wordorigin>
-**Worterklärung:**
-  
-**Synchronisation** bedeutet das Herstellen bzw. Erzwingen eines zeitlichen Gleichlaufs zwischen Sender und Empfänger. Das Wort stammt aus dem Griechischen: syn = zusammen und chronos = die Zeit.
-</wordorigin>
-
-<indepth>
-Damit ein Empfänger Daten korrekt wiedergeben kann, muss eine
-
-- Bit-Synchronisation und eine
-- Wort-Synchronisation
-
-erfolgreich durchgeführt werden. 
-</indepth>
+Affinché il ricevitore possa sincronizzarsi con l'inizio della trasmissione e sapere da dove iniziare a decodificare il segnale, nella maggior parte dei metodi viene eseguita una sincronizzazione preliminare. In questo modo trasmettitore e ricevitore sono in accordo e la corrispondenza temporale è garantita.
 
 [question:AE407]

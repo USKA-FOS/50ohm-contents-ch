@@ -1,18 +1,18 @@
-Während in Städten die elektrische Energiezufuhr in Wohngebäuden und in Häusern unsichtbar im Boden verlegt ist, findet man in ländlichen Gebieten manchmal noch offene Zuleitungen, sogenannte Freileitungen. Diese enden am Hausgiebel oder einem Dachständer (Abbildung [ref:n_Dachstaender]) auf dem Hausdach und führen so die elektrische Energie vom Stromnetz zu. Manchmal gibt es auch Freileitungen in Hausnähe, die noch wesentlich höhere Spannungen tragen können, wie z. B. Hochspannungsleitungen.
+Mentre nelle città l'alimentazione elettrica degli edifici residenziali è posata invisibilmente nel terreno, nelle zone rurali si trovano ancora a volte linee aeree scoperte, dette linee aeree. Queste terminano sul timpano della casa o su un sostegno aereo (Figura [ref:n_Dachstaender]) sul tetto della casa e portano così l'energia elettrica dalla rete alla casa. A volte ci sono anche linee aeree vicino alle abitazioni che possono trasportare tensioni molto più elevate, come ad esempio le linee ad alta tensione.
 
 ---
-Antennen müssen immer genügend Abstand zu elektrischen Freileitungen haben. Sie dürfen solche elektrischen Leitungen unter keinen Umständen berühren. 
+Le antenne devono sempre mantenere una distanza sufficiente dalle linee elettriche aeree. Non devono assolutamente toccare tali linee elettriche.
 
 <danger>
-Wenn eine Antenne eine Energieversorgungsleitung berührt,  
-* besteht akute Gefahr von lebensgefährlichen Stromschlägen!
-* können gefährlich hohe Spannungen in die Funkanlage gelangen.
+Se un'antenna tocca una linea di alimentazione elettrica,
+* sussiste un pericolo immediato di scosse elettriche mortali!
+* possono penetrare tensioni pericolosamente elevate nell'impianto radio.
 </danger>
 
-Nicht nur beim Aufbau von Antennen muss ausreichend Abstand von Freileitungen eingehalten werden. Es muss auch unbedingt vermieden werden, dass sich Drähte oder Teile der Antenne zum Beispiel bei einem Sturm lösen und dann in Kontakt mit solchen Leitungen kommen oder auf Personen herunterfallen können.
+Non solo durante la costruzione delle antenne occorre mantenere una distanza sufficiente dalle linee aeree. È fondamentale evitare che fili o parti dell'antenna si stacchino, ad esempio durante una tempesta, e vengano a contatto con tali linee o cadano sulle persone.
 
 [question:NK311]
 
 <margin>
-[photo:82:n_Dachstaender:Dachständer]
+[photo:82:n_Dachstaender:Sostegno aereo]
 </margin>

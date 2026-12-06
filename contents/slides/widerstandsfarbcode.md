@@ -1,55 +1,55 @@
 <left>
-* Statt Zahlenwert wird eine Codierung aus Farbringen auf Widerständen aufgedruckt
-* Jede Farbe entspricht einem Zahlenwert
-  1. Farbring für 1. Ziffer
-  2. Farbring für 2. Ziffer
-  3. Farbring für Multiplikator
+* Invece del valore numerico, sui resistori viene stampata una codifica costituita da anelli colorati
+* Ogni colore corrisponde a un valore numerico
+  1. Anello colorato per la 1ª cifra
+  2. Anello colorato per la 2ª cifra
+  3. Anello colorato per il moltiplicatore
 </left>
 <right>
-[picture:665:n_widerstandsfarbcodes: Ein Widerstand mit 4 Farbringen]
+[picture:665:n_widerstandsfarbcodes: Un resistore con 4 anelli colorati]
 </right>
 
---- style="font-size: 0.6em;"
-| X:Farbe | l:Wert | l:Multiplikator | l:Toleranz |
-| Silber | - | $\num{0,01}$ | $\qty{\pm 10}{\percent}$ |
-| Gold | - | $\num{0,1}$ | $\qty{\pm 5}{\percent}$ |
-| Schwarz | 0 | $\num{1}$ | - |
-| Braun | 1 | $\num{10}$ | $\qty{\pm 1}{\percent}$ |
-| Rot | 2 | $\num{100}$ | $\qty{\pm 2}{\percent}$ |
-| Orange| 3 | $\num{1000}$ | - |
-| Gelb | 4 | $\num{10000}$ | - |
-| Grün | 5 | $\num{100000}$ | - |
-| Blau | 6 | $\num{1000000}$ | $\qty{\pm 0,25}{\percent}$ |
-| Violett | 7 | $\num{10000000}$ | $\qty{\pm 0,1}{\percent}$ |
-| Grau | 8 | $\num{100000000}$ | - |
-| Weiß | 9 | $\num{1000000000}$ | - |
-| Keine | - | - | $\qty{\pm 20}{\percent}$ |
-[table:n_widerstandsfarbcodes_tabelle:Widerstandsfarbcodes Tabelle]
+--- style=«font-size: 0.6em;»
+| X:Colore | l:Valore | l:Moltiplicatore | l:Tolleranza |
+| Argento | - | $\num{0,01}$ | $\qty{\pm 10}{\percent}$ |
+| Oro | - | $\num{0,1}$ | $\qty{\pm 5}{\percent}$ |
+| Nero | 0 | $\num{1}$ | - |
+| Marrone | 1 | $\num{10}$ | $\qty{\pm 1}{\percent}$ |
+| Rosso | 2 | $\num{100}$ | $\qty{\pm 2}{\percent}$ |
+| Arancio | 3 | $\num{1000}$ | - |
+| Giallo | 4 | $\num{10000}$ | - |
+| Verde | 5 | $\num{100000}$ | - |
+| Blu | 6 | $\num{1000000}$ | $\qty{\pm 0,25}{\percent}$ |
+| Viola | 7 | $\num{10000000}$ | $\qty{\pm 0,1}{\percent}$ |
+| Grigio | 8 | $\num{100000000}$ | - |
+| Bianco | 9 | $\num{1000000000}$ | - |
+| Nessuno | - | - | $\qty{\pm 20}{\percent}$ |
+[table:n_widerstandsfarbcodes_tabelle:Tabella dei codici colore dei resistori]
 
 <note>
-* Tabelle ist in der Formelsammlung
+* La tabella è disponibile nella raccolta di formule
 </note>
 
 ---
 
 <left>
-* In diesem Beispiel:
-  1. Farbring 4
-  2. Farbring 7
-  3. Farbring $\cdot \num{1000}$
+* In questo esempio:
+  1. Anello colorato 4
+  2. Anello colorato 7
+  3. Anello colorato $\cdot \num{1000}$
 * $\begin{split}&47 \cdot \qty{1000}{\ohm}\\ &= \qty{47000}{\ohm}\\ &= \qty{47}{\kilo\ohm}\end{split}$
 </left>
 <right>
-[picture:665:n_widerstandsfarbcodes: Ein Widerstand mit 4 Farbringen]
+[picture:665:n_widerstandsfarbcodes: Un resistore con 4 anelli colorati]
 </right>
 
 ---
-## Toleranz
+## Tolleranza
 
-* Abweichung vom tatsächlichen Wert
-* Beispiel: silber bedeutet $\qty{\pm 10}{\percent}$
+* Scostamento dal valore nominale
+* Esempio: argento significa $\qty{\pm 10}{\percent}$
 * $\qty{10}{\percent} \cdot \qty{47}{\kilo\ohm} = \qty{4,7}{\kilo\ohm}$
-* Widerstandswert zwischen $\qty{42,3}{\kilo\ohm}$ und $\qty{51,7}{\kilo\ohm}$
+* Valore del resistore compreso tra $\qty{42,3}{\kilo\ohm}$ e $\qty{51,7}{\kilo\ohm}$
 
 ---
 

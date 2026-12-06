@@ -1,29 +1,29 @@
-## Das QSO
+## Il QSO
 
-Ein QSO ist ein Funkgespräch zwischen zwei Stationen.
+Un QSO è una conversazione radio tra due stazioni.
 
-1. Eine Station ruft allgemein oder gezielt
-2. Die Gegenstation antwortet
-3. Beide tauschen Rufzeichen, Rapporte und weitere Informationen aus
-4. Die Stationen verabschieden sich
+1. Una stazione effettua una chiamata generale o mirata
+2. La stazione corrispondente risponde
+3. Entrambe si scambiano nominativi, rapporti e altre informazioni
+4. Le stazioni si congedano
 
 <fragment>
-Für einen SWL-Bericht müssen beide Rufzeichen eindeutig aufgenommen werden.
+Per un rapporto di ascolto SWL devono essere registrati in modo univoco entrambi i nominativi.
 </fragment>
 
 ---
 
-### Beispiel für ein QSO
+### Esempio di un QSO
 
 <qso>
-CQ CQ hier ist DL1FLO mit einem allgemeinen Anruf, hier ist DL1FLO und geht auf Empfang.
-> DL1FLO hier ist DL9MJ
-DL9MJ von DL1FLO, du bist 5 und 9, QSL?
-> DL1FLO, DL9MJ, QSL, du bist bei mir 5 und 7, 5 und 7, QSL?
-QSL, vielen Dank für das QSO, 73 bis zum nächsten Mal.
+CQ CQ qui è DL1FLO con una chiamata generale, qui è DL1FLO e passo in ricezione.
+> DL1FLO qui è DL9MJ
+DL9MJ da DL1FLO, sei 5 e 9, QSL?
+> DL1FLO, DL9MJ, QSL, da me sei 5 e 7, 5 e 7, QSL?
+QSL, grazie per il QSO, 73 fino alla prossima volta.
 > DL1FLO, DL9MJ, 73.
 </qso>
 
 <note>
-Aus Sicht des SWLs werden DL1FLO und DL9MJ notiert. Dazu kommen Zeit, Frequenz, Übertragungsverfahren und der Empfangsrapport für die später angeschriebene Station.
+Dal punto di vista dell’ascoltatore SWL vengono registrati DL1FLO e DL9MJ. A questi si aggiungono ora, frequenza, modalità di trasmissione e il rapporto di ricezione per la stazione che verrà contattata in seguito.
 </note>

@@ -1,16 +1,16 @@
-Eine Richtantenne sendet und empfängt zu einem gewissen Grade auch in der Rückwärtsrichtung, was in der Regel unerwünscht ist. Während der Antennengewinn nur den Gewinn in Hauptstrahlrichtung im Verhältnis zum Dipol oder einem isotropen Kugelstrahler angibt, bestimmt das *Vor-/Rück-Verhältnis* wieviel besser die Antenne in Hauptstrahlrichtung im Vergleich zur Rückwärtsrichtung sendet und empfängt (vgl. Abbildung [ref:a_vor_rueck]).
+Un'antenna direzionale trasmette e riceve anche, in una certa misura, nella direzione opposta, il che è generalmente indesiderato. Mentre il guadagno d'antenna indica solo il guadagno nella direzione principale rispetto al dipolo o a un radiatore sferico isotropico, il *rapporto avanti/indietro* determina quanto meglio l'antenna trasmette e riceve nella direzione principale rispetto a quella opposta (cfr. figura [ref:a_vor_rueck]).
 
 <margin>
-[picture:1106:a_vor_rueck:Vor-/Rück-Verhältnis einer Richtantenne]
+[picture:1106:a_vor_rueck:Rapporto avanti/indietro di un'antenna direzionale]
 </margin>
 
 [question:AG214]
 
-Genauso kann eine Richtantenne mit einem Dipol verglichen werden: Der Antennengewinn der Richtantenne über dem Dipol ist definiert als das Verhältnis von $P_\mathrm{V}$ zu $P_\mathrm{D}$.
+Allo stesso modo, un'antenna direzionale può essere confrontata con un dipolo: il guadagno d'antenna della direzione rispetto al dipolo è definito come il rapporto tra $P_\mathrm{V}$ e $P_\mathrm{D}$.
 
 [question:AG213]
 
-Das Vor-/Rück-Verhältnis wird oft in Dezibel angegeben. Zum Lösen der folgenden Fragen können wir die bekannten Formeln aus der Formelsammlung verwenden.
+Il rapporto avanti/indietro viene spesso espresso in decibel. Per risolvere i seguenti quesiti, possiamo utilizzare le formule note dalla raccolta di formule.
 
 [question:AG217]
 [question:AG215]

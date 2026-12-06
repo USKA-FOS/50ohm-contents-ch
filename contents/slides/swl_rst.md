@@ -1,14 +1,14 @@
-## Der RST-Rapport
+## Il rapporto RST
 
-Mit einem Rapport beschreibt die empfangende Station die Qualität eines Signals.
+Con un rapporto, la stazione ricevente descrive la qualità di un segnale.
 
-| c: Buchstabe | l: Bedeutung | c: Werte |
-| R | Lesbarkeit – Readability | 1 bis 5 |
-| S | Signalstärke – Signal Strength | 1 bis 9 |
-| T | Tonqualität – Tone | 1 bis 9 |
+| c: Lettera | l: Significato | c: Valori |
+| R | Leggibilità – Readability | 1 a 5 |
+| S | Intensità del segnale – Signal Strength | 1 a 9 |
+| T | Qualità del tono – Tone | 1 a 9 |
 
 <note>
-Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapport daher nur aus R und S.
+Il valore T viene utilizzato solo per la telegrafia. Nella telefonia SSB il rapporto consiste quindi solo di R e S.
 </note>
 
 ---
@@ -25,17 +25,17 @@ Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapp
 
 ---
 
-### Lesbarkeit und Signalstärke
+### Leggibilità e intensità del segnale
 
 <left>
-* R1: nicht lesbar
-* R5: einwandfrei lesbar
-* Lesbarkeit wird subjektiv beurteilt
+* R1: non leggibile
+* R5: perfettamente leggibile
+* La leggibilità viene valutata soggettivamente
 </left>
 <right>
-[photo:123:swl_rst_s_meter:S-Meter eines Transceivers]
+[photo:123:swl_rst_s_meter:S-metro di un ricetrasmettitore]
 
-* Signalstärke am S-Meter ablesen
+* Leggere l'intensità del segnale sull'S-metro
 </right>
 
 ---
@@ -44,15 +44,15 @@ Der T-Wert wird nur bei Telegrafie verwendet. Bei SSB-Telefonie besteht der Rapp
 
 ---
 
-### Rapporte in SSB-Telefonie
+### Rapporti nella telefonia SSB
 
-* einwandfrei lesbar und S7 $\rightarrow$ *57*
-* einwandfrei lesbar und S9 $\rightarrow$ *59*
-* einwandfrei lesbar und S9 + $\qty{20}{\decibel}$ $\rightarrow$ *59 plus 20 dB*
-* der T-Wert entfällt
+* perfettamente leggibile e S7 $\rightarrow$ *57*
+* perfettamente leggibile e S9 $\rightarrow$ *59*
+* perfettamente leggibile e S9 + $\qty{20}{\decibel}$ $\rightarrow$ *59 più 20 dB*
+* il valore T non è necessario
 
 <note>
-In den folgenden Fragen ist die Lesbarkeit jeweils einwandfrei. Der R-Wert ist also 5; anschließend muss nur das S-Meter richtig abgelesen werden.
+Nelle domande seguenti la leggibilità è sempre perfetta. Il valore R è quindi 5; occorre solo leggere correttamente l'S-metro.
 </note>
 
 ---

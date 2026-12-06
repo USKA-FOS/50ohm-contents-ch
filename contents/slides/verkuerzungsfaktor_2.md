@@ -1,23 +1,23 @@
-## Antennenlänge und Verkürzungsfaktor
+## Lunghezza dell'antenna e fattore di velocità
 
-* Antennenlänge hängt vom Verkürzungsfaktor ab  
-* Halbwellendipol: Hälfte der Wellenlänge $\times$ Verkürzungsfaktor  
-* Viertelwellenstrahler: Viertel der Wellenlänge $\times$ Verkürzungsfaktor  
-* Typischer Wert: $\num{0,95}$  
+* La lunghezza dell'antenna dipende dal fattore di velocità
+* Dipolo a semionda: metà della lunghezza d’onda $\times$ fattore di velocità
+* Radiatore a quarto d’onda: un quarto della lunghezza d’onda $\times$ fattore di velocità
+* Valore tipico: $\num{0,95}$
 
 ---
 
 [question:AG101]
 
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $f = \qty{14,2}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* dati: $f = \qty{14,2}{\mega\hertz}$
+* dati: $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{2}$-Dipol
-* gesucht: $l_G$
+* dati: dipolo a semionda $\frac{\lambda}{2}$
+* richiesto: $l_G$
 </right>
 
 <left>
@@ -36,15 +36,14 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG102]
 
 ---
-
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* dati: $f = \qty{7,1}{\mega\hertz}$
+* dati: $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{2}$-Dipol
-* gesucht: $l_G$
+* dati: dipolo a semionda $\frac{\lambda}{2}$
+* richiesto: $l_G$
 </right>
 
 <left>
@@ -63,14 +62,14 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG103]
 
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $l_G = \qty{20}{\meter}$
-* gegeben: $k_v = 0,95$
+* dati: $l_G = \qty{20}{\meter}$
+* dati: $k_v = 0,95$
 </left>
 <right>
-* gegeben: Dipol
-* gesucht: $f$
+* dati: dipolo
+* richiesto: $f$
 </right>
 
 <left>
@@ -89,15 +88,14 @@ $\begin{split}l_E &= \frac{\lambda}{2}\\ &= \frac{1}{2} \cdot \frac{c}{f}\\ \Rig
 [question:AG104]
 
 ---
-
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 0,95$
+* dati: $f = \qty{7,1}{\mega\hertz}$
+* dati: $k_v = 0,95$
 </left>
 <right>
-* gegeben: $\frac{\lambda}{4}$-Groundplane
-* gesucht: $l_G$
+* dati: antenna groundplane a $\frac{\lambda}{4}$
+* richiesto: $l_G$
 </right>
 
 <left>
@@ -116,15 +114,14 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG105]
 
 ---
-
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $f = \qty{14,2}{\mega\hertz}$
-* gegeben: $k_v = 0,97$
+* dati: $f = \qty{14,2}{\mega\hertz}$
+* dati: $k_v = 0,97$
 </left>
 <right>
-* gegeben: $\frac{5}{8}\lambda$-Vertikalantenne
-* gesucht: $l_G$
+* dati: antenna verticale $\frac{5}{8}\lambda$
+* richiesto: $l_G$
 </right>
 
 <left>
@@ -140,11 +137,11 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ---
 
-### Ursache des Verkürzungsfaktors
+### Causa del fattore di velocità
 
-* Leiter sind nicht unendlich dünn  
-* Zusätzliche Kapazität zwischen Leiter und Umgebung  
-* Beeinflusst die effektive elektrische Länge der Antenne  
+* I conduttori non sono infinitamente sottili
+* Capacità aggiuntiva tra conduttore e ambiente circostante
+* Influenza la lunghezza elettrica effettiva dell'antenna
 
 ---
 
@@ -152,13 +149,13 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ---
 
-### Verlängerungsfaktor bei Schleifenantennen
+### Fattore di allungamento nelle antenne a loop
 
-* Unterschied zum Verkürzungsfaktor  
-* Führt zu einer scheinbaren Verlängerung der Antenne  
+* Differenza rispetto al fattore di velocità
+* Porta a un apparente allungamento dell'antenna
 
 <note>
-Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überlichtgeschwindigkeit* ausbreitet. Es handelt sich um die Phasengeschwindigkeit, nicht um die Gruppengeschwindigkeit.
+Un fattore di allungamento <u>non</u> significa che l'onda si propaga a una velocità *superiore a quella della luce*. Si tratta della velocità di fase, non della velocità di gruppo.
 </note>
 
 ---
@@ -167,14 +164,14 @@ Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überli
 
 ---
 
-#### Lösungsweg
+#### Procedimento di soluzione
 <left>
-* gegeben: $f = \qty{7,1}{\mega\hertz}$
-* gegeben: $k_v = 1,02$
+* dati: $f = \qty{7,1}{\mega\hertz}$
+* dati: $k_v = 1,02$
 </left>
 <right>
-* gegeben: Delta-Loop
-* gesucht: $l_G$
+* dati: antenna Delta-Loop
+* richiesto: $l_G$
 </right>
 
 <left>
@@ -190,11 +187,11 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,0
 
 ---
 
-### Verkürzungsfaktor bei Paralleldrahtleitungen
+### Fattore di velocità nelle linee a due fili paralleli
 
-* Welle befindet sich zwischen den Leitern  
-* Skineffekt verhindert tiefes Eindringen ins Metall  
-* Verkürzungsfaktor annähernd $1$ (wie Freiraumausbreitung)  
+* L'onda si propaga tra i conduttori
+* L'effetto pelle impedisce la penetrazione profonda nel metallo
+* Fattore di velocità prossimo a $1$ (come nella propagazione nello spazio libero)
 
 ---
 
@@ -202,13 +199,13 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,0
 
 ---
 
-### Verkürzungsfaktor bei Koaxialkabeln
+### Fattore di velocità nei cavi coassiali
 
-* Welle befindet sich im Dielektrikum zwischen den Leitern
-* Beispiel für Polyäthylen: $\epsilon_\mathrm{r} = 2,29$  
-* Skineffekt verhindert tiefes Eindringen ins Metall  
-* Geometrie des Kabels hat kaum Einfluss  
-* Berechnung des Verkürzungsfaktors:  
+* L'onda si propaga nel materiale dielettrico tra i conduttori
+* Esempio per polietilene: $\epsilon_\mathrm{r} = 2,29$
+* L'effetto pelle impedisce la penetrazione profonda nel metallo
+* La geometria del cavo ha scarsa influenza
+* Calcolo del fattore di velocità:
 
 <fragment>
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
@@ -223,10 +220,10 @@ $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 [question:AG316]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{145}{\mega\hertz}$
-* gegeben: $k_v = 0,66$
-* gesucht: $l_G$
+#### Procedimento di soluzione
+* dati: $f = \qty{145}{\mega\hertz}$
+* dati: $k_v = 0,66$
+* richiesto: $l_G$
 
 <left>
 <fragment>

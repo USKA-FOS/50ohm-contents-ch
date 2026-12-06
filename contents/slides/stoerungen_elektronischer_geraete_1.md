@@ -1,28 +1,28 @@
-* Starke Sender führen zu unterschiedlichen Störungen und Beeinflussungen von elektronischen Geräten und Anlagen
-* Ziel: Störungen vermeiden oder Ursachen durch Gegenmaßnahmen beseitigen
+* Trasmettitori potenti causano diversi tipi di disturbi e interferenze su apparecchi e impianti elettronici
+* Obiettivo: evitare disturbi o eliminarne le cause con contromisure
 
 ---
-## Einströmung
+## Afflusso di segnale
 
-* Hochfrequenz gelangt durch Leitungen oder Kabel in ein Gerät
-* Zum Beispiel über die Netzleitung, Antennenleitung, Lautsprecherkabel
+* L’alta frequenza penetra in un apparecchio tramite linee o cavi
+* Ad esempio attraverso la linea di alimentazione, la linea dell’antenna, i cavi degli altoparlanti
 
 ---
 [question:EJ101]
 ---
-## Einstrahlung
+## Irradiazione
 
-* Hochfrequenz gelangt wegen ungenügend geschirmten Gehäuse in die Elektronik
-* Führt dort zu Störungen
+* L’alta frequenza penetra nell’elettronica a causa di un involucro non sufficientemente schermato
+* Può causare disturbi
 
 ---
 [question:EJ102]
 ---
-## Störende Beeinflussung
+## Interferenza disturbante
 
-* Kann trotz gesetzeskonformen Betrieb eines Senders beim Empfänger in Nähe auftreten
-* Garagentorsteuerungen oder Funk-Autoschlüssel funktionieren nicht mehr wie gewohnt
-* Störung von LED-Leuchten
+* Può verificarsi anche con un funzionamento conforme alla legge di un trasmettitore, in prossimità di un ricevitore
+* Ad esempio, telecomandi per porte di garage o chiavi auto via radio non funzionano più come previsto
+* Interferenze su lampade a LED
 
 ---
 [question:EJ103]
@@ -31,50 +31,50 @@
 ---
 [question:EJ113]
 ---
-## Intermodulation
+## Intermodulazione
 
-* Beim Auftreten von mehreren starken Empfangssignalen
-* Z.B. TV-Sender und starke Amateurfunkstation in der Nachbarschaft
-* Führt zu unerwünschten Oberwellen und deren Mischprodukten
-* Durch Intermodulation werden Phantomsignale hervorgerufen
+* In presenza di più segnali di ricezione forti
+* Ad esempio, trasmettitori TV e una stazione radioamatoriale potente nelle vicinanze
+* Porta alla formazione di armoniche indesiderate e dei loro prodotti di miscelazione
+* L’intermodulazione genera segnali fantasma
 
 ---
 [question:EJ120]
 ---
-## Oxidation
+## Ossidazione
 
-* Korrodierte Kontakte (Metall-Oxide) zwischen Metallen bilden Nichtlinearitäten durch Gleichricht-Effekte
-* Unerwünschte Mischprodukte auf der Sende- und Empfangsseite
-* Kann zu Störungen im Fernseh- und Radioempfang führen
+* Contatti corrosi (ossidi metallici) tra metalli formano non linearità a causa di effetti di rettificazione
+* Prodotti di miscelazione indesiderati sul lato trasmissione e ricezione
+* Può causare disturbi nella ricezione televisiva e radiofonica
 
 ---
 [question:EJ121]
 ---
-## Erforderliche Sendeleistung
+## Potenza di trasmissione necessaria
 
-* Stets nur die für eine zufriedenstellende Kommunikation erforderliche Sendeleistung verwenden
-* Zur Vermeidung von Störungen von Geräten
+* Utilizzare sempre solo la potenza di trasmissione necessaria per una comunicazione soddisfacente
+* Per evitare disturbi su altri apparecchi
 
 ---
 [question:EJ104]
 ---
 [question:EJ105]
 ---
-## Übersteuerung
+## Sovraeccitazione
 
-* Hohe Feldstärken durch hohe Sendeleistungen oder im Strahlungsbereich einer Antenne
-* Empfänger und Empfangsstufen können übersteuert werden
-* Verringert die Empfängerempfindlichkeit bis hin zur Blockierung
+* Livelli di campo elevati dovuti a elevate potenze di trasmissione o all’interno della zona di irradiazione di un’antenna
+* Ricevitori e stadi di ricezione possono essere sovraeccitati
+* Riduce la sensibilità del ricevitore fino al blocco
 
 ---
 [question:EJ106]
 ---
 [question:EJ107]
 ---
-## Weitere Maßnahmen
+## Ulteriori misure
 
-* Verringerung der Sendeleistung führt nicht immer zum Erfolg
-* Das gestörte Gerät oder die Zuleitung könnte nicht genügend abgeschirmt sein
+* La riduzione della potenza di trasmissione non sempre risolve il problema
+* L’apparecchio disturbato o il suo cavo di alimentazione potrebbero non essere sufficientemente schermati
 
 ---
 [question:EJ108]
@@ -83,20 +83,20 @@
 ---
 [question:EJ111]
 ---
-## Nachbarschaftshilfe
+## Aiuto ai vicini
 
-* Hilfe dem Nachbarn anbieten
-* Nur als letztes Mittel die Behörde einschalten
+* Offrire aiuto al vicino
+* Coinvolgere le autorità solo come ultima risorsa
 
 ---
 [question:EJ124]
 ---
-## Filter
+## Filtri
 
-* Sowohl auf Seite des störenden Geräts als auch auf Seiten des gestörten Geräts einbauen
-* Oberwellenaussendungen unterdrücken
-* Hochpass oder Bandpass auf Empfängerseite 
-* Übersteuerrung wird minimiert
+* Installare filtri sia sul dispositivo disturbante che su quello disturbato
+* Sopprimere le emissioni di armoniche
+* Filtro passa-alto o passa-banda sul lato ricevitore
+* La sovraeccitazione viene minimizzata
 
 ---
 [question:EJ116]
@@ -104,13 +104,13 @@
 [question:EJ117]
 ---
 
-## Mantelwellensperren
+## Filtri per onde di mantello
 
-* Sendesignal der Amateurfunkstation wird über den Schirm von Koaxialkabeln oder Zuleitungen in Empfänger oder Geräte in örtlicher Nähe eingekoppelt
-* *Mantelwellensperren* in Zuleitungen von Geräten einbauen
-* Auch *Drossel* genannt
-* Ringkerne oder Klappferrite
-* Weitere Möglichkeit: Verwendung von geschirmten Steuerkabeln
+* Il segnale di trasmissione della stazione radioamatoriale viene accoppiato tramite lo schermo dei cavi coassiali o delle linee di alimentazione in ricevitori o apparecchi nelle vicinanze
+* Installare *filtri per onde di mantello* nelle linee di alimentazione degli apparecchi
+* Detto anche *bobina d’arresto*
+* Nuclei toroidali o ferriti a pinza
+* Un’altra possibilità: utilizzare cavi di controllo schermati
 
 ---
 [question:EJ118]
@@ -121,19 +121,19 @@
 ---
 [question:EJ114]
 ---
-## Logbuch
+## Registro di stazione
 
-* Wenn die Funkanlage als Störquelle vermutet wird
-* Freiwilligen Nachweis führen
-* Ausschluss der Amateurfunkanlage als Störquelle
+* Se si sospetta che l’impianto radioamatoriale sia fonte di disturbo
+* Tenere volontariamente una documentazione
+* Escludere l’impianto radioamatoriale come fonte del disturbo
 
 ---
 [question:EJ122]
 ---
-## Schlechte Empfangsverhältnisse
+## Cattive condizioni di ricezione
 
-* Z.B. TV-Zimmerantenne für Empfang
-* Verwendung einer Außenantenne mit entsprechenden Vorfiltern
+* Ad esempio, antenna TV interna per la ricezione
+* Utilizzare un’antenna esterna con pre-filtri appropriati
 
 ---
 [question:EJ123]

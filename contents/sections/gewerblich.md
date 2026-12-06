@@ -1,17 +1,18 @@
-%YPA: Wo ist das definiert? in RR 1.56? 
-%YPA: gehört "rechtsgeschäftlich" hier hin?
-%YPA: in D verboten ist "gewerbliche Nutzung" in HB ist "rechtsgeschäftliche mitteilung". Stimmt die Aussage im ersten Absatz für die Schweiz? Ich würde die ganze Seite nur auf das "Rechtsgeschäftlich" reduzieren. Mit dem ersten Absatz machen wir ein Fass auf, dass nirgends gefragt wird und wohl nicht abschliessend geklärt werden kann.
-% Die zwei Beispiele zum Rechtsgeschäftlich sind von mir.
-%YPA: der Seitentitel muss geändert werden. Neu tbd. Deshalb noch kein Issue eröffnet.
+%YPA: Dove è definito? nel RR 1.56? 
+%YPA: "rechtsgeschäftlich" è appropriato qui? 
+%YPA: In Germania è vietato l’uso "commerciale", in HB è vietata la "comunicazione a fini di transazione commerciale". L’affermazione nel primo paragrafo è valida per la Svizzera? Ridurrei l’intera pagina solo al concetto di "transazione commerciale". Con il primo paragrafo apriamo un vaso di Pandora che non viene richiesto da nessuna parte e probabilmente non può essere risolto in modo definitivo.
+
+I due esempi relativi alla transazione commerciale sono stati aggiunti da me.
+%YPA: Il titolo della pagina deve essere modificato. Da definire. Per questo non è ancora stato aperto un issue.
 
 
-Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
+Il funzionamento radioamatoriale non può essere utilizzato a fini economici. È quindi ad esempio vietato offrire a pagamento l’utilizzo del radioamatoriale o utilizzare il radioamatoriale per accordi all’interno di un’azienda, ad esempio come radio taxi.
 
-Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt. Zwei Beispiele: 
+Sono inoltre esplicitamente vietate le *comunicazioni a fini di transazione commerciale*. Due esempi: 
 
-Der Austausch von Preis-Informationen ist erlaubt ("Ich nutze ein Yaesu FT-991A. Kostet auf dem Gebrauchtmarkt aktuell ca. 700 Franken."). Das konkrete Anbieten, Verhandeln oder Abschliessen eines Verkaufs hingegen ist ein Rechtsgeschäft und damit verboten („Ich habe ein Yaesu FT-991A. Wer zuerst 700 Franken bietet, bekommt es. Deal?").
+Lo scambio di informazioni sui prezzi è consentito («Utilizzo un Yaesu FT-991A. Sul mercato dell’usato attualmente costa circa 700 franchi.»). L’offerta concreta, la negoziazione o la conclusione di una vendita rappresentano invece una transazione commerciale e sono quindi vietate («Ho un Yaesu FT-991A. Chi offre per primo 700 franchi, lo riceve. Affare?»).
 
-Reine Vereinsinformationen ohne finanzielle Anreize sind normaler Funkbetrieb ("Unser Verein führt ein Fest durch. Wir freuen uns über Besucher und Helfer."). Das Versprechen von Gegenleistungen (Gutscheine, Geld, Gratis-Leistungen) macht den Aufruf jedoch zu einem unzulässigen rechtsgeschäftlichen Angebot ("Unser Verein sucht noch Helfer für das Fest. Wer mithilft, bekommt Gratisverpflegung.").
+Le informazioni puramente associative senza incentivi finanziari rientrano nel normale funzionamento radio («La nostra associazione organizza una festa. Siamo lieti di accogliere visitatori e volontari.»). Promettere invece una contropartita (buoni pasto, denaro, servizi gratuiti) trasforma l’appello in un’offerta commerciale non consentita («La nostra associazione cerca ancora volontari per la festa. Chi dà una mano riceve vitto gratuito.»).
 [question:VN016]
 
 

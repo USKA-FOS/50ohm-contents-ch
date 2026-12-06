@@ -1,30 +1,30 @@
-Nicht jede Antenne besitzt an ihrem Speisepunkt genau die Impedanz, die für den Anschluss an eine bestimmte Speiseleitung oder einen Sender benötigt wird. Weicht die Impedanz beispielsweise von den üblichen $\qty{50}{\ohm}$ ab, muss sie entsprechend angepasst werden, damit die HF-Leistung möglichst verlustarm übertragen werden kann. Dazu wird die vorhandene Impedanz in eine andere, gewünschte Impedanz *transformiert*. Dies bezeichnet man als *Impedanztransformation* beziehungsweise *Impedanzanpassung*.
+Non tutte le antenne hanno esattamente l’impedenza necessaria al punto di alimentazione per essere collegate a una specifica linea di alimentazione o a un trasmettitore. Se l’impedenza, ad esempio, si discosta dai consueti $\qty{50}{\ohm}$, deve essere adattata di conseguenza affinché la potenza RF possa essere trasmessa con la minor perdita possibile. A questo scopo, l’impedenza esistente viene *trasformata* in un’altra impedenza desiderata. Questo processo è noto come *trasformazione dell’impedenza* o *adattamento dell’impedenza*.
 
-Für die Impedanzanpassung bzw. Impedanztransformation gibt es verschiedene Möglichkeiten. Häufig verwendet werden beispielsweise:
+Per l’adattamento o la trasformazione dell’impedenza esistono diverse possibilità. Tra le più utilizzate troviamo ad esempio:
 
-* Transformatoren,
-* $\frac{\lambda}{4}$-Leitungen oder
-* Anpassnetzwerke aus Spulen und Kondensatoren.
+* Trasformatori,
+* linee $\frac{\lambda}{4}$ o
+* reti di adattamento composte da induttori e condensatori.
 
-Transformatoren haben wir bereits bei der endgespeisten Antenne mit 1:49 Unun kennengelernt. Im Folgenden betrachten wir deshalb zwei weitere Möglichkeiten genauer: die Impedanztransformation mit $\frac{\lambda}{4}$-Leitungen aus dem Vorherigen Abschnitt und die Anpassung mit LC-Netzwerken. Schauen wir zunächst nochmal auf die Transformationsleitungen, hier ist es übrigens egal ob wir eine symmetrische Speiseleitung oder eine unsymmetrische Koaxialleitung verwenden, die Transformation funktioniert in beiden Fällen:
+Abbiamo già incontrato i trasformatori con l’antenna alimentata all’estremità e un Unun 1:49. Nei paragrafi seguenti, quindi, esamineremo più da vicino altre due possibilità: la trasformazione dell’impedenza con linee $\frac{\lambda}{4}$ (trattate nel paragrafo precedente) e l’adattamento con reti LC. Prima di tutto, riprendiamo in considerazione le linee di trasformazione. A questo proposito, non importa se utilizziamo una linea di alimentazione simmetrica o una linea coassiale asimmetrica: la trasformazione funziona in entrambi i casi.
 
-Bei einer Leitung, deren elektrische Länge $\lambda/4$ beträgt, werden Wirkwiderstände, die kleiner als der Wellenwiderstand der Leitung sind, zu Widerständen die größer als der Wellenwiderstand der Leitung sind. Umgekehrt werden Wirkwiderstände, die größer als der Wellenwiderstand der Leitung sind, zu Widerständen die kleiner als der Wellenwiderstand sind. Diesen Umstand macht man sich z.B. zunutze, um  hochohmige Antennen auf ein niederohmiges System ($\qty{50}{\ohm}$) anzupassen.
+In una linea la cui lunghezza elettrica è $\lambda/4$, le resistenze ohmiche inferiori all’impedenza caratteristica della linea vengono trasformate in resistenze superiori all’impedenza caratteristica della linea. Viceversa, le resistenze ohmiche superiori all’impedenza caratteristica della linea vengono trasformate in resistenze inferiori all’impedenza caratteristica. Questo principio viene sfruttato, ad esempio, per adattare antenne ad alta impedenza a un sistema a bassa impedenza ($\qty{50}{\ohm}$).
 
 [question:AG410]
 [question:AG409]
 
-Bei einer Leitungslänge von $\lambda/2$ hebt sich der Effekt jedoch wieder auf, so dass keine Impedanztransformation auftritt.
+Con una lunghezza della linea pari a $\lambda/2$, l’effetto si annulla e non si verifica alcuna trasformazione dell’impedenza.
 
 [question:AG412]
 [question:AG416]
 
-Für die folgenden Fragen erinnern wir uns daran, dass ein Halbwellendipol stromgespeist wird (niederohmig) und ein Ganzwellendipol spannungsgespeist wird (hochohmig).
+Per le domande seguenti, ricordiamo che un dipolo a semionda è alimentato in corrente (bassa impedenza) e un dipolo a onda intera è alimentato in tensione (alta impedenza).
 
 [question:AG413]
 [question:AG414]
 [question:AG415]
 
-Möchte man auf einen bestimmten Widerstandswert transformieren, so ergibt sich der dazu notwendige Wellenwiderstand aus dem geometrischen Mittel aus Lastwiderstand $Z_\mathrm{A}$ und gewünschtem Speisewiderstand $Z_\mathrm{E}$ am anderen Ende des Kabels:
+Se si desidera trasformare un valore di resistenza in un altro, l’impedenza caratteristica necessaria si ricava dalla media geometrica tra la resistenza di carico $Z_\mathrm{A}$ e la resistenza di alimentazione desiderata $Z_\mathrm{E}$ all’altra estremità del cavo:
 
 $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
 
@@ -33,10 +33,10 @@ $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
 
 ---
 
-Oftmals werden jedoch auch Spulen und Kondensatoren zur Impedanzanpassung benutzt. Oft zu finden ist das sogenannte Pi-Filter, das neben seiner Wirkung als Tiefpass eine Impedanztransformation zur Folge hat. Entsprechend lässt sich ein solches Pi-Filter auch als Antennentuner benutzen.
+Spesso, per l’adattamento dell’impedenza, vengono utilizzati anche induttori e condensatori. Un esempio molto diffuso è il cosiddetto filtro Pi, che, oltre alla sua funzione di filtro passa-basso, consente anche una trasformazione dell’impedenza. Pertanto, un tale filtro Pi può essere impiegato anche come accordatore d’antenna.
 
 <indepth>
-*Der Name "Pi-Filter"* stammt von der Anordnung der Bauteile im Schaltbild, die an den griechischen Buchstaben $\pi$ erinnert, und hat nichts mit der Kreiszahl $\pi$ zu tun.
+*Il nome «filtro Pi»* deriva dalla disposizione dei componenti nel diagramma circuitale, che ricorda la lettera greca $\pi$, e non ha nulla a che fare con la costante Pi.
 </indepth>
 
 [question:AG406]

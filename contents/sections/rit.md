@@ -1,17 +1,16 @@
-Bei einem Transceiver kann man die Empfangsfrequenz mittels der *RIT* (Receiver Incremental Tuning) gegenüber der Sendefrequenz geringfügig verstellen. Dies wird primär bei Sprechfunk mit SSB-Modulation angewendet, wenn die Stimme der Gegenstation zu hoch oder zu tief klingt, weil die Sendefrequenz der Gegenstation leicht zu hoch oder zu tief ist. Korrigiert man das mit der RIT, so kann man die andere Station klar hören, ohne die eigene Sendefrequenz zu verstellen. Bei manchen Funkgeräteherstellern wird die RIT übrigens auch als "Clarifier" oder "CLAR RX" bezeichnet.
+In un trasmettitore-ricevitore è possibile regolare leggermente la frequenza di ricezione rispetto alla frequenza di trasmissione tramite la funzione *RIT* (Receiver Incremental Tuning). Questo viene utilizzato principalmente nella radiotelefonia con modulazione in banda laterale (BL), quando la voce della stazione corrispondente risulta troppo acuta o troppo grave perché la frequenza di trasmissione della stazione corrispondente è leggermente troppo alta o troppo bassa. Correggendo con la RIT, si può ascoltare chiaramente l'altra stazione senza modificare la propria frequenza di trasmissione. In alcuni produttori di apparecchiature radio, la RIT viene anche chiamata «Clarifier» o «CLAR RX».
 
 <tip>
-Wird das obere Seitenband (USB) verwendet und die empfangene Stimme klingt zu hoch, dann muss die Empfangsfrequenz erhöht werden. Klingt sie zu tief, dann muss sie verringert werden. Wird jedoch das untere Seitenband (LSB) verwendet, in dem die Sprachfrequenzen ja gespiegelt sind, verhält es sich genau andersherum: Ist die Stimme zu hoch, dann muss die Empfangsfrequenz gesenkt werden, ist die Stimme zu tief, muss die Empfangsfrequenz erhöht werden.
+Se si utilizza la banda laterale superiore (USB) e la voce ricevuta risulta troppo acuta, la frequenza di ricezione deve essere aumentata. Se risulta troppo grave, deve essere diminuita. Se invece si utilizza la banda laterale inferiore (LSB), in cui le frequenze vocali sono riflesse, il comportamento è opposto: se la voce è troppo acuta, la frequenza di ricezione deve essere ridotta; se è troppo grave, deve essere aumentata.
 </tip>
 
 <indepth>
-Wieso will man überhaupt die Empfangsfrequenz geringfügig gegenüber der Sendefrequenz verstellen? Es sollte doch ausreichen, dass beide Stationen dieselbe Frequenz zum Senden und zum Empfangen einstellen. In der Praxis ist es aber leider so, dass die tatsächliche Sendefrequenz eines Transceiver geringfügig von der eingestellten Frequenz abweicht.
+Perché si desidera regolare leggermente la frequenza di ricezione rispetto a quella di trasmissione? Non dovrebbe bastare che entrambe le stazioni utilizzino la stessa frequenza sia per trasmettere che per ricevere. In pratica, purtroppo, la frequenza di trasmissione effettiva di un trasmettitore-ricevitore può discostarsi leggermente da quella impostata.
 
-Würde man nun zur Korrektur sowohl die Empfangs- als auch die Sendefrequenz ändern, würde einen die Gegenstation auch wieder auf einer geringfügig abweichenden Frequenz empfangen und dann ihrerseits wieder die Frequenz ändern. Dies würde sich immer weiter fortsetzen und man würde "über das Band wandern". Verwendet man jedoch die RIT, muss die Einstellung im besten Fall nur einmal für eine Gegenstation vorgenommen werden.
+Se si modificassero sia la frequenza di ricezione che quella di trasmissione per la correzione, la stazione corrispondente riceverebbe a sua volta su una frequenza leggermente diversa e a quel punto modificherebbe a sua volta la frequenza. Questo porterebbe a un continuo aggiustamento reciproco e si finirebbe per «spostarsi lungo la banda». Utilizzando la RIT, invece, l'impostazione deve essere effettuata al massimo una volta per ogni stazione corrispondente.
 
-Wie schon bei der Modulation erwähnt, fallen leicht abweichende Frequenzen bei AM oder FM hingegen praktisch nicht auf. Diese Modulationsarten verfügen nämlich im Gegensatz zu SSB über einen Träger, der für die Demodulation herangezogen werden kann.
+Come già menzionato per la modulazione, lievi scostamenti di frequenza in AM o FM non sono quasi mai percettibili. Queste modalità di modulazione, a differenza della BL, dispongono infatti di una portante che viene utilizzata per la demodulazione.
 </indepth>
 
 [question:NF111]
 [question:NF112]
-

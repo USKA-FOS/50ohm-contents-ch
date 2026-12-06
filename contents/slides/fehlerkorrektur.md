@@ -1,9 +1,9 @@
-## Vorwärtsfehlerkorrektur (FEC)
+## Correzione degli errori in avanti (FEC)
 
-* Erkennt der Empfänger einen Fehler (z. B. mittels Prüfbits), kann er um eine erneute Übertragung bitten  
-* Bei der Vorwärtsfehlerkorrektur wird zusätzliche Redundanz (z. B. weitere Prüfbits) hinzugefügt  
-* So wird nicht nur erkannt, dass ein Fehler vorliegt, sondern auch an welcher Stelle $\rightarrow$ das fehlerhafte Bit kann berichtigt werden
-* Im Englischen spricht man von Forward Error Correction (FEC)
+* Se il ricevitore rileva un errore (ad esempio tramite bit di controllo), può richiedere una nuova trasmissione
+* Con la correzione degli errori in avanti viene aggiunta una ridondanza aggiuntiva (ad esempio ulteriori bit di controllo)
+* In questo modo non solo si rileva la presenza di un errore, ma anche la posizione in cui si trova $\rightarrow$ il bit errato può essere corretto
+* In inglese si parla di Forward Error Correction (FEC)
 
 ---
 
@@ -15,75 +15,75 @@
 
 ---
 
-## Hamming-Code – Fehlerkorrektur im Detail
+## Codice di Hamming – Correzione degli errori nel dettaglio
 
-* Der Hamming-Code nutzt mehrere Parity Bits, um nicht nur Fehler zu erkennen, sondern auch zu korrigieren  
-* Ziel: Ein einzelner Bitfehler soll lokalisiert und berichtigt werden
+* Il codice di Hamming utilizza più bit di parità per non solo rilevare, ma anche correggere gli errori
+* Obiettivo: localizzare e correggere un singolo errore di bit
 
 ---
 
 <left>
-[picture:683:hamming1:Übertragung von 11 Bits]
+[picture:683:hamming1:Trasmissione di 11 bit]
 </left>
 <right>
-* Beispiel: Übertragung eines 11-Bit-Datenworts  
-* Ziel: Fehlererkennung und -korrektur bei einem Bitfehler
+* Esempio: trasmissione di una parola dati di 11 bit
+* Obiettivo: rilevamento e correzione di un errore di bit
 </right>
 
 ---
 
 <left>
-[picture:682:hamming2:Alphabetische Benennung der Bitpositionen]
+[picture:682:hamming2:Denominazione alfabetica delle posizioni dei bit]
 </left>
 <right>
-* Die Positionen der Bits werden alphabetisch benannt, um die einzelnen Bereiche zu identifizieren
+* Le posizioni dei bit vengono denominate alfabeticamente per identificare le singole aree
 </right>
 
 ---
 
 <left>
-[picture:684:hamming3:Neuordnung mit zusätzlichen Bits]
+[picture:684:hamming3:Riorganizzazione con bit aggiuntivi]
 </left>
 <right>
-* Anordnung der Datenbits mit zusätzlichen Bit-Positionen für Parity Bits
+* Organizzazione dei bit dati con posizioni aggiuntive per i bit di parità
 </right>
 
 ---
 
 <left>
-[picture:685:hamming4:Vier Parity Bits im Hamming-Code]
+[picture:685:hamming4:Quattro bit di parità nel codice di Hamming]
 </left>
 <right>
-* Anstelle eines einzelnen Prüfbit werden vier Parity Bits ($p_1$–$p_4$) eingesetzt  
-* Diese decken unterschiedliche Bereiche der Datenbits ab – ähnlich einem Kreuzworträtsel
+* Invece di un singolo bit di controllo, vengono utilizzati quattro bit di parità ($p_1$–$p_4$)
+* Questi coprono aree diverse dei bit dati, simile a un cruciverba
 </right>
 
 ---
 
 <left>
-[picture:686:hamming5:Zuweisung der Parity-Bereiche]
+[picture:686:hamming5:Assegnazione delle aree di parità]
 </left>
 <right>
-* Jedes Parity Bit sichert einen bestimmten Bereich der Daten ab
+* Ogni bit di parità protegge una specifica area dei dati
 </right>
 
 ---
 
 <left>
-[picture:687:hamming6:Berechnung der Parity Bits (Even Parity)]
+[picture:687:hamming6:Calcolo dei bit di parità (parità pari)]
 </left>
 <right>
-* Für jeden Bereich wird das Parity Bit mittels Even Parity berechnet  
-* Tritt ein Fehler auf, können die fehlerhaften Bereiche identifiziert und korrigiert werden
+* Per ogni area, il bit di parità viene calcolato tramite parità pari
+* Se si verifica un errore, è possibile identificare e correggere le aree errate
 </right>
 
 ---
 
 <left>
-[picture:687:hamming6:Berechnung der Parity Bits (Even Parity)]
+[picture:687:hamming6:Calcolo dei bit di parità (parità pari)]
 </left>
 <right>
-* Durch die Kombination der Parity-Bereiche lässt sich der fehlerhafte Bit-Standort bestimmen  
-* Beispiel: Wird ein bestimmtes Bit (z. B. Bit $k$) während der Übertragung verändert, schlagen alle zugehörigen Paritätsprüfungen fehl – der Fehler liegt also bei Bit $k$
-</right>
+* Combinando le aree di parità, è possibile determinare la posizione del bit errato
+* Esempio: se un determinato bit (ad esempio il bit $k$) viene modificato durante la trasmissione, tutti i controlli di parità associati falliscono: l'errore si trova quindi nel bit $k$
 
+</right>

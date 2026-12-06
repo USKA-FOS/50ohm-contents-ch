@@ -1,4 +1,3 @@
-Antennen auf dem Dach oder außerhalb eines Gebäudes sind durch direkte Blitzeinschläge gefährdet. Beim Aufbau von Antennen müssen deshalb Schutzmaßnahmen ergriffen werden, die den *anerkannten Regeln der Technik* entsprechen. Electrosuisse, der Verband für Elektro-, Energie- und Informationstechnik, gibt Normen heraus, die den jeweils aktuellen Stand der Technik dokumentieren. Wenn man die Normen beachtet, dann hat man die anerkannten Regeln der Technik beachtet.
+Le antenne installate sui tetti o all’esterno di un edificio sono esposte al rischio di fulmini diretti. Pertanto, durante la costruzione delle antenne, devono essere adottate misure di protezione conformi alle *regole tecniche riconosciute*. Electrosuisse, l’associazione per la tecnica elettrotecnica, energetica e dell’informazione, pubblica norme che documentano lo stato attuale della tecnica. Se si rispettano queste norme, si applicano le regole tecniche riconosciute.
 
 [question:VE603]
-

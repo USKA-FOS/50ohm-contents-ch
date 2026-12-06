@@ -1,54 +1,54 @@
-Das Schaltnetzteil wurde im Abschnitt [sec:schaltnetzteil_1] schon einführend erklärt. Nun betrachten wir das vereinfachte Blockschaltbild [ref:a_schaltnetzteil] genauer.
+L'alimentatore a commutazione è stato introdotto nella sezione [sec:schaltnetzteil_1]. Ora esaminiamo più da vicino lo schema a blocchi semplificato [ref:a_schaltnetzteil].
 
 <margin>
-[picture:35:a_schaltnetzteil:Prinzipschaltbild Schaltnetzteil]
+[picture:35:a_schaltnetzteil:Schema di principio di un alimentatore a commutazione]
 </margin>
 
-Der wichtige elektronische Schalter im Block E dient auch zur Regelung auf eine konstante Ausgangsspannung.
-Da es keine Zustände zwischen leitendem und gesperrtem Transistor gibt, muss es eine andere Möglichkeit zur Regelung geben. Der Energietransport von der Eingangsseite auf die Lastseite kann durch die Schaltzeit variiert werden. Ist der Schalter länger geschlossen, dann wird mehr Energie zur Lastseite transportiert und die Ausgangsspannung steigt an. Um dies festzustellen, ist eine Rückmeldung der Ausgangsspannung an den Steuerblock des elektronischen Schalters erforderlich. Diese Rückführung fehlt im dargestellten, vereinfachten Schaltbild. Die Regelung der Ausgangsspannung geschieht nun über den sogenannten Impulsbreitenmodulator. Dies bedeutet, dass der leitende Zustand des Schalters verändert wird, die Schaltfrequenz bleibt dabei konstant. 
+L'importante interruttore elettronico nel blocco E serve anche per regolare una tensione d’uscita costante.
+Poiché non esistono stati intermedi tra il transistor in conduzione e quello in interdizione, deve esserci un altro metodo di regolazione. Il trasferimento di energia dal lato di ingresso al carico può essere variato modificando il tempo di commutazione. Se l'interruttore rimane chiuso più a lungo, viene trasferita più energia al carico e la tensione d’uscita aumenta. Per rilevare ciò, è necessario un feedback della tensione d’uscita al blocco di controllo dell'interruttore elettronico. Questo anello di retroazione manca nello schema semplificato mostrato. La regolazione della tensione d’uscita avviene tramite il cosiddetto modulatore a larghezza di impulso. Ciò significa che viene modificato lo stato di conduzione dell'interruttore, mentre la frequenza di commutazione rimane costante.
 
 ---
 
 [question:AD311]
 
-Wichtig ist auch die galvanische Trennung der Eingangs- und Ausgangsseite, um Netzspannungspotentiale vom Ausgang fernzuhalten. Diese Netztrennung geschieht durch den Übertrager mit Ferritkern. 
-Siehe Abbildung [ref:a_innenansicht_eines_schaltnetzteils]. 
+È importante anche l'isolamento galvanico tra il lato di ingresso e quello di uscita, per tenere i potenziali della tensione di rete lontani dall'uscita. Questo isolamento di rete avviene tramite il trasformatore con nucleo in ferrite.
+Vedi figura [ref:a_innenansicht_eines_schaltnetzteils].
 
 <margin>
-[photo:264:a_innenansicht_eines_schaltnetzteils:Innenansicht eines Schaltnetzteils]
+[photo:264:a_innenansicht_eines_schaltnetzteils:Vista interna di un alimentatore a commutazione]
 </margin>
 
 ---
 
-Die Veränderung der Schaltzeit bewirkt zusätzliche Störsignale, die unbedingt von der Netzspannungsseite ferngehalten werden müssen, damit sie sich nicht über das Stromnetz ausbreiten und andere elektronische Geräte stören. Das Stromnetz wirkt auch wie eine Antenne und kann deshalb Störsignale als elektromagnetische Welle abstrahlen. Wird der elektronische Schalter mit einer Schaltfrequenz von $\qty{30}{\kilo\hertz}$ betrieben, dann ergibt sich ein Störspektrum, in dem alle $\qty{30}{\kilo\hertz}$ ein Störsignal erscheint. Die Abbildung [ref:a_störspektrum] zeigt das Störspektrum eines Schaltnetzteils. Das Störspektrum wurde direkt oberhalb des Schaltnetzteilgehäuses empfangen. In $\qty{1}{\meter}$ Entfernung ist das Störspektrum kaum messbar.
+La variazione del tempo di commutazione genera ulteriori segnali di disturbo, che devono assolutamente essere tenuti lontani dal lato della tensione di rete, per evitare che si diffondano attraverso la rete elettrica e disturbino altri dispositivi elettronici. La rete elettrica agisce anche come un'antenna e può quindi irradiare segnali di disturbo come onde elettromagnetiche. Se l'interruttore elettronico opera a una frequenza di commutazione di $\qty{30}{\kilo\hertz}$, si genera uno spettro di disturbo in cui appare un segnale di disturbo ogni $\qty{30}{\kilo\hertz}$. La figura [ref:a_störspektrum] mostra lo spettro di disturbo di un alimentatore a commutazione. Lo spettro di disturbo è stato ricevuto direttamente sopra il contenitore dell'alimentatore a commutazione. A una distanza di $\qty{1}{\meter}$, lo spettro di disturbo è difficilmente misurabile.
 
 [question:AD312]
 
-Bei ungenügend entstörten Schaltnetzteilen beeinträchtigt das Störspektrum den Funkempfang.
+Negli alimentatori a commutazione con insufficiente protezione antidisturbo, lo spettro di disturbo compromette la ricezione radio.
 
 [question:AD313]
 
 <margin>
-[photo:277:a_störspektrum:Störspektrum eines Schaltnetzteils]
+[photo:277:a_störspektrum:Spettro di disturbo di un alimentatore a commutazione]
 </margin>
 
 ---
 
-Um zu verhindern, dass Störungen in das Stromnetz gelangen, muss im Schaltnetzteil ein hochwertiges Tiefpassfilter auf der Seite des Anschlusses zum $\qty{230}{\volt}$ Wechselspannungsnetzes eingebaut sein. Der typische Aufbau des Filters ist in der Abbildung [ref:a-schaltnetzteilfilter] zu sehen.
+Per impedire che i disturbi entrino nella rete elettrica, nell'alimentatore a commutazione deve essere installato un filtro passa-basso di alta qualità sul lato del collegamento alla rete a corrente alternata di $\qty{230}{\volt}$. La tipica struttura del filtro è visibile nella figura [ref:a-schaltnetzteilfilter].
 
 <margin>
-[picture:367:a-schaltnetzteilfilter:Filter am $\qty{230}{\volt}$ Eingang eines Schaltnetzteils]
+[picture:367:a-schaltnetzteilfilter:Filtro all'ingresso $\qty{230}{\volt}$ di un alimentatore a commutazione]
 </margin>
 
-Vergleiche auch die Filter in Abbildung [ref:a_EMV_Filter1] und [ref:a_EMV_Filter2]
-*Merke:* Der PE-Leiter darf nicht mit dem L1-Leiter oder dem N-Leiter verbunden sein.
-Die Drossel T darf keine Transformatorfunktion für die Netzwechselspannung bewirken.
+Confronta anche i filtri nelle figure [ref:a_EMV_Filter1] e [ref:a_EMV_Filter2]
+*Nota:* Il conduttore PE non deve essere collegato al conduttore L1 o al conduttore N.
+La bobina d’arresto T non deve avere una funzione di trasformatore per la tensione alternata di rete.
 
 [question:AD314]
 
 
 <margin>
-EMV Filter = Funkentstörfilter gegen leitungsgebundene Störungen
-[photo:242:a_EMV_Filter1: Funkentstörfilter Filter für ein Schaltnetzteil]
-[photo:243:a_EMV_Filter2: Filter direkt am $\qty{230}{\volt}$ AC Spannungseingang]
+Filtro EMC = filtro antidisturbo per disturbi condotti
+[photo:242:a_EMV_Filter1: Filtro antidisturbo per un alimentatore a commutazione]
+[photo:243:a_EMV_Filter2: Filtro direttamente all'ingresso della tensione CA di $\qty{230}{\volt}$]
 </margin>

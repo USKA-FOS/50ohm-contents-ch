@@ -1,141 +1,141 @@
-## Ausgangslage: ASK und PSK
+## Situazione di partenza: ASK e PSK
 
-* Bei ASK und PSK können mehr Symbole verwendet werden, um mehr Bits pro Symbol zu übertragen
-* Bei sehr vielen Symbolen liegen die möglichen Signalzustände jedoch immer dichter beieinander
-* Der Empfänger muss dadurch kleinere Unterschiede erkennen können
-* Das Verfahren wird anfälliger für Störungen
+* Con ASK e PSK è possibile utilizzare più simboli per trasmettere più bit per simbolo
+* Con un numero molto elevato di simboli, gli stati del segnale possibili si trovano sempre più vicini tra loro
+* Il ricevitore deve quindi essere in grado di riconoscere differenze sempre più piccole
+* Il metodo diventa più suscettibile ai disturbi
 
 <note>
-Es scheint zunächst nahezuliegen, einfach immer mehr Amplituden oder Phasenlagen zu verwenden. Dadurch können zwar mehr Bits pro Symbol übertragen werden, gleichzeitig wird es für den Empfänger aber schwieriger, die einzelnen Symbole sicher voneinander zu unterscheiden.
+Inizialmente potrebbe sembrare logico utilizzare semplicemente sempre più ampiezze o posizioni di fase. In questo modo è possibile trasmettere più bit per simbolo, ma allo stesso tempo diventa più difficile per il ricevitore distinguere in modo affidabile i singoli simboli.
 </note>
 
 ---
 
-## Quadraturamplitudenmodulation (QAM)
+## Modulazione di ampiezza in quadratura (QAM)
 
-* Trick: Es wird nicht nur *ein* Parameter verändert
-* QAM kombiniert unterschiedliche
-  * Amplituden und
-  * Phasenlagen
-* Ein Symbol entspricht einer bestimmten Kombination aus Amplitude und Phase
+* Trucco: non viene modificato un *solo* parametro
+* La QAM combina diversi valori di
+  * ampiezza e
+  * posizione di fase
+* Un simbolo corrisponde a una specifica combinazione di ampiezza e fase
 
 <fragment>
-Bei gleicher Symbolrate können dadurch mehr Bits pro Sekunde übertragen werden.
+Con la stessa velocità di simbolo, è possibile trasmettere più bit al secondo.
 </fragment>
 
 <note>
-Anstatt beispielsweise bei ASK sehr viele unterschiedliche Amplituden unterscheiden zu müssen, nutzt QAM zwei Freiheitsgrade gleichzeitig: Amplitude und Phase.
+Invece di dover distinguere molte ampiezze diverse, come nel caso dell'ASK, la QAM sfrutta due gradi di libertà contemporaneamente: ampiezza e fase.
 
-Dadurch kann bereits mit einer vergleichsweise kleinen Anzahl unterschiedlicher Werte eine größere Zahl verschiedener Symbole erzeugt werden.
+In questo modo, con un numero relativamente piccolo di valori diversi, è possibile generare un numero maggiore di simboli diversi.
 </note>
 
---- style="font-size: 0.7em;"
-## Beispiel: 8-QAM
+--- style=«font-size: 0.7em;»
+## Esempio: 8-QAM
 
-[picture:702:a_8qam:Signalverlauf eines 8QAM-Signals, je Symbol mit Amplitude ($\num{0,5}$ bzw. $\num{1}$), Phasenlage und 3-stelliger Bitfolge]
+[picture:702:a_8qam:Andamento del segnale di un segnale 8QAM, ogni simbolo con ampiezza ($\num{0,5}$ o $\num{1}$), posizione di fase e sequenza di bit a 3 cifre]
 
-* $\num{8}$ verschiedene Symbole
-* Jedes Symbol besitzt eine bestimmte Amplitude und Phasenlage
-* $\num{8}$ Symbole → $\num{3}$ Bits pro Symbol
+* $\num{8}$ simboli diversi
+* Ogni simbolo possiede un'ampiezza e una posizione di fase specifiche
+* $\num{8}$ simboli → $\num{3}$ bit per simbolo
 
 <note>
-Die Abbildung zeigt ein 8-QAM-Signal im Zeitbereich.
+La figura mostra un segnale 8-QAM nel dominio del tempo.
 
-Jedem Symbol ist durch das Mapping eine dreistellige Bitfolge zugeordnet. Da acht unterschiedliche Symbole existieren, können mit jedem Symbol drei Bits übertragen werden.
+Ogni simbolo è associato a una sequenza di bit a tre cifre tramite la mappatura. Poiché esistono otto simboli diversi, con ogni simbolo possono essere trasmessi tre bit.
 </note>
 
 ---
-## Beispiel: 16-QAM
+## Esempio: 16-QAM
 
 <left>
-[picture:1061:a_16qam:I-Q-Diagramm für ein 16-QAM-Mapping]
+[picture:1061:a_16qam:Diagramma I-Q per una mappatura 16-QAM]
 </left>
 <right>
-* $\num{16}$ verschiedene Signalpunkte
-* Jeder Punkt entspricht einem Wertepaar $(I,Q)$
-* Daraus ergeben sich unterschiedliche Amplituden und Phasenlagen
-* $\num{16}$ Symbole → $\num{4}$ Bits pro Symbol
+* $\num{16}$ punti di segnale diversi
+* Ogni punto corrisponde a una coppia di valori $(I,Q)$
+* Da questi derivano diverse ampiezze e posizioni di fase
+* $\num{16}$ simboli → $\num{4}$ bit per simbolo
 </right>
 
 <note>
-Im Konstellationsdiagramm lässt sich besonders gut erkennen, wie QAM viele unterschiedliche Symbole erzeugt.
+Nel diagramma di costellazione si può riconoscere in modo particolare come la QAM generi molti simboli diversi.
 
-Bei 16-QAM gibt es 16 mögliche Signalpunkte. Jedem Punkt wird eine vierstellige Bitkombination zugeordnet.
+Con la 16-QAM ci sono 16 punti di segnale possibili. A ogni punto viene associata una combinazione di quattro bit.
 
-Die Lage eines Punktes wird durch die beiden Werte I und Q beschrieben. Daraus ergeben sich wiederum die Amplitude und die Phasenlage des resultierenden Signals.
+La posizione di un punto è descritta dai due valori I e Q. Da questi derivano, a loro volta, l'ampiezza e la posizione di fase del segnale risultante.
 </note>
 
 ---
 [question:AE403]
 
 ---
-## Wie wird ein QAM-Signal erzeugt?
+## Come viene generato un segnale QAM?
 
-Nachdem wir das Konstellationsdiagramm kennengelernt haben, stellt sich die Frage:
+Dopo aver conosciuto il diagramma di costellazione, sorge la domanda:
 
 <fragment>
-**Wie erzeugt ein Sender einen gewünschten Signalpunkt?**
+**Come fa un trasmettitore a generare un punto desiderato nel diagramma?**
 </fragment>
 
 <fragment>
-Dazu kann ein *I/Q-Modulator* verwendet werden.
+A questo scopo può essere utilizzato un *modulatore I/Q*.
 </fragment>
 
 ---
-## I/Q-Modulator
+## Modulatore I/Q
 
 <left>
-[picture:196:a_iq_modulator:Blockschaltbild eines I/Q-Modulators]
+[picture:196:a_iq_modulator:Schema a blocchi di un modulatore I/Q]
 </left>
 <right>
-* Zwei Träger mit gleicher Frequenz
-* Phasenverschiebung von $\qty{90}{\degree}$
-* Ein Träger wird mit dem *I-Signal* gewichtet
-* Der andere Träger wird mit dem *Q-Signal* gewichtet
-* Anschließend werden beide Signale addiert
+* Due portanti con la stessa frequenza
+* Sfasamento di $\qty{90}{\degree}$
+* Una portante viene ponderata con il *segnale I*
+* L'altra portante viene ponderata con il *segnale Q*
+* Successivamente i due segnali vengono sommati
 </right>
 
 <note>
-Ein I/Q-Modulator arbeitet mit zwei sinusförmigen Trägern gleicher Frequenz. Die beiden Träger sind um 90 Grad gegeneinander phasenverschoben.
+Un modulatore I/Q funziona con due portanti sinusoidali della stessa frequenza. Le due portanti sono sfasate di 90 gradi l'una rispetto all'altra.
 
-Der erste wird mit dem I-Wert und der zweite mit dem Q-Wert gewichtet. Anschließend werden beide Signalanteile addiert.
+La prima viene ponderata con il valore I e la seconda con il valore Q. Successivamente i due componenti del segnale vengono sommati.
 
-Je nach Kombination von I und Q entsteht dadurch ein Signal mit einer bestimmten Amplitude und Phasenlage.
+A seconda della combinazione di I e Q, si ottiene un segnale con un'ampiezza e una posizione di fase specifiche.
 </note>
 
 ---
-## I und Q bestimmen Amplitude und Phase
+## I e Q determinano ampiezza e fase
 
-* Jeder Signalpunkt im Konstellationsdiagramm entspricht einem Wertepaar $(I,Q)$
-* Durch Änderung von I und Q ändern sich
-  * die Amplitude und
-  * die Phasenlage
-  des resultierenden Signals
+* Ogni punto nel diagramma di costellazione corrisponde a una coppia di valori $(I,Q)$
+* Modificando I e Q si modificano
+  * l'ampiezza e
+  * la posizione di fase
+  del segnale risultante
 
 <fragment>
-Damit kann der I/Q-Modulator jeden gewünschten Punkt des Mappings erzeugen.
+In questo modo il modulatore I/Q può generare qualsiasi punto desiderato della mappatura.
 </fragment>
 
 <note>
-Das ist die direkte Verbindung zwischen dem Konstellationsdiagramm und der realen Schaltung:
+Questa è la connessione diretta tra il diagramma di costellazione e il circuito reale:
 
-Die Koordinaten eines Signalpunktes sind genau die Werte I und Q, mit denen der I/Q-Modulator angesteuert wird.
+Le coordinate di un punto del segnale sono esattamente i valori I e Q con cui viene pilotato il modulatore I/Q.
 
-Das Konstellationsdiagramm ist damit nicht nur eine Darstellung des Signals. Es beschreibt unmittelbar, welche I- und Q-Werte erzeugt werden müssen.
+Il diagramma di costellazione non è quindi solo una rappresentazione del segnale. Descrive direttamente quali valori I e Q devono essere generati.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## I/Q-Modulation ausprobieren
+## Prova il modulatore I/Q
 
 [include:applet_iq_169]
 
 <note>
-Mit dem Applet kann die Wirkung der beiden Werte I und Q unmittelbar ausprobiert werden.
+Con l'applet è possibile provare direttamente l'effetto dei due valori I e Q.
 
-Werden I und Q verändert, verschiebt sich der Signalpunkt im Konstellationsdiagramm. Gleichzeitig kann beobachtet werden, wie sich dadurch Amplitude und Phase des resultierenden Signals verändern.
+Modificando I e Q, il punto del segnale si sposta nel diagramma di costellazione. Allo stesso tempo si può osservare come cambino l'ampiezza e la posizione di fase del segnale risultante.
 
-Damit lässt sich auch nachvollziehen, wie ein I/Q-Modulator die unterschiedlichen Punkte eines QAM-Mappings erzeugen kann.
+In questo modo si può comprendere come un modulatore I/Q possa generare i diversi punti di una mappatura QAM.
 </note>
 
 ---
@@ -148,67 +148,67 @@ Damit lässt sich auch nachvollziehen, wie ein I/Q-Modulator die unterschiedlich
 
 ---
 
-## I und Q aus Software
+## I e Q dal software
 
-* Ein Mikrocontroller, Signalprozessor oder SDR berechnet die Werte für I und Q
-* Für jedes Symbol wird das entsprechende Wertepaar $(I,Q)$ bestimmt
+* Un microcontrollore, un processore di segnale o un SDR calcola i valori per I e Q
+* Per ogni simbolo viene determinata la coppia di valori corrispondente $(I,Q)$
 
 <fragment>
-Beispiel 16-QAM:
+Esempio 16-QAM:
 
-* $\num{4}$ mögliche I-Werte
-* $\num{4}$ mögliche Q-Werte
-* $\num{4}\cdot\num{4}=\num{16}$ mögliche Signalpunkte
+* $\num{4}$ valori I possibili
+* $\num{4}$ valori Q possibili
+* $\num{4}\cdot\num{4}=\num{16}$ punti di segnale possibili
 </fragment>
 
 <note>
-Die I- und Q-Werte müssen nicht durch eine komplizierte analoge Schaltung erzeugt werden.
+I valori I e Q non devono essere generati da un complicato circuito analogico.
 
-In einem digitalen System kann die Software für jedes zu übertragende Symbol einfach die beiden dazugehörigen Zahlenwerte bestimmen.
+In un sistema digitale, il software può semplicemente determinare per ogni simbolo da trasmettere i due valori numerici corrispondenti.
 
-Bei einer 16-QAM können beispielsweise jeweils vier unterschiedliche Werte für I und Q verwendet werden. Aus den Kombinationen ergeben sich insgesamt 16 Signalpunkte.
+Con una 16-QAM, ad esempio, possono essere utilizzati quattro valori diversi per I e quattro per Q. Dalle combinazioni derivano in totale 16 punti di segnale.
 </note>
 
 ---
 
-## Vom Zahlenwert zum I/Q-Signal
+## Dai valori numerici al segnale I/Q
 
-* I und Q liegen zunächst als *digitale Zahlenwerte* vor
-* DA-Wandler erzeugen daraus analoge I- und Q-Signale
-* Diese Signale steuern den I/Q-Modulator
+* I e Q sono inizialmente disponibili come *valori numerici digitali*
+* I convertitori DA generano da questi i segnali analogici I e Q
+* Questi segnali pilotano il modulatore I/Q
 
 <fragment>
-Das gewünschte Mapping kann damit zu einem großen Teil in *Software* festgelegt werden.
+La mappatura desiderata può quindi essere definita in gran parte tramite *software*.
 </fragment>
 
 <note>
-Die Software erzeugt zunächst digitale Zahlenwerte für I und Q.
+Il software genera inizialmente valori numerici digitali per I e Q.
 
-DA-Wandler setzen diese anschließend in analoge Spannungen um, die dem I/Q-Modulator zugeführt werden können.
+I convertitori DA li convertono poi in tensioni analogiche che possono essere fornite al modulatore I/Q.
 
-Vereinfacht betrachtet muss die Software also nur berechnen, welcher Punkt des Konstellationsdiagramms gerade erzeugt werden soll.
+In modo semplificato, il software deve quindi calcolare solo quale punto del diagramma di costellazione deve essere generato in un determinato momento.
 </note>
 
 ---
 
 ## Software Defined Radio
 
-* Bei einem *Software Defined Radio (SDR)* wird ein großer Teil der Signalverarbeitung in Software ausgeführt
-* Die Software berechnet die benötigten I- und Q-Signale
-* Die Hochfrequenzhardware kann für viele unterschiedliche Modulationsverfahren gleich bleiben
+* In una *Software Defined Radio (SDR)* gran parte dell'elaborazione del segnale viene eseguita tramite software
+* Il software calcola i segnali I e Q necessari
+* L'hardware ad alta frequenza può rimanere lo stesso per molti metodi di modulazione diversi
 
 <fragment>
-Das Modulationsverfahren wird damit zu einem großen Teil durch *Software* bestimmt.
+Il metodo di modulazione viene quindi determinato in gran parte tramite *software*.
 </fragment>
 
 ---
 
-## Nicht nur digitale Modulation
+## Non solo modulazione digitale
 
-Ein I/Q-Modulator kann auch kontinuierlich veränderliche I- und Q-Signale verarbeiten.
+Un modulatore I/Q può anche elaborare segnali I e Q che variano in modo continuo.
 
 <fragment>
-Damit lassen sich beispielsweise erzeugen:
+In questo modo è possibile generare, ad esempio:
 
 * AM
 * FM
@@ -219,34 +219,34 @@ Damit lassen sich beispielsweise erzeugen:
 </fragment>
 
 <note>
-Das I/Q-Prinzip ist keineswegs auf QAM oder andere digitale Modulationsverfahren beschränkt.
+Il principio I/Q non è affatto limitato alla QAM o ad altri metodi di modulazione digitale.
 
-Die Software kann anstelle einzelner fester Symbolwerte auch kontinuierlich veränderliche Verläufe für I und Q erzeugen.
+Il software può generare, invece di valori simbolici fissi, anche andamenti di I e Q che variano in modo continuo.
 
-Bei AM wird beispielsweise hauptsächlich der Betrag des Signalzeigers verändert. Bei PM wird sein Winkel verändert.
+Con AM, ad esempio, viene modificato principalmente il valore assoluto del vettore del segnale. Con PM viene modificato il suo angolo.
 
-Auch FM kann über die Phase erzeugt werden: Die Phase wird kontinuierlich verändert, wobei die Geschwindigkeit der Phasenänderung der momentanen Frequenz entspricht.
+Anche FM può essere generata tramite la fase: la fase viene modificata in modo continuo, dove la velocità della variazione di fase corrisponde alla frequenza istantanea.
 
-Mit geeigneten I- und Q-Signalen lässt sich außerdem ein Einseitenbandsignal erzeugen.
+Con segnali I e Q appropriati è inoltre possibile generare un segnale a banda laterale singola.
 </note>
 
 ---
 
-## Nicht nur digitale Modulation
+## Non solo modulazione digitale
 
-* Derselbe I/Q-Modulator kann viele unterschiedliche Modulationsverfahren erzeugen
-* Lediglich die Verläufe von *I* und *Q* müssen anders berechnet werden
-* Die HF-Hardware kann weitgehend unverändert bleiben
+* Lo stesso modulatore I/Q può generare molti metodi di modulazione diversi
+* È sufficiente calcolare in modo diverso gli andamenti di *I* e *Q*
+* L'hardware ad alta frequenza può rimanere in gran parte invariato
 
 <fragment>
-Der I/Q-Modulator ist damit gewissermaßen das  
-**„Schweizer Taschenmesser der Modulatoren“**.
+Il modulatore I/Q è quindi, per così dire, il
+**«coltellino svizzero dei modulatori»**. 
 </fragment>
 
 <note>
-Genau diese Eigenschaft macht moderne SDR-Technik so flexibel.
+Proprio questa caratteristica rende la tecnologia SDR moderna così flessibile.
 
-Anstatt für AM, FM, SSB, PSK oder QAM jeweils eine eigene Modulatorschaltung zu benötigen, kann dieselbe grundlegende I/Q-Hardware verwendet werden.
+Invece di dover utilizzare per AM, FM, SSB, PSK o QAM un circuito modulatore diverso, è possibile utilizzare la stessa hardware I/Q di base.
 
-Das gewünschte Verfahren entsteht dadurch, dass die Software andere I- und Q-Signale berechnet.
+Il metodo desiderato viene generato calcolando tramite software altri segnali I e Q.
 </note>

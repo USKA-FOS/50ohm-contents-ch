@@ -1,42 +1,38 @@
-%ARK: Grundhelvetisierung durchgeführt
-%ARK: Reihenfolge der Fragen teilweise anders als auf der Webseite. Kann ja auch erwünscht sein.
-%ARK: Die Frage ED216 kommt nur auf der Webseite vor. 
+## Capacità
 
-## Kapazität
-
-* Wichtigste Eigenschaft des Kondensators: Ladung speichern
-* $\rightarrow$ Kapazität
+* Caratteristica principale del condensatore: immagazzinare carica elettrica
+* $\rightarrow$ capacità
 
 $C = \dfrac{Q}{U}$
 
-* mit $Q$ als elektrische Ladung
-* Einheit: $\unit{\ampere\second\per\volt}$ bzw. Farad $\unit{\farad}$
-* Die Kapazität ist die elektrische Ladung pro Volt
+* con $Q$ come carica elettrica
+* Unità di misura: $\unit{\ampere\second\per\volt}$ o farad $\unit{\farad}$
+* La capacità è la carica elettrica per volt
 
 <note>
-* Farad von Michael Faraday (1791 - 1867)
+* Farad dal nome di Michael Faraday (1791 - 1867)
 </note>
 
---- style="font-size: 0.7em;"
-## Kapazität durch Bauart
+--- style=«font-size: 0.7em;»
+## Capacità in base alla struttura
 
 <left>
-[picture:922:e_kondensator_aufbau:Prinzipieller Aufbau eines Kondensators]
-  
-* Die Kapazität kann durch die Bauart erreicht werden
+[picture:922:e_kondensator_aufbau:Struttura di principio di un condensatore]
+
+* La capacità può essere ottenuta tramite la struttura
 
 $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
-* $\rightarrow$ Kapazität ist größer bei größerer Fläche, kleinem Abstand oder anderem Dielektrikum
+* $\rightarrow$ la capacità è maggiore con una superficie più ampia, una distanza minore o un materiale dielettrico diverso
 </left>
 <right>
-* $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$: elektrische Feldkonstante
-* $\varepsilon_r$: relative Dielektrizitätszahl, abhängig vom Dielektrikum (ohne Einheit)
-* $A$: Fläche der Kondensatorplatten
-* $d$: Abstand der Platten
+* $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$: costante dielettrica del vuoto
+* $\varepsilon_r$: costante dielettrica relativa, dipendente dal materiale dielettrico (senza unità di misura)
+* $A$: superficie delle armature del condensatore
+* $d$: distanza tra le armature
 </right>
 <note>
-* Nur das Verständnis ist wichtig, Berechnung ist HB9 Stoff
+* È importante solo la comprensione, il calcolo è materia del corso di classe A
 </note>
 
 ---
@@ -49,60 +45,60 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 [question:EC204]
 ---
 
-### Drehkondensator
+### Condensatore variabile
 
 <left>
-* Eine Platte ist feststehend, die andere Platte kann drehend bewegt werden
-* Nur dort, wo die Platten sich überlappen, wirkt der Kondensator
-* Die Fläche wird durch Drehung verändert $\rightarrow$ Änderung der Kapazität
+* Un’armatura è fissa, l’altra può essere ruotata
+* Solo dove le armature si sovrappongono il condensatore è attivo
+* La superficie cambia con la rotazione $\rightarrow$ variazione della capacità
 </left>
 <right>
-[picture:840:e_kondensator_drehkondensator:Drehkondensator]
+[picture:840:e_kondensator_drehkondensator:Condensatore variabile]
 </right>
 <note>
-* Die Platten können auch Kreissegmente sein
-* Es können mehrere Platten gestackt werden
+* Le armature possono anche essere segmenti circolari
+* È possibile impilare più armature
 </note>
 ---
 
 [question:EC206]
 
 ---
-### Elektrolytkondensator
+### Condensatore elettrolitico
 
 <left>
-* Spezielle Bauform
-* Ermöglicht große Kapazität
-* Nur für Gleichspannung
-* Polarität muss beachtet werden
+* Tipo di costruzione speciale
+* Consente una capacità elevata
+* Solo per tensione continua
+* La polarità deve essere rispettata
 </left>
 <right>
-[photo:198:e_kondensator_elkos:Elektrolytkondensatoren mit Markierung des Minus-Pols]
+[photo:198:e_kondensator_elkos:Condensatori elettrolitici con marcatura del polo negativo]
 </right>
 
 ---
 [question:EC207]
 ---
 
-## Ladekurve
+## Curva di carica
 
 <left>
-* Ein leerer Kondensator wird an Gleichspannung angeschlossen
-* Die Spannung steigt steil an und flacht dann zur angelegten Spannung ab 
+* Un condensatore scarico viene collegato a una tensione continua
+* La tensione aumenta rapidamente e poi si appiattisce verso il valore della tensione applicata
 </left>
 <right>
-[picture:185:e_ladekurve_kondensator:Ladekurve eines Kondensators]
+[picture:185:e_ladekurve_kondensator:Curva di carica di un condensatore]
 </right>
 
 ---
 [question:EC201]
---- 
+---
 
-## Kondensator im Wechselstrom
+## Condensatore in corrente alternata
 
-* Im Gleichstromkreis lädt der Kondensator sich auf, wirkt dann aber wie ein unendlich großer Widerstand
-* Bei Wechselstrom wird der Kondensator ständig Auf- und Entladen
-* Je höher die Frequenz, umso geringer ist der Wechselstromwiderstand des Kondensators
+* In un circuito a corrente continua il condensatore si carica, ma poi agisce come una resistenza di valore infinito
+* In corrente alternata il condensatore si carica e scarica continuamente
+* Maggiore è la frequenza, minore è l’impedenza del condensatore
 
 ---
 [question:EC202]

@@ -1,17 +1,17 @@
-Ein allgemeiner Anruf beginnt, wie wir schon gelernt haben, mit *CQ*. Danach folgen Rufzeichen und eine Hörpause. Antwortet eine Station, beginnt ein QSO. Für einen verwertbaren SWL-Bericht werden nun beide Rufzeichen und der weitere Ablauf aufmerksam verfolgt.
+Una chiamata generale inizia, come già appreso, con *CQ*. Seguono il nominativo e una pausa di ascolto. Se risponde una stazione, ha inizio un QSO. Per un rapporto SWL utile, è necessario ascoltare attentamente entrambi i nominativi e il resto della conversazione.
 
-Bei einem *Contest* versuchen Stationen, in begrenzter Zeit möglichst viele wertbare Verbindungen zu führen. Häufig antworten viele Stationen gleichzeitig auf eine besonders interessante Station. Diese Situation heißt *Pile-up*.
+In un *contest*, le stazioni cercano di effettuare il maggior numero possibile di collegamenti validi in un tempo limitato. Spesso molte stazioni rispondono contemporaneamente a una stazione particolarmente interessante. Questa situazione viene chiamata *pile-up*.
 
-Bei einer DX-Pedition oder einem großen Pile-up arbeitet die gesuchte Station oft im *Split-Verkehr*: Sie sendet und empfängt auf unterschiedlichen Frequenzen. Hinweise wie `up 5` bedeuten, dass Antworten oberhalb der Sendefrequenz erwartet werden.
+In una spedizione DX o in un grande pile-up, la stazione cercata spesso opera in *split*: trasmette e riceve su frequenze diverse. Indicazioni come `up 5` significano che le risposte sono attese sopra la frequenza di trasmissione.
 
 [question:BE308]
 
-Für den SWL ist Split eine besondere Hörübung. Man muss darauf vertrauen, dass die DX-Station das Rufzeichen der Gegenstation korrekt nennt. Nur wenn beide Rufzeichen eindeutig feststehen, ist der Hörbericht vollständig. 
+Per lo SWL, lo split rappresenta un esercizio di ascolto particolare. Bisogna fidarsi che la stazione DX pronunci correttamente il nominativo della stazione corrispondente. Solo quando entrambi i nominativi sono chiaramente identificati, il rapporto di ascolto è completo.
 
-Falls das Funkgerät zwei VFOs hat, kann die DX-Station auf einem VFO und die Gegenstation auf dem anderen VFO eingestellt werden. Durch umschalten von VFO A auf VFO B kann der Gegenstation auch zugehört werden.
+Se l'apparecchio radio dispone di due VFO, la stazione DX può essere impostata su un VFO e la stazione corrispondente sull'altro. Passando dal VFO A al VFO B, è possibile ascoltare anche la stazione corrispondente.
 
 <tip>
-Im Contest werden Rufzeichen sehr schnell genannt. Notiere zunächst das sicher verstandene Fragment und bestätige es beim nächsten Durchgang.
+Nei contest, i nominativi vengono pronunciati molto velocemente. Annotare inizialmente il frammento sicuramente compreso e confermarlo al passaggio successivo.
 </tip>
 
-Die Abkürzung DX bezeichnet übrigens allgemein große Entfernungen. Welche Entfernung als DX empfunden wird, hängt vom Band und von den Ausbreitungsbedingungen ab.
+L'abbreviazione DX indica generalmente grandi distanze. La distanza considerata come DX dipende dalla banda e dalle condizioni di propagazione.

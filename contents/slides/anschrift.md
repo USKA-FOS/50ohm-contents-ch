@@ -1,20 +1,21 @@
-%ARK: Grundhelvetisierung duchgeführt
+### Indirizzo e modifiche
 
-### Adresse und Adressänderung
-
-* Änderung beim Namen oder bei der Adresse sind dem BAKOM unverzüglich *nach* der Änderung mitzuteilen
-* So kann das BAKOM einen jederzeit per Post erreichen
+* Le modifiche al nome o all’indirizzo devono essere comunicate tempestivamente alla BNetzA *dopo* la variazione
+* In questo modo la BNetzA può essere sempre raggiunta per corrispondenza
 
 ---
 [question:VD113]
 
 ---
 
-* Ist man sich beim Namen eines Funkpartners unsicher, kann man auf der Internetseite QRZ.COM nach dem Rufzeichen suchen
-* Dort werden Rufzeichen, Name und, sofern nicht widersprochen, die Anschrift angezeigt
+* Se si è incerti sul nome di un radioamatore tedesco, è possibile effettuare una ricerca del nominativo sul sito Internet della BNetzA
+* Qui vengono visualizzati il nominativo, il nome e, se non diversamente indicato, l’indirizzo
+* Le stesse informazioni sono disponibili anche nella lista dei nominativi scaricabile come documento PDF
+
+--- data-background-iframe=«https://ans.bundesnetzagentur.de/Amateurfunk/Rufzeichen.aspx» data-background-interactive
 
 <note>
-Einbettung der Webseite zur Rufzeichensuche
+Integrazione del sito web per la ricerca dei nominativi
 </note>
 
 ---

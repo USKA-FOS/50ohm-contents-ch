@@ -1,21 +1,21 @@
-* Genauso wie es verschiedene analoge Modulationsverfahren gibt, gibt es auch verschiedene digitale Modulationsverfahren.
-* Die grundlegenden Möglichkeiten ein Signal zu modulieren, also auf einen Hochfrequenzträger aufzuprägen, sind dieselben: Veränderung der Amplitude, der Frequenz oder der Phase des Trägers.
-* Beim unmodulierten Träger hingegen bleiben Amplitude, Frequenz und Phasenlage konstant.
+* Allo stesso modo in cui esistono diversi metodi di modulazione analogici, esistono anche diversi metodi di modulazione digitali.
+* Le possibilità fondamentali per modulare un segnale, cioè sovrapporlo a una portante ad alta frequenza, sono le stesse: variazione dell’ampiezza, della frequenza o della fase della portante.
+* Nel caso della portante non modulata, invece, ampiezza, frequenza e fase rimangono costanti.
 
 ---
 
-* Bei der Amplitudenumtastung (Amplitude Shift Keying, ASK) wird im einfachsten Fall zwischen zwei Amplituden gewechselt.
+* Nella modulazione a spostamento di ampiezza (Amplitude Shift Keying, ASK), nel caso più semplice, si passa tra due ampiezze.
 
 <fragment>
-[picture:700:ask:Amplitudenumtastung (Amplitude-shift Keying)]
+[picture:700:ask:Modulazione a spostamento di ampiezza (Amplitude-shift Keying)]
 </fragment>
 
 ---
 
-* Bei der Frequenzumtastung (Frequency Shift Keying, FSK) wechselt der Sender zwischen bestimmten Frequenzen.
+* Nella modulazione a spostamento di frequenza (Frequency Shift Keying, FSK), il trasmettitore passa tra determinate frequenze.
 
 <fragment>
-[picture:703:fsk:Frequenzumtastung (Frequency-shift Keying)]
+[picture:703:fsk:Modulazione a spostamento di frequenza (Frequency-shift Keying)]
 </fragment>
 
 ---

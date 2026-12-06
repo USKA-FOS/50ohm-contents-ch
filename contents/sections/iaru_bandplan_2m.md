@@ -1,33 +1,45 @@
-Die Bandpläne teilen ein Band in einzelne Frequenzsegmente auf. Für jeden Frequenzbereich (Spalte «Frequency Segment») werden bevorzugte Übertragungsverfahren und Nutzungen (Spalte «Preferred Mode and Usage») ausgewiesen.
+I piani di banda suddividono una banda in segmenti di frequenza individuali. Per ogni banda di frequenza (colonna 1) vengono indicate le modalità di trasmissione preferite (colonne 3 e 4).
 
-%YPA: Anderer Bandplan als Bild? Ohne Nummerierung im Titel. Übersichtlicher (Konsistentere Darstellung)?
-%ARK: Es ist zwar eine deutsches Bandplanbild, aber für IARU R1 schon gültig für HB.
+%YPA: Altro piano di banda come immagine? Senza numerazione nel titolo. Più chiaro (rappresentazione più coerente)?
 <margin>
-[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
+[photo:102:n_iaru_bandplan_2m:Piano di banda IARU $\qty{2}{\meter}$]
 </margin>
 <margin>
-[photo:103:n_iaru_bandplan_70cm:IARU-Bandplan $\qty{70}{\centi\meter}$]
+[photo:103:n_iaru_bandplan_70cm:Piano di banda IARU $\qty{70}{\centi\meter}$]
 </margin>
 
-Um schnell einen Funkpartner zu finden, kann man einen CQ-Ruf auf der "Anruffrequenz" [index:Anruffrequenz] eines Bandes starten. Diese werden im IARU-Bandplan als *calling* gekennzeichnet. Dabei wird zwischen zwei Übertragungsverfahren unterschieden:
-* FM-Sprechfunk ("FM calling")
-* Digitale Telefonie ("digital voice calling")
+Per trovare rapidamente un corrispondente radioamatoriale, è possibile iniziare una chiamata CQ sulla «frequenza di chiamata» [index:Anruffrequenz] di una banda. Queste vengono indicate nel piano di banda IARU come *calling*. Si distinguono due modalità di trasmissione:
+* Radiotelefonia FM («FM calling»)
+* Telefonia digitale («digital voice calling»)
 
-Bei FM-Sprechfunk handelt es sich um ein analoges Übertragungsverfahren. Digitale Telefonie fasst alle digitalen Übertragungsverfahren für den Sprechfunk zusammen. Den technischen Unterschied zwischen analog und digital sowie zwischen verschiedenen Übertragungsverfahren werden wir noch im weiteren Verlauf des Kurses behandeln.
+La radiotelefonia FM è una modalità di trasmissione analogica. La telefonia digitale raggruppa tutte le modalità di trasmissione digitali per la radiotelefonia. La differenza tecnica tra analogico e digitale, nonché tra le diverse modalità di trasmissione, verrà trattata nel prosieguo del corso.
 
-Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. sobald nach einem Anruf eine Verbindung hergestellt wurde, sollte man sich auf eine andere Frequenz verständigen und den Funkverkehr dort fortsetzen. Es bietet sich dafür eine Frequenz aus dem Bereich für FM-Sprechfunk und digitale Telefonie an, der im Bandplan als "FM/Digital Voice" gekennzeichnet ist.
+Le frequenze di chiamata devono essere mantenute libere per le chiamate, cioè una volta stabilita una connessione dopo una chiamata, è opportuno spostarsi su un'altra frequenza e continuare la comunicazione radio lì. A tal fine, è consigliabile utilizzare una frequenza nell'area per radiotelefonia FM e telefonia digitale, indicata nel piano di banda come «FM/Digital Voice».
 
-Die Anruffrequenzen für den klassischen FM-Sprechfunk liegen auf dem $\qty{2}{\meter}$-Band auf $\qty{145,500}{\mega\hertz}$ und auf dem $\qty{70}{\centi\meter}$-Band auf $\qty{433,500}{\mega\hertz}$.
+Le frequenze di chiamata per la classica radiotelefonia FM si trovano nella banda dei $\qty{2}{\meter}$ a $\qty{145,000}{\mega\hertz}$ e nella banda dei $\qty{70}{\centi\meter}$ a $\qty{433,500}{\mega\hertz}$.
 
 <tip>
-Nachdem eine andere Station auf einen CQ-Anruf geantwortet hat, sollte man die Frequenz wechseln und die „Anruffrequenz“ freigeben.
+Dopo che un'altra stazione ha risposto a una chiamata CQ, è opportuno cambiare frequenza e liberare la «frequenza di chiamata».
 </tip>
 
-Für ein weiteres Übertragungsverfahren, die analoge SSB-Telefonie, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern ein sogenanntes "Aktivitätszentrum" [index:Aktivitätszentrum]. Damit wird zum einen angedeutet, dass die Frequenz nicht für Anrufe freizuhalten ist, und zum anderen, dass Anrufe auch im Umfeld dieser Frequenz stattfinden sollen. Dafür kann der ganze mit "SSB" gekennzeichnete Bereich genutzt werden. Aktivitätszentren werden im Bandplan als *center of activity* markiert.
+Per un'altra modalità di trasmissione, la telefonia SSB analogica, la regolamentazione è leggermente diversa. In questo caso non è prevista una frequenza di chiamata, ma un cosiddetto «centro di attività» [index:Aktivitätszentrum]. Questo indica da un lato che la frequenza non deve essere mantenuta libera per le chiamate e, dall'altro, che le chiamate possono avvenire anche nelle vicinanze di questa frequenza. A tal fine, è possibile utilizzare l'intera area contrassegnata come «SSB». I centri di attività sono indicati nel piano di banda come *center of activity*.
 
-Für eine Vielzahl besonderer Anwendungen sind eigene Frequenzbereiche reserviert. Diese Frequenzbereiche sollten bevorzugt für die jeweils vorgesehenen Anwendungen genutzt werden. Es sollte beispielsweise vermieden werden, diese für eine Telefonie-Direktverbindung mit einem Funkamateur aus der Nähe zu verwenden. Häufige Anwendungen sind:
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
-* Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
+Per numerose applicazioni speciali sono riservate bande di frequenza specifiche. Queste bande dovrebbero essere utilizzate preferibilmente per le applicazioni previste. Ad esempio, è opportuno evitare di utilizzarle per una connessione telefonica diretta con un radioamatore vicino. Le applicazioni più comuni sono:
+* Collegamenti uplink e downlink per satelliti («satellite uplink», «satellite downlink»)
+* Beacon («beacons»)
+* Stazioni ripetitori, ingresso e uscita («repeater input», «repeater output»)
+* Comunicazione spaziale («space communication»)
+* Telegrafia Morse («CW»)
+
+
+
+[question:BC211]
+[question:BC210]
+[question:BC209]
+[question:BC205]
+[question:BC207]
+[question:BC214]
+[question:BC215]
+[question:BC218]
+[question:BC217]
+[question:BC213]

@@ -1,43 +1,43 @@
-Eine Reihenschaltung aus zwei Widerständen wird häufig als Spannungsteiler verwendet. Wir betrachten zunächst den *unbelasteten Spannungsteiler*, wie er auch in den folgenden Aufgaben vorkommt. Bei einem unbelasteten Spannungsteiler verhalten sich die Spannungen proportional zu den Widerständen. Das bedeutet beispielsweise, dass an einem hochohmigen Widerstand eine größere Spannung abfällt, während an einem niederohmigen Widerstand eine entsprechend kleinere Spannung messbar ist.
+Un circuito in serie composto da due resistenze viene spesso utilizzato come partitore di tensione. Inizialmente consideriamo il *partitore di tensione non caricato*, come compare anche nei seguenti esercizi. In un partitore di tensione non caricato, le tensioni sono proporzionali alle resistenze. Ciò significa, ad esempio, che su una resistenza di valore elevato cade una tensione maggiore, mentre su una resistenza di valore basso si misura una tensione corrispondentemente minore.
 
 <margin>
-[picture:819:E 63. Spannungsteiler:Spannungsteiler]
+[picture:819:E 63. Spannungsteiler:Partitore di tensione]
 </margin>
 
 <indepth>
-Einen wichtigen Spannungsteiler findet man z.B. an der Basis eines Transistors in einer Verstärkerschaltung. 
-Man spricht deshalb vom Basis-Spannungsteiler. Das Schauen wir uns im Kapitel Verstärker genauer an.
+Un importante partitore di tensione si trova, ad esempio, alla base di un transistor in un circuito amplificatore. 
+Per questo motivo si parla di partitore di tensione di base. Lo approfondiremo nel capitolo sugli amplificatori.
 </indepth>
 
-Dieser Zusammenhang kann in verschiedenen Formeln dargestellt werden, welche wir in der Formelsammlung finden.:
+Questa relazione può essere rappresentata con diverse formule, che troviamo nella raccolta di formule:
 
 $\frac{U_{1}}{U_{2}} = \frac{R_{1}}{R_{2}}$
 
-oder
+oppure
 
 $\frac{U_{2}}{U_g} = \frac{R_{2}}{R_{1} + R_{2}}$
 
 % TODO implementiere Attention in CSS!
 <danger>
-Bei einem belasteten Spannungsteiler gelten diese Formeln nicht. Fragen dazu folgen im Kapitel [sec:spannungsteiler_2].
+In un partitore di tensione caricato queste formule non valgono. A questo riguardo seguiranno domande nel capitolo [sec:spannungsteiler_2].
 </danger>
 
-Bei den folgenden Fragen wird der Begriff Spannungsteiler nicht direkt erwähnt, aber durch die Wortwahl : "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf ...." sollte man erkennen, dass es sich um einen Spannungsteiler handelt.
+Nelle seguenti domande il termine partitore di tensione non viene menzionato direttamente, ma dalla formulazione: «Come si divide la tensione ai due resistori collegati in serie ...» si dovrebbe riconoscere che si tratta di un partitore di tensione.
 
 [question:ED101]
 
-Es sind keine konkreten Widerstandswerte angegeben, deshalb ist das Ergebnis als allgemeine Formel darzustellen. 
-Laut Fragestellung  ist $R_1$ 5-mal größer als $R_2$, also muss an ihm auch eine 5-mal größere Spannung gemessen werden können, bzw. $R_1 = 5 \cdot R_2$
+Non sono indicati valori concreti delle resistenze, quindi il risultato deve essere presentato come formula generale. 
+Secondo il testo della domanda, $R_1$ è 5 volte maggiore di $R_2$, quindi su di esso si può misurare una tensione 5 volte maggiore, ovvero $R_1 = 5 \cdot R_2$
 
-Diesen Zusammenhang kann man als Formel angeben.
+Questa relazione può essere espressa come formula.
 
 $\frac{U_{1}}{U_{2}} = \frac{5 \cdot R_2}{R_2}$
 
-Die $R_2$ kürzen sich weg und es ergibt sich:
+Le $R_2$ si semplificano e si ottiene:
 
 $\frac{U_{1}}{U_{2}} = \frac{5}{1}$
 
-Nach etwas umformen erhalten wir das Ergebnis:
+Dopo alcune trasformazioni otteniamo il risultato:
 
 $U_{1} = U_{2} \cdot \frac{5}{1}$
 
@@ -45,9 +45,9 @@ $U_{1} = 5 \cdot U_{2}$
 
 [question:ED102]
 
-Bei dieser Frage besteht der umgekehrte Zusammenhang wie bei der Frage ED 101. Laut Fragestellung  ist $R_1$ 6-mal kleiner als $R_2$, also muss an ihm auch eine 6-mal kleinere Spannung gemessen werden können. 
+In questa domanda la relazione è inversa rispetto alla domanda ED 101. Secondo il testo della domanda, $R_1$ è 6 volte minore di $R_2$, quindi su di esso si misurerà una tensione 6 volte minore.
 
-Dieser Zusammenhang in einer Formel dargestellt lautet nun:
+Questa relazione, espressa in una formula, è ora:
 
 $\frac{U_{1}}{U_{2}} = \frac{1}{6}$
   
@@ -57,12 +57,12 @@ $U_1 = \frac{U_2}{6}$
 
 [question:ED103]
 
-Bei dieser Frage sind konkrete Widerstandswerte angegeben, die zur Ermittlung des Spannungsteilerverhältnisses dienen. $R_1$ verhält sich zu $R_2$ wie $\qty{10}{\kilo\ohm}$ zu $\qty{20}{\kilo\ohm}$, also $1$ zu $2$. $U_2$ muss deshalb doppelt so groß sein wie $U_1$. Es ist aber die Gesamtspannung  $U_g$ angegeben. Diese liegt an einem Gesamtwiderstand von $\qty{30}{\kilo\ohm}$ und wird deshalb im Verhältnis $30$ zu $20$ (oder $3$ zu $2$) bezogen auf $R_2$ aufgeteilt. An $R_2$  muss deshalb die Spannung $2/3$ von $U_g$ gemessen werden können.
+In questa domanda sono indicati valori concreti delle resistenze, che servono per determinare il rapporto del partitore di tensione. $R_1$ è in rapporto a $R_2$ come $\qty{10}{\kilo\ohm}$ a $\qty{20}{\kilo\ohm}$, quindi 1 a 2. $U_2$ deve quindi essere il doppio di $U_1$. Tuttavia, è indicata la tensione totale $U_g$. Questa è applicata a una resistenza totale di $\qty{30}{\kilo\ohm}$ e viene quindi suddivisa nel rapporto 30 a 20 (o 3 a 2) rispetto a $R_2$. Su $R_2$ si deve quindi poter misurare una tensione pari a $2/3$ di $U_g$.
 
-Selbstverständlich kann dieses Ergebnis auch mit der Formel aus der Formelsammlung berechnet werden:
+Naturalmente questo risultato può essere calcolato anche con la formula della raccolta di formule:
 
 $\frac{U_{2}}{U_g} = \frac{R_{2}}{R_{1} + R_{2}}$
 
-und diese dann nach $U_2$ umgestellt:
+e poi risolta per $U_2$:
 
 $U_{2} = \frac{R_{2}}{R_{1} + R_{2}} \cdot U_g$

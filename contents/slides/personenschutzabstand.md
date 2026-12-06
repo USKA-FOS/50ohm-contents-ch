@@ -1,57 +1,71 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+## Campi elettromagnetici
 
-## Elektromagnetische Felder
-
-* Funkwellen bestehen aus elektrischen und magnetischen Feldern, die sich ausbreiten
-* Zusammenfassend als *elektromagnetische Felder* bezeichnet
-* Ggf. hohe Feldstärken in Antennennähe!
-* Können eine schädigende Auswirkung auf Menschen haben, die sich darin aufhalten
+* Le onde radio consistono di campi elettrici e magnetici che si propagano
+* Complessivamente definiti come *campi elettromagnetici*
+* Possibili valori elevati di intensità di campo in prossimità delle antenne!
+* Possono avere effetti dannosi sulle persone che vi si trovano
 
 ---
 
-* Insbesondere bei höheren Sendeleistungen entstehende Felder können den menschlichen Körper schädigen
-* Können sich auch störend auf aktive Körperhilfen auswirken, z. B. Herzschrittmacher oder Insulinpumpe
-* Es darf zu keiner Gefährdung von Menschen durch Amateurfunkanlagen kommen
-* *Jeder Funkamateur* muss sich mit dem *Personenschutz in elektromagnetischen Feldern* auskennen
+* In particolare, i campi generati a potenze di trasmissione più elevate possono danneggiare il corpo umano
+* Possono anche interferire con dispositivi medici attivi, ad esempio pacemaker o pompe per insulina
+* Non deve esserci alcun pericolo per le persone a causa degli impianti di radioamatore
+* *Ogni radioamatore* deve conoscere le norme di *protezione delle persone nei campi elettromagnetici*
 
 ---
 [question:NK201]
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
+## Compatibilità elettromagnetica ambientale (EMVU)
 
-Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes vor nicht-ionisierender Strahlung verantwortlich.
+Il gestore della stazione radioamatoriale fissa è responsabile del rispetto della «compatibilità elettromagnetica ambientale» (EMVU).
 
 <note>
-* Grenzwerte müssen eingehalten werden
-* Wo die Grenzwerte stehen, kommt gleich
+* I valori limite devono essere rispettati
+* Dove si trovano i valori limite verrà spiegato a breve
 </note>
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
-
-Grenzwerte finden sich in der
-
-* [Verordnung über den Schutz vor nicht-ionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
-
-und Handreichungen zur Umsetzung finden sich in den Unterlagen der USKA für ihre Mitglieder
-
-* [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) im NIS-Standortdatenblatt und der Emissionsberechnung für Amateurfunkanlagen
-
---- style="font-size: smaller;"
-## Nachweisverfahren nach NISV
-
-* *Funkamateure stellen vor der Inbetriebnahme ihrer Funkanlage eigenständig sicher und dokumentieren, dass keine Gefährdung für Personen besteht*
-* Funkamateure genießen als einzige Gruppe das Privileg, dieses Verfahren selbstständig durchzuführen
+[question:VE501]
 
 ---
-[question:VT006]
+
+[question:VE502]
 
 ---
-[question:VT003]
+## BImSchV e BEMFV
+
+I valori limite si trovano nella
+
+* «26ª ordinanza di attuazione della legge federale sulla protezione contro le immissioni» (26. BImSchV)
+
+e nella
+
+* «Ordinanza sul procedimento di verifica per la limitazione dei campi elettromagnetici» (BEMFV)
 
 ---
-* Es geht um den Schutz von Menschen!
-* Deshalb: Nachweisverfahren ist wichtiger Bestandteil der Amateurfunkprüfung
-* Nachweisverfahren wird in den nächsten Abschnitten ausführlicher behandelt
-* Wird aber erst bei Überschreiten eines bestimmten Werts der Strahlungsleistung (6 Watt ERP) der Antenne benötigt
+[question:VE505]
+
+--- style=«font-size: smaller;»
+## Procedimento di verifica secondo la BEMFV
+
+* Nella «Ordinanza sul procedimento di verifica per la limitazione dei campi elettromagnetici» (BEMFV) è descritto il procedimento di verifica
+* *Il radioamatore deve assicurare e documentare autonomamente, prima della messa in funzione, che non vi sia pericolo per le persone*
+* I radioamatori sono l'unica categoria a cui è concesso di eseguire autonomamente questo procedimento
+* Tutti gli altri gestori di stazioni radio devono avvalersi a pagamento della Bundesnetzagentur (BNetzA).
+
+---
+[question:VE503]
+
+---
+[question:VE504]
+
+---
+[question:VE511]
+
+---
+
+* Si tratta della protezione delle persone!
+* Pertanto: il procedimento di verifica è una parte importante dell'esame per il radioamatore
+* Il procedimento di verifica viene trattato in modo più approfondito nei prossimi paragrafi
+* Tuttavia, è necessario solo quando la potenza irradiata dell'antenna supera un determinato valore

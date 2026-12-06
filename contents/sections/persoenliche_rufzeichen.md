@@ -1,29 +1,32 @@
-Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
-% *Text* evtl irgendwo anders einbauen und oder umbauen oder löschen.
+I nominativi personali sono i nominativi radioamatoriali più comunemente assegnati. In Svizzera esistono due classi di autorizzazione distinte, ciascuna con aree specifiche nel piano dei nominativi. Le classi sono: CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può dedurre quali prefissi e cifre sono assegnati alle classi radioamatoriali. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] sono riportati alcuni esempi di nominativi personali delle due classi.
+
+*La maggior parte dei radioamatori in Svizzera possiede l’autorizzazione radioamatoriale CEPT, motivo per cui viene utilizzato l’intero blocco di lettere del primo suffisso.*
 
 
 
-% unnötiges löschen. Wurde nur zu Anschauungszwecken stehen gelassen, bzw erweitert.
+
 <margin>
-| l: Klasse | X: Präfix und Ziffer |
+| l: Classe | X: Prefisso e cifra |
 | NOVICE | HB3 |
 | CEPT | HB9 |
 | FL-NOVICE | HB0Y |
 | FL-CEPT | HB0 |
 | SWL | HE9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
+[table:n_persoenliche_rufzeichen_praefixe:Prefissi e cifre per nominativi personali]
 </margin>
 
 
-% FL-CEPT immer noch 2stelliges Suffix?? Muss geklärt werden.
+
+
 <margin>
-| l: Klasse | X: Rufzeichen |
+| l: Classe | X: Nominativo |
 | CEPT | HB9AAA - HB9ZZZ |
 | NOVICE | HB3XAA - HB3YZZ |
 | FL-CEPT | HB0AA - HB0ZZ |
-| FL-NOVICE| HB0YAA - HB0YZZ |
-[table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
+| FL-NOVICE| HB0YAA - HB9YZZ |
+[table:n_persoenliche_rufzeichen_beispiele:Esempi di nominativi personali]
 </margin>
+
 
 
 
@@ -31,18 +34,20 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 [question:BD106]
 
 
-Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt. Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
-% *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
+
+Dopo aver superato l’esame, è possibile richiedere un nominativo radioamatoriale personale presso l’UFCOM. *Al termine dell’iter amministrativo, si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l’attività radio.* L’autorizzazione è strettamente personale e viene intestata al radioamatore indicato nel certificato. Non è trasferibile.
 
 [question:VU002]
 
+
 <law>
-Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+Link diretto al portale eGov per la [richiesta di nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung).
 </law>
 
 ---
 
-Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
-Inhaber eines NOVICE-Rufzeichens (HB3) müssen zuerst auf dieses verzichten, bevor sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
+
+L’UFCOM assegna i nominativi ai titolari di un attestato di idoneità in modo progressivo dalla serie attuale. Non è possibile richiedere nominativi specifici. Una volta assegnati, i nominativi non possono essere modificati.
+I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi prima di poter richiedere un nuovo nominativo CEPT (HB9).
 [question:VU006]
 [question:VP001]

@@ -1,30 +1,29 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Mischer und Verstärker erzeugen unerwünschte Frequenzanteile
-* Gelangen diese an die Antenne und werden abgestrahlt $\rightarrow$ *unerwünschte Aussendungen*
-* Liegen oft außerhalb der Amateurfunkbänder, z.B. im Flugfunk oder kommerziellen Rundfunk
-* *Sender sollte immer so betrieben werden, dass er keine unerwünschten Aussendungen hervorruft*
-* Lassen sich durch ein Bandpassfilter reduzieren
-  * Lässt nur den gewünschten Frequenzbereich durch
-  * Sperrt alle Frequenzen darüber und darunter
+* I mixer e gli amplificatori generano componenti di frequenza indesiderate
+* Se questi raggiungono l’antenna e vengono irradiati → *emissioni indesiderate*
+* Spesso si trovano al di fuori delle bande di frequenza amatoriali, ad esempio nella banda aeronautica o nelle trasmissioni radiofoniche commerciali
+* *Il trasmettitore deve sempre essere utilizzato in modo da non generare emissioni indesiderate*
+* Possono essere ridotte con un filtro passa-banda
+  * Lascia passare solo la banda di frequenza desiderata
+  * Blocca tutte le frequenze al di sopra e al di sotto
 
 <note>
-* Keine Störungen in anderen Funkbändern erzeugen
-* Nachbarn bei Radio und Fernsehen nicht stören
-* Filter sind nicht perfekt, deshalb auf das geringstmögliche Maß beschränken
+* Non generare interferenze in altre bande radio
+* Non disturbare i vicini durante l’ascolto di radio e televisione
+* I filtri non sono perfetti, quindi vanno utilizzati solo al minimo necessario
 </note>
 
 ---
 
-* Das Schweizerische Bundesamt für Kommunikation (BAKOM) regelt die technischen Anforderungen an Funkanlagen, um Störungen im Frequenzspektrum zu verhindern. Im Amateurfunk gelten strenge Vorgaben bezüglich unerwünschter Aussendungen (wie Oberwellen oder parasitäre Schwingungen)
-* *Unerwünschte Aussendungen* sind auf das geringstmögliche Maß zu beschränken
-* Es gibt weitere Normen und Vorschriften für konkrete Grenzwerte. die im HB9-Kurs behandelt werden. (RIR, CEPT, ETSI)
+* Regolamento per la radioamatoriale (AFuV): *limitare le emissioni indesiderate al minimo necessario*
+* Esistono ulteriori regolamentazioni legislative per valori limite specifici → classe A
 
 ---
 [question:NJ201]
 
+
 ---
 [question:NF404]
 
+
 ---
-[question:VU003]
+[question:VD110]

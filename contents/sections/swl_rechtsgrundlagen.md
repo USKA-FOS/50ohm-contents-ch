@@ -1,22 +1,22 @@
-Der Amateurfunkdienst wird in Deutschland vor allem durch das *Amateurfunkgesetz* (AFuG) und die *Amateurfunkverordnung* (AFuV) geregelt. Aufgaben und Befugnisse aus diesen Regelwerken nimmt die Bundesnetzagentur wahr.
+Il servizio di radioamatore in Germania è regolamentato principalmente dalla *legge sulla radioamatoriale* (Amateurfunkgesetz, AFuG) e dal *regolamento sulla radioamatoriale* (Amateurfunkverordnung, AFuV). Le competenze e i compiti derivanti da queste normative sono affidati all’Agenzia federale delle reti (Bundesnetzagentur).
 
 [question:VC101]
 [question:VC104]
 
-Das Amateurfunkgesetz unterscheidet zwischen dem Funkamateur und der Amateurfunkstelle. Funkamateur im Sinne des Gesetzes ist, wer ein Amateurfunkzeugnis oder eine anerkannte harmonisierte Prüfungsbescheinigung besitzt. Ein SWL ohne Amateurfunkzeugnis ist deshalb Höramateur, aber noch kein Funkamateur im gesetzlichen Sinn.
+La legge sulla radioamatoriale distingue tra radioamatore e stazione radioamatoriale. Secondo la legge, è considerato radioamatore chi possiede un certificato di radioamatore o un attestato di esame armonizzato riconosciuto. Pertanto, un SWL senza certificato di radioamatore è un ascoltatore, ma non un radioamatore ai sensi della legge.
 
 [question:VC105]
 
-Amateurfunkverkehr darf grundsätzlich nur zwischen Amateurfunkstellen abgewickelt werden. Ein SWL nimmt am Empfang teil, sendet aber keine Nachrichten in diesen Funkverkehr hinein.
+Il traffico radioamatoriale può essere effettuato esclusivamente tra stazioni radioamatoriali. Un SWL partecipa alla ricezione, ma non trasmette messaggi nel traffico radio.
 
 [question:VC111]
 
 ---
 
-Der Empfang von Amateurfunkaussendungen ist ohne Zulassung möglich. Für das Senden auf Amateurfunkfrequenzen sind dagegen Amateurfunkzeugnis, Zulassung und Rufzeichenzuteilung erforderlich.
+La ricezione di trasmissioni radioamatoriali è consentita senza autorizzazione. Per trasmettere sulle frequenze radioamatoriali, invece, sono necessari il certificato di radioamatore, l’autorizzazione e l’assegnazione di un nominativo di chiamata.
 
 <attention>
-Die DE-Prüfung ist eine vereinsinterne Prüfung des DARC. Sie ersetzt weder die staatliche Amateurfunkprüfung noch die Zulassung zum Amateurfunkdienst.
+L’esame DE è un esame interno del DARC. Non sostituisce né l’esame statale di radioamatore né l’autorizzazione al servizio di radioamatore.
 </attention>
 
-Weitere Gesetze gelten unabhängig vom Amateurfunkrecht. Für SWLs ist besonders das Abhörverbot mit der Geheimhaltungspflicht für Betreiber von Funkanlagen wichtig.
+Altre leggi si applicano indipendentemente dalla normativa sulla radioamatoriale. Per gli SWL, in particolare, è importante il divieto di intercettazione con l’obbligo di riservatezza per i gestori di impianti radio.

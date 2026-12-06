@@ -1,76 +1,76 @@
-* Funkverbindungen finden auf derselben Frequenz statt
-* Nur eine Seite kann sprechen – die andere kann nur hören
-* Beim gleichzeitigen Senden hört sich niemand
-* Kenntnisse für einen ordnungsgemässen Betriebsablauf notwendig
+* Le comunicazioni radio avvengono sulla stessa frequenza
+* Solo una stazione può trasmettere – l’altra può solo ascoltare
+* In caso di trasmissione simultanea, nessuno sente nulla
+* È necessario conoscere le procedure operative corrette
 
 ---
 
-### Ablauf im Amateurfunk
+### Procedura operativa nel servizio di radioamatore
 
-* Es gibt keine verpflichtenden Vorgaben ausser Nennung des Rufzeichens
-* Es macht aber Sinn, sich an der Betriebsabwicklung zu orientieren
+* Non ci sono prescrizioni vincolanti, tranne la menzione del nominativo
+* Tuttavia, è utile seguire le procedure operative standard
 
 <note>
-* In anderen Funkdiensten ist die Betriebsabwicklung genau vorgeschrieben, z.B. Flugfunk, Polizei, Feuerwehr, Rettungsdienste
+* In altri servizi radio le procedure sono strettamente regolamentate, ad esempio nel radiofonia aeronautica, nella polizia, nei vigili del fuoco e nei servizi di soccorso
 </note>
 
 ---
 
-### Freie Frequenz finden
+### Trovare una frequenza libera
 
-* Frequenzen werden gemeinsam genutzt
-* Erst hören, ob die Frequenz frei ist
-* Zwei- bis dreimal kurz nachfragen, ob die Frequenz frei ist
+* Le frequenze sono condivise tra più utenti
+* Ascoltare prima se la frequenza è libera
+* Chiedere brevemente due o tre volte se la frequenza è libera
 
 <note>
-* Manchmal hört man nur eine Seite, deshalb etwas Wartezeit geben
+* A volte si sente solo una stazione, quindi è opportuno attendere un po’
 </note>
 
 ---
 
-### Anruf starten
+### Avviare una chiamata
 
 <fragment>
-#### Allgemeiner Anruf
-* Geht an *alle* Stationen
-* Beginnt mit der internationalen Abkürzung *CQ*
+#### Chiamata generale
+* Rivolta a *tutte* le stazioni
+* Inizia con l’abbreviazione internazionale *CQ*
 </fragment>
 
 <fragment>
-#### Gezielter Anruf
-* Antwort von einer bestimmten Station erwartet
+#### Chiamata mirata
+* Si attende risposta da una stazione specifica
 </fragment>
 
 <fragment>
-In der Antwort wird erst das Rufzeichen der anrufenden Station, dann das eigene genannt
+Nella risposta si menziona prima il nominativo della stazione chiamante, poi il proprio
 </fragment>
 
 <note>
-* Es heisst wie beim Telefon "Anruf"
-* CQ in etwa wie "seek you"
-* Im Deutschen auch "Allgemeiner Anruf"
+* Come al telefono si dice «chiamata»
+* CQ si pronuncia come «seek you»
+* In tedesco si dice anche «chiamata generale»
 </note>
 
 ---
 
-#### Allgemeiner Anruf
+#### Chiamata generale
 
 <qso>
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-Ist diese Frequenz frei? HB9RW
-> *(keine Antwort)*
-CQ CQ hier ist HB9RW mit einem allgemeinen Anruf, hier ist HB9RW und hört.
-> HB9RW hier ist HB9CN bitte kommen
+Questa frequenza è libera? DL1PZ
+> *(nessuna risposta)*
+Questa frequenza è libera? DL1PZ
+> *(nessuna risposta)*
+CQ CQ qui è DL1PZ con una chiamata generale, qui è DL1PZ e ascolto.
+> DL1PZ qui è DL9MJ prego rispondere
 </qso>
 
 ---
 
-#### Gezielter Anruf
+#### Chiamata mirata
 
 <qso>
-HB9CN von HB9RW bitte kommen
-> HB9RW hier ist HB9CN
+DL9MJ per DL1PZ prego rispondere
+> DL1PZ qui è DL9MJ
 </qso>
 
 ---
@@ -83,25 +83,25 @@ HB9CN von HB9RW bitte kommen
 [question:BE102]
 ---
 
-#### Unklare Verständigung
+#### Comunicazione poco chiara
 
 <qso>
-H*(krschkrsch)*RW von HB9CN, bitte kommen
-> Hier ist HB9RW, wurde ich gerufen?
+D*(krschkrsch)*MJ per DK5WP, prego rispondere
+> Qui è DL9MJ, sono stato chiamato?
 </qso>
 
 <fragment>
-Nachfragen, ob man gemeint war
+Chiedere conferma di essere stati chiamati
 </fragment>
 
 ---
 [question:BE103]
 ---
 
-### Anruf beenden
+### Concludere una chiamata
 
-* Die Frequenz wird der anrufenden Station überlassen
-* Falls die antwortende Station zwischendurch von einer weiteren Station gerufen wurde, soll sie sich mit dieser auf eine andere Frequenz einigen, um der bisherigen Station die Frequenz zurückzugeben
+* La frequenza viene lasciata alla stazione che ha effettuato la chiamata
+* Se la stazione che risponde viene chiamata da un’altra stazione durante la comunicazione, dovrebbe accordarsi con quest’ultima per spostarsi su un’altra frequenza, in modo da restituire la frequenza alla stazione precedente
 
 ---
 [question:BE108]

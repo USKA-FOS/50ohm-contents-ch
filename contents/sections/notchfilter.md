@@ -1,17 +1,17 @@
-Ein *Notch-Filter (Kerbfilter)* ist ein sehr schmalbandiges Filter, welches eine bestimmte Frequenz im NF-Spektrum des Empfangssignals unterdrücken soll. Dies dient zum Beispiel dazu einen störenden Träger in einer Übertragung gezielt auszublenden, den Rest der Übertragung jedoch nahezu unbeeinflusst hiervon zu lassen. Notchfilter können sowohl im NF-Bereich als auch im ZF-Bereich realisiert werden. Filter im ZF-Bereich haben hierbei den Vorteil, dass diese insbesondere stärkere Störsignale wirksamer unterdrücken und deren Einfluss auf die AGC reduzieren können.
+Un *filtro a tacca (Notch-Filter)* è un filtro a banda molto stretta che serve a sopprimere una frequenza specifica nello spettro BF del segnale ricevuto. Questo serve, ad esempio, per eliminare selettivamente una portante disturbante in una trasmissione, lasciando quasi inalterato il resto della trasmissione. I filtri a tacca possono essere realizzati sia nella banda BF che nella banda IF. I filtri nella banda IF presentano il vantaggio di poter attenuare in modo più efficace i segnali disturbanti più forti e ridurne l’influenza sull’AGC.
 
 [question:EF215]
 
 <margin>
-[picture:242:frequenzverlauf_notchfilter:Filtercharakteristik eines Notch-Filters]
+[picture:242:frequenzverlauf_notchfilter:Caratteristica di risposta in frequenza di un filtro a tacca]
 </margin>
 
 ---
 
-Die Filtercharakteristik eines Notch-Filters ist derart gestaltet, dass nur ein kleiner Frequenzteil des NF-Signals sehr stark unterdrückt wird. Hierdurch ergibt sich eine Kerbe im Spektrum. Daher auch der Name Notch-Filter.
+La caratteristica di risposta in frequenza di un filtro a tacca è progettata in modo che solo una piccola parte della frequenza del segnale BF venga attenuata in modo molto marcato. Questo crea una tacca nello spettro. Da qui il nome filtro a tacca.
 
 [question:EF216]
 
 <tip>
-Viele moderne Geräte realisieren Notch-Filter mittels digitaler Filtertechnologie. Hierbei können oft Bandbreite sowie die Filtercharakteristik und Frequenz genau parametrisiert werden. Ein weiterer Vorteil sind in diesem Zusammenhang sog. Auto-Notch-Filter, die feste Trägerkomponenten im NF-Signal automatisch erkennen und automatisch ausblenden können.
+Molti dispositivi moderni implementano i filtri a tacca utilizzando tecnologie di filtraggio digitale. In questo caso, è spesso possibile parametrizzare con precisione la larghezza di banda, la caratteristica del filtro e la frequenza. Un ulteriore vantaggio in questo contesto sono i cosiddetti filtri a tacca automatici, che rilevano automaticamente le componenti fisse della portante nel segnale BF e le eliminano automaticamente.
 </tip>

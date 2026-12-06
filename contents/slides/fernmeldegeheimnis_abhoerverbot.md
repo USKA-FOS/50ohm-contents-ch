@@ -1,14 +1,14 @@
-### Fernmeldegeheimnis und Abhörverbot
+### Segreto delle telecomunicazioni e divieto di intercettazione
 
-* Geregelt im Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), ehemals TTDSG, § 5
-* Nur Nachrichten, die an die Allgemeinheit, einen unbestimmten Personenkreis oder an Funkamateure gerichtet sind, dürfen empfangen werden
-* Alles andere ist verboten: bereits der Empfang selbst, aber auch die Verwertung und Weitergabe
+* Regolamentato nel Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), già TTDSG, § 5
+* È consentito ricevere solo messaggi indirizzati alla generalità, a un gruppo indeterminato di persone o a radioamatori
+* Tutto il resto è vietato: già la ricezione stessa, ma anche l’utilizzo e la diffusione delle informazioni
 
 ---
 
-* Empfängt man versehentlich eine solche Nachricht, muss man den Inhalt sowie die Tatsache des Empfangs für immer für sich behalten
-* Einzige Ausnahme: Not- und Katastrophenfälle
-* Formal eine Rechtsgüterabwägung: Rechtsverstoß der Weitergabe gegen die Hilfe im Notfall
+* Se si riceve accidentalmente un messaggio di questo tipo, il contenuto e il fatto stesso della ricezione devono essere mantenuti segreti per sempre
+* L’unica eccezione riguarda i casi di emergenza e calamità
+* Si tratta di una valutazione formale dei beni giuridici: violazione della legge nella diffusione rispetto all’aiuto in caso di emergenza
 
 ---
 [question:VE202]
@@ -18,17 +18,17 @@
 
 ---
 
-* Der Besitz und die Herstellung von Geräten, die einen anderen Gegenstand vortäuschen und dadurch besonders geeignet sind, das nicht öffentlich gesprochene Wort heimlich abzuhören ("Wanzen"), ist verboten
-* Beispiel: ein Kugelschreiber mit eingebautem Mikrofon
-* Dieses Verbot gilt für alle, also auch für Funkamateure
+* È vietato il possesso e la produzione di dispositivi che simulano un altro oggetto e che, per questo, sono particolarmente adatti a registrare in modo occulto parole non pronunciate in pubblico («cimici»)
+* Esempio: una penna con microfono incorporato
+* Questo divieto vale per tutti, inclusi i radioamatori
 
 ---
 [question:VE204]
 
 ---
 
-* Das Abhören des nicht-öffentlich gesprochenen Wortes ist ein Straftatbestand
-* Nach § 27 TDDDG droht eine Freiheitsstrafe von bis zu zwei Jahren oder Geldstrafe
+* L’ascolto di parole non pronunciate in pubblico costituisce un reato
+* Secondo il § 27 TDDDG è prevista una pena detentiva fino a due anni o una multa
 
 ---
 [question:VE201]

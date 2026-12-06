@@ -1,13 +1,13 @@
 <left>
-[picture:657:n_trx_kabel_und_antenne:Schematische Darstellung einer Amateurfunkstation mit Funkgerät, Speiseleitung und Antenne]
+[picture:657:n_trx_kabel_und_antenne:Rappresentazione schematica di una stazione di radioamatore con apparecchio radio, linea di alimentazione e antenna]
 
-[photo:63:n_handfunk_antenne:So kann es in der Praxis aussehen - VHF/UHF-Handfunkgerät mit externer Antenne]
+[photo:63:n_handfunk_antenne:Come può apparire nella pratica - ricetrasmettitore portatile VHF/UHF con antenna esterna]
 </left>
 <right>
-* Gibt elektrische Schwingungen als Funkwellen ab
-* Funkwellen breiten sich in der Ferne aus
-* Nimmt beim Empfang Funkwellen auf
-* Leitet sie als elektrische Schwingungen über das Antennenkabel zum Funkgerät
+* Emette oscillazioni elettriche sotto forma di onde radio
+* Le onde radio si propagano a distanza
+* Riceve onde radio durante la ricezione
+* Le trasmette come oscillazioni elettriche tramite il cavo dell'antenna all'apparecchio radio
 </right>
 
 ---

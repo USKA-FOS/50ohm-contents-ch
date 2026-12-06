@@ -1,34 +1,34 @@
-## Potentialausgleich in Haushalten und Stationen
+## Equipotenzialità negli ambienti domestici e nelle stazioni radio
 
-* In jedem Haushalt und bei jeder Amateurfunkstation gibt es zahlreiche elektrisch leitfähige Gegenstände (z. B. Erdleitungen, Wasserleitungen, Heizungsrohre, Koaxialkabel, Metallgehäuse)
-* Defekte, Fehler bei Elektroinstallationen, elektrostatische Aufladungen oder Blitzschlag können zu gefährlichen Potentialdifferenzen führen
+* In ogni ambiente domestico e in ogni stazione radioamatoriale esistono numerosi oggetti elettricamente conduttivi (ad esempio conduttori di terra, tubazioni dell’acqua, tubi di riscaldamento, cavi coassiali, custodie metalliche)
+* Guasti, errori nell’impianto elettrico, cariche elettrostatiche o fulmini possono causare pericolose differenze di potenziale
 
 ---
 
-* Durch Verbinden aller leitfähigen Teile in einem Bereich wird ein Potentialausgleich erreicht, der Personen vor elektrischem Schlag schützt
-* Die Verbindungen müssen niederohmig sein, um einen sicheren Potentialausgleich zu gewährleisten
+* Collegando tutti i componenti conduttivi in un’area si ottiene un’equipotenzialità che protegge le persone da scosse elettriche
+* I collegamenti devono essere a bassa impedenza per garantire un’equipotenzialità sicura
 
 ---
 [question:AK202]
 
 ---
-## Resonanz in separaten Erdungsleitungen
+## Risonanza nei conduttori di messa a terra separati
 
-* Geräte werden geerdet, um fremde Potentiale sicher abzuleiten
-* Hochfrequenzströme suchen oft eigene Wege – separate Erdungsleitungen können dadurch in Resonanz mit der Sendefrequenz geraten
+* I dispositivi vengono messi a terra per scaricare in sicurezza potenziali estranei
+* Le correnti ad alta frequenza spesso seguono percorsi propri – conduttori di messa a terra separati possono quindi entrare in risonanza con la frequenza di trasmissione
 
 ---
 
-* Bei einer Leitungslänge von $ \lambda/4 $ oder einem ungeraden Vielfachen davon entsteht Resonanz
-* Da das Ende der Leitung geerdet ist, kann sich dort kein Spannungsbauch bilden – stattdessen baut sich am Anschluss der Erdungsleitung am Sender eine hohe Spannung auf
-* Das Sendergehäuse wird „heiß“ und berührungsempfindlich, was zu elektrischem Schlag oder Verbrennungen führen kann
+* Con una lunghezza del conduttore pari a $ \lambda/4 $ o a un multiplo dispari di essa si verifica la risonanza
+* Poiché la fine del conduttore è messa a terra, non può formarsi un ventre di tensione – al contrario, si genera una tensione elevata nel punto di collegamento del conduttore di messa a terra al trasmettitore
+* Il telaio del trasmettitore diventa «caldo» e sensibile al tatto, il che può causare scosse elettriche o ustioni
 
 ---
 [question:AK203]
 
+
 ---
-### Tipps
+### Consigli
 
-* Ändere die Länge der separaten Erdungsleitung so, dass keine Resonanz mit einem der Amateurfunkbänder auftritt
-* Gegebenenfalls muss eine vorhandene Erdungsleitung verlängert werden
-
+* Modifica la lunghezza del conduttore di messa a terra separato in modo che non entri in risonanza con una delle bande radioamatoriali
+* Se necessario, il conduttore di messa a terra esistente deve essere allungato

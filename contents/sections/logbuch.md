@@ -1,42 +1,42 @@
-%Rechtsgrundlage zum Logbuch VNF Art. 49 Aufzeichnungen über den Funkverkehr, in Lawbox erfassen
+---
 
-Mit einem *Logbuch* hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren. Ein Logbuch kann man entweder elektronisch oder auch handschriftlich führen. Ähnlich wie bei einem Logbuch auf dem Schiff oder in einem Flugzeug kann man so alle wichtigen Informationen zu den Funkverbindungen festhalten, die man getätigt hat. Seltener wird das Logbuch auch als Stationstagebuch bezeichnet.
-
-<law>
-Gemäss [VNF Art. 49 Aufzeichnungen über den Funkverkehr](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49) kann das BAKOM die am Amateurfunkdienst beteiligten Personen verpflichten, ihren Funkverkehr aufzuzeichnen, d.h. ein Logbuch zu führen.
-</law>
+Con un *registro di stazione* si ha la possibilità di documentare le proprie attività radioamatoriali. Un registro può essere tenuto sia in formato elettronico che manualmente su carta. Analogamente a un giornale di bordo di una nave o di un aereo, si possono così registrare tutte le informazioni importanti relative ai collegamenti radio effettuati. Più raramente, il registro di stazione viene anche chiamato diario di stazione.
 
 <indepth>
-Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Datum und Uhrzeit
-* Übertragungsverfahren (z. B. SSB, FT8, RTTY, ...)
-* Vergebener und erhaltener Rapport
-* Verwendete Sendeleistung
-* Bemerkungen (z.B. Name des QSO-Partners oder eigene verwendete Station)
+I dati che di solito vengono registrati in un registro di stazione per ogni collegamento radio sono:
+* Nominativo della stazione corrispondente
+* Frequenza o banda
+* Data e ora
+* Modalità di trasmissione (ad esempio SSB, FT8, RTTY, ...)
+* Rapporto assegnato e ricevuto
+* Potenza di trasmissione utilizzata
+* Note (ad esempio nome del partner del QSO o stazione utilizzata)
 </indepth>
 
 ---
 
-Viele Funkamateure führen freiwillig ein Logbuch. Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen, beispielsweise um Störungsursachen zu ermitteln oder frequenztechnische Fragen zu klären.
+Molti radioamatori tengono volontariamente un registro di stazione. Tuttavia, può anche capitare di ricevere una richiesta da parte dell'Agenzia federale delle reti (Bundesnetzagentur) che impone la tenuta di un registro, ad esempio per determinare le cause di interferenze o chiarire questioni tecniche relative alle frequenze.
 
 [question:BG101]
+[question:VD109]
+[question:VD108]
 [question:VN022]
 [question:VN023]
 
-Wenn die Logbuchführung angeordnet wurde, dann ist darauf zu achten, das Logbuch so zu führen, dass es auch wirklich später einsehbar ist, und zwar unabhängig davon, wie das Logbuch geführt wird. Das ist vor allem auch dann zu beachten, wenn man die Art und Weise der Logbuchführung ändert.
+Se la tenuta del registro di stazione viene prescritta, è importante assicurarsi che il registro sia compilato in modo tale da essere consultabile anche in seguito, indipendentemente dal metodo utilizzato. Questo aspetto è particolarmente rilevante anche quando si modifica il modo in cui viene tenuto il registro.
 
 <tip>
-Ein elektronisches, webbasiertes Logbuch – z. Bsp. auf Basis von [Wavelog](https://www.wavelog.org/) – kann man von überall her nutzen. Elektronische Logbücher umfassen die Möglichkeit, seine QSOs zu loggen, zu analysieren und auch mit Drittanbietern wie eQSL, LoTW und QRZ zu synchronisieren.
+Ogni membro del DARC può usufruire dei vantaggi di un registro di stazione elettronico basato su web – basato su [Wavelog](https://50ohm.de/wl) – accessibile ovunque tramite [log.darc.de](https://50ohm.de/log). L'offerta include la possibilità di registrare, analizzare e sincronizzare i propri QSO con servizi esterni come eQSL, LoTW, QRZ e il DCL. Una guida è disponibile in questo [video](https://50ohm.de/wlv).
+
+[Diventa ora membro del DARC!](https://50ohm.de/mw)
 </tip>
 
 ---
 
-Wechselt man beispielsweise von einem handschriftlich auf Papier geführten Logbuch zu einem elektronisch per Computer geführtem Logbuch, dann muss man das alte Papier-Logbuch trotzdem aufbewahren. Genauso andersherum: Wechselt man vom Computer auf Papier, muss ein Computer mit der entsprechenden Software weiter vorhanden sein oder das Logbuch muss ausgedruckt werden. Entsprechend ist auch beim Wechsel der Logbuch-Software zu verfahren. Die alte Software muss weiter verfügbar sein oder das bestehende Logbuch muss in die neue Software übertragen werden.
+Se si passa, ad esempio, da un registro tenuto manualmente su carta a uno gestito elettronicamente tramite computer, il vecchio registro cartaceo deve comunque essere conservato. Allo stesso modo, se si passa dal computer alla carta, il computer con il software corrispondente deve essere mantenuto o il registro deve essere stampato. Lo stesso vale anche in caso di cambio del software di gestione del registro: il vecchio software deve essere mantenuto disponibile o il registro esistente deve essere trasferito nel nuovo software.
 
 <tip>
-*Praxis-Tipp:* Mit dem ADIF-Dateiformat ist es leicht möglich eine Logdatei von einer Logbuch-Software auf eine andere zu übertragen. Genauso kann man so ein Logbuch von einem Computer auf einen anderen überspielen.
+*Consiglio pratico:* Con il formato di file ADIF è facile trasferire un file di registro da un software di gestione a un altro. Allo stesso modo, è possibile trasferire un registro da un computer a un altro.
 </tip>
 
 [question:BG102]
@@ -44,15 +44,15 @@ Wechselt man beispielsweise von einem handschriftlich auf Papier geführten Logb
 
 ---
 
-Zeiten sollten im Logbuch immer in der koordinierten Weltzeit eingetragen werden, die meist als *UTC* (von Universal Time Coordinated) bezeichnet wird. Das dient dazu, dass die Uhrzeit bei Funkverbindungen über unterschiedliche Zeitzonen hinweg nicht umgerechnet werden muss. Wenn es beispielsweise in Berlin 8:00 Uhr Ortszeit ist, dann ist es in New York erst 2:00 Uhr Ortszeit. Für beide ist es aber 07:00 UTC. Mit der UTC ist überall auf der Welt immer die gleiche Zeit.
+Le ore nel registro di stazione devono sempre essere indicate in tempo universale coordinato, solitamente denominato *UTC* (da Universal Time Coordinated). Questo serve a evitare di dover convertire l'ora in caso di collegamenti radio che attraversano diverse fasce orarie. Ad esempio, se a Berlino sono le 8:00 ora locale, a New York sono solo le 2:00 ora locale. Per entrambi, però, è sempre 07:00 UTC. Con l'UTC, in tutto il mondo è sempre la stessa ora.
 
 <indepth>
-Im Jahre 1972 wurde die UTC als universelle und weltweit einheitliche Uhrzeit eingeführt.
+Nel 1972 l'UTC è stata introdotta come ora universale e unificata a livello mondiale.
 </indepth>
 
-Wie unsere Ortszeit in UTC umgerechnet wird, hängt davon ab, ob gerade Sommerzeit ist. Während der Winterzeit gilt bei uns die *Mitteleuropäische Zeit (MEZ)*. Um diese in UTC umzurechnen, muss man eine Stunde abziehen. Wenn im Sommer die *Mitteleuropäische Sommerzeit (MESZ)* verwendet wird, müssen jedoch 2 Stunden abgezogen werden.
+Come convertire la nostra ora locale in UTC dipende dal fatto che sia in vigore l'ora legale o meno. Durante l'ora solare (inverno) vale per noi il *tempo medio dell'Europa centrale (CET)*. Per convertirlo in UTC, è necessario sottrarre un'ora. Se invece si utilizza il *tempo medio estivo dell'Europa centrale (CEST)*, è necessario sottrarre due ore.
 
-Ein Beispiel: In Winterthur ist es 9:00 MEZ. Um dies in UTC umzurechnen, muss eine Stunde abgezogen werden. Es ist also 08:00 UTC. Wenn es jedoch 9:00 MESZ in Winterthur ist, dann müssen zwei Stunden abgezogen werden. Es ist dann also 7:00 UTC. Um andersherum die UTC in Ortszeit umzurechnen, muss man eine Stunde (MEZ) bzw. zwei Stunden (MESZ) dazuzählen.
+Un esempio: A Berlino sono le 9:00 CET. Per convertirle in UTC, si sottrae un'ora. Quindi sono le 08:00 UTC. Se invece a Berlino sono le 9:00 CEST, si devono sottrarre due ore. Quindi sono le 07:00 UTC. Viceversa, per convertire l'UTC nell'ora locale, è necessario aggiungere un'ora (CET) o due ore (CEST).
 
 
 [question:BG106]

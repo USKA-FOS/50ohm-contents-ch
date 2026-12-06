@@ -1,40 +1,38 @@
-%ARK: Grundhelvetisierung durchgeführt
+Breve ripasso sulle antenne:
 
-Kurze Wiederholung zu Antennen:
-
-* Groundplane-Antenne strahlt in alle Himmelsrichtungen nahezu gleichmäßig ab, aber nicht nach oben oder unten
-* Yagi-Uda-Antenne bündelt die Funkstrahlen nach vorn und reduziert in alle anderen Richtungen
+* L’antenna groundplane irradia in tutte le direzioni orizzontali in modo quasi uniforme, ma non verso l’alto o il basso
+* L’antenna Yagi-Uda concentra i raggi radio verso la direzione frontale e riduce l’irradiazione nelle altre direzioni
 
 ---
 
-* Grenzwerte zum Personenschutz müssen in jede Richtung eingehalten werden
-* Werden sie in der Richtung der stärksten Abstrahlung eingehalten, gilt das im gleichen Abstand auch für alle anderen Richtungen
-* Richtung der stärksten Abstrahlung wird als *Hauptstrahlrichtung* bezeichnet
+* I limiti di protezione per le persone devono essere rispettati in ogni direzione
+* Se vengono rispettati nella direzione di massima irradiazione, ciò vale anche per tutte le altre direzioni alla stessa distanza
+* La direzione di massima irradiazione viene chiamata *direzione principale di irradiazione*
 
 ---
-## Gewinnfaktor
+## Fattore di guadagno
 
-* Wie viel besser eine Antenne in Hauptstrahlrichtung im Vergleich zu einem Halbwellendipol abstrahlt
-* Gewinnfaktor $\num{2}$: Antenne strahlt in Hauptstrahlrichtung doppelt so stark wie ein Halbwellendipol in seine Hauptstrahlrichtung
+* Quanto un’antenna irradia meglio nella direzione principale rispetto a un dipolo a semionda
+* Fattore di guadagno $\num{2}$: l’antenna irradia nella direzione principale con una potenza doppia rispetto a un dipolo a semionda nella sua direzione principale
 
 <note>
-* Anstelle von Gewinnfaktor wird oft "Gewinn in Dezibel ($\unit{dB}$)" angegeben
-* Das ist Stoff für die HB3-Prüfung
+* Al posto di fattore di guadagno spesso si indica il «guadagno in decibel ($\unit{dB}$)»
+* Questo argomento è trattato nel corso per la classe E
 </note>
 
 ---
-## Effektive Strahlungsleistung (ERP)
+## Potenza irradiata effettiva (ERP)
 
-*Effective radiated power*
+*Effective Radiated Power*
 
-* Sendeleistung zur Antenne multipliziert mit dem auf den Halbwellendipol bezogenen Gewinnfaktor
-* Entspricht der Leistung, die man in einen Halbwellendipol einspeisen müsste, damit dieser genauso stark wie die betrachtete Antenne abstrahlt
+* Potenza di trasmissione inviata all’antenna moltiplicata per il fattore di guadagno riferito al dipolo a semionda
+* Corrisponde alla potenza che bisognerebbe iniettare in un dipolo a semionda per ottenere la stessa irradiazione dell’antenna considerata
 
 ---
-Beispiel: $\qty{5}{\watt}$ auf eine Antenne mit Gewinnfaktor $\num{2}$ ergibt die effektive Strahlungsleistung von $\qty{10}{\watt}$
+Esempio: $\qty{5}{\watt}$ su un’antenna con fattore di guadagno $\num{2}$ danno una potenza irradiata effettiva di $\qty{10}{\watt}$
 
 <note>
-9-Element Yagi-Uda kann einen Gewinnfaktor von 10 haben, also $\qty{100}{\watt}$ Eingangsleistung sind $\qty{1000}{\watt}$ ERP
+Un’antenna Yagi-Uda a 9 elementi può avere un fattore di guadagno di 10, quindi $\qty{100}{\watt}$ di potenza d’ingresso corrispondono a $\qty{1000}{\watt}$ di ERP
 </note>
 
 ---

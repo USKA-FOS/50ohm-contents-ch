@@ -1,55 +1,63 @@
-### Warum I/Q?
+### Perché I/Q?
 
-* Symbole können sich durch Amplitude, Frequenz oder Phase unterscheiden.
-* Für Amplitude und Phase braucht man eine übersichtliche Darstellung.
-* Diese Darstellung heißt *I/Q-Darstellung*.
-* Sie zeigt den Signalzustand eines Symbols als Punkt in einer Ebene.
+* I simboli possono differire per ampiezza, frequenza o fase.
+* Per rappresentare ampiezza e fase in modo chiaro, si utilizza una rappresentazione specifica.
+* Questa rappresentazione è chiamata *rappresentazione I/Q*.
+* Essa mostra lo stato del segnale di un simbolo come un punto in un piano.
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
 <left>
 [include:applet_iq_zeiger]
 </left>
 <right>
-### Symbol als Zeiger
+### Simbolo come vettore
 
-* Länge des Zeigers: Amplitude $A$
-* Winkel des Zeigers: Phase $\varphi$
+* Lunghezza del vettore: ampiezza $A$
+* Angolo del vettore: fase $\varphi$
 
-* Der Zeiger kann in zwei Anteile zerlegt werden:
+* Il vettore può essere scomposto in due componenti:
 
 $I=A\cdot\cos(\varphi)$
 
+
 $Q=A\cdot\cos(\varphi-\qty{90}{\degree})=A\cdot\sin(\varphi)$
 
-* Konstellationsdiagramm zeigt den Anfangszustand des Zeigers für jedes Symbol.
+
+* Il diagramma di costellazione mostra lo stato iniziale del vettore per ogni simbolo.
 </right>
 
 
 ---
 
+
 [question:AF633]
 
----
-
-### Konstellationsdiagramm
-
-[picture:1060:a_konstellationsdiagramm:Konstellationsdiagramm]
 
 ---
 
-### Konstellationsdiagramm
 
-* Für die Darstellung der Symbole betrachten wir nicht die fortlaufende Drehung des Trägers.
-* Stattdessen betrachten wir den Signalzustand, der zu einem Symbol gehört.
-* Jeder mögliche Symbolzustand wird als Punkt in der I/Q-Ebene dargestellt.
-* Abstand vom Ursprung: Amplitude
-* Winkel zur I-Achse: Phasenlage
+### Diagramma di costellazione
+
+[picture:1060:a_konstellationsdiagramm:Diagramma di costellazione]
+
 
 ---
 
-### Warum brauchen wir das?
 
-* Konstellationsdiagramme zeigen auf einen Blick die möglichen Symbole eines digitalen Übertragungsverfahrens.
-* Man erkennt, ob sich Symbole durch Amplitude, Phase oder beides unterscheiden.
-* In den nächsten Abschnitten verwenden wir diese Darstellung für Mapping, PSK und QAM.
+### Diagramma di costellazione
+
+* Per rappresentare i simboli, non consideriamo la rotazione continua della portante.
+* Invece, osserviamo lo stato del segnale associato a un simbolo.
+* Ogni possibile stato del simbolo viene rappresentato come un punto nel piano I/Q.
+* La distanza dall'origine: ampiezza
+* L'angolo rispetto all'asse I: posizione di fase
+
+---
+
+
+### Perché ne abbiamo bisogno?
+
+* I diagrammi di costellazione mostrano immediatamente i possibili simboli di un metodo di trasmissione digitale.
+* Si può riconoscere se i simboli differiscono per ampiezza, fase o entrambi.
+* Nei prossimi paragrafi utilizzeremo questa rappresentazione per il mapping, PSK e QAM.

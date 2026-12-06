@@ -1,42 +1,42 @@
-## Willkommen im SWL-Kurs
+## Benvenuti al corso SWL
 
 <left>
-[photo:345:swl_vorwort_sdr_stick:Ein SDR-Stick als kostengünstiger Einstieg in den Amateurfunkempfang]
+[photo:345:swl_vorwort_sdr_stick:Un adattatore SDR come punto di ingresso economico per la ricezione radioamatoriale]
 </left>
 <right>
-[photo:344:swl_vorwort_mini_whip:Eine aktive Mini-Whip-Antenne für den Amateurfunkempfang]
+[photo:344:swl_vorwort_mini_whip:Un'antenna attiva Mini-Whip per la ricezione radioamatoriale]
 </right>
 
 <note>
-Zum Einstieg die beiden wichtigsten Bausteine zeigen: Empfänger und Antenne. Für die ersten Schritte ist weder ein Sender noch eine große Station erforderlich.
+Per iniziare, mostriamo i due componenti più importanti: il ricevitore e l'antenna. Per i primi passi non è necessario né un trasmettitore né una stazione di grandi dimensioni.
 </note>
 
 ---
 
-### Amateurfunk erleben – ohne selbst zu senden
+### Vivere il radioamatore – senza trasmettere
 
-* Funkamateure aus der Umgebung und aus fernen Ländern hören
-* Rufzeichen und Betriebsabläufe kennenlernen
-* Empfangsbeobachtungen im Logbuch dokumentieren
-* Hörberichte durch QSL-Karten bestätigen lassen
+* Ascoltare radioamatori locali e da paesi lontani
+* Conoscere nominativi e procedure operative
+* Documentare le osservazioni di ricezione nel registro di stazione
+* Far confermare le relazioni di ascolto tramite cartoline QSL
 
 <note>
-SWL steht für Short Wave Listener. Das Hobby beschränkt sich trotz der deutschen Bezeichnung Kurzwellenhörer nicht auf die Kurzwelle.
+SWL sta per Short Wave Listener. Nonostante la denominazione tedesca ascoltatore di onde corte, questo hobby non si limita alle onde corte.
 </note>
 
 ---
 
-### Was vermittelt dieser Kurs?
+### Cosa offre questo corso?
 
-* technische Grundlagen des Funkempfangs
-* Sprache und Abläufe auf den Amateurfunkbändern
-* Logbuch und SWL-QSL-Karten
-* rechtliche Grundlagen und Vorbereitung auf die DE-Prüfung
+* Fondamenti tecnici della ricezione radio
+* Linguaggio e procedure operative sulle bande radioamatoriali
+* Registro di stazione e cartoline QSL per SWL
+* Basi legali e preparazione all'esame per la classe N
 
 <fragment>
-Viele Inhalte bilden zugleich eine Grundlage für den späteren Amateurfunkkurs der Klasse N.
+Molti contenuti costituiscono anche una base per il successivo corso radioamatoriale di classe N.
 </fragment>
 
 <note>
-Der Kurs wurde von Matthias Jung, DL9MJ, und Florian Schmid, DL1FLO, geschrieben. Er verbindet die Prüfungsvorbereitung mit praktischen Hinweisen für den Einstieg.
+Il corso è stato scritto da Matthias Jung, DL9MJ, e Florian Schmid, DL1FLO. Unisce la preparazione all'esame con consigli pratici per l'avvio.
 </note>

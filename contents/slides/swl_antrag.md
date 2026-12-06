@@ -1,46 +1,46 @@
-# Der Antrag
+# La domanda
 
-Das DE-Kennzeichen wird mit dem vorgesehenen Formular beantragt.
+Il contrassegno DE viene richiesto con il modulo previsto.
 
-Benötigt werden unter anderem:
+Sono necessari tra l’altro:
 
-- Name und Mitgliedsnummer
-- Ortsverband und DOK
-- gegebenenfalls das gewünschte Suffix
-- die Bestätigung über die bestandene Prüfung
+- nome e numero di socio
+- sezione locale e DOK
+- eventualmente il suffisso desiderato
+- la conferma del superamento dell’esame
 
 ---
 
-# Urkunde und Gebühr
+# Certificato e tassa
 
-Nach der Bearbeitung erhältst du eine Urkunde mit deinem DE-Kennzeichen.
+Dopo l’elaborazione riceverai un certificato con il tuo contrassegno DE.
 
-Für die Vergabe wird derzeit eine Gebühr von **5 Euro** erhoben.
+Per il rilascio viene attualmente applicata una tassa di **5 euro**.
 
 <note>
 
-Gebühren und Verfahren können sich ändern. Maßgeblich sind die jeweils aktuellen Informationen des DARC.
+Le tasse e le procedure possono cambiare. Sono determinanti le informazioni più aggiornate del DARC.
 
 </note>
 
 ---
 
-# Nach der Vergabe
+# Dopo il rilascio
 
-Informiere den Ortsverbandsvorsitzenden und den QSL-Manager über dein neues DE-Kennzeichen.
+Comunica al presidente della sezione locale e al responsabile QSL il tuo nuovo contrassegno DE.
 
-Änderungen deiner Anschrift oder des Ortsverbands meldest du der DARC-Geschäftsstelle.
+Comunica eventuali modifiche del tuo indirizzo o della sezione alla segreteria del DARC.
 
 ---
 
-# QSL-Vermittlung
+# Inoltro QSL
 
-Mit deinem DE-Kennzeichen kannst du Empfangsberichte eindeutig kennzeichnen und über den DARC QSL-Karten austauschen.
+Con il tuo contrassegno DE puoi contrassegnare in modo univoco i rapporti di ricezione e scambiare le cartoline QSL tramite il servizio QSL del DARC.
 
-Für eine zuverlässige Zustellung sind ein korrektes Kennzeichen, der DOK und eine gut lesbare Karte besonders wichtig.
+Per una consegna affidabile sono particolarmente importanti un contrassegno corretto, il DOK e una cartolina ben leggibile.
 
 <note>
 
-Bei Karten aus dem Ausland kann die Antwort mehrere Monate dauern.
+Per le cartoline provenienti dall’estero, la risposta può richiedere diversi mesi.
 
 </note>

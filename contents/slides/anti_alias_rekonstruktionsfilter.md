@@ -1,59 +1,59 @@
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Filter bei der A/D- und D/A-Umsetzung
+## Filtri nel convertitore A/D e D/A
 
-[picture:1131:a_adc_dac_filter:A/D- und D/A-Umsetzung mit Anti-Aliasing- und Rekonstruktionsfilter]
+[picture:1131:a_adc_dac_filter:Conversione A/D e D/A con filtro anti-aliasing e filtro di ricostruzione]
 
-* Vor dem A/D-Umsetzer: *Anti-Aliasing-Filter*
-* Nach dem D/A-Umsetzer: *Rekonstruktionsfilter*
-* Beide Filter unterdrücken unerwünschte Frequenzanteile
+* Prima del convertitore A/D: *filtro anti-aliasing*
+* Dopo il convertitore D/A: *filtro di ricostruzione*
+* Entrambi i filtri sopprimono componenti di frequenza indesiderate
 
 <note>
-Die Abbildung zeigt die gesamte Signalkette von einem analogen Eingangssignal über die digitale Signalverarbeitung bis zurück zu einem analogen Ausgangssignal.
+La figura mostra l'intera catena del segnale da un segnale di ingresso analogico attraverso l'elaborazione digitale del segnale fino a un segnale di uscita analogico.
 
-Vor dem A/D-Umsetzer befindet sich das Anti-Aliasing-Filter. Hinter dem D/A-Umsetzer befindet sich das Rekonstruktionsfilter.
+Prima del convertitore A/D si trova il filtro anti-aliasing. Dopo il convertitore D/A si trova il filtro di ricostruzione.
 
-Warum beide Filter benötigt werden, schauen wir uns nun genauer an.
+Perché entrambi i filtri sono necessari, lo esamineremo ora più nel dettaglio.
 </note>
 
 ---
 
-## Aliasing am A/D-Umsetzer
+## Aliasing al convertitore A/D
 
-* Für die Abtastung gilt: $f_\mathrm{S}>2\cdot f_\mathrm{max}$
-* Am Eingang können auch unerwünschte höhere Frequenzen vorhanden sein
-* Ist die Samplingrate dafür zu gering, entstehen scheinbare Frequenzen
-* Diese werden als *Aliase* bezeichnet
+* Per il campionamento vale: $f_\mathrm{S}>2\cdot f_\mathrm{max}$
+* All'ingresso possono essere presenti anche frequenze più alte indesiderate
+* Se la frequenza di campionamento è troppo bassa, si generano frequenze apparenti
+* Queste vengono definite *aliasing*
 
 <note>
-Über eine Antenne empfangen wir in der Regel nicht nur das gewünschte Signal, sondern viele weitere Frequenzanteile.
+Tramite un'antenna riceviamo di solito non solo il segnale desiderato, ma anche molte altre componenti di frequenza.
 
-Ist die Samplingrate für einen dieser Frequenzanteile zu gering, kann er nach der Digitalisierung als eine andere Frequenz erscheinen, die im ursprünglichen Signal gar nicht vorhanden war.
+Se la frequenza di campionamento è troppo bassa per una di queste componenti di frequenza, dopo la digitalizzazione può apparire come una frequenza diversa, che non era presente nel segnale originale.
 
-Diesen Effekt haben wir bereits beim Abtasttheorem kennengelernt.
+Questo effetto lo abbiamo già incontrato con il teorema di campionamento.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Anti-Aliasing-Filter
+## Filtro anti-aliasing
 
-[picture:1131:a_adc_dac_filter_aa:A/D- und D/A-Umsetzung mit Anti-Aliasing- und Rekonstruktionsfilter]
+[picture:1131:a_adc_dac_filter_aa:Conversione A/D e D/A con filtro anti-aliasing e filtro di ricostruzione]
 
-* Das Filter befindet sich *vor* dem A/D-Umsetzer
-* Es begrenzt den Frequenzbereich des Eingangssignals
-* Tiefpass- oder Bandpassfilter können eingesetzt werden
-* Kritische Frequenzanteile müssen ausreichend unterdrückt werden
+* Il filtro si trova *prima* del convertitore A/D
+* Limita la banda di frequenza del segnale di ingresso
+* Possono essere utilizzati filtri passa-basso o passa-banda
+* Le componenti di frequenza critiche devono essere sufficientemente attenuate
 
 <fragment>
-Insbesondere dürfen Frequenzen oberhalb von $\frac{f_\mathrm{S}}{2}$ nicht ungehindert zum A/D-Umsetzer gelangen.
+In particolare, le frequenze superiori a $\frac{f_\mathrm{S}}{2}$ non devono raggiungere il convertitore A/D senza essere attenuate.
 </fragment>
 
 <note>
-Das Anti-Aliasing-Filter verhindert, dass Frequenzen zum A/D-Umsetzer gelangen, für die die Samplingrate nicht ausreichend hoch ist.
+Il filtro anti-aliasing impedisce che frequenze che richiederebbero una frequenza di campionamento più alta raggiungano il convertitore A/D.
 
-Je nach Anwendung kann dazu beispielsweise ein Tiefpass- oder Bandpassfilter eingesetzt werden. Für Sprachsignale kann beispielsweise ein Bandpass sinnvoll sein.
+A seconda dell'applicazione, può essere utilizzato un filtro passa-basso o passa-banda. Per i segnali vocali, ad esempio, un filtro passa-banda può essere utile.
 
-Entscheidend ist, dass Frequenzanteile, die zu Aliasing führen könnten, vor der Digitalisierung ausreichend unterdrückt werden.
+Ciò che conta è che le componenti di frequenza che potrebbero causare aliasing vengano attenuate sufficientemente prima della digitalizzazione.
 </note>
 
 ---
@@ -65,22 +65,23 @@ Entscheidend ist, dass Frequenzanteile, die zu Aliasing führen könnten, vor de
 [question:AF623]
 
 ---
-## Abtastratengenerator
+
+## Generatore di clock
 
 <left>
-[picture:1132:a_anit_alias:Anti-Aliasing-Filter, A/D-Umsetzer und Taktgenerator]
+[picture:1132:a_anit_alias:Filtro anti-aliasing, convertitore A/D e generatore di clock]
 </left>
 <right>
-* Der A/D-Umsetzer benötigt einen Takt für die Abtastung
-* Der Takt legt die Zeitpunkte der einzelnen Samples fest
-* Seine Frequenz bestimmt die Samplingrate
-* Die Taktrate kann fest oder steuerbar sein
+* Il convertitore A/D necessita di un clock per il campionamento
+* Il clock definisce i momenti in cui vengono prelevati i singoli campioni
+* La sua frequenza determina la frequenza di campionamento
+* La frequenza di clock può essere fissa o controllabile
 </right>
 
 <note>
-Der Abtastratengenerator gibt vor, wann der A/D-Umsetzer jeweils ein neues Sample aufnimmt.
+Il generatore di clock determina quando il convertitore A/D preleva un nuovo campione.
 
-Seine Frequenz bestimmt damit unmittelbar die Samplingrate. Die Taktrate kann fest vorgegeben oder beispielsweise durch einen Mikrocontroller gesteuert werden.
+La sua frequenza definisce direttamente la frequenza di campionamento. La frequenza di clock può essere fissa o controllata, ad esempio, da un microcontrollore.
 </note>
 
 ---
@@ -89,49 +90,49 @@ Seine Frequenz bestimmt damit unmittelbar die Samplingrate. Die Taktrate kann fe
 
 ---
 
-## Zurück zum analogen Signal
+## Ritorno al segnale analogico
 
-* Der D/A-Umsetzer erzeugt aus digitalen Samples wieder analoge Spannungswerte
-* Die Werte werden in festen zeitlichen Abständen ausgegeben
-* Am Ausgang entsteht zunächst kein ideal glatter Signalverlauf
-* Scharfe Übergänge enthalten hohe Frequenzanteile
+* Il convertitore D/A genera di nuovo valori di tensione analogici dai campioni digitali
+* I valori vengono emessi a intervalli di tempo fissi
+* All'uscita non si ottiene inizialmente un andamento del segnale idealmente liscio
+* Le transizioni nette contengono componenti di frequenza elevate
 
 <note>
-Auf der Ausgangsseite findet der umgekehrte Vorgang statt.
+Sul lato di uscita avviene il processo inverso.
 
-Der D/A-Umsetzer gibt die einzelnen digitalen Werte als analoge Spannungswerte aus. Durch die zeitdiskrete Ausgabe entsteht zunächst kein ideal glatter Verlauf.
+Il convertitore D/A emette i singoli valori digitali come valori di tensione analogici. A causa dell'emissione a tempo discreto, inizialmente non si ottiene un andamento idealmente liscio.
 
-Insbesondere scharfe Kanten und Übergänge enthalten zusätzliche hochfrequente Signalanteile.
+In particolare, le transizioni nette e i bordi contengono componenti di segnale ad alta frequenza aggiuntive.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Rekonstruktionsfilter
+## Filtro di ricostruzione
 
 <left>
-[picture:300:a_adc_4bit:Signal vor dem Rekonstruktionsfilter]
+[picture:300:a_adc_4bit:Segnale prima del filtro di ricostruzione]
 </left>
 <right>
-[picture:299:a_adc_12bit:Signal nach dem Rekonstruktionsfilter]
+[picture:299:a_adc_12bit:Segnale dopo il filtro di ricostruzione]
 </right>
 
-* Das Rekonstruktionsfilter befindet sich *hinter* dem D/A-Umsetzer
-* Es lässt den gewünschten Nutzfrequenzbereich passieren
-* Unerwünschte höherfrequente Signalanteile werden unterdrückt
-* Tiefpass- oder Bandpassfilter können eingesetzt werden
+* Il filtro di ricostruzione si trova *dopo* il convertitore D/A
+* Lascia passare la banda di frequenza utile desiderata
+* Attenua le componenti di segnale ad alta frequenza indesiderate
+* Possono essere utilizzati filtri passa-basso o passa-banda
 
 <fragment>
-Dadurch entsteht wieder ein möglichst sauberes analoges Ausgangssignal.
+In questo modo si ottiene nuovamente un segnale di uscita analogico il più pulito possibile.
 </fragment>
 
 <note>
-Das Rekonstruktionsfilter entfernt unerwünschte höherfrequente Signalanteile am Ausgang des D/A-Umsetzers.
+Il filtro di ricostruzione rimuove le componenti di segnale ad alta frequenza indesiderate all'uscita del convertitore D/A.
 
-Links ist ein Signal vor der Filterung dargestellt. Die deutlich sichtbaren Kanten enthalten hohe Frequenzanteile.
+A sinistra è mostrato un segnale prima della filtrazione. I bordi chiaramente visibili contengono componenti di frequenza elevate.
 
-Nach der Filterung entsteht ein glatterer Signalverlauf, der dem gewünschten analogen Signal näherkommt.
+Dopo la filtrazione si ottiene un andamento del segnale più liscio, che si avvicina maggiormente al segnale analogico desiderato.
 
-Je nach Anwendung kann dafür beispielsweise ein Tiefpass- oder Bandpassfilter verwendet werden.
+A seconda dell'applicazione, può essere utilizzato un filtro passa-basso o passa-banda.
 </note>
 
 ---

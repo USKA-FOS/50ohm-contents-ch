@@ -1,22 +1,20 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
+### Comunicazione in split nel dettaglio
 
-### Split-Verkehr im Detail
-
-* Split-Verkehr ist die am Meisten genutzte Methode um vielen Anrufen eine Verbindung zu ermöglichen.
-* Dabei empfängt die begehrte Station auf einer anderen Frequenz als sie sendet.
-* Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt.
-* Die Angaben erfolgen immer in kHz.
+* La comunicazione in split è il metodo più utilizzato per consentire a molti chiamanti di stabilire un contatto.
+* In questo caso, la stazione desiderata riceve su una frequenza diversa da quella su cui trasmette.
+* La stazione che effettua la chiamata CQ annuncia la comunicazione in split indicando la frequenza o il banda di frequenza su cui riceve.
+* Le indicazioni vengono sempre fornite in kHz.
 
 <note>
-Ein Vorteil am Split-Verkehr ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
+Un vantaggio della comunicazione in split è che la stazione particolare rimane chiaramente udibile e non «scompare» nel pile-up.
 </note>
 
 ---
 
-* "5 up" bedeutet: Die rufende Station hört $\qty{5}{\kilo\hertz}$ oberhalb ihrer eigenen Sendefrequenz
-* Beispiel: Sendet die Station auf $\qty{28410}{\kilo\hertz}$, muss man auf $\qty{28415}{\kilo\hertz}$ antworten
+* «5 up» significa: la stazione che chiama ascolta $\qty{5}{\kilo\hertz}$ sopra la propria frequenza di trasmissione
+* Esempio: se la stazione trasmette su $\qty{28410}{\kilo\hertz}$, si deve rispondere su $\qty{28415}{\kilo\hertz}$
 
-[picture:672:n_split_verkehr_anruffrequenz:Split-Verkehr, Sendefrequenz der begehrten Station und Antwort-Frequenz, auf der sie empfängt]
+[picture:672:n_split_verkehr_anruffrequenz:Comunicazione in split, frequenza di trasmissione della stazione desiderata e frequenza di risposta su cui riceve]
 
 ---
 [question:BE308]
@@ -26,14 +24,14 @@ Ein Vorteil am Split-Verkehr ist, dass die besondere Station klar zu empfangen b
 
 ---
 
-* Häufiger wird ein ganzer Frequenzbereich angegeben, z. B. "split up 28420 to 28430" oder kurz "tuning 420 to 430 up"
-* Bedeutet: Die Station empfängt auf wechselnden Frequenzen im angegebenen Bereich
-* Da niemand weiß, auf welcher Frequenz gerade gehört wird, muss man auf gut Glück eine Frequenz aus dem Bereich wählen und dort antworten
+* Più spesso viene indicato un intero banda di frequenza, ad esempio «split up 28420 to 28430» o brevemente «tuning 420 to 430 up»
+* Significa: la stazione riceve su frequenze variabili all'interno del banda indicato
+* Poiché nessuno sa su quale frequenza viene ascoltato in un dato momento, è necessario scegliere una frequenza a caso all'interno del banda e rispondere lì
 
-[picture:673:n_split_verkehr_anrufbereich:Split-Verkehr, Sendefrequenz der begehrten Station und Frequenzbereich für Antworten, in dem sie empfängt]
+[picture:673:n_split_verkehr_anrufbereich:Comunicazione in split, frequenza di trasmissione della stazione desiderata e banda di frequenza per le risposte su cui riceve]
 
 <note>
-Vorteil für die CQ-rufende Station: Nur ein kleiner Teil der interessierten Funkamateure trifft die richtige Frequenz, wodurch sie einzelne Rufzeichen leichter heraushören kann.
+Vantaggio per la stazione che effettua la chiamata CQ: solo una piccola parte dei radioamatori interessati colpisce la frequenza corretta, consentendole di distinguere più facilmente i singoli nominativi.
 </note>
 
 ---

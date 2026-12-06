@@ -1,43 +1,55 @@
-Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
-* *Primär* bedeutet, dass wir vor anderen Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen
-* *Sekundär* bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen
-* Der Status steht im Anhang 4 der VVNF in der Spalte «Status für terrestrische Verbindungen»
+Alcune bande di frequenza sono assegnate a noi radioamatori in modo primario, altre in modo secondario
+* *Primario* significa che abbiamo la priorità rispetto ad altri servizi di radiocomunicazione e non dobbiamo subire interferenze da parte loro
+* *Secondario* significa che, in qualità di radioamatori, non dobbiamo disturbare altri servizi di radiocomunicazione e dobbiamo accettare eventuali interferenze da parte loro
+* Lo stato è indicato nella colonna 3 dell'allegato 1 dell'AFuV con le lettere P e S
+
+---
+[question:VD704]
+---
+[question:VD705]
+---
+[question:VD706]
+---
+
+## Assegnazioni in altri paesi
+
+* Le assegnazioni primarie e secondarie possono variare da paese a paese
+* Prima di iniziare le trasmissioni, informarsi sulle normative vigenti nel paese ospitante!
+
+---
+
+## Servizio mobile marittimo
+
+* La banda dei 80 metri è assegnata in modo primario al radioamatoriale
+* Tuttavia, le stazioni costiere del servizio mobile marittimo hanno comunque la priorità
+* Motivo: assegnazione di frequenza fissa
 
 <note>
-Das hochgestellte b verweist auf die Legende: Der Frequenzbereich steht auch anderen Nutzerinnen und Nutzern zur Verfügung, die bei der Nutzung Vorrang haben.
+* In pratica, grazie al radioamatoriale via satellite, le stazioni costiere operano raramente in 80 metri
+* Il servizio mobile marittimo civile è stato dismesso in Germania il 31.12.1998
+* Esistono ancora stazioni costiere militari
 </note>
-
 ---
-[question:VO035]
----
-[question:VO036]
+[question:VD707]
 ---
 
-## Zuweisungen in anderen Ländern
-
-* Die primären und sekundären Zuweisungen können in anderen Ländern abweichen
-* Vor der Betriebsaufnahme über die Bestimmungen im Gastland informieren!
-
----
-
-## ISM-Bereich
+## Banda ISM
 
 <left>
-* "*I*ndustrial, *S*cientific and *M*edical Band"
-* Teilbereich des $\qty{70}{\centi\meter}$-Amateurfunkbandes
-* Viele Haushaltsgeräte nutzen dieses
-* In der Schweiz ist der Amateurfunk dort sekundär
+* «*I*ndustrial, *S*cientific and *M*edical Band»
+* Parte della banda radioamatoriale dei 70 centimetri
+* Molti dispositivi domestici la utilizzano
+* Nonostante l'assegnazione primaria, le interferenze nel radioamatoriale devono essere accettate
 </left>
 
 <right>
-  * Garagentoröffner
-  * Funkwetterstationen
-  * Autoschlüssel
-  * Wegfahrsperren
-  * Reifendrucksensoren
+  * Apriporta per garage
+  * Stazioni meteorologiche
+  * Chiavi dell'auto
+  * Immobilizzatori
+  * Sensori di pressione dei pneumatici
   * …
 </right>
 
-<note>
-In Deutschland ist der Amateurfunk dort eigentlich primär, muss Störungen durch ISM-Geräte aber ausnahmsweise hinnehmen.
-</note>
+---
+[question:VD708]

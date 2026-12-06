@@ -1,36 +1,36 @@
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Antennensicherheit
+## Sicurezza delle antenne
 
 <left>
-[photo:83:swl_antennensicherheit_hausdach:Antennenanlage für KW, VHF und UHF auf einem Hausdach]
+[photo:83:swl_antennensicherheit_hausdach:Impianto d’antenna per OC, VHF e UHF su un tetto di casa]
 </left>
 <right>
-* standsicher gegen Wind und Wetter
-* großer Abstand zu Energieleitungen
-* Wege und Nachbargrundstücke nicht gefährden
-* Miet-, Bau- und Denkmalschutzrecht beachten
-* Blitzschutz und Potentialausgleich fachkundig planen
+* stabile contro vento e intemperie
+* distanza elevata da linee elettriche
+* non arrecare pericoli a strade e proprietà confinanti
+* rispettare le normative edilizie, di locazione e di tutela dei monumenti
+* pianificare la protezione contro i fulmini e il collegamento a terra in modo competente
 </right>
 
 <note>
-Außenantennen nie allein und nie bei Gewitter auf- oder abbauen. Die Annäherung an eine Stromleitung kann lebensgefährlich sein.
+Non montare o smontare mai antenne esterne da soli e mai durante un temporale. L’avvicinamento a linee elettriche può essere letale.
 </note>
 
 ---
 
-### Haftung und Versicherung
+### Responsabilità e assicurazione
 
-* Für Schäden haftet der Eigentümer oder Betreiber der Antennenanlage
-* Das gilt auch für reine Empfangsanlagen
-* Die DARC-Mitgliedschaft enthält eine Haftpflichtversicherung für vorschriftsmäßig aufgebaute Antennenanlagen des Mitglieds
+* Il proprietario o l’operatore dell’impianto d’antenna è responsabile dei danni
+* Questo vale anche per impianti puramente riceventi
+* L’iscrizione al DARC include una polizza assicurativa di responsabilità civile per impianti d’antenna correttamente installati dal socio
 
 <fragment>
-Eine kleine, sicher montierte Antenne ist besser als eine große improvisierte Konstruktion.
+Una piccola antenna, montata in modo sicuro, è migliore di una grande struttura improvvisata.
 </fragment>
 
 <note>
-Der örtliche DARC-Ortsverband kann bei Planung und Aufbau helfen.
+La sezione locale del DARC può fornire supporto nella pianificazione e nell’installazione.
 </note>
 
 ---

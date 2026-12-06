@@ -1,30 +1,30 @@
-Die einfachste Art der Fehlererkennung wird durch das Hinzufügen eines zusätzlichen Bits realisiert, dem Prüfbit. Es wird auch *Parity Bit* genannt. Es gibt zwei Varianten dieses Verfahrens. Bei *Even Parity* wird der Wert dieses Bits für jeden Block so gewählt, dass die Anzahl der auf $\num{1}$ gesetzten Bits immer gerade ist. Bei *Odd Parity* hingegen muss die Anzahl immer ungerade sein. Sender und Empfänger müssen sich vor der Übertragung einig sein, welche der beiden Varianten verwendet wird.
+Il modo più semplice per rilevare gli errori consiste nell'aggiungere un bit aggiuntivo, il bit di parità. Viene anche chiamato *Parity Bit*. Esistono due varianti di questo metodo. Con la parità pari (*Even Parity*), il valore di questo bit viene scelto per ogni blocco in modo che il numero di bit impostati a $\num{1}$ sia sempre pari. Con la parità dispari (*Odd Parity*), invece, il numero deve essere sempre dispari. Trasmettitore e ricevitore devono accordarsi prima della trasmissione su quale delle due varianti verrà utilizzata.
 
 <indepth>
-Nehmen wir an, wir wollen folgendes Byte mit Even Parity übertragen:
+Supponiamo di voler trasmettere il seguente byte con parità pari:
 
-[picture:677:byte:Ein Byte]
+[picture:677:byte:Un byte]
 
-Wir zählen 5 Einsen, also eine ungerade Anzahl. Das Prüfbit muss demnach auf $\num{1}$ gesetzt werden, damit eine gerade Anzahl an Einsen herauskommt:
+Contiamo 5 uno, quindi un numero dispari. Il bit di parità deve quindi essere impostato a $\num{1}$ per ottenere un numero pari di uno:
 
-[picture:678:even_parity:Das Byte mit Even Parity Bit]
+[picture:678:even_parity:Il byte con il bit di parità pari]
 
-Wenn nun ein Übertragungsfehler *ein* Bit verändert (von $\num{1}$ zu $\num{0}$ oder umgekehrt), dann wird die Anzahl der Einsen ungerade. Der Empfänger erkennt daran, dass ein Fehler vorliegt.
+Se durante la trasmissione si verifica un errore che altera *un solo* bit (da $\num{1}$ a $\num{0}$ o viceversa), il numero di uno diventa dispari. Il ricevitore rileva così la presenza di un errore.
 
-Ein weiteres Beispiel folgt hier: 
+Ecco un altro esempio:
 
-[picture:679:even_parity:Byte mit Even Parity]
+[picture:679:even_parity:Byte con parità pari]
 
-Im ursprünglichen Byte zählen wir 4 Einsen, was einer geraden Anzahl entspricht. Deshalb müssen wir als Prüfbit eine $\num{0}$ einfügen.
+Nel byte originale contiamo 4 uno, che corrisponde a un numero pari. Pertanto, dobbiamo inserire come bit di parità un $\num{0}$.
 </indepth>
 
-Dieses Verfahren stößt schnell an seine Grenzen, nämlich dann, wenn mehr als ein Fehler bei der Übertragung passiert. Werden bei der Übertragung zwei Bits verändert, so bleibt die Anzahl der Einsen gerade. Der Empfänger kann nicht mehr erkennen, dass Fehler aufgetreten sind. Treten bei der Übertragung drei Fehler auf, so entsteht wieder eine ungerade Anzahl von Einsen und der Empfänger erkennt die Fehler.
+Questo metodo ha però dei limiti: quando durante la trasmissione si verificano più di un errore, la situazione cambia. Se due bit vengono alterati durante la trasmissione, il numero di uno rimane pari. Il ricevitore non può più rilevare la presenza di errori. Se invece si verificano tre errori, il numero di uno diventa dispari e il ricevitore rileva gli errori.
 
-Odd Parity funktioniert im Prinzip genauso, mit einem einzigen Unterschied: Die Anzahl der Einsen muss nicht gerade, sondern immer ungerade sein. Für Odd Parity gilt genauso wie für Even Parity, dass nur eine ungerade Anzahl falsch übertragener Bits erkannt wird. Eine fehlerfreie Übertragung kann hingegen nicht von einer geraden Anzahl an Fehlern unterschieden werden.
+La parità dispari funziona in linea di principio allo stesso modo, con una sola differenza: il numero di uno deve essere dispari, non pari. Anche con la parità dispari, come con quella pari, vengono rilevati solo un numero dispari di bit trasmessi in modo errato. Tuttavia, non è possibile distinguere una trasmissione senza errori da un numero pari di errori.
 
 [question:AE411]
 [question:AE412]
 
-Um Mehrbitfehler zu erkennen, kann man weitere Prüfbits hinzufügen. Dies funktioniert sehr gut bei Nachrichten mit einer festen Länge. Ist die Länge der Daten variabel, verwendet man oft spezielle Prüfsummenverfahren wie die *zyklische Redundanzprüfung (CRC)*, welche Fehler bis auf eine gewisse Restwahrscheinlichkeit erkennen. Ähnliche Verfahren sind auch im Alltag anzutreffen, beispielsweise bei Ausweisnummern oder der IBAN.
+Per rilevare errori su più bit, è possibile aggiungere ulteriori bit di parità. Questo metodo funziona molto bene per messaggi di lunghezza fissa. Se la lunghezza dei dati è variabile, si utilizzano spesso metodi di controllo della somma come il *controllo di ridondanza ciclica (CRC)*, che rileva gli errori con una certa probabilità residua. Metodi simili si trovano anche nella vita quotidiana, ad esempio nei numeri di documento d'identità o nell'IBAN.
 
 [question:AE410]

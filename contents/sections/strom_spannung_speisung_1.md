@@ -1,50 +1,50 @@
-Die Speisung einer Antenne erfolgt immer mit einer Spannung und einem Strom, die zu einander in einem bestimmten Verhältnis stehen. Dieses Verhältnis wird als Speisewiderstand bezeichnet.
+L'alimentazione di un'antenna avviene sempre con una tensione e una corrente che sono tra loro in un determinato rapporto. Questo rapporto viene chiamato resistenza di alimentazione.
 
-Damit eine Leistung abgegeben werden kann, müssen immer Spannung *und* Strom vorhanden sein, denn die Leistung ergibt sich aus der Multiplikation von Spannung und Strom. Wäre entweder die Spannung oder der Strom Null, dann gäbe es auch keine Leistungsabgabe bzw. -aufnahme.
+Affinché possa essere emessa una potenza, devono essere sempre presenti sia tensione *che* corrente, poiché la potenza è data dalla moltiplicazione di tensione e corrente. Se fosse nulla la tensione o la corrente, non ci sarebbe alcuna emissione o ricezione di potenza.
 
-Dennoch sprechen wir bei bestimmten Antennen von *stromgespeisten* Antennen und bei bestimmten anderen Antennen von *spannungsgespeisten* Antennen. Damit ist gemeint, dass bei bestimmten Antennen ein hoher Strom bei vergleichsweise geringer Spannung am Speisepunkt vorliegt, oder eine hohe Spannung bei vergleichsweise geringem Strom.
+Tuttavia, parliamo di *antenne alimentate in corrente* e di *antenne alimentate in tensione*. Con ciò si intende che in alcune antenne è presente una corrente elevata con una tensione relativamente bassa al punto di alimentazione, mentre in altre antenne è presente una tensione elevata con una corrente relativamente bassa.
 
 
 ---
 
-Bei einem Halbwellendipol hängt der Speisewiderstand davon ab, wo die Einspeisung erfolgt. Dies liegt daran, dass beim Dipol die Ladungsträger hin- und herschwingen und dabei in der Mitte besonders viele Ladungsträger bewegt werden, was wir als Strombauch bezeichnen, und an den Enden besonders hohe Spannungen entstehen, was wir als Spannungsbauch bezeichnen. Dort wo keine Ladungen bewegt werden sprechen wir von einem Stromknoten, und dort wo die Spannung Null ist sprechen wir von einem Spannungsknoten. Die Abbildung [ref:e_strom_spannung_speisung_dipol] zeigt die Strom und Spannungsverteilung auf dem Dipol. 
+Nei dipoli a semionda, la resistenza di alimentazione dipende dal punto in cui avviene l'alimentazione. Questo perché nel dipolo le cariche oscillano avanti e indietro, muovendo un numero particolarmente elevato di cariche al centro, che chiamiamo ventre di corrente, e generando tensioni particolarmente elevate alle estremità, che chiamiamo ventri di tensione. Dove non si muovono cariche parliamo di nodo di corrente, e dove la tensione è nulla parliamo di nodo di tensione. La figura [ref:e_strom_spannung_speisung_dipol] mostra la distribuzione di corrente e tensione sul dipolo.
 
 [question:EG203]
 
 <margin>
-[picture:787:e_strom_spannung_speisung_dipol:Halbwellendipol mit Spannungs- und Stromverteilung]
+[picture:787:e_strom_spannung_speisung_dipol:Dipolo a semionda con distribuzione di corrente e tensione]
 </margin>
 
 ---
 
-Speisen wir einen Halbwellendipol also in der Mitte, so müssen viele Ladungen bewegt werden und wir sprechen von einer stromgespeisten Antenne (niedriger Speisewiderstand). Ein endgespeister Halbwellendipol hingegen ist eine spannungsgespeiste Antenne (hoher Speisewiderstand). Für die Speisung am Ende, wie in Abbildung [ref:e_strom_spannung_speisung_dipol_ende] gezeigt, ist ein Anpassglied erforderlich. Das werden wir erst im HB9-Teil genauer besprechen. 
+Se alimentiamo un dipolo a semionda al centro, devono essere mosse molte cariche e parliamo quindi di un'antenna alimentata in corrente (bassa resistenza di alimentazione). Un dipolo a semionda alimentato all'estremità è invece un'antenna alimentata in tensione (alta resistenza di alimentazione). Per l'alimentazione all'estremità, come mostrato nella figura [ref:e_strom_spannung_speisung_dipol_ende], è necessario un adattatore di impedenza. Questo verrà trattato in modo più approfondito solo nella parte HB9.
 
 <margin>
-[picture:851:e_strom_spannung_speisung_dipol_ende:Halbwellendipol Endgespeist]
+[picture:851:e_strom_spannung_speisung_dipol_ende:Dipolo a semionda alimentato all'estremità]
 </margin>
 
 ---
 
-Stromgespeiste Antennen weisen dementsprechend einen niedrigen und spannungsgespeiste Antennen einen hohen Widerstand auf.
+Le antenne alimentate in corrente presentano quindi una bassa resistenza, mentre quelle alimentate in tensione presentano un'alta resistenza.
 
-Das lässt sich gut mithilfe des Ohmschen Gesetzes veranschaulichen:
+Questo può essere ben illustrato con la legge di Ohm:
 
 $ R = \frac{U}{I} $
 
-Speist man einen Dipol in der Mitte, liegt dort eine vergleichsweise geringe Spannung bei gleichzeitig hohem Strom an. Der Quotient aus Spannung und Strom ist daher klein, der resultierende Widerstand entsprechend niedrig. Erfolgt die Speisung hingegen am Ende des Dipols, liegt dort eine hohe Spannung an, während der Strom gegen null geht. Dadurch wird der Quotient sehr groß, und der resultierende Widerstand nimmt entsprechend hohe Werte an.
+Se si alimenta un dipolo al centro, lì si ha una tensione relativamente bassa con una corrente elevata. Il rapporto tra tensione e corrente è quindi piccolo e la resistenza risultante è bassa. Se invece l'alimentazione avviene all'estremità del dipolo, lì si ha una tensione elevata mentre la corrente tende a zero. Il rapporto diventa quindi molto grande e la resistenza risultante assume valori elevati.
 
-Bei niedrigen Widerständen sprechen wir auch von *niederohmigem* Verhalten ($\downarrow\unit{\ohm}$) und bei hohen Widerständen entsprechend von *hochohmigem* Verhalten  ($\uparrow\unit{\ohm}$).
+Con resistenze basse parliamo anche di comportamento *a bassa impedenza* ($\downarrow\unit{\ohm}$) e con resistenze alte di comportamento *ad alta impedenza* ($\uparrow\unit{\ohm}$).
 
 <indepth>
-Eine übliche Größenordnung für den *Speisewiderstand* einer stromgespeisten Antenne ist z. B. $\qty{36}{\ohm}$ bis $\qty{100}{\ohm}$ und bei spannungsgespeisten Antennen $\qty{1500}{\ohm}$ bis $\qty{4000}{\ohm}$.
+Un ordine di grandezza usuale per la *resistenza di alimentazione* di un'antenna alimentata in corrente è ad esempio $\qty{36}{\ohm}$ a $\qty{100}{\ohm}$, mentre per le antenne alimentate in tensione è $\qty{1500}{\ohm}$ a $\qty{4000}{\ohm}$.
 </indepth>
 
 ---
 
 <indepth>
-Die Stromverteilung auf einem Dipol hängt von der Frequenz ab, mit der die Antenne betrieben wird. Abbildung [ref:e_stromverteilungen] zeigt die Stromverteilung für ganzzahlige Vielfache der Grundfrequenz $f$ bei einem mittengespeisten Dipol. Dabei ist zu erkennen, dass bei geradzahligen Vielfachen der Grundfrequenz am Speisepunkt ein Stromknoten entsteht. In diesem Fall ist der Strom dort sehr klein, die Spannung hingegen hoch, und die Antenne erscheint am Speisepunkt hochohmig. Aus diesem Grund ist ein mittengespeister Dipol nur bei ungeraden ganzzahligen Vielfachen der Grundfrequenz resonant. Eine Nutzung mehrerer Bänder lässt sich erreichen, indem der Speisepunkt verlagert wird, etwa an einen der Strombäuche wie in Abbildung [ref:e_stromverteilungen]b (z. B. bei der Windom-Antenne) oder an das Antennenende (z. B. EFHW- oder Fuchsantenne). In diesen Fällen sind jedoch Anpassgeräte erforderlich, auf die wir erst im HB9-Teil näher eingehen werden.
+La distribuzione di corrente su un dipolo dipende dalla frequenza alla quale l'antenna viene utilizzata. La figura [ref:e_stromverteilungen] mostra la distribuzione di corrente per multipli interi della frequenza fondamentale $f$ in un dipolo alimentato al centro. Si può osservare che per multipli pari della frequenza fondamentale si forma un nodo di corrente al punto di alimentazione. In questo caso la corrente è molto bassa, mentre la tensione è elevata, e l'antenna appare ad alta impedenza al punto di alimentazione. Per questo motivo un dipolo alimentato al centro è risonante solo per multipli dispari della frequenza fondamentale. È possibile utilizzare più bande spostando il punto di alimentazione, ad esempio in uno dei ventri di corrente come nella figura [ref:e_stromverteilungen]b (ad esempio nell'antenna Windom) o all'estremità dell'antenna (ad esempio EFHW o antenna Fuchs). In questi casi, tuttavia, sono necessari dispositivi di adattamento, che verranno trattati in modo più approfondito solo nella parte HB9.
   
-[picture:1050:e_stromverteilungen:Stromverteilungen bei verschiedneen Grundfrequenzen]
+[picture:1050:e_stromverteilungen:Distribuzioni di corrente a diverse frequenze fondamentali]
 </indepth>
 
 [question:EG204]

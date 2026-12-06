@@ -1,19 +1,19 @@
 <left>
-[photo:82:n_Dachstaender:Dachständer mit Freileitung]
+[photo:82:n_Dachstaender:Sostegno del tetto con linea aerea]
 </left>
 <right>
-* Antenne freihalten von Energieleitungen
-* Bei Beschädigung der Antenne dürfen keine Teile und Leitungen die Energieversorgungsleitungen berühren
+* Mantenere l'antenna lontana dalle linee elettriche
+* In caso di danni all'antenna, nessuna parte o linea deve toccare le linee di alimentazione dell'energia
 </right>
 <note>
-* Das gilt auch für Hochspannungsleitungen
-* Sturmschaden
+* Questo vale anche per le linee ad alta tensione
+* Danni da tempesta
 </note>
 
 ---
-## Achtung
+## Attenzione
 
-Wenn eine Antenne eine Energieversorgungsleitung berührt,  besteht akute Gefahr von lebensgefährlichen Stromschlägen!
+Se un'antenna tocca una linea di alimentazione dell'energia, sussiste un pericolo acuto di scosse elettriche potenzialmente letali!
 
 ---
 [question:NK311]

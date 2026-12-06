@@ -1,11 +1,11 @@
-## Bandbreite
+## Larghezza di banda
 <left>
-* Im Gegensatz zu AM wird weniger als die halbe Bandbreite verwendet
-* Maximal $\qty{2,7}{\kilo\hertz}$
-* Entspricht dem NF-Signal
+* Al contrario dell'AM, viene utilizzata meno della metà della larghezza di banda
+* Massimo $\qty{2,7}{\kilo\hertz}$
+* Corrisponde al segnale in BF
 </left>
 <right>
-[picture:743:e_bandbreite_am_ssb:Bandbreite von AM, USB und LSB]
+[picture:743:e_bandbreite_am_ssb:Larghezza di banda di AM, USB e LSB]
 </right>
 
 ---
@@ -17,60 +17,60 @@
 
 ---
 
-## Modulation
+## Modulazione
 
 <left>
-* Durch Mischung und Filterung
-* Mit der Vorauswahl von USB und LSB wird die Trägerfrequenz gewählt
-* Durch den Mischer entstehen zwei Frequenzen
-* Im Bandfilter wird nur eine Frequenz durchgelassen
+* Tramite miscelazione e filtraggio
+* Con la selezione preventiva di USB e LSB viene scelta la frequenza portante
+* Attraverso il mixer si generano due frequenze
+* Nel filtro di banda viene lasciata passare solo una frequenza
 </left>
 <right>
-[picture:500:e_ssb_modulation:Blockschaltbild zur Modulation von SSB mit der Filtermethode]
+[picture:500:e_ssb_modulation:Schema a blocchi per la modulazione SSB con il metodo del filtro]
 </right>
 
 ---
 <left>
-* Der Trick ist hier, dass das Bandfilter nur eine Resonanzfrequenz hat
-* Durch die Verschiebung der Trägerfrequenz im Oszillator wird dann das gewünschte Seitenband durchgelassen
+* Il trucco qui è che il filtro di banda ha solo una frequenza di risonanza
+* Spostando la frequenza portante nell'oscillatore, viene lasciata passare la banda laterale desiderata
 </left>
 <right>
-[picture:500:e_ssb_modulation:Blockschaltbild zur Modulation von SSB mit der Filtermethode]
+[picture:500:e_ssb_modulation:Schema a blocchi per la modulazione SSB con il metodo del filtro]
 </right>
 ---
 <left>
-Beispiel LSB:
-* Mikrofon: $\qty{300}{\hertz}$ - $\qty{3}{\kilo\hertz}$
-* LSB-Oszillator: $\qty{9001,5}{\kilo\hertz}$
-* DSB-Signal:<br/> a) $\qtyrange{8998,5}{9001,2}{\kilo\hertz}$<br/> b) $\qtyrange{9001,8}{9004,5}{\kilo\hertz}$
-* Filter: $\qty{9000}{\kilo\hertz}\pm\qty{1,5}{\kilo\hertz}$
-* SSB-Signal:<br/> $\qtyrange{8998,5}{9001,2}{\kilo\hertz}$
+Esempio LSB:
+* Microfono: $\qty{300}{\hertz}$ - $\qty{3}{\kilo\hertz}$
+* Oscillatore LSB: $\qty{9001,5}{\kilo\hertz}$
+* Segnale DSB:<br/> a) $\qtyrange{8998,5}{9001,2}{\kilo\hertz}$<br/> b) $\qtyrange{9001,8}{9004,5}{\kilo\hertz}$
+* Filtro: $\qty{9000}{\kilo\hertz}\pm\qty{1,5}{\kilo\hertz}$
+* Segnale SSB:<br/> $\qtyrange{8998,5}{9001,2}{\kilo\hertz}$
 </left>
 <right>
-[picture:831:e_ssb_modulation_lsb:Frequenzen mit der Filtermethode bei LSB]
-[picture:940:e_ssb_modulation_lsb_spektrum:Spektrum mit der Filtermethode bei LSB]
+[picture:831:e_ssb_modulation_lsb:Frequenze con il metodo del filtro in LSB]
+[picture:940:e_ssb_modulation_lsb_spektrum:Spettro con il metodo del filtro in LSB]
 </right>
 <note>
-* Schalter im Bild sollte auf LSB stehen
-* Nur das Signal von a) wird durchgelassen
-* Das SSB-Signal kann wieder gemischt werden für eine Aussendung im Afu-Band
+* L'interruttore nell'immagine dovrebbe essere su LSB
+* Viene lasciata passare solo la frequenza a)
+* Il segnale SSB può essere nuovamente miscelato per un'emissione nella banda radioamatoriale
 </note>
 ---
 <left>
-Beispiel USB:
-* Mikrofon: $\qty{300}{\hertz}$ - $\qty{3}{\kilo\hertz}$
-* USB-Oszillator: $\qty{8998,5}{\kilo\hertz}$
-* DSB-Signal:<br/> a) $\qtyrange{8995,5}{8998,2}{\kilo\hertz}$<br/> b) $\qtyrange{8998,8}{9001,5}{\kilo\hertz}$
-* Filter: $\qty{9000}{\kilo\hertz}\pm\qty{1,5}{\kilo\hertz}$
-* SSB-Signal:<br/> $\qtyrange{8998,8}{9001,5}{\kilo\hertz}$
+Esempio USB:
+* Microfono: $\qty{300}{\hertz}$ - $\qty{3}{\kilo\hertz}$
+* Oscillatore USB: $\qty{8998,5}{\kilo\hertz}$
+* Segnale DSB:<br/> a) $\qtyrange{8995,5}{8998,2}{\kilo\hertz}$<br/> b) $\qtyrange{8998,8}{9001,5}{\kilo\hertz}$
+* Filtro: $\qty{9000}{\kilo\hertz}\pm\qty{1,5}{\kilo\hertz}$
+* Segnale SSB:<br/> $\qtyrange{8998,8}{9001,5}{\kilo\hertz}$
 </left>
 <right>
-[picture:832:e_ssb_modulation_usb:Frequenzen mit der Filtermethode bei USB]
-[picture:941:e_ssb_modulation_usb_spektrum:Spektrum mit der Filtermethode bei USB]
+[picture:832:e_ssb_modulation_usb:Frequenze con il metodo del filtro in USB]
+[picture:941:e_ssb_modulation_usb_spektrum:Spettro con il metodo del filtro in USB]
 </right>
 <note>
-* Nur das Signal von b) wird durchgelassen
-* Das SSB-Signal kann wieder gemischt werden für eine Aussendung im Afu-Band
+* Viene lasciata passare solo la frequenza b)
+* Il segnale SSB può essere nuovamente miscelato per un'emissione nella banda radioamatoriale
 </note>
 
 ---
@@ -79,24 +79,24 @@ Beispiel USB:
 [question:EE204]
 
 ---
-### NF-Signal
+### Segnale in BF
 
 <left>
-* Für Sprache reicht zwischen $\qty{300}{\hertz}$ und $\qty{3000}{\hertz}$
-* Entspricht $\qty{2,7}{\kilo\hertz}$
-* Es werden auch kleinere Filter, z.B. $\qty{2,4}{\kilo\hertz}$ verwendet
-* An vielen TRX lassen sich die Filter einstellen
+* Per la voce è sufficiente tra $\qty{300}{\hertz}$ e $\qty{3000}{\hertz}$
+* Corrisponde a $\qty{2,7}{\kilo\hertz}$
+* Vengono utilizzati anche filtri più piccoli, ad esempio $\qty{2,4}{\kilo\hertz}$
+* Molti ricetrasmettitori permettono di regolare i filtri
 </left>
 <right>
-* Wird ein NF-Signal mit größerer Bandbreite verwendet, steigt die HF-Bandbreite
-* Sollte vermieden werden, um benachbarte Signale nicht zu stören
-* Auf maximale Bandbreite im Bandplan achten
+* Se viene utilizzato un segnale in BF con larghezza di banda maggiore, aumenta la larghezza di banda in HF
+* Va evitato per non disturbare i segnali adiacenti
+* Prestare attenzione alla larghezza di banda massima nel piano delle bande
 </right>
 
 ---
 [question:EJ211]
 <note>
-* Wenn die unteren $\qty{300}{\hertz}$ der NF abgezogen werden, sind es wieder $\qty{2,7}{\kilo\hertz}$
+* Se vengono sottratti i $\qty{300}{\hertz}$ inferiori del segnale in BF, si ottengono nuovamente $\qty{2,7}{\kilo\hertz}$
 </note>
 ---
 [question:EF310]
@@ -104,10 +104,10 @@ Beispiel USB:
 [question:EE207]
 
 ---
-## Mikrofonverstärkung
-* Mit der NF-Leistung wird die Leistung der HF gesteuert
-* Zu leises Mikrofon bewirkt weniger Ausgangleistung am Sender
-* Eine zu starke Mikrofonverstärkung kann Störungen bei Stationen auf dicht benachbarten Frequenzen verursachen
+## Amplificazione del microfono
+* Con la potenza in BF si controlla la potenza in HF
+* Un microfono troppo silenzioso riduce la potenza in uscita del trasmettitore
+* Un'amplificazione del microfono troppo elevata può causare interferenze con stazioni su frequenze adiacenti
 
 ---
 [question:EE206]
@@ -115,15 +115,3 @@ Beispiel USB:
 [question:EE205]
 ---
 [question:EJ215]
-
-
-
-
-
-
-
-
-
-
-
-

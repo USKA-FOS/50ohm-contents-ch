@@ -1,46 +1,46 @@
 <left>
-[photo:267:a_U_eilt_vor:Phasenverschiebung an einer Spule zwischen Spannung und Strom]
+[photo:267:a_U_eilt_vor:Sfasamento di fase tra tensione e corrente in una bobina]
 </left>
 <right>
-* Phasenverschiebung von $\qty{90}{\degree}$
-* Spannung eilt dem Strom voraus
+* Sfasamento di fase di $\qty{90}{\degree}$
+* La tensione precede la corrente
 </right>
 <note>
-Merke: Bei Induktivitäten, Ströme sich verspäten -oder- Induktivitääät, Strom zu spääät!
+Da ricordare: Nelle induttanze, le correnti si ritardano -oppure- Induttività, la corrente è in ritardo!
 </note>
 
 ---
 [question:AC201]
 
 ---
-### Wirkleistung
+### Potenza attiva
 
 <left>
-[picture:944:a_Blindleistung Spule:Das Produkt von $U \cdot I$ ergibt die grüne Leistungskurve]
+[picture:944:a_Blindleistung Spule:Il prodotto di $U \cdot I$ genera la curva verde della potenza]
 </left>
 <right>
-* Die grüne Leistungskurve ist das Produkt von Strom und Spannung
-* Die Leistung schwankt symmetrisch um die Nulllinie und gleicht sich aus
-* *Blindleistung* an einem *Blindwiderstand*
+* La curva verde della potenza è il prodotto di corrente e tensione
+* La potenza oscilla simmetricamente intorno alla linea dello zero e si bilancia
+* *Potenza reattiva* su una *reattanza*
 </right>
 
 ---
 
-* Blindwiderstand nimmt keine Wirkenergie auf
-* Eine ideale Spule wird nicht warm
-* Jedoch besteht eine Spule aus Draht und hat dadurch ohmsche Verluste
-* Zusätzlich wirkt der Skin-Effekt
+* La reattanza non assorbe energia attiva
+* Una bobina ideale non si scalda
+* Tuttavia, una bobina è realizzata con un filo e presenta quindi perdite ohmiche
+* Inoltre, agisce l'effetto pelle
 
 ---
 [question:AC202]
 
---- style="font-size: smaller;"
-### Induktiver Blindwiderstand $X_{\textrm{L}}$
+--- style=«font-size: smaller;»
+### Reattanza induttiva $X_{\textrm{L}}$
 
-Spule dreht an Wechselspannung angeschlossen ständig das magnetische Feld $\rightarrow$ Wechselstromwiderstand / induktiver Blindwiderstand
+La bobina, collegata a tensione alternata, genera continuamente un campo magnetico variabile $\rightarrow$ impedenza / reattanza induttiva
 
-1. Wenn die Frequenz der Wechselspannung an einer Spule erhöht wird, dann fließt weniger Strom; dies bedeutet, der induktive Blindwiderstand ist größer geworden.
-2. Wenn die Induktivität der Spule erhöht wird, dann verringert sich auch der Strom, d.h. der Blindwiderstand wird auch größer.
+1. Se la frequenza della tensione alternata in una bobina aumenta, la corrente diminuisce; ciò significa che la reattanza induttiva è maggiore.
+2. Se l'induttanza della bobina aumenta, la corrente diminuisce ulteriormente, cioè la reattanza aumenta anch'essa.
 
 <fragment>
 $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
@@ -51,41 +51,41 @@ $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
 ---
 [question:AC204]
 ---
-#### Lösungsweg
-* gegeben: $L = \qty{3}{\micro\henry}$
-* gegeben: $f = \qty{100}{\mega\hertz}$
-* gesucht: $X_{\textrm{L}}$
+#### Procedimento di soluzione
+* dati: $L = \qty{3}{\micro\henry}$
+* dati: $f = \qty{100}{\mega\hertz}$
+* richiesto: $X_{\textrm{L}}$
 
 <fragment>
 $\begin{split} |X_{\textrm{L}}| &= \omega \cdot L = 2\pi \cdot f \cdot L\\ &= 2\pi \cdot \qty{100}{\mega\hertz} \cdot \qty{3}{\micro\henry}\\ &\approx \qty{1885}{\ohm} \end{split}$
 </fragment>
 
 ---
-### Steigerung der Induktivität
+### Aumento dell'induttanza
 <left>
-Zylinderspule
+Bobina cilindrica
 <fragment>
 $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 </fragment>
 
-* Windungszahl $N$ erhöhen
-* Spulenlänge $l$ verkürzen
-* Querschnittsfläche $A_S$ der Spule vergrößern
+* Aumentare il numero di spire $N$
+* Ridurre la lunghezza della bobina $l$
+* Ingrandire la sezione trasversale $A_S$ della bobina
 
 </left>
 <right>
-Ringkernspule
+Bobina a nucleo toroidale
 <fragment>
 $L = N^2 \cdot A_{\textrm{L}}$
 </fragment>
-  
-* Windungszahl $N$ erhöhen
-* Magnetisch leitfähigereres Material (mit größerer Induktivitätskonstante $A_{\textrm{L}}$) als Kern verwenden
+
+* Aumentare il numero di spire $N$
+* Utilizzare un materiale con maggiore conducibilità magnetica (con costante di induttanza $A_{\textrm{L}}$ maggiore) come nucleo
 
 </right>
 
 <note>
-Deshalb werden (Ring-)Kerne eingesetzt
+Per questo motivo si utilizzano nuclei (toroidali)
 </note>
 ---
 [question:AC211]
@@ -93,10 +93,10 @@ Deshalb werden (Ring-)Kerne eingesetzt
 ---
 [question:AC205]
 ---
-#### Lösungsweg
-* gegeben: $N = 14$
-* gegeben: $A_{\textrm{L}} = \qty{1,5}{\nano\henry}$
-* gesucht: $L$
+#### Procedimento di soluzione
+* dati: $N = 14$
+* dati: $A_{\textrm{L}} = \qty{1,5}{\nano\henry}$
+* richiesto: $L$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 14^2 \cdot \qty{1,5}{\nano\henry}\\ &= \qty{0,294}{\micro\henry} \end{split}$
@@ -105,10 +105,10 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 14^2 \cdot \qty{1,5}{\nano\hen
 ---
 [question:AC206]
 ---
-#### Lösungsweg
-* gegeben: $N = 300$
-* gegeben: $A_{\textrm{L}} = \qty{1250}{\nano\henry}$
-* gesucht: $L$
+#### Procedimento di soluzione
+* dati: $N = 300$
+* dati: $A_{\textrm{L}} = \qty{1250}{\nano\henry}$
+* richiesto: $L$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 300^2 \cdot \qty{1250}{\nano\henry}\\ &= \qty{112,5}{\milli\henry} \end{split}$
@@ -117,71 +117,71 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 300^2 \cdot \qty{1250}{\nano\h
 ---
 [question:AC207]
 ---
-#### Lösungsweg
-* gegeben: $L = \qty{2}{\milli\henry}$
-* gegeben: $A_{\textrm{L}} = \qty{250}{\nano\henry}$
-* gesucht: $N$
+#### Procedimento di soluzione
+* dati: $L = \qty{2}{\milli\henry}$
+* dati: $A_{\textrm{L}} = \qty{250}{\nano\henry}$
+* richiesto: $N$
 
 <fragment>
-$\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{2}{\milli\henry}}{\qty{250}{\nano\henry}}} \\ &= 89\,\text{Windungen} \end{split}$
+$\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{2}{\milli\henry}}{\qty{250}{\nano\henry}}} \\ &= 89\,\text{spire} \end{split}$
 </fragment>
 
 ---
 [question:AC208]
 ---
-#### Lösungsweg
-* gegeben: $L = \qty{12}{\micro\henry}$
-* gegeben: $A_{\textrm{L}} = \qty{30}{\nano\henry}$
-* gesucht: $N$
+#### Procedimento di soluzione
+* dati: $L = \qty{12}{\micro\henry}$
+* dati: $A_{\textrm{L}} = \qty{30}{\nano\henry}$
+* richiesto: $N$
 
 <fragment>
-$\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{12}{\micro\henry}}{\qty{30}{\nano\henry}}} \\ &= 20\,\text{Windungen} \end{split}$
+$\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{12}{\micro\henry}}{\qty{30}{\nano\henry}}} \\ &= 20\,\text{spire} \end{split}$
 </fragment>
 
 ---
-### Spulenverluste
+### Perdite della bobina
 
-* Verlustfaktor $\tan(\delta) = \frac{R}{X_L}$
-* Verluste im Leiter
+* Fattore di perdita $\tan(\delta) = \frac{R}{X_L}$
+* Perdite nel conduttore
 
 ---
 [question:AC209]
 
 ---
-### Scheinwiderstand
+### Impedenza
 
-* Reihenschaltung von Blindwiderstand und Wirkwiderstand $\rightarrow$ Scheinwiderstand $Z$
-* Tritt nur bei Wechselspannung auf
-* Kann nicht mit einem Ohm-Meter gemessen werden
-* Spule in der Funktechnik $\rightarrow$ *Impedanz*
-* Antennenimpedanz, Eingangs- und Ausgangsimpedanz, Impedanzwandler, …
-* Impedanz $Z$ in $\unit{\ohm}$
+* Circuito in serie di reattanza e resistenza attiva $\rightarrow$ impedenza $Z$
+* Si verifica solo con tensione alternata
+* Non può essere misurata con un ohmetro
+* Bobina nella tecnica radio $\rightarrow$ *impedenza*
+* Impedenza dell'antenna, impedenza di ingresso e di uscita, adattatori di impedenza, …
+* Impedenza $Z$ in $\unit{\ohm}$
 
 ---
 <left>
-[picture:1067:a_impedanzdreieck:Impedanz $Z$ als geometrische Addition von $R$ und $X$]
-  
+[picture:1067:a_impedanzdreieck:Impedenza $Z$ come somma geometrica di $R$ e $X$]
+
 $Z = \sqrt{R^2 + X^2}$
 </left>
 <right>
-* Wirkwiderstand $R$
-* Blindwiderstand $X_{\textrm{L}}$
-* Scheinwiderstand ist über Pythagoras zu berechnen
+* Resistenza attiva $R$
+* Reattanza $X_{\textrm{L}}$
+* L'impedenza si calcola con il teorema di Pitagora
 </right>
 
 ---
 [question:AA101]
 
 ---
-### Abschirmung von magnetischen Feldern
+### Schermatura dei campi magnetici
 
 <left>
-* Zur Abschirmung: Ein Gehäuse aus einem gut leitfähigem Material.
-* Beispiel: Abschirmbecher aus Stahl oder Eisen.
-* Verstellbaren Ferritkern um die Induktivität zu verändern.
+* Per la schermatura: un involucro in materiale altamente conduttivo.
+* Esempio: copertura di schermatura in acciaio o ferro.
+* Nucleo ferritico regolabile per modificare l'induttanza.
 </left>
 <right>
-[photo:333:a_abschirmbecher:Beispiel für Spulen mit Abschirmbecher zur Abschirmung von magnetischen Feldern]
+[photo:333:a_abschirmbecher:Esempio di bobine con copertura di schermatura per la schermatura dei campi magnetici]
 </right>
 
 

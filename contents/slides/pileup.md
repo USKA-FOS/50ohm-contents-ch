@@ -1,50 +1,48 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
 ### Pile-Up
 
-* Ruft eine besondere oder seltene Station, verbreitet sich das oft schnell über das Internet
-* Viele Funkamateure versuchen dann gleichzeitig, auf die Rufe dieser Station zu antworten $\rightarrow$ *Pile-Up*
-* Der Begriff Pile-Up kommt vom englischen Verb "to pile up", was soviel bedeutet wie "sich aufstapeln".
-* Was sich hier aufstapelt, sind die immer mehr werdenden Funkamateure, die alle das gleiche Ziel verfolgen: Eine Verbindung mit der begehrten Station herzustellen.
+* Se una stazione particolare o rara viene chiamata, la notizia si diffonde rapidamente su Internet
+* Molti radioamatori cercano quindi di rispondere contemporaneamente alla chiamata di questa stazione $\rightarrow$ *Pile-Up*
+* Il termine Pile-Up deriva dal verbo inglese «to pile up», che significa «ammassarsi».
+* Ciò che si accumula qui sono i sempre più numerosi radioamatori che perseguono lo stesso obiettivo: stabilire un contatto con la stazione desiderata.
 
 <note>
-Hinweise über seltene Station werden im Internet über sogenannte *DX-Cluster* verbreitet. Dort findet man  Rufzeichen, Frequenz und weitere Informationen.
+Le informazioni sulle stazioni rare vengono diffuse su Internet tramite i cosiddetti *DX-Cluster*. Qui si trovano nominativi, frequenze e altre informazioni.
 </note>
 
 ---
 
-### Techniken im Pile-Up
+### Tecniche nel Pile-Up
 
-Je mehr Stationen gleichzeitig antworten, umso schwerer werden einzelne Rufzeichen verständlich
-
----
-
-### Aufruf nach Ziffern
-
-* Der CQ-Ruf wird auf bestimmte Ziffern im Rufzeichen beschränkt, zum Beispiel "*only number* 5"
-* Ziffern werden in der Regel der Reihe nach aufgerufen
-* Im Schnitt antwortet dann nur noch ein Zehntel der interessierten Funkamateure gleichzeitig
+Più stazioni rispondono contemporaneamente, più diventa difficile distinguere i singoli nominativi
 
 ---
 
-### Aufruf nach Ländern oder Kontinenten
+### Chiamata per cifre
 
-* Der Aufruf wird nach Ländern oder Kontinenten vorgenommen, zum Beispiel "Asia only"
-* Es sollen dann nur Stationen aus dem genannten Bereich antworten
-
----
-
-### Listenbetrieb
-
-* Selten wird *Listenbetrieb* gemacht
-* Eine andere Station nimmt die Kontaktwünsche auf und erstellt eine Liste, die von der begehrten Station abgearbeitet wird
+* La chiamata CQ viene limitata a cifre specifiche nel nominativo, ad esempio «*only number* 5»
+* Le cifre vengono generalmente chiamate in ordine
+* In media, risponde solo un decimo degli interessati contemporaneamente
 
 ---
 
-### Split-Verkehr
+### Chiamata per paesi o continenti
 
-* Es wird auf einer anderen Frequenz geantwortet als gerufen wird
-* Mehr dazu im nächsten Abschnitt
+* La chiamata viene effettuata per paesi o continenti, ad esempio «Asia only»
+* Rispondono solo le stazioni provenienti dall’area specificata
+
+---
+
+### Operatività in lista
+
+* Raramente si utilizza l’*operatività in lista*
+* Un’altra stazione raccoglie le richieste di contatto e crea una lista che viene elaborata dalla stazione desiderata
+
+---
+
+### Split operation
+
+* Si risponde su una frequenza diversa da quella della chiamata
+* Maggiori dettagli nel prossimo paragrafo
 
 ---
 [question:BE305]
@@ -52,3 +50,5 @@ Je mehr Stationen gleichzeitig antworten, umso schwerer werden einzelne Rufzeich
 ---
 [question:BE306]
 
+---
+[question:BE307]

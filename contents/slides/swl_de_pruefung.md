@@ -1,47 +1,47 @@
-# Die DE-Prüfung
+# L'esame DE
 
-Die DE-Prüfung weist grundlegende Kenntnisse für die Tätigkeit als SWL nach.
+L'esame DE attesta le conoscenze di base necessarie per svolgere l'attività di SWL.
 
-Der Fragenkatalog enthält Fragen aus drei Bereichen:
+Il catalogo delle domande contiene quesiti suddivisi in tre ambiti:
 
-- Technik
-- Betriebstechnik
-- Vorschriften
+- Tecnica
+- Tecnica operativa
+- Normative
 
 ---
 
-# Ablauf der Prüfung
+# Svolgimento dell'esame
 
-Der Prüfungsbogen enthält insgesamt **17 Fragen** aus den drei Bereichen.
+La scheda d'esame contiene in totale **17 domande** suddivise nei tre ambiti.
 
-Jede richtige Antwort zählt einen Punkt. Mit mindestens **9 Punkten** ist die Prüfung bestanden.
+Ogni risposta corretta vale un punto. La prova è superata con almeno **9 punti**.
 
 <note>
 
-Der gesamte Fragenkatalog umfasst 70 mögliche Prüfungsfragen.
+L'intero catalogo delle domande comprende 70 possibili quesiti d'esame.
 
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-# Wer nimmt die Prüfung ab?
+# Chi effettua l'esame?
 
-Die Prüfung kann im DARC unter anderem abgenommen werden durch:
+L'esame può essere sostenuto presso il DARC, tra gli altri, da:
 
-- Ortsverbandsvorsitzende
-- Distriktsvorsitzende
-- AJW-Referenten der Distrikte
-- den DL-AJW-Referenten
-- Mitglieder des DARC-Vorstands
+- Presidenti di sezioni locali
+- Presidenti di distretto
+- Referenti AJW dei distretti
+- Il referente AJW nazionale del DARC
+- Membri del Consiglio direttivo del DARC
 
-Die Prüfungsberechtigung kann nach den DARC-Regeln delegiert werden.
+La facoltà di esaminare è delegabile secondo le regole del DARC.
 
 ---
 
-# Keine staatliche Prüfung
+# Non è un esame statale
 
-Die DE-Prüfung ist eine vereinsinterne Prüfung von DARC und VFDB.
+L'esame DE è una prova interna delle associazioni DARC e VFDB.
 
-Sie ersetzt weder die Prüfung der Bundesnetzagentur noch die Zulassung zur Teilnahme am Amateurfunkdienst.
+Non sostituisce né l'esame dell'Agenzia federale delle reti (Bundesnetzagentur) né l'autorizzazione a partecipare al servizio di radioamatore.
 
-Aktuelle Unterlagen: [50ohm.de/swl](https://50ohm.de/swl/)
+Documentazione aggiornata: [50ohm.de/swl](https://50ohm.de/swl/)

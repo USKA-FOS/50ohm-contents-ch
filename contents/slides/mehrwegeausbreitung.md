@@ -1,20 +1,20 @@
 <left>
-* Funksignal gelangt auf mehr als einem Weg vom Sender zum Empfänger
-* Reflexion an Gebäude, Gelände, Flugzeuge etc.
-* Refraktion an Ionosphäre bei Kurzwelle
-* Führt zu Interferenz mit Verstärkung oder Auslöschung des Signals
+* Il segnale radio giunge al ricevitore seguendo più percorsi
+* Riflessione su edifici, terreno, aerei, ecc.
+* Rifrazione nella ionosfera in banda HF
+* Porta a interferenza con aumento o annullamento del segnale
 </left>
 <right>
-[picture:1064:a_mehrwegeausbreitung_reflexion:Mehrwegeausbreitung durch Reflexion]
+[picture:1064:a_mehrwegeausbreitung_reflexion:Propagazione per cammini multipli a causa di riflessioni]
 </right>
 
 ---
 
 <left>
-* Funksignal gelangt auf mehr als einem Weg vom Sender zum Empfänger
-* Reflexion an Gebäude, Gelände, Flugzeuge etc.
-* Refraktion an Ionossphäre bei Kurzwelle
-* Führt zu Interferenz mit Verstärkung oder Auslöschung des Signals
+* Il segnale radio giunge al ricevitore seguendo più percorsi
+* Riflessione su edifici, terreno, aerei, ecc.
+* Rifrazione nella ionosfera in banda HF
+* Porta a interferenza con aumento o annullamento del segnale
 </left>
 <right>
 [include:applet_interferenz]
@@ -22,9 +22,9 @@
 
 ---
 
-* Bei zusätzlicher Bewegung (Betrieb im Auto, Brechung am Flugzeug, Veränderung in der Ionosphäre) verändert sich ständig das Summensignal im Empfänger
-* Schwankende Signalstärke $\rightarrow$ *Schwund*, *Fading* oder *QSB*
-* Verzerrungen des Signals und schlechtere Verständlichkeit
+* Con movimenti aggiuntivi (operatività in auto, rifrazione su aerei, variazioni nella ionosfera) il segnale ricevuto cambia costantemente
+* Variazioni dell'intensità del segnale $\rightarrow$ *fading* o *QSB*
+* Distorsioni del segnale e peggiore comprensibilità
 
 ---
 

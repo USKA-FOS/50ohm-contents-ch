@@ -1,20 +1,20 @@
 <left>
-Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen analogen und digitalen Verfahren.
+Nel trasferimento delle informazioni si distinguono fondamentalmente metodi analogici e digitali.
 
-* *Digital*: in Stufen, nur bestimmte Werte, keine Werte dazwischen
-* *Analog*: kontinuierlich, beliebige Zwischenwerte
+* *Digitale*: a gradini, solo valori specifici, senza valori intermedi
+* *Analogico*: continuo, qualsiasi valore intermedio
 </left>
 <right>
-[picture:411:n_digital_einleitung_digitales_signal:Digitales Signal (abgestuft)]
-[picture:408:n_digital_einleitung_analoges_signal:Analoges Signal (kontinuierlich)]
+[picture:411:n_digital_einleitung_digitales_signal:segnale digitale (a gradini)]
+[picture:408:n_digital_einleitung_analoges_signal:segnale analogico (continuo)]
 </right>
 <note>
-Digitus (lateinisch): Finger
-analogos (altgriechisch): entsprechend, gleichartig, verhältnismäßig, passend, ähnlich
+Digitus (latino): dito
+analogos (greco antico): corrispondente, simile, proporzionale, adatto, analogo
 </note>
 
 ---
 
-* Im Funk z.B. durch feste Amplitudenstufen (25 %, 50 %, 75 %, 100 %) erreichbar
-* Viele Übertragungsverfahren im Alltag arbeiten mittlerweile digital
-  * z.B. WLAN, LTE oder DVB
+* Nel campo delle radio, ad esempio, può essere ottenuto tramite livelli di ampiezza fissi (25 %, 50 %, 75 %, 100 %)
+* Molti metodi di trasmissione quotidiani operano ormai in digitale
+  * Ad esempio, WLAN, LTE o DVB

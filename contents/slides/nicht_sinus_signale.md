@@ -1,38 +1,38 @@
-## Grundwelle und Harmonische
+## Onda fondamentale e armoniche
 
-* Ein ideales sinusförmiges Signal besteht nur aus seiner Grundwelle (1. Harmonische)
-* Abweichungen von der Sinusform erzeugen ganzzahlige Vielfache der Grundfrequenz
-* Diese Vielfachen nennt man Harmonische
+* Un segnale sinusoidale ideale è composto solo dalla sua onda fondamentale (1ª armonica)
+* Deviazioni dalla forma sinusoidale generano multipli interi della frequenza fondamentale
+* Questi multipli vengono chiamati armoniche
 
---- style="font-size: smaller;"
-### Darstellung in Frequenzspektrum
+--- style=«font-size: smaller;»
+### Rappresentazione nello spettro di frequenza
 
 <left>
-[picture:869:zusammenhang_oberwellen_harmonische:Zusammenhang zwischen Oberwellen und Harmonischen]
+[picture:869:zusammenhang_oberwellen_harmonische:Relazione tra armoniche superiori e armoniche]
 </left>
 <right>
-* 1. Harmonische = Grundfrequenz
-* 2. Harmonische = doppelte Frequenz der Grundfrequenz
-* 3. Harmonische = dreifache Frequenz der Grundfrequenz
-* Alle Harmonischen werden mit einer Ordnungszahl (n) durchnummeriert
+* 1ª armonica = frequenza fondamentale
+* 2ª armonica = frequenza doppia rispetto alla fondamentale
+* 3ª armonica = frequenza tripla rispetto alla fondamentale
+* Tutte le armoniche sono numerate con un numero d'ordine (n)
 </right>
 <note>
-Je nach Signalverzerrung entstehen mehr geradzahlige oder ungeradzahlige Harmonische.
-Rechtecksignale (z. B. durch Verstärkerübersteuerung) enthalten vorrangig ungeradzahlige Harmonische.
-Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
+A seconda della distorsione del segnale, si generano più armoniche pari o armoniche dispari.
+I segnali rettangolari (ad esempio, dovuti alla saturazione dell'amplificatore) contengono principalmente armoniche dispari.
+I segnali a dente di sega contengono prevalentemente armoniche pari.
 </note>
 
---- style="font-size: smaller;"
-### Oberwellen – Vielfache der Grundfrequenz
+--- style=«font-size: smaller;»
+### Armoniche superiori – multipli della frequenza fondamentale
 
 <left>
-[picture:595:a_oberwellen:Signal aus Grundschwingung und Oberschwingungen]
+[picture:595:a_oberwellen:Segnale composto da fondamentale e armoniche superiori]
 </left>
 <right>
-* Ein nicht ideal sinusförmiges Signal enthält zusätzlich Oberwellen
-* Oberwellen sind ganzzahlige Vielfache der Grundfrequenz
-* 1. Oberwelle = 2. Harmonische = doppelte Frequenz der Grundfrequenz
-* 2. Oberwelle = 3. Harmonische = dreifache Frequenz der Grundfrequenz
+* Un segnale non perfettamente sinusoidale contiene anche armoniche superiori
+* Le armoniche superiori sono multipli interi della frequenza fondamentale
+* 1ª armonica superiore = 2ª armonica = frequenza doppia rispetto alla fondamentale
+* 2ª armonica superiore = 3ª armonica = frequenza tripla rispetto alla fondamentale
 </right>
 
 ---
@@ -45,12 +45,12 @@ Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
 [question:AB402]
 
 ---
-## Oberwellenanalyse mit dem Spektrumanalysator
+## Analisi delle armoniche superiori con l'analizzatore di spettro
 
-* Auch ein scheinbar sinusförmiges Signal kann nennenswerte Oberwellen enthalten
-* Oberwellenanteile werden mit einem Spektrumanalysator gemessen
-* Darstellung im Frequenzbereich (Frequency-Domain)
-* Amplituden der Oberwellen werden logarithmisch angezeigt
+* Anche un segnale apparentemente sinusoidale può contenere armoniche superiori significative
+* Le componenti delle armoniche superiori vengono misurate con un analizzatore di spettro
+* Rappresentazione nel dominio delle frequenze (Frequency-Domain)
+* Le ampiezze delle armoniche superiori vengono visualizzate in scala logaritmica
 
 ---
 [question:AI615]
@@ -59,18 +59,18 @@ Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
 [question:AI614]
 
 ---
-## Berechnung von Harmonischen und Oberwellen
+## Calcolo di armoniche e armoniche superiori
 
-* Harmonische Frequenzen = Grundfrequenz × Ordnungszahl (n)
-* Oberwellenfrequenzen = Grundfrequenz × (n + 1)
+* Frequenze armoniche = frequenza fondamentale × numero d'ordine (n)
+* Frequenze delle armoniche superiori = frequenza fondamentale × (n + 1)
 
 ---
 [question:AJ201]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{3,730}{\mega\hertz}$
-* gesucht: $f$ der 2. Harmonischen
+#### Procedimento di soluzione
+* dati: $f = \qty{3,730}{\mega\hertz}$
+* richiesto: $f$ della 2ª armonica
 
 <fragment>
 $2 \cdot f = 2 \cdot \qty{3,730}{\mega\hertz} = \qty{7,460}{\mega\hertz}$
@@ -80,12 +80,12 @@ $2 \cdot f = 2 \cdot \qty{3,730}{\mega\hertz} = \qty{7,460}{\mega\hertz}$
 [question:AJ205]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{144,690}{\mega\hertz}$
-* gesucht: $f$ als 2. ungeradzahlige Harmonische
+#### Procedimento di soluzione
+* dati: $f = \qty{144,690}{\mega\hertz}$
+* richiesto: $f$ come 2ª armonica dispari
 
 <fragment>
-2. ungeradzahlige Harmonische = 3. Harmonische
+2ª armonica dispari = 3ª armonica
   
 $3 \cdot f = 3 \cdot \qty{144,690}{\mega\hertz} = \qty{434,070}{\mega\hertz}$
 </fragment>
@@ -93,9 +93,9 @@ $3 \cdot f = 3 \cdot \qty{144,690}{\mega\hertz} = \qty{434,070}{\mega\hertz}$
 [question:AJ202]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{7,050}{\mega\hertz}$
-* gesucht: $f$ als 3. Harmonische
+#### Procedimento di soluzione
+* dati: $f = \qty{7,050}{\mega\hertz}$
+* richiesto: $f$ come 3ª armonica
 
 <fragment>
 $3 \cdot f = 3 \cdot \qty{7,050}{\mega\hertz} = \qty{21,150}{\mega\hertz}$
@@ -105,10 +105,10 @@ $3 \cdot f = 3 \cdot \qty{7,050}{\mega\hertz} = \qty{21,150}{\mega\hertz}$
 [question:AJ206]
 
 ---
-#### Lösungsweg
-* gegeben: $f = \qty{144,300}{\mega\hertz}$
-* gesucht: mehrere Harmonische
+#### Procedimento di soluzione
+* dati: $f = \qty{144,300}{\mega\hertz}$
+* richiesto: più armoniche
 
 <fragment>
-$\begin{split}2 \cdot \qty{144,300}{\mega\hertz} &= \qty{288,600}{\mega\hertz}\\ 3 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{432,900}{\mega\hertz}}\\ &\vdots\\ 9 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{1298,700}{\mega\hertz}}\end{split}$
+$\begin{split}2 \cdot \qty{144,300}{\mega\hertz} &= \qty{288,600}{\mega\hertz}\\ 3 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{432,900}{\mega\hertz}}\\ &\vdots\\ 9 \cdot \qty{144,300}{\mega\hertz} &= \bold{\qty{1298,700}{\mega\hertz}}\n\end{split}$
 </fragment>

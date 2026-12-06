@@ -1,11 +1,11 @@
-Funkwellen breiten sich geradlinig aus. Um zwei Orte auf der Erdoberfläche zu verbinden, gibt es daher immer genau zwei Wege (es sei denn, die beiden Orte befinden sich genau gegenüber). Daraus ergibt sich die Richtung, in die eine Richtantenne gedreht werden muss. Die Funkverbindung läuft also nicht über den direkten Weg zur Gegenstation, sondern über die dem kürzesten Weg entgegengesetzte Richtung.
+Le onde radio si propagano in linea retta. Per collegare due punti sulla superficie terrestre, ci sono quindi sempre esattamente due percorsi (a meno che i due punti non si trovino esattamente uno di fronte all'altro). Da ciò risulta la direzione in cui deve essere orientata un'antenna direzionale. Il collegamento radio quindi non avviene lungo il percorso diretto verso la stazione corrispondente, ma nella direzione opposta al percorso più breve.
 
 [question:EH216]
 
-Einer der beiden Wege ist kürzer als der andere, deswegen sprechen wir vom *kurzen* und vom *langen Weg* (manchmal auch "direkter Weg" und "indirekter Weg"). Normalerweise läuft die Verbindung über den kurzen Weg, da mehr Wegstrecke auch immer mehr Dämpfung bedeutet und man daher auf dem kurzen Weg mit einer besseren Signalstärke rechnen kann. Es ist aber - abhängig von den Ausbreitungsbedingungen, der Tageszeit und der genutzten Frequenz - durchaus auch möglich, das Zielgebiet auf dem langen Weg zu erreichen. In [sec:langer_kurzer_weg_2] werden wir diese Zusammenhänge genauer betrachten. 
+Uno dei due percorsi è più corto dell'altro, perciò parliamo del *percorso corto* e del *percorso lungo* (a volte anche «percorso diretto» e «percorso indiretto»). Normalmente, la connessione avviene attraverso il percorso corto, poiché una distanza maggiore significa sempre più attenuazione e quindi sul percorso corto ci si può aspettare una migliore intensità del segnale. Tuttavia, a seconda delle condizioni di propagazione, dell'ora del giorno e della frequenza utilizzata, è certamente possibile raggiungere l'area di destinazione anche attraverso il percorso lungo. In [sec:langer_kurzer_weg_2] esamineremo queste relazioni più in dettaglio.
 
 <margin>
-[picture:873:n_kurzer_langer_weg:Kurzer und langer Weg]
+[picture:873:n_kurzer_langer_weg:Percorso corto e percorso lungo]
 </margin>
 
 [question:EH217]

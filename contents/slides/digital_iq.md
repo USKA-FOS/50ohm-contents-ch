@@ -1,10 +1,10 @@
-### Abbildung des Frequenzbereichs beim I/Q-Verfahren
+### Rappresentazione della banda di frequenza nel metodo I/Q
 
-* Der I/Q-Datenstrom bildet den Frequenzbereich um eine Mittenfrequenz ab  
-* Beispiel:  
-    * $\qty{435}{\mega\hertz}$-Träger
-    * Abtastrate von $\num{10}$ Mio. Samples/s $\rightarrow$ Bandbreite = $\qty{10}{\mega\hertz}$ ($\pm\qty{5}{\mega\hertz}$ um die Mittenfrequenz)
-    * Abgedeckter Bereich: ca. $\qty{430}{\mega\hertz}$ bis $\qty{440}{\mega\hertz}$
+* Il flusso di dati I/Q rappresenta la banda di frequenza intorno a una frequenza centrale
+* Esempio:
+    * Portante a $\qty{435}{\mega\hertz}$
+    * Frequenza di campionamento di $\num{10}$ milioni di campioni/s $\rightarrow$ larghezza di banda = $\qty{10}{\mega\hertz}$ ($\pm\qty{5}{\mega\hertz}$ intorno alla frequenza centrale)
+    * Intervallo coperto: circa $\qty{430}{\mega\hertz}$ fino a $\qty{440}{\mega\hertz}$
 
 ---
 
@@ -12,9 +12,9 @@
 
 ---
 
-### Abhängigkeit der Bandbreite von der Abtastrate
+### Dipendenza della larghezza di banda dalla frequenza di campionamento
 
-* Die abgedeckte Bandbreite in $\unit{\hertz}$ entspricht der Abtastrate in Samples pro Sekunde
+* La larghezza di banda coperta in $\unit{\hertz}$ corrisponde alla frequenza di campionamento in campioni al secondo
 
 ---
 

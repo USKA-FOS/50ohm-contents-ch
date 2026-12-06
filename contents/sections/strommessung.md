@@ -1,29 +1,28 @@
-Während Spannungsmessgeräte die Spannung messen, messen Strommessgeräte den elektrischen Strom. Die Messung erfolgt in *Ampere* ($\unit{A}$). Entsprechend ist das Schaltsymbol des Strommessgeräts der Kreis mit einem A, wie in der Abbildung [ref:n_messgeraete_symbol_strommessgerät] gezeigt.
+Mentre le voltmetri misurano la tensione, gli amperometri misurano la corrente elettrica. La misurazione avviene in *ampere* ($\unit{A}$). Di conseguenza, il simbolo elettrico dell'amperometro è il cerchio con una A, come mostrato nella figura [ref:n_messgeraete_symbol_strommessgerät].
 
 <margin>
-[picture:624:n_messgeraete_symbol_strommessgerät:Schaltsymbol Strommessgerät]
+[picture:624:n_messgeraete_symbol_strommessgerät:Simbolo elettrico amperometro]
 </margin>
 
 <margin>
-[picture:616:n_messgeraete_strommessung:Strommessung]
+[picture:616:n_messgeraete_strommessung:Misurazione della corrente]
 </margin>
 
-Während man für die Spannungsmessung parallel zu einem Bauteil messen muss, um die dort anliegende Spannung zu ermitteln, muss man für die Strommessung *in Serie* mit den Bauteilen messen, um die Stromstärke zu ermitteln, die durch das Bauteil hindurchfliesst. Dazu trennt man den Leiter an geeigneter Stelle auf und schaltet das Messgerät dazwischen. In der Abbildung [ref:n_messgeraete_strommessung] wird eine Möglichkeit gezeigt, wie ein Strommessgerät in einen Stromkreis eingesetzt werden kann.
+Mentre per la misurazione della tensione è necessario collegare il misuratore in parallelo al componente per rilevare la tensione presente ai suoi capi, per la misurazione della corrente è necessario collegare l'amperometro *in serie* ai componenti per determinare l'intensità di corrente che li attraversa. A tal fine, si interrompe il conduttore in un punto adatto e si inserisce il misuratore in serie. Nella figura [ref:n_messgeraete_strommessung] viene mostrato un esempio di come inserire un amperometro in un circuito elettrico.
 
 <danger>
-Strommessgeräte haben selber keinen Widerstand wie ein Verbraucher, damit sie während der Messung den Stromkreis nicht beeinflussen. Würde man ein Strommessgerät direkt an die beiden Pole einer Batterie anschließen, entsteht ein gefährlicher Kurzschluss. Das sollte unbedingt vermieden werden, da dadurch auch die Feinsicherung im Messgerät ausgelöst werden kann, die dann ersetzt werden muss.
+Gli amperometri non hanno una resistenza propria come un utilizzatore, in modo che durante la misurazione non influenzino il circuito. Se si collega direttamente un amperometro ai due poli di una batteria, si crea un pericoloso corto circuito. Questo deve essere assolutamente evitato, poiché potrebbe anche provocare l'intervento del fusibile di protezione nel misuratore, che dovrebbe poi essere sostituito.
 </danger>
 
 <webtip>
-Strom wird - wie Spannung - ebenfalls meistens mit einem Multimeter gemessen. Auch hier ist es wichtig, zunächst die Messleitungen mit den richtigen Anschlüssen des Messgeräts zu verbinden. Die schwarze Messleitung kommt in den "COM"-Anschluss und die rote Messleitung an den Anschluss, der in der Regel mit A beschriftet ist. Oft haben Messgeräte für die Strommessung mehrere Anschlüsse, die für den eingestellten Messbereich passend zu wählen sind. Je nach Messbereich sind diese dann beispielsweise mit "$\unit{\micro\ampere}$", "$\unit{\milli\ampere}$" oder "$\unit{\ampere}$" beschriftet.
+La corrente, come la tensione, viene generalmente misurata con un multimetro. Anche in questo caso è importante collegare inizialmente i cavi di misura ai morsetti corretti dello strumento. Il cavo nero va inserito nel morsetto «COM», mentre il cavo rosso va collegato al morsetto contrassegnato solitamente con la lettera A. Spesso i multimetri per la misurazione della corrente hanno diversi morsetti, da scegliere in base al campo di misura impostato. A seconda del campo di misura, questi possono essere etichettati, ad esempio, con «$\unit{\micro\ampere}$», «$\unit{\milli\ampere}$» o «$\unit{\ampere}$».
 
-Ähnlich der Spannungsmessung ist die richtige Einstellung am Messgerät zu wählen. Möchte man Gleichstrom messen, wählt man "A =". Will man hingegen Wechselstrom messen, dann ist "A ~" einzustellen.
+Allo stesso modo della misurazione della tensione, è necessario selezionare la modalità corretta sul misuratore. Per misurare la corrente continua, si imposta «A =». Se invece si vuole misurare la corrente alternata, si imposta «A ~».
 
-Ebenfalls entsprechend zur Spannungsmessung verhält es sich mit dem Messbereich: Zu Beginn sollte der größte Messbereich gewählt werden und dann - je nach Anzeigewert - bei Bedarf auf einen kleinen Messbereich gewechselt werden. Es kann dann auch erforderlich sein, die rote Messleitung in den zum Messbereich passenden Anschluss umzustecken.
+Anche in questo caso, come per la misurazione della tensione, occorre selezionare inizialmente il campo di misura più ampio e, in base al valore visualizzato, passare eventualmente a un campo di misura più piccolo. Potrebbe essere necessario spostare il cavo rosso nel morsetto corrispondente al campo di misura selezionato.
 
-Und auch hier noch einmal der Hinweis: Wechselspannungen größer $\qty{50}{\volt}$ und Gleichspannungen größer $\qty{120}{\volt}$ können lebensgefährlich sein.
+E ancora un avvertimento: tensioni alternate superiori a $\qty{50}{\volt}$ e tensioni continue superiori a $\qty{120}{\volt}$ possono essere pericolose per la vita.
 </webtip>
 
-[question:NI102] 
+[question:NI102]
 [question:NI104]
-

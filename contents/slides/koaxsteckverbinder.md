@@ -1,19 +1,19 @@
 <left>
-* Bestehen aus Innen- und Außenleiter
-* Außengehäuse mit Außenleiter verbunden
-* Innenleiter mit Kontaktstift oder Kontaktöffnung verbunden
-* Verbindung durch Löten oder Crimpen
+* Composti da conduttore interno ed esterno
+* Involucro esterno collegato al conduttore esterno
+* Conduttore interno collegato a un perno di contatto o a un’apertura di contatto
+* Collegamento tramite saldatura o crimpatura
 </left>
 <right>
-* *Stecker*: Kontaktstift nach außen
-* *Kupplung*: Kontaktöffnung nach innen
-* Sonderform *Buchse*: In Gerät eingebaute Kupplung
-* Sonderform *Einbaustecker*: In Gerät eingebauter Stecker
+* *Spina*: perno di contatto verso l’esterno
+* *Accoppiatore*: apertura di contatto verso l’interno
+* Forma speciale *presa*: accoppiatore integrato nell’apparecchio
+* Forma speciale *spina integrata*: spina integrata nell’apparecchio
 </right>
 
 ---
 
-### Häufige Koaxialsteckverbinder im Amateurfunk
+### Connettori coassiali più comuni nel radioamatoriale
 
 <left>
 * PL
@@ -22,29 +22,29 @@
 * SMA
 </left>
 <right>
-Abhängig vom Einsatzzweck
-* Frequenzbereich
-* Sendeleistung
-* Kabeltyp
+A seconda dell’impiego:
+* banda di frequenza
+* potenza di trasmissione
+* tipo di cavo
 </right>
 
 <note>
-* werden in den folgenden Abschnitten tiefer erklärt
-* Diese 4 Koaxialsteckverbinder reichen für die Prüfung aus – in der Praxis kommen noch mehr zum Einsatz
+* vengono spiegati in modo approfondito nei paragrafi successivi
+* Questi 4 connettori coassiali sono sufficienti per l’esame – in pratica ne esistono molti altri
 </note>
 
 ---
 
-## Hinweise zur Verwendung
+## Consigli per l’uso
 
 <left>
-* Sorgsamer Umgang
-* Fest verschrauben
-* Innenleiter kann brechen
-* Schirmung kann verrutschen
-* Ggf. auf Kurzschluss prüfen
+* Maneggiare con cura
+* Avvitare saldamente
+* Il conduttore interno può rompersi
+* Lo schermo può spostarsi
+* Verificare eventuali cortocircuiti
 </left>
 <right>
-* Stecker passend zu Kabeldurchmesser/-stärke verwenden
-* Gleicher Wellenwiderstand wie Koaxialkabel $\rightarrow$ vermeidet unerwünschte Reflexionen
+* Utilizzare spine adatte al diametro/spessore del cavo
+* Mantenere la stessa impedenza caratteristica del cavo coassiale $\rightarrow$ evita riflessioni indesiderate
 </right>

@@ -1,18 +1,18 @@
-Eine Antenne kann vertikal ([ref:n_vpol_antenne]) oder horizontal ([ref:n_hpol_antenne]) polarisiert sein. Das erkennt man bei den meisten Antennenbauformen  daran, dass die Antennen-Elemente senkrecht (vertikal) oder waagerecht (horizontal) ausgerichtet sind.
+Un’antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzontalmente ([ref:n_hpol_antenne]). Nella maggior parte delle tipologie costruttive di antenna, questo si riconosce dal fatto che gli elementi dell’antenna sono orientati verticalmente (polarizzazione verticale) o orizzontalmente (polarizzazione orizzontale).
 
-% TODO Big Picture: In Bild n_vpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
+% TODO Big Picture: Inserire nell’immagine n_vpol_antenne una freccia orizzontale e verticale con didascalia
 <margin>
-[picture:51:n_vpol_antenne:vertikal polarisierte Antenne]
+[picture:51:n_vpol_antenne:antenna a polarizzazione verticale]
 </margin>
 
-% TODO Big Picture: In Bild n_hpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
+% TODO Big Picture: Inserire nell’immagine n_hpol_antenne una freccia orizzontale e verticale con didascalia
 <margin>
-[picture:326:n_hpol_antenne:horizontal polarisierte Antenne]
+[picture:326:n_hpol_antenne:antenna a polarizzazione orizzontale]
 </margin>
 
-Beim Funkbetrieb auf VHF, UHF und höheren Frequenzen sollten zwei Funkstationen ihre Antennen immer in der gleichen Polarisation betreiben. Werden unterschiedliche Polarisationen verwendet, z. B. eine Station horizontal, die andere vertikal, ergibt sich eine deutlich schlechtere Verbindung.
+Nelle comunicazioni radio in VHF, UHF e frequenze più elevate, due stazioni radio dovrebbero sempre utilizzare antenne con la stessa polarizzazione. Se si utilizzano polarizzazioni diverse, ad esempio una stazione con polarizzazione orizzontale e l’altra con polarizzazione verticale, il collegamento risulta notevolmente peggiore.
 
-Durch besondere Antennenbauformen kann man drehende Funkwellen erzeugen. Diese heißen "zirkular polarisiert". Je nach Drehrichtung unterscheidet man "linkszirkular" und "rechtszirkular" polarisierte Funkwellen. Zu beachten ist, dass ein Parabolspiegel die zirkulare Polarisation umkehrt. Genaueres hierzu wird im Kapitel [sec:polarisation_3] behandelt.
+Con particolari tipologie costruttive di antenna è possibile generare onde radio rotanti. Queste vengono definite «polarizzate circolarmente». A seconda del senso di rotazione si distinguono onde radio polarizzate circolarmente «a sinistra» e «a destra». Da notare che uno specchio parabolico inverte la polarizzazione circolare. Maggiori dettagli su questo argomento sono trattati nel capitolo [sec:polarisation_3].
 
 [question:NB304]
 

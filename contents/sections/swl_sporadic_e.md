@@ -1,11 +1,11 @@
-Oberhalb von $\qty{30}{\mega\hertz}$ breiten sich Funkwellen normalerweise eher geradlinig aus. Große Reichweiten sind trotzdem möglich, wenn besondere Bedingungen auftreten.
+Al di sopra di $\qty{30}{\mega\hertz}$, le onde radio si propagano generalmente in linea retta. Tuttavia, sono possibili grandi portate se si verificano condizioni particolari.
 
-Bei *Sporadic-E* entstehen vorübergehend kleine, stark ionisierte Bereiche in der sogenannten E-Region der Ionosphäre. An ihnen werden Funkwellen gebrochen wie in Abbildung [ref:swl_sporadic_e_ausbreitung] gezeigt. Auf dem $\qty{2}{\meter}$-Band können dadurch plötzlich Stationen aus etwa $\qtyrange{1000}{2000}{\kilo\meter}$ Entfernung hörbar werden.
+Con l’*E sporadico* si formano temporaneamente piccole aree fortemente ionizzate nello strato E dell’ionosfera. Su di esse le onde radio vengono riflesse, come mostrato nella figura [ref:swl_sporadic_e_ausbreitung]. Sulla banda dei $\qty{2}{\meter}$, ciò può improvvisamente rendere udibili stazioni da una distanza di circa $\qtyrange{1000}{2000}{\kilo\meter}$.
 
 <margin>
-[picture:733:swl_sporadic_e_ausbreitung:Brechung von Funkwellen an einem stark ionisierten Bereich der E-Region]
+[picture:733:swl_sporadic_e_ausbreitung:Rifrazione delle onde radio in una regione fortemente ionizzata dello strato E]
 </margin>
 
 [question:NH306]
 
-Sporadic-E tritt besonders in den Sommermonaten auf, kann aber nicht zuverlässig für einen bestimmten Ort und Zeitpunkt vorhergesagt werden. Öffnungen beginnen manchmal sehr plötzlich und enden ebenso schnell.
+L’E sporadico si verifica soprattutto nei mesi estivi, ma non può essere previsto in modo affidabile per un luogo e un momento specifici. Le aperture iniziano a volte molto improvvisamente e finiscono altrettanto rapidamente.

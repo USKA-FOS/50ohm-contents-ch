@@ -1,32 +1,31 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Reihenfolge belassen
-
-## Von der Diode zum Transistor
+--- data-transition=«none»
+## Dal diodo al transistor
 <left>
-Die Funktion kann man sich so vorstellen:
-* Mittels eines Steuerkanals wird der Durchfluss eines Wehrs geregelt
-* Fließt kein Wasser im Steuerkanal ist das Wehr geschlossen
+La funzione può essere immaginata così:
+* Mediante un canale di controllo si regola il flusso di una diga
+* Se non scorre acqua nel canale di controllo, la diga è chiusa
 </left>
 <right>
 [picture:835:e_transistor_wehr_geschlossen:Steuerkanal schließt Wehr komplett]
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-## Von der Diode zum Transistor
+## Dal diodo al transistor
 <left>
-Die Funktion kann man sich so vorstellen:
-* Fließt etwas Wasser im Steuerkanal, öffnet das Wehr zur Hälfte
+La funzione può essere immaginata così:
+* Se scorre un po' d'acqua nel canale di controllo, la diga si apre a metà
 </left>
 <right>
 [picture:837:e_transistor_wehr_halb_offen:Steuerkanal öffnet Wehr halb]
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-## Von der Diode zum Transistor
+## Dal diodo al transistor
 <left>
-Die Funktion kann man sich so vorstellen:
-* Fließt mehr Wasser im Steuerkanal, ist das Wehr ganz geöffnet
+La funzione può essere immaginata così:
+* Se scorre più acqua nel canale di controllo, la diga si apre completamente
 </left>
 <right>
 [picture:836:e_transistor_wehr_geoeffnet:Steuerkanal öffnet Wehr komplett]
@@ -42,10 +41,10 @@ Die Funktion kann man sich so vorstellen:
 
 ---
 
-### Bipolarer Transistor und Schaltbild
+### Transistor bipolare e schema di collegamento
 
 <left>
-Merksatz für PNP $\rightarrow$ Pfeil Nach Platte
+Regola mnemonica per PNP → Freccia verso la piastra
 </left>
 <right>
 [picture:374:e_schaltbild_npn_transistor:Schaltbild NPN-Transistor]
@@ -70,9 +69,9 @@ Merksatz für PNP $\rightarrow$ Pfeil Nach Platte
 
 ---
 
-### Schalter oder Verstärker?
-* Die Ansteuerung kann so eingestellt werden, dass der Transistor sperrt oder voll durchsteuert, dann spricht man von einem Schalttransistor.
-* Die Ansteuerung kann so eingestellt werden, dass der Transistor stufenlos gesteuert wird, dann spricht man von einem Verstärker.
+### Interruttore o amplificatore?
+* Il pilotaggio può essere regolato in modo che il transistor blocchi o conduca completamente; in questo caso si parla di transistor come interruttore.
+* Il pilotaggio può essere regolato in modo che il transistor sia controllato in modo continuo; in questo caso si parla di amplificatore.
 
 ---
 
@@ -83,13 +82,13 @@ Merksatz für PNP $\rightarrow$ Pfeil Nach Platte
 
 ---
 
-## Ansteuerspannung und deren Polarität
-Je Art des bipolaren Transistor hat man verschiedene Polaritäten.
+## Tensione di pilotaggio e sua polarità
+A seconda del tipo di transistor bipolare, si hanno diverse polarità.
 
-* Bei einem NPN-Transistor benötigt man zum Durchschalten eine positive Steuerspannung.
-* Bei einem PNP-Transistor benötigt man zum Durchschalten eine negative Steuerspannung.
+* Per un transistor NPN è necessaria una tensione di controllo positiva per la conduzione.
+* Per un transistor PNP è necessaria una tensione di controllo negativa per la conduzione.
 
-Die Steuerspannung liegt wie bei einer Siliziumdiode bei etwa $\qty{0,6}{\volt}$.
+La tensione di controllo, come per un diodo al silicio, è di circa $\qty{0,6}{\volt}$.
 
 ---
 
@@ -97,24 +96,24 @@ Die Steuerspannung liegt wie bei einer Siliziumdiode bei etwa $\qty{0,6}{\volt}$
 
 ---
 
-Da neben dem Kollektorstrom auch der Basisstrom durch den Transistor fließt, fließt durch den Emitteranschluss der größte Strom.
+Poiché oltre alla corrente di collettore anche la corrente di base fluisce attraverso il transistor, la corrente maggiore passa attraverso il terminale dell'emettitore.
 
 ---
 
 [question:EC611]
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-###  Wann schaltet der NPN Transistor durch?
-Ist die Basis-Emitter-Spannung ausreichend und liegt sie im positiven Potential vor?
-Hier muss man auf die Vorzeichen achten und bei negativen Vorzeichen umdenken, Beispiele:
+### Quando conduce il transistor NPN?
+La tensione base-emettitore è sufficiente e si trova a un potenziale positivo?
+Qui occorre prestare attenzione ai segni e reinterpretare in caso di valori negativi, esempi:
 
-* Basis $\qty{+2}{\volt}$ und Emitter $\qty{+1,4}{\volt} \rightarrow$ Die Basis-Emitter-Spannung ist positiv und beträgt $\qty{+0,6}{\volt}$
-* Basis $\qty{-5,6}{\volt}$ und Emitter $\qty{-6,2}{\volt} \rightarrow$ Die Basis-Emitter-Spannung ist positiv und beträgt $\qty{+0,6}{\volt}$
+* Base $\qty{+2}{\volt}$ e emettitore $\qty{+1,4}{\volt} \rightarrow$ La tensione base-emettitore è positiva e ammonta a $\qty{+0,6}{\volt}$
+* Base $\qty{-5,6}{\volt}$ e emettitore $\qty{-6,2}{\volt} \rightarrow$ La tensione base-emettitore è positiva e ammonta a $\qty{+0,6}{\volt}$
 
 ---
 
-Entweder erkennt man das intuitiv oder man rechnet es (unter Beachtung der Vorzeichen) aus.
+Lo si può intuire o calcolare (tenendo conto dei segni).
 
 $U_{ BE } = U_{ B } - U_{ E }$
 
@@ -126,18 +125,18 @@ $U_{ BE } = U_{ B } - U_{ E }$
 
 [question:EC613]
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Wann schaltet der PNP Transistor durch?
-Ist die Basis-Emitter-Spannung ausreichend und liegt sie im negativen Potential vor?
-Hier muss man auf die Vorzeichen achten und bei negativen Vorzeichen umdenken, Beispiele:
+### Quando conduce il transistor PNP?
+La tensione base-emettitore è sufficiente e si trova a un potenziale negativo?
+Qui occorre prestare attenzione ai segni e reinterpretare in caso di valori negativi, esempi:
 
-* Basis $\qty{+5,6}{\volt}$ und Emitter $\qty{+6,2}{\volt} \rightarrow$ Die Basis-Emitter-Spannung ist negativ und beträgt $\qty{-0,6}{\volt}$
-* Basis $\qty{-2}{\volt}$ und Emitter $\qty{-1,4}{\volt} \rightarrow$ Die Basis-Emitter-Spannung ist negativ und beträgt $\qty{-0,6}{\volt}$
+* Base $\qty{+5,6}{\volt}$ e emettitore $\qty{+6,2}{\volt} \rightarrow$ La tensione base-emettitore è negativa e ammonta a $\qty{-0,6}{\volt}$
+* Base $\qty{-2}{\volt}$ e emettitore $\qty{-1,4}{\volt} \rightarrow$ La tensione base-emettitore è negativa e ammonta a $\qty{-0,6}{\volt}$
 
 ---
 
-Entweder erkennt man das intuitiv oder man rechnet es (unter Beachtung der Vorzeichen) aus.
+Lo si può intuire o calcolare (tenendo conto dei segni).
 
 $U_{ BE } = U_{ B } - U_{ E }$
 
@@ -151,8 +150,8 @@ $U_{ BE } = U_{ B } - U_{ E }$
 
 ---
 
-## Typen von Transistoren
-Die bisher behandelten Transistoren nennt man *Bipolare Transistoren*. Sie sind die Art der Transistoren, die in den 50er Jahren eine technische Revolution einläuteten und die Elektronenröhre ablösten. Im Gegensatz zu den stromgesteuerten Bipolartransistoren sind *Feldeffekttransistoren (FET)* spannungsgesteuert, es fließt also kein Steuerstrom in ihn hinein. Mit diesen werden wir uns im HB3-Kurs intensiver auseinandersetzen.
+## Tipi di transistor
+I transistor finora trattati vengono chiamati *transistor bipolari*. Sono il tipo di transistor che negli anni '50 hanno avviato una rivoluzione tecnica e hanno sostituito il tubo elettronico. Al contrario dei transistor bipolari controllati in corrente, i *transistor a effetto di campo (FET)* sono controllati in tensione, quindi non vi scorre alcuna corrente di controllo al loro interno. Di questi ci occuperemo in modo approfondito nel corso di classe A.
 
 ---
 

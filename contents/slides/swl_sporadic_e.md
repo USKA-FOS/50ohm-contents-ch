@@ -1,38 +1,45 @@
---- style="font-size: smaller;"
 
-## Sporadic-E
+
+--- style=«font-size: smaller;»
+
+## E sporadico
 
 <left>
-[picture:733:swl_sporadic_e_ausbreitung:Brechung von Funkwellen an einem stark ionisierten Bereich der E-Region]
+[picture:733:swl_sporadic_e_ausbreitung:Rifrazione di onde radio in una zona fortemente ionizzata dello strato E]
 </left>
 <right>
-* oberhalb von $\qty{30}{\mega\hertz}$ breiten sich Funkwellen normalerweise eher geradlinig aus
-* vorübergehend entstehen kleine, stark ionisierte Bereiche in der E-Region
-* Funkwellen werden dort gebrochen
-* auf dem $\qty{2}{\meter}$-Band werden plötzlich große Reichweiten möglich
+* sopra i $\qty{30}{\mega\hertz}$ le onde radio si propagano normalmente in modo rettilineo
+* temporaneamente si formano piccole zone fortemente ionizzate nello strato E
+* le onde radio vengono rifratte in queste zone
+* sulle bande dei $\qty{2}{\meter}$ diventano improvvisamente possibili grandi portate
 </right>
 
 <note>
-Über Sporadic-E können auf dem 2-m-Band Stationen aus etwa 1000 bis 2000 km Entfernung hörbar werden.
+Tramite l’E sporadico, sulle bande dei 2 metri è possibile ricevere stazioni da distanze di circa 1000 a 2000 km.
 </note>
+
+
 
 ---
 
 [question:NH306]
 
+
+
+
 ---
 
-### Sporadic-E erkennen
+### Riconoscere l’E sporadico
 
-* tritt besonders häufig in den Sommermonaten auf
-* Öffnungen beginnen und enden manchmal sehr plötzlich
-* weit entfernte Stationen werden unerwartet stark hörbar
-* Ort und Zeitpunkt lassen sich nicht zuverlässig vorhersagen
+* si verifica particolarmente spesso nei mesi estivi
+* le aperture possono iniziare e terminare molto improvvisamente
+* stazioni lontane diventano improvvisamente udibili con grande intensità
+* posizione e orario non possono essere previsti in modo affidabile
 
 <fragment>
-Bei einer Öffnung Frequenz, Uhrzeit und gehörte Rufzeichen im Logbuch festhalten.
+Durante un’apertura, registrare nel diario di stazione frequenza, orario e nominativi ricevuti.
 </fragment>
 
 <note>
-Eine Sporadic-E-Öffnung eignet sich besonders gut als praktische SWL-Beobachtung, weil sich die Ausbreitungsbedingungen innerhalb kurzer Zeit deutlich verändern können.
+Un’apertura di E sporadico si presta particolarmente bene come osservazione pratica per SWL, poiché le condizioni di propagazione possono variare notevolmente in breve tempo.
 </note>

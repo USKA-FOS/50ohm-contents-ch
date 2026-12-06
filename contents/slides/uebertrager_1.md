@@ -1,26 +1,26 @@
 <left>
-* Zwei Spulen auf gemeinsamen Kern magnetisch gekoppelt
-* Energie wird darüber übertragen
-* Ändern von Spannungen und Strömen ist möglich
-* *Übertrager* oder *Transformator* kurz Trafo
+* Due bobine su un nucleo comune accoppiate magneticamente
+* L'energia viene trasmessa attraverso di esse
+* È possibile modificare le tensioni e le correnti
+* *Trasformatore* o *trasformatore* abbreviato in trafo
 </left>
 <right>
-[picture:197:e_uebertrager:Schemazeichnung eines Übertragers]
+[picture:197:e_uebertrager:Schema di un trasformatore]
 </right>
 
 ---
-## Übersetzungverhältnis
+## Rapporto di trasformazione
 
 <left>
-* Spannungen an den Anschlüssen des Übertragers verhalten sich wie zur Anzahl der Wicklungen
+* Le tensioni ai morsetti del trasformatore sono proporzionali al numero di spire
 
-$ü = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
+$r = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
 </left>
 <right>
-* $N_P$: Wicklungen auf der Primärseite
-* $N_S$: Wicklungen auf der Sekundärseite
-* $U_P$: Spannung an der Primärseite
-* $U_S$: Spannung an der Sekundärseite
+* $N_P$: spire sul lato primario
+* $N_S$: spire sul lato secondario
+* $U_P$: tensione sul lato primario
+* $U_S$: tensione sul lato secondario
 </right>
 
 ---

@@ -1,23 +1,23 @@
-[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]
+[photo:217:e_aurora:Aurora al corso di formazione radioamatoriale di maggio 2024]
 
 ---
-* Aurora- oder Polarlichterscheinung in ca. $\qtyrange{90}{200}{\kilo\meter}$ Höhe
-* Hauptsächlich über magnetischen Nord- und Südpol
-* Sauerstoff- und Stickstoffatome werden vom Sonnenwind angeregt oder ionisiert
-* Sonnenwind: Elektrisch geladene Teilchen
-* Bei Sonneneruptionen besonders stark
+* Fenomeno di aurora boreale o polare a un’altezza di circa $\qtyrange{90}{200}{\kilo\meter}$
+* Principalmente sopra i poli magnetici nord e sud
+* Gli atomi di ossigeno e azoto vengono eccitati o ionizzati dal vento solare
+* Vento solare: particelle elettricamente cariche
+* Particolarmente intenso durante le eruzioni solari
 
 ---
-## Aurora und Amateurfunk
-* Funkwellen können sich an ionisierten Sauerstoff- und Stickstoffatomen brechen
-* Insbesondere für VHF-DX-Verbindungen nutzbar
-* Sprache nur schlecht nutzbar (große Bandbreite)
-* Für CW und Digimodes brauchbar
-* Rapport: für T wird "A" vergeben, da Ton rau und schwankend ist 
+## Aurora e radioamatoriale
+* Le onde radio possono riflettersi su atomi di ossigeno e azoto ionizzati
+* Particolarmente utile per collegamenti DX in VHF
+* La voce è poco utilizzabile (larghezza di banda elevata)
+* Adatto per CW e modi digitali
+* Rapporto: per la lettera T viene assegnata la lettera «A», poiché il tono è ruvido e variabile
 
 ---
 
-Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
+La fine di un QSO in CW tra GM4YXI e OK/DF7TR/P durante un’aurora:
 
 [include:applet_aurora]
 

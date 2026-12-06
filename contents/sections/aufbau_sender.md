@@ -1,29 +1,33 @@
 <margin>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </margin>
 
-In Abbildung [ref:aufbau_sender] wird gezeigt, aus welchen Komponenten man einen AM-Sender aufbauen kann. Einige der Blöcke kennen wir schon vom Empfänger, andere sind neu:
-1. Mikrofon: Das Mikrofon wandelt die Schallwellen der Sprache in niederfrequente elektrische Schwingungen um. Man kann stattdessen aber auch, z. B. für digitale Übertragungsverfahren, das niederfrequente Signal vom Audio-Ausgang eines Computers verwenden.
-2. Niederfrequenz-Verstärker: Das Signal vom Mikrofon bzw. Computer wird zunächst verstärkt.
-3. Mischer: Der Mischer fügt den vom Oszillator (4) erzeugten Hochfrequenzträger mit der niederfrequenten Schwingung vom Mikrofon bzw. Computer zusammen. Das führt dazu, dass der Hochfrequenzträger mit dem Sprach- bzw. Datensignal amplitudenmoduliert wird.
-4. Oszillator: Der Oszillator erzeugt die hochfrequente Schwingung mit der Frequenz, auf der gesendet werden soll, beispielsweise $\qty{29,5}{\mega\hertz}$.
-5. Bandpassfilter: Da der Mischer aufgrund seiner Funktionsweise neben den gewünschten Frequenzen auch weitere, unerwünschte Frequenzen erzeugt, müssen diese mit einem Bandfilter gesperrt werden.
-6. Hochfrequenz-Verstärker: Das Hochfrequenzsignal wird nun verstärkt, damit es über die gewünschte Sendeleistung verfügt.
-7. Tiefpassfilter: Da auch die Verstärkung unerwünschte Frequenzen erzeugen kann, muss jetzt nochmal gefiltert werden.
-8. Antenne: Das Hochfrequenzsignal wird nun an die Antenne gegeben und von dieser als Funkwelle abgestrahlt.
+Nella figura [ref:aufbau_sender] sono illustrate le componenti necessarie per costruire un trasmettitore AM. Alcuni dei blocchi li abbiamo già incontrati nel ricevitore, altri sono nuovi:
+1. Microfono: il microfono converte le onde sonore della voce in oscillazioni elettriche a bassa frequenza. In alternativa, ad esempio per procedure di trasmissione digitale, si può utilizzare il segnale a bassa frequenza proveniente dall’uscita audio di un computer.
+2. Amplificatore a bassa frequenza: il segnale proveniente dal microfono o dal computer viene inizialmente amplificato.
+3. Mixer: il mixer combina la portante ad alta frequenza generata dall’oscillatore (4) con l’oscillazione a bassa frequenza proveniente dal microfono o dal computer. Questo processo fa sì che la portante ad alta frequenza venga modulata in ampiezza dal segnale vocale o dati.
+4. Oscillatore: l’oscillatore genera l’oscillazione ad alta frequenza alla frequenza di trasmissione desiderata, ad esempio $\qty{29,5}{\mega\hertz}$.
+5. Filtro passa-banda: poiché il mixer, a causa del suo funzionamento, genera oltre alle frequenze desiderate anche altre frequenze indesiderate, queste devono essere bloccate con un filtro di banda.
+6. Amplificatore ad alta frequenza: il segnale ad alta frequenza viene ora amplificato per raggiungere la desiderata potenza di trasmissione.
+7. Filtro passa-basso: poiché anche l’amplificazione può generare frequenze indesiderate, è necessario filtrare nuovamente.
+8. Antenna: il segnale ad alta frequenza viene inviato all’antenna, che lo irradia come onda radio.
 
+%[class:N]
 <indepth>
-Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch einer Multiplikation der beiden Signale. Daher findet sich auch das Malkreuz im Block-Symbol für den Mischer wieder. Wie ein Mischer genau funktioniert, ist Inhalt des Abschnitts [sec:mischer].
+Quando un mixer combina due segnali, matematicamente corrisponde a una moltiplicazione dei due segnali. Pertanto, anche nel simbolo a blocchi del mixer si trova il segno della moltiplicazione. Come funziona esattamente un mixer è oggetto del corso per la classe A.
 </indepth>
+%[/class]
 
 [question:NF401]
 [question:NF403]
 
-Für die folgende Frage ist es wichtig, sich daran zu erinnern, dass ein Sender einen Oszillator und einen Mischer benötigt.
+Per la domanda seguente è importante ricordare che un trasmettitore necessita di un oscillatore e di un mixer.
+
 
 [question:NF402]
 
-Eine Amateurfunkanlage muss nach den allgemein anerkannten Regeln der Technik aufgebaut und betrieben werden. Das gilt natürlich auch ganz besonders für Sender.
+
+Un impianto radioamatoriale deve essere costruito e utilizzato secondo le regole tecniche generalmente riconosciute. Questo vale naturalmente anche, e in particolare, per i trasmettitori.
+
 
 [question:VD106]
-

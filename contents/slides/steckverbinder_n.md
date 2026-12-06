@@ -1,17 +1,18 @@
-* Einsatz: $\qty{2}{\meter}$-Band bis in den $\unit{\giga\hertz}$-Bereich, auch für hohe Leistungen
-* Schraubverbindung
-* Federkontakte um den Mittelstift für besonders gute Verbindung des Außenleiters
+* Impiego: banda dei $\qty{2}{\meter}$ fino a frequenze nell’ordine dei $\unit{\giga\hertz}$, anche per alte potenze
+* Collegamento a vite
+* Contatti a molla intorno al perno centrale per un ottimo collegamento del conduttore esterno
 
 <left>
-[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:N-Einbaubuchse und N-Stecker]
+[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Presa e spina N incorporate]
 </left>
 <right>
-[photo:72:n_koaxsteckverbinder_n_stecker:Ein N-Stecker vor seiner Montage]
+[photo:72:n_koaxsteckverbinder_n_stecker:Spina N prima del montaggio]
 </right>
 
 ---
 
-Nie mit PL-Steckverbindern verwechseln! Ein PL-Stecker in einer N-Buchse kann diese zerstören!
+Non confondere mai con i connettori PL! Una spina PL in una presa N può danneggiarla!
+
 
 ---
 [question:NG204]

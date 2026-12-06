@@ -1,135 +1,132 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-## Betrieb
+## Esecuzione
 
 <left>
-* Beide Funkpartner nutzen das gleiche Übertragungsverfahren (z.B. JS8, PSK, RTTY)
-* Gleiche Parameter müssen gesetzt sein
+* Entrambi i corrispondenti utilizzano lo stesso metodo di trasmissione (ad es. JS8, PSK, RTTY)
+* Devono essere impostati gli stessi parametri
 </left>
 <right>
-* Verwendung von betrieblichen Abkürzungen und Q-Gruppen
-* Mehr Informationsgehalt pro Zeiteinheit
+* Utilizzo di abbreviazioni operative e gruppi Q
+* Maggiore contenuto informativo per unità di tempo
 </right>
 <note>
-* Abkürzungen kommen gleich
-* Q-Gruppen im nächsten Kapitel
+* Le abbreviazioni sono uguali
+* Gruppi Q nel capitolo successivo
 </note>
 
 ---
 [question:NE401]
 
 ---
-In einem Gespräch sieht dieses folgendermaßen aus:
+Un esempio di QSO è il seguente:
 
 <qso>
-CQ CQ CQ DE HB4CY HB4CY HB4CY PSE K
-> HB4CY DE HB9ARK K
-HB9ARK DE HB4CY = UR RST 599 599 = HB9ARK DE HB4CY K
-> HB4CY DE HB9ARK = TNX RPRT, UR 479 479 BK
-BK QSL = VY 73 DE HB4CY SK
-> R 73 DE HB9ARK SK
+CQ CQ CQ DE DL2AB DL2AB DL2AB PSE K
+> DL2AB DE DL1PZ K
+DL1PZ DE DL2AB = UR RST 599 599 = DL1PZ DE DL2AB K
+> DL2AB DE DL1PZ = TNX RPRT, UR 479 479 BK
+BK QSL = VY 73 DE DL2AB SK
+> R 73 DE DL1PZ SK
 </qso>
 <note>
-Das QSO wird nach Erklärungen Abkürzungen Schritt für Schritt erläutert
+Il QSO viene spiegato passo dopo passo con le abbreviazioni dopo le spiegazioni
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-| l: Abkz. | l: Bedeutung |
-| BK | Unterbrechung der Sendung; Formlose Übergabe |
-| CQ | Allgemeiner Anruf (vom Englischen "Seek You") |
-| DE | von |
-| K | Aufforderung zum Senden |
-| PSE | Bitte (vom Englischen "Please") |
-| QSL | Ich bestätige den Empfang |
-| R | Received (Empfangsbestätigung) |
-| RPRT | Rapport (vom Englischen "Report") |
-[table:n_funkfernschreiben_abkuerzungen_1:Betriebliche Abkürzungen in der Telegrafie]
+| l: Abbr. | l: Significato |
+| BK | Interruzione della trasmissione; passaggio informale |
+| CQ | Chiamata generale (dall'inglese «Seek You») |
+| DE | da |
+| K | Invito a trasmettere |
+| PSE | Per favore (dall'inglese «Please») |
+| QSL | Confermo la ricezione |
+| R | Ricevuto (conferma di ricezione) |
+| RPRT | Rapporto (dall'inglese «Report») |
+[table:n_funkfernschreiben_abkuerzungen_1:Abbreviazioni operative nella telegrafia]
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-| l: Abkz. | l: Bedeutung |
-| RST | RST-Rapport |
-| SK | Ende der Verbindung |
-| TNX | Danke (vom Englischen "Thanks") |
-| UR | du bist (im Sinne von "dein Signal ist", vom Englischen "you are") |
-| VY | sehr (vom Englischen "very") |
-| 73 | viele Grüße |
-| = | Trennzeichen |
-[table:n_funkfernschreiben_abkuerzungen_2:Betriebliche Abkürzungen in der Telegrafie]
+| l: Abbr. | l: Significato |
+| RST | Rapporto RST |
+| SK | Fine del collegamento (dall'inglese «Silent Key») |
+| TNX | Grazie (dall'inglese «Thanks») |
+| UR | tu sei (nel senso di «il tuo segnale è», dall'inglese «you are») |
+| VY | molto (dall'inglese «very») |
+| 73 | tanti saluti |
+| = | Separatore |
+[table:n_funkfernschreiben_abkuerzungen_2:Abbreviazioni operative nella telegrafia]
 
 ---
 
-Teil 1 unseres Beispiel-Gesprächs:
+Prima parte del nostro esempio di QSO:
 
 <qso>
-CQ CQ CQ DE HB4CY HB4CY HB4CY PSE K
-> HB4CY DE HB9ARK K
+CQ CQ CQ DE DL2AB DL2AB DL2AB PSE K
+> DL2AB DE DL1PZ K
 </qso>
 
 <fragment>
-Allgemeiner Anruf von HB4CY - Bitte Kommen!
+Chiamata generale di DL2AB – per favore, rispondete!
 </fragment>
 
 <fragment>
-HB4CY von HB9ARK - Kommen!
+DL2AB da DL1PZ – ricevo!
 </fragment>
 
 ---
-Teil 2 unseres Beispiel-Gesprächs:
+Seconda parte del nostro esempio di QSO:
 
 <qso>
-HB9ARK DE HB4CY = UR RST 599 599 = HB9ARK DE HB4CY K
-> HB4CY DE HB9ARK = TNX RPRT, UR 479 479 BK
+DL1PZ DE DL2AB = UR RST 599 599 = DL1PZ DE DL2AB K
+> DL2AB DE DL1PZ = TNX RPRT, UR 479 479 BK
 </qso>
 
 <fragment>
-HB9ARK von HB4CY Dein Signal ist mit dem RST-Wert 599, ich wiederhole, 599. HB9ARK von HB4CY - Kommen!
+DL1PZ da DL2AB. Il tuo segnale è con valore RST 599, ripeto, 599. DL1PZ da DL2AB – ricevo!
 </fragment>
 
 <fragment>
-HB4CY von HB9ARK Danke für den RST-Rapport, dein Signal ist 479, ich wiederhole, 479. Zurück zu dir!
+DL2AB da DL1PZ. Grazie per il rapporto RST, il tuo segnale è 479, ripeto, 479. Passo a te!
 </fragment>
 
 ---
-Teil 3 unseres Beispiel-Gesprächs:
+Terza parte del nostro esempio di QSO:
 
 <qso>
-BK QSL = VY 73 DE HB4CY SK
-> R 73 DE HB9ARK SK
+BK QSL = VY 73 DE DL2AB SK
+> R 73 DE DL1PZ SK
 </qso>
 
 <fragment>
-Hier bin ich wieder. Ich bestätige den Empfang. Sehr viele Grüße von HB4CY. Ende der Verbindung.
+Ecco di nuovo io. Confermo la ricezione. Tanti saluti da DL2AB. Fine del collegamento.
 </fragment>
 
-
 <fragment>
-Verstanden. Viele Grüße von HB9ARK Ende der Verbindung.
+Ricevuto. Tanti saluti da DL1PZ. Fine del collegamento.
 </fragment>
 
 ---
 
-## Digitale Verfahren wie FT8 oder FT4
-* Funktionieren auch bei widrigen Funkbedingungen (niedrige Signalstärke im Vergleich zum Grundrauschen)
-* Dafür können nur ganz wenige Zeichen je Sendung übertragen werden
-* Abwicklung entsprechend noch kompakter
+## Metodi digitali come FT8 o FT4
+* Funzionano anche in condizioni radio sfavorevoli (bassa intensità del segnale rispetto al rumore di fondo)
+* Tuttavia, possono essere trasmessi solo pochissimi caratteri per trasmissione
+* Esecuzione ancora più compatta
 
 <note>
-Andere digitale Verfahren übertragen auch Bilder oder Video, mit angepasster Betriebsabwicklung - das ist aber nicht prüfungsrelevant
+Altri metodi digitali trasmettono anche immagini o video, con una gestione operativa adattata – ma questo non è rilevante per l'esame
 </note>
 
 ---
 [question:BB101]
 
 ---
-[question:BE112]
+[question:BB110]
 
 ---
 [question:BB109]
 
 ---
-[question:BB110]
+[question:BB108]
 
 ---
-[question:BB108]
+[question:BE112]

@@ -1,29 +1,29 @@
-Die *Automatic-Level-Control (ALC)* regelt die Aussteuerung der Senderendstufe des Funkgerätes und reduziert bei deren Übersteuerung die Amplitude des Signals im Sendezweig. Hierbei ist die ALC nicht zu verwechseln mit der AGC (Automatic-Gain-Control), welche sich im Empfängerzweig befindet (siehe Abbildung [ref:e_alc]).
+La *Automatic-Level-Control (ALC)* regola la modulazione dell’uscita del trasmettitore dell’apparato radio e riduce l’ampiezza del segnale nel ramo di trasmissione in caso di sovraeccitazione. In questo contesto, l’ALC non va confusa con l’AGC (Automatic-Gain-Control), che opera nel ramo di ricezione (vedi figura [ref:e_alc]).
 
 <margin>
-[picture:914:e_alc:Automatic-Level-Control in einem Sender]
+[picture:914:e_alc:Automatic-Level-Control in un trasmettitore]
 </margin>
 
-Die ALC erfasst die Ausgangsleistung der Senderendstufe und vergleicht diese mit einem vorgegebenen maximalen Wert. Bei Überschreiten dieses Grenzwertes gibt die ALC eine entsprechende Regelspannung an die vorgelagerte HF-Verstärkerstufe im Sendezweig und reduziert damit die Amplitude des Sendesignals.
+L’ALC rileva la potenza d’uscita dell’uscita del trasmettitore e la confronta con un valore massimo preimpostato. Se questo limite viene superato, l’ALC invia una tensione di regolazione allo stadio amplificatore RF a monte nel ramo di trasmissione, riducendo così l’ampiezza del segnale di trasmissione.
 
-Solange die ALC-Anzeige nicht anspricht, kann davon ausgegangen werden, dass die Regelung nicht eingreift und der Sender nicht durch ein zu starkes NF-Signal übersteuert wird. Sobald die ALC Anzeige reagiert, kann davon ausgegangen werden, dass die Regelung, zumindest teilweise, aktiv wird.
+Finché la visualizzazione dell’ALC non reagisce, si può assumere che la regolazione non intervenga e che il trasmettitore non sia sovramodulato da un segnale BF troppo forte. Non appena la visualizzazione dell’ALC reagisce, si può dedurre che la regolazione, almeno in parte, è attiva.
 
-Bei SSB-Aussendungen ist ein geringfügiges Ansprechen der ALC durchaus erwünscht, da hierdurch Lautstärkeschwankungen der Stimme ausgeglichen werden und eine optimale Nutzung der verfügbaren Sendeleistung stattfindet. Viele Transceiver besitzen eine entsprechende ALC-Anzeige, auf der meist ersichtlich ist, bis zu welchem Grad die ALC reagieren kann (grüner Bereich) und ab welchem Bereich eine zu starke Aussteuerung stattfindet, die die ALC nicht mehr verzerrungsfrei kompensieren kann (roter Bereich).
+Nelle trasmissioni in SSB, un leggero intervento dell’ALC è addirittura auspicabile, poiché consente di compensare le fluttuazioni di volume della voce e di sfruttare al meglio la potenza di trasmissione disponibile. Molti trasmettitore-ricevitore dispongono di una visualizzazione dell’ALC, che di solito indica fino a quale grado l’ALC può reagire (zona verde) e da quale grado in poi si verifica una sovramodulazione troppo forte che l’ALC non può più compensare senza distorsioni (zona rossa).
 
 <margin>
-[picture:915:e_alc_trx:ALC im Display eines Funkgeräts]
+[picture:915:e_alc_trx:ALC nel display di un apparato radio]
 </margin>
 
 <tip>
-Praktisch kann man den optimalen Punkt, an dem die ALC grade noch nicht aussteuert durch langsames Erhöhen der NF-Aussteuerung bis zu dem Punkt, an dem die ALC anspricht finden. Im Anschluss dreht man die NF-Aussteuerung wieder etwas zurück, so dass die ALC grade nicht mehr anspricht und die Sendeleistungs-Anzeige noch die gewünschte Ausgangsleistung anzeigt (evtl. etwas weniger).
+In pratica, è possibile trovare il punto ottimale in cui l’ALC non interviene ancora aumentando lentamente la modulazione BF fino al punto in cui l’ALC reagisce. Successivamente, si riduce leggermente la modulazione BF in modo che l’ALC non reagisca più e la visualizzazione della potenza di trasmissione mostri ancora la potenza d’uscita desiderata (eventualmente leggermente inferiore).
 </tip>
 
 ---
 
-Bei Aussendungen mit digitalen Übertragungsverfahren wie z. B. FT8 oder WSPR ist das Ansprechen der ALC oft ein Hinweis darauf, dass das Audiosignal vom PC zu stark ist und übersteuert wird. Das kann zu unerwünschtem *Splatter* auf dem Band führen. Deshalb sollte das Audiosignal bei diesen Übertragungsverfahren stets sorgfältig kontrolliert werden.
+Nelle trasmissioni con metodi di trasmissione digitali come FT8 o WSPR, l’intervento dell’ALC è spesso un’indicazione che il segnale audio proveniente dal PC è troppo forte e sovramodulato. Ciò può causare *splatter* indesiderati sulla banda. Pertanto, in questi metodi di trasmissione, il segnale audio deve essere sempre controllato con attenzione.
 
 <indepth>
-Das [Handbuch](https://wsjt.sourceforge.io/wsjtx-main_en.html#TRANSCEIVER) der Software WSJTX gibt hierzu eine gute Empfehlung: Im ersten Schritt sollte man durch Drücken der TUNE-Taste den Transceiver in den Sendemodus schalten, um einen gleichmäßigen Ton zu erzeugen. Dieser Ton lässt sich mit der Monitor-Funktion des Geräts durch Hören überprüfen oder im Wasserfall des TRX optisch kontrollieren. Dabei sollten keine Verzerrungen, Klicks oder andere Störungen auftreten. Anschließend stellt man den PWR-Regler von seinem Maximum langsam nach unten, bis der HF-Ausgang des Senders leicht abfällt – dies gilt allgemein als gutes Niveau für die Audioaussteuerung. Auch die ALC-Anzeige sowie die Ausgangsleistung des Transceivers können dabei helfen, den optimalen NF-Signalpegel zu finden.
+Il [manuale](https://wsjt.sourceforge.io/wsjtx-main_en.html#TRANSCEIVER) del software WSJT-X fornisce una buona raccomandazione: come primo passo, premendo il tasto TUNE si deve attivare la modalità di trasmissione del trasmettitore-ricevitore per generare un tono uniforme. Questo tono può essere verificato tramite la funzione di monitoraggio dell’apparecchio ascoltando o controllando visivamente nel waterfall del trasmettitore-ricevitore. Non devono verificarsi distorsioni, clic o altri disturbi. Successivamente, si regola il comando PWR dal suo massimo verso il basso finché l’uscita HF del trasmettitore non diminuisce leggermente: questo è generalmente considerato un buon livello per la modulazione BF. Anche la visualizzazione dell’ALC e la potenza d’uscita del trasmettitore-ricevitore possono aiutare a trovare il livello ottimale del segnale audio.
 </indepth>
 
 [question:EF305]

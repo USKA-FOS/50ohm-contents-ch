@@ -1,15 +1,14 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Das im vorigen Kapitel vorgestellte Netzteil hat den Nachteil eines hohen Gewichts durch den Transformator und einen schlechten Wirkungsgrad aufgrund von Verlusten bei der Konstanthaltung der Ausgangsspannung.
-* Schaltnetzteile bringen die Eingangsspannung auf eine höhere Frequenz, wodurch kleinere Transformatoren eingesetzt werden können und bieten effizientere Wege die Ausgangsspannung konstant zu halten.
+* L’alimentatore presentato nel capitolo precedente presenta lo svantaggio di un peso elevato a causa del trasformatore e di un rendimento scarso a causa delle perdite nel mantenimento costante della tensione d’uscita.
+* Gli alimentatori a commutazione portano la tensione d’ingresso a una frequenza più elevata, consentendo l’uso di trasformatori più piccoli e offrendo metodi più efficienti per mantenere costante la tensione d’uscita.
 
 ---
 
-Details folgen im HB9-Kurs, wir konzentrieren uns auf die positiven Eigenschaften:
+Dettagli disponibili anche nel corso di classe A, ma ci concentriamo sulle proprietà positive:
 
-* *Hoher Wirkungsgrad*
-* *Geringes Gewicht*
-* *Geringes Volumen*
+* *Rendimento elevato*
+* *Peso ridotto*
+* *Volume ridotto*
+
 
 ---
 
@@ -17,10 +16,11 @@ Details folgen im HB9-Kurs, wir konzentrieren uns auf die positiven Eigenschafte
 
 ---
 
-Aber: Wo Licht ist, ist auch Schatten.
+Ma: dove c’è luce, c’è anche ombra.
 
-* Durch die hohen Frequenzen kann es zu *hochfrequenten Störungen* kommen, die besonders im Kurzwellenbereich stören.
-* Bei für den Amateurfunk konzipierten Netzgeräten ist das inzwischen kein Problem mehr, bei Netzgeräten in der Unterhaltungselektronik schon.
+
+* Con le alte frequenze possono verificarsi *disturbi ad alta frequenza*, che disturbano soprattutto nella gamma delle onde corte.
+* Nei dispositivi di alimentazione progettati per il radioamatoriale questo non è più un problema, mentre lo può essere in quelli dell’elettronica di consumo.
 
 ---
 

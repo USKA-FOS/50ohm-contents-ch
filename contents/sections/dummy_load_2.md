@@ -1,47 +1,47 @@
-In Abschnitt [sec:dummy_load_1] haben wir die *Dummyload* bereits kennengelernt. Eine Dummyload ist ein Lastwiderstand, der die vom Sender abgegebene HF-Leistung in Wärme umsetzt. Sie ermöglicht es beispielsweise, einen Sender zu testen oder seine Ausgangsleistung zu bestimmen, ohne dass dabei ein Signal über eine Antenne abgestrahlt wird. In diesem Abschnitt betrachten wir nun genauer, wie eine solche Dummyload aufgebaut werden kann.
+Nella sezione [sec:dummy_load_1] abbiamo già incontrato il *carico fittizio*. Un carico fittizio è una resistenza di carico che converte la potenza RF erogata dal trasmettitore in calore. Permette, ad esempio, di testare un trasmettitore o determinare la sua potenza d’uscita senza che un segnale venga irradiato tramite un'antenna. In questa sezione esaminiamo più in dettaglio come può essere realizzata una tale struttura.
 
-Eine Dummyload für den HF-Bereich wird häufig aus mehreren einzelnen Widerständen zusammengesetzt. Dadurch lässt sich die entstehende Verlustleistung auf mehrere Bauteile verteilen und eine entsprechend hohe Gesamtbelastbarkeit erreichen. Die Widerstände können dabei parallel, in Reihe oder in einer Kombination aus Reihen- und Parallelschaltungen verbunden werden. Werden identische Widerstände mit gleicher Belastbarkeit verwendet und die Schaltung symmetrisch aufgebaut, verteilt sich die Verlustleistung gleichmäßig auf die einzelnen Widerstände. Die erforderliche Anzahl und Verschaltung der Widerstände kann mit den bekannten Regeln für Reihen- und Parallelschaltungen bestimmt werden. Bei einer HF-Dummyload ist außerdem wichtig, dass die Schaltung auch bei hohen Frequenzen möglichst einem rein ohmschen Widerstand von $\qty{50}{\ohm}$ entspricht. Deshalb werden geeignete, möglichst induktionsarme Widerstände verwendet und die Verbindungsleitungen möglichst kurz ausgeführt.
+Un carico fittizio per la gamma RF è spesso composto da più resistenze individuali. In questo modo, la potenza dissipata risultante può essere distribuita su più componenti, raggiungendo un'elevata capacità di carico totale. Le resistenze possono essere collegate in parallelo, in serie o in una combinazione di collegamenti in serie e parallelo. Se si utilizzano resistenze identiche con la stessa capacità di carico e il circuito è costruito simmetricamente, la potenza dissipata si distribuisce uniformemente sulle singole resistenze. Il numero e il collegamento necessari delle resistenze possono essere determinati con le regole note per i collegamenti in serie e parallelo. In un carico fittizio RF è inoltre importante che il circuito corrisponda il più possibile a una pura resistenza ohmica di $\qty{50}{\ohm}$ anche ad alte frequenze. Pertanto, vengono utilizzate resistenze adatte, il più possibile a bassa induttanza, e i collegamenti vengono realizzati il più corti possibile.
 
-Abbildung [ref:dummy_load_aufbau1] zeigt eine fertig aufgebaute Dummyload von 50ohm.de. Hier werden beispielsweise $\num{20}$ Widerstände mit jeweils $\qty{1}{\kilo\ohm}$ parallel geschaltet. Für $n$ identische parallel geschaltete Widerstände gilt:
+La figura [ref:dummy_load_aufbau1] mostra un carico fittizio completato di 50ohm.de. Qui, ad esempio, $\num{20}$ resistenze da $\qty{1}{\kilo\ohm}$ ciascuna sono collegate in parallelo. Per $n$ resistenze identiche collegate in parallelo vale:
 
 $R_\mathrm{ges} = \frac{R}{n}$
 
-Damit ergibt sich:
+Da cui risulta:
 
 $R_\mathrm{ges} = \frac{\qty{1}{\kilo\ohm}}{20} = \qty{50}{\ohm}$
 
 <warning>
-Die maximal mögliche Verlustleistung der gesamten Dummyload ergibt sich näherungsweise aus der Summe der Belastbarkeiten aller Widerstände, sofern sich die Leistung gleichmäßig auf sie verteilt. Da die 50ohm.de Dummyload über keine Kühlung verfügt und nicht geschirmt ist, sollte sie nur für QRP-Sender mit geringer Ausgangsleistung verwendet werden. Für höhere Leistungen ist eine Dummyload mit Kühlung und Schirmung erforderlich, die auch für den Dauerbetrieb geeignet ist!
+La massima potenza dissipata possibile dell'intero carico fittizio si ottiene approssimativamente dalla somma delle capacità di carico di tutte le resistenze, a condizione che la potenza si distribuisca uniformemente su di esse. Poiché il carico fittizio 50ohm.de non dispone di raffreddamento e non è schermato, dovrebbe essere utilizzato solo per trasmettitori QRP con bassa potenza d’uscita. Per potenze più elevate è necessario un carico fittizio con raffreddamento e schermatura, adatto anche per il funzionamento continuo!
 </warning>
 
-Die 50ohm.de Dummyload besitzt zusätzlich einen Spitzenwertgleichrichter aus einer Diode und einem Kondensator. Damit kann aus der anliegenden HF-Spannung eine Gleichspannung erzeugt werden, die beispielsweise mit einem Multimeter gemessen werden kann. Unter Berücksichtigung des Spannungsteilers und der Dioden-Durchlassspannung kann daraus die HF-Ausgangsleistung des Senders bestimmt werden.
+Il carico fittizio 50ohm.de possiede inoltre un raddrizzatore del valore di picco composto da un diodo e un condensatore. Con questo, dalla tensione RF presente può essere generata una tensione continua, che può essere misurata, ad esempio, con un multimetro. Tenendo conto del partitore di tensione e della tensione diretta del diodo, da ciò può essere determinata la potenza d’uscita RF del trasmettitore.
 
 [question:AI602]
 
 <margin>
-[photo:340:dummy_load_aufbau1:Die fertige 50ohm.de Dummyload]
-[photo:341:dummy_load_aufbau2:Aufbau der 50ohm.de Dummyload]
+[photo:340:dummy_load_aufbau1:Il carico fittizio 50ohm.de completato]
+[photo:341:dummy_load_aufbau2:Struttura del carico fittizio 50ohm.de]
 
-*Anzeige:* Möchtest du auch eine coole 50ohm.de QRP-Dummyload bauen? Dann kannst du diese im [DARC-Verlag](https://darcverlag.de/50Ohm-Dummy-Load-DIY-Kit-Bausatz) als Bausatz bestellen.
+*Visualizzazione:* Vuoi anche costruire un fantastico carico fittizio QRP 50ohm.de? Allora puoi ordinarlo come kit di costruzione presso [DARC-Verlag](https://darcverlag.de/50Ohm-Dummy-Load-DIY-Kit-Bausatz).
 </margin>
 
-% ARK: Dieser Bezug auf den DARC wurde bewusst stehen gelassen. 
-% Allenfalls sollte das im Team oder in der Projektleitung noch besprochen werden. 
+% ARK: Questo riferimento al DARC è stato lasciato intenzionalmente.
+% Eventualmente, questo dovrebbe essere discusso ulteriormente nel team o nella direzione del progetto.
 
-In der folgenden Prüfungsfrage besteht die Dummyload aus einer Kombination von Reihen- und Parallelschaltungen. Werden in jedem Zweig $N_\mathrm{S}$ gleiche Widerstände in Reihe geschaltet und anschließend $N_\mathrm{P}$ solcher Zweige parallel geschaltet, ergibt sich der Gesamtwiderstand zu:
+Nella seguente domanda d'esame, il carico fittizio è composto da una combinazione di collegamenti in serie e parallelo. Se in ogni ramo $N_\mathrm{S}$ resistenze uguali sono collegate in serie e successivamente $N_\mathrm{P}$ di tali rami sono collegati in parallelo, la resistenza totale risulta:
 
 $R_\mathrm{ges} = \frac{N_\mathrm{S}}{N_\mathrm{P}} \cdot R$
 
-Die Anzahl aller verwendeten Widerstände beträgt dabei:
+Il numero totale di resistenze utilizzate è:
 
 $n = N_\mathrm{S} \cdot N_\mathrm{P}$
 
-Sind alle Widerstände gleich belastet, addieren sich ihre zulässigen Verlustleistungen. Damit lässt sich eine Dummyload mit dem gewünschten Widerstand und gleichzeitig hoher Belastbarkeit aufbauen.
+Se tutte le resistenze sono ugualmente caricate, le loro potenze dissipate ammissibili si sommano. In questo modo, è possibile realizzare un carico fittizio con la resistenza desiderata e contemporaneamente un'elevata capacità di carico.
 
 [question:AI601]
 
-Eine weitere Möglichkeit zur Bestimmung der HF-Ausgangsleistung besteht darin, die Dummyload mit einer Anzapfung ihres Widerstandsnetzwerks auszustatten. Befindet sich diese Anzapfung beispielsweise nahe dem Masseanschluss, liegt dort nur ein Teil der gesamten HF-Spannung an.
+Un'altra possibilità per determinare la potenza d’uscita RF consiste nell'equipaggiare il carico fittizio con una presa intermedia della sua rete di resistenze. Se questa presa intermedia si trova, ad esempio, vicino al collegamento di massa, lì è presente solo una parte dell'intera tensione RF.
 
-Die Widerstände bilden dabei einen Spannungsteiler. Ist dessen Teilungsverhältnis bekannt, kann aus der an der Anzapfung gemessenen HF-Spannung auf die gesamte Spannung an der Dummyload zurückgerechnet werden. Die Teilspannung kann beispielsweise mit einem HF-Tastkopf und einem digitalen Multimeter gemessen werden. Aus der so bestimmten Gesamtspannung lässt sich anschließend die HF-Leistung berechnen.
+Le resistenze formano un partitore di tensione. Se il suo rapporto di divisione è noto, dalla tensione RF misurata alla presa intermedia si può risalire all'intera tensione sul carico fittizio. La tensione parziale può essere misurata, ad esempio, con una sonda RF e un multimetro digitale. Dalla tensione totale così determinata, si può quindi calcolare la potenza RF.
 
 [question:AI603]

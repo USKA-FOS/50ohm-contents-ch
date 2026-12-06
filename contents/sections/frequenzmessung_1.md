@@ -1,43 +1,43 @@
-Funkgeräte müssen manchmal neu abgeglichen werden, zum Beispiel nach Reparaturen oder wenn sich Bauteile durch Alterung verändert haben. Bei Empfängern gehört zum Abgleich die Kontrolle der Oszillatorfrequenzen. Dafür verwendet man üblicherweise einen Frequenzzähler.
+Le apparecchiature radio devono essere talvolta ricalibrate, ad esempio dopo riparazioni o quando i componenti si sono alterati a causa dell'invecchiamento. Nei ricevitori, la calibrazione include il controllo delle frequenze dell'oscillatore. A questo scopo, di solito si utilizza un frequenzimetro.
 
 [question:EI501]
 
-Abbildung [ref:e_frequenzzaehler1] zeigt das Display eines Frequenzzählers. Die abgesetzte Drei ganz rechts steht wie bei manchen Taschenrechnern für $\num{10^3}$. Also misst der Zähler die Frequenz $\qty{455}\cdot \qty{10^3}{\hertz}$ oder $\qty{455}{\kilo\hertz}$. Neuere Messgeräte zeigen statt der Zehnerpotenz den Einheitenvorsatz direkt an.
+La figura [ref:e_frequenzzaehler1] mostra il display di un frequenzimetro. La cifra tre staccata, posizionata più a destra, indica, come in alcune calcolatrici, $\num{10^3}$. Quindi il contatore misura la frequenza di $\qty{455}\cdot \qty{10^3}{\hertz}$ o $\qty{455}{\kilo\hertz}$. I dispositivi di misura più recenti mostrano direttamente il prefisso dell'unità invece della potenza di dieci.
 
 <margin>
-[photo:187:e_frequenzzaehler1:Display eines Frequenzzählers, der $\qty{455}\cdot \qty{10^3}{\hertz}$ anzeigt]
+[photo:187:e_frequenzzaehler1:Display di un frequenzimetro che indica $\qty{455}\cdot \qty{10^3}{\hertz}$]
 </margin>
 
-% Ich hab das mal aus Platzgründen entfernt
-%<margin> 
-%[photo:189:e_frequenzzaehler2:Multimeter, das im Frequenzmessbereich $\qty{455}{\kilo\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige %Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.]
+% Ho rimosso questo per questioni di spazio
+%<margin>
+%[foto:189:e_frequenzzaehler2:Multimetro che mostra nel campo di misura della frequenza $\qty{455}{\kilo\hertz}$. Al di sopra sono visibili un simbolo per la bassa tensione della batteria, l'umidità dell'aria e la temperatura. Questi valori non hanno nulla a che fare con la misurazione della frequenza.
 %</margin>
 
 <indepth>
-Die Frequenz $\qty{455}{\kilo\hertz}$ kommt häufig als Zwischenfrequenz von Überlagerungsempfängern vor und kann gemessen werden, wenn der Empfänger auf ein starkes Signal abgestimmt ist.
+La frequenza di $\qty{455}{\kilo\hertz}$ è spesso utilizzata come frequenza intermedia nei ricevitori a conversione e può essere misurata quando il ricevitore è sintonizzato su un segnale forte.
 </indepth>
 
 ---
 
-In Abgleichanleitungen wird oft verlangt, eine Frequenz bis auf eine bestimmte Abweichung genau einzustellen, zum Beispiel $\pm\qty{10}{\hertz}$. In solchen Fällen ist es hilfreich, sich den Stellenwert der einzelnen Ziffern vor Augen zu führen. Die vom Messgerät angezeigte Zehnerpotenz, also bei $\qty{455}{\kilo\hertz}$ der Wert $\num{10^3}$ oder $\num{1000}$, gilt immer für die Stelle direkt vor dem Komma. Die Stelle links davon steht dann für $\qty{10}{\kilo\hertz}$ oder $\qty{10^4}{\hertz}$ und die Stelle noch eins weiter links, im Beispiel die Vier, für $\qty{100}{\kilo\hertz}$ oder $\qty{10^5}{\hertz}$. Nach rechts geht es in die andere Richtung.
+Nelle istruzioni di calibrazione spesso si richiede di impostare una frequenza con una tolleranza specifica, ad esempio $\pm\qty{10}{\hertz}$. In questi casi, è utile conoscere il valore posizionale delle singole cifre. La potenza di dieci indicata dal dispositivo di misura, quindi in $\qty{455}{\kilo\hertz}$ il valore $\num{10^3}$ o $\num{1000}$, vale sempre per la cifra immediatamente prima della virgola. La cifra a sinistra di questa rappresenta $\qty{10}{\kilo\hertz}$ o $\qty{10^4}{\hertz}$, mentre quella ancora più a sinistra, nell'esempio il quattro, rappresenta $\qty{100}{\kilo\hertz}$ o $\qty{10^5}{\hertz}$. Verso destra, la logica è invertita.
 
- In Abbildung [ref:e_frequenzzaehler_stellen] sehen wir ein Beispiel mit einer höheren Frequenz.
-  
+Nella figura [ref:e_frequenzzaehler_stellen] vediamo un esempio con una frequenza più alta.
+
 <margin>
-[picture:793:e_frequenzzaehler_stellen:Diese Anzeige stellt eine Frequenz in $\unit{\mega\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.]
+[picture:793:e_frequenzzaehler_stellen:Questo display mostra una frequenza in $\unit{\mega\hertz}$. Questo è anche il valore posizionale della cifra prima della virgola.]
 </margin>
 
 <attention>
-Eingänge von Frequenzzählern können einen hohen Innenwiderstand haben. Das kennen wir von Spannungsmessern und Oszilloskopen. Es kommen aber auch Anschlüsse mit $\qty{50}{\ohm}$ vor. Sie sind meistens besonders empfindlich und der in der Bedienungsanleitung des Zählers angegebene Höchstwert für Spannung oder Leistung darf keinesfalls überschritten werden.
+Gli ingressi dei frequenzimetri possono avere un'elevata resistenza interna. Questo vale anche per i tester e gli oscilloscopi. Tuttavia, esistono anche connessioni con $\qty{50}{\ohm}$. Queste sono solitamente molto sensibili e il valore massimo di tensione o potenza indicato nel manuale del contatore non deve mai essere superato.
 </attention>
 
 [question:EI502]
 [question:EI503]
 
-Frequenzzähler werden für einen bestimmten Wertebereich gebaut, zum Beispiel $\qty{100}{\kilo\hertz}$ bis $\qty{2}{\giga\hertz}$. Außerhalb dieses Bereichs messen sie ungenau oder gar nicht. Zum Messen höherer Frequenzen gibt es Frequenzteiler. Sie teilen die Frequenz eines Signals, das man an ihren Eingang anlegt, durch einen festen Wert und geben das Ergebnis als elektrische Schwingung am Ausgang aus. Man nennt sie auch Vorteiler, weil sie zwischen Messobjekt und Zähler geschaltet werden.
+I frequenzimetri sono progettati per un determinato intervallo di valori, ad esempio da $\qty{100}{\kilo\hertz}$ a $\qty{2}{\giga\hertz}$. Al di fuori di questo intervallo, le misurazioni sono inaccurate o addirittura impossibili. Per misurare frequenze più elevate, esistono divisori di frequenza. Questi dividono la frequenza di un segnale applicato al loro ingresso per un valore fisso e restituiscono il risultato come oscillazione elettrica in uscita. Vengono anche chiamati predivisori perché vengono collegati tra l'oggetto da misurare e il contatore.
 
-%TODO Bild Frequenzteiler
+%TODO Immagine divisore di frequenza
 
-Häufig teilen Vorteiler die Frequenz durch zehn. Wenn man an den Eingang so eines 10:1-Teilers $\qty{2,4}{\giga\hertz}$ anlegt, zeigt der Frequenzzähler dahinter $\qty{240}{\mega\hertz}$ an.
+Spesso i predivisori dividono la frequenza per dieci. Se si applica all'ingresso di un divisore 10:1 una frequenza di $\qty{2,4}{\giga\hertz}$, il frequenzimetro successivo mostrerà $\qty{240}{\mega\hertz}$.
 
 [question:EI504]

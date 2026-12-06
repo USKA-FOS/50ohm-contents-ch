@@ -1,37 +1,37 @@
-Man stelle sich mal vor, man ist frisch gebackener Funkamateur und sucht eine DX-Verbindung mit einer Amateurfunkstation auf einem anderen Kontinent. Dann kann diese Verbindung nur zustande kommen, wenn die Stationen in den verschiedenen Regionen der Welt die gleichen Frequenzen nutzen können. Erfreulicherweise gibt es dafür internationale Vereinbarungen.
+Immaginiamo di essere un neofita radioamatore e di voler stabilire un collegamento DX con una stazione radioamatoriale situata su un altro continente. Questo collegamento sarà possibile solo se le stazioni nelle diverse regioni del mondo utilizzano le stesse bande di frequenza. Fortunatamente, esistono accordi internazionali a questo scopo.
 
-Zu den wichtigsten Vereinbarungen, die den Amateurfunk, aber auch andere Funkdienste, international regeln, gehören der internationale Fernmeldevertrag, die sogenannten Radio Regulations (RR), die im Rahmen der Internationalen Fernmeldeunion (International Telecommunication Union, ITU) beschlossen werden, sowie die Empfehlungen der Europäischen Konferenz der Verwaltungen für Post und Telekommunikation (European Conference of Postal and Telecommunications Administrations, CEPT).
+Tra le più importanti convenzioni che regolano a livello internazionale il servizio di radioamatore, ma anche altri servizi di radiocomunicazione, vi sono il trattato internazionale delle telecomunicazioni, il cosiddetto regolamento delle radiocomunicazioni (RR), approvato nell'ambito dell'Unione Internazionale delle Telecomunicazioni (ITU), nonché le raccomandazioni della Conferenza Europea delle Amministrazioni delle Poste e delle Telecomunicazioni (CEPT).
 
-Diese internationalen Vereinbarungen gelten für die Staaten, die Mitglied bei diesen Organisationen sind. Sie werden in nationale Gesetze und Verordnungen übertragen. Diese Vereinbarungen gelten daher nicht direkt für Funkamateure, sondern immer nur ihre Umsetzung in die nationalen Gesetze und Verordnungen des Landes, in dem man sich aufhält.
+Queste convenzioni internazionali si applicano agli Stati membri di queste organizzazioni. Vengono recepite nelle leggi e nei regolamenti nazionali. Pertanto, queste convenzioni non si applicano direttamente ai radioamatori, ma solo attraverso la loro attuazione nelle leggi e nei regolamenti nazionali del paese in cui ci si trova.
 
-Funkamateure können stolz darauf sein, dass der Amateurfunk ein Bestandteil des wichtigsten internationalen Fernmeldevertrages, den Radio Regulations (RR), ist. Dessen allgemeine Regeln gelten für alle Funkdienste, damit auch für den Amateurfunk. 
+I radioamatori possono essere orgogliosi del fatto che il radioamatoriale sia parte integrante del più importante trattato internazionale delle telecomunicazioni, il regolamento delle radiocomunicazioni (RR). Le sue regole generali si applicano a tutti i servizi di radiocomunicazione, quindi anche al servizio di radioamatore.
 [question:VA301]
 
-Während die ITU mit den RR die grundsätzlichen Fragen zum Amateurfunk weltweit behandelt, koordiniert die CEPT die Standards in Europa. Sie hat Empfehlungen zum Inhalt der Amateurfunkprüfung und zur gegenseitigen Anerkennung der Amateurfunkzeugnisse ausgearbeitet. Darüber hinaus gibt es Regeln für Amateurfunkbetriebsrechte während eines kurzfristigen Aufenthaltes in anderen Mitgliedsländern. Dieses Thema haben wir schon ausführlich im Zusammenhang mit dem internationalen Funkbetrieb (Kapitel 5) behandelt.
+Mentre l'ITU con il RR affronta a livello mondiale le questioni fondamentali relative al radioamatoriale, la CEPT coordina gli standard in Europa. Essa ha elaborato raccomandazioni relative al contenuto dell'esame per radioamatori e al riconoscimento reciproco dei certificati di radioamatore. Inoltre, esistono regole per i diritti operativi durante una breve permanenza in altri paesi membri. Questo argomento è già stato trattato dettagliatamente nel contesto del traffico radio internazionale (capitolo 5).
 
-Dass die Regeln in den RR oder die Empfehlungen der CEPT kein unmittelbar geltendes Recht in der Schweiz ist, haben wir bereits gelernt. Die Regelungen dieser internationalen Vereinbarungen wurden aber bei den betroffenen Gesetzen berücksichtigt. 
+Abbiamo già appreso che le regole del RR o le raccomandazioni della CEPT non costituiscono un diritto direttamente applicabile in Svizzera. Tuttavia, le disposizioni di queste convenzioni internazionali sono state prese in considerazione nelle leggi interessate.
 
-Der Amateurfunk in der Schweiz ist nicht in einem Gesetz geregelt. Die Rechtsgrundlage die Voraussetzungen und Bedingungen für die Teilnahme am Amateurfunkdienst in der Schweiz regelt, setzt sich aus verschiedenen Gesetzen und Verordnungen zusammen. Die wichtigste Grundlage bilden das *Fernmeldegesetz (FMG)*, die *Verordnung über die Nutzung des Funkfrequenzspektrums(VNF)* und die *Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VVNF)*.
+Il radioamatoriale in Svizzera non è regolamentato da una singola legge. La base giuridica che disciplina i requisiti e le condizioni per la partecipazione al servizio di radioamatore in Svizzera è costituita da diverse leggi e ordinanze. La base principale è rappresentata dalla *legge sulle telecomunicazioni (LTC)*, dall’*ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS)* e dall’*ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS)*.
 
 ---
 <law>
-[Fernmeldegesetz FMG](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de)
-  
-[Verordnung über die Nutzung des Funkfrequenzspektrums VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de)
+[legge sulle telecomunicazioni LTC](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/it)
 
-[Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+[ordinanza sull'utilizzazione dello spettro delle radiofrequenze OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/it)
+
+[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze OUUS](https://www.fedlex.admin.ch/eli/cc/2020/914/it)
 </law>
 [question:VU001]
 [question:VC101]
-Details und Erläuterungen sind zudem in Mitteilungen und Merkblättern, sowie auf der Website des BAKOM zu finden. 
-Es gibt noch weitere Regeln in anderen Gesetzen, von denen einige auch den Amateurfunk betreffen. Dies ist beispielsweise bei der *Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)* der Fall. 
+Ulteriori dettagli e spiegazioni sono disponibili nelle comunicazioni e nelle schede informative, nonché sul sito web dell'UFCOM.
+Esistono inoltre altre norme in altre leggi che riguardano anche il radioamatoriale. È il caso, ad esempio, dell'*ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI)*.
 
 
 
 
-%YPA an EXR: Warum haben wir VC104 nicht adaptiert?
+%YPA an EXR: Perché non abbiamo adattato VC104?
 
 [question:VC104]
-Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die Bundesnetzagentur (BNetzA) wahr. 
-Das Bundesamt für Kommunikation (BAKOM) ist für die Belange des Amateurfunks zuständig.  
-% extra den Originaltext stehen lassen als Vergleich. Der Satz gefällt mir noch nicht. Auch ohne VC104 find ich ihn nichtunwichtig. Habe extra nicht "alle Belange" geschrieben weil ja NISV nicht BAKOM ist.
+Le competenze e i poteri derivanti dalla legge sul radioamatoriale (LRa) e dal regolamento sul radioamatoriale (RRa) sono esercitati dall'Agenzia federale delle reti (BNetzA).
+L'Ufficio federale delle comunicazioni (UFCOM) si occupa delle questioni relative al radioamatoriale.
+% mantenere il testo originale come confronto. La frase non mi convince ancora. Ho evitato di scrivere "tutte le questioni" perché l'ORNI non è di competenza dell'UFCOM.

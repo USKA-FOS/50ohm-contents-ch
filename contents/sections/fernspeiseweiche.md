@@ -1,53 +1,53 @@
-An den Antennen montierte, abgesetzte Vorverstärker oder Empfangskonverter benötigen eine Gleichspannungsversorgung. Um eine zusätzliche Gleichspannungsversorgungsleitung einzusparen, kann die Versorgungsspannung auch über das Koaxialkabel, parallel zum HF-Signal, übertragen werden, ohne dass sich die beiden Signale gegenseitig stören. Zur Einspeisung der Gleichspannung in das Koaxialkabel wird deshalb eine Fernspeiseweiche oder englisch BIAS-T eingesetzt. Die Abbildung [ref:a_qo100_bias_t] zeigt eine QO-100 Station mit Fernspeiseweiche zur Spannungsversorgung des Vorverstärkers (LNB).
+I preamplificatori o convertitori di ricezione montati sull'antenna e posizionati a distanza richiedono un'alimentazione in corrente continua. Per risparmiare una linea di alimentazione in corrente continua aggiuntiva, la tensione di alimentazione può essere trasmessa anche attraverso il cavo coassiale, parallelamente al segnale ad alta frequenza, senza che i due segnali si disturbino a vicenda. Per immettere la tensione continua nel cavo coassiale viene quindi utilizzato un accoppiatore per alimentazione remota o, in inglese, BIAS-T. La figura [ref:a_qo100_bias_t] mostra una stazione QO-100 con accoppiatore per alimentazione remota per l'alimentazione elettrica del preamplificatore (LNB).
 
 <margin>
-[picture:1080:a_qo100_bias_t:QO-100 Station mit Fernspeiseweiche zur Spannungsverorgung des LNBs]
+[picture:1080:a_qo100_bias_t:Stazione QO-100 con accoppiatore per alimentazione remota per l'alimentazione dell'LNB]
 </margin>
 
 [question:AD322]
 
 <wordorigin>
-*Begrifflichkeiten* 
+*Terminologia*
 
-- BIAS-T: Schaltung in T-Form, mit der eine Gleichspannung (BIAS) und ein HF-Signal gemeinsam über eine Leitung geführt bzw. voneinander getrennt werden können.
+- BIAS-T: Circuito a forma di T, con il quale una tensione continua (BIAS) e un segnale ad alta frequenza possono essere condotti insieme su una linea o separati l'uno dall'altro.
 
-- BIAS = Vorspannung bzw. Gleichspannung, die einem Signal überlagert wird. In der Elektronik bezeichnet Bias allgemein eine Gleichspannung oder einen Gleichstrom zur Arbeitspunkteinstellung.
+- BIAS = Tensione di polarizzazione o tensione continua, che viene sovrapposta a un segnale. In elettronica, bias indica generalmente una tensione continua o una corrente continua per l'impostazione del punto di lavoro.
 
 </wordorigin>
 
-Technisch kann dieser Aufbau, wie in Abbildung [ref:a_bias_t] dargestellt, mit einer sehr einfachen Schaltung realisiert werden. Die Fernspeiseweiche (BIAS-T) besteht neben den Anschlüssen lediglich aus zwei Kondensatoren und einer Induktivität. Diese Schaltung haben wir bereits beim MMIC im Abschnitt [sec:integrierte_schaltkreise] kennengelernt, dessen Versorgungsspannung über den Ausgang mit einem BIAS-T eingespeist wird.
+Tecnicamente, questa struttura, come mostrato nella figura [ref:a_bias_t], può essere realizzata con un circuito molto semplice. L'accoppiatore per alimentazione remota (BIAS-T) consiste, oltre ai collegamenti, solo di due condensatori e un'induttanza. Abbiamo già conosciuto questo circuito con l'MMIC nella sezione [sec:integrierte_schaltkreise], la cui tensione di alimentazione viene immessa attraverso l'uscita con un BIAS-T.
 
 <margin>
-[picture:399:a_bias_t:Fernspeiseweiche (BIAS-T)]
+[picture:399:a_bias_t:Accoppiatore per alimentazione remota (BIAS-T)]
 </margin>
 
 <wordorigin>
-*weitere Begriffe*
-  
-  - LNA = *L*ow *N*oise *A*mplifier, ein rauscharmer Vorverstärker
+*altri termini*
 
-  - LNB = *L*ow *N*oise *B*lock, ein rauscharmer Vorverstärker und Downkonverter
-    Der LNB wird ausführlich im Abschnitt [sec:low_noise_block] behandelt. 
+  - LNA = *L*ow *N*oise *A*mplifier, un preamplificatore a basso rumore
+
+  - LNB = *L*ow *N*oise *B*lock, un preamplificatore e down-converter a basso rumore
+    L'LNB è trattato in dettaglio nella sezione [sec:low_noise_block].
 
 </wordorigin>
 
 [question:AD323]
 
-Ein BIAS-T erkennt man daran, dass auf der einen Seite das HF-Signal zum Empfänger (RX) geführt wird, während auf der anderen Seite ein Vorverstärker oder Empfangskonverter (LNA) angeschlossen ist. Zusätzlich wird über den DC-Anschluss eine Versorgungsgleichspannung eingespeist. Diese Gleichspannung gelangt über die Induktivität auf den Innenleiter des Koaxialkabels und versorgt so den angeschlossenen LNA. Die Induktivität wirkt dabei für Hochfrequenz hochohmig, sodass das HF-Signal nicht in die Spannungsversorgung abfließt.
+Un BIAS-T si riconosce dal fatto che da un lato il segnale ad alta frequenza viene condotto al ricevitore (RX), mentre dall'altro lato è collegato un preamplificatore o un convertitore di ricezione (LNA). Inoltre, attraverso il connettore DC viene immessa una tensione di alimentazione continua. Questa tensione continua arriva attraverso l'induttanza al conduttore interno del cavo coassiale e alimenta così l'LNA collegato. L'induttanza agisce come alta impedenza per l'alta frequenza, in modo che il segnale ad alta frequenza non fluisca nell'alimentazione elettrica.
 
-Der Koppelkondensator $C_1$ verhindert, dass die eingespeiste Gleichspannung zum Empfängereingang gelangt. Ohne den Kondensator $C_1$ könnte die Versorgungsspannung daher gegen Masse kurzgeschlossen werden.
+Il condensatore di accoppiamento $C_1$ impedisce che la tensione continua immessa raggiunga l'ingresso del ricevitore. Senza il condensatore $C_1$, la tensione di alimentazione potrebbe quindi essere cortocircuitata a massa.
 
 [question:AD324]
 
 ---
 
-Die Induktivität dient dazu, die Versorgungsgleichspannung in die Leitung einzuspeisen, während sie für Hochfrequenz einen hohen Widerstand darstellt. Dadurch kann die Gleichspannung zum LNA gelangen, ohne dass das HF-Signal in die Spannungsversorgung abfließt. Der Kondensator $C_2$ leitet verbleibende Hochfrequenzanteile gegen Masse ab. Dadurch wird verhindert, dass HF-Signale in die Spannungsversorgung einkoppeln.
+L'induttanza serve a immettere la tensione di alimentazione continua nella linea, mentre per l'alta frequenza rappresenta un'alta resistenza. In questo modo, la tensione continua può raggiungere l'LNA senza che il segnale ad alta frequenza fluisca nell'alimentazione elettrica. Il condensatore $C_2$ conduce le rimanenti componenti ad alta frequenza verso massa. Ciò impedisce che i segnali ad alta frequenza si accoppino nell'alimentazione elettrica.
 
 <indepth>
-[photo:288:a_Bias T Platine:BIAS - T Platine - mit KiCAD erstellt]
-So könnte die praktische Umsetzung des abgebildeten Schaltbildes in eine Platine aussehen. $C_2$ und $C_3$ sind Abblockkondensatoren für unterschiedliche Frequenzbereiche, damit die Funktion über einen großen Frequenzbereich gewährleistet ist. $L_1$ dient zur Zuführung der Gleichspannung und muss für den Laststrom gezielt dimensioniert werden. Der Abblockkondensator $C_2$ auf der Gleichspannungseite soll HF-Spannung unterdrücken. Er muss so gewählt werden, dass er bei der HF-Nutzfrequenz einen Blindwiderstand kleiner 1 Ohm darstellt.
+[photo:288:a_Bias T Platine:Placcato BIAS-T - creato con KiCAD]
+Così potrebbe apparire l'implementazione pratica dello schema circuitale raffigurato in un circuito stampato. $C_2$ e $C_3$ sono condensatori di blocco per diverse bande di frequenza, in modo che la funzione sia garantita su un'ampia banda di frequenza. $L_1$ serve per la linea di alimentazione della tensione continua e deve essere dimensionata specificamente per la corrente di carico. Il condensatore di blocco $C_2$ sul lato della tensione continua deve sopprimere la tensione ad alta frequenza. Deve essere scelto in modo che alla frequenza operativa ad alta frequenza rappresenti una reattanza inferiore a 1 ohm.
 </indepth>
 
-Die Spule zwischen DC-Seite (Gleichspannungsseite z.B. $\qty{12}{\volt}$) und der HF-Seite (z.B. $\qty{10}{\giga\hertz}$ Empfangssignal) soll  Hochfrequenzanteile nicht zur DC-Seite durchlassen. Es handelt sich deshalb um eine Drosselspule, die bei der Nutzfrequenz hochohmig wirken muss (z.B. $X_L = \qty{10}{\kilo\ohm}$). Durch diese Drosselspule fließt der Versorgungstrom für den Vorverstärker oder Konverter (LNA). Der Drahtdurchmesser der Drosselspule muss so groß sein, dass der Versorgungsgleichstrom keine Erwärmung der Drosselspule bewirkt. Anders ausgedrückt: Die Spule muss eine entsprechende Strombelastbarkeit aufweisen. 
+La bobina tra il lato DC (lato della tensione continua, ad esempio $\qty{12}{\volt}$) e il lato HF (ad esempio, segnale ricevuto a $\qty{10}{\giga\hertz}$) non deve far passare le componenti ad alta frequenza verso il lato DC. Si tratta quindi di un'induttanza di blocco, che alla frequenza operativa deve agire come alta impedenza (ad esempio, $X_L = \qty{10}{\kilo\ohm}$). Attraverso questa induttanza di blocco scorre la corrente di alimentazione per il preamplificatore o il convertitore (LNA). Il diametro del filo dell'induttanza di blocco deve essere abbastanza grande da evitare che la corrente continua di alimentazione causi il riscaldamento dell'induttanza di blocco. In altre parole: la bobina deve avere una corrispondente capacità di carico di corrente.
 
 [question:AD325]

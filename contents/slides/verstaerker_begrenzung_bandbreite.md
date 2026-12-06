@@ -1,6 +1,6 @@
-* Bei analogen Modulationsverfahren ist die belegte Bandbreite abhängig von der maximalen Modulationsfrequenz des aufmodulierten Signals
-* Zur Einhaltung der Bandbreite des Sendesignals muss die NF-Modulationsfrequenz begrenzt werden
-* Beispielsweise Tiefpassfilter oder Bandpassfilter im Mikrofonverstärker
+* Nei metodi di modulazione analogici la larghezza di banda occupata dipende dalla frequenza di modulazione massima del segnale modulante
+* Per rispettare la larghezza di banda del segnale trasmesso, la frequenza di modulazione BF deve essere limitata
+* Ad esempio, filtro passa-basso o filtro passa-banda nell'amplificatore del microfono
 
 ---
 [question:AD433]

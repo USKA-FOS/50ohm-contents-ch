@@ -1,54 +1,54 @@
-Was darf eigentlich ein Funkamateur, was alle anderen nicht dürfen? Jeder kann und darf Amateurfunk-Empfänger (Receiver) für den Amateurfunk kaufen und besitzen, ganz ohne Genehmigung. Auch eine Antennenanlage aufbauen und mit dem Empfänger verbinden ist kein Problem, solange man die Bauvorschriften einhält. Genauso der Empfang von Amateurfunksendungen - jeder darf das, ohne eine Zulassung für den Amateurfunk zu benötigen!
+Cosa può fare un radioamatore che gli altri non possono? Chiunque può acquistare e possedere un ricevitore per il servizio radioamatoriale (receiver) senza alcuna autorizzazione. Anche installare un impianto d'antenna e collegarlo al ricevitore non è un problema, purché si rispettino le norme costruttive. Allo stesso modo, ricevere trasmissioni radioamatoriali è consentito a tutti, senza bisogno di un'autorizzazione per il servizio radioamatoriale!
 
-Aber nur ein Funkamateur darf einen Amateurfunk-Sender (Transmitter) *besitzen* und auf den Amateurfunkfrequenzen *auf Sendung* gehen. 
+Tuttavia, solo un radioamatore può *possedere* un trasmettitore per il servizio radioamatoriale (transmitter) e *trasmettere* sulle frequenze radioamatoriali.
 
 <tip>
-Der Begriff *Transceiver* [index:Transceiver] ist aus den beiden englischen Worten für Sender (Transmitter) und Empfänger (Receiver) gebildet worden.
+Il termine *trasmettitore-ricevitore* [index:trasmettitore-ricevitore] deriva dalle due parole inglesi per trasmettitore (transmitter) e ricevitore (receiver).
 </tip>
 
 ---
 
-Um in der Schweiz ein sendefähiges Amateurfunkgerät zu erwerben, muss man im Besitz eines Rufzeiches sein. Dieses bekommt nur, wer die Amateurfunkprüfung erfolgreich bestanden hat. Das Fähigkeitszeugnis, welches man zur bestanden Prüfung bekommt, alleine reicht *nicht* zum Erwerb eines Funkgeräts. Laut Gesetzt reicht noch nicht mal das Rufzeichen alleine. Man muss mit der <Rechnung für die Verwaltungsgebühr für das laufende Jahr> belegen, dass man dieses Rufzeichen noch immer besitzt. Zudem muss beim Verkauf immer eine Quittung ausgestellt werden, auf welcher sowohl die Geräte, als auch Name und Rufzeichen des Käufers erfasst sind. Diese Regelungen gelten sowohl in Geschäften als auch bei Privatverkäufen. 
+Per acquistare un apparecchio radio trasmittente in Svizzera, è necessario essere in possesso di un nominativo. Questo viene rilasciato solo a chi ha superato con successo l'esame per radioamatori. Il certificato di idoneità, ottenuto dopo aver superato l'esame, da solo *non* è sufficiente per acquistare un apparecchio radio. Secondo la legge, non basta nemmeno il nominativo. È necessario dimostrare con la <ricevuta del pagamento della tassa amministrativa per l'anno in corso> di possedere ancora il nominativo. Inoltre, in caso di vendita, deve essere emessa una ricevuta che riporti sia i dati dell'apparecchio che il nome e il nominativo dell'acquirente. Queste regole valgono sia per le vendite commerciali che per quelle private.
 
 <indepth>
-Hier findet man den Wortlaut des Gesetzes in voller Länge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/de#art_7)
+Qui è possibile trovare il testo integrale della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/it#art_7)
 </indepth>
 
-%YPA Frage müsste präzisiert werden (Sendegerät)
+%YPA La domanda dovrebbe essere precisata (apparecchio trasmittente)
 [question:VR001]
-%[question:VD102]
+[question:VD102]
 
 <margin>
-[photo:117:n_erste_schritte_transceiver:Ein Transceiver (Funkgerät) für den Amateurfunk]
+[photo:117:n_erste_schritte_transceiver:Un trasmettitore-ricevitore per il servizio radioamatoriale]
 </margin>
 
 ---
 
-Auf Sendung gehen bedeutet praktisch gesagt, die PTT-Taste zu drücken. PTT [index:PTT] ist die Abkürzung für "push to talk", also "drücken, um zu senden". So wird die Funktion bezeichnet, die einen Transceiver auf Sendung schaltet. Normalerweise ist ein Transceiver erstmal im Empfangsbetrieb. Erst wenn man die PTT-Taste drückt und festhält, wird gesendet. Nachdem man die Taste loslässt, schaltet der Transceiver wieder zurück auf Empfang. Die PTT-Taste ist meistens am Mikrofon angebracht.
+Andare in trasmissione significa, in pratica, premere il tasto PTT. PTT [index:PTT] è l'abbreviazione di «push to talk», cioè «premi per parlare». Questa funzione consente di commutare un trasmettitore-ricevitore in modalità trasmissione. Normalmente, un trasmettitore-ricevitore si trova in modalità ricezione. Solo premendo e tenendo premuto il tasto PTT si trasmette. Rilasciando il tasto, il trasmettitore-ricevitore torna automaticamente in modalità ricezione. Il tasto PTT è solitamente posizionato sul microfono.
 [question:NF108]
 
 <margin>
-[photo:118:n_erste_schritte_ptt:Handmikrofon mit PTT-Taste (links oben)]
+[photo:118:n_erste_schritte_ptt:Microfono con tasto PTT (in alto a sinistra)]
 </margin>
 
 
 ---
 
----  
+---
 
-**Nötige Mathematikkenntnisse**
+**Conoscenze matematiche necessarie**
 
-%YPA: In DL müssen Formeln nicht umgestellt werden (siehe DLFS). Der Teil mit Mathegrundkenntnisse, bzw. was muss man in Mathe können, sollte einen eigenen Abschnitt bekommen. Dort könnte man das Formelumstellen auch gleich abhandeln (ich weiss nicht ob das dort wo das inhaltlich vorkommt auch gemacht wird). Der Abschnitt wurde jetzt mal auf die 3 bestehenden Fragen umgeschrieben. 
+%YPA: In Germania non è necessario riorganizzare le formule (vedi DLFS). La parte sulle conoscenze matematiche di base, o cosa è necessario sapere in matematica, dovrebbe avere una sezione propria. In quella sezione si potrebbe trattare anche la riorganizzazione delle formule (non so se questo viene fatto anche dove il contenuto è trattato). La sezione è stata riscritta per adattarla alle tre domande esistenti.
 
-Dieser Kurs vermittelt alles nötige Wissen, um die Prüfung erfolgreich zu bestehen. Etwas Schulmathematik setzen wir allerdings voraus. 
-Die Grundrechenarten und der Dreisatz müssen beherrscht werden. Damit können die folgenden Prüfungsfragen richtig beantwortet werden.
+Questo corso fornisce tutte le conoscenze necessarie per superare l'esame. Tuttavia, presupponiamo alcune nozioni di matematica scolastica.
+Le quattro operazioni fondamentali e le proporzioni devono essere padroneggiate. Con queste competenze è possibile rispondere correttamente alle seguenti domande d'esame.
 
 [question:NA101]
 [question:NA103]
 [question:NA102]
 
-Später im Kurs muss man dann noch einfache Formeln umstellen. Dort muss man dann Brüche, Wurzeln und Exponenten umstellen können. Das wird dort dann aber erklärt.
+Successivamente, nel corso, sarà necessario riorganizzare semplici formule. In quel caso, sarà necessario saper manipolare frazioni, radici ed esponenti. Questo verrà spiegato in seguito.
 
 <margin>
-*Schwierigkeiten mit der Mathematik?* Im Internet findet sich Lernmaterial dazu, z. B. [hier](https://50ohm.de/tr). Vielleicht können auch hilfsbereite Menschen aus Freundeskreis, Familie, Schule oder Ausbildungsstätte helfen.
+*Difficoltà con la matematica?* Su Internet si trovano materiali didattici, ad esempio [qui](https://50ohm.de/tr). Forse persone disponibili nel proprio entourage, nella famiglia, a scuola o durante la formazione possono aiutare.
 </margin>

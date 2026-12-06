@@ -1,7 +1,7 @@
-* Bildet das Eingangssignal linear auf dem Ausgangssignal ab
-* Jedoch um den Verstärkungsfaktor vergrößert
-* Es finden keine Verzerrungen statt
-* Benötigt für Modulationsarten, die die Information in der Amplitude oder Phase übertragen (SSB, AM, QAM, QPSK, PSK, ...)
+* Mappa linearmente il segnale di ingresso sul segnale di uscita
+* Tuttavia amplificato del fattore di guadagno
+* Non avvengono distorsioni
+* Necessario per le modalità di modulazione che trasmettono l'informazione nell'ampiezza o nella fase (SSB, AM, QAM, QPSK, PSK, ...)
 
 ---
 [question:AD431]

@@ -1,31 +1,29 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
 <left>
-[picture:51:n_vpol_antenne:vertikal polarisierte Antenne]
+[picture:51:n_vpol_antenne:antenna polarizzata verticalmente]
 </left>
 <right>
-[picture:326:n_hpol_antenne:horizontal polarisierte Antenne]
+[picture:326:n_hpol_antenne:antenna polarizzata orizzontalmente]
 </right>
 
 ---
 
-* Polarisation kann *vertikal* oder *horizontal* sein
-* Lässt sich bei den meisten Antennen leicht erkennen
-* Auf VHF und höher sollten alle die gleiche Polarisation verwenden
+* La polarizzazione può essere *verticale* o *orizzontale*
+* Può essere facilmente riconosciuta nella maggior parte delle antenne
+* Alle frequenze VHF e superiori tutti dovrebbero utilizzare la stessa polarizzazione
 
 <note>
-* Bei Kurzwelle ist die Polarisation im Fernfeld nicht mehr entscheidend
-* DVB-T von Berlin-Alexanderplatz ist horizontal - mit Stummel-Stabantenne in vertikal schlechter Empfang; Grund war die Weiterverwendung der vorhandenen Yagi-Uda-Antennen
+* Alle onde corte la polarizzazione non è più determinante nel campo lontano
+* Il DVB-T di Berlino-Alexanderplatz è polarizzato orizzontalmente: con un’antenna a stilo corta in polarizzazione verticale la ricezione è scarsa; il motivo è l’utilizzo di antenne Yagi-Uda esistenti
 </note>
 
 ---
 
-* *Zirkular* polarisiert
-* Drehende Funkwellen mit besonderer Antennenbauform
-* Unterscheidung in "linkszirkular" und "rechtszirkular" polarisiert
+* Polarizzazione *circolare*
+* Onde radio rotanti con una particolare forma costruttiva dell’antenna
+* Distinzione tra polarizzazione circolare «levogira» e «destrogira»
 
 <note>
-Genaueres dazu im Kurs für HB9
+Maggiori dettagli su questo argomento nei corsi per le classi E e A
 </note>
 
 ---

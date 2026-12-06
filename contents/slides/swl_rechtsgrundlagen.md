@@ -1,13 +1,13 @@
-# Gesetzliche Grundlagen
+# Basi legali
 
-Grundlage des Amateurfunks in Deutschland sind vor allem:
+Le basi del servizio di radioamatore in Germania sono principalmente:
 
-- das Amateurfunkgesetz (AFuG)
-- die Amateurfunkverordnung (AFuV)
+- la legge sul radioamatore (AFuG)
+- il regolamento sul radioamatore (AFuV)
 
 <note>
 
-Das Gesetz legt den rechtlichen Rahmen fest. Die Verordnung regelt viele Einzelheiten, etwa Prüfungen, Zulassungen und Rufzeichen.
+La legge definisce il quadro giuridico. Il regolamento disciplina molti dettagli, ad esempio gli esami, le autorizzazioni e i nominativi.
 
 </note>
 
@@ -17,11 +17,11 @@ Das Gesetz legt den rechtlichen Rahmen fest. Die Verordnung regelt viele Einzelh
 
 ---
 
-# Zuständige Behörde
+# Autorità competente
 
-Die **Bundesnetzagentur** ist in Deutschland für den Amateurfunk zuständig.
+La **Bundesnetzagentur** è l’autorità tedesca competente per il radioamatore.
 
-Sie führt unter anderem die staatlichen Amateurfunkprüfungen durch und erteilt Zulassungen zur Teilnahme am Amateurfunkdienst.
+Essa svolge tra l’altro gli esami di stato per il radioamatore e rilascia le autorizzazioni per la partecipazione al servizio di radioamatore.
 
 ---
 
@@ -29,11 +29,11 @@ Sie führt unter anderem die staatlichen Amateurfunkprüfungen durch und erteilt
 
 ---
 
-# Funkamateur oder SWL?
+# Radioamatore o SWL?
 
-Als Funkamateur gilt rechtlich, wer ein Amateurfunkzeugnis oder eine anerkannte ausländische Prüfungsbescheinigung besitzt.
+Dal punto di vista legale, è considerato radioamatore chi possiede un certificato di radioamatore o un attestato di esame riconosciuto all’estero.
 
-Eine bestandene DE-Prüfung macht dich zum geprüften SWL, ist aber **kein staatliches Amateurfunkzeugnis**.
+Un esame DE superato ti rende un SWL certificato, ma **non è un certificato di radioamatore statale**.
 
 ---
 
@@ -41,13 +41,13 @@ Eine bestandene DE-Prüfung macht dich zum geprüften SWL, ist aber **kein staat
 
 ---
 
-# Teilnahme am Amateurfunkdienst
+# Partecipazione al servizio di radioamatore
 
-Amateurfunkverkehr wird nur mit anderen Amateurfunkstellen abgewickelt.
+Le comunicazioni radioamatoriali vengono effettuate solo con altre stazioni radioamatoriali.
 
 <fragment>
 
-Als SWL empfängst und beobachtest du diesen Funkverkehr. Zum Senden benötigst du ein Amateurfunkzeugnis, eine Zulassung und ein zugeteiltes Rufzeichen.
+Come SWL ricevi e osservi queste comunicazioni radio. Per trasmettere, hai bisogno di un certificato di radioamatore, di un’autorizzazione e di un nominativo assegnato.
 
 </fragment>
 
@@ -57,8 +57,8 @@ Als SWL empfängst und beobachtest du diesen Funkverkehr. Zum Senden benötigst 
 
 ---
 
-# Das DE-Kennzeichen
+# Il contrassegno DE
 
-Das DE-Kennzeichen bestätigt deine DARC- oder VFDB-interne SWL-Prüfung und kennzeichnet deine Empfangsberichte.
+Il contrassegno DE conferma il tuo esame SWL interno al DARC o al VFDB e contrassegna i tuoi rapporti di ricezione.
 
-Es ist **kein Amateurfunkrufzeichen** und berechtigt nicht zum Senden.
+Non è un **nominativo radioamatoriale** e non autorizza a trasmettere.

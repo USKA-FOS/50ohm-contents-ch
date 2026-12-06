@@ -1,19 +1,19 @@
-Die *Ionosphäre* liegt im oberen Bereich der Erdatmosphäre. Sonnenstrahlung erzeugt dort elektrisch geladene Teilchen. Kurzwellen können an diesen Bereichen gebrochen und zur Erde zurückgelenkt werden. Dadurch sind Empfangswege über Hunderte oder Tausende Kilometer möglich (vgl. Abbildung [ref:swl_ionosphaere_ausbreitung]).
+L'*ionosfera* si trova nella parte superiore dell'atmosfera terrestre. La radiazione solare genera in questa zona particelle elettricamente cariche. Le onde corte possono essere rifratte in queste regioni e deviate verso la Terra. Ciò consente collegamenti di ricezione che coprono centinaia o migliaia di chilometri (cfr. figura [ref:swl_ionosphaere_ausbreitung]).
 
 <margin>
-[picture:741:swl_ionosphaere_ausbreitung:Brechung von Kurzwellen an der Ionosphäre sowie Tote Zone]
+[picture:741:swl_ionosphaere_ausbreitung:Rifrazione delle onde corte nell'ionosfera e zona morta]
 
-[picture:729:swl_sonnenzyklus:Die Anzahl der Sonnenflecken, die über den elfjährigen Sonnenzyklus schwankt]
+[picture:729:swl_sonnenzyklus:Ciclo solare undecennale con variazione delle macchie solari]
 </margin>
 
 [question:NH101]
 
-Die Ausbreitung ändert sich mit Tageszeit, Jahreszeit, Frequenz und Sonnenaktivität. Ein wesentlicher langfristiger Einfluss ist der ungefähr elfjährige Sonnenzyklus (vgl. [ref:swl_sonnenzyklus]). In Phasen hoher Sonnenaktivität gibt es mehr Sonnenflecken und dadurch werden höhere Kurzwellenfrequenzen häufiger über große Entfernungen nutzbar.
+La propagazione delle onde cambia in base all'ora del giorno, alla stagione, alla frequenza e all'attività solare. Un'influenza importante a lungo termine è il ciclo solare di circa undici anni (cfr. [ref:swl_sonnenzyklus]). Durante le fasi di alta attività solare, ci sono più macchie solari e quindi le frequenze delle onde corte più elevate diventano più utilizzabili su lunghe distanze.
 
 [question:NH201]
 
 ---
 
-Niedrige Kurzwellenbänder sind oft am Abend und in der Nacht besonders interessant. Höhere Kurzwellenbänder öffnen eher am Tag. Das sind Faustregeln, keine Garantie: Gerade die Veränderungen machen das Beobachten spannend.
+Le bande delle onde corte più basse sono spesso particolarmente interessanti la sera e di notte. Le bande delle onde corte più alte si aprono più facilmente di giorno. Queste sono regole empiriche, non garanzie: sono proprio i cambiamenti a rendere l'osservazione affascinante.
 
-Zwischen der Reichweite der Bodenwelle und dem ersten Auftreffen der Raumwelle kann eine *tote Zone* liegen (vgl. [ref:swl_ionosphaere_ausbreitung]). Dann hört man unter Umständen nur eine Station eines QSO, obwohl beide einander gut empfangen.
+Tra la portata dell'onda di terra e la prima comparsa dell'onda spaziale può esserci una *zona morta* (cfr. [ref:swl_ionosphaere_ausbreitung]). In questo caso, si potrebbe sentire solo una stazione di un QSO, anche se entrambe si ricevono bene a vicenda.

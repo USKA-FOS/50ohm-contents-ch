@@ -1,66 +1,66 @@
-Im vorherigen Abschnitt haben wir die  [sec:kollektorschaltung] eines bipolaren Transistors kennengelernt. In diesem Abschnitt betrachten wir die *Emitterschaltung*.
+Nella sezione precedente abbiamo conosciuto il [sec:kollektorschaltung] di un transistor bipolare. In questa sezione esaminiamo la *configurazione a emettitore comune*.
 
 <margin>
-[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)]
+[picture:1118:a_emitter_collector:Configurazione a emettitore comune e a collettore comune con denominazioni base (B), collettore (C) ed emettitore (E)]
 
-Fassen wir kurz die Eigenschaften der Kollektor und Emitterschaltung in folgender Tabelle zuammen: 
+Riassumiamo brevemente le caratteristiche della configurazione a collettore comune e a emettitore comune nella seguente tabella:
 
-| l: Eigenschaft | X: Emitterschaltung | X: Kollektorschaltung |
-| Phasenverschiebung | $\qty{180}{\degree}$ | $\qty{0}{\degree}$ |
-| Spannungsverstärkung | $\num{100}\dots\num{300}$ | $\num{0,9}\dots\num{0,98}$ |
-| Eingangsimpedanz | hoch | hoch |
-| Ausgangsimpedanz | hoch | niedrig |
+| l: Caratteristica | X: Configurazione a emettitore comune | X: Configurazione a collettore comune |
+| Sfasamento | $\qty{180}{\degree}$ | $\qty{0}{\degree}$ |
+| Guadagno di tensione | $\num{100}\dots\num{300}$ | $\num{0,9}\dots\num{0,98}$ |
+| Impedenza di ingresso | alta | alta |
+| Impedenza di uscita | alta | bassa |
 </margin>
 
-Wie wir im vorherigen Abschnitt gelernt haben richtet sich die Bezeichnung der Grundschaltungen eines bipolaren Transistors nach dem Anschluss, der weder als Eingang noch als Ausgang der Schaltung dient und damit den gemeinsamen Bezugspunkt für den Eingangs- und den Ausgangskreis bildet. Bei der Emitterschaltung ist dies der Emitter. 
+Come abbiamo appreso nella sezione precedente, la denominazione delle configurazioni fondamentali di un transistor bipolare dipende dal terminale che non serve né come ingresso né come uscita del circuito e quindi costituisce il punto di riferimento comune per il circuito di ingresso e di uscita. Nella configurazione a emettitore comune questo è l'emettitore.
 
 ---
 
 [question:AD409]
 
 <tip>
-Verstärkerschaltungen von Bipolartransistoren werden nach dem Anschluss benannt, an dem weder Eingang noch Ausgang direkt angeschlossen sind (vgl. Abbildung [ref:a_emitter_collector]). 
+Le configurazioni amplificatrici dei transistor bipolari sono denominate in base al terminale a cui né l'ingresso né l'uscita sono direttamente collegati (cfr. figura [ref:a_emitter_collector]).
 </tip>
 
 ---
 
-Die Abbildung [ref:a_emitterschaltung] zeigt eine einfache Emitterschaltung mit Spannungsversorgung, Kollektorwiderstand und Koppelkondensatoren.
+La figura [ref:a_emitterschaltung] mostra una semplice configurazione a emettitore comune con alimentazione elettrica, resistenza di collettore e condensatori di accoppiamento.
 
-Für den Betrieb als linearer Spannungs-Verstärker benötigt der Transistor in der Emitterschaltung einen definierten Arbeitspunkt (engl. bias, Vorspannung), der normalerweise durch einen Spannungsteiler an der Basis festgelegt wird.
+Per il funzionamento come amplificatore di tensione lineare, il transistor nella configurazione a emettitore comune richiede un punto di funzionamento definito (inglese: bias, polarizzazione), che normalmente è stabilito da un partitore di tensione alla base.
 
 <margin>
-[picture:136:a_emitterschaltung:Emitterschaltung]
+[picture:136:a_emitterschaltung:Configurazione a emettitore comune]
 </margin>
 
 [question:AD411]
 
-Der Kollerktorwiderstand wandelt den Strom, der durch die Kollektor-Emitter-Strecke, fließt in einen Spannungsabfall um, der am Kollektor abgegriffen wird. Der Kollektorstrom des Transistors fließt (gemeinsam mit dem normalerweise vernachlässigbaren Basis-Strom-Anteil) über den Emitter durch den Emitterwiderstand gegen Masse. Der Strom durch den Emitterwiderstand verursacht durch den entstehenden Spannungsabfall an diesem eine Erhöhung des Emitterpotenzials (Emitterspannung) und wirkt somit als Gegenkopplung für die Basis-Spannung. Hierdurch wird der Arbeitspunkt des Transistors zusätzlich stabilisiert, weil thermisch bedingte Änderungen des Kollektorstroms hierdurch ausgeregelt werden.
+La resistenza di collettore converte la corrente che scorre attraverso il percorso collettore-emettitore in una caduta di tensione, che viene prelevata al collettore. La corrente di collettore del transistor scorre (insieme alla componente normalmente trascurabile della corrente di base) attraverso l'emettitore e la resistenza di emettitore verso massa. La corrente attraverso la resistenza di emettitore, a causa della caduta di tensione che si genera su di essa, provoca un aumento del potenziale dell'emettitore (tensione dell'emettitore) e agisce quindi come controreazione per la tensione della base. Ciò stabilizza ulteriormente il punto di funzionamento del transistor, perché le variazioni termicamente indotte della corrente di collettore vengono così compensate.
 
-Die Ein- und Auskopplung der Signale an Basis und Kollektor erfolgt über sog. Koppelkondensatoren. Diese haben die Aufgabe, Gleichspannungsanteile von der Verstärkerstufe, die zu einer Veränderung des Arbeitspunktes führen würden, fernzuhalten.
+L'accoppiamento in ingresso e in uscita dei segnali alla base e al collettore avviene tramite i cosiddetti condensatori di accoppiamento. Il loro compito è tenere lontane dalla fase amplificatrice le componenti di tensione continua, che porterebbero a una variazione del punto di funzionamento.
 
 [question:AD412]
 
-Der Abblockkondensator in der Betriebsspannung (+) dient der Abführung von unerwünschten HF- und NF-Signalen, damit Rückkopplungseffekte auf die Stufe und die Versorgungsspannung vermieden werden.
+Il condensatore di disaccoppiamento nella tensione di servizio (+) serve a deviare segnali HF e BF indesiderati, in modo da evitare effetti di retroazione sullo stadio e sulla tensione di alimentazione.
 
-Die Phasenverschiebung zwischen Ein- und Ausgangssignal beträgt bei der Emitterschaltung $\qty{180}{\degree}$, da bei einer positiven Halbwelle in der Eingangsspannung an der Basis der Kollektorstrom steigt und damit der Spannungsabfall am Kollektorwiderstand zunimmt. Hierdurch sinkt die Spannung am Ausgangskondensator. Es kommt zu einer negativen Halbwelle am Ausgang der Verstärkerstufe.
+Lo sfasamento tra il segnale di ingresso e di uscita nella configurazione a emettitore comune è di $\qty{180}{\degree}$, poiché durante una semionda positiva nella tensione d’ingresso alla base, la corrente di collettore aumenta e quindi la caduta di tensione sulla resistenza di collettore aumenta. Di conseguenza, la tensione sul condensatore di uscita diminuisce. Si verifica una semionda negativa all'uscita dello stadio amplificatore.
 
 [question:AD407]
 [question:AD408]
 
-Die Spannungsverstärkung der Emitterschaltung bewegt sich bei entsprechender Auslegung im Bereich von $100\dots 300$ und ist damit sehr hoch im Vergleich zur Kollektorschaltung.
+Il guadagno di tensione della configurazione a emettitore comune, con un dimensionamento appropriato, si trova nell'intervallo di $100\dots 300$ ed è quindi molto alto rispetto alla configurazione a collettore comune.
 
 [question:AD410]
 
-Der Kondensator am Emitter überbrückt den Emitterwiderstand für Wechselspannungen, wodurch die Gegenkopplung verringert und die Wechselspannungsverstärkung erhöht wird, während der Gleichstrom-Arbeitspunkt unverändert bleibt.
+Il condensatore all'emettitore bypassa la resistenza di emettitore per le tensioni alternate, riducendo così la controreazione e aumentando il guadagno in tensione alternata, mentre il punto di funzionamento in corrente continua rimane invariato.
 
 [question:AD413]
 
-Wird jedoch der Emitterkondensator entfernt, so sinkt der Verstärkungsfaktor der Schaltung erheblich (z.B. von $\num{100}$ auf $\num{10}$). Er wird letztlich nur noch durch das Verhältnis von Kollektorwiderstand zu Emitterwiderstand definiert.
+Tuttavia, se il condensatore dell'emettitore viene rimosso, il fattore di guadagno del circuito diminuisce considerevolmente (ad esempio da $\num{100}$ a $\num{10}$). Alla fine è definito solo dal rapporto tra la resistenza di collettore e la resistenza di emettitore.
 
 [question:AD414]
 [question:AD415]
 
-Wird eine Emitterschaltung wie in der folgenden Frage ohne Arbeitspunktvoreinstellung durch einen Spannungsteiler betrieben, so erfolgt die Ansteuerung des Transistors allein durch das zugeführte Eingangssignal. Erst wenn dieses den Wert von ca. $\qty{0,6}{\volt}$ überschreitet, wird die Basis-Emitter-Strecke des Transistors leitend. Hierdurch fließt nur in den Spannungsspitzen ein Kollektorstrom, der einen Spannungsabfall am Ausgang hervorruft. Als Ausgangssignal erscheint die Versorgungsspannung, welche zu den Zeiten, zu denen der Transistor in den leitfähigen Bereich kommt, abfällt. So erklärt sich das entsprechende Ausgangssignal.
+Se una configurazione a emettitore comune, come nella domanda seguente, viene pilotata senza una predisposizione del punto di funzionamento tramite un partitore di tensione, il pilotaggio del transistor avviene esclusivamente tramite il segnale d’ingresso applicato. Solo quando questo supera il valore di circa $\qty{0,6}{\volt}$, il percorso base-emettitore del transistor diventa conduttivo. Di conseguenza, una corrente di collettore scorre solo durante i picchi di tensione, causando una caduta di tensione all'uscita. Come segnale di uscita appare la tensione di alimentazione, che diminuisce nei momenti in cui il transistor entra nella regione conduttiva. Questo spiega il corrispondente segnale di uscita.
 
 [question:AD406]
 

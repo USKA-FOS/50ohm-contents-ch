@@ -1,12 +1,12 @@
-Wir haben die Richtantenne Yagi-Uda bereits kennen gelernt. Das Funktionsprinzip von dieser Antennen ist das folgende: An einem Dipol, der gelegentlich auch als Faltdipol ausgeführt wird, wird ein Signal eingespeist. Die sich von diesem als *Strahler* bezeichneten Element ausbreitende Welle trifft sowohl auf einen etwas längeren *Reflektor* als auch auf einen etwas kürzeren *Direktor* (Vgl. Abbildung [ref:e_yagi]). Viele Yagi-Uda-Antennen haben auch mehrere Direktoren. Reflektor und Direktoren beginnen dann, selbst zu schwingen, und das obwohl sie keine direkte elektrische Verbindung mit dem Strahler haben.
+Abbiamo già imparato a conoscere l'antenna direzionale Yagi-Uda. Il principio di funzionamento di questa antenna è il seguente: su un dipolo, che a volte viene realizzato come dipolo ripiegato, viene iniettato un segnale. L'onda che si propaga da questo elemento, chiamato *radiatore*, incontra sia un *riflettore* leggermente più lungo che un *direttore* leggermente più corto (cfr. figura [ref:e_yagi]). Molte antenne Yagi-Uda hanno anche più direttori. Il riflettore e i direttori iniziano quindi a oscillare anch'essi, nonostante non abbiano un collegamento elettrico diretto con il radiatore.
 
 <margin>
-[picture:1048:e_yagi:Yagi-Uda-Antenne mit Reflektor, Strahler und nur einem Direktor]
+[picture:1048:e_yagi:Antenna Yagi-Uda con riflettore, radiatore e un solo direttore]
 </margin>
 
 [question:EG111]
 
-Reflektor und Direktoren bezeichnet man auch als *parasitäre Elemente*, da an diesen zwar kein Antennenkabel angeschlossen wird, sie aber dennoch Energie aufnehmen und wieder abgeben (ähnlich wie bei Organismen im Tier- und Pflanzenreich, die ihre Ressourcen von anderen Organismen abziehen).
+Il riflettore e i direttori vengono anche chiamati *elementi parassiti*, poiché su di essi non viene collegato alcun cavo dell'antenna, ma assorbono comunque energia e la reirradiano (similmente a organismi nel regno animale e vegetale che traggono risorse da altri organismi).
 
 [question:EG212]
 
@@ -15,13 +15,13 @@ Reflektor und Direktoren bezeichnet man auch als *parasitäre Elemente*, da an d
 [include:applet_interferenz]
 </margin>
 <margin>
-[picture:1049:e_yagi_richtung:Richtwirkung einer Yagi-Uda-Antenne]
+[picture:1049:e_yagi_richtung:Direttività di un'antenna Yagi-Uda]
 </margin>
 
-Die Richtwirkung entsteht dadurch, dass der Strahler sowie die anderen Elemente eine zeitliche und räumliche Phasenverschiebung aufweisen, d. h. die Wellenberge und -täler entstehen nicht zum gleichen Zeitpunkt bzw. am selben Ort. Durch die Überlagerung der (phasenverschobenen) Abstrahlung aller Elemente entsteht eine Richtwirkung, denn in bestimmten Richtungen löschen sich die Wellen aus (destruktive Interferenz, dort wo Wellenberg auf Wellental trifft) und in anderen Richtungen verstärken sich die Wellen (konstruktive Interferenz, dort wo Wellenberg auf Wellenberg und Wellental auf Wellental trifft).
+La direttività si ottiene perché il radiatore e gli altri elementi presentano uno sfasamento temporale e spaziale, cioè i picchi e le valli dell'onda non si verificano nello stesso momento o nello stesso luogo. Attraverso la sovrapposizione delle radiazioni (sfasate) di tutti gli elementi, si ottiene una direttività, poiché in alcune direzioni le onde si annullano (interferenza distruttiva, dove il picco dell'onda incontra la valle dell'onda) e in altre si rafforzano (interferenza costruttiva, dove il picco dell'onda incontra il picco dell'onda e la valle incontra la valle).
 
-Im Strahlungsdiagramm (Richtdiagramm) sieht man diese Richtwirkung in Form einer großen *Hauptkeule*, wie in Abbildung [ref:e_yagi_richtung] dargestellt. Die Hauptkeule befindet sich in Richtung der Hauptstrahlungsrichtung, in die das Signal bzw. die Empfindlichkeit beim Empfang im Wesentlichen konzentriert wird.
+Nel diagramma di radiazione (direttività) si osserva questa direttività sotto forma di un grande *lobo principale*, come mostrato nella figura [ref:e_yagi_richtung]. Il lobo principale si trova nella direzione della principale direzione di irradiazione, in cui il segnale o la sensibilità durante la ricezione vengono concentrati in modo significativo.
 
-Allerdings kann es auch Nebenkeulen und insbesondere eine Rückkeule geben. D. h. eine Yagi-Uda-Antenne strahlt auch zu einem gewissen Grad nach hinten ab, obwohl dies eigentlich unerwünscht ist. Die Rück- und ggf. vorhandenen Nebenkeulen sind jedoch kleiner.
+Tuttavia, possono esistere anche lobi laterali e in particolare un lobo posteriore. Ciò significa che un'antenna Yagi-Uda irradia anche in una certa misura all'indietro, anche se questo è in realtà indesiderato. I lobi posteriori e, se presenti, i lobi laterali sono tuttavia più piccoli.
 
 [question:EG218]

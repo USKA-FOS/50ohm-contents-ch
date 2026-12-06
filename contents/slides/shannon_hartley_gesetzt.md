@@ -1,43 +1,40 @@
-* Welche Datenübertragungsrate erreichbar ist, hängt von der nutzbaren Bandbreite und dem Signal-Rauschverhältnis ab.
-* Aus diesen beiden Größen kann mit dem Shannon-Hartley-Gesetz die theoretisch maximal erreichbare Datenübertragungsrate für einen Übertragungskanal berechnet werden.
-* Ein leicht zu merkender Wert stellt sich bei einem Signal-Rausch-Verhältnis von $\qty{0}{\dB}$ ein.
-* Hier entspricht die Bandbreite in Hertz genau der maximal erreichbaren Datenrate in $\unit{\bit\per\second}$.
+* La velocità di trasmissione dati raggiungibile dipende dalla larghezza di banda disponibile e dal rapporto segnale / rumore.
+* Da queste due grandezze, con la legge di Shannon-Hartley, si può calcolare la velocità di trasmissione dati teoricamente massima raggiungibile per un canale di trasmissione.
+* Un valore facile da ricordare si ottiene con un rapporto segnale / rumore di $\qty{0}{\dB}$.
+* In questo caso, la larghezza di banda in hertz corrisponde esattamente alla velocità di trasmissione dati massima raggiungibile in $\unit{\bit\per\second}$.
 
 ---
 [question:AE416]
 
 ---
 
-* Schlechtere Signal-Rausch-Verhältnisse ermöglichen entsprechend weniger Datenrate, bessere Signal-Rausch-Verhältnisse größere Datenraten.
-* Da die Rechnungen dazu recht komplex sind, wurden die Prüfungsfragen so gestaltet, dass man das Ergebnis leicht abschätzen kann.
+* Peggiori rapporti segnale / rumore consentono velocità di trasmissione dati inferiori, mentre migliori rapporti segnale / rumore permettono velocità di trasmissione dati superiori.
+* Poiché i calcoli necessari sono piuttosto complessi, le domande d’esame sono state formulate in modo da consentire una stima semplice del risultato.
 
 ---
 [question:AE417]
 ---
-#### Lösungsweg
+#### Procedimento
 
-Durch ein SNR von $\qty{0}{\dB}$ entspricht die Bandbreite in $\unit{\hertz}$ genau der maximal erreichbaren Datenrate in $\unit{\bit\per\second}$, also $\qty{2,7}{\kilo\bit\per\second}$.
+Con un SNR di $\qty{0}{\dB}$, la larghezza di banda in $\unit{\hertz}$ corrisponde esattamente alla velocità di trasmissione dati massima raggiungibile in $\unit{\bit\per\second}$, quindi $\qty{2,7}{\kilo\bit\per\second}$.
 
 ---
 [question:AE418]
 ---
-#### Lösungsweg
+#### Procedimento
 
-Durch ein SNR von $\qty{0}{\dB}$ entspricht die Bandbreite in $\unit{\hertz}$ genau der maximal erreichbaren Datenrate in $\unit{\bit\per\second}$, also $\qty{10}{\mega\bit\per\second}$.
+Con un SNR di $\qty{0}{\dB}$, la larghezza di banda in $\unit{\hertz}$ corrisponde esattamente alla velocità di trasmissione dati massima raggiungibile in $\unit{\bit\per\second}$, quindi $\qty{10}{\mega\bit\per\second}$.
 
 ---
 [question:AE420]
 ---
-#### Lösungsweg
+#### Procedimento
 
-Durch ein SNR von $\qty{-20}{\dB}$ muss die maximal erreichbare Datenrate kleiner als $\qty{2,7}{\kilo\bit\per\second}$ sein. Es kann nur $\qty{39}{\bit\per\second}$ richtig sein.
+Con un SNR di $\qty{-20}{\dB}$, la velocità di trasmissione dati massima raggiungibile deve essere inferiore a $\qty{2,7}{\kilo\bit\per\second}$. L’unica risposta possibile è $\qty{39}{\bit\per\second}$.
 
 ---
 [question:AE419]
 ---
+#### Procedimento
 
-#### Lösungsweg
-
-Durch ein SNR von $\qty{30}{\dB}$ muss die maximal erreichbare Datenrate größer $\qty{10}{\mega\bit\per\second}$ sein. Es kann nur $\qty{100}{\mega\bit\per\second}$ richtig sein.
-
-
+Con un SNR di $\qty{30}{\dB}$, la velocità di trasmissione dati massima raggiungibile deve essere superiore a $\qty{10}{\mega\bit\per\second}$. L’unica risposta possibile è $\qty{100}{\mega\bit\per\second}$.

@@ -1,44 +1,44 @@
 <left>
-[picture:867:a_langer_kurzer_weg:Langer und kurzer Weg auf einer Kugel]
-Eine geradlinige Verbindung zwischen zwei Orten auf einer Kugel verläuft immer entlang des Großkreises
+[picture:867:a_langer_kurzer_weg:Lungo e breve percorso su una sfera]
+Una connessione rettilinea tra due posizioni su una sfera segue sempre il cerchio massimo
 </left>
 <right>
-* Bei einer Richtantenne ist der Drehwinkel der Hauptstrahlrichtung entscheidend für das zu erreichende Funkziel
-* Ein anderer Ort kann somit über zwei Drehrichtungen erreicht werden
-* Die Strecke ist dabei unterschiedlich lang
+* Con un'antenna direzionale, l'angolo di rotazione della direzione principale del fascio è determinante per l'obiettivo radio da raggiungere
+* Una posizione diversa può quindi essere raggiunta in due direzioni di rotazione
+* Il percorso ha quindi lunghezze diverse
 </right>
 
 ---
 
 <left>
-* Der Drehwinkel unterscheidet sich dabei um $\qty{180}{\degree}$
-* Beispiel: von Berlin nach Sydney/Australien ist der kurze Weg bei $\qty{75}{\degree}$, der lange Weg bei $\qty{255}{\degree}$
+* L'angolo di rotazione differisce di $\qty{180}{\degree}$
+* Esempio: da Berlino a Sydney/Australia, il percorso breve è a $\qty{75}{\degree}$, quello lungo a $\qty{255}{\degree}$
 </left>
 <right>
-[picture:1000:a_beam_karte:Beamkarte mit Berlin als Standort der Amateurfunkstation]
+[picture:1000:a_beam_karte:Mappa del fascio con Berlino come posizione della stazione radioamatoriale]
 </right>
 
 ---
 
 <left>
-* Beam-Karten können bei anderen Startpunkten anders aussehen
-* Beispiel: Sicht aus Sydney/Australien
+* Le mappe del fascio possono apparire diverse con altri punti di partenza
+* Esempio: vista da Sydney/Australia
 </left>
 <right>
-[picture:1001:a_beam_karte_sydney:Beamkarte mit Sydney als Standort der Amateurfunkstation]
+[picture:1001:a_beam_karte_sydney:Mappa del fascio con Sydney come posizione della stazione radioamatoriale]
 </right>
 
 ---
 [question:AH216]
 ---
-### Rechnung
+### Calcolo
 
-Für den langen Weg
-* Bei Drehwinkel zwischen $\qty{0}{\degree}$ und $\qty{180}{\degree}$: Drehwinkel + $\qty{180}{\degree}$
-* Bei Drehwinkel zwischen $\qty{180}{\degree}$ und $\qty{360}{\degree}$: Drehwinkel - $\qty{180}{\degree}$
+Per il percorso lungo
+* Se l'angolo di rotazione è compreso tra $\qty{0}{\degree}$ e $\qty{180}{\degree}$: angolo di rotazione + $\qty{180}{\degree}$
+* Se l'angolo di rotazione è compreso tra $\qty{180}{\degree}$ e $\qty{360}{\degree}$: angolo di rotazione - $\qty{180}{\degree}$
 
 <note>
-Edge Cases für Besserwisser: $\qty{0}{\degree}$, $\qty{180}{\degree}$ und $\qty{360}{\degree}$ können mit beiden Formeln berechnet werden
+Casi limite per i pignoli: $\qty{0}{\degree}$, $\qty{180}{\degree}$ e $\qty{360}{\degree}$ possono essere calcolati con entrambe le formule
 </note>
 
 ---

@@ -1,20 +1,20 @@
-## NVIS – Raumwellenreflexion
-* Liegt die Sendefrequenz unter der kritischen Frequenz, wird selbst eine senkrecht nach oben gestrahlte Raumwelle von der Ionosphäre reflektiert.
-* Dadurch verschwindet die Tote Zone – ein Effekt, der für Nahverbindungen genutzt werden kann.
-* Voraussetzung: Eine Kurzwellenantenne, die in einem möglichst steilen Winkel nach oben strahlt.
-* Dieser Effekt wird als *Near Vertical Incidence Skywave (NVIS)* bezeichnet.
+## NVIS – Riflessione di onde spaziali
+* Se la frequenza di trasmissione è inferiore alla frequenza critica, anche un’onda spaziale irradiata verticalmente verso l’alto viene riflessa dall’ionosfera.
+* In questo modo scompare la zona morta – un effetto sfruttabile per comunicazioni a breve distanza.
+* Condizione necessaria: un’antenna per onde corte che irradia verso l’alto con un angolo il più possibile ripido.
+* Questo effetto è noto come *Near Vertical Incidence Skywave (NVIS)*.
 
 ---
-## NVIS – Vorteile im Notfunk
-* NVIS-Verbindungen ermöglichen die Überwindung von Hindernissen (z. B. bergiges Gelände), die ansonsten die Bodenwelle blockieren würden.
-* Geeignet sind horizontale Dipole, die in einer Aufbauhöhe von maximal einem Viertel der Wellenlänge aufgehängt werden – so wirkt die Erdoberfläche als Reflektor und sorgt für einen Gewinn in Richtung Zenit.
+## NVIS – Vantaggi nella radioemergenza
+* Le connessioni NVIS consentono di superare ostacoli (ad esempio terreni montuosi) che altrimenti bloccherebbero l’onda di terra.
+* Sono adatti dipoli orizzontali sospesi a un’altezza massima di un quarto della lunghezza d’onda – in questo modo la superficie terrestre agisce da riflettore e garantisce un guadagno in direzione dello zenit.
 
 ---
-## NVIS – Antennenaufbau und Optimierung
-* Wird ein Horizontal-Dipol zu hoch aufgehängt, führt die Verzögerung bei der Reflektion zu einer Phasenverschiebung.
-* $\rightarrow$ Dadurch kommt es in Richtung Zenit zu teilweiser Auslöschung der reflektierten Welle.
-* $\rightarrow$ Das Ergebnis ist ein Gewinn in flacherer Abstrahlrichtung, was bei NVIS-Kommunikation unerwünscht ist.
-* Vertikalantennen sind ungeeignet, da sie ohnehin einen flachen Abstrahlwinkel aufweisen.
+## NVIS – Configurazione e ottimizzazione dell’antenna
+* Se un dipolo orizzontale viene sospeso troppo in alto, il ritardo nella riflessione provoca uno sfasamento.
+* $\rightarrow$ Di conseguenza, in direzione dello zenit si verifica una parziale cancellazione dell’onda riflessa.
+* $\rightarrow$ Il risultato è un guadagno in direzione di irradiazione più piatta, che è indesiderato nelle comunicazioni NVIS.
+* Le antenne verticali sono inadatte poiché presentano comunque un angolo di irradiazione piatto.
 
 ---
 [question:AG125]

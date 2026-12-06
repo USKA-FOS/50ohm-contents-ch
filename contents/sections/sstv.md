@@ -1,36 +1,24 @@
-% Gesetzliche Grundlage VNF Art. 45
-
-<law>
-Die gesetzliche Grundlage findet sich in [VNF Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45)
-</law>
-
 <margin>
-[photo:84:n_sstv:Ein per SSTV übertragenes Bild]
+[photo:84:n_sstv:Immagine trasmesso tramite SSTV]
 </margin>
 
-Neben der Übertragung von Sprache, Tönen und Texten erfreut sich im Amateurfunk auch die Übertragung bewegter oder feststehender Bilder großer Beliebtheit. Beim *Slow-Scan-Television* (SSTV) werden stehende Bilder mit geringer Auflösung übertragen. Ein Beispiel ist in Abbildung [ref:n_sstv] zu sehen. Rufzeichen und Rapporte werden bei SSTV einfach als Text in die Bilder reingeschrieben.
+Oltre alla trasmissione di voce, suoni e testi, nel radioamatoriale è molto diffusa anche la trasmissione di immagini fisse o in movimento. Nel *Slow-Scan-Television* (SSTV) vengono trasmesse immagini fisse con bassa risoluzione. Un esempio è visibile in Abbildung [ref:n_sstv]. Nel SSTV, nominativi e rapporti vengono semplicemente scritti come testo all’interno delle immagini.
 
-SSTV wurde als eigenständige Entwicklung des Amateurfunks erstmals 1958 durch amerikanische Funkamateure praktiziert. Bei den Bildern verwendet man meistens Fotos vom Shack, der Antennenanlage oder der Landschaft aus der eigenen Umgebung.
+Lo SSTV è stato sviluppato autonomamente dal radioamatoriale ed è stato praticato per la prima volta nel 1958 da radioamatori americani. Le immagini utilizzate sono solitamente foto della postazione, dell’impianto d’antenna o del paesaggio dell’ambiente circostante.
 
 <margin>
-Bei Bild- und Videoübertragungen wird das spezielle *Rapportsystem RSV* verwendet. R und S stehen wie bei Telefonie und Telegrafie für Lesbarkeit und Signalstärke. Das V steht für die Video- bzw. Bild-Qualität und wird mit einem Wert von 1 bis 5 angegeben:
-* 1 = Nur Synchronisation zu sehen
-* 2 = Großes Call lesbar
-* 3 = Große Details zu erkennen
-* 4 = Kleine Details zu erkennen
-* 5 = rauschfreies Bild
+Nelle trasmissioni di immagini e video si utilizza il sistema di rapporti *RSV*. R e S hanno lo stesso significato che hanno nella telefonia e nella telegrafia, cioè leggibilità e intensità del segnale. La V indica la qualità video o dell’immagine e viene espressa con un valore da 1 a 5:
+* 1 = Si vede solo la sincronizzazione
+* 2 = Nominativo leggibile
+* 3 = Si riconoscono dettagli grandi
+* 4 = Si riconoscono dettagli piccoli
+* 5 = Immagine senza rumore
 </margin>
-
-<indepth>
-Wie funktioniert SSTV?
-
-* Bildzerlegung: Das Bild wird in einzelne Zeilen und Bildpunkte (Pixel) zerlegt.
-
-* Tonübertragung: Helligkeits- und Farbwerte werden in Tonfrequenzen umgewandelt. Synchronisationssignale markieren den Bildanfang und den Beginn jeder Bildzeile. Die Tonsignale werden über Funk übertragen.
-
-</indepth>
 
 [question:BE210]
+
+
+
 [question:VN012]
 [question:VN013]
 [question:VN024]

@@ -1,80 +1,80 @@
-Wie wir im Abschnitt [sec:antennenformen_2] bereits gelernt haben, kann ein Halbwellendipol auch an einem Ende gespeist werden. Der Speisewiderstand ist bei einer Drahtlänge von $\lambda / 2$ oder Vielfachen davon hochohmig (ca. $\qtyrange{2000}{2500}{\ohm}$).
+Come abbiamo già imparato nella sezione [sec:antennenformen_2], un dipolo a semionda può essere alimentato anche da un'estremità. La resistenza di alimentazione, con una lunghezza del filo di $\lambda / 2$ o suoi multipli, è elevata (circa 2000–2500 Ω).
 
-Für die Anpassung einer solchen endgespeisten Antenne gibt es verschiedene Möglichkeiten. Im Folgenden betrachten wir drei typische Varianten:
+Per l'adattamento di un'antenna alimentata da un'estremità esistono diverse possibilità. Di seguito esaminiamo tre varianti tipiche:
 
-* Fuchskreis
-* Transformator zur Impedanzanpassung
-* Zeppelinantenne
+* Circuito di Fuchs
+* Trasformatore per l'adattamento dell'impedenza
+* Antenna Zeppelin
 
-Eine Möglichkeit der Anpassung ist der bereits besprochene Fuchskreis (vgl. Abbildung [ref:a_fuchskreis]). Dabei handelt es sich um einen Parallelschwingkreis, der auf die Betriebsfrequenz abgestimmt wird. Er transformiert die niedrige Impedanz der Speiseleitung auf die hohe Speiseimpedanz der endgespeisten Halbwellantenne und gleicht zugleich vorhandene Blindanteile aus.
+Un metodo di adattamento è il già discusso circuito di Fuchs (cfr. figura [ref:a_fuchskreis]). Si tratta di un circuito risonante parallelo sintonizzato sulla frequenza operativa. Esso trasforma la bassa impedenza della linea di alimentazione sull'elevata impedenza di alimentazione del dipolo a semionda alimentato da un'estremità e, al contempo, bilancia eventuali componenti reattivi presenti.
 
 <margin>
-[picture:310:a_fuchskreis:Fuchskreis zur Anpassung einer endgespeisten Halbwellantenne]
+[picture:310:a_fuchskreis:Circuito di Fuchs per l'adattamento di un dipolo a semionda alimentato da un'estremità]
 </margin>
 
 [question:AG419]
 
 ---
 
-Eine andere Möglichkeit ist ein Transformator (vgl. Abbildung [ref:a_unun_1_49]) mit einem Übersetzungsverhältnis von $ü = 1:7$. Da sowohl Spannung als auch Strom um den Faktor $\num{7}$ multipliziert bzw. dividiert werden, ergibt sich für den Widerstand eine Transformation von $1:7^2 = 1:49$ entsprechend $(1 \cdot \qty{50}{\ohm}) : (49 \cdot \qty{50}{\ohm}) = \qty{50}{\ohm} : \qty{2450}{\ohm}$.
+Un'altra possibilità è un trasformatore (cfr. figura [ref:a_unun_1_49]) con un rapporto di trasformazione di $ü = 1:7$. Poiché sia la tensione che la corrente vengono moltiplicate o divise per un fattore 7, per la resistenza si ottiene una trasformazione di 1:7² = 1:49, corrispondente a (1 · 50 Ω) : (49 · 50 Ω) = 50 Ω : 2450 Ω.
 
 <margin>
-[photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellantenne]
-[picture:315:a_endspeisung_1:Endgespeister Halbwellendipol mit Pigtail]
-[picture:260:a_endspeisung_2:Endgespeister Halbwellendipol mit Koaxialkabel als Gegengewicht]
+[photo:332:a_unun_1_49:Trasformatore 1 a 49 (Un-Un) per l'adattamento di un dipolo a semionda alimentato da un'estremità]
+[picture:315:a_endspeisung_1:Dipolo a semionda alimentato da un'estremità con cavo pigtail]
+[picture:260:a_endspeisung_2:Dipolo a semionda alimentato da un'estremità con cavo coassiale come controantennna]
 </margin>
 
 <attention>
-Hinsichtlich der *Impedanztransformation* (Transformation des Widerstands) geht das Windungsverhältnis eines Transformators im Quadrat ein, d.h. ein Transformator mit einem Windungsverhältnis von 1:7 sorgt für eine 1:49-Impedanztransformation. Bei Baluns und Un-Uns ist oft nicht angegeben, ob es sich um das Windungs- oder das Impedanzverhältnis handelt. Es besteht also die Möglichkeit der Verwechselung. Üblich ist die Angabe des Impedanzverhältnisses. Bei einem Transformator mit einem Windungsverhältnis ($ü$) von 1:7 spricht man dann z. B. von einem 1:49-Un-Un.
+Per quanto riguarda la *trasformazione dell'impedenza*, il rapporto di spire di un trasformatore entra in gioco al quadrato, cioè un trasformatore con un rapporto di spire di 1:7 garantisce una trasformazione dell'impedenza di 1:49. Nei Balun e negli Un-Un spesso non è specificato se si tratti del rapporto di spire o del rapporto di impedenza. Esiste quindi la possibilità di confusione. È consuetudine indicare il rapporto di impedenza. Ad esempio, con un trasformatore con un rapporto di spire (ü) di 1:7 si parla di un Un-Un 1:49.
 </attention>
 
-Als Gegengewicht wird oft ein kurzes Drahtende (mindestens ein zwanzigstel der Wellenlänge), vgl. Abbildung [ref:a_endspeisung_1] oder ein Teil der koaxialen Zuleitung (mindests $\qty{0.05}{\lambda}$) verwendet, vgl. Abbildung [ref:a_endspeisung_2]. Eine Mantelwellensperre (Abkürzung MWS) verhindert, dass das weitere Zuleitungskabel zum Teil der Antenne wird.
+Come controantennna si utilizza spesso un corto spezzone di filo (almeno un ventesimo della lunghezza d'onda), cfr. figura [ref:a_endspeisung_1], o una parte del cavo coassiale di alimentazione (almeno 0,05 λ), cfr. figura [ref:a_endspeisung_2]. Un'induttanza di modo comune (abbreviata MWS) impedisce che il resto del cavo di alimentazione diventi parte dell'antenna.
 
 [question:AG123]
 [question:AG124]
 
 ---
 
-Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung der Länge $\lambda / 4$ verwendet werden. Dann spricht man von einer *Zeppelinantenne* (vgl. Abbildung [ref:a_zeppelinantenne]). Wie eine Leitung eine Impedanz transformiert werden wir in einem späteren Abschnitt noch genauer betrachten.
+In alternativa a un circuito di Fuchs o a un trasformatore, si può utilizzare una linea bifilare di lunghezza $\lambda / 4$. In questo caso si parla di *antenna Zeppelin* (cfr. figura [ref:a_zeppelinantenne]). Come una linea trasformi un'impedenza verrà approfondito in una sezione successiva.
 
-Die Bezeichnung geht auf den Einsatz dieser Antennen an Luftschiffen zurück. Durch die $\lambda / 4$ lange Zweidrahtleitung tritt die hohe Spannung erst an ihrem Ende und damit weit entfernt vom gasgefüllten Luftschiff auf (vgl. Abbildung [ref:a_zeppelinantenne_foto]).
+Il nome deriva dall'impiego di queste antenne su dirigibili. Grazie alla linea bifilare di lunghezza $\lambda / 4$, l'alta tensione si manifesta solo alla sua estremità, quindi a una distanza considerevole dal dirigibile riempito di gas (cfr. figura [ref:a_zeppelinantenne_foto]).
 
 <margin>
-[picture:314:a_zeppelinantenne:Aufbau einer Zeppelinantenne]
-[photo:336:a_zeppelinantenne_foto:Zeppelinantenne (Symbolbild)]
+[picture:314:a_zeppelinantenne:Struttura di un'antenna Zeppelin]
+[photo:336:a_zeppelinantenne_foto:Antenna Zeppelin (immagine simbolica)]
 </margin>
 
 [question:AG120]
 
 ---
 
-Ebenso wie bei einem endgespeisten Halbwellendipol kann auch bei anderen Antennenformen eine Speiseleitung mit abweichendem Wellenwiderstand zur Anpassung verwendet werden. Im Abschnitt  [sec:antennenformen_2] haben wir bereits die Ganzwellen-Schleifen-Antennen kennengelernt; darunter auch die Delta-Loop und die Quad-Antenne. Eine Delta-Loop-Antenne (vgl. Abbildung [ref:a_delta_loop]) hat bei gleichlangen Schenkeln eine Speiseimpedanz von etwa $\qty{100}{\ohm}$. Durch Einfügen einer $\lambda / 4$-Leitung mit einem Wellenwiderstand von $\qty{75}{\ohm}$ erfolgt eine Transformation auf die im Amateurfunk üblichen $\qty{50}{\ohm}$.
+Allo stesso modo di un dipolo a semionda alimentato da un'estremità, anche con altre forme di antenna si può utilizzare una linea di alimentazione con impedenza caratteristica diversa per l'adattamento. Nella sezione [sec:antennenformen_2] abbiamo già conosciuto le antenne a loop a onda intera, tra cui la Delta-Loop e l'antenna Quad. Un'antenna Delta-Loop (cfr. figura [ref:a_delta_loop]) con bracci di uguale lunghezza ha un'impedenza di alimentazione di circa 100 Ω. Inserendo una linea $\lambda / 4$ con impedenza caratteristica di 75 Ω si ottiene una trasformazione ai consueti 50 Ω del radioamatoriale.
 
 <margin>
-[picture:311:a_delta_loop:Delta-Loop-Antenne]
+[picture:311:a_delta_loop:Antenna Delta-Loop]
 </margin>
 
 [question:AG117]
 
 <indepth>
-Der optimale Wert für den Wellenwiderstand einer $\lambda / 4$-Speiseleitung, die zur Anpassung verwendet wird, errechnet sich aus dem *geometrischen Mittel* der beiden Impedanzen, z. B. $\qty{50}{\ohm}$ und $\qty{100}{\ohm}$ entsprechend $\sqrt{\qty{50}{\ohm} \cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm}$.
+Il valore ottimale dell'impedenza caratteristica di una linea di alimentazione $\lambda / 4$ utilizzata per l'adattamento si calcola come *media geometrica* delle due impedenze, ad esempio 50 Ω e 100 Ω, corrispondente a √(50 Ω · 100 Ω) ≈ 70,7 Ω.
 </indepth>
 
-Führt man die Ganzwellenschleife als Quadrat aus, dann muss die Länge jeder Seite entsprechend ein Viertel der Wellenlänge betragen.
+Se si realizza la loop a onda intera come quadrato, la lunghezza di ogni lato deve corrispondere a un quarto della lunghezza d'onda.
 
 [question:AG119]
 
 <attention>
-Wie beim Dipol weicht die mechanische Länge einer Ganzwellen-Schleifenantenne von der elektrischen Länge ab. Im Gegensatz zum Verkürzungsfaktor bei Dipolen gibt es bei Ganzwellenschleifen hingegen überraschenderweise einen *Verlängerungsfaktor*, d.h. die Antenne muss wenige Prozent länger sein, als eine Wellenlänge im Freiraum wäre.
+Come nel caso del dipolo, la lunghezza meccanica di un'antenna a loop a onda intera si discosta dalla lunghezza elettrica. Al contrario del fattore di velocità nei dipoli, nelle loop a onda intera si verifica, sorprendentemente, un *fattore di allungamento*, cioè l'antenna deve essere alcuni punti percentuali più lunga di una lunghezza d'onda nello spazio libero.
 </attention>
 
 ---
 
-Da Frequenzbänder unterschiedliche Ausbreitungsbedingungen zu unterschiedlichen Tages-, Jahres- und Sonnenzykluszeiten aufweisen, möchten Funkamateure gerne auf möglichst vielen Frequenzbändern Betrieb machen können. Zwei Beispiele für Multibandantennen sind die *G5RV-Antenne mit zwei gleichlangen Schenkeln* (vgl. Abbildung [ref:a_g5rv]) und einer Zweidrahtleitung sowie die *asymmetrisch angeregte Windomantenne* (vgl. Abbildung [ref:a_windom]), bei denen sich durch geschickte Abmessungen viele Resonanzen und damit eine Nutzung auf möglichst vielen Amateurfunkbändern ergeben.
+Poiché le bande di frequenza presentano diverse condizioni di propagazione a seconda dell'ora del giorno, della stagione e del ciclo solare, i radioamatori desiderano operare su quante più bande di frequenza possibile. Due esempi di antenne multibanda sono l'*antenna G5RV con due bracci di uguale lunghezza* (cfr. figura [ref:a_g5rv]) e una linea bifilare, e l'*antenna Windom asimmetricamente eccitata* (cfr. figura [ref:a_windom]), nelle quali, grazie a dimensioni studiate, si ottengono molte risonanze e quindi la possibilità di utilizzo su molte bande radioamatoriali.
 
 <margin>
-[picture:313:a_g5rv:G5RV-Antenne]
-[picture:309:a_windom:Windomantenne]
+[picture:313:a_g5rv:Antenna G5RV]
+[picture:309:a_windom:Antenna Windom]
 </margin>
 
 [question:AG121]
@@ -82,18 +82,18 @@ Da Frequenzbänder unterschiedliche Ausbreitungsbedingungen zu unterschiedlichen
 
 ---
 
-% TODO: Darstellung von $5/8 \lambda$ prüfen
+% TODO: Verificare la rappresentazione di $5/8 \lambda$
 
-Dass eine Antenne resonant ist, bedeutet noch nicht, dass sie auch eine gute Abstrahlcharakteristik aufweist. Oftmals ist es gewünscht, eine möglichst flache Abstrahlung zu erreichen. Bei gegenüber Erde erregten Vertikalantennen ergibt sich eine Länge von ca. $5/8 \lambda$ als Optimum.
+Il fatto che un'antenna sia risonante non significa che abbia anche una buona caratteristica di irradiazione. Spesso si desidera ottenere un'irradiazione il più possibile piatta. Per le antenne verticali eccitate rispetto a terra, una lunghezza di circa $5/8 \lambda$ risulta ottimale.
 
 <indepth>
-Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$ nicht resonant. Resonanzen ergeben sich nur bei $1/4$, $3/4$, $5/4$ usw. Daher ist eine Anpassung notig. Dies wird in der Regel durch Einfügen einer Spule erreicht, welche die elektrische Länge von $5/8$ auf $6/8$ (also $3/4$) verlängert. Solche Spulen sieht man oft bei Antennen für den KFZ-Bereich.
-% TODO: Bild VHF oder CB-KFZ-Antenne
+Un semplice filo con la terra come polo opposto, con una lunghezza di $5/8 \lambda$, non è risonante. Le risonanze si verificano solo a $1/4$, $3/4$, $5/4$, ecc. Pertanto, è necessario un adattamento. Questo viene generalmente ottenuto inserendo una bobina che allunga la lunghezza elettrica da $5/8$ a $6/8$ (cioè $3/4$). Tali bobine si vedono spesso nelle antenne per la banda CB o VHF.
+% TODO: Immagine antenna VHF o CB per autoveicoli
 </indepth>
 
 <attention>
-Das Optimum von $5/8 \lambda$ gilt nur für gegenüber Erde erregte Antennen. Betrachtet man beispielsweise mittengespeiste Dipole, die sich entweder im Freiraum oder vertikal, knapp über dem Erdboden befinden, dann liegt das Optimum bei $5/4 \lambda$.
-% TODO: Frage ist falsch, siehe 2. Review von DL9JBE.
+L'ottimale di $5/8 \lambda$ vale solo per le antenne eccitate rispetto a terra. Se si considerano, ad esempio, dipoli alimentati al centro che si trovano nello spazio libero o verticalmente, appena sopra il suolo, l'ottimale è a $5/4 \lambda$.
+% TODO: La domanda è errata, cfr. seconda revisione di DL9JBE.
 </attention>
 
 [question:AG223]

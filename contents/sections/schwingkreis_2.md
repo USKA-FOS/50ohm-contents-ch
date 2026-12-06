@@ -1,236 +1,233 @@
-In der Formelsammlung finden wir die folgende Formel für die Berechnung der Grenzfrequenz von RC-Gliedern, z.B. von Hoch- oder Tiefpassfiltern:
+Nella raccolta di formule troviamo la seguente formula per il calcolo della frequenza di taglio dei circuiti RC, ad esempio dei filtri passa-alto o passa-basso:
 
 $f_g = \frac{1}{2 \pi \cdot R \cdot C}$
 
-Mit dieser Formel können wir eine Reihe von Prüfungsfragen lösen.
+Con questa formula possiamo risolvere una serie di domande d’esame.
 
 <indepth>
-Für mathematisch interessierte Leser: Die Formel für die Grenzfrequenz eines RC-Gliedes lässt sich auch durch die Betrachtung der komplexen Impedanzen von Widerstand und Kondensator herleiten. Wir betrachten den RC-Tiefpass als frequenzabhängigen Spannungsteiler.
+Per i lettori interessati alla matematica: la formula per la frequenza di taglio di un circuito RC può essere derivata considerando le impedenze complesse di resistenza e condensatore. Consideriamo il filtro passa-basso RC come un partitore di tensione dipendente dalla frequenza.
 
-[picture:175:a_rc_tiepass:RC-Tiefpass als frequenzabhängiger Spannungsteiler]
+[picture:175:a_rc_tiepass:Circuito RC passa-basso come partitore di tensione dipendente dalla frequenza]
 
-Für das Verhältnis von Ausgangs- zu Eingangsspannung gilt:
+Per il rapporto tra tensione d’uscita e tensione d’ingresso vale:
 
 $\frac{|U_A|}{|U_E|} = \frac{|X_C|}{|R + X_C|}$
 
-Der kapazitive Blindwiderstand des Kondensators lautet:
+La reattanza capacitiva del condensatore è data da:
 
 $X_C = \frac{1}{j\omega C}$
 
-Damit ergibt sich:
+Da cui si ottiene:
 
 $\frac{|U_A|}{|U_E|} = \frac{\left|\frac{1}{j\omega C}\right|}{\left|R + \frac{1}{j\omega C}\right|}$
 
-Für die Beträge erhalten wir:
+Per i valori assoluti otteniamo:
 
 $\frac{|U_A|}{|U_E|} = \frac{\frac{1}{\omega C}}{\sqrt{R^2 + \frac{1}{\omega^2 C^2}}}$
 
-Multipliziert man Zähler und Nenner mit $\omega C$, vereinfacht sich der Ausdruck zu:
+Moltiplicando numeratore e denominatore per $\omega C$, l’espressione si semplifica in:
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{1 + R^2\omega^2 C^2}}$
 
-Die Grenzfrequenz ist so definiert, dass die Ausgangsspannung auf den Faktor $\frac{1}{\sqrt{2}} \approx 0{,}707$ des ursprünglichen Wertes abgefallen ist. Dies entspricht etwa $\qty{70}{\percent}$ der Ausgangsspannung bzw. einem Pegelabfall von $\qty{3}{\dB}$.
+La frequenza di taglio è definita come il punto in cui la tensione d’uscita scende al fattore $\frac{1}{\sqrt{2}} \approx 0{,}707$ del valore originale. Questo corrisponde a circa il 70% della tensione d’uscita o a una riduzione del livello di $\qty{3}{\dB}$.
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{2}}$
 
-Daraus folgt:
+Da cui segue:
 
 $\frac{1}{\sqrt{1 + R^2\omega^2 C^2}} = \frac{1}{\sqrt{2}}$
 
-Damit muss gelten:
+Pertanto, deve valere:
 
 $R^2\omega^2 C^2 = 1$
 
-und somit:
+e quindi:
 
 $\omega R C = 1$
 
-Mit $\omega = 2\pi f$ ergibt sich:
+Con $\omega = 2\pi f$ si ottiene:
 
 $2\pi f_g R C = 1$
 
-Daraus folgt für die Grenzfrequenz:
+Da cui deriva la formula per la frequenza di taglio:
 
 $f_g = \frac{1}{2\pi R C}$
 </indepth>
 
-[question:AD201] 
-[question:AD202] 
-[question:AD203] 
+[question:AD201]
+[question:AD202]
+[question:AD203]
 
 ---
 
-Der Betragsfrequenzgang eines Serienschwingkreises aus einem Widerstand, einer Spule und einem Kondensator, wie in Abbildung [ref:a_serienschwingkreis] dargestellt, berechnet sich nach folgender Formel:
-  
+Il diagramma del modulo della risposta in frequenza di un circuito oscillante serie composto da una resistenza, un’induttanza e un condensatore, come mostrato nella figura [ref:a_serienschwingkreis], si calcola con la seguente formula:
+
 $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
 
 <margin>
-[picture:181:a_serienschwingkreis:Serienschwingkreis]
+[picture:181:a_serienschwingkreis:Circuito oscillante serie]
 </margin>
 
 ---
 
-Wenn der Blindwiderstand der Spule genau so groß ist wie der Blindwiderstand des Kondensators, also $X_\text{L} = X_\text{C}$, dann ergibt sich für die Impedanz:
+Quando la reattanza dell’induttanza è esattamente uguale alla reattanza del condensatore, cioè $X_\text{L} = X_\text{C}$, l’impedenza risulta:
 
 $Z=\sqrt{R^2+\left(0\right)^2}=\sqrt{R^2}=R$
 
-In diesem Fall handelt es sich um die sogenannte *Resonanzfrequenz* $f_0$ des Schwingkreises, bei der die Impedanz nur noch durch den ohmschen Widerstand bestimmt wird. Bei Frequenzen über und unter der Resonanzfrequenz ist die Impedanz größer als der ohmsche Widerstand, da entweder die Spule oder der Kondensator einen höheren Blindwiderstand hat. Abbildung [ref:a_serienschwingkreis_frequenzgang] zeigt den Betragsfrequenzgang eines Serienschwingkreises, bei dem die Resonanzfrequenz deutlich zu erkennen ist. Bei Frequenzen über und unter der Resonanzfrequenz haben wir beim Serienschwingkreis daher jeweils einen hohen Gesamtwiderstand (Impedanz). Bei hoher Frequenz hat die Spule einen hohen Widerstand. Bei niedriger Frequenz hat der Kondensator einen hohen Widerstand. 
+In questo caso si parla di *frequenza di risonanza* $f_0$ del circuito oscillante, in cui l’impedenza è determinata esclusivamente dalla resistenza ohmica. A frequenze superiori o inferiori alla frequenza di risonanza, l’impedenza è maggiore della resistenza ohmica, poiché o l’induttanza o il condensatore presentano una reattanza più elevata. La figura [ref:a_serienschwingkreis_frequenzgang] mostra il diagramma del modulo della risposta in frequenza di un circuito oscillante serie, in cui la frequenza di risonanza è chiaramente riconoscibile. A frequenze superiori e inferiori alla frequenza di risonanza, il circuito oscillante serie presenta un’elevata impedenza totale. A frequenza elevata, l’induttanza presenta un’elevata resistenza; a frequenza bassa, il condensatore presenta un’elevata resistenza.
 
 <margin>
-[picture:1037:a_serienschwingkreis_frequenzgang:Betragsfrequenzgang eines Serienschwingkreises]
+[picture:1037:a_serienschwingkreis_frequenzgang:Diagramma del modulo della risposta in frequenza di un circuito oscillante serie]
 </margin>
 
 [question:AD206]
-[question:AD207] 
-[question:AD204] 
+[question:AD207]
+[question:AD204]
 
-Bei Parallel- und Serienschwingkreisen gilt im Resonanzfall, wie oben gezeigt, also folgender Zusammenhang:
+Nei circuiti oscillanti paralleli e serie, come mostrato sopra, vale la seguente relazione in condizioni di risonanza:
 
 $X_\text{C} = X_\text{L}$
 
-Wenn wir nun die Formeln für die Blindwiderstände von Spule und Kondensator in die obige Gleichung einsetzen, erhalten wir:
+Se inseriamo le formule per le reattanze di induttanza e condensatore nella relazione precedente, otteniamo:
 
 $2\pi f \cdot L = \frac{1}{2\pi f \cdot C}$
-  
-So ergibt sich die Formel: 
-  
+
+Da cui deriva la formula:
+
 $f_0 = \frac{1}{2\pi \sqrt{L\cdot C}}$
 
 ---
 
-Diese Formel heißt Thomsonsche Schwingungsformel und gilt sowohl für Parallel- als auch für Serienschwingkreise. In der Formelsammlung finden wir sie beim Thema "Schwingkreise". Sie besagt, dass die Resonanzfrequenz eines Schwingkreises nur von der Induktivität der Spule und der Kapazität des Kondensators abhängt. Ohmsche Widerstände und Verluste haben keinen Einfluss auf die Resonanzfrequenz. Mit der Formel können wir die Resonanzfrequenz von Schwingkreisen berechnen. 
+Questa formula è nota come formula di Thomson e vale sia per i circuiti oscillanti paralleli che per quelli serie. Nella raccolta di formule, la troviamo nella sezione «circuiti oscillanti». Essa afferma che la frequenza di risonanza di un circuito oscillante dipende esclusivamente dall’induttanza della bobina e dalla capacità del condensatore. Le resistenze ohmiche e le perdite non influenzano la frequenza di risonanza. Con questa formula possiamo calcolare la frequenza di risonanza dei circuiti oscillanti.
 
 <indepth>
-Ohmsche Widerstände in Parallel- und Serienschwingkreisen wirken sich jedoch auf die Güte ($Q$) und damit auf die Bandbreite ($B$) des Schwingkreises aus - hierauf werden wir später noch genauer eingehen.
+Le resistenze ohmiche nei circuiti oscillanti paralleli e serie influenzano tuttavia il fattore di qualità ($Q$) e, di conseguenza, la larghezza di banda ($B$) del circuito oscillante. Su questo argomento torneremo in seguito in modo più approfondito.
 </indepth>
 
-
-[question:AD208] 
+[question:AD208]
 [question:AD209]
-[question:AD210] 
+[question:AD210]
 
 ---
 
-Die Resonanzfrequenz von Parallelschwingkreisen wird genau wie bei Serienschwingkreisen mit der zuvor genannten Thomsonschen Schwingungsformel berechnet. 
+La frequenza di risonanza dei circuiti oscillanti paralleli si calcola esattamente come per quelli serie, utilizzando la formula di Thomson già citata.
 
-[question:AD211] 
-[question:AD212] 
+[question:AD211]
+[question:AD212]
 
 ---
 
-Um die Resonanzfrequenz von Schwingkreisen zu verändern, kann entweder die Induktivität der Spule oder die Kapazität des Kondensators im Schwingkreis verändert werden.
-Wie aus der Thomsonschen Schwingkreisformel ersichtlich befinden sich die Größen $L$ und $C$ jeweils unter dem Bruchstrich. Hierdurch bewirkt eine Vergrößerung von $L$ oder $C$ eine Verringerung der Schwingkreisfrequenz, da der Nenner der Formel größer wird. Bei einer Verkleinerung von $L$ und $C$ gilt umgekehrt, dass die Resonanzfrequenz des Schwingkreises sich vergrößert.
+Per modificare la frequenza di risonanza di un circuito oscillante, è possibile variare l’induttanza della bobina o la capacità del condensatore nel circuito.
+Come si evince dalla formula di Thomson, le grandezze $L$ e $C$ si trovano entrambe al denominatore. Pertanto, un aumento di $L$ o $C$ comporta una riduzione della frequenza del circuito oscillante, poiché il denominatore della formula diventa più grande. Viceversa, una diminuzione di $L$ e $C$ comporta un aumento della frequenza di risonanza del circuito oscillante.
 
 <indepth>
-Die Quadratwurzel hat auf diesen Zusammenhang keinen Einfluss, da die Wurzel aus einer größeren Zahl ebenfalls eine größere Zahl ist. Der Zusammenhang hierbei ist jedoch nicht linear.
+La radice quadrata non influisce su questa relazione, poiché la radice di un numero più grande è anch’essa un numero più grande. Tuttavia, la relazione non è lineare.
 </indepth>
 
-Die Induktivität einer Spule kann durch Vergrößern der Windungszahl, durch Zusammenschieben oder Einführen eines Ferritkerns vergrößert werden.
-Umgekehrt kann die Induktivität einer Spule verringert werden durch Verringerung der Windungszahl, durch Auseinanderziehen oder durch Entfernen eines Ferritkerns oder durch Einführen eines Kupferkerns. Die Kapazität von Kondensatoren kann durch Austausch oder die Verwendung von Trimm- oder Drehkondensatoren beeinflusst werden.
+L’induttanza di una bobina può essere aumentata aumentando il numero di spire, avvicinando le spire o inserendo un nucleo in ferrite. Al contrario, l’induttanza di una bobina può essere ridotta diminuendo il numero di spire, allontanando le spire, rimuovendo un nucleo in ferrite o inserendo un nucleo in rame. La capacità dei condensatori può essere modificata sostituendo il componente o utilizzando condensatori variabili o trimmer.
 
-Mit diesem Wissen können wir nun die folgenden Fragen beantworten.
+Con queste conoscenze possiamo ora rispondere alle seguenti domande.
 
-[question:AD213] 
-[question:AD214] 
-[question:AD215] 
-[question:AD216] 
-[question:AD217] 
+[question:AD213]
+[question:AD214]
+[question:AD215]
+[question:AD216]
+[question:AD217]
 
-Eine Kombination aus Parallel- und Serienschwingkreisen kann bei geeigneter Anordnung als Bandpassfilter verwendet werden. Im Resonanzfall verhalten sich die parallelen Schwingkreise wie hochohmige Widerstände und der Serienschwingkreis wie ein niederohmiger Widerstand.
+Una combinazione di circuiti oscillanti paralleli e serie, se disposti in modo opportuno, può essere utilizzata come filtro passa-banda. In condizioni di risonanza, i circuiti oscillanti paralleli si comportano come resistenze ad alta impedenza, mentre il circuito oscillante serie si comporta come una resistenza a bassa impedenza.
 
 [question:AD205]
 
-Die Bandbreite von Filtern und Bandpässen wird häufig in Bezug auf einen bestimmten Dämpfungswert angegeben. Dabei beschreibt die Dämpfung, wie stark ein Signal gegenüber dem maximalen Durchlass abgeschwächt wird.
+La larghezza di banda dei filtri e dei filtri passa-banda viene spesso specificata in relazione a un determinato valore di attenuazione. L’attenuazione descrive quanto un segnale viene attenuato rispetto al massimo passaggio.
 
-Üblicherweise wird die *Bandbreite* eines Filters über den sogenannten $\qty{-3}{\dB}$-Punkt definiert.
+Generalmente, la *larghezza di banda* di un filtro è definita in corrispondenza del cosiddetto punto a $\qty{-3}{\dB}$.
 
-Am $\qty{-3}{\dB}$-Punkt gilt:
+Al punto a $\qty{-3}{\dB}$ vale:
 
-- Nur noch die halbe Leistung passiert das Filter
-- Die Signalspannung beträgt noch etwa das $0{,}7$-fache des Maximalwertes
+- Solo metà della potenza passa attraverso il filtro
+- La tensione del segnale è circa 0,7 volte il valore massimo
 
-Die Bandbreite ergibt sich aus der Differenz zwischen oberer und unterer Grenzfrequenz bei $\qty{-3}{\dB}$:
+La larghezza di banda si ottiene dalla differenza tra la frequenza di taglio superiore e inferiore al punto a $\qty{-3}{\dB}$:
 
 $ B = f_\mathrm{o} - f_\mathrm{u} $
 
 [question:AD220]
 
-Dabei sind:
+Dove:
 
-- $f_\mathrm{o}$: obere Grenzfrequenz
-- $f_\mathrm{u}$: untere Grenzfrequenz
+- $f_\mathrm{o}$: frequenza di taglio superiore
+- $f_\mathrm{u}$: frequenza di taglio inferiore
 
-Die $\qty{-3}{\dB}$-Bandbreite wird verwendet, um die Eignung eines Filters für bestimmte Betriebsarten zu beschreiben:
+La larghezza di banda a $\qty{-3}{\dB}$ viene utilizzata per descrivere l’idoneità di un filtro per determinate modalità operative:
 
-- Schmalbandiges Filter mit etwa $\qty{500}{\hertz}$ Bandbreite: geeignet für CW (Telegrafie)
-- Breitbandigeres Filter mit etwa $\qty{2,7}{\kilo\hertz}$ Bandbreite: geeignet für SSB-Sprachübertragung
+- Filtro a banda stretta con larghezza di banda di circa $\qty{500}{\hertz}$: adatto per CW (telegrafia)
+- Filtro a banda più larga con larghezza di banda di circa $\qty{2,7}{\kilo\hertz}$: adatto per la trasmissione vocale SSB
 
-[question:AD221] 
+[question:AD221]
 [question:AD222]
 
-Bei der folgenden Frage muss nicht der $\qty{-3}{\dB}$-Punkt, sondern die Bandbreite am $\qty{-60}{\dB}$-Punkt abgelesen werden.
+Nella domanda seguente non si deve leggere la larghezza di banda al punto a $\qty{-3}{\dB}$, ma al punto a $\qty{-60}{\dB}$.
 
 [question:AD219]
 
-Die Güte eines Schwingkreises (im Englischen Q-Faktor) wird durch das Verhältnis der Blindwiderstände von Kapazität und Induktivität im Resonanzfall zum ohmschen Verlustwiderstand bestimmt. Wenn ein Schwingkreis keinerlei ohmschen Verlustwiderstände enthalten würde, so wäre dessen Q-Faktor unendlich. Reale Bauteile sind jedoch immer verlustbehaftet. Induktivitäten haben immer einen ohmschen Verlustwiderstand, Kapazitäten haben dielektrische Verluste, die sich ebenfalls als ohmscher Widerstand auswirken. Je größer die ohmschen Widerstände in einem Schwingkreis sind, desto geringer wird dessen Q-Faktor. Für Filter mit hoher Güte und steilen Flanken werden häufig Quarzfilter eingesetzt.
+Il fattore di qualità di un circuito oscillante (in inglese Q-factor) è determinato dal rapporto tra le reattanze di capacità e induttanza in condizioni di risonanza e la resistenza di perdita ohmica. Se un circuito oscillante non contenesse alcuna resistenza di perdita ohmica, il suo fattore di qualità sarebbe infinito. Tuttavia, i componenti reali presentano sempre perdite. Le induttanze hanno sempre una resistenza di perdita ohmica, i condensatori hanno perdite dielettriche che si manifestano anch’esse come resistenza ohmica. Maggiore è la resistenza ohmica in un circuito oscillante, minore è il suo fattore di qualità. Per ottenere filtri con alta qualità e pendenze ripide, si utilizzano spesso filtri a quarzo.
 
-Für die Berechnung des Q-Faktors verwenden wir die entsprechenden Formeln aus der Formelsammlung je nachdem ob es sich um einen Parallel- oder Serienschwingkreis handelt:
+Per il calcolo del fattore di qualità utilizziamo le formule corrispondenti dalla raccolta di formule, a seconda che si tratti di un circuito oscillante serie o parallelo:
 
-Für den Serienschwingkreis gilt im Resonanzfall ($X_\text{L} = X_\text{C}$):
+Per il circuito oscillante serie vale in condizioni di risonanza ($X_\text{L} = X_\text{C}$):
 
 $Q = \frac{f_0}{B} = \frac{X_\text{L}}{R_\text{S}}$
 
-Für den Parallelschwingkreis gilt im Resonanzfall ($X_\text{L} = X_\text{C}$):
+Per il circuito oscillante parallelo vale in condizioni di risonanza ($X_\text{L} = X_\text{C}$):
 
 $Q = \frac{f_0}{B} = \frac{R_\text{P}}{X_\text{L}}$
 
 [question:AD225]
 
-
 ---
 
-Entsprechend dem obigen Rechenbeispiel können wir jetzt auch den Gütefaktor des Parallelschwingkreises errechnen. Die Resonanzfrequenz wird wie im vorigen Beispiel berechnet. Es ist jedoch zu beachten, dass für die Berechnung von $Q$ die Formel für den Parallelschwingkreis zu verwenden ist:
+In base all’esempio di calcolo precedente, possiamo ora calcolare anche il fattore di qualità del circuito oscillante parallelo. La frequenza di risonanza viene calcolata come nell’esempio precedente. Tuttavia, per il calcolo di $Q$ è necessario utilizzare la formula per il circuito oscillante parallelo:
 
 $Q = \frac{f_0}{B} = \frac{R_\text{P}}{X_\text{L}}$
 
 [question:AD226]
 
-Die Bandbreite von Parallel- und Serienschwingkreisen lässt sich nun ebenfalls einfach aus der Resonanzfrequenz des Schwingkreises und dessen Gütefaktor wie folgt berechnen (Formel hierzu in der Formelsammlung):
+La larghezza di banda dei circuiti oscillanti paralleli e serie può essere calcolata facilmente a partire dalla frequenza di risonanza del circuito oscillante e dal suo fattore di qualità, come segue (la formula è disponibile nella raccolta di formule):
 
 $Q = \frac{f_0}{B}$
 
-Durch Umstellen der Formel ergibt sich die Bandbreite $B$:
+Riorganizzando la formula, si ottiene la larghezza di banda $B$:
 
 $B = \frac{f_0}{Q}$
 
-Die vorgenannte Formel gilt sowohl für den Serien- als auch den Parallelschwingkreis!
+La formula sopra vale sia per il circuito oscillante serie che per quello parallelo!
 
 [question:AD224]
 
-Entsprechend kann nun auch mit dem zuvor beschriebenen Wissen die folgende Frage schrittweise berechnet werden.
+Con le conoscenze acquisite, possiamo ora risolvere passo dopo passo anche la domanda seguente.
 [question:AD223]
 
 ---
 
-Zur Übertragung von Signalen zwischen Schaltungsstufen sowie in Filtern in Sendern und Empfängern werden häufig gekoppelte Schwingkreise verwendet. Hierbei werden zwei Schwingkreise induktiv oder kapazitiv aneinander gekoppelt. Die Abbildung [ref:a_gekoppelte_schwingkreise] zeigt eine induktive Kopplung. Diese Kopplung kann je nach Anwendung 
+Per la trasmissione di segnali tra stadi di circuito, nonché nei filtri di trasmettitori e ricevitori, si utilizzano spesso circuiti oscillanti accoppiati. In questo caso, due circuiti oscillanti vengono accoppiati tra loro in modo induttivo o capacitivo. La figura [ref:a_gekoppelte_schwingkreise] mostra un accoppiamento induttivo. A seconda dell’applicazione, questo accoppiamento può essere:
 
-- *lose* (d),
-- *unterkritisch* (c),
-- *kritisch* (b) oder 
-- *überkritisch* (a)
+- *debole* (d),
+- *sottocritico* (c),
+- *critico* (b) o
+- *sovracritico* (a)
 
-erfolgen. Der Grad der Kopplung bestimmt die gegenseitige Beeinflussung und damit die Bandbreite und Durchlasskurve der gesamten Anordnung.
+Il grado di accoppiamento determina l’interazione reciproca e, di conseguenza, la larghezza di banda e la curva di risposta del sistema complessivo.
 
 <margin>
-[picture:184:a_gekoppelte_schwingkreise:Kopplung von Schwingkreisen]
+[picture:184:a_gekoppelte_schwingkreise:Accoppiamento di circuiti oscillanti]
 </margin>
 
-Bei loser und unterkritischer Kopplung gibt es kaum eine gegenseitige Beeinflussung; Dafür ist die Durchlassdämpfung der Anordnung relativ hoch und die Bandbreite relativ gering.
+Con accoppiamento debole o sottocritico, l’interazione reciproca è minima; tuttavia, l’attenuazione d’inserzione dell’intero sistema è relativamente elevata e la larghezza di banda è ridotta.
 
-Bei kritischer Kopplung beeinflussen sich beide Schwingkreise gerade so, dass eine im Durchlassbereich flache Durchlasskurve mit geringer Dämpfung entsteht und diese im gewünschten Durchlassbereich völlig eben ist (Plateau). Die Bandbreite der Anordnung ist hierbei größer als bei loser und unterkritischer Kopplung. Hieran ist eine kritische Kopplung auch gut zu erkennen.
+Con accoppiamento critico, i due circuiti oscillanti si influenzano a vicenda in modo tale da ottenere una curva di risposta piatta con bassa attenuazione nel campo di passaggio e completamente piana (piattaforma) nella zona desiderata di passaggio. La larghezza di banda del sistema è maggiore rispetto all’accoppiamento debole o sottocritico. Questo è anche un buon modo per riconoscere un accoppiamento critico.
 
-Bei überkritischer Kopplung ist die gegenseitige Beeinflussung der beiden Schwingkreise sehr stark, was zu einer starken Änderung beider Resonanzfrequenzen und damit zu einer großen Bandbreite führt. Hierdurch wird die Durchlasskurve im Durchlassbereich stark verzerrt und es bilden sich links und rechts der Mittenfrequenz zwei Resonanzpunkte. Die Durchlasskurve bekommt eine "Delle". Hieran ist die überkritische Kopplung gut zu erkennen.
+Con accoppiamento sovracritico, l’interazione reciproca dei due circuiti oscillanti è molto forte, il che porta a una forte variazione di entrambe le frequenze di risonanza e, di conseguenza, a una grande larghezza di banda. La curva di risposta nel campo di passaggio viene fortemente distorta e si formano due punti di risonanza a sinistra e a destra della frequenza centrale. La curva di risposta presenta una «insenatura». Questo è un buon modo per riconoscere un accoppiamento sovracritico.
 
-[question:AD227] 
-[question:AD228] 
-[question:AD229] 
+[question:AD227]
+[question:AD228]
+[question:AD229]

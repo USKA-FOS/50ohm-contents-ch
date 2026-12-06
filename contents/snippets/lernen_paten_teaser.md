@@ -1,1 +1,1 @@
-Unsere Ausbildungspaten sind erfahrene Funkamateure, die dich gerne unterstützen. Sie können mit dir auch praktischen Funkbetrieb üben.
+I nostri tutor di formazione sono radioamatori esperti, lieti di offrirti il loro sostegno. Possono anche esercitarsi con te nella pratica dell'attività radioamatoriale.

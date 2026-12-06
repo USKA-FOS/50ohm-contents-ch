@@ -1,67 +1,67 @@
-### Internationale Vereinbarungen
+### Accordi internazionali
 
-* Die allgemeinen Regelungen der ITU Radio Regulations (RR) gelten auch für den Amateurfunkdienst
-* Hinzu kommen Empfehlungen der Europäischen Konferenz der Verwaltungen für Post und Telekommunikation (CEPT)
-
----
-
-* Diese internationalen Vereinbarungen gelten nicht direkt für Funkamateure
-* Sie gelten nur über ihre Umsetzung in die nationalen Gesetze und Verordnungen des jeweiligen Landes
+* Le regolamentazioni generali del regolamento delle radiocomunicazioni (RR) dell'ITU si applicano anche al servizio di radioamatore
+* A queste si aggiungono le raccomandazioni della Conferenza europea delle amministrazioni postali e delle telecomunicazioni (CEPT)
 
 ---
 
-### Rechtsgrundlage in Deutschland
+* Questi accordi internazionali non si applicano direttamente ai radioamatori
+* Si applicano solo tramite la loro attuazione nelle leggi e nei regolamenti nazionali del rispettivo paese
 
-* Die deutsche Rechtsgrundlage für den Amateurfunk ist das *Amateurfunkgesetz (AFuG)*
-* Details stehen in der *Amateurfunkverordnung (AFuV)* sowie in *Verfügungen oder Mitteilungen der Bundesnetzagentur*
-* Daneben gibt es weitere Vorschriften, die den Amateurfunk mit betreffen, z. B. zur CE-Kennzeichnung oder zum Fernmeldegeheimnis
+---
 
---- style="font-size: smaller;"
+### Base giuridica in Germania
+
+* La base giuridica tedesca per il radioamatoriale è la *legge sul radioamatoriale (AFuG)*
+* I dettagli sono contenuti nella *regolamentazione sul radioamatoriale (AFuV)* e nelle *disposizioni o comunicazioni dell'Agenzia federale delle reti*
+* Oltre a ciò, esistono altre normative che riguardano il radioamatoriale, ad esempio in materia di marcatura CE o segreto delle telecomunicazioni
+
+--- style=«font-size: smaller;»
 
 <left>
-[photo:3:n_gesetze_vorschriften_backstein:Backstein der Backsteinaktion von 1949]
+[photo:3:n_gesetze_vorschriften_backstein:Mattone dell'azione Mattone del 1949]
 </left>
 <right>
-* Das erste Amateurfunkgesetz trat am 15. März 1949 in Kraft - noch vor dem Grundgesetz
-* Voraus ging die legendäre "Backsteinaktion": Funkamateure schickten im Januar 1949 Pakete mit Mauersteinen und Protestbriefen an den Vorsitzenden des Wirtschaftsrats, um die schleppende Verabschiedung des Gesetzes zu beschleunigen
+* La prima legge sul radioamatoriale entrò in vigore il 15 marzo 1949, ancora prima della Legge fondamentale
+* A questa fece seguito la leggendaria «azione Mattone»: i radioamatori inviarono nel gennaio 1949 pacchi con mattoni e lettere di protesta al presidente del Consiglio economico per accelerare l'adozione della legge
 </right>
 
 ---
 
-* Der Amateurfunk ist Bestandteil des wichtigsten internationalen Fernmeldevertrages, der *Radio Regulations (RR)*
-* Dessen allgemeine Regeln gelten für alle Funkdienste, damit auch für den Amateurfunk
+* Il radioamatoriale fa parte del trattato internazionale più importante sulle telecomunicazioni, il *regolamento delle radiocomunicazioni (RR)*
+* Le sue regole generali si applicano a tutti i servizi di radiocomunicazione e, quindi, anche al radioamatoriale
 
 ---
 [question:VA301]
 
 ---
 
-* Die CEPT koordiniert die Standards in Europa
-* Empfehlungen zum Inhalt der Amateurfunkprüfung und zur gegenseitigen Anerkennung der Amateurfunkzeugnisse
-* Regeln für Amateurfunkbetriebsrechte bei kurzfristigem Aufenthalt in anderen Mitgliedsländern (bereits beim internationalen Funkbetrieb behandelt)
+* La CEPT coordina gli standard in Europa
+* Fornisce raccomandazioni sul contenuto dell'esame di radioamatore e sul riconoscimento reciproco dei certificati di radioamatore
+* Regole per i diritti operativi nel radioamatoriale in caso di soggiorno temporaneo in altri paesi membri (già trattate nel capitolo sul funzionamento internazionale)
 
 ---
 
-* Die Regeln der RR und die Empfehlungen der CEPT sind kein unmittelbar geltendes Recht in Deutschland
-* Sie wurden aber beim Amateurfunkgesetz berücksichtigt
-* Das Amateurfunkgesetz heißt eigentlich *Gesetz über den Amateurfunk* und bildet die Rechtsgrundlage für den Amateurfunk in Deutschland
+* Le regole del RR e le raccomandazioni della CEPT non costituiscono diritto direttamente applicabile in Germania
+* Tuttavia, sono state prese in considerazione nella legge sul radioamatoriale
+* La legge sul radioamatoriale si chiama ufficialmente *legge sul radioamatoriale* e costituisce la base giuridica per il radioamatoriale in Germania
 
 ---
 [question:VC101]
 
 ---
 
-* Der Bundestag beschloss 1997 das derzeit gültige Amateurfunkgesetz (AFuG)
-* Die aktuelle Amateurfunkverordnung (AFuV) wurde durch den Bundesminister für Digitales und Verkehr in Kraft gesetzt
-* Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die *Bundesnetzagentur (BNetzA)* wahr
+* Il Bundestag approvò nel 1997 la legge sul radioamatoriale (AFuG) attualmente in vigore
+* L'attuale regolamentazione sul radioamatoriale (AFuV) è stata emanata dal Ministro federale per il digitale e i trasporti
+* Le competenze e i poteri derivanti dall'AFuG e dall'AFuV sono esercitati dall'*Agenzia federale delle reti (BNetzA)*
 
 ---
 [question:VC104]
 
 ---
 
-* Neben dem Amateurfunkgesetz gibt es weitere Gesetze mit Regeln, die den Amateurfunk mit betreffen
-* Beispiel: das *Telekommunikationsgesetz (TKG)*
+* Oltre alla legge sul radioamatoriale, esistono altre leggi con regolamenti che riguardano il radioamatoriale
+* Ad esempio: la *legge sulle telecomunicazioni (TKG)*
 
 ---
 [question:VE101]

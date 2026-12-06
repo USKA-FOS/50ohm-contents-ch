@@ -1,27 +1,7 @@
-Digitale Übertragungssysteme übertragen keine analogen Signale, sondern digitale Informationen. Diese werden in Form von binären Zahlen übertragen, den sogenannten Bits. Dabei müssen zwei Begriffe unterschieden werden:
+I sistemi di trasmissione digitali non trasmettono segnali analogici, bensì informazioni digitali. Queste vengono trasmesse sotto forma di numeri binari, i cosiddetti bit. In questo contesto è necessario distinguere due concetti:
 
-- *Datenübertragungsrate*: Sie gibt an wie viele Bit pro Sekunde übertragen werden. Die Einheit der Datenübertragungsrate ist *$\unit{\bit\per\second}$*.
-- *Bandbreite*: Den Begriff der Bandbreite haben wir bereits kennen gelernt. Sie wird in *Hertz ($\unit{\hertz}$)* angegeben, wie die Frequenz, und darf nicht mit der Datenübertragungsrate verwechselt werden, auch wenn in der Umgangssprache von der Datenübertragungsrate als Bandbreite gesprochen wird (z.B. beim DSL-Anschluss).
-
-<indepth>
-**Bit/s und Baud**
-
-| Begriff         | Bedeutung                                   | Einheit |
-|                 |                                             |         |
-| **Bit/s (bps)** | Anzahl der übertragenen Bits pro Sekunde    | Bit/s   |
-| **Baud (Bd)**   | Anzahl der übertragenen Symbole pro Sekunde | Baud    |
-
-**Der entscheidende Unterschied:**
-
-- **Bit/s** beschreibt, wie viele Bits pro Sekunde übertragen werden.
-- **Baud** beschreibt, wie viele Symbole pro Sekunde übertragen werden.
-
-Ein Symbol kann je nach Modulationsverfahren ein oder mehrere Bits codieren.
-</indepth>
-
-<indepth>
-Unter **Bandbreiteeffizienz** versteht man, wieviel Bits pro Sekunde in einer Bandbreite von 1 Hertz übertragen werden können. 
-</indepth>
+- *Velocità di trasmissione dati*: indica quanti bit vengono trasmessi al secondo. L’unità di misura della velocità di trasmissione dati è *$\unit{\bit\per\second}$*.
+- *Larghezza di banda*: questo concetto lo abbiamo già imparato. Viene espresso in *hertz ($\unit{\hertz}$)*, come la frequenza, e non deve essere confuso con la velocità di trasmissione dati, anche se nel linguaggio comune si parla di velocità di trasmissione dati come larghezza di banda (ad esempio per una connessione DSL).
 
 [question:EA106]
 [question:EE401]

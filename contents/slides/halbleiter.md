@@ -1,23 +1,20 @@
-%ARK: Grundhelvetisierung durchgeführt
-%ARK: Alle Fragen der Webseite sind vorhanden, aber nicht in derselben Reihenfolge.
-
-* Materialen, die nur unter bestimmten Umständen leiten können
-* Weisen Eigenschaften von Leitern als auch von Nichtleitern auf
-* Häufige Halbleiterelemente: Silizium oder Germanium
+* Materiali che conducono solo in determinate condizioni
+* Presentano proprietà sia dei conduttori che degli isolanti
+* Elementi semiconduttori comuni: silicio o germanio
 
 <note>
-Viel mehr dazu im HB9-Kurs
+Molto altro su questo argomento nella classe E e A
 </note>
 
 ---
-## Diode
+## Diodo
 
 <left>
-* Einfachstes Halbleiter-Bauteil: Diode
-* Strom kann nur in einer Richtung durch sie hindurchfließen
+* Componente semiconduttore più semplice: il diodo
+* La corrente può fluire solo in una direzione
 </left>
 <right>
-[photo:204:n_halbleiter_dioden:Schaltzeichen und Bauformen von Dioden]
+[photo:204:n_halbleiter_dioden:Simbolo di circuito e forme costruttive dei diodi]
 </right>
 
 ---
@@ -25,15 +22,15 @@ Viel mehr dazu im HB9-Kurs
 [question:NC401]
 
 ---
-## Anschlüsse einer Diode
+## Terminali di un diodo
 
 <left>
-* Anode und Kathode
-* Plus-Pol an Anode und Minus-Pol an Kathode: *Diode leitet*
-* Plus-Pol an Kathode und Minus-Pol an Anode: *Diode sperrt*
+* Anodo e catodo
+* Polo positivo sull'anodo e polo negativo sul catodo: *il diodo conduce*
+* Polo positivo sul catodo e polo negativo sull'anodo: *il diodo blocca*
 </left>
 <right>
-[picture:666:n_halbleiter_diode_merkhilfe:Merkhilfe Diode]
+[picture:666:n_halbleiter_diode_merkhilfe:Aiuto mnemonico per il diodo]
 </right>
 
 ---
@@ -49,13 +46,13 @@ Viel mehr dazu im HB9-Kurs
 ## LED
 
 <left>
-* Leuchtdiode, "light-emitting diode"
-* Leuchtet, sobald Strom durch sie hindurchfließt
-* Schaltbild: Diode mit zwei zusätzlichen Pfeilen nach außen
-* Verhält sich wie Diode, aber leuchtet
+* Diodo luminoso, «light-emitting diode»
+* Si illumina non appena la corrente lo attraversa
+* Schema elettrico: diodo con due frecce aggiuntive verso l'esterno
+* Si comporta come un diodo, ma si illumina
 </left>
 <right>
-[photo:205:n_halbleiter_led:Schaltzeichen und Bauformen von LEDs]
+[photo:205:n_halbleiter_led:Simbolo di circuito e forme costruttive dei LED]
 </right>
 
 ---

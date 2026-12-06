@@ -1,38 +1,38 @@
-Im vorherigen Abschnitt [sec:symbole_symbolrate] haben wir gesehen, dass die Information in einem Symbol beispielsweise durch unterschiedliche Amplituden oder Frequenzen dargestellt werden kann. Eine weitere Möglichkeit besteht darin, die Phasenlage eines Signals zu verändern. Um Signalzustände mit unterschiedlicher Amplitude und Phase übersichtlich darzustellen, wird häufig die sogenannte *I/Q-Darstellung* verwendet.
+Nella sezione precedente [sec:symbole_symbolrate] abbiamo visto che l'informazione in un simbolo può essere rappresentata, ad esempio, da ampiezze o frequenze diverse. Un'altra possibilità consiste nel modificare la fase di un segnale. Per rappresentare in modo chiaro gli stati del segnale con ampiezza e fase diverse, si utilizza spesso la cosiddetta *rappresentazione I/Q*.
 
-Betrachten wir zunächst einen Signalzustand zum Zeitpunkt $t=0$. Für das Symbol werden eine Amplitude $A$ und eine Phasenlage $\varphi$ festgelegt. In einer Zeigerdarstellung bestimmt die Amplitude die Länge des Zeigers und die Phasenlage seinen Winkel gegenüber der waagerechten Achse.
+Consideriamo innanzitutto uno stato del segnale al tempo $t=0$. Per il simbolo vengono fissate un'ampiezza $A$ e una fase $\varphi$. In una rappresentazione a fasore, l'ampiezza determina la lunghezza del fasore e la fase il suo angolo rispetto all'asse orizzontale.
 
-Der Zeiger lässt sich in einen waagerechten und einen senkrechten Anteil zerlegen. Der waagerechte Anteil wird als $I$ für *In-Phase Component* bezeichnet, der senkrechte Anteil als $Q$ für *Quadrature Component*. Für den dargestellten Signalzustand gilt:
+Il fasore può essere scomposto in una componente orizzontale e una verticale. La componente orizzontale è indicata come $I$ per *In-Phase Component*, quella verticale come $Q$ per *Quadrature Component*. Per lo stato del segnale rappresentato vale:
 
 $I=A\cdot\cos(\varphi)$
 
 $Q=A\cdot\cos(\varphi-\qty{90}{\degree})=A\cdot\sin(\varphi)$
 
-Lassen wir die Zeit weiterlaufen, dreht sich der zur Schwingung gehörende Zeiger. Seine Projektionen auf die beiden Achsen verlaufen sinusförmig und sind um $\qty{90}{\degree}$ gegeneinander phasenverschoben. Das Applet zeigt diesen Zusammenhang zwischen der Schwingung und ihrer I/Q-Darstellung.
+Se lasciamo scorrere il tempo, il fasore associato all'oscillazione ruota. Le sue proiezioni sui due assi hanno un andamento sinusoidale e sono sfasate di $\qty{90}{\degree}$ l'una rispetto all'altra. L'applet mostra questa relazione tra l'oscillazione e la sua rappresentazione I/Q.
 
 [include:applet_iq_zeiger]
 
 [question:AF633]
 
-Anschaulich kann man sich vorstellen, dass zu Beginn jedes Symbolintervalls der zu übertragende Symbolwert einen Punkt in der I/Q-Ebene und damit die Amplitude und die anfängliche Phasenlage der Schwingung für dieses Symbol festlegt. Beim nächsten Symbol wird entsprechend auf den Signalzustand des nächsten Punktes übergegangen.
+In modo intuitivo, si può immaginare che all'inizio di ogni intervallo di simbolo, il valore del simbolo da trasmettere determina un punto nel piano I/Q e quindi l'ampiezza e la fase iniziale dell'oscillazione per questo simbolo. Al simbolo successivo si passa corrispondentemente allo stato del segnale del punto successivo.
 
-Für die Darstellung der Symbole interessiert uns also nicht die fortlaufende Drehung des Zeigers, sondern der für das jeweilige Symbol festgelegte Startzustand. Werden die möglichen Startzustände als Punkte in der I/Q-Ebene (vgl. [ref:a_iq_ebene]) eingezeichnet, spricht man von einem *Konstellationsdiagramm* (vgl. Abbildung [ref:a_konstellationsdiagramm]). Jeder Punkt entspricht einem möglichen Symbol. Der Abstand eines Punktes vom Ursprung beschreibt die Amplitude des Signals. Sein Winkel gegenüber der I-Achse beschreibt die Phasenlage.
+Per la rappresentazione dei simboli, quindi, non ci interessa la rotazione continua del fasore, ma lo stato iniziale fissato per ciascun simbolo. Se i possibili stati iniziali vengono disegnati come punti nel piano I/Q (cfr. [ref:a_iq_ebene]), si parla di *diagramma di costellazione* (cfr. figura [ref:a_konstellationsdiagramm]). Ogni punto corrisponde a un possibile simbolo. La distanza di un punto dall'origine descrive l'ampiezza del segnale. Il suo angolo rispetto all'asse I descrive la fase.
 
 <margin>
-[picture:1060:a_iq_ebene:I/Q-Ebene mit einem Signalpunkt]
-[picture:1059:a_konstellationsdiagramm:Konstellationsdiagramm mit 4 Konstellationspunkten]
+[picture:1060:a_iq_ebene:Piano I/Q con un punto di segnale]
+[picture:1059:a_konstellationsdiagramm:Diagramma di costellazione con 4 punti di costellazione]
 </margin>
 
 <indepth>
-Für mathematisch Interessierte: Eine sinusförmige Schwingung kann mathematisch auch als *komplexer Zeiger* beschrieben werden, der sich mit der Kreisfrequenz $\omega_\mathrm{c}$ dreht:
+Per gli interessati alla matematica: un'oscillazione sinusoidale può essere descritta matematicamente anche come *fasore complesso*, che ruota con la pulsazione $\omega_\mathrm{c}$:
 
 $s(t) = \Re\left\{A \cdot e^{j(\omega_\mathrm{c}t+\varphi)}\right\} = A\cos(\omega_\mathrm{c}t+\varphi)$
 
-Dabei beschreibt $A$ die Amplitude und $\varphi$ die anfängliche Phasenlage des Signals. Der komplexe Ausdruck lässt sich in zwei Teile zerlegen:
+Dove $A$ descrive l'ampiezza e $\varphi$ la fase iniziale del segnale. L'espressione complessa può essere scomposta in due parti:
 
-$A \cdot e^{j(\omega_\mathrm{c}t+\varphi)} = \underbrace{A \cdot e^{j\varphi}}_{\text{Amplitude und Phase}} \cdot \underbrace{e^{j\omega_\mathrm{c}t}}_{\text{Träger}}$
+$A \cdot e^{j(\omega_\mathrm{c}t+\varphi)} = \underbrace{A \cdot e^{j\varphi}}_{\text{Ampiezza e fase}} \cdot \underbrace{e^{j\omega_\mathrm{c}t}}_{\text{Portante}}$
 
-In einem Konstellationsdiagramm interessiert uns der erste Teil $A \cdot e^{j\varphi}$. Er beschreibt Amplitude und Phasenlage des Signalzustands. Die fortlaufende Drehung des eigentlichen Trägers wird dabei nicht dargestellt.
+In un diagramma di costellazione ci interessa la prima parte $A \cdot e^{j\varphi}$. Essa descrive l'ampiezza e la fase dello stato del segnale. La rotazione continua della portante vera e propria non viene rappresentata.
 </indepth>
 
-Diese Darstellung werden wir in den folgenden Abschnitten immer wieder verwenden: Mit ihr lassen sich die möglichen Symbole digitaler Modulationsverfahren übersichtlich darstellen und später auch die Zuordnung von Bitkombinationen zu diesen Symbolen beschreiben.
+Questa rappresentazione la useremo ripetutamente nelle sezioni seguenti: con essa è possibile rappresentare in modo chiaro i possibili simboli dei metodi di modulazione digitali e successivamente descrivere anche l'associazione di combinazioni di bit a questi simboli.

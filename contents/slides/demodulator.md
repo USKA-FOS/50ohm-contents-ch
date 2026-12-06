@@ -1,19 +1,19 @@
-## Demodulation von Signalen
+## Demodulazione dei segnali
 
-* Demodulation wandelt ein moduliertes HF-Signal in ein hörbares NF-Signal um  
-* Abhängig von der verwendeten Modulation wird ein passendes Demodulationsverfahren gewählt  
-* Ziel: Wiederherstellung der ursprünglichen NF
+* La demodulazione converte un segnale RF modulato in un segnale AF udibile
+* A seconda della modulazione utilizzata, si sceglie un metodo di demodulazione appropriato
+* Obiettivo: ripristinare la NF originale
 
 ---
-### AM-Demodulation
+### Demodulazione AM
 
 <left>
-[picture:141:demodulator_huellkurvendemodulator_am:Hüllkurvendemodulator zur Demodulation von AM-Signalen]
+[picture:141:demodulator_huellkurvendemodulator_am:Demodulatore ad inviluppo per la demodulazione di segnali AM]
 </left>
 <right>
-* AM-Signale werden mit einem Hüllkurvendemodulator verarbeitet  
-* HF-Signal wird über einen Schwingkreis selektiert und gleichgerichtet  
-* Kondensator lädt auf $\rightarrow$ Widerstand entlädt mit definierter Zeitkonstante
+* I segnali AM vengono elaborati con un demodulatore ad inviluppo
+* Il segnale RF viene selezionato tramite un circuito oscillante e raddrizzato
+* Il condensatore si carica $\rightarrow$ la resistenza si scarica con una costante di tempo definita
 </right>
 
 ---
@@ -23,35 +23,35 @@
 ---
 
 <left>
-[picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator mit ZF-Eingangssignal]
+[picture:607:demodulator_huellkurvendemodulator_am_2:Demodulatore ad inviluppo con segnale di ingresso IF]
 
-[picture:146:demodulator_huellkurvendemodulator_am_abbx:Demoduliertes Signal am Punkt X]
+[picture:146:demodulator_huellkurvendemodulator_am_abbx:Segnale demodulato nel punto X]
 </left>
 <right>
-* Anschluss X: Anzeige der gleichgerichteten Spitzenspannung  
-* Leichter Abfall der Spannung durch parallele Entladung  
-* Hüllkurve entspricht der aufmodulierten NF, überlagert mit einem Sägezahnsignal  
-* Nachfilterung entfernt den Trägeranteil
+* Punto X: visualizzazione della tensione di picco raddrizzata
+* Leggero calo della tensione dovuto allo scaricamento parallelo
+* L’inviluppo corrisponde alla NF modulata, sovrapposta a un segnale a dente di sega
+* Un filtro successivo rimuove la componente della portante
 </right>
 
 ---
 
 [question:AD502]
 
---- style="font-size: smaller;"
-### FM-Demodulation
+--- style=«font-size: smaller;»
+### Demodulazione FM
 
 <left>
-[picture:841:demodulator_flankendiskriminator:Schwingkreis als Flankendiskriminator]
+[picture:841:demodulator_flankendiskriminator:Circuito oscillante come discriminatore di pendenza]
 
-[picture:149:demodulator_flankendiskriminator_schaltung:FM-Flankendiskriminator]
+[picture:149:demodulator_flankendiskriminator_schaltung:Discriminatore di pendenza FM]
 </left>
 <right>
-* FM-Demodulation mittels Flankendiskriminator  
-* Signal aus der Zwischenfrequenz läuft in einen Schwingkreis  
-* Schwingkreis: Resonanzfrequenz $f_\text{res}$ leicht versetzt zu $f_\text{ZF}$
-* Frequenzänderungen werden in Amplitudenänderungen umgewandelt  
-* Nachgeschalteter AM-Demodulator liefert die NF
+* Demodulazione FM mediante discriminatore di pendenza
+* Il segnale dalla frequenza intermedia (IF) entra in un circuito oscillante
+* Circuito oscillante: frequenza di risonanza $f_\text{res}$ leggermente spostata rispetto a $f_\text{IF}$
+* Le variazioni di frequenza vengono convertite in variazioni di ampiezza
+* Il demodulatore AM successivo fornisce la NF
 </right>
 
 ---
@@ -60,15 +60,15 @@
 
 ---
 
-####  FM-Demodulation mittels PLL  
+#### Demodulazione FM mediante PLL
 
 <left>
-[picture:77:a_fm_demodulation_pll:Blockschaltbild einer FM-Demodulation mittels PLL]
+[picture:77:a_fm_demodulation_pll:Schema a blocchi di una demodulazione FM mediante PLL]
 </left>
 <right>
-* PLL nutzt einen spannungsgesteuerten Oszillator (VCO), der dem Eingangssignal folgt  
-* Regelspannung entspricht der FM-Modulation (aufmodulierte NF)
-* Signalabgriff zur weiteren NF-Verarbeitung
+* La PLL utilizza un oscillatore controllato in tensione (VCO) che segue il segnale di ingresso
+* La tensione di regolazione corrisponde alla modulazione FM (NF modulata)
+* Prelievo del segnale per l’ulteriore elaborazione della NF
 </right>
 
 ---
@@ -76,14 +76,13 @@
 [question:AD505]
 
 ---
-### SSB-Demodulation
+### Demodulazione SSB
 
-* SSB-Demodulation mittels Produktdetektor  
-* Ringmischer mischt die Zwischenfrequenz (ZF) mit einem Beat Frequency Oscillator (BFO)  
-* Entstehendes Mischprodukt ist das gewünschte SSB-NF-Signal  
-* BFO muss exakt auf den unterdrückten Träger abgestimmt sein
+* La demodulazione SSB avviene tramite un rivelatore a prodotto
+* Il mixer ad anello mescola la frequenza intermedia (IF) con un oscillatore a frequenza battente (BFO)
+* Il prodotto di mescolamento risultante è il segnale SSB-NF desiderato
+* Il BFO deve essere sintonizzato esattamente sulla portante soppressa
 
 ---
 
 [question:AD506]
-

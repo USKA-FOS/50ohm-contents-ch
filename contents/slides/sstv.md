@@ -1,39 +1,30 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-### Slow-Scan-Television (SSTV)
+### Televisione a scansione lenta (SSTV)
 
 <left>
-* Übertragung stehender Bilder mit geringer Auflösung
-* Erstmals 1958 von amerikanischen Funkamateuren praktiziert
-* Meist Fotos vom eigenen Shack, der Antenne oder der Landschaft
+* Trasmissione di immagini fisse a bassa risoluzione
+* Praticata per la prima volta nel 1958 da radioamatori americani
+* Solitamente foto della propria postazione, dell’antenna o del paesaggio circostante
 </left>
 
 <right>
-[photo:84:n_sstv:Ein per SSTV übertragenes Bild]
-* Rufzeichen und Rapport werden direkt ins Bild geschrieben
+[photo:84:n_sstv:Immagine trasmessa tramite SSTV]
+* Il nominativo e il rapporto vengono scritti direttamente sull’immagine
 </right>
 
 ---
 
-## Rapportsystem RSV
+## Sistema di rapporti RSV
 
-* R und S wie bei Telefonie und Telegrafie: Lesbarkeit und Signalstärke
-* V für die Video- bzw. Bild-Qualität (1 bis 5)
+* R e S come nella telefonia e telegrafia: leggibilità e intensità del segnale
+* V per la qualità video o dell’immagine (da 1 a 5)
 
-| l: Wert | X: Bedeutung |
-| 1 | Nur Synchronisation zu sehen |
-| 2 | Großes Call lesbar |
-| 3 | Große Details zu erkennen |
-| 4 | Kleine Details zu erkennen |
-| 5 | Rauschfreies Bild |
-[table:n_sstv_rsv:Rapportsystem RSV]
+| l: Valore l | X: Significato X |
+| 1 | Si vede solo la sincronizzazione |
+| 2 | Il nominativo è leggibile |
+| 3 | Si riconoscono dettagli grandi |
+| 4 | Si riconoscono dettagli piccoli |
+| 5 | Immagine senza rumore |
+[table:n_sstv_rsv:Sistema di rapporti RSV]
 
 ---
 [question:BE210]
----
-[question:VN012]
----
-[question:VN013]
----
-[question:VN024]
-

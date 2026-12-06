@@ -1,51 +1,52 @@
-Hört man sich die Rufzeichen HB3CGF und HB3EGF gesprochen an, so ist es schwer, die Buchstaben C und E akustisch voneinander zu unterscheiden. Gerade bei einem leisen oder verrauschten Empfang kann es hier schnell zu Missverständnissen kommen. Aus diesem Grund wird im Amateurfunk eine Buchstabiertafel [index:Buchstabiertafel] eingesetzt, bei der jedem Buchstaben genau ein englischsprachiges Wort zugeordnet ist. Anstelle der Buchstaben spricht man jeweils das entsprechende Wort. Aus HB3CGF wird *Hotel Bravo Drei Charlie Golf Foxtrot* und aus HB3EGF wird *Hotel Bravo Drei Echo Golf Foxtrot*. Jetzt sind die beiden Rufzeichen gut unterscheidbar.
+Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto in caso di ricezione debole o disturbata, ciò può portare rapidamente a fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza una tavola fonetica [index:Buchstabiertafel], in cui a ogni lettera viene assegnata una parola in inglese. Al posto delle lettere si pronunciano le parole corrispondenti. Da HB3CGF si ottiene *Hotel Bravo Tre Charlie Golf Foxtrot* e da HB3EGF *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono chiaramente distinguibili.
 
-Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische oder die schweizerische Buchstabiertafel, die unterschiedliche Wörter benutzen. Funkamateure verwenden für die Nennung des Rufzeichens die internationale Buchstabiertafel der ITU. Die Internationale Fernmeldeunion (International Telecommunication Union, kurz ITU) führte erstmals 1927 eine internationale Buchstabiertafel [index:Buchstabiertafel:Internationale] ein und passte sie im Laufe der Zeit mehrfach an. Die heute gültige internationale Buchstabiertafel ist im Anhang 14 der Radio Regulations (RR) festgelegt, die von der ITU herausgegeben werden. Sie ist in der Tabelle [ref:n_buchstabiertafel] wiedergegeben. Diese wird nicht nur im Amateurfunk, sondern unter anderem auch in der Luftfahrt und von der NATO verwendet.
+Esistono diverse tavole fonetiche, ad esempio quella tedesca, austriaca o svizzera, che utilizzano parole diverse. I radioamatori, per l'annuncio del nominativo, utilizzano la tavola fonetica internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviato ITU) introdusse per la prima volta nel 1927 una tavola fonetica internazionale [index:Buchstabiertafel:Internazionale] e la aggiornò più volte nel corso del tempo. La tavola fonetica internazionale attualmente in vigore è definita nell'allegato 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. Essa è riportata nella tabella [ref:n_buchstabiertafel]. Questa tavola viene utilizzata non solo nel radioamatoriale, ma anche, tra gli altri, nell'aviazione e dalla NATO.
 
 <margin>
-| c: Buchstabe | l: Wort | X: Aussprache |
+| c: lettera | l: parola | X: pronuncia |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
-| D | Delta | DELL-TA |
-| E | Echo | ECK-KO |
-| F | Foxtrot | FOX-TROTT |
+| C | Charlie | CIA-RLI |
+| D | Delta | DEL-TA |
+| E | Echo | EC-KO |
+| F | Foxtrot | FOX-TROT |
 | G | Golf | GOLF |
-| H | Hotel | HO-TELL |
+| H | Hotel | HO-TEL |
 | I | India | IN-DI-AH |
-| J | Juliett | DJU-LI-ETT |
+| J | Juliett | GIU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
 | M | Mike | MAIK |
 | N | November | NO-WEM-BER |
-| O | Oscar | OSS-KAR |
+| O | Oscar | OS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
-| R | Romeo | RO-MI-O |
+| Q | Quebec | QUE-BECK |
+| R | Romeo | RO-ME-O |
 | S | Sierra | SIER-RA |
-| T | Tango | TÄNG-GO |
-| U | Uniform | JU-NI-FORM |
-| V | Victor | WICK-TOR |
-| W | Whiskey | WISS-KI |
-| X | X-ray | ÄX-RÄI |
-| Y | Yankee | JENG-KI |
-| Z | Zulu | SUH-LUH |
-[table:n_buchstabiertafel:Die ITU-Buchstabiertafel]
+| T | Tango | TAN-GO |
+| U | Uniform | IU-NI-FORM |
+| V | Victor | WIK-TOR |
+| W | Whiskey | WIS-KI |
+| X | X-ray | EKS-RÄI |
+| Y | Yankee | IEN-KI |
+| Z | Zulu | SU-LU |
+[table:n_buchstabiertafel:La tavola fonetica ITU]
 </margin>
 
-Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im nationalen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
+%YPA Attenzione in traduzione: adattare la riga 37 della lingua (F&I)!
+La tavola fonetica non include tuttavia le cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale, le cifre vengono pronunciate in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza l'inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
 
-Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu buchstabieren, z. B. einen Namen oder eine Ortsangabe. Die internationale Buchstabiertafel enthält jedoch keine deutschen Umlaute[index:Buchstabiertafel:Umlaute]. Daher wird das Ä als "Alfa Echo", das Ö als "Oscar Echo", das Ü als "Uniform Echo" buchstabiert.
+La tavola fonetica può naturalmente essere utilizzata anche per compitare altre parole, ad esempio un nome o un'indicazione di località. La tavola fonetica internazionale non include tuttavia le vocali tedesche con dieresi [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo» e la Ü come «Uniform Echo».
 
-Die internationale Buchstabiertafel muss man auswendig lernen. Am Anfang kann das etwas schwerfallen, je mehr man die Buchstabiertafel anwendet, umso flüssiger wird es.
+La tavola fonetica internazionale deve essere imparata a memoria. All'inizio può risultare difficile, ma più la si utilizza, più diventa fluida.
 
 <tip>
-In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten variiert, z. B. Nancy, Sugar, Ocean und Queen. Das ist zulässig und wird vor allem gemacht, um die Verständlichkeit zu erhöhen. Zum Beispiel wenn mehrfach zurückgefragt wird und man offensichtlich nicht richtig verstanden wird.
+Nella pratica, per l'annuncio del nominativo si utilizzano anche altre varianti, ad esempio Nancy, Sugar, Ocean e Queen. Questo è consentito e viene fatto soprattutto per migliorare la comprensibilità, ad esempio quando si viene richiesti più volte e non si viene chiaramente compresi.
 </tip>
 
 
 
-%TODO stroke erklären
+%TODO spiegare "stroke"
 
 [question:BA103]
 [question:BA104]
@@ -57,4 +58,3 @@ In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten var
 [question:BA102]
 [question:BA107]
 [question:BA108]
-

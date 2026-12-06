@@ -1,37 +1,37 @@
-Bei digitalen Übertragungsverfahren müssen die zu übertragenden Bits den verschiedenen möglichen Symbolen zugeordnet werden. Diese Zuordnung wird als *Mapping* bezeichnet. Der Baustein, der diese Zuordnung vornimmt, wird als *Mapper* bezeichnet. Das Blocksymbol eines Mappers ist in Abbildung [ref:a_mapper] dargestellt. Der Mapper nimmt einen digitalen Bitstrom entgegen und ordnet die enthaltenen Bitkombinationen den entsprechenden Symbolen in einem Konstellationsdiagramm zu.
+Nei metodi di trasmissione digitale, i bit da trasmettere devono essere assegnati ai vari simboli possibili. Questa assegnazione è chiamata *mapping*. Il blocco funzionale che esegue questa assegnazione è chiamato *mapper*. Il simbolo a blocchi di un mapper è mostrato nella figura [ref:a_mapper]. Il mapper riceve un flusso di bit digitale e assegna le combinazioni di bit contenute ai corrispondenti simboli in un diagramma di costellazione.
 
 <margin>
-[picture:1102:a_mapper:Blockschaltbild eines Mappers]
+[picture:1102:a_mapper:Schema a blocchi di un mapper]
 </margin>
 
 ---
 
-Um das Prinzip des Mappings kennenzulernen, betrachten wir zunächst die bereits aus dem Abschnitt [sec:ask_fsk_afsk] bekannte *Amplitudenumtastung* (*Amplitude-Shift Keying*, ASK). Die Abbildung [ref:a_ask] zeigt eine binäre ASK in der Zeitdarstellung. Dabei wird die Amplitude des Trägersignals zwischen zwei Werten umgeschaltet. Beispielsweise kann eine große Amplitude das Bit $1$ und eine kleine Amplitude das Bit $0$ darstellen.
+Per conoscere il principio del mapping, consideriamo prima la *modulazione a spostamento di ampiezza* (*Amplitude-Shift Keying*, ASK), già nota dalla sezione [sec:ask_fsk_afsk]. La figura [ref:a_ask] mostra un ASK binario nella rappresentazione temporale. Qui l'ampiezza del segnale portante viene commutata tra due valori. Ad esempio, un'ampiezza grande può rappresentare il bit $1$ e un'ampiezza piccola il bit $0$.
 
 <margin>
-[picture:700:a_ask:ASK (Amplitude-Shift Keying) im zeitlichen Verlauf]
+[picture:700:a_ask:ASK (Amplitude-Shift Keying) nell'andamento temporale]
 </margin>
 
 ---
 
-Die beiden möglichen Symbole lassen sich auch in dem zuvor kennengelernten Konstellationsdiagramm darstellen. Da sich bei diesem Beispiel nur die Amplitude ändert und die Phasenlage gleich bleibt, liegen beide Signalpunkte auf der I-Achse. Der unterschiedliche Abstand vom Ursprung entspricht den beiden unterschiedlichen Amplituden. Jedem der beiden Signalpunkte wird nun über das Mapping ein Bitwert zugeordnet.
+I due simboli possibili possono anche essere rappresentati nel diagramma di costellazione precedentemente appreso. Poiché in questo esempio cambia solo l'ampiezza e la fase rimane la stessa, entrambi i punti del segnale si trovano sull'asse I. La diversa distanza dall'origine corrisponde alle due diverse ampiezze. A ciascuno dei due punti del segnale viene ora assegnato un valore di bit tramite il mapping.
 
 <margin>
-[picture:1128:a_ask_mapping:ASK (Amplitude-Shift Keying) im Konstellationsdiagramm]
+[picture:1128:a_ask_mapping:ASK (Amplitude-Shift Keying) nel diagramma di costellazione]
 </margin>
 
 ---
 
-Eine Amplitudenumtastung ist nicht auf zwei mögliche Amplituden beschränkt. Werden beispielsweise vier unterschiedliche Amplituden verwendet, stehen vier verschiedene Symbole zur Verfügung. Da sich mit zwei Bits vier unterschiedliche Bitkombinationen bilden lassen, kann jedem Symbol eine der Kombinationen $00$, $01$, $10$ oder $11$ zugeordnet werden.
+Una modulazione a spostamento di ampiezza non è limitata a due ampiezze possibili. Se, ad esempio, vengono utilizzate quattro diverse ampiezze, sono disponibili quattro simboli diversi. Poiché con due bit si possono formare quattro diverse combinazioni di bit, a ciascun simbolo può essere assegnata una delle combinazioni $00$, $01$, $10$ o $11$.
 
-Die Abbildung [ref:a_4_ask] zeigt eine solche *4-ASK* mit vier unterschiedlichen Amplituden in der Zeitdarstellung. Beispielsweise können $\qty{25}{\percent}$, $\qty{50}{\percent}$, $\qty{75}{\percent}$ und $\qty{100}{\percent}$ der maximalen Amplitude verwendet werden. Mit jedem Symbol können dadurch zwei Bits übertragen werden.
+La figura [ref:a_4_ask] mostra una tale *4-ASK* con quattro diverse ampiezze nella rappresentazione temporale. Ad esempio, possono essere utilizzati $\qty{25}{\percent}$, $\qty{50}{\percent}$, $\qty{75}{\percent}$ e $\qty{100}{\percent}$ dell'ampiezza massima. Con ogni simbolo possono quindi essere trasmessi due bit.
 
 <margin>
-[picture:701:a_4_ask:Quaternäre Amplitudenumtastung (Quaternary Amplitude-Shift Keying)]
+[picture:701:a_4_ask:Modulazione a spostamento di ampiezza quaternaria (Quaternary Amplitude-Shift Keying)]
 </margin>
 
-Auch im Konstellationsdiagramm sind nun vier mögliche Signalpunkte vorhanden. Da sich weiterhin nur die Amplitude ändert, liegen in diesem Beispiel alle vier Punkte auf der I-Achse. Jedem Punkt ist eine bestimmte Bitkombination zugeordnet.
+Anche nel diagramma di costellazione ci sono ora quattro possibili punti del segnale. Poiché cambia ancora solo l'ampiezza, in questo esempio tutti e quattro i punti giacciono sull'asse I. A ciascun punto è assegnata una specifica combinazione di bit.
 
 <margin>
-[picture:1129:a_4_ask_mapping:Quaternäre Amplitudenumtastung (Quaternary Amplitude-Shift Keying) im Konstellationsdiagramm]
+[picture:1129:a_4_ask_mapping:Modulazione a spostamento di ampiezza quaternaria (Quaternary Amplitude-Shift Keying) nel diagramma di costellazione]
 </margin>

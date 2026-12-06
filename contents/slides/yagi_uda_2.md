@@ -1,47 +1,47 @@
-## Funktionsprinzip
+## Principio di funzionamento
 
 <left>
-* Einspeisung an *Strahler* ausgeführt als Dipol oder Faltdipol
-* Welle trifft auf längeren *Reflektor* und kürzeren *Direktor*
-* Es kann auch mehrere Direktoren geben
+* Alimentazione eseguita sul *radiatore* sotto forma di dipolo o dipolo ripiegato
+* L’onda incontra il *riflettore* più lungo e il *direttore* più corto
+* Possono esserci anche più direttori
 </left>
 <right>
-[picture:531:e_yagi_uda_aufbau:Die Elemente einer Yagi-Uda-Antenne: 1 Reflektor, 2 Strahler, 3 Direktor]
+[picture:531:e_yagi_uda_aufbau:Gli elementi di un'antenna Yagi-Uda: 1 riflettore, 2 radiatore, 3 direttore]
 </right>
 
 ---
 [question:EG111]
 ---
-### Parasitäre Elemente
+### Elementi parassiti
 
-* Reflektor und Direktor schwingen ohne elektrische Verbindung zum Strahler zu haben
-* Haben auch keine Antenneneinspeisung
-* Nehmen dennoch Energie auf und geben sie wieder ab
+* Il riflettore e il direttore oscillano senza avere un collegamento elettrico con il radiatore
+* Non hanno neppure un’alimentazione dell’antenna
+* Assorbono comunque energia e la reirradiano
 
 ---
 [question:EG212]
 ---
-## Richtwirkung
+## Direttività
 
 <left>
-* Zwischen Strahler und Elementen gibt es eine räumliche und zeitliche Phasenverschiebung
-* Durch die Überlagerung der Abstrahlung entsteht eine Richtwirkung
-* *Destruktive Interferenz*: Wellen löschen sich aus
-* *Konstruktive Interferenz*: Wellen verstärken sich
+* Tra radiatore ed elementi esiste uno sfasamento spaziale e temporale
+* Attraverso la sovrapposizione delle radiazioni si ottiene una direttività
+* *Interferenza distruttiva*: le onde si annullano
+* *Interferenza costruttiva*: le onde si rafforzano
 </left>
 <right>
 [include:applet_interferenz]
 </right>
 
 ---
-### Strahlungsdiagramm
+### Diagramma di radiazione
 
 <left>
-* Große Hauptkeule in Richtung der Direktoren
-* Kleine Nebenkeulen und insbesondere Rückkeule
+* Grande lobo principale nella direzione dei direttori
+* Piccoli lobi secondari e in particolare lobo posteriore
 </left>
 <right>
-[picture:265:e_yagi_uda_strahlungsdiagramm:Strahlungsdiagramm einer Yagi-Uda-Antenne]
+[picture:265:e_yagi_uda_strahlungsdiagramm:Diagramma di radiazione di un'antenna Yagi-Uda]
 </right>
 
 ---

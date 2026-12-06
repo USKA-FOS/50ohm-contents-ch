@@ -1,20 +1,20 @@
-## Blitzschutz
+## Protezione contro i fulmini
 
-* Antennen sind durch direkte Blitzeinschläge gefährdet
-* Schutzmaßnahmen nach *anerkannten Regeln der Technik* ergreifen
-* Es gibt vom VDE die Norm VDE 0185-305
+* Le antenne sono esposte a rischi di fulminazione diretta
+* Adottare misure di protezione secondo le *regole tecniche riconosciute*
+* Esiste la norma VDE 0185-305 del VDE
 
 <note>
-* VDE: Verband der Elektrotechnik Elektronik und Informationstechnik e. V.
-* weltweit tätige Organisation
-* geben VDE-Normen zur Unfallverhütung raus
-* VDE-Normen sind teuer, aber es gibt Literatur, die die Inhalte der Normen beschreiben
+* VDE: Associazione tedesca di ingegneria elettrica, elettronica e tecnologie dell'informazione
+* Organizzazione attiva a livello mondiale
+* Pubblica norme VDE per la prevenzione degli infortuni
+* Le norme VDE sono a pagamento, ma esistono pubblicazioni che ne descrivono i contenuti
 </note>
 
---- 
-## Achtung
+---
+## Attenzione
 
-Arbeiten an einem Blitzschutzsystem sollten ausschließlich durch Blitzschutzfachkräfte vorgenommen werden, die über eine entsprechende Ausbildung verfügen!
+I lavori su un sistema di protezione contro i fulmini devono essere eseguiti esclusivamente da tecnici specializzati in protezione contro i fulmini, dotati di una formazione appropriata!
 
 ---
 [question:VE603]

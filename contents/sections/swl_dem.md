@@ -1,24 +1,24 @@
-Der Titel *Deutscher Empfangsmeister* (DEM) ist eine offizielle Auszeichnung des DARC. Er baut auf längerer SWL-Aktivität, dem DLD-SWL und bestätigten Hörberichten aus verschiedenen Bändern und Kontinenten auf.
+Il titolo *Maestro tedesco della ricezione* (DEM) è un riconoscimento ufficiale del DARC. Si basa su un’attività SWL prolungata, sul DLD-SWL e su rapporti di ascolto confermati provenienti da diverse bande e continenti.
 
 <margin>
-[photo:349:DEM-Urkunde:Urkunde Deutscher Empfangsmeister (Kategorie Gold)]
+[photo:349:DEM-Urkunde:Certificato Maestro tedesco della ricezione (categoria Argento)]
 </margin>
 
-Für die Grundstufe DEM (Bronze) gehören nach den veröffentlichten Bedingungen unter anderem dazu:
+Per la categoria base DEM (Bronzo) sono richiesti, secondo le condizioni pubblicate, tra l’altro:
 
-* Mitgliedschaft im DARC oder einem korporativen Verband
-* mindestens ein Jahr aktive SWL-Tätigkeit
-* ein DE-Kennzeichen
-* ein auf mindestens fünf Amateurfunkbändern betriebsbereiter Kurzwellenempfänger
-* das als SWL erarbeitete DLD-SWL 100
-* die geforderten bestätigten Hörberichte auf mehreren Bändern
+* Iscrizione al DARC o a un’associazione affiliata
+* almeno un anno di attività SWL attiva
+* un nominativo DE
+* un ricevitore HF funzionante su almeno cinque bande radioamatoriali
+* il DLD-SWL 100 ottenuto come SWL
+* i rapporti di ascolto confermati richiesti su più bande
 
-Für DEM Silber und Gold steigen die Anforderungen an DLD-SWL-Klasse und Zahl der bestätigten Hörberichte deutlich. Jedes Rufzeichen wird pro Band nur einmal gewertet.
+Per DEM Argento e Oro le richieste in termini di classe DLD-SWL e numero di rapporti di ascolto confermati aumentano notevolmente. Ogni nominativo viene valutato una sola volta per banda.
 
-Wer den Titel erhält, kann ein Kennzeichen aus dem Bereich *DE0...* beantragen. Nach Möglichkeit bleibt das bisherige Suffix erhalten, ein Anspruch darauf besteht nicht.
+Chi ottiene il titolo può richiedere un nominativo della serie *DE0...*. Se possibile, il suffisso attuale viene mantenuto, ma non esiste un diritto a ciò.
 
 <attention>
-Vor Beginn einer gezielten DEM-Sammlung und vor dem Antrag müssen die aktuellen [Ausschreibungsbedingungen](https://50ohm.de/swl/) geprüft werden.
+Prima di iniziare una raccolta mirata di DEM e prima di presentare la domanda, è necessario verificare le condizioni di partecipazione aggiornate disponibili su [questo sito](https://50ohm.de/swl/).
 </attention>
 
-Der Weg zum DEM verlangt Geduld. Gerade darin liegt sein Reiz: Die Sammlung dokumentiert praktische Empfangserfahrung über viele Bänder, Länder und Ausbreitungsbedingungen.
+Il percorso verso il DEM richiede pazienza. Proprio in questo risiede il suo fascino: la raccolta documenta l’esperienza pratica di ricezione su molte bande, paesi e condizioni di propagazione.

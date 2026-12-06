@@ -1,61 +1,79 @@
-* Der menschliche Körper kann [hochfrequente Strahlung absorbieren](https://50ohm.de/bfs)
-* Die Strahlung wird dabei in Wärme umgewandelt
-* Thermoregulation des Körpers schafft begrenzt einen Ausgleich
+* Il corpo umano può [assorbire radiazioni ad alta frequenza](https://50ohm.de/bfs)
+* La radiazione viene convertita in calore
+* La termoregolazione del corpo consente solo un parziale compenso
+
+
 
 ---
 
 <left>
-Eindringtiefe der Strahlung:
-* $\unit{\mega\hertz}$ ca. $\qtyrange{10}{30}{\centi\meter}$
-* $\unit{\giga\hertz}$ wenige $\unit{\centi\meter}$
-* $>\qty{10}{\giga\hertz}$ ca. $<\qty{1}{\milli\meter}$
+Profondità di penetrazione della radiazione:
+* $\unit{\mega\hertz}$ circa $\qtyrange{10}{30}{\centi\meter}$
+* $\unit{\giga\hertz}$ pochi $\unit{\centi\meter}$
+* $>\qty{10}{\giga\hertz}$ circa $<\qty{1}{\milli\meter}$
 </left>
 <right>
-* Resonanz bei $\textrm{Körpergröße} \approx \frac{\lambda}{2}$
-* Hohe Aufnahme von Strahlungsenergie bei Resonanz
-* Deshalb sind die *Feldstärkegrenzwerte* für den Schutz von Personen in elektromagnetischen Feldern *von der Frequenz abhängig*
+* Risonanza quando $\textrm{altezza del corpo} \approx \frac{\lambda}{2}$
+* Elevata assorbimento di energia di radiazione in caso di risonanza
+* Per questo motivo i *valori limite di intensità di campo* per la protezione delle persone nei campi elettromagnetici *dipendono dalla frequenza*
 </right>
+
+
 
 ---
 
 [question:EK101]
 
----
 
-## Zeitbezug
-
-* In der "26. Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes" wird ein zeitlicher Bezug zur Einhaltung der Feldstärke-Grenzwerte hinzugefügt
-* Es muss nach drei Fällen für Grenzwerte unterschieden werden
 
 ---
-### Momentaner Spitzenwert
-* Maximaler momentaner Spitzenwert
-* Elektrische Feldstärke in $\unit{\kilo\volt\per\meter}$
-* Grenzwerte sind bis $\qty{10}{\mega\hertz}$ frequenzabhängig
-* z.B. $\qty{0,083}{\kilo\volt\per\meter}$ bei $\qty{3,5}{\mega\hertz}$
+
+## Riferimento temporale
+
+* Nella «26ª ordinanza di attuazione della legge federale tedesca sulla protezione dalle immissioni» viene aggiunto un riferimento temporale per il rispetto dei valori limite di intensità di campo
+* È necessario distinguere tre casi per i valori limite
+
 
 ---
-### 6-Minuten-Intervalle
-* Da nicht ständig gesendet wird, Verwendung des quadratischen Mittels der Feldstärke ($\unit{\volt\per\meter}$) über 6 Minuten
-* Grenzwerte sind frequenzabhängig
-* z.B. $\qty{28}{\volt\per\meter}$ bei $\qty{14}{\mega\hertz}$
-* Berechnung erfolgt mit Näherungsformel (im nächsten Abschnitt)
+
+### Valore di picco istantaneo
+* Valore di picco massimo istantaneo
+* Intensità del campo elettrico in $\unit{\kilo\volt\per\meter}$
+* I valori limite dipendono dalla frequenza fino a $\qty{10}{\mega\hertz}$
+* ad es. $\qty{0,083}{\kilo\volt\per\meter}$ a $\qty{3,5}{\mega\hertz}$
+
 
 ---
-### Gepulste Felder
-* Schnelles Ein- und Ausschalten
-* Als Faktor für den momentanen Spitzenwert oder das 6-Minuten-Intervall
-* Grenzwerte sind frequenzabhängig
-* z.B. 32-fache des 6-Minuten-Intervalls bei $\qty{14}{\mega\hertz}$
+
+### Intervalli di 6 minuti
+* Poiché la trasmissione non è continua, si utilizza il valore quadratico medio dell’intensità di campo ($\unit{\volt\per\meter}$) su 6 minuti
+* I valori limite dipendono dalla frequenza
+* ad es. $\qty{28}{\volt\per\meter}$ a $\qty{14}{\mega\hertz}$
+* Il calcolo avviene con una formula approssimata (nel paragrafo successivo)
+
+
+---
+
+### Campi impulsivi
+* Accensione e spegnimento rapidi
+* Fattore per il valore di picco istantaneo o l’intervallo di 6 minuti
+* I valori limite dipendono dalla frequenza
+* ad es. 32 volte l’intervallo di 6 minuti a $\qty{14}{\mega\hertz}$
+
+
 
 ---
 
 [question:EK102]
 
+
+
 ---
-## Körperhilfen
-* Aktive Körperhilfen (z.B. Herzschrittmacher) dürfen nicht in elektrische Felder gebracht werden, deren Stärke die Grenzwerte der aktiven Körperhilfe überschreiten
-* Der Grenzwert ist hier immer der maximale Momentanwert
+
+## Ausili per il corpo
+* Gli ausili attivi per il corpo (ad es. pacemaker) non devono essere esposti a campi elettrici la cui intensità superi i valori limite degli ausili attivi per il corpo
+* Il valore limite è sempre il valore massimo istantaneo
+
 
 ---
 

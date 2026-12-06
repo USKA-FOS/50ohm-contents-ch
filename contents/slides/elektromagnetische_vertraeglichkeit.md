@@ -1,65 +1,95 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
---- style="font-size: smaller;"
-## Beim Senden
+--- style=«font-size: smaller;»
+
+## Durante la trasmissione
 
 <left>
-Funkwellen von
-* Antennen
-* Transceivern
-* Zuleitungen
+Le onde radio emesse da:
+* antenne
+* trasmettitori
+* linee di alimentazione
 </left>
 <right>
-Elektrische Schwingungen gelangen in andere Leitungen
-* Geräusche aus Lautsprechern
-* Internetausfall (z.B. WLAN)
-* Schwierigkeiten beim Radio- oder Fernsehempfang
-* Fehler in Heizungssteuerung
+Possono indurre oscillazioni elettriche in altre linee:
+* rumori dagli altoparlanti
+* interruzione di internet (ad esempio Wi-Fi)
+* difficoltà nella ricezione radio o televisiva
+* malfunzionamenti nei sistemi di controllo del riscaldamento
 </right>
 
----
-[question:VS001]
 
----
-[question:VS002]
-
----
-[question:VS003]
-
-----
-
-## Beim Senden
-
-* *Verordnung über die elektromagnetische Verträglichkeit* [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
-* Kein Gerät darf so starke Störungen erzeugen, dass andere Geräte nicht mehr funktionieren
 
 ---
 
-## Beim Empfang
+## Durante la trasmissione
 
-* Geräte und Anlagen müssen eine gewisse Störfestigkeit aufweisen
-* Funkamateur darf Störfestigkeit der eigenen Geräte und Anlagen selbst bestimmen
-* Die Abweichung vom VEMV ist ein Privileg
+* Rispetto dei *requisiti di protezione per garantire la compatibilità elettromagnetica* ai sensi della *legge sulla compatibilità elettromagnetica degli apparecchi (EMVG)*
+* Nessun apparecchio deve generare disturbi tali da impedire il corretto funzionamento di altri dispositivi
+
+
 
 ---
-## Maßnahmen
 
-Zur Einhaltung der vorgeschriebenen elektromagnetischen Verträglichkeit (EMV)
+[question:VC118]
 
-* Abschirmen
-* Erden
 
-von allen Geräten und Geräteteilen mit hochfrequenten Schwingungen.
+
+
+---
+
+## Durante la ricezione
+
+* Gli apparecchi e gli impianti devono garantire una certa immunità ai disturbi
+* Il radioamatore può determinare autonomamente l’immunità dei propri apparecchi e impianti
+* La deroga rispetto all’EMVG rappresenta un privilegio
+
+
+
+---
+
+[question:VC120]
+
+
+
+
+---
+
+[question:VC119]
+
+
+
+
+---
+
+## Misure
+
+Per garantire il rispetto della compatibilità elettromagnetica (EMV) prescritta:
+
+* Schermatura
+* Messa a terra
+
+dei dispositivi e delle loro parti che operano con oscillazioni ad alta frequenza.
 
 <fragment>
-Schutz vor Störungen in beide Richtungen
+Protezione dai disturbi in entrambe le direzioni
 </fragment>
 
+
+
 ---
+
 [question:NK101]
 
----
-[question:NJ101]
+
+
 
 ---
+
+[question:NJ101]
+
+
+
+
+---
+
 [question:NK102]

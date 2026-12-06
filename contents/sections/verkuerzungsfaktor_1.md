@@ -1,23 +1,23 @@
-Im Freiraum (Vakuum) und auch näherungsweise in der Luft lassen sich Wellenlänge ($\lambda$) und Frequenz ($f$), wie wir gelernt haben, mittels der Vakuumlichtgeschwindigkeit ($c$) ineinander umrechnen:
+Nello spazio libero (vuoto) e, in modo approssimativo, anche nell’aria, come abbiamo imparato, è possibile convertire tra loro la lunghezza d’onda ($\lambda$) e la frequenza ($f$) utilizzando la velocità della luce nel vuoto ($c$):
 
 $\lambda = \dfrac{c}{f}$
 
-Bei Leitungen, einschließlich Antennendrähten, auf denen sich Wellen ausbilden, kann man nicht die Lichtgeschwindigkeit im Vakuum ansetzen, sondern benötigt einen Korrekturfaktor, den sogenannten Verkürzungsfaktor $k_\mathrm{v}$, der oft in der Größenordnung von $\qty{95}{\percent}$, also $\num{0,95}$ liegt. Dieser gibt an, wieviel langsamer die Ausbreitung *entlang einer bestimmten Leitung* im Vergleich zum Freiraum stattfindet, und wird mit der Vakuumlichtgeschwindigkeit multipliziert:
+Nelle linee di trasmissione, inclusi i fili delle antenne su cui si formano le onde, non si può utilizzare la velocità della luce nel vuoto, ma è necessario un fattore di correzione, il cosiddetto fattore di velocità $k_\mathrm{v}$, che spesso si attesta intorno al $\qty{95}{\percent}$, cioè $\num{0,95}$. Questo indica di quanto la propagazione *lungo una specifica linea* sia più lenta rispetto allo spazio libero e viene moltiplicato per la velocità della luce nel vuoto:
 
-$\lambda_\mathrm{Leitung} = k_\mathrm{v} \cdot \dfrac{c}{f}$
+$\lambda_\mathrm{linea} = k_\mathrm{v} \cdot \dfrac{c}{f}$
 
-Der Verkürzungsfaktor ist also das Verhältnis der Ausbreitungsgeschwindigkeit entlang einer Leitung zur Ausbreitungsgeschwindigkeit im Vakuum. 
+Il fattore di velocità è quindi il rapporto tra la velocità di propagazione lungo una linea e la velocità di propagazione nel vuoto.
 
 [question:EG201]
 
 ---
 
-Der Korrekturfaktor hängt unter anderem vom Drahtdurchmesser, der Drahtisolierung (Dielektrikum) und Umgebungseinflüssen ab.
+Il fattore di correzione dipende, tra l’altro, dal diametro del filo, dall’isolamento del filo (materiale dielettrico/isolante) e da fattori ambientali.
 
 <indepth>
-Wie wir später sehen werden spielt für den Verkürzungsfaktor eines *Koaxialkabels* nur das verwendete Dielektrikum eine Rolle und die sonstige Geometrie des Kabels (z. B. Durchmesser) kann vernachlässigt werden.
+Come vedremo in seguito, per il fattore di velocità di un *cavo coassiale* conta solo il materiale dielettrico utilizzato, mentre la geometria del cavo (ad esempio il diametro) può essere trascurata.
 </indepth>
 
-Da der Korrekturfaktor oftmals ca. $\num{0,95}$ (also $\qty{95}{\percent}$) beträgt, sind Antennen oft um etwa $\qty{5}{\percent}$ zu kürzen, damit sie resonant werden.
+Poiché il fattore di correzione è spesso pari a circa $\num{0,95}$ (cioè $\qty{95}{\percent}$), le antenne devono essere accorciate di circa $\qty{5}{\percent}$ per diventare risonanti.
 
 [question:EG202]

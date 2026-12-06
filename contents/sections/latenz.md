@@ -1,6 +1,6 @@
 
-Bei der Signalübertragung und -verarbeitung entstehen Verzögerungen. Aus der Lichtgeschwindigkeit ergibt sich die Zeit, die eine elektromagnetische Welle benötigt, um vom Sender zum Empfänger zu gelangen. Bei der Verarbeitung von Signalen kommt es zu weiteren Verzögerungen, vor allem durch Zwischenspeicherung in Pufferspeichern (englisch "buffer") und durch Filter. Im Gegensatz zur digitalen Signalverarbeitung kommt es bei analogen Verfahren eher selten zu merkbaren Verzögerungen, da hier in der Regel keine Zwischenspeicherung stattfindet und nur vergleichsweise einfache Filter gebaut werden.
+Durante la trasmissione e l'elaborazione dei segnali si verificano ritardi. Dalla velocità della luce deriva il tempo necessario a un'onda elettromagnetica per propagarsi dal trasmettitore al ricevitore. Nell'elaborazione dei segnali si aggiungono ulteriori ritardi, principalmente a causa dell'immagazzinamento temporaneo nei «buffer» e dei filtri. Al contrario dell'elaborazione digitale dei segnali, nei processi analogici i ritardi sono raramente apprezzabili, poiché in questo caso non avviene di norma alcuna memorizzazione intermedia e si utilizzano filtri relativamente semplici.
 
-Aus der Verzögerung ergibt sich eine Laufzeit zwischen Sender und Empfänger bzw. zwischen Ein- und Ausgang einer Verarbeitungsstufe. Diese Laufzeit wird als Latenz bezeichnet und in Sekunden gemessen. Typische Latenzen liegen im Bereich von wenigen Millisekunden bis einigen Sekunden.
+Dai ritardi deriva un tempo di propagazione tra trasmettitore e ricevitore o tra ingresso e uscita di una fase di elaborazione. Questo tempo di propagazione viene definito come latenza e viene misurato in secondi. Le latenze tipiche variano da pochi millisecondi a diversi secondi.
 
 [question:AF637]

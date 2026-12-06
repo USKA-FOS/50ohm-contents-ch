@@ -1,12 +1,12 @@
-## Offene Sprache
+## Linguaggio aperto
 
-Im Amateurfunk darf nur offene Sprache verwendet werden.
+Nel radioamatoriale è consentito utilizzare solo un linguaggio aperto.
 
-* Keine Verschleierungsverfahren wie geheime Codes
-* Zulässig sind digitale Kodierungen, Morsezeichen und Abkürzungen
+* Nessun metodo di occultamento come codici segreti
+* Sono ammessi codifiche digitali, caratteri Morse e abbreviazioni
 
 <note>
-* Aus der Zeit zwischen den Weltkriegen, um den Amateurfunk nicht für kriegerische Informationsübermittlung zu verwenden
+* Dalla periodo tra le due guerre mondiali, per evitare che il radioamatoriale fosse usato per trasmissioni belliche
 </note>
 
 ---

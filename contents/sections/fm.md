@@ -1,39 +1,38 @@
-Bei der Frequenzmodulation (FM) wird ein Modulationssignal durch Änderung der Frequenz auf den Träger aufmoduliert. Die Amplitude des Trägers wird hingegen nicht verändert und bleibt idealerweise konstant. 
+Nella modulazione di frequenza (FM) un segnale di modulazione viene impresso sul portante modificando la sua frequenza. L’ampiezza del portante, invece, non viene modificata e rimane idealmente costante.
 
 <margin>
-[picture:711:n_fm_wasserfall:Signal einer FM-Amateurfunksendung (Sprache)]
+[picture:711:n_fm_wasserfall:Segnale di una trasmissione radioamatoriale FM (voce)]
 </margin>
 
 <margin>
-[picture:357:n_fm_frequenzmodulation:Frequenzmodulation]
+[picture:357:n_fm_frequenzmodulation:Modulazione di frequenza]
 </margin>
 
 [question:NE301]
 [question:NE302]
 [question:NE303]
 
-Je lauter in das Mikrofon gesprochen wird, umso größer also die Amplitude des Modulationssignals ist, umso größer ist auch die Änderung der Trägerfrequenz nach oben und unten. In Folge steigt auch die belegte Bandbreite der Aussendung.
+Più forte è il volume della voce nel microfono, cioè maggiore è l’ampiezza del segnale di modulazione, maggiore sarà anche la variazione della frequenza portante verso l’alto e verso il basso. Di conseguenza, aumenta anche la larghezza di banda occupata dall’emissione.
 
 ---
 
-Der Maximalwert der Änderung der Trägerfrequenz wird als *Frequenzhub* oder kurz *Hub* bezeichnet. Bei manchen Funkgeräten kann er eingestellt werden, bei anderen allerdings nicht. Oftmals kann auch zwischen zwei festen Werten umgeschaltet werden: "Normales" FM und Schmalband-FM (englisch Narrow-FM, kurz NFM), das nur etwa die halbe Bandbreite belegt.
+Il valore massimo della variazione della frequenza portante viene definito *deviazione di frequenza portante* o semplicemente *deviazione*. In alcuni trasmettitori è possibile regolarla, mentre in altri no. Spesso è possibile passare tra due valori predefiniti: FM «normale» e FM a banda stretta (in inglese Narrow-FM, abbreviato in NFM), che occupa circa la metà della larghezza di banda.
 
 <indepth>
-Der *Frequenzhub* wird genauso wie die Bandbreite in Hz angegeben, darf aber mit dieser nicht verwechselt werden. Der Frequenzhub bezeichnet die maximale Änderung der Trägerfrequenz. Die Bandbreite ist näherungsweise doppelt so groß wie die Summe aus Hub und der Bandbreite des NF-Signals. Beispiel: Ein NF-Signal mit einer Bandbreite von $\qty{3}{\kilo\hertz}$ wird mit einem Hub von $\qty{3}{\kilo\hertz}$ moduliert. Dies ergibt eine Bandbreite von:
+La *deviazione di frequenza portante* viene espressa, come la larghezza di banda, in Hz, ma non va confusa con essa. La deviazione indica la variazione massima della frequenza portante. La larghezza di banda è approssimativamente pari al doppio della somma tra la deviazione e la larghezza di banda del segnale in BF. Esempio: un segnale in BF con una larghezza di banda di $\qty{3}{\kilo\hertz}$ modulato con una deviazione di $\qty{3}{\kilo\hertz}$ genera una larghezza di banda di:
 $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 </indepth>
 
-In diesem Zusammenhang sollte auch der IARU-Bandplan berücksichtigt werden, da er Hinweise auf die jeweils maximal empfohlene Bandbreite einer Aussendung in unterschiedlichen Frequenzbereichen gibt. Beispielsweise sollen im Bereich für FM-Telefonie im $\qty{2}{\meter}$-Band maximal $\qty{12}{\kilo\hertz}$ Bandbreite belegt werden. Dies entspricht NFM. Die folgende Frage kann gut mit diesem Wissen und dem IARU-Bandplan gelöst werden, der bei der Prüfung als Hilfsmittel vorliegt.
+A questo proposito, è importante considerare anche il piano delle bande dell’IARU, che fornisce indicazioni sulla larghezza di banda massima consigliata per un’emissione nelle diverse bande di frequenza. Ad esempio, nella banda dei $\qty{2}{\meter}$ per la telefonia FM, la larghezza di banda massima consigliata è di $\qty{12}{\kilo\hertz}$, che corrisponde alla NFM. La domanda seguente può essere risolta utilizzando queste informazioni e il piano delle bande dell’IARU, che è disponibile come strumento durante l’esame.
 
 [question:BC216]
 
-Wenn sich der Hub nicht oder nicht ausreichend klein einstellen lässt, kann dies in der Praxis dazu führen, dass eine Aussendung mehr Bandbreite belegt, als für den Frequenzbereich vorgesehen ist. Gerade viele ältere Handfunkgeräte und Mobil-Transceiver verfügen aber über einen fest eingestellten Hub, der dazu führt, dass bis zu $\qty{25}{\kilo\hertz}$ Bandbreite belegt wird.
+Se la deviazione non può essere regolata o non lo è in modo sufficiente, in pratica può accadere che un’emissione occupi una larghezza di banda maggiore di quella prevista per la banda di frequenza. Molti ricetrasmettitori portatili e mobili più vecchi, ad esempio, hanno una deviazione fissa che può arrivare a occupare fino a $\qty{25}{\kilo\hertz}$ di larghezza di banda.
 
-In solchen Situationen kann man sich dadurch helfen, leiser in das Mikrofon zu sprechen. Dadurch wird die Amplitude des Modulationssignals und somit auch die Änderung der Trägerfrequenz nicht so groß und in Folge belegt die Aussendung weniger Bandbreite.
+In questi casi, si può parlare più piano nel microfono. In questo modo, l’ampiezza del segnale in BF e, di conseguenza, la variazione della frequenza portante non saranno così elevate, riducendo la larghezza di banda occupata dall’emissione.
 
 [question:NE306]
 
-Da die Amplitude des Trägers nicht verändert wird, ändert sich auch die Sendeleistung durch die Modulation nicht. Solange man die PTT-Taste drückt, ist die Sendeleistung maximal, und zwar unabhängig davon, ob man gar nicht, leise oder laut in das Mikrofon spricht. Dies hat den Vorteil, dass Störungen nicht dazu führen, dass die Lautstärke des Sprachsignals schwankt.
+Poiché l’ampiezza del portante non viene modificata, anche la potenza di trasmissione non cambia a causa della modulazione. Finché si tiene premuto il tasto PTT, la potenza di trasmissione è al massimo, indipendentemente dal fatto che si parli piano, forte o addirittura non si parli affatto nel microfono. Questo rappresenta un vantaggio, poiché eventuali interferenze non causano fluttuazioni del volume del segnale vocale.
 
 [question:NE304]
-

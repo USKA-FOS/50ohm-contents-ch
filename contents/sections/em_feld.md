@@ -1,54 +1,54 @@
-Bislang hatten wir elektrische und magnetische Felder für den Fall betrachtet, dass Felder zeitlich nicht veränderlich sind. In der Funktechnik sind solche Felder aber eigentlich uninteressant, denn wir beschäftigen uns mit Spannungen und Strömen, die zeitlich veränderlich sind. Ebenso sind die erzeugten elektrischen und magnetischen Felder zeitlich variabel. 
+Finora abbiamo considerato i campi elettrici e magnetici nel caso in cui questi campi non variano nel tempo. Tuttavia, nella tecnica radio questi campi sono in realtà poco interessanti, poiché ci occupiamo di tensioni e correnti che variano nel tempo. Allo stesso modo, i campi elettrici e magnetici generati sono variabili nel tempo.
 
 <margin>
-[picture:885:e_vertikalantenne_em:Elektrisches und magnetisches Feld an einer Antenne]
+[picture:885:e_vertikalantenne_em:Campo elettrico e magnetico su un'antenna]
 </margin>
 
-Dabei treten zusätzliche Effekte auf. Bereits 1831 entdeckte Michael Faraday, dass ein zeitlich veränderliches Magnetfeld in einem benachbarten Leiter eine elektrische Spannung erzeugt. Dieser *Induktion* genannte Effekt wird zum Beispiel im Transformator genutzt: ein zeitlich variabler (z.B. sinusförmiger) Strom in der Primärwindung erzeugt ein zeitlich variables Magnetfeld, das wiederum in der Sekundärwindung eine Spannung induziert.
+In questo caso si verificano effetti aggiuntivi. Già nel 1831, Michael Faraday scoprì che un campo magnetico variabile nel tempo induce in un conduttore vicino una tensione elettrica. Questo effetto, chiamato *induzione*, viene sfruttato ad esempio nel trasformatore: una corrente variabile nel tempo (ad esempio sinusoidale) nel primario genera un campo magnetico variabile nel tempo, che a sua volta induce una tensione nel secondario.
 
-Um zu erkennen, dass umgekehrt die Änderung eines elektrischen Felds zu einem Magnetfeld führt, stellen wir uns einen Plattenkondensator vor, dessen Platten mit einer externen Spannungsquelle einen Stromkreis bilden. Wenn wir das elektrische Feld im Inneren des Kondensators ändern, müssen im äußeren Stromkreis Ladungen bewegt werden. Das Bewegen von Ladungsträgern bedingt aber einen elektrischen Strom. Dieser elektrische Strom erzeugt aber wiederum ein Magnetfeld um den Leiter.
+Per comprendere che, al contrario, la variazione di un campo elettrico genera un campo magnetico, immaginiamo un condensatore a piastre il cui circuito è formato da una sorgente di tensione esterna. Se modifichiamo il campo elettrico all'interno del condensatore, nel circuito esterno devono essere spostate delle cariche. Lo spostamento di portatori di carica implica però una corrente elettrica. Questa corrente elettrica genera a sua volta un campo magnetico intorno al conduttore.
 
-Während Modellvorstellungen mit elektrischen Leitern für uns anschaulich sind, ist es aber ganz wichtig, dass diese Leiter nicht notwendig sind. Magnetische und elektrische Felder existieren  auch außerhalb von Leitern, sogar im Vakuum. Auch hier ist es so, dass ein zeitlich verändertes Magnetfeld ein zeitlich veränderliches elektrisches Feld erzeugt. Dieses zeitlich veränderliche Feld wiederum führt zu einem zeitlich veränderlichen Magnetfeld. *Zeitlich veränderliche magnetische Felder und zeitlich veränderliche elektrische Felder sind also immer gekoppelt.* Wir sprechen deshalb auch vom *elektromagnetischen Feld*. Zusammengefasst: Eine elektromagnetische Welle, die sich frei im Raum ausbreiten kann, beruht auf der Wechselwirkung zwischen zeitlich veränderlichen magnetischen und elektrischen Feldern.
+Sebbene le rappresentazioni con conduttori elettrici siano intuitive per noi, è fondamentale capire che questi conduttori non sono necessari. I campi magnetici ed elettrici esistono anche al di fuori dei conduttori, persino nel vuoto. Anche in questo caso vale che un campo magnetico variabile nel tempo genera un campo elettrico variabile nel tempo. Questo campo elettrico variabile nel tempo, a sua volta, porta alla formazione di un campo magnetico variabile nel tempo. *I campi magnetici e quelli elettrici variabili nel tempo sono quindi sempre accoppiati.* Per questo motivo parliamo anche di *campo elettromagnetico*. In sintesi: un'onda elettromagnetica che si propaga liberamente nello spazio si basa sull'interazione tra campi magnetici ed elettrici variabili nel tempo.
 
 [question:EB302]
 
-Wie oben schon beschrieben, zeitlich konstante Spannungen und Ströme können kein elektromagnetisches Feld erzeugen. Dazu benötigen wir einen zeitlich veränderlichen Strom in einem Leiter.
+Come già descritto in precedenza, tensioni e correnti costanti nel tempo non possono generare un campo elettromagnetico. Per questo è necessario un flusso di corrente variabile nel tempo in un conduttore.
 
 [question:EB301]
 
 <indepth>
-Magnetfeld und elektrisches Feld werden eigentlich durch *Vektoren* beschrieben, also durch Größen, die eine Richtung im Raum haben. Mathematisch lässt sich zeigen, dass im *Fernfeld*, also hinreichend weit weg von der Antenne, die Vektoren der beiden Felder senkrecht aufeinander stehen müssen. Die Ausbreitungsrichtung der elektromagnetischen Welle (also unseres Funksignals ...) steht wiederum senkrecht sowohl auf dem elektrischen als auch dem magnetischen Feld.
-  
-[picture:886:e_emfeld_ausbreitung:Ausbreitung der elektromagnetischen Welle]
-  
-Die geschilderten Zusammenhänge werden mathematisch durch die *Maxwellschen Gleichungen* beschrieben, nach James Clerk Maxwell, der sie zwischen 1861 und 1864 anhand von Beobachtungen anderer Physiker erarbeitet. Er kam dabei zu der Erkenntnis, dass die magnetischen und elektrischen Felder gekoppelt sein müssen:
-  
+Il campo magnetico e quello elettrico sono descritti matematicamente da *vettori*, cioè da grandezze che hanno una direzione nello spazio. È possibile dimostrare matematicamente che nel *campo lontano*, cioè a una distanza sufficiente dall'antenna, i vettori dei due campi devono essere perpendicolari tra loro. La direzione di propagazione dell'onda elettromagnetica (cioè del nostro segnale radio ...) è a sua volta perpendicolare sia al campo elettrico che a quello magnetico.
+
+[picture:886:e_emfeld_ausbreitung:Propagazione dell'onda elettromagnetica]
+
+Le relazioni descritte vengono formalizzate matematicamente dalle *equazioni di Maxwell*, formulate da James Clerk Maxwell tra il 1861 e il 1864 sulla base di osservazioni di altri fisici. Egli giunse alla conclusione che i campi magnetici ed elettrici devono essere accoppiati:
+
 1. $\vec{\nabla} \cdot \vec{E} =\frac{\rho}{\varepsilon_{0}}$
 2. $\vec{\nabla} \cdot \vec{B} = 0$
 3. $\vec{\nabla} \times \vec{E} = -\frac{\partial\vec{B}}{\partial t}$
 4. $\vec{\nabla } \times \vec{B} =\mu_0 (\vec{j} +\varepsilon_0 \frac{\partial\vec{E}}{\partial t})$
-  
-Die Gleichung (3) zeigt, dass ein zeitlich veränderliches Magnetfeld ein elektrisches Feld erzeugt. Dieses zeitlich veränderliche elektrische Feld trägt gemäß Gleichung (4) über den Verschiebungsstrom wiederum zur Erzeugung eines Magnetfeldes bei. Diese Zusammenhänge gehen weit über das hinaus was man im Amateurfunk wissen muss.
-  
-Experimentell wurde die Existenz des elektromagnetischen Felds allerdings erst mehr als zwanzig Jahre später (1886) durch Heinrich Hertz nachgewiesen.
+
+L'equazione (3) mostra che un campo magnetico variabile nel tempo genera un campo elettrico. Questo campo elettrico variabile nel tempo contribuisce, secondo l'equazione (4), tramite la corrente di spostamento, alla generazione di un campo magnetico. Queste relazioni vanno ben oltre ciò che è necessario sapere per il radioamatoriale.
+
+L'esistenza del campo elettromagnetico fu dimostrata sperimentalmente solo vent'anni dopo (1886) da Heinrich Hertz.
 </indepth>
 
 <indepth>
-Da in obiger Vertiefung die Maxwell'schen Gleichungen gezeigt werden, soll hier die spezielle Symbolik erklärt werden:
+Poiché nell'approfondimento precedente sono state presentate le equazioni di Maxwell, qui verranno spiegati i simboli specifici:
 
-Der *Nabla-Operator* ∇ ist ein mathematisches Werkzeug, das beschreibt, wie sich ein Feld (z. B. ein elektrisches oder magnetisches Feld) von Ort zu Ort verändert. Je nachdem, wie er verwendet wird, zeigt er an, wo Feldlinien entstehen oder enden, oder ob sie sich um einen Punkt herum drehen.
+L'*operatore nabla* ∇ è uno strumento matematico che descrive come un campo (ad esempio un campo elettrico o magnetico) varia da una posizione all'altra. A seconda di come viene utilizzato, indica dove le linee di campo hanno origine o terminano, oppure se ruotano intorno a un punto.
 
-Der Punkt ⋅ bedeutet *Divergenz*. Sie beschreibt, ob an einem Punkt Feldlinien entstehen oder verschwinden.
+Il punto ⋅ indica la *divergenza*. Essa descrive se in un punto le linee di campo hanno origine o scompaiono.
 
-Das Kreuz × bedeutet *Rotation*. Sie beschreibt, wie stark ein Feld „wirbelt“
+La croce × indica la *rotazione*. Essa descrive quanto un campo «ruota».
 
-Es ist anzumerken, dass Verständnis und Anwendung der Maxwell'schen Gleichungen weit über das an der Prüfung verlangte Wissen hinaus gehen. Es ist aber etwas dermassen Fundamentales der Elektrotechnik, dass man es zumindest dem Namen nach einmal gehört haben soll.
+Va notato che la comprensione e l'applicazione delle equazioni di Maxwell vanno ben oltre le conoscenze richieste per l'esame. Tuttavia, si tratta di un concetto così fondamentale dell'elettrotecnica che almeno il nome dovrebbe essere noto.
 </indepth>
 
-Wie in den Abbildungen  und [ref:e_emfeld_ausbreitung] gezeigt, steht die magnetische Feldkomponente im Fernfeld (weit weg von der Antenne) stets senkrecht auf der elektrischen Feldkomponente.
+Come mostrato nelle figure e [ref:e_emfeld_ausbreitung], nel campo lontano (lontano dall'antenna) la componente magnetica del campo è sempre perpendicolare a quella elettrica.
 
 [question:EB303]
 
-Die im Fernfeld senkrecht aufeinander stehenden magnetischen und elektrischen Feldkomponenten legen auch die Ausbreitungsrichtung $S$, wie in Abbildung [ref:e_vertikalantenne_em] gezeigt, fest: sie steht wiederum senkrecht auf beiden. Man kann sich das so vorstellen, dass magnetisches und elektrisches Feld eine Ebene aufspannen, auf der die Ausbreitungsrichtung senkrecht steht.
+Le componenti del campo magnetico ed elettrico, perpendicolari tra loro nel campo lontano, determinano anche la direzione di propagazione $S$, come mostrato nella figura [ref:e_vertikalantenne_em]: essa è a sua volta perpendicolare a entrambe. Si può immaginare che il campo magnetico e quello elettrico definiscano un piano su cui la direzione di propagazione è perpendicolare.
 
 [question:EB304]

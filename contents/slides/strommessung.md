@@ -1,39 +1,39 @@
 <left>
-* Strommessgeräte messen den elektrischen Strom
-* Schaltsymbol "A in einem Kreis"
+* Gli amperometri misurano la corrente elettrica
+* Simbolo elettrico «A in un cerchio»
 </left>
 <right>
-[picture:624:n_messgeraete_symbol_strommessgerät:Schaltsymbol Strommessgerät]
+[picture:624:n_messgeraete_symbol_strommessgerät:Simbolo elettrico amperometro]
 </right>
 
 ---
 
-## Richtig messen
+## Misurare correttamente
 
 <left>
-* Strom wird in Serie mit den Bauteilen gemessen
-* Dadurch wird die Stromstärke durch das Bauteil ermittelt
+* La corrente viene misurata in serie con i componenti
+* In questo modo si determina l'intensità di corrente attraverso il componente
 </left>
 <right>
-[picture:616:n_messgeraete_strommessung:Strommessung]
+[picture:616:n_messgeraete_strommessung:Misurazione della corrente]
 </right>
 <note>
-* Strommessgeräte haben keinen Widerstand
-* Beim Messen des Stroms an einer Batterie wird Kurzschluss verursacht
-* Kann die Feinsicherung im Messgerät zerstören
+* Gli amperometri non hanno resistenza
+* Misurando la corrente di una batteria si provoca un cortocircuito
+* Può danneggiare la fusibile fine dell'amperometro
 </note>
 
 ---
 
-## Multimeter
+## Multimetro
 
-* Schwarze Messleitung an "COM", rote an den mit A beschrifteten Anschluss
-* Je nach Messbereich beschriftet mit $\unit{\micro\ampere}$, $\unit{\milli\ampere}$ oder $\unit{\ampere}$
-* Für die Messung "A =" (Gleichstrom) oder "A ~" (Wechselstrom) wählen
-* Zuerst größtmöglichen Messbereich wählen, dann ggf. verkleinern - dabei ggf. auch die Messleitung umstecken
+* Cavo di misura nero su «COM», rosso sul connettore contrassegnato con A
+* A seconda dell'intervallo di misura, etichettato con $\unit{\micro\ampere}$, $\unit{\milli\ampere}$ o $\unit{\ampere}$
+* Per la misurazione selezionare «A =» (corrente continua) o «A ~» (corrente alternata)
+* Scegliere prima l'intervallo di misura più grande possibile, poi eventualmente ridurlo, eventualmente anche cambiando il cavo di misura
 
 <note>
-Auch hier: Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein
+Anche in questo caso: tensioni alternate superiori a $\qty{50}{\volt}$ e tensioni continue superiori a $\qty{120}{\volt}$ possono essere pericolose per la vita
 </note>
 
 ---

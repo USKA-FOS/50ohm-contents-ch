@@ -1,59 +1,59 @@
-Im Abschnitt [sec:stoerungen_elektronischer_geraete_1] haben wir bereits typische Beeinflussungen elektronischer Geräte und Anlagen kennengelernt – etwa durch direkte Einstrahlung in das Gehäuse oder durch Einkopplung in Zuleitungen – sowie passende Gegenmaßnahmen und Verhaltensweisen. In diesem Abschnitt werden diese Aspekte noch etwas weiter vertieft. 
+Nella sezione [sec:stoerungen_elektronischer_geraete_1] abbiamo già conosciuto i tipici disturbi dei dispositivi e degli impianti elettronici – ad esempio attraverso l'irradiazione diretta nel telaio o attraverso l'accoppiamento nei cavi di alimentazione – nonché le appropriate contromisure e comportamenti. In questa sezione approfondiremo ulteriormente questi aspetti.
 
 [question:AJ105]
 
-Kommt es bei digitalen Eigenbauempfängern zu Empfangsstörungen so kann eine mögliche Ursache hierfür eine schlechte Schirmung des Empfängers sein. Hier bietet es sich an die Leiterplatte des Empfängers in ein geerdetes Metallgehäuse einzubauen. Insbesondere bei SDR-Empfängern oder Eigenbaulösungen in SDR-Technik ist eine gute Schirmung zur Vermeidung von Einstrahlungen unbedingt erforderlich. Umgekehrt werden so auch unerwünschte Abstrahlungen durch diese Geräte vermindert.
+Se nei ricevitori digitali autocostruiti si verificano disturbi di ricezione, una possibile causa potrebbe essere una schermatura insufficiente del ricevitore. In questo caso è consigliabile montare il circuito stampato del ricevitore in un telaio metallico collegato a massa. Soprattutto per i ricevitori SDR o le soluzioni autocostruite in tecnologia SDR, una buona schermatura è assolutamente necessaria per evitare l'irradiazione. Viceversa, anche le indesiderate emissioni da questi dispositivi vengono ridotte.
 
 [question:AJ103]
 
 ---
 
-Im Abschnitt [sec:stoerungen_vermeiden] haben wir uns bereits mit Einkopplungen in Netzleitungen beschäftigt. Es gibt jedoch eine weitere Gegenmaßnahme, die wir uns im Folgenden genauer ansehen wollen. Sollten Störungen über die Netzzuleitung einströmen, so bietet sich der Einbau eines Netzfilters in Form eines Tiefpassfilters (Vgl. Abbildung [ref:a_netzfilter] und Abbildung [ref:a_netzfilter_draw]) an. Diese Filter sind unter Beachtung der VDE-Vorschriften als fertige Geräte erhältlich. 
+Nella sezione [sec:stoerungen_vermeiden] ci siamo già occupati degli accoppiamenti nelle linee di rete. Tuttavia, esiste un'ulteriore contromisura che esamineremo più in dettaglio di seguito. Se i disturbi entrano attraverso il cavo di alimentazione, è consigliabile installare un filtro di rete sotto forma di un filtro passa-basso (cfr. figura [ref:a_netzfilter] e figura [ref:a_netzfilter_draw]). Questi filtri sono disponibili come dispositivi già pronti, nel rispetto delle normative VDE.
 
 [question:AJ116]
 [question:AJ117]
 [question:AJ118]
 
 <margin>
-[photo:244:a_netzfilter:Netzfilter]
-[picture:367:a_netzfilter_draw:Schaltung eines Netzfilters]
+[photo:244:a_netzfilter:Filtro di rete]
+[picture:367:a_netzfilter_draw:Circuito di un filtro di rete]
 </margin>
 
-Unterschiedliche Übertragungsverfahren haben aufgrund ihrer Modulationscharakteristik unterschiedliche Wirkungen hinsichtlich Beeinflussungen von Geräten und Leitungen. Insbesondere die Modulationsarten CW sowie SSB (bei denen sich die Amplitude rasch ändert) führen oft zu Beeinflussungen in Lautsprecherzuleitungen und einer hierauf folgenden Gleichrichtung der HF an den Basis-Emitter-Strecken im NF-Teil von Verstärkern. Der Basis-Emitter-Übergang verhält sich hierbei wie eine Diode und richtet die HF gleich. Hierdurch wird die hierdurch demodulierte NF in den Lautsprechern hörbar.
+Diverse tecniche di trasmissione hanno, a causa delle loro caratteristiche di modulazione, effetti differenti riguardo ai disturbi di dispositivi e cavi. In particolare, i tipi di modulazione CW e SSB (in cui l'ampiezza cambia rapidamente) spesso causano disturbi nei cavi degli altoparlanti e una conseguente rettifica dell'alta frequenza nelle giunzioni base-emettitore nella parte BF degli amplificatori. La giunzione base-emettitore si comporta in questo caso come un diodo e raddrizza l'alta frequenza. Ciò rende udibile la BF demodulata negli altoparlanti.
 
 [question:AJ107]
 [question:AJ106]
 
-Um DVB-T Empfänger vor starken Signalen eines VHF/UHF Amateurfunksenders in unmittelbarer Nähe zu schützen sollte in die Antennenzuleitung des DVB-T-Empfängers ein Hochpassfilter eingebaut werden. Dies ist jedoch nur bei passiven Empfangsantennen wirksam. Insbesondere unselektive TV-Antennenvorverstärker werden durch benachbarte Sendesignale schnell übersteuert, da diese einen breiten Frequenzbereich verstärken.
-Bei aktiven Empfangsantennen muss ein Hochpassfilter vor dem Antennenvorverstärker der Antenne eingebaut werden.
-Beim Einbau von Filtern ist auch die Einfügedämpfung der Filter im Durchlassbereich zu beachten. Diese sollte so gering wie möglich sein und nicht mehr als $\qtyrange{2}{3}{\dB}$ betragen um das gewünschte Empfangssignal möglichst ungehindert passieren zu lassen.
+Per proteggere i ricevitori DVB-T da segnali forti di un trasmettitore radioamatoriale VHF/UHF nelle immediate vicinanze, dovrebbe essere installato un filtro passa-alto nel cavo dell'antenna del ricevitore DVB-T. Tuttavia, questo è efficace solo con antenne riceventi passive. In particolare, i preamplificatori d'antenna TV non selettivi vengono rapidamente sovramodulati da segnali trasmessi vicini, poiché amplificano un'ampia banda di frequenza.
+Con le antenne riceventi attive, un filtro passa-alto deve essere installato prima del preamplificatore d'antenna dell'antenna.
+Quando si installano filtri, bisogna anche considerare l'attenuazione di inserzione dei filtri nella banda passante. Questa dovrebbe essere il più bassa possibile e non superare $\qtyrange{2}{3}{\dB}$ per permettere al segnale ricevuto desiderato di passare il più liberamente possibile.
 
 [question:AJ113]
 [question:AJ114]
 [question:AJ108]
 
-Grundsätzlich macht es Sinn hinter einem starken Kurzwellensender ein Tiefpassfilter mit einer Grenzfrequenz von $\qtyrange{30}{40}{\mega\hertz}$ zu installieren. Auch durch Verwendung eines Antennen-Tuners in Tiefpass-Konfiguration (Pi- oder LC-Filter) kann eine Tiefpasswirkung erreicht werden, die Oberwellenaussendungen wirksam unterdrückt.
+In generale, ha senso installare dietro un forte trasmettitore in onde corte un filtro passa-basso con una frequenza di taglio di $\qtyrange{30}{40}{\mega\hertz}$. Anche utilizzando un accordatore d'antenna in configurazione passa-basso (filtro Pi o LC) si può ottenere un effetto passa-basso che sopprime efficacemente le emissioni di armoniche.
 
 [question:AJ112]
 [question:AJ104]
 
-Starke Sendesignale einer Amateurfunkstation können bei DAB, TV und UKW-Empfängern Empfangsstörungen, Störgeräusche oder Aussetzer/Artefakte/Verstummen  (insbesondere bei digitalen Empfängern wie DAB/DVB-T) hervorrufen. Diese Störungen werden oft durch Übersteuerung des Empfängereingangs durch hohe Signalstärken am Empfangsort hervorgerufen und führen zur Verringerung der Empfindlichkeit des Empfängers oder Übersteuerung der Eingangsstufe des Empfängers.
+Forti segnali trasmessi da una stazione radioamatoriale possono causare nei ricevitori DAB, TV e FM disturbi di ricezione, rumori parassiti o interruzioni/artefatti/silenzi (specialmente nei ricevitori digitali come DAB/DVB-T). Questi disturbi sono spesso causati dalla sovraeccitazione dell'ingresso del ricevitore dovuta ad alte intensità di segnale nel luogo di ricezione e portano a una riduzione della sensibilità del ricevitore o alla sovraeccitazione dello stadio d'ingresso del ricevitore.
 
 [question:AJ110]
 [question:AJ111]
 [question:AJ109]
 
-Um die vorgenannten Probleme zu vermeiden sollte seitens des Funkamateurs daher immer nur mit der minimal erforderlichen Sendeleistung für eine zufriedenstellende Kommunikation gearbeitet werden.
+Per evitare i problemi sopra menzionati, il radioamatore dovrebbe quindi sempre operare solo con la potenza di trasmissione minima necessaria per una comunicazione soddisfacente.
 
 [question:AJ101]
 
-Zum Abblocken von HF-Störungen in Schaltungen und Geräten werden oft Abblockkondensatoren verwendet. Diese müssen die Eigenschaft haben die HF möglichst effizient gegen Masse abzuleiten. Hierfür eignen sich insbesondere Keramik-Kondensatoren sehr gut. Ungeeignet sind Elektrolyt- und Kunststoff-Folienkondensatoren, da diese durch ihren gewickelten Aufbau eine hohe Eigeninduktivität besitzen. Bei Tantal-Kondensatoren wird oft aufgrund der besseren HF-Ableitungseigenschaften ein Keramik-Kondensator parallel geschaltet, da diese alleinig nur für mittlere HF-Frequenzen bis ca. $\qty{30}{\mega\hertz}$ geeignet sind und Keramik-Kondensatoren weitaus höhere Frequenzen abblocken können.
-Um HF-Störungen wirksam abzuleiten muss eine wirksame Erdung mit niedriger Impedanz vorliegen.
+Per disaccoppiare i disturbi ad alta frequenza nei circuiti e nei dispositivi, vengono spesso utilizzati condensatori di disaccoppiamento. Questi devono avere la proprietà di deviare l'alta frequenza verso massa nel modo più efficiente possibile. A questo scopo, i condensatori in ceramica sono particolarmente adatti. I condensatori elettrolitici e quelli a film plastico sono inadatti, poiché a causa della loro struttura avvolta possiedono un'elevata induttanza propria. Con i condensatori al tantalio, spesso viene collegato in parallelo un condensatore in ceramica a causa delle migliori proprietà di deviazione dell'alta frequenza, poiché questi da soli sono adatti solo per frequenze ad alta frequenza medie fino a circa $\qty{30}{\mega\hertz}$ e i condensatori in ceramica possono disaccoppiare frequenze molto più elevate.
+Per deviare efficacemente i disturbi ad alta frequenza, deve essere presente una messa a massa efficace con bassa impedenza.
 
 [question:AJ119]
 [question:AJ102]
 
-In Stromversorgungsleitungen von HF-Stufen werden oft Hochfrequenz-Drosseln eingesetzt. Diese stellen eine Längsimpedanz für Hochfrequenz dar und blocken wirksam hochfrequente Einströmungen in Stufen sowie auch HF-Rückströmungen in die Stromversorgung der Stufen ab.
-Bedingt durch den gewickelten Aufbau haben diese Drosseln auch Eigenkapazitäten, so dass sie in Verbindung mit Ihrer Induktivität unerwünschte Resonanzstellen (Schwingkreise) bilden. Hierdurch kann es in den HF-Stufen zu unerwünschten *Nebenresonanzen*, welche durch die *Eigenresonanzen* der HF-Drosseln hervorgerufen werden, kommen. Nebenresonanzen können die Charakteristik von HF-Stufen negativ beeinflussen. Hierdurch kann es zu unerwünschten Rückkopplungseffekten, insbesondere bei Verstärkern, kommen sowie zu Einbrüchen in der Leistungscharakteristik von HF-Stufen.
+Nei cavi di alimentazione degli stadi ad alta frequenza vengono spesso utilizzati induttori per alta frequenza. Questi rappresentano un'impedenza longitudinale per l'alta frequenza e bloccano efficacemente le correnti entranti ad alta frequenza negli stadi, così come i riflussi ad alta frequenza nell'alimentazione elettrica degli stadi.
+A causa della struttura avvolta, questi induttori hanno anche capacità proprie, così che in combinazione con la loro induttanza formano punti di risonanza indesiderati (circuiti oscillanti). Ciò può causare negli stadi ad alta frequenza *risonanze parassite* indesiderate, provocate dalle *risonanze proprie* degli induttori ad alta frequenza. Le risonanze parassite possono influenzare negativamente le caratteristiche degli stadi ad alta frequenza. Ciò può portare a effetti di retroazione indesiderati, specialmente negli amplificatori, nonché a cali nelle caratteristiche di potenza degli stadi ad alta frequenza.
 
 [question:AJ214]

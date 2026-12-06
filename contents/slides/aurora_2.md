@@ -1,21 +1,21 @@
-## Auftreten von Aurora
+## Comparsa dell'aurora
 
 <left>
-[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]
+[photo:217:e_aurora:Aurora durante il fine settimana di formazione radioamatoriale nel maggio 2024]
 </left>
 <right>
-* Die Aurora findet in der Nähe der Pole statt
-* Die Aurora ist auf Höhe der E-Region ($\num{90}$ bis $\qty{130}{\kilo\meter}$)
-* Geladene Teilchen der Sonne dringen in die Atmosphäre ein
+* L'aurora si verifica vicino ai poli
+* L'aurora si trova all'altezza dello strato E ($\num{90}$ a $\qty{130}{\kilo\meter}$)
+* Particelle cariche provenienti dal Sole penetrano nell'atmosfera
 </right>
 
 <note>
-Die richtigen Fragen enthalten "Pole" oder "Polarregion" und für uns in Europa ist die Polarregion im Norden.
+Le domande corrette contengono «poli» o «regioni polari» e per noi in Europa la regione polare si trova a nord.
 </note>
 
 ---
 
-Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
+La fine di un QSO in CW tra GM4YXI e OK/DF7TR/P durante un'aurora:
 
 [include:applet_aurora]
 
@@ -27,12 +27,12 @@ Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
 [question:AH306]
 
 ---
-## Nutzung für Wellenausbreitung
+## Utilizzo per la propagazione delle onde
 
-* Die Aurora ist ein stark ionisierter Bereich, die Funkwellen über $\qty{30}{\mega\hertz}$ reflektiert
-* Wird also hauptsächlich mit UHF und VHF verwendet
-* Sprache ist zu breitbandig, deshalb eignet sich CW am besten
-* Trotzdem ist das Signal "flatternd" und "verbrummt"
+* L'aurora è una regione fortemente ionizzata che riflette le onde radio superiori a $\qty{30}{\mega\hertz}$
+* Viene quindi utilizzata principalmente con UHF e VHF
+* La voce è troppo a banda larga, motivo per cui il CW è la modalità più adatta
+* Tuttavia, il segnale è «fluttuante» e «ronzante»
 
 ---
 [question:AH304]

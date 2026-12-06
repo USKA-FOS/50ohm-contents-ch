@@ -1,10 +1,10 @@
-* Automatischer Sendebetrieb durch Sprechen statt PTT
+* Funzionamento in trasmissione automatico tramite voce invece di PTT
 * *voice-operated exchange* (*VOX*)
-* Beim Sprechen schaltet Transceiver auf Sendung
-* Bei Stille endet der Sendebetrieb nach kurzer Verzögerung
+* Parlando, il trasmettitore-ricevitore passa in trasmissione
+* Al silenzio, il funzionamento in trasmissione termina dopo un breve ritardo
 
 <note>
-Pegel und Verzögerung lassen sich oft einstellen
+Il livello e il ritardo possono spesso essere regolati
 </note>
 
 ---

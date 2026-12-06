@@ -1,34 +1,34 @@
-## Richtwirkung
+## Direttività
 
-* *Isotropstrahler*: Hypothetische Antenne, die in alle Richtungen gleich stark abstrahlt
-* Eine reale Antenne weist eine Richtwirkung auf
-* In bestimmten Richtungen stärker als der Isotropstrahler
-* In bestimmten Richtungen schwächer als der Isotropstrahler
-* Die *Hauptstrahlrichtung* ist die Richtung mit dem maximalen Antennengewinn
+* *Radiatore isotropico*: antenna ipotetica che irradia con la stessa intensità in tutte le direzioni
+* Una antenna reale presenta una certa direttività
+* In alcune direzioni irradia più del radiatore isotropico
+* In altre direzioni irradia meno del radiatore isotropico
+* La *direzione principale di irradiazione* è quella con il massimo guadagno d’antenna
 
 ---
-## Gewinn in dBi
+## Guadagno in dBi
 
-* Gewinn in eine Richtung gegenüber dem Isotropstrahler
-* Kann in $\unit{\dB}$ angegeben werden
-* Bei Bezug auf den Isotropstrahler wird *$\unit{\dBi}$* verwendet
+* Guadagno in una direzione rispetto al radiatore isotropico
+* Può essere espresso in $\unit{\dB}$
+* Quando ci si riferisce al radiatore isotropico si utilizza la notazione *$\unit{\dBi}$*
 
 ---
 
 [question:EG220]
 
 ---
-## Gewinn eines Halbwellendipols
+## Guadagno di un dipolo a semionda
 
-* Ein Halbwellendipol strahlt senkrecht zum Leiter um $\qty{2,15}{\dB}$ stärker ab als ein Isotropstrahler
-* Der Gewinn beträgt $\qty{2,15}{\dBi}$
+* Un dipolo a semionda irradia perpendicolarmente al conduttore con un guadagno di $\qty{2,15}{\dB}$ superiore rispetto a un radiatore isotropico
+* Il guadagno è pari a $\qty{2,15}{\dBi}$
 
 ---
-## Gewinn in dBd
+## Guadagno in dBd
 
-* Bei anderen Antennen ist der Gewinn gegenüber einem Halbwellendipol interessant
-* Bei Bezug auf den Halbwellendipol wird *$\unit{\dBd}$* verwendet
-* Ein Halbwellendipol hat in Hauptstrahlrichtung einen Gewinn von $\qty{0}{\dBd}$ und $\qty{2,15}{\dBi}$
+* Per altre antenne è interessante il guadagno rispetto a un dipolo a semionda
+* Quando ci si riferisce al dipolo a semionda si utilizza la notazione *$\unit{\dBd}$*
+* Un dipolo a semionda ha un guadagno di $\qty{0}{\dBd}$ e $\qty{2,15}{\dBi}$ nella direzione principale di irradiazione
 
 ---
 [question:EG221]

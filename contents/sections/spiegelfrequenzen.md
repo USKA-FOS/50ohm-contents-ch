@@ -1,34 +1,34 @@
-Konzeptbedingt entstehen bei einem Überlagerungsempfänger durch den hierbei stattfindenden Mischprozess (vgl. Abbildung [ref:spiegelfrequenzen_mischen1]) mit der Oszillatorfrequenz des Empfängers immer zwei mögliche Empfangsfrequenzen:
+A causa del principio di funzionamento, in un ricevitore supereterodina (vedi figura [ref:spiegelfrequenzen_mischen1]) il processo di miscelazione con la frequenza dell’oscillatore del ricevitore genera sempre due possibili frequenze di ricezione:
 
 $f_\text{ZF} = \left|f_\text{e} \pm f_\text{o}\right|$
 
-Da wir im Überlagerungsempfänger auf eine niedrigere Zwischenfrequenz heruntermischen wollen, ist hier insbesondere die Differenzfrequenz interessant:
+Poiché nel ricevitore supereterodina si desidera convertire verso il basso a una frequenza intermedia più bassa, è particolarmente interessante la frequenza di differenza:
 
 $f_\text{ZF} = \left|f_\text{e} - f_\text{o}\right|$
 
-Der Betrag ist dabei entscheidend: Für eine feste Oszillatorfrequenz $f_\text{o}$ und Zwischenfrequenz $f_\text{ZF}$ gibt es zwei mögliche Empfangsfrequenzen, die beide dieselbe Zwischenfrequenz erzeugen. Eine davon ist die gewünschte Empfangsfrequenz, die andere wird als *Spiegelfrequenz* bezeichnet.
+Il valore assoluto è determinante: per una frequenza dell’oscillatore $f_\text{o}$ e una frequenza intermedia $f_\text{ZF}$ fisse, esistono due possibili frequenze di ricezione che generano entrambe la stessa frequenza intermedia. Una di queste è la frequenza di ricezione desiderata, mentre l’altra viene chiamata *frequenza immagine*.
 
 <margin>
-[picture:807:spiegelfrequenzen_mischen1:Mischvorgang mit Empfangsfrequenz $f_\text{e}$, Oszillatorfrequenz $f_\text{o}$ und der Zwischenfrequenz $f_\text{ZF}$]
+[picture:807:spiegelfrequenzen_mischen1:Processo di miscelazione con frequenza di ricezione $f_\text{e}$, frequenza dell’oscillatore $f_\text{o}$ e frequenza intermedia $f_\text{ZF}$]
 </margin>
 
 ---
 
 <margin>
-[picture:806:spiegelfrequenzen_fe1_fe2:Empfangsfrequenzen, die beide zur selben $f_\text{ZF}$ führen]
+[picture:806:spiegelfrequenzen_fe1_fe2:Frequenze di ricezione che portano entrambe alla stessa $f_\text{ZF}$]
 </margin>
 
-Beispiel: Nehmen wir an, unser Oszillator schwingt, wie in Abbildung [ref:spiegelfrequenzen_fe1_fe2] gezeigt, auf der Frequenz $f_\text{o}=\qty{3,955}{\mega\hertz}$. Die Zwischenfrequenz $f_\text{ZF}$ soll $\qty{0,455}{\mega\hertz}$ betragen. Durch den Betrag in unserer Formel gibt es nun zwei Möglichkeiten, welche Empfangsfrequenzen man hören kann, nämlich $f_\text{e1} = \qty{3,500}{\mega\hertz}$ und $f_\text{e2} = \qty{4,410}{\mega\hertz}$. Für beide Werte ergibt die Formel die Zwischenfrequenz $f_\text{ZF}$.
+Esempio: Supponiamo che il nostro oscillatore oscilli, come mostrato nella figura [ref:spiegelfrequenzen_fe1_fe2], alla frequenza $f_\text{o}=\qty{3,955}{\mega\hertz}$. La frequenza intermedia $f_\text{ZF}$ deve essere $\qty{0,455}{\mega\hertz}$. Grazie al valore assoluto nella formula, esistono ora due possibilità per le frequenze di ricezione che si possono ascoltare, ovvero $f_\text{e1} = \qty{3,500}{\mega\hertz}$ e $f_\text{e2} = \qty{4,410}{\mega\hertz}$. Per entrambi i valori, la formula restituisce la frequenza intermedia $f_\text{ZF}$.
 
-Wenn $f_\text{e1}$ die gewünschte Empfangsfrequenz ist, so wird $f_\text{e2}$ die Spiegelfrequenz von $f_\text{e1}$ genannt. Ist $f_\text{e2}$ die gewünschte Empfangsfrequenz, so wird $f_\text{e1}$ die Spiegelfrequenz von $f_\text{e2}$ genannt.
+Se $f_\text{e1}$ è la frequenza di ricezione desiderata, allora $f_\text{e2}$ viene chiamata frequenza immagine di $f_\text{e1}$. Se $f_\text{e2}$ è la frequenza di ricezione desiderata, allora $f_\text{e1}$ viene chiamata frequenza immagine di $f_\text{e2}$.
 
-Der Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz beträgt hierbei immer das Doppelte der Zwischenfrequenz (ZF), wie man in der Abbildung [ref:spiegelfrequenzen_fe1_fe2] leicht sehen kann. 
+La distanza tra la frequenza di ricezione desiderata e la frequenza immagine è sempre pari al doppio della frequenza intermedia (IF), come si può facilmente vedere nella figura [ref:spiegelfrequenzen_fe1_fe2].
 
-Schwingt der Oszillator *oberhalb* der Empfangsfrequenz ($f_\mathrm{E} < f_\mathrm{OSZ}$) so befindet sich auch die Spiegelfrequenz um das doppelte der ZF *oberhalb* der Empfangsfrequenz ($f_\mathrm{S} = f_\mathrm{E} + 2\cdot f_\mathrm{ZF}$).
+Se l’oscillatore oscilla *sopra* la frequenza di ricezione ($f_\mathrm{E} < f_\mathrm{OSZ}$), anche la frequenza immagine si trova *sopra* la frequenza di ricezione di una quantità pari al doppio della IF ($f_\mathrm{S} = f_\mathrm{E} + 2\cdot f_\mathrm{ZF}$).
 
-Befindet sich der Oszillator hingegen *unterhalb* der Empfangsfrequenz ($f_\mathrm{E} > f_\mathrm{OSZ}$) so befindet sich auch die Spiegelfrequenz um das doppelte der ZF *unterhalb* der Empfangsfrequenz ($f_\mathrm{S} = f_\mathrm{E} - 2\cdot f_\mathrm{ZF}$). Diesen Zusammenhang findet man auch in der Formelsammlung. 
+Se invece l’oscillatore si trova *sotto* la frequenza di ricezione ($f_\mathrm{E} > f_\mathrm{OSZ}$), anche la frequenza immagine si trova *sotto* la frequenza di ricezione di una quantità pari al doppio della IF ($f_\mathrm{S} = f_\mathrm{E} - 2\cdot f_\mathrm{ZF}$). Questo rapporto è riportato anche nella raccolta di formule.
 
-Versuche nun mit diesem Wissen die folgenden Fragen zu lösen.
+Ora prova a risolvere le seguenti domande con queste informazioni.
 
 [question:AF106]
 [question:AF201]
@@ -39,16 +39,16 @@ Versuche nun mit diesem Wissen die folgenden Fragen zu lösen.
 
 ---
 <margin>
-[picture:808:spiegelfrequenzen_mischen2:Zusätzlicher Bandpassfilter zur Spiegelfrequenzunterdrückung]
+[picture:808:spiegelfrequenzen_mischen2:Filtro passa-banda aggiuntivo per la soppressione della frequenza immagine]
 </margin>
 
-Die Spiegelfrequenz kann bei unzureichender Unterdrückung zu Empfangsstörungen führen, da Signale auf der Spiegelfrequenz ebenfalls auf die gleiche Zwischenfrequenz umgesetzt werden und dadurch im Empfänger hörbar werden können. Um dies zu vermeiden, wird die gewünschte Empfangsfrequenz, wie in Abbildung [ref:spiegelfrequenzen_mischen2] gezeigt, bereits vor dem Mischer mit einem Bandpassfilter selektiert. Die Spiegelfrequenz soll dabei möglichst stark unterdrückt werden.
+La frequenza immagine, se non viene sufficientemente soppressa, può causare disturbi di ricezione, poiché i segnali sulla frequenza immagine vengono anch’essi convertiti alla stessa frequenza intermedia e possono quindi essere udibili nel ricevitore. Per evitarlo, la frequenza di ricezione desiderata viene selezionata, come mostrato nella figura [ref:spiegelfrequenzen_mischen2], già prima del mixer tramite un filtro passa-banda. La frequenza immagine deve essere il più possibile attenuata.
 
-Für eine wirksame Spiegelfrequenzunterdrückung ist ein möglichst großer Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz vorteilhaft. Dieser Abstand wird größer, wenn eine höhere Zwischenfrequenz gewählt wird.
+Per una soppressione efficace della frequenza immagine, è vantaggioso che ci sia una distanza il più possibile grande tra la frequenza di ricezione desiderata e la frequenza immagine. Questa distanza aumenta se si sceglie una frequenza intermedia più alta.
 
-Dies lässt sich auch anhand von Abbildung [ref:spiegelfrequenzen_fe1_fe2] erkennen: Mit zunehmender ZF liegen die beiden möglichen Empfangsfrequenzen $f_\text{e1}$ und $f_\text{e2}$ weiter auseinander.
+Questo può essere osservato anche nella figura [ref:spiegelfrequenzen_fe1_fe2]: all’aumentare della IF, le due possibili frequenze di ricezione $f_\text{e1}$ e $f_\text{e2}$ si allontanano tra loro.
 
-Je größer dieser Frequenzabstand ist, desto leichter kann der vorgeschaltete Bandpass die gewünschte Empfangsfrequenz passieren lassen und die Spiegelfrequenz gleichzeitig stark dämpfen. Bei einem sehr kleinen Abstand müsste das Filter dagegen wesentlich steilere Flanken beziehungsweise eine höhere Selektivität besitzen. Die Anforderungen an die Vorselektion des Empfängers wären dadurch deutlich höher.
+Più grande è questa distanza in frequenza, più facilmente il filtro passa-banda a monte può far passare la frequenza di ricezione desiderata e attenuare contemporaneamente la frequenza immagine. Se la distanza è molto piccola, il filtro dovrebbe invece avere pendenze molto più ripide o una selettività più elevata. In questo caso, i requisiti per la preselezione del ricevitore sarebbero notevolmente più elevati.
 
 [question:AF109]
 [question:AF110]

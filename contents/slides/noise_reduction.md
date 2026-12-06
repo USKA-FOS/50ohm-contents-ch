@@ -1,13 +1,13 @@
 <left>
-* Empfangssignal gestört durch Rauschen oder Impulse
-* Schwaches Signal mit Rauschanteilen
-* Zündfunken, Schaltnetzteile, Maschinen etc.
+* Segnale ricevuto disturbato da rumore o impulsi
+* Segnale debole con componenti di rumore
+* Scariche di accensione, alimentatori switching, macchinari, ecc.
 </left>
 <right>
 * Noise Reduction (*NR*)
-* $\rightarrow$ Aktive Differenzierung von Nutzsignal und Rauschen
+* $\rightarrow$ Differenziazione attiva tra segnale utile e rumore
 * Noise Blanker (*NB*)
-* $\rightarrow$ Tastet impulsförmige Störungen aus
+* $\rightarrow$ Elimina disturbi impulsivi
 </right>
 
 ---

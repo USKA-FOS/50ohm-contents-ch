@@ -1,8 +1,8 @@
-## Kabel mit geringer Dämpfung
+## Cavi con bassa attenuazione
 
-* Dämpfung ist oft unerwünscht
-* Ziel: Finde ein Kabel, dessen Dämpfung unter dem vorgegebenen Wert liegt
-* Kabeldämpfungsdiagramm aus der Formelsammlung
+* L'attenuazione è spesso indesiderata
+* Obiettivo: trovare un cavo la cui attenuazione sia inferiore al valore prefissato
+* Diagramma di attenuazione del cavo dalla raccolta di formule
 
 ---
 [question:AG309]
@@ -11,20 +11,19 @@
 [question:AG310]
 ---
 
-### Kabeldämpfung und Frequenz
+### Attenuazione del cavo e frequenza
 
-* Kabeldämpfung nimmt bei steigender Frequenz zu
-* Höchste Frequenz (kleinste Wellenlänge) entspricht der stärksten Dämpfung
+* L'attenuazione del cavo aumenta all'aumentare della frequenza
+* La frequenza massima (lunghezza d’onda minima) corrisponde all'attenuazione più elevata
 
 ---
 [question:AG308]
 ---
 
-### Einfluss von Dielektrika auf die Dämpfung
+### Influenza dei materiali dielettrici sull'attenuazione
 
-* Dielektrika bzw. Kunststoffummantelungen erhöhen bei Hochfrequenzsignalen die Dämpfung
-* Zweidrahtleitungen mit möglichst wenig Dielektrikum zwischen den Leitern sind besonders dämpfungsarm
+* I materiali dielettrici o le guaine in plastica aumentano l'attenuazione dei segnali ad alta frequenza
+* Le linee bifilari con la minore quantità possibile di materiale dielettrico tra i conduttori presentano un'attenuazione particolarmente bassa
 
 ---
 [question:AG311]
-

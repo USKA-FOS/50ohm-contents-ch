@@ -1,17 +1,22 @@
-Reflektor und Direktoren beeinflussen nicht nur die Richtwirkung einer Yagi-Uda-Antenne, sondern auch deren Speisewiderstand. Der Strahler regt in den parasitären Elementen Ströme an. Deren elektromagnetische Felder wirken wiederum auf den Strahler zurück. Diese gegenseitige Kopplung hängt unter anderem von den Abständen und Längen der einzelnen Elemente ab und verändert dadurch auch die Speiseimpedanz der Antenne.
+Il riflettore e i direttori non influenzano solo la direttività di un'antenna Yagi-Uda, ma anche la sua impedenza di alimentazione. Il radiatore induce correnti negli elementi parassiti. I loro campi elettromagnetici, a loro volta, agiscono sul radiatore stesso. Questo accoppiamento reciproco dipende, tra l'altro, dalle distanze e dalle lunghezze dei singoli elementi e modifica di conseguenza anche l'impedenza di alimentazione dell'antenna.
 
 [question:AG212]
 
-Mit zunehmender Anzahl an Direktoren und größerer Boomlänge kann der Gewinn einer Yagi-Uda-Antenne erhöht werden. Die abgestrahlte Leistung wird dabei zunehmend in Hauptstrahlrichtung gebündelt. Da die Antenne selbst keine zusätzliche Energie erzeugt, geht ein höherer Gewinn in Hauptstrahlrichtung mit einem kleineren Öffnungswinkel einher.
+
+Con l'aumentare del numero di direttori e della lunghezza del boom, il guadagno di un'antenna Yagi-Uda può essere aumentato. La potenza irradiata viene così sempre più concentrata nella direzione principale di irradiazione. Poiché l'antenna non genera energia aggiuntiva, un maggiore guadagno nella direzione principale comporta un angolo di apertura più stretto.
+
 
 [question:AG222]
 
+
 ---
 
-Eine besondere Bauform der Yagi-Uda-Antenne ist die *Kreuzyagi*. Dabei werden zwei Yagi-Uda-Antennen um $\qty{90}{\degree}$ gegeneinander um die Strahlungsachse verdreht. Beispielsweise kann eine der beiden Antennen horizontal und die andere vertikal polarisiert sein. Werden beide Antennen mit gleich großen und gleichphasigen Signalen gespeist, überlagern sich die beiden Feldkomponenten zu einer linear polarisierten Welle, deren Polarisationsebene zwischen den beiden Antennen liegt. Werden die beiden Yagi-Uda-Antennen dagegen mit gleich großen Signalen gespeist, die um $\qty{90}{\degree}$ gegeneinander phasenverschoben sind, entsteht eine *zirkular polarisierte* Welle. Eine solche Phasenverschiebung kann beispielsweise durch eine entsprechend ausgelegte Speiseleitung erzeugt werden. Alternativ können die beiden Antennen auch um eine Viertelwellenlänge entlang der Strahlungsachse gegeneinander versetzt angeordnet werden. Durch den unterschiedlichen Weg der abgestrahlten Wellen entsteht ebenfalls eine Phasenverschiebung von $\qty{90}{\degree}$.
+
+Una particolare variante costruttiva dell'antenna Yagi-Uda è la *antenna a croce* (Kreuzyagi). In questo caso, due antenne Yagi-Uda vengono ruotate di $\qty{90}{\degree}$ l'una rispetto all'altra intorno all'asse di irradiazione. Ad esempio, una delle due antenne può essere polarizzata orizzontalmente e l'altra verticalmente. Se entrambe le antenne vengono alimentate con segnali di uguale ampiezza e in fase, le due componenti di campo si sovrappongono generando un'onda polarizzata linearmente, il cui piano di polarizzazione si trova tra le due antenne. Se invece le due antenne Yagi-Uda vengono alimentate con segnali di uguale ampiezza ma sfasati di $\qty{90}{\degree}$, si ottiene un'onda a *polarizzazione circolare*. Tale sfasamento può essere generato, ad esempio, da una linea di alimentazione opportunamente dimensionata. In alternativa, le due antenne possono essere disposte lungo l'asse di irradiazione con uno sfasamento di un quarto di lunghezza d'onda. La diversa distanza percorsa dalle onde irradiate genera anch'essa uno sfasamento di $\qty{90}{\degree}$.
+
 
 <margin>
-[picture:1103:a_kreuzyagi:Kreuzyagi mit zirkularer Polarisation]
+[picture:1103:a_kreuzyagi:Antenna a croce con polarizzazione circolare]
 </margin>
 
 [question:AG126]

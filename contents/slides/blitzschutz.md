@@ -1,23 +1,23 @@
-## Potentialausgleich und Erdung
+## Equipotenzializzazione e messa a terra
 
-* Durch *Potentialausgleich* wird eine gefährliche Berührungsspannung zwischen den Geräten vermieden
-* Mittels *Erdung* werden unerwünschte elektrische Ströme (z.B. bei Defekt) vom Gehäuse in die Erde abgeleitet
+* Con l'*equipotenzializzazione* si evita una tensione di contatto pericolosa tra i dispositivi
+* Tramite la *messa a terra* si deviano verso la terra correnti elettriche indesiderate (ad esempio in caso di guasto) dal telaio
 
 ---
 
 <left>
-* Metallgehäuse der Geräte mittels kurzer Leitungen zusammenführen
-* Mit Haupterdungsschiene des Gebäudes verbinden
-* VDE 0855-300 für Erdung von Funkanlagen
+* Collegare i telai metallici dei dispositivi con conduttori corti
+* Collegare al collettore principale di terra dell'edificio
+* VDE 0855-300 per la messa a terra di impianti radio
 </left>
 <right>
-[photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
+[photo:81:n_Schraubanschluss_GND:Morsetto a vite di terra (GND) sul ricetrasmettitore]
 </right>
 
 ---
-## Achtung
+## Attenzione
 
-Der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachkraft helfen lassen.
+Il collegamento di equipotenzializzazione e messa a terra deve essere effettuato solo se si sa esattamente cosa si sta facendo. In caso di dubbio, è opportuno farsi aiutare da un radioamatore più esperto o da un tecnico elettrico.
 
 ---
 [question:VE604]

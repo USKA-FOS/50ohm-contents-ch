@@ -1,24 +1,24 @@
-Der Amateurfunkdienst hat in einigen zugewiesenen Frequenzbereichen primäre und in anderen Bereichen sekundäre Nutzungsrechte:
-* *Primär* [index:Frequenzzuteilung:Primär] bedeutet, dass wir vor anderen Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen.
-* *Sekundär* [index:Frequenzzuteilung:Sekundär] bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen.
+Il servizio di radioamatore ha diritti d’uso primari in alcune bande di frequenza assegnate e secondari in altre:
+* *Primario* [index:Frequenzzuteilung:Primär] significa che abbiamo la priorità rispetto ad altri servizi di radiocomunicazione e non dobbiamo subire interferenze da parte loro.
+* *Secondario* [index:Frequenzzuteilung:Sekundär] significa che, come radioamatori, non possiamo disturbare altri servizi di radiocomunicazione e dobbiamo accettare eventuali interferenze da parte loro.
 
 ---
 <indepth>
-[Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums"
+[Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/it#annex_4) dell’«Ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze»
 </indepth>
 
-Welcher Status dem Amateurfunkdienst in der Schweiz in den einzelnen Frequenzbereichen zugewiesen wurde, kann in der *Spalte 2* der Frequenzbänder-Liste Anhang 4 der VVNF abgelesen werden. Der Buchstabe b steht für Sekundär. So steht es in der Legende unterhalb der Listen für beide Zulassungen.
+Lo status assegnato al servizio di radioamatore in Svizzera nelle singole bande di frequenza può essere letto nella *colonna 2* dell’elenco delle bande di frequenza nell’Allegato 4 dell’OUUS. La lettera b indica il secondario. Questo è specificato anche nella legenda sotto le liste per entrambi gli status.
 
-% Hier könnte man noch mehr sinnvollen Inhalt generieren. 
+% Qui si potrebbe aggiungere altro contenuto utile.
 
 
 [question:VO035]
 [question:VO036]
 
 <attention>
-Es ist zu beachten, dass die primären und sekundären Zuweisungen in anderen Ländern abweichend geregelt sein können. Man muss sich daher vor der Betriebsaufnahme im Ausland über die jeweiligen Bestimmungen des Gastlandes informieren.
+È importante notare che le assegnazioni primarie e secondarie possono essere regolamentate diversamente in altri paesi. Pertanto, prima di iniziare le trasmissioni all’estero, è necessario informarsi sulle normative del paese ospitante.
 
-% Hier gut prüfen, ob dieser Text für HB stimmt.
-So wird ein Teilbereich des $\qty{70}{\centi\meter}$-Amateurfunkbandes für Anwendungen aus den Bereichen Industrie, Wissenschaft und Medizin und auch von Haushaltsgeräten mitbenutzt. Dort finden sich z. B. Signale von Garagentoröffnern, Funkwetterstationen, Autoschlüsseln, Wegfahrsperren oder Reifendrucksensoren. 
-In der Schweiz ist der Amateurfunk in dem Frequenzbereich grundsätzlich sekundär. In Deutschland hingegen eigentlich primär, muss aber Störungen durch solche Geräte ausnahmsweise dennoch hinnehmen.
+% Verificare se questo testo è corretto per HB.
+Una parte della banda radioamatoriale dei $\qty{70}{\centi\meter}$ è utilizzata anche per applicazioni nei settori industria, scienza e medicina, nonché da apparecchiature domestiche. Qui si trovano, ad esempio, i segnali di apricancelli, stazioni meteorologiche wireless, chiavi dell’auto, sistemi antifurto o sensori di pressione dei pneumatici.
+In Svizzera il servizio di radioamatore in questa banda di frequenza è fondamentalmente secondario. In Germania, invece, è in linea di principio primario, ma deve eccezionalmente accettare interferenze da parte di tali dispositivi.
 </attention>

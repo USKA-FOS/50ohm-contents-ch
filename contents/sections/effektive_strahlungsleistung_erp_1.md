@@ -1,47 +1,46 @@
-Am Anfang dieses Kapitels haben wir uns mit dem Dipol als Grundform aller Antennen beschäftigt. Der Halbwellendipol strahlt Funkwellen senkrecht zur Drahtrichtung ab. Andere Antennenformen können ihre Funkwellen je nach Bauform bevorzugt in eine oder mehrere Richtungen abstrahlen und dafür weniger in andere Richtungen:
-* Eine Groundplane-Antenne strahlt in alle Himmelsrichtungen nahezu gleichmäßig ab, aber nicht nach oben oder unten.
-* Bei einer Yagi-Uda-Antenne werden die Funkwellen wie bei einer Taschenlampe in einem Strahl nach vorn gebündelt und in alle anderen Richtungen reduziert.
+All’inizio di questo capitolo abbiamo trattato il dipolo come forma base di tutte le antenne. Il dipolo a semionda irradia onde radio perpendicolarmente alla direzione del filo. Altre tipologie di antenna possono irradiare le onde radio, a seconda della loro struttura, preferibilmente in una o più direzioni e meno in altre:
+* Un’antenna Groundplane irradia in modo quasi uniforme in tutte le direzioni orizzontali, ma non verso l’alto o verso il basso.
+* In un’antenna Yagi-Uda, le onde radio vengono concentrate come in una torcia elettrica in un fascio diretto in avanti e ridotte in tutte le altre direzioni.
 
 ---
 
 <law>
-Die Grenzwerte, die eine Sendeanlage einhalten muss, sind in der Nicht-Ionisierenden-Strahlungs-Verordnung
-[NISV](https://www.fedlex.admin.ch/eli/cc/2000/38/de) festgelegt. Die *NISV* ist ziemlich umfangreich und betrifft auch die kommerziellen Funkdienste. Deshalb ist hier das für Amateurfunkanlagen relevante zusammengefasst:
+I valori limite che un impianto trasmittente deve rispettare sono definiti dall’Ordinanza sulla protezione dalle radiazioni non ionizzanti [ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/it). L’*ORNI* è piuttosto estesa e riguarda anche i servizi di radiocomunicazione commerciali. Pertanto, qui di seguito è riportato un riassunto dei requisiti rilevanti per gli impianti radioamatoriali:
 
-*Grenzwerte für Amateurfunkanlagen* 
+*Valori limite per impianti radioamatoriali*
 
-Amateurfunkanlagen müssen die *Immissionsgrenzwerte* der NISV einhalten. Je nach Frequenz liegen diese zwischen 28 und 87 [V/m].
-Zur Berechnung der einzuhaltenden Abstände gibt es im Mitgliederbereich der USKA geeignete Programme bzw. Excel Tabellen:
+Gli impianti radioamatoriali devono rispettare i *valori limite di immissione* dell’ORNI. A seconda della frequenza, questi valori variano tra 28 e 87 [V/m].
+Per calcolare le distanze da rispettare, nell’area riservata ai membri della USKA sono disponibili programmi o fogli Excel appositi:
 
-[Hilfsmittel zur NISV-Berechnung](https://uska.ch/emissions-berechnung/)
+[Strumenti per il calcolo ORNI](https://uska.ch/emissions-berechnung/)
 
-Darüber hinaus ist *kein Anlagegrenzwert* einzuhalten, solange die Betriebsdauer *unter 800 Stunden pro Jahr* liegt. Dies ist bei Amateurfunkanwendungen praktisch immer der Fall. Sendet eine Anlage ausnahmsweise doch mehr, so muss sie an Orten mit empfindlicher Nutzung (OMEN) einen Anlagegrenzwert einhalten. Dieser beträgt bei Langwellen- und Mittelwellensendern 8.5 V/m und für alle übrigen Frequenzbänder 3.0 V/m
-[Quellenangabe](https://www.bafu.admin.ch/de/amateurfunk-als-elektrosmog-quelle)
+Inoltre, *non è necessario rispettare alcun valore limite dell’impianto* a condizione che la durata di esercizio sia *inferiore a 800 ore all’anno*. Questo è praticamente sempre il caso delle applicazioni radioamatoriali. Se un impianto trasmette eccezionalmente di più, deve rispettare un valore limite dell’impianto in luoghi con utilizzo sensibile (OMEN). Tale valore è pari a 8,5 V/m per trasmettitori in onde lunghe e onde medie e a 3,0 V/m per tutte le altre bande di frequenza.
+[Fonte](https://www.bafu.admin.ch/it/amateurfunk-als-elektrosmog-quelle)
 
-Als "Orte Mit Empfindlicher Nutzung" (OMEN) gelten Orte, an denen sich Personen regelmässig während längerer Zeit aufhalten.
+Con il termine «luoghi con utilizzo sensibile» (OMEN) si intendono luoghi in cui le persone soggiornano regolarmente per periodi prolungati.
 </law>
 
 ---
 
-Die vom Nachweisverfahren zum Schutz von Personen in elektromagnetischen Feldern vorgegebenen Grenzwerte muss eine Sendeanlage in jede Richtung einhalten. Wenn in einem bestimmten Abstand von der Antenne die Grenzwerte in die Richtung eingehalten werden, in die sie am stärksten abstrahlt, dann wird sie die Grenzwerte im gleichen Abstand auch in alle anderen Richtungen einhalten. Daher interessiert uns besonders die Richtung der stärksten Abstrahlung. Diese wird als *Hauptstrahlrichtung* bezeichnet.
+I valori limite prescritti dalla procedura di valutazione per la protezione delle persone dai campi elettromagnetici devono essere rispettati da un impianto trasmittente in ogni direzione. Se a una certa distanza dall’antenna i valori limite vengono rispettati nella direzione di massima irradiazione, allora verranno rispettati anche alla stessa distanza in tutte le altre direzioni. Pertanto, ci interessa in particolare la direzione di massima irradiazione. Questa viene definita come *direzione principale di irradiazione*.
 
 ---
 
-Wie stark eine Antenne in ihre Hauptstrahlrichtung abstrahlt, wird durch den *Gewinnfaktor* bezogen auf den Halbwellendipol ausgedrückt. Dieser gibt an, wieviel besser eine Antenne im Vergleich zu einem Halbwellendipol in die jeweilige Hauptstrahlrichtung abstrahlt. Ein Gewinnfaktor von $\num{2}$ gegenüber dem Halbwellendipol bedeutet beispielsweise, dass eine Antenne in die Hauptstrahlrichtung doppelt so stark abstrahlt wie ein Halbwellendipol in seine Hauptstrahlrichtung.
+La potenza con cui un’antenna irradia nella sua direzione principale di irradiazione è espressa dal *fattore di guadagno* riferito al dipolo a semionda. Questo indica quanto un’antenna irradia meglio rispetto a un dipolo a semionda nella rispettiva direzione principale di irradiazione. Un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda significa, ad esempio, che un’antenna irradia il doppio rispetto a un dipolo a semionda nella sua direzione principale di irradiazione.
 
 <indepth>
-% TODO: Editionsspezifisch machen
-Anstelle des Gewinnfaktors von Antennen wird häufig der "Gewinn in Dezibel ($\unit{\dB}$)" angegeben. Mit der Einheit Dezibel beschäftigt sich der Kurs im Kapitel [sec:dezibel_1].
+% TODO: Specifico per edizione
+Al posto del fattore di guadagno delle antenne, spesso viene indicato il «guadagno in decibel ($\unit{\dB}$»)". Il corso tratta l’unità di misura decibel nel capitolo [sec:dezibel_1].
 </indepth>
 
 ---
 
-Um nun anzugeben, wieviel eine konkrete Antenne in die Hauptstrahlrichtung abstrahlt wenn man eine bestimmte Sendeleistung eingibt, multipliziert man die Sendeleistung mit dem auf den Halbwellendipol bezogenen Gewinnfaktor. Dann erhält man die *effektive Strahlungsleistung*, die meist als ERP (vom englischen "effective radiated power") abgekürzt wird. Geben wir beispielsweise eine Sendeleistung von $\qty{5}{\watt}$ in eine Antenne mit einem Gewinnfaktor von $\num{2}$ gegenüber dem Halbwellendipol, dann ergibt sich eine Strahlungsleistung von $\qty{10}{\watt}$ ERP.
+Per indicare quanta potenza irradia un’antenna concreta nella sua direzione principale di irradiazione quando si imposta una certa potenza di trasmissione, si moltiplica la potenza di trasmissione per il fattore di guadagno riferito al dipolo a semionda. Si ottiene così la «potenza irradiata effettiva», che viene solitamente abbreviata come ERP (dall’inglese effective radiated power). Ad esempio, se si inserisce una potenza di trasmissione di $\qty{5}{\watt}$ in un’antenna con un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda, si ottiene una potenza irradiata di $\qty{10}{\watt}$ ERP.
 
 <margin>
-Man kann sich die effektive Strahlungsleistung (ERP) auch so vorstellen: Es ist die Leistung, die man in einen Halbwellendipol einspeisen müsste, damit dieser in seiner Hauptstrahlrichtung genauso stark abstrahlt wie die betrachtete Antenne.
+La potenza irradiata effettiva (ERP) può essere immaginata anche come segue: è la potenza che bisognerebbe inserire in un dipolo a semionda affinché questo irradia nella sua direzione principale di irradiazione con la stessa intensità dell’antenna considerata.
 </margin>
 
-Richtantennen können viel größere Gewinnfaktoren haben. Eine Yagi-Uda-Antenne aus 9 Elementen kann beispielsweise leicht einen Gewinnfaktor von $\num{10}$ oder mehr gegenüber dem Halbwellendipol erreichen. Gibt man in eine solche Antenne z. B. $\qty{100}{\watt}$ ein, beträgt die Strahlungsleistung bereits $\qty{1000}{\watt}$ ERP oder mehr!
+Le antenne direttive possono avere fattori di guadagno molto più elevati. Un’antenna Yagi-Uda a 9 elementi, ad esempio, può facilmente raggiungere un fattore di guadagno di $\num{10}$ o più rispetto al dipolo a semionda. Se si inserisce, ad esempio, $\qty{100}{\watt}$ in una tale antenna, la potenza irradiata raggiunge già $\qty{1000}{\watt}$ ERP o più!
 
 [question:NG401]

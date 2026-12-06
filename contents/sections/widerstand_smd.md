@@ -1,18 +1,18 @@
-SMD-Bauteile sind nur wenige Millimeter groß. SMD steht für Surface-Mounted Device (deutsch: oberflächenmontiertes Bauelement). Im Unterschied zu klassischen Bauteilen besitzen sie keine Drahtanschlüsse, sondern werden direkt auf die Leiterplatte aufgelötet – ganz ohne Durchkontaktierung. Im Folgenden beschäftigen wir uns mit der Kennzeichnung von SMD-Widerständen.
+I componenti SMD sono grandi solo pochi millimetri. SMD sta per Surface-Mounted Device (in tedesco: componente montato in superficie). A differenza dei componenti classici, non hanno terminali filiformi, ma vengono saldati direttamente sulla scheda a circuito stampato, senza necessità di fori di passaggio. Di seguito ci occupiamo della marcatura dei resistori SMD.
 
 <margin>
-[photo:318:e_platine_smd:Platine mit SMD-Bauteilen]
+[photo:318:e_platine_smd:Scheda con componenti SMD]
 </margin>
 
 ---
 
-Abbildung [ref:e_smd] zeigt einen SMD-Widerstand. Zur Kennzeichnung des Widerstandswerts sind darauf Zahlen aufgedruckt – in diesem Fall die Ziffern 113. Die Größe des Widerstandes ergibt sich dann wie folgt: Es werden alle Zahlen bis auf die *letzte* als reiner Zahlenwert übernommen. Im Beispiel 113 ergibt sich damit *11* als Zahlenwert. Die *letzte* Zahl gibt die *Zehnerpotenz* an mit der die anderen Zahlen zu multiplizieren sind. Eine 1 steht dabei für die erste Zehnerpotenz  $10^1$, eine 2 für die zweite Zehnerpotenz $10^2$ usw.
+La figura [ref:e_smd] mostra un resistore SMD. Per la marcatura del valore di resistenza sono stampate delle cifre – in questo caso le cifre 113. Il valore della resistenza si ricava come segue: tutte le cifre tranne l’*ultima* vengono prese come valore numerico puro. Nell’esempio 113, quindi, si ottiene *11* come valore numerico. L’*ultima* cifra indica la *potenza di dieci* con cui moltiplicare le altre cifre. Una 1 corrisponde alla prima potenza di dieci $10^1$, una 2 alla seconda potenza di dieci $10^2$ e così via.
 
 <margin>
-[picture:1006:e_smd:SMD-Bauteil]
+[picture:1006:e_smd:Componente SMD]
 </margin>
 
-In unserem Beispiel erhalten wir also: $11 \cdot 10^3$ also $\qty{11000}{\ohm}$ Ohm bzw. $\qty{11}{\kilo\ohm}$.
+Nel nostro esempio otteniamo quindi: $11 \cdot 10^3$ cioè $\qty{11000}{\ohm}$ o $\qty{11}{\kilo\ohm}$.
 
 [question:EC114]
 [question:EC115]

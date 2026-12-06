@@ -1,80 +1,78 @@
-%ARK: Grundhelvetisierung durchgeführt
+## Verso diretto
 
-## Durchlassrichtung
-
-* Elektronenfluss von N nach P
-* Technische Stromrichtung ist entgegengesetzt zur Richtung des Elektronenflusses
+* Flusso di elettroni da N a P
+* Il verso convenzionale della corrente è opposto alla direzione del flusso di elettroni
 
 ---
 [question:AC401]
 ---
-## Temperatur
+## Temperatura
 
-* Bei höherer Temperatur gibt es mehr freie Elektronen
-* Der Sättigungsstrom steigt mit steigender Temperatur
-* Aber die Beweglichkeit ändert sich
-* Dadurch sinkt die Durchlassspannung (mit ca. $\qty{-2}{\milli\volt\per\kelvin}$)
+* A temperature più elevate ci sono più elettroni liberi
+* La corrente di saturazione aumenta con l’aumento della temperatura
+* Tuttavia, la mobilità cambia
+* Di conseguenza, la tensione diretta diminuisce (di circa $\qty{-2}{\milli\volt\per\kelvin}$)
 
 ---
 [question:AC403]
 ---
-## Kapazitätsdiode (Varicap)
+## Diodo a capacità variabile (Varicap)
 
 <left>
-* Kapazitätsdiode nutzt die Kapazität über der Raumladungszone
-* Es darf kein Gleichstrom fließen
-* Wird in Sperrrichtung betrieben
+* Il diodo a capacità variabile sfrutta la capacità della zona di carica spaziale
+* Non deve circolare corrente continua
+* Viene utilizzato in polarizzazione inversa
 </left>
 <right>
 <fragment>
-Je negativer die Diodenspannung, umso mehr dehnt sich die Raumladungszone aus und umso geringer wird die Diodenkapazität.
+Più la tensione del diodo è negativa, più la zona di carica spaziale si espande e minore diventa la capacità del diodo.
 </fragment>
 </right>
 
 ---
 [question:AC404]
 ---
-## Spannungsbegrenzung
+## Limitazione della tensione
 
-* Antiparallele Dioden
-* Begrenzung der Amplitude einer Wechselspannung
-* Silizium: ca. $\qty{0,6}{\volt}$ Schwellspannung
-* Germanium: ca. $\qty{0,3}{\volt}$ Schwellspannung
+* Diodi antiparalleli
+* Limitazione dell’ampiezza di una tensione alternata
+* Silicio: tensione di soglia di circa $\qty{0,6}{\volt}$
+* Germanio: tensione di soglia di circa $\qty{0,3}{\volt}$
 * $\rightarrow$ *Clipping*
 
 <note>
-Schwellspannungen sind Stoff des HB3-Kurses
+Le tensioni di soglia sono argomento di classe E
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 [question:AC405]
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 [question:AC406]
 ---
-## Fotodiode
+## Fotodiodo
 
-* Licht wird in der Raumladungszone absorbiert
-* Es entstehen Elektron-Loch-Paare
-* Elektronen bewegen sich zum p-Gebiet, Löcher zum n-Gebiet
-* Wird ein Verbraucher (mit negativer Spannung am p-Anschluss) angeschlossen, wirkt die Fotodiode als Stromquelle
-* Der Strom ist proportional zur Lichtintensität
+* La luce viene assorbita nella zona di carica spaziale
+* Si generano coppie elettrone-lacuna
+* Gli elettroni si muovono verso la zona p, le lacune verso la zona n
+* Se viene collegato un utilizzatore (con tensione negativa al terminale p), il fotodiodo funziona come sorgente di corrente
+* La corrente è proporzionale all’intensità luminosa
 
 <note>
-Lichtmessung, Bildsensoren in Kameras, Solarzellen
+Misurazione della luce, sensori di immagine nelle fotocamere, celle solari
 </note>
 
 ---
 [question:AC407]
 ---
-## Optokoppler
+## Optoisolatore
 
-* Zusammenschluss von Leuchtdiode und Fotodiode in einem Gehäuse
-* Eingangsseite: Leuchtdiode
-* Ausgangsseite: Fotodiode
-* Beide sind voneinander galvanisch getrennt
+* Associazione di un diodo luminoso e un fotodiodo in un unico contenitore
+* Lato di ingresso: diodo luminoso
+* Lato di uscita: fotodiodo
+* Sono galvanicamente isolati tra loro
 
 <note>
-Schnittstellen galvanisch trennen, z.B. um Masseschleifen zu verhindern
+Isolamento galvanico di interfacce, ad esempio per evitare loop di massa
 </note>
 ---
 [question:AC408]

@@ -1,51 +1,63 @@
 <left>
-[photo:92:n_computersteuerung_funkfernschreiber:Funkfernschreiber]
-* Weiterentwicklung der Morsetelegrafie: Fernschreiber per Modem ans Funkgerät angeschlossen
+[photo:92:n_computersteuerung_funkfernschreiber:Telescrivente radio]
+* Sviluppo della telegrafia Morse: telescrivente collegata tramite modem all’apparecchio radio
 </left>
 <right>
-* Dadurch ist der *Funkfernschreiber* entstanden, um Texte automatisiert per Funk zu senden/empfangen
-* Abkürzung *RTTY* (radio teletype) hat sich bis heute gehalten
-* Heute übernimmt meist der Computer diese Aufgabe $\rightarrow$ viele weitere *Digimodes* möglich
+* In questo modo è nata la *telescrivente radio*, per inviare e ricevere testi in modo automatizzato via radio
+* L’abbreviazione *RTTY* (radio teletype) è ancora in uso oggi
+* Oggi il computer svolge solitamente questo compito $\rightarrow$ possibilità di utilizzare molti altri *modi digitali*
 </right>
 <note>
-Fernschreiber: Gerät, um Nachrichten in Textform mittels elektrischer Signale zu übermitteln
+Telescrivente: dispositivo per trasmettere messaggi in forma testuale tramite segnali elettrici
 </note>
+
+
 
 ---
 
-## Steuersignale
+## Segnali di comando
 
 <left>
-* Übertragung von Audio- sowie Steuersignalen (CAT) zwischen Computer und Transceiver
-* Z.B. Transceiver auf Sendung schalten und Signal vom Computer übertragen
+* Trasmissione di segnali audio e di comando (CAT) tra computer e trasmettitore-ricevitore
+* Ad esempio, attivare la trasmissione dell’apparecchio radio e inviare il segnale dal computer
 </left>
 <right>
-[picture:630:n_computersteuerung_verbindungen:Beispiele für Verbindungen zwischen Computer und Funkgerät]
+[picture:630:n_computersteuerung_verbindungen:Esempi di collegamenti tra computer e apparecchio radio]
 </right>
 
----
-## Datenanschluss
 
-* Hinter dem Mikrofonanschluss im Funkgerät können Verstärker- und Filterstufen für Sprachübertragung liegen $\rightarrow$ ungeeignet für Datenübertragung
-* Eigener Datenanschluss am Transceiver
-* Lässt Signale vom Computer unverfälscht passieren
+---
+
+## Connessione dati
+
+* Dietro il connettore del microfono nell’apparecchio radio possono esserci stadi di amplificazione e filtraggio per la trasmissione vocale $\rightarrow$ non adatto per la trasmissione dati
+* Connettore dati dedicato nel trasmettitore-ricevitore
+* Fa passare i segnali dal computer senza alterarli
 
 <note>
-Oft mit DATA oder 9600 bezeichnet
+Spesso indicato con DATA o 9600
 </note>
 
+
 ---
+
 [question:NF114]
 
+
 ---
+
 [question:NF116]
 
----
-[question:NF117]
-<note>
-* Es ist darauf zu achten, dass das Funkgerät nicht unerwartet auf Sendung geht.
-* Anekdotisch: Windows-Startsound über Funk
-</note>
 
 ---
+
+[question:NF117]
+<note>
+* È importante assicurarsi che l’apparecchio radio non vada in trasmissione in modo inaspettato.
+* Aneddoto: il suono di avvio di Windows trasmesso via radio
+</note>
+
+
+---
+
 [question:NF115]

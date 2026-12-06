@@ -1,30 +1,30 @@
-Im Abschnitt [sec:diode_2] haben wir bereits die Photodiode kennengelernt. Derselbe Effekt – die Umwandlung von Lichtenergie in elektrische Energie – wird auch bei der Solarzelle genutzt. Eine Solarzelle wandelt die optische Strahlungsenergie der Sonne in elektrische Energie um. Damit steht eine zusätzliche Spannungsquelle zur Verfügung, die sich auch im Amateurfunk, etwa bei einem Fieldday, einsetzen lässt. Die Abbildung [ref:a_solarzelle] zeigt den Aufbau einer monokristallinen Silizium Solarzelle. 
+Nella sezione [sec:diode_2] abbiamo già conosciuto il fotodiodo. Lo stesso effetto – la conversione dell'energia luminosa in energia elettrica – viene utilizzato anche nella cella solare. Una cella solare converte l'energia di radiazione ottica del sole in energia elettrica. In questo modo è disponibile una sorgente di tensione aggiuntiva, che può essere utilizzata anche nell'ambito del radioamatorismo, ad esempio durante un fieldday. La figura [ref:a_solarzelle] mostra la struttura di una cella solare al silicio monocristallino.
 
-Trifft Licht auf die Solarzelle, lösen die Lichtteilchen (Photonen) elektrische Ladungsträger im Halbleiter aus, wodurch eine elektrische Spannung und ein Strom entstehen. Albert Einstein erklärte diesen photoelektrischen Effekt bereits 1905 und erhielt dafür später den Nobelpreis für Physik.
+Quando la luce colpisce la cella solare, le particelle di luce (fotoni) liberano portatori di carica elettrica nel semiconduttore, generando una tensione elettrica e una corrente. Albert Einstein spiegò questo effetto fotoelettrico già nel 1905 e ricevette in seguito il premio Nobel per la fisica.
 
-Das Schaltzeichen eines Photoelements (Solarzelle) ist in der Abbildung [ref:a_photoelement] dargestellt. 
+Il simbolo di circuito di un fotoelemento (cella solare) è mostrato nella figura [ref:a_photoelement].
 
 
 <margin>
-[picture:958:a_solarzelle:Aufbau einer monokristallinen Silizium Solarzelle]
-[picture:938:a_photoelement:Schaltzeichen Photoelement (Solarzelle)]
-[picture:949:a_solarmodul:Solarzellenverbund in einem Solarmodul]
-[photo:343:a_solarmodul_photo:Solarmodul mit Zellen]
+[picture:958:a_solarzelle:Struttura di una cella solare al silicio monocristallino]
+[picture:938:a_photoelement:Simbolo di circuito del fotoelemento (cella solare)]
+[picture:949:a_solarmodul:Assemblaggio di celle solari in un modulo solare]
+[photo:343:a_solarmodul_photo:Modulo solare con celle]
 </margin>
   
 [question:AB212]
 
-Wichtige Kenngrößen einer Solarzelle sind die Leerlaufspannung $U_\mathrm{OC}$, also die Spannung ohne angeschlossene Last, sowie der Kurzschlussstrom $I_\mathrm{SC}$, der bei direktem Kurzschluss der Anschlüsse unter voller Sonneneinstrahlung fließt.
+Importanti parametri caratteristici di una cella solare sono la tensione a vuoto $U_\mathrm{OC}$, cioè la tensione senza carico collegato, e la corrente di cortocircuito $I_\mathrm{SC}$, che scorre quando i terminali sono in cortocircuito diretto sotto piena irradiazione solare.
 
-Genau wie bei der Reihen- und Parallelschaltung von Akkus bzw. Spannungsquellen, verändert sich die Klemmenspannung und der maximale Laststrom eines Photovoltaikmoduls durch die Zusammenschaltung der einzelnen Solarzellen.
+Proprio come nel collegamento in serie e in parallelo di accumulatori o sorgenti di tensione, la tensione ai morsetti e la corrente di carico massima di un modulo fotovoltaico cambiano attraverso il collegamento delle singole celle solari.
 
-In einem Solarmodul sind mehrere Solarzellen zu einem Verbund zusammengeschaltet, wie in der Abbildung [ref:a_solarmodul] zu sehen ist. Hier 
-werden 30 Solarzellen mit jeweils $\qty{0,6}{\volt}$ Leerlaufspannung in Reihe geschaltet. Es addieren sich die Spannungen der einzelnen Zellen. Dadurch ergibt sich eine Gesamtspannung von
+In un modulo solare, diverse celle solari sono collegate insieme in un assemblaggio, come si vede nella figura [ref:a_solarmodul]. Qui
+30 celle solari con ciascuna $\qty{0,6}{\volt}$ di tensione a vuoto sono collegate in serie. Si sommano le tensioni delle singole celle. Ciò risulta in una tensione totale di
 
-$\qty{30}{} \cdot \qty{0,6}{\volt} = \qty{18}{\volt}$
+$\qty{30}{} \cdot \qty{0,6}{\volt} = \qty{18}{\volt}$.
 
-Zusätzlich werden vier dieser Reihenschaltungen parallel geschaltet. Bei einer Parallelschaltung addieren sich die Ströme der einzelnen Stränge. Liefert jede Solarzelle beziehungsweise jeder Strang einen Kurzschlussstrom von $\qty{1}{\ampere}$, so ergibt sich insgesamt ein Kurzschlussstrom von
+Inoltre, quattro di queste connessioni in serie sono collegate in parallelo. In un collegamento in parallelo si sommano le correnti dei singoli rami. Se ogni cella solare o ogni ramo fornisce una corrente di cortocircuito di $\qty{1}{\ampere}$, si ottiene complessivamente una corrente di cortocircuito di
 
-$\qty{4}{} \cdot \qty{1}{\ampere} = \qty{4}{\ampere}$
+$\qty{4}{} \cdot \qty{1}{\ampere} = \qty{4}{\ampere}$.
 
 [question:AD301]

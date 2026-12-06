@@ -1,16 +1,16 @@
 <left>
-* Unerwünschte Spannungen an Antennen durch statische Aufladungen
-* Bei ungeerdeten Drahtantennen
-* Z.B. durch Regen und Hagel
-* Führt zu Prasselstörungen beim Empfang
+* Tensioni indesiderate sulle antenne dovute a cariche statiche
+* Nel caso di antenne filari non messe a terra
+* Ad esempio a causa di pioggia e grandine
+* Provoca disturbi di crepitio durante la ricezione
 </left>
 <right>
-* Abhilfe: Einbringen von Ableitwiderständen zwischen Leitern der Antennenzuführung und der Erdung der Amateurfunkstation
-* Hochohmig, z.B. $\qty{100}{\kilo\ohm}$
-* Dadurch wird die Funktion der Funkanlage nicht beeinträchtigt
+* Soluzione: inserire resistenze di scarica tra i conduttori dell’alimentazione dell’antenna e la messa a terra della stazione radioamatoriale
+* Ad alta impedenza, ad esempio $\qty{100}{\kilo\ohm}$
+* In questo modo non viene compromessa la funzione dell’impianto radio
 </right>
 <note>
-* Die $\qty{100}{\kilo\ohm}$ stammen aus dem Rothammel
+* I $\qty{100}{\kilo\ohm}$ derivano dal Rothammel
 </note>
 ---
 [question:EK206]

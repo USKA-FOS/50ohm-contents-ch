@@ -1,17 +1,17 @@
-HB Inhalt
-Unterschiedliche Sendeleistungen der unterschiedlichen Klassen thematisieren.
+Contenuto HB
+Tratta delle diverse potenze di trasmissione delle diverse classi di radioamatori.
 
-DL Inhalt löschen
+Contenuto DL da eliminare
 
-Wo wir uns gerade mit der Strahlungsleistung beschäftigt haben, sollten wir noch einen kurzen Ausflug zur maximal zulässigen Strahlungsleistung für Funkamateure der Klasse N machen. Diese wird nämlich in ERP bzw. EIRP angegeben und beträgt im $\qty{10}{\meter}$-Band $\qty{10}{\watt}$ ERP und im $\qty{2}{\meter}$- und im $\qty{70}{\centi\meter}$-Band $\qty{10}{\watt}$ EIRP.
+Mentre ci occupiamo della potenza irradiata, dovremmo fare una breve digressione sulla potenza irradiata massima consentita per i radioamatori di classe N. Essa viene infatti espressa in ERP o EIRP e ammonta a $\qty{10}{\watt}$ ERP nella banda dei $\qty{10}{\meter}$ e a $\qty{10}{\watt}$ EIRP nelle bande dei $\qty{2}{\meter}$ e dei $\qty{70}{\centi\meter}$.
 
 [question:VD724]
 
 [question:VD743]
 
-Schauen wir uns das noch an einem Beispiel an. Angenommen, wir verwenden als Funkamateur der Klasse N ein VHF-Handfunkgerät mit $\qty{5}{\watt}$ Sendeleistung und fragen uns, ob wir daran eine kleine Yagi-Uda-Antenne anschließen dürfen. Ob wir das dürfen, hängt davon ab, wie groß der Gewinnfaktor der Antenne und somit die äquivalente isotrope Strahlungsleistung ist.
+Esaminiamo questo con un esempio. Supponiamo di utilizzare, come radioamatore di classe N, un ricetrasmettitore portatile VHF con una potenza di trasmissione di $\qty{5}{\watt}$ e ci chiediamo se possiamo collegarvi una piccola antenna Yagi-Uda. Se possiamo farlo dipende dal fattore di guadagno dell'antenna e quindi dalla potenza isotropica equivalente irradiata.
 
-Erinnern wir uns: Die Strahlungsleistung errechnet sich aus der Sendeleistung multipliziert mit dem Gewinnfaktor. Ist der Gewinnfaktor bezogen auf den isotropen Strahler kleiner als $\num{2}$, dann erhalten wir eine Strahlungsleistung unter $\qty{10}{\watt}$ EIRP und dürfen die Antennen verwenden. Ist der Gewinnfaktor bezogen auf den isotropen Strahler allerdings größer als $\num{2}$, dann erhalten wir eine Strahlungsleistung über $\qty{10}{\watt}$ EIRP und dürfen die Antenne als Funkamateur der Klasse N nicht verwenden.
+Ricordiamo: la potenza irradiata si calcola moltiplicando la potenza di trasmissione per il fattore di guadagno. Se il fattore di guadagno riferito al radiatore isotropico è inferiore a $\num{2}$, otteniamo una potenza irradiata inferiore a $\qty{10}{\watt}$ EIRP e possiamo utilizzare l'antenna. Se invece il fattore di guadagno riferito al radiatore isotropico è maggiore di $\num{2}$, otteniamo una potenza irradiata superiore a $\qty{10}{\watt}$ EIRP e, come radioamatori di classe N, non possiamo utilizzare l'antenna.
 
 [question:VD726]
 

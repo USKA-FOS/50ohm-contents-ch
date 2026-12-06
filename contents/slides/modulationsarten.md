@@ -1,21 +1,21 @@
 <left>
-[picture:790:n_schwingung:Schwingung]
+[picture:790:n_schwingung:Oscillazione]
 </left>
 <right>
-Eigenschaften einer elektrischen Schwingung:
-* Amplitude
-* Frequenz
+Proprietà di un’oscillazione elettrica:
+* Ampiezza
+* Frequenza
 </right>
 <note>
-Es gibt noch weitere Modulationsarten, die später kommen. Die genauere Beschreibung von AM und FM folgt in den kommenden Abschnitten. Die Folien sind nur kurz zur Übersicht.
+Esistono anche altre modalità di modulazione che verranno trattate in seguito. La descrizione dettagliata di AM e FM seguirà nei prossimi paragrafi. Le diapositive servono solo come panoramica.
 </note>
 
 ---
 
-## Amplitudenmodulation (AM)
-[picture:905:n_modulationsarten_am:Bei der Amplitudenmodulation (AM) wird die Amplitude einer elektrischen Schwingung verändert.]
+## Modulazione di ampiezza (AM)
+[picture:905:n_modulationsarten_am:Nella modulazione di ampiezza (AM) viene modificata l’ampiezza di un’oscillazione elettrica.]
 
 ---
 
-## Frequenzmodulation (FM)
-[picture:906:n_modulationsarten_fm:Bei der Frequenzmodulation (FM) wird die Schwingungsdauer und somit die Frequenz verändert.]
+## Modulazione di frequenza (FM)
+[picture:906:n_modulationsarten_fm:Nella modulazione di frequenza (FM) viene modificato il periodo di oscillazione e quindi la frequenza.]

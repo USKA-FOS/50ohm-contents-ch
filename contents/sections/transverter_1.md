@@ -1,51 +1,51 @@
-*Konverter* und *Transverter* werden im Amateurfunk eingesetzt, um mit vorhandenen Funkgeräten zusätzliche Frequenzbereiche zu erschließen, die diese Geräte ursprünglich nicht abdecken. Ein *Konverter* setzt das Signal dabei nur in eine Richtung um, entweder im Sendepfad oder im Empfangspfad. Ein *Transverter* hingegen verfügt über eine interne Sende-/Empfangsumschaltung und übernimmt die Frequenzumsetzung sowohl im Sende- als auch im Empfangsbetrieb. Die Frequenzumsetzung bei Konvertern und Transvertern erfolgt hierbei immer durch Mischung in einem oder mehreren Mischern.
+*Convertitori* e *transverter* vengono utilizzati nel radioamatoriale per estendere, con apparecchi radio esistenti, le bande di frequenza che questi non coprono originariamente. Un *convertitore* converte il segnale solo in una direzione, sia nel percorso di trasmissione che in quello di ricezione. Un *trasmettitore-ricevitore* (transverter), invece, dispone di un sistema interno di commutazione tra trasmissione e ricezione e gestisce la conversione di frequenza sia in trasmissione che in ricezione. La conversione di frequenza nei convertitori e nei trasmettitori-ricevitori avviene sempre tramite miscelazione in uno o più mixer.
 
-Beispielsweise kann man mit einem entsprechenden Transverter und einem vorhandenen Kurzwellen-Transceiver z.B. auch Betrieb im VHF/UHF/SHF-Bereich machen. Hierbei würde man z. B. das $\qty{10}{\meter}$-Band des Kurzwellen-Transceivers mittels eines Transverters auf $\qty{2}{\meter}$/$\qty{70}{\centi\meter}$ oder $\qty{23}{\centi\meter}$ in beide Richtungen umsetzen.
+Ad esempio, con un trasmettitore-ricevitore adatto e un transceiver per onde corte esistente, è possibile operare anche nelle bande VHF/UHF/SHF. In questo caso, ad esempio, si potrebbe convertire la banda dei $\qty{10}{\meter}$ del transceiver per onde corte, tramite un trasmettitore-ricevitore, nelle bande $\qty{2}{\meter}$/$\qty{70}{\centi\meter}$ o $\qty{23}{\centi\meter}$ in entrambe le direzioni.
 
 [question:EF501]
 [question:EF502]
 
 ---
 
-Betrachten wir im ersten Schritt das Blockschaltbild eines Konverters in Abbildung [ref:e_konverter]. Ein solcher Konverter könnte beispielsweise dazu verwendet werden, ein Signal aus einem VHF-Funkgerät für den Amateurfunksatelliten QO-100 umzusetzen, der eine Eingangsfrequenz im $\qty{2,4}{\giga\hertz}$-Band benötigt. Ein Transverter ist hier ggf. nicht nötig, da der Empfang über einen SDR-Stick und ein LNB erfolgt.
+Consideriamo innanzitutto lo schema a blocchi di un convertitore nell’immagine [ref:e_konverter]. Un convertitore di questo tipo potrebbe essere utilizzato, ad esempio, per convertire un segnale da un apparecchio radio VHF per il satellite radioamatoriale QO-100, che richiede una frequenza di ingresso nella banda $\qty{2,4}{\giga\hertz}$. In questo caso, un trasmettitore-ricevitore potrebbe non essere necessario, poiché la ricezione avviene tramite una chiavetta SDR e un LNB.
 
-Aus dem Blockschaltbild ist ersichtlich, dass ein definierter Eingangsfrequenzbereich mithilfe mindestens eines Mischers auf einen anderen Ausgangsfrequenzbereich umgesetzt wird. Eine Sende- und Empfangsumschaltung ist dabei nicht vorgesehen. Ein Konverter kann daher ein Signal nur in eine Richtung umsetzen, entweder im Empfangs- (RX) oder im Sendepfad (TX). Bei Konvertern für den Sendebetrieb ist häufig eine PTT-Steuerung vorhanden, die im Sendefall die Verstärkerstufen des Konverters aktiviert.
+Dallo schema a blocchi si evince che un intervallo di frequenza di ingresso definito viene convertito in un altro intervallo di frequenza di uscita tramite almeno un mixer. Non è prevista alcuna commutazione tra trasmissione e ricezione. Un convertitore può quindi convertire un segnale solo in una direzione, sia nel percorso di ricezione (RX) che in quello di trasmissione (TX). Nei convertitori per il funzionamento in trasmissione è spesso presente un controllo PTT che, in caso di trasmissione, attiva gli stadi amplificatori del convertitore.
 
-Auf welches Frequenzband ein Konverter das Signal umsetzt, lässt sich aus der dem Mischer zugeführten Oszillatorfrequenz sowie der Ein- oder Ausgangsfrequenz rechnerisch bestimmen. Im konkreten Beispiel ergibt sich die Zielfrequenz aus dem Mischprodukt von
+La banda di frequenza in cui un convertitore converte il segnale può essere determinata calcolando la frequenza dell’oscillatore fornita al mixer e la frequenza di ingresso o di uscita. Nell’esempio concreto, la frequenza di destinazione risulta dal prodotto di miscelazione di
 $\qty{144}{\mega\hertz} + \qty{2,256}{\giga\hertz} = \qty{2,4}{\giga\hertz}$,
-wobei das gewünschte Produkt anschließend durch geeignete Filter selektiert wird.
+dove il prodotto desiderato viene poi selezionato tramite filtri appropriati.
 
 <margin>
-[picture:651:e_konverter:Konverterschaltung z. B. Für QO-100]
+[picture:651:e_konverter:Circuito del convertitore, ad esempio per QO-100]
 </margin>
 
 [question:EF504]
 
 ---
 
-Die Schaltung eines Transverters lässt sich gut von der eines Konverters unterscheiden. Die Abbildungen [ref:e_transverter_rx] und [ref:e_transverter_tx] zeigen das Blockdiagramm eines Transverters, der es ermöglicht, mit einem $\qty{10}{\meter}$-Kurzwellen-Transceiver auf dem $\qty{2}{\meter}$-Band Betrieb zu machen. Dazu werden eine Sende-/Empfangsumschaltung sowie zwei Mischer und zwei getrennte Signalpfade verwendet – jeweils einer für den Empfangs- (RX) und einer für den Sendebetrieb (TX).
+Il circuito di un trasmettitore-ricevitore si distingue chiaramente da quello di un convertitore. Le immagini [ref:e_transverter_rx] e [ref:e_transverter_tx] mostrano lo schema a blocchi di un trasmettitore-ricevitore che consente di operare nella banda $\qty{2}{\meter}$ utilizzando un transceiver per onde corte nella banda $\qty{10}{\meter}$. A tale scopo, vengono utilizzati una commutazione tra trasmissione e ricezione, due mixer e due percorsi di segnale separati: uno per la ricezione (RX) e uno per la trasmissione (TX).
 
-Der TX-Zweig setzt im Sendefall das Ausgangssignal des Transceivers auf das gewünschte höhere Frequenzband um, während der RX-Zweig im Empfangsfall das von der Antenne kommende Signal auf das für den Transceiver geeignete Frequenzband heruntermischt. Zwischen welchen Frequenzbändern der Transverter arbeitet, lässt sich durch Kenntnis der Oszillatorfrequenz, die den Mischern zugeführt wird, sowie der jeweiligen Ein- und Ausgangsfrequenzen rechnerisch bestimmen. Diese Zusammenhänge sind in den Abbildungen dargestellt.
+Nel percorso TX, in trasmissione, il trasmettitore-ricevitore converte il segnale di uscita del transceiver nella banda di frequenza più alta desiderata, mentre nel percorso RX, in ricezione, converte il segnale proveniente dall’antenna nella banda di frequenza adatta al transceiver. La banda di frequenza tra cui opera il trasmettitore-ricevitore può essere determinata conoscendo la frequenza dell’oscillatore fornita ai mixer e le rispettive frequenze di ingresso e uscita. Queste relazioni sono illustrate nelle immagini.
 
-Der quarzstabilisierte Oszillator ($G$) erzeugt eine Frequenz von $\qty{38,666}{\mega\hertz}$, die mithilfe eines 1:3-Frequenzvervielfachers auf $\qty{116}{\mega\hertz}$ erhöht wird. Im Empfangsfall, dargestellt in Abbildung [ref:e_transverter_rx], wird das Eingangssignal aus dem Frequenzbereich $\qtyrange{144}{146}{\mega\hertz}$ auf den Bereich $\qtyrange{28}{30}{\mega\hertz}$ heruntergemischt. Im Sendefall, gezeigt in Abbildung [ref:e_transverter_tx], wird das Ausgangssignal des Funkgeräts aus dem Bereich $\qtyrange{28}{30}{\mega\hertz}$ auf den Frequenzbereich $\qtyrange{144}{146}{\mega\hertz}$ hochgemischt. Wie üblich kommen in beiden Signalpfaden geeignete Filter zur Selektion der gewünschten Mischprodukte zum Einsatz, die hier aus Gründen der Übersichtlichkeit nicht eingezeichnet sind.
+L’oscillatore stabilizzato a quarzo ($G$) genera una frequenza di $\qty{38,666}{\mega\hertz}$, che viene moltiplicata per 3 tramite un moltiplicatore di frequenza 1:3 fino a $\qty{116}{\mega\hertz}$. In ricezione, illustrato nell’immagine [ref:e_transverter_rx], il segnale di ingresso dalla banda $\qtyrange{144}{146}{\mega\hertz}$ viene convertito nella banda $\qtyrange{28}{30}{\mega\hertz}$. In trasmissione, mostrato nell’immagine [ref:e_transverter_tx], il segnale di uscita dell’apparecchio radio dalla banda $\qtyrange{28}{30}{\mega\hertz}$ viene convertito nella banda $\qtyrange{144}{146}{\mega\hertz}$. Come di consueto, in entrambi i percorsi di segnale vengono utilizzati filtri appropriati per selezionare i prodotti di miscelazione desiderati, che per chiarezza non sono rappresentati nelle immagini.
 
 [question:EF503]
 
 <margin>
-[picture:842:e_transverter_rx:Transverter im RX-Pfad]
-[picture:843:e_transverter_tx:Transverter im TX-Pfad]
+[picture:842:e_transverter_rx:Trasmettitore-ricevitore nel percorso RX]
+[picture:843:e_transverter_tx:Trasmettitore-ricevitore nel percorso TX]
 </margin>
 
 <indepth>
-*TCXO* (Temperature Compensated Crystal Oscillator): Ein temperaturkompensierter Quarzoszillator. Frequenzänderungen durch Temperaturschwankungen werden  kompensiert.  
-*OCXO* (Oven Controlled Crystal Oscillator): Ein ofenkontrollierter Quarzoszillator. Der Quarz wird in einem kleinen temperaturgeregelten Ofen auf einer konstanten Temperatur gehalten, wodurch eine sehr hohe Frequenzstabilität erreicht wird.
+*TCXO* (Temperature Compensated Crystal Oscillator): Un oscillatore a quarzo con compensazione della temperatura. Le variazioni di frequenza dovute alle fluttuazioni di temperatura vengono compensate elettronicamente.
+*OCXO* (Oven Controlled Crystal Oscillator): Un oscillatore a quarzo controllato da forno. Il quarzo viene mantenuto a una temperatura costante in un piccolo forno a temperatura controllata, garantendo così una stabilità di frequenza molto elevata.
 
-Der wesentliche Unterschied ist also:
+La differenza principale è quindi:
 
-*TCXO*: Die Temperatur darf sich ändern, die Frequenzabweichung wird elektronisch ausgeglichen.  
-*OCXO*: Die Temperatur des Quarzes wird aktiv konstant gehalten. Dadurch ist die Frequenzstabilität in der Regel höher als bei einem TCXO.
+*TCXO*: La temperatura può variare, ma la deviazione di frequenza viene compensata elettronicamente.
+*OCXO*: La temperatura del quarzo viene mantenuta attivamente costante. Di conseguenza, la stabilità di frequenza è generalmente maggiore rispetto a un TCXO.
 </indepth>
 
-Transverter und Konverter, die für hohe Eingangs- oder Ausgangsfrequenzen (im GHz-Bereich) ausgelegt werden, müssen über einen sehr stabilen Oszillator verfügen. Fehler in der Oszillatorfrequenz führen durch interne Frequenzvervielfachung aufgrund der hohen Ausgangsfrequenzen bei schmalbandigen Betriebsarten oder SSB zu unannehmbaren Abweichungen in der Zielfrequenz. Eine Abweichung in der Oszillatorfrequenz wird durch deren Vervielfachung ebenfalls vervielfacht. Oft verwendet man einen sog. TCXO oder OCXO, der auch zusätzlich noch über eine externe Referenzquelle synchronisiert werden kann (z.B. GPS), um die Oszillatorfrequenz möglichst gut zu stabilisieren und Abweichungen in der Zielfrequenz klein zu halten.
+I trasmettitori-ricevitori e i convertitori progettati per frequenze di ingresso o uscita elevate (nell’ordine dei GHz) devono disporre di un oscillatore molto stabile. Errori nella frequenza dell’oscillatore, a causa della moltiplicazione interna della frequenza e delle bande strette delle modalità operative o della SSB, portano a deviazioni inaccettabili nella frequenza di destinazione. Una deviazione nella frequenza dell’oscillatore viene moltiplicata dalla stessa moltiplicazione. Spesso si utilizzano un cosiddetto TCXO o OCXO, che può essere sincronizzato anche con una sorgente di riferimento esterna (ad esempio GPS) per stabilizzare al massimo la frequenza dell’oscillatore e ridurre al minimo le deviazioni nella frequenza di destinazione.
 
 [question:EF505]

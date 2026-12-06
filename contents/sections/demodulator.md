@@ -1,81 +1,80 @@
-Im Gegensatz zur Modulation, die auf der Senderseite stattfindet, bewirkt die Demodulation von Signalen im Empfänger, dass ein moduliertes Signal z. B. wieder in NF umgewandelt wird und somit hörbar wird oder eine Bitfolge bei einer digitalen Übertragung entsteht.
+A differenza della modulazione, che avviene sul lato trasmettitore, la demodulazione dei segnali nel ricevitore consente di convertire un segnale modulato, ad esempio, nuovamente in BF rendendolo udibile o generando una sequenza di bit in una trasmissione digitale.
 
-Je nachdem welche Modulationsart auf der Senderseite verwendet wurde muss auf der Empfängerseite eine entsprechende Demodulation stattfinden. Hierfür gibt es unterschiedliche Schaltungskonzepte, die die Demodulation ermöglichen. Wie Modulation im Digitalen funktioniert, werden wir uns in einem späteren Kapitel anschauen. In diesem Kapitel werden wir uns zunächst mit der Demodulation von analogen Signalen beschäftigen.
+A seconda del tipo di modulazione utilizzato sul lato trasmettitore, sul lato ricevitore deve essere eseguita una demodulazione corrispondente. Esistono diversi concetti di circuito che consentono la demodulazione. Come funziona la modulazione nel digitale verrà affrontato in un capitolo successivo. In questo capitolo ci concentreremo inizialmente sulla demodulazione dei segnali analogici.
 
-Die einfachste Form der Demodulation eines Hochfrequenz-Signals stellt die Amplituden-Modulation (AM) dar.
-AM-Signale können mittels eines sog. Hüllkurven-Demodulator wie in Abbildung [ref:demodulator_huellkurvendemodulator_am] demoduliert werden. Hierzu wird das hochfrequente Signal zunächst nach der gewünschten Empfangsfrequenz selektiert z. B. mittels eines angepassten Schwingkreises und anschließend über eine Diode gleichgerichtet. Ein der Diode nachgeschalteter Kondensator wird auf den momentanen Spitzenwert des Signals aufgeladen und gleichzeitig über einen zu diesem parallel geschalteten Widerstand mit einer geeigneten Zeitkonstante entladen. Diese Zeitkonstante liegt deutlich über der Periodendauer des HF-Signals jedoch deutlich unter der Periodendauer des NF-Signals.
+La forma più semplice di demodulazione di un segnale ad alta frequenza è rappresentata dalla modulazione di ampiezza (AM).
+I segnali AM possono essere demodulati mediante un cosiddetto demodulatore ad inviluppo, come mostrato nella figura [ref:demodulator_huellkurvendemodulator_am]. A tal fine, il segnale ad alta frequenza viene prima selezionato alla frequenza di ricezione desiderata, ad esempio mediante un circuito oscillante sintonizzato, e poi rettificato tramite un diodo. Un condensatore collegato dopo il diodo viene caricato al valore di picco istantaneo del segnale e scaricato contemporaneamente tramite una resistenza collegata in parallelo, con una costante di tempo appropriata. Questa costante di tempo è notevolmente superiore al periodo del segnale HF, ma notevolmente inferiore al periodo del segnale BF.
 
 <margin>
-[picture:141:demodulator_huellkurvendemodulator_am:Hüllkurvendemodulator zur Demodulation von AM-Signalen]
+[picture:141:demodulator_huellkurvendemodulator_am:Demodulatore ad inviluppo per la demodulazione dei segnali AM]
 </margin>
 
 [question:AD501]
 
-Am Anschluss X in Abbildung [ref:demodulator_huellkurvendemodulator_am_2] wird jeweils die gleichgerichtete Spitzenspannung des HF-Signals abgebildet, die zwischen den Spitzen des HF-Signals entsprechend der Zeitkonstante des parallel zum Kondensator geschalteten Widerstandes leicht abfällt. Die Hüllkurve des Signals entspricht damit der aufmodulierten NF, die aufgrund der Zeitkonstante des Kondensators mit einem Sägezahn-Signal (Trägerfrequenz) überlagert ist und entspricht dem Signal in Abbildung [ref:demodulator_huellkurvendemodulator_am_abbx]. In den nachfolgenden NF-Verarbeitungsstufen (nicht abgebildet) werden die Reste dieser Trägerfrequenz dann ausgefiltert, so dass die reine NF als Ausgangssignal verbleibt (vgl. Abbildung [ref:demodulator_huellkurvendemodulator_am_clean]).
+Al terminale X nella figura [ref:demodulator_huellkurvendemodulator_am_2] viene visualizzata la tensione di picco rettificata del segnale HF, che tra i picchi del segnale HF diminuisce leggermente in base alla costante di tempo della resistenza collegata in parallelo al condensatore. L’inviluppo del segnale corrisponde quindi alla BF modulata, che, a causa della costante di tempo del condensatore, è sovrapposta a un segnale a dente di sega (frequenza portante) e corrisponde al segnale mostrato nella figura [ref:demodulator_huellkurvendemodulator_am_abbx]. Nelle successive fasi di elaborazione della BF (non mostrate), le residue componenti di questa frequenza portante vengono filtrate, in modo che rimanga il segnale BF puro come segnale di uscita (cfr. figura [ref:demodulator_huellkurvendemodulator_am_clean]).
 
 <margin>
-[picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator zur Demodulation von AM-Signalen mit Darstellung des ZF-Eingangssignals welches am Eingang des Demodulators anliegt]
-[picture:146:demodulator_huellkurvendemodulator_am_abbx:Demoduliertes Signal am Punkt X des Hüllkurvendemodulators]
-[picture:147:demodulator_huellkurvendemodulator_am_clean:Gefiltertes Signal am Ausgang des Hüllkurvendemodulators]
+[picture:607:demodulator_huellkurvendemodulator_am_2:Demodulatore ad inviluppo per la demodulazione dei segnali AM con rappresentazione del segnale di ingresso IF che giunge all’ingresso del demodulatore]
+[picture:146:demodulator_huellkurvendemodulator_am_abbx:Segnale demodulato al punto X del demodulatore ad inviluppo]
+[picture:147:demodulator_huellkurvendemodulator_am_clean:Segnale filtrato all’uscita del demodulatore ad inviluppo]
 </margin>
 
 [question:AD502]
 
 ---
 <margin>
-[picture:841:demodulator_flankendiskriminator:Schwingkreis der als Flankendiskriminator verwendet wird]
+[picture:841:demodulator_flankendiskriminator:Circuito oscillante utilizzato come discriminatore di pendenza]
 
-[picture:149:demodulator_flankendiskriminator_schaltung:FM-Flankendiskriminator]
+[picture:149:demodulator_flankendiskriminator_schaltung:Discriminatore di pendenza FM]
 </margin>
 
-Eine sehr ähnliche Schaltung wie der vorgenannte Hüllkurven-Demodulator kann zur Demodulation von FM-Signalen verwendet werden.
-Ausgehend von der Zwischenfrequenz im FM-Empfänger läuft, wie in Abbildung [ref:demodulator_flankendiskriminator], das Signal in einen Schwingkreis, der mit seiner Resonanzfrequenz $f_\text{res}$ leicht oberhalb oder unterhalb der ZF-Frequenz $f_\text{ZF}$ abgestimmt ist. Hierdurch liegt das zu demodulierende FM-Signal auf der Flanke des Schwingkreises und wandelt Frequenzänderungen der FM in Amplitudenänderungen um. Mittels des nachgeschalteten AM-Demodulators wird das nunmehr in ein AM-Signal umgewandelte FM-Signal dann demoduliert und hörbar gemacht. Diese Schaltung, gezeigt in Abbildung [ref:demodulator_flankendiskriminator_schaltung] wird Flankendiskriminator genannt.
+Un circuito molto simile al demodulatore ad inviluppo descritto in precedenza può essere utilizzato per la demodulazione dei segnali FM.
+Partendo dalla frequenza intermedia nel ricevitore FM, come mostrato nella figura [ref:demodulator_flankendiskriminator], il segnale entra in un circuito oscillante che, con la sua frequenza di risonanza $f_\text{res}$, è sintonizzato leggermente al di sopra o al di sotto della frequenza IF $f_\text{IF}$. In questo modo, il segnale FM da demodulare si trova sul fianco del circuito oscillante e converte le variazioni di frequenza della FM in variazioni di ampiezza. Mediante il demodulatore AM successivo, il segnale FM ora convertito in un segnale AM viene quindi demodulato e reso udibile. Questo circuito, mostrato nella figura [ref:demodulator_flankendiskriminator_schaltung], viene chiamato discriminatore di pendenza.
 
 [question:AD504]
 
 ---
 
-FM-modulierte Signale lassen sich ebenfalls mittels einer PLL (Phase Locked Loop) demodulieren (vgl. Abbildung [ref:demodulator_pll]). In einer PLL wird ein spannungsgesteuerter Oszillator (VCO) über eine Phasenregelschleife frequenzfolgend an ein Eingangssignal gekoppelt. Wenn sich die Frequenz des Eingangssignals ändert (FM-Modulation) folgt die Regelspannung des VCO der FM-Modulation. Diese Regelspannung entspricht dann genau der Modulation des FM-Signals und somit der aufmodulierten NF und kann an der PLL abgegriffen werden zur weiteren Verarbeitung.
+I segnali modulati FM possono essere demodulati anche mediante una PLL (anello ad aggancio di fase) (cfr. figura [ref:demodulator_pll]). In una PLL, un oscillatore controllato in tensione (VCO) viene accoppiato tramite un anello ad aggancio di fase a un segnale di ingresso in modo da seguirne la frequenza. Se la frequenza del segnale di ingresso cambia (modulazione FM), la tensione di regolazione del VCO segue la modulazione FM. Questa tensione di regolazione corrisponde esattamente alla modulazione del segnale FM e quindi alla BF modulata, e può essere prelevata dalla PLL per un’ulteriore elaborazione.
 
 <margin>
-[picture:77:demodulator_pll:PLL zur Demodulation von FM-Signalen]
+[picture:77:demodulator_pll:PLL per la demodulazione dei segnali FM]
 </margin>
 
 [question:AD505]
 
 ---
 
-Um SSB-modulierte Signale zu demodulieren verwendet man einen sog. Produktdetektor. Dieser ist im Wesentlichen ein Ringmischer, welchen wir schon im Empfängerkapitel kennen gelernt haben, der als Eingangssignale die ZF des Empfängers sowie einen BFO (Beat Frequency Oscillator) verwendet. Durch Mischung (Produkt) dieser beiden Eingangssignale entsteht als eines der Mischprodukte das gewünschte NF-Signal (SSB-Signal), welches am Ausgang zur weiteren Verarbeitung abgegriffen werden kann. Für bestmögliche Verständlichkeit der demodulierten NF muss der BFO auf die Frequenz des unterdrückten Trägers des SSB-Signals abgestimmt werden.
+Per demodulare i segnali modulati SSB si utilizza un cosiddetto rivelatore a prodotto. Questo è essenzialmente un mixer ad anello, che abbiamo già conosciuto nel capitolo sul ricevitore, che utilizza come segnali di ingresso la IF del ricevitore e un BFO (oscillatore a battimento). Attraverso la miscelazione (prodotto) di questi due segnali di ingresso, uno dei prodotti di miscelazione risultanti è il segnale BF desiderato (segnale SSB), che può essere prelevato all’uscita per un’ulteriore elaborazione. Per una chiarezza ottimale della BF demodulata, il BFO deve essere sintonizzato sulla frequenza della portante soppressa del segnale SSB.
 
 
 <indepth>
-[picture:153:demodulator_produktdetektor:Produktdetektor zur Demodulation von SSB-Signalen]
-[picture:1125:a_produktdetektor_spannung:Beispiel für Spannungen am Produktdetektor]
+[picture:153:demodulator_produktdetektor:Rivelatore a prodotto per la demodulazione dei segnali SSB]
+[picture:1125:a_produktdetektor_spannung:Esempio di tensioni al rivelatore a prodotto]
 
-Zur Demodulation eines SSB-Signals wird häufig ein sogenannter *Produktdetektor* eingesetzt. Dieser kann beispielsweise als Ringmischer aufgebaut sein. Als Eingangssignale erhält er das SSB-Signal auf der Zwischenfrequenz (ZF) und das Signal eines *Beat Frequency Oscillators (BFO)*.
+Per la demodulazione di un segnale SSB viene spesso utilizzato un cosiddetto *rivelatore a prodotto*. Questo può essere realizzato, ad esempio, come mixer ad anello. Come segnali di ingresso riceve il segnale SSB alla frequenza intermedia (IF) e il segnale di un *oscillatore a battimento (BFO)*.
 
-Die Funktionsweise lässt sich vereinfacht mit einem schaltenden Mischer erklären. Das BFO-Signal schaltet den Ringmischer abwechselnd in zwei Zustände. Vereinfacht kann man sich das BFO daher als ein Signal vorstellen, das zwischen den Werten $+1$ und $-1$ umschaltet, wie im oberen Verlauf der Abbildung [ref:a_produktdetektor_spannung] dargestellt.
+Il funzionamento può essere spiegato in modo semplificato con un mixer a commutazione. Il segnale BFO commuta il mixer ad anello alternativamente tra due stati. In modo semplificato, il segnale BFO può quindi essere considerato come un segnale che alterna tra i valori $+1$ e $-1$, come mostrato nel grafico superiore della figura [ref:a_produktdetektor_spannung].
 
-Das ZF-Signal wird dadurch abwechselnd unverändert durchgeschaltet oder in seiner Polarität umgekehrt. In der vereinfachten Darstellung kann das ZF-Signal deshalb als Produkt aus dem NF-Signal und dem BFO-Schaltsignal betrachtet werden:
+Il segnale IF viene quindi alternativamente trasmesso invariato o invertito in polarità. Nella rappresentazione semplificata, il segnale IF può quindi essere considerato come il prodotto tra il segnale BF e il segnale di commutazione del BFO:
 
-$u_\mathrm{ZF}(t)=u_\mathrm{NF}(t)\cdot s_\mathrm{BFO}(t)$
+$u_\mathrm{IF}(t)=u_\mathrm{BF}(t)\cdot s_\mathrm{BFO}(t)$
 
-Im Produktdetektor wird dieses Signal erneut mit dem BFO-Signal multipliziert:
+Nel rivelatore a prodotto, questo segnale viene nuovamente moltiplicato per il segnale BFO:
 
-$u_\mathrm{ZF}(t)\cdot s_\mathrm{BFO}(t)=u_\mathrm{NF}(t)\cdot s_\mathrm{BFO}(t)\cdot s_\mathrm{BFO}(t)$
+$u_\mathrm{IF}(t)\cdot s_\mathrm{BFO}(t)=u_\mathrm{BF}(t)\cdot s_\mathrm{BFO}(t)\cdot s_\mathrm{BFO}(t)$
 
-Da das vereinfachte BFO-Schaltsignal nur die Werte $+1$ und $-1$ annimmt, gilt:
+Poiché il segnale semplificato di commutazione del BFO assume solo i valori $+1$ e $-1$, vale:
 
 $s_\mathrm{BFO}^2(t)=1$
 
-Damit bleibt als niederfrequenter Anteil wieder das ursprüngliche NF-Signal übrig:
+Pertanto, rimane come componente a bassa frequenza il segnale BF originale:
 
-$u_\mathrm{NF}(t)=u_\mathrm{ZF}(t)\cdot s_\mathrm{BFO}(t)$
+$u_\mathrm{BF}(t)=u_\mathrm{IF}(t)\cdot s_\mathrm{BFO}(t)$
 
-Neben dem gewünschten NF-Signal entstehen beim Mischvorgang weitere hochfrequente Mischprodukte. Diese werden am Ausgang des Produktdetektors durch einen Tiefpass unterdrückt.
+Oltre al segnale BF desiderato, durante il processo di miscelazione vengono generati altri prodotti di miscelazione ad alta frequenza. Questi vengono soppressi all’uscita del rivelatore a prodotto da un filtro passa-basso.
 
-Damit das ursprüngliche NF-Signal mit der richtigen Tonhöhe wiedergewonnen wird, muss die Frequenz des BFO passend zur Frequenz des unterdrückten Trägers des SSB-Signals eingestellt sein.
+Affinché il segnale BF originale venga recuperato con l’altezza tonale corretta, la frequenza del BFO deve essere regolata in modo appropriato alla frequenza della portante soppressa del segnale SSB.
 </indepth>
 
 [question:AD506]
-

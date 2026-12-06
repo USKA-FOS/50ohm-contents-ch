@@ -1,1 +1,1 @@
-Werde Funkamateur!
+Diventa radioamatore!

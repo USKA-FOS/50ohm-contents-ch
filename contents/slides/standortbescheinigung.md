@@ -1,15 +1,12 @@
-%ARK: Grundhelvetisierung nicht möglich, da kein Äquivalent in HB. -> Streichen
-Für HB nicht relevant
-
 <left>
-* Eine Standortbescheinigung ersetzt die Anzeige und kann auf *Antrag kostenpflichtig* durch die BNetzA ausgestellt werden
-* Funkamateur muss alle notwendigen Unterlagen und Informationen für die Berechnung bereitstellen
+* Una certificazione di ubicazione sostituisce la visualizzazione e può essere rilasciata *a pagamento su richiesta* dalla BNetzA
+* Il radioamatore deve fornire tutta la documentazione e le informazioni necessarie per il calcolo
 </left>
 <right>
 <fragment>
-* Lageplan
-* Bauzeichnung mit Montageort der Antennen
-* Informationen zum Abstrahlverhalten von allen Antennen
+* Planimetria
+* Disegno costruttivo con indicazione del punto di montaggio delle antenne
+* Informazioni sul comportamento di irradiazione di tutte le antenne
 </fragment>
 </right>
 
@@ -18,10 +15,10 @@ Für HB nicht relevant
 
 ---
 
-## Verpflichtende Standortbescheinigung
+## Certificazione di ubicazione obbligatoria
 
-* Am Standort der Amateurfunkstelle befinden sich bereits eine ortsfeste Funkanlage, die eine Standortbescheinigung benötigt
-* z. B. Kommerzielle Anlagen wie Mobilfunk
+* Nel caso in cui nel luogo della stazione radioamatoriale siano già presenti impianti fissi che necessitano di certificazione di ubicazione
+* Ad esempio, impianti commerciali come quelli della telefonia mobile
 
 ---
 [question:VE519]

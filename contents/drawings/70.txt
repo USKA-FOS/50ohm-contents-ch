@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Schaltplan eines Brückengleichrichters mit zwei Anschlüssen „~“ links und rechts sowie einem „+“-Anschluss oben und einem „−“-Anschluss unten.
+1) Descrizione breve: Schema elettrico di un raddrizzatore a ponte con due connessioni "~" a sinistra e a destra, una connessione "+" in alto e una "–" in basso.
 
-2) Ausführliche Beschreibung: Der Schaltplan zeigt einen Brückengleichrichter aus vier Dioden. Die beiden Wechselstromeingänge („~“) liegen links und rechts, die beiden Gleichstromausgänge oben („+“) und unten („–“). Die Spitzen der Dreiecke in den Schaltzeichen der Dioden zeigen alle nach rechts oben bzw. rechts unten.
+2) Descrizione dettagliata: Lo schema mostra un raddrizzatore a ponte composto da quattro diodi. I due ingressi in corrente alternata ("~") sono posizionati a sinistra e a destra, mentre le due uscite in corrente continua sono in alto ("+") e in basso ("–"). Le punte dei triangoli nei simboli dei diodi sono tutte rivolte verso l'alto a destra o verso il basso a destra.

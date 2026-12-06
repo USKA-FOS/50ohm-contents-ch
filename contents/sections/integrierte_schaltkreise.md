@@ -1,12 +1,12 @@
-Integrierte Schaltungen sind komplexe Schaltungen, die auf einem Halbleitersubstrat realisiert sind. Sie sind damit eine wesentliche Erleichterung für den Aufbau von elektronischen Schaltungen.
+I circuiti integrati sono circuiti complessi realizzati su un substrato semiconduttore. Costituiscono quindi un ausilio essenziale per la costruzione di circuiti elettronici.
 
 [question:AC601]
 
 <margin>
-[photo:334:a_ic:Kurzwellensender TinyWhisper der JKU Linz und JMU Würzburg realisiert als integrierte Schaltung in 130nm CMOS-Technologie]
+[photo:334:a_ic:Trasmettitore in banda corta TinyWhisper della JKU Linz e JMU Würzburg realizzato come circuito integrato in tecnologia CMOS 130nm]
 </margin>
 
-Als spezielle Klasse der integrierten Schaltkreise gibt es die Monolithic Microwave Integrated Circuits (MMIC). Sie vereinen dabei sowohl aktive wie auch passive Bauelemente auf dem gleichen Substrat. Diese werden typischerweise für eine Ein- und Ausgangsimpedanz von $\qty{50}{\ohm}$ ausgelegt. Mit ihnen ist eine hohe breitbandige Verstärkung mit wenigen Bauteilen möglich.
+Come classe speciale di circuiti integrati esistono i Monolithic Microwave Integrated Circuits (MMIC). Essi combinano sia componenti attivi che passivi sullo stesso substrato. Questi circuiti sono tipicamente progettati per un’impedenza di ingresso e di uscita di $\qty{50}{\ohm}$. Con essi è possibile ottenere un’elevata amplificazione a banda larga con pochi componenti.
 
 [question:AC602]
 [question:AC603]
@@ -14,52 +14,50 @@ Als spezielle Klasse der integrierten Schaltkreise gibt es die Monolithic Microw
 
 ---
 
-Zur Berechnung der Aufgaben aus der Prüfung ist es hilfreich, die Schaltung aus Abbildung [ref:a_mmic] zunächst genauer zu betrachten.
+Per risolvere gli esercizi d’esame è utile analizzare più in dettaglio il circuito mostrato in [ref:a_mmic].
 
-Die Kondensatoren $C_1$ und $C_3$ dienen als Koppelkondensatoren. Sie lassen HF-Signale passieren, sperren jedoch Gleichspannung. Dadurch wird verhindert, dass Gleichspannungen zwischen den einzelnen Schaltungsstufen übertragen werden und den Arbeitspunkt beeinflussen.
+I condensatori $C_1$ e $C_3$ fungono da condensatori di accoppiamento. Lasciano passare i segnali ad alta frequenza (HF), ma bloccano la tensione continua. In questo modo si evita che le tensioni continue vengano trasmesse tra le diverse sezioni del circuito e influenzino il punto di funzionamento.
 
-Die Drossel in der Betriebsspannungsleitung $U_\mathrm{CC}$ verhindert, dass HF-Signale über die Spannungsversorgung abfließen können. Für Hochfrequenz besitzt die Drossel einen hohen Widerstand und wirkt daher als Sperre. Der Kondensator $C_2$ dient zur HF-Abblockung der Versorgungsspannung. Er leitet verbleibende HF-Anteile gegen Masse ab und sorgt dafür, dass die Versorgungsspannung HF-mäßig stabil bleibt. Zusammen mit der Drossel bildet er eine HF-Entkopplung der Betriebsspannung. Diese Schaltung lernen wir später noch als "Bias-T" kennen.
+La bobina d’arresto nel conduttore della tensione di servizio $U_\mathrm{CC}$ impedisce che i segnali ad alta frequenza defluiscano attraverso l’alimentazione elettrica. Per le alte frequenze, la bobina d’arresto presenta un’elevata impedenza e agisce quindi come un blocco. Il condensatore $C_2$ serve per il disaccoppiamento HF della tensione di alimentazione. Conduce le eventuali componenti HF verso massa e garantisce che la tensione di alimentazione rimanga stabile dal punto di vista HF. Insieme alla bobina d’arresto, forma un disaccoppiamento HF della tensione di servizio. Questo circuito lo impareremo a conoscere più avanti come «Bias-T».
 
-Eine Besonderheit vieler MMICs besteht darin, dass die Versorgungsspannung über den Ausgang zugeführt wird. Der Widerstand $R_\text{BIAS}$ stellt dabei den Arbeitspunkt des MMIC ein.
+Una particolarità di molti MMIC è che la tensione di alimentazione viene fornita tramite l’uscita. La resistenza $R_\text{BIAS}$ imposta il punto di funzionamento del MMIC.
 
 <margin>
-[picture:773:a_mmic:MMIC-Schaltung]
+[picture:773:a_mmic:Circuito MMIC]
 </margin>
 
-Abhängig von der Aufgabenstellung kann aus dem Spannungsabfall über dem MMIC zunächst der Spannungsabfall über dem Widerstand $R_\text{BIAS}$ bestimmt werden. Mit dem bekannten Widerstandswert lässt sich anschließend der Strom durch die Schaltung berechnen. Derselbe Strom fließt auch durch den MMIC, sodass sich daraus beispielsweise die thermische Verlustleistung bestimmen lässt.
+A seconda del compito da svolgere, dal calo di tensione ai capi del MMIC si può determinare prima il calo di tensione sulla resistenza $R_\text{BIAS}$. Con il valore noto della resistenza, è quindi possibile calcolare la corrente che fluisce nel circuito. La stessa corrente attraversa anche il MMIC, consentendo ad esempio di determinare la potenza dissipata termicamente.
 
-Die folgenden Aufgaben lassen sich daher sehr ähnlich zu den bereits bekannten Schaltungen mit Bipolartransistoren lösen.
+I seguenti esercizi possono quindi essere risolti in modo molto simile ai circuiti già noti con transistor bipolari.
 
 [question:AF425]
 [question:AF426]
 [question:AF427]
 
-% Eine wesentliche Erleichterung bei dem Aufbau von elektronischen Schaltung 
-% ist die Verwendung von integrierten Schaltungen.
-% Eine integrierte Schaltung enthält in einem Gehäuse eine komplexe elektronische Schaltung, 
-% die auf einem Chip hergestellt wurde.
+% Un ausilio essenziale nella costruzione di circuiti elettronici
+% è l’utilizzo di circuiti integrati.
+% Un circuito integrato contiene in un involucro un circuito elettronico complesso,
+% prodotto su un chip.
 
-% "Zusatzinfo" Praktische Anwendungen:
-% Operationsverstärker: siehe Abschnitt ...
-% Niederfrequenzverstärker: siehe Abschnitt ...
-% Mikrowellenverstärker MMIC: siehe Abschnitt ...
-% Kombinierte Mischer- und Oszillatorschaltung: siehe Abschnitt ...
-% Komplette Empfänger: siehe Abschnitt ...
-% Digitale Schaltkreise: siehe Abschnitt ...
-% PLL-Schaltungen: siehe Abschnitt ...
+% "Informazioni aggiuntive" Applicazioni pratiche:
+% Amplificatore operazionale: vedere sezione ...
+% Amplificatore a bassa frequenza: vedere sezione ...
+% Amplificatore a microonde MMIC: vedere sezione ...
+% Circuito combinato mixer e oscillatore: vedere sezione ...
+% Ricevitori completi: vedere sezione ...
+% Circuiti digitali: vedere sezione ...
+% Circuiti PLL: vedere sezione ...
 
-% Durch wenige externe Bauteile kann z.B. ein Audioverstärker, ein Oszillator mit Mischer oder sogar ein kompletter % Kurzwellenempfänger realisiert werden.
-% Bild eines IC mit Typenbezeichnung und Blockschaltbild z.B. LM386
-% Für Frequenzen ab ca. 100 MHz werden sogenannte Monolithic Microwave Integrated Circuit (MMIC) eingesetzt.
-% Bild MMIC MSA 0686 oder ERA 3
-% Hierbei handelt es sich um einen Verstärker. der breitbandig den Frequenzbereich von 100 MHz bis 2 GHz um  20dB verstärken kann
-% und eingangs- und ausgangsseitug für 50 Ohm Last angepasst ist.
-% Es muss lediglich der Strom für den Arbeitspunkt laut Datenblatt eingestellt werden, damit der MMIC auch nicht % thermisch überlastet wird. 
-% Dazu ist bei vorgegebener Betriebsspannung ein Widerstand und dessen elektrische Belastung zu berechnen.
+% Con pochi componenti esterni è possibile realizzare, ad esempio, un amplificatore audio,
+% un oscillatore con mixer o addirittura un ricevitore completo in banda corta.
+% Immagine di un IC con sigla e schema a blocchi, ad esempio LM386
+% Per frequenze a partire da circa 100 MHz si utilizzano i cosiddetti Monolithic Microwave Integrated Circuit (MMIC).
+% Immagine MMIC MSA 0686 o ERA 3
+% Si tratta di un amplificatore in grado di amplificare in modo ampio la banda di frequenza da 100 MHz a 2 GHz di 20 dB
+% ed è adattato per un carico di 50 ohm sia in ingresso che in uscita.
+% È sufficiente impostare la corrente per il punto di funzionamento secondo la scheda tecnica, in modo che il MMIC non venga sovraccaricato termicamente.
+% A questo scopo, con una tensione di servizio data, è necessario calcolare una resistenza e il suo carico elettrico.
 
-% Da der MMIC ein Gehäuse für SMD-Technik besitzt, ist es notwendig, auch die äußere Beschaltung in SMD- Technik auszuführen.
-% Der Gesamtaufbau des Verstärkers wird so deutlich kleiner sein als früher in diskreter Schaltungstechnik.
-% Bild Vergleich diskrete Schaltung und MMIC
-
-
-
+% Poiché il MMIC è un involucro per tecnologia SMD, è necessario realizzare anche il circuito di accoppiamento esterno in tecnologia SMD.
+% La struttura complessiva dell’amplificatore risulterà quindi notevolmente più piccola rispetto alla tecnologia a componenti discreti.
+% Immagine confronto tra circuito discreto e MMIC

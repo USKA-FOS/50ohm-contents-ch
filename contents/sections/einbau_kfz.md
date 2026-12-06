@@ -1,50 +1,50 @@
-Mit dem Einbau einer Amateurfunkanlage in ein Motorfahrzeug macht das Autofahren gleich mehr Spaß. Über Relaisfunkstellen ist man gut mit anderen Amateurfunkstellen vernetzt und erhält so oftmals wertvolle Informationen zur Verkehrssituation auf der Fahrtstrecke. Für den Betrieb während der Fahrt ist - wie beim Smartphone - eine Freisprecheinrichtung erforderlich.
+Installare un impianto radioamatoriale in un veicolo a motore rende la guida immediatamente più divertente. Tramite le stazioni ripetitrici si è ben collegati con altre stazioni radioamatoriali e si ricevono spesso preziose informazioni sulla situazione del traffico lungo il percorso. Per l'uso durante la guida è necessario, come per lo smartphone, un dispositivo viva-voce.
 
 <margin>
-[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW]
+[photo:75:n_mobilfunkgeraet:Installazione dell'unità di controllo di un apparecchio radio VHF/UHF nella console centrale di un'automobile]
 </margin>
 
-Der Einbau von Geräten und Antennen ins Auto muss sorgfältig geplant und ausgeführt werden. Beim Anschließen der Versorgungsspannung an das Funkgerät, Einbau der Antenne und Verlegung der Leitungen im Fahrzeug sind die Vorgaben des Fahrzeugherstellers zu beachten, da ansonsten die Zulassung das Fahrzeugs gefährdet ist.
+L'installazione di apparecchi e antenne nell'auto deve essere pianificata ed eseguita con cura. Quando si collega la tensione di alimentazione all'apparecchio radio, si installa l'antenna e si posano i cavi nel veicolo, è necessario rispettare le specifiche del costruttore del veicolo, altrimenti l'omologazione del veicolo potrebbe essere compromessa.
 
 [question:NK308]
 
 ---
 
-Damit eine Mobilfunkantenne ihre Funksignale gut abstrahlt, sollte die Antenne möglichst mittig auf dem metallischen Fahrzeugdach montiert sein.  Dann bildet das Fahrzeugdach das Gegengewicht, ähnlich zur Erde bei einer Marconi-Antenne. Im einfachsten Fall verwendet man eine *Magnetfußantenne*. Häufig gibt es auch Vorgaben des Fahrzeugherstellers für die Einbauorte der Antenne.
+Affinché un'antenna mobile irradi bene i suoi segnali radio, l'antenna dovrebbe essere montata il più possibile al centro del tetto metallico del veicolo. In questo caso, il tetto del veicolo funge da contrappeso, simile alla terra in un'antenna Marconi. Nel caso più semplice si utilizza un'*antenna a base magnetica*. Spesso ci sono anche specifiche del costruttore del veicolo per i punti di installazione dell'antenna.
 
 <margin>
-[photo:64:n_magnetfussantenne:Magnetfußantenne auf Fahrzeugdach]
+[photo:64:n_magnetfussantenne:Antenna a base magnetica sul tetto del veicolo]
 </margin>
 
 [question:NK310]
 
-Werden Antennenleitungen einer Mobilfunkanlage parallel und sehr dicht zu anderen Leitungen im Fahrzeug verlegt, kann das Sendesignal die Fahrzeugelektronik stören. Antennenleitungen sollten deshalb so kurz wie möglich und mit möglichst großem Abstand von anderen Fahrzeugleitungen verlegt werden. Das Kreuzen anderer Leitungen hingegen ist oft unkritisch. 
+Se i cavi dell'antenna di un impianto mobile vengono posati parallelamente e molto vicini ad altri cavi nel veicolo, il segnale di trasmissione può disturbare l'elettronica del veicolo. Pertanto, i cavi dell'antenna dovrebbero essere il più corti possibile e posati con la massima distanza possibile dagli altri cavi del veicolo. L'incrocio con altri cavi, invece, è spesso non critico.
 
 [question:NK309]
 
-%TODO: In der Frage NK309 Wahlantwort B hat es einen Typo: Mototfahrzeug -> Motorfahrzeug
+%TODO: Nella domanda NK309 la risposta B ha un errore di battitura: Mototfahrzeug -> Motorfahrzeug
 
 ---
 
-Die Bordnetzspannung im Kraftfahrzeug erscheint zunächst ungefährlich, da man beim Berühren der Spannungen von $\qty{12}{\volt}$ oder $\qty{24}{\volt}$ keinen Stromschlag bekommen kann. Es muss aber auch bedacht werden, dass eine Fahrzeugbatterie sehr hohe Ströme liefern kann. Im Falle eines Kurzschlusses kann es schnell zu einem Lichtbogen, einem Kabelbrand oder sogar zu einem Fahrzeugbrand kommen. Mit dem *Unterschied zwischen Spannung und Strom* haben wir uns im Kapitel 6 schon beschäftigt. 
-% wenn möglich auf Kapitel verweisen. Da es mehr als eine Abschnitt ist, ist Verweis auf Abschnitt nicht möglich.
+La tensione dell'impianto elettrico di bordo di un veicolo a motore può inizialmente sembrare innocua, poiché toccando tensioni di $\qty{12}{\volt}$ o $\qty{24}{\volt}$ non si può prendere una scossa elettrica. Tuttavia, bisogna anche considerare che una batteria per veicoli può fornire correnti molto elevate. In caso di cortocircuito, si può rapidamente verificare un arco elettrico, un incendio del cavo o addirittura un incendio del veicolo. La *differenza tra tensione e corrente* l'abbiamo già trattata nel capitolo 6.
+% se possibile fare riferimento al capitolo. Poiché è più di una sezione, non è possibile fare riferimento a una sezione specifica.
 
 <margin>
-[photo:76:n_Kabelsicherung:Stromkabel mit Sicherungshalter]
+[photo:76:n_Kabelsicherung:Cavo di alimentazione con portafusibile]
 </margin>
 
 
 <danger>
-Bei einem Kurzschluss kann ein *Lichtbogen* entstehen, also eine elektrische Entladung, bei der Strom durch die eigentlich nicht leitende Luft fliesst. Dabei entstehen sehr hohe Temperaturen und ein sehr helles Leuchten, wodurch *Brandgefahr* besteht und die *Augen geschädigt* werden können.
+In caso di cortocircuito può formarsi un *arco elettrico*, cioè una scarica elettrica in cui la corrente scorre attraverso l'aria, normalmente non conduttiva. Ciò genera temperature molto elevate e una luce molto intensa, con conseguente *rischio di incendio* e possibile *danno agli occhi*.
 </danger>
 
 
-In der Versorgungsleitung des Fahrzeugfunkgerätes muss immer eine Sicherung des richtigen Werts verbaut sein! In Abbildung [ref:n_Kabelsicherung] ist ein üblicher Sicherungshalter mit eingesteckter Sicherung zu sehen. Bei qualitativ hochwertigen Geräten sind in beiden Kabeln Sicherungen verbaut. Eine für den Plus- und eine für den Minuspol. Damit ist ein besserer Schutz als mit nur einer Sicherung in der Zuleitung zum Pluspol gegeben.
+Nel cavo di alimentazione dell'apparecchio radio del veicolo deve sempre essere installato un fusibile del valore corretto! Nella figura [ref:n_Kabelsicherung] si vede un tipico portafusibile con fusibile inserito. Negli apparecchi di alta qualità sono installati fusibili in entrambi i cavi. Uno per il polo positivo e uno per il polo negativo. Ciò offre una protezione migliore rispetto a un solo fusibile nel cavo di alimentazione del polo positivo.
 
 <attention>
-*VORSICHT:* Wird ein Funkgerät direkt an die Fahrzeugbatterie angeschlossen, sollen Plus- und Minusleitung jeweils mit einer Sicherung abgesichert werden. Die Sicherungen werden möglichst nahe bei der Batterie eingebaut.
+*ATTENZIONE:* Se un apparecchio radio viene collegato direttamente alla batteria del veicolo, sia il cavo positivo che quello negativo devono essere protetti da un fusibile. I fusibili devono essere installati il più vicino possibile alla batteria.
 
-Die Sicherung in der Minusleitung schützt die Leitung im seltenen Fall, dass die normale Masseverbindung der Batterie zum Fahrzeug unterbrochen ist und dadurch ein hoher Fahrzeugstrom über eine andere Masseverbindung des Funkgeräts fliessen könnte.
+Il fusibile nel cavo negativo protegge il cavo nel raro caso in cui la normale connessione di massa della batteria al veicolo sia interrotta e, di conseguenza, un'elevata corrente del veicolo potrebbe fluire attraverso un'altra connessione di massa dell'apparecchio radio.
 </attention>
 
 [question:NK307]

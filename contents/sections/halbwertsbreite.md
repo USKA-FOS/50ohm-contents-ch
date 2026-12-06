@@ -1,9 +1,9 @@
-Aufgrund der Energieerhaltung gilt: Je höher der Gewinn einer Antenne in einer Richtung, umso niedriger muss der Gewinn in den anderen Richtungen in der Summe sein. Entsprechend haben Antennen mit einem hohen Gewinn oft einen geringen Öffnungswinkel, d. h. bereits bei kleinen Winkeln abweichend von der Hauptstrahlrichtung sinkt der Antennengewinn teils deutlich ab.
+In base alla conservazione dell'energia vale: quanto maggiore è il guadagno di un'antenna in una direzione, tanto minore deve essere il guadagno nelle altre direzioni, in somma. Pertanto, le antenne ad alto guadagno spesso presentano un angolo di apertura ridotto, cioè già a piccoli angoli rispetto alla direzione principale di irradiazione il guadagno dell'antenna diminuisce in modo significativo.
 
-Unter dem *Öffnungswinkel* oder der *Halbwertsbreite* verstehen wir den Winkel innerhalb dessen der Gewinn nicht um mehr als $\qty{3}{\dB}$, d. h. auf die halbe Strahlungsleistung bzw. auf das $\frac{1}{\sqrt{2}} \approx 0,707$-fache der maximalen Feldstärke (also der Feldstärke in Hauptstrahlungsrichtung) abfällt.
+Con *angolo di apertura* o *larghezza a metà potenza* si intende l'angolo entro il quale il guadagno non scende di oltre $\qty{3}{\dB}$, cioè fino alla metà della potenza irradiata o al valore $\frac{1}{\sqrt{2}} \approx 0,707$ della massima intensità di campo (ovvero dell'intensità di campo nella direzione principale di irradiazione).
 
 <margin>
-[picture:266:a_halbwertsbreite:Halbwertsbreite einer Richtantenne]
+[picture:266:a_halbwertsbreite:Larghezza a metà potenza di un'antenna direzionale]
 </margin>
 
 [question:AG219]

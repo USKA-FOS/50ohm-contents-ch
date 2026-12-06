@@ -1,1 +1,1 @@
-Kurs Klasse E (mit N)
+Corso Classe E (con N)

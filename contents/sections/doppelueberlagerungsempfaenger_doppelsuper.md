@@ -1,47 +1,47 @@
-In den Abschnitten [sec:ueberlagerungsempfaenger_einfachsuper_1] und [sec:ueberlagerungsempfaenger_einfachsuper_2] haben wir bereits den Superheterodynempfänger kennengelernt. In dieser Klasse wollen wir uns nun mit dem Doppelsuperheterodynempfänger beschäftigen. Im Gegensatz zum Einfachsuper werden im Doppelsuper 2 Zwischenfrequenzen verwendet, wie in Abbildung [ref:doppelsuper_blockschaltbild] gezeigt.
+Nelle sezioni [sec:ueberlagerungsempfaenger_einfachsuper_1] e [sec:ueberlagerungsempfaenger_einfachsuper_2] abbiamo già conosciuto il ricevitore supereterodina. In questa classe vogliamo ora occuparci del ricevitore supereterodina a doppia conversione. A differenza della supereterodina semplice, nella supereterodina a doppia conversione vengono utilizzate 2 frequenze intermedie, come mostrato nella figura [ref:doppelsuper_blockschaltbild].
 
 <margin>
-[picture:810:doppelsuper_blockschaltbild:Blockschaltbild eines Doppelsuper]
+[picture:810:doppelsuper_blockschaltbild:schema a blocchi di una supereterodina a doppia conversione]
 </margin>
 
-Durch die Verwendung einer hohen ersten ZF ist, wie im vorherigen Abschnitt beschrieben, eine gute Spiegelfrequenzunterdrückung möglich. Die beiden möglichen Empfangsfrequenzen liegen hierdurch sehr weit auseinander und eine Unterdrückung der ungewünschten Empfangsfrequenz (Spiegelfrequenz) ist durch Eingangsfilter vor dem ersten Mischer leicht möglich. 
+Utilizzando un primo FI alto, come descritto nella sezione precedente, è possibile una buona soppressione della frequenza immagine. Le due possibili frequenze di ricezione sono quindi molto distanti tra loro e la soppressione della frequenza di ricezione indesiderata (frequenza immagine) è facilmente possibile tramite filtri d'ingresso prima del primo mixer.
 
-Durch die Verwendung einer niedrigen 2. ZF kann im 2. Schritt eine hohe Trennschärfe des Empfängers erreicht werden, da für niedrige Frequenzen Filter mit hoher Güte und steilen Flanken technisch sehr gut realisierbar sind.
+Utilizzando un secondo FI basso, nel secondo passo si può ottenere un'elevata selettività del ricevitore, poiché per le basse frequenze i filtri con alto fattore di qualità e pendenza ripida sono tecnicamente molto ben realizzabili.
 
-Die erste ZF und die höchste gewünschte Empfangsfrequenz sollten bei einem Kurzwellenempfänger, je nach Empfängerkonzept, auch möglichst weit voneinander entfernt sein, um einen Direktempfang der ZF über die Antenne zu vermeiden. Die 1. ZF sollte daher das Doppelte der maximalen Empfangsfrequenz betragen.
+La prima FI e la più alta frequenza di ricezione desiderata in un ricevitore a onde corte, a seconda del concetto del ricevitore, dovrebbero anche essere il più possibile distanti l'una dall'altra per evitare una ricezione diretta della FI attraverso l'antenna. La prima FI dovrebbe quindi essere il doppio della massima frequenza di ricezione.
 
 <tip>
-Eine Erweiterung des Doppelsuper-Konzeptes wäre der Dreifach-Super, bei dem eine niedrige 3. ZF gebildet wird. Dies kann sinnvoll sein für spezielle Demodulationsverfahren oder für die Realisierung von Störunterdrückungsverfahren (Notchfilter). Die Berechnung der Zwischenfrequenzen und Oszillatorfrequenzen erfolgt hierbei entsprechend dem des Doppelsupers.
+Un'estensione del concetto di supereterodina a doppia conversione sarebbe la supereterodina a tripla conversione, in cui viene formata una terza FI bassa. Ciò può essere utile per speciali procedure di demodulazione o per l'implementazione di procedure di soppressione delle interferenze (filtri notch). Il calcolo delle frequenze intermedie e delle frequenze dell'oscillatore avviene qui di conseguenza come per la supereterodina a doppia conversione.
 </tip>
 
 [question:AF112]
 [question:AF113]
 
-Nach dem ersten Mischer kann zur Verbesserung der Großsignalfestigkeit ein sehr schmales Filter, welches auf die 1. ZF abgestimmt ist, eingesetzt werden. Man nennt dieses Filter *Roofing Filter*. Die Bandbreite des Roofing-Filters muss hierbei mindestens so groß wie die größte benötigte Bandbreite der vorgesehenen Betriebsarten sein.
+Dopo il primo mixer, per migliorare la robustezza ai segnali forti, può essere utilizzato un filtro molto stretto, sintonizzato sulla prima FI. Questo filtro è chiamato *Roofing Filter*. La larghezza di banda del filtro roofing deve essere almeno grande quanto la larghezza di banda massima richiesta dalle modalità operative previste.
 
 [question:AF114]
 [question:AF116]
 
-Der Doppelsuper setzt sich aus folgenden Funktionsblöcken zusammen:
+La supereterodina a doppia conversione è composta dai seguenti blocchi funzionali:
 
-1. HF-Teil mit Vorselektion
-2. Erster Mischer mit VFO zur Bildung der ersten ZF. Hierbei kann die Frequenz des VFO sowohl oberhalb als auch unterhalb der gewünschten Empfangsfrequenz liegen (jeweils um die 1. ZF versetzt)
-3. Erster ZF-Verstärker mit Filter (Roofing-Filter)
-4. Zweiter Mischer mit CO (Quarzoszillator) zur Bildung der zweiten ZF. Hierbei kann die Frequenz des CO sowohl oberhalb als auch unterhalb der 1. ZF liegen (jeweils um die 2. ZF versetzt)
-5. Zweiter ZF-Verstärker mit Filter (ZF-Filter je nach Modulationsart/Betriebsart, meist schaltbar).
-6. Produktdetektor oder Demodulator (je nach Betriebsart) ggf. mit BFO. Diese Stufe dient auch der Erzeugung einer Regelspannung für die Steuerung der Eingangsempfindlichkeit des Empfangszweigs (AGC)
-7. NF-Verstärker mit Lautsprecher-Ausgang oder Kopfhörer-Anschluss
+1. Parte HF con preselezione
+2. Primo mixer con VFO per formare la prima FI. Qui la frequenza del VFO può essere sia sopra che sotto la frequenza di ricezione desiderata (ciascuna spostata della prima FI)
+3. Primo amplificatore FI con filtro (filtro roofing)
+4. Secondo mixer con CO (oscillatore a quarzo) per formare la seconda FI. Qui la frequenza del CO può essere sia sopra che sotto la prima FI (ciascuna spostata della seconda FI)
+5. Secondo amplificatore FI con filtro (filtro FI a seconda del tipo di modulazione/modalità operativa, solitamente commutabile).
+6. Rivelatore a prodotto o demodulatore (a seconda della modalità operativa) eventualmente con BFO. Questo stadio serve anche alla generazione di una tensione di controllo per la regolazione della sensibilità d'ingresso del ramo di ricezione (AGC)
+7. Amplificatore BF con uscita altoparlante o connessione cuffie
 
 [question:AF209]
 [question:AF117]
 [question:AF210]
 
-Um die benötigten Oszillator-Frequenzen in Abhängigkeit einer gewünschten Empfangsfrequenz zu berechnen, muss man sich vergegenwärtigen, dass die Oszillatorfrequenzen jeweils ober- oder unterhalb der gewünschten Eingangsfrequenz des Mischers liegen können. Daher existieren für jede Mischerstufe jeweils zwei Lösungsmöglichkeiten.
+Per calcolare le frequenze dell'oscillatore necessarie in dipendenza da una frequenza di ricezione desiderata, bisogna rendersi conto che le frequenze dell'oscillatore possono trovarsi rispettivamente sopra o sotto la frequenza d'ingresso desiderata del mixer. Pertanto, per ogni stadio mixer esistono due possibilità di soluzione.
 
-1. Oszillatorfrequenz = Eingangsfrequenz + Ausgangsfrequenz
-2. Oszillatorfrequenz = Eingangsfrequenz - Ausgangsfrequenz
+1. Frequenza dell'oscillatore = Frequenza d'ingresso + Frequenza d'uscita
+2. Frequenza dell'oscillatore = Frequenza d'ingresso - Frequenza d'uscita
 
-Mit diesem Wissen lassen sich die folgenden Fragen beantworten.
+Con questa conoscenza si possono rispondere le seguenti domande.
 
 [question:AF120]
 [question:AF118]

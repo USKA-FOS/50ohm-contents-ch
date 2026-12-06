@@ -1,17 +1,17 @@
-## Energieerhaltung und Öffnungswinkel
+## Conservazione dell'energia e angolo di apertura
 
-* Höherer Gewinn in einer Richtung bedeutet gemäß Energieerhaltung, dass der Gewinn in den übrigen Richtungen insgesamt niedriger sein muss
-* Antennen mit hohem Gewinn besitzen oft einen schmalen Öffnungswinkel – schon bei kleinen Abweichungen von der Hauptstrahlrichtung sinkt der Gewinn deutlich
+* Un guadagno maggiore in una direzione, secondo la conservazione dell'energia, implica che il guadagno nelle altre direzioni debba essere complessivamente inferiore
+* Le antenne ad alto guadagno spesso hanno un angolo di apertura stretto – già con piccoli scostamenti dalla direzione di massima radiazione il guadagno diminuisce notevolmente
 
 ---
 <left>
-[picture:266:a_richtdiagramm:Richtdiagramm einer gerichteten Antenne]
+[picture:266:a_richtdiagramm:Diagramma di radiazione di un'antenna direttiva]
 </left>
 <right>
-* Der *Öffnungswinkel* bzw. die *Halbwertsbreite* definiert den Winkel, in dem der Gewinn nicht um mehr als $\qty{3}{\dB}$ abfällt
-* d. h. auf die halbe Strahlungsleistung oder $\tfrac{1}{\sqrt{2}} \approx 0,707$ der maximalen Feldstärke
+* L'*angolo di apertura* o *larghezza a metà potenza* definisce l'angolo in cui il guadagno non scende di più di $\qty{3}{\dB}$
+* cioè fino alla metà della potenza irradiata o a \frac{1}{\sqrt{2}} \approx 0,707 dell'intensità di campo massima
 </right>
-  
+
 ---
 
 [question:AG219]

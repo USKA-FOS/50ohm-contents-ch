@@ -1,50 +1,50 @@
-Im Abschnitt [sec:oszilloskop_1] haben wir gelernt, dass ein Oszilloskop den zeitlichen Verlauf von Spannungen darstellt. Wir können also mit einem Oszilloskop Signalverläufe prüfen. 
+Nella sezione [sec:oszilloskop_1] abbiamo imparato che un oscilloscopio rappresenta l'andamento temporale delle tensioni. Possiamo quindi utilizzare un oscilloscopio per verificare le forme d'onda dei segnali.
 
 [question:AI301]
 
 <margin>
-[picture:1005:a_impulsbreite:Bestimmung der Impulsbreite eines nicht-idealen Rechtecksignals]
+[picture:1005:a_impulsbreite:Determinazione della larghezza dell'impulso di un segnale rettangolare non ideale]
 </margin>
 
 ---
 
-Neben den sinusförmigen Wechselspannungen kommen durch die Digitaltechnik auch rechteckförmige Spannungen vor. Einen exakt rechteckigen Spannungsverlauf kann es aber nicht geben. Die Kanten sind immer ein bisschen schräg oder verformt. Die Zeit zwischen dem Ansteigen und dem Abfallen eines Rechtecks, die man Pulsbreite oder Impulsdauer nennt, wird deshalb immer bei halber Höhe, also bei 50% der Spannung, gemessen. So  ist sichergestellt, dass beim gleichen Signal alle zum gleichen Messergebnis kommen.
+Oltre alle tensioni alternate sinusoidali, a causa della tecnologia digitale, si presentano anche tensioni rettangolari. Tuttavia, non può esistere un andamento di tensione perfettamente rettangolare. I bordi sono sempre un po' inclinati o deformati. Il tempo tra la salita e la discesa di un rettangolo, chiamato larghezza dell'impulso o durata dell'impulso, viene quindi sempre misurato a metà altezza, cioè al 50% della tensione. In questo modo si garantisce che per lo stesso segnale tutti ottengano lo stesso risultato di misura.
 
 <indepth>
-Grund für diese Verformungen sind die unvermeidlichen Kapazitäten und Induktivitäten in Leitungen und Bauteilen, die wie Filter wirken und die hohen Frequenzanteile eines Rechtecksignals dämpfen.
+La causa di queste deformazioni è costituita dalle capacità e dalle induttanze inevitabili nei cavi e nei componenti, che agiscono come filtri e attenuano le componenti ad alta frequenza di un segnale rettangolare.
 </indepth>
 
 [question:AI303]
 [question:EI303]
 
-% TODO Die Frage EI303 ist nicht vorhanden. Bitte siehe Issue #52.
+% TODO La domanda EI303 non è presente. Si prega di vedere Issue #52.
 
-Oszilloskope können Signale mit unterschiedlichsten Frequenzen und Verläufen darstellen. Damit diese Signale auf dem Bildschirm stabil erscheinen, besitzen Oszilloskope eine sogenannte Triggereinrichtung (engl. trigger = „auslösen“). Dabei überwacht das Gerät das Eingangssignal kontinuierlich und startet die Aufnahme genau dann, wenn eine zuvor festgelegte Bedingung erfüllt ist – zum Beispiel, wenn das Signal eine bestimmte Spannung, die sogenannte Triggerspannung, überschreitet. Ab diesem Moment beginnt die Abtastung und Speicherung der Messwerte, die anschließend als Kurve auf dem Bildschirm dargestellt werden.
+Gli oscilloscopi possono rappresentare segnali con frequenze e andamenti molto diversi. Affinché questi segnali appaiano stabili sullo schermo, gli oscilloscopi possiedono un cosiddetto sistema di trigger (dall'inglese trigger = «innescare»). In questo caso, l'apparecchio monitora continuamente il segnale di ingresso e avvia l'acquisizione esattamente quando una condizione precedentemente definita è soddisfatta – ad esempio, quando il segnale supera una determinata tensione, la cosiddetta tensione di trigger. Da quel momento inizia il campionamento e la memorizzazione dei valori misurati, che successivamente vengono rappresentati come curva sullo schermo.
 
 
-Durch dieses Verfahren startet jede Darstellung stets am gleichen Signalzustand, sodass periodische Signale wie Sinusschwingungen oder Rechteckimpulse scheinbar eingefroren und klar erkennbar sind. Digitale Oszilloskope können darüber hinaus auch Einzelbilder anzeigen, den Bildschirm also „einfrieren“. Das erleichtert die Analyse nichtperiodischer Signale. Die dafür vorgesehene Taste ist meist mit SINGLE beschriftet. Außerdem lassen sich mehrere Messungen überlagern, um beispielsweise zeitliche Schwankungen eines Signals (engl. jitter) sichtbar zu machen.
+Grazie a questa procedura, ogni rappresentazione inizia sempre nello stesso stato del segnale, in modo che segnali periodici come oscillazioni sinusoidali o impulsi rettangolari appaiano apparentemente congelati e chiaramente riconoscibili. Gli oscilloscopi digitali possono inoltre visualizzare anche immagini singole, cioè «congelare» lo schermo. Questo facilita l'analisi di segnali non periodici. Il tasto previsto per questo è solitamente etichettato con SINGLE. Inoltre, è possibile sovrapporre più misurazioni, ad esempio per rendere visibili le fluttuazioni temporali di un segnale (dall'inglese jitter).
 
 [question:AI302]
 
 %<indepth>
-%Abbildung [ref:a_oszilloskop_einzelbild] zeigt ein Einzelbild aus der Musikaufnahme von Abbildung [ref:a_oszilloskop_ueberlagerung]. Es wurde von einem älteren Oszilloskop abfotografiert, das hauptsächlich analog arbeitet und zusätzlich einen kleinen digitalen %Speicher besitzt.
-%[photo:222:a_oszilloskop_einzelbild:Einzelbild aus einer Musikaufnahme]
+%La figura [ref:a_oszilloskop_einzelbild] mostra un'immagine singola dalla registrazione musicale della figura [ref:a_oszilloskop_ueberlagerung]. È stata fotografata su un oscilloscopio più vecchio, che lavora principalmente in modo analogico e possiede inoltre una piccola memoria digitale.
+%[photo:222:a_oszilloskop_einzelbild:Immagine singola da una registrazione musicale]
 %</indepth>
 
-Nicht jede Leitung eignet sich für Hochfrequenzsignale – das gilt auch für die Verbindung zwischen Messobjekt und Oszilloskop. Dafür verwendet man in der Regel sogenannte Tastköpfe. Sie stellen die Verbindung her und sorgen dafür, dass das Signal möglichst unverfälscht übertragen wird, ohne die Schaltung stark zu belasten. Dazu reduzieren sie die Signalspannung (z. B. im Verhältnis 10:1), passen Widerstand und Kapazität an und enthalten oft eine Kompensation für hohe Frequenzen.
+Non ogni cavo è adatto per segnali ad alta frequenza – questo vale anche per la connessione tra l'oggetto di misura e l'oscilloscopio. Per questo si utilizzano generalmente le cosiddette sonde di prova. Esse stabiliscono la connessione e garantiscono che il segnale venga trasmesso il più possibile senza distorsioni, senza caricare eccessivamente il circuito. A tal fine, riducono la tensione del segnale (ad esempio in un rapporto 10:1), adattano la resistenza e la capacità e spesso contengono una compensazione per le alte frequenze.
 
-Ein Tastkopf besteht aus einem griffähnlichen Gehäuse, vergleichbar mit einem Kugelschreiber. An seiner Spitze können verschiedene Haken oder Nadeln angebracht werden, um die Messstelle zu kontaktieren. Die Masseverbindung erfolgt über eine Krokodilklemme (siehe Abbildung [ref:a_oszilloskop_messung]). Abbildung [ref:a_oszilloskop_tastkoepfe] zeigt drei Beispiele solcher Tastköpfe. Hochwertige Modelle sind entsprechend teuer, da sie hohe Bandbreiten, minimale Signalverfälschung und eine präzise Mechanik bieten müssen.
+Una sonda di prova è costituita da un alloggiamento simile a una penna, paragonabile a una penna a sfera. Alla sua punta possono essere applicati diversi ganci o aghi per contattare il punto di misura. La connessione di massa avviene tramite una pinza a coccodrillo (vedi figura [ref:a_oszilloskop_messung]). La figura [ref:a_oszilloskop_tastkoepfe] mostra tre esempi di tali sonde di prova. I modelli di alta qualità sono di conseguenza costosi, poiché devono offrire un'ampia larghezza di banda, una distorsione minima del segnale e una meccanica precisa.
 
 <margin>
-[photo:224:a_oszilloskop_messung:Messung mit einem Tastkopf. Zwischen den Dioden D1 und D2 ist die Prüfspitze zu sehen und weiter links die Krokodilklemme für die Masseverbindung.]
+[photo:224:a_oszilloskop_messung:Misurazione con una sonda di prova. Tra i diodi D1 e D2 si vede la punta di prova e più a sinistra la pinza a coccodrillo per la connessione di massa.]
 </margin>
 
 <margin>
-[photo:223:a_oszilloskop_tastkoepfe:Tastköpfe mit verschiedenen Prüfspitzen. Die Krokodilklemmen wurden für diese Aufnahme abgenommen.]
+[photo:223:a_oszilloskop_tastkoepfe:Sonde di prova con diverse punte di prova. Le pinze a coccodrillo sono state rimosse per questa foto.]
 </margin>
 
-Die einfachsten Tastköpfe verbinden die Prüfspitze direkt mit dem Messeingang. Man spricht von 1:1-Tastköpfen, weil die an der Spitze anliegende Spannung unverändert zum Oszilloskop gelangt. Tastköpfe für hohe Frequenzen sind aufwändiger gebaut. Sie teilen die Eingangsspannung auf einen kleineren Wert, oft ein Zehntel, herunter. Wenn man mit so einem 10:1-Tastkopf eine Spannung von 10 Volt misst, wird auf dem Bildschirm 1 Volt angezeigt.
+Le sonde di prova più semplici collegano direttamente la punta di prova all'ingresso di misura. Si parla di sonde 1:1, perché la tensione presente alla punta arriva inalterata all'oscilloscopio. Le sonde di prova per alte frequenze sono costruite in modo più elaborato. Esse riducono la tensione d'ingresso a un valore più piccolo, spesso un decimo. Se si misura una tensione di 10 volt con una sonda 10:1, sullo schermo viene visualizzato 1 volt.
 
 <indepth>
-Bei manchen Oszilloskopen kann man einstellen, welches Teilverhältnis der Tastkopf hat. Dann wird auf dem Bildschirm die tatsächliche Spannung angezeigt. Passive 10:1-Tastköpfe enthalten unter anderem einen $\qty{9}{\mega\ohm}$-Widerstand, der im Signalweg liegt. Oszilloskope haben in der Regel einen Innenwiderstand von $\qty{1}{\mega\ohm}$. So ergibt sich ein 10:1-Spannungsteiler. Außerdem ist im Tastkopf oder im Stecker ein kleiner Drehkondensator vorhanden. Er dient zur Anpassung der Kapazität von Tastkopf und Kabel an den Messeingang und wird so eingestellt, dass ein Rechtecksignal möglichst unverfälscht auf dem Bildschirm erscheint. Neben den hier beschriebenen, passiven Tastköpfen existieren mehrere andere Varianten. Es gibt zum Beispiel Tastköpfe mit angepasstem $\qty{50}{\ohm}$-Koaxkabel. Sie sind besonders gut für sehr hohe Frequenzen geeignet, haben aber nur einen relativ kleinen Innenwiderstand. Aktive Ausführungen lösen dieses Problem, indem das Signal direkt im Tastkopf verstärkt wird.
+Su alcuni oscilloscopi è possibile impostare quale rapporto di divisione ha la sonda. Quindi sullo schermo viene visualizzata la tensione effettiva. Le sonde passive 10:1 contengono, tra l'altro, una resistenza da $\qty{9}{\mega\ohm}$ che si trova nel percorso del segnale. Gli oscilloscopi hanno generalmente una resistenza interna di $\qty{1}{\mega\ohm}$. In questo modo si ottiene un partitore di tensione 10:1. Inoltre, nella sonda o nel connettore è presente un piccolo condensatore variabile. Serve per adattare la capacità della sonda e del cavo all'ingresso di misura e viene regolato in modo che un segnale rettangolare appaia il più possibile senza distorsioni sullo schermo. Oltre alle sonde passive qui descritte, esistono diverse altre varianti. Ci sono, ad esempio, sonde con cavo coassiale adattato a $\qty{50}{\ohm}$. Sono particolarmente adatte per frequenze molto elevate, ma hanno solo una resistenza interna relativamente piccola. Le versioni attive risolvono questo problema amplificando il segnale direttamente nella sonda.
 </indepth>

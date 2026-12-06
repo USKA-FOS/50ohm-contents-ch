@@ -1,27 +1,25 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* Ziel beim Aufbau einer Funkanlage: Nur die Antenne soll Signale abstrahlen bzw. aufnehmen
-* Dazu eignen sich geschirmte Leitungen, z.B. Koaxialkabel
-* Im Idealfall strahlen sie selbst nicht oder nehmen keine Strahlung auf
+* L'obiettivo nella costruzione di un impianto radioamatoriale è che solo l'antenna irradii o riceva i segnali
+* A questo scopo sono adatti cavi schermati, ad esempio il cavo coassiale
+* In condizioni ideali, questi non irradiano o ricevono radiazioni
 
 ---
 <left>
-* Unsymmetrisches Koaxialkabel wird an symmetrischen Dipol angeschlossen
-* Auf der Außenseite des Koaxialkabels können hochfrequente Ströme fließen
-* Dadurch strahlt das Kabel selbst $\rightarrow$ *Mantelwellen*
-* Mantelströme fehlen, was zur Verformung der Richtcharakteristik führt
+* Un cavo coassiale asimmetrico viene collegato a un dipolo simmetrico
+* Sulla parte esterna del cavo coassiale possono scorrere correnti ad alta frequenza
+* In questo modo il cavo stesso irradia $\rightarrow$ *correnti sulla calza*
+* Le correnti sulla calza mancano, causando una deformazione del diagramma di irradiazione
 </left>
 <right>
-[picture:633:e_mantelwelle_effekt:Mantelstrom bei $I_3$]
+[picture:633:e_mantelwelle_effekt:Corrente sulla calza con $I_3$]
 </right>
 <note>
-Koaxialkabel kann man sich als drei Leiter vorstellen:
+Il cavo coassiale può essere immaginato come tre conduttori:
   
-1. Außenseite des Innenleiters
-2. Innenseite des Außenleiters
-3. Außenseite des Außenleiters
+1. Parte esterna del conduttore interno
+2. Parte interna del conduttore esterno
+3. Parte esterna del conduttore esterno
 
-Mantelströme hängen mit dem Skineffekt zusammen, der im HB9-Kurs behandelt wird 
+Le correnti sulla calza sono legate all'effetto pelle, che viene trattato nel corso di classe A
 </note>
 ---
 [question:EG405]
@@ -30,10 +28,10 @@ Mantelströme hängen mit dem Skineffekt zusammen, der im HB9-Kurs behandelt wir
 ---
 [question:EG404]
 ---
-## Mantelwellen verhindern
+## Prevenire le correnti sulla calza
 
-* Durch ein *Symmetrierglied*, einen Balun (balanced-unbalanced)
-* Oder zur Dämpfung Koaxialkabel auf einen Ferritkern wickeln
+* Mediante un *elemento di simmetrizzazione*, un balun (balanced-unbalanced)
+* Oppure, per attenuare, avvolgere il cavo coassiale su un nucleo di ferrite
 
 ---
 [question:EG407]

@@ -1,22 +1,22 @@
-Kommen wir jetzt zurück zu den Halbleitern. Wie wir schon im Abschnitt [sec:leiter_nichtleiter] gelernt haben, sind das Materialien, die nur unter bestimmten Umständen leiten. Halbleiter wie Silizium oder Germanium weisen sowohl Eigenschaften von Leitern als auch von Nichtleitern auf. Die genaue Funktionsweise wird im Kapitel *Bauelemente* besprochen.
+Torniamo ora ai semiconduttori. Come abbiamo già imparato nella sezione [sec:leiter_nichtleiter], si tratta di materiali che conducono solo in determinate circostanze. Semiconduttori come il silicio o il germanio presentano proprietà sia dei conduttori che degli isolanti. Il funzionamento esatto è discusso nel capitolo *Componenti*.
 
-Das einfachste Bauteil, das aus Halbleitern besteht, ist die *Diode*, die in der Abbildung [ref:n_halbleiter_dioden] gezeigt wird. Die Diode hat die interessante Eigenschaft, dass Strom nur *in einer Richtung* durch sie hindurchfließen kann.
+Il componente più semplice, costituito da semiconduttori, è il *diodo*, mostrato nella figura [ref:n_halbleiter_dioden]. Il diodo ha la proprietà interessante che la corrente può fluire attraverso di esso solo *in una direzione*.
 
 <margin>
-[photo:204:n_halbleiter_dioden:Schaltzeichen und Bauformen von Dioden]
+[photo:204:n_halbleiter_dioden:Simboli circuitali e forme costruttive dei diodi]
 </margin>
 
 [question:NC401]
 
 ---
 
-Die Anschlüsse einer Diode bezeichnet man als *Anode* und *Kathode*. Ersetzt man in einem Stromkreis einen Draht durch eine Diode, so kann Strom in Richtung von der Anode zur Kathode fließen, aber nicht andersherum. Eine Diode verhält sich wie ein automatischer Schalter: Schließt man den Plus-Pol an die Anode und den Minus-Pol an die Kathode, dann ist der Schalter geschlossen und die Diode leitet. Schließt man aber andersherum den Plus-Pol an die Kathode und den Minus-Pol an die Anode, dann verhält sich die Diode wie ein offener Schalter und leitet nicht.
+I terminali di un diodo sono chiamati *anodo* e *catodo*. Se si sostituisce un filo in un circuito con un diodo, la corrente può fluire dall'anodo al catodo, ma non viceversa. Un diodo si comporta come un interruttore automatico: se si collega il polo positivo all'anodo e il polo negativo al catodo, l'interruttore è chiuso e il diodo conduce. Se invece si collega il polo positivo al catodo e il polo negativo all'anodo, il diodo si comporta come un interruttore aperto e non conduce.
 
 <margin>
-[picture:666:n_halbleiter_diode_merkhilfe:Merkhilfe Diode]
+[picture:666:n_halbleiter_diode_merkhilfe:Aiuto mnemonico per il diodo]
 </margin>
 
-Das Ganze kann man sich mit Hilfe der Abbildung [ref:n_halbleiter_diode_merkhilfe] gut merken: Das Symbol der Diode zeigt wie ein Pfeil in die technische Stromrichtung. Die Anschlussnamen Anode und Kathode kann man sich gut merken, indem man das Symbol der Diode um die Anfangsbuchstaben A und K ergänzt.
+Il tutto può essere ricordato bene con l'aiuto della figura [ref:n_halbleiter_diode_merkhilfe]: il simbolo del diodo indica come una freccia il verso convenzionale della corrente. I nomi dei terminali anodo e catodo possono essere ricordati facilmente aggiungendo al simbolo del diodo le lettere iniziali A e K.
 
 [question:NC403]
 [question:NC404]
@@ -24,10 +24,10 @@ Das Ganze kann man sich mit Hilfe der Abbildung [ref:n_halbleiter_diode_merkhilf
 
 ---
 
-Eine spezielle Diode ist die Leuchtdiode, oder kurz LED (englisch "light-emitting diode"). Das ist eine Diode, die leuchtet, sobald Strom durch sie hindurchfließt. Das Schaltbild einer LED entspricht der Diode mit zwei zusätzlichen Pfeilen, die das Leuchten andeuten (Abbildung [ref:n_halbleiter_led]). Abgesehen davon, dass die LED leuchtet, verhält sie sich genauso wie jede andere Diode: Sie lässt den Strom nur in einer Richtung hindurchfließen.
+Un diodo speciale è il diodo luminoso, o LED in breve (dall'inglese «light-emitting diode»). È un diodo che si illumina non appena la corrente lo attraversa. Lo schema elettrico di un LED corrisponde a quello del diodo con due frecce aggiuntive che indicano l'illuminazione (figura [ref:n_halbleiter_led]). A parte il fatto che il LED si illumina, si comporta esattamente come qualsiasi altro diodo: lascia passare la corrente solo in una direzione.
 
 <margin>
-[photo:205:n_halbleiter_led:Schaltzeichen und Bauformen von LEDs]
+[photo:205:n_halbleiter_led:Simboli circuitali e forme costruttive dei LED]
 </margin>
 
 [question:NC402]

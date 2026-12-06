@@ -1,30 +1,30 @@
-## Internationale Landeskenner
+## Prefissi nazionali internazionali
 
 <left>
-* Der vordere Teil eines Rufzeichens enthält den Landeskenner
-* Er hilft, eine Station geografisch einzuordnen
-* Die Zuordnung wird international durch die ITU geregelt
+* La parte iniziale di un nominativo contiene il prefisso nazionale
+* Aiuta a localizzare geograficamente una stazione
+* L’assegnazione è regolamentata a livello internazionale dall’ITU
 </left>
 <right>
-[picture:656:swl_landeskenner_europa:Ausgewählte Amateurfunk-Landeskenner in Europa]
+[picture:656:swl_landeskenner_europa:Alcuni prefissi nazionali radioamatoriali in Europa]
 </right>
 
---- style="font-size: 0.75em;"
+--- style=«font-size: 0.75em;»
 
-### Landeskenner für die DE-Prüfung
+### Prefissi nazionali per l’esame DE
 
-| l: Landeskenner | l: Land | l: Merkhilfe |
-| EA | Spanien | EspaniA |
-| F | Frankreich | Anfangsbuchstabe |
-| LX | Luxemburg | LuXemburg |
-| OE | Österreich | OEsterreich |
-| OK | Tschechien | |
-| ON | Belgien | |
-| PA | Niederlande | französisch: PAys-Bas |
-| SP | Polen | Schönes Polen |
+| l: Prefisso | l: Paese | l: Aiuto mnemonico |
+| EA | Spagna | EspaniA |
+| F | Francia | Prima lettera |
+| LX | Lussemburgo | LuXemburgo |
+| OE | Austria | OEsterreich |
+| OK | Repubblica Ceca | |
+| ON | Belgio | |
+| PA | Paesi Bassi | francese: PAys-Bas |
+| SP | Polonia | Polonia Splendida |
 
 <note>
-Im praktischen Betrieb neue Präfixe nachschlagen und zusammen mit dem Land im Logbuch notieren. So wächst das Wissen mit jeder gehörten Station.
+Durante l’attività pratica, consultare i nuovi prefissi e annotarli insieme al paese nel registro delle stazioni. In questo modo, le conoscenze cresceranno con ogni stazione ascoltata.
 </note>
 
 ---

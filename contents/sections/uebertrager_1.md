@@ -1,80 +1,79 @@
-Warum gibt es ein $\qty{230}{\volt}$-Wechselspannungsnetz? Wechselspannung bietet gegenüber Gleichspannung einen entscheidenden Vorteil: Sie lässt sich mithilfe von Transformatoren einfach und mit geringen Verlusten auf andere Spannungswerte umsetzen. Dadurch ist eine effiziente Anpassung der Spannung für Übertragung und Nutzung möglich.
+Perché esiste una rete a $\qty{230}{\volt}$ in tensione alternata? La tensione alternata offre un vantaggio decisivo rispetto alla tensione continua: può essere convertita in altri valori di tensione in modo semplice ed efficiente con l’ausilio di trasformatori, con perdite ridotte. Ciò consente un adattamento efficiente della tensione per la trasmissione e l’utilizzo.
 
-Auf Grund der Selbstinduktion in Spulen lässt sich Energie bei Wechselspannung zwischen zwei Spulen, wie in Abbildung [ref:e_netztrafo] gezeigt, übertragen. Es entsteht ein neues Bauelement, der *Übertrager* oder *Transformator*, kurz *Trafo*. Er besteht aus zwei Spulen, die über einen Eisen- oder Ferritkern magnetisch gekoppelt sind. Damit die Seiten auseinandergehalten werden können, spricht man von Primärseite mit der Windungszahl $N_P$ und der Sekundärseite mit der Windungszahl $N_S$.
+Grazie all’autoinduzione nelle bobine, l’energia può essere trasmessa tra due bobine, come mostrato nella figura [ref:e_netztrafo], in caso di tensione alternata. Nasce così un nuovo componente, il *trasformatore* o *trasmettitore*, abbreviato in *Trafo*. Esso è costituito da due bobine accoppiate magneticamente tramite un nucleo di ferro o di ferrite. Per distinguerle, si parla di lato primario con numero di spire $N_P$ e di lato secondario con numero di spire $N_S$.
 
 <margin>
-[picture:1017:e_netztrafo:Schaltbild Transformator]
+[picture:1017:e_netztrafo:Schema del trasformatore]
 </margin>
 
 <margin>
-[photo:239:e_Trafo mit getrennten Wicklungen:Trafo mit sichtbar getrennten Wicklungen]
+[photo:239:e_Trafo mit getrennten Wicklungen:Trasformatore con avvolgimenti visibilmente separati]
 </margin>
 
-Ein Transformator dient zur Umsetzung einer hohen Wechselspannung z. B. $\qty{230}{\volt}$ in eine 
-niedrigere Wechselspannung z. B. $\qty{13,8}{\volt}$. Ein Transformator kann nur Wechselspannungen übertragen. Legt man unerlaubt eine Gleichspannung an einen Transformator an, wirkt dieser aufgrund des geringen ohmschen Widerstands der Primärwicklung wie ein Kurzschluss. Der Transformator kann dadurch stark überhitzen und im schlimmsten Fall durchbrennen.
+Un trasformatore serve per convertire una tensione alternata elevata, ad esempio $\qty{230}{\volt}$, in una tensione alternata più bassa, ad esempio $\qty{13,8}{\volt}$. Un trasformatore può trasmettere solo tensioni alternate. Se si applica erroneamente una tensione continua a un trasformatore, questo, a causa della bassa resistenza ohmica dell’avvolgimento primario, si comporta come un cortocircuito. Il trasformatore può surriscaldarsi notevolmente e, nel peggiore dei casi, bruciarsi.
 
 ---
 
-Das Übersetzungsverhältnis eines Transformators lässt sich wie folgt angeben:
+Il rapporto di trasformazione di un trasformatore può essere espresso come segue:
 
-$ü = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
+$r = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
 
-Das Verhältnis der Windungszahlen entspricht somit dem Verhältnis der Spannungen. Durch Umstellen dieser Grundgleichung lassen sich sowohl die Spannungen $U$ als auch die Windungszahlen $N$ auf der Primär- oder Sekundärseite berechnen.
+Il rapporto tra il numero di spire corrisponde quindi al rapporto tra le tensioni. Riorganizzando questa equazione fondamentale, è possibile calcolare sia le tensioni $U$ che il numero di spire $N$ sul lato primario o secondario.
 
 <indepth>
-Diese Beziehungen gelten für den Idealfall eines unbelasteten Transformators, also für den sogenannten Leerlauffall. Leerlauf bedeutet, dass an der Sekundärseite keine Last angeschlossen ist.
+Queste relazioni valgono per il caso ideale di un trasformatore scarico, cioè per la cosiddetta condizione a vuoto. Il termine a vuoto significa che non è collegata alcuna utenza al lato secondario.
 </indepth>
 
 [question:EC401]
 
-Wir rechnen: 
+Eseguiamo il calcolo:
 
-$\begin{align*}ü = \frac{15}{1} = 15 &= \frac{\qty{230}{\volt}}{U_S} &\quad\quad\quad &|~\cdot~U_S\\[1.5ex]15 \cdot U_S &= \qty{230}{\volt} &\quad\quad\quad &|~:~15\\[1.5ex]U_S &= \frac{\qty{230}{\volt}}{15} = \qty{15,33}{\volt}\end{align*}$
+$\begin{align*}r = \frac{15}{1} = 15 &= \frac{\qty{230}{\volt}}{U_S} &\quad\quad\quad &|~\cdot~U_S\\[1.5ex]15 \cdot U_S &= \qty{230}{\volt} &\quad\quad\quad &|~:~15\\[1.5ex]U_S &= \frac{\qty{230}{\volt}}{15} = \qty{15,33}{\volt}\end{align*}$
 
 [question:EC402]
 
-Wir stellen erstmal fest, dass $N_P = 5\cdot N_S$ und das $U_P = \qty{230}{\volt}$ gegeben ist. Gesucht ist wieder die Spannung $U_S$.
+Osserviamo innanzitutto che $N_P = 5\cdot N_S$ e che $U_P = \qty{230}{\volt}$ è dato. Si cerca nuovamente la tensione $U_S$.
 
-$ü = \frac{5\cdot N_S}{N_S} = \frac{\qty{230}{\volt}}{U_S}$ 
+$r = \frac{5\cdot N_S}{N_S} = \frac{\qty{230}{\volt}}{U_S}$
 
-Die $N_S$ kürzen sich weg so bleibt nur übrig:
+Le $N_S$ si semplificano, rimane solo:
 
-$ü = 5 = \frac{\qty{230}{\volt}}{U_S}$ 
+$r = 5 = \frac{\qty{230}{\volt}}{U_S}$
 
-Wir multiplizieren auf beiden Seiten mit $U_S$ und teilen auf beiden Seiten durch 5.
+Moltiplichiamo entrambi i lati per $U_S$ e dividiamo entrambi i lati per 5.
 
-$U_S = \frac{\qty{230}{\volt}}{5}$ 
+$U_S = \frac{\qty{230}{\volt}}{5}$
 
-Bei der Folgenden Frage ist die Sekundärwindungszahl gesucht. 
+Nella domanda seguente si cerca il numero di spire secondarie.
 
 [question:EC403]
 
-Gegeben ist $N_P=600$, $U_P=\qty{230}{\volt}$ und $U_S=\qty{11,5}{\volt}$. Gesucht wird die Sekundärwindungszahl $N_S$.
+Dati: $N_P=600$, $U_P=\qty{230}{\volt}$ e $U_S=\qty{11,5}{\volt}$. Si cerca il numero di spire secondarie $N_S$.
 
-$\frac{600}{N_S} = \frac{\qty{230}{\volt}}{\qty{11,5}{\volt}}$ 
+$\frac{600}{N_S} = \frac{\qty{230}{\volt}}{\qty{11,5}{\volt}}$
 
-Das vereinfacht sich zu:
+Questo si semplifica in:
 
-$\frac{600}{N_S} = 20$ 
+$\frac{600}{N_S} = 20$
 
-Wir multiplizieren auf beiden Seiten mit $N_S$ und teilen auf beiden Seiten durch $20$.
+Moltiplichiamo entrambi i lati per $N_S$ e dividiamo entrambi i lati per 20.
 
 $N_S = \frac{600}{20} = 30$
 
-Der folgende Trafo setzt die Ausgangsspannung $U_S$ hoch, deshalb muss die Sekundärwindungszahl größer als die Primärwindungszahl sein.
+Il trasformatore seguente aumenta la tensione d’uscita $U_S$, pertanto il numero di spire secondarie deve essere maggiore di quello primario.
 
 [question:EC404]
 
-Gegeben ist $N_P= 150$, $U_P=\qty{45}{\volt}$ und  $U_S=\qty{180}{\volt}$. Gesucht wird $N_S$.
+Dati: $N_P= 150$, $U_P=\qty{45}{\volt}$ e $U_S=\qty{180}{\volt}$. Si cerca $N_S$.
 
-Wir setzen ein:
+Inseriamo i valori:
 
 $ \frac{150}{N_S} = \frac{\qty{45}{\volt}}{\qty{180}{\volt}}$
 
-Dies vereinfacht sich zu 
+Questo si semplifica in:
 
 $ \frac{150}{N_S} =0,25 $
 
-Wir multiplizieren wieder auf beiden Seiten mit $N_S$ und teilen auf beiden Seiten durch $0,25$.
+Moltiplichiamo nuovamente entrambi i lati per $N_S$ e dividiamo entrambi i lati per 0,25.
 
 $ N_S= \frac{150}{0,25} = 600$

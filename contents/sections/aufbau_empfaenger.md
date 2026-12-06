@@ -1,34 +1,34 @@
-Schauen wir uns zunächst an, wie ein Empfänger aufgebaut ist. In Abbildung [ref:aufbau_empfaenger_blockdiagramm] gehen wir zur Vereinfachung nicht auf die Ebene einzelner Bauteile, sondern betrachten Blöcke, die eine bestimmte Funktion haben. Diese Darstellung nennt man Blockdiagramm. Sie dient in der Elektrotechnik dazu, komplexe Geräte in einer vereinfachten Übersicht darzustellen. Hierzu lässt man Details weg, die zum Verständnis des gesamten Gerätes nicht erforderlich sind.
+Analizziamo innanzitutto la struttura di un ricevitore. Nell’immagine [ref:aufbau_empfaenger_blockdiagramm] semplifichiamo lo schema non scendendo al livello dei singoli componenti, ma considerando blocchi che svolgono una specifica funzione. Questa rappresentazione è chiamata diagramma a blocchi. In elettrotecnica serve a visualizzare in modo semplificato dispositivi complessi. A tal fine, si omettono i dettagli non necessari per comprendere il funzionamento generale dell’apparecchio.
 
 <margin>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </margin>
 
 <indepth>
-Der hier dargestellte Empfänger wird als Geradeausempfänger bezeichnet. Der Name kommt daher, dass das von der Antenne aufgenommene Signal in seiner Frequenz bis zum Demodulator nicht verändert wird.
+Il ricevitore qui illustrato è detto ricevitore a conversione diretta. Il nome deriva dal fatto che il segnale ricevuto dall’antenna non subisce alcuna variazione di frequenza fino al demodulatore.
 </indepth>
 
 ---
 
-Betrachten wir die einzelnen Blöcke des Empfängers der Reihe nach von links nach rechts im Detail:
+Esaminiamo ora in dettaglio i singoli blocchi del ricevitore, procedendo da sinistra a destra:
 
-1. Antenne: Die Antenne nimmt eine Vielzahl von Funkwellen auf und leitet sie als elektrische Schwingungen weiter.
-2. Bandpassfilter: Um das gewünschte Signal herauszufiltern, folgt ein Bandpassfilter. Dieses lässt nur den gewünschten Frequenzbereich durch und sperrt alle anderen ungewünschten Frequenzen.
-3. HF-Verstärker: Als nächstes folgt ein Verstärker, der das herausgefilterte Signal verstärkt. Es handelt sich hierbei um einen Hochfrequenz-Verstärker (HF-Verstärker), da das Signal eine hohe Frequenz aufweist, beispielsweise $\qty{144,3}{\mega\hertz}$.
-4. Demodulator: Das verstärkte Signal wird vom Demodulator weiter verarbeitet. Demodulation ist das Gegenstück zur Modulation. Während bei der Modulation ein Signal (z. B. ein Sprachsignal) auf einen Hochfrequenzträger moduliert wird, passiert bei der Demodulation das Gegenteil: Aus dem modulierten Hochfrequenzträger wird das ursprüngliche Signal zurückgewonnen. Wir haben dann beispielsweise wieder das Sprachsignal, das am Sender in das Mikrofon gesprochen wurde. Man spricht auch vom Niederfrequenz-Signal, kurz NF-Signal, da es vergleichsweise niedrige Frequenzen aufweist, bei einem Sprachsignal beispielsweise Frequenzen unter $\qty{20}{\kilo\hertz}$.
-5. NF-Verstärker: Das demodulierte Signal wird dann verstärkt. Diesmal handelt es sich um einen Niederfrequenz-Verstärker (NF-Verstärker) zum Verstärken des Signals für den Lautsprecher. Das Symbol für den NF-Verstärker ist dasselbe wie für den Hochfrequenzverstärker.
-6. Lautsprecher: Das Signal wird jetzt durch den Lautsprecher von einer elektrischen Schwingung in eine Schallwelle umgewandelt und somit wieder hörbar gemacht.
+1. Antenna: l’antenna riceve una molteplicità di onde radio e le converte in oscillazioni elettriche.
+2. Filtro passa-banda: per isolare il segnale desiderato, segue un filtro passa-banda. Questo lascia passare solo la banda di frequenza desiderata e blocca tutte le altre frequenze indesiderate.
+3. Amplificatore AF: a seguire c’è un amplificatore che rafforza il segnale filtrato. Si tratta di un amplificatore ad alta frequenza (AF), poiché il segnale ha una frequenza elevata, ad esempio $\qty{144,3}{\mega\hertz}$.
+4. Demodulatore: il segnale amplificato viene elaborato dal demodulatore. La demodulazione è l’inverso della modulazione. Mentre nella modulazione un segnale (ad esempio un segnale vocale) viene impresso su una portante ad alta frequenza, nella demodulazione avviene il contrario: dal segnale ad alta frequenza modulato si recupera il segnale originale. Si ottiene così, ad esempio, il segnale vocale che era stato pronunciato al microfono del trasmettitore. Si parla anche di segnale a bassa frequenza (segnale BF), poiché presenta frequenze relativamente basse, ad esempio sotto $\qty{20}{\kilo\hertz}$ per un segnale vocale.
+5. Amplificatore BF: il segnale demodulato viene quindi amplificato. In questo caso si tratta di un amplificatore BF per rafforzare il segnale destinato all’altoparlante. Il simbolo dell’amplificatore BF è identico a quello dell’amplificatore ad alta frequenza.
+6. Altoparlante: il segnale viene ora convertito da un’oscillazione elettrica in un’onda sonora dall’altoparlante, rendendolo nuovamente udibile.
 
 <indepth>
-Beim *Bandpassfilter* symbolisieren die beiden durchgestrichenen Wellen, dass Frequenzen ober- und unterhalb des gewünschten Frequenzbereichs gesperrt werden. Die mittlere Welle steht dafür, dass der gewünschte Frequenzbereich durchgelassen wird.
+Nel *filtro passa-banda*, le due onde barrate indicano che le frequenze al di sopra e al di sotto della banda desiderata vengono bloccate. L’onda centrale rappresenta la banda di frequenza che viene lasciata passare.
 </indepth>
 
 <indepth>
-Der *Demodulator* wird durch das Schaltzeichen der Diode dargestellt, die das wichtigste Bestandteil vieler Demodulatoren ist. Die Funktionsweise einer Diode wird später im Kapitel "Bauteile und Schaltkreise" erklärt.
+Il *demodulatore* è rappresentato dal simbolo del diodo, che è il componente principale di molti demodulatori. Il funzionamento del diodo verrà spiegato nel capitolo «Componenti e circuiti».
 </indepth>
 
 [question:NF201]
 
-Je nachdem wie ein Empfänger genau aufgebaut ist, hat er unterschiedliche Eigenschaften. Eine wichtige Eigenschaft ist die Empfindlichkeit. Damit wird die Fähigkeit des Empfängers bezeichnet, schwache Signale zu empfangen. Je empfindlicher ein Empfänger ist, desto schwächere Signale kann er empfangen.
+A seconda di come è strutturato un ricevitore, esso presenta caratteristiche diverse. Una caratteristica importante è la sensibilità. Con questo termine si indica la capacità del ricevitore di ricevere segnali deboli. Più un ricevitore è sensibile, più segnali deboli è in grado di ricevere.
 
 [question:NF303]

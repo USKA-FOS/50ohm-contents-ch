@@ -1,34 +1,30 @@
-## Rufzeichen
+## Nominativi
 
 <left>
-[photo:1006:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen HB-PBW]
+[photo:167:rufzeichen_flugzeug:Velivolo con nominativo DEBPF]
 </left>
 <right>
-* Funkstationen verwenden Rufzeichen, um sich zu identifizieren
-* Folge von Buchstaben und Ziffern
-* Jedes mit Funk ausgerüstete Flugzeug und Schiff hat ein Rufzeichen
+* Le stazioni radio utilizzano nominativi per identificarsi
+* Sequenza di lettere e numeri
+* Ogni aeromobile e nave dotata di apparecchiature radio possiede un nominativo
 </right>
 <note>
-Rufzeichen HB-PBW im Bild zeigen
+Mostrare il nominativo DEBPF nell'immagine
 </note>
 
 ---
 
-### Amateurfunkrufzeichen
+### Nominativi radioamatoriali
 
-* Persönliches Rufzeichen wird zugeteilt
-* Weltweit eindeutig
-* Muss am Anfang jeder Verbindung genannt werden
-* Und alle 10 Minuten bei längeren Verbindungen
-
-<note>
-VVNF Art. 2, Abs. 1. In Liechtenstein, Deutschland und Österreich zusätzlich am Ende der Verbindung.
-</note>
+* Il nominativo personale viene assegnato
+* Univoco a livello mondiale
+* Deve essere citato all'inizio e alla fine di ogni collegamento
+* E ogni 10 minuti nei collegamenti più lunghi
 
 ---
 
-[question:VO003]
+[question:VD207]
 
 ---
 
-[question:VO002]
+[question:VD205]

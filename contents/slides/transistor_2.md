@@ -1,56 +1,56 @@
-## Bipolarer Transistor
+## Transistor bipolare
 
 
-[picture:864:a_bauelemente_bipolartransistor:Schaltbild eines npn- und pnp-Bipolartransistors mit Kollektor (C), Basis (B) und Emitter (E)]
+[picture:864:a_bauelemente_bipolartransistor:Schema di un transistor bipolare npn e pnp con collettore (C), base (B) ed emettitore (E)]
 
-* Drei Halbleiterzonen
-* Abwechselnd n- und p-dotiert
-* npn-Transistor und pnp-Transistor
+* Tre zone semiconduttrici
+* Dotate alternativamente di tipo n e p
+* Transistor npn e pnp
 
 ---
 [question:AC503]
 ---
 [question:AC504]
 ---
-### Stromsteuerung und Faktor
+### Controllo della corrente e fattore di amplificazione
 
-* Basis-Emitter-Spannung $U_{\textrm{BE}}$ steuert Kollektorstrom $I_{\textrm{C}}$ exponentiell
-* Beim Bipolartransistor fließt immer ein exponentiell von $U_{\textrm{BE}}$ abhängiger Basisstrom $I_{\textrm{B}}$
-* Faktor $B$ ist der *Stromverstärkungsfaktor* des Transistors
-* Liegt bei ca. 20 bis 500
+* La tensione base-emettitore $U_{\textrm{BE}}$ controlla in modo esponenziale la corrente di collettore $I_{\textrm{C}}$
+* Nel transistor bipolare scorre sempre una corrente di base $I_{\textrm{B}}$ che dipende in modo esponenziale da $U_{\textrm{BE}}$
+* Il fattore $B$ è il *coefficiente di amplificazione di corrente* del transistor
+* È compreso tra circa 20 e 500
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kollektorstroms
+Un fattore più elevato richiede una corrente di base minore per controllare una corrente di collettore maggiore
 </note>
 ---
 [question:AC501]
 ---
-### Leitender Bipolartransistor
+### Transistor bipolare in conduzione
 
-* Signifikanter Kollektorstrom fließt
-* Basis-Emitter-Diode in Durchlassrichtung
-* Kollektor-Basis-Diode sperrt, damit keine Ladungsträger aus dem Kollektor in die Basis gelangen
+* Scorre una corrente di collettore significativa
+* Il diodo base-emettitore è in polarizzazione diretta
+* Il diodo collettore-base è in interdizione, in modo che non vi siano portatori di carica dal collettore alla base
 
 ---
 [question:AC505]
 ---
 [question:AC515]
 ---
-#### Lösungsweg
-* Die Größe von $R_1$ stellt den Basisstrom $I_B$ ein
-* $I_B$ ist um 298 kleiner als $I_C$
-* Für die Spannung an $R_1$ muss der Transistorverlust abgezogen werden
+#### Procedimento di soluzione
+* Il valore di $R_1$ determina la corrente di base $I_B$
+* $I_B$ è 298 volte minore di $I_C$
+* Per la tensione su $R_1$ occorre sottrarre la caduta di tensione sul transistor
 
 ---
-* gegeben: $U = \qty{12}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{5}{\milli\ampere}$
-* gegeben: $B = 298$
-* gegeben: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
-* gesucht: $R_1$
+* dati: $U = \qty{12}{\volt}$
+* dati: $I_{\textrm{C}} = \qty{5}{\milli\ampere}$
+* dati: $B = 298$
+* dati: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
+* incognita: $R_1$
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{5}{\milli\ampere}}{298} = \qty{16,779}{\micro\ampere}$
@@ -60,38 +60,38 @@ $R_1 = \frac{U-U_{\textrm{BE}}}{I_{\textrm{B}}} = \frac{\qty{12}{\volt} - \qty{0
 </fragment>
 
 <note>
-Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
+Lo svantaggio di questo circuito è la scarsa controllabilità del coefficiente di amplificazione di corrente
 </note>
 ---
 [question:AC518]
 ---
-### Arbeitspunktstabilisation
+### Stabilizzazione del punto di funzionamento
 
 <left>
-[picture:361:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
+[picture:361:a_bauteile_arbeitspunkteinstellung:Circuito a transistor con partitore di tensione alla base]
 </left>
 <right>
-* Arbeitspunkt wird über den Spannungsteiler eingestellt
-* Querstrom durch $R_2$ soll so hoch sein, damit der Basisstrom keinen großen Einfluss auf den Arbeitspunkt hat
+* Il punto di funzionamento viene impostato tramite il partitore di tensione
+* La corrente di perdita attraverso $R_2$ deve essere sufficientemente elevata da rendere trascurabile l’influenza della corrente di base sul punto di funzionamento
 </right>
 <note>
-Kollektorstrom hängt exponentiell von der Basis-Emitter-Spannung ab; Toleranz der Widerstände kann große Auswirkungen auf den Kollektorstrom haben. Starke Temperaturabhängigkeit im Transistor kann Kollektorstrom beeinflussen.
+La corrente di collettore dipende in modo esponenziale dalla tensione base-emettitore; la tolleranza delle resistenze può avere un grande impatto sulla corrente di collettore. La forte dipendenza dalla temperatura nel transistor può influenzare la corrente di collettore.
 </note>
 
 ---
 [question:AC516]
 
---- style="font-size: smaller;"
-#### Lösungsweg
+--- style=«font-size: smaller;»
+#### Procedimento di soluzione
 <left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
+* dati: $U = \qty{10}{\volt}$
+* dati: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
+* dati: $B = 200$
 </left>
 <right>
-* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
-* gesucht: $R_1$
+* dati: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
+* dati: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* incognita: $R_1$
 </right>
 
 <fragment>
@@ -110,24 +110,24 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{11
 ---
 [question:AC517]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* $U_{\textrm{R2}}$ ist gleich groß wie $U_{\textrm{BE}} + U_{\textrm{RE}}$
-* Kollektorstrom wird vor allem durch $R_{\textrm{E}}$ festgelegt
-* Sehr stabile Schaltung
+* $U_{\textrm{R2}}$ è pari a $U_{\textrm{BE}} + U_{\textrm{RE}}$
+* La corrente di collettore è determinata principalmente da $R_{\textrm{E}}$
+* Circuito molto stabile
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 <left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
+* dati: $U = \qty{10}{\volt}$
+* dati: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
+* dati: $B = 200$
 </left>
 <right>
-* gegeben: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
-* gegeben: $U_{\textrm{RE}} = \qty{1}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* dati: $U_{\textrm{BE}} = \qty{0,6}{\volt}$
+* dati: $U_{\textrm{RE}} = \qty{1}{\volt}$
+* dati: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
 </right>
-* gesucht: $R_1$
+* incognita: $R_1$
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$
@@ -148,45 +148,45 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 ---
 [question:AC519]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* Kein Strom durch $R_1 \rightarrow$ keine Spannung über $R_2$
-* Basis liegt auf Massepotential $\rightarrow$ Transistor ist stromlos
-* Kein Spannungsabfall an $R_{\textrm{C}} \rightarrow$ Kollektorpotential steigt auf Betriebsspannung
+* Nessuna corrente attraverso $R_1$ → nessuna tensione su $R_2$
+* La base è al potenziale di massa → il transistor è in stato di interdizione
+* Nessuna caduta di tensione su $R_{\textrm{C}}$ → il potenziale del collettore sale alla tensione di servizio
 
 ---
 [question:AC520]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* $R_2$ ist stromlos $\rightarrow$ Basis ist über $R_1$ ist mit der Betriebsspannung verbunden
-* Aufgrund der Dimensionierung ist der Basisstrom nun 11-fach höher als geplant
-* Kollektorstrom wird stark ansteigen $\rightarrow$ Spannungsabfall an $R_{\textrm{C}}$ steigt stark
-* $U_{\textrm{CE}}$ sinkt auf den Sättigungswert von ca. $\qty{0,1}{\volt}$
+* $R_2$ non è attraversata da corrente → la base è collegata alla tensione di servizio tramite $R_1$
+* A causa della sua dimensione, la corrente di base è ora 11 volte superiore a quella prevista
+* La corrente di collettore aumenterà notevolmente → la caduta di tensione su $R_{\textrm{C}}$ aumenterà notevolmente
+* $U_{\textrm{CE}}$ scende al valore di saturazione di circa $\qty{0,1}{\volt}$
 
 ---
-## Feldeffekttransistor (FET)
+## Transistor ad effetto di campo (FET)
 
-[picture:271:a_bauelemente_fet:Schaltbilder für Feldeffekttransistoren]
+[picture:271:a_bauelemente_fet:Schemi di transistor ad effetto di campo]
 
-* Anderer Aufbau
-* Es besteht ein Halbleiterkanal
-* Der Stromfluss wird über ein elektrisches Feld gesteuert
-* Dadurch spannungsgesteuert
+* Struttura diversa
+* Presenta un canale semiconduttore
+* Il flusso di corrente è controllato da un campo elettrico
+* Pertanto, è controllato in tensione
 
 <note>
-Senkrechte Linie symbolisiert den Kanal, die Drain (oben) und Source (unten) kontaktiert; links ist das Gate und der Pfeil erinnert an eine Diode
+La linea verticale simboleggia il canale, che collega drain (in alto) e source (in basso); a sinistra si trova il gate e la freccia ricorda un diodo
 </note>
 ---
 [question:AC502]
 ---
 [question:AC506]
 ---
-### Anschlüsse des FET
+### Terminali del FET
 
-* *Source* Quelle für die Ladungsträger im Kanal
-* *Drain* Abfluss der Ladungsträger im Kanal
-* *Gate* steuert den Fluss der Ladungsträger im Kanal
+* *Source*: sorgente dei portatori di carica nel canale
+* *Drain*: drenaggio dei portatori di carica nel canale
+* *Gate*: controlla il flusso dei portatori di carica nel canale
 
 ---
 [question:AC513]
@@ -196,32 +196,32 @@ Senkrechte Linie symbolisiert den Kanal, die Drain (oben) und Source (unten) kon
 [question:AC514]
 
 <note>
-Besser wäre: steuert den Kanalstrom statt Widerstand, da dieses Widerstand-Verhalten nur bei kleinen Drain-Source-Spannungen auftritt
+Meglio sarebbe: controlla la corrente del canale invece della resistenza, poiché questo comportamento resistivo si verifica solo a basse tensioni drain-source
 </note>
 ---
-### Bauarten FET
+### Tipologie di FET
 
-* *selbstleitend*: Ohne Gate-Source-Spannung ist der FET leitend
-* *selbstsperrend*: Ohne Gate-Source-Spannung ist der FET sperrend
-* *n-Kanal-FET*: Strom im Kanal wird von Elektronen getragen
-* *p-Kanal-FET*: Strom im Kanal wird von Löchern getragen
-* *Sperrschicht-FET*: Gate ist eine Diode
-* *Isolierschicht-FET*: Gate ist eine Kondensator-Struktur (z.B. MOSFET)
+* *FET a svuotamento*: senza tensione gate-source il FET è in conduzione
+* *FET autobloccante*: senza tensione gate-source il FET è in interdizione
+* *FET a canale n*: la corrente nel canale è trasportata da elettroni
+* *FET a canale p*: la corrente nel canale è trasportata da lacune
+* *JFET*: il gate è un diodo
+* *FET a gate isolato*: il gate è una struttura a condensatore (ad esempio MOSFET)
 
 <note>
 MOSFET: metal oxide semiconductor FET
 </note>
 ---
-### Schaltzeichen FET
+### Simboli del FET
 
 <left>
-[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:Selbstleitender p-Kanal MOSFET]
-[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:Selbstsperrender n-Kanal MOSFET]
+[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:MOSFET a canale p autobloccante]
+[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:MOSFET a canale n autobloccante]
 </left>
 <right>
-* *selbstleitend*/*selbstsperrend*: Gate durchgehend/gestrichelt
-* *p-*/*n-Kanal*: Pfeil zeigt weg vom/hin zum Kanal
-* *Isolierschicht* (MOSFET): Gate und Kanal als Kondensator
+* *autobloccante*/*a svuotamento*: gate continuo/tratteggiato
+* *canale p*/*canale n*: la freccia punta verso l’esterno/dall’interno del canale
+* *gate isolato* (MOSFET): gate e canale come condensatore
 </right>
 
 ---
@@ -237,15 +237,15 @@ MOSFET: metal oxide semiconductor FET
 ---
 [question:AC521]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
 <left>
-* gegeben: $U_{\textrm{B}} = \qty{44}{\volt}$
-* gegeben: $R_1 = \qty{10}{\kilo\ohm}$
-* gegeben: $R_2 = \qty{1}{\kilo\ohm}$
-* gegeben: $R_3 = \qty{2,2}{\kilo\ohm}$
-* gesucht: $U_{\textrm{GS}}$
-* Ansatz: Unbelasteter Spannungsteiler über $R_1$ und $R_2$, mit $U_{\textrm{GS}} = U_{\textrm{R2}}$
+* dati: $U_{\textrm{B}} = \qty{44}{\volt}$
+* dati: $R_1 = \qty{10}{\kilo\ohm}$
+* dati: $R_2 = \qty{1}{\kilo\ohm}$
+* dati: $R_3 = \qty{2,2}{\kilo\ohm}$
+* incognita: $U_{\textrm{GS}}$
+* approccio: Partitore di tensione non caricato su $R_1$ e $R_2$, con $U_{\textrm{GS}} = U_{\textrm{R2}}$
 </left>
 <right>
 <fragment>
@@ -256,15 +256,15 @@ $\begin{split} \frac{U_{\textrm{R2}}}{U_{\textrm{B}}} &= \frac{R_2}{R_1+R_2}\\ \
 ---
 [question:AC522]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
 <left>
-* gegeben: $U_{\textrm{B}} = \qty{44}{\volt}$
-* gegeben: $R_1 = \qty{10}{\kilo\ohm}$
-* gegeben: $R_3 = \qty{2,2}{\kilo\ohm}$
-* gegeben: $U_{\textrm{GS}} = U_{\textrm{R2}} = \qty{2,8}{\volt}$
-* gegeben: $U_{\textrm{B}} = U_{\textrm{R1}} + U_{\textrm{R2}}$
-* gesucht: $R_2$
+* dati: $U_{\textrm{B}} = \qty{44}{\volt}$
+* dati: $R_1 = \qty{10}{\kilo\ohm}$
+* dati: $R_3 = \qty{2,2}{\kilo\ohm}$
+* dati: $U_{\textrm{GS}} = U_{\textrm{R2}} = \qty{2,8}{\volt}$
+* dati: $U_{\textrm{B}} = U_{\textrm{R1}} + U_{\textrm{R2}}$
+* incognita: $R_2$
 </left>
 <right>
 <fragment>
@@ -274,29 +274,29 @@ $\begin{split} \frac{U_{\textrm{R1}}}{U_{\textrm{R2}}} &= \frac{R_1}{R_2}\\ \Rig
 ---
 [question:AC523]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* gegeben: $R_{\textrm{DSon}} = \qty{4}{\milli\ohm}$
-* gegeben: $I = \qty{25}{\ampere}$
-* gesucht: $P$
+* dati: $R_{\textrm{DSon}} = \qty{4}{\milli\ohm}$
+* dati: $I = \qty{25}{\ampere}$
+* incognita: $P$
 
 <fragment>
 $P = I^2 \cdot R = (\qty{25}{\ampere})^2 \cdot \qty{4}{\milli\ohm} = \qty{2,5}{\watt}$
 </fragment>
 
 <note>
-MOSFET verhält sich wie ein ohmscher Widerstand
+Il MOSFET si comporta come una resistenza ohmica
 </note>
 
 ---
-### Freilaufdiode
+### Diodo di protezione
 
-* Relais wird über einen in Serie geschalteten Bipolartransistor betrieben
-* Transistor schaltet ein $\rightarrow$ Strom fließt durch die Relaisspule
-* Transistor schaltet ab $\rightarrow$ Strom in der Spule induziert negative Spannung am Transistor
-* Kann zur Zerstörung des Transistors führen
-* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrichtung verbauen
-* Induktionsspannung wird auf Diodenspannung begrenzt
+* Un relè viene azionato tramite un transistor bipolare in serie
+* Il transistor si accende → la corrente scorre attraverso la bobina del relè
+* Il transistor si spegne → la corrente nella bobina induce una tensione negativa sul transistor
+* Può portare alla distruzione del transistor
+* Prevenzione: montare un *diodo di protezione* in parallelo al relè, in polarizzazione inversa
+* La tensione di induzione viene limitata alla tensione del diodo
 
 ---
 [question:AC524]

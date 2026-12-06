@@ -1,84 +1,83 @@
-Während das Logbuch der eigenen Dokumentation dient, bestätigen sich auch viele Funkamateure gegenseitig ihre Funkverbindungen. Dazu gibt es *QSL-Karten*, die an die jeweiligen Funkpartner geschickt werden. Sie dienen als Nachweis, dass eine Funkverbindung tatsächlich stattgefunden hat.
+Mentre il registro serve per la propria documentazione, molti radioamatori si confermano reciprocamente i loro collegamenti radio. A questo scopo esistono le *cartoline QSL*, che vengono inviate ai corrispondenti radio. Esse fungono da prova che un collegamento radio è effettivamente avvenuto.
 
-QSL-Karten ähneln Postkarten. Eine Seite enthält verschiedene Angaben zur Funkverbindung. Die andere Seite ist meist mit einem persönlichen Motiv versehen. Der Name leitet sich von der Q-Gruppe QSL ab, die für "ich bestätige den Empfang" steht.
+Le cartoline QSL somigliano a cartoline postali. Un lato contiene varie informazioni sul collegamento radio. L'altro lato è solitamente decorato con un motivo personale. Il nome deriva dal gruppo Q QSL, che significa «confermo la ricezione».
+
 
 <margin>
-[photo:62:n_qsl_karten_rueckseite_2:Beispiel für eine QSL-Karte, ausgestellt von DL4EAX zur Bestätigung einer Verbindung mit der Station JA1EBV]
+[photo:62:n_qsl_karten_rueckseite_2:Esempio di cartolina QSL emessa da DL4EAX per confermare un collegamento con la stazione JA1EBV]
 </margin>
 
-Eine QSL-Karte sollte mindestens folgende Angaben enthalten: 
-* Datum
-* Uhrzeit in UTC
-* Eigenes Rufzeichen
-* Rufzeichen der Gegenstation
-* Genutzte Frequenz oder Frequenzband
-* Verwendetes Übertragungsverfahren
-* Gegebener Rapport
+Una cartolina QSL dovrebbe contenere almeno le seguenti informazioni: 
+* Data
+* Ora in UTC
+* Proprio nominativo
+* Nominativo della stazione corrispondente
+* Frequenza o banda di frequenza utilizzata
+* Modalità di trasmissione impiegata
+* Rapporto fornito
 
 ---
 
-Eine besondere Bedeutung haben QSL-Karten für *Amateurfunk-Diplome*. Das sind Auszeichnungen, die ein Funkamateur erhalten kann, wenn er eine bestimmte Anzahl an Funkverbindungen nach bestimmten Vorgaben erreicht hat. Um ein Diplom zu beantragen, muss man die geforderten Funkverbindungen durch QSL-Karten nachweisen können. Damit eine QSL-Karte für Diplome gewertet werden kann, sollte sie die vorgenannten Mindestangaben enthalten. Zusätzlich kann eine QSL-Karte auch weitere Informationen enthalten, beispielsweise zu verwendeten Transceivern oder Antennen. Häufig finden sich auch Hinweise auf Amateurfunkvereinigungen, denen der Funkamateur angehört. Eine Unterschrift der Karte ist seit einigen Jahren nicht mehr notwendig.
+Le cartoline QSL rivestono un ruolo particolare per i *diplomi radioamatoriali*. Si tratta di riconoscimenti che un radioamatore può ottenere se ha realizzato un determinato numero di collegamenti radio secondo specifiche precise. Per richiedere un diploma, è necessario poter dimostrare i collegamenti richiesti tramite cartoline QSL. Affinché una cartolina QSL possa essere valutata per un diploma, deve contenere almeno le informazioni minime sopra elencate. Inoltre, una cartolina QSL può includere anche altre informazioni, ad esempio sui ricetrasmettitori o sulle antenne utilizzati. Spesso si trovano anche riferimenti alle associazioni radioamatoriali di cui il radioamatore è membro. Da alcuni anni non è più necessaria una firma sulla cartolina.
 
 <indepth>
-Es gibt tausende unterschiedliche *Amateurfunk-Diplome* und andere Auszeichnungen, die meistens von Amateurfunkverbänden herausgegeben werden. Beispielsweise gibt es Diplome dafür, dass eine bestimmte Anzahl unterschiedlicher Länder oder Inseln oder Berggipfel kontaktiert wurden oder Funkverbindungen mit allen Kantonen stattgefunden haben. Es gibt auch Kurzzeitdiplome zu besonderen Anlässen.
+Esistono migliaia di diversi *diplomi radioamatoriali* e altri riconoscimenti, che vengono generalmente rilasciati da associazioni radioamatoriali come il DARC. Ad esempio, esistono diplomi per aver contattato un certo numero di paesi o isole diversi, oppure per aver realizzato collegamenti radio con un determinato numero di membri di sezioni locali del DARC. Esistono anche diplomi a tempo limitato per occasioni speciali.
 
-Eine bekannte Auszeichnung ist der *DX Century Club* des US-amerikanischen Amateurfunkverbands, der American Radio Relay League (ARRL). Hier wird der Nachweis von Verbindungen mit 100 unterschiedlichen Ländern der Erde verlangt.
+Un riconoscimento noto è il *DX Century Club* dell'American Radio Relay League (ARRL), associazione radioamatoriale statunitense. Qui viene richiesto di dimostrare collegamenti con 100 paesi diversi della terra.
 
-[photo:60:n_dx_urkunde_dxcc_dm4eax:Urkunde des DX Century Clubs]
+[photo:60:n_dx_urkunde_dxcc_dm4eax:Diploma del DX Century Club]
 </indepth>
 
-%[photo:12:n_qsl_karten_vorderseite:Gemeinsame QSL-Karte von DL4EAX und DM4EAX (Vorderseite)]
+%[photo:12:n_qsl_karten_vorderseite:Cartolina QSL comune di DL4EAX e DM4EAX (fronte)]
+
 
 [question:BG104]
 [question:BG105]
 
 ---
 
-Um eine QSL-Karte per Post an den jeweiligen Funkpartner übersenden zu können, benötigt man dessen Anschrift. Von vielen Funkamateuren aus der ganzen Welt kann man die Anschrift in der *internationalen Amateurfunk-Rufzeichenliste (Callbook)* finden, die von Amateurfunkverbänden auf Datenträger und online im Internet zur Verfügung gestellt wird.
-
-Eine ziemlich vollständige "Rufzeichenliste" findet man auf der Webseite [QRZ.COM](https://www.qrz.com/).
+Per inviare una cartolina QSL per posta al corrispondente radio, è necessario conoscerne l'indirizzo. Per molti radioamatori in tutto il mondo, l'indirizzo può essere trovato nell'*elenco internazionale dei nominativi radioamatoriali (Callbook)*, che viene fornito dalle associazioni radioamatoriali sia su supporto dati che online.
 
 <tip>
-Da der Versand per Post auf Dauer sehr kostspielig ist, betreiben Amateurfunkverbände ein eigenes weltweites Verteilsystem für QSL-Karten, die sogenannte *QSL-Vermittlung*. Als Mitglied eines teilnehmenden Amateurfunkverbandes kann man seine QSL-Karten über das Vermittlungsbüro - international "Bureau" genannt - versenden und empfangen. Die Vermittlungsbüros der Amateurfunkverbände tauschen die QSL-Karten untereinander aus. In der Schweiz nimmt der [USKA QSL-Service ](https://uska.ch/de/mitglieder/services/qsl-service/) für seine Mitglieder an der weltweiten QSL-Vermittlung teil. Zu versendende Karten werden vom QSL-Manager der USKA entgegengenommen; empfangene Karten an die Mitglieder per Post zugestellt.
+Poiché l'invio per posta risulta nel tempo molto costoso, le associazioni radioamatoriali gestiscono un proprio sistema mondiale di distribuzione delle cartoline QSL, il cosiddetto *servizio QSL*. Essendo membri di un'associazione partecipante, è possibile inviare e ricevere le proprie cartoline QSL tramite l'ufficio di smistamento, chiamato a livello internazionale «Bureau». Gli uffici di smistamento delle associazioni radioamatoriali si scambiano le cartoline QSL tra loro. In Germania, il DARC partecipa per i suoi membri allo scambio mondiale di cartoline QSL. Le cartoline da inviare vengono raccolte dal responsabile QSL della sezione locale e le cartoline ricevute vengono distribuite ai membri.
 
-%Besonders komfortabel ist der Versand von QSL-Karten über den *DARC QSL-Service*. Dort kann man einfach %Auszüge aus einem elektronischen Logbuch hochladen. Dann werden vollautomatisch QSL-Karten für jede %Verbindung gedruckt und direkt an die QSL-Vermittlung übergeben. Das Bildmotiv kann selbst gestaltet und %jederzeit getauscht werden. Für Mitglieder des DARC ist dieser Service deutlich vergünstigt.
+Un metodo particolarmente comodo per inviare cartoline QSL è tramite il *servizio QSL del DARC*. Qui è possibile caricare semplicemente estratti da un registro elettronico. Verranno quindi stampate automaticamente cartoline QSL per ogni collegamento e consegnate direttamente al servizio QSL. Il motivo dell'immagine può essere personalizzato e modificato in qualsiasi momento. Per i membri del DARC, questo servizio è notevolmente scontato.
 
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+[Iscriviti ora al DARC!](https://50ohm.de/mw)
 </tip>
 
 <indepth>
-Manchmal sieht man auch Rufzeichen, die mit HE9 beginnen. Diese werden nicht vom BAKOM vergeben.  Es handelt sich dabei um *Empfangsrufzeichen*, die die USKA an Mitglieder vergibt. Mit diesen Rufzeichen kann man nicht am Sendebetrieb teilnehmen. Sie werden aber von Kurzwellenhörern genutzt, sogenannten SWLs (vom englischen "short wave listener"), die bei Funkverbindungen zuhören. SWLs können eine mitgehörte Verbindung ebenfalls per QSL-Karte bestätigen, die sie an beide Beteiligten einer Funkverbindung senden.
-Ein Tätigkeit als "SWL" ist eine gute Gelegenheit für Einsteiger, sich mit dem praktischen Betrieb des Amateurfunks vertraut zu machen. Es braucht dazu keine Prüfung! Und bei Verwendung eines der zahlreich im Internet verfügbaren "Software Defined Radios" [SDR](http://www.websdr.org/) braucht es auch keine eigene Hardware. Alle weiteren Informationen zur Erlangung eines HE9-Empfangsrufzeichens findest Du hier [Einstieg als SWL](https://uska.ch/de/funkamateure/betrieb/swl/).
+A volte si incontrano anche nominativi che iniziano con DE. Questi non vengono rilasciati dall'Agenzia federale delle reti. Si tratta di *contrassegni di ascolto*, che il DARC rilascia ai membri dopo aver verificato alcune conoscenze di base. Con questi nominativi non è possibile partecipare al funzionamento in trasmissione. Tuttavia, vengono utilizzati dagli ascoltatori di onde corte, i cosiddetti SWL (dall'inglese short wave listener), che ascoltano i collegamenti radio. Gli SWL possono confermare un collegamento ascoltato inviando una cartolina QSL a entrambi i partecipanti di un collegamento radio.
 </indepth>
 
-Manche Funkamateure bearbeiten ihre QSL-Karten nicht selbst, sondern lassen sich durch einen sogenannten *QSL-Manager* vertreten. Dieser übernimmt dann den Versand und den Empfang der QSL-Karten. Lässt sich eine Station beispielsweise von K8PYD vertreten, dann spricht man von "QSL via K8PYD". QSL-Karten sind dann nicht an den Funkamateur selbst, sondern an K8PYD zu senden.
+Alcuni radioamatori non si occupano personalmente delle proprie cartoline QSL, ma si fanno rappresentare da un cosiddetto *responsabile QSL*. Quest'ultimo si occupa quindi dell'invio e della ricezione delle cartoline QSL. Se una stazione viene rappresentata, ad esempio, da K8PYD, si parla di «QSL via K8PYD». In tal caso, le cartoline QSL non devono essere inviate al radioamatore stesso, ma a K8PYD.
 
 [question:BG110]
 [question:BG109]
 
-Es gibt auch papierlose Alternativen zur QSL-Karte. Zum einen können elektronische QSL-Karten per E-Mail versendet werden. Zum anderen ist es möglich, Logbücher bei verschiedenen Plattformen hochzuladen, wodurch der Nachweis der Funkverbindung dann dort gespeichert wird und weltweit abrufbar ist.
+Esistono anche alternative senza carta alle cartoline QSL. Da un lato, è possibile inviare cartoline QSL elettroniche tramite e-mail. Dall'altro, è possibile caricare i registri su varie piattaforme, in modo che la prova del collegamento radio venga memorizzata lì e sia accessibile in tutto il mondo.
 
 [question:BG111]
 
 ---
-% Text kann bleiben, weil auch hier wichtig. (Inkl. attention) Fragen BG106-108 löschen, wurden nach 15.1 Logbuch verschoben
+% Il testo può rimanere invariato, poiché è importante anche qui. (Incl. attenzione) Domande BG106-108 eliminate, spostate dopo il paragrafo 15.1 Registro
 
-Genauso wie beim Logbuch, sollten alle Zeitangaben auf QSL-Karten stets in UTC erfolgen. Das hilft dem Empfänger, die Verbindung in seinem Logbuch leichter wiederzufinden. Wir erinnern uns: Für die Winterzeit gilt "UTC = MEZ minus 1 Stunde" und für die Sommerzeit gilt "UTC = MESZ minus 2 Stunden".
+Allo stesso modo del registro, tutte le indicazioni orarie sulle cartoline QSL devono essere sempre in UTC. Questo aiuta il destinatario a ritrovare più facilmente il collegamento nel proprio registro. Ricordiamo: per l'ora invernale vale «UTC = CET meno 1 ora» e per l'ora estiva vale «UTC = CEST meno 2 ore».
 
 <attention>
-Auf einer QSL-Karte sollte eine möglichst *präzise Uhrzeit* eingetragen werden, da für viele Diplome eine eingereichte QSL-Karten nicht anerkannt wird, wenn die angegebene Uhrzeit vom Logbuch des Antragstellers um mehrere Minuten abweicht.
+Su una cartolina QSL dovrebbe essere indicata un'*ora il più possibile precisa*, poiché per molti diplomi una cartolina QSL inviata non viene accettata se l'ora indicata differisce di diversi minuti da quella del registro del richiedente.
 </attention>
 
-%[question:BG106]
-%[question:BG107]
-%[question:BG108]
+[question:BG106]
+[question:BG107]
+[question:BG108]
 
 <margin>
-[photo:12:n_qsl_karten_vorderseite:Gemeinsame QSL-Karte von DL4EAX und DM4EAX (Vorderseite)]
+[photo:12:n_qsl_karten_vorderseite:Cartolina QSL comune di DL4EAX e DM4EAX (fronte)]
 </margin>
 
 <margin>
-[photo:61:n_qsl_karten_rueckseite:Gemeinsame QSL-Karte von DL4EAX und DM4EAX (Rückseite)]
+[photo:61:n_qsl_karten_rueckseite:Cartolina QSL comune di DL4EAX e DM4EAX (retro)]
 </margin>
 
 <latexonly>

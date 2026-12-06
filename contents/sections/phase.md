@@ -1,22 +1,22 @@
-Die Erzeugung einer sinusförmigen Wechselspannung erfolgt beispielsweise durch eine rotierende Spule in einem Magnetfeld (Generatorprinzip, z. B. mittels eines Generators in einem Kraftwerk). Für eine vollständige Umdrehung benötigt der Generator eine definierte Zeitspanne, innerhalb derer eine vollständige Periode der sinusförmigen Spannung erzeugt wird. Aus diesem Grund lässt sich einer sinusförmigen Wechselspannung eine Zeitachse zuordnen. Diese Rotationsbewegung kann darüber hinaus durch einen rotierenden Zeiger (Zeigerdiagramm) veranschaulicht werden (vgl. Vertiefung).
+La generazione di una tensione alternata sinusoidale avviene, ad esempio, tramite una bobina in rotazione all'interno di un campo magnetico (principio del generatore, ad esempio mediante un generatore in una centrale elettrica). Per una rotazione completa, il generatore impiega un tempo definito, durante il quale viene generato un periodo completo della tensione sinusoidale. Per questo motivo, a una tensione alternata sinusoidale può essere associato un asse temporale. Questo movimento rotatorio può inoltre essere illustrato mediante un vettore rotante (diagramma vettoriale) (cfr. approfondimento).
 
 <indepth>
-[picture:878:a_phasenwinkel_zeit:Phasenwinkel in Grad und Bogenmaß oder Periodendauerangabe]
+[picture:878:a_phasenwinkel_zeit:Angolo di fase in gradi e misura in radianti o indicazione della durata del periodo]
 
-Eine Sinusschwingung kann stets als rotierender Zeiger im Einheitskreis aufgefasst werden. Diese Darstellung hilft dabei, bestimmte Sachverhalte anschaulicher zu verstehen. Die Abbildung [ref:a_phasenwinkel_zeit] zeigt die Punkte A, B, C und D dieser Rotation sowie deren zeitliche und winkelbezogene Zusammenhänge:
+Una oscillazione sinusoidale può sempre essere rappresentata come un vettore rotante nel cerchio unitario. Questa rappresentazione aiuta a comprendere in modo più intuitivo determinati concetti. La figura [ref:a_phasenwinkel_zeit] mostra i punti A, B, C e D di questa rotazione, nonché le loro relazioni temporali e angolari:
 
-1. Die horizontale Achse mit der Beschriftung "Zeit" ist die übliche Darstellung für eine Sinusschwingung, wobei hier der Bezug zur Periodendauer T hergestellt ist. 
-2. Eine Umdrehung kann aber auch als Winkel angegeben werden. Eine ganz Umdrehung ist nach 360 Grad beendet.
-Eine halbe Umdrehung entspricht dann 180 Grad und eine Viertelumdrehung ist nach 90 Grad vollendet. Mit diesen Werten kann nun die horizontale Achse der Sinusschwingung benannt werden.
-3. Einen Winkel kann man auch im sogenannten Bogenmaß angeben.
-Für den vollen Umfang ($\qty{360}{\degree}$) eines Kreises mit dem Radius 1 gilt das Bogenmaß: $U = 2 \cdot r \cdot \pi = 2 \cdot \pi $. $\qty{180}{\degree}$ entspricht somit $\pi$, $\qty{90}{\degree}$ entspricht $\frac{\pi}{2}$ und $\qty{45}{\degree}$ entspricht $\frac{\pi}{4}$. 
+1. L'asse orizzontale con la dicitura «tempo» è la rappresentazione usuale per una oscillazione sinusoidale, in cui viene stabilito il riferimento alla durata del periodo T.
+2. Una rotazione completa può essere espressa anche come angolo. Una rotazione completa termina dopo 360 grado.
+Una mezza rotazione corrisponde quindi a 180 grado, mentre un quarto di rotazione è completato dopo 90 grado. Con questi valori è possibile denominare l'asse orizzontale dell'oscillazione sinusoidale.
+3. Un angolo può essere espresso anche nella cosiddetta misura in radianti.
+Per la circonferenza completa ($\qty{360}{\degree}$) di un cerchio con raggio 1 vale la misura in radianti: $U = 2 \cdot r \cdot \pi = 2 \cdot \pi $. $\qty{180}{\degree}$ corrisponde quindi a $\pi$, $\qty{90}{\degree}$ a $\frac{\pi}{2}$ e $\qty{45}{\degree}$ a $\frac{\pi}{4}$.
 </indepth>
 
-Die Benennung der horizontalen Achse kann im Winkel- und im Bogenmaß erfolgen.
-Siehe in der Abbildung [ref:a_phasenwinkel_zeit] die zweite und dritte horizontale Achse..
+La denominazione dell'asse orizzontale può avvenire sia in gradi che in misura in radianti.
+Si veda nella figura [ref:a_phasenwinkel_zeit] il secondo e il terzo asse orizzontale.
 
 [question:AB302]
 
-Zwei verschiedene Signale können eine sogenannte Phasenverschiebung zueinander aufweisen. Diese entsteht beispielsweise in Schaltungen mit Kondensatoren, Spulen und Widerständen und wird im nächsten Abschnitt ausführlicher behandelt. Bei der nächsten Frage ist zu bestimmen, wie groß diese Phasenverschiebung zwischen zwei Signalen ist – das bedeutet, welcher Phasenwinkel zwischen den Skalierungsstrichen der horizontalen Zeitachse liegt.
+Due segnali diversi possono presentare uno sfasamento reciproco, detto anche sfasamento di fase. Questo fenomeno si verifica, ad esempio, nei circuiti con condensatori, bobine e resistenze, e viene trattato in modo più approfondito nel prossimo paragrafo. Nella domanda successiva è necessario determinare l'entità di questo sfasamento tra due segnali, cioè quale angolo di fase intercorre tra i segni di scala dell'asse temporale orizzontale.
 
 [question:AB303]

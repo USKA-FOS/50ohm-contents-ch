@@ -1,54 +1,25 @@
-Der Ursprung vieler Abkürzungen liegt in der Morsetelegrafie. Die Abkürzung CQ ist schneller zu telegrafieren als die Bedeutung "Allgemeiner Anruf". Viele Abkürzungen sind in den Radio Regulations (RR) definiert. Dazu gehören insbesondere die betrieblichen Abkürzungen für Morsetelegrafie und die sogenannten Q-Gruppen, auf die wir noch eingehen werden. Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Telefonie verwendet.
+L'origine di molte abbreviazioni risale alla telegrafia Morse. L'abbreviazione CQ è più rapida da trasmettere in Morse rispetto alla sua traduzione «chiamata generale». Molte abbreviazioni sono definite nel regolamento delle radiocomunicazioni (RR). Tra queste rientrano in particolare le abbreviazioni operative per la telegrafia Morse e i cosiddetti gruppi Q, che approfondiremo in seguito. Con lo sviluppo della tecnologia, naturalmente, nel tempo si sono aggiunte nuove abbreviazioni e il significato di alcune è cambiato. Tuttavia, l'uso di queste abbreviazioni non è affatto limitato alla telegrafia. Molte di esse fanno parte integrante del linguaggio quotidiano tra i radioamatori e vengono utilizzate anche nella telefonia.
 
 <webmargin>
-| c: Abkürzung | X: Bedeutung |
-| BK | Unterbrechung der Sendung; Formlose Übergabe (*B*rea*k*) |
-| CQ | Allgemeiner Anruf |
-| CW | *C*ontinuous *W*ave (Synonym für Morsetelegraphie) |
-| K | Aufforderung zum Senden ("*K*ommen") |
-| PSE | Bitte, *P*lea*se* | 
-| R | Received (Empfangsbestätigung, *R*oger) |
-| RX | Receiver (Empfänger) |
-| TX | Transmitter (Sender) | 
-| TRX | Transceiver (Sendeempfänger) |
-[table:n_abkuerzungen:Zusammenfassung der Abkürzungen]
+| c: Abbreviazione | X: Significato |
+| BK | Interruzione della trasmissione; passaggio informale (*B*rea*k*) |
+| CQ | Chiamata generale |
+| CW | *C*ontinuous *W*ave (sinonimo di telegrafia Morse) |
+| K | Invito a trasmettere («*K*ommen») |
+| PSE | Per favore, *P*lea*se* |
+| R | Ricevuto (conferma di ricezione, *R*oger) |
+| RX | Receiver (ricevitore) |
+| TX | Transmitter (trasmettitore) |
+| TRX | Transceiver (trasmettitore-ricevitore) |
+[table:n_abkuerzungen:Riepilogo delle abbreviazioni]
 </webmargin>
 
-
-<webmargin>
-| l: | X: |
-| Abkz. | Bedeutung |
-| CQ | Allgemeiner Anruf |
-| QSL | Ich bestätige den Empfang |
-| R | Received (Empfangsbestätigung) |
-| K | Aufforderung zum Senden |
-| BK | Unterbrechung der Sendung; Formlose Übergabe (vom Englischen "Break")  |
-| RPRT | Rapport (vom Englischen „Report“) |
-| RST | RST-Rapport |  
-| UR | du bist (im Sinne von "dein Signal ist", vom Englischen "you are") |
-| DE | von |
-| CW | Continuous wave |
-| DX | Long distance |
-| RX | Receiver (engl. Empfänger) |
-| TX | Transmitter (engl. Sender)|
-| TEST | Contest |
-| MSG | Nachricht (vom Englischen "Message") |
-| PSE | Bitte (vom Englischen "Please") |
-| TNX | Danke (vom Englischen "Thanks") |
-| SK | Ende der Verbindung (vom Englischen "Silent Key") |
-| VY | sehr (vom Englischen "very") |
-| 73 | viele Grüße |
-| = | Trennzeichen |
-[table:n_funkfernschreiben_abkuerzungen:Betriebliche Abkürzungen vollständige Liste]
-</webmargin>
-
-
-Der Ursprung des Amateurfunks ist in den USA. Deshalb kommen viele unserer Fachbegriffe aus dem amerikanischen Englisch, beispielsweise Transmitter statt Sender und Receiver statt Empfänger. Der Transmitter wird mit TX, der Receiver mit RX und der Transceiver, also der Sendeempfänger, mit TRX abgekürzt.
+L'origine della radioamatorialità risiede negli Stati Uniti. Per questo motivo, molti dei nostri termini tecnici derivano dall'inglese americano, ad esempio Transmitter invece di Sender e Receiver invece di Empfänger. Il trasmettitore viene abbreviato con TX, il ricevitore con RX e il trasmettitore-ricevitore con TRX.
 
 [question:BB106]
 
-Kennengelernt haben wir auch schon die Abkürzung CW für Continuous Wave, die meist für die Morsetelegrafie durch Ein- und Ausschalten eines Hochfrequenzträgers gebraucht wird.
+Abbiamo già imparato l'abbreviazione CW per Continuous Wave, che di solito indica la telegrafia Morse ottenuta accendendo e spegnendo un'onda portante ad alta frequenza.
 
 [question:BB107]
 
-Eine Reihe von Abkürzungen aus der Telegrafie haben wir schon besprochen: Das "R" (received, bzw. roger) als Empfangsbestätigung am Anfang eines Durchgangs ist eines der wenigen Zeichen, das ausschließlich in der Telegrafie genutzt wird. Das Gleiche gilt für das Zeichen "K". Eine Eselsbrücke ist "Kommen" als Aufforderung zum Senden. Bei "BK" drängt sich "*B*rea*k*" als Merkhilfe geradezu auf. Die Tabelle [ref:n_abkuerzungen] fasst nochmal die wichtigsten Abkürzungen für die Prüfung zusammen.
+Abbiamo già affrontato una serie di abbreviazioni della telegrafia: la «R» (received, o roger) come conferma di ricezione all'inizio di una trasmissione è uno dei pochi segni utilizzati esclusivamente nella telegrafia. Lo stesso vale per il segno «K». Un aiuto mnemonico è «Kommen» come invito a trasmettere. Per «BK», l'acronimo «*B*rea*k*» si impone come suggerimento. La tabella [ref:n_abkuerzungen] riassume ancora una volta le abbreviazioni più importanti per l'esame.

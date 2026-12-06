@@ -1,35 +1,35 @@
-Gleichspannungsquellen sind notwendig, um unsere Funkgeräte und das dazugehörige Zubehör mit Spannung und Strom zu versorgen. Bisher haben wir dabei vor allem Batterien betrachtet. Das allgemeine Schaltzeichen für eine ideale Spannungsquelle ist in Abbildung [ref:e_vsource] dargestellt. In der Realität ist eine Spannungsquelle jedoch nicht ideal, da sie stets einen Innenwiderstand $R_i$ besitzt, wie in Abbildung [ref:e_vsource_schematic] gezeigt.
+Le sorgenti di tensione continua sono necessarie per alimentare i nostri ricetrasmettitori e le relative apparecchiature accessorie con tensione e corrente. Finora abbiamo considerato soprattutto le batterie. Il simbolo di circuito generale per una sorgente di tensione ideale è mostrato nella figura [ref:e_vsource]. In realtà, una sorgente di tensione non è ideale, poiché possiede sempre una resistenza interna $R_i$, come illustrato nella figura [ref:e_vsource_schematic].
 
-Es ist wichtig, auch bei Belastung eine konstante Spannung zu erhalten. Diese Eigenschaft wird dann erreicht, wenn der Innenwiderstand sehr klein ist. Dann gibt es an ihm, auch bei großen Lastströmen, keinen großen Spannungsfall, der die Klemmenspannung $U_k$ absinken lässt.
+È importante mantenere una tensione costante anche sotto carico. Questa caratteristica si ottiene quando la resistenza interna è molto bassa. In tal caso, anche con correnti di carico elevate, non si verifica una caduta di tensione significativa che provochi un abbassamento della tensione ai morsetti $U_k$.
 
 <margin>
-[picture:824:e_vsource:Schaltzeichen Spannungsquelle]
-[picture:1018:e_vsource_schematic:Ersatzschaltbild Spannungsquelle $R_i$ niederohmig]
+[picture:824:e_vsource:Simbolo di circuito sorgente di tensione]
+[picture:1018:e_vsource_schematic:Schema equivalente sorgente di tensione con $R_i$ a bassa resistenza]
 </margin>
 
 [question:ED301]
 
 ---
-Die Gleichspannungsquellen (Netzgeräte) werden an das bestehende 230 V Wechselspannungsnetz angeschlossen. Beim Stecker mit Schutzkontakt für die Netz-Wechselspannung haben wir einen Außenleiter L, einen Neutralleiter N und einen Schutzleiter PE. 
+Le sorgenti di tensione continua (alimentatori) vengono collegate alla rete di tensione alternata esistente a 230 V. Come già appreso nell'esempio della spina di sicurezza di classe N, con la tensione alternata abbiamo il conduttore esterno L, il neutro N e il conduttore di protezione PE.
 
-Bei einer 3-adrigen Leitung mit Schutzleiter z.B. NYM-J $3 \times \qty{1,5}{\milli\meter\squared}$ sind die Aderfarben wie in Abbildung [ref:e_NYM_Aderfarben] festgelegt:
+In un cavo a 3 conduttori con conduttore di protezione, ad esempio NYM-J $3 \times \qty{1,5}{\milli\meter\squared}$, i colori dei conduttori sono definiti come nella figura [ref:e_NYM_Aderfarben]:
 
-* Schutzleiter (PE) = grün/gelb
-* Neutralleiter (N) = blau
-* Außenleiter (L) = braun  
+* Conduttore di protezione (PE) = verde/giallo
+* Neutro (N) = blu
+* Conduttore esterno (L) = marrone
 
 <indepth>
-Die 3-adrige Aderkennzeichnung für Niederspannungsinstallationen folgt in der Schweiz der europäischen Norm SN HD 308 S2, die durch Electrosuisse (früher SEV/ASE) geregelt wird. Standardmässig ist bei einem 3-adrigen Kabel mit Schutzleiter die Belegung wie folgt: 
-  
-* Braun (Phase / Aussenleiter L), 
-* Blau (Neutralleiter N)
-* Grün-Gelb (Schutzleiter PE).
+La marcatura a 3 conduttori per installazioni a bassa tensione in Svizzera segue la norma europea SN HD 308 S2, regolamentata da Electrosuisse (già SEV/ASE). In un cavo a 3 conduttori con conduttore di protezione, la disposizione standard è la seguente:
+
+* Marrone (fase / conduttore esterno L),
+* Blu (neutro N),
+* Verde-giallo (conduttore di protezione PE).
 </indepth>
 
 <margin>
-[picture:791:e_NYM_Aderfarben:Aderfarben einer 3-adrigen Leitung]
+[picture:791:e_NYM_Aderfarben:Colori dei conduttori di un cavo a 3 conduttori]
 </margin>
 
-In den folgenden Kapiteln werden wir noch einige weitere Elemente der Spannungsversorgung kennenlernen.
+Nei capitoli successivi approfondiremo ulteriori elementi dell'alimentazione elettrica.
 
 [question:EK205]

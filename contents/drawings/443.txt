@@ -1,11 +1,11 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questa didascalia non è stata ancora revisionata.
 
-1) Kurze Zusammenfassung:
-Schaltbild mit zwei parallelen Horizontalleitungen, zwei senkrechten Verbindungen, vier nummerierten Kreisen (1–4) und einem quadratischen Symbol mit Dreieck, beschriftet „PA“, sowie den Randtexten „zum Netzteil“ links und „zum TX“ rechts.
+1) Riepilogo breve:
+Schema elettrico con due linee orizzontali parallele, due connessioni verticali, quattro cerchi numerati (1–4) e un simbolo quadrato con triangolo, etichettato "PA", oltre ai testi ai bordi "all'alimentatore" a sinistra e "al TX" a destra.
 
-2) Detaillierte Beschreibung:
-- Links steht vertikal der Text „zum Netzteil“, rechts vertikal „zum TX“.
-- Oben verläuft eine horizontale Leitung von einem offenen Anschlusskreis links zu einem offenen Anschlusskreis rechts. Auf dieser Leitung sind zwei ausgefüllte Verbindungspunkte (Knoten) eingezeichnet: einer nahe links, einer etwa in der Mitte. Zwischen dem linken Knoten und dem mittleren Knoten liegt ein Kreis mit der Ziffer „2“. Zwischen dem mittleren Knoten und dem rechten offenen Anschluss liegt ein Kreis mit der Ziffer „4“.
-- Unten verläuft parallel eine zweite horizontale Leitung, ebenfalls mit offenen Anschlusskreisen links und rechts. Auf ihr befinden sich ein ausgefüllter Verbindungspunkt nahe links und ein weiterer in der Mitte.
-- Eine linke senkrechte Verbindung verbindet die oberen und unteren Knoten nahe der linken Seite; auf dieser Senkrechten sitzt ein Kreis mit der Ziffer „1“.
-- Eine mittige senkrechte Verbindung verbindet die mittleren Knoten der oberen und unteren Leitung; von oben nach unten befinden sich darauf: ein Kreis mit der Ziffer „3“, darunter ein Quadrat mit einem nach rechts zeigenden Dreieck darin, daneben die Beschriftung „PA“, darunter die Verbindung zum unteren Knoten.
+2) Descrizione dettagliata:
+- A sinistra è presente verticalmente il testo "all'alimentatore", a destra verticalmente "al TX".
+- In alto corre una linea orizzontale da un cerchio di connessione aperto a sinistra a un cerchio di connessione aperto a destra. Su questa linea sono indicati due punti di connessione pieni (nodi): uno vicino a sinistra, uno circa al centro. Tra il nodo sinistro e quello centrale è presente un cerchio con il numero "2". Tra il nodo centrale e il cerchio di connessione aperto a destra è presente un cerchio con il numero "4".
+- In basso corre parallelamente una seconda linea orizzontale, anch'essa con cerchi di connessione aperti a sinistra e a destra. Su di essa sono presenti un punto di connessione pieno vicino a sinistra e un altro al centro.
+- Una connessione verticale a sinistra collega i nodi superiori e inferiori vicino al lato sinistro; su questa verticale è presente un cerchio con il numero "1".
+- Una connessione verticale centrale collega i nodi centrali della linea superiore e di quella inferiore; da sopra verso il basso su di essa si trovano: un cerchio con il numero "3", sotto un quadrato con un triangolo orientato verso destra al suo interno, accanto la scritta "PA", sotto la connessione al nodo inferiore.

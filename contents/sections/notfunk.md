@@ -1,33 +1,23 @@
-Funkamateure dürfen in Not- und Katastrophenfällen durch Übermittlung von Nachrichten für und an Dritte bei der Bewältigung der Notlage unterstützen.
+I radioamatori possono supportare la popolazione in caso di emergenze e calamità trasmettendo messaggi per conto di terzi.
 
-Bei Empfang eines Notrufs sollte man sich konzentrieren und alle aufgenommenen Informationen notieren. Folgende Grundregeln sollten bei der Behandlung von Notrufen stets beachtet werden:
-* Wer einen Notruf hört, bleibt auf Empfang und schreibt alles mit!
-* Nur auf Sendung gehen, wenn man helfen kann und den Funkverkehr nicht stört!
-* Die Frequenz erst verlassen, wenn sicher ist, dass geholfen wird oder die Notlage beendet ist!
-* Anweisungen der notrufenden Station oder der Leitstation (wenn vorhanden) befolgen!
-* Meldungen vollständig und wörtlich an Rettungsdienst, Feuerwehr oder Polizei weitermelden!
+Quando si riceve una chiamata di emergenza, è importante concentrarsi e annotare tutte le informazioni ricevute. Le seguenti regole di base devono sempre essere rispettate durante la gestione delle chiamate di emergenza:
+* Chi riceve una chiamata di emergenza rimane in ascolto e annota tutto!
+* Trasmettere solo se si è in grado di fornire assistenza senza disturbare il traffico radio!
+* Abbandonare la frequenza solo quando si è certi che l’assistenza sia in corso o che la situazione di emergenza sia terminata!
+* Seguire le istruzioni della stazione che ha trasmesso la chiamata di emergenza o della stazione di coordinamento (se presente)!
+* Inoltrare le comunicazioni complete e letterali ai servizi di soccorso, ai vigili del fuoco o alla polizia!
 
-%Gesetzesgrundlage in HB bisher nicht geprüft. Abklärung nötig.
-%Die Schweizer Bestimmung ist enger gefasst. Sie begründet keine allgemeine strafrechtliche Pflicht, bei %jedem Unglücksfall oder jeder Notsituation Hilfe zu leisten. Sie greift insbesondere bei unmittelbarer %Lebensgefahr.
-
-<law>
-Art. 128 StGB – Unterlassung der Nothilfe
-
-Wer einem Menschen, den er verletzt hat, oder einem Menschen, der in unmittelbarer Lebensgefahr schwebt, nicht hilft, obwohl es ihm den Umständen nach zugemutet werden könnte, wer andere davon abhält, Nothilfe zu leisten, oder sie dabei behindert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-</law>
-
-<law>
-Das korrekte Verhalten bei einer Notfunkkommunikation ist in der
-[Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](   https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) im Art. 47 geregelt.
-</law>
+<attention>
+Vige l’*obbligo di soccorso*. L’art. 323c del Codice penale prevede la sanzione per omissione di soccorso: «Chi non presta soccorso in caso di infortunio, pericolo comune o bisogno, quando sia necessario e possibile farlo senza pericolo per sé o per altri o senza trascurare altri doveri importanti, è punito con la reclusione fino a un anno o con la multa».
+</attention>
 
 <tip>
-Die *5 W-Fragen* können dabei helfen, alle wichtigen Informationen zu einem Notfall zu übermitteln:
-* *Wo* ist das Ereignis?
-* *Wer* meldet es?
-* *Was* ist geschehen?
-* *Wie* viele Betroffene?
-* *Warten* auf Rückfragen!
+Le *5 domande chiave* possono aiutare a trasmettere tutte le informazioni essenziali su un’emergenza:
+* *Dove* si è verificato l’evento?
+* *Chi* sta segnalando l’emergenza?
+* *Cosa* è successo?
+* *Quante* persone sono coinvolte?
+* *Aspettare* eventuali richieste di chiarimento!
 </tip>
 
 [question:BF104]
@@ -36,40 +26,40 @@ Die *5 W-Fragen* können dabei helfen, alle wichtigen Informationen zu einem Not
 [question:BF107]
 
 <tip>
-Das [USKA EmComm (Notfunk)](https://uska.ch/de/funkamateure/notfunk/) stellt Empfehlungen für die Organisation von Notfallkommunikation bereit und hält diese auf aktuellem Stand.
+Il [Referato Notfunk del DARC](https://50ohm.de/rnf) fornisce raccomandazioni per l’organizzazione delle comunicazioni di emergenza e le mantiene aggiornate.
 
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+[Iscriviti ora come membro del DARC!](https://50ohm.de/mw)
 </tip>
 
-Für die folgende Frage erinnern wir uns noch einmal an die Umrechnung von mitteleuropäischer Sommerzeit in UTC. Es gilt: UTC = MESZ minus 2 Stunden. Entsprechend ist andersherum MESZ = UTC + 2 Stunden.
+Per la domanda successiva ricordiamo la conversione tra ora legale dell’Europa centrale (MESZ) e UTC: UTC = MESZ – 2 ore. Viceversa, MESZ = UTC + 2 ore.
 
 [question:BF108]
 
 ---
 
-Für den Funkverkehr einer Station des Flug- oder Seefunkdienstes gibt es die international festgelegten *Notzeichen "Mayday" und "SOS"*.  Weiterhin gibt es sogenannte *Dringlichkeits- und Sicherheitszeichen*. Dazu gehören u. a. "PAN PAN" und "SÉCURITÉ".
+Per il traffico radio di una stazione del servizio mobile marittimo o aeronautico sono previsti i *segnali di emergenza internazionali* «Mayday» e «SOS». Esistono inoltre i *segnali di urgenza e sicurezza*, tra cui «PAN PAN» e «SÉCURITÉ».
+
 
 <indepth>
-Mit einem *Notzeichen* teilt eine Station des See- oder Flugfunkdienstes an Bord eines Schiffs oder Flugzeugs mit, dass es sich in Not befindet. Im Sprechfunk wird dafür "Mayday" verwendet; in Telegrafie ist es "SOS". *Dringlichkeits- und Sicherheitszeichen* werden hingegen in weniger bedrohlichen Situationen verwendet.
+Un *segnale di emergenza* viene utilizzato da una stazione del servizio mobile marittimo o aeronautico a bordo di una nave o di un aeromobile per indicare che si trova in pericolo. In radiotelefonia si usa «Mayday»; in telegrafia si usa «SOS». I *segnali di urgenza e sicurezza* vengono invece utilizzati in situazioni meno critiche.
 
-Da alle diese Zeichen im Amateurfunk nicht verwendet werden dürfen, bietet es sich im Notfall an, andere einschlägige Begriffe, wie "Notfall" oder "Emergency" zu verwenden, um auf sich aufmerksam zu machen.
+Poiché l’uso di questi segnali è vietato nel radioamatore, in caso di emergenza è consigliabile utilizzare altri termini appropriati, come «Notfall» o «Emergency», per attirare l’attenzione.
 </indepth>
 
-%Amateurfunkverordnung ist das Deutsche Gesetz. Gesetzesgrundlage für SOS/MAYDAY Verbot VNF Art 47 Abs.2
-Der Gebrauch dieser Not-, Dringlichkeits- oder Sicherheitszeichen ist im Amateurfunk verboten. Das bedeutet aber nicht, dass keine Notrufe abgesetzt werden dürften. Es ist lediglich darauf zu achten, dabei beispielsweise nicht MAYDAY zu verwenden.
+L’uso di questi segnali di emergenza, urgenza o sicurezza è vietato nel radioamatoriale secondo il regolamento. Tuttavia, questo non significa che non si possano trasmettere chiamate di emergenza. È solo necessario evitare di utilizzare termini come MAYDAY.
 
 [question:BF101]
 [question:BF102]
-%[question:VD105]
+[question:VD105]
 [question:BF103]
 
-Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die bei Katastrophenfällen für den Funkbetrieb frei zu halten sind:
-% TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ im $\qty{80}{\meter}$-Band
-* $\qty{7110}{\kilo\hertz}$ im $\qty{40}{\meter}$-Band
-* $\qty{14300}{\kilo\hertz}$ im $\qty{20}{\meter}$-Band
-* $\qty{18160}{\kilo\hertz}$ im $\qty{17}{\meter}$-Band
-* $\qty{21360}{\kilo\hertz}$ im $\qty{15}{\meter}$-Band
+L’IARU ha definito per la regione ITU 1 le seguenti frequenze di emergenza nei piani di banda, che devono essere riservate al traffico radio in caso di calamità:
+% TODO: In realtà le indicazioni di banda sono superflue. Ma se viene indicata solo la frequenza, gli spazi tra le righe diventano troppo ampi.
+* $\qty{3760}{\kilo\hertz}$ nella banda degli $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
 
 [question:BF109]
 

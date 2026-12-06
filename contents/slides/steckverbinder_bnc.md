@@ -1,12 +1,12 @@
-* Einsatz: Funkgeräte mit kleiner Leistung bis hinauf zum $\qty{70}{\centi\meter}$-Band und in der Messtechnik
-* Besonderheit: *Bajonett-Verschluss*
+* Applicazione: trasmettitori-ricevitori con potenza ridotta fino alla banda dei $\qty{70}{\centi\meter}$ e in ambito tecnico di misura
+* Caratteristica: *innesto a baionetta*
 
-[photo:71:n_koaxsteckverbinder_bnc:BNC-Winkeladapter mit Stecker links und Kupplung rechts]
+[photo:71:n_koaxsteckverbinder_bnc:Adattatore angolare BNC con spina a sinistra e accoppiatore a destra]
 
 ---
 
-* Schneller lösbar als Schraubverbindungen von PL oder N: Verschluss um ca. 90° drehen
-* Federmechanismus schützt vor versehentlichem Lösen
+* Sconnessione più rapida rispetto alle connessioni a vite di tipo PL o N: rotazione di circa 90°
+* Il meccanismo a molla protegge da uno sganciamento accidentale
 
 ---
 [question:NG203]

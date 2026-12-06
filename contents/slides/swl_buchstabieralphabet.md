@@ -1,18 +1,18 @@
-## Internationales Buchstabieralphabet
+## Alfabeto fonetico internazionale
 
-* Rufzeichen müssen auch bei schwachen Signalen eindeutig verstanden werden
-* Jedem Buchstaben ist ein festes Wort zugeordnet
-* Im Amateurfunk wird das internationale Buchstabieralphabet verwendet
+* I nominativi devono essere comprensibili anche con segnali deboli
+* A ogni lettera è associata una parola fissa
+* Nel radioamatore si utilizza l'alfabeto fonetico internazionale
 
 <fragment>
-*DL1FLO* wird zu *Delta Lima Eins Foxtrot Lima Oscar*.
+*DL1FLO* diventa *Delta Lima Uno Foxtrot Lima Oscar*.
 </fragment>
 
---- style="font-size: 0.65em;"
+--- style=«font-size: 0.65em;»
 
-### Das internationale Buchstabieralphabet
+### Alfabeto fonetico internazionale
 
-| c: Buchstabe | l: Wort | c: Buchstabe | l: Wort |
+| c: Lettera | l: Parola | c: Lettera | l: Parola |
 | A | Alfa | N | November |
 | B | Bravo | O | Oscar |
 | C | Charlie | P | Papa |
@@ -33,14 +33,14 @@
 
 ---
 
-### Rufzeichenzusätze
+### Aggiunte ai nominativi
 
-* Der Schrägstrich wird als *stroke* gesprochen
-* `/p` wird als *stroke portable* buchstabiert
+* La barra obliqua si pronuncia *stroke*
+* `/p` si pronuncia *stroke portable*
 
-Beispiel:
+Esempio:
 
-*DN9RO/p* $\rightarrow$ *Delta November Neun Romeo Oscar Stroke portable*
+*DN9RO/p* $\rightarrow$ *Delta November Nove Romeo Oscar Stroke portable*
 
 ---
 

@@ -1,31 +1,31 @@
-Die Frequenz am Funkgerät stellt man mit einem Drehknopf oder über Tasten ein. Aus dem Empfänger sind nur Stationen zu hören, die auf der eingestellten Frequenz senden. Stationen, die auf höheren oder tieferen Frequenzen senden, sind nicht hörbar. Wenn man herausfinden will, ob irgendwo eine Station sendet, muss man langsam "über das Band drehen" und aufmerksam horchen. 
+La frequenza sull'apparecchio radio viene impostata tramite una manopola o dei tasti. Dal ricevitore si sentono solo le stazioni che trasmettono sulla frequenza impostata. Le stazioni che trasmettono su frequenze più alte o più basse non sono udibili. Se si vuole scoprire se una stazione sta trasmettendo, occorre «scorrere lentamente la banda» e ascoltare con attenzione.
 
-Moderne Funkgeräte bieten neben der Frequenzanzeige zusätzlich die Darstellung von "Amplitudenspektrum" [index:Amplitudenspektrum] und "Wasserfalldiagramm" [index:Wasserfalldiagramm]. Damit kann man auf einen Blick erkennen, ob ober- oder unterhalb der eingestellten Frequenz weitere Stationen senden und wie stark diese sind. Beide Anzeigen stellen auf der waagerechten Achse einen Frequenzbereich dar. In den Abbildungen ist dies ein Teilbereich des $\qty{2}{\meter}$-Bandes. In der Mitte dieser Achse befindet sich die eingestellte Frequenz, auf der hier gerade ein starkes Empfangssignal zu sehen ist. 
+I moderni apparecchi radio, oltre alla visualizzazione della frequenza, offrono anche la rappresentazione dello «spettro di ampiezza» [index:Amplitudenspektrum] e del «waterfall diagram» [index:Wasserfalldiagramm]. In questo modo è possibile riconoscere a colpo d'occhio se sopra o sotto la frequenza impostata ci sono altre stazioni che trasmettono e quanto sono forti. Entrambe le visualizzazioni rappresentano su un asse orizzontale una banda di frequenza. Nelle immagini si tratta di una parte della banda dei $\qty{2}{\meter}$. Al centro di questo asse si trova la frequenza impostata, su cui in questo momento è visibile un forte segnale ricevuto.
 
 <margin>
-[photo:95:n_wasserfall_starke_station:Display eines ICOM IC-9700 mit Frequenzanzeige, Amplitudenspektrum und Wasserfalldiagramm. Eine starke Station wird empfangen.]
+[photo:95:n_wasserfall_starke_station:Display di un ICOM IC-9700 con visualizzazione della frequenza, spettro di ampiezza e waterfall diagram. Una stazione forte viene ricevuta.]
 </margin>
 
 ---
 
-Beim *Amplitudenspektrum* (Abbildung [ref:n_wasserfall_amplitudenspektrum]) ist die oberhalb der Achse angezeigte Amplitude umso höher, je stärker ein Signal ist. Sind Stationen aktiv, kann man sie im Amplitudenspektrum sofort erkennen.
+Nello spettro di ampiezza (Figura [ref:n_wasserfall_amplitudenspektrum]) l'ampiezza mostrata sopra l'asse è tanto più alta quanto più forte è il segnale. Se ci sono stazioni attive, possono essere immediatamente riconosciute nello spettro di ampiezza.
 
 <margin>
-[photo:135:n_wasserfall_amplitudenspektrum:Display eines ICOM IC-9700. Hervorgehoben ist das Amplitudenspektrum]
+[photo:135:n_wasserfall_amplitudenspektrum:Display di un ICOM IC-9700. Evidenziato lo spettro di ampiezza]
 </margin>
 
 ---
 
-Das *Wasserfalldiagramm* (Abbildung [ref:n_wasserfall_wasserfall]) hingegen zeigt auf der senkrechten Achse den zeitlichen Verlauf der Signalamplituden als Farbton und/oder Helligkeit. Da diese Darstellung – wie ein Wasserfall – langsam von oben nach unten durchläuft, kann man gut erkennen, wann eine Aussendung beginnt und wann sie wieder endet. Je farbintensiver und heller der Wasserfall ist, desto stärker ist das Signal.
+Il waterfall diagram (Figura [ref:n_wasserfall_wasserfall]) mostra invece sull'asse verticale l'andamento temporale delle ampiezze del segnale come tono di colore e/o luminosità. Poiché questa visualizzazione – come una cascata – scorre lentamente dall'alto verso il basso, è possibile riconoscere bene quando una Aussendung inizia e quando termina. Più intenso e luminoso è il waterfall, più forte è il segnale.
 
 <margin>
-[photo:136:n_wasserfall_wasserfall:Display eines ICOM IC-9700. Hervorgehoben ist der Wasserfall]
+[photo:136:n_wasserfall_wasserfall:Display di un ICOM IC-9700. Evidenziato il waterfall]
 </margin>
 
 [question:NF104]
 [question:NF105]
 [question:NF106]
 
-Man darf das Amplitudenspektrum nicht mit dem Oszillogramm verwechseln, das wir bereits kennengelernt haben. Das Amplitudenspektrum zeigt auf der horizontalen Achse, also von links nach rechts, die Amplituden für verschiedene Frequenzen an. Man kann also erkennen, welche Anteile die unterschiedlichen Frequenzen am Gesamtsignals haben. Beim Oszillogramm hingegen werden die Amplituden zu verschiedenen Zeitpunkten gezeigt. Von links nach rechts ist der zeitliche Verlauf zu sehen.
+Non si deve confondere lo spettro di ampiezza con l'oscillogramma, che abbiamo già conosciuto. Lo spettro di ampiezza mostra sull'asse orizzontale, quindi da sinistra a destra, le ampiezze per diverse frequenze. In questo modo è possibile riconoscere quali componenti hanno le diverse frequenze nel segnale complessivo. Nell'oscillogramma, invece, le ampiezze vengono mostrate in diversi momenti temporali. Da sinistra a destra è visibile l'andamento temporale.
 
 [question:NI401]

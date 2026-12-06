@@ -1,1 +1,1 @@
-Zur Lehrgangskarte
+Torna alla mappa del corso

@@ -1,28 +1,28 @@
-* Eines der wichtigsten Schaltungen im Amateurfunk
-* Erzeugung von hochfrequenten Schwingungen in Sendern und Empfängern
-* Herz eines jeden Funkgeräts
+* Una delle più importanti configurazioni nel radioamatoriale
+* Generazione di oscillazioni ad alta frequenza in trasmettitori e ricevitori
+* Cuore di ogni apparecchio radio
 
 ---
-### Schleifenverstärkung
+### Guadagno d’anello
 
-* Verstärkerelement, dessen Ausgangssignal wieder auf den Eingang rückgekoppelt wird
-* Gleichphasig
-* Amplitude mindestens gleich groß $\rightarrow$ *Schleifenverstärkung größer $1$*
-* Notwendig für Selbsterregung und hält die Schwingung aufrecht
+* Elemento di amplificazione il cui segnale di uscita viene reimmesso all’ingresso
+* In fase
+* Ampiezza almeno uguale $\rightarrow$ *guadagno d’anello maggiore di $1$*
+* Necessario per l’autoeccitazione e mantiene l’oscillazione
 
 ---
 [question:AD613]
 ---
 <left>
-[picture:760:a_oszillator_schaltungen_oszillator:Schaltung eines kapazitiv rückgekoppelten Dreipunkt-Oszillators]
+[picture:760:a_oszillator_schaltungen_oszillator:Circuito di un oscillatore a tre punti con reazione capacitiva]
 </left>
 <right>
-* Ausgangssignal wird vom Emitter über einen kapazitiven Spannungsteiler auf die Basis zurückgekoppelt
-* Frequenz wird durch Schwingkreis in der Basis und den parallel geschalteten kapazitiven Spannungsteiler bestimmt
-* Oszillator in Kollektorschaltung
+* Il segnale di uscita viene reimmesso alla base tramite un partitore di tensione capacitivo
+* La frequenza è determinata dal circuito oscillante alla base e dal partitore di tensione capacitivo in parallelo
+* Oscillatore in circuito a collettore comune
 </right>
 <note>
-Transistorschaltungen kommen etwas später im Kapitel
+I circuiti a transistor verranno trattati più avanti nel capitolo
 </note>
 
 ---
@@ -31,43 +31,43 @@ Transistorschaltungen kommen etwas später im Kapitel
 [question:AD616]
 ---
 <left>
-[picture:497:a_oszillator_schaltungen_quarzoszillator:Schaltung eines Quarzoszillators in Kollektorschaltung mit Betrieb des Quarzes auf Grundfrequenz]  
+[picture:497:a_oszillator_schaltungen_quarzoszillator:Circuito di un oscillatore al quarzo in configurazione a collettore comune con funzionamento del quarzo alla frequenza fondamentale]
 </left>
 <right>
-* Schwingkreis durch Quarz ersetzt
-* Quarz kann in Grundfrequenz oder auf Harmonische schwingen $\rightarrow$ Verstärker muss frequenzselektiv z.B. mit Schwingkreis dafür ausgelegt sein
+* Il circuito oscillante è sostituito dal quarzo
+* Il quarzo può oscillare alla frequenza fondamentale o su armoniche $\rightarrow$ l’amplificatore deve essere progettato in modo selettivo in frequenza, ad esempio con un circuito oscillante
 </right>
 <note>
-Hier ist kein weiterer Schwingkreis vorhanden, also wird der Quarz in Grundfrequenz betrieben
+In questo caso non è presente un ulteriore circuito oscillante, quindi il quarzo funziona alla frequenza fondamentale
 </note>
 
 ---
 [question:AD617]
 ---
-### Auskopplung des Signals
+### Estrazione del segnale
 
-* Immer am niederohmigsten Punkt eines Oszillators
-* Dadurch wird der Oszillator wenig belastet
-* Bei Kollektorschaltung am Emitter des Transistors
+* Sempre nel punto a impedenza più bassa di un oscillatore
+* In questo modo l’oscillatore è poco caricato
+* In configurazione a collettore comune, all’emettitore del transistor
 
 ---
-### Pufferstufe
+### Stadio buffer
 
-* Pufferstufe nachschalten
-* Entkoppelt den Oszillator von weiteren Schaltungsteilen
-* Frequenz wird nicht durch Belastung des Ausgangs beeinflusst
-* Pufferstufe ist oft eine Kollektorschaltung (als Emitterfolger) und hat eine hohe Eingangsimpedanz
+* Inserire uno stadio buffer
+* Decoupla l’oscillatore dagli altri componenti del circuito
+* La frequenza non viene influenzata dal carico dell’uscita
+* Lo stadio buffer è spesso un circuito a collettore comune (come inseguitore di emettitore) e presenta un’elevata impedenza di ingresso
 
 ---
 [question:AD610]
 ---
 [question:AD615]
 ---
-### Messung
+### Misurazione
 
-* Eine Messung sollte nach der Pufferstufe durchgeführt werden
-* Andernfalls wird der Oszillator durch die parasitären Kapazitäten belastet
-* Frequenz wird dadurch beeinflusst
+* La misurazione dovrebbe essere effettuata dopo lo stadio buffer
+* Altrimenti l’oscillatore viene caricato dalle capacità parassite
+* La frequenza ne risulta influenzata
 
 ---
 [question:AD619]

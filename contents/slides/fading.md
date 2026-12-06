@@ -1,7 +1,7 @@
 <left>
-* Raumwelle trifft noch im Bereich der Bodenwelle wieder zum Empfänger
-* Durch Wellenüberlagerung können sich Raum- und Bodenwelle gegenseitig abschwächen
-* Signal verliert an Stärke $\rightarrow$ *Fading*
+* L'onda spaziale raggiunge il ricevitore ancora nell'area dell'onda di terra
+* A causa della sovrapposizione delle onde, l'onda spaziale e l'onda di terra possono attenuarsi reciprocamente
+* Il segnale perde intensità → *Fading*
 </left>
 <right>
 [include:fading_applet]

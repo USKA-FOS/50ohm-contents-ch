@@ -1,3 +1,3 @@
-1) Kurzbeschreibung: Modulationshüllkurve eines AM-Signals mit Rechteckform.
+1) Descrizione breve: inviluppo della modulazione di un segnale AM con forma rettangolare.
 
-2) Ausführliche Beschreibung: Die Abbildung zeigt die horizontale Modulationshüllkurve eines AM-Signals. Die Kurve hat eine rechteckige Form spiegelbildlich um die Nulllinie. Die Kurve ist mit einer grauen Innenfläche und schwarzer Umrandung gezeichnet.
+2) Descrizione dettagliata: L'immagine mostra l'inviluppo orizzontale della modulazione di un segnale AM. La curva ha una forma rettangolare simmetrica rispetto alla linea dello zero. La curva è disegnata con una superficie interna grigia e un contorno nero.

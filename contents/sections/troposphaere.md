@@ -1,13 +1,12 @@
-Im VHF-Bereich führt manchmal ein besonderer Effekt zu sogenannten Überreichweiten [index:Überreichweiten]. Es können dann erheblich größere Reichweiten erzielt werden. Die Ursache dafür findet in der Troposphäre [index:Troposphäre] statt. Das ist die unterste Schicht der Atmosphäre der Erde. Sie reicht bis in rund $\qty{15}{\kilo\meter}$ Höhe und wird auch als Wetterschicht bezeichnet, da sich hier der Großteil des Wetters abspielt.
+Nella gamma VHF, a volte un effetto particolare porta alle cosiddette portate eccezionali [index:Überreichweiten]. Possono così essere ottenute portate considerevolmente maggiori. La causa di ciò si trova nella troposfera [index:Troposphäre]. Questa è lo strato più basso dell'atmosfera terrestre. Si estende fino a circa $\qty{15}{\kilo\meter}$ di altezza ed è anche chiamata strato meteorologico, poiché qui avviene la maggior parte dei fenomeni meteorologici.
 
-Insbesondere im Frühjahr und Herbst kommt es vor, dass sich warme über kalte Luftschichten legen. In diesem Fall spricht man von einer *Inversionswetterlage*. Am Übergang zwischen den Luftschichten mit unterschiedlicher Temperatur werden die Funkwellen zur Erde hin reflektiert (Abbildung [ref:n_tropo]).
+Specialmente in primavera e autunno, può accadere che strati d'aria calda si sovrappongano a strati d'aria fredda. In questo caso si parla di una *situazione meteorologica di inversione*. Al confine tra gli strati d'aria con temperatura diversa, le onde radio vengono riflesse verso terra (figura [ref:n_tropo]).
 
 <margin>
-[picture:734:n_tropo:Inversionswetterlage, Schichten unterschiedlicher Temperatur liegen aufeinander, an der Grenze der Schichten werden Funkwellen im VHF-Bereich reflektiert]
+[picture:734:n_tropo:Situazione meteorologica di inversione, strati di temperatura diversa si sovrappongono, al confine degli strati le onde radio nella gamma VHF vengono riflesse]
 </margin>
 
-Die auftretenden Überreichweiten ermöglichen Funkverbindungen mit Stationen in rund $\num{800}$ bis über $\qty{1000}{\kilo\meter}$ Entfernung. Im VHF-Bereich ist dies ein häufiger Ausbreitungsweg für Weitverbindungen.
+Le portate eccezionali che si verificano permettono collegamenti radio con stazioni a distanze da circa $\num{800}$ a oltre $\qty{1000}{\kilo\meter}$. Nella gamma VHF, questa è una via di propagazione frequente per collegamenti a lunga distanza.
 
 [question:NH304]
-
 

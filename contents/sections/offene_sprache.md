@@ -1,6 +1,6 @@
-%YPA: Warum wurde VD103 gelöscht? Steht das nicht im RR und ist somit gültig?
-%YPA: Absatz löschen oder ohne Frage stehen lassen? 
+%YPA: Perché VD103 è stato cancellato? Non è previsto dal RR e quindi è valido?
+%YPA: Eliminare il paragrafo o lasciarlo senza domanda? 
 
-Eine Besonderheit im Amateurfunk ist die Verpflichtung zu offener Sprache [index:Sprache:Offene]. Das bedeutet, dass es unzulässig ist, Verschleierungsverfahren wie geheime Codes zu verwenden, die dazu dienen, dass Zuhörer nicht verstehen, worüber sich ausgetauscht wird. Digitale Kodierungen, Morsezeichen und Abkürzungen sind jedoch zulässig, wenn sie nicht dazu dienen, dass andere die Inhalte nicht verstehen können.
+Una particolarità del radioamatoriale è l'obbligo di utilizzare un linguaggio aperto [index:Lingua:Aperto]. Ciò significa che è vietato utilizzare metodi di occultamento come codici segreti che servono a impedire che gli ascoltatori comprendano di cosa si sta parlando. Tuttavia, sono ammessi codifiche digitali, segnalazioni Morse e abbreviazioni, purché non servano a impedire ad altri di comprendere i contenuti.
 
 [question:VD103]

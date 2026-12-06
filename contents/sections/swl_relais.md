@@ -1,13 +1,14 @@
-Eine *Relaisfunkstelle* empfängt ein Signal auf ihrer Eingabefrequenz und sendet es auf einer anderen Ausgabefrequenz wieder aus. Dadurch können Mobil- und Portabelstationen ein größeres Gebiet erreichen.
+Una *stazione radio relais* riceve un segnale sulla sua frequenza di ingresso e lo ritrasmette su una frequenza di uscita diversa. In questo modo, le stazioni mobili e portatili possono coprire un'area più ampia.
 
-Als SWL hört man normalerweise die Ausgabefrequenz des Relais. Dort sind alle Stationen der Funkrunde zu hören, sofern sie das Relais erreichen. Die angezeigte Signalstärke beschreibt aber hauptsächlich das Signal des Relais am eigenen Standort und nicht die Feldstärke der gerade sprechenden Gegenstation.
+Come SWL (ascoltatore radio), si sente normalmente la frequenza di uscita del relais. Qui si possono ascoltare tutte le stazioni della ruota radio, purché raggiungano il relais. L'intensità del segnale visualizzata descrive principalmente il segnale del relais nel proprio punto di ricezione e non l'intensità di campo della stazione corrispondente che sta trasmettendo in quel momento.
 
-Deshalb wird bei einer Verbindung über eine Relaisfunkstelle üblicherweise nur die Lesbarkeit *R* beurteilt.
+Per questo motivo, in una comunicazione tramite stazione radio relais, di solito si valuta solo la leggibilità *R*.
+
 
 [question:BE408]
 
-Relais senden häufig in FM auf dem $\qty{2}{\meter}$- oder $\qty{70}{\centi\meter}$-Band. Zwischen den Durchgängen bleiben kurze Pausen, damit andere Stationen sich melden können. Kennungen oder automatische Ansagen helfen bei der Identifikation.
+I relais trasmettono spesso in FM sulla banda dei $\qty{2}{\meter}$ o dei $\qty{70}{\centi\meter}$. Tra una trasmissione e l'altra rimangono brevi pause per consentire ad altre stazioni di intervenire. Le identificazioni o gli annunci automatici aiutano nell'identificazione.
 
 <tip>
-Eine nahe Relaisfunkstelle eignet sich gut für erste Hörübungen: Die Signale sind meist stark, Rufzeichen werden regelmäßig wiederholt und die Gesprächsstruktur ist gut zu verfolgen.
+Una stazione radio relais vicina è ideale per esercitarsi nell'ascolto: i segnali sono di solito forti, i nominativi vengono ripetuti regolarmente e la struttura della conversazione è facile da seguire.
 </tip>

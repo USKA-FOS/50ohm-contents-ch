@@ -1,27 +1,27 @@
-Beim Aufbau von Antennen sind Vorschriften zu beachten, die sich von Gemeinde zu Gemeinde und von Kanton zu Kanton unterscheiden. Hier kann z. B. geregelt sein, ab welcher Höhe eines Antennenmastes eine Baugenehmigung erforderlich ist, welche Abstände einzuhalten sind etc. Das Bauamt der Standortgemeinde kann darüber genauer Auskunft erteilen. Ist in den Bauvorschriften der Gemeinde nichts geregelt, gilt das kantonale Recht. 
+Nella costruzione di antenne è necessario rispettare le normative che variano da comune a comune e da cantone a cantone. Ad esempio, può essere regolamentato da quale altezza di un palo per antenna sia necessaria una licenza edilizia, quali distanze siano da rispettare, ecc. L’ufficio edilizio del comune di ubicazione può fornire informazioni più precise. Se le normative edilizie del comune non prevedono nulla al riguardo, si applica il diritto cantonale. 
 
-Im Fernmeldegesetz (FMG) ist geregelt, dass Behörden für einfache Draht- und Stabantennen sowie für Antennen auf leichten Masten mit ähnlichem Erscheinungsbild wie Fahnenmasten ein vereinfachtes Bewilligungsverfahren vorsehen *können*. Das ist keine Pflicht der Gemeinden. Es kann daher sein, dass auch für solche Antennen eine vollumfängliche Baubewilligung nötig ist.
+Nella legge sulle telecomunicazioni (LTC) è previsto che le autorità *possano* prevedere una procedura di autorizzazione semplificata per semplici antenne a filo e a stilo, nonché per antenne su pali leggeri con aspetto simile a quello dei pali per bandiere. Non si tratta di un obbligo per i comuni. Può quindi accadere che anche per tali antenne sia necessaria una licenza edilizia completa.
 [question:VM002]
 
-Der Unterhalt oder der Ersatz einer Antenne durch eine ähnlich grosse Antenne ist hingegen nicht bewilligungspflichtig. 
+La manutenzione o la sostituzione di un’antenna con un’antenna di dimensioni simili non richiede invece alcuna autorizzazione.
 [question:VM001]
 
-Es ist wichtig zu wissen, dass der Betreiber für seine Antennenanlage selbst voll verantwortlich ist und für Schäden gegenüber Dritten haftet!
+È importante sapere che il gestore è pienamente responsabile della propria antenna e risponde dei danni arrecati a terzi!
 [question:VU022]
 
 <margin>
-[photo:83:n_antennen_hausdach:Antennenanlage für KW, VHF und UHF auf einem Hausdach]
+[photo:83:n_antennen_hausdach:Impianto di antenne per OC, VHF e UHF su un tetto di una casa]
 </margin>
 
 <tip>
-Mitglieder der USKA erhalten von der USKA-Antennenkommission Unterstützung bei der Projektierung von Antennen.
-[Jetzt Mitglied bei der USKA werden!](https://uska.ch/))
+I membri della USKA ricevono supporto dalla commissione antenne USKA per la progettazione delle antenne.
+[Diventa ora membro della USKA!](https://uska.ch/))
 </tip>
 
 <attention>
-Die Grenzwerte für den Personenschutz müssen beim Aufbau jeder Antenne berücksichtig und eingehalten werden!
+I valori limite per la protezione delle persone devono essere rispettati e applicati nella costruzione di ogni antenna!
 </attention>
 
 <tip>
-Für temporäre Antennen, zum Beispiel an einem Contest, braucht es keine Baubewilligung.
+Per antenne temporanee, ad esempio durante un contest, non è necessaria alcuna licenza edilizia.
 </tip>

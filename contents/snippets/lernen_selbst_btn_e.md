@@ -1,1 +1,1 @@
-Aufstockungskurs N nach E
+Corso di aggiornamento da N a E

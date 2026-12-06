@@ -1,21 +1,21 @@
-In der Frequenz steuerbare Oszillatoren lassen sich auf verschiedene Weisen realisieren. Eine Möglichkeit ist der sog. *spannungsgesteuerte Oszillator VCO - Voltage controlled oscillator*.
+Gli oscillatori controllabili in frequenza possono essere realizzati in diversi modi. Una possibilità è l’*oscillatore controllato in tensione VCO (Voltage Controlled Oscillator*).
 
 [question:AD601]
 
 <margin>
-[picture:752:a_vco_schaltung:VCO-Schaltung mit Kapazitätsdiode]
+[picture:752:a_vco_schaltung:Circuito VCO con diodo a capacità variabile]
 </margin>
 
 ---
 
-Damit die Frequenz des Oszillators veränderbar wird, kann man in dessen Schwingkreis eine Kapazitätsdiode einfügen, deren Kapazität über eine Gleichspannung beeinflusst werden kann (vgl. Abbildung [ref:a_vco_schaltung]). Eine Änderung dieser Gleichspannung führt dann zu einer entsprechenden Änderung der Oszillatorfrequenz. Hierdurch wird der Oszillator mittels einer Steuerspannung abstimmbar. 
+Per modificare la frequenza dell’oscillatore, è possibile inserire nel suo circuito oscillante un diodo a capacità variabile, la cui capacità può essere influenzata da una tensione continua (cfr. figura [ref:a_vco_schaltung]). Una variazione di questa tensione continua porta quindi a una corrispondente variazione della frequenza dell’oscillatore. In questo modo, l’oscillatore diventa sintonizzabile tramite una tensione di controllo.
 
-Die Kapazitätsdiode wird in Sperrrichtung betrieben. Je höher die Gegenspannung der Diode wird, desto geringer wird deren Kapazität, welche durch die Größe der Grenzschicht (P-N-Übergang) bestimmt wird. Die Grenzschicht vergrößert sich bei Erhöhung der angelegten Sperrspannung, wodurch sich die Kapazität verringert und damit die Frequenz des Schwingkreises gemäß der Thomsonschen Schwingungsformel steigt.
+Il diodo a capacità variabile viene utilizzato in polarizzazione inversa. Maggiore è la tensione inversa applicata al diodo, minore diventa la sua capacità, che è determinata dalla dimensione della giunzione (giunzione P-N). La giunzione si allarga con l’aumento della tensione inversa applicata, riducendo la capacità e quindi aumentando la frequenza del circuito oscillante secondo la formula di oscillazione di Thomson.
 
-Umgekehrt verkleinert sich die Grenzschicht der Kapazitätsdiode bei Verringerung der angelegten Sperrspannung, wodurch sich die Kapazität erhöht und damit die Frequenz des Schwingkreises kleiner wird. Die Sperrspannung kann z. B. durch ein Potentiometer oder einen Steuerkreis erzeugt werden.
+Viceversa, la giunzione del diodo a capacità variabile si restringe con la diminuzione della tensione inversa applicata, aumentando la capacità e quindi riducendo la frequenza del circuito oscillante. La tensione inversa può essere generata, ad esempio, da un potenziometro o da un circuito di controllo.
 
 <tip>
-Je höher die Spannung an der Kapazitätsdiode wird, desto größer wird der Abstand der "Platten" ($d$). Der Blick in die Formelsammlung ist immer ratsam, um diese Wirkketten zu verstehen.
+Maggiore è la tensione applicata al diodo a capacità variabile, maggiore diventa la distanza tra le «piastre» ($d$). È sempre consigliabile consultare la raccolta di formule per comprendere queste catene di effetti.
 
 $C = \epsilon_0 \cdot \epsilon_r \cdot \frac{A}{d}$
 
@@ -26,8 +26,8 @@ $U \uparrow \quad\rightarrow\quad C \downarrow \quad\rightarrow\quad f \uparrow$
 $U \downarrow \quad\rightarrow\quad C \uparrow \quad\rightarrow\quad f \downarrow$
 </tip>
 
-[question:AD218] 
+[question:AD218]
 
-Für alle Oszillatorschaltungen, unabhängig von ihrer Ausführung, gilt, dass unerwünschte Rückkopplungen zu Frequenzinstabilitäten führen können. Dies gilt für VCOs als auch für VFOs (z.B. mit Drehkondensatoren) sowie andere Oszillatoren.
+Per tutti i circuiti oscillatori, indipendentemente dalla loro realizzazione, vale il principio che i ritorni indesiderati possono portare a instabilità di frequenza. Questo vale sia per i VCO che per i VFO (ad esempio con condensatori variabili) e altri oscillatori.
 
 [question:AD611]

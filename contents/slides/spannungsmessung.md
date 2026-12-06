@@ -1,43 +1,43 @@
 <left>
-* Spannungen lassen sich mit einem Messgerät ermitteln
-* Schaltsymbol "V mit einem Kreis"
-* Messgerät richtig einstellen
-* An den richtigen Stellen messen
+* Le tensioni possono essere misurate con un voltmetro
+* Simbolo elettrico: «V con un cerchio»
+* Impostare correttamente il voltmetro
+* Misurare nei punti giusti
 </left>
 <right>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo elettrico voltmetro]
 </right>
 
 ---
 
-## Richtig messen
+## Misurare correttamente
 
 <left>
-* Spannung wird zwischen zwei Punkten gemessen
-* Parallel zu dem zu messenden Bauteil
+* La tensione si misura tra due punti
+* In parallelo al componente da misurare
 </left>
 <right>
-[picture:620:n_messgeraete_spannungsmessung:Spannungsmessung]
+[picture:620:n_messgeraete_spannungsmessung:Misurazione della tensione]
 </right>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-## Multimeter
+## Multimetro
 
 <left>
-[photo:11:n_messgeraete_multimeter:Multimeter]
+[photo:11:n_messgeraete_multimeter:Multimetro]
 </left>
 <right>
-* Kombiniertes Messgerät für Spannung, Strom und weitere Größen
-* Schwarze Messleitung an "COM" (common), rote an "V"
-* Für Spannungsmessung "V ~" (Wechselspannung) oder "V =" (Gleichspannung) wählen
-* Zuerst größtmöglichen Messbereich wählen, dann ggf. verkleinern
+* Strumento di misura combinato per tensione, corrente e altre grandezze
+* Cavo nero su «COM» (comune), rosso su «V»
+* Per la misurazione della tensione selezionare «V ~» (tensione alternata) o «V =» (tensione continua)
+* Scegliere prima il range di misura più ampio, poi eventualmente ridurlo
 </right>
 
 ---
 
-* Verwechslung von Strom-/Spannungsmessung oder falscher Messbereich kann das Messgerät beschädigen
-* Achtung: Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein
+* La confusione tra misurazione di corrente/tensione o un range di misura errato può danneggiare lo strumento di misura
+* Attenzione: le tensioni alternate superiori a $\qty{50}{\volt}$ e le tensioni continue superiori a $\qty{120}{\volt}$ possono essere pericolose per la vita
 
 ---
 
@@ -52,7 +52,7 @@
 [question:NB205]
 
 <note>
-Serienschaltung von Batterien
+Collegamento in serie di batterie
 </note>
 
 ---
@@ -60,5 +60,5 @@ Serienschaltung von Batterien
 [question:NB206]
 
 <note>
-Spannungen können sich bei umgekehrter Serienschaltung von Batterien auch Subtrahieren
+Le tensioni possono anche sottrarsi in caso di collegamento in serie invertito delle batterie
 </note>

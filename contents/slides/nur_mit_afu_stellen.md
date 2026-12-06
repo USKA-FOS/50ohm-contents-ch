@@ -1,11 +1,11 @@
-## Funkverkehr nur mit Funkamateuren
+## Comunicazioni radio solo con radioamatori
 
-Eine Amateurfunkstation darf nur andere Amateurfunkstationen kontaktieren.
+Una stazione di radioamatore può contattare solo altre stazioni di radioamatore.
 
-Es ist unzulässig, mit Funkstellen anderer Funkdienste zu funken.
+È vietato comunicare con stazioni di altri servizi di radiocomunicazione.
 
 <note>
-* kein Funkverkehr mit Behörden, Flug- oder Seefunkstellen oder mit einer CB-Funkstelle
+* nessuna comunicazione radio con autorità, stazioni di aviazione o di navigazione marittima o con una stazione CB
 </note>
 
 ---
@@ -14,13 +14,13 @@ Es ist unzulässig, mit Funkstellen anderer Funkdienste zu funken.
 [question:VD703]
 ---
 
-### Nachrichtenübermittlung
+### Trasmissione di messaggi
 
-* Es ist unzulässig, Nachrichten von oder an Nicht-Funkamateure zu übermitteln.
-* Die einzige Ausnahme sind **Not- und Katastrophenfälle**. Dann ist es erlaubt Nachrichten von und an Nicht-Funkamateure zu senden.
+* È vietato trasmettere messaggi da o verso non radioamatori.
+* L’unica eccezione sono i **casi di emergenza e calamità**. In tali situazioni è consentito inviare messaggi da e verso non radioamatori.
 
 <note>
-* Beispielsweise dürfen keine Grüße für Angehörige eines Funkamateurs gesendet werden, wenn diese selber keine Funkamateure sind.
+* Ad esempio, non è consentito inviare saluti per conto di familiari di un radioamatore se questi ultimi non sono a loro volta radioamatori.
 </note>
 
 ---

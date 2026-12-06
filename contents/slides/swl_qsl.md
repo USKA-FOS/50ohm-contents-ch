@@ -1,30 +1,30 @@
-## SWL-QSL-Karten
+## Cartoline SWL-QSL
 
 <left>
-[photo:347:swl_qsl_vorderseite:Beispiel für die Vorderseite einer SWL-QSL-Karte]
+[photo:347:swl_qsl_vorderseite:Esempio del fronte di una cartolina SWL-QSL]
 </left>
 <right>
-[photo:348:swl_qsl_datenseite:Beispiel für die Datenseite einer SWL-QSL-Karte]
+[photo:348:swl_qsl_datenseite:Esempio della pagina dati di una cartolina SWL-QSL]
 </right>
 
 <note>
-Mit einer SWL-QSL-Karte bittet ein Hörer die gehörte Amateurfunkstation um Bestätigung seines Empfangsberichts.
+Con una cartolina SWL-QSL un ascoltatore richiede alla stazione di radioamatore ricevuta la conferma del proprio rapporto di ricezione.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Angaben auf der SWL-QSL-Karte
+### Dati sulla cartolina SWL-QSL
 
-* gehörte und angeschriebene Station – *TO RADIO*
-* deren Gegenstation – *QSO with* oder *Working/WKG*
-* Datum und Uhrzeit in UTC
-* Frequenz oder Band
-* Übertragungsverfahren
-* Empfangsrapport
-* eigene SWL-Nummer oder eigenes DE-Kennzeichen
+* stazione ascoltata e contattata – *TO RADIO*
+* sua stazione corrispondente – *QSO with* o *Working/WKG*
+* data e ora in UTC
+* frequenza o banda
+* modalità di trasmissione
+* rapporto di ricezione
+* proprio numero SWL o nominativo DE
 
 <note>
-Die Angaben müssen mit dem Logbuch der angeschriebenen Station übereinstimmen. Beide Rufzeichen sind deshalb unverzichtbar.
+I dati devono corrispondere al proprio registro di ascolto. Entrambi i nominativi sono quindi indispensabili.
 </note>
 
 ---
@@ -33,11 +33,11 @@ Die Angaben müssen mit dem Logbuch der angeschriebenen Station übereinstimmen.
 
 ---
 
-### Uhrzeit immer in UTC
+### Ora sempre in UTC
 
-* Winter: UTC = MEZ minus 1 Stunde
-* Sommer: UTC = MESZ minus 2 Stunden
-* erleichtert das Auffinden des QSOs im ausländischen Logbuch
+* In inverno: UTC = CET meno 1 ora
+* In estate: UTC = CEST meno 2 ore
+* facilita la ricerca del QSO nel registro estero
 
 ---
 
@@ -53,15 +53,15 @@ Die Angaben müssen mit dem Logbuch der angeschriebenen Station übereinstimmen.
 
 ---
 
-### Versand und QSL-Vermittlung
+### Invio e smistamento QSL
 
-* Anschriften für Direktversand stehen in Callbooks oder im Internet
-* DARC-Mitglieder können die weltweite QSL-Vermittlung nutzen
-* Karten werden über den QSL-Manager des Ortsverbandes ausgetauscht
-* Auslandskarten können mehrere Monate unterwegs sein
+* Gli indirizzi per l'invio diretto si trovano nei callbook o su internet
+* I membri del DARC possono utilizzare lo smistamento QSL mondiale
+* Le cartoline vengono scambiate tramite il responsabile QSL della sezione locale
+* Le cartoline dall'estero possono impiegare diversi mesi
 
 <note>
-Empfohlenes Format einer QSL-Karte: ungefähr 9 cm mal 14 cm aus stabilem Karton. Eine gut lesbare Datenseite ist wichtiger als eine aufwendige Gestaltung.
+Formato consigliato per una cartolina QSL: circa 9 cm per 14 cm in cartoncino resistente. Una pagina dati ben leggibile è più importante di una grafica elaborata.
 </note>
 
 ---

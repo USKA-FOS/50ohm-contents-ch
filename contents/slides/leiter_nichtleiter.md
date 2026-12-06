@@ -1,45 +1,45 @@
-Materialien lassen sich in drei Gruppen einteilen:
+I materiali possono essere suddivisi in tre gruppi:
 
-1. Leiter
-2. Nichtleiter
-3. Halbleiter
+1. Conduttori
+2. Isolanti
+3. Semiconduttori
 
 <note>
-* Leiter und Nichtleiter kommen auf den nächsten Folien
-* Halbleiter kommt etwas später im Abschnitt nach den Widerständen
+* Conduttori e isolanti verranno trattati nelle prossime slide
+* I semiconduttori saranno affrontati più avanti nella sezione dedicata alle resistenze
 </note>
 
 ---
 
-## Leiter
+## Conduttori
 
-* Leiten elektrischen Strom
-* Sind meistens aus Metall
-* Manche können Strom besser leiten als andere
+* Conducono corrente elettrica
+* Sono generalmente composti da metalli
+* Alcuni conducono meglio di altri
 
 <note>
-* Auch salziges Wasser kann Strom leiten
-* Leitfähigkeit hängt von der atomaren Struktur und der Menge frei beweglicher Elektronen ab
-* Der *Widerstand* ist das Gegenteil der Leitfähigkeit: gut leitende Materialien haben einen geringen, schlecht leitende einen hohen Widerstand
+* Anche l'acqua salata può condurre corrente
+* La conduttività dipende dalla struttura atomica e dalla quantità di elettroni liberi
+* La *resistenza* è l'inverso della conduttività: materiali con buona conduttività hanno una bassa resistenza, quelli con scarsa conduttività hanno un'alta resistenza
 </note>
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
-### Leiter, sortiert von besonders gut zu weniger gut leitend
+### Conduttori, ordinati dal migliore al peggiore
 
-| c:Ordnung | X:Material |
-| 1 | *Silber* |
-| 2 | *Kupfer* |
-| 3 | Gold |
-| 4 | Aluminium |
-| 5 | Wolfram |
-| 6 | Zink |
-| 7 | *Zinn* |
-[table:leiter:Einige leitende Materialien]
+| c:Ordine | X:Materiale |
+| 1 | *Argento* |
+| 2 | *Rame* |
+| 3 | Oro |
+| 4 | Alluminio |
+| 5 | Tungsteno |
+| 6 | Zinco |
+| 7 | *Stagno* |
+[table:leiter:Alcuni materiali conduttori]
 
 <note>
-* Zinn wird zum Löten verwendet, da es einen niedrigen Schmelzpunkt hat
-* Reihenfolge Silber, Kupfer, Zinn merken für die Prüfungsfragen
+* Lo stagno viene utilizzato per la saldatura grazie al suo basso punto di fusione
+* Per le domande d'esame, ricordare l'ordine: argento, rame, stagno
 </note>
 
 ---
@@ -52,26 +52,26 @@ Materialien lassen sich in drei Gruppen einteilen:
 
 ---
 
-## Nichtleiter
+## Isolanti
 
-* Leiten keinen elektrischen Strom
-* Auch *Isolatoren* genannt
+* Non conducono corrente elettrica
+* Detto anche *isolatori*
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
-### Isolatoren
+### Isolatori
 
-| l: Bezeichnung | l: Abkürzung |
-| *Porzellan* | |
-| *Polyethylen* | *PE* |
-| *Polystyrol* | *PS* |
-| Kork | |
-| Polyvinylchlorid | PVC |
-| Polytetrafluorethylen | PTFE |
-[table:nichtleiter:Einige nicht-leitende Materialien]
+| l: Denominazione | l: Abbreviazione |
+| *Porcellana* | |
+| *Polietilene* | *PE* |
+| *Polistirene* | *PS* |
+| Sughero | |
+| Cloruro di polivinile | PVC |
+| Politetrafluoroetilene | PTFE |
+[table:nichtleiter:Alcuni materiali non conduttori]
 
 <note>
-* Porzellan wird als Isolator an Hochspannungsleitungen verwendet
+* La porcellana viene utilizzata come isolante nelle linee ad alta tensione
 </note>
 
 ---

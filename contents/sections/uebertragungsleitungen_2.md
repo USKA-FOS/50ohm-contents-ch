@@ -1,39 +1,39 @@
-Der Wellenwiderstand ist nicht nur unabhängig von der Länge einer Leitung, sondern auch unabhängig davon, was an die Leitung angeschlossen ist. Er hängt im Wesentlichen nur vom Querschittsaufbau des Leiters ab (Geometrie der Leiter und des ggf. vorhandenen Dielektrikums). Für Hochfrequenz ist der Wellenwiderstand weitgehend konstant.
+L'impedenza caratteristica non dipende solo dalla lunghezza di una linea, ma anche da ciò che è collegato alla linea. Essa dipende essenzialmente dalla struttura della sezione trasversale del conduttore (geometria dei conduttori e dell'eventuale materiale dielettrico presente). Per l'alta frequenza, l'impedenza caratteristica è in gran parte costante.
 
 [question:EG301]
 
-Wichtige HF-Leitungen sind das Koaxialkabel, vgl. Abbildung [ref:e_uebertragungsleitungen_koaxialkabel], und die Paralleldraht-Speiseleitung (Oft auch Hühnerleiter genannt, vgl. Abbildung [ref:e_uebertragungsleitungen_huehnerleiter]). Das Koaxialkabel bietet bei bestimmungsgemäßer Anwendung den Vorteil, unerwünschte Abstrahlungen des Kabels zu vermeiden.
+Le principali linee ad alta frequenza sono il cavo coassiale, cfr. figura [ref:e_uebertragungsleitungen_koaxialkabel], e la linea di alimentazione bifilare (spesso chiamata anche linea bifilare, cfr. figura [ref:e_uebertragungsleitungen_huehnerleiter]). Il cavo coassiale, se utilizzato correttamente, offre il vantaggio di evitare irradiazioni indesiderate del cavo stesso.
 
 <margin>
-[photo:65:e_uebertragungsleitungen_koaxialkabel:Geöffnetes Koaxialkabel aus Mantel, Schirmung, Dielektrikum und Innenleiter]
+[photo:65:e_uebertragungsleitungen_koaxialkabel:Sezione di un cavo coassiale con calza, schermatura, materiale dielettrico e conduttore interno]
 </margin>
 
 <margin>
-[photo:324:e_uebertragungsleitungen_huehnerleiter:Paralleldraht-Speiseleitung (Hühnerleiter)]
+[photo:324:e_uebertragungsleitungen_huehnerleiter:Linea di alimentazione bifilare (linea bifilare)]
 </margin>
 
 [question:EG302]
 
-Auch Koaxialkabel können unerwünscht strahlen, wenn sogenannte *Mantelwellen* vorhanden sind. Dadurch können direkt neben Koaxialkabeln verlegte Kabel beeinträchtigt werden und es kann ein Teil der Leistung ausgekoppelt werden. Mantelwellen lassen sich z. B. mit einer Mantelwellensperre unterdrücken. 
+Anche i cavi coassiali possono irradiare in modo indesiderato se sono presenti le cosiddette *correnti sulla calza*. Questo può compromettere i cavi posizionati accanto e può verificarsi un disaccoppiamento di parte della potenza. Le correnti sulla calza possono essere attenuate, ad esempio, con un'induttanza di modo comune.
 
 [question:EG306]
 
-Bei Koaxialkabeln sind die beiden Leiter unterschiedlich geformt und bei bestimmungsgemäßen Betrieb liegen dort unterschiedliche Spannungen an (der Schirm weist gegenüber der Erde keine Spannung auf).
+Nei cavi coassiali i due conduttori hanno forme diverse e, in condizioni di funzionamento corretto, sono presenti tensioni diverse (la calza non presenta tensione rispetto alla terra).
 
 ---
 
 [question:EG304]
 
-Nachteil von Koaxialkabeln ist, dass im Dielektrikum ein Verlust auftritt und es bei hohen Spannungen zum Durchschlag kommen kann. Die Paralleldraht-Speiseleitung hat den Vorteil, dass sie eine geringere Dämpfung und eine höhere Spannungsfestigkeit aufweist.
+Lo svantaggio dei cavi coassiali è che nel materiale dielettrico si verifica una perdita e, in presenza di tensioni elevate, può verificarsi una scarica disruptiva. La linea di alimentazione bifilare presenta il vantaggio di avere un'attenuazione minore e una tenuta in tensione maggiore.
 
 [question:EG305]
 
 ---
 
 <margin>
-[photo:73:e_uebertragungsleitungen_n_stecker_buchse:N-Buchse und N-Stecker]
+[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Connettore N femmina e connettore N maschio]
 </margin>
 
-Im Falle hoher Spannungen und/oder Leistungen müssen auch geeignete Stecker eingesetzt werden. Besonders geeignet ist der N-Stecker.
+In caso di tensioni e/o potenze elevate, è necessario utilizzare anche connettori idonei. Il connettore N è particolarmente adatto.
 %TODO: Gehört das in Leitungen?
 [question:EG303]

@@ -1,11 +1,11 @@
-### Funkamateur
+### Radioamatore
 
-Funkamateure sind ordnungsgemäß befugte Personen, die sich ausschließlich mit persönlichem Ziel und ohne finanzielle Interessen für Funktechnik interessieren
+I radioamatori sono persone autorizzate che si interessano di tecnica radio esclusivamente con obiettivi personali e senza interessi finanziari
 
 ---
 
-* Finanzielle und gewerblich-wirtschaftliche Interessen sind mit dem Amateurfunk nicht vereinbar
-* Beispiel: Funkamateure, die gemeinsam bei einem Handwerksbetrieb arbeiten, dürfen Ihre Arbeit nicht über das örtliche Amateurfunkrelais koordinieren
+* Gli interessi finanziari e commerciali non sono compatibili con il radioamatoriale
+* Esempio: i radioamatori che lavorano insieme in un'azienda artigianale non possono coordinare il proprio lavoro tramite il ripetitore locale
 
 ---
 [question:VA104]
@@ -15,7 +15,7 @@ Funkamateure sind ordnungsgemäß befugte Personen, die sich ausschließlich mit
 
 ---
 
-Im Sinne des Amateurfunkgesetzes (AFuG) ist man Funkamateur, wenn man ein Amateurfunkzeugnis oder eine harmonisierte Amateurfunk-Prüfungsbescheinigung hat
+Ai sensi della legge sul radioamatoriale (AFuG), si è radioamatori se si possiede un certificato di radioamatore o una certificazione armonizzata di esame radioamatoriale
 
 ---
 [question:VC105]

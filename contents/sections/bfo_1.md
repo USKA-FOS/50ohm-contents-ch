@@ -1,7 +1,7 @@
-Ein *Beat-Frequency-Oszillator*, auch *BFO* genannt, ist ein Überlagerungsoszillator, der dazu dient das ZF-Signal eines Empfängers mittels eines Mischers durch Überlagerung mit einem Hilfsträger (BFO) zu demodulieren. Diese Technik wird vor allem beim Empfang von Signalen ohne Hilfsträger (SSB und CW) verwendet. Der BFO muss hierbei auf bestmögliche Verständlichkeit des Empfangssignals eingestellt werden.
+Un *Beat Frequency Oscillator*, chiamato anche *BFO*, è un oscillatore di battimento utilizzato per demodulare il segnale FI di un ricevitore mediante un mixer, sovrapponendolo a una portante ausiliaria (BFO). Questa tecnica viene utilizzata soprattutto per la ricezione di segnali senza portante ausiliaria (SSB e CW). Il BFO deve essere regolato in modo da ottenere la migliore intelligibilità possibile del segnale ricevuto.
 
 <margin>
-[picture:838:e_bfo:BFO im Überlagerungsempfänger]
+[picture:838:e_bfo:BFO nel ricevitore supereterodina]
 </margin>
 
 [question:EF209]

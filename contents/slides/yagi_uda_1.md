@@ -1,17 +1,15 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
 <left>
-[picture:613:n_yagi_uda:Yagi-Uda-Antenne mit Einspeisung am Dipol am vorletzten Element]
+[picture:613:n_yagi_uda:Antenna Yagi-Uda con alimentazione al dipolo sull’elemento penultimo]
 </left>
 <right>
-* Vor und hinter dem Dipol werden leitende Stäbe geschickt angeordnet
-* Bündelt Funkwellen in eine bestimmte Richtung
-* Gehört zu den *Richtantennen* $\rightarrow$ wird auf die Gegenstation ausgerichtet
+* Davanti e dietro al dipolo vengono disposti con cura delle aste conduttrici
+* Concentra le onde radio in una direzione specifica
+* Appartiene alle *antenne direttive* $\rightarrow$ viene orientata verso la stazione corrispondente
 </right>
 <note>
-* Bündelung vergleichbar mit Licht aus Taschenlampe
-* Mehr zur Yagi-Uda-Antenne kommt im Kurs für HB9
-* Die Yagi-Uda-Antenne ist nach ihren Erfindern, den japanischen Wissenschaftlern Hidetsugu Yagi und Shintaro Uda benannt, die ihre Entdeckung erstmals im Jahre 1926 veröffentlicht haben.
+* La concentrazione è paragonabile alla luce di una torcia elettrica
+* Maggiori dettagli sull’antenna Yagi-Uda nel corso E/A
+* L’antenna Yagi-Uda prende il nome dai suoi inventori, gli scienziati giapponesi Hidetsugu Yagi e Shintaro Uda, che ne pubblicarono la scoperta per la prima volta nel 1926.
 </note>
 
 ---

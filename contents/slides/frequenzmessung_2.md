@@ -1,12 +1,12 @@
-## Frequenzmessung bei Empfängern
+## Misurazione della frequenza nei ricevitori
 
-* Empfangsfrequenz lässt sich meist nicht direkt messen, da kein Messpunkt vorhanden ist  
-* Zum Überprüfen wird ein genauer Oszillator oder Frequenzgenerator an die Antennenbuchse angeschlossen  
-* Vergleich der Generatorfrequenz mit der Empfängeranzeige  
-* GPS-synchronisierte Oszillatoren/OCXOs bieten höhere Genauigkeit
+* La frequenza di ricezione di solito non può essere misurata direttamente, poiché non è disponibile un punto di misura
+* Per verificare la frequenza, un oscillatore o generatore di frequenza preciso viene collegato alla presa dell'antenna
+* Confronto tra la frequenza del generatore e l'indicazione del ricevitore
+* Gli oscillatori/OCXO sincronizzati con GPS offrono una maggiore precisione
 
 <note>
-Ein direkt angeschlossener Frequenzgenerator kann einen Empfängereingang leicht beschädigen. Im Zweifelsfall sollte die Messung mit der niedrigsten Spannung des Generators und einem Dämpfungsglied begonnen werden.
+Un generatore di frequenza collegato direttamente può danneggiare facilmente un ingresso del ricevitore. In caso di dubbio, la misurazione dovrebbe iniziare con la tensione più bassa del generatore e con un attenuatore.
 </note>
 
 ---
@@ -19,14 +19,14 @@ Ein direkt angeschlossener Frequenzgenerator kann einen Empfängereingang leicht
 
 ---
 
-## Frequenzmessung bei Sendern
+## Misurazione della frequenza nei trasmettitori
 
-* Frequenzmessung bei Sendern ist einfacher  
-* Frequenzzähler wird über ein Dämpfungsglied an die Antennenbuchse angeschlossen  
-* Messung sinnvoll nur bei unmoduliertem Träger
+* La misurazione della frequenza nei trasmettitori è più semplice
+* Un frequenzimetro viene collegato tramite un attenuatore alla presa dell'antenna
+* La misurazione è significativa solo con la portante non modulata
 
 <note>
-SSB-Sender erzeugen ohne Modulation kein Signal. Um ihre Sendefrequenz zu messen, kann man ein Audiosignal mit bekannter Frequenz in die Mikrofonbuchse einspeisen. Bei USB wird die Audiofrequenz vom Messwert des Frequenzzählers am Senderausgang abgezogen, bei LSB addiert.
+I trasmettitori SSB non generano alcun segnale senza modulazione. Per misurare la loro frequenza di trasmissione, è possibile iniettare un segnale audio di frequenza nota nella presa del microfono. Per USB, la frequenza audio viene sottratta dal valore misurato dal frequenzimetro all'uscita del trasmettitore, mentre per LSB viene aggiunta.
 </note>
 
 ---
@@ -39,7 +39,7 @@ SSB-Sender erzeugen ohne Modulation kein Signal. Um ihre Sendefrequenz zu messen
 
 ---
 
-* Die Frequenzmessung mittels Oszilloskop ist nur ein Notbehelf, da diese Geräte selten eine so genaue Zeitbasis wie Frequenzzähler haben.
+* La misurazione della frequenza tramite oscilloscopio è solo un ripiego, poiché questi apparecchi raramente hanno una base temporale accurata come i frequenzimetri.
 
 ---
 
@@ -47,14 +47,12 @@ SSB-Sender erzeugen ohne Modulation kein Signal. Um ihre Sendefrequenz zu messen
 
 ---
 
-* Einfache Frequenzzähler arbeiten fast immer mit einer sogenannten *Torzeit*  
-* Das Gerät schaltet den Eingang für eine bestimmte Zeit ein, zählt die Perioden und berechnet daraus die Frequenz  
-* Eine Torzeit von $\qty{1}{\second}$ liefert direkt die Frequenz in $\unit{\hertz}$  
-* Kurze Torzeit: schnelle Aktualisierung
-* Lange Torzeit: höhere Messgenauigkeit
+* I frequenzimetri semplici funzionano quasi sempre con un cosiddetto *tempo di porta*
+* L'apparecchio attiva l'ingresso per un tempo determinato, conta i periodi e calcola da essi la frequenza
+* Un tempo di porta di $\qty{1}{\second}$ fornisce direttamente la frequenza in $\unit{\hertz}$
+* Tempo di porta breve: aggiornamento rapido
+* Tempo di porta lungo: maggiore precisione di misura
 
 ---
 
 [question:AI505]
-
-

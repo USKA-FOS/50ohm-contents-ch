@@ -1,1 +1,1 @@
-Aufstockungskurs E nach A
+Corso di approfondimento E dopo A

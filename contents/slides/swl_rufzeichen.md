@@ -1,33 +1,33 @@
-## Amateurfunkrufzeichen
+## Nominativo radioamatoriale
 
 <left>
-[picture:654:swl_rufzeichen_aufbau:Aufbau der Amateurfunkrufzeichen K4EAX, WZ6Y und DL1FLO]
+[picture:654:swl_rufzeichen_aufbau:Struttura dei nominativi radioamatoriali K4EAX, WZ6Y e DL1FLO]
 </left>
 <right>
-Ein Rufzeichen besteht aus
+Un nominativo è composto da
 
-* Präfix,
-* Ziffer und
-* Suffix.
+* Prefisso,
+* Cifra e
+* Suffisso.
 
-Beispiel: *DL* – *1* – *FLO*
+Esempio: *DL* – *1* – *FLO*
 </right>
 
 <note>
-Ein Amateurfunkrufzeichen identifiziert eine Amateurfunkstelle weltweit eindeutig. Das Präfix lässt häufig das Land erkennen.
+Un nominativo radioamatoriale identifica in modo univoco una stazione radioamatoriale in tutto il mondo. Il prefisso permette spesso di riconoscere il paese di provenienza.
 </note>
 
 ---
 
-### Rufzeichenplan und Rufzeichenarten
+### Piano dei nominativi e tipi di nominativi
 
-* Der Rufzeichenplan der Bundesnetzagentur regelt die Bildung deutscher Rufzeichen
-* personengebundene Rufzeichen
-* Klubstationsrufzeichen
-* Rufzeichen für fernbediente und automatisch arbeitende Amateurfunkstellen
+* Il piano dei nominativi della Bundesnetzagentur regola la formazione dei nominativi tedeschi
+* Nominativi personali
+* Nominativi di stazione di club
+* Nominativi per stazioni radioamatoriali telecomandate e automatiche
 
 <note>
-Der Rufzeichenplan ist eine wichtige Hilfe, um den Verwendungszweck eines deutschen Rufzeichens zu erkennen.
+Il piano dei nominativi è un importante strumento per riconoscere lo scopo d’uso di un nominativo tedesco.
 </note>
 
 ---
@@ -38,18 +38,18 @@ Der Rufzeichenplan ist eine wichtige Hilfe, um den Verwendungszweck eines deutsc
 
 [question:VD202]
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Häufige deutsche Rufzeichenbereiche
+### Frequenti ambiti di nominativi tedeschi
 
-| l: Beginn | X: Verwendung |
-| DL0 | Klubstation der Klasse A |
-| DL1 bis DL9 | personengebundenes Rufzeichen der Klasse A |
-| DO1 bis DO9 oder DA6 | personengebundenes Rufzeichen der Klasse E |
-| DN9 | personengebundenes Rufzeichen der Klasse N |
+| l: Inizio | X: Utilizzo |
+| DL0 | Stazione di club di classe A |
+| DL1 fino a DL9 | Nominativo personale di classe A |
+| DO1 fino a DO9 o DA6 | Nominativo personale di classe E |
+| DN9 | Nominativo personale di classe N |
 
 <note>
-Die vollständige Zuordnung steht im Rufzeichenplan. Für die SWL-Prüfung werden vor allem diese Beispiele benötigt.
+L’assegnazione completa è disponibile nel piano dei nominativi. Per l’esame SWL sono necessari soprattutto questi esempi.
 </note>
 
 ---
@@ -70,17 +70,17 @@ Die vollständige Zuordnung steht im Rufzeichenplan. Für die SWL-Prüfung werde
 
 ---
 
-### DE-Kennzeichen
+### Contrassegni DE
 
-* Auch *DE* ist Deutschland zugeteilt
-* Ein DE-Kennzeichen sieht einem Rufzeichen ähnlich
-* Es kennzeichnet eine deutsche Empfangsstation
-* Es wird nicht von der Bundesnetzagentur als Amateurfunkrufzeichen zugeteilt
+* Anche *DE* è assegnato alla Germania
+* Un contrassegno DE assomiglia a un nominativo
+* Identifica una stazione ricevente tedesca
+* Non viene assegnato dalla Bundesnetzagentur come nominativo radioamatoriale
 
 <fragment>
-Ein DE-Kennzeichen berechtigt nicht zum Senden.
+Un contrassegno DE non autorizza alla trasmissione.
 </fragment>
 
 <note>
-Die DE-Kennzeichen und ihre Beantragung werden später ausführlich behandelt.
+I contrassegni DE e la loro richiesta verranno trattati in modo approfondito in seguito.
 </note>

@@ -1,11 +1,11 @@
-Zirkulare Polarisation (vgl. Abbildung [ref:a_zirkular]) wird in der Regel erst auf Frequenzen im VHF-Bereich oder auf noch höheren Frequenzen eingesetzt, da sich der Aufbau zirkular polarisierter Kurzwellenantennen eher unpraktisch gestaltet. Aus diesem Grund wird in der Regel auf der Kurzwelle horizontale oder vertikale Polarisation verwendet.
+La polarizzazione circolare (cfr. figura [ref:a_zirkular]) viene utilizzata di norma solo a frequenze nella gamma delle VHF o superiori, poiché la struttura di antenne a onde corte a polarizzazione circolare risulta poco pratica. Per questo motivo, nella gamma delle onde corte si utilizzano di solito polarizzazioni orizzontali o verticali.
 
 <margin>
-[picture:935:a_zirkular:Zirkulare Polarisation]
+[picture:935:a_zirkular:Polarizzazione circolare]
 </margin>
 
 <indepth>
-Zirkulare Polarisation wird vor allem im Bereich der *Satelliten- bzw. Weltraumkommunikation* eingesetzt, da bei dieser eine mechanische Drehung der Antenne um die Achse in Richtung der Ausbreitung keine Rolle spielt. Somit kann ein Satellit unabhängig von der aktuellen Drehung im Raum ohne Polarisationsverluste arbeiten.
+La polarizzazione circolare viene impiegata soprattutto nel campo delle *comunicazioni satellitari o spaziali*, poiché in questo caso una rotazione meccanica dell'antenna intorno al proprio asse nella direzione di propagazione non comporta perdite di polarizzazione. Pertanto, un satellite può operare indipendentemente dalla rotazione attuale nello spazio senza subire perdite di polarizzazione.
 </indepth>
 
 [question:AG201]

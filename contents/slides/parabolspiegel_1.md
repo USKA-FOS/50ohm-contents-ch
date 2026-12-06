@@ -1,32 +1,32 @@
-## Mikrowellen
+## Microonde
 
-* Frequenzen zwischen $\qty{1}{\giga\hertz}$ und $\qty{300}{\giga\hertz}$
-* Wellenlänge von Millimetern bis wenigen Dezimetern
-* Können von Metallen reflektiert werden 
+* Frequenze comprese tra $\qty{1}{\giga\hertz}$ e $\qty{300}{\giga\hertz}$
+* Lunghezza d’onda da millimetri a pochi decimetri
+* Possono essere riflesse dai metalli
 
 <note>
-* Hat also nichts mit dem Einheitenvorsatz "Mikro-" zu tun
+* Non ha nulla a che vedere con il prefisso «micro-» dell'unità di misura
 </note>
 ---
-## Parabolspiegel
+## Specchio parabolico
 
 <left>
-* Parabolisch geformte Metalloberfläche oder engmaschiges Gitter
-* Parallel einfallende Wellen werden auf einem Punkt vor dem Spiegel gebündelt
+* Superficie metallica di forma parabolica o griglia a maglie strette
+* Le onde che incidono parallelamente vengono concentrate in un punto davanti allo specchio
 </left>
 <right>
-[picture:850:e_parabolspiegel_funktion:Funktionsweise eines Parabolspiegels]
+[picture:850:e_parabolspiegel_funktion:Funzionamento di uno specchio parabolico]
 </right>
 ---
 [question:EG113]
 ---
-### Beugungseffekt
+### Effetto di diffrazione
 
-* Durch die Welleneigenschaften kommt es zu Beugungseffekten
-* Bündelung kommt nicht genau in einem Punkt zustande
-* Abweichung kann durch Größe der Schüssel kompensiert werden
-* Gewinn wird dadurch erhöht
-* Optimal: Einige Wellenlängen oder mehr
+* A causa delle proprietà ondulatorie si verificano effetti di diffrazione
+* La concentrazione non avviene esattamente in un punto
+* La deviazione può essere compensata dalla dimensione della parabola
+* Il guadagno viene così aumentato
+* Ottimale: alcune lunghezze d’onda o più
 
 ---
 [question:EG114]

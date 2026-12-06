@@ -1,20 +1,20 @@
-## Untersuchung von Störungen an Geräten
+## Individuazione di disturbi nei dispositivi
 
-* Systematisches Abstecken der Anschlüsse  
-* Prüfung, ob Störung noch vorhanden ist  
-* Ursache: Einströmungen oder Direkteinstrahlung  
+* Verifica sistematica dei collegamenti
+* Controllo della persistenza del disturbo
+* Cause: correnti entranti o irradiazione diretta
 
 ---
 
-### Netzfilter gegen Einströmungen
+### Filtro di rete contro le correnti entranti
 
 <left>
-[picture:164:a_stoerungen_elektronischer_geraete_tiefpassfilter:Tiefpassfilter]
+[picture:164:a_stoerungen_elektronischer_geraete_tiefpassfilter:Filtro passa-basso]
 </left>
 <right>
-* Netzfilter als Tiefpassfilter  
-* Reduziert Störungen über die Netzzuleitung  
-* Erhältlich nach VDE-Vorschriften  
+* Filtro di rete come filtro passa-basso
+* Riduce i disturbi sulla linea di alimentazione
+* Disponibile secondo le norme VDE
 </right>
 
 ---
@@ -31,11 +31,11 @@
 
 ---
 
-### Schirmung von Eigenbauempfängern
+### Schermatura di ricevitori autocostruiti
 
-* Empfangsstörungen durch schlechte Schirmung  
-* Empfänger in geerdetes Metallgehäuse einbauen  
-* Besonders wichtig bei SDR-Technik  
+* Disturbi di ricezione dovuti a schermatura insufficiente
+* Installare il ricevitore in un contenitore metallico collegato a massa
+* Particolarmente importante per la tecnologia SDR
 
 ---
 
@@ -47,11 +47,11 @@
 
 ---
 
-### Störpotential unterschiedlicher Betriebsarten
+### Potenziale di disturbo delle diverse modalità operative
 
-* CW und SSB erzeugen Störungen durch schnelle Amplitudenänderungen  
-* HF wird an Basis-Emitter-Übergängen gleichgerichtet  
-* Demodulierte NF hörbar in Lautsprechern  
+* CW e SSB generano disturbi a causa di rapide variazioni di ampiezza
+* L’alta frequenza viene raddrizzata ai giunti base-emettitore
+* La BF demodulata è udibile negli altoparlanti
 
 ---
 
@@ -63,13 +63,13 @@
 
 ---
 
-### Schutz von DVB-T Empfängern
+### Protezione dei ricevitori DVB-T
 
-* Hochpassfilter schützt vor starken Signalen  
-* Wirksam nur bei passiven Antennen  
-* Unselektive Vorverstärker sind besonders störanfällig  
-* Filter vor Verstärker notwendig bei aktiven Antennen  
-* Einfügedämpfung sollte $\le\qtyrange{2}{3}{\dB}$ sein  
+* Il filtro passa-alto protegge da segnali forti
+* Efficace solo con antenne passive
+* I preamplificatori non selettivi sono particolarmente soggetti a disturbi
+* Necessario un filtro prima dell’amplificatore in caso di antenne attive
+* L’attenuazione di inserzione dovrebbe essere $\le\qtyrange{2}{3}{\dB}$
 
 ---
 
@@ -85,15 +85,15 @@
 
 ---
 
-### Tiefpassfilter für Kurzwellensender
+### Filtro passa-basso per trasmettitori in onde corte
 
 <left>
-[photo:201:a_stoerungen_elektrischer_geraete_tiefpassfilter:Tiefpassfilter für Kurzwelle mit Frequenzgang]
+[photo:201:a_stoerungen_elektrischer_geraete_tiefpassfilter:Filtro passa-basso per onde corte con risposta in frequenza]
 </left>
 <right>
-* Grenzfrequenz $\qtyrange{30}{40}{\mega\hertz}$
-* Antennen-Tuner in Tiefpass-Konfiguration als Alternative  
-* Reduzierung von Oberwellenaussendungen  
+* Frequenza di taglio $\qtyrange{30}{40}{\mega\hertz}$
+* Il tuner dell’antenna in configurazione passa-basso come alternativa
+* Riduzione delle emissioni di armoniche
 </right>
 
 ---
@@ -106,11 +106,11 @@
 
 ---
 
-### Störungen durch starke Amateurfunksignale
+### Disturbi causati da forti segnali radioamatoriali
 
-* Empfangsstörungen bei DAB, TV und UKW  
-* Ursache: Übersteuerung des Empfängereingangs  
-* Verringerung der Empfindlichkeit oder komplette Ausfälle  
+* Disturbi di ricezione su DAB, TV e FM
+* Causa: sovraeccitazione dell’ingresso del ricevitore
+* Riduzione della sensibilità o interruzioni complete
 
 ---
 
@@ -126,10 +126,10 @@
 
 ---
 
-### Minimierung von Störungen durch Sendeleistung
+### Minimizzazione dei disturbi mediante la potenza di trasmissione
 
-* Betrieb mit minimal erforderlicher Leistung  
-* Vermeidung von unnötigen Störungen  
+* Utilizzo della potenza minima necessaria
+* Evitare disturbi non necessari
 
 ---
 
@@ -137,13 +137,13 @@
 
 ---
 
-### Abblockkondensatoren gegen HF-Störungen
+### Condensatori di blocco contro i disturbi ad alta frequenza
 
-* Ableitung von HF gegen Masse  
-* Keramik-Kondensatoren am besten geeignet  
-* Elektrolyt- und Kunststoffkondensatoren ungeeignet  
-* Kombination mit Tantal-Kondensatoren möglich  
-* Erdung mit niedriger Impedanz notwendig  
+* Smaltimento dell’alta frequenza verso massa
+* I condensatori in ceramica sono i più adatti
+* Condensatori elettrolitici e in plastica non sono idonei
+* Possibile combinazione con condensatori al tantalio
+* Necessaria una messa a terra con bassa impedenza
 
 ---
 
@@ -155,15 +155,14 @@
 
 ---
 
-### Hochfrequenz-Drosseln in Stromversorgungen
+### Induttanze ad alta frequenza nell’alimentazione elettrica
 
-* Blockieren hochfrequente Einströmungen  
-* Verhindern HF-Rückströmungen in die Stromversorgung  
-* Eigenkapazitäten können Nebenresonanzen erzeugen  
-* Nebenresonanzen beeinflussen HF-Stufen negativ  
-* Verstärker können unerwünschte Rückkopplungen erhalten  
+* Bloccano le correnti entranti ad alta frequenza
+* Impediscono il ritorno dell’alta frequenza nell’alimentazione
+* Le capacità parassite possono generare risonanze secondarie
+* Le risonanze secondarie influenzano negativamente gli stadi ad alta frequenza
+* Gli amplificatori possono subire reazioni indesiderate
 
 ---
 
 [question:AJ214]
-

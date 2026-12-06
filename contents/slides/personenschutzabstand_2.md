@@ -1,20 +1,20 @@
-## Personenschutzgrenzwerte
+## Limiti di protezione per le persone
 
-* Müssen ab einer EIRP von $\qty{10}{\watt}$ nachgewiesen werden
-* Trotz kleiner Leistung kann es einen hohen Antennengewinn geben
-* Dann besteht eine Pflicht zur Nachweisführung
+* Devono essere dimostrati a partire da un EIRP di $\qty{10}{\watt}$
+* Nonostante una potenza ridotta, può esserci un elevato guadagno d'antenna
+* In tal caso sussiste l'obbligo di fornire la documentazione
 
 ---
 [question:EK104]
 ---
-## Sicherheitsabstand
+## Distanza di sicurezza
 
-* Bewertungsverfahren nach BEMFV (Verordnung über das Nachweisverfahren zur Begrenzung elektromagnetischer Felder)
-* Fernfeldberechnung ist für das Fernfeld möglich
-* Fernfeld bildet sich bei Dipolen in einem Abstand von etwa bei 4λ aus
-* Bei Berechnung mit der Fernfeldnäherung gilt der Sicherheitsabstand von jedem Punkt der Antenne
+* Procedura di valutazione secondo la BEMFV (regolamento sul procedimento di verifica per la limitazione dei campi elettromagnetici)
+* Il calcolo del campo lontano è possibile per il campo lontano
+* Il campo lontano si forma nei dipoli a una distanza di circa 4λ
+* Nel calcolo con l'approssimazione del campo lontano, la distanza di sicurezza vale da ogni punto dell'antenna
 
-% TODO: Erklärung für die folgende Frage ist nicht schlüssig
+% TODO: Spiegazione per la seguente domanda non è coerente
 
 ---
 [question:EK107]

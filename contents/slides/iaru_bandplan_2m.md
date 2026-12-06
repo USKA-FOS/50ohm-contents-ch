@@ -1,52 +1,73 @@
-* Aufteilung des Bandes in verschiedene Frequenzsegmente
-* Bevorzugte Übertragungsverfahren und Nutzung
+* Suddivisione della banda in diversi segmenti di frequenza
+* Procedure di trasmissione preferite e utilizzo
 
 ---
 
-[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
+[photo:102:n_iaru_bandplan_2m:Pianificazione delle bande IARU $\qty{2}{\meter}$]
 
 ---
 
-## Anruffrequenz
+## Frequenza di chiamata
 
-Um schnell Funkpartner zu finden
+Per trovare rapidamente partner radio
 
-* FM-Sprechfunk ("FM calling")
-* Digitale Telefonie ("digital voice calling")
-* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
+* Radiotelefonia FM («chiamata FM»)
+* Telefonia digitale («chiamata voce digitale»)
 
 <note>
-* FM-Sprechfunk ist analog
-* Digitale Telefonie fasst alle digitalen Sprechfunk-Verfahren zusammen
-* Mehr dazu später im Kurs
+* La radiotelefonia FM è analogica
+* Le procedure di trasmissione digitali possono essere qualsiasi cosa digitale
+* Maggiori dettagli nel corso
 </note>
 
 ---
+[question:BC205]
+---
+[question:BC207]
+---
 
-## Frequenzwechsel
+## Cambio di frequenza
 
-* Anruffrequenzen für Anrufe freihalten
-* Nach Verbindungsaufbau auf eine andere Frequenz verständigen
-* Nützliche Frequenz aus dem Bandplan entnehmen
-* Frequenz wechseln
+* Mantenere libere le frequenze di chiamata per le chiamate
+* Dopo l'instaurazione del collegamento, spostarsi su un'altra frequenza
+* Utilizzare una frequenza utile tratta dalla pianificazione delle bande
+* Cambiare frequenza
 
 ---
-## Analoge SSB-Telefonie
+[question:BC209]
+---
 
-* Es gibt keine Anruffrequenz
-* Stattdessen ein *Aktivitätszentrum* bzw. *center of activity*
-* Anrufe sollen im Umfeld dieser Frequenz stattfinden
-* Es kann aber der ganze "SSB"-Bereich genutzt werden
+## Telefonia SSB analogica
+
+* Non esiste una frequenza di chiamata
+* Al suo posto esiste un *centro di attività* o *center of activity*
+* Le chiamate devono avvenire nelle vicinanze di questa frequenza
+* Tuttavia, è possibile utilizzare l'intera banda «SSB»
 
 ---
-## Reservierte Frequenzbereiche
+[question:BC211]
+---
+[question:BC210]
+---
 
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
-* Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
+## Bande di frequenza riservate
+
+* Collegamenti uplink e downlink per satelliti («satellite uplink», «satellite downlink»)
+* Beacon («beacons»)
+* Stazioni ripetitori, ingresso e uscita («repeater input», «repeater output»)
+* Comunicazione spaziale («space communication»)
+* Telegrafia Morse («CW»)
 
 <note>
-* Andersartige Verbindungen darauf sollten vermieden werden
+* Evitare di utilizzare queste bande per altri tipi di collegamenti
 </note>
+---
+[question:BC214]
+---
+[question:BC215]
+---
+[question:BC218]
+---
+[question:BC217]
+---
+[question:BC213]

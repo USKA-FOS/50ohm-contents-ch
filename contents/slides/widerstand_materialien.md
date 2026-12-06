@@ -1,25 +1,25 @@
-## Drahtwiderstände
-* Draht aus einem Leiter mit gutem konstanten Widerstand trotz ändernder Temperatur
-* Dadurch ist eine hohe Last möglich
-* Oftmals gewickelt für mehr Länge
-* Dadurch nur für niedrige Frequenzen geeignet
+## Resistenze a filo
+* Filo realizzato con un conduttore che presenta una resistenza costante e buona anche in caso di variazioni di temperatura
+* Consente di sopportare carichi elevati
+* Spesso avvolto per aumentarne la lunghezza
+* Adatto solo per basse frequenze
 
 ---
 [question:EC101]
 ---
-## Metallschichtwiderstand
-* Widerstandsmaterial als dünne Schicht auf einem Träger
-* Hohe Widerstandswerte möglich
-* Sehr präzise
-* Geringe Temperaturabhängigkeit
+## Resistenza a strato metallico
+* Materiale resistivo depositato come sottile strato su un supporto
+* Consente valori di resistenza elevati
+* Molto precisa
+* Bassa dipendenza dalla temperatura
 
 ---
 [question:EC102]
 ---
-## Metalloxidschichtwiderstand
-* Ähnlich wie Metallschichtwiderstand
-* Induktionsarm
-* Für hohe Frequenzen geeignet
+## Resistenza a strato di ossido metallico
+* Simile alla resistenza a strato metallico
+* Bassa induttanza
+* Adatta per alte frequenze
 
 ---
 [question:EC103]
@@ -27,5 +27,5 @@
 [question:EC104]
 
 <note>
-* Erstmal nur merken, denn der Sinn ergibt sich nach der Vorstellung von Kondensatoren und Spulen
+* Per ora limitiamoci a memorizzare questi concetti, poiché il loro significato risulterà chiaro dopo la presentazione di condensatori e bobine
 </note>

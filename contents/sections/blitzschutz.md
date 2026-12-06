@@ -1,14 +1,14 @@
-Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstelle, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene des Gebäudes verbunden sein.  Bei vielen Geräten findet man dafür auf der Rückseite einen spezieller Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
+Per evitare pericoli dovuti a scosse elettriche, i contenitori metallici di tutti gli apparecchi di una stazione radioamatoriale, ad esempio il trasmettitore-ricevitore, l’alimentatore e il dispositivo di adattamento, devono essere collegati tra loro tramite conduttori corti e collegati alla barra di terra principale dell’edificio. Molti apparecchi sono dotati di un apposito attacco a vite sul retro per questo scopo. Questa misura serve all’*equilibrio di potenziale* e alla *messa a terra* e deve essere eseguita secondo le regole tecniche riconosciute.
 
-Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspannung zwischen den einzelnen Geräten entstehen kann. Unter *Erdung* versteht man, dass z. B. aufgrund eines Defekts auftretende unerwünschte elektrische Ströme vom Gehäuse in die Erde abgeleitet werden können.
+Con *equilibrio di potenziale* si intende che non possano insorgere tensioni di contatto pericolose tra i singoli apparecchi. Con *messa a terra* si intende che, ad esempio in caso di guasto, le correnti elettriche indesiderate che si generano nei contenitori possano essere deviate verso la terra.
 
 <margin>
-[photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
+[photo:81:n_Schraubanschluss_GND:Attacco a vite per la messa a terra (GND) sul TRX]
 </margin>
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Elektrofachpersonen die über eine entsprechende Ausbildung verfügen vorgenommen werden!
+I lavori su un sistema di protezione contro i fulmini, nonché il collegamento dell’equilibrio di potenziale e della messa a terra, devono essere eseguiti solo se si sa esattamente cosa si sta facendo. Pertanto, tali operazioni possono essere svolte esclusivamente da persone qualificate in elettrotecnica con una formazione specifica!
 </danger>
 
 [question:VE604]
@@ -19,5 +19,5 @@ Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und
 
 
 
-% In HB so nicht anwendbar. Trotzdem den Text behalten für evtl. Wiederverwendung (angepasst) - (ehem. Zeile 9) Wie der Potentialausgleich und die Erdung von Funkanlagen fachgerecht durchgeführt werden kann, beschreibt die Norm VDE 0855-300, die auch für Amateurfunk-Sendeanlagen anwendbar ist. Möchte man eine Antenne auf einem Gebäude anbringen, das über ein Blitzschutzsystem verfügt, dann kann man in der Norm VDE 0185-305 nachlesen, wie dies dem Stand der Technik entsprechend durchgeführt werden kann.
-% Tipp bezieht sich auf Zeile 9. Macht daher hier keinen Sinn. Grundsätzlich aber sinnvoll auf Quellen hinzuweisen. Quellen werden noch gesucht. (Die *Beschaffung von VDE-Normen* ist recht teuer. Es kann sich daher anbieten, auf andere Quellen zurückzugreifen, in denen die Regelungen der Normen erläutert werden.)
+% In Svizzera non è applicabile. Tuttavia, il testo viene mantenuto per un eventuale riutilizzo (adattato) - (ex riga 9) Come eseguire correttamente l’equilibrio di potenziale e la messa a terra degli impianti radio è descritto nella norma VDE 0855-300, applicabile anche agli impianti trasmittenti radioamatoriali. Se si desidera installare un’antenna su un edificio dotato di un sistema di protezione contro i fulmini, nella norma VDE 0185-305 è possibile trovare le indicazioni per eseguire l’operazione secondo lo stato dell’arte.
+% Il suggerimento si riferisce alla riga 9 e quindi non ha senso in questo contesto. Tuttavia, è utile indicare le fonti. Le fonti verranno ricercate in seguito. (L’*acquisto di norme VDE* è piuttosto costoso. Può quindi essere utile fare riferimento ad altre fonti in cui vengono spiegate le regolamentazioni delle norme.)

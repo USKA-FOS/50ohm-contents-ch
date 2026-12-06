@@ -1,46 +1,46 @@
-## Fourier-Transformation und Signalzerlegung
+## Trasformata di Fourier e scomposizione dei segnali
 
-* Signale können sowohl im Zeit- als auch im Frequenzbereich dargestellt werden  
-* Im Zeitbereich: X-Achse $\rightarrow$ Zeit, Y-Achse $\rightarrow$ Spannung oder Leistung  
-* Im Frequenzbereich: X-Achse $\rightarrow$ Frequenz, Y-Achse $\rightarrow$ Amplitude oder Leistung
-
----
-
-### Zerlegung von Signalen
-
-* Jedes Signal lässt sich als Überlagerung von Sinusschwingungen darstellen  
-* Jede Sinusschwingung hat eine bestimmte Amplitude und Phase  
-* Dieses Prinzip ermöglicht es, komplexe Signale in ihre Bestandteile zu zerlegen
+* I segnali possono essere rappresentati sia nel dominio del tempo che in quello della frequenza
+* Nel dominio del tempo: asse X → tempo, asse Y → tensione o potenza
+* Nel dominio della frequenza: asse X → frequenza, asse Y → ampiezza o potenza
 
 ---
 
-### Fourier-Transformation
+### Scomposizione dei segnali
 
-* Mathematisch komplexes Verfahren, das ein zeitliches Signal analysiert  
-* Zeigt an, welche Sinus-Schwingungen (Frequenzen) im Signal enthalten sind  
-* Das Ergebnis wird als Frequenzspektrum dargestellt (X-Achse: Frequenz, Y-Achse: Amplitude/Leistung)
+* Ogni segnale può essere rappresentato come una sovrapposizione di oscillazioni sinusoidali
+* Ogni oscillazione sinusoidale ha una determinata ampiezza e fase
+* Questo principio consente di scomporre segnali complessi nei loro componenti fondamentali
 
 ---
 
-### Fast Fourier Transformation (FFT)
+### Trasformata di Fourier
 
-* Effiziente Berechnung der diskreten Fourier-Transformation (DFT)  
-* Reduziert den Rechenaufwand erheblich  
-* Weit verbreitet in Soft- und Hardware zur Signalverarbeitung
+* Procedimento matematico complesso che analizza un segnale nel tempo
+* Mostra quali oscillazioni sinusoidali (frequenze) sono contenute nel segnale
+* Il risultato viene rappresentato come uno spettro di frequenza (asse X: frequenza, asse Y: ampiezza/potenza)
 
---- style="font-size: smaller;"
+---
 
-## Spektren typischer Signalformen
+### Fast Fourier Transform (FFT)
 
-* *Sinus*: nur eine Frequenz: $f$
-* *Rechteck*: nur ungeradzahlige Vielfache: $f$, $3f$, $5f$, $7f$, ...
-* *Sägezahn*: alle ganzzahligen Vielfachen: $f$, $2f$, $3f$, $4f$, ...
-* *Dreieck*: nur ungeradzahlige Vielfache: $f$, $3f$, $5f$, $7f$, ... (hohe Oberwellen fallen schneller ab als beim Rechteck)
+* Calcolo efficiente della trasformata discreta di Fourier (DFT)
+* Riduce notevolmente il carico computazionale
+* Ampiamente diffuso in software e hardware per l'elaborazione dei segnali
 
-In der Prüfung muss man nur Sinus und Rechteck unterscheiden können. 
+--- style=«font-size: smaller;»
+
+## Spettri di forme d'onda tipiche
+
+* *Seno*: solo una frequenza: $f$
+* *Onda quadra*: solo multipli dispari: $f$, $3f$, $5f$, $7f$, ...
+* *Dente di sega*: tutti i multipli interi: $f$, $2f$, $3f$, $4f$, ...
+* *Triangolare*: solo multipli dispari: $f$, $3f$, $5f$, $7f$, ... (le armoniche superiori diminuiscono più rapidamente che nell'onda quadra)
+
+All'esame è necessario saper distinguere solo tra seno e onda quadra.
 
 <note>
-Rechteck- und Dreiecksignal enthalten beide nur ungeradzahlige Oberwellen. Der Unterschied liegt im Abfall der Amplituden: Beim Dreiecksignal werden die höheren Oberwellen deutlich schneller kleiner.
+Sia il segnale ad onda quadra che quello triangolare contengono solo armoniche dispari. La differenza risiede nella diminuzione delle ampiezze: nel segnale triangolare le armoniche superiori si attenuano molto più rapidamente che nell'onda quadra.
 </note>
 
 ---

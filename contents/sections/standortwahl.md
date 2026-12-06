@@ -1,13 +1,13 @@
-Bei der Standortwahl einer Antenne ist zu beachten, dass man Wechselwirkungen mit anderen elektrischen Installationen und Geräten in der eigenen Wohnung und bei Nachbarn vermeiden sollte. Solche Wechselwirkungen können sowohl den eigenen Funkempfang stören als auch im Sendebetrieb die Funktionsweise anderer Geräte.
+Nella scelta della posizione di un'antenna, occorre considerare che si devono evitare interazioni con altre installazioni e apparecchiature elettriche presenti nell'abitazione propria e dei vicini. Tali interazioni possono disturbare sia la ricezione radio che, in funzionamento in trasmissione, il corretto funzionamento di altri dispositivi.
 
-Eine erste Regel ist, dass eine Antenne möglichst im Außenbereich angebracht werden sollte, damit eine Kopplung zwischen der Antenne und elektrischen Leitungen im Haus möglichst vermieden werden kann. 
+Una prima regola è che un'antenna dovrebbe essere posizionata possibilmente all'esterno, in modo da ridurre al minimo l'accoppiamento tra l'antenna e i cavi elettrici presenti nell'edificio.
 
-%TODO: Distraktor "in geringerem Maß Ausstrahlungen unterworfen" scheint nicht ganz falsch zu sein.
+%TODO: Distrattore "soggetta a irradiazioni in misura minore" sembra non del tutto errato.
 [question:EG223]
 
-Im Kurzwellenbereich bietet es sich an, die Antenne möglichst rechtwinklig vom Haus wegzuführen. Dadurch wird vermieden, dass sich die Antenne parallel zu elektrischen Leitungen befindet.
+Nelle bande delle onde corte, è opportuno far correre l'antenna possibilmente ad angolo retto rispetto all'edificio. In questo modo si evita che l'antenna sia parallela ai cavi elettrici.
 [question:EJ110]
 
-Richtantennen sollten grundsätzlich so hoch und so weit entfernt wie möglich entfernt positioniert werden, da die Feldstärke (selbst in Hauptstrahlrichtung) mit der Entfernung abnimmt.
+Le antenne direttive dovrebbero essere posizionate il più in alto e il più lontano possibile, poiché l'intensità di campo (anche nella direzione di massima radiazione) diminuisce con la distanza.
 
 [question:EG112]

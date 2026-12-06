@@ -1,48 +1,48 @@
-Bereits aus dem Kapitel [sec:halbleiter] ist die Grundfunktion der Diode bekannt: sie lässt Strom nur in einer Richtung fließen, nämlich wenn die an der Anode anliegende Spannung ($U_a$) größer ist als die Spannung an der Kathode ($U_k$), vgl. Abbildung [ref:e_diode_u_i].
+Dal capitolo [sec:halbleiter] è già nota la funzione base del diodo: permette il passaggio di corrente solo in una direzione, cioè quando la tensione applicata all'anodo ($U_a$) è maggiore della tensione al catodo ($U_k$), cfr. figura [ref:e_diode_u_i].
 
 <margin>
-[picture:859:e_diode_u_i:Spannungen und Strom an einer Diode mit Vorwiderstand]
+[picture:859:e_diode_u_i:Tensioni e corrente in un diodo con resistenza in serie]
 </margin>
 
-Mathematisch können wir diese Forderung so schreiben:
+Matematicamente possiamo esprimere questa condizione così:
 
 $U_d = U_a - U_k > 0$
 
-Ist allerdings $U_d$ nur ein ganz wenig größer als 0, fließt noch kein merkbarer Strom. Sobald $U_d$ eine Schwellspannung überschreitet, fliesst ein grosser Strom. Diese Schwellspannung ist von der Bauart der Diode abhängig und heisst auch Flussspannung, weil bei ihrem Überschreiten so richtig viel Strom fliesst. Das liegt an der *exponentiellen Kennlinie* einer Diode. 
+Tuttavia, se $U_d$ è solo leggermente maggiore di 0, non scorre ancora una corrente apprezzabile. Non appena $U_d$ supera una tensione di soglia, scorre una corrente elevata. Questa tensione di soglia dipende dal tipo di diodo e viene anche chiamata tensione di conduzione, perché quando viene superata la corrente scorre abbondantemente. Ciò è dovuto alla *caratteristica esponenziale* di un diodo.
 
 <margin>
-[picture:861:e_diode_kennlinie_iu:Kennlinie einer Diode]
+[picture:861:e_diode_kennlinie_iu:Caratteristica di un diodo]
 </margin>
 
 <indepth>
-Der Diodenstrom ist durch eine exponentielle Gleichung gegeben. "Exponentiell" heisst sie, weil sich die unabhängige Variable $U_d$ im Exponenten, also der "Hochzahl" befindet.
+La corrente del diodo è data da un'equazione esponenziale. Si dice «esponenziale» perché la variabile indipendente $U_d$ si trova nell'esponente, cioè nella «potenza».
 
 $I_d = I_S \left(e^{\frac{U_d}{U_T}}-1\right)$
 
-$e$ ist die sogenannte Euler'sche Zahl ($e\approx 2,718$), $U_T$ eine Konstante, die bei Raumtemperatur etwa $\qty{26}{\milli\volt}$ beträgt.
+$e$ è il cosiddetto numero di Eulero ($e\approx 2,718$), $U_T$ è una costante che a temperatura ambiente è circa $\qty{26}{\milli\volt}$.
 
-$I_S$ ist hier der *Sperrsättigungsstrom*, das ist der sehr kleine Strom, der bei negativen Spannungen durch die Diode fließt. Der Wert von $I_S$ hängt neben ein paar Parametern der Diode, wie der Diodenfläche, vor allem auch vom verwendeten Halbleitermaterial ab. Bei Materialien wie Germanium (Ge) mit einer geringen *Energiebandlücke* (darauf gehen wir im Abschnitt [sec:diode_2] näher ein) ist $I_S$ größer, bei Materialien mit größerer Energiebandlücke ist $I_S$ kleiner. 
+$I_S$ qui è la *corrente di saturazione inversa*, cioè la corrente molto piccola che scorre attraverso il diodo per tensioni negative. Il valore di $I_S$ dipende, oltre che da alcuni parametri del diodo come l'area del diodo, soprattutto dal materiale semiconduttore utilizzato. Per materiali come il germanio (Ge) con un piccolo *bandgap* (ci torneremo più in dettaglio nella sezione [sec:diode_2]), $I_S$ è maggiore; per materiali con bandgap maggiore, $I_S$ è minore.
 </indepth>
 
 [question:EC501]
 
-Betrachten wir eine Diodenkennlinie in Abbildung [ref:e_diode_kennlinie_iu], so steigt der Diodenstrom bei positiven $U_d$ ab einer gewissen Spannung steil an. Diese Spannung wird auch als *Schwellspannung* $U_{th}$ bezeichnet, sie ist aber nur Ausdruck der unterschiedlichen $I_S$: je kleiner $I_S$, desto höher ist die Schwellspannung. 
+Considerando una caratteristica di un diodo nella figura [ref:e_diode_kennlinie_iu], la corrente del diodo per $U_d$ positivi aumenta bruscamente oltre una certa tensione. Questa tensione è anche chiamata *tensione di soglia* $U_{th}$, ma è solo un'espressione dei diversi $I_S$: più piccolo è $I_S$, più alta è la tensione di soglia.
 
-Als Anhaltspunkte für die Schwellspannung von Dioden können wir für Germanium (Ge) etwa $\qtyrange{0,2}{0,3}{\volt}$ und für Silizium (Si) etwa $\qtyrange{0,6}{0,7}{\volt}$ angeben.
+Come riferimento per la tensione di soglia dei diodi, possiamo indicare per il germanio (Ge) circa $\qtyrange{0,2}{0,3}{\volt}$ e per il silicio (Si) circa $\qtyrange{0,6}{0,7}{\volt}$.
 
 <attention>
-Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab dieser Spannung der Strom markant zu fliessen beginnt.
+La tensione di soglia $U_{th}$ è anche chiamata *tensione di conduzione*, perché è solo oltre questa tensione che la corrente inizia a scorrere in modo significativo.
 </attention>
 
 %<margin>
-%*Wasserkanal-Analogie einer Diode:*
+%*Analogia di un diodo con un canale d'acqua:*
 %
-%Ein federbelastetes Kugel-Rückschlagventil sperrt, solange die Strömungskraft $F_{\text{Strom}}$ kleiner %als die Federkraft $F_{\text{Feder}}$ ist (oben); übersteigt sie die Schwellenkraft, hebt die Kugel ab und %der Kanal wird leitend (unten) – analog zum Verhalten einer Diode oberhalb ihrer Schwellenspannung $U_S$.
-%[picture:10102:e_diode_wasserkanal_analogie:Wasserkanal_Analogie]
+%Una valvola di ritegno a sfera caricata a molla blocca finché la forza del flusso $F_{\text{Strom}}$ è minore della forza della molla $F_{\text{Feder}}$ (sopra); quando supera la forza di soglia, la sfera si solleva e il canale diventa conduttivo (sotto) – analogo al comportamento di un diodo al di sopra della sua tensione di soglia $U_S$.
+%[picture:10102:e_diode_wasserkanal_analogie:Analogia_canale_acqua]
 %</margin>
-% auskommentiert, weil die Schrift verzerrt ist.
+% commentato perché il testo è distorto.
 
-*Leuchtdioden* (LEDs) sind spezielle Dioden, bei denen das Halbleitermaterial so beschaffen ist, dass es bei Polung der Diode in Flussrichtung Licht aussendet. Das geht nur mit bestimmten Materialien - mit Si und Ge nicht. Die Farbe des Lichts ist durch die Energiebandlücke gegeben. Je größer die Energiebandlücke, desto kurzwelliger das Licht, um so geringer der Sperrsättigungsstrom, und daher um so höher die Schwellspannung. Daher haben rote LEDs etwa $\qty{1,7}{\volt}$ Schwellspannung und grüne LEDs $\qty{2,5}{\volt}$. Die verschiendenen Kennlinien sind in der Abbildung [ref:e_diode_kennlinien] dargestellt.
+I *diodi luminosi* (LED) sono diodi speciali in cui il materiale semiconduttore è tale da emettere luce quando il diodo è polarizzato in conduzione. Ciò è possibile solo con materiali specifici - non con Si e Ge. Il colore della luce è determinato dal bandgap. Maggiore è il bandgap, più corta è la lunghezza d'onda della luce, minore è la corrente di saturazione inversa e quindi più alta è la tensione di soglia. Pertanto, i LED rossi hanno circa $\qty{1,7}{\volt}$ di tensione di soglia e i LED verdi $\qty{2,5}{\volt}$. Le diverse caratteristiche sono mostrate nella figura [ref:e_diode_kennlinien].
 
 [question:EC513]
 [question:EC510]
@@ -53,7 +53,7 @@ Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab die
 ---
 
 <margin>
-[picture:858:e_diode_kennlinien:Kennlinien verschiedener Dioden]
+[picture:858:e_diode_kennlinien:Caratteristiche di diversi diodi]
 </margin>
 
 
@@ -62,7 +62,7 @@ Die Schwellspannung $U_{th}$ wird auch *Flussspannung* genannt, weil erst ab die
 [question:EC507]
 [question:EC508]
 
-Da LEDs in Flussrichtung betrieben werden, ist es wichtig, einen Widerstand $R_V$ zwischen Spannungsquelle $U$ und LED zu schalten. $R_V$ stellt den erwünschten Strom $I$ ein. Dabei ist die Schwellspannung $U_{th}$ der LED zu berücksichtigen:
+Poiché i LED operano in polarizzazione diretta, è importante collegare una resistenza $R_V$ tra la sorgente di tensione $U$ e il LED. $R_V$ imposta la corrente desiderata $I$. In questo caso, va considerata la tensione di soglia $U_{th}$ del LED:
 
 $ I=\frac{U-U_{th}}{R_V}$
 
@@ -72,20 +72,20 @@ $ I=\frac{U-U_{th}}{R_V}$
 
 ---
 
-In unserem einfachen Modell fließt für negative $U_d$ nur ein geringer Sperrstrom. Das stimmt aber nicht für sehr negative Spannungen. Irgendwann wird das elektrische Feld über der Sperrschicht zu hoch und die Diode "bricht durch", der Strom in Rückwärtsrichtung steigt extrem stark an, wie in Abbildung [ref:n_diode_kennlinie_uz] gezeigt.
+Nel nostro semplice modello, per $U_d$ negative scorre solo una piccola corrente inversa. Tuttavia, ciò non vale per tensioni molto negative. Ad un certo punto, il campo elettrico attraverso lo strato di sbarramento diventa troppo alto e il diodo «entra in rottura», la corrente in direzione inversa aumenta estremamente, come mostrato nella figura [ref:n_diode_kennlinie_uz].
 
-Dieser *Sperrdurchbruch* kann verschiedene physikalische Ursachen haben, die wir hier nicht im Detail behandeln können. Die Spannung, bei der dieser Durchbruch passiert, wird gemeinhin als *Zener-Spannung* $U_z$ bezeichnet, auch wenn der Zener-Effekt (ein quantenmechanischer Tunneleffekt) nur ein möglicher Durchbruchmechanismus ist. *Zenerdioden* werden zur Spannungsstabilisierung verwendet. Dabei ist es wichtig, den Durchbruchstrom durch einen Vorwiderstand zu begrenzen. 
+Questa *rottura inversa* può avere diverse cause fisiche, che non possiamo trattare qui in dettaglio. La tensione alla quale avviene questa rottura è comunemente chiamata *tensione Zener* $U_z$, anche se l'effetto Zener (un effetto tunnel quantomeccanico) è solo un possibile meccanismo di rottura. I *diodi Zener* sono utilizzati per la stabilizzazione della tensione. In questo caso, è importante limitare la corrente di rottura con una resistenza in serie.
 
 <margin>
-[picture:862:n_diode_kennlinie_uz:Kennlinie einer Z-Diode]
+[picture:862:n_diode_kennlinie_uz:Caratteristica di un diodo Z]
 </margin>
 
 ---
 
-Das Schaltsymbol einer Zenerdiode (Abbildung [ref:e_zener_symbol]) ist das einer regulären Diode, bei der der Kathodenstrich eine zusätzliche Fortsetzung unter $\qty{90}{\degree}$ erhält. Dies soll an das "Abknicken" der Kennlinie im Durchbruch erinnern.
+Il simbolo elettrico di un diodo Zener (figura [ref:e_zener_symbol]) è quello di un diodo regolare, in cui la linea del catodo ha un'ulteriore estensione a $\qty{90}{\degree}$. Questo dovrebbe ricordare la «piegatura» della caratteristica nella rottura.
 
 <margin>
-[picture:860:e_zener_symbol:Schaltsymbol einer Zenerdiode]
+[picture:860:e_zener_symbol:Simbolo elettrico di un diodo Zener]
 </margin>
 
 
@@ -95,22 +95,22 @@ Das Schaltsymbol einer Zenerdiode (Abbildung [ref:e_zener_symbol]) ist das einer
 [question:EC521]
 [question:EC522]
 
-Die bisher behandelten Dioden waren Dioden, deren Diodeneigenschaft durch einen Halbleiterübergang entsteht, der erst in [sec:diode_2] behandelt wird. Bei der *Schottky-Diode* handelt es sich um eine Diode, deren Eigenschaften durch einen Metall-Halbleiter-Übergang entstehen. Die Schwellspannung ist etwa halb so gross wie die einer herkömmlichen Halbleiterdiode aus dem selben Material, oder kleiner, abhängig von der genauen Gestaltung des Metall-Halbleiter-Übergangs. Schottky-Dioden werden eingesetzt, wenn die Schwellspannung gering sein soll, oder aber als sehr schnelle Schaltdioden.
+I diodi trattati finora erano diodi la cui proprietà di diodo deriva da una giunzione semiconduttore, che sarà trattata solo in [sec:diode_2]. Il *diodo Schottky* è un diodo le cui proprietà derivano da una giunzione metallo-semiconduttore. La tensione di soglia è circa la metà di quella di un diodo a semiconduttore convenzionale dello stesso materiale, o inferiore, a seconda della configurazione esatta della giunzione metallo-semiconduttore. I diodi Schottky sono utilizzati quando la tensione di soglia deve essere bassa, o come diodi di commutazione molto veloci.
 
 [question:EC504]
 [question:EC505]
 
 <margin>
-Metall-Halbleiter-Dioden sind die ältesten Gleichrichterbauelemente auf Halbleiterbasis. Ferdinand Braun entdeckte ihren Gleichrichtereffekt bereits 1874, ohne aber seine Beobachtung erklären zu können.
+I diodi metallo-semiconduttore sono i più antichi componenti raddrizzatori a base di semiconduttori. Ferdinand Braun scoprì il loro effetto raddrizzatore già nel 1874, senza però poter spiegare la sua osservazione.
 </margin>
 
-Fassen wir zusammen:
+Riassumendo:
 
-Dioden lassen Strom nur einer Richtung fließen. Daher eignen sie sich zur Gleichrichtung von Wechselstrom.
+I diodi permettono il passaggio di corrente solo in una direzione. Pertanto, sono adatti per la raddrizzatura della corrente alternata.
 
-Bei hohen Sperrspannungen allerdings ($U_d < U_z$), steigt der Strom in Rückwärtsrichtung stark an. Dieser Betriebspunkt kann sehr gut zur Spannungsstabilisierung genutzt werden (*Zenerdiode*).
+Tuttavia, ad alte tensioni inverse ($U_d < U_z$), la corrente in direzione inversa aumenta fortemente. Questo punto di funzionamento può essere utilizzato molto bene per la stabilizzazione della tensione (*diodo Zener*).
 
-Daneben lassen sie sich in Sperrrichtung auch als spannungsgesteuerte Kapazitäten verwenden, dies werden wir aber erst im Abschnitt [sec:oszillator_vco] behandeln. 
+Inoltre, in polarizzazione inversa possono essere utilizzati come capacità controllate in tensione, ma questo lo tratteremo solo nella sezione [sec:oszillator_vco].
 
 [question:EC502]
 [question:EC518]

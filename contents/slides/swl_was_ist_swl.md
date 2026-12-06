@@ -1,75 +1,79 @@
-## Was ist ein SWL?
+## Cos’è un SWL?
 
-* *SWL* steht für *Short Wave Listener*
-* deutsche Bezeichnung: Kurzwellenhörer oder Höramateur
-* hört Funkübertragungen und identifiziert die empfangenen Stationen
-* dokumentiert gehörte Funkverbindungen
+
+* *SWL* sta per *Short Wave Listener* (ascoltatore di onde corte)
+* denominazione tedesca: Kurzwellenhörer o Höramateur
+* ascolta trasmissioni radio e identifica le stazioni ricevute
+* documenta i collegamenti radio ascoltati
 
 <note>
-Ein SWL ist ohne Amateurfunkzeugnis noch kein Funkamateur im gesetzlichen Sinn. Er kann sich trotzdem aktiv am Amateurfunkgeschehen beteiligen.
+Un SWL, senza certificato radioamatoriale, non è un radioamatore ai sensi della legge. Tuttavia può partecipare attivamente alle attività radioamatoriali.
 </note>
 
 ---
 
-### Nicht nur Kurzwelle
+### Non solo onde corte
 
-Interessante Signale gibt es unter anderem
+I segnali interessanti si trovano, tra l’altro, su:
 
-* auf den Kurzwellenbändern,
-* auf dem $\qty{2}{\meter}$- und dem $\qty{70}{\centi\meter}$-Band,
-* über Relaisfunkstellen,
-* von Baken und
-* über Amateurfunksatelliten.
+
+* le bande delle onde corte,
+* la banda dei $\qty{2}{\meter}$ e quella dei $\qty{70}{\centi\meter}$,
+* tramite stazioni ripetitrici,
+* da stazioni radiofaro e
+* tramite satelliti radioamatoriali.
 
 ---
 
-### Hören ja – Senden nein
+### Ascoltare sì – trasmettere no
 
 <left>
-[photo:117:swl_was_ist_swl_transceiver:Ein Transceiver für den Amateurfunk]
+[photo:117:swl_was_ist_swl_transceiver:Un trasmettitore-ricevitore per il radioamatore]
 </left>
 <right>
-* Funkgeräte dürfen gekauft werden
-* Amateurfunkaussendungen dürfen ohne Zulassung empfangen werden
-* Zum Senden auf den Amateurfunkbändern sind Amateurfunkprüfung, Zulassung und Rufzeichen erforderlich
+* È possibile acquistare apparecchi radio
+* Le emissioni radioamatoriali possono essere ricevute senza autorizzazione
+* Per trasmettere sulle bande radioamatoriali sono richiesti l’esame radioamatoriale, l’autorizzazione e il nominativo radioamatoriale
 </right>
 
 <note>
-Ein Transceiver vereint Sender und Empfänger. Ohne Zulassung darf er zum Empfang verwendet werden; die PTT-Taste bleibt unbenutzt.
+Un trasmettitore-ricevitore combina trasmettitore ed ricevitore. Senza autorizzazione può essere utilizzato per la ricezione; il tasto PTT rimane inutilizzato.
 </note>
 
 ---
 
 [question:VD102]
 
+
 ---
 
-### Aus Zuhören wird Beobachten
+### Dall’ascolto all’osservazione
 
-Für einen Hörbericht werden notiert:
+Per una segnalazione di ascolto si annotano:
 
-* beide Rufzeichen der Funkverbindung
-* Datum und Uhrzeit in UTC
-* Frequenz oder Band
-* Übertragungsverfahren und Empfangsrapport
+
+* entrambi i nominativi del collegamento radio
+* data e ora in UTC
+* frequenza o banda
+* modalità di trasmissione e rapporto di ricezione
 
 <fragment>
-Eine Funkverbindung heißt *QSO*, ihre Empfangsbestätigung *QSL*.
+Un collegamento radio si chiama *QSO*, la sua conferma di ricezione *QSL*.
 </fragment>
 
 ---
 
-### Kennzeichen und Gemeinschaft
+### Segni distintivi e comunità
 
-* DARC-Mitglieder können zunächst eine SWL-Nummer verwenden
-* DARC- und VFDB-Mitglieder können nach bestandener DE-Prüfung ein persönliches DE-Kennzeichen beantragen
-* QSL-Karten können über die QSL-Vermittlung ausgetauscht werden
-* Der örtliche Amateurfunkverein hilft beim Einstieg
+* I membri del DARC possono inizialmente utilizzare un numero SWL
+* I membri del DARC e del VFDB, dopo aver superato l’esame DE, possono richiedere un contrassegno DE personale
+* Le cartoline QSL possono essere scambiate tramite il servizio di smistamento QSL
+* Il locale club radioamatoriale aiuta nell’avviarsi
 
 <fragment>
-Ein DE-Kennzeichen ist keine Sendegenehmigung und kein Amateurfunkrufzeichen.
+Un contrassegno DE non è un’autorizzazione alla trasmissione né un nominativo radioamatoriale.
 </fragment>
 
 <note>
-Beispiel für eine SWL-Nummer: DL-B17/1234567. Beispiel für ein DE-Kennzeichen: DE1SWL.
+Esempio di numero SWL: DL-B17/1234567. Esempio di contrassegno DE: DE1SWL.
 </note>

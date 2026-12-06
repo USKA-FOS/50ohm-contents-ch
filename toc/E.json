@@ -1,856 +1,856 @@
 {
-    "title": "Aufbaukurs N -> E",
-    "abstract": "Du bist in Klasse N und möchtest in die Klasse E aufsteigen? Dann ist dieser Kurs genau das Richtige für dich!",
-    "chapters": [
+  "title": "Corso di approfondimento N -> E",
+  "abstract": "Sei in possesso della classe N e vuoi passare alla classe E? Allora questo corso fa al caso tuo!",
+  "chapters": [
+    {
+      "title": "Oscillazioni elettriche e onde radio",
+      "abstract": "Questo capitolo fornisce le basi fisiche delle oscillazioni elettriche e delle onde elettromagnetiche, fondamentali per la tecnica radio. Tratta la relazione tra tensione, frequenza, lunghezza d’onda e spettro, nonché la loro rappresentazione e descrizione matematica. Infine, vengono illustrate la collocazione pratica delle onde radio nello spettro di frequenza, l’assegnazione delle frequenze e le bande del radioamatoriale.",
+      "ident": "e_elektrische_schwingungen_funkwellen",
+      "video_url": null,
+      "sections": [
         {
-            "title": "Elektrische Schwingungen und Funkwellen",
-            "abstract": "Dieses Kapitel vermittelt die physikalischen Grundlagen elektrischer Schwingungen und elektromagnetischer Wellen als Basis der Funktechnik. Es behandelt den Zusammenhang zwischen Spannung, Frequenz, Wellenlänge und Spektrum sowie deren Darstellung und mathematische Beschreibung. Abschließend werden die praktische Einordnung von Funkwellen im Frequenzspektrum, die Frequenzzuteilung und die Amateurfunkbänder erläutert.",
-            "ident": "e_elektrische_schwingungen_funkwellen",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Zehnerpotenzen",
-                    "ident": "zehnerpotenzen",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Formeln umstellen I",
-                    "ident": "formeln_umstellen",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Wellenlänge II",
-                    "ident": "wellenlaenge_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
+          "title": "Potenze del 10",
+          "ident": "zehnerpotenzen",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
         },
         {
-            "title": "Wellenausbreitung",
-            "abstract": "Dieses Kapitel beschreibt, wie sich Funkwellen unter realen atmosphärischen und ionosphärischen Bedingungen ausbreiten. Es behandelt die verschiedenen Ausbreitungsmechanismen wie Bodenwelle, Raumwelle und Brechung sowie deren Abhängigkeit von Tageszeit, Jahreszeit und Sonnenaktivität. Zudem werden typische Effekte wie Fading, tote Zonen, Sprungdistanz sowie MUF und LUF erläutert, die für die praktische Funkverbindung entscheidend sind.",
-            "ident": "e_wellenausbreitung",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Troposphäre II",
-                    "ident": "troposphaere_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Aurora I",
-                    "ident": "aurora_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Sporadic-E II",
-                    "ident": "sporadic_e_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Ionosphäre II",
-                    "ident": "ionosphaere_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Tote Zone I",
-                    "ident": "tote_zone_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Fading",
-                    "ident": "fading",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Sprungdistanz I",
-                    "ident": "sprungdistanz_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "MUF und LUF",
-                    "ident": "muf_luf_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Bodenwelle",
-                    "ident": "bodenwelle",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Greyline",
-                    "ident": "greyline",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Mögel-Dellinger-Effekt",
-                    "ident": "moegel_dellinger_effekt",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Langer und kurzer Weg I",
-                    "ident": "langer_kurzer_weg_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
+          "title": "Riorganizzazione di formule I",
+          "ident": "formeln_umstellen",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
         },
         {
-            "title": "Strom, Spannung, Widerstand, Leistung, Energie",
-            "abstract": "Dieses Kapitel vermittelt die grundlegenden elektrischen Größen Strom, Spannung, Widerstand, Leistung und Energie und zeigt, wie sie physikalisch zusammenhängen. Es behandelt den sicheren Umgang mit elektrischen Schaltungen, das Messen elektrischer Größen, das Ohmsche Gesetz sowie Bauelemente und deren Eigenschaften. Darüber hinaus werden praktische Konzepte wie Wechselstrom, Dezibel und Schaltzeichen eingeführt, die für das Verständnis moderner Funk- und Elektronikschaltungen unerlässlich sind.",
-            "ident": "e_strom_spannung_widerstand_leistung_energie",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Strom- und Spannungsmessung II",
-                    "ident": "strom_spannung_messung_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Zeigerinstrumente ablesen",
-                    "ident": "zeigerinstrumente_ablesen",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Spitzen- und Effektivwert",
-                    "ident": "spitze_effektiv_wert",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Oszilloskop I",
-                    "ident": "oszilloskop_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "SMD-Widerstände",
-                    "ident": "widerstand_smd",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Widerstandsmaterialien",
-                    "ident": "widerstand_materialien",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Widerstandstoleranzen",
-                    "ident": "widerstand_toleranz",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Heißleiter und Kaltleiter",
-                    "ident": "widerstand_ntc_ptc",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Leistung II",
-                    "ident": "leistung_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Dezibel I",
-                    "ident": "dezibel_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Elektromagnetisches Feld",
-            "abstract": "Dieses Kapitel führt in die grundlegenden Konzepte elektrischer und magnetischer Felder ein und zeigt, wie beide zusammen ein elektromagnetisches Feld bilden. Es schafft damit die physikalische Grundlage für das Verständnis von Funkwellen, Antennen und elektromagnetischer Ausbreitung.",
-            "ident": "e_em_feld",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Elektrisches Feld",
-                    "ident": "e_feld",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Magnetisches Feld",
-                    "ident": "h_feld",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Elektromagnetisches Feld",
-                    "ident": "em_feld",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Bauelemente",
-            "abstract": "Dieses Kapitel vermittelt die grundlegenden Eigenschaften und das Zusammenspiel wichtiger elektronischer Bauelemente wie Kondensatoren, Spulen, Dioden, Transistoren und integrierte Schaltungen. Es bildet die Basis zum Verständnis elektronischer Schaltungen und ihrer Funktion in Sendern, Empfängern und anderen Funkgeräten.",
-            "ident": "e_bauelemente",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Kondensator I",
-                    "ident": "kondensator_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Spule I",
-                    "ident": "spule_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Übertrager I",
-                    "ident": "uebertrager_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Diode I",
-                    "ident": "diode_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Transistor I",
-                    "ident": "transistor_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Reihen- und Parallelschaltung von Bauelementen",
-            "abstract": "In diesem Kapitel werden die grundlegenden Regeln für Reihen- und Parallelschaltungen von Bauelementen behandelt. Ziel ist es, das Verhalten einfacher und gemischter Netzwerke zu verstehen und z. B. Gesamtwiderstände, Spannungen und Ströme systematisch zu berechnen.",
-            "ident": "e_reihen_parallelschaltung",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Widerstand in Reihen- und Parallelschaltung",
-                    "ident": "reihe_parallel_widerstand",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Widerstandsnetzwerke I",
-                    "ident": "reihe_parallel_widerstandsnetz_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Spannungsteiler I",
-                    "ident": "spannungsteiler_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Kondensator in Reihen- und Parallelschaltung",
-                    "ident": "reihe_parallel_kondensator",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Strom- und Spannungsversorgung",
-            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus. Auch die Gefahren vom elektrischen Strom werden behandelt.",
-            "ident": "e_strom_spannungsversorgung",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Spannungsquellen",
-                    "ident": "spannungsquelle",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Gleichrichter I",
-                    "ident": "gleichrichter_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Schaltnetzteil I",
-                    "ident": "schaltnetzteil_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Sicherungen",
-                    "ident": "sicherungen",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Grundlegende Schaltungen",
-            "abstract": "In diesem Kapitel werden grundlegende Schaltungsblöcke der Funktechnik vorgestellt, die für die Erzeugung, Verarbeitung und Umsetzung von Hochfrequenzsignalen notwendig sind. Dazu zählen Filter und Schwingkreise, Oszillatoren, Mischer, Frequenzvervielfacher sowie Verstärker und Frequenzumsetzer. Diese Baugruppen bilden die Basis moderner Sender- und Empfängerschaltungen.",
-            "ident": "e_grundlegende_schaltungen",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Filter und Schwingkreise I",
-                    "ident": "schwingkreis_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Oszillatoren",
-                    "ident": "oszillatoren",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Frequenzvervielfacher I",
-                    "ident": "frequenzvervielfacher_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Mischer",
-                    "ident": "mischer",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Konverter und Transverter",
-                    "ident": "transverter_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Verstärker",
-                    "ident": "verstaerker",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Modulation",
-            "abstract": "In diesem Kapitel beschäftigen wir uns damit, dass es durch die sogenannte Modulation möglich ist, Informationen wie die menschliche Sprache, auf eine Funkwelle aufzuprägen. Dabei lernen die grundlegenden Modulationsarten AM, FM und SSB kennen.",
-            "ident": "e_modulation",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Unmodulierter Träger",
-                    "ident": "unmodulierter_traeger",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Einseitenbandmodulation (SSB) II",
-                    "ident": "ssb_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Frequenzmodulation (FM) II",
-                    "ident": "fm_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Bandbreite II",
-                    "ident": "bandbreite_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Dynamikkompressor I",
-                    "ident": "dynamik_kompressor_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Empfänger",
-            "abstract": "In diesem Kapitel wird der grundsätzliche Aufbau von Funkempfängern sowie deren wichtigste Baugruppen und Funktionen behandelt. Es werden verschiedene Empfängerkonzepte vorgestellt und zentrale Eigenschaften wie Trennschärfe, Verstärkungsregelung, Rauschverhalten und Frequenzaufbereitung erklärt. Ziel ist es, das Zusammenwirken der einzelnen Stufen eines Empfängers und deren Einfluss auf den Empfang zu verstehen.",
-            "ident": "e_empfaenger",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Detektorempfänger",
-                    "ident": "detektorempfänger",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Überlagerungsempfänger (Einfachsuper) I",
-                    "ident": "ueberlagerungsempfaenger_einfachsuper_1",
-                    "status": "beta",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Trennschärfe I",
-                    "ident": "trennschaerfe_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "BFO I",
-                    "ident": "bfo_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Vorverstärker und Dämpfungsglied",
-                    "ident": "vorverstaerker_daempfungsglied",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Automatische Verstärkungsregelung (AGC) I",
-                    "ident": "agc_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Notch-Filter",
-                    "ident": "notchfilter",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Rauschunterdrückung",
-                    "ident": "noise_reduction",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Frequenzmessung I",
-                    "ident": "frequenzmessung_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Sender",
-            "abstract": "In diesem Kapitel wird der grundlegende Aufbau eines Funksenders sowie das Zusammenspiel seiner einzelnen Baugruppen behandelt. Thematisiert werden unter anderem Ausgangsleistung, Leistungsbegrenzung, Messmittel und Lasten sowie die Entstehung und Vermeidung unerwünschter Aussendungen. Ein weiterer Schwerpunkt liegt auf elektromagnetischer Verträglichkeit und dem verantwortungsvollen Umgang mit Störungen im Sendebetrieb.",
-            "ident": "e_sender",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "ALC",
-                    "ident": "alc",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Senderausgangsleistung",
-                    "ident": "senderausgangsleistung",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Unerwünschte Aussendungen II",
-                    "ident": "unerwuenschte_aussendungen_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Störende Beeinflussung elektronischer Geräte I",
-                    "ident": "stoerungen_elektronischer_geraete_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Digitale Übertragungsverfahren",
-            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen, was digital von analog unterscheidet, die Grundlagen von Telegrafie und Funkfernschreiben und welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben.",
-            "ident": "e_digitale_uebertragungsverfahren",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Binäres Zahlensystem",
-                    "ident": "binaer",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Digimode per SSB",
-                    "ident": "digimode_ssb",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "9600-Port",
-                    "ident": "9600_port",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Übersteuerung",
-                    "ident": "digimod_uebersteuerung",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Automatische Empfangsberichte",
-                    "ident": "automatische_empfangsberichte",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Paketvermittelte Netzwerke",
-                    "ident": "paketvermittelte_netzwerke",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Datenübertragungsrate",
-                    "ident": "datenuebertragungsrate",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Amplituden- und Frequenzumtastung (ASK, FSK)",
-                    "ident": "ask_fsk_afsk",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "AFSK",
-                    "ident": "afsk",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Vielfachzugriff",
-                    "ident": "vielfachzugriff",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Digitale Signalverarbeitung",
-            "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist.",
-            "ident": "e_digitale_signalverarbeitung",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Digitale Signalverarbeitung",
-                    "ident": "digitale_signalverarbeitung_einleitung",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Antennen und Übertragungsleitungen",
-            "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wird neben den wichtigsten Antennenbauformen auch Themen wie den Einbau von Antennenanlagen in Kraftfahrzeuge, den Schutz von Personen vor elektromagnetischer Strahlung und die Sicherheit beim Aufbau und Betrieb einer Antennenanlage.",
-            "ident": "e_antennen_uebertragungsleitungen",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Polarisation II",
-                    "ident": "polarisation_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Antennenformen II",
-                    "ident": "antennenformen_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Antennenlänge und -resonanz",
-                    "ident": "antenne_laenge_resonanz",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Verkürzungsfaktor I",
-                    "ident": "verkuerzungsfaktor_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Fußpunktimpedanz I",
-                    "ident": "fusspunktimpedanz_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Yagi-Uda Antenne II",
-                    "ident": "yagi_uda_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Parabolspiegel I",
-                    "ident": "parabolspiegel_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Strom- und Spannungsspeisung I",
-                    "ident": "strom_spannung_speisung_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Antennengewinn in dBi und dBd",
-                    "ident": "antennengewinn",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Standortwahl",
-                    "ident": "standortwahl",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Übertragungsleitungen II",
-                    "ident": "uebertragungsleitungen_2",
-                    "status": "beta",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Kabeldämpfung I",
-                    "ident": "kabeldaempfung_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Stehwellenverhältnis (SWR) II",
-                    "ident": "swr_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Stehwellenmessgerät (SWR-Meter) I",
-                    "ident": "swr_meter_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Vektorieller Netzwerkanalysator (VNA) I",
-                    "ident": "vna_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Mantelwellen I",
-                    "ident": "mantelwellen_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Personenschutzabstand",
-            "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert gesetzliche Grenzwerte sowie Anzeige- und Genehmigungspflichten und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
-            "ident": "e_personenschutzabstand",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Äquivalente isotrope Strahlungsleistung (EIRP) II",
-                    "ident": "aequivalente_isotrope_strahlungsleistung_eirp_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Personenschutzabstand II",
-                    "ident": "personenschutzabstand_2",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Grenzwerte",
-                    "ident": "personenschutzabstand_grenzwerte",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Näherungsformel I",
-                    "ident": "naeherungsformel_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                }
-            ]
-        },
-        {
-            "title": "Sicherheit",
-            "abstract": "Dieses Kapitel behandelt zentrale Sicherheitsaspekte im Amateurfunkbetrieb, von baurechtlichen und haftungsrechtlichen Fragen bis hin zu elektrischer Sicherheit und Blitzschutz. Es erläutert Maßnahmen wie Erdung, Potentialausgleich und den sicheren Umgang mit Antennen und elektrischen Geräten. Ziel ist es, Risiken für Personen, Gebäude und Geräte zu minimieren und einen sicheren Funkbetrieb zu gewährleisten.",
-            "ident": "e_sicherheit",
-            "video_url": null,
-            "sections": [
-                {
-                    "title": "Öffnen elektrischer Geräte I",
-                    "ident": "elektrische_geaete_oeffnen_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Blitzerdung",
-                    "ident": "blitzerdung",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Schutzerdung und Potentialausgleich I",
-                    "ident": "schutzerdung_1",
-                    "status": "beta",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Statische Aufladung von Antennen",
-                    "ident": "statische_aufladung",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Berühren von Antennen I",
-                    "ident": "antennen_beruehrung_1",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Aufenthalt im Strahlengang",
-                    "ident": "strahlengang_aufenthalt",
-                    "status": "prod",
-                    "class": "E",
-                    "video_url": null
-                },
-                {
-                    "title": "Kursabschluss",
-                    "ident": "N_Ende",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": null
-                }
-            ]
+          "title": "lunghezza d’onda II",
+          "ident": "wellenlaenge_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
         }
-    ],
-    "edition": "E"
+      ]
+    },
+    {
+      "title": "Propagazione delle onde",
+      "abstract": "Questo capitolo descrive come le onde radio si propagano in condizioni atmosferiche e ionosferiche reali. Tratta i diversi meccanismi di propagazione come l’onda di terra, l’onda spaziale e la rifrazione, nonché la loro dipendenza da ora del giorno, stagione e attività solare. Inoltre, vengono spiegati effetti tipici come il fading, le zone morte, la distanza di salto, la MUF e la LUF, che sono fondamentali per il collegamento radio pratico.",
+      "ident": "e_wellenausbreitung",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Troposfera II",
+          "ident": "troposphaere_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Aurora I",
+          "ident": "aurora_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "E sporadico II",
+          "ident": "sporadic_e_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Ionosfera II",
+          "ident": "ionosphaere_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Zona di silenzio I",
+          "ident": "tote_zone_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Fading",
+          "ident": "fading",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Distanza di salto I",
+          "ident": "sprungdistanz_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "MUF e LUF",
+          "ident": "muf_luf_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Onda di terra",
+          "ident": "bodenwelle",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Greyline",
+          "ident": "greyline",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Effetto Mögel-Dellinger",
+          "ident": "moegel_dellinger_effekt",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Percorso lungo e corto I",
+          "ident": "langer_kurzer_weg_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Corrente, tensione, resistenza, potenza, energia",
+      "abstract": "Questo capitolo illustra le grandezze elettriche fondamentali: corrente, tensione, resistenza, potenza ed energia, e mostra come sono correlate fisicamente. Tratta l'uso sicuro dei circuiti elettrici, la misurazione delle grandezze elettriche, la legge di Ohm e i componenti elettronici con le loro caratteristiche. Inoltre, introduce concetti pratici come la corrente alternata, il decibel e i simboli di circuito, fondamentali per comprendere i moderni circuiti radio ed elettronici.",
+      "ident": "e_strom_spannung_widerstand_leistung_energie",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Misura di corrente e tensione II",
+          "ident": "strom_spannung_messung_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Lettura di strumenti a indice",
+          "ident": "zeigerinstrumente_ablesen",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Valore di picco e valore efficace",
+          "ident": "spitze_effektiv_wert",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Oscilloscopio I",
+          "ident": "oszilloskop_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Resistenze SMD",
+          "ident": "widerstand_smd",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Materiali resistivi",
+          "ident": "widerstand_materialien",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Tolleranze dei resistori",
+          "ident": "widerstand_toleranz",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Termistori NTC e PTC",
+          "ident": "widerstand_ntc_ptc",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Potenza II",
+          "ident": "leistung_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Decibel I",
+          "ident": "dezibel_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Campo elettromagnetico",
+      "abstract": "Questo capitolo introduce i concetti fondamentali dei campi elettrici e magnetici e mostra come entrambi, combinati, formino un campo elettromagnetico. Viene così gettata la base fisica per la comprensione delle onde radio, delle antenne e della propagazione elettromagnetica.",
+      "ident": "e_em_feld",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "campo elettrico",
+          "ident": "e_feld",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Campo magnetico",
+          "ident": "h_feld",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Campo elettromagnetico",
+          "ident": "em_feld",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Componenti",
+      "abstract": "Questo capitolo illustra le proprietà fondamentali e il funzionamento di importanti componenti elettronici come condensatori, induttori, diodi, transistor e circuiti integrati. Costituisce la base per comprendere i circuiti elettronici e il loro ruolo in trasmettitori, ricevitori e altri apparecchi radio.",
+      "ident": "e_bauelemente",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Condensatore I",
+          "ident": "kondensator_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Bobina I",
+          "ident": "spule_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Trasformatore I",
+          "ident": "uebertrager_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Diodo I",
+          "ident": "diode_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Transistor I",
+          "ident": "transistor_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Collegamento in serie e in parallelo di componenti",
+      "abstract": "In questo capitolo vengono trattate le regole fondamentali per i collegamenti in serie e in parallelo di componenti. L'obiettivo è comprendere il comportamento di reti semplici e miste e calcolare in modo sistematico, ad esempio, le resistenze totali, le tensioni e le correnti.",
+      "ident": "e_reihen_parallelschaltung",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Resistenza nei collegamenti in serie e in parallelo",
+          "ident": "reihe_parallel_widerstand",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Reti resistive I",
+          "ident": "reihe_parallel_widerstandsnetz_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Partitore di tensione I",
+          "ident": "spannungsteiler_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Condensatore in collegamento in serie e in parallelo",
+          "ident": "reihe_parallel_kondensator",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Alimentazione di corrente e tensione",
+      "abstract": "I ricetrasmettitori necessitano di alimentazione elettrica per funzionare. In questo capitolo verranno illustrate le basi dell'alimentazione con alimentatori di rete, batterie e accumulatori. Verranno inoltre trattati i pericoli legati alla corrente elettrica.",
+      "ident": "e_strom_spannungsversorgung",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Sorgenti di tensione",
+          "ident": "spannungsquelle",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Raddrizzatori I",
+          "ident": "gleichrichter_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Alimentatore switching I",
+          "ident": "schaltnetzteil_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Fusibili",
+          "ident": "sicherungen",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Circuiti di base",
+      "abstract": "In questo capitolo vengono presentati i principali moduli circuitali della tecnica radio, fondamentali per la generazione, l'elaborazione e la conversione di segnali ad alta frequenza. Tra questi figurano filtri e circuiti oscillanti, oscillatori, mixer, moltiplicatori di frequenza, amplificatori e convertitori di frequenza. Questi moduli costituiscono la base delle moderne strutture di trasmettitori e ricevitori.",
+      "ident": "e_grundlegende_schaltungen",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Filtri e circuiti oscillanti I",
+          "ident": "schwingkreis_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Oscillatori",
+          "ident": "oszillatoren",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Moltiplicatore di frequenza I",
+          "ident": "frequenzvervielfacher_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Mixer",
+          "ident": "mischer",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Convertitori e transverter",
+          "ident": "transverter_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Amplificatore",
+          "ident": "verstaerker",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Modulazione",
+      "abstract": "In questo capitolo ci occupiamo del fatto che, grazie alla cosiddetta modulazione, è possibile trasmettere informazioni come la voce umana su un’onda radio. Verranno presentate le principali tecniche di modulazione: AM, FM e SSB.",
+      "ident": "e_modulation",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Portante non modulata",
+          "ident": "unmodulierter_traeger",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Modulazione a banda laterale unica (SSB) II",
+          "ident": "ssb_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Modulazione di frequenza (FM) II",
+          "ident": "fm_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Larghezza di banda II",
+          "ident": "bandbreite_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Compressore di dinamica I",
+          "ident": "dynamik_kompressor_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Ricevitore",
+      "abstract": "In questo capitolo viene trattata la struttura di base dei ricevitori radio e i loro principali moduli e funzioni. Vengono presentati diversi concetti di ricevitore e spiegate proprietà centrali come la selettività, il controllo del guadagno, il comportamento del rumore e la generazione delle frequenze. L’obiettivo è comprendere l’interazione dei singoli stadi di un ricevitore e il loro impatto sulla ricezione.",
+      "ident": "e_empfaenger",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Ricevitore a cristallo",
+          "ident": "detektorempfänger",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Ricevitore supereterodina (supereterodina semplice) I",
+          "ident": "ueberlagerungsempfaenger_einfachsuper_1",
+          "status": "beta",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Selettività I",
+          "ident": "trennschaerfe_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "BFO I",
+          "ident": "bfo_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Preamplificatore e attenuatore",
+          "ident": "vorverstaerker_daempfungsglied",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Controllo automatico del guadagno (AGC) I",
+          "ident": "agc_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Filtro a notch",
+          "ident": "notchfilter",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Soppressione del rumore",
+          "ident": "noise_reduction",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Misurazione di frequenza I",
+          "ident": "frequenzmessung_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Trasmettitore",
+      "abstract": "In questo capitolo viene trattata la struttura di base di un trasmettitore radio e il funzionamento coordinato dei suoi singoli moduli. Tra gli argomenti affrontati vi sono la potenza d’uscita, la limitazione della potenza, gli strumenti di misura e i carichi, nonché la formazione e l’evitamento di emissioni indesiderate. Un ulteriore focus è posto sulla compatibilità elettromagnetica e sulla gestione responsabile delle interferenze durante il funzionamento in trasmissione.",
+      "ident": "e_sender",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "ALC",
+          "ident": "alc",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Potenza di uscita del trasmettitore",
+          "ident": "senderausgangsleistung",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Emissioni indesiderate II",
+          "ident": "unerwuenschte_aussendungen_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Interferenze dannose su dispositivi elettronici I",
+          "ident": "stoerungen_elektronischer_geraete_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Metodi di trasmissione digitale",
+      "abstract": "Questo capitolo tratta dei metodi di trasmissione digitale. Impareremo a distinguere tra digitale e analogico, le basi della telegrafia e della radiotelescrivente, nonché i metodi digitali utilizzati per le trasmissioni vocali e le loro particolarità.",
+      "ident": "e_digitale_uebertragungsverfahren",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Sistema numerico binario",
+          "ident": "binaer",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Modi digitali con SSB",
+          "ident": "digimode_ssb",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Porta 9600",
+          "ident": "9600_port",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Sovraeccitazione",
+          "ident": "digimod_uebersteuerung",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Rapporti di ricezione automatici",
+          "ident": "automatische_empfangsberichte",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Reti a commutazione di pacchetto",
+          "ident": "paketvermittelte_netzwerke",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Velocità di trasmissione dati",
+          "ident": "datenuebertragungsrate",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Modulazione a spostamento di ampiezza e a spostamento di frequenza (ASK, FSK)",
+          "ident": "ask_fsk_afsk",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "AFSK",
+          "ident": "afsk",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Accesso multiplo",
+          "ident": "vielfachzugriff",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Elaborazione digitale del segnale",
+      "abstract": "Questo capitolo illustra i fondamenti e le applicazioni dell’<em>elaborazione digitale del segnale</em>, essenziale per l’elaborazione moderna delle informazioni.",
+      "ident": "e_digitale_signalverarbeitung",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Elaborazione digitale del segnale",
+          "ident": "digitale_signalverarbeitung_einleitung",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Antenne e linee di trasmissione",
+      "abstract": "Questo capitolo tratta tutto ciò che riguarda le antenne e i cavi di antenna. Oltre alle principali tipologie di antenne, vengono affrontati argomenti come l'installazione di impianti di antenna nei veicoli, la protezione delle persone dalle radiazioni elettromagnetiche e la sicurezza durante la costruzione e l'uso di un impianto di antenna.",
+      "ident": "e_antennen_uebertragungsleitungen",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Polarizzazione II",
+          "ident": "polarisation_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Forme di antenne II",
+          "ident": "antennenformen_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Lunghezza e risonanza delle antenne",
+          "ident": "antenne_laenge_resonanz",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Fattore di velocità I",
+          "ident": "verkuerzungsfaktor_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Impedenza al punto di alimentazione I",
+          "ident": "fusspunktimpedanz_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Antenna Yagi-Uda II",
+          "ident": "yagi_uda_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Riflettore parabolico I",
+          "ident": "parabolspiegel_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Alimentazione in corrente e tensione I",
+          "ident": "strom_spannung_speisung_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Guadagno d'antenna in dBi e dBd",
+          "ident": "antennengewinn",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Scelta della posizione",
+          "ident": "standortwahl",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Linee di trasmissione II",
+          "ident": "uebertragungsleitungen_2",
+          "status": "beta",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Attenuazione dei cavi I",
+          "ident": "kabeldaempfung_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Rapporto d’onda stazionaria (ROS) II",
+          "ident": "swr_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Misuratore di ROS I",
+          "ident": "swr_meter_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Analizzatore di rete vettoriale (VNA) I",
+          "ident": "vna_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Correnti sulla calza I",
+          "ident": "mantelwellen_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Distanza di protezione per le persone",
+      "abstract": "Questo capitolo tratta la protezione delle persone dai campi elettromagnetici nel radioamatoriale. Introduce i concetti di ERP e EIRP, spiega i limiti di legge, gli obblighi di visualizzazione e autorizzazione e mostra come calcolare e valutare le distanze di sicurezza e protezione delle persone. L’obiettivo è garantire un funzionamento radio sicuro e conforme alle normative, in particolare per impianti radioamatoriali fissi.",
+      "ident": "e_personenschutzabstand",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Potenza isotropica equivalente irradiata (EIRP) II",
+          "ident": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Distanza di protezione per le persone II",
+          "ident": "personenschutzabstand_2",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Limiti",
+          "ident": "personenschutzabstand_grenzwerte",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Formula approssimata I",
+          "ident": "naeherungsformel_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        }
+      ]
+    },
+    {
+      "title": "Sicurezza",
+      "abstract": "Questo capitolo affronta gli aspetti centrali della sicurezza nell'esercizio radioamatoriale, dalle questioni di diritto edilizio e responsabilità civile fino alla sicurezza elettrica e alla protezione contro i fulmini. Vengono illustrate misure come la messa a terra, l'equipotenzialità e l'uso sicuro di antenne e apparecchiature elettriche. L'obiettivo è minimizzare i rischi per le persone, gli edifici e le apparecchiature, garantendo un esercizio radio sicuro.",
+      "ident": "e_sicherheit",
+      "video_url": null,
+      "sections": [
+        {
+          "title": "Apertura di apparecchiature elettriche I",
+          "ident": "elektrische_geaete_oeffnen_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Messa a terra contro i fulmini",
+          "ident": "blitzerdung",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Messa a terra di protezione e collegamento equipotenziale I",
+          "ident": "schutzerdung_1",
+          "status": "beta",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Carica statica delle antenne",
+          "ident": "statische_aufladung",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Toccare le antenne I",
+          "ident": "antennen_beruehrung_1",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Permanenza nel percorso del fascio",
+          "ident": "strahlengang_aufenthalt",
+          "status": "prod",
+          "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Conclusione del corso",
+          "ident": "N_Ende",
+          "status": "prod",
+          "class": "N",
+          "video_url": null
+        }
+      ]
+    }
+  ],
+  "edition": "E"
 }

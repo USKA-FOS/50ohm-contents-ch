@@ -1,42 +1,43 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen entfernt
-%ARK: neue Fragen provisorisch gemäss Kommentar auf der Webseite von YPA eingefügt
-%ARK: Die rechtlichen Aspekte sollten mit Quellen belegt werden.
+### Violazioni e conseguenze
 
-### Verstöße und Folgen
-
-* Verstöße gegen BAKOM Vorschriften können geahndet werden.
-* Mögliche Massnahmen sind Verwarnungen, Bussen, Beschlagnahmung von Geräten
-* Betriebseinschränkungen oder gar ein Betriebsverbot
+* Le violazioni della legge sul radioamatore o del regolamento non sempre vengono sanzionate con multe
+* Le sanzioni più severe colpiscono i radioamatori quando vengono imposte restrizioni operative o addirittura un divieto di esercizio
 
 ---
 
-* Bei fortgesetzten Verstößen kann sogar die Sendekonzession widerrufen werden - die schärfste Waffe des BAKOM
-* Auch nach Widerruf der Zulassung darf man sich weiter Funkamateur nennen, ist aber vom Amateurfunkbetrieb ausgeschlossen
-* Eine Aberkennung des Amateurfunkzeugnisses selbst ist nicht vorgesehen - wer die Prüfung bestanden hat, bleibt Funkamateur
-% ARK: Bitte diese Aussagen überprüfen
----
-[question:VQ001]
----
-[question:VQ002]
----
-[question:VQ003]
----
+* In caso di violazioni reiterate della legge sul radioamatore o del regolamento, può essere revocata anche l’autorizzazione all’esercizio – la sanzione più severa dell’UFCOM
+* Anche dopo la revoca dell’autorizzazione, si può continuare a definirsi radioamatori, ma si è esclusi dall’attività radioamatoriale
+* La revoca del certificato d’esame per radioamatori non è prevista: chi ha superato l’esame rimane radioamatore
 
-Ordnungswidrigkeiten sind:
+---
+[question:VC122]
 
-* Betrieb ohne Zulassung und damit ohne Rufzeichen ("Pirat")
-* Geschäftsmäßiges Erbringen von Telekommunikationsdienstleistungen
-* Nachrichtenübermittlung für und an Dritte
-* Nutzung von Frequenzen ohne Frequenzzuteilung
-* Nutzung von Frequenzen außerhalb der zugeteilten Amateurfunkbänder
-* Überschreiten der zulässigen maximalen Sendeleistung
+---
+[question:VC123]
 
 ---
 
-[question:VQ004]
+Le infrazioni amministrative ai sensi della legge sul radioamatore (AFuG), § 9, sono:
+
+
+* Esercizio senza autorizzazione e quindi senza nominativo
+* Erogazione di servizi di telecomunicazione a fini commerciali
+* Trasmissione di messaggi per e da terzi
+
+<fragment>
+L’UFCOM può sanzionare una violazione con una sanzione pecuniaria.
+</fragment>
+
 ---
-[question:VQ005]
+[question:VC124]
+
 ---
-[question:VQ006]
+[question:VC125]
+
 ---
-[question:VQ007]
+
+* Un’infrazione amministrativa ai sensi della legge sulle telecomunicazioni (TKG) consiste nell’utilizzo di frequenze senza concessione
+* Se un radioamatore trasmette con il proprio impianto radioamatoriale al di fuori delle bande assegnate al servizio di radioamatore, utilizza la frequenza senza concessione e commette un’infrazione amministrativa
+
+---
+[question:VE103]

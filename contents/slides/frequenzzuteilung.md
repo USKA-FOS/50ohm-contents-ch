@@ -1,58 +1,39 @@
-* Jede Frequenznutzung bedarf einer vorherigen *Frequenzzuteilung*
-* Verankert im Fernmeldegesetz (FMG)
-* Einzelzuteilung
-  * Einem Unternehmen, z.B. Betriebsfunk
-* Allgemeinzuteilung
-  * Allgemeinheit oder bestimmter Personenkreis, z.B. Funkamateure
-* Dokumentiert im Nationalen Frequenzzuweisungsplan (NaFZ) des BAKOM
+* Ogni utilizzo di frequenza richiede una previa *assegnazione della frequenza*
+* Regolamentato dalla legge tedesca sulle telecomunicazioni (TKG)
+* Assegnazione individuale
+  * A un’azienda, ad esempio per il radio servizio aziendale
+* Assegnazione generale
+  * Per il pubblico, ad esempio per il servizio di radioamatore
 
 ---
 
-* Amateurfunk darf nur auf den zugeteilten Frequenzen durchgeführt werden
-* Frequenzbereiche sind zwar international vereinbart
-* *Aber* die nationalen Bestimmungen sind massgebend
+* Il servizio di radioamatore può essere esercitato solo sulle frequenze assegnate
+* Le bande di frequenza sono concordate a livello internazionale
+* *Tuttavia*, le normative nazionali sono vincolanti
 
 ---
-[question:VO034]
+[question:VE102]
 ---
-[question:VO037]
+[question:VD701]
 ---
-## Frequenzbereiche für den Amateurfunkdienst
-
-* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt
-* Zwei Tabellen: Amateurfunkzulassung (HB9) und NOVICE (HB3)
-* Senden nur auf den der Zulassung zugewiesenen Frequenzen
-
+[question:VC110]
 ---
-## Nutzungsbestimmungen
+## Bande di frequenza per il servizio di radioamatore
 
-* Z.B. maximale Leistung
-* Teilweise nur sekundäre Nutzung: primären Dienst nicht stören
-* Für einige Frequenzen ist eine Meldung an das BAKOM nötig (elektronisch)
+* In Germania sono regolamentate nell’allegato 1 del *regolamento sul servizio di radioamatore (AFuV)*
+* Trasmissioni solo sulle frequenze assegnate alla classe di certificato posseduta
+* Ulteriori condizioni d’uso vincolanti
+* Esistono disposizioni e comunicazioni integrative vincolanti
+* Vengono pubblicate nel bollettino ufficiale e sul sito web dell’Agenzia federale delle reti (BNetzA)
 
 ---
-[question:VN008]
----
-[question:VN009]
----
-## Hilfstabelle
+[photo:99:n_frequenzbereiche_afuv_anlage_1:Panoramica tabellare, Allegato 1, AFuV (correzione necessaria nelle potenze per la classe N)]
 
-<left>
-[photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
-</left>
-<right>
-* Anhang 4 VVNF = „Hilfstabelle“
-* Wird an der Prüfung abgegeben
-* Nicht auswendig lernen, sondern richtig lesen können
-</right>
-
+<note>
+Nella classe N, nella tabella ufficiale sono indicate «6,1 W ERP» per le bande dei 2 m e 70 cm. Tecnicamente equivalente, ma con una base di calcolo diversa. La grafica qui deve essere aggiornata.
+</note>
 ---
-[photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
+[question:VD101]
 ---
-[question:VO004]
----
-[question:VO005]
----
-[question:VO010]
----
-[question:VO019]
+[question:VD702]
+--

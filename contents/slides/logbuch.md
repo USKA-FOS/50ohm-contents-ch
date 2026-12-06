@@ -1,46 +1,53 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-* Mit einem Logbuch (auch *Stationstagebuch* genannt) hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren
-* Kann elektronisch oder handschriftlich geführt werden
-* Die Führung eines Logbuchs ist freiwillig
+* Con un registro di stazione (anche chiamato *libro di stazione*) è possibile documentare le proprie attività radio
+* Può essere tenuto in formato elettronico o cartaceo
+* La tenuta del registro è facoltativa
 
 <note>
-* Für Conteste müssen oft Logbücher eingereicht werden
+* Per i contest è spesso necessario inviare i registri
 </note>
 
 ---
 
-Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
-* Rufzeichen der Gegenstation
-* Frequenz oder Band
-* Datum und Uhrzeit
-* Übertragungsverfahren (z. B. SSB, FT8, RTTY, ...)
-* Vergebener und erhaltener Rapport
-* Verwendete Sendeleistung
-* Bemerkungen (z.B. Name des QSO-Partners oder eigene verwendete Station)
+I seguenti dati vengono generalmente registrati per ogni collegamento radio:
+* Nominativo della stazione corrispondente
+* Frequenza o banda
+* Data e ora
+* Modalità di trasmissione (ad esempio SSB, FT8, RTTY, ...)
+* Rapporto assegnato e ricevuto
+* Potenza di trasmissione utilizzata
+* Note (ad esempio nome del partner del QSO o stazione utilizzata)
 
 ---
 [question:BG101]
 
 ---
-## Verpflichtende Logbuchführung
+## Tenuta del registro obbligatoria
 
-Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen.
+Tuttavia, può capitare di ricevere una richiesta da parte dell’Agenzia federale delle reti che impone la tenuta di un registro.
 
-* Zur Untersuchung von Störungsursachen
-* Zur Klärung frequenztechnischer Fragen
+* Per indagare sulle cause di interferenze
+* Per chiarire questioni tecniche relative alle frequenze
+
+---
+[question:VD109]
+---
+[question:VD108]
 
 ---
 
-Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
+Ogni membro del DARC può utilizzare un registro elettronico basato sul web su [log.darc.de](https://50ohm.de/log) (basato su Wavelog), inclusa la sincronizzazione con eQSL, LoTW, QRZ e DCL
+
+<note>
+Promuovere l’adesione al DARC
+</note>
 
 ---
-## Aufbewahrung des Logbuchs
+## Conservazione del registro
 
-* Bei angeordneter Logbuchführung muss das Logbuch über eine bestimmte Zeit einsehbar bleiben, unabhängig von der Art der Führung
-* Wechsel Papier $\rightarrow$ elektronisch: altes Papierlogbuch weiter aufbewahren
-* Wechsel elektronisch $\rightarrow$ Papier: alten Computer mit Software weiter vorhalten oder Logbuch ausdrucken
-* Wechsel der Logbuch-Software: alte Software weiter vorhalten oder Daten übertragen, z.B. mit dem ADIF-Dateiformat
+* In caso di tenuta obbligatoria del registro, questo deve rimanere accessibile per un certo periodo, indipendentemente dalla modalità di conservazione
+* Passaggio da cartaceo a elettronico: conservare il vecchio registro cartaceo
+* Passaggio da elettronico a cartaceo: conservare il vecchio computer con il software o stampare il registro
+* Cambio del software di gestione del registro: conservare il vecchio software o trasferire i dati, ad esempio con il formato ADIF
 
 ---
 
@@ -50,19 +57,10 @@ Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavel
 [question:BG103]
 
 ---
-[question:BG106]
+## Tempo coordinato universale
 
----
-[question:BG107]
-
----
-[question:BG108]
-
-## Koordinierte Weltzeit
-
-* Zeiten in UTC (Universal Time Coordinated) führen
-* Uhrzeiten über unterschiedliche Zeitzonen müssen nicht umgerechnet werden
-* Keine Probleme mit Sommer-/Winterzeit
-* Berlin zu Mitteleuropäischer Zeit (MEZ): UTC+1
-* Berlin zu Mitteleuropäischer Sommerzeit (MESZ): UTC+2
-
+* Registrare gli orari in UTC (Tempo Coordinato Universale)
+* Non è necessario convertire gli orari tra fusi orari diversi
+* Nessun problema con l’ora legale/solare
+* Berlino in ora dell’Europa centrale (CET): UTC+1
+* Berlino in ora legale dell’Europa centrale (CEST): UTC+2

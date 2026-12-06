@@ -1,8 +1,6 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-* Zwei starke HF-Signale am Eingang eines Empfängers $\rightarrow$ Störungen durch Inter- oder Kreuzmodulation
-* Bei *Intermodulation* zeigt die Empfängerstufe nichtlineares Verhalten $\rightarrow$ unerwünschte Frequenzen mit Überlagerungsstörungen
-* Bei *Kreuzmodulation* wird gewünschtes Signal durch ein starkes, benachbartes AM-Signal beeinflusst $\rightarrow$ Modulation des benachbarten Senders ist hörbar
+* Due segnali RF forti all'ingresso di un ricevitore $\rightarrow$ disturbi causati da intermodulazione o modulazione incrociata
+* Nell'*intermodulazione* lo stadio del ricevitore mostra un comportamento non lineare $\rightarrow$ frequenze indesiderate con disturbi da sovrapposizione
+* Nella *modulazione incrociata* il segnale desiderato viene influenzato da un segnale AM forte e adiacente $\rightarrow$ la modulazione della stazione trasmittente adiacente è udibile
 
 ---
 [question:AF217]
@@ -13,36 +11,37 @@
 ---
 [question:AF218]
 ---
-### Saugkreis
+### Circuito trappola
 
 <left>
-[picture:434:a_inter_kreuzmodulation_saugkreis:Saugkreis vor einem Empfänger]
+[picture:434:a_inter_kreuzmodulation_saugkreis:Circuito trappola prima di un ricevitore]
 </left>
 <right>
-* Unterdrückung des Störsignals vor dem Empfänger
-* Filter ist auf die Frequenz des Störsignals abgestimmt
-* Störsignal wird unterdrückt
+* Soppressione del segnale di disturbo prima del ricevitore
+* Il filtro è sintonizzato sulla frequenza del segnale di disturbo
+* Il segnale di disturbo viene soppresso
 </right>
 
 ---
 [question:AF223]
 ---
-### Großsignalfestigkeit IP3
+### Robustezza ai segnali forti IP3
 
-* Interception Point dritter Ordnung IP3
-* Maß für den Punkt, an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignal erreichen
-* Je höher der IP3 eines Empfängers, umso größere Signale können störungsfrei verarbeitet werden
+* Punto di intercettazione di terzo ordine IP3
+* Misura del punto in cui i prodotti di mescolamento indesiderati di terzo ordine raggiungono il valore di ampiezza del segnale di ingresso
+* Più alto è l'IP3 di un ricevitore, maggiore è la capacità di elaborare segnali grandi senza disturbi
 
 ---
 [question:AF221]
 ---
-### Attenuator
+### Attenuatore
 
-* Zuschaltbares Dämpfungsglied am Empfängereingang
-* Intermodulationsprodukte und Kreuzmodulation werden verringert
-* Nutzsignal wird um den Faktor des Dämpfungsglieds reduziert
-* Störsignale um den Faktor $\num{3}$ (3. Ordnung) in $\unit{dB}$ abgeschwächt
-* Beispiel: Attenuator $\qty{10}{\dB}\rightarrow$ Nutzsignal $\qty{10}{\dB}\rightarrow$ Mischprodukte $\qty{30}{\dB}$
+* Attenuatore collegabile all'ingresso del ricevitore
+* I prodotti di intermodulazione e la modulazione incrociata vengono ridotti
+* Il segnale utile viene ridotto del fattore dell'attenuatore
+* I segnali di disturbo vengono attenuati di un fattore $\num{3}$ (di terzo ordine) in $\unit{dB}$
+* Esempio: attenuatore $\qty{10}{\dB}\rightarrow$ segnale utile $\qty{10}{\dB}\rightarrow$ prodotti di mescolamento $\qty{30}{\dB}$
+
 
 ---
 [question:AF220]

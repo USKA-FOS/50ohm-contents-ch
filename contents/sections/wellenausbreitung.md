@@ -1,11 +1,11 @@
-Funkwellen mit unterschiedlichen Frequenzen verhalten sich unterschiedlich, was die Ausbreitung über unseren Planeten betrifft. In den folgenden Abschnitten werden wir eine Reihe verschiedener Begriffe und Phänomene kennenlernen, die sich alle mit der Ausbreitung von Funkwellen beschäftigen und uns Weitverbindungen erlauben. Je nach verwendetem Frequenzbereich können unterschiedliche Aspekte von Bedeutung sein:
-* Der Funkhorizont, der etwas weiter geht als der sichtbare Horizont (VHF, UHF und höher)
-* Überreichweiten durch Wetterereignisse in der Troposphäre (VHF, UHF und höher)
-* Besondere Überreichweiten durch Sporadic-E (VHF, UHF)
-* Die Raumwelle durch Brechung an der Ionosphäre (Kurzwelle)
+Le onde radio con frequenze diverse si comportano diversamente per quanto riguarda la propagazione sul nostro pianeta. Nelle sezioni seguenti conosceremo una serie di diversi termini e fenomeni, che riguardano tutti la propagazione delle onde radio e ci permettono collegamenti a lunga distanza. A seconda della banda di frequenza utilizzata, possono essere importanti aspetti diversi:
+* L'orizzonte radio, che va un po' più lontano dell'orizzonte visibile (VHF, UHF e superiori)
+* Portate eccezionali dovute a eventi meteorologici nella troposfera (VHF, UHF e superiori)
+* Portate eccezionali particolari dovute all'E sporadico (VHF, UHF)
+* L'onda spaziale per rifrazione nella ionosfera (onde corte)
 
 <webmargin>
-[picture:731:n_ionosphäre:Ionosphäre, Troposphäre und Sporadic-E]
+[picture:731:n_ionosphäre:Ionosfera, troposfera ed E sporadico]
 </webmargin>
 
 

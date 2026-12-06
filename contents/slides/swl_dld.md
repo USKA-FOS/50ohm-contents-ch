@@ -1,31 +1,32 @@
-# Das DLD für SWLs
+# Il DLD per SWL
 
 <left>
-[photo:350:swl_dld_urkunde:Deutschland-Diplom-SWL]
+[photo:350:swl_dld_urkunde:Diploma DLD-SWL tedesco]
 </left>
 
 <right>
-* Das Deutschland-Diplom gibt es auch für Empfangsamateure: **DLD-SWL**.
-* Entscheidend sind bestätigte Empfangsberichte aus verschiedenen DOKs.
+* Esiste anche un diploma tedesco per i radioascoltatori: il **DLD-SWL**.
+* Sono decisive le conferme di ricezione da diversi DOK.
 </right>
 
 
 ---
 
-# Vom DOK zum Diplom
+# Dal DOK al diploma
 
-Der DOK bezeichnet die Distrikts-Ortsverbands-Kennziffer einer DARC-Station.
+Il DOK indica il prefisso del distretto locale di una stazione DARC.
 
-Für das **DLD-SWL 100** benötigst du Bestätigungen aus 100 verschiedenen DOKs. Weitere Stufen folgen in Schritten von 100 bis zum DLD 1000.
+Per ottenere il **DLD-SWL 100** servono conferme da 100 DOK diversi. Le tappe successive prevedono incrementi di 100 fino al DLD 1000.
 
-Varianten sind unter anderem für einzelne Bänder und Betriebsarten möglich.
+Esistono anche varianti per bande e modalità operative singole.
 
 ---
 
-# Sorgfältig sammeln
+# Conservare con attenzione
 
-Ein vollständiges Logbuch hilft dir, bestätigte DOKs im Blick zu behalten und Doppelungen zu vermeiden.
+Un registro completo ti aiuta a tenere traccia dei DOK confermati ed evitare duplicazioni.
 
-Die jeweils aktuellen Diplomregeln findest du unter:
+Le regole aggiornate per i diplomi sono disponibili su:
+
 
 [50ohm.de/dld](https://50ohm.de/dld/)

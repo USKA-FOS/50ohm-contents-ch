@@ -1,55 +1,58 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
 ### Contest
 
-* Im Amateurfunk finden auch Wettbewerbe statt, die als Contest bezeichnet werden.
-* Ziel: möglichst viele Funkverbindungen in einer begrenzten Zeit herstellen
-* Conteste dienen dem sportlichen Wettkampf, aber auch dazu, die eigene Amateurfunkstation und Betriebsabwicklung zu verbessern.
-* Regeln legt der Veranstalter in einer *Ausschreibung* fest
+* Nel radioamatoriale si svolgono anche gare chiamate contest.
+* Obiettivo: stabilire il maggior numero possibile di collegamenti radio in un tempo limitato.
+* I contest servono sia per la competizione sportiva sia per migliorare la propria stazione e le tecniche operative.
+* Le regole vengono definite dall’organizzatore in un *bando*
+
 
 ---
 [question:BE301]
 
 ---
-### Erkennungsmerkmale von Conteststationen
 
-* Oft erkennt man Conteststationen daran, dass der Namen des Wettbewerbes oder einfach nur "CONTEST" in den CQ-Ruf integriert wird.
-* Zum Beispiel: "CQ FD" oder "CQ Ruhrgebietscontest" oder "CQ Contest".
-* In Telegrafie dann CQ TEST.
-* Beispiel: HB9HQ nimmt portabel am Fieldday-Contest in Telegrafie teil $\rightarrow$ "CQ FD HB9HQ/P TEST"
+### Caratteristiche delle stazioni in contest
+
+* Spesso si riconosce una stazione in contest perché il nome della gara o semplicemente la parola «CONTEST» è integrato nella chiamata CQ.
+* Ad esempio: «CQ FD» o «CQ Ruhrgebietscontest» o «CQ Contest».
+* In telegrafia si usa CQ TEST.
+* Esempio: DD4UQ partecipa in portatile al Fieldday-Contest in telegrafia $\rightarrow$ «CQ FD DD4UQ/P TEST»
 
 <note>
-Bei CQ Test handelt es sich nicht um die Durchführung eines Versuchs, beispielsweise zum testen der Antenne
+Con CQ TEST non si intende la conduzione di un test, ad esempio per verificare l’antenna.
 </note>
 
 ---
 [question:BE116]
 
 ---
-### Ausschreibung
 
-* Legt Zeitraum und zu nutzende Frequenzbereiche fest
-* Legt fest, welche Informationen in jeder Verbindung ausgetauscht werden müssen, z.B. Rufzeichen, Rapport und Maidenhead-Locator
-* Legt die Bewertungsregeln fest
-* Werden Regeln nicht eingehalten $\rightarrow$ Verbindung wird nicht gewertet oder es kommt zum Punktabzug
+### Bando
+
+* Definisce il periodo e le bande di frequenza da utilizzare.
+* Indica quali informazioni devono essere scambiate in ogni collegamento, ad esempio: nominativo, rapporto e locator Maidenhead.
+* Stabilisce le regole di valutazione.
+* Se le regole non vengono rispettate $\rightarrow$ il collegamento non viene conteggiato o si subisce una penalizzazione.
 
 ---
 [question:BE303]
 
 ---
-### Contestverbindungen
 
-* Die Verbindungen sind besonders kurz, weil man in der vorgegebenen Zeitdauer möglichst viele Verbindungen herstellen möchte.
+### Collegamenti in contest
+
+* I collegamenti sono particolarmente brevi perché, in un tempo limitato, si vuole stabilire il maggior numero possibile di collegamenti.
 
 ---
 [question:BE302]
 
 ---
+
 ### Sprint Contest
 
-* Nach jeder Verbindung muss die CQ-rufende Station die Frequenz der Gegenstation überlassen
-* Man sucht sich dann selbst eine neue freie Frequenz, um wieder CQ zu rufen, oder antwortet auf andere Stationen
-* Ein Blick in die Ausschreibung ist angeraten
+* Dopo ogni collegamento, la stazione che ha chiamato CQ deve cedere la frequenza alla stazione corrispondente.
+* A questo punto si cerca una nuova frequenza libera per chiamare nuovamente CQ o si risponde ad altre stazioni.
+* È consigliabile consultare il bando.
 
 ---
-%[question:BE304]
+[question:BE304]

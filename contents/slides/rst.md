@@ -1,17 +1,17 @@
-## Das RST-System
+## Il sistema RST
 
-Qualität der Funkverbindung hängt ab von
-* Sendeleistung
-* verwendete Antenne
-* Entfernung
-* aktuelle Ausbreitungsbedingungen
+La qualità di un collegamento radio dipende da:
+* Potenza di trasmissione
+* Antenna utilizzata
+* Distanza
+* Condizioni di propagazione attuali
 
 <fragment>
-Im Rapport beschreibt die empfangende Station die Qualität der Verbindung
+Nel rapporto, la stazione ricevente descrive la qualità del collegamento
 </fragment>
 
 <note>
-* Rapport ist ein Empfangsbericht
+* Rapporto è un rapporto di ricezione
 </note>
 
 ---
@@ -19,70 +19,75 @@ Im Rapport beschreibt die empfangende Station die Qualität der Verbindung
 
 ---
 
-### RST-System
+### Sistema RST
 
-| l: Wert | l: Bereich | l: Bedeutung | l: Englisch |
-| R | 1 - 5 | Lesbarkeit | Readability |
-| S | 1 - 9 | Signalstärke | Signal Strength |
-| T | 1 - 9 | Tonqualität | Tone |
-[table:n_rst:Die Bestandteile des RST-Rapports]
+| l: Valore | l: Campo | l: Significato | l: Inglese |
+| R | 1 - 5 | Leggibilità | Readability |
+| S | 1 - 9 | Intensità del segnale | Signal Strength |
+| T | 1 - 9 | Qualità del tono | Tone |
+[table:n_rst:I componenti del rapporto RST]
 
 <note>
-* Alles wird in den nächsten Folien genauer erklärt
-* R: Subjektiv
-* S: Ablesen vom S-Meter
-* T: Nur bei Morsetelegrafie und digitalen Übertragungen
+* Tutti gli elementi verranno spiegati in dettaglio nelle prossime slide
+* R: Valutazione soggettiva
+* S: Lettura dall'S-metro
+* T: Solo per telegrafia Morse e trasmissioni digitali
 </note>
 
---- style="font-size: 0.8em;"
+--- style=«font-size: 0.8em;»
 
-#### Readability
+#### Leggibilità
 
-Subjektive Bewertung des Lesbarkeit (Verständlichkeit)
+Valutazione soggettiva della leggibilità (comprensibilità)
 
-| l: R | l: Beurteilung |
-| 1 | nicht lesbar |
-| 2 | zeitweise lesbar |
-| 3| mit Schwierigkeiten lesbar |
-| 4 | ohne Schwierigkeiten lesbar |
-| 5 | einwandfrei lesbar |
-[table:n_rst_r:Anhaltspunkte für die subjektive Bewertung der Lesbarkeit (Verständlichkeit)]
+| l: R | l: Giudizio |
+| 1 | Non leggibile |
+| 2 | Leggibile solo occasionalmente |
+| 3 | Leggibile con difficoltà |
+| 4 | Leggibile senza difficoltà |
+| 5 | Perfettamente leggibile |
+[table:n_rst_r:Indicazioni per la valutazione soggettiva della leggibilità (comprensibilità)]
+
 
 ---
 
-#### Signal Strength
+#### Intensità del segnale
 
-Vom Funkgerät ablesen
+Da leggere sull'apparecchio radio
 
-[photo:123:n_rst_s-meter:Display eines IC9700-Transceivers, hervorgehoben ist das S-Meter, das den aktuellen Empfangspegel anzeigt]
+
+[photo:123:n_rst_s-meter:Display di un transceiver IC9700, con evidenziazione dell'**S-metro** che indica il livello di ricezione attuale]
+
 
 <note>
-* S von 1 bis 9
-* mehr als +x dB
-* z.B. 9+20dB
+* S da 1 a 9
+* più di +x dB
+* ad es. 9+20dB
 </note>
 
 ---
 
-#### Tone
+#### Qualità del tono
 
-* Wird nur in der Morsetelegraphie und bei digitalen Übertragungsverfahren verwendet
-* Subjektive Beurteilung des Tons
-* Wird im Sprechfunk weggelassen
+* Viene utilizzato solo nella telegrafia Morse e nei metodi di trasmissione digitali
+* Valutazione soggettiva del tono
+* Nel radiotelefonia viene omesso
 
---- style="font-size: 0.8em;"
+--- style=«font-size: 0.8em;»
 
-### Beispiele für RST-Rapporte
+### Esempi di rapporti RST
 
-im Sprechfunk
+Nel radiotelefonia
 
-| l: Verständlichkeit | l: S-Meter | c: $\rightarrow$ | l: RST-Rapport |
-| einwandfrei (=5) | +20 dB | $\rightarrow$| 59+20dB |
-| einwandfrei (=5) | 9 | $\rightarrow$ | 59 |
-| ohne Schwierigkeiten (=4) | 5 | $\rightarrow$ | 45 |
-| mit Schwierigkeiten (=3) | 3 | $\rightarrow$ | 33 |
-| unverständlich (=1) | 3 | $\rightarrow$ | 13 |
-[table:n_rst_beispiele:Beispiele für RST-Rapporte im Sprechfunk]
+
+| l: Comprensibilità | l: S-metro | c: $\rightarrow$ | l: Rapporto RST |
+| Perfetta (=5) | +20 dB | $\rightarrow$ | 59+20dB |
+| Perfetta (=5) | 9 | $\rightarrow$ | 59 |
+| Senza difficoltà (=4) | 5 | $\rightarrow$ | 45 |
+| Con difficoltà (=3) | 3 | $\rightarrow$ | 33 |
+| Incomprensibile (=1) | 3 | $\rightarrow$ | 13 |
+[table:n_rst_beispiele:Esempi di rapporti RST nel radiotelefonia]
+
 
 ---
 [question:BE202]
@@ -94,7 +99,8 @@ im Sprechfunk
 [question:NF301]
 ---
 
-Bei den folgenden Prüfungsfragen kommt es darauf an, das S-Meter richtig abzulesen. In allen Prüfungsfragen wird von einem einwandfreien Signal in Telefonie (Sprechfunk) ausgegangen. Der R-Wert ist daher jeweils 5 und der T-Wert entfällt.
+Nelle seguenti domande d'esame è importante saper leggere correttamente l'S-metro. In tutte le domande d'esame si assume un segnale perfetto in telefonia (radiotelefonia). Il valore R è quindi sempre 5 e il valore T è omesso.
+
 
 ---
 [question:BE204]

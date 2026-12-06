@@ -1,10 +1,7 @@
-Wenn man hinter und vor einem Dipol leitende Stäbe geschickt anordnet, entsteht eine *Yagi-Uda-Antenne*. Diese bündelt die Funkwellen beim Senden in eine bestimmte Richtung und nimmt beim Empfang die Funkwellen aus dieser Richtung besonders gut auf. Yagi-Uda-Antennen gehören zu den *Richtantennen*, da man sie auf die Gegenstation ausrichtet, mit der man funkt. Der Effekt von Richtantennen ist vergleichbar mit dem gebündelten Licht aus einer Taschenlampe oder einem Scheinwerfer.
+Se si dispongono con cura delle aste conduttrici dietro e davanti a un dipolo, si ottiene un’*antenna Yagi-Uda*. Questa concentra le onde radio durante la trasmissione in una direzione specifica e riceve le onde radio provenienti da quella direzione in modo particolarmente efficace. Le antenne Yagi-Uda appartengono alle *antenne direttive*, poiché vengono orientate verso la stazione corrispondente con cui si comunica. L’effetto delle antenne direttive è paragonabile alla luce concentrata di una torcia elettrica o di un riflettore.
 
 <person>
-Die Yagi-Uda-Antenne ist nach ihren Erfindern, den japanischen Wissenschaftlern *Hidetsugu Yagi* und *Shintaro Uda* benannt, die ihre Entdeckung erstmals im Jahre 1926 veröffentlicht haben.
+L’antenna Yagi-Uda prende il nome dai suoi inventori, gli scienziati giapponesi *Hidetsugu Yagi* e *Shintaro Uda*, che pubblicarono la loro scoperta per la prima volta nel 1926.
 </person>
 
 [question:NG108]
-
-
-

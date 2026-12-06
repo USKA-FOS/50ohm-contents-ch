@@ -1,7 +1,7 @@
-Im Abschnitt [sec:squelch] haben wir die Rauschsperre (Squelch) bereits kennen gelernt. Sie wertet das empfangene Signal aus und vergleicht dies mit einem eingestellten Schwellwert. Hierbei kann das Eingangssignal, welches der Squelch verarbeitet, entweder am ZF-Teil (Signalstärke) oder am NF-Teil (Signal-to-Noise Ratio) des Empfängers entnommen werden.
+Nella sezione [sec:squelch] abbiamo già visto il circuito di silenziamento (squelch). Esso valuta il segnale ricevuto e lo confronta con una soglia impostata. In questo caso, il segnale di ingresso, che lo squelch elabora, può essere prelevato dalla parte FI (intensità del segnale) o dalla parte BF (rapporto segnale-rumore) del ricevitore.
 
 [question:AF225]
 
 <webmargin>
-[picture:737:squelch:Zeitlicher Verlauf der Amplitude auf einer Frequenz, zu sehen ist eine starke und eine schwache Sendung, drumherum keine Sendung (Rauschen), der Squelch blendet sowohl Rauschen als auch schwache Signale aus, wenn die Amplitude unter dem eingestellten Wert liegt.]
+[picture:737:squelch:Andamento temporale dell'ampiezza su una frequenza: si vedono una trasmissione forte e una debole; intorno non c'è alcuna trasmissione (rumore); lo squelch esclude sia il rumore che i segnali deboli quando l'ampiezza è al di sotto del valore impostato.]
 </webmargin>

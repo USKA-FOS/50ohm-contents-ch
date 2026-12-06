@@ -1,40 +1,39 @@
-# Du bist bereit zum Zuhören
+# Sei pronto per ascoltare
 
-Du kennst jetzt:
+Ora conosci:
 
-- Empfänger, Antennen und Ausbreitung
-- elektrische und mechanische Sicherheit
-- Rufzeichen, Bänder und Betriebsarten
-- Betriebstechnik, Logbuch und QSL-Karten
-- die rechtlichen Grenzen des Empfangs
-- den Weg zum eigenen DE-Kennzeichen
+- ricevitore, antenna e propagazione
+- sicurezza elettrica e meccanica
+- nominativo , bande e modalità operative 
+- tecnica operativa , registro delle trasmissioni e cartoline QSL
+- i limiti legali dell’ascolto
+- il percorso per ottenere il proprio nominativo DE
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
 
-# Deine nächsten Schritte
+# I tuoi prossimi passi
 
-1. Nimm Kontakt zu deinem Ortsverband auf.
-2. Richte Empfänger und Antenne sicher ein.
-3. Höre auf verschiedenen Amateurfunkbändern zu.
-4. Führe ein sorgfältiges Logbuch.
-5. Übe mit dem Fragenkatalog und den Probeprüfungen.
-6. Lege die DE-Prüfung ab und beantrage dein Kennzeichen.
-
----
-
-# Und danach?
-
-Mit QSL-Karten, dem DLD-SWL und vielleicht später dem Deutschen Empfangsmeister bleiben viele Ziele offen.
-
-Und wenn du selbst senden möchtest, ist die Amateurfunkprüfung der Klasse N der nächste mögliche Schritt.
+1. Contatta la tua sezione locale.
+2. Installa in sicurezza ricevitore e antenna.
+3. Ascolta sulle varie bande radioamatoriali.
+4. Tieni un registro delle trasmissioni accurato.
+5. Esercitati con il catalogo delle domande e le simulazioni d’esame.
+6. Sostieni l’esame DE e richiedi il tuo nominativo.
 
 ---
 
-# vy 73 und 55!
+# E dopo?
 
-Viel Erfolg und viel Freude beim Zuhören wünschen dir
+Con le cartoline QSL, il DLD-SWL e, forse in seguito, il titolo di Maestro Ricevitore Tedesco, si aprono molte possibilità.
+
+E se vorrai trasmettere tu stesso, il passo successivo sarà l’esame per la classe N.
+
+---
+
+# vy 73 e 55!
+
+Vi auguriamo molto successo e tanto piacere nell’ascolto
 
 **Matthias, DL9MJ**  
 **Florian, DL1FLO**
-

@@ -1,31 +1,29 @@
-[index:Elektrisches Feld]
-
-Das physikalische Phänomen, das Funksignale überhaupt erst möglich macht, ist das elektromagnetische Feld. Dass sich dieses Feld im leeren Raum, ohne ein tragendes Medium, ausbreiten kann, war eine der bedeutendsten Entdeckungen des 19. Jahrhunderts. 
+Il fenomeno fisico che rende possibile i segnali radio è il campo elettromagnetico. La scoperta che questo campo possa propagarsi nel vuoto, senza un mezzo di supporto, fu una delle più significative del XIX secolo.
 
 <margin>
-Lange glaubte die Physik an die Existenz eines "Äthers", der überall existiert und in dem sich die elektromagnetischen Wellen ausbreiten wie Schall in Luft. Diese Vorstellung war falsch, aber umgangssprachlich hat sich der Begriff gehalten, z.B. sitzen wir am Empfänger und *lauschen  in den Äther*.
+Per lungo tempo la fisica ha creduto nell’esistenza di un «etere», presente ovunque e nel quale le onde elettromagnetiche si propagano come il suono nell’aria. Questa concezione era errata, ma il termine è rimasto nell’uso comune, ad esempio diciamo che siamo seduti al ricevitore e *ascoltiamo nell’etere*.
 </margin>
 
 ---
 
-Wie der Name bereits nahelegt, besteht das elektromagnetische Feld aus zwei Komponenten, dem elektrischen und dem magnetischen Feld. Wenn sich das elektrische und das magnetische Feld zeitlich verändern, so kommen beide Feldkomponenten immer gemeinsam vor.
+Come suggerisce il nome stesso, il campo elettromagnetico è composto da due componenti: il campo elettrico e il campo magnetico. Se il campo elettrico e quello magnetico variano nel tempo, le due componenti del campo si presentano sempre insieme.
 
-Beginnen wir aber mit dem zeitlich unveränderlichen elektrischen Feld, auch statisches Feld genannt. Das elektrische Feld wird allgemein mit dem Buchstaben $E$ bezeichnet.
+Iniziamo però con il campo elettrico statico, cioè non variabile nel tempo. Il campo elettrico viene generalmente indicato con la lettera $E$.
 
 <margin>
-[picture:881:e_plattenkondensator: Ein Plattenkondensator mit anliegender Spannung und homogenem elektrischen Feld]
+[picture:881:e_plattenkondensator: Un condensatore a piastre con tensione applicata e campo elettrico omogeneo]
 </margin>
-  
+
 ---
 
-Abbildung [ref:e_plattenkondensator] zeigt schematisch einen *Plattenkondensator*, bei dem an den Platten eine Spannung $U$ anliegt. Die Platten sind voneinander isoliert, es fließt kein Strom. Die Spannung führt dazu, dass sich auf der linken Platte positive und auf der rechten Platte negative Ladungsträger ansammeln. Zwischen den beiden Platten bildet sich ein statisches elektrisches Feld $E$ aus. Nehmen wir an, dass die Ausdehnung der Platten in Länge und Breite sehr viel größer ist als der Abstand, dann ist die Stärke des Feldes vom Ort unabhängig -- wir sprechen von einem *homogenen* Feld. Die elektrische Feldstärke lässt sich dann ganz einfach berechnen:
+La figura [ref:e_plattenkondensator] mostra schematicamente un *condensatore a piastre* al quale è applicata una tensione $U$. Le piastre sono isolate tra loro e non circola corrente. La tensione provoca l’accumulo di cariche positive sulla piastra sinistra e negative su quella destra. Tra le due piastre si forma un campo elettrico statico $E$. Se supponiamo che l’estensione delle piastre in lunghezza e larghezza sia molto maggiore della distanza tra loro, l’intensità del campo è indipendente dalla posizione: parliamo quindi di un campo *omogeneo*. L’intensità del campo elettrico può essere calcolata semplicemente con la formula:
 
 $E = \frac{U}{d}$
 
-wobei $d$ der Abstand der Platten ist. 
+dove $d$ è la distanza tra le piastre.
 
 <unit>
-Aus der Gleichung $E = \frac{U}{d}$ ergibt sich auch die Einheit der elektrischen Feldstärke: $\unit{\volt\per\meter}$
+Dall’equazione $E = \frac{U}{d}$ deriva anche l’unità di misura dell’intensità del campo elettrico: $\unit{\volt\per\meter}$
 </unit>
 
 [question:EB101]
@@ -33,50 +31,46 @@ Aus der Gleichung $E = \frac{U}{d}$ ergibt sich auch die Einheit der elektrische
 
 ---
 
-Um die elektrische Feldstärke in einem Plattenkondensator zu berechnen, müssen wir die anliegende Spannung kennen und den Plattenabstand. Plattenkondensatoren kommen vielfach in Antennenanpassgeräten vor. 
+Per calcolare l’intensità del campo elettrico in un condensatore a piastre, dobbiamo conoscere la tensione applicata e la distanza tra le piastre. I condensatori a piastre sono spesso utilizzati nei dispositivi di adattamento delle antenne.
 
 <danger>
-Bei diesen Fragen muss unbedingt die richtige Einheit beachtet werden!
+In questi esercizi è fondamentale prestare attenzione all’unità di misura corretta!
 </danger>
 
 [question:EB102]
 
-Hier kann man wieder einfach mit der Formel von oben rechnen: 
+Qui possiamo semplicemente applicare la formula vista in precedenza:
 
 $E = \frac{\qty{9}{\volt}}{\qty{0,6}{\centi\meter}} = \frac{\qty{9}{\volt}}{\qty{0,006}{\meter}} = \qty{1500}{\volt\per\meter}$
 
-Einen *Wickelkondensator* können wir uns so vorstellen wie einen Plattenkondensator mit sehr breiten Platten, die aufgewickelt wurden. Zwischen den Platten befindet sich allerdings ein isolierende Schicht, das *Dielektrikum*. Es erhöht die *Kapazität* des Kondensators -- die Fähigkeit, Ladungen zu speichern. Auf die Berechnung der Feldstärke im Innern hat das Dielektrikum aber keinen Einfluss.
+Un *condensatore avvolto* può essere immaginato come un condensatore a piastre con piastre molto larghe, arrotolate tra loro. Tra le piastre si trova però uno strato isolante, il *materiale dielettrico*. Esso aumenta la *capacità* del condensatore, cioè la sua capacità di immagazzinare cariche. Tuttavia, il materiale dielettrico non influisce sul calcolo dell’intensità del campo al suo interno.
 
 [question:EB103]
 
-Auch für diese Frage bemühen wir wieder unsere Formel: 
+Anche per questo esercizio utilizziamo la nostra formula:
 
 $E = \frac{\qty{300}{\volt}}{\qty{0,15}{\milli\meter}} = \frac{\qty{300}{\volt}}{\qty{0,00015}{\meter}} = \qty{2000000}{\volt\per\meter} = \qty{2000}{\kilo\volt\per\meter}$
 
-Dielektrika können nur eine begrenzte elektrische Feldstärke aushalten, bevor sie ihre Isolationsfähigkeit verlieren. Die Grenzfeldstärke, bei der das geschieht, wird auch als *Durchschlagsfeldstärke* bezeichnet. Wenn wir die Durchschlagsfeldstärke und die Dicke des Dielektrikums kennen, können wir die Spannung berechnen, die der Kondensator maximal aushalten kann.
+I materiali dielettrici possono sopportare solo un’intensità di campo elettrico limitata prima di perdere la loro capacità isolante. Il valore limite di intensità di campo al quale ciò avviene è detto *intensità di rottura*. Se conosciamo l’intensità di rottura e lo spessore del materiale dielettrico, possiamo calcolare la tensione massima che il condensatore può sopportare.
 
-Wenn die Durchschlagsfeldstärke $E_d$ und die Dicke des Dielektrikums *d* ist, dann ist die Durchbruchspannung:
+Se l’intensità di rottura è $E_d$ e lo spessore del materiale dielettrico è *d*, allora la tensione di rottura è:
 
 $U_d =E_d \cdot d$
 
 [question:EB104]
 
-Hier rechnen wir mit der Formel von oben (Achtung auf die Einheiten aufpassen!):
+Qui calcoliamo con la formula vista in precedenza (attenzione alle unità di misura!):
 
 $\begin{split} U_d &= \qty{400}{\kilo\volt\per\centi\meter} \cdot \qty{0,15}{\milli\meter} \\ &= \qty{40000000}{\volt\per\meter} \cdot \qty{0,00015}{m} \\ &= \qty{6000}{\volt} \\ &= \qty{6}{\kilo\volt} \end{split}$
 
 ---
 
-Eine weitere wichtige Fähigkeit ist es, in Skizzen die elektrischen Feldlinien von den später behandelten magnetischen Feldlinien zu unterscheiden. 
+Un’altra abilità importante è saper distinguere nelle schematizzazioni le linee del campo elettrico da quelle del campo magnetico, che verranno trattate in seguito.
 
-Mit einer einfachen Faustregel ist das recht einfach: elektrische Feldlinien haben einen Anfang und ein Ende, magnetische Feldlinien nicht! Die Richtung des elektrischen Feldes geht immer vom positiveren Potenzial zum negativeren. 
+Con una semplice regola pratica è piuttosto semplice: le linee del campo elettrico hanno un inizio e una fine, quelle del campo magnetico no! La direzione del campo elettrico va sempre dal potenziale più positivo a quello più negativo.
 
 [question:EB105]
 
 <margin>
-[picture:884:e_feldlinien_vertikalantenne:Feldlinien an einer Vertikalantenne]
+[picture:884:e_feldlinien_vertikalantenne: Linee di campo su un’antenna verticale]
 </margin>
-
-
-
-

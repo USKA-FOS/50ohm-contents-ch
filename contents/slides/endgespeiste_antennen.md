@@ -1,18 +1,16 @@
-%ARK: Grundhelvetisierung durchgeführt
-
 <left>
-[picture:615:n_antennenformen_schaltbild_endfed:Schaltbild einer endgespeisten Antenne]
+[picture:615:n_antennenformen_schaltbild_endfed:Schema di un’antenna alimentata all’estremità]
 </left>
 <right>
-* Statt in der Mitte das Antennenkabel an einem Ende des Dipols anschließen
-* Häufige Bauform: Endgespeister Halbwellendipol ($\lambda / 2$ lang)
-* Benötigt ein spezielles Anpassglied, da sie nicht den richtigen Speisewiderstand hat
+* Invece di collegare il cavo dell’antenna al centro del dipolo, lo si collega a un’estremità
+* Forma costruttiva comune: dipolo a semionda alimentato all’estremità (lunghezza $\lambda / 2$)
+* Richiede un adattatore speciale, poiché non presenta l’impedenza di alimentazione corretta
 </right>
 <note>
-* Vorteil: Anschluss der Speiseleitung nicht am Mittelpunkt, sondern an einem Ende
-* Ein Teil der Speiseleitung wird oft als Gegengewicht genutzt $\rightarrow$ kann Störungen verursachen
-* Vermeidbar z.B. durch ein $\lambda / 4$-Radial als Gegengewicht, gute Erdverbindung oder eine Mantelwellensperre
-* Anpassglieder gehören schon zum Stoff von HB3 und werden im HB9-Kurs noch vertieft behandelt
+* Vantaggio: collegamento della linea di alimentazione non al centro, ma a un’estremità
+* Una parte della linea di alimentazione viene spesso utilizzata come controantennina $\rightarrow$ può causare interferenze
+* Evitabile, ad esempio, con un radiale $\lambda / 4$ come controantennina, un buon collegamento a terra o un’induttanza di modo comune
+* L’adattatore fa parte della classe E
 </note>
 
 ---
@@ -20,11 +18,11 @@
 
 ---
 
-* Im Kurzwellenbereich oft besonders lang, im VHF/UHF-Bereich unüblich
-* Endgespeiste Antenne mit Draht länger als $\lambda$: *Langdraht-Antenne*
+* Nelle onde corte spesso particolarmente lunga, nel campo VHF/UHF non comune
+* Antenna alimentata all’estremità con filo più lungo di $\lambda$: *antenna a filo lungo*
 
 <note>
-Der Begriff wird manchmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist
+Il termine viene talvolta utilizzato in modo errato anche per il dipolo a semionda alimentato all’estremità, nonostante questo sia più corto di $\lambda$
 </note>
 
 ---

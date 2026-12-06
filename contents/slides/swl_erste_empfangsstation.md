@@ -1,102 +1,102 @@
-## Die erste Empfangsstation
+## La prima stazione ricevente
 
-Eine einfache Empfangsstation besteht aus:
+Una semplice stazione ricevente è composta da:
 
-[picture:657:swl_erste_empfangsstation:Beispiel für eine erste Empfangsstation]
+[picture:657:swl_erste_empfangsstation:Esempio di una prima stazione ricevente]
 
-Der Empfänger macht die übertragene Information hör- oder sichtbar.
+Il ricevitore rende udibile o visibile l’informazione trasmessa.
 
 <note>
-Die Antenne nimmt viele Signale gleichzeitig auf. Der Empfänger wählt daraus einen kleinen Frequenzbereich aus.
+L’antenna riceve contemporaneamente molti segnali. Il ricevitore seleziona da questi una piccola banda di frequenza.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Welcher Empfänger passt?
+### Quale ricevitore scegliere?
 
-| l: Gerät | X: Typischer Einstieg |
-| Weltempfänger | Kurzwelle ohne Computer hören |
-| SDR-Stick | Spektrum und Wasserfall am Computer nutzen |
-| Handfunkgerät | lokalen Betrieb auf VHF und UHF hören |
-| Transceiver | hochwertige Empfangsmöglichkeiten nutzen, ohne zu senden |
-[table:swl_erste_empfangsstation_geraete:Empfänger für unterschiedliche Einstiegsbereiche]
+| l: Apparecchio | X: Ingresso tipico |
+| Ricevitore universale | Ascoltare onde corte senza computer |
+| SDR-Stick | Utilizzare lo spettro e la cascata sul computer |
+| Apparato portatile | Ascoltare operatività locale su VHF e UHF |
+| Trasmettitore-ricevitore | Utilizzare possibilità di ricezione di alta qualità senza trasmettere |
+[table:swl_erste_empfangsstation_geraete:Ricevitori per diverse aree di ingresso]
 
 <note>
-Vor dem Kauf zuerst klären, welche Bänder gehört werden sollen. Ein Kurzwellenempfänger und ein VHF/UHF-Handfunkgerät erfüllen unterschiedliche Aufgaben.
+Prima dell’acquisto chiarire quali bande si vogliono ascoltare. Un ricevitore per onde corte e un apparato portatile per VHF/UHF svolgono compiti diversi.
 </note>
 
 ---
 
-### Empfang mit einem SDR
+### Ricezione con un SDR
 
 <left>
-[photo:346:swl_erste_empfangsstation_sdr:Spektrum und Wasserfall bei einem Empfangsversuch mit einem SDR]
+[photo:346:swl_erste_empfangsstation_sdr:Spettro e cascata durante un tentativo di ricezione con un SDR]
 </left>
 <right>
-* Spektrum zeigt gleichzeitig einen größeren Frequenzbereich
-* Spitzen weisen auf aktive Signale hin
-* Wasserfall zeigt den zeitlichen Verlauf
-* Signale lassen sich schnell finden und auswählen
+* Lo spettro mostra contemporaneamente una banda di frequenza più ampia
+* Le punte indicano la presenza di segnali attivi
+* La cascata mostra l’andamento temporale
+* I segnali possono essere trovati e selezionati rapidamente
 </right>
 
 <note>
-Das Foto zeigt den Empfang von Satellitenfunk. Es verdeutlicht zugleich, dass sich die SWL-Tätigkeit nicht auf Kurzwelle beschränkt.
+La foto mostra la ricezione di comunicazioni satellitari. Essa chiarisce al contempo che l’attività di ricezione non si limita alle onde corte.
 </note>
 
 ---
 
-### Empfänger oder Transceiver?
+### Ricevitore o trasmettitore-ricevitore?
 
-* Ein *Receiver* ist ein reiner Empfänger
-* Ein *Transceiver* vereint *Transmitter* und *Receiver*
-* Beide können für den Empfang verwendet werden
+* Un *ricevitore* è un apparecchio preposto esclusivamente alla ricezione
+* Un *trasmettitore-ricevitore* unisce *trasmettitore* e *ricevitore*
+* Entrambi possono essere utilizzati per la ricezione
 
 <fragment>
-Ohne Zulassung darf ein Transceiver nicht zum Senden verwendet werden. Die PTT-Taste bleibt unbenutzt.
+Senza autorizzazione, un trasmettitore-ricevitore non può essere utilizzato per trasmettere. Il tasto PTT rimane inutilizzato.
 </fragment>
 
 ---
 
-### Darauf kommt es beim Empfänger an
+### Ciò che conta nel ricevitore
 
-* gewünschte Frequenzbereiche
-* AM, SSB, CW und gegebenenfalls FM
-* fein einstellbare Frequenz
-* passende Filterbandbreiten
-* Anschluss für eine externe Antenne
-* gut ablesbare Signalstärkeanzeige
+* bande di frequenza desiderate
+* AM, SSB, CW e, se necessario, FM
+* frequenza regolabile con precisione
+* bande di filtro adatte
+* connessione per un’antenna esterna
+* indicatore di intensità del segnale ben leggibile
 
 <note>
-Die genaue Bedienung, die Modulationsarten und die Filter folgen im nächsten Kapitel.
+La gestione dettagliata, i tipi di modulazione e i filtri verranno trattati nel prossimo capitolo.
 </note>
 
 ---
 
-### Die Antenne entscheidet mit
+### Anche l’antenna conta
 
-* Für Kurzwelle können bereits einige Meter Draht gute Signale liefern
-* Auf VHF und UHF werden meist abgestimmte Antennen verwendet
-* Eine Außenantenne empfängt häufig besser als eine Zimmerantenne
-* Antenne, Kabel und Empfänger müssen zueinander passen
+* Per le onde corte, già alcuni metri di filo possono fornire buoni segnali
+* Su VHF e UHF si utilizzano solitamente antenne accordate
+* Un’antenna esterna riceve spesso meglio di un’antenna da interno
+* Antenna, cavo e ricevitore devono essere compatibili tra loro
 
 <fragment>
-Außenantennen müssen sicher montiert werden. Blitzschutz, Abstände zu Energieleitungen und örtliche Vorschriften werden im Kapitel Sicherheit behandelt.
+Le antenne esterne devono essere montate in modo sicuro. La protezione contro i fulmini, le distanze dai cavi elettrici e le normative locali vengono trattate nel capitolo sulla sicurezza.
 </fragment>
 
 ---
 
-### Der erste Hörversuch
+### Il primo tentativo di ascolto
 
-1. gewünschtes Amateurfunkband auswählen
-2. passende Modulationsart einstellen
-3. Lautstärke angenehm einstellen
-4. langsam abstimmen oder Signale im Wasserfall auswählen
-5. gehörte Rufzeichen und Beobachtungen notieren
+1. selezionare la banda radioamatoriale desiderata
+2. impostare il tipo di modulazione adatto
+3. regolare il volume in modo gradevole
+4. sintonizzare lentamente o selezionare i segnali nella cascata
+5. annotare i nominativi ascoltati e le osservazioni
 
 <fragment>
-Papier und Stift gehören von Anfang an zur Empfangsstation.
+Dalla prima sessione, carta e penna fanno parte della stazione ricevente.
 </fragment>
 
 <note>
-Wenn möglich, an dieser Stelle einen Empfänger oder SDR praktisch vorführen. Das genaue Aufnehmen eines Rufzeichens ist wichtiger als möglichst viele Signale schnell durchzuschalten.
+Se possibile, mostrare in questa fase un ricevitore o un SDR in modo pratico. L’ascolto accurato di un nominativo è più importante che scorrere il maggior numero possibile di segnali velocemente.
 </note>

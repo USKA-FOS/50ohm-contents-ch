@@ -1,118 +1,118 @@
-Der Frequenzbereich elektromagnetischer Wellen ist sehr groß (Abbildung [ref:n_frequenzspektrum]). Für Funkwellen wird nur ein Teil dieses Spektrums [index:Spektrum] genutzt, üblicherweise der Frequenzbereich zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$. In der Tabelle [ref:n_frequenzspektrum_bereiche] ist zu sehen, welche Frequenzen welchen Bereichen zugeordnet sind. Den Frequenzbereichen [index:Spektrum:Frequenzbereiche] werden Abkürzungen zugeordnet. 
+La banda di frequenza delle onde elettromagnetiche è molto ampia (Figura [ref:n_frequenzspektrum]). Per le onde radio viene utilizzata solo una parte di questo spettro [index:Spektrum], tipicamente la banda di frequenza compresa tra $\qty{30}{\kilo\hertz}$ e $\qty{300}{\giga\hertz}$. Nella tabella [ref:n_frequenzspektrum_bereiche] si può vedere quali frequenze sono assegnate a quali aree. Alle bande di frequenza [index:Spektrum:Frequenzbereiche] vengono assegnate abbreviazioni.
 
-%YPA: In der neuen HB Version fehlt die ausgeschriebene Englische Bezeichnung, dadurch auch der Bezug zur Abkürzung und zudem zu den Antworten in den vorhandenen Fragen. Mit der Zusatzspalte (Bänder) in der HB Version wird die Liste zu breit für Marginale. Tabelle in Hauptspalte ist auch nicht schön. Vorschlag: saubere Liste machen und als Bild einfügen. Hinweis: Liste wir dauch in 2.13 Amateurfunkbänder verwendet (evtl mit anderem Schwerpunkt).
+%YPA: Nella nuova versione HB manca la denominazione inglese estesa, quindi manca anche il riferimento all'abbreviazione e inoltre alle risposte nelle domande esistenti. Con la colonna aggiuntiva (Bande) nella versione HB, l'elenco diventa troppo ampio per i margini. Anche una tabella nella colonna principale non è bella. Suggerimento: creare un elenco pulito e inserirlo come immagine. Nota: l'elenco viene utilizzato anche in 2.13 Bande radioamatoriali (eventualmente con un focus diverso).
 
 <webmargin>
 | r: | c: | r: | X: | l: |
-| von | | bis | Bezeichnung | Abk. |
+| da | | a | Denominazione | Abbr. |
 | $\qty{30}{\kilo\hertz}$ | - | $\qty{300}{\kilo\hertz}$ | Low Frequency | LF |
-| | | | (Langwelle) | (LW) |
+| | | | (Onde lunghe) | (LW) |
 | $\qty{300}{\kilo\hertz}$ | - | $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF |
-| | | | (Mittelwelle) | (MW) |
+| | | | (Onde medie) | (MW) |
 | $\qty{3}{\mega\hertz}$ | - | $\qty{30}{\mega\hertz}$ | *High Frequency* | *HF* |
 | | | | Short Wave | SW |
-| | | | (Kurzwelle) | (KW) |
+| | | | (Onde corte) | (OC) |
 | $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
-| | | | (Ultrakurzwelle) | (UKW) |
+| | | | (Onde ultracorte) | (UKW) |
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
-| | | | (Dezimeterwelle) | |
+| | | | (Onde decimetriche) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
 | $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
 [table:n_frequenzspektrum_bereiche:Frequenzbereiche und ihre üblichen Bezeichnungen]
 </webmargin>
 
 <margin>
-Neue HB Liste inkl englische Bezeichnug
+Nuovo elenco HB inclusa la denominazione inglese
 </margin>
 
 <webmargin>
-| l: | c: | l: | X: | X: |
-| Bezeichnung | Abk. | Frequenzbereich (ausschliesslich untere Grenze; einschliesslich obere Grenze) | Metrische Unterteilung | Amateurfunkbänder |
-| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Kilometerwellen (Langwellen) | 2200m |
-| Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
-| High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| Very High Frequency | VHF | $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
-| Ultra High Frequency | UHF | $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Dezimeterwelle | 70cm, 23cm, 13cm |
-| Super High Frequency | SHF |  $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Zentimeterwellen | 6cm, 3cm, 1,2cm |
-| Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
+| X:  | l:  | c:  | X:  | X:  |
+| Denominazione | Abbr. | Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Suddivisione metrica | Bande radioamatoriali |
+| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Onde chilometriche (Onde lunghe) | 2200m |
+| Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Onde ettometriche (Onde medie/MW) | 630m, 160m |
+| High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Onde decametriche (Onde corte/OC) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
+| Very High Frequency | VHF | $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Onde metriche (Onde ultracorte/UKW) | 6m, 2m |
+| Ultra High Frequency | UHF | $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Onde decimetriche | 70cm, 23cm, 13cm |
+| Super High Frequency | SHF |  $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Onde centimetriche | 6cm, 3cm, 1,2cm |
+| Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
 </webmargin>
 
 
-Versuch eine besser skalierbaren Liste gemäss neuer HB Liste. Deshalb nicht in Marginale
+Tentativo di un elenco più scalabile secondo il nuovo elenco HB. Per questo motivo non nel margine
 
-| l: | c: | l: | X: | X: |
-| Bezeichnung (engl.) | Abk. | Frequenzbereich (ausschliesslich untere Grenze; einschliesslich obere Grenze) | Metrische Unterteilung | Amateurfunkbänder |
-| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Kilometerwellen (Langwellen) | 2200m |
-| Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
-| High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| Very High Frequency | VHF | $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
-| Ultra High Frequency | UHF | $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Dezimeterwelle | 70cm, 23cm, 13cm |
-| Super High Frequency | SHF |  $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Zentimeterwellen | 6cm, 3cm, 1,2cm |
-| Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
+| X:  | l:  | c:  | X:  | X:  |
+| Denominazione (ingl.) | Abbr. | Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Suddivisione metrica | Bande radioamatoriali |
+| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Onde chilometriche (Onde lunghe) | 2200m |
+| Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Onde ettometriche (Onde medie/MW) | 630m, 160m |
+| High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Onde decametriche (Onde corte/OC) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
+| Very High Frequency | VHF | $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Onde metriche (Onde ultracorte/UKW) | 6m, 2m |
+| Ultra High Frequency | UHF | $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Onde decimetriche | 70cm, 23cm, 13cm |
+| Super High Frequency | SHF |  $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Onde centimetriche | 6cm, 3cm, 1,2cm |
+| Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
 
-Anders sortierte Liste gemäss neuer HB Liste (Versuch)
-%YPA: mein Favorit
+Elenco ordinato diversamente secondo il nuovo elenco HB (Tentativo)
+%YPA: il mio preferito
 
 | X: | l: | c: | X: | X: |
-| Frequenzbereich (ausschliesslich untere Grenze; einschliesslich obere Grenze) | Bezeichnung (engl.) | Abk. | Metrische Unterteilung | Amateurfunkbänder |
-| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Kilometerwellen (Langwellen) | 2200m |
-| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
-| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Dezimeterwelle | 70cm, 23cm, 13cm |
-| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Zentimeterwellen | 6cm, 3cm, 1,2cm |
-| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
+| Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Denominazione (ingl.) | Abbr. | Suddivisione metrica | Bande radioamatoriali |
+| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Onde chilometriche (Onde lunghe) | 2200m |
+| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Onde ettometriche (Onde medie/MW) | 630m, 160m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Onde decametriche (Onde corte/OC) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Onde metriche (Onde ultracorte/UKW) | 6m, 2m |
+| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Onde decimetriche | 70cm, 23cm, 13cm |
+| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Onde centimetriche | 6cm, 3cm, 1,2cm |
+| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
 
-Versuch für mehrzeilige Überschrift
+Tentativo per intestazione su più righe
 
 | X: | l: | c: | X: | X: |
-| Frequenzbereich* | Bezeichnung (engl.) | Abk. | Metrische Unterteilung | Amateurfunkbänder |
-| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Kilometerwellen (Langwellen) | 2200m |
-| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
-| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Dezimeterwelle | 70cm, 23cm, 13cm |
-| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Zentimeterwellen | 6cm, 3cm, 1,2cm |
-| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
+| Banda di frequenza* | Denominazione (ingl.) | Abbr. | Suddivisione metrica | Bande radioamatoriali |
+| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Onde chilometriche (Onde lunghe) | 2200m |
+| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Onde ettometriche (Onde medie/MW) | 630m, 160m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Onde decametriche (Onde corte/OC) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Onde metriche (Onde ultracorte/UKW) | 6m, 2m |
+| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Onde decimetriche | 70cm, 23cm, 13cm |
+| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Onde centimetriche | 6cm, 3cm, 1,2cm |
+| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
-*(ausschliesslich untere Grenze; einschliesslich obere Grenze)
+*(escluso limite inferiore; incluso limite superiore)
 
 <margin>
-Anders sortierte Liste gemäss neuer HB Liste (Versuch im margin)
+Elenco ordinato diversamente secondo il nuovo elenco HB (Tentativo nel margine)
 </margin>
 
 <webmargin>
 | X: | l: | c: | X: | X: |
-| Frequenzbereich (ausschliesslich untere Grenze; einschliesslich obere Grenze) | Bezeichnung (engl.) | Abk. | Metrische Unterteilung | Amateurfunkbänder |
-| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Kilometerwellen (Langwellen) | 2200m |
-| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
-| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Dezimeterwelle | 70cm, 23cm, 13cm |
-| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Zentimeterwellen | 6cm, 3cm, 1,2cm |
-| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
+| Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Denominazione (ingl.) | Abbr. | Suddivisione metrica | Bande radioamatoriali |
+| $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Low Frequency  | LF | Onde chilometriche (Onde lunghe) | 2200m |
+| $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF | Onde ettometriche (Onde medie/MW) | 630m, 160m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | High Frequency | HF |  Onde decametriche (Onde corte/OC) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
+| $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$ | Very High Frequency | VHF | Onde metriche (Onde ultracorte/UKW) | 6m, 2m |
+| $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Ultra High Frequency | UHF | Onde decimetriche | 70cm, 23cm, 13cm |
+| $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF | Onde centimetriche | 6cm, 3cm, 1,2cm |
+| $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
 </webmargin>
 
 
 <indepth>
-High Frequency (HF) wird auch Shortwave (SW) genannt. Daher kommt der Begriff des SWL für Höramateure (Short Wave Listener). Das sind Personen die nur zuhören, aber selber nicht senden.
+High Frequency (HF) è anche chiamata Shortwave (SW). Da qui deriva il termine SWL per gli ascoltatori (Short Wave Listener). Si tratta di persone che ascoltano solo, ma non trasmettono.
 </indepth>
 
-An der Prüfung können Fragen aus der gesamten Liste vorkommen. Die angezeigten Fragen bilden nur eine Auswahl wie solche Fragen gestellt werden könnten. 
-% Es sind alle Fragen in derselben Frageart. Es gibt keine mit den alten Fragestellungen.
+All'esame possono essere presenti domande da tutto l'elenco. Le domande visualizzate sono solo una selezione di come tali domande potrebbero essere formulate.
+% Tutte le domande sono dello stesso tipo. Non ci sono quelle con le vecchie formulazioni.
 
 [question:BC104]
 [question:BC105]
 [question:BC106]
 
-% verschoben nach 2.13 Amateurfunkbänder. Für die folgenden Fragen muss man die sehr häufig genutzen Bänder, den jeweiligen Bereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.[question:BC101][question:BC102][question:BC103]
+% spostato a 2.13 Bande radioamatoriali. Per le seguenti domande, è necessario essere in grado di assegnare le bande molto utilizzate alle rispettive aree. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, $\qty{2}{\meter}$ si trova nella banda VHF e $\qty{70}{\centi\meter}$ si trova nella banda UHF.[question:BC101][question:BC102][question:BC103]
 
 
-%YPA: Mich stört, dass es zu dem Bild keine zusätzlichen Infos gibt. Bsp: was die einzelnen "Spalten" zeigen, keine Markierung des Funkwellenbereichs. Ein anderes/besseres/Aussagekräftigeres Bild, das nicht soviel Platz einnimmt fänd ich besser. Deshalb das Bild 847 nach untengeschoben, damit die Tabelle, um die es hier geht, prominenter ist.
+%YPA: Mi disturba che non ci siano informazioni aggiuntive sull'immagine. Ad esempio: cosa mostrano le singole "colonne", nessuna marcatura della banda delle onde radio. Preferirei un'immagine diversa/migliore/più significativa che non occupi così tanto spazio. Per questo motivo l'immagine 847 è stata spostata in basso, in modo che la tabella, che è l'argomento qui, sia più prominente.
 <margin>
-[picture:847:n_frequenzspektrum:Spektrum der elektromagnetischen Wellen]
+[picture:847:n_frequenzspektrum:Spettro delle onde elettromagnetiche]
 </margin>

@@ -1,54 +1,57 @@
-## Der Prozess des Samplings
+## Il processo di campionamento
 
-* Analoge Signale werden in diskrete Samples umgewandelt  
-* Sampling: Abtastung eines kontinuierlichen Signals in festgelegten Zeitabständen  
-* Vergleichbar mit einer Kamera, die in regelmäßigen Intervallen Bilder aufnimmt
-
----
-
-### Sampling – Das Kamerabeispiel
-
-* Eine Kamera nimmt z. B. $\num{24}$ Bilder pro Sekunde auf
-* Zwischen den Bildern können schnelle Bewegungen auftreten, die nicht erfasst werden  
-* Wie bei der Kamera kann ein plötzliches Ereignis (z. B. eine Fliege) zwischen zwei Aufnahmen verloren gehen  
-* Dadurch entsteht ein Verlust an zeitlicher Information
+* I segnali analogici vengono convertiti in campioni discreti
+* Campionamento: acquisizione di un segnale continuo a intervalli di tempo definiti
+* Paragonabile a una fotocamera che scatta immagini a intervalli regolari
 
 ---
 
-### Informationsverlust und Rekonstruktionsgrenze
+### Campionamento – L’esempio della fotocamera
 
-* Zwischen den Samples können schnelle Signaländerungen unentdeckt bleiben  
-* Für eine fehlerfreie Rekonstruktion muss vor und nach jedem Signalwechsel ein Sample vorliegen  
-* Ist dies nicht der Fall, gehen Details verloren – Aliasing tritt auf
+* Una fotocamera scatta, ad esempio, $\num{24}$ immagini al secondo
+* Tra un’immagine e l’altra possono verificarsi movimenti rapidi che non vengono catturati
+* Come nella fotocamera, un evento improvviso (ad esempio una mosca) può perdersi tra due scatti
+* Ne consegue una perdita di informazioni temporali
 
 ---
 
-## Das Nyquist-Shannon-Abtasttheorem
+### Perdita di informazioni e limite di ricostruzione
 
-* Für ein Signal mit maximaler Frequenz $f_{\mathrm{max}}$ muss die Abtastrate $\gt 2 \cdot f_{\mathrm{max}}$ betragen
-* Nur so können alle Signalwechsel korrekt erfasst und rekonstruiert werden  
-* Wird diese Grenze unterschritten, entstehen Alias-Effekte
+* Tra un campione e l’altro possono passare inosservati rapidi cambiamenti del segnale
+* Per una ricostruzione senza errori, deve esserci un campione prima e dopo ogni variazione del segnale
+* Se ciò non avviene, si perdono dettagli e si verifica l’effetto aliasing
+
+---
+
+## Il teorema di campionamento di Nyquist-Shannon
+
+* Per un segnale con frequenza massima $f_{\mathrm{max}}$, la frequenza di campionamento deve essere $\gt 2 \cdot f_{\mathrm{max}}$
+* Solo così tutti i cambiamenti del segnale possono essere correttamente acquisiti e ricostruiti
+* Se questo limite non viene rispettato, si verificano effetti di aliasing
 
 ---
 
 [question:AF617]
 
+
 ---
 
-### Praktisches Beispiel: CD-Player
+### Esempio pratico: lettore CD
 
-* CD-Player arbeiten typischerweise mit $\qty{44,1}{\kilo\sps}$ ($\num{44100}$ Samples pro Sekunde)
-* Daraus folgt: Frequenzen bis ca. $\qty{22}{\kilo\hertz}$ können korrekt abgebildet werden
-* Dies entspricht dem HiFi-Frequenzbereich guter Stereoanlagen  
-* Merke: Die Abtastfrequenz sollte stets knapp über dem Doppelten der maximal zu verarbeitenden Frequenz liegen
+* I lettori CD lavorano tipicamente con $\qty{44,1}{\kilo\sps}$ ($\num{44100}$ campioni al secondo)
+* Ne consegue che le frequenze fino a circa $\qty{22}{\kilo\hertz}$ possono essere correttamente rappresentate
+* Questo corrisponde alla banda di frequenza HiFi di impianti stereo di buona qualità
+* Nota: la frequenza di campionamento dovrebbe sempre essere leggermente superiore al doppio della frequenza massima da elaborare
 
 ---
 
 [question:AF616]
 
+
 ---
 
 [question:AF618]
+
 
 ---
 

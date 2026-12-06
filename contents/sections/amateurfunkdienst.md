@@ -1,13 +1,13 @@
-Funkdienste (Services) sind in den Radio Regulations (RR) international definiert. Dazu zählt zum Beispiel der Seefunk (Maritime Service), der Rundfunk (Broadcasting Service), aber auch der Amateurfunk (Amateur Service). Funkanwendungen mit Allgemeinzuteilung (CB-Funk, WLAN etc.) können auch international geregelt sein, sie sind aber kein Funkdienst nach den Radio Regulations (RR) der ITU.
+I servizi di radiocomunicazione (Funkdienste) sono definiti a livello internazionale nel regolamento delle radiocomunicazioni (RR). Tra questi rientrano, ad esempio, il servizio marittimo (Maritime Service), la radiodiffusione (Broadcasting Service) e il servizio radioamatoriale (Amateur Service). Le applicazioni radio con concessione generale (CB, Wi-Fi, ecc.) possono essere regolamentate a livello internazionale, ma non sono considerate un servizio di radiocomunicazione secondo il regolamento delle radiocomunicazioni (RR) dell'ITU.
 
 [question:VA101]
 
-Da auch der Amateurfunk ein offizieller Funkdienst ist, beinhaltet er sinn- und verantwortungsvolle Aufgaben. Das Spektrum geht von der Ausbildung, über technische Studien, bis zu der Kommunikation von Funkamateuren untereinander. Der letzte Punkt sollte nicht unterschätzt werden. Unsere Funkverbindungen fördern die Völkerverständigung. Auch der Amateurfunk über Satelliten unterscheidet sich beim Zweck nicht vom übrigen Amateurfunk.
+Poiché anche il servizio radioamatoriale è un servizio di radiocomunicazione ufficiale, esso comprende compiti significativi e responsabili. Lo spettro va dalla formazione alla ricerca tecnica, fino alla comunicazione tra radioamatori. Quest'ultimo aspetto non va sottovalutato. Le nostre connessioni radio promuovono la comprensione reciproca tra i popoli. Anche il servizio radioamatoriale via satellite non si differenzia per scopo dal resto del servizio radioamatoriale.
 
 [question:VA102]
 [question:VA103]
 
 
 <law>
-Hier die RR verlinken. Welche Seite?
+Qui inserire il link al RR. Quale pagina?
 </law>

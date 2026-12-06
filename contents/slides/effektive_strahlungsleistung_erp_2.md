@@ -1,35 +1,35 @@
-## Berechnung der effektiven Strahlungsleistung (ERP)
+## Calcolo della potenza irradiata effettiva (ERP)
 
-* Nur die Energie berücksichtigen, die tatsächlich an der Antenne ankommt – Kabelverluste werden abgezogen
-* ERP wird als Produkt aus der zugeführten Leistung und dem Antennengewinn (bezogen auf einen Halbwellendipol) berechnet
+* Considerare solo l'energia che effettivamente arriva all'antenna – sottrarre le perdite del cavo
+* L'ERP viene calcolato come prodotto tra la potenza fornita e il guadagno d'antenna (riferito a un dipolo a semionda)
 
 ---
 [question:AG501]
 ---
 
-### Berechnungshinweise für ERP
+### Note per il calcolo dell'ERP
 
-* Verluste werden von der Sendeleistung subtrahiert, bevor der Gewinnfaktor ($G_{Antenne}$) angewendet wird
-* Der Bezug auf einen Halbwellendipol muss bei der Berechnung eingehalten werden
+* Le perdite vengono sottratte dalla potenza di trasmissione prima di applicare il fattore di guadagno ($G_{antenna}$)
+* Il riferimento a un dipolo a semionda deve essere rispettato nel calcolo
 
 ---
 [question:AG502]
 ---
 
-### ERP im Amateurfunk – Praxisbeispiel
+### ERP nel radioamatoriale – esempio pratico
 
-* Der Frequenzplan für das $\qty{630}{\meter}$-Band gibt eine maximale ERP von $\qty{1}{\watt}$ vor
-* Ein Halbwellendipol hätte bei $\qty{630}{\meter}$ eine Länge von $\qty{315}{\meter}$ – meist nicht realisierbar, daher werden verkürzte Antennen eingesetzt
-* Verkürzte Antennen haben einen geringeren Wirkungsgrad, z. B. ein Antennengewinn von $\qty{-20}{\dBd}$
-* Leistungsverhältnis: $\qty{-20}{\dB}$ entspricht einem Faktor von $\num{0,01}$; Beispiel: $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ ERP
+* Il piano delle bande per la banda dei $\qty{630}{\meter}$ prevede una potenza irradiata massima di $\qty{1}{\watt}$
+* Un dipolo a semionda avrebbe una lunghezza di $\qty{315}{\meter}$ a $\qty{630}{\meter}$ – solitamente non realizzabile, quindi si utilizzano antenne accorciate
+* Le antenne accorciate hanno un rendimento inferiore, ad esempio un guadagno d'antenna di $\qty{-20}{\dBd}$
+* Rapporto di potenza: $\qty{-20}{\dB}$ corrisponde a un fattore di $\num{0,01}$; esempio: $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ ERP
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
-### Leistungsverhältnisse in der Formelsammlung
+### Rapporti di potenza nella raccolta di formule
 
-Diese Tabelle ist in der Formelsammlung enthalten und steht während der Prüfung zur Verfügung.
+Questa tabella è inclusa nella raccolta di formule ed è disponibile durante l'esame.
 
-| r:   | r: Leistungsverhältnis | r: Spannungsverhältnis |
+| r:   | r: Rapporto di potenza | r: Rapporto di tensione |
 | $\qty{-20}{\dB}$ | $\num{0,01}$ | $\num{0,1}$ |
 | $\qty{-10}{\dB}$ | $\num{0,1}$ | $\num{0,32}$ |
 | $\qty{-6}{\dB}$ | $\num{0,25}$ | $\num{0,5}$ |
@@ -41,16 +41,16 @@ Diese Tabelle ist in der Formelsammlung enthalten und steht während der Prüfun
 | $\qty{6}{\dB}$ | $\num{4}$ | $\num{2}$ |
 | $\qty{10}{\dB}$ | $\num{10}$  | $\num{3,16}$ |
 | $\qty{20}{\dB}$ | $\num{100}$ | $\num{10}$ |
-[table:Pegel_Verhältnis:Leistungs- und Spannungsverhältnisse für wichtige Dämpfungs- und Verstärkungswerte]
+[table:Pegel_Verhältnis:Rapporti di potenza e tensione per valori importanti di attenuazione e amplificazione]
 
 ---
 [question:AG503]
 ---
-#### Lösungsweg
-* gegeben: $P_S = \qty{50}{\watt}$
-* gegeben: $a \approx \qty{0}{\dB}$
-* gegeben: $g_d = \qty{-20}{\dBd}$
-* gesucht: $P_{\textrm{ERP}}$
+#### Percorso di soluzione
+* dato: $P_S = \qty{50}{\watt}$
+* dato: $a \approx \qty{0}{\dB}$
+* dato: $g_d = \qty{-20}{\dBd}$
+* cercato: $P_{\textrm{ERP}}$
 
 <fragment>
 $\begin{split} P_{\textrm{ERP}} &= P_S \cdot 10^{\frac{g_d - a}{\qty{10}{\dB}}}\\ &= \qty{50}{\watt} \cdot 10^{\frac{\qty{-20}{\dBd} - \qty{0}{\dB}}{\qty{10}{\dB}}}\\ &= \qty{50}{\watt} \cdot 10^{-2} = \qty{0,5}{\watt}\end{split}$

@@ -1,89 +1,89 @@
-## Gegentaktsignal und Mantelwellen
+## Segnale differenziali e correnti sulla calza
 
-* Idealerweise fließen im Innen- und Außenleiter eines Koaxialkabels gleich große, entgegengesetzte Ströme
-* Deren Summe ist Null – reines Gegentaktsignal
-* Reines Gegentaktsignal verhindert das Auftreten von Mantelwellen
+* Idealmente, nei conduttori interno ed esterno di un cavo coassiale circolano correnti di uguale intensità ma opposte in direzione
+* La loro somma è nulla – segnale puramente differenziale
+* Un segnale puramente differenziale impedisce la formazione di correnti sulla calza
 
 ---
-### Gleichtaktsignal und Mantelstrom
+### Segnale in modo comune e corrente sulla calza
 
-* Ist die Stromsumme ungleich Null, entsteht ein Gleichtaktsignal
-* Gleichtaktanteil fließt auf der Außenseite des Außenleiters als Mantelstrom
-* Mantelstrom erzeugt eine Mantelwelle um das Kabel
+* Se la somma delle correnti non è nulla, si genera un segnale in modo comune
+* La componente in modo comune fluisce sulla superficie esterna del conduttore esterno come corrente sulla calza
+* La corrente sulla calza genera un’onda sulla calza intorno al cavo
 
 ---
 [question:AG425]
 
 ---
-### Stromkompensierte Drossel
+### Induttanza di modo comune
 
-* Koaxialkabel, um einen Ferritkern gewickelt, unterdrückt Mantelwellen
-* Diese Bauform wird als stromkompensierte Drossel bezeichnet
+* Avvolgendo un cavo coassiale intorno a un nucleo di ferrite, si sopprimono le correnti sulla calza
+* Questa configurazione è chiamata induttanza di modo comune
 
 ---
 [question:AG426]
 
 ---
-## HF-Trenntrafo zur Mantelwellensperre
+## Trasformatore di separazione RF per l’induttanza di modo comune
 
-* Alternative: HF-Trenntrafo, bei dem Primär- und Sekundärwicklung nicht verbunden sind
-* Strom, der in einen Pol hineinfließt, fließt nahezu gleich groß aus dem anderen – Gleichtaktanteil entfällt
+* Alternativa: trasformatore di separazione RF in cui gli avvolgimenti primario e secondario non sono collegati tra loro
+* La corrente che entra in un polo esce quasi con la stessa intensità dall’altro – la componente in modo comune scompare
 
 <note>
-Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil nicht vollständig unterdrückt
+Tra le spire della bobina si forma una capacità che non sopprime completamente la componente in modo comune
 </note>
 
 ---
 [question:AJ115]
 
 ---
-### HF-Spannungen und Mantelwellen
+### Tensioni RF e correnti sulla calza
 
-* Fehlen HF-Gleichtaktsignale: Außenleiter zeigt keine hochfrequente Spannung gegenüber Erde
-* Bei Gegentaktsignalen bildet sich das elektrische Feld ausschließlich zwischen Innen- und Außenleiter
-* Außenwirkung: Die Ströme heben sich auf – keine Mantelwellen
-* Mantelwellen hängen direkt mit HF-Spannungen am Außenleiter zusammen
-
----
-## Symmetrische Antennen und Außenleiterspannung
-
-* Bei symmetrischer Antenne weist jeder Dipolschenkel eine Spannung gegenüber Erde auf
-* Verbindung der Antennenschenkel mit den Leitern des Koaxialkabels führt zu einer HF-Spannung am Außenleiter
+* In assenza di segnali RF in modo comune: il conduttore esterno non presenta tensione ad alta frequenza rispetto a terra
+* Con segnali differenziali, il campo elettrico si forma esclusivamente tra conduttore interno ed esterno
+* Effetto esterno: le correnti si annullano – nessuna corrente sulla calza
+* Le correnti sulla calza sono direttamente correlate alle tensioni RF sul conduttore esterno
 
 ---
-### Einfluss der Erdung bei Antennen
+## Antenne simmetriche e tensione sul conduttore esterno
 
-* Gut geerdete Antennen (z. B. Groundplane mit abgestimmten oder vergrabenen Radialen) haben nahezu $\qty{0}{\volt}$ am Speisepunkt
-* Schlecht geerdete Groundplane-Antennen können anfällig für Mantelwellen sein
+* In un’antenna simmetrica, ogni ramo del dipolo presenta una tensione rispetto a terra
+* Collegando i rami dell’antenna ai conduttori del cavo coassiale si genera una tensione RF sul conduttore esterno
 
 ---
-## Kontaktlose Einkopplung in den Koax-Schirm
+### Influenza della messa a terra nelle antenne
 
-* Mantelwellen können durch kontaktlose Einkopplung entstehen
-* Führt man ein Speisekabel parallel zu einem Dipolschenkel, koppelt das Nahfeld der Antenne in den Koax-Schirm ein
+* Antenne ben messe a terra (ad esempio, ground plane con radiali accordati o interrati) presentano quasi $\qty{0}{\volt}$ al punto di alimentazione
+* Antenne ground plane mal messe a terra possono essere suscettibili alle correnti sulla calza
+
+---
+## Accoppiamento senza contatto nello schermo del coassiale
+
+* Le correnti sulla calza possono essere generate da accoppiamento senza contatto
+* Se si fa correre un cavo di alimentazione parallelamente a un ramo del dipolo, il campo vicino dell’antenna si accoppia nello schermo del coassiale
 
 ---
 [question:AG427]
 
 ---
-### Spannungsbalun / Spartransformator
+### Balun di tensione / autotrasformatore
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Struttura di un balun di tensione]
 </left>
 <right>
-* Bei vollständig symmetrischen Antennen kann ein Spannungsbalun die Ströme im Koaxialkabel symmetrieren
-* Typischer Spartransformator: Koaxialkabel in der Mitte und am Ende einer Spule angeschlossen, Antenne an beide Enden der Spule
+* In antenne completamente simmetriche, un balun di tensione può simmetrizzare le correnti nel cavo coassiale
+* Tipico autotrasformatore: il cavo coassiale è collegato al centro e alla fine di una bobina, mentre l’antenna è collegata a entrambe le estremità della bobina
 </right>
 
 ---
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Struttura di un balun di tensione]
 </left>
 <right>
-* Verdopplung der Spannung ($ü = 2$) und Halbierung des Stroms führen zu einer 1:4 Impedanztransformation
-* An ein $\qty{50}{\ohm}$ Koaxialkabel wird idealerweise eine Antenne mit ca. $\qty{200}{\ohm}$ angeschlossen
+* La tensione raddoppia ($r = 2$) e la corrente si dimezza, ottenendo una trasformazione di impedenza 1:4
+* A un cavo coassiale da $\qty{50}{\ohm}$ viene idealmente collegata un’antenna da circa $\qty{200}{\ohm}$
 </right>
 
 ---
@@ -93,13 +93,12 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 [question:AG422]
 
 ---
-## Einschränkungen der Mantelwellensperre
+## Limitazioni dell’induttanza di modo comune
 
-
-* Spannungsbalun funktioniert nur, wenn die angeschlossene Antenne tatsächlich symmetrisch ist
-* Asymmetrische Belastung kann Mantelwellen begünstigen
-* Kontaktlose Einkopplung über die elektromagnetischen Nahfelder bleibt möglich
-* Eine zusätzliche Mantelwellensperre mit räumlichem Abstand kann unterstützend wirken
+* Il balun di tensione funziona solo se l’antenna collegata è effettivamente simmetrica
+* Un carico asimmetrico può favorire la formazione di correnti sulla calza
+* L’accoppiamento senza contatto tramite i campi elettromagnetici vicini rimane possibile
+* Un’induttanza di modo comune aggiuntiva con separazione spaziale può fornire supporto
 
 ---
 [question:AG428]

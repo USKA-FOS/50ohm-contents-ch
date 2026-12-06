@@ -1,15 +1,15 @@
-Wenn man eine Frequenz abhört, auf der gerade keine Station sendet, dann hört man Rauschen. Bei FM ist das Rauschen besonders laut und kann daher sehr störend sein. Fast jeder FM-Empfänger verfügt daher über eine *Rauschsperre*, mit der dieses Rauschen ausgeblendet werden kann. Meist wird für diese Funktion der englische Begriff *Squelch* (Abkürzung: SQL) verwendet.
+Se si ascolta una frequenza su cui non sta trasmettendo nessuna stazione, si sente rumore. Con la modulazione FM il rumore è particolarmente fastidioso e può risultare molto disturbante. Quasi tutti i ricevitori FM dispongono quindi di un *squelch*, che consente di eliminare questo rumore. Spesso per questa funzione viene utilizzato il termine inglese *squelch* (abbreviato in SQL).
 
 <webmargin>
-[picture:737:squelch:Zeitlicher Verlauf der Amplitude auf einer Frequenz, zu sehen ist eine starke und eine schwache Sendung, drumherum keine Sendung (Rauschen), der Squelch blendet sowohl Rauschen als auch schwache Signale aus, wenn die Amplitude unter dem eingestellten Wert liegt.]
+[picture:737:squelch:Andamento temporale dell'ampiezza su una frequenza, visibile una trasmissione forte e una debole, intorno nessuna trasmissione (rumore); lo squelch elimina sia il rumore che i segnali deboli quando l'ampiezza scende sotto il valore impostato.]
 </webmargin>
 
-Damit die Rauschsperre richtig funktioniert, muss sie über die dafür vorgesehenen Drehregler oder Tasten so eingestellt werden, dass es in Sendepausen gerade nicht mehr rauscht. Ist sie zu schwach eingestellt, dann rauscht es. Wird die Rauschsperre aber zu stark eingestellt, dann werden auch schwache Signale ausgeblendet.
+Affinché lo squelch funzioni correttamente, deve essere regolato tramite i comandi o i pulsanti previsti in modo che durante le pause di trasmissione non si senta più rumore. Se è troppo debole, il rumore si sente. Se invece è troppo forte, vengono eliminati anche i segnali deboli.
 
 <indepth>
-Die Rauschsperre nutzt den Umstand, dass das Rauschen immer eine kleinere Amplitude hat als die Hochfrequenzträger, die man sinnvoll empfangen kann. Wäre die Amplitude des Hochfrequenzträgers nämlich schwächer als das Rauschen, könnte man nicht mehr demodulieren. Daher funktioniert die Rauschsperre so, dass erst dann, wenn eine bestimmte Amplitude überschritten wird, das demodulierte Signal zum Lautsprecher durchgeschaltet wird. Ansonsten bleibt er stumm.
+Lo squelch sfrutta il fatto che il rumore ha sempre un'ampiezza inferiore a quella della portante ad alta frequenza che si può ricevere in modo significativo. Se l'ampiezza della portante ad alta frequenza fosse infatti più debole del rumore, non sarebbe più possibile demodulare. Lo squelch funziona quindi in modo che solo quando viene superata una certa ampiezza, il segnale demodulato viene inviato all'altoparlante. Altrimenti, rimane muto.
 
-Für AM- und SSB-modulierte Signalen gibt es auch Rauschsperren. Diese funktionieren technisch jedoch anders als bei frequenzmodulierten Signalen. Am Ende erzeugen sie aber das gleiche Ergebnis. 
+Esistono squelch anche per i segnali modulati in AM e SSB. Tuttavia, tecnicamente funzionano in modo diverso rispetto ai segnali a modulazione di frequenza. Alla fine, però, producono lo stesso risultato.
 </indepth>
 
 [question:NF302]

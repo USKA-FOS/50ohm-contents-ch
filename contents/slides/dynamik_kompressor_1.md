@@ -1,17 +1,17 @@
 <left>
-*Ohne Kompressor*
-* Sprache unterliegt starken Schwankungen in der Amplitude
-* Das führt zu unterschiedlicher Modulation des Signals
-* Teilweise kann das Signal beim Empfänger schlecht verstanden werden
+*Senza compressore*
+* Il segnale vocale presenta forti variazioni di ampiezza
+* Ciò porta a una modulazione variabile del segnale
+* In parte, il segnale può risultare poco comprensibile al ricevitore
 </left>
 <right>
-*Mit Kompressor*
-* Ein *Dynamikkompressor* hebt leise Signale gegenüber den lauten an
-* Das Signal wird hinsichtlich seiner Amplitudenschwankungen komprimiert
-* Führt zu einem besseren Verständnis beim Empfänger
+*Con compressore*
+* Un *compressore di dinamica* solleva i segnali deboli rispetto a quelli forti
+* Il segnale viene compresso in termini di variazioni di ampiezza
+* Porta a una migliore comprensione al ricevitore
 </right>
 <note>
-* Viele Funkgeräte haben heute einen Kompressor eingebaut
+* Molti apparati radio oggi includono un compressore integrato
 </note>
 
 ---

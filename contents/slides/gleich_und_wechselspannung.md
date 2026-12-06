@@ -1,64 +1,62 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-## Einführung in die elektrische Spannung
+## Introduzione alla tensione elettrica
 <left>
-[picture:713:n_frequenz_elektrische_ladungen:Positiv und negativ geladene Teilchen gleichverteilt in einem Gegenstand.]
+[picture:713:n_frequenz_elektrische_ladungen:Particelle cariche positivamente e negativamente distribuite uniformemente in un oggetto.]
 </left>
 <right>
-* Alle Stoffe bestehen aus winzigen Teilchen, die elektrisch geladen sind
-* Manche sind "positiv" (Plus) geladen
-* Manche sind "negativ" (Minus) geladen
+* Tutte le sostanze sono composte da minuscole particelle cariche elettricamente
+* Alcune sono cariche «positive» (più)
+* Alcune sono cariche «negative» (meno)
 </right>
 
 <note>
-Das genügt für HB3, wir sind genau genug, um das Prinzip zu verstehen, gehen aber nicht auf die Teilchenphysik ein.
+Questa è la classe N – siamo sufficientemente precisi per comprendere il principio, ma non entriamo nella fisica delle particelle.
 </note>
 
 ---
 
 <left>
-[picture:710:n_ladungen:Anziehung und Abstoßung von Ladungen]
+[picture:710:n_ladungen:Attrazione e repulsione delle cariche]
 </left>
 <right>
-* Gleich geladene Teilchen stoßen sich ab
-* Unterschiedliche Ladungen ziehen sich an
-* Die meisten Gegenstände sind elektrisch ausgeglichen
+* Le particelle con carica uguale si respingono
+* Le cariche diverse si attraggono
+* La maggior parte degli oggetti sono elettricamente bilanciati
 </right>
 <note>
-Außer, man bekommt "einen gewischt".
+A meno che non si prenda «una scossa».
 </note>
 ---
 
-## Ladungstrennung
+## Separazione delle cariche
 
-* Ladungen lassen sich gezielt trennen
-* In einer Batterie, Solarzelle oder einem Windkraftwerk
-* Ladungen versuchen wieder zusammenzukommen
-* Es liegt eine elektrische *Spannung* vor
-* Geräte zur Trennung von Ladungen heißen *Spannungsquelle*
+* Le cariche possono essere separate intenzionalmente
+* In una batteria, una cella solare o una centrale eolica
+* Le cariche cercano di ricongiungersi
+* Si genera una *tensione* elettrica
+* I dispositivi che separano le cariche sono chiamati *sorgenti di tensione*
 
 ---
 
-## Spannungsquelle
+## Sorgente di tensione
 
-* Der positiv geladene Anschluss heißt Pluspol
-* Der negativ geladene Anschluss heißt Minuspol
-* Die Spannung kann unterschiedlich groß sein
-* Spannungsquellen, bei denen die Pole ständig zwischen positiver und negativer Spannung schwingen, erzeugen Wechselspannung
+* Il terminale carico positivamente è detto polo positivo
+* Il terminale carico negativamente è detto polo negativo
+* La tensione può avere valori diversi
+* Le sorgenti di tensione in cui i poli oscillano costantemente tra tensione positiva e negativa generano tensione alternata
 
 <fragment>
-Die elektrische Spannung wird in der Einheit Volt mit der Abkürzung $\unit{V}$ gemessen.
+La tensione elettrica viene misurata nell’unità volt con l’abbreviazione $\unit{V}$.
 </fragment>
 
 ---
 
-## Elektrischer Verbraucher
+## Utilizzatore elettrico
 
 <left>
-[picture:714:n_frequenz_strom_fliesst:Die Pole einer Batterie, am Minus-Pol befindet sich ein Überschuss an negativen Ladungen und am Plus-Pol ein Überschuss an positiven Ladungen, die Pole der Batterie sind verbunden, daher kann der Strom durch den Verbraucher fließen.]
+[picture:714:n_frequenz_strom_fliesst:I poli di una batteria, al polo negativo c’è un eccesso di cariche negative e al polo positivo un eccesso di cariche positive, i poli della batteria sono collegati, quindi la corrente può fluire attraverso l’utilizzatore.]
 </left>
 <right>
-* Wird ein elektrischer Verbraucher zwischen beiden Polen angeschlossen, bewegen sich die Ladungen
-* Es fließt ein elektrischer Strom
-* Die Ladungsbewegung endet bei einem Ausgleich der Ladungsträger an den Polen
+* Se un utilizzatore elettrico viene collegato tra i due poli, le cariche si muovono
+* Si genera una corrente elettrica
+* Il movimento delle cariche termina quando si raggiunge l’equilibrio dei portatori di carica ai poli
 </right>

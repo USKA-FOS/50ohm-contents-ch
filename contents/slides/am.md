@@ -1,29 +1,27 @@
-%ARK: Grundhelvetisierung durchgeführt 
-
 <left>
-[picture:716:n_Wasserfall0:Signal eines AM-Radiosenders (Sprache / Musik)]
+[picture:716:n_Wasserfall0:Segnale di una stazione radio AM (voce / musica)]
 </left>
 <right>
-* Modulationssignal wird durch Änderung der Amplitude auf den Träger aufmoduliert
-* Frequenz des Trägers bleibt unverändert
-* Änderung der Amplitude ändert die Form des Trägers $\rightarrow$ entspricht nicht mehr einer Sinusschwingung
-* Zusätzliche Frequenzen heißen *Seitenbänder*
+* Il segnale di modulazione viene impresso sul portante modificandone l’ampiezza
+* La frequenza del portante rimane invariata
+* La modifica dell’ampiezza altera la forma del portante $\rightarrow$ non corrisponde più a un’oscillazione sinusoidale
+* Le frequenze aggiuntive sono chiamate *bande laterali*
 </right>
 <note>
-Es ist etwas paradox, dass bei Amplitudenmodulation trotzdem die Frequenz verändert aussieht. Eine Erklärung dazu gibt es unter "Vertiefung" auf der [50Ohm-Seite](/N_am.html). Wer es genau haben will, kann *Additionstheoremen für Winkelfunktionen* nachschlagen, wie die Berechnung dazu durchzuführen ist.
+È un po’ paradossale che con la modulazione di ampiezza la frequenza sembri comunque modificata. Una spiegazione a riguardo è disponibile nella sezione «Approfondimento» sulla pagina [50Ohm](/N_am.html). Chi vuole approfondire può consultare i *teoremi di addizione per funzioni trigonometriche* per vedere come viene effettuato il calcolo.
 </note>
 
 ---
 
 <left>
-* In den Seitenbändern steckt die übertragene Information, also z. B. die Sprache
-* Die von AM belegte *Bandbreite* ist doppelt so hoch wie die höchste Frequenz des Modulationssignals
+* Nelle bande laterali è contenuta l’informazione trasmessa, ad esempio la voce
+* La *larghezza di banda* occupata dalla AM è doppia rispetto alla frequenza massima del segnale di modulazione
 </left>
 <right>
-[picture:476:n_seitenband:Symbolische Darstellung eines amplitudenmodulierten Signals mit Träger und Seitenbändern]
+[picture:476:n_seitenband:Rappresentazione simbolica di un segnale modulato in ampiezza con portante e bande laterali]
 </right>
 <note>
-* Beispiel: Bei einer höchsten Frequenz von 2700 Hz hat die AM-Aussendung eine Bandbreite von 5400 Hz.
+* Esempio: Con una frequenza massima di 2700 Hz, l’emissione AM ha una larghezza di banda di 5400 Hz.
 </note>
 
 ---

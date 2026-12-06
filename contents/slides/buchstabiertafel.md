@@ -1,88 +1,90 @@
-* Manche Buchstaben lassen sich schwer voneinander unterscheiden
-* Noch schwieriger bei leisem oder schlechtem Empfang
-* Es kann beim Buchstabieren zu Missverständnissen kommen
+* Alcune lettere sono difficili da distinguere tra loro
+* Ancora più difficile in caso di ricezione debole o disturbata
+* Durante l’alfabetizzazione possono verificarsi fraintendimenti
 
 <note>
-* Beispiel: HB3CGF und HB3EGF
+* Esempio: DM4EAX e DN4EAX
 </note>
 
 ---
 
-### Lösung
+### Soluzione
 
-* Jedem Buchstaben wird ein Wort zugeordnet
-* Anstatt des Buchstabens wird das Wort ausgesprochen
+* Ogni lettera viene associata a una parola
+* Al posto della lettera si pronuncia la parola corrispondente
 
 ---
 
-### Buchstabiertafeln
+### Alfabeti fonetici
 
-* Es gibt nationale Buchstabiertafeln (z. B. die schweizerische)
-* Funkamateure verwenden für das Rufzeichen die internationale Buchstabiertafel
-* Erste Einführung 1927 durch die International Telecommunication Union (ITU)
-* Anhang 14 der Radio Regulations (RR)
-* Wird auch in der Luftfahrt, dem Seefunk und von der NATO verwendet
+* In Germania è noto l’alfabeto fonetico tedesco
+* Nel radioamatore si utilizza l’alfabeto fonetico internazionale secondo la disposizione 13/2005 dell’Agenzia federale delle reti (BNetzA)
+* Introdotto per la prima volta nel 1927 dall’Unione internazionale delle telecomunicazioni (ITU)
+* Allegato 14 del regolamento delle radiocomunicazioni (RR)
+* Viene utilizzato anche nell’aviazione, nella radiocomunicazione marittima e dalla NATO
 
 <note>
-* ITU und Radio Regulations werden später vertieft
+* ITU e regolamento delle radiocomunicazioni verranno approfonditi in seguito
 </note>
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
 <left>
-| c: Buchstabe | l: Wort | l: Aussprache |
+| c: Lettera | l: Parola | l: Pronuncia |
 | A | Alfa | AL-FA |
-| B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
-| D | Delta | DELL-TA |
-| E | Echo | ECK-KO |
-| F | Foxtrot | FOX-TROTT |
+| B | Bravo | BRA-VO |
+| C | Charlie | CIA-RLI |
+| D | Delta | DEL-TA |
+| E | Echo | E-CO |
+| F | Foxtrot | FOKS-TROT |
 | G | Golf | GOLF |
-| H | Hotel | HO-TELL |
-| I | India | IN-DI-AH |
-| J | Juliett | DJU-LI-ETT |
+| H | Hotel | HO-TEL |
+| I | India | IN-DIA |
+| J | Juliett | GIU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
 | M | Mike | MAIK |
-[table:n_buchstabiertafel_1:Die ITU-Buchstabiertafel]
+[table:n_buchstabiertafel_1:L'alfabeto fonetico ITU]
 </left>
 <right>
-| c: Buchstabe | l: Wort | l: Aussprache |
-| N | November | NO&#8209;WEM&#8209;BER |
-| O | Oscar | OSS-KAR |
+| c: Lettera | l: Parola | l: Pronuncia |
+| N | November | NO-VEM-BER |
+| O | Oscar | OS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
-| R | Romeo | RO-MI-O |
-| S | Sierra | SIER-RA |
-| T | Tango | TÄNG-GO |
-| U | Uniform | JU-NI-FORM |
-| V | Victor | WICK-TOR |
-| W | Whiskey | WISS-KI |
-| X | X-ray | ÄX-RÄI |
-| Y | Yankee | JENG-KI |
-| Z | Zulu | SUH-LUH |
-[table:n_buchstabiertafel_2:Die ITU-Buchstabiertafel]
+| Q | Quebec | QUE-BEC |
+| R | Romeo | RO-MIO |
+| S | Sierra | SI-ER-RA |
+| T | Tango | TAN-GO |
+| U | Uniform | IU-NI-FORM |
+| V | Victor | WIK-TOR |
+| W | Whiskey | UIS-KI |
+| X | X-ray | EKS-RAY |
+| Y | Yankee | GIAN-KI |
+| Z | Zulu | SU-LU |
+[table:n_buchstabiertafel_2:L'alfabeto fonetico ITU]
 </right>
 
 <note>
-* Korrekte Aussprache vermitteln
+* Assicurarsi di trasmettere la pronuncia corretta
 </note>
 
 ---
 
-### Ziffern / Zahlen
+### Cifre / Numeri
 
-* Ziffern im nationalen Funkverkehr auf Deutsch
-* Im internationalen Funkverkehr auf Englisch
+* Le cifre nel traffico radio nazionale si trasmettono in tedesco
+* Nel traffico radio internazionale si utilizzano le parole inglesi
 
 ---
 
-### Weitere Verwendung
+### Ulteriori utilizzi
 
-* Kann auch zum Buchstabieren von Namen oder Orten verwendet werden
-* Es gibt Variationen (Nancy, Sugar, Ocean, Queen,...), die zusätzlich verwendet werden dürfen
-* Umlaute als Alfa Echo, Oscar Echo, Uniform Echo buchstabieren
+* Può essere usato anche per l’alfabetizzazione di nomi o luoghi
+* Esistono varianti (Nancy, Sugar, Ocean, Queen, ecc.) che possono essere utilizzate in aggiunta
+* Le vocali con dieresi si trasmettono come AE, OE, UE e la doppia S come SS
 
+---
+[question:VD206]
 ---
 [question:BA103]
 ---

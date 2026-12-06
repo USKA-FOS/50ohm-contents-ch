@@ -1,6 +1,6 @@
-In der Praxis erreichbare Datenübertragungsraten unterscheiden sich je nach Übertragungsverfahren und Funkbedingungen deutlich. WLAN und 5G unterstützen bei optimalen Bedingungen Datenübertragungsraten bis in den Bereich von Gigabits pro Sekunde. FT8 hingegen kann selbst unter widrigen Bedingungen eingesetzt werden, überträgt aber nur wenige Bits pro Sekunde.
+In pratica, le velocità di trasmissione dati raggiungibili differiscono notevolmente a seconda del metodo di trasmissione e delle condizioni radio. WLAN e 5G supportano, in condizioni ottimali, velocità di trasmissione dati fino a gigabit al secondo. FT8, invece, può essere utilizzato anche in condizioni avverse, ma trasmette solo pochi bit al secondo.
 
-Welche Datenübertragungsrate erreichbar ist, hängt von der nutzbaren Bandbreite und dem Signal-Rausch-Verhältnis ($P_\text{S}/P_\text{N}$) ab. Aus diesen beiden Größen kann mit dem Shannon-Hartley-Gesetz die theoretisch maximal erreichbare Datenübertragungsrate für einen Übertragungskanal berechnet werden:
+La velocità di trasmissione dati raggiungibile dipende dalla larghezza di banda disponibile e dal rapporto segnale / rumore ($P_\text{S}/P_\text{N}$). Da queste due grandezze, con la legge di Shannon-Hartley, è possibile calcolare la velocità di trasmissione dati teoricamente massima per un canale di trasmissione:
 
 $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per\second}$
 
@@ -8,27 +8,27 @@ $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per
 
 ---
 
-Ein leicht zu merkender Wert stellt sich bei einem Signal-Rausch-Verhältnis von $\qty{0}{\dB}$ ein. Hier entspricht die Bandbreite in $\unit{\hertz}$ genau der maximal erreichbaren Datenrate in $\unit{\bit\per\second}$. Schlechtere Signal-Rausch-Verhältnisse ermöglichen entsprechend geringere Datenraten, bessere Signal-Rausch-Verhältnisse größere Datenraten. Mit dieser Merkhilfe lassen sich die entsprechenden Prüfungsfragen auch ohne lange Rechnung schnell beantworten.
+Un valore facile da ricordare si ottiene con un rapporto segnale / rumore di $\qty{0}{\dB}$. In questo caso, la larghezza di banda in $\unit{\hertz}$ corrisponde esattamente alla velocità di trasmissione dati massima raggiungibile in $\unit{\bit\per\second}$. Rapporti segnale / rumore peggiori consentono velocità di trasmissione dati inferiori, mentre rapporti migliori permettono velocità superiori. Con questo aiuto mnemonico, è possibile rispondere rapidamente alle relative domande d'esame anche senza lunghi calcoli.
 
 <margin>
-Setzen wir für $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, also den Faktor $\num{1}$ ein so ergibt sich:
+Se sostituiamo $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, quindi il fattore $\num{1}$, otteniamo:
   
 $\begin{split} C&=B \cdot \log_2 \left(1+1\right) \unit{\bit\per\second}\\ C&=B \cdot \log_2 \left(2\right) \unit{\bit\per\second}\\C &= \qty{B}{\bit\per\second}\end{split}$
 </margin>
 
 ---
 
-Wenn deutlich mehr Bits pro Sekunde übertragen werden sollen, als Bandbreite in $\unit{\hertz}$ zur Verfügung steht, steigt das benötigte Signal-Rausch-Verhältnis stark an. Über schmalbandige Verbindungen auf der Kurzwelle lassen sich also praktisch keine hohen Datenraten erzielen. So wird das Hamnet als schnelles Datennetz in der Regel im oberen UHF- und unteren SHF-Bereich betrieben, wo höhere Bandbreiten zur Verfügung stehen.
+Se si desidera trasmettere significativamente più bit al secondo di quanta larghezza di banda in $\unit{\hertz}$ sia disponibile, il rapporto segnale / rumore richiesto aumenta notevolmente. Quindi, tramite connessioni a banda stretta in onde corte, non è possibile ottenere velocità di trasmissione dati elevate. Ad esempio, il Hamnet, come rete dati veloce, viene generalmente utilizzato nella parte alta delle UHF e nella parte bassa delle SHF, dove sono disponibili larghezze di banda maggiori.
 
 <indepth>
-Hierbei wird nur die Rauschenergie betrachtet, die innerhalb der genutzten Bandbreite liegt. Einige Computerprogramme hingegen verwenden die Rauschenergie eines $\qty{2,4}{\kilo\hertz}$ breiten Kanals, auch wenn das eigentliche Nutzsignal deutlich schmaler ist; dies ist jedoch eine andere Größe, die sich nicht direkt in die Formel für das Shannon-Hartley-Gesetz einsetzen lässt.
+Qui viene considerata solo l'energia di rumore all'interno della larghezza di banda utilizzata. Alcuni programmi per computer, invece, utilizzano l'energia di rumore di un canale largo $\qty{2,4}{\kilo\hertz}$, anche se il segnale utile effettivo è molto più stretto; questa, tuttavia, è una grandezza diversa che non può essere inserita direttamente nella formula della legge di Shannon-Hartley.
 </indepth>
 
-Durch Absenken der Datenrate hingegen lassen sich Verfahren entwickeln, die nicht nur eine kleine Bandbreite benötigen, sondern auch noch bei einem extrem schlechten Signal-Rausch-Verhältnis funktionieren.  Beispiele hierfür sind digitale Übertragungsverfahren wie WSPR oder FT8, die nur wenige Zeichen pro Zeit austauschen. Damit ist auch bei schlechten Funkbedingungen zumindest die Übermittlung einer kurzen Nachricht möglich.
+Abbassando la velocità di trasmissione dati, invece, è possibile sviluppare metodi che non solo richiedono una larghezza di banda ridotta, ma funzionano anche con un rapporto segnale / rumore estremamente scarso. Esempi di ciò sono i metodi di trasmissione digitale come WSPR o FT8, che scambiano solo pochi caratteri per unità di tempo. In questo modo, anche in condizioni radio sfavorevoli, è possibile almeno trasmettere un breve messaggio.
 
 [question:AE417]
 [question:AE418]
 [question:AE420]
 [question:AE419]
 
-Zu beachten ist, dass das Shannon-Hartley-Gesetz nur eine Obergrenze für die erreichbare Datenübertragungsrate bestimmt. Die tatsächlich erreichbaren Datenraten liegen immer darunter. Nur mittels guter Fehlerkorrekturverfahren, die wir später kennenlernen werden, kann man sich dieser Obergrenze annähern. 
+Da notare che la legge di Shannon-Hartley determina solo un limite superiore per la velocità di trasmissione dati raggiungibile. Le velocità effettivamente raggiungibili sono sempre inferiori. Solo con buoni metodi di correzione degli errori, che impareremo più avanti, è possibile avvicinarsi a questo limite superiore.

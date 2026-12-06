@@ -1,34 +1,34 @@
-* Oszillatoren haben eine Temperaturabhängigkeit
-* Insbesondere Transistoren und Dioden
-* Aber auch Kondensatoren, Widerstände und Schwingquarze
+* Gli oscillatori hanno una dipendenza dalla temperatura
+* In particolare i transistor e i diodi
+* Ma anche i condensatori, le resistenze e i quarzi
 
 ---
-### Thermische Isolation
+### Isolamento termico
 
-* Oszillatoren möglichst gut thermisch isolieren
-* Großer Abstand zu internen und externen Wärme- und Kältequellen
-* Abseits von Luftströmungen
+* Isolare termicamente gli oscillatori il più possibile
+* Mantenere una grande distanza da fonti di calore e freddo interne ed esterne
+* Lontano da correnti d’aria
 
 ---
-### Quarzoszillator (XO)
+### Oscillatore a quarzo (XO)
 
-* Anstatt RC-, LC- oder VCO-Oszillator
-* Wesentlich frequenzstabiler durch hohe Güte (Q)
+* Invece di un oscillatore RC, LC o VCO
+* Molto più stabile in frequenza grazie all’elevato fattore di qualità (Q)
 * *XO*: Crystal Oscillator
 
 ---
 ### TCXO
 
-* Quarzoszillator mit Bauelementen zur gegenseitigen Kompensation der thermischen Einflüsse
+* Oscillatore a quarzo con componenti per la compensazione reciproca degli effetti termici
 * *TCXO*: Temperature Compensated Crystal Oscillator
 
 ---
 ### OCXO
 
-* Künstliche Stabilisierung der Umgebungstemperatur
-* Thermoisoliertes Gehäuse
-* Heizt auf eine bestimmte Temperatur auf
-* *OCXO*: Oven Controlled Crystal Oszillator
+* Stabilizzazione artificiale della temperatura ambiente
+* Involucro termoisolante
+* Riscalda fino a una temperatura specifica
+* *OCXO*: Oven Controlled Crystal Oscillator
 
 ---
 [question:AF215]
@@ -39,11 +39,11 @@
 ---
 [question:AD605]
 ---
-### Frequenzabweichungen
+### Deviazioni di frequenza
 
-* Die Oszillatorfrequenz wird für die Sende- und Empfangsfrequenz oft vervielfacht
-* Eine kleine Abweichung der Oszillatorfrequenz führt nach Vervielfachung zu einer hohen Abweichung
-* Insbesondere im SHF-Bereich und höheren Frequenzen sehr relevant
+* La frequenza dell’oscillatore viene spesso moltiplicata per la frequenza di trasmissione e ricezione
+* Una piccola deviazione della frequenza dell’oscillatore, dopo la moltiplicazione, porta a una deviazione elevata
+* Particolarmente rilevante nella gamma SHF e a frequenze più elevate
 
 ---
 [question:AD604]

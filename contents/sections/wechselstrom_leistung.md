@@ -1,29 +1,35 @@
-Bei sinusförmigen Wechselstromsignalen wird die Leistung aus den Effektivwerten von Strom und Spannung berechnet. Es darf somit nicht einfach stattdessen die Spannung von Spitze zu Spitze $U_\text{SS}$, oder die Spitzenspannung $\hat{U}$ stattdessen eingesetzt werden.
+Nei segnali di corrente alternata sinusoidali la potenza viene calcolata utilizzando i valori efficaci di corrente e tensione. Pertanto, non è possibile utilizzare semplicemente la tensione picco-picco $U_\text{SS}$, o la tensione di picco $\hat{U}$ al posto dei valori efficaci.
+
 
 <margin>
-[picture:834:a_wechselstrom_leistung:Effektivwerte für die Leistungsberechnung]
+[picture:834:a_wechselstrom_leistung:Valori efficaci per il calcolo della potenza]
 </margin>
 
-Somit ergibt sich für die Berechnung der Leistung
-$P_\text{Wechselstrom} = U_\text{eff} \cdot I_\text{eff} = \dfrac{{U_\text{eff}}^2}{R} = I_\text{eff}^2 \cdot R$
+Pertanto, la formula per il calcolo della potenza è:
+$P_\text{corrente alternata} = U_\text{eff} \cdot I_\text{eff} = \dfrac{{U_\text{eff}}^2}{R} = I_\text{eff}^2 \cdot R$
 
 
-Bei sinusförmigen Signalen gilt allerdings auch:
+Nei segnali sinusoidali vale inoltre:
 
-$U_\text{eff} = \dfrac {\hat{U}} {\sqrt{2}} = \dfrac {U_\text{SS}} {2 \cdot \sqrt{2}}$ 
-$I_\text{eff} = \dfrac {\hat{I}} {\sqrt{2}} = \dfrac {I_\text{SS}} {2 \cdot \sqrt{2}}$ 
+$U_\text{eff} = \dfrac {\hat{U}} {\sqrt{2}} = \dfrac {U_\text{SS}} {2 \cdot \sqrt{2}}$
+$I_\text{eff} = \dfrac {\hat{I}} {\sqrt{2}} = \dfrac {I_\text{SS}} {2 \cdot \sqrt{2}}$
 
-Entsprechend ergeben sich für sinusförmige Signale folgende Zusammenhänge, bei denen auch mit Spitzenwerten und Spitze-Spitze-Werten gerechnet werden können:
 
-$\begin{split} P_\text{Wechselstrom} &=  U_\text{eff} \cdot I_\text{eff} \\ &= \frac{\hat{U}\cdot\hat{I}}{\sqrt{2}\cdot\sqrt{2}} = \frac{\hat{U} \cdot \hat{I}}{2} \\ &= \frac{U_\text{eff}^2}{R} = \left(\frac{\hat{U}}{\sqrt{2}}\right)^2 \cdot \frac{1}{R} = \frac{\hat{U}^2}{2 \cdot R} \\ &= I_\text{eff}^2 \cdot R = \left(\frac{\hat{I}}{\sqrt{2}}\right)^2 \cdot R = \frac{\hat{I}^2\cdot R}{2} \end{split}$
+Di conseguenza, per i segnali sinusoidali valgono le seguenti relazioni, che permettono di calcolare anche con valori di picco e picco-picco:
 
-Die folgende Frage lässt sich mit diesen Überlegungen sehr leicht lösen ($I_\mathrm{max}$ ist dabei nur eine andere Bezeichnung für $\hat{I}$):
+$\begin{split} P_\text{corrente alternata} &=  U_\text{eff} \cdot I_\text{eff} \\ &= \frac{\hat{U}\cdot\hat{I}}{\sqrt{2}\cdot\sqrt{2}} = \frac{\hat{U} \cdot \hat{I}}{2} \\ &= \frac{U_\text{eff}^2}{R} = \left(\frac{\hat{U}}{\sqrt{2}}\right)^2 \cdot \frac{1}{R} = \frac{\hat{U}^2}{2 \cdot R} \\ &= I_\text{eff}^2 \cdot R = \left(\frac{\hat{I}}{\sqrt{2}}\right)^2 \cdot R = \frac{\hat{I}^2\cdot R}{2} \end{split}$
+
+
+La seguente domanda può essere risolta molto facilmente con queste considerazioni ($I_\mathrm{max}$ è solo un'altra denominazione per $\hat{I}$):
+
 
 [question:AB301]
 
-Im Amateurfunkbereich haben wir es mit Spannungen mit unterschiedlichen Frequenzen (z.B. Kilo- oder Gigahertz) und Wellenformen (Rechteckspannung, sinusförmige Spannung, Gleichspannung) zu tun. Diese können auch verzerrt sein und nicht als z.B. reine Sinusspannung vorliegen. Diese unterschiedlichen Spannungen erzeugen in einem Stromkreis unterschiedliche elektrische Ströme. Prinzipiell würde man nun verschiedene Geräte benötigen um diese Bandbreite an elektrischen Strömen mit einer vernüftigen Messgenauigkeit messen zu können. 
 
-Im Amateurfunkbereich verwendet man deshalb oft einen sogenannten *Thermoumformer*.
-Man nutzt hierbei aus, dass der Stromfluss den Leiterdraht erwärmt (vgl. Widerstand von Drähten). Je mehr Strom dabei fließt desto wärmer wird der Draht. Die Erwärmung ist also proportional zur Stromstärke. Der Thermoumformer misst diese Erwärmung und zeigt sie als Stromstärke an.  Zu beachten ist dabei, dass wir mit dieser Messmethode den *Effektivwert* der Stromstärke erhalten. Der Vorteil dabei ist nun, dass sich die Stromstärke nahezu *unabhängig* von der Wellenform oder Frequenz bestimmen lässt. Der Thermoumformer kann damit eine großen Bereich an Signalen abdecken. 
+Nel campo della radioamatorialistica si incontrano tensioni con frequenze diverse (ad esempio in kilohertz o gigahertz) e forme d'onda (tensione rettangolare, tensione sinusoidale, tensione continua). Queste possono anche essere distorte e non presentarsi, ad esempio, come una pura tensione sinusoidale. Queste diverse tensioni generano correnti elettriche diverse in un circuito. In linea di principio, per misurare con una precisione ragionevole questa varietà di correnti elettriche, sarebbero necessari diversi strumenti.
+
+
+Nel campo della radioamatorialistica si utilizza spesso un cosiddetto *convertitore termico*.
+Con questo metodo si sfrutta il fatto che il flusso di corrente riscalda il filo conduttore (cfr. resistenza dei fili). Maggiore è la corrente che fluisce, più il filo si riscalda. Il riscaldamento è quindi proporzionale all'intensità di corrente. Il convertitore termico misura questo riscaldamento e lo visualizza come intensità di corrente. È importante notare che con questo metodo di misura si ottiene il *valore efficace* dell'intensità di corrente. Il vantaggio è che l'intensità di corrente può essere determinata quasi *indipendentemente* dalla forma d'onda o dalla frequenza. Il convertitore termico può quindi coprire un'ampia gamma di segnali.
 
 [question:AI105]

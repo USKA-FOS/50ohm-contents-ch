@@ -1,17 +1,18 @@
-Wie wir bereits im Kapitel Netzgerät gelernt haben, sind Sicherungen zum Schutz der Elektronik im Falle eines Kurzschlusses oder Überlast notwendig. Wenn wir nun eine defekte Sicherung ersetzen wollen, ist dies nur nach Reparatur bzw. Überprüfung der abgesicherten Anlagenteile sinnvoll. Bei der Auswahl der Sicherung achten wir dabei auf die gleiche Auslösecharakteristik sowie die Stromstärke.
+Come già appreso nel capitolo dedicato agli alimentatori, i fusibili miniatura sono necessari per proteggere l’elettronica in caso di corto circuito o sovraccarico. Se vogliamo sostituire un fusibile difettoso, è opportuno farlo solo dopo aver riparato o verificato le parti dell’impianto interessate. Nella scelta del fusibile, prestiamo attenzione alla stessa caratteristica di intervento e all’intensità di corrente.
 
 [question:EK204]
 
-Unsere Geräte werden meist mit Feinsicherungen, einer Untergruppe der Schmelzsicherungen, geschützt. Es gibt aber verschiedene Arten von Schmelzsicherungen, wie:
+I nostri apparecchi sono generalmente protetti da fusibili miniatura, una categoria dei fusibili a fusione. Esistono tuttavia diversi tipi di fusibili a fusione, come:
 
-* KFZ-Sicherung Flachstecksicherungen
-* TR5 als Sicherung zum Auflöten auf die Platine
+* Fusibili piatti per autoveicoli
+* TR5 come fusibile da saldare su circuito stampato
 * Diazed/Neozed
-* Hochspannungssicherungen
+* Fusibili ad alta tensione
 
-Die Abbildung [ref:e_flachstecksicherungen] zeigt Flachstecksicherungen aus dem Motorfahrzeug-Bereich, die auch im Amateurfunk Anwendung finden. Bei kommerziellen Funkgeräten werden diese Sicherungen mit einem Sicherungshalter (vgl. Abbildung [ref:e_sicherungshalter]) direkt ins Kabel integriert.
+L’immagine [ref:e_flachstecksicherungen] mostra fusibili piatti per autoveicoli, utilizzati anche nel radioamatore. Negli apparecchi radio commerciali, questi fusibili sono integrati direttamente nel cavo tramite un portafusibile (cfr. immagine [ref:e_sicherungshalter]).
+
 
 <margin>
-[photo:295:e_flachstecksicherungen:Kfz Flachstecksicherungen]
-[photo:294:e_sicherungshalter:Sicherungshalter]
+[photo:295:e_flachstecksicherungen:Fusibili piatti per autoveicoli]
+[photo:294:e_sicherungshalter:Portafusibile]
 </margin>

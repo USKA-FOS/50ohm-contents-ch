@@ -1,99 +1,96 @@
-%ARK: Grundhelvetisierung duchgeführt
-%ARK: Frage VD106 eventuell löschen
-
-%--- data-transition="none"
-### 1. Mikrofon
+--- data-transition=«none»
+### 1. Microfono
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Wandelt Schallwellen in NF-Signal um
-* Oder Signal vom Audio-Ausgang eines Computers
+* Converte le onde sonore in segnale BF
+* Oppure il segnale dall’uscita audio di un computer
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 2. Niederfrequenz-Verstärker
+### 2. Amplificatore di bassa frequenza
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Verstärkt das NF-Signal vom Mikrofon bzw. Computer
+* Amplifica il segnale BF dal microfono o dal computer
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 3. Mischer
+### 3. Mixer
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Mischt das NF-Signal mit dem HF-Träger vom Oszillator (4)
-* Der Hochfrequenzträger ist amplitudenmoduliert
+* Combina il segnale BF con la portante ad alta frequenza dell’oscillatore (4)
+* La portante ad alta frequenza è modulata in ampiezza
 </right>
 <note>
-Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch einer Multiplikation der beiden Signale. Daher findet sich auch das Malkreuz im Block-Symbol für den Mischer wieder. Wie ein Mischer genau funktioniert, ist Inhalt des Kurses für die HB9 Prüfung.
+Quando un mixer unisce due segnali, matematicamente corrisponde a una moltiplicazione dei due segnali. Pertanto, anche il simbolo del blocco del mixer contiene il segno della moltiplicazione. Come funziona esattamente un mixer è oggetto del corso per la classe A.
 </note>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 4. Oszillator
+### 4. Oscillatore
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Erzeugt hochfrequente Schwingung der Sendefrequenz
+* Genera un’oscillazione ad alta frequenza alla frequenza di trasmissione
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 5. Bandpassfilter
+### 5. Filtro passa-banda
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Mischer erzeugt weitere, unerwünschte Frequenzen
-* Mit dem Bandpassfilter werden nur die gewünschten Frequenzen durchgelassen
+* Il mixer genera altre frequenze indesiderate
+* Con il filtro passa-banda vengono fatte passare solo le frequenze desiderate
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 6. Verstärker
+### 6. Amplificatore
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Verstärkt das HF-Signal auf gewünschte Sendeleistung
+* Amplifica il segnale ad alta frequenza alla potenza di trasmissione desiderata
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 7. Tiefpassfilter
+### 7. Filtro passa-basso
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* Verstärker kann unerwünschte Frequenzen erzeugen
-* Nur die gewünschten Frequenzen werden durchgelassen
+* L’amplificatore può generare frequenze indesiderate
+* Vengono fatte passare solo le frequenze desiderate
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 8. Antenne
+### 8. Antenna
 
 <left>
-[picture:735:aufbau_sender:Blockdiagramm eines einfachen Senders]
+[picture:735:aufbau_sender:Diagramma a blocchi di un semplice trasmettitore]
 </left>
 <right>
-* HF-Signal wird auf Antenne gegeben
-* Antenne strahlt es als Funkwelle ab
+* Il segnale ad alta frequenza viene inviato all’antenna
+* L’antenna lo irradia come onda radio
 </right>
 
 ---
@@ -107,7 +104,7 @@ Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch ei
 
 ---
 
-Eine Amateurfunkanlage muss nach den allgemein anerkannten Regeln der Technik aufgebaut und betrieben werden. Das gilt natürlich auch ganz besonders für Sender.
+Un impianto radioamatoriale deve essere costruito e utilizzato secondo le regole tecniche generalmente riconosciute. Questo vale ovviamente anche, e soprattutto, per i trasmettitori.
 
 ---
 [question:VD106]

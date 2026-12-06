@@ -1,70 +1,68 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Bewertungsverfahren nach BEMFV entfernt
+## Campo vicino e sua suddivisione
 
-## Nahfeld und seine Unterteilung
-
-* Das Nahfeld gliedert sich in das reaktive und das strahlende Nahfeld
-* In den meisten Fällen kann das strahlende Nahfeld wie das Fernfeld behandelt werden
+* Il campo vicino si divide in campo vicino reattivo e campo vicino radiante
+* Nella maggior parte dei casi, il campo vicino radiante può essere trattato come il campo lontano
 
 ---
-### Reaktives Nahfeld
+### Campo vicino reattivo
 
-* Im reaktiven Nahfeld besteht keine konstante Phasenbeziehung zwischen elektrischer und magnetischer Feldstärke
+* Nel campo vicino reattivo non esiste una relazione di fase costante tra intensità di campo elettrica e magnetica
 
 ---
 [question:AK101]
 
 ---
-## Fernfeld und konstante Phasenbeziehung
+## Campo lontano e relazione di fase costante
 
-* Eine konstante Phasenbeziehung zwischen elektrischer und magnetischer Feldstärke entsteht erst im Fernfeld
-* Das eigentliche Fernfeld beginnt erst bei $4\cdot\lambda$
-* Wird die Fernfeld-Näherungsformel im strahlenden Nahfeld verwendet, ergibt sich eine höhere, konservative Feldstärke
-* Dies gilt nicht für magnetische und sehr kurze Antennen
-
----
-### Übergang vom reaktiven Nahfeld zum strahlenden Nahfeld
-
-* Der Übergang ist abhängig von der Wellenlänge
-* Erfüllte Bedingung: $d > \frac{\lambda}{2\pi}$
-* Beispiel: Bei $\lambda = \qty{20}{\meter}$ liegt der Übergang bei ca. $d \approx \qty{3,18}{\meter}$
+* Una relazione di fase costante tra intensità di campo elettrica e magnetica si verifica solo nel campo lontano
+* Il vero campo lontano inizia solo a $4\cdot\lambda$
+* Se la formula approssimata del campo lontano viene utilizzata nel campo vicino radiante, si ottiene un valore di intensità di campo più elevato e conservativo
+* Questo non vale per antenne magnetiche e antenne molto corte
 
 ---
-### Personenschutzabstände im Fernfeld
+### Transizione dal campo vicino reattivo al campo vicino radiante
 
-* Im Fernfeld kann eine Näherungsformel zur Berechnung von Personenschutzabständen angewendet werden
-* Formel: $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
-* Gilt für die meisten Antennenformen, wenn $d > \frac{\lambda}{2\pi}$ erfüllt ist
-* Bei kleinen Antennen oder Sicherheitsabständen im Nahfeld ist die Formel nicht anwendbar
+* La transizione dipende dalla lunghezza d’onda
+* Condizione soddisfatta: $d > \frac{\lambda}{2\pi}$
+* Esempio: Per $\lambda = \qty{20}{\meter}$, la transizione si verifica a circa $d \approx \qty{3,18}{\meter}$
+
+---
+### Distanze di protezione per le persone nel campo lontano
+
+* Nel campo lontano può essere applicata una formula approssimata per calcolare le distanze di protezione per le persone
+* Formula: $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
+* Vale per la maggior parte delle forme di antenna, se è soddisfatta la condizione $d > \frac{\lambda}{2\pi}$
+* Per antenne piccole o distanze di sicurezza nel campo vicino, la formula non è applicabile
 
 ---
 [question:AK103]
 
-## Definition des Fernfelds
+## Definizione del campo lontano
 
-* Im Fernfeld stehen die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) und der Ausbreitungsrichtung senkrecht aufeinander
-* Es gibt keine Phasendifferenzen zwischen E und H
-* Der Feldwellenwiderstand entspricht dem des freien Raums
-
----
-### Grenze zwischen Nahfeld und Fernfeld
-
-* Die Grenze ist primär abhängig von der Wellenlänge
-* Bei Drahtantennen (z. B. Dipole) bildet sich das Fernfeld typischerweise ab einem Abstand von etwa $4\cdot\lambda$
-* Übergangsbedingung im Nahfeld: $d > \frac{\lambda}{2\pi}$; bei $\lambda = \qty{20}{\meter}$ ca. $d \approx \qty{3,18}{\meter}$
+* Nel campo lontano, i vettori dell’intensità di campo elettrica (E), dell’intensità di campo magnetica (H) e della direzione di propagazione sono perpendicolari tra loro
+* Non ci sono differenze di fase tra E e H
+* L’impedenza d’onda del campo corrisponde a quella dello spazio libero
 
 ---
-### Anwendung der Fernfeld-Näherungsformel
+### Confine tra campo vicino e campo lontano
 
-* Die Näherungsformel $d = \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}$ gilt für die meisten Antennenformen
-* Sie wird angewendet, wenn der berechnete Sicherheitsabstand im strahlenden Nahfeld oder im Fernfeld liegt
-* Die Formel erspart aufwendige Messungen oder Simulationen zur Ermittlung der Personenschutzabstände
+* Il confine dipende principalmente dalla lunghezza d’onda
+* Per antenne a filo (ad es. dipoli), il campo lontano si forma tipicamente a una distanza di circa $4\cdot\lambda$
+* Condizione di transizione nel campo vicino: $d > \frac{\lambda}{2\pi}$; per $\lambda = \qty{20}{\meter}$ circa $d \approx \qty{3,18}{\meter}$
 
-%---
-%### Bewertungsverfahren nach BEMFV
-%
-%<left>
-%[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
-%</left>
-%<right>
-%In den [Erläuterungen der Bewertungsverfahren nach BEMFV](https://50ohm.de/bemfv) hat die BNetzA die Begriffe und Verfahren für die Ermittlung der Sicherheitsabstände beschrieben.  
-%</right>
+---
+### Applicazione della formula approssimata del campo lontano
+
+* La formula approssimata $d = \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}$ vale per la maggior parte delle forme di antenna
+* Viene applicata quando la distanza di sicurezza calcolata si trova nel campo vicino radiante o nel campo lontano
+* La formula evita misurazioni o simulazioni complesse per determinare le distanze di protezione per le persone
+
+---
+### Procedura di valutazione secondo BEMFV
+
+<left>
+[photo:80:n_Bewertungsverfahren:In questo documento sono descritte le procedure di valutazione.]
+</left>
+<right>
+Nelle [spiegazioni delle procedure di valutazione secondo BEMFV](https://50ohm.de/bemfv) l’Ufficio federale delle comunicazioni (BNetzA) ha descritto i concetti e le procedure per determinare le distanze di sicurezza.
+</right>

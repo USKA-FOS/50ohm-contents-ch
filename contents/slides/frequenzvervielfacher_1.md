@@ -1,16 +1,16 @@
 <left>
-* Ein Oszillator schwingt nur auf einer Frequenz
-* Um eine höhere Frequenz zu erhalten, kann diese ganzzahlig vervielfacht werden
-* Rechts unten im Blockschaltbild ist der Multiplikator
+* Un oscillatore oscilla solo su una frequenza
+* Per ottenere una frequenza più alta, può essere moltiplicata per un numero intero
+* In basso a destra nello schema a blocchi si trova il moltiplicatore
 </left>
 <right>
-[picture:316:e_frequenzvervielfacher:Frequenzvervielfacher nach einem Oszillator]
+[picture:316:e_frequenzvervielfacher:moltiplicatore di frequenza dopo un oscillatore]
 </right>
 
 ---
 [question:EF301]
 <note>
-* Rückwärts rechnen, also dividieren
+* Calcolare all’indietro, cioè dividere
 * 145,2 MHz &div; 2 = 72,6 MHz
 * &div; 3 = 24,2 MHz 
 * &div; 2 = 12,1 MHz
@@ -18,13 +18,13 @@
 ---
 [question:EF302]
 <note>
-* Rückwärts rechnen, also dividieren
-* Kreuzung beachten, dann &div; 3 = 7,120 MHz und &div; 2 = 3,560 MHz
+* Calcolare all’indietro, cioè dividere
+* Attenzione all’incrocio, poi &div; 3 = 7,120 MHz e &div; 2 = 3,560 MHz
 </note>
 ---
 [question:EF303]
 <note>
-* Vorwärts rechnen, also multiplizieren
+* Calcolare in avanti, cioè moltiplicare
 * 3,51 MHz &times; 2 = 7,02 MHz
 * &times; 2 = 14,04 MHz
 </note>

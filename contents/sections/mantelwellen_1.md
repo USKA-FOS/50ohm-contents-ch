@@ -1,52 +1,52 @@
-Beim Anschluss von Antennen möchten wir erreichen, dass nur die Antenne Signale abstrahlt bzw. aufnimmt, nicht jedoch die Speiseleitung selbst, die im Haus verlegt sein könnte. Hierzu eigenen sich geschirmte Leitungen, z. B. Koaxialkabel, da diese im Idealfall selbst keine elektromagnetischen Wellen abstrahlen oder aufnehmen, sondern das Signal abgeschirmt von der Außenwelt (also z. B. der Hauselektrik) durch das Kabel leiten.
+Quando si collegano le antenne, l'obiettivo è che solo l'antenna emetta o riceva segnali, e non la linea di alimentazione stessa, che potrebbe essere posata all'interno dell'edificio. A questo scopo sono adatti cavi schermati, ad esempio cavi coassiali, poiché in condizioni ideali non emettono né ricevono onde elettromagnetiche, ma trasmettono il segnale in modo schermato dall'esterno (ad esempio dall'impianto elettrico dell'edificio) attraverso il cavo.
 
 <indepth>
-Damit die Schirmung eines Koaxialkabels auch die gewünschte Funktion erfüllt, muss eine *Bedingung* erfüllt sein: Der Strom im Innenleiter muss dem Strom im Außenleiter genau entgegengesetzt sein und beide Ströme müssen den gleichen Betrag haben. In diesem Falle entsteht nur zwischen den beiden Leitern ein Feld, und die Umgebung des Kabels wird nicht beeinflusst. Der Außenleiter weist genau dann keine hochfrequente Spannung gegenüber der Erde auf.
+Affinché la schermatura di un cavo coassiale svolga la funzione desiderata, deve essere soddisfatta una *condizione*: la corrente nel conduttore interno deve essere esattamente opposta a quella nel conduttore esterno e entrambe le correnti devono avere lo stesso valore assoluto. In questo caso, si genera un campo solo tra i due conduttori e l'ambiente circostante il cavo non viene influenzato. Il conduttore esterno non presenta quindi alcuna tensione ad alta frequenza rispetto a terra.
 
-Umgekehrt bedeutet dies aber auch: Wenn der Außenleiter eine hochfrequente Spannung gegenüber der Erde aufweist, dann sind die Ströme im Innenleiter nicht symmetrisch und das Koaxialkabel strahlt ab.
+Viceversa, questo significa anche: se il conduttore esterno presenta una tensione ad alta frequenza rispetto a terra, allora le correnti nel conduttore interno non sono simmetriche e il cavo coassiale irradia.
 
-Die Ströme im Koaxialkabel sollten also symmetrisch sein (gleicher Betrag aber umgekehrtes Vorzeichen bzw. umgekehrte Richtung) und die Spannungen gegenüber der Erde sollten *unsymmetrisch* sein (nur der Innenleiter führt Spannung gegenüber der Erde).
+Le correnti nel cavo coassiale devono quindi essere simmetriche (stesso valore assoluto ma segno opposto o direzione opposta) e le tensioni rispetto a terra devono essere *asimmetriche* (solo il conduttore interno presenta tensione rispetto a terra).
 </indepth>
 
 ---
 
-Schließt man jedoch eine symmetrische Antenne, z. B. einen Halbwellendipol, an ein Koaxialkabel an, so kann es dennoch dazu kommen, dass das Koaxkabel trotz Abschirmung strahlt! Dies liegt daran, dass auf der Oberfläche der Außenseite des metallischen Außenleiters hochfrequente Ströme fließen können, die von einem elektromagnetischen Feld um die äußere Isolierung herum begleitet werden (vgl. Abbildung [ref:e_mantelwellen]). Diesen Effekt bezeichnen wir als *Mantelwellen*, welche sowohl beim Senden andere Geräte im Haus stören können, als auch zu Empfangsstörungen führen können, da das Koaxialkabel gewissermaßen zum Teil der Antenne wird und damit störende Einflüsse im Haus leichter vom Funkgerät aufgenommen werden können. Die zusätzlichen Mantelströme "fehlen" dann auf einem der beiden Dipolschenkel, wodurch es außerdem zu einer Verformung der Richtcharakteristik kommt.
+Se si collega tuttavia un'antenna simmetrica, ad esempio un dipolo a semionda, a un cavo coassiale, può comunque verificarsi che il cavo coassiale, nonostante la schermatura, irradia! Questo accade perché sulla superficie esterna del conduttore metallico esterno possono scorrere correnti ad alta frequenza, accompagnate da un campo elettromagnetico intorno all'isolante esterno (cfr. figura [ref:e_mantelwellen]). Questo effetto viene definito *correnti sulla calza*, che possono disturbare altri apparecchi nell'edificio sia in trasmissione che in ricezione, poiché il cavo coassiale diventa in parte parte dell'antenna e può quindi captare più facilmente influenze disturbanti all'interno dell'edificio. Le correnti aggiuntive sulla calza «mancano» poi su uno dei due bracci del dipolo, causando inoltre una deformazione del diagramma di radiazione.
 
 [question:EG405]
 [question:EG406]
 
-Abbildung [ref:e_mantelwellen] verdeutlicht, wie ein Teil des Stroms, der eigentlich in den Dipolschenkel fließen sollte, auf dem Koaxschirm zurückfließt.
+La figura [ref:e_mantelwellen] mostra chiaramente come parte della corrente, che in realtà dovrebbe fluire nel braccio del dipolo, ritorni sulla calza del cavo coassiale.
 
 <margin>
-[picture:633:e_mantelwellen:Mantelwellen]
+[picture:633:e_mantelwellen:Correnti sulla calza]
 </margin>
 
-Mantelströme fließen tatsächlich weitgehend auf der Oberfläche des Außenleiters. Dies hängt mit dem sogenannten *Skineffekt* zusammen, der dafür sorgt, dass hochfrequente Ströme weitgehend auf der Oberfläche von metallischen Leitern fließen. Insofern kann man sich ein Koaxialkabel auch als ein Dreileitersystem vorstellen:
+Le correnti sulla calza scorrono effettivamente in gran parte sulla superficie del conduttore esterno. Questo è dovuto all'effetto *pelle*, che fa sì che le correnti ad alta frequenza scorrano prevalentemente sulla superficie dei conduttori metallici. Pertanto, un cavo coassiale può essere considerato come un sistema a tre conduttori:
   
-1. Außenseite des Innenleiters
-2. Innenseite des Außenleiters
-3. Außenseite des Außenleiters
+1. Superficie esterna del conduttore interno
+2. Superficie interna del conduttore esterno
+3. Superficie esterna del conduttore esterno
   
-Der Strom auf der Außenseite des Innenleiters und der Strom auf der Innenseite des Außenleiters haben immer den gleichen Betrag und sind entgegengerichtet ($I_1$). Der Strom auf der Außenseite des Außenleiters ($I_3$) stellt den Mantelstrom dar.
+La corrente sulla superficie esterna del conduttore interno e quella sulla superficie interna del conduttore esterno hanno sempre lo stesso valore assoluto e sono opposte ($I_1$). La corrente sulla superficie esterna del conduttore esterno ($I_3$) rappresenta la corrente sulla calza.
 
 [question:EG404]
 
 ---
 
-Mantelwellen lassen sich beispielsweise dadurch verhindern, dass man ein sogenanntes *Symmetrierglied*, einen Balun, zur Verbindung von Koaxialkabel und Antenne verwendet.
+Le correnti sulla calza possono essere evitate, ad esempio, utilizzando un cosiddetto *elemento di simmetrizzazione*, un balun, per collegare il cavo coassiale all'antenna.
 
 <indepth>
-Das Wort *Balun* ist zusammengesetzt aus den englischen Worten "balanced" und "unbalanced", da eine symmetrische Seite (z. B. eine symmetrische Antenne) mit einer unsymmetrischen Seite (dem Koaxialkabel, bei dem idealerweise nur der Innenleiter eine Spannung gegenüber Erde aufweist) verbunden werden soll.
+Il termine *balun* è composto dalle parole inglesi «balanced» e «unbalanced», poiché si vuole collegare un lato simmetrico (ad esempio un'antenna simmetrica) a un lato asimmetrico (il cavo coassiale, in cui idealmente solo il conduttore interno presenta tensione rispetto a terra).
 </indepth>
 
 [question:EG407]
 
 ---
 
-Eine weitere Bauform für einen Balun ist es, ein Koaxialkabel um einen Ferritkern zu wickeln. Dies stellt eine sogenannte *stromkompensierte Drossel* dar und wird auch als *Mantelwellensperre* bezeichnet. Für Gegentaktsignale hat sie eine geringe Impedanz, da, wenn im Innenleiter der umgekehrte Strom wie im Außenleiter fließt, keine nennenswerte Wechselwirkung mit dem Ferritmaterial stattfindet. Für Mantelwellen jedoch wirkt der Aufbau wie eine (verlustbehaftete) Spule.
+Un'altra variante costruttiva per un balun consiste nell'avvolgere un cavo coassiale intorno a un nucleo di ferrite. Questo rappresenta una cosiddetta *induttanza di modo comune*, che viene anche chiamata *induttanza di modo comune*. Per i segnali in controfase, essa presenta una bassa impedenza, poiché, quando la corrente nel conduttore interno è opposta a quella nel conduttore esterno, non si verifica un'interazione significativa con il materiale del nucleo di ferrite. Per le correnti sulla calza, invece, questa struttura funziona come una bobina (con perdite).
 
 <margin>
-[photo:325:e_mantelwellendrossel:Mantelwellensperre]
+[photo:325:e_mantelwellendrossel:Induttanza di modo comune]
 </margin>
 
 [question:EG408]

@@ -1,39 +1,39 @@
-In den Abschnitten [sec:transistor_1] und [sec:transistor_2] zu den Transistoren haben wir bereits kennengelernt, dass sich mit einem kleinen Basisstrom $I_\text{B}$ ein deutlich größerer Kollektorstrom $I_\text{C}$ steuern lässt. Dieses Prinzip kann genutzt werden, um einen Verstärker für elektrische Signale aufzubauen. Abhängig von der jeweiligen Schaltungsart lassen sich mit Transistoren Signale aller Art verstärken – seien es digitale Signale, Niederfrequenz- (NF) oder Hochfrequenz- (HF) Signale. Eine Verstärkung bedeutet dabei, dass die Ausgangsleistung eines Signals größer ist als seine Eingangsleistung, was das grundlegende Kennzeichen eines Verstärkers darstellt.
+Nelle sezioni [sec:transistor_1] e [sec:transistor_2] sui transistor abbiamo già appreso che con una piccola corrente di base $I_\text{B}$ è possibile controllare una corrente di collettore $I_\text{C}$ significativamente maggiore. Questo principio può essere utilizzato per costruire un amplificatore per segnali elettrici. A seconda del tipo di circuito, con i transistor è possibile amplificare segnali di ogni tipo – siano essi segnali digitali, segnali a bassa frequenza (BF) o ad alta frequenza (HF). Un guadagno significa che la potenza d’uscita di un segnale è maggiore della sua potenza d’ingresso, il che rappresenta la caratteristica fondamentale di un amplificatore.
 
 ---
 
-Die Abbildung [ref:e_nf_verstaerker] zeigt einen Niederfrequenz-Verstärker (NF-Verstärker) welcher Audio-Signale aus dem Funkgerät für einen Lautsprecher verstärken soll. Dies ist Leicht am Lautsprechersymbol in der Schaltung zu erkennen. HF-Leistungsverstärker werden z.B. zur Anhebung des Sendesignals eingesetzt.
+La figura [ref:e_nf_verstaerker] mostra un amplificatore a bassa frequenza (amplificatore BF) che deve amplificare i segnali audio dall'apparecchio radio per un altoparlante. Ciò è facilmente riconoscibile dal simbolo dell'altoparlante nel circuito. Gli amplificatori di potenza HF sono utilizzati, ad esempio, per aumentare il segnale di trasmissione.
 
 <margin>
-[picture:763:e_nf_verstaerker:Schaltbild eines NF-Verstärkers]  
+[picture:763:e_nf_verstaerker:Schema circuitale di un amplificatore BF]  
 </margin>
 
 [question:ED402]
 [question:ED403]
 
-Da sich die Ausgangsleistung gegenüber der Eingangsleistung erhöht, muss einem Verstärker immer Energie zugeführt werden. Daher ist eine entsprechend belastbare Spannungsquelle erforderlich.
+Poiché la potenza d’uscita aumenta rispetto alla potenza d’ingresso, a un amplificatore deve essere sempre fornita energia. Pertanto, è necessaria una sorgente di tensione adeguatamente robusta.
 
 [question:ED401]
 
 ---
 
-Damit ein Verstärker als *linear* bezeichnet werden kann, muss er die Eigenschaft besitzen, dass bei einer Verdoppelung des Eingangssignals sich das Ausgangssignal am Verstärker ebenfalls verdoppelt.
-Linearitätsabweichungen sind i.d.R unerwünscht und nur bei Betriebsarten wie FM (bei denen die Information des Signals nicht über die Amplitude, sondern nur über die Frequenz übertragen wird) tolerierbar. Arbeitet ein Verstärker nicht linear, so sind in dessen Ausgangssignal Frequenzen vorhanden, die im Eingangssignal nicht vorhanden sind (sog. Splatter). Im NF-Bereich äußert sich dieses Verhalten als Verzerrung. Im HF-Bereich entstehen Oberwellen des verstärkten Signals. Beides ist unerwünscht. Die Abbildung [ref:e_verstaerker_linearitaet] zeigt beispielhaft wie ein Sinus-Signal durch nichtlineares Verhalten verformt wird. 
+Affinché un amplificatore possa essere definito *lineare*, deve possedere la proprietà che raddoppiando il segnale di ingresso, anche il segnale di uscita dell'amplificatore raddoppi.
+Le deviazioni dalla linearità sono generalmente indesiderate e tollerabili solo in modalità operative come la FM (in cui l'informazione del segnale non viene trasmessa tramite l'ampiezza, ma solo tramite la frequenza). Se un amplificatore non opera in modo lineare, nel suo segnale di uscita sono presenti frequenze che non sono presenti nel segnale di ingresso (cosiddetto splatter). Nel campo BF questo comportamento si manifesta come distorsione. Nel campo HF si generano armoniche del segnale amplificato. Entrambi sono indesiderati. La figura [ref:e_verstaerker_linearitaet] mostra, ad esempio, come un segnale sinusoidale venga deformato da un comportamento non lineare. 
 
 <margin>
-[picture:828:e_verstaerker_linearitaet:Das Eingangssignal wird verstärkt. Bei Begrenzung durch fehlende Linearität wird das Ausgangssignal verformt.]
+[picture:828:e_verstaerker_linearitaet:Il segnale di ingresso viene amplificato. In caso di limitazione dovuta alla mancanza di linearità, il segnale di uscita viene deformato.]
 </margin>
 
 [question:EF403]
 
-Für die Linearität eines Senders ist ebenfalls eine stabilisierte und von anderen Stufen entkoppelte Stromversorgung notwendig, um unerwünschte Rückkopplungen zu vermeiden.
+Per la linearità di un trasmettitore è inoltre necessaria un'alimentazione elettrica stabilizzata e disaccoppiata da altri stadi, per evitare retroazioni indesiderate.
 
 [question:EF405]
 
-Nicht nur beim Lautsprecher am Funkgerät findet man NF-Verstärker, sondern auch bereits am Mikrofon. Diese dienen hierbei z. B. für die Verstärkung des Mikrofon-Signals. Üblicherweise werden hierbei tiefere (unter $\qty{300}{\hertz}$) und höhere Frequenzanteile (über $\qty{3}{\kilo\hertz}$) des Mikrofonsignals bereits innerhalb des Mikrofonverstärkers durch eine Bandpasscharakteristik unterdrückt, um die Bandbreite des NF-Signals zu begrenzen und tiefere Frequenzanteile wie z.B. Netzbrummen zu unterdrücken (vgl. Abbildung [ref:e_frequenzgang_mikrofonverstaerker]). Für eine gute Sprachverständlichkeit ist bei Sprachkommunkation eine NF-Bandbreite von ca. $\qtyrange{2,5}{3}{\kilo\hertz}$ erforderlich.
+Gli amplificatori BF non si trovano solo nell'altoparlante dell'apparecchio radio, ma già nel microfono. Qui servono, ad esempio, per amplificare il segnale del microfono. Di solito, le componenti di frequenza più basse (sotto $\qty{300}{\hertz}$) e più alte (sopra $\qty{3}{\kilo\hertz}$) del segnale del microfono vengono già soppresse all'interno dell'amplificatore del microfono mediante una caratteristica passa-banda, per limitare la larghezza di banda del segnale BF e sopprimere componenti di frequenza più basse come, ad esempio, il ronzio di rete (cfr. figura [ref:e_frequenzgang_mikrofonverstaerker]). Per una buona intelligibilità del parlato, nella comunicazione vocale è necessaria una larghezza di banda BF di circa $\qtyrange{2,5}{3}{\kilo\hertz}$.
 
 <margin>
-[picture:246:e_frequenzgang_mikrofonverstaerker:Typischer Frequenzgang für einen Amateurfunk-Mikrofonverstärker]
+[picture:246:e_frequenzgang_mikrofonverstaerker:Risposta in frequenza tipica per un amplificatore di microfono radioamatoriale]
 </margin>
 
 [question:EF308]

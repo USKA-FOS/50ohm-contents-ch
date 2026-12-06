@@ -1,21 +1,17 @@
-% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
-% 1.6 nur Information, ohne Fragen.
+Come abbiamo imparato nella [sec:erste_schritte], solo i radioamatori possono trasmettere sulle frequenze radioamatoriali. Esiste un’eccezione: l’attività radio di addestramento [index:Ausbildungsfunkbetrieb]. Questa consente a persone che non sono titolari di un certificato di operatore radio di utilizzare, in occasioni speciali e sotto la costante supervisione di un radioamatore CEPT (HB9), l’impianto radio di un’associazione radioamatoriale.
 
-Wie wir im [sec:erste_schritte] gelernt haben, dürfen nur Funkamateure auf den Amateurfunkfrequenzen senden. Davon gibt es eine Ausnahme; den Ausbildungsfunkbetrieb [index:Ausbildungsfunkbetrieb]. Dieser erlaubt es Personen, die nicht Inhaber eines Fähigkeitszeugnisses sind, bei speziellen Anlässen unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) die Funkanlage eines Funkamateurvereins zu nutzen.
+% <indepth>Le associazioni radioamatoriali dispongono sempre di un’autorizzazione HB9. Tuttavia, anche i radioamatori HB3 possono svolgere attività di formazione presso la stazione associativa con persone non radioamatori, ma solo sulle frequenze e con la potenza consentita per HB3.</indepth>
 
-% nach aktuellem Merkblatt ist das nicht zulässig, deshalb Box inaktiv<indepth>Amateurfunkvereine haben immer ein HB9 Bewilligung. Aber auch HB3-Funkamateure dürfen an der Vereinsstation mit Nicht-Funkamateuren Ausbildung machen. Dann allerdings nur auf den Frequenzen und mit der Leistung die für HB3 zugelassen ist.</indepth>
-
-Dafür braucht es eine Sprecherlaubnis des BAKOM. Diese erhalten nur Amateurfunkvereine.
-Darauf wird später in [sec:ausbildungsrufzeichen] genauer eingegangen.
+Per questo è necessaria un’autorizzazione all’emissione dell’UFCOM. Questa autorizzazione viene concessa solo alle associazioni radioamatoriali.
+Su questo argomento si tornerà più dettagliatamente nella [sec:ausbildungsrufzeichen].
 
 <law>
-[BAKOM-Merkblatt 1.2](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[Foglio informativo UFCOM 1.2](https://www.bakom.admin.ch/it/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
-Der Ausbildungsfunkbetrieb ist für Personen vorgesehen, die *nicht* Inhaber eines entsprechenden Amateurfunkzeugnisses sind. Der Ausbildungsfunkbetrieb dient der praktischen Vorbereitung auf das Ablegen der Prüfung zum Erwerb eines Amateurfunkzeugnisses, indem man das theoretisch Erlernte in der Praxis anwenden kann. 
-Ausserdem dient es auch dem "Leben nach der Prüfung": Denn nur mit dem theoretisch Erlernten kann man noch lange nicht funken.
+L’attività radio di addestramento è rivolta a persone che *non* sono titolari di un certificato di operatore radio. Essa serve a preparare praticamente l’esame per ottenere il certificato, permettendo di applicare in pratica ciò che si è appreso teoricamente. Inoltre, rappresenta anche un’opportunità per «mantenersi in esercizio» dopo aver superato l’esame: senza la pratica, anche le conoscenze teoriche non bastano per operare correttamente.
 
-Der Ausbilder muss sich stets in unmittelbarer Nähe des Auszubildenden aufhalten und ihn bei der Bedienung des Funkgerätes und der Betriebsabwicklung anleiten. Denn nur das Aufhalten in unmittelbarer Nähe ermöglicht es dem Ausbilder, regulierend in den Ausbildungsfunkbetrieb einzugreifen. Das kann im Extremfall auch das Abschalten des Senders bedeuten. Die Betreuung eines Auszubildenden über eine größere Entfernung oder per Funk, von einem anderen Standort aus, ist nicht gestattet. Denn hierbei ist die unmittelbare Anleitung und Aufsicht nicht gewährleistet.
-% keine Rechtsgrundlage für diese ausdrückliche Beschreibung. im Merkblatt 1.2 steht nur "unter ständiger Aufsicht". Ich finde den Abschnitt aber grundsätzlich gut. Denn es soll ja schon so sein.
+L’istruttore deve sempre trovarsi nelle immediate vicinanze dell’allievo e guidarlo nell’uso del trasmettitore e nella gestione delle comunicazioni. Solo la presenza fisica consente all’istruttore di intervenire tempestivamente, se necessario anche spegnendo il trasmettitore. Non è consentito supervisionare un allievo a distanza o tramite radio da un altro luogo, poiché in questo caso non è garantita un’adeguata assistenza e supervisione diretta.
+% Non esiste una base giuridica esplicita per questa descrizione. Nel foglio informativo 1.2 si legge solo "sotto costante supervisione". Tuttavia, questa sezione mi sembra comunque utile, poiché dovrebbe essere così.
 
-% keine Rechtsgrundlage für diese ausdrückliche Beschreibung. Merkblatt: "Die während eines Anlasses verantwortlichen Stationsleiter müssen im Gesuch klar bezeichnet werden." Ich weiss nicht wie das BAKOM das handhabt, bzw bei Verstössen handhaben würde. DARC: Wenn die BNetzA es verlangt, muss der Ausbilder der Behörde gegenüber Auskunft über "Art und Umfang" des Ausbildungsbetriebs geben.[question:VD305] 
+% Non esiste una base giuridica esplicita per questa descrizione. Il foglio informativo recita: "I responsabili delle stazioni durante un evento devono essere chiaramente indicati nella domanda." Non so come l’UFCOM gestisca questa situazione o come agirebbe in caso di violazioni. Il DARC: se richiesto dall’Autorità di regolamentazione delle telecomunicazioni, l’istruttore deve fornire all’autorità informazioni sulla "natura e l’entità" dell’attività di formazione.[question:VD305] 

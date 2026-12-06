@@ -1,21 +1,21 @@
-Ein Amateurfunkrufzeichen [index:Rufzeichen] identifiziert eine Amateurfunkstelle eindeutig. Es besteht aus Präfix, Ziffer und Suffix. Beim Rufzeichen *DL1FLO* ist *DL* das Präfix, *1* die Ziffer und *FLO* das Suffix.
+Un nominativo radioamatoriale [index:Rufzeichen] identifica in modo univoco una stazione radioamatoriale. È composto da prefisso, cifra e suffisso. Nel nominativo *HB9FLO*, *HB* è il prefisso, *9* la cifra e *FLO* il suffisso.
 
-Das Präfix lässt häufig das Land erkennen. In Deutschland legt der [Rufzeichenplan](https://50ohm.de/rzp) der Bundesnetzagentur fest, wie Rufzeichen gebildet und welchen Verwendungszwecken sie zugeteilt werden.
+Il prefisso permette spesso di riconoscere il paese di provenienza. In Svizzera, il prefisso nazionale è definito dall'UFCOM e stabilisce come vengono formati i nominativi e a quali scopi possono essere assegnati.
 
 [question:VD201]
 
-Neben personengebundenen Rufzeichen gibt es unter anderem Rufzeichen für Klubstationen sowie für fernbediente und automatisch arbeitende Amateurfunkstellen.
+Oltre ai nominativi personali, esistono anche nominativi per stazioni di club, per stazioni telecomandate e per stazioni automatiche.
 
 [question:VD202]
 
-Einige deutsche Rufzeichenbereiche lassen sich direkt zuordnen, z. B.:
+Alcuni prefissi svizzeri possono essere assegnati direttamente, ad esempio:
 
-* *DL0* mit zwei- oder dreistelligem Suffix: Klubstation
-* *DL1* bis *DL9* mit zwei- oder dreistelligem Suffix: personengebundenes Rufzeichen der Klasse A
-* *DO1* bis *DO9* und *DA6* mit zwei- oder dreistelligem Suffix: personengebundenes Rufzeichen der Klasse E
-* *DN9* mit zwei- oder dreistelligem Suffix: personengebundenes Rufzeichen der Klasse N
+* *HB0* con suffisso di due o tre lettere: stazione di club
+* *HB9* con suffisso di due o tre lettere: nominativo personale di classe A
+* *HE9* con suffisso di due o tre lettere: nominativo personale di classe E
+* *HG9* con suffisso di due o tre lettere: nominativo personale di classe N
 
-Hier solltest du den oben verlinkten Rufzeichenplan der Bundesnetzagentur zu Rate ziehen, um die Bedeutung der einzelnen deutschen Präfixe zu erkennen.
+Per conoscere il significato dei singoli prefissi svizzeri, consulta il [piano dei nominativi dell'UFCOM](https://50ohm.de/rzp).
 
 [question:BD103]
 [question:BD104]
@@ -23,9 +23,9 @@ Hier solltest du den oben verlinkten Rufzeichenplan der Bundesnetzagentur zu Rat
 [question:BD105]
 
 <indepth>
-Auch das Prefix DE ist Deutschland zugeteilt und könnte auch von der Behörde für Amateurfunkrufzeichen verwendet werden. Bei der Auswahl der amateurfunkinternen Landeskenner nach dem zweiten Weltkrieg hatte man vonseiten der damals zuständigen Hauptverwaltung für das Post- und Fernmeldewesen des Vereinigten Wirtschaftsgebietes *DE* von vornherein außer Acht gelassen wegen der Verwechslungsgefahr mit der Abkürzung *de* (= von) im CW-Verkehr. Zudem stand *DE* schon seit 1925 als Abkürzung für *Deutsche Empfangsstation* fest.
+Anche il prefisso *HE* è assegnato alla Svizzera e potrebbe essere utilizzato dall'UFCOM per i nominativi radioamatoriali. Tuttavia, per evitare confusione con la sigla *de* (= di) nel traffico in CW, si è scelto di non utilizzare *DE* come prefisso nazionale svizzero. Inoltre, *DE* era già stato assegnato dal 1925 come abbreviazione di *Deutsche Empfangsstation* (stazione ricevente tedesca).
 
-Ein DE-Kennzeichen sieht also ähnlich aus, ist aber kein Amateurfunkrufzeichen der Bundesnetzagentur. Es kennzeichnet eine deutsche Empfangsstation und berechtigt nicht zum Senden.
+Un nominativo che inizia con *HE* assomiglia a un nominativo tedesco, ma non è un nominativo radioamatoriale tedesco. Si tratta di un nominativo svizzero e autorizza all'uso dell'apparecchio radio.
 </indepth>
 
-Im nächsten Abschnitt schauen wir uns die internationalen Rufzeichen genauer an. 
+Nel prossimo paragrafo esamineremo più da vicino i nominativi internazionali.

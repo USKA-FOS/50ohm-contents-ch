@@ -1,27 +1,27 @@
-* Hört sich in SSB die Gegenstation zu hoch oder tief an $\rightarrow$ *Empfangsfrequenz* korrigieren
-* Dazu den Regler *RIT* (Receiver Incremental Tuning) verwenden
-  * Bei manchen Funkgeräten "Clarifier" oder "CLAR RX"
-* Beim Verstellen der *Sendefrequenz* versteht mich die Gegenstation schlecht
-* Ursache sind nicht ganz genaue Oszillatoren in Funkgeräten oder Frequenzanzeigefehler
-* Ändern beide Stationen jedes Mal die Sendefrequenz entsteht "über das Band wandern"
+* Se in SSB la stazione corrispondente sembra troppo acuta o troppo grave $\rightarrow$ correggere la *frequenza di ricezione*
+* Utilizzare il regolatore *RIT* (Receiver Incremental Tuning)
+  * In alcuni apparecchi radio «Clarifier» o «CLAR RX»
+* Quando si modifica la *frequenza di trasmissione*, la stazione corrispondente mi sente male
+* La causa sono oscillatori non del tutto precisi negli apparecchi radio o errori di indicazione della frequenza
+* Se entrambe le stazioni modificano ogni volta la frequenza di trasmissione, si verifica uno «spostamento sulla banda»
 
 ---
 
-## Einstellrichtung
+## Direzione di regolazione
 
-* Bei USB
-  * Stimme zu hoch $\rightarrow$ Empfangsfrequenz erhöhen
-  * zu tief $\rightarrow$ senken
-* Bei LSB genau andersherum, da die Sprachfrequenzen gespiegelt sind
+* In USB
+  * Voce troppo acuta $\rightarrow$ aumentare la frequenza di ricezione
+  * troppo grave $\rightarrow$ diminuirla
+* In LSB è esattamente il contrario, poiché le frequenze vocali sono riflesse
 
 ---
 [question:NF111]
 
 ---
-## RIT bei AM und FM
+## RIT in AM e FM
 
-* Nicht notwendig
-* Verfügen über einen Träger, der zur Demodulation verwendet wird
+* Non necessario
+* Dispongono di una portante utilizzata per la demodulazione
 
 ---
 [question:NF112]

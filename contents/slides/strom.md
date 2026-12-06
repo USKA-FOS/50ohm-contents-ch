@@ -1,27 +1,32 @@
-## Stromkreis
+## Circuito elettrico
 
-* Beim Anschluss eines elektrischen Verbrauchers an die Pole einer Spannungsquelle, fangen die Ladungen an sich zu bewegen
-* Das ist ein *geschlossener Stromkreis*
-* Je nach Spannung und Verbraucher fließt mehr oder weniger Strom
-* Die *elektrische Stromstärke* wird in Ampere ($\unit{\ampere}$) gemessen
+* Collegando un utilizzatore elettrico ai poli di una sorgente di tensione, le cariche iniziano a muoversi
+* Si forma un *circuito chiuso*
+* A seconda della tensione e dell’utilizzatore, fluisce una maggiore o minore corrente
+* L’*intensità di corrente* elettrica si misura in ampere ($\unit{\ampere}$)
 
 <note>
-Benannt nach dem französischen Physiker und Mathematiker André-Marie Ampère, der in den 1820er Jahren Spannung und Strom wissenschaftlich erklärte
+Prende il nome dal fisico e matematico francese André-Marie Ampère, che negli anni 1820 spiegò scientificamente tensione e corrente.
 </note>
+
+
 
 ---
 
 [question:NA202]
 
+
+
 ---
 
-## Beispiele für Stromstärke
+## Esempi di intensità di corrente
 
-| l: Verbraucher | r: | c: | l: |
-| Leuchtdiode (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
-| Transceiver im Empfangsbetrieb | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
-| Transceiver im Sendebetrieb | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
-[table:strom_beispiele:Beispiele für Ströme]
+| l: Utilizzatore | r:  | c:  | l:  |
+| Diodo luminoso (LED) | $\qty{5}{\milli\ampere}$ | = | $\qty{0,005}{\ampere}$ |
+| Trasmettitore-ricevitore in ricezione | $\qty{900}{\milli\ampere}$ | = | $\qty{0,9}{\ampere}$ |
+| Trasmettitore-ricevitore in trasmissione | $\qty{21}{\ampere}$ | = | $\qty{21}{\ampere}$ |
+[table:strom_beispiele:Esempi di intensità di corrente]
+
 
 ---
 

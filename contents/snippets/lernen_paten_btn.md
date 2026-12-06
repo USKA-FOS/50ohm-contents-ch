@@ -1,1 +1,1 @@
-Zur Patenkarte
+Torna alla carta di licenza

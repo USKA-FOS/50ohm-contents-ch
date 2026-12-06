@@ -1,53 +1,53 @@
-Dieser Abschnitt zeigt, wie analoge Signale in digitale Werte und digitale Werte wieder in analoge Signale umgesetzt bzw. gewandelt werden. Dazu werden *A/D-Wandler* (Analog-Digital-Wandler) und *D/A-Wandler* (Digital-Analog-Wandler) verwendet. Die Abbildung [ref:a_adc_dac] zeigt die Blockschaltbilder eines A/D- und eines D/A-Wandlers.
+Questa sezione mostra come i segnali analogici vengono convertiti in valori digitali e i valori digitali vengono riconvertiti in segnali analogici. A questo scopo vengono utilizzati *convertitori A/D* (convertitori analogico-digitali) e *convertitori D/A* (convertitori digitale-analogici). La figura [ref:a_adc_dac] mostra gli schemi a blocchi di un convertitore A/D e di un convertitore D/A.
 
 <margin>
-[picture:1130:a_adc_dac:A/D- und D/A-Wandler]
+[picture:1130:a_adc_dac:Convertitore A/D e D/A]
 </margin>
 
-Ein A/D-Wandler tastet ein analoges Eingangssignal zu bestimmten Zeitpunkten ab und erzeugt daraus digitale Zahlenwerte, die anschließend von weiteren Teilen einer Schaltung digital verarbeitet werden können.
+Un convertitore A/D campiona un segnale di ingresso analogico in determinati istanti di tempo e genera da esso valori numerici digitali, che possono successivamente essere elaborati digitalmente da altre parti di un circuito.
 
-Da ein A/D-Wandler nur mit einer begrenzten Anzahl möglicher digitaler Werte arbeitet, kann er die Amplitude eines analogen Eingangssignals nur in bestimmten Stufen erfassen. Wir erinnern uns dabei an das zuvor im Abschnitt [sec:sampling_quantisierung] verwendete Beispiel mit Dimmer und Stufenschalter. Liegt der tatsächliche Wert zwischen zwei möglichen Stufen, muss er einer davon zugeordnet werden. Dadurch entsteht ein *Quantisierungsfehler*.
+Poiché un convertitore A/D opera solo con un numero limitato di possibili valori digitali, può catturare l'ampiezza di un segnale di ingresso analogico solo in determinati livelli. Ricordiamo qui l'esempio utilizzato in precedenza nella sezione [sec:sampling_quantisierung] con il dimmer e l'interruttore a gradini. Se il valore effettivo si trova tra due livelli possibili, deve essere assegnato a uno di essi. Ciò genera un *errore di quantizzazione*.
 
 [question:AF607]
 
 ---
 
-Die Anzahl der möglichen Stufen eines A/D-Wandlers wird als dessen *Auflösung* bezeichnet. Sie wird häufig in Bit (Einheit: $\unit{\bit}$) angegeben. Kann ein Wandler beispielsweise $\num{256}$ unterschiedliche Werte unterscheiden, besitzt er eine Auflösung von $\qty{8}{\bit}$, denn mit $\qty{8}{\bit}$ lassen sich $\num{256}$ verschiedene Werte darstellen. Ein $\qty{16}{\bit}$-Wandler kann bereits $\num{65536}$ unterschiedliche Werte unterscheiden.
+Il numero di livelli possibili di un convertitore A/D è chiamato sua *risoluzione*. Viene spesso indicata in bit (unità: $\unit{\bit}$). Ad esempio, se un convertitore può distinguere $\num{256}$ valori diversi, ha una risoluzione di $\qty{8}{\bit}$, poiché con $\qty{8}{\bit}$ si possono rappresentare $\num{256}$ valori diversi. Un convertitore a $\qty{16}{\bit}$ può già distinguere $\num{65536}$ valori diversi.
 
-Bei Signalen, die sowohl positive als auch negative Werte annehmen können, wird typischerweise ein Teil dieser Werte für den positiven und ein Teil für den negativen Signalbereich verwendet.
+Per segnali che possono assumere sia valori positivi che negativi, tipicamente una parte di questi valori viene utilizzata per l'intervallo positivo del segnale e una parte per l'intervallo negativo.
 
-Die Abbildung [ref:a_adc_4bit] zeigt ein Sinussignal, das durch einen A/D-Wandler mit einer Auflösung von $\qty{4}{\bit}$ digitalisiert und anschließend wieder in ein analoges Signal umgesetzt wurde. Die Abbildung [ref:a_adc_12bit] zeigt dasselbe Sinussignal, das jedoch durch einen A/D-Wandler mit einer Auflösung von $\qty{12}{\bit}$ digitalisiert und anschließend wieder in ein analoges Signal umgesetzt wurde. Man erkennt deutlich, dass die zusätzlichen $\qty{8}{\bit}$ zu einer wesentlich feineren Auflösung führen (um Faktor 256 besser), sodass das rekonstruierte Signal dem ursprünglichen Sinussignal bereits sehr nahe kommt.
+La figura [ref:a_adc_4bit] mostra un segnale sinusoidale digitalizzato da un convertitore A/D con una risoluzione di $\qty{4}{\bit}$ e successivamente riconvertito in un segnale analogico. La figura [ref:a_adc_12bit] mostra lo stesso segnale sinusoidale, ma digitalizzato da un convertitore A/D con una risoluzione di $\qty{12}{\bit}$ e successivamente riconvertito in un segnale analogico. Si può chiaramente vedere che i bit aggiuntivi di $\qty{8}{\bit}$ portano a una risoluzione molto più fine (migliore di un fattore 256), in modo che il segnale ricostruito si avvicini molto al segnale sinusoidale originale.
 
 <margin>
-[picture:300:a_adc_4bit:Sinussignal digitalisiert durch einen 4-Bit-A/D-Wandler und anschließende D/A-Wandlung]
-[picture:299:a_adc_12bit:Sinussignal digitalisiert durch einen 12-Bit-A/D-Wandler und anschließende D/A-Wandlung]
+[picture:300:a_adc_4bit:Segnale sinusoidale digitalizzato da un convertitore A/D a 4 bit e successiva conversione D/A]
+[picture:299:a_adc_12bit:Segnale sinusoidale digitalizzato da un convertitore A/D a 12 bit e successiva conversione D/A]
 </margin>
 
 [question:AF608]
 
-Eine weitere wichtige Eigenschaft eines A/D-Wandlers ist die zeitliche Genauigkeit der Abtastung. Die einzelnen Samples sollten möglichst exakt in den vorgesehenen zeitlichen Abständen aufgenommen werden. Dazu ist ein möglichst stabiler Abtasttaktgenerator erforderlich.
+Un'altra importante proprietà di un convertitore A/D è l'accuratezza temporale del campionamento. I singoli campioni dovrebbero essere acquisiti il più possibile esattamente negli intervalli di tempo previsti. Per questo è necessario un generatore di clock di campionamento il più stabile possibile.
 
-In der Praxis können die tatsächlichen Abtastzeitpunkte jedoch geringfügig von den idealen Zeitpunkten abweichen. Diese zeitlichen Schwankungen werden als *Jitter* bezeichnet. Jitter kann zu zusätzlichen Fehlern und damit zu zusätzlichem Rauschen im digitalisierten Signal führen. Der gleiche Mechanismus tritt auf der Seite des D/A-Wandlers auf. Dort führt Jitter zu zusätzlichem Rauschen im Analogsignal.
+Nella pratica, tuttavia, gli istanti effettivi di campionamento possono discostarsi leggermente da quelli ideali. Queste fluttuazioni temporali sono chiamate *jitter*. Il jitter può portare a errori aggiuntivi e quindi a rumore aggiuntivo nel segnale digitalizzato. Lo stesso meccanismo si verifica sul lato del convertitore D/A. Lì, il jitter porta a rumore aggiuntivo nel segnale analogico.
 
 [question:AF621]
 
 ---
 
-Der Gegenspieler des A/D-Wandlers ist der *D/A-Wandler*. Er erzeugt aus einem digitalen Datenstrom beziehungsweise aus digitalen Samples wieder ein analoges Signal.
+La controparte del convertitore A/D è il *convertitore D/A*. Esso genera da un flusso di dati digitale o da campioni digitali nuovamente un segnale analogico.
 
-Auch ein D/A-Wandler kann nicht beliebig viele unterschiedliche Ausgangswerte erzeugen. Wie beim A/D-Wandler besitzt er eine bestimmte Auflösung in Bit und damit nur eine endliche Anzahl möglicher Ausgangswerte.
+Anche un convertitore D/A non può generare un numero arbitrario di valori di uscita diversi. Come nel convertitore A/D, ha una certa risoluzione in bit e quindi solo un numero finito di possibili valori di uscita.
 
-Ein D/A-Wandler kann außerdem nur Spannungen innerhalb eines bestimmten Wertebereichs erzeugen, beispielsweise von $\qty{0}{\volt}$ bis $\qty{1}{\volt}$ oder von $\qty{-2}{\volt}$ bis $\qty{2}{\volt}$.
+Un convertitore D/A può inoltre generare solo tensioni entro un certo intervallo di valori, ad esempio da $\qty{0}{\volt}$ a $\qty{1}{\volt}$ o da $\qty{-2}{\volt}$ a $\qty{2}{\volt}$.
 
-Bei einem linear arbeitenden D/A-Wandler sind die möglichen Ausgangswerte gleichmäßig über diesen Spannungsbereich verteilt. Besitzt ein D/A-Wandler beispielsweise eine Auflösung von $\qty{4}{\bit}$, stehen
+In un convertitore D/A che opera linearmente, i possibili valori di uscita sono distribuiti uniformemente su questo intervallo di tensione. Ad esempio, se un convertitore D/A ha una risoluzione di $\qty{4}{\bit}$, sono disponibili
 
 $\num{2^4}=\num{16}$
 
-mögliche Stufen zur Verfügung.
+livelli possibili.
 
 [question:AF609]
 
-Verteilen sich diese auf einen Spannungsbereich von $\qty{0}{\volt}$ bis $\qty{1}{\volt}$, gibt es zwischen den $\num{16}$ Stufen insgesamt $\num{15}$ Zwischenschritte. Die Schrittweite beträgt daher
+Se questi sono distribuiti su un intervallo di tensione da $\qty{0}{\volt}$ a $\qty{1}{\volt}$, ci sono complessivamente $\num{15}$ passi intermedi tra i $\num{16}$ livelli. Il passo è quindi
 
 $\frac{\qty{1}{\volt}}{16-1}\approx\qty{67}{\milli\volt}.$
 
@@ -56,15 +56,15 @@ $\frac{\qty{1}{\volt}}{16-1}\approx\qty{67}{\milli\volt}.$
 
 ---
 
-A/D- und D/A-Wandler werden beispielsweise in SDR-Empfängern und Transceivern eingesetzt. Analoge Eingangssignale werden zunächst durch einen A/D-Wandler digitalisiert und anschließend digital verarbeitet. Soll daraus wieder ein analoges Signal entstehen, werden die digitalen Werte mit einem D/A-Wandler zurück in analoge Spannungswerte umgesetzt.
+I convertitori A/D e D/A sono utilizzati, ad esempio, nei ricevitori e transceiver SDR. I segnali di ingresso analogici vengono prima digitalizzati da un convertitore A/D e successivamente elaborati digitalmente. Se da questi deve essere generato nuovamente un segnale analogico, i valori digitali vengono riconvertiti in valori di tensione analogici mediante un convertitore D/A.
 
-Dabei kann es vorkommen, dass ein Eingangssignal nur einen kleinen Teil des verfügbaren Wertebereichs eines A/D-Wandlers nutzt. In diesem Fall wird entsprechend auch nur ein Teil der verfügbaren digitalen Stufen verwendet.
+In questo contesto può accadere che un segnale di ingresso utilizzi solo una piccola parte dell'intervallo di valori disponibile di un convertitore A/D. In questo caso, viene utilizzata corrispondentemente solo una parte dei livelli digitali disponibili.
 
-Umgekehrt kann ein Eingangssignal den maximalen Wertebereich eines A/D-Wandlers überschreiten. Werte oberhalb der maximal erfassbaren Eingangsspannung können dann nicht mehr korrekt dargestellt werden und werden nur noch mit dem maximal möglichen Wert abgebildet. Dieser Effekt wird als *Clipping* bezeichnet. Im Signalverlauf erscheinen die betroffenen Bereiche dadurch abgeschnitten.
+Viceversa, un segnale di ingresso può superare l'intervallo di valori massimo di un convertitore A/D. I valori al di sopra della tensione di ingresso massima acquisibile non possono più essere rappresentati correttamente e vengono mappati solo con il valore massimo possibile. Questo effetto è chiamato *clipping*. Nell'andamento del segnale, le aree interessate appaiono quindi troncate.
 
-Auch ein D/A-Wandler kann keine Ausgangsspannung außerhalb seines vorgesehenen Wertebereichs erzeugen.
+Anche un convertitore D/A non può generare una tensione di uscita al di fuori del suo intervallo di valori previsto.
 
-Je höher die Auflösung eines A/D- oder D/A-Wandlers ist, desto feiner können unterschiedliche Amplitudenwerte digital dargestellt beziehungsweise wieder in analoge Spannungswerte umgesetzt werden. Bei einer geringen Auflösung stehen dagegen nur wenige mögliche Stufen zur Verfügung, sodass die Abstufungen deutlicher sichtbar werden.
+Più alta è la risoluzione di un convertitore A/D o D/A, più finemente possono essere rappresentati digitalmente diversi valori di ampiezza o riconvertiti in valori di tensione analogici. Con una bassa risoluzione, invece, sono disponibili solo pochi livelli possibili, in modo che le gradazioni diventino più evidenti.
 
 [question:AF613]
 [question:AF612]

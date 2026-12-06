@@ -1,28 +1,28 @@
 <left>
-* Ein einfaches Multimeter kann keine frequenzabhängigen Widerstände messen
-* Dazu wird ein *vektorieller Netzwerkanalysator (VNA)* verwendet
+* Un multimetro semplice non può misurare le resistenze dipendenti dalla frequenza
+* Per questo si utilizza un *analizzatore di reti vettoriale (VNA)*
 </left>
 <right>
-* Aktives Messgerät
-* Misst das Verhältnis von Spannung und Strom bei einer Frequenz
-* Oft kann ein Frequenzbereich angegeben werden
+* Strumento di misura attivo
+* Misura il rapporto tra tensione e corrente a una data frequenza
+* Spesso è possibile specificare un banda di frequenza
 </right>
 
 ---
-## Anwendungen
+## Applicazioni
 
 <left>
-* Große und kleine Widerstände eines Schwingkreis
-* Resonanzfrequenz eines Schwingkreis
-* Filterverhalten
-* Impedanzmessung
-* Stehwellenverhältnisse
+* Grandi e piccole resistenze di un circuito oscillante
+* Frequenza di risonanza di un circuito oscillante
+* Comportamento dei filtri
+* Misura dell'impedenza
+* Rapporto di onda stazionaria
 </left>
 <right>
-[photo:201:e_vna_tiefpassmessung:Messung eines Tiefpassfilters mit Grenzfrequenz bei $\qty{30}{\mega\hertz}$]
+[photo:201:e_vna_tiefpassmessung:Misura di un filtro passa-basso con *frequenza di taglio* a $\qty{30}{\mega\hertz}$]
 </right>
 <note>
-* Im Bild wird von $\qtyrange{0}{100}{\mega\hertz}$ gemessen und der Durchgang bis ca. $\qty{30}{\mega\hertz}$ ist erkennbar
+* Nell'immagine si misura da $\qtyrange{0}{100}{\mega\hertz}$ e si nota il passaggio fino a circa $\qty{30}{\mega\hertz}$
 </note>
 ---
 [question:EI201]
@@ -33,12 +33,12 @@
 ---
 [question:EI204]
 ---
-## Kalibrierung
+## Calibrazione
 
-* Vor der Benutzung kalibrieren
-* Zustand *offen*: unendlicher Widerstand
-* Zustand *Kurzschluss*: Widerstand nahe Null
-* Zustand *angepasst*: z.B. mit $\qty{50}{\ohm}$ Widerstand sollte ein SWR von $\num{1}$ angezeigt werden
+* Calibrare lo strumento prima dell'uso
+* Condizione *aperto*: resistenza infinita
+* Condizione *cortocircuito*: resistenza prossima a zero
+* Condizione *adattata*: ad esempio con una resistenza da $\qty{50}{\ohm}$ dovrebbe essere visualizzato un ROS di $\num{1}$
 
 ---
 [question:EI205]

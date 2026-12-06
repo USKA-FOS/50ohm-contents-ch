@@ -1,22 +1,22 @@
-* *Scatter*: Besondere Formen der Reflexion und Streuung eines Funksignals
-* Damit können größere Entfernungen überbrückt werden
+* *Scatter*: Forme particolari di riflessione e diffusione di un segnale radio
+* Consentono di coprire distanze maggiori
 
 ---
 ## Regenscatter
 
 <left>
-* Englisch *Rainscatter*
-* Streuung an Regentropfen in alle Richtungen (Rayleigh-Streuung)
-* Tropfengröße muss zur Wellenlänge passen: $\qty{6}{\centi\meter}$ und $\qty{3}{\centi\meter}$-Band
-* Antenne wird auf Regenwolke gehalten
-* Rauer Ton in SSB- und CW-Signalen (ähnlich Aurora)
+* In inglese *rainscatter*
+* Diffusione da parte delle gocce di pioggia in tutte le direzioni (diffusione di Rayleigh)
+* La dimensione delle gocce deve corrispondere alla lunghezza d’onda: $\qty{6}{\centi\meter}$ e $\qty{3}{\centi\meter}$-banda
+* L’antenna viene puntata verso la nube di pioggia
+* Suono ruvido nei segnali SSB e CW (simile all’aurora)
 </left>
 <right>
-[photo:331:a_regenscatter:$\qty{10}{\giga\hertz}$ Regenscatter (DL4M Juni 2025)]
+[photo:331:a_regenscatter:$\qty{10}{\giga\hertz}$ Regenscatter (DL4M giugno 2025)]
 </right>
 
 <note>
-$\qty{5,7}{\giga\hertz}$ und $\qty{10}{\giga\hertz}$
+$\qty{5,7}{\giga\hertz}$ e $\qty{10}{\giga\hertz}$
 </note>
 
 ---
@@ -24,21 +24,21 @@ $\qty{5,7}{\giga\hertz}$ und $\qty{10}{\giga\hertz}$
 ---
 ## Backscatter
 
-* Brechung der Raumwelle zurück zum Empfänger
-* Vor allem während der Dämmerung
-* Starke und schnell schwankende Signalstärke (*Flatterfading*, flutter fading)
+* Rifrazione dell’onda spaziale verso il ricevitore
+* Principalmente durante il crepuscolo
+* Intensità del segnale forte e rapidamente variabile (*fading fluttuante*, flutter fading)
 
 ---
 [question:AH223]
 ---
 ## Aircraft-Scatter
 
-* Reflexion (also eigentlich kein Scatter) von VHF, UHF und SHF an Flugzeugen
-* Flugzeug muss auf Verbindungslinie zwischen Sender und Empfänger sein
-* Recht kurze Verbindung aufgrund der schnellen Bewegung des Flugzeugs
+* Riflessione (in realtà non scatter) di VHF, UHF e SHF sugli aerei
+* L’aereo deve trovarsi sulla linea di collegamento tra trasmettitore e ricevitore
+* Collegamento piuttosto breve a causa del rapido movimento dell’aereo
 
 <note>
-Auch Reflexion an Satelliten (z.B. ISS) ist möglich
+È possibile anche la riflessione su satelliti (ad esempio ISS)
 </note>
 
 ---

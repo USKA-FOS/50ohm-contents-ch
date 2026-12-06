@@ -1,29 +1,29 @@
-Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden können. Andere Zusätze dürfen nicht verwendet werden. 
+Se si trasmette da una postazione diversa dalla propria abituale, ad esempio da casa, si può *facoltativamente* aggiungere un suffisso al nominativo. La tabella [ref:n_rufzeichenzusaetze] elenca i suffissi ufficiali che possono essere aggiunti al nominativo. Non sono ammessi altri suffissi.
 
-| l: Zusatz | l: Gesprochen | X: Bedeutung |
-| am | aeronautisch mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
-| mm | maritim mobil | An Bord eines Schiffs auf See |
-| m | mobil | Von einem Landfahrzeug oder einem Schiff auf Binnengewässern aus |
-| p | portabel | Zu Fuß unterwegs oder vorübergehend ortsfest |
-[table:n_rufzeichenzusaetze:Mögliche Rufzeichenzusätze]
+| l: Suffisso | l: Pronuncia | X: Significato |
+| am | aeronautico mobile | A bordo di un aeromobile in volo |
+| mm | marittimo mobile | A bordo di una nave in mare |
+| m | mobile | Da un veicolo terrestre o da una nave in acque interne |
+| p | portatile | In movimento a piedi o temporaneamente fisso |
+[table:n_rufzeichenzusaetze:Possibili suffissi del nominativo]
 
 
-Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann der Zusatz sofort nach dem Rufzeichen gesprochen werden oder mit dem Wort "Stroke" an das Rufzeichen angehängt werden. In der Tabelle [ref:n_rufzeichenzusaetze_sprechweise] finden sich Beispiele für die Schreib- und Sprechweise.
+Il suffisso viene aggiunto al nominativo con una «/». Nella radiotelefonia, il suffisso può essere pronunciato immediatamente dopo il nominativo o, in alternativa, si può aggiungere la parola «stroke» dopo il nominativo. La tabella [ref:n_rufzeichenzusaetze_sprechweise] mostra esempi di scrittura e pronuncia.
 
-| l: Schreibweise | X: Aussprache |
-| HB9AOI/p | Hotel Bravo Neun Alpha Oscar India (Stroke) Portabel |
-| HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
-| HB9PBK/mm | Hotel Bravo Zwei Papa Bravo Kilo (Stroke) Maritim Mobil |
-| HB9PBK/am | Hotel Bravo Zwei Papa Bravo Kilo (Stroke) Aeronautisch Mobil |
-[table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
+| l: Scrittura | X: Pronuncia |
+| HB9AOI/p | Hotel Bravo Nove Alfa Oscar India (stroke) Portatile |
+| HB9XX/m | Hotel Bravo Nove X-Ray X-Ray (stroke) Mobile |
+| HB9PBK/mm | Hotel Bravo Due Papa Bravo Kilo (stroke) Marittimo Mobile |
+| HB9PBK/am | Hotel Bravo Due Papa Bravo Kilo (stroke) Aeronautico Mobile |
+[table:n_rufzeichenzusaetze_sprechweise:Pronuncia dei suffissi del nominativo, «stroke» è facoltativo e può essere omesso]
 
-Baut man seine Station irgendwo vorübergehend auf, beispielsweise bei einer Amateurfunkaktivität in der Natur, so kann dem Rufzeichen ein "/p" (Stroke Portabel) angefügt werden. Das Gleiche gilt auch, wenn man sich mit einem tragbaren Funkgerät bewegt. 
+Se si monta la stazione temporaneamente in un altro luogo, ad esempio durante un'attività radioamatoriale all'aria aperta, si può aggiungere al nominativo un «/p» (stroke portatile). Lo stesso vale se ci si sposta con un apparecchio radio portatile.
 
 [question:VO020]
 [question:BD206]
 [question:BD207]
 
-Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m" für mobil verwendet werden. Das Gleiche gilt aber auch auch an Bord eines Schiffs, das auf einem Binnengewässer fährt.
+Se ci si trova a bordo di un veicolo terrestre come un'auto o un treno, si può utilizzare il suffisso «/m» per indicare la modalità mobile. Lo stesso vale anche a bordo di una nave che naviga in acque interne.
 
 [question:BD203]
 [question:BD204]
@@ -32,16 +32,15 @@ Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m
 [question:VO030]
 [question:VO033]
 
-Bei Wasserfahrzeugen ist zu beachten, wo man sich befindet. Befindet man sich *innerhalb* der 12-Meilen-Zone oder auf Flüssen, Seen oder ähnlichen Binnengewässern, dann darf "/m" (mobil) verwendet werden.
-Wenn man sich mit einem Motorboot, einer Segelyacht oder einem anderen Wasserfahrzeug auf dem Wasser *außerhalb* der 12-Meilen-Zone in internationalen Gewässern befindet, dann darf der Zusatz "/mm" (maritim mobil) angehängt werden. 
-% an EXR: Gilt das auch in HB? "Vor dem Sendebetrieb muss der Schiffsführer seine Zustimmung geben."
+Per i natanti occorre prestare attenzione alla posizione. Se ci si trova *all'interno* della zona delle 12 miglia nautiche o su fiumi, laghi o simili acque interne, è consentito utilizzare il suffisso «/m» (mobile).
+Se ci si trova a bordo di un motoscafo, di una barca a vela o di un altro natante *al di fuori* della zona delle 12 miglia nautiche, in acque internazionali, è consentito aggiungere il suffisso «/mm» (marittimo mobile).
+% a EXR: Vale anche in HB? "Prima della trasmissione, il comandante della nave deve dare il proprio consenso."
 
 [question:VO021]
 [question:BD205]
 [question:VO032]
 
-
-Wenn man sich an Bord eines Luftfahrzeugs, also einem Flugzeug, Heißluftballon, Zeppelin o. ä., befindet und Funkbetrieb machen möchte, kann man an das eigene Rufzeichen den Zusatz /am (aeronautisch mobil) anhängen. Das Luftfahrzeug muss sich dabei komplett in der Luft befinden und darf keine Verbindung zum Boden haben, z. B. durch Halteleinen. Der Funkbetrieb muss vor Betriebsaufnahme vom Luftfahrzeugkommandanten erlaubt, jedoch nicht vom BAKOM genehmigt werden.
+Se ci si trova a bordo di un aeromobile, come un aereo, un pallone aerostatico, un dirigibile o simili, e si desidera effettuare un funzionamento in trasmissione, si può aggiungere al proprio nominativo il suffisso /am (aeronautico mobile). L'aeromobile deve trovarsi completamente in volo e non deve avere alcun contatto con il suolo, ad esempio tramite funi di trattenuta. L'effettuazione del funzionamento in trasmissione deve essere autorizzata dal comandante dell'aeromobile prima dell'inizio delle operazioni, ma non richiede l'approvazione dell'UFCOM.
 
 [question:VO022]
 [question:BD201]
@@ -50,4 +49,3 @@ Wenn man sich an Bord eines Luftfahrzeugs, also einem Flugzeug, Heißluftballon,
 [question:VN002]
 [question:VN003]
 [question:VO031]
-

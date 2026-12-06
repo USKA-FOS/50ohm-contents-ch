@@ -1,46 +1,46 @@
-## Begriffe
+## Termini
 
-Im folgenden Kapitel werden mehrere Begriffe verwendet, die vorab erklärt werden
+Nel capitolo seguente vengono utilizzati diversi termini che vengono spiegati in anticipo:
 
-* *Beugung*: Wellen werden an einem Hindernis abgelenkt
-* *Streuung*: Ablenkung der Wellen durch Interaktion von Teilchen
-* *Reflexion*: Gleichgerichtete Streuung
-* *Brechung* oder *Refraktion*: Ablenkung der Wellen durch Änderung der Ausbreitungsgeschwindigkeit durch ein anderes Medium mit anderer Dichte
+* *Diffrazione*: le onde vengono deviate da un ostacolo
+* *Diffusione*: deviazione delle onde dovuta all'interazione con particelle
+* *Riflesso*: diffusione in una direzione specifica
+* *Rifrazione* o *rifrazione*: deviazione delle onde dovuta alla variazione della velocità di propagazione in un mezzo con densità diversa
 
 ---
 
 <left>
-* Bereits bekannt: Die für den Amateurfunk relevanten Schichten in der Atmosphäre
-* In der Troposphäre finden Erscheinungen des Wetters statt
+* Già noto: gli strati dell'atmosfera rilevanti per il radioamatoriale
+* Nella troposfera avvengono i fenomeni meteorologici
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Für den Amateurfunk relevante Schichten in der Atmosphäre]
+[picture:731:e_atmosphaeren_schichten:Strati dell'atmosfera rilevanti per il radioamatoriale]
 </right>
 <note>
-* Unterste Schicht
-* Bis ca. 10 km
+* Strato più basso
+* Fino a circa 10 km
 </note>
 
 ---
 ## DX in VHF/UHF
 <left>
-* Überhorizontverbindungen bei VHF/UHF entstehen durch Beugung, Reflexion und Streuung in der Troposphäre
-* Bereiche mit unterschiedlicher Temperatur und Dichte
+* Le comunicazioni oltre l'orizzonte in VHF/UHF avvengono grazie a diffrazione, riflesso e diffusione nella troposfera
+* Zone con temperatura e densità diverse
 </left>
 <right>
-[picture:734:e_tropo:Troposphärische Ausbreitung an verschiedenen Luftschichten]
+[picture:734:e_tropo:Propagazione troposferica in diversi strati d'aria]
 </right>
 <note>
-* Wirken ähnlich einem Spiegel
+* Agiscono in modo simile a uno specchio
 </note>
 
 ---
-### Troposphärische Inversionsbildung
+### Formazione di inversione troposferica
 
-* Schichten unterschiedlicher Temperatur liegen aufeinander
-* An der Grenze der Schichten werden Funkwellen im VHF-Bereich reflektiert
-* Ermöglichen Funkverbindungen mit Stationen in rund $\num{800}$ bis $\qty{1000}{\kilo\meter}$ Entfernung
-* Troposphärische Inversionsbildung tritt hauptsächlich im Frühjahr und Herbst auf
+* Strati con temperature diverse si sovrappongono
+* Al confine tra gli strati, le onde radio nella banda VHF vengono riflesse
+* Consentono comunicazioni radio con stazioni a una distanza di circa $\num{800}$ fino a $\qty{1000}{\kilo\meter}$
+* La formazione di inversione troposferica si verifica principalmente in primavera e autunno
 
 ---
 

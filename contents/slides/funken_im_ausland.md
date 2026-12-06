@@ -1,45 +1,42 @@
-%ARK: Ansatz zur Grundhelvetisierung angefangen, Bitte durch das Katalogteam zu ergänzen
-%ARK: Fragen abgeglichen und neue Fragen, die auf der Webseite verwendet werden, hier eingefügt
-
 <left>
-* Funkbetrieb im Ausland unter bestimmten Voraussetzungen möglich
-* Abkommen zwischen vielen Staaten
+* Attività radioamatoriale all’estero possibile in determinate condizioni
+* Accordi tra molti Stati
 </left>
 <right>
-* Beim vorübergehenden Aufenthalt
-* Gegenseitige Anerkennung von Amateurfunkzeugnissen
+* In caso di soggiorno temporaneo
+* Riconoscimento reciproco dei certificati di radioamatore
 </right>
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 <left>
-* Mitgliedsstaaten der *Europäische Konferenz der Verwaltungen für Post und Telekommunikation* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT)
-* Mehrere Empfehlungen in der Tabelle rechts
+* Stati membri della *Conferenza Europea delle Amministrazioni delle Poste e delle Telecomunicazioni* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT)
+* Diverse raccomandazioni nella tabella a destra
 </left>
 <right>
-| l: CEPT-Empfehlung | l: Erläuterung | HB |
-| ECC Report 89 | Klasse N | nil |
-| ERC-Report 32 | Grundlage für ECC-Empfehlung (05) 06 | |
-| ECC-Empfehlung (05) 06 | Klasse E | HB3 |
-| T/R 61-01 | Klasse A | HB9   |
-| T/R 61-02 | HAREC | |
+| l: Raccomandazione CEPT | l: Spiegazione |
+| ECC Report 89 | Classe N |
+| ERC-Report 32 | Base per la raccomandazione ECC (05) 06 |
+| Raccomandazione ECC (05) 06 | Classe E |
+| T/R 61-01 | Classe A |
+| T/R 61-02 | HAREC |
 [table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
 </right>
 <note>
-Die Empfehlungen muss man nicht auswendig lernen, aber die wichtigsten Regelungen sollte man kennen
+Le raccomandazioni non devono essere imparate a memoria, ma è bene conoscere le normative più importanti
 </note>
 
 ---
 [question:VB104]
 ---
 
-## Vorübergehender Amateurfunkbetrieb im Ausland
-* Darf nur in Staaten durchgeführt werden, die die CEPT-Regelungen anwenden
-* Kein fester Wohnsitz
-* Vorübergehend bis 3 Monate
+## Attività radioamatoriale temporanea all’estero
+* Consentita solo negli Stati che applicano le normative CEPT
+* Nessuna residenza fissa
+* Temporaneamente fino a 3 mesi
 
 <note>
-* Nachschlagewerk: [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferats
-* Werbung für USKA machen
+* Manuale di consultazione: [Elenco paesi CEPT](https://50ohm.de/cll) del DARC Referato Estero
+* Promuovere il DARC
 </note>
 ---
 [question:VB106]
@@ -49,59 +46,75 @@ Die Empfehlungen muss man nicht auswendig lernen, aber die wichtigsten Regelunge
 [question:VB109]
 ---
 
-## Weitere CEPT-Anerkennung
-* Es gibt Staaten, die nicht der CEPT angehören, aber die Regelungen teilweise oder ganz anwenden
-* Beispiele: USA und Australien
+## Ulteriore riconoscimento CEPT
+* Esistono Stati che non appartengono alla CEPT ma applicano in tutto o in parte le sue normative
+* Esempi: Stati Uniti e Australia
 
 ---
 [question:VB108]
 ---
 
-## Rufzeichen
-* Kennzeichnung durch zusätzlichen Rufzeichenpräfix vor eigenem Rufzeichen
-* Ggf. je nach Amateurfunkklasse
-* Muss vor Verwendung im jeweiligen Land nachgeschlagen werden
+## Nominativi
+* Identificazione tramite prefisso aggiuntivo anteposto al proprio nominativo
+* Eventualmente a seconda della classe di radioamatore
+* Deve essere verificato prima dell’uso nel rispettivo Paese
 
 <note>
-Die Trennung mit dem Schrägstrich wird "stroke" gesprochen
+La separazione con la barra obliqua viene pronunciata come «stroke»
 </note>
 
 ---
 [question:BD213]
-
 <note>
-* Deutsches Klasse-E-Rufzeichen erhält Schweizer Entry Level Präfix
-* Entry Level wird ein paar Folien später erklärt
+* Un nominativo tedesco di classe E riceve il prefisso svizzero Entry Level
+* L’Entry Level verrà spiegato nelle prossime slide
+</note>
+---
+[question:BD214]
+<note>
+* Un nominativo tedesco di classe A riceve il prefisso svizzero HAREC
+* HAREC verrà spiegato nelle prossime slide
 </note>
 
 ---
-[question:BD214]
+
+## Attività all’estero con classe N
+Non consentita
 
 <note>
-* Deutsches Klasse-A-Rufzeichen erhält Schweizer HAREC Präfix
-* HAREC wird ein paar Folien später erklärt
+La Germania non ha ancora segnalato la classe N come licenza di livello base (Entry Level License) alla CEPT
 </note>
 
-%## Auslandsbetrieb mit Klasse N
-%Nicht erlaubt
+---
+[question:VB105]
+---
 
-%<note>
-%Deutschland hat die Klasse N noch nicht bei der CEPT als Entry Level License gemeldet
-%</note>
+## Radioamatori stranieri in Germania
+* Normative CEPT reciproche
+* Attività radio temporanea fino a 3 mesi
+* Senza residenza fissa
+* A seconda della classe, prefisso *DL/* o *DO/*
 
 ---
 [question:VB110]
 ---
 [question:BD212]
 ---
-[question:VB116]
+
+## Stazioni di club
+* Le normative CEPT si applicano solo ai nominativi personali
+* Le stazioni di club necessitano di un’autorizzazione ospite
+
 ---
 
-## Ausländische Funkamateure der Schweiz
-* Gegenseitige CEPT-Regelungen
-* Vorübergehender Funkbetrieb bis 3 Monate
-* Ohne festen Wohnsitz
-* Je nach Klasse Präfix *HB3/* oder *HB9/*
+## Autorizzazione ospite
+* Nei Paesi in cui non si applica la raccomandazione CEPT
+* Da richiedere all’autorità del Paese ospitante
+* Eventualmente può essere necessario richiedere anche un’autorizzazione per le apparecchiature radio
+
+<note>
+In questo caso il Referato Estero del DARC aiuta i suoi membri
+</note>
 
 ---
 [question:VB114]
@@ -109,74 +122,36 @@ Die Trennung mit dem Schrägstrich wird "stroke" gesprochen
 [question:VB113]
 ---
 
-## Klubstationen
-* CEPT-Regelungen gelten nur für persönliche Rufzeichen
-* Klubstationen bedürfen einer Gastgenehmigung
+## Normative nazionali
+* Nei Paesi CEPT esistono normative nazionali diverse
+* ad es. la banda dei $\qty{6}{\meter}$ consentita in Germania è limitata all’estero
+* Rispettare le disposizioni e le prescrizioni del Paese ospitante
 
----
-
-## Gastzulassung
-* In Ländern, in denen die CEPT-Empfehlung nicht angewandt wird
-* Bei der Behörde des Gastlandes beantragen
-* Ggf. muss auch für Funkgeräte eine entsprechende Erlaubnis eingeholt werden
-
-%<note>
-%Hier hilft das DARC-Auslandsreferat seinen Mitgliedern
-%</note>
-
+<note>
+Molto apprezzati:
+* $\qty{20}{\meter}$ con classe E nei Paesi Bassi o
+* Tutte le bande OC con classe E in Danimarca
+* $\qty{1000}{\watt}$ PEP in onde corte con classe A in Danimarca
+</note>
 ---
 [question:VB111]
 ---
 [question:VB112]
 ---
 
-## Nationale Regelungen
-* In CEPT-Ländern gibt es unterschiedliche nationale Regelungen
-* z.B. ist das in Deutschland freigegebene $\qty{6}{\meter}$-Band im Ausland beschränkt
-* Bestimmungen und Auflagen des Gastlandes beachten
+## Trasferimento all’estero
+* Residenza superiore a 3 mesi o permanente all’estero
+* Semplificazione nella richiesta dell’autorizzazione per il servizio di radioamatore
+* Di solito non è richiesto un nuovo esame
+* Certificato di radioamatore di classe E $\rightarrow$ Certificato di esame armonizzato per radioamatori (HAREC)
+* Certificato di radioamatore di classe A $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
 
 <note>
-Beliebt:
-* $\qty{20}{\meter}$ mit Klasse E in den Niederlanden oder
-* Alle KW-Bänder mit Klasse E in Dänemark
-* $\qty{1000}{\watt}$ PEP Kurzwelle mit Klasse A in Dänemark
+Esempio: Nella domanda di autorizzazione al servizio di radioamatore è presente un campo da spuntare in cui si dichiara se si possiede già un esame HAREC – in tal caso viene direttamente riconosciuto.
 </note>
 ---
 [question:VB102]
 ---
 [question:VB103]
 ---
-
-## Umzug ins Ausland
-* Wohnsitz länger als 3 Monate oder dauerhaft im Ausland
-* Vereinfachte Beantragung der Amateurfunkzulassung
-* Meistens keine erneute Prüfung
-* Klasse E Amateurfunkzeugnis $\rightarrow$ CEPT-Novice-Amateurfunk-Prüfungsbescheinigung
-* Klasse A Amateurfunkzeugnis $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
-
-<note>
-Beispiel: Auf dem Antrag zur Zulassung zum Amateurfunkdienst ist ein Feld zum Ankreuzen, ob man bereits eine Prüfung nach HAREC besitzt - wenn ja, wird das direkt anerkannt.
-</note>
----
 [question:VB101]
----
-[question:VB117]
----
-[question:BD215]
----
-[question:BD216]
----
-[question:BD217]
----
-[question:BD218]
-
----
-[question:VO025]
----
-[question:VO026]
----
-[question:VO027]
----
-[question:VO028]
----
-[question:VB115]

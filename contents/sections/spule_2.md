@@ -1,19 +1,19 @@
-Im Abschnitt [sec:spule_1] haben wir uns auch schon mit der Spule beschäftigt. Bei Gleichstrom hat die Spule im eingeschwungenen Zustand einen sehr kleinen Widerstand. Die Spule wirkt dann wie ein Stück Draht. Beim Wechselstrom jedoch, zeigt die Spule, ähnlich wie ein Kondensator, einen Wechselstromwiderstand $X_{\textrm{L}}$, das heißt, obwohl der Spulendraht nur einen sehr kleinen ohmschen Widerstand (Leiterwiderstand) besitzt, fließt ein Strom, der aber mit steigender Frequenz der Wechselspannung kleiner wird:
+Nella sezione [sec:spule_1] abbiamo già trattato la bobina. In corrente continua, a regime, la bobina presenta una resistenza molto bassa. La bobina si comporta quindi come un pezzo di filo. Tuttavia, in corrente alternata, la bobina, simile a un condensatore, presenta un'impedenza $X_{\textrm{L}}$, cioè, nonostante il filo della bobina abbia solo una piccola resistenza ohmica (resistenza del conduttore), scorre una corrente che diminuisce all'aumentare della frequenza della tensione alternata:
 
 $|X_{L}| = \omega \cdot L = 2\cdot\pi\cdot f \cdot L$
 
-Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt. Im gegensatz zum Kondensator ist der Wechelstromwiderstand einer Spule positiv. 
+Dalla formula si può vedere che l'impedenza aumenta con la frequenza crescente e diminuisce con la frequenza decrescente. A differenza del condensatore, l'impedenza di una bobina è positiva.
 
 <indepth>
-Warum ist der induktive Blindwiderstand positiv? Der Hintergrund liegt wieder in der komplexen Wechselstromrechnung, die für die Amateurfunkprüfung nicht zwingend erforderlich ist.
+Perché la reattanza induttiva è positiva? Il motivo risiede nuovamente nel calcolo complesso della corrente alternata, che non è strettamente necessario per l'esame di radioamatore.
 
-Für Leserinnen und Leser mit Kenntnissen in komplexen Zahlen sei jedoch angemerkt, dass die korrekte Darstellung des induktiven Blindwiderstands eigentlich
+Per i lettori con conoscenze di numeri complessi, si noti tuttavia che la rappresentazione corretta della reattanza induttiva è in realtà
 
 $X_L = j\omega L$
 
-lautet. Dabei steht $j$ wieder für die imaginäre Einheit $\sqrt{-1}$.
+dove $j$ rappresenta ancora l'unità immaginaria $\sqrt{-1}$.
 
-Daraus wird ersichtlich, dass der induktive Blindwiderstand nicht nur positiv, sondern auch komplex ist. Das positive Vorzeichen beschreibt dabei die Phasenlage zwischen Strom und Spannung an der Spule welche wir in diesem Kapitel noch genauer betrachten.
+Da ciò si evince che la reattanza induttiva non è solo positiva, ma anche complessa. Il segno positivo descrive la relazione di fase tra corrente e tensione sulla bobina, che esamineremo più in dettaglio in questo capitolo.
 </indepth>
 
 [question:AC202]
@@ -22,91 +22,89 @@ Daraus wird ersichtlich, dass der induktive Blindwiderstand nicht nur positiv, s
 
 ---
 
-Mit einem vektoriellen Network Analyzer (VNA) lässt sich die Veränderung des induktiven Blindwiderstandes $X_L$ in Abhängigkeit von der Frequenz darstellen (vgl. Abbildung [ref:a_XL_Verlauf]). 
+Con un analizzatore di rete vettoriale (VNA) è possibile rappresentare la variazione della reattanza induttiva $X_L$ in funzione della frequenza (cfr. figura [ref:a_XL_Verlauf]).
 
 <margin>
-[photo:265:a_XL_Verlauf:Veränderung des induktiven Blindwiderstandes $X_L$ einer Spule von $\qty{500}{\kilo\hertz}$ bis $\qty{10}{\mega\hertz}$]
+[photo:265:a_XL_Verlauf:Variazione della reattanza induttiva $X_L$ di una bobina da $\qty{500}{\kilo\hertz}$ a $\qty{10}{\mega\hertz}$]
 </margin>
 
-Versuche nun die folgende Frage durch die obige Formel zu beantworten. Achte dabei besonders auf die Einheiten bzw. die Zehnerpotenzen, damit du die richtigen Ergebnisse erhältst.
+Ora prova a rispondere alla seguente domanda utilizzando la formula sopra. Presta particolare attenzione alle unità o alle potenze di dieci per ottenere i risultati corretti.
 
 [question:AC204]
 
 ---
 
-Ähnlich wie beim Kondensator tritt auch bei der Spule eine Phasenverschiebung zwischen Spannung und Strom auf. Diese beträgt $\qty{+90}{\degree}$, wobei der Strom der Spannung nacheilt, wie in Abbildung [ref:a_Blindleistung_Spule] dargestellt. Die rote Linie in Abbildung [ref:a_XL_Verlauf] zeigt die Phasenlage des induktiven Blindwiderstandes $X_L$ bei ca. $\qty{+90}{\degree}$.
+Simile al condensatore, anche nella bobina si verifica uno sfasamento tra tensione e corrente. Questo è di $\qty{+90}{\degree}$, dove la corrente è in ritardo rispetto alla tensione, come mostrato nella figura [ref:a_Blindleistung_Spule]. La linea rossa nella figura [ref:a_XL_Verlauf] mostra la fase della reattanza induttiva $X_L$ a circa $\qty{+90}{\degree}$.
 
 <tip>
-Merkhilfe: Bei der Induktivit*äää*t kommt der Strom zu sp*äää*t!
+Aiuto mnemonico: Con l'indutt*aaa*nza la corrente arriva t*aaa*rdi!
 </tip>
 
 [question:AC201]
 
-Daraus ergibt sich eine Leistungskurve, die symmetrisch um die Nulllinie schwankt. Der Mittelwert dieser Leistung ist null, das heißt, es wird – genau wie beim Kondensator – keine Wirkleistung aufgenommen. Stattdessen wird Energie periodisch im Magnetfeld der Spule gespeichert und wieder an die Quelle zurückgegeben.
+Da ciò risulta una curva di potenza che oscilla simmetricamente attorno alla linea zero. Il valore medio di questa potenza è zero, cioè, proprio come nel condensatore, non viene assorbita potenza attiva. Invece, l'energia viene periodicamente immagazzinata nel campo magnetico della bobina e restituita alla sorgente.
 
-Man spricht daher bei einer ideal verlustfreien Spule von Blindleistung und einem Blindwiderstand.
+Pertanto, per una bobina ideale senza perdite, si parla di potenza reattiva e di reattanza.
 
 <margin>
-[picture:944:a_Blindleistung_Spule:Das Produkt von $U \cdot I$ ergibt die grüne Leistungskurve]
+[picture:944:a_Blindleistung_Spule:Il prodotto di $U \cdot I$ dà la curva di potenza verde]
 </margin>
 
-Sollte eine Spule bei Hochfrequenzanwendungen warm werden, dann besitzt sie Verluste, die diese Erwärmung bewirken. Die Verluste entstehen durch den ohmschen Widerstand des Drahtes und zusätzlich wirkt auch noch der Skin-Effekt, der den Drahtquerschnitt scheinbar verkleinert. Auch hier wird, wie beim Kondensator die Güte $Q$ bzw. der Verlustfaktor $\tan\delta$ zur Beschreibung der Verluste herangezogen.
+Se una bobina si riscalda in applicazioni ad alta frequenza, allora ha delle perdite che causano questo riscaldamento. Le perdite sono dovute alla resistenza ohmica del filo e inoltre agisce anche l'effetto pelle, che apparentemente riduce la sezione trasversale del filo. Anche qui, come nel condensatore, il fattore di qualità $Q$ o il fattore di perdita $\tan\delta$ vengono utilizzati per descrivere le perdite.
 
 [question:AC209]
 
 ---
 
-Nun haben wir den kapazitiven Blindwiderstand $X_C$ des Kondensators und den induktiven Blindwiderstand $X_L$ der Spule kennengelernt. Beide Größen sind frequenzabhängig und bilden zusammen mit dem ohmschen Widerstand $R$ die sogenannte *Impedanz* $Z$ eines Bauteils.
+Ora abbiamo appreso la reattanza capacitiva $X_C$ del condensatore e la reattanza induttiva $X_L$ della bobina. Entrambe le grandezze dipendono dalla frequenza e insieme alla resistenza ohmica $R$ formano la cosiddetta *impedenza* $Z$ di un componente.
 
-Die Blindwiderstände $X_L$ und $X_C$ wirken dabei entgegengesetzt und können sich gegenseitig teilweise oder vollständig aufheben. Für die Verrechnung der Blindwiderstände mit dem ohmschen Widerstand ist jedoch keine einfache algebraische Addition möglich, sondern eine geometrische Addition notwendig. Diese erfolgt mithilfe des Satzes des Pythagoras (vgl. Abbildung [ref:a_impedanzdreieck]).
+Le reattanze $X_L$ e $X_C$ agiscono in modo opposto e possono parzialmente o completamente annullarsi a vicenda. Tuttavia, per il calcolo delle reattanze con la resistenza ohmica non è possibile una semplice addizione algebrica, ma è necessaria un'addizione geometrica. Questa avviene utilizzando il teorema di Pitagora (cfr. figura [ref:a_impedanzdreieck]).
 
-Das Ergebnis ist die Impedanz $Z$, die den komplexen Gesamtwiderstand eines Bauteils beschreibt. Der Betrag der Impedanz $|Z|$ entspricht dem sogenannten Scheinwiderstand:
+Il risultato è l'impedenza $Z$, che descrive la resistenza totale complessa di un componente. Il valore assoluto dell'impedenza $|Z|$ corrisponde alla cosiddetta impedenza:
 
-$Z = \sqrt{R^2 + (X_L - X_C)^2}$ 
+$Z = \sqrt{R^2 + (X_L - X_C)^2}$
 
-oder vereinfacht (vgl. Formelsammlung – Stichwort: Scheinwiderstand):
+o semplificato (cfr. raccolta di formule – parola chiave: impedenza):
 
-$Z = \sqrt{R^2 + X^2}$ 
+$Z = \sqrt{R^2 + X^2}$
 
-In der Hochfrequenztechnik spielt die Impedanz eine zentrale Rolle, da sie das Verhalten von Bauteilen in Schaltungen bestimmt und insbesondere für die Anpassung von Leitungen, Antennen und Verstärkern entscheidend ist. Sie wird in Ohm ($\unit{\ohm}$) angegeben und beschreibt den Gesamtwiderstand eines Bauteils bei Wechselstrombetrieb. Bei einer Reihenschaltung von Blindwiderstand und Wirkwiderstand ergibt sich ein Scheinwiderstand $Z$, der nur im Betrieb an Wechselspannung auftritt und nicht mit einem Ohm-Meter gemessen werden kann. 
+Nella tecnologia ad alta frequenza, l'impedenza gioca un ruolo centrale, poiché determina il comportamento dei componenti nei circuiti ed è decisiva in particolare per l'adattamento di linee, antenne e amplificatori. Viene indicata in ohm ($\unit{\ohm}$) e descrive la resistenza totale di un componente in funzionamento a corrente alternata. In un collegamento in serie di reattanza e resistenza attiva si ottiene un'impedenza $Z$, che si manifesta solo in funzionamento a tensione alternata e non può essere misurata con un ohmmetro.
 
 <margin>
-[picture:1067:a_impedanzdreieck:Impedanz $Z$ als geometrische Addition von $R$ und $X$]
+[picture:1067:a_impedanzdreieck:Impedanza $Z$ come addizione geometrica di $R$ e $X$]
 </margin>
 
 <indepth>
-Die Impedanz $Z$ ist eine komplexe Größe, die sowohl den ohmschen Widerstand $R$ als auch die Blindwiderstände $X_L$ und $X_C$ berücksichtigt ($Z = R + j\cdot X$).
+L'impedenza $Z$ è una grandezza complessa che tiene conto sia della resistenza ohmica $R$ che delle reattanze $X_L$ e $X_C$ ($Z = R + j\cdot X$).
 </indepth>
 
 [question:AA101]
 
 <tip>
-Wirkwiderstand $\qty{100}{\ohm}$ und Blindwiderstand $\qty{100}{\ohm}$ in Reihenschaltung ergeben einen Scheinwiderstand (Impedanz) von $\qty{141}{\ohm}$.
-Das Ergebnis entsteht durch geometrische Addition der beiden Widerstände über ein rechtwinkliges Dreieck nach dem den Satz des Pythagoras $a^2 + b^2 = c^2$.
-Für die Widerstände bedeutet dies: $R^2 + X_L^2 = Z^2$
+Una resistenza attiva di $\qty{100}{\ohm}$ e una reattanza di $\qty{100}{\ohm}$ in serie danno un'impedenza di $\qty{141}{\ohm}$.
+Il risultato si ottiene dall'addizione geometrica delle due resistenze tramite un triangolo rettangolo secondo il teorema di Pitagora $a^2 + b^2 = c^2$.
+Per le resistenze significa: $R^2 + X_L^2 = Z^2$
 $Z = \sqrt{(\qty{100}{\ohm})^2 + (\qty{100}{\ohm})^2} = \qty{141}{\ohm}$
 </tip>
 
-
 ---
 
-Die Induktivität einer Spule haben wir auch bereits im Abschnitt [sec:spule_1] kennengelernt. Grundsätzlich steigt die Induktivität wenn die Windungszahl erhöht wird, die Spulenlänge verkürzt wird, die Querschnittsfläche der Spule vergrößert wird und ein magnetisch leitfähigeres Material als Spulenkern verwendet wird. Zur Erhöhung der Induktivität, ohne die Windungszahl drastisch zu steigern, wird die Wicklung auf einen Ferritringkern gewickelt. Drosselspulen mit hoher Induktivität werden zur Verringerung hochfrequenter Ströme eingesetzt.
+L'induttanza di una bobina l'abbiamo già appresa nella classe E. Fondamentalmente, l'induttanza aumenta se il numero di spire viene aumentato, la lunghezza della bobina viene ridotta, l'area della sezione trasversale della bobina viene ingrandita e viene utilizzato un materiale magneticamente più conduttivo come nucleo della bobina. Per aumentare l'induttanza senza aumentare drasticamente il numero di spire, l'avvolgimento viene realizzato su un nucleo toroidale in ferrite. Bobine di strozzamento con alta induttanza vengono utilizzate per la riduzione di correnti ad alta frequenza.
 
 <indepth>
-[photo:270:a_Pulvereisenringkern:Beispiel für einen Pulvereisenringkern]
-[photo:271:a_Ferritringkern:Beispiel für einen Ferritkern]
+[photo:270:a_Pulvereisenringkern:Esempio di un nucleo toroidale in polvere di ferro]
+[photo:271:a_Ferritringkern:Esempio di un nucleo in ferrite]
 </indepth>
 
 [question:AC211]
 
-Bei Ringkernspulen wird zur Erleichterung der Induktivitätsberechnung ein sogenannter $A_\text{L}$-Wert des Kernmaterials angegeben.
-Die Berechnung der Induktivität lautet dann:
-$L = N^2 \cdot A_\text{L}$ (siehe Formelsammlung - Stichwort: Induktivität einer Ringkernspule). Versuche nun damit die folgenden Fragen zu beantworten. 
+Per le bobine su nucleo toroidale, per facilitare il calcolo dell'induttanza, viene indicato un cosiddetto valore $A_\text{L}$ del materiale del nucleo.
+Il calcolo dell'induttanza è quindi:
+$L = N^2 \cdot A_\text{L}$ (vedi raccolta di formule - parola chiave: Induttanza di una bobina toroidale). Ora prova a rispondere alle seguenti domande con questo.
 
 <attention>
-Die Benennung des $A_\text{L}$-Wertes ist in Nanohenry pro Windungen im Quadrat angegeben.
+La denominazione del valore $A_\text{L}$ è data in nanohenry per spire al quadrato.
 </attention>
-
 
 [question:AC205]
 [question:AC206]
@@ -114,15 +112,15 @@ Die Benennung des $A_\text{L}$-Wertes ist in Nanohenry pro Windungen im Quadrat 
 [question:AC208]
 
 <indepth>
-Wenn sich innerhalb der Spule ein magnetisch leitfähiges Material befindet (z.B. Eisen, Ferrit) dann wird das Magnetfeld verstärkt. Die dann wirksame magnetische Flussdichte $B$ lässt sich mit der Formel (siehe Formelsammlung - Stichwort: Magnetische Flussdichte)
+Se all'interno della bobina si trova un materiale magneticamente conduttivo (ad es. ferro, ferrite) allora il campo magnetico viene rafforzato. La densità di flusso magnetico effettiva $B$ può essere calcolata con la formula (vedi raccolta di formule - parola chiave: Densità di flusso magnetico)
 $B = \mu_0 \cdot \mu_r \cdot H$
-berechnen. Dabei entspricht $\mu_0$ der magnetischen Feldkonstante $\qty{1,2566e-6}{\volt\second\per\ampere\meter}$ und $\mu_r$ steht für die relative Permeabilität des Kernmaterials in der Spule. Für Luft wird der Faktor $1$ eingesetzt (siehe Formelsammlung - Stichwort: Magnetische Feldkonstante; relative Permeabilität).
+Dove $\mu_0$ corrisponde alla permeabilità del vuoto $\qty{1,2566e-6}{\volt\second\per\ampere\meter}$ e $\mu_r$ sta per la permeabilità relativa del materiale del nucleo nella bobina. Per l'aria viene utilizzato il fattore $1$ (vedi raccolta di formule - parola chiave: Permeabilità del vuoto; permeabilità relativa).
 </indepth>
 
-Zur Abschirmung eines Magnetfeldes benötigt man ein magnetisch gut leitfähiges Material, zum Beispiel Weißblech. Die Abbildung [ref:a_abschirmbecher] zeigt ein Beispiel für Spulen mit Abschirmbecher. Die metallischen Abschirmbecher enthalten Spulen mit einem verstellbaren Ferritkern, der über die Öffnung von oben mit einem Schraubendreher hinein- oder herausgedreht wird. Dadurch ändert sich die Induktivität der Spule.
+Per schermare un campo magnetico è necessario un materiale magneticamente ben conduttivo, ad esempio la latta. La figura [ref:a_abschirmbecher] mostra un esempio di bobine con schermatura a coppa. Le coppe di schermatura metalliche contengono bobine con un nucleo in ferrite regolabile, che viene avvitato o svitato dall'alto attraverso l'apertura con un cacciavite. In questo modo cambia l'induttanza della bobina.
 
 [question:AC210]
 
 <margin>
-[photo:333:a_abschirmbecher:Beispiel für Spulen mit Abschirmbecher zur Abschirmung von magnetischen Feldern]
+[photo:333:a_abschirmbecher:Esempio di bobine con schermatura a coppa per la schermatura di campi magnetici]
 </margin>

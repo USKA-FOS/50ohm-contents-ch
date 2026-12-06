@@ -1,7 +1,7 @@
-Noch größere Reichweiten von $\num{1000}$ bis $\qty{2000}{\kilo\meter}$ werden in den Sommermonaten durch *Sporadic-E-Bedingungen* [index:Sporadic-E] ermöglicht. Dabei treten meist scharf begrenzte und kleinräumige (eben "sporadische"), aber dafür außerordentlich stark ionisierte Bereiche in etwa $\num{100}$ bis $\qty{110}{\kilo\meter}$ Höhe auf. Diese Bereiche brechen Funkwellen zur Erde zurück (*Refraktion*) (Abbildung [ref:n_sporadic_e]). Wann und wo Sporadic-E genau auftritt, lässt sich nicht vorhersagen.
+Portate ancora maggiori, da $\num{1000}$ a $\qty{2000}{\kilo\meter}$, sono rese possibili nei mesi estivi dalle *condizioni di E sporadico* [index:Sporadic-E]. In questo caso, si verificano aree solitamente nettamente delimitate e di piccola estensione (appunto «sporadiche»), ma straordinariamente fortemente ionizzate, a un'altezza compresa all'incirca tra $\num{100}$ e $\qty{110}{\kilo\meter}$. Queste aree rifrangono le onde radio verso la terra (*rifrazione*) (figura [ref:n_sporadic_e]). Quando e dove si verifichi esattamente l'E sporadico non è prevedibile.
 
 <margin>
-[picture:733:n_sporadic_e:Refraktion (Brechung) von Funkwellen an stark ionisierten Bereichen der E-Schicht]
+[picture:733:n_sporadic_e:Rifrazione di onde radio su aree fortemente ionizzate dello strato E]
 </margin>
 
 [question:NH306]

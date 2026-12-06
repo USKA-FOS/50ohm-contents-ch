@@ -1,10 +1,10 @@
 <left>
-* Fließt ein zeitlich veränderlicher Strom durch einen Leiter, z.B. eine Antenne, entsteht sowohl ein elektrisches als auch ein magnetisches Feld
-* Dieses wird als elektromagnetisches Feld bezeichnet
-* Die beiden Felder stehen in einem $\qty{90}{\degree}$-Winkel zueinander
+* Se un corrente variabile nel tempo attraversa un conduttore, ad esempio un'antenna, si generano sia un campo elettrico che un campo magnetico
+* Questo viene definito campo elettromagnetico
+* I due campi sono perpendicolari tra loro, con un angolo di $\qty{90}{\degree}$
 </left>
 <right>
-[picture:885:e_vertikalantenne_magnetfeld:Elektrisches und magnetisches Feld an einer Antenne]
+[picture:885:e_vertikalantenne_magnetfeld:Campo elettrico e magnetico su un'antenna]
 </right>
 ---
 [question:EB301]

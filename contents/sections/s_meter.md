@@ -1,12 +1,12 @@
-Im Abschnitt [sec:rst] haben wir das *S-Meter* bereits sowohl in seiner analogen Variante (Abb. [ref:a_s_meter_analog]) als auch in seiner digitalen Variante (Abb. [ref:a_s_meter_digital]) kennengelernt. Es dient dazu, die Stärke des am Empfängereingang anliegenden HF-Signals anzuzeigen.
+Nella sezione [sec:rst] abbiamo già conosciuto l'*S-metro* sia nella sua variante analogica (Fig. [ref:a_s_meter_analog]) che in quella digitale (Fig. [ref:a_s_meter_digital]). Serve a visualizzare l'intensità del segnale HF presente all'ingresso del ricevitore.
 
-Die Skala eines S-Meters reicht üblicherweise von S1 bis S9. Eine Änderung um eine S-Stufe entspricht dabei $\qty{6}{\dB}$. Stärkere Signale oberhalb von S9 werden nicht mehr in weiteren S-Stufen, sondern in Dezibel über S9 angegeben, beispielsweise als „S9 + $\qty{20}{\dB}$“.
+La scala di un S-metro di solito va da S1 a S9. Una variazione di un livello S corrisponde a $\qty{6}{\dB}$. Segnali più forti al di sopra di S9 non sono più indicati in ulteriori livelli S, ma in decibel sopra S9, ad esempio come «S9 + $\qty{20}{\dB}$».
 
-Da die Dezibel-Skala logarithmisch ist, entspricht eine Erhöhung um $\qty{6}{\dB}$ einer Verdopplung der Eingangsspannung beziehungsweise einer Vervierfachung der Eingangsleistung. Umgekehrt entspricht eine Verringerung um $\qty{6}{\dB}$ einer Halbierung der Spannung beziehungsweise einer Viertelung der Leistung.
+Poiché la scala in decibel è logaritmica, un aumento di $\qty{6}{\dB}$ corrisponde a un raddoppio della tensione d'ingresso o a una quadruplicazione della potenza d'ingresso. Al contrario, una riduzione di $\qty{6}{\dB}$ corrisponde a un dimezzamento della tensione o a un quarto della potenza.
 
 <margin>
-[picture:578:a_s_meter_digital:Nummer 2 zeigt das digitale S-Meter eines TRX]
-[picture:420:a_s_meter_analog:Analoges S-Meter eines TRX]
+[picture:578:a_s_meter_digital:Il numero 2 mostra l'S-metro digitale di un TRX]
+[picture:420:a_s_meter_analog:S-metro analogico di un TRX]
 </margin>
 
 [question:AF101]
@@ -17,11 +17,11 @@ Da die Dezibel-Skala logarithmisch ist, entspricht eine Erhöhung um $\qty{6}{\d
 
 ---
 
-Im Kurzwellenbereich bis $\qty{30}{\mega\hertz}$ entspricht ein S-Wert von S9 genau $\qty{50}{\micro\volt}$ an $\qty{50}{\ohm}$.
-Ab dem VHF-Bereich ($\qty{144}{\mega\hertz}$) entspricht ein S-Wert von S9 genau $\qty{5}{\micro\volt}$ an $\qty{50}{\ohm}$.
+Nella gamma delle onde corte fino a $\qty{30}{\mega\hertz}$, un valore S di S9 corrisponde esattamente a $\qty{50}{\micro\volt}$ su $\qty{50}{\ohm}$.
+A partire dalla gamma VHF ($\qty{144}{\mega\hertz}$), un valore S di S9 corrisponde esattamente a $\qty{5}{\micro\volt}$ su $\qty{50}{\ohm}$.
 
 <tip>
-S-Meter von Kurzwellengeräten zeigen meist nur Werte um S9 halbwegs zuverlässig an, da diese oft nur auf diesen einen Wert kalibriert werden. Insbesondere kleinere S-Werte werden nur sehr ungenau angezeigt. Die logarithmische Charakteristik eines S-Meters wird oft nur unzureichend interpoliert. Einen S-Wert von S0 gibt es hierbei definitionsgemäß nicht, da immer ein Grundrauschen oder Eigenrauschen des Empfängers vorhanden ist. Zeigt das S-Meter keinen Wert im unteren Bereich an, so ist das empfangene Signal sehr schwach, jedoch hat es nie den Wert S0. Dieser sollte daher auch nicht übermittelt werden. 
+Gli S-metri dei dispositivi in onde corte di solito mostrano valori intorno a S9 in modo abbastanza affidabile, poiché spesso sono calibrati solo su questo singolo valore. In particolare, i valori S più piccoli vengono visualizzati in modo molto impreciso. La caratteristica logaritmica di un S-metro viene spesso interpolata in modo insufficiente. Per definizione, non esiste un valore S di S0, poiché è sempre presente un rumore di fondo o rumore proprio del ricevitore. Se l'S-metro non mostra alcun valore nella parte inferiore, il segnale ricevuto è molto debole, ma non ha mai il valore S0. Questo valore non dovrebbe quindi essere trasmesso.
 </tip>
 
 [question:AA114]

@@ -1,37 +1,36 @@
-## Funktionsweise eines Stehwellenmessgeräts
+## Funzionamento di un ROSmetro
 
 <left>
-[picture:499:a_stehwellenmessgeraet:Schaltung eines Stehwellenmessgeräts]
+[picture:499:a_stehwellenmessgeraet:Circuito di un ROSmetro]
 </left>
 <right>
-* Koppelt einen Teil der vorlaufenden Leistung  
-* Koppelt einen Teil der rücklaufenden Leistung  
-* Anzeige über eine geeignete Skala (z. B. Kreuzzeigerinstrument)  
-* Ablesen des Stehwellenverhältnisses
-</right>  
+* Preleva una parte della potenza incidente
+* Preleva una parte della potenza riflessa
+* Visualizzazione tramite una scala appropriata (ad es. strumento a indice incrociato)
+* Lettura del rapporto d’onda stazionaria (ROS)
+</right>
 
----  
+---
 [question:AI401]
 
----  
+---
 [question:AI402]
 
----  
-### Stehwellen- und Impedanzverhältnis  
+---
+### Rapporto d’onda stazionaria e rapporto di impedenza
 
-* Stehwellenverhältnis entspricht dem Impedanzverhältnis  
-* Gilt bei Last mit rein wirkwiderstandlicher Komponente  
-* Wichtiger Merksatz für die folgende Frage  
+* Il rapporto d’onda stazionaria corrisponde al rapporto di impedenza
+* Vale per un carico con componente puramente resistiva
+* Regola importante per la domanda successiva
 
----  
+---
 [question:AI403]
 ---
-#### Lösungsweg
-* gegeben: $R_2 = \qty{150}{\ohm}$
-* gegeben: $Z = \qty{50}{\ohm}$
-* gesucht: $s$
+#### Procedimento di soluzione
+* dato: $R_2 = \qty{150}{\ohm}$
+* dato: $Z = \qty{50}{\ohm}$
+* cercato: $s$
 
 <fragment>
 $s = \frac{R_2}{Z} = \frac{\qty{150}{\ohm}}{\qty{50}{\ohm}} = 3$
 </fragment>
-

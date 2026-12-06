@@ -1,22 +1,19 @@
-Häufig wird die Strahlungsleistung allerdings gar nicht auf den Halbwellendipol bezogen, sondern auf einen sogenannten *Kugelstrahler*, der fachsprachlich auch als *isotroper Strahler* bezeichnet wird.
+Spesso la potenza irradiata non viene riferita al dipolo a semionda, ma a un cosiddetto *radiatore sferico*, che in termini tecnici viene anche chiamato *radiatore isotropo*.
 
-Beim isotropen Strahler handelt es sich um eine Antenne, die nur in der Theorie existiert. Sie ist unendlich klein - kleiner als ein Stecknadelkopf. Die Funkwellen werden von dieser theoretisch in alle Richtungen mit gleicher Stärke abgestrahlt. Der isotrope Strahler hat also keine Hauptstrahlrichtung.
+Il radiatore isotropo è un’antenna che esiste solo in teoria. È infinitamente piccolo, più piccolo di una capocchia di spillo. Le onde radio vengono irradiate da questo modello teorico in tutte le direzioni con la stessa intensità. Il radiatore isotropo, quindi, non ha una direzione principale di irradiazione.
 
 <margin>
-[picture:751:n_Kugelstrahler:Isotroper Strahler in der Mitte einer Kugel, der an allen Stellen der Kugeloberfläche die gleiche Strahlungsleistung erzeugt]
+[picture:751:n_Kugelstrahler:Radiatore isotropo al centro di una sfera, che genera la stessa potenza irradiata in tutti i punti della superficie sferica]
 </margin>
 
-Wird die Strahlungsleistung auf den isotropen Strahler bezogen angegeben, dann spricht man von der "äquivalenten isotropen Strahlungsleistung". Dies wird nach dem englischen Begriff "equivalent isotropic radiated power" mit EIRP abgekürzt.
+Se la potenza irradiata viene indicata in riferimento al radiatore isotropo, si parla di «potenza irradiata isotropa equivalente». In inglese, questo concetto è abbreviato con EIRP («equivalent isotropic radiated power»).
 
 ---
 
-Die Berechnung erfolgt bei EIRP vom Prinzip her genauso wie bei ERP: Hat eine Antennen einen Gewinnfaktor von $\num{3}$ bezogen auf den isotropen Strahler, dann strahlt diese Antenne in Hauptstrahlrichtung dreimal so stark wie ein isotroper Strahler in jede beliebige Richtung. Gibt man $\qty{5}{\watt}$ Sendeleistung in eine Antenne mit einem Gewinnfaktor von $\num{3}$ gegenüber dem isotropen Strahler ein, dann hat diese eine Strahlungsleistung von $\qty{15}{\watt}$ EIRP.
+Il calcolo dell’EIRP avviene in linea di principio allo stesso modo dell’ERP: se un’antenna ha un fattore di guadagno di $\num{3}$ rispetto al radiatore isotropo, allora questa antenna irradia nella direzione principale di irradiazione tre volte più intensamente di un radiatore isotropo in qualsiasi direzione. Se si applica una potenza di trasmissione di $\qty{5}{\watt}$ a un’antenna con un fattore di guadagno di $\num{3}$ rispetto al radiatore isotropo, questa avrà una potenza irradiata di $\qty{15}{\watt}$ EIRP.
 
 <indepth>
-Ein Halbwellendipol hat übrigens einen Gewinnfaktor von $\num{1,64}$ gegenüber dem isotropen Strahler. Mit diesem Wert kann man auch zwischen dem Gewinnfaktor bezogen auf den Halbwellendipol und dem Gewinnfaktor bezogen auf den isotropen Strahler umrechnen. Hat eine Antenne einen Gewinnfaktor von $\num{2}$ gegenüber dem Halbwellendipol, hat sie einen Gewinnfaktor von $2 \cdot 1,64 = 3,28$ gegenüber dem Kugelstrahler.
+Un dipolo a semionda ha, tra l’altro, un fattore di guadagno di $\num{1,64}$ rispetto al radiatore isotropo. Con questo valore è possibile convertire tra il fattore di guadagno riferito al dipolo a semionda e quello riferito al radiatore isotropo. Se un’antenna ha un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda, allora ha un fattore di guadagno di $2 \cdot 1,64 = 3,28$ rispetto al radiatore sferico.
 </indepth>
 
 [question:NG402]
-
-
-

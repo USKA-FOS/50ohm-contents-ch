@@ -1,25 +1,25 @@
-Ein mittengespeister Halbwellendipol ist nicht nur bei seiner Grundfrequenz stromgespeist, sondern auch bei *ungeradzahligen* Vielfachen seiner Grundfrequenz, wie in Abbildung [ref:a_stromverteilungen] gezeigt. So besitzt beispielsweise ein für das $\qty{80}{\meter}$-Band ausgelegter Dipol mit einer Grundfrequenz von $\qty{3,5}{\mega\hertz}$ weitere Resonanzen näherungsweise bei $3\cdot\qty{3,5}{\mega\hertz}=\qty{10,5}{\mega\hertz}$ und $5\cdot\qty{3,5}{\mega\hertz}=\qty{17,5}{\mega\hertz}$ und ist an diesen Frequenzen stromgespeist und niederohmig.
+Un dipolo a semionda alimentato al centro non è alimentato in corrente solo alla sua frequenza fondamentale, ma anche ai suoi *multipli dispari*, come mostrato nella figura [ref:e_stromverteilungen]. Ad esempio, un dipolo progettato per la banda degli $\qty{80}{\meter}$ con una frequenza fondamentale di $\qty{3,5}{\mega\hertz}$ presenta ulteriori risonanze approssimativamente a $3\cdot\qty{3,5}{\mega\hertz}=\qty{10,5}{\mega\hertz}$ e $5\cdot\qty{3,5}{\mega\hertz}=\qty{17,5}{\mega\hertz}$ ed è alimentato in corrente e presenta una bassa impedenza a queste frequenze.
 [question:AG207]
 
-Bei *geraden* Vielfachen hingegen ergibt sich eine Spannungsspeisung, da dann der Speisepunkt an einem Spannungsbauch liegt. Bei einem $\qty{80}{\meter}$-Dipol liegt bei einer Anregung von $2\cdot\qty{3,5}{\mega\hertz}=\qty{7}{\mega\hertz}$ oder $4\cdot\qty{3,5}{\mega\hertz}=\qty{14}{\mega\hertz}$ am mittigen Speisepunkt Stromminimum und damit eine hohe Impedanz. Diese Frequenzen sind bei einem einfachen mittengespeisten Dipol daher nicht ohne Weiteres nutzbar. Im Abschnitt "Traps" werden wir eine Möglichkeit kennenlernen, wie man zusätzliche Resonanzen gezielt auf solchen Frequenzen erzeugen kann.
+Nei *multipli pari* invece si verifica un'alimentazione in tensione, poiché il punto di alimentazione si trova su un ventre di tensione. Per un dipolo da $\qty{80}{\meter}$, a una frequenza di eccitazione di $2\cdot\qty{3,5}{\mega\hertz}=\qty{7}{\mega\hertz}$ o $4\cdot\qty{3,5}{\mega\hertz}=\qty{14}{\mega\hertz}$, nel punto di alimentazione centrale si ha un minimo di corrente e quindi un'alta impedenza. Queste frequenze non sono quindi facilmente utilizzabili con un semplice dipolo alimentato al centro. Nel paragrafo «Trappole» impareremo come generare risonanze aggiuntive su tali frequenze.
 
 [question:AG208]
 
 <margin>
-[picture:1050:a_stromverteilungen:Stromverteilungen bei verschiedenen Vielfachen derselben Grundfrequenz]
+[picture:1050:a_stromverteilungen:Distribuzioni di corrente a diverse frequenze fondamentali]
 </margin>
 
 ---
 
-Die Abbildung [ref:a_stromverteilungen_b] zeigt die Stromverteilungen für eine Grundfrequenz von $\qty{3,5}{\mega\hertz}$ und ganzzahlige Vielfache. Die Abbildung [ref:a_stromverteilungen_c] zeigt die Stromverteilungen für die Grundfrequenz und ihre ungeradzahligen Vielfachen. Die Abbildungen zeigen schematisch den *Betrag der Stromverteilung*. Die Höhe der dargestellten Strombäuche dient nur der Veranschaulichung und stellt keine absolute Stromstärke dar.
+La figura [ref:a_stromverteilungen_b] mostra le distribuzioni di corrente per una frequenza fondamentale di $\qty{3,5}{\mega\hertz}$ e i suoi multipli interi. La figura [ref:a_stromverteilungen_c] mostra le distribuzioni di corrente per la frequenza fondamentale e i suoi multipli dispari. Le figure mostrano schematicamente il *valore assoluto* della distribuzione di corrente. L'altezza dei ventri di corrente rappresentati serve solo a fini illustrativi e non indica un'intensità di corrente assoluta.
 
-Die Anzahl des Vielfachen lässt sich direkt an der Anzahl der Strombäuche erkennen: Zwei Strombäuche entsprechen dem Zweifachen der Grundfrequenz, drei Strombäuche dem Dreifachen der Grundfrequenz usw.
+Il numero del multiplo può essere dedotto direttamente dal numero di ventri di corrente: due ventri corrispondono al doppio della frequenza fondamentale, tre ventri al triplo della frequenza fondamentale, e così via.
 
-Für die folgenden Fragen betrachten wir wieder den bereits bekannten $\qty{80}{\meter}$-Dipol mit einer Gesamtlänge von etwa $\qty{40}{\meter}$. Seine Grundfrequenz liegt näherungsweise bei $\qty{3,5}{\mega\hertz}$. Um die jeweils dargestellte Anregungsfrequenz zu bestimmen, genügt es daher, die Anzahl der Strombäuche zu zählen und mit der Grundfrequenz von $\qty{3,5}{\mega\hertz}$ zu multiplizieren.
+Per le domande seguenti consideriamo nuovamente il noto dipolo da $\qty{80}{\meter}$ con una lunghezza totale di circa $\qty{40}{\meter}$. La sua frequenza fondamentale è approssimativamente $\qty{3,5}{\mega\hertz}$. Per determinare la frequenza di eccitazione rappresentata, è sufficiente contare il numero di ventri di corrente e moltiplicarlo per la frequenza fondamentale di $\qty{3,5}{\mega\hertz}$.
 
 <margin>
-[picture:1137:a_stromverteilungen_b:Stromverteilungen für Grundfrequenz von $\qty{3,5}{\mega\hertz}$ und ganzzahligen Vielfachen]
-[picture:1138:a_stromverteilungen_c:Stromverteilungen für Grundfrequenz von $\qty{3,5}{\mega\hertz}$ und ungeradzahligen Vielfachen]
+[picture:1137:a_stromverteilungen_b:Distribuzioni di corrente per frequenza fondamentale di $\qty{3,5}{\mega\hertz}$ e multipli interi]
+[picture:1138:a_stromverteilungen_c:Distribuzioni di corrente per frequenza fondamentale di $\qty{3,5}{\mega\hertz}$ e multipli dispari]
 </margin>
 
 [question:AG203]

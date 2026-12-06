@@ -1,47 +1,44 @@
-Wie bereits im Abschnitt [sec:gleichrichter_1] gezeigt, lässt eine einzelne Diode nur die positive Halbwelle durch. Damit daraus eine nutzbare Gleichspannung entsteht, wird zusätzlich mindestens ein Kondensator benötigt, der die pulsierende Ausgangsspannung glättet (siehe Schaltung [ref:a_einweggleichrichtung_c]).
+**IN LAVORAZIONE**
+**TODO: Inserire simulazione: https://tinyurl.com/22m65xlw**
+
+
+Come già mostrato nella sezione [sec:gleichrichter_1], un singolo diodo lascia passare solo la mezza onda positiva. Per ottenere da ciò una tensione continua utilizzabile, è inoltre necessario almeno un condensatore che livelli la tensione d’uscita pulsante (vedi circuito [ref:a_einweggleichrichtung_c]).
 
 <margin>
-[picture:795:a_einweggleichrichtung_c:Einweggleichrichtung mit Kondensator]
+[picture:795:a_einweggleichrichtung_c:Raddrizzamento a semionda con condensatore]
 </margin>
 
 ---
 
-Bei der positiven Halbwelle leitet die Diode $D$ und lässt Strom fließen. In dieser Zeit lädt sich der Kondensator $C_L$ auf den Spitzenwert der Wechselspannung auf. Zum Zeitpunkt der negativen Halbwelle sperrt die Diode $D$ den Strom und der Kondensator $C_L$ entlädt sich über den Lastwiderstand $R_L$.
+Durante la mezza onda positiva, il diodo $D$ conduce e lascia fluire la corrente. In questo periodo il condensatore $C_L$ si carica al valore di picco della tensione alternata. Al momento della mezza onda negativa, il diodo $D$ blocca la corrente e il condensatore $C_L$ si scarica attraverso la resistenza di carico $R_L$.
 
-Somit stellt sich am Lastwiderstand $R_L$ eine leicht pulsierende Gleichspannung $U_L$ ein (vgl. Abb.[ref:a_Restwelligkeit]). Um so größer die Kapazität des Kondensator ist, desto gleichmäßiger wird die Gleichspannung am Lastwiderstand geglättet.
+Pertanto, sulla resistenza di carico $R_L$ si stabilisce una tensione continua $U_L$ leggermente pulsante (cfr. fig.[ref:a_Restwelligkeit]). Più grande è la capacità del condensatore, più uniforme sarà la tensione continua livellata sulla resistenza di carico.
 
 <margin>
-[picture:75:a_Restwelligkeit:Welligkeit der Ausgangsgleichspannung $U_L$]
+[picture:75:a_Restwelligkeit:Ondulazione della tensione continua d’uscita $U_L$]
 </margin>
 
-Bei der Bemessung von Diode und Kondensator müssen wir jedoch wissen, dass die Trafo-Spannungen als Effektivspannungen $U_{\mathrm{eff}}$ angegeben werden. Somit müssen wir die Spitzenspannung $\hat{U}$ vorher bestimmen.
+Nel dimensionamento del diodo e del condensatore dobbiamo però sapere che le tensioni del trasformatore sono indicate come tensioni efficaci $U_{\mathrm{eff}}$. Pertanto dobbiamo determinare prima la tensione di picco $\hat{U}$.
 
 $\hat{U} = \sqrt{2} \cdot U_{\mathrm{eff}}$
 
-Wenn an einem Transformator z. B. die Spannung $U_a = \qty{15}{\volt}$ angegeben ist, rechnen wir:
+Se su un trasformatore è indicata ad esempio la tensione $U_a = \qty{15}{\volt}$, calcoliamo:
 
 $\hat{U} = \sqrt{2} \cdot U_{\mathrm{eff}} = \sqrt{2} \cdot \qty{15}{\volt} = \qty{21,21}{\volt}$
 
-Somit wird sich ohne Last eine Leerlaufspitzenspannung von ca. $\qty{21}{\volt}$ einstellen.
+Pertanto, senza carico, si stabilirà una tensione di picco a vuoto di circa $\qty{21}{\volt}$.
 
 [question:AD302]
 
-Bei nachfolgender Frage müssen wir das Übersetzungsverhältnis vom Trafo anwenden, um unsere Ausgangsspannung zu ermitteln. Wir setzten also für die effektive Eingangsspannung $U_{\mathrm{eff}}$ ein zwanzigstel der Trafoeingangsspannung von $\qty{230}{\volt}$ ein. Von der Spitzenspannung können wir dann die Hälfte der Spannung nochmal addieren um den Sicherheitsaufschlag zu berücksichtigen.
+Nella domanda seguente dobbiamo applicare il rapporto di trasformazione del trasformatore per determinare la nostra tensione d’uscita. Quindi sostituiamo per la tensione efficace d’ingresso $U_{\mathrm{eff}}$ un ventesimo della tensione d’ingresso del trasformatore di $\qty{230}{\volt}$. Dalla tensione di picco possiamo poi aggiungere ancora la metà della tensione per considerare il margine di sicurezza.
 
 [question:AD303]
 
-Für die Lösung der folgenden Aufgabe müssen wir erkennen, dass der Spitzenwert der negativen Halbwelle und die Kondensatorspannung sich addieren und die Diode in Sperrrichtung belasten. Dies ist die höchste Spannung, die an der Diode in Sperrrichtung auftreten kann.
+Per risolvere il seguente esercizio dobbiamo riconoscere che il valore di picco della mezza onda negativa e la tensione del condensatore si sommano e sottopongono il diodo a una tensione inversa. Questa è la tensione più alta che può verificarsi sul diodo in polarizzazione inversa.
 
-Wir rechnen: $U_{\mathrm{sperr}} = 2 \cdot \hat{u}$
-Zu berücksichtigen sind dann noch das Übersetzungsverhältnis $5 : 1$  des Netztransformators und der Sicherheitsaufschlag von $\qty{20}{\percent}$.
+Calcoliamo: $U_{\mathrm{sperr}} = 2 \cdot \hat{u}$
+Da considerare sono poi il rapporto di trasformazione $5 : 1$ del trasformatore di rete e il margine di sicurezza del $\qty{20}{\percent}$.
 
 [question:AD304]
 
-<indepth>
-%TODO Simulation einbauen: https://tinyurl.com/22m65xlw
-%ARK:tinyurl-Link aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
-%ARK:Der Parameter running=true bewirkt einen sofortigen Start der Simulation.
-%ARK:Der Parameter ctz bezeichnet die simulierte Schaltung. 
-
-Mit der folgenden [Simulation einer Einweggleichrichtung](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWcMBMcUHYMGZIA4UA2ATmIxAUgoqoQFMBaMMAKADcQU89OFDPuIACzYUUcDRCikVWdAQsAKgJ4o+wvFRFitUaGIYwhxSpCGRCfQnjD5s4aBjAjLkYmpTZsJYo3IxSYhYAEw0qNX5CFCFefjFgugAzAEMAVwAbABcWAGMQKJiI-OjhUXEYeHso6CFjUS4iShRibz04VgB3MNKxAp6oFgAnEBw49VH+qls4Fi6+oomiyFnimO0R1vXlgAcQTXD1ff77WRWJ9aOts9aio6WWXaFNWO71k4HdsAwx-i-+N-KKz+Ly4qnUyy6wPWoMmD26YHcq3AiPeEKRCN6JXuXSeU0RuJeywA9uBejEtNgEDFCOY9BApiwScx8uTSlTwIQ5BBuYzwEgaeIROywJy6ZxwLyeAKKeznjAIPZWEA&running=true) kann man das Verhalten des Einweggleichrichters aus der Schaltung [ref:a_einweggleichrichtung_c] anschaulich verfolgen. Auch die Restwelligkeit, wie sie in der Abbildung [ref:a_Restwelligkeit] gezeigt ist, lässt sich beobachten. 
-</indepth>
+%TODO Inserire simulazione: https://tinyurl.com/22m65xlw

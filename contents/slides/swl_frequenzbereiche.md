@@ -1,22 +1,22 @@
-## Amateurfunkbänder
+## Bande di radioamatore
 
-* Bänder werden meist nach ihrer ungefähren Wellenlänge bezeichnet
-* Je höher die Frequenz, desto kürzer die Wellenlänge
-* Beispiel: Der Bereich um $\qty{3,6}{\mega\hertz}$ heißt $\qty{80}{\meter}$-Band
+* Le bande vengono generalmente indicate in base alla loro lunghezza d’onda approssimativa
+* Più alta è la frequenza, più corta è la lunghezza d’onda
+* Esempio: la gamma intorno a $\qty{3,6}{\mega\hertz}$ è chiamata banda degli $\qty{80}{\meter}$
 
 <fragment>
 $\lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]} \qquad f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]}$
 </fragment>
 
 <note>
-Die Formeln sind eine Merkhilfe. Für den Empfang ist vor allem die sichere Zuordnung zwischen Frequenzbereich und Bandname wichtig.
+Le formule sono un aiuto mnemonico. Per la ricezione è importante soprattutto l’associazione sicura tra banda di frequenza e nome della banda.
 </note>
 
---- style="font-size: 0.75em;"
+--- style=«font-size: 0.75em;»
 
-### Wichtige Amateurfunkbänder
+### Bande di radioamatore importanti
 
-| l: Frequenzbereich | l: Bandbezeichnung |
+| l: Banda di frequenza | l: Denominazione della banda |
 | $\qtyrange{1,810}{2,000}{\mega\hertz}$ | $\qty{160}{\meter}$ |
 | $\qtyrange{3,5}{3,8}{\mega\hertz}$ | $\qty{80}{\meter}$ |
 | $\qtyrange{7,0}{7,2}{\mega\hertz}$ | $\qty{40}{\meter}$ |
@@ -27,7 +27,7 @@ Die Formeln sind eine Merkhilfe. Für den Empfang ist vor allem die sichere Zuor
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qty{70}{\centi\meter}$ |
 
 <note>
-Bandgrenzen können vom Land und den jeweiligen Nutzungsbestimmungen abhängen. Für die Fragen gelten die angegebenen deutschen Bereiche.
+I limiti delle bande possono variare a seconda del paese e delle normative di utilizzo vigenti. Per le domande valgono le gamme tedesche indicate.
 </note>
 
 ---

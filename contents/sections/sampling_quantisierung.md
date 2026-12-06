@@ -1,65 +1,66 @@
-Bei der Digitalisierung eines analogen Signals müssen zwei Eigenschaften betrachtet werden: Zu welchen Zeitpunkten wird das Signal gemessen und mit welcher Genauigkeit können die gemessenen Werte dargestellt werden? Die beiden dazugehörigen Schritte werden als *Sampling* und *Quantisierung* bezeichnet.
+Nella digitalizzazione di un segnale analogico è necessario considerare due proprietà: in quali istanti temporali viene misurato il segnale e con quale precisione i valori misurati possono essere rappresentati. I due passaggi corrispondenti sono denominati *campionamento* e *quantizzazione*.
 
-Die Begriffe *zeitkontinuierlich*, *zeitdiskret*, *wertkontinuierlich* und *wertdiskret* beschreiben dabei zwei voneinander unabhängige Eigenschaften eines Signals. Einerseits kann betrachtet werden, ob das Signal zu jedem beliebigen Zeitpunkt definiert ist. Andererseits kann betrachtet werden, ob es beliebige Werte annehmen kann.
+I termini *a tempo continuo*, *a tempo discreto*, *a valori continui* e *a valori discreti* descrivono due proprietà indipendenti di un segnale. Da un lato si può considerare se il segnale è definito in ogni istante temporale arbitrario. Dall'altro si può considerare se può assumere valori arbitrari.
 
-Ein ideales analoges Signal ist sowohl *zeitkontinuierlich* als auch *wertkontinuierlich*. Es ist zu jedem beliebigen Zeitpunkt definiert und kann innerhalb seines Wertebereichs beliebige Zwischenwerte annehmen. Ein solches Signal zeigt die Abbildung [ref:a_wertkont_zeitkont].
+Un segnale analogico ideale è sia *a tempo continuo* che *a valori continui*. È definito in ogni istante temporale arbitrario e può assumere qualsiasi valore intermedio all'interno del suo intervallo di valori. Un segnale di questo tipo è mostrato nella figura [ref:a_wertkont_zeitkont].
 
 ---
 
-Analoge Signale besitzen keine kleinste zeitliche Auflösung und sind zeitlich fortlaufend. Sie werden daher als *zeitkontinuierlich* bezeichnet. Beim Sampling wird ein solches Signal dagegen nur zu bestimmten Zeitpunkten gemessen, also abgetastet. Die einzelnen Abtastwerte bezeichnet man als *Samples*.
+I segnali analogici non possiedono una risoluzione temporale minima e sono continui nel tempo. Per questo motivo sono definiti *a tempo continuo*. Nel campionamento, invece, un segnale di questo tipo viene misurato solo in istanti temporali specifici, cioè viene campionato. I singoli valori di campionamento sono chiamati *campioni*.
 
-Die Samples stellen jeweils nur den Momentanzustand des Signals zum Zeitpunkt der Abtastung dar. Zwischen zwei Abtastzeitpunkten kann sich das analoge Signal weiter verändern. Da nach dem Sampling nur noch einzelne, zeitlich voneinander getrennte Werte vorliegen, bezeichnet man das abgetastete Signal als *zeitdiskret*.
+I campioni rappresentano solo lo stato istantaneo del segnale al momento del campionamento. Tra due istanti di campionamento il segnale analogico può continuare a variare. Poiché dopo il campionamento sono disponibili solo valori separati nel tempo, il segnale campionato viene definito *a tempo discreto*.
 
-Die Abbildung [ref:a_wertkont_zeitdisk] zeigt ein solches ideal abgetastetes Signal. Es ist *zeitdiskret*, da nur zu bestimmten Abtastzeitpunkten Werte vorliegen. Die einzelnen Samples können zunächst jedoch noch beliebige Werte annehmen und sind daher *wertkontinuierlich*.
+La figura [ref:a_wertkont_zeitdisk] mostra un segnale campionato in modo ideale. È *a tempo discreto* poiché sono disponibili valori solo in istanti di campionamento specifici. Tuttavia, i singoli campioni possono inizialmente assumere ancora valori arbitrari e sono quindi *a valori continui*.
 
 <margin>
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
-[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und Zeitdiskretes Signal]
+[picture:408:a_wertkont_zeitkont:Segnale a valori e tempo continui]
+[picture:409:a_wertkont_zeitdisk:Segnale a valori continui e tempo discreto]
 </margin>
 
 [question:AF601]
 [question:AF603]
 
-Den Vorgang, bei dem ein zeitkontinuierliches Signal zu bestimmten Zeitpunkten abgetastet und dadurch in ein zeitdiskretes Signal überführt wird, bezeichnet man als *Sampling*.
+Il processo in cui un segnale a tempo continuo viene campionato in istanti specifici e convertito in un segnale a tempo discreto è chiamato *campionamento*.
+
 
 [question:AF606]
 
-Die Geschwindigkeit, mit der die Abtastung eines analogen Signals vorgenommen wird, wird als *Samplingrate* oder *Abtastrate* bezeichnet. Sie gibt an, wie viele Samples pro Zeiteinheit, beispielsweise pro Sekunde, aufgenommen werden.
+La velocità con cui viene effettuato il campionamento di un segnale analogico è chiamata *frequenza di campionamento* o *Abtastrate*. Essa indica quanti campioni vengono acquisiti per unità di tempo, ad esempio per secondo.
 
-Analoge Tonsignale werden bei digitalen Datenträgern wie CDs beispielsweise mit einer Samplingrate von $\num{44100}$ Samples pro Sekunde (Einheit $\unit{\sps}$), oder kurz $\qty{44,1}{\kilo\sps}$, abgetastet.
+I segnali audio analogici nei supporti digitali come i CD vengono campionati, ad esempio, con una frequenza di campionamento di $\num{44100}$ campioni al secondo (unità $\unit{\sps}$), o brevemente $\qty{44,1}{\kilo\sps}$.
 
 [question:AF615]
 
 ---
 
-Neben der zeitlichen Auflösung spielt bei der Digitalisierung auch die Auflösung der gemessenen Werte eine Rolle. Analoge Signale können beliebige Spannungswerte annehmen und zwischen diesen ohne feste Zwischenstufen variieren. Man bezeichnet sie deshalb als *wertkontinuierlich*.
+Oltre alla risoluzione temporale, nella digitalizzazione riveste un ruolo importante anche la risoluzione dei valori misurati. I segnali analogici possono assumere valori di tensione arbitrari e variare tra questi senza stadi intermedi fissi. Per questo motivo sono definiti *a valori continui*.
 
-Bei der Digitalisierung steht dagegen nur eine begrenzte Anzahl möglicher Zahlenwerte zur Verfügung. Ein gemessener Spannungswert muss daher einer dieser festen Stufen zugeordnet werden. Das Signal ist danach *wertdiskret*.
+Nella digitalizzazione, invece, è disponibile solo un numero limitato di valori numerici possibili. Un valore di tensione misurato deve quindi essere assegnato a uno di questi stadi fissi. Il segnale diventa quindi *a valori discreti*.
 
-Liegt ein analoger Signalwert zwischen zwei möglichen Stufen, muss entschieden werden, welcher Stufe der gemessene Wert zugeordnet wird. Diesen Vorgang bezeichnet man als *Quantisierung*. Das zuvor wertkontinuierliche Signal wird dabei auf eine endliche Anzahl möglicher Werte abgebildet.
+Se un valore di segnale analogico si trova tra due stadi possibili, è necessario decidere a quale stadio assegnare il valore misurato. Questo processo è chiamato *quantizzazione*. Il segnale precedentemente a valori continui viene così mappato su un numero finito di valori possibili.
 
 [question:AF605]
 
-Die Abbildung [ref:a_wertdisk_zeitkont] zeigt zur Veranschaulichung ein *wertdiskretes, aber zeitkontinuierliches Signal*. Das Signal ist weiterhin zu jedem Zeitpunkt definiert, kann jedoch nur bestimmte, fest vorgegebene Werte annehmen. Die möglichen Werte sind also bereits quantisiert, die Zeit hingegen noch nicht diskretisiert.
+La figura [ref:a_wertdisk_zeitkont] mostra, a titolo di esempio, un segnale *a valori discreti ma a tempo continuo*. Il segnale è ancora definito in ogni istante temporale, ma può assumere solo valori specifici e predefiniti. I valori possibili sono quindi già quantizzati, mentre il tempo non è ancora stato discretizzato.
 
-Werden Sampling und Quantisierung miteinander kombiniert, entsteht ein *wert- und zeitdiskretes Signal*, wie es in Abbildung [ref:a_wertdisk_zeitdisk] dargestellt ist. Es liegen nur zu bestimmten Zeitpunkten Samples vor, und auch deren mögliche Werte sind auf feste Stufen beschränkt. Dies entspricht der digitalen Darstellung eines zuvor analogen Signals.
+Se il campionamento e la quantizzazione vengono combinati, si ottiene un segnale *a valori e tempo discreti*, come mostrato nella figura [ref:a_wertdisk_zeitdisk]. Sono disponibili campioni solo in istanti temporali specifici e anche i loro valori possibili sono limitati a stadi fissi. Questo corrisponde alla rappresentazione digitale di un segnale precedentemente analogico.
 
 <tip>
-Zur Veranschaulichung kann man einen analogen Dimmer mit einem Stufenschalter vergleichen. Mit einem analogen Dimmer lässt sich die Helligkeit einer Lampe beliebig fein einstellen. Mit einem Stufenschalter mit beispielsweise $\num{5}$ Stufen stehen dagegen nur $\num{5}$ verschiedene Helligkeitswerte zur Verfügung. Zwischenwerte sind nicht möglich.
+Per visualizzare il concetto, si può paragonare un dimmer analogico a un interruttore a gradini. Con un dimmer analogico è possibile regolare la luminosità di una lampada in modo estremamente preciso. Con un interruttore a gradini con, ad esempio, $\num{5}$ gradini, sono disponibili solo $\num{5}$ valori di luminosità diversi. Non sono possibili valori intermedi.
 
-Soll eine mit dem analogen Dimmer eingestellte Helligkeit mit dem Stufenschalter nachgebildet werden, muss die am besten passende Stufe gewählt werden. Genau dies entspricht dem Prinzip der Quantisierung: Ein kontinuierlicher Wert wird einem von mehreren fest vorgegebenen Werten zugeordnet.
+Se si vuole riprodurre una luminosità impostata con il dimmer analogico utilizzando l'interruttore a gradini, è necessario scegliere il gradino più adatto. Questo corrisponde esattamente al principio della quantizzazione: un valore continuo viene assegnato a uno di diversi valori predefiniti.
 </tip>
 
 <margin>
-[picture:410:a_wertdisk_zeitkont:Wertdiskretes und Zeitkontinuierliches Signal]
-[picture:411:a_wertdisk_zeitdisk:Wert- und Zeitdiskretes Signal]
+[picture:410:a_wertdisk_zeitkont:Segnale a valori discreti e tempo continuo]
+[picture:411:a_wertdisk_zeitdisk:Segnale a valori e tempo discreti]
 </margin>
 
 [question:AF602]
 [question:AF604]
 
 <indepth>
-Hier gibt es die Möglichkeit das Ganze nochmal auszuprobieren. Ein zeitkontinuierliches Sinus-Signal wird von einem AD-Umsetzer digitalisiert und anschließend wieder von einem DA-Umsetzer in ein zeitkontinuierliches, aber immer noch wertdiskretes, analoges Signal gewandelt. An den Reglern kann man die Zeitquantisierung und die Wertquantisierung der AD/DA-Umsetzer einstellen.
+Qui è possibile sperimentare il tutto in modo pratico. Un segnale sinusoidale a tempo continuo viene digitalizzato da un convertitore AD e successivamente riconvertito da un convertitore DA in un segnale analogico a tempo continuo, ma ancora a valori discreti. Con i regolatori è possibile impostare la quantizzazione temporale e dei valori dei convertitori AD/DA.
 
 [include:quantisierung_und_sampling]
 </indepth>

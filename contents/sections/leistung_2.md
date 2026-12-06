@@ -1,84 +1,84 @@
-Wir haben den Leistungsbegriff bereits als Produkt aus Strom und Spannung ($P = U \cdot I$) kennengelernt. Hier vertiefen wir dieses Thema weiter, indem wir uns unter anderem mit dem Umstellen von Formeln befassen.
+Abbiamo già incontrato il concetto di potenza come prodotto tra corrente e tensione ($P = U \cdot I$). Qui approfondiamo ulteriormente l'argomento occupandoci, tra l'altro, del riarrangiamento delle formule.
 
 ---
 
-Dazu betrachten wir die Schaltung in Abbildung [ref:e_leistung_r]. Sie zeigt, wie an einem Widerstand elektrische Leistung in Wärme umgesetzt wird. Angenommen, die Größen $P$ und $R$ sind bekannt, so lässt sich mithilfe der Leistungsformel ($P = U \cdot I$) und des ohmschen Gesetzes ($U = R \cdot I$) die Spannung $U$ bestimmen.
+A questo scopo consideriamo il circuito mostrato nella figura [ref:e_leistung_r]. Essa illustra come in una resistenza la potenza elettrica venga convertita in calore. Supponendo noti i valori di $P$ e $R$, è possibile determinare la tensione $U$ utilizzando la formula della potenza ($P = U \cdot I$) e la legge di Ohm ($U = R \cdot I$).
 
 <margin>
-[picture:1013:e_leistung_r:Leistung wird am Widerstand $R$ in Wärme umgesetzt]
+[picture:1013:e_leistung_r:La potenza viene dissipata come calore nella resistenza $R$]
 </margin>
-  
+
 ---
 
 <tip>
-Die hergeleiteten Formeln sind auch übersichtlich in der [Formelsammlung des BAKOM](https://www.bakom.admin.ch/dam/de/sd-web/ooOLDCmCmEmX/formelsammlung.pdf) zu finden. 
+Le formule derivate sono disponibili anche in modo chiaro nella [raccolta di formule dell'UFCOM](https://www.bakom.admin.ch/dam/de/sd-web/ooOLDCmCmEmX/formelsammlung.pdf).
 </tip>
-  
-Zunächst stellen wir dazu die Gleichung des ohmschen Gesetzes nach dem Strom um:
+
+Innanzitutto, riordiniamo l'equazione della legge di Ohm per esprimere la corrente:
 
 $\begin{align*} U &= R \cdot I &\quad\quad\quad &|~: R\\ \frac{U}{R} &= \frac{\cancel{R} \cdot I}{\cancel{R}}\\[1.5ex] I &= \frac{U}{R}.\end{align*}$
 
-Setzen wir diesen Ausdruck für $I$ in unsere Leistungsformel ein, so ergibt sich:
+Sostituendo questa espressione di $I$ nella formula della potenza, otteniamo:
 
 $\begin{split} P &= U \cdot \frac{U}{R}\\P&=\frac{U^2}{R}.\end{split}$
 
-Diese Gleichung lösen wir nach $U^2$ auf, indem wir beide Seiten mit R multiplizieren:
+Riordiniamo questa equazione per $U^2$ moltiplicando entrambi i membri per $R$:
 
 $\begin{align*} P &= \frac{U^2}{R} &\quad\quad\quad &|~\cdot R\\ U^2 &= P \cdot R.\end{align*}$
 
-Nun möchten wir die Spannung $U$ bestimmen. Dazu wenden wir die Umkehroperation des Quadrierens an, nämlich das Ziehen der Quadratwurzel. Dadurch erhalten wir:
+Ora vogliamo determinare la tensione $U$. A questo scopo applichiamo l'operazione inversa dell'elevamento al quadrato, cioè l'estrazione della radice quadrata. Otteniamo così:
 
 $\begin{align*} U^2 &= P \cdot R &\quad\quad\quad &|~\sqrt{~~}\\ U &= \sqrt{P \cdot R}.\end{align*}$
 
-In einigen Prüfungsfragen ist es wichtig, die richtigen Zusammenhänge zu erkennen. Mithilfe der Formelsammlung lässt sich die korrekte Lösung jederzeit herleiten.
+In alcuni quesiti d'esame è importante saper riconoscere le giuste relazioni. Con l'aiuto della raccolta di formule è possibile derivare in qualsiasi momento la soluzione corretta.
 
 [question:EB504]
-  
-Auch für den Strom $I$ lässt sich durch Einsetzen des ohmschen Gesetzes in die Leistungsformel der Zusammenhang zwischen Strom $I$, Widerstand $R$ und Leistung $P$ herleiten.
 
-Wir starten mit den beiden Gleichungen $P = U \cdot I$ und $U = R \cdot I$. Setzt man die zweite Gleichung in die erste für $U$ ein, ergibt sich:
+Anche per la corrente $I$ è possibile derivare, sostituendo la legge di Ohm nella formula della potenza, la relazione tra corrente $I$, resistenza $R$ e potenza $P$.
+
+Partiamo dalle due equazioni $P = U \cdot I$ e $U = R \cdot I$. Sostituendo la seconda equazione nella prima per $U$, otteniamo:
 
 $\begin{split} P &= R \cdot I \cdot I\\ P &= I^2 \cdot R.\end{split}$
 
-Wir lösen nach $I^2$ auf, indem wir beide Seiten durch R teilen: 
+Riordiniamo per $I^2$ dividendo entrambi i membri per $R$:
 
 $\begin{align*} P &= I^2 \cdot R &\quad\quad\quad &|~:~R\\ I^2 &= \frac{P}{R}.\end{align*}$
 
-Im letzen Schritt ziehen wir dann die Wurzel:
+Nell'ultimo passaggio estraiamo la radice:
 
 $\begin{align*} I^2 &= \frac{P}{R} &\quad\quad\quad &|~\sqrt{~~}\\ I &= \sqrt{\frac{P}{R}}\end{align*}$
 
 [question:EB505]
 
-Kennt man die Leistung $P$ und den Strom $I$ oder die Spannung $U$, kann man daraus stets auch den Widerstand $R$ berechnen.
+Se si conoscono la potenza $P$ e la corrente $I$ o la tensione $U$, è sempre possibile calcolare la resistenza $R$.
 
-Wir kennen bereits:
+Abbiamo già visto che:
 
 $P=\frac{U^2}{R}$
 
-Wir lösen nach R auf, indem wir beide Seiten der Gleichung mit R multiplizieren und dann durch P teilen:
+Riordiniamo per $R$ moltiplicando entrambi i membri dell'equazione per $R$ e poi dividendo per $P$:
 
 $R = \frac{U^2}{P}$
 
-Andererseits ist $P = I^2 \cdot R$. Wir teilen beide Seiten durch $I^2$ und erhalten den gesuchten Ausdruck:
+D'altra parte, $P = I^2 \cdot R$. Dividendo entrambi i membri per $I^2$, otteniamo l'espressione cercata:
 
 $R = \frac{P}{I^2}$
 
 [question:EB506]
 
-Alle zuvor vorgestellten Zusammenhänge der Gleichspannungstechnik zwischen Leistung, Strom und Spannung gelten auch für Wechselstrom. Allerdings müssen dabei die Effektivwerte von Strom und Spannung verwendet werden. In einem vorherigen Kapitel [sec:spitze_effektiv_wert] haben wir bereits kennen gelernt, wie man aus dem Spitzenwert den Effektivwert berechnet: 
+Tutte le relazioni tra potenza, corrente e tensione presentate finora, valide per la tecnica in tensione continua, si applicano anche alla corrente alternata. Tuttavia, in questo caso devono essere utilizzati i valori efficaci di corrente e tensione. In un capitolo precedente [sec:spitze_effektiv_wert] abbiamo già imparato a calcolare il valore efficace partendo dal valore di picco:
 
-$U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}\text{ bzw. }\hat{U} = U_\text{eff} \cdot \sqrt{2}$
+$U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}\text{ ovvero }\hat{U} = U_\text{eff} \cdot \sqrt{2}$
 
 [question:EB503]
 
-Das bedeutet, dass wir mit allen zuvor hergeleiteten Formeln nun auch die folgenden Aufgaben aus der Welt der Hochfrequenz – also der Wechselspannung – berechnen können.
+Ciò significa che, con tutte le formule derivate in precedenza, possiamo ora risolvere anche esercizi relativi al mondo dell'alta frequenza, cioè della tensione alternata.
 
 %%%%%
 
 [question:EB507]
 
-Der Effektivwert beträgt hier $U_\text{eff} = \qty{100}{\volt}$. Der Abschlusswiderstand beträgt $\qty{50}{\ohm}$ (reiner Wirkwiderstand). Gesucht ist die Leistung an der Last.
+Il valore efficace della tensione è $U_\text{eff} = \qty{100}{\volt}$. La resistenza di terminazione è $\qty{50}{\ohm}$ (resistenza attiva pura). Si chiede di calcolare la potenza dissipata dal carico.
 
 $P = \frac{U^2}{R} =\frac{(\qty{100}{\volt})^2}{\qty{50}{\ohm}} = \qty{200}{\watt}$
 
@@ -86,15 +86,15 @@ $P = \frac{U^2}{R} =\frac{(\qty{100}{\volt})^2}{\qty{50}{\ohm}} = \qty{200}{\wat
 
 [question:EB508]
 
-Auch wenn der Strom bekannt ist, kann man mit der bekannten Formel $P = I^2 \cdot R$ berechnen. Wir setzen ein:
-  
+Anche se è nota la corrente, è possibile calcolare la potenza con la formula nota $P = I^2 \cdot R$. Sostituendo i valori:
+
 $P = (\qty{2}{\ampere})^2 \cdot \qty{50}{\ohm} = \qty{200}{\watt}$
 
 %%%%%
 
 [question:EB509]
 
-Zur Berechnung der Leistung, die in einem $\qty{100}{\ohm}$-Widerstand umgesetzt wird, an dem eine Spannung von $\qty{10}{\volt}$ abfällt, benutzen wir wieder:
+Per calcolare la potenza dissipata in una resistenza di $\qty{100}{\ohm}$ ai cui capi è presente una tensione di $\qty{10}{\volt}$, utilizziamo nuovamente:
 
 $P = \frac{U^2}{R} = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} = \qty{1}{\watt} $
 
@@ -102,19 +102,19 @@ $P = \frac{U^2}{R} = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} = \qty{1}{\watt
 
 [question:EB510]
 
-Die Beantwortung dieser Frage bedarf eines gewissen Nachdenkens. Es ist sowohl eine maximale Spannungsfestigkeit ($\qty{700}{\volt}$) als auch eine Maximalleistung ($\qty{1}{\watt}$) angegeben. Es fragt sich nur, welche Grenze zuerst erreicht wird, wenn wir die Spannung erhöhen.
+La risposta a questo quesito richiede una certa riflessione. Sono indicati sia un valore massimo di tenuta in tensione ($\qty{700}{\volt}$) che una potenza massima ($\qty{1}{\watt}$). Ci si chiede quale dei due limiti venga raggiunto per primo all'aumentare della tensione.
 
-Berechnen wir zunächst die Spannung, die am Widerstand ($\qty{10}{\kilo\ohm}$) anliegen muss, damit gerade die zulässige Leistung erreicht wird. Dazu rechnen wir (Herleitung weiter oben):
+Calcoliamo innanzitutto la tensione che deve essere applicata alla resistenza ($\qty{10}{\kilo\ohm}$) affinché venga raggiunta la potenza ammissibile. A questo scopo utilizziamo (derivazione già vista in precedenza):
 
 $U = \sqrt{P \cdot R} = \sqrt{\qty{1}{\watt} \cdot \qty{10000}{\ohm}} = \qty{100}{\volt}$
 
-Das ist dann auch schon die gesuchte maximale Gleichspannung!
+Quindi la massima tensione continua è proprio 100 V!
 
 %%%%%
 
 [question:EB511]
 
-Hier ist der Rechenweg derselbe wie in der Aufgabe davor, nur die Zahlenwerte sind anders:
+Il procedimento di calcolo è lo stesso del quesito precedente, ma con valori numerici diversi:
 
 $U = \sqrt{P \cdot R} = \sqrt{\qty{6}{\watt} \cdot \qty{10^5}{\ohm}} \approx \qty{774,6}{\volt} \approx \qty{775}{\volt}$
 
@@ -122,30 +122,30 @@ $U = \sqrt{P \cdot R} = \sqrt{\qty{6}{\watt} \cdot \qty{10^5}{\ohm}} \approx \qt
 
 [question:EB512]
 
-Wenn der Widerstandswert und die maximale Belastbarkeit gegeben sind und nach dem Maximalstrom gefragt wird, verwenden wir die Beziehung:
+Se sono noti il valore della resistenza e la capacità di carico massima e si chiede di determinare la corrente massima, utilizziamo la relazione:
 
 $I = \sqrt{\frac{P}{R}} =  \sqrt{\frac{\qty{23}{\watt}}{\qty{120}{\ohm}}} \approx \qty{0,4378}{\ampere} \approx \qty{438}{\milli\ampere}$
 
 [question:EB513]
 
-In dieser Frage wird ein Oszilloskop verwendet, um die Spitzen-Spitzen Spannung an der Last zu messen. Diese Spannung beträgt $U_\text{SS} = \qty{25}{\volt}$. Das bedeutet die Spitzenspannung beträgt $\hat{U} = \qty{12,5}{\volt}$ Wir berechnen zunächst den Effektivwert der Spannung:
+In questo quesito viene utilizzato un oscilloscopio per misurare la tensione picco-picco ai capi del carico. Tale tensione è $U_\text{SS} = \qty{25}{\volt}$. Ciò significa che la tensione di picco è $\hat{U} = \qty{12,5}{\volt}$. Calcoliamo innanzitutto il valore efficace della tensione:
 
 $U_\text{eff} = \frac{\hat{U}}{\sqrt{2}} = \frac{\qty{12,5}{\volt}}{\sqrt{2}} \approx \qty{8,84}{\volt}$
 
-Dann ist der Effektivstrom (Ohmsches Gesetz):
+La corrente efficace (legge di Ohm) è quindi:
 
 $I_\text{eff} = \frac{U_\text{eff}}{R} = \frac{\qty{8,84}{\volt}}{\qty{1000}{\ohm}} \approx \qty{8,8}{\milli\ampere}$
 
-Damit ließe sich auch die effektive Leistung berechnen, doch so weit geht die Frage hier nicht.
+Con questi valori sarebbe possibile calcolare anche la potenza efficace, ma la domanda non richiede questo passaggio.
 
 ---
 
 [question:EB514]
 
-Die Antwort zu dieser Frage schließlich lässt sich sehr gut im Kopf rechnen. Hier werden 11 gleiche Widerstände, wie in Abbildung [ref:e_dummyload_11] gezeigt, parallel geschaltet. Das heißt, der Strom durch jeden einzelnen Widerstand ist $1/11$ des Gesamtstroms. Also ist die Leistung an jedem Widerstand auch nur $1/11$ der Gesamtleistung.
+La risposta a questo quesito può essere calcolata molto facilmente a mente. Qui vengono collegati in parallelo 11 resistori identici, come mostrato nella figura [ref:e_dummyload_11]. Ciò significa che la corrente che scorre in ciascun resistore è $1/11$ della corrente totale. Pertanto, anche la potenza dissipata da ogni singolo resistore è solo $1/11$ della potenza totale.
 
-Also ist die zulässige Gesamtleistung $11 \cdot \qty{5}{\watt} =\qty{55}{\watt}$.
+Quindi la potenza totale ammissibile è $11 \cdot \qty{5}{\watt} =\qty{55}{\watt}$.
 
 <margin>
-[picture:1014:e_dummyload_11:Dummyload aus 11 gleich großen Widerständen]
+[picture:1014:e_dummyload_11:Carico fittizio composto da 11 resistori di uguale valore]
 </margin>

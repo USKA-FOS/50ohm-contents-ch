@@ -1,11 +1,11 @@
-Im Abschnitt [sec:ueberlagerungsempfaenger_einfachsuper_1] haben wir bereits den Überlagerungsempfänger kennengelernt, der mit der Zwischenfrequenz (ZF) arbeitet, wie in Abbildung [ref:a_single_super] dargestellt.
+Nella sezione [sec:ueberlagerungsempfaenger_einfachsuper_1] abbiamo già conosciuto il ricevitore supereterodina, che opera con la frequenza intermedia (IF), come mostrato nella figura [ref:a_single_super].
 
-Unter der *Nahselektion oder auch Trennschärfe* eines Empfängers versteht man dessen Fähigkeit, das gewünschte Empfangssignal möglichst gut von frequenzmäßig benachbarten, unerwünschten Signalen trennen zu können.
+Per *selettività ravvicinata o anche selettività* di un ricevitore si intende la sua capacità di separare il segnale ricevuto desiderato il meglio possibile da segnali indesiderati adiacenti in frequenza.
 
-Der ZF-Filter und dessen Filtercharakteristik bestimmen beim Überlagerungsempfänger maßgeblich die Nahselektionsfähigkeit des gesamten Empfangszweiges und legen dessen Qualität fest.
+Il filtro IF e la sua caratteristica di filtraggio determinano in modo significativo la capacità di selettività ravvicinata dell'intera sezione di ricezione nel ricevitore supereterodina e ne stabiliscono la qualità.
 
 <margin>
-[picture:913:a_single_super:Filter eines Einfachsupers]
+[picture:913:a_single_super:Filtro di una supereterodina semplice]
 </margin>
 
 [question:AF115]

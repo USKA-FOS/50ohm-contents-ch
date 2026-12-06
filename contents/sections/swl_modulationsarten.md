@@ -1,25 +1,25 @@
-Damit Sprache, Töne oder Daten übertragen werden können, werden sie einer hochfrequenten Trägerwelle aufgeprägt. Dies nennt man *Modulation*. Beim Empfang muss deshalb die passende Modulationsart gewählt werden. Die Tabelle [ref:swl_modulationsarten_uebersicht] zeigt die wichtigsten Modulationsarten beim Amateurfunkempfang. Die Abkürzungen begegnen uns später auch bei den betrieblichen Abkürzungen.
+Affinché la voce, i suoni o i dati possano essere trasmessi, devono essere impressi su un'onda portante ad alta frequenza. Questo processo si chiama *modulazione*. In ricezione, quindi, è necessario selezionare il tipo di modulazione appropriato. La tabella [ref:swl_modulationsarten_uebersicht] mostra i principali tipi di modulazione utilizzati nella ricezione radioamatoriale. Le abbreviazioni ci accompagneranno anche nelle abbreviazioni operative.
 
 <margin>
-| l: Anzeige | l: Bedeutung | X: Typische Verwendung |
-| AM | Amplitudenmodulation | Rundfunk, einzelne Amateurfunkanwendungen |
-| LSB | unteres Seitenband von SSB | Sprechfunk auf Kurzwelle meist unterhalb von $\qty{10}{\mega\hertz}$ |
-| USB | oberes Seitenband von SSB | Sprechfunk meist oberhalb von $\qty{10}{\mega\hertz}$, digitale Verfahren |
-| CW | Continuous Wave | Morsetelegrafie |
-| FM | Frequenzmodulation | Sprechfunk vor allem auf VHF und UHF |
-[table:swl_modulationsarten_uebersicht:Wichtige Modulationsarten beim Amateurfunkempfang]
+| l: Visualizzazione | l: Significato | X: Uso tipico |
+| AM | modulazione di ampiezza | Radiodiffusione, alcune applicazioni radioamatoriali |
+| LSB | banda laterale inferiore (SSB) | Radiotelefonia in onde corte generalmente al di sotto di $\qty{10}{\mega\hertz}$ |
+| USB | banda laterale superiore (SSB) | Radiotelefonia generalmente al di sopra di $\qty{10}{\mega\hertz}$, metodi digitali |
+| CW | Continuous Wave | Telegrafia Morse |
+| FM | modulazione di frequenza | Radiotelefonia soprattutto in VHF e UHF |
+[table:swl_modulationsarten_uebersicht:Tipi principali di modulazione nella ricezione radioamatoriale]
 </margin>
 
 ---
 
-Bei *SSB* wird nur ein Seitenband übertragen. Deshalb muss beim Empfänger LSB oder USB richtig eingestellt sein. Mit dem falschen Seitenband klingt Sprache verzerrt und ist kaum verständlich. Außerdem muss die Frequenz genauer als bei AM oder FM abgestimmt werden.
+Con la *SSB* viene trasmessa solo una banda laterale. Pertanto, in ricezione è necessario impostare correttamente LSB o USB. Con la banda laterale errata, la voce risulta distorta e difficilmente comprensibile. Inoltre, la frequenza deve essere sintonizzata con maggiore precisione rispetto ad AM o FM.
 
-Die Daumenregel im Amateurfunk ist hier: *LSB unterhalb von $\qty{10}{\mega\hertz}$, USB oberhalb von $\qty{10}{\mega\hertz}$*. 
+La regola pratica nel radioamatore è la seguente: *LSB al di sotto di $\qty{10}{\mega\hertz}$, USB al di sopra di $\qty{10}{\mega\hertz}$*.
 
 <tip>
-Wenn eine Stimme ungewöhnlich hoch, tief oder völlig unverständlich klingt, zuerst Frequenz und Seitenband kontrollieren.
+Se una voce risulta insolitamente acuta, grave o del tutto incomprensibile, controllare prima la frequenza e la banda laterale.
 </tip>
 
 [question:NE209]
 
-Bei *CW* wird ein unmodulierter Träger ein- und ausgeschaltet. Der Empfänger erzeugt daraus einen hörbaren Ton. Die Tonfolgen bilden Morsezeichen. Die Abkürzung CW begegnet uns später erneut bei den betrieblichen Abkürzungen.
+Con la *CW* un segnale portante non modulato viene acceso e spento. Il ricevitore lo converte in un tono udibile. Le sequenze di toni formano i caratteri Morse. L'abbreviazione CW ci accompagnerà anche nelle abbreviazioni operative.

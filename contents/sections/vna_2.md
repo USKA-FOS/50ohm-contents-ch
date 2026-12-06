@@ -1,14 +1,14 @@
-Im Abschnitt [sec:vna_1] haben wir bereits den *vektoriellen Netzwerkanalysator* (VNA) kennengelernt (vgl. Abbildung [ref:a_vna_swr]). Im Kurs für HB9 wollen wir uns seine Funktionsweise etwas genauer ansehen.
+Nella classe E abbiamo già imparato a conoscere il *vettoriale analizzatore di rete* (VNA) (cfr. figura [ref:a_vna_swr]). Nella classe A vogliamo esaminarne il funzionamento in modo più approfondito.
 
-Für eine Messung erzeugt der VNA zunächst ein HF-Signal mit einer festgelegten Startfrequenz und gibt dieses an das Messobjekt, beispielsweise eine Antenne oder einen Schwingkreis, aus. Anschließend misst er das vom Messobjekt zurückkommende beziehungsweise reflektierte Signal. Dabei werden sowohl dessen Amplitude als auch dessen Phase erfasst. Um den Einfluss von Störungen zu verringern, können für einen Frequenzpunkt auch mehrere Messungen durchgeführt und gemittelt werden.
+Per una misurazione, il VNA genera inizialmente un segnale RF con una frequenza di partenza prestabilita e lo invia all'oggetto da misurare, ad esempio un'antenna o un circuito oscillante. Successivamente, misura il segnale di ritorno o riflesso dall'oggetto in esame. In questa fase vengono rilevate sia l'ampiezza che la fase del segnale. Per ridurre l'influenza di disturbi, è possibile eseguire più misurazioni per ogni punto di frequenza e calcolarne la media.
 
-Nach der Messung wird die Frequenz um einen festgelegten Schritt erhöht und der Vorgang wiederholt. Auf diese Weise durchläuft der VNA schrittweise den gesamten Bereich von der Start- bis zur Stoppfrequenz. Man bezeichnet diesen Vorgang auch als *Frequenz-Sweep*, oder früher gelegentlich auch als *Wobbeln*.
+Dopo la misurazione, la frequenza viene incrementata di un passo prestabilito e il processo viene ripetuto. In questo modo, il VNA attraversa gradualmente l'intero intervallo dalla frequenza di partenza a quella di arresto. Questo procedimento è noto anche come *sweep di frequenza*, o in passato occasionalmente come *wobbulazione*.
 
-Aus den Messwerten für die einzelnen Frequenzpunkte kann der VNA verschiedene Größen bestimmen und über der Frequenz darstellen. Dazu gehören beispielsweise die Impedanz des Messobjekts und das Stehwellenverhältnis (SWR). So lässt sich beispielsweise unmittelbar erkennen, bei welchen Frequenzen eine Antenne gut angepasst ist beziehungsweise eine Resonanz besitzt.
+Dai valori misurati per i singoli punti di frequenza, il VNA può determinare e rappresentare graficamente diverse grandezze in funzione della frequenza. Tra queste figurano, ad esempio, l'impedenza dell'oggetto in esame e il rapporto d'onda stazionaria (ROS). In questo modo è possibile riconoscere immediatamente a quali frequenze un'antenna è ben adattata o presenta una risonanza.
 
 <margin>
-[photo:323:a_vna_swr:SWR-Messung einer Endgespeisten Drahtantenne. Das SWR ist nahezu $1$ bei $\qty{14}{\mega\hertz}$]
-[picture:526:a_vna_swr_2:Möglicher SWR-Verlauf einer Antenne.]
+[photo:323:a_vna_swr:Misurazione del ROS di un'antenna filare a estremità alimentata. Il ROS è quasi $1$ a $\qty{14}{\mega\hertz}$]
+[picture:526:a_vna_swr_2:Possibile andamento del ROS di un'antenna.]
 </margin>
 
 [question:AI201]
@@ -17,10 +17,10 @@ Aus den Messwerten für die einzelnen Frequenzpunkte kann der VNA verschiedene G
 
 ---
 
-Eine mögliche Anzeigeform des VNAs ist die Aufteilung der Impedanz in Wirk- und Blindanteil (Wirkwiderstand $R$ und Blindwiderstand $X$). Der Wirkwiderstand wird oft in $\unit{\ohm}$ und der Blindwiderstand gelegentlich auch als $j\unit{\ohm}$ angegeben. Die Anzeigen verschiedener Geräte sind nicht einheitlich. Das $j$ entstammt einer Schreibweise aus der Elektrotechnik, bei der dieses für die sogenannte imaginäre Einheit ($i$) der Mathematik steht. Positive Blindwiderstände stehen für induktives und negative Blindwiderstände für kapazitives Verhalten.
+Una possibile modalità di visualizzazione del VNA consiste nella suddivisione dell'impedenza nelle sue componenti attiva e reattiva (resistenza attiva $R$ e reattanza $X$). La resistenza attiva viene spesso espressa in $\unit{\ohm}$, mentre la reattanza viene talvolta indicata come $j\unit{\ohm}$. Le visualizzazioni dei diversi apparecchi non sono uniformi. Il simbolo $j$ deriva da una notazione dell'elettrotecnica in cui rappresenta l'unità immaginaria ($i$) della matematica. Una reattanza positiva indica un comportamento induttivo, mentre una reattanza negativa indica un comportamento capacitivo.
 
 <indepth>
-*Imaginäre Zahlen* sind ein beliebtes Hilfsmittel in der Elektrotechnik und der Mathematik. Um Gleichungen wie $x^2 = -1$ lösen zu können, hat man sich eine sogenannte imaginäre Zahl ($i$) ausgedacht, die mit sich selbst multipliziert eine negative Zahl ergibt: $i^2 = -1$. Keine reelle Zahl erfüllt eine solche Gleichung, da eine negative Zahl mal einer negativen Zahl eine positive Zahl ist. Deshalb bezeichnet man $i$ als "imaginär". Diese "ausgedachte" Zahl ergibt mit sich selbst multipliziert eine negative Zahl, nämlich $-1$. Addiert man reelle Zahlen (z. B. $54$) mit einer imaginären Zahl (z. B. $-12i$), so ergibt sich eine komplexe Zahl: $54 - 12i$. Eine komplexe Zahl kann z. B. verwendet werden, um einen Wirk- und Blindanteil eines Widerstands zu beschreiben. Auch kann man komplexe Zahlen in eine Amplitude und eine Phase umrechnen. Anstelle des Buchstabens $i$ verwendet man in der Elektrotechnik den Buchstaben $j$, um eine Verwechselung mit dem Formelzeichen $i$ (für Ströme) zu vermeiden.
+*I numeri immaginari* sono uno strumento molto utilizzato nell'elettrotecnica e nella matematica. Per risolvere equazioni come $x^2 = -1$, si è introdotto un numero immaginario ($i$) che, moltiplicato per se stesso, dà un numero negativo: $i^2 = -1$. Nessun numero reale soddisfa questa equazione, poiché un numero negativo moltiplicato per un altro numero negativo dà un numero positivo. Per questo motivo $i$ viene definito «immaginario». Questo numero «fittizio», moltiplicato per se stesso, dà un numero negativo, ovvero $-1$. Se si sommano numeri reali (ad esempio $54$) con un numero immaginario (ad esempio $-12i$), si ottiene un numero complesso: $54 - 12i$. Un numero complesso può essere utilizzato, ad esempio, per descrivere la componente attiva e reattiva di una resistenza. Inoltre, è possibile convertire un numero complesso in un'ampiezza e una fase. Nell'elettrotecnica, invece della lettera $i$, si utilizza la lettera $j$ per evitare confusione con il simbolo di corrente $i$.
 </indepth>
 
 [question:AI204]
@@ -29,7 +29,7 @@ Eine mögliche Anzeigeform des VNAs ist die Aufteilung der Impedanz in Wirk- und
 
 ---
 
-Viele VNAs verfügen über die Möglichkeit, den SWR-Verlauf über die Frequenz grafisch darzustellen. Liegt die Resonanzfrequenz einer Antenne zu tief, weiß man, dass diese gekürzt werden sollte. Liegt sie zu hoch, dann müsste die Antenne verlängert werden.
+Molti VNA offrono la possibilità di visualizzare graficamente l'andamento del ROS in funzione della frequenza. Se la frequenza di risonanza di un'antenna è troppo bassa, si sa che l'antenna deve essere accorciata. Se è troppo alta, l'antenna deve essere allungata.
 
 [question:AI207]
 [question:AI208]

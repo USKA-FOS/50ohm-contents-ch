@@ -1,23 +1,23 @@
-## Oberwellen
+## Armoniche
 
-* Ganzzahlige Vielfache der Grundfrequenz
-* Entstehen durch Signalformen, die nicht sinusförmig sind, insbesondere bei Übersteuerung
-* Beeinträchtigung anderer Funkdienste
-* Können reduziert werden
+* Multipli interi della frequenza fondamentale
+* Si generano a causa di forme d'onda non sinusoidali, in particolare in caso di sovraeccitazione
+* Provocano disturbi ad altri servizi di radiocomunicazione
+* Possono essere ridotte
 
 ---
 [question:EJ201]
 ---
 [question:EJ202]
 ---
-## Tiefpassfilter
+## Filtro passa-basso
 
 <left>
-* Nur Frequenzen unterhalb einer bestimmten Grenzfrequenz werden durchgelassen
-* Oberwellen können nicht passieren oder werden stark abgeschwächt
+* Fanno passare solo le frequenze inferiori a una determinata frequenza di taglio
+* Le armoniche non possono attraversare il filtro o vengono fortemente attenuate
 </left>
 <right>
-  [picture:591:tiefpass:Frequenzgang eines Tiefpassfilters]
+  [picture:591:tiefpass:Risposta in frequenza di un filtro passa-basso]
 </right>
 
 ---
@@ -33,69 +33,69 @@
 ---
 [question:EJ203]
 ---
-## Hochpassfilter
+## Filtro passa-alto
 
 <left>
-* Nur Frequenzen oberhalb einer bestimmten Grenzfrequenz werden durchgelassen
-* Werden im Empfängereingang verwendet, damit tiefe Frequenzen nicht stören
+* Fanno passare solo le frequenze superiori a una determinata frequenza di taglio
+* Vengono utilizzati all'ingresso del ricevitore per evitare che le frequenze basse disturbino
 </left>
 <right>
-   [picture:592:hochpass:Frequenzgang eines Hochpassfilters]
+   [picture:592:hochpass:Risposta in frequenza di un filtro passa-alto]
 </right>
 <note>
-* Im Fernseher, damit starke UKW-Radiosender knapp unterhalb des Fernsehsignals nicht stören
+* Nei televisori, per evitare che potenti trasmettitori FM poco al di sotto del segnale televisivo causino interferenze
 </note>
 
 ---
-## Bandpassfilter
+## Filtro passa-banda
 
 <left>
-* Bei Einbandsendern
-* Sender im VHF/UHF/SHF-Bereich
-* Signale aus der Signalaufbereitung unterhalb der Sendefrequenz unterdrücken
+* Utilizzati nei trasmettitori a singola banda
+* Trasmissione nelle bande VHF/UHF/SHF
+* Sopprimono i segnali provenienti dalla preparazione del segnale al di sotto della frequenza di trasmissione
 </left>
 <right>
-   [picture:593:bandpass:Frequenzgang eines Bandpassfilters]
+   [picture:593:bandpass:Risposta in frequenza di un filtro passa-banda]
 </right>
 
 ---
-## Arbeitspunkt
-* Sender-Stufen und Leistungs-Endstufen sollen verzerrungsfrei arbeiten
-* Nach Veränderung des Arbeitspunkts auf Linearität (saubere Sinus-Verstärkung) prüfen
-* Aussendung auf Oberwellen prüfen
+## Punto di funzionamento
+* Gli stadi di trasmissione e gli stadi finali di potenza devono funzionare senza distorsioni
+* Dopo aver modificato il punto di funzionamento, verificare la linearità (amplificazione sinusoidale pulita)
+* Controllare l'emissione di armoniche
 
 ---
 [question:EF404]
 
-%Die Fragen habe ich von Störenden Beeinflussungen hier her kopiert (DL9MJ)
+%Le domande le ho copiate da "Störende Beeinflussungen" qui (DL9MJ)
 
 ---
-## Übersteuerung
+## Sovraeccitazione
 
-* Bei Übersteuerung von Sendern und Endstufen entstehen Nebenaussendungen
-* Diese stören benachbarte Stationen
-* Übersteuerung vermeiden
+* La sovraeccitazione di trasmettitori e stadi finali genera emissioni parassite
+* Queste disturbano le stazioni vicine
+* Evitare la sovraeccitazione
 
 ---
 [question:EJ213]
 ---
 [question:EJ214]
 ---
-## Frequenzstabilität
+## Stabilità in frequenza
 
-* Nicht stabile Oszillatoren können zu Aussendungen außerhalb der Bandgrenzen führen
-* Das kann benachbarte Stationen stören
-* Ursache z.B. Selbstbaugerät mit nicht quarzstabilisierten Oszillator
+* Oscillatori instabili possono causare emissioni al di fuori dei limiti di banda
+* Questo può disturbare le stazioni vicine
+* Causa ad esempio: apparecchi autocostruiti con oscillatore non stabilizzato al quarzo
 
 ---
 [question:EJ216]
 ---
-## Bandbreite
+## Larghezza di banda
 
-* Überschreitung der zulässigen Bandbreite kann insbesondere bei AFSK-modulierten FM-Sendern geschehen
-* Abhilfe durch Hub begrenzen
-* Oder Aussteuerung der NF reduzieren
-* Beachten bei Packet-Radio oder Digimodes
+* Il superamento della larghezza di banda consentita può verificarsi in particolare nei trasmettitori FM modulati AFSK
+* Soluzione: limitare la deviazione
+* Oppure ridurre l'escursione della BF
+* Da considerare per Packet-Radio o modalità digitali
 
 ---
 [question:EJ212]

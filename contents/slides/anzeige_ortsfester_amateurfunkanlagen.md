@@ -1,13 +1,13 @@
-Für ortsfeste Amateurfunkstellen muss das Nachweisverfahren nur dann durchgeführt werden, wenn die Sendeanlage eine Strahlungsleistung von *$\qty{10}{\watt}$ EIRP* oder höher erreicht.
+Per le stazioni radioamatoriali fisse, la procedura di notifica deve essere effettuata solo se l’impianto trasmittente raggiunge una potenza irradiata pari o superiore a *$\qty{10}{\watt}$ EIRP*.
 
 ---
 
-* Erlaubt in Klasse N:
-  * $\qty{70}{\centi\meter}$-Band: *$\qty{10}{\watt}$ EIRP*
-  * $\qty{2}{\meter}$-Band: *$\qty{10}{\watt}$ EIRP*
-  * $\qty{10}{\meter}$-Band: $\qty{10}{\watt}$ ERP
+* Consentito nella classe N:
+  * Banda dei $\qty{70}{\centi\meter}$: *$\qty{10}{\watt}$ EIRP*
+  * Banda dei $\qty{2}{\meter}$: *$\qty{10}{\watt}$ EIRP*
+  * Banda dei $\qty{10}{\meter}$: $\qty{10}{\watt}$ ERP
   * $\qty{10}{\watt}$ ERP $\cdot 1,64 =$ *$\qty{16,4}{\watt}$ EIRP*
-* Auch in Klasse N kann es notwendig werden, das Nachweisverfahren durchzuführen
+* Anche nella classe N può essere necessario effettuare la procedura di notifica
 
 ---
 [question:VE508]
@@ -16,40 +16,39 @@ Für ortsfeste Amateurfunkstellen muss das Nachweisverfahren nur dann durchgefü
 [question:VE507]
 
 ---
-## Anzeige bei BNetzA
+## Comunicazione alla Bundesnetzagentur (BNetzA)
 
 <left>
-[photo:79:n_Deckblatt_Anleitung:Deckblatt der Anleitung]
+[photo:79:n_Deckblatt_Anleitung:Frontespizio della guida]
 </left>
 <right>
-* vor der Aufnahme des Betriebs der ortsfesten Amateurfunkanlage
-* bei zuständiger Außenstelle der BNetzA
-* Die zuständige Außenstelle kann auf der Webseite der Bundesnetzagentur ermittelt werden
+* prima dell’inizio dell’utilizzo dell’impianto radioamatoriale fisso
+* presso la sede competente della Bundesnetzagentur
+* La sede competente può essere individuata sul sito web dell’autorità
 </right>
 
 ---
 [question:VE509]
 
 ---
-### Inhalt der Anzeige
+### Contenuto della notifica
 
-
-Nachvollziehbare zeichnerische Darstellung mit
-* Standortbezogener Sicherheitsabstand
-* Vom Betreiber kontrollierbarer Bereich
+Rappresentazione grafica comprensibile con:
+* distanza di sicurezza legata alla posizione
+* area controllabile dal gestore
 
 ---
-### Zusätzlich zur Anzeige
+### Oltre alla notifica
 
-An der Funkstation liegend und auf Verlangen der BNetzA vorzulegen:
-* Einhaltung der Anforderungen
-* ggf. Antennendiagramme
-* Lageplan
-* Bauzeichnung oder Skizze mit Bemaßung
-* Konfiguration der Funkanlage
+Da tenere presso la stazione radio e da esibire su richiesta della Bundesnetzagentur:
+* rispetto dei requisiti
+* eventualmente diagrammi di irradiazione
+* planimetria
+* disegno costruttivo o schizzo con misure
+* configurazione dell’impianto radio
 
 <note>
-Schlüsselwort für die richtige Antwort bei dieser und der nächsten Frage: "nachvollziehbar"
+Parola chiave per la risposta corretta a questa e alla domanda successiva: «comprensibile»
 </note>
 
 ---
@@ -62,13 +61,13 @@ Schlüsselwort für die richtige Antwort bei dieser und der nächsten Frage: "na
 [question:VD107]
 
 ---
-### Änderungen
+### Modifiche
 
-* Fortlaufend prüfen, ob die Anlage gleich zu der in der Anzeige ist
-* Bei wesentlichen Änderungen erneute Anzeige durchführen
+* Verificare costantemente che l’impianto corrisponda a quanto dichiarato nella notifica
+* In caso di modifiche sostanziali, effettuare una nuova notifica
 
 <note>
-z.B. weiterer Antennenmast, Antennenwechsel oder höhere Sendeleistung mit größerem Abstand
+Ad esempio: ulteriore palo per antenna, cambio di antenna o aumento della potenza di trasmissione con distanza maggiore
 </note>
 
 ---
@@ -78,25 +77,25 @@ z.B. weiterer Antennenmast, Antennenwechsel oder höhere Sendeleistung mit grö�
 [question:VE510]
 
 ---
-### Nachweisverfahren
+### Procedura di verifica
 
 <left>
-* Berechnung des Personen-Sicherheitsabstands
-* Während des Sendebetriebs dürfen keine unbefugten Personen in diesem Bereich sein
-* Ist erfüllt, wenn dieses im kontrollierbaren Bereich stattfindet, z.B. eigenes Grundstück
+* Calcolo della distanza di sicurezza per le persone
+* Durante la trasmissione, nessuna persona non autorizzata deve trovarsi in questa area
+* È rispettato se l’area si trova all’interno dell’area controllabile, ad esempio il proprio terreno
 </left>
 <right>
-Hilfsmittel:
-* Software "[Watt Wächter](https://50ohm.de/ww)"
-* vereinfachtes Bewertungsverfahren
-* Feldstärkemessung
-* Fernfeldberechnung
-* Nahfeldberechnung
+Strumenti di supporto:
+* Software «[Watt Wächter](https://50ohm.de/ww)»
+* procedura di valutazione semplificata
+* misurazione dell’intensità di campo
+* calcolo del campo lontano
+* calcolo del campo vicino
 </right>
 
 ---
 
-[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
+[photo:80:n_Bewertungsverfahren:In questo documento sono descritti i metodi di valutazione.]
 
 ---
 [question:VE506]
@@ -105,14 +104,14 @@ Hilfsmittel:
 [question:VE515]
 
 ---
-## Mehrere Aussendungen gleichzeitig
+## Più trasmissioni simultanee
 
-* Es können mehrere Aussendungen gleichzeitig an einer Anlage auf verschiedenen Frequenzen senden
-* In der Regel über verschiedene Antennen
-* Alle Antennen zusammen müssen für den Personenschutzabstand berücksichtigt werden
+* È possibile trasmettere contemporaneamente più segnali da un impianto su frequenze diverse
+* Di norma tramite antenne diverse
+* Tutte le antenne devono essere considerate ai fini della distanza di sicurezza per le persone
 
 <note>
-z.B. Clubstation
+Ad esempio: stazione di club
 </note>
 
 ---

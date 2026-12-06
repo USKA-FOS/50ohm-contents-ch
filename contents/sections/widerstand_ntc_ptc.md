@@ -1,21 +1,21 @@
-Es gibt auch temperaturabhängige Widerstände, sogenannte *Kaltleiter* und *Heißleiter*.
+Esistono anche resistenze dipendenti dalla temperatura, chiamate *conduttori freddi* e *conduttori caldi*.
 
-- *Kaltleiter* besitzen bei niedrigen Temperaturen einen geringen Widerstand und leiten den Strom daher gut. Mit steigender Temperatur nimmt ihre Leitfähigkeit ab und der Widerstand steigt.
-- *Heißleiter* verhalten sich genau umgekehrt: Sie leiten den Strom bei hohen Temperaturen besser, während ihr Widerstand bei niedrigen Temperaturen groß ist.
+- I *conduttori freddi* hanno una bassa resistenza a basse temperature e quindi conducono bene la corrente. All’aumentare della temperatura, la loro conduttività diminuisce e la resistenza aumenta.
+- I *conduttori caldi* si comportano esattamente al contrario: conducono meglio la corrente ad alte temperature, mentre a basse temperature la loro resistenza è elevata.
 
-Heißleiter werden auch *NTC* (englisch Negative Temperature Coefficient) und Kaltleiter *PTC* (englisch Positive Temperature Coefficient) genannt.
+I conduttori caldi vengono anche chiamati *NTC* (dall’inglese Negative Temperature Coefficient) e i conduttori freddi *PTC* (dall’inglese Positive Temperature Coefficient).
 
-Diese Widerstandsarten werden durch spezielle Schaltzeichen gekennzeichnet, wie in Abbildung [ref:e_schaltbildNtcPtc] dargestellt. Wichtig ist dabei der kleine griechische Buchstabe $\vartheta$ (ausgesprochen „Theta“), der für die Temperatur steht. Zusätzlich sind zwei Pfeile eingezeichnet, die die Temperaturabhängigkeit des Widerstands beschreiben.
+Questi tipi di resistenze sono rappresentati da simboli di circuito specifici, come mostrato nella figura [ref:e_schaltbildNtcPtc]. È importante notare la presenza della lettera greca minuscola $\vartheta$ (letta «Theta»), che indica la temperatura. Inoltre, sono presenti due frecce che descrivono la dipendenza della resistenza dalla temperatura.
 
-Der erste Pfeil kennzeichnet eine steigende Temperatur $\uparrow$. Der zweite Pfeil gibt an, wie sich der Widerstand bei steigender Temperatur verhält: Er kann entweder steigen $\uparrow$ oder fallen $\downarrow$.
+La prima freccia indica un aumento della temperatura $\uparrow$. La seconda freccia mostra come varia la resistenza all’aumentare della temperatura: può aumentare $\uparrow$ o diminuire $\downarrow$.
 
-Das Symbol $\vartheta\uparrow\uparrow$ ist daher so zu lesen: Bei steigender Temperatur steigt auch der Widerstand. Damit wird ein PTC (Kaltleiter) gekennzeichnet. Entsprechend bedeutet $\vartheta\uparrow\downarrow$: Bei steigender Temperatur sinkt der Widerstand. Dieses Symbol steht für einen NTC (Heißleiter).
+Il simbolo $\vartheta\uparrow\uparrow$ si legge quindi come: all’aumentare della temperatura, aumenta anche la resistenza. Questo contraddistingue un PTC (conduttore freddo). Allo stesso modo, $\vartheta\uparrow\downarrow$ significa: all’aumentare della temperatura, la resistenza diminuisce. Questo simbolo rappresenta un NTC (conduttore caldo).
 
 <margin>
-[picture:1012:e_schaltbildNtcPtc:Schaltbilder von PTC und NTC]
+[picture:1012:e_schaltbildNtcPtc:Simboli di circuito di PTC e NTC]
 </margin>
 
-%EC108 DIE KAM VON WO ANDERS
+%EC108 LA DOMANDA VIENE DA ALTROVE
 [question:EC108]
 %
 %EC109

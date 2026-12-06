@@ -1,42 +1,42 @@
-Eine Speiseleitung lässt sich als Schaltung vieler kleiner Induktivitäten und Kapazitäten wie in Abbildung [ref:a_wellenwiderstand] darstellen. Aus diesen sogenannten Induktivitätsbelägen $L'$ in $\unit{\henry\per\meter}$ und Kapazitätsbelägen $C'$ in $\unit{\farad\per\meter}$ ergibt sich der Wellenwiderstand $Z$ der Leitung. Allgemein gilt:
+Una linea di alimentazione può essere rappresentata come un circuito composto da molte piccole induttanze e capacità, come illustrato nella figura [ref:a_wellenwiderstand]. Da questi cosiddetti induttanza per unità di lunghezza $L'$ in $\unit{\henry\per\meter}$ e capacità per unità di lunghezza $C'$ in $\unit{\farad\per\meter}$ deriva l'impedenza caratteristica $Z$ della linea. In generale vale:
 
 $Z_0 = \sqrt{\frac{L'}{C'}}.$
 
 <margin>
-[picture:1108:a_wellenwiderstand:Wellenwiderstand einer Speiseleitung]
+[picture:1108:a_wellenwiderstand:Impedenza caratteristica di una linea di alimentazione]
 
-| X: Eigenschaft               | l: Wert                               |
-| Impedanz                     | $\qty{50}{\ohm}$                      |
-| Frequenzbereich              | $ < \qty{1}{\giga\hertz}$             |
-| Kapazitätsbelag              | $\qty{100}{\pico\farad\per\meter}$    |
-| Induktivitätsbelag           | $\qty{0,25}{\micro\henry\per\meter}$  |
-| Ausbreitungsgeschwingkeit    | $\qty{0,66}{\percent}$                |
-[table:a_rg58:Technische Daten aus einem Datenblatt eines RG-58-Koaxialkabels]
+| X: Proprietà                  | l: Valore                              |
+| Impedenza                    | $\qty{50}{\ohm}$                      |
+| Banda di frequenza           | $ < \qty{1}{\giga\hertz}$             |
+| Capacità per unità di lunghezza | $\qty{100}{\pico\farad\per\meter}$    |
+| Induttanza per unità di lunghezza | $\qty{0,25}{\micro\henry\per\meter}$  |
+| Velocità di propagazione     | $\qty{0,66}{\percent}$                |
+[table:a_rg58:Dati tecnici estratti da una scheda tecnica di un cavo coassiale RG-58]
 </margin>
 
-Die Tabelle [ref:a_rg58] zeigt die technischen Daten eines RG-58-Koaxialkabels. Der Wellenwiderstand beträgt $\qty{50}{\ohm}$, der Kapazitätsbelag $\qty{100}{\pico\farad\per\meter}$ und der Induktivitätsbelag $\qty{0,25}{\micro\henry\per\meter}$. Aus diesen Werten lässt sich der Wellenwiderstand mit der obigen Formel berechnen:
+La tabella [ref:a_rg58] mostra i dati tecnici di un cavo coassiale RG-58. L'impedenza caratteristica è di $\qty{50}{\ohm}$, la capacità per unità di lunghezza è $\qty{100}{\pico\farad\per\meter}$ e l'induttanza per unità di lunghezza è $\qty{0,25}{\micro\henry\per\meter}$. Da questi valori è possibile calcolare l'impedenza caratteristica con la formula sopra riportata:
 
 $Z_0 = \sqrt{\frac{\qty{0,25}{\micro\henry\per\meter}}{\qty{100}{\pico\farad\per\meter}}} = \sqrt{2500} = \qty{50}{\ohm}$
 
-Sind diese Kapazitäts- und Induktivitätsbeläge nicht bekannt, so gibt es Formeln in der Formelsammlung, die auf den geometrischen Abmessungen der Leitung und der relativen Dielektrizitätszahl des Dielektrikums basieren.
+Se questi valori di capacità e induttanza per unità di lunghezza non sono noti, esistono formule nella raccolta di formule che si basano sulle dimensioni geometriche della linea e sulla costante dielettrica relativa del dielettrico.
 
-Der Wellenwiderstand $Z_0$ einer symmetrischen Zweidrahtleitung hängt z. B. vom Mittenabstand der Leiter ($a$) und deren Durchmesser ($d$), sowie der relativen Dielektrizitätszahl $\epsilon_\mathrm{r}$ des dazwischen befindlichen Dielektrikums, ab. Die in der Formelsammlung angegebene Gleichung gilt für $a/d > 2,5$:
+L'impedenza caratteristica $Z_0$ di una linea bifilare simmetrica dipende, ad esempio, dalla distanza tra i conduttori ($a$) e dal loro diametro ($d$), nonché dalla costante dielettrica relativa $\epsilon_\mathrm{r}$ del dielettrico interposto. L'equazione indicata nella raccolta di formule è valida per $a/d > 2,5$:
 
 $Z_0 = \dfrac{\qty{120}{\ohm}}{\sqrt{\epsilon_\mathrm{r}}} \cdot \ln{\left(\dfrac{2\cdot a}{d}\right)}$
 
-Hierbei ist $\ln$ der natürliche Logarithmus.
+Qui, $\ln$ rappresenta il logaritmo naturale.
 
 [question:AG305]
 
-Der Wellenwiderstand $Z_0$ einer Koaxialleitung hängt vom Verhältnis des Innendurchmessers des Außenleiters ($D$) zum Durchmesser des Innenleiters ($d$) sowie des dazwischen befindlichen Dielektrikums ab. Der Formelsammlung entnehmen wir:
+L'impedenza caratteristica $Z_0$ di una linea coassiale dipende dal rapporto tra il diametro interno del conduttore esterno ($D$) e il diametro del conduttore interno ($d$), nonché dal dielettrico interposto. Dalla raccolta di formule ricaviamo:
 
 $Z_0 = \dfrac{\qty{60}{\ohm}}{\sqrt{\epsilon_\mathrm{r}}} \cdot \ln{\left(\dfrac{D}{d}\right)}$
 
-Hierbei ist $\ln$ der natürliche Logarithmus und $\epsilon_\mathrm{r}$ die relative Dielektrizitätszahl des Dielektrikums.
+Qui, $\ln$ rappresenta il logaritmo naturale e $\epsilon_\mathrm{r}$ la costante dielettrica relativa del dielettrico.
 
 [question:AG306]
 [question:AG307]
 
-Wenn eine Leitung mit ihrem Wellenwiderstand abgeschlossen wird, wenn also an einem Ende ein Bauteil oder eine Antenne angeschlossen wird, die genau denselben Widerstand aufweist, wie der Wellenwiderstand der Leitung, dann spricht man von Anpassung. In diesem Falle werden Wellen an diesem Ende des Kabels nicht reflektiert.
+Se una linea viene chiusa con la sua impedenza caratteristica, cioè se a un'estremità viene collegato un componente o un'antenna che presenta esattamente la stessa resistenza dell'impedenza caratteristica della linea, si parla di adattamento. In questo caso, le onde non vengono riflesse a questa estremità del cavo.
 
 [question:AG304]

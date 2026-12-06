@@ -1,75 +1,74 @@
 <left>
-[photo:123:a_s_meter_balken:S-Meter als Balkenanzeigen im Display eines Funkgeräts]
-[picture:420:a_s_meter_nadel:S-Meter als analoges Messinstrument]
+[photo:123:a_s_meter_balken:S-metro come visualizzazione a barre sul display di una radio]
+[picture:420:a_s_meter_nadel:S-metro come strumento analogico]
 </left>
 <right>
-* Anzeige der Empfangsstärke des anliegenden HF-Signals
-* 9 S-Stufen und nachfolgender Bereich mit $\qty{+}{\dB}$
-* Bis S9: Eine S-Stufe entspricht $\qty{6}{\dB}$
-* $\qty{6}{\dB}$: $2\cdot U$ oder $4\cdot P$
+* Visualizzazione della forza del segnale HF ricevuto
+* 9 livelli S e successiva area con valori in dB
+* Fino a S9: un livello S corrisponde a 6 dB
+* 6 dB: 2·U o 4·P
 </right>
 
 ---
 [question:AA113]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von S4 bis S7 sind 3-Stufen
-* $3\cdot \qty{6}{\dB} = \qty{18}{\dB}$
+* Da S4 a S7 ci sono 3 livelli
+* 3·6 dB = 18 dB
 
 ---
 [question:AF104]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von S7 auf S9$\qty{+8}{\dB}$ sind $\qty{6}{\dB} + \qty{6}{\dB} + \qty{8}{\dB} = \qty{20}{\dB}$
-* $\qty{20}{\dB}$ entsprechen der $\num{100}$-fachen Leistung
+* Da S7 a S9+8 dB ci sono 6 dB + 6 dB + 8 dB = 20 dB
+* 20 dB corrispondono a una potenza 100 volte maggiore
 
 ---
 [question:AF101]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von $\qty{25}{\watt}$ auf $\qty{100}{\watt}$ sind $\frac{\qty{100}{\watt}}{\qty{25}{\watt}} = 4$-fache Leistung
-* $\num{4}$-fache Leistung entspricht einer S-Stufe
+* Da 25 W a 100 W la potenza è moltiplicata per 4
+* Una potenza 4 volte maggiore corrisponde a un livello S
 
 ---
 [question:AF102]
 ---
-### Lösungsweg
+### Procedimento di soluzione
 
-* von $\qty{100}{\watt}$ auf $\qty{400}{\watt}$ sind $\frac{\qty{400}{\watt}}{\qty{100}{\watt}} = 4$-fache Leistung
-* $\num{4}$-fache Leistung entspricht einer S-Stufe
+* Da 100 W a 400 W la potenza è moltiplicata per 4
+* Una potenza 4 volte maggiore corrisponde a un livello S
 
 ---
 [question:AF103]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von $\qty{10}{\watt}$ auf $\qty{100}{\watt}$ sind $\frac{\qty{100}{\watt}}{\qty{10}{\watt}} = 10$-fache Leistung
-* $\num{10}$-fache Leistung entspricht $\qty{10}{\dB}$
-* von S8 auf S9 sind $\qty{6}{\dB}$
-* die restlichen $\qty{4}{\dB}$ kommen als $\qty{+4}{\dB}$ oben drauf
+* Da 10 W a 100 W la potenza è moltiplicata per 10
+* Una potenza 10 volte maggiore corrisponde a 10 dB
+* Da S8 a S9 ci sono 6 dB
+* I restanti 4 dB vengono aggiunti come +4 dB
 
 ---
 [question:AA114]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von S9$\qty{+20}{\dB}$ auf S8 sind $\qty{26}{\dB}$
+* Da S9+20 dB a S8 ci sono 26 dB
 
 ---
-### Spannung am Eingang
+### Tensione all'ingresso
 
-* Kurzwelle bis $\qty{30}{\mega\hertz}$: S9 $\rightarrow\qty{50}{\micro\volt}$ an $\qty{50}{\ohm}$
-* VHF bei $\qty{144}{\mega\hertz}$: S9 $\rightarrow\qty{5}{\micro\volt}$ an $\qty{50}{\ohm}$
+* Onde corte fino a 30 MHz: S9 → 50 µV su 50 ohm
+* VHF a 144 MHz: S9 → 5 µV su 50 ohm
 
 ---
 [question:AF105]
 ---
-#### Lösungsweg
+#### Procedimento di soluzione
 
-* von S9 auf S8 sind $\qty{6}{\dB}$
-* Das ist die halbe Spannung
-* $\frac{\qty{50}{\micro\volt}}{2} = \qty{25}{\micro\volt}$
-
+* Da S9 a S8 ci sono 6 dB
+* Questo corrisponde a metà della tensione
+* 50 µV / 2 = 25 µV

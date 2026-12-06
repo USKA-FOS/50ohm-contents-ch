@@ -1,32 +1,29 @@
-Auf dem Typschild elektrischer Geräte ist meistens die Leistungsaufnahme angegeben. Zum Beispiel könnte man auf einem LED-Leuchtmittel die Angabe $\qty{7}{\watt}$ finden oder $\qty{425}{\watt}$ auf einem Staubsauger.
+Sulle targhette dei dispositivi elettrici è solitamente indicata la potenza assorbita. Ad esempio, su una fonte luminosa LED si può trovare l’indicazione $\qty{7}{\watt}$, mentre su un aspirapolvere $\qty{425}{\watt}$.
 
-Auch an jedem Widerstand wird elektrische Leistung umgesetzt. Sobald ein Strom durch einen Widerstand fließt, wird elektrische Energie in thermische Energie umgewandelt, also in Wärme. Je größer der Strom ist, desto mehr Wärme wird an die Umgebung abgegeben. Deshalb werden auch viele elektrische Geräte beim Betrieb warm. Die elektrische Leistung gibt an, wieviel elektrische Energie in einer gewissen Zeit umgesetzt wird. Die Einheit der Leistung ist Watt, abgekürzt $\unit{\watt}$.
+Anche su ogni resistenza viene dissipata potenza elettrica. Non appena una corrente attraversa una resistenza, l’energia elettrica viene convertita in energia termica, cioè in calore. Maggiore è la corrente, maggiore è il calore emesso nell’ambiente. Per questo motivo molti dispositivi elettrici si riscaldano durante il funzionamento. La potenza elettrica indica quanta energia elettrica viene convertita in un certo intervallo di tempo. L’unità di misura della potenza è il watt, abbreviato in $\unit{\watt}$.
 
 [question:NA204]
 [question:NA211]
 [question:NA210]
 
-Die elektrische Leistung hängt sowohl vom Strom als auch von der Spannung ab. Es gilt sowohl "Je größer die Spannung, umso größer die Leistung" also auch "Je größer der Strom, umso größer die Leistung". Berechnen lässt sich die Leistung sehr leicht. Sie ist das Produkt aus Strom und Spannung:
+La potenza elettrica dipende sia dalla corrente che dalla tensione. Vale sia «più alta è la tensione, maggiore è la potenza» sia «più alta è la corrente, maggiore è la potenza». La potenza può essere calcolata molto facilmente. È il prodotto tra corrente e tensione:
 
 $ P = U \cdot I $
 
-Auch diese Formel und die unten folgenden Umstellungen dieser Formel muss man nicht unbedingt auswendig lernen, da sie Teil der Formelsammlung sind, die als Hilfsmittel bei der Prüfung vorliegt. Die Berechnung ist ebenfalls wieder mit dem Taschenrechner möglich.
+Anche questa formula e le successive rielaborazioni non devono necessariamente essere imparate a memoria, poiché fanno parte della raccolta di formule disponibile come strumento d’aiuto durante l’esame. Il calcolo è possibile anche con la calcolatrice.
 
 [question:NB601]
 [question:NB602]
 [question:NB603]
 
-Sind Leistung und Strom bekannt, so kann man die Spannung durch folgende Umstellung berechnen:
+Se sono note la potenza e la corrente, è possibile calcolare la tensione con la seguente rielaborazione, che tuttavia non è richiesta per l’esame di classe N:
 
 $ U = \dfrac{P}{I} $
 
-Möchte man wissen, wieviel Strom durch ein Gerät fliesst, kann man das mit folgender Formel aus der Spannung und der Leistungsangabe am Gerät errechnen:
+Se si vuole sapere quanta corrente attraversa un apparecchio, la si può calcolare con la seguente formula partendo dalla tensione e dalla potenza indicata sul dispositivo:
 
 $ I = \dfrac{P}{U} $
 
 [question:NB606]
-[question:NB604] 
+[question:NB604]
 [question:NB605]
-
-
-

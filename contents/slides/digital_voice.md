@@ -1,16 +1,16 @@
 <left>
-Auch Sprache kann digital übertragen werden
-* z. B. mit den Übertragungsverfahren D-STAR, C4FM, DMR oder M17
-* Geeignetes Funkgerät dafür notwendig
-* Bei Handfunkgeräten üblicherweise DMR und D-STAR
+Anche la voce può essere trasmessa in digitale
+* ad esempio con i metodi di trasmissione D-STAR, C4FM, DMR o M17
+* Necessario un apparecchio radio idoneo
+* Nei ricetrasmettitori portatili sono solitamente supportati DMR e D-STAR
 </left>
 <right>
-| l: Abkürzung | X: Übertragungsverfahren |
+| l: Abbreviazione | X: Metodo di trasmissione |
 | D-STAR | Digital Smart Technologies for Amateur Radio |
 | C4FM | Continuous 4-level frequency modulation |
 | DMR | Digital Mobile Radio |
-| M17 | Open-Source Übertragungsverfahren |
-[table:n_dv_uebertragungsverfahren:Häufig genutzte Übertragungsverfahren für digitalen Sprechfunk]
+| M17 | Metodo di trasmissione open-source |
+[table:n_dv_uebertragungsverfahren:Metodi di trasmissione digitali per radiotelefonia comunemente utilizzati]
 </right>
 
 ---
@@ -22,33 +22,33 @@ Auch Sprache kann digital übertragen werden
 [question:NE307]
 
 ---
-### Relaisnetzwerk für Digital Voice
+### Rete di ripetitori per Digital Voice
 
 <left>
-[picture:542:n_digital_voice_repeaternetwork:Relaisnetzwerk für Digital Voice - Relais DB0FZ mit Internetanschluss, Hotspot DN9YI und Relais DB0HOB mit Richtfunkanbindung an DB0FZ]
+[picture:542:n_digital_voice_repeaternetwork:Rete di ripetitori per Digital Voice - Stazione ripetitore DB0FZ con connessione a Internet, Hotspot DN9YI e stazione ripetitore DB0HOB con collegamento radio direzionale a DB0FZ]
 </left>
 <right>
-* Vernetzte Relais, z.B. über HAMNET oder Internet $\rightarrow$ weltweit erreichbar
-* Zugriff auch von zu Hause über einen *Hotspot* möglich
-* Auf Kurzwelle meist direkt, z.B. mit FreeDV
+* Stazioni ripetitore collegate in rete, ad esempio tramite HAMNET o Internet $\rightarrow$ raggiungibili a livello mondiale
+* Accesso anche da casa tramite un *Hotspot*
+* In onde corte solitamente direttamente, ad esempio con FreeDV
 </right>
 
 <note>
-Ohne Genehmigung für eine fernbediente Station darf ein Hotspot nur als besetzte Station betrieben werden, also mit Abschaltung, wenn er nicht beaufsichtigt wird
+Senza autorizzazione per una stazione telecomandata, un Hotspot può essere utilizzato solo come stazione presidiata, quindi con spegnimento automatico quando non supervisionato
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 ## TDMA
 
-Time Division Multiple Access – Zeitmultiplexverfahren
+Time Division Multiple Access – multiplazione a divisione di tempo
 
 <left>
-* Sprachsignale werden vor der Übertragung in einen Datenstrom umgewandelt
-* Übertragung mehrerer Datenströme in schnell abwechselnder Folge
-* Zwei oder mehr Sprachverbindungen nutzen quasi gleichzeitig dieselbe Frequenz
+* I segnali vocali vengono convertiti in un flusso di dati prima della trasmissione
+* Trasmissione di più flussi di dati in rapida alternanza
+* Due o più comunicazioni vocali utilizzano quasi contemporaneamente la stessa frequenza
 </left>
 <right>
-[picture:474:n_digital_voice_tdma:TDMA mit drei Verbindungen auf einer Frequenz]
+[picture:474:n_digital_voice_tdma:TDMA con tre comunicazioni su una stessa frequenza]
 </right>
 
 ---
@@ -57,14 +57,14 @@ Time Division Multiple Access – Zeitmultiplexverfahren
 
 ---
 
-## Einstellungen
+## Impostazioni
 
-Es sind für digitale Sprache oft mehr Einstellungen zu berücksichtigen als bei einer FM-Verbindung. Zum Beispiel:
+Per la voce digitale spesso è necessario considerare più impostazioni rispetto a una connessione in FM. Ad esempio:
 
-* Sprechgruppe (Talkgroup)
-* Raum oder Reflektor zum Zusammenschalten von Relaisfunkstellen
-* TDMA-Zeitschlitz
-* Color-Code
+* Gruppo di conversazione (Talkgroup)
+* Spazio o riflettore per collegare stazioni ripetitore
+* Fessura temporale TDMA
+* codice colore
 
 ---
 

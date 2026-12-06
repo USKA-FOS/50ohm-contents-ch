@@ -1,23 +1,23 @@
 [question:AC401]
 
-Die pn-Diode besteht aus zwei Halbleiterbereichen, die durch den Vorgang der Dotierung entweder einen Überschuss an freien Elektronen (n) oder freien Löchern (p) haben. Rechts und links der Grenzfläche entsteht eine sogenannte Raumladungszone, die praktisch keine freien Ladungsträger enthält. Das n-Gebiet stellt die Kathode, das p-Gebiet die Anode dar. 
+Il diodo pn è costituito da due regioni semiconduttrici che, tramite il processo di drogaggio, presentano un eccesso di elettroni liberi (n) o di lacune libere (p). A destra e a sinistra dell’interfaccia si forma una cosiddetta zona di carica spaziale, che non contiene praticamente portatori di carica liberi. La regione n rappresenta il catodo, quella p l’anodo.
 
-Wird die Diode mit einer Durchlassspannung beaufschlagt (positiv an der Anode, negativ an der Kathode), so werden Elektronen vom n-dotierten Gebiet in Richtung p-Gebiet und Löcher vom p-Gebiet in Richtung n-Gebiet geschickt. So ergibt sich die richtige Antwort.
+Se al diodo viene applicata una tensione diretta (positiva all’anodo, negativa al catodo), gli elettroni provenienti dalla regione drogata n vengono inviati verso la regione p e le lacune dalla regione p verso quella n. In questo modo si ottiene la risposta corretta.
 
-Etwas verwirrend ist gegebenenfalls, dass die technische Stromrichtung entgegengesetzt zur Richtung des Elektronenflusses ist. Der Strompfeil zeigt also von der Anode zur Kathode, obwohl der Elektronenfluss von der Kathode zur Anode verläuft.
+Può risultare confuso il fatto che il verso convenzionale della corrente sia opposto alla direzione del flusso degli elettroni. La freccia della corrente punta quindi dall’anodo al catodo, sebbene il flusso degli elettroni vada dal catodo all’anodo.
 
 [question:AC403]
 
-pn-Dioden zeigen eine exponentielle Abhängigkeit des Diodenstroms von der Diodenspannung. Der Sättigungsstrom steigt mit steigender Temperatur. Dies sorgt dafür, dass die für einen bestimmten Diodenstrom notwendige Diodenspannung mit steigender Temperatur kleiner wird. Die "Durchlassspannung" sinkt also (als Faustformel um $\qty{-2}{\milli\volt\per\kelvin}$ Temperaturerhöhung).
+I diodi pn mostrano una dipendenza esponenziale della corrente del diodo dalla tensione del diodo. La corrente di saturazione aumenta con l’aumento della temperatura. Questo fa sì che la tensione del diodo necessaria per una determinata corrente del diodo diminuisca all’aumentare della temperatura. La «tensione diretta» quindi diminuisce (come regola empirica di circa $\qty{-2}{\milli\volt\per\kelvin}$ di aumento della temperatura).
 <indepth>
 
-Der Diodenstrom ist:
-  
+La corrente del diodo è:
+
 $I_D(T) = I_S(T) \cdot e^{\frac{U_D}{U_T}}$
-  
-$I_S$ ist der Sättigungsstrom, $U_T = k T/q$ die sogenannte Temperaturspannung. Hier ist $k$ die Boltzmann-Konstante, $q$ die Elementarladung.
-  
-Mit steigender Temperatur steigt der Sättigungsstrom und die Exponentialfunktion sinkt. Es überwiegt allerdings die Temperaturabhängigkeit des Sättigungsstroms.
+
+$I_S$ è la corrente di saturazione, $U_T = k T/q$ la cosiddetta tensione termica. Qui $k$ è la costante di Boltzmann, $q$ la carica elementare.
+
+Con l’aumento della temperatura, la corrente di saturazione aumenta e la funzione esponenziale diminuisce. Tuttavia, prevale la dipendenza dalla temperatura della corrente di saturazione.
 
 </indepth>
 
@@ -25,48 +25,48 @@ Mit steigender Temperatur steigt der Sättigungsstrom und die Exponentialfunktio
 
 ---
 
-Die Kapazitätsdiode (vgl. Abbildung [ref:a_diode_kapazitaet]) nutzt die Kapazität zwischen den n- und p-Gebieten über die Raumladungszone hinweg, analog zu einem Plattenkondensator. Dabei darf aber kein nennenswerter Gleichstrom fließen, also muss die Diode in Sperrrichtung gepolt werden.
+Il diodo a capacità variabile (cfr. figura [ref:a_diode_kapazitaet]) sfrutta la capacità tra le regioni n e p attraverso la zona di carica spaziale, analogamente a un condensatore a piastre. Tuttavia, non deve scorrere una corrente continua apprezzabile, quindi il diodo deve essere polarizzato in polarizzazione inversa.
 
 <margin>
-[picture:1068:a_diode_kapazitaet:Schaltzeichen Kapazitätsdiode]
+[picture:1068:a_diode_kapazitaet:Simbolo di circuito del diodo a capacità variabile]
 </margin>
 
-Je negativer die Diodenspannung (bzw. je höher die Sperrspannung), umso mehr dehnt sich die Raumladungszone aus und umso geringer wird die Diodenkapazität.
+Più negativa è la tensione del diodo (o più alta la tensione inversa), più la zona di carica spaziale si espande e minore diventa la capacità del diodo.
 
-In den Fragen AC405 und AC406 werden *antiparallele Dioden* eingesetzt, um die Amplitude einer Wechselspannung zu begrenzen. Solche Schaltungen werden z.B. eingesetzt, um Empfängereingänge vor Spannungen zu schützen, die die Eingangstransistoren zerstören könnten.
+Nelle domande AC405 e AC406 vengono utilizzati *diodi antiparalleli* per limitare l’ampiezza di una tensione alternata. Tali circuiti vengono impiegati, ad esempio, per proteggere gli ingressi dei ricevitori da tensioni che potrebbero danneggiare i transistor di ingresso.
 
 [question:AC405]
 
-Hier handelt es sich um Silizium-Dioden, die eine Schwellspannung von etwa $\qty{0,6}{\volt}$ haben. Wenn die Eingangsspannung also $\qty{0,6}{\volt}$ überschreitet, schaltet die rechte Diode durch. Unterschreitet sie $\qty{-0,6}{\volt}$, schaltet die linke Diode durch.
+In questo caso si tratta di diodi al silicio, che hanno una tensione di soglia di circa $\qty{0,6}{\volt}$. Se quindi la tensione d’ingresso supera $\qty{0,6}{\volt}$, il diodo di destra si polarizza in conduzione. Se scende sotto $\qty{-0,6}{\volt}$, si polarizza in conduzione il diodo di sinistra.
 
-Bei der ersten Halbwelle wird die nötige Spannung noch nicht erreicht, sie wird also unverändert übertragen. Die beiden nächsten Halbwellen allerdings haben Amplituden, die die Schwellspannung überschreiten. Die Amplituden werden bei $\qty{\pm 0,6}{\volt}$ "geklippt".
+Nel primo semiperiodo la tensione necessaria non viene ancora raggiunta, quindi viene trasmessa invariata. I due semiperiodi successivi, invece, hanno ampiezze che superano la tensione di soglia. Le ampiezze vengono «tagliate» a $\qty{\pm 0,6}{\volt}$.
 
 [question:AC406]
 
-Die Lösung verläuft analog zur vorhergehenden Aufgabe - aber die Dioden sind hier *Germanium-Dioden*, die Schwellspannung beträgt etwa $\qty{0,3}{\volt}$. Daher werden alle Halbwellen geklippt.
+La soluzione è analoga al compito precedente, ma in questo caso i diodi sono *diodi al germanio*, con una tensione di soglia di circa $\qty{0,3}{\volt}$. Pertanto, tutte le semi-onde vengono tagliate.
 
 [question:AC407]
 
-Im folgenden werden Bauelemente beschrieben, die mit Licht interagieren: der Fotowiderstand und die Fotodiode.
+Di seguito vengono descritti componenti che interagiscono con la luce: la fotoresistenza e il fotodiodo.
 
-Der Fotowiderstand ist ein Bauelement, das über zwei nicht-sperrende Kontakte verfügt. Es verhält sich wie ein konventioneller Ohmscher Widerstand - der Strom steigt linear mit der angelegten Spannung. Der Widerstandswert kann durch Absorption von Licht verringert werden - die absorbierten Photonen erhöhen die Dichte der freien Ladungsträger. Liegt keine Spannung an, fließt auch kein Strom.
+La fotoresistenza è un componente dotato di due contatti non bloccanti. Si comporta come una normale resistenza ohmica: la corrente aumenta linearmente con la tensione applicata. Il valore della resistenza può essere ridotto dall’assorbimento di luce: i fotoni assorbiti aumentano la densità dei portatori di carica liberi. Se non viene applicata alcuna tensione, non scorre alcuna corrente.
 
 ---
 
-Die Fotodiode dagegen ist eine pn-Diode (vgl. Abbildung [ref:a_photodiode]). Das Licht wird hier in der Raumladungszone absorbiert, es entstehen Elektron-Loch-Paare, die im elektrischen Feld der Raumladungszone getrennt werden. Dieses Feld existiert auch ohne äußere Vorspannung. Es fließt auch für $U_D=0$ ein Strom (ein Kurzschlussstrom). Dieser Strom hat die entgegengesetzte Richtung wie der konventionelle Diodenstrom. 
+Il fotodiodo, invece, è un diodo pn (cfr. figura [ref:a_photodiode]). Qui la luce viene assorbita nella zona di carica spaziale, generando coppie elettrone-lacuna che vengono separate dal campo elettrico della zona di carica spaziale. Questo campo esiste anche senza polarizzazione esterna. Anche per $U_D=0$ scorre una corrente (una corrente di cortocircuito). Questa corrente ha direzione opposta a quella della corrente convenzionale del diodo.
 
 <margin>
-[picture:1069:a_photodiode:Schaltzeichen Photodiode]
+[picture:1069:a_photodiode:Simbolo di circuito del fotodiodo]
 </margin>
 
 ---
 
 [question:AC408]
 
-Optokoppler vereinen eine Leuchtdiode und eine Fotodiode in einem Gehäuse, wobei die Eingangsseite (Leuchtdiode) und die Ausgangsseite (Fotodiode) voneinander isoliert sind (galvanisch getrennt).
+Gli optoisolatori combinano un diodo luminoso e un fotodiodo in un unico contenitore, dove il lato di ingresso (diodo luminoso) e il lato di uscita (fotodiodo) sono isolati tra loro (isolamento galvanico).
 
-Diese Bauelemente werden eingesetzt, um Schnittstellen galvanisch zu trennen, zum Beispiel, um Masseschleifen zu verhindern, die für eingekoppeltes Netzbrummen sorgen können.
+Questi componenti vengono utilizzati per isolare galvanicamente le interfacce, ad esempio per evitare loop di massa che possono causare il ronzio della rete elettrica.
 
 <margin>
-[picture:1070:a_optokoppler:Schaltzeichen Optokoppler]
+[picture:1070:a_optokoppler:Simbolo di circuito dell’optocoupler]
 </margin>

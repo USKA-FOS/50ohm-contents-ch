@@ -1,63 +1,61 @@
-Wir stehen oft vor dem Problem, dass ein gewünschter Widerstandswert nicht in der sogenannten "Widerstands-Normreihe" enthalten ist. Es könnte auch sein, dass ein Widerstand eine große Verlustleistung umsetzen muss, die in handelsüblichen Einzelwiderständen nicht möglich ist -- um nur zwei Beispiele zu nennen. Wir werden jetzt betrachten, wie wir durch Reihenschaltung oder Parallelschaltung von Widerständen andere Widerstandswerte erhalten können.
+Spesso ci troviamo di fronte al problema che un valore di resistenza desiderato non è incluso nella cosiddetta «serie normalizzata delle resistenze». Potrebbe anche essere che una resistenza debba dissipare una grande potenza, che non è possibile con resistenze singole disponibili in commercio – per citare solo due esempi. Ora vedremo come ottenere altri valori di resistenza collegando resistenze in serie o in parallelo.
 
-Aus dem Ohmschen Gesetz können wir die Regeln von Reihen- und Paralelschaltungen von Widerständen herleiten:
+Dalla legge di Ohm possiamo derivare le regole per i collegamenti in serie e in parallelo delle resistenze:
 
 $U=R \cdot I$
 
 <margin>
-[picture:819:e_spannungsteiler:Spannungsteiler]
+[picture:819:e_spannungsteiler:Partitore di tensione]
 </margin>
 
-Die Abbildung [ref:e_spannungsteiler] zeigt zwei Widerstände $R_1$ und $R_2$, die hinter einander geschaltet werden. Sie vom gleichen Strom *I* durchflossen. An den Widerständen fallen dann die Spannungen
+La figura [ref:e_spannungsteiler] mostra due resistenze $R_1$ e $R_2$ collegate in serie. Entrambe sono attraversate dalla stessa corrente *I*. Ai capi delle resistenze si generano le tensioni
 
-$U_1 = R_1 \cdot I$ und  $U_2 = R_2 \cdot I$ ab. 
-Die Gesamtspannung $U_g$ ist einfach die Summe dieser beiden Spannungen:
+$U_1 = R_1 \cdot I$ e  $U_2 = R_2 \cdot I$. 
+La tensione totale $U_g$ è semplicemente la somma di queste due tensioni:
 
 $U_g = U_1 + U_2 = R_{\mathrm{ges}} \cdot {I} = R_1 \cdot I + R_2 \cdot I$
 
-Jetzt können wir den Widerstand berechnen, der zwischen den äußeren Klemmen zu sehen ist:
-$R_{\mathrm{ges}} = \frac{U_g}{I} = R_1 + R_2$, weil sich auf beiden Seiten der Gleichung der Strom $I$ rauskürzt.
+Ora possiamo calcolare la resistenza che si osserva tra i morsetti esterni:
+$R_{\mathrm{ges}} = \frac{U_g}{I} = R_1 + R_2$, poiché la corrente $I$ si semplifica in entrambi i membri dell'equazione.
 
-Das Ganze funktioniert auch bei mehr als zwei Widerständen, wie in der Formelsammlung dargestellt:
+Questo vale anche per più di due resistenze, come mostrato nella raccolta di formule:
 
 $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + \dots$
 
 ---
 
-Doch wie verhält es sich, wenn wir zwei Widerstände $R_1$ und $R_2$ parallel schalten wie in Abbildung [ref:e_parallelschaltung] gezeigt? 
+Ma come si comportano due resistenze $R_1$ e $R_2$ collegate in parallelo, come mostrato nella figura [ref:e_parallelschaltung]?
 
-Jetzt liegt an beiden Widerständen die selbe Spannung $U$ an, die in den Widerständen die Ströme
+Ora, ai capi di entrambe le resistenze è presente la stessa tensione $U$, che fa circolare le correnti
 
-$I_1 = \frac{U}{R_1}$ und $I_2 = \frac{U}{R_2}$
-
-fließen lässt. 
+$I_1 = \frac{U}{R_1}$ e $I_2 = \frac{U}{R_2}$
 
 <margin>
-[picture:945:e_parallelschaltung:In dieser Schaltung sind alle Spannungen und Ströme zu sehen.]
+[picture:945:e_parallelschaltung:In questo circuito sono visibili tutte le tensioni e le correnti.]
 </margin>
 
-Der im äußeren Stromkreis fließende Strom ist die Summe dieser beiden Ströme:
+La corrente che circola nel circuito esterno è la somma di queste due correnti:
 
 $I = I_1 + I_2 = \frac{U}{R_1} + \frac{U}{R_2}$
 
-Wir suchen wieder einen Gesamtwiderstand $R_{\mathrm{ges}}$, für den dann gelten muss: $I=\frac{U}{R_{\mathrm{ges}}}$ und folglich:
+Cerchiamo nuovamente una resistenza totale $R_{\mathrm{ges}}$, per la quale deve valere: $I=\frac{U}{R_{\mathrm{ges}}}$ e di conseguenza:
 
 $\dfrac{1}{R_{\mathrm{ges}}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}$
 
 ---
 
-Der Kehrwert des Gesamtwiderstands ist also die Summe der Kehrwerte der Einzelwiderstände. Eine Konsequenz ist, dass man bei einer Parallelschaltung einer Reihe gleicher Widerstände einfach den Wert des einzelnen Widerstands durch die Anzahl der Widerstände teilt.
+Il reciproco della resistenza totale è quindi la somma dei reciproci delle singole resistenze. Una conseguenza è che, collegando in parallelo una serie di resistenze uguali, si ottiene semplicemente il valore della singola resistenza diviso per il numero di resistenze.
 
-Auch hier können wir die Berechnung für beliebig viele parallele Widerstände durchführen (vgl. Formelsammlung):
+Anche in questo caso possiamo calcolare la resistenza totale per un numero arbitrario di resistenze in parallelo (cfr. raccolta di formule):
 
 $\dfrac{1}{R_{\mathrm{ges}}} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dfrac{1}{R_3} + \dfrac{1}{R_4} + \dots$
 
-Den Ausdruck für zwei parallele Widerstände können wir nach den Regeln der Bruchrechnung auch schreiben als:
+L'espressione per due resistenze in parallelo può essere riscritta, secondo le regole del calcolo frazionario, come:
 
 $R_{\mathrm{ges}} = \dfrac{R_1 \cdot R_2}{R_1 + R_2}$
 
 <tip>
-Bei der Reihenschaltung ist die Wert des Gesamtwiderstands immer größer als der größte Einzelwiderstand. Bei der Parallelschaltung ist der Gesamtwiderstand immer kleiner als der kleinste Einzelwiderstand.
+Nel collegamento in serie il valore della resistenza totale è sempre maggiore della resistenza singola più grande. Nel collegamento in parallelo, invece, la resistenza totale è sempre minore della resistenza singola più piccola.
 </tip>
 
 ---
@@ -67,17 +65,17 @@ Bei der Reihenschaltung ist die Wert des Gesamtwiderstands immer größer als de
 [question:ED106]
 
 <tip>
-Genau darauf achten, dass die in der Rechnung verwendeten Widerstände immer die selben Einheiten haben. Wir empfehlen immer, möglichst auf die Grundeinheit ($\unit{\ohm}$) zu gehen. Schalten wir z.B. einen $\qty{1}{\kilo\ohm}$- und einen $\qty{10}{\ohm}$-Widerstand in Reihe, dann rechnen wir $\qty{1000}{\ohm} + \qty{10}{\ohm} = \qty{1010}{\ohm}$.
+Fare attenzione che le resistenze utilizzate nei calcoli abbiano sempre la stessa unità di misura. Consigliamo sempre di lavorare con l'unità fondamentale ($\unit{\ohm}$). Se colleghiamo in serie una resistenza da $\qty{1}{\kilo\ohm}$ e una da $\qty{10}{\ohm}$, allora calcoliamo $\qty{1000}{\ohm} + \qty{10}{\ohm} = \qty{1010}{\ohm}$.
 </tip>
 
 ---
 
-Einige der Aufgaben enthalten Widerstandsnetzwerke, in denen sowohl eine Reihen- als auch eine Parallelschaltung vorkommt. Da gehen wir so vor, dass wir erst z.B. die Parallelschaltung in einen äquivalenten Widerstand umwandeln, den wir dann mit dem in Reihe geschalteten dritten Widerstand zusammenfassen. Oder halt umgekehrt, je nach dem, was sich anhand des Schaltbildes anbietet.
+Alcuni esercizi includono reti di resistenze in cui sono presenti sia collegamenti in serie che in parallelo. In questi casi procediamo convertendo prima, ad esempio, il collegamento in parallelo in una resistenza equivalente, che poi combiniamo con la terza resistenza collegata in serie. Oppure viceversa, a seconda di ciò che risulta più opportuno in base allo schema del circuito.
 
 <tip>
-[picture:305:e_tipp_aufgabe:Beispielschaltung]
+[picture:305:e_tipp_aufgabe:Esempio di circuito]
 
-Ein wichtiges Lösungsverfahren ist die "Methode des scharfen Hinsehens" ... da gibt es zum Beispiel eine Schaltung, die einen Widerstand $R_1$ in Reihe mit zwei parallel geschalteten Widerständen $R_2$ und $R_3$ hat. Die Werte sind $R_1 = \qty{1}{\kilo\ohm}$, $R_2 = \qty{2000}{\ohm}$ und $R_3 = \qty{2}{\kilo\ohm}$. Nun sind aber $\qty{2}{\kilo\ohm} = \qty{2000}{\ohm}$. Die Parallelschaltung von $R_2$ und $R_3$ ergibt einen Widerstand, der halb so groß ist: $\qty{1000}{\ohm} = \qty{1}{\kilo\ohm}$. Den schalten wir in Reihe mit $R_1$ und erhalten das Ergebnis: $R_{\mathrm{ges}} = \qty{2}{\kilo\ohm}$.
+Un importante metodo di soluzione è la «tecnica dell'osservazione attenta» ... ad esempio, esiste un circuito che ha una resistenza $R_1$ in serie con due resistenze $R_2$ e $R_3$ collegate in parallelo. I valori sono $R_1 = \qty{1}{\kilo\ohm}$, $R_2 = \qty{2000}{\ohm}$ e $R_3 = \qty{2}{\kilo\ohm}$. Tuttavia, $\qty{2}{\kilo\ohm} = \qty{2000}{\ohm}$. Il collegamento in parallelo di $R_2$ e $R_3$ dà una resistenza pari alla metà: $\qty{1000}{\ohm} = \qty{1}{\kilo\ohm}$. La colleghiamo in serie con $R_1$ e otteniamo il risultato: $R_{\mathrm{ges}} = \qty{2}{\kilo\ohm}$.
 </tip>
 
 [question:ED111]
@@ -87,10 +85,10 @@ Ein wichtiges Lösungsverfahren ist die "Methode des scharfen Hinsehens" ... da 
 [question:ED108]
 [question:ED109]
 
-Bei Leistungsbetrachtungen geht man am Besten von dem bekannten Ausdruck für die Leistung aus:
+Per le considerazioni sulla potenza è meglio partire dalla nota espressione della potenza:
 
 $P = U \cdot I$
 
-Bei der Reihenschaltung von z.B. drei gleichen Widerständen fließt durch alle Widerstände der gleiche Strom, aber an jedem einzelnen Widerstand fällt nur ein Drittel der äußeren Spannung ab. Bei der Parallelschaltung liegt an allen Widerständen die selbe Spannung, aber der Strom teil sich auf drei Pfade auf. In beiden Fällen verträgt also die Schaltung das dreifache der Leistung des einzelnen Widerstandes.
+Nel collegamento in serie di, ad esempio, tre resistenze uguali, la stessa corrente attraversa tutte le resistenze, ma ai capi di ogni singola resistenza cade solo un terzo della tensione esterna. Nel collegamento in parallelo, invece, la stessa tensione è presente ai capi di tutte le resistenze, ma la corrente si divide su tre percorsi. In entrambi i casi, il circuito sopporta quindi una potenza tripla rispetto a quella della singola resistenza.
 
 [question:ED107]

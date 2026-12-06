@@ -1,8 +1,9 @@
-Amateurfunkbänder werden meist nach einer ungefähren Wellenlänge bezeichnet. Das $\qty{80}{\meter}$-Band liegt beispielsweise im Bereich um $\qty{3,6}{\mega\hertz}$. Für den Empfang muss die Zuordnung zwischen Frequenzbereich und Bandname bekannt sein (vgl. Tabelle [ref:swl_frequenzbereiche_baender]).
+Le bande del radioamatoriale vengono solitamente indicate con una lunghezza d’onda approssimativa. Ad esempio, la banda dei $\qty{80}{\meter}$ si trova intorno ai $\qty{3,6}{\mega\hertz}$. Per la ricezione è necessario conoscere l’abbinamento tra banda di frequenza e nome della banda (cfr. tabella [ref:swl_frequenzbereiche_baender]).
+
 
 
 <margin>
-| l: Frequenzbereich | l: Bandbezeichnung |
+| l: Banda di frequenza | l: Denominazione della banda |
 | $\qtyrange{1,810}{2,000}{\mega\hertz}$ | $\qty{160}{\meter}$ |
 | $\qtyrange{3,5}{3,8}{\mega\hertz}$ | $\qty{80}{\meter}$ |
 | $\qtyrange{7,0}{7,2}{\mega\hertz}$ | $\qty{40}{\meter}$ |
@@ -11,7 +12,7 @@ Amateurfunkbänder werden meist nach einer ungefähren Wellenlänge bezeichnet. 
 | $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qty{10}{\meter}$ |
 | $\qtyrange{144}{146}{\mega\hertz}$ | $\qty{2}{\meter}$ |
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qty{70}{\centi\meter}$ |
-[table:swl_frequenzbereiche_baender:Wichtige deutsche Amateurfunkbänder]
+[table:swl_frequenzbereiche_baender:Principali bande radioamatoriali tedesche]
 </margin>
 
 [question:SWL004]
@@ -24,15 +25,16 @@ Amateurfunkbänder werden meist nach einer ungefähren Wellenlänge bezeichnet. 
 [question:SWL011]
 
 <tip>
-Je höher die Frequenz, desto kürzer die Wellenlänge. Diese Beziehung hilft, grobe Zuordnungsfehler zu erkennen.
+Maggiore è la frequenza, minore è la lunghezza d’onda. Questa relazione aiuta a individuare eventuali errori di abbinamento grossolani.
 
-Anstatt alle Fragen auswendig zu lernen, kann man das auch mit den folgenden Faustformeln berechnen:
+Invece di imparare a memoria tutte le domande, è possibile calcolarle con le seguenti formule pratiche:
+
 
 $ f~[\text{in~} \unit{\mega\hertz}] = \frac{300}{\lambda~[\text{in~} \unit{\meter}]} $
 
-und
+e
 
 $ \lambda~[\text{in~} \unit{\meter}] = \frac{300}{f~[\text{in~} \unit{\mega\hertz}]}. $
 </tip>
 
-Bandgrenzen können vom Land und den jeweiligen Nutzungsbestimmungen abhängen. Ein aktueller Bandplan ist daher beim praktischen Hören eine hilfreiche Orientierung.
+I limiti delle bande possono variare a seconda del paese e delle normative di utilizzo. Un piano di banda aggiornato è quindi un utile riferimento per l’ascolto pratico.

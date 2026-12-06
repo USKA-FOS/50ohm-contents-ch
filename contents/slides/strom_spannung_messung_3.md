@@ -1,11 +1,11 @@
-## Strom- und Spannungsmessung
+## Misura di corrente e tensione
 
 <left>
-* Spannung wird parallel zum Bauteil gemessen
-* Strom wird in Reihe mit dem Bauteil gemessen
+* La tensione si misura in parallelo al componente
+* La corrente si misura in serie al componente
 </left>
 <right>
-[picture:1003:a_strom_spannung_messung:Messen der Leistung eines Verstärkers (PA)]
+[picture:1003:a_strom_spannung_messung:Misurare la potenza di un amplificatore (PA)]
 </right>
 
 ---
@@ -13,55 +13,56 @@
 ---
 [question:AI102]
 ---
-## Messgenauigkeit
+## Precisione di misura
 
-Der angezeigte Messwert unterscheidet sich meist vom tatsächlichen Wert
-* Innenwiderstand des Messgeräts
-* Auflösungsvermögen $\rightarrow$ *kleinste Auflösung*
-* Anzeige verändert sich erst nach Änderung um die kleinste Auflösung
-* Hersteller ermittelt die Abweichung
-* Abweichung wird im Datenblatt angegeben
+Il valore visualizzato di solito differisce dal valore reale a causa di:
+* Resistenza interna dello strumento di misura
+* Risoluzione → *risoluzione minima*
+* La visualizzazione cambia solo dopo una variazione pari alla risoluzione minima
+* Il produttore determina la deviazione
+* La deviazione è indicata nella scheda tecnica
 
 ---
 
 <left>
-[picture:1004:a_reale_spannungsmessung:Ersatzschaltbild reales Spannungsmessgerät]
+[picture:1004:a_reale_spannungsmessung:Schema equivalente di un voltmetro reale]
 </left>
 
 <right>
-[picture:1007:a_reale_strommessung:Ersatzschaltbild reales Strommessgerät]
+[picture:1007:a_reale_strommessung:Schema equivalente di un amperometro reale]
 </right>
 
 ---
 [question:AI103]
---- style="font-size: smaller;"
-### Lösungsweg
+--- style=«font-size: smaller;»
+### Procedimento di soluzione
 
-* Prozentrechnung – die absoluten Werte sind nicht relevant
-* gegeben: $U_{\mathrm{Abw}}$ mit $\qty{95}{\percent}$ vom Realwert
-* gegeben: $I_{\mathrm{Abw}}$ mit $\qty{95}{\percent}$ vom Realwert
-* gesucht: Abweichung der Leistung $P = U \cdot I$
+* Calcolo percentuale – i valori assoluti non sono rilevanti
+* Dati: $U_{\mathrm{dev}}$ con $\qty{95}{\percent}$ del valore reale
+* Dati: $I_{\mathrm{dev}}$ con $\qty{95}{\percent}$ del valore reale
+* Ricercato: Deviazione della potenza $P = U \cdot I$
+
 
 <fragment>
-$\begin{split} P_{\textrm{Abw}} &= 100\% - (U_{\mathrm{Abw}} \cdot I_{\mathrm{Abw}})\\ &= 100\% - (95\% \cdot 95\%)\\ &= 100\% - 90,25\%\\ &= 9,75\% \end{split}$
+$\begin{split} P_{\textrm{dev}} &= 100\% - (U_{\mathrm{dev}} \cdot I_{\mathrm{dev}})\\ &= 100\% - (95\% \cdot 95\%)\\ &= 100\% - 90,25\%\\ &= 9,75\% \end{split}$
 </fragment>
 
 ---
-## Strom durch Multimeter
+## Corrente attraverso il multimetro
 
-* Auch bei einer Spannungsmessung fließt ein Strom durch ein Messgerät
-* Es findet eine Stromteilung statt
-* Durch den hohen Innenwiderstand ist der abfließende Strom verhältnismäßig klein
+* Anche durante una misura di tensione scorre corrente attraverso lo strumento di misura
+* Si verifica una divisione della corrente
+* Grazie all’elevata resistenza interna, la corrente che fluisce è relativamente piccola
 
 ---
 [question:AI104]
 ---
-### Lösungsweg
-* gegeben: $U = \qty{0,5}{\volt}$
-* gegeben: $R = \qty{10}{\mega\ohm}$
-* gesucht: $I$
+### Procedimento di soluzione
+* Dati: $U = \qty{0,5}{\volt}$
+* Dati: $R = \qty{10}{\mega\ohm}$
+* Ricercato: $I$
+
 
 <fragment>
 $$I = \frac{U}{R} = \frac{\qty{0,5}{\volt}}{\qty{10}{\mega\ohm}} = \qty{50}{\nano\ampere}$$
 </fragment>
-

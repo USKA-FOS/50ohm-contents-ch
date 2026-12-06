@@ -1,1 +1,1 @@
-Kurs Klasse N
+Corso di classe N

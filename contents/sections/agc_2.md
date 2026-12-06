@@ -1,23 +1,23 @@
-Im Abschnitt [sec:agc_1] haben wir die AGC (Automatic Gain Control) bereites kennen gelernt. Bei starken Eingangssignalen wird durch die AGC die Verstärkung von Verstärkerstufen im Empfängerzweig reduziert und bei schwachen Eingangssignalen entsprechend erhöht. Hierdurch wird die Amplitude des demodulierten Signals und damit die Lautstärke des NF-Signals konstant gehalten.
+Nella sezione [sec:agc_1] abbiamo già esaminato l'AGC (Automatic Gain Control). Con segnali di ingresso forti, l'AGC riduce il guadagno degli stadi amplificatori nel ramo del ricevitore e con segnali di ingresso deboli lo aumenta di conseguenza. In questo modo, l'ampiezza del segnale demodulato e quindi il volume del segnale BF vengono mantenuti costanti.
 
-Ohne eine AGC würden starke Signale die NF übersteuern und schwache Signale nur sehr leise in der NF hörbar sein. Die NF-Lautstärke müsste immer von Hand nachgeregelt werden. Die AGC gleicht somit die Dynamik des Empfangssignals aus und passt die Empfindlichkeit des Empfängerzweiges in Abhängigkeit der HF-Eingangssignale dynamisch an.
+Senza un AGC, i segnali forti sovraccaricherebbero la BF e i segnali deboli sarebbero udibili nella BF solo a volume molto basso. Il volume della BF dovrebbe essere sempre regolato manualmente. L'AGC compensa quindi la dinamica del segnale ricevuto e adatta dinamicamente la sensibilità del ramo del ricevitore in funzione dei segnali di ingresso HF.
 
 [question:AF224]
 
 <margin>
-[picture:1055:e_agc:AGC im Überlagerungsempfänger]
+[picture:1055:e_agc:AGC nel ricevitore supereterodina]
 </margin>
 
 ---
 
-Damit die AGC die Verstärkung automatisch an die Stärke des Empfangssignals anpassen kann, benötigt sie eine Information über dessen Amplitude. Dazu kann ein Teil des ZF-Signals gleichgerichtet und anschließend geglättet werden, wie in Abbildung [ref:e_agc_regelspannung] gezeigt.
+Affinché l'AGC possa adattare automaticamente il guadagno all'intensità del segnale ricevuto, ha bisogno di un'informazione sulla sua ampiezza. A questo scopo, una parte del segnale IF può essere raddrizzata e successivamente livellata, come mostrato nella figura [ref:e_agc_regelspannung].
 
-Die Diode richtet das hochfrequente ZF-Signal gleich. Ein nachgeschaltetes RC-Glied unterdrückt die schnellen Wechselanteile, sodass eine Gleichspannung entsteht, deren Höhe von der Amplitude des ZF-Signals abhängt. Je stärker das empfangene Signal ist, desto größer ist auch der Betrag dieser Spannung. 
+Il diodo raddrizza il segnale IF ad alta frequenza. Un circuito RC successivo sopprime le componenti alternate rapide, in modo che si generi una tensione continua, la cui valore dipende dall'ampiezza del segnale IF. Più forte è il segnale ricevuto, maggiore è il valore assoluto di questa tensione.
 
-Diese *Regelspannung* wird zu den regelbaren HF- oder ZF-Verstärkerstufen zurückgeführt und dort zur Steuerung ihrer Verstärkung verwendet. Auf diese Weise entsteht ein geschlossener Regelkreis: Ein stärkeres Empfangssignal führt zu einer stärkeren Regelwirkung und damit zu einer geringeren Verstärkung.
+Questa *tensione di controllo* viene riportata agli stadi amplificatori RF o IF regolabili e lì utilizzata per controllare il loro guadagno. In questo modo si crea un anello di controllo chiuso: un segnale ricevuto più forte porta a un'azione di controllo più forte e quindi a un guadagno inferiore.
 
 <margin>
-[picture:142:e_agc_regelspannung:AGC-Regelspannung]
+[picture:142:e_agc_regelspannung:Tensione di controllo AGC]
 </margin>
 
 [question:AD503]

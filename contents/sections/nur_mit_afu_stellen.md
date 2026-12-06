@@ -1,29 +1,29 @@
-Der Amateurfunkdienst ist auf Funkamateure beschränkt. Eine Amateurfunkstation darf daher nur andere Amateurfunkstationen kontaktieren. Es ist unzulässig, mit Funkstellen anderer Funkdienste zu funken. Von einer Amateurfunkstation aus darf man also beispielsweise weder mit Behörden, Flug- noch mit Seefunkstellen oder einer CB-Funkstelle funken. 
+Il servizio di radioamatore è riservato ai radioamatori. Una stazione radioamatoriale può quindi contattare solo altre stazioni radioamatoriali. È vietato comunicare con stazioni di altri servizi di radiocomunicazione. Da una stazione radioamatoriale, ad esempio, non si può comunicare con stazioni di autorità, di aviazione, marittime o con una stazione CB.
 
 <indepth>
-Natürlich dürfen auch Funkamateure am *CB-Funk*[index:CB-Funk:Teilnahme am] teilnehmen. Allerdings müssen sie dafür - wie alle anderen - ein zugelassenes CB-Funk-Gerät verwenden.
+Naturalmente i radioamatori possono partecipare anche al *CB*[index:CB-Funk:Teilnahme am]. Tuttavia, per farlo – come tutti gli altri – devono utilizzare un apparecchio CB autorizzato.
 </indepth>
 
-Darüber hinaus ist es auch grundsätzlich unzulässig, Nachrichten von oder an Nicht-Funkamateure, auch *Dritte* genannt, zu übermitteln. Die einzige Ausnahme sind Not- und Katastrophenfälle [index:Notfunk]. Dann ist es erlaubt, Nachrichten von und an Nicht-Funkamateure zu senden.
+Inoltre, è generalmente vietato trasmettere messaggi da o verso non radioamatori, anche detti *terzi*. L’unica eccezione riguarda le emergenze e i casi di catastrofe [index:Notfunk]. In tali situazioni è consentito trasmettere messaggi da e verso non radioamatori.
 
 ---
 <law>
-Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+Il testo completo della legge è disponibile nell’[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS) Art. 42, cpv. 2, lett. b](https://www.fedlex.admin.ch/eli/cc/2020/1024/it#art_47)
 </law>
 
 <law>
-Den vollständigen Gesetzestext findet man in der *Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)* Art. 42, Abs.2, Bst. b. 
-[Direktlink zum Gesetzesartikel](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+Il testo completo della legge è disponibile nell’*ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS)* Art. 42, cpv. 2, lett. b.
+[Link diretto all’articolo di legge](https://www.fedlex.admin.ch/eli/cc/2020/1024/it#art_47)
 </law>
-%YPA: Welche Art möchte man haben? 
-%YPA: Issue eröffnet für "Gesetz"-Kasten.
+%YPA: Quale tipo si desidera?
+%YPA: Problema aperto per riquadro "Legge".
 
-Beispielsweise dürfen keine Grüße für Angehörige eines Funkamateurs gesendet werden, wenn diese selber keine Funkamateure sind. Wenn der "Grussempfänger" aber auch Funkamateur ist, dann ist es zulässig.
+Ad esempio, non si possono trasmettere auguri per conto di familiari di un radioamatore se questi ultimi non sono a loro volta radioamatori. Se invece il «destinatario degli auguri» è anch’esso un radioamatore, la trasmissione è consentita.
 
 [question:VN014]
 [question:VN017]
 [question:VN015]
-% Hinweis: VN016 (rechtsgeschäftliche) ist im nächsten Abschnitt.
+% Nota: VN016 (atti giuridici) è trattata nel paragrafo successivo.
 
 [question:VC111]
 [question:VD703]

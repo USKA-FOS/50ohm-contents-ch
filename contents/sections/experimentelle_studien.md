@@ -1,26 +1,7 @@
-% Gibt es das in der Schweiz? Will man die Seite stehen lassen und DL als Beispiel nennen (Text leicht anpassen) oder die Seite ersatzlos streichen, wenn HB %%eine solche Stationen hat.
-%Hinweis auf Rufzeichenpan und Fragen gelöscht, weil eh nicht anwendbar in HB.
+% Esiste qualcosa di simile in Svizzera? Si vuole mantenere la pagina come esempio tedesco (con testo leggermente adattato) o eliminarla del tutto se in HB non ci sono stazioni di questo tipo?
 
-%Für besondere experimentelle und technisch-wissenschaftliche Studien können von der BNetzA im Bedarfsfall besondere Amateurfunkrufzeichen zugeteilt werden. v
-%Diese sind jedoch zeitlich und im Berechtigungsumfang eingeschränkt. Sie werden gemäß § 16 Absatz 2 Satz 2 AFuV betrieben. Laut Rufzeichenplan können für die %Klasse A Rufzeichen aus dem Bereich DA5AA bis DA5ZZZ zugewiesen werden. Für die Klasse E stehen die Rufzeichen DA4AA bis DA4ZZZ von der BNetzA zur Verfügung.
+Per studi sperimentali e tecnico-scientifici particolari, in caso di necessità, la BNetzA può assegnare nominativi radioamatoriali speciali. Tuttavia, questi sono limitati nel tempo e nell’ambito delle autorizzazioni. Vengono utilizzati secondo § 16 comma 2 frase 2 AFuV. Secondo il piano dei nominativi, per la classe A possono essere assegnati nominativi dal settore DA5AA a DA5ZZZ. Per la classe E sono disponibili i nominativi DA4AA a DA4ZZZ, assegnati dalla BNetzA.
 
-%ARK: Gemäss Angaben auf der BAKOM Webseite für die Schweiz angepasst.
-
-**Meldung Spezielle Frequenznutzung**
-
-Die spezifische Nutzung von Frequenzen für die folgenden Anwendungen muss dem BAKOM gemeldet werden:
-
-- Unbediente Anlagen z.B. Relais
-
-- Fernbediente Anlagen (Remotestationen)
-
-- Satellitenlinks (z.B. QO-100 mit mehr als 20 W Senderleistung)
-
-- Conteststationen
-
-
-**Spezialanwendungen**
-Um eine störungsfreie Frequenznutzung auf der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA (Kontakt: mailto:qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
 
 <latexonly>
 \newpage

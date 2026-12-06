@@ -1,8 +1,8 @@
-## Synchronisierung in der digitalen Übertragung
+## Sincronizzazione nella trasmissione digitale
 
-* Dient dazu, dass der Empfänger den Beginn der Sendung erkennt  
-* Sender und Empfänger stimmen sich zeitlich ab  
-* Grundlage für das korrekte Dekodieren des Signals
+* Serve affinché il ricevitore identifichi l'inizio della trasmissione  
+* Trasmettitore e ricevitore si sincronizzano temporalmente  
+* Fondamentale per la corretta decodifica del segnale
 
 ---
 

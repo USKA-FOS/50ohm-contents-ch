@@ -1,7 +1,7 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questa descrizione alternativa non è stata ancora verificata.
 
-Kurze Zusammenfassung: Zwei LC-Schaltbilder: links eine vertikale Reihenschaltung aus Spule (L) und Kondensator (C) mit zwei Anschlussknoten, rechts eine rechteckige Leiterschleife mit einem Kondensator (C) auf der linken Seite und einer Spule (L) auf der rechten Seite.
+Riepilogo breve: due schemi LC: a sinistra un collegamento in serie verticale di bobina (L) e condensatore (C) con due nodi di collegamento, a destra un anello conduttore rettangolare con un condensatore (C) sul lato sinistro e una bobina (L) sul lato destro.
 
-Detaillierte Beschreibung: 
-- Abbildung „a.“: Ein vertikaler Leiter mit einem offenen Anschlusskreis (kleiner Kreis) oben und unten. In der oberen Hälfte ist eine Spule mit der Beschriftung „L“ eingezeichnet (gewellte Linie). Darunter, in der unteren Hälfte, ein Kondensator mit der Beschriftung „C“ (zwei parallele Platten). Unter dem Schaltbild steht linksbündig „a.“. 
-- Abbildung „b.“: Ein rechteckiger, geschlossener Leiterrahmen. Auf der linken Rahmenseite unterbricht ein Kondensator mit zwei parallelen Platten den Leiter; neben dem Bauteil steht „C“. Auf der rechten Rahmenseite ist eine Spule (gewellte Linie) in den Leiter integriert; daneben steht „L“. Unter dem Schaltbild steht mittig „b.“.
+Descrizione dettagliata:
+- Figura „a.“: un conduttore verticale con un circuito aperto (piccolo cerchio) in alto e in basso. Nella metà superiore è disegnata una bobina con l'etichetta „L“ (linea ondulata). Sotto, nella metà inferiore, un condensatore con l'etichetta „C“ (due piastre parallele). Sotto lo schema è scritto a sinistra „a.“.
+- Figura „b.“: un telaio rettangolare chiuso. Sul lato sinistro del telaio un condensatore con due piastre parallele interrompe il conduttore; accanto al componente è scritto „C“. Sul lato destro del telaio è integrata una bobina (linea ondulata) nel conduttore; accanto è scritto „L“. Sotto lo schema è scritto al centro „b.“.

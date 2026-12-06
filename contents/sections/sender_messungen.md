@@ -1,27 +1,27 @@
-Wichtige Messungen für den Funkamateur an Sendern sind Messungen von Ausgangsleistungen an Sendern oder die Messung von HF-Spannungen in HF-Schaltungsteilen. Bei Messung von Senderausgangsleistungen muss der Sender mit einer definierten Impedanz, die zur Ausgangsimpedanz des Senders passt, abgeschlossen werden. Im Amateurfunk beträgt die übliche Impedanz (Senderabschluss) $\qty{50}{\ohm}$. Der Abschluss kann auch direkt in der Messschaltung erfolgen, was jedoch nur bei kleinen Leistungen sinnvoll ist.
+Le misurazioni importanti per il radioamatore sui trasmettitori sono le misurazioni delle potenze di uscita dei trasmettitori o la misurazione delle tensioni RF nelle parti dei circuiti RF. Nella misurazione delle potenze di uscita del trasmettitore, il trasmettitore deve essere terminato con un'impedenza definita, che corrisponde all'impedenza di uscita del trasmettitore. Nell'ambito radioamatoriale, l'impedenza usuale (terminazione del trasmettitore) è $\qty{50}{\ohm}$. La terminazione può anche avvenire direttamente nel circuito di misura, il che tuttavia ha senso solo per piccole potenze.
 
-Die Messung von HF-Spannungen erfolgt mittels eines HF-Tastkopfes über Diodengleichrichtung und anschließende Glättung der entstehenden Gleichspannung mit einem nachgeschalteten Kondensator. Abbildung [ref:hf_messkopf_0] zeigt das Prinzip eines HF-Tastkopfes mit einfacher Gleichrichtung und Glättung der Gleichspannung. Die HF-Spannung wird über einen Widerstand (oder eine Kombination aus Widerständen) am Eingang impedanzrichtig abgeschlossen. Anschließend erfolgt die Gleichrichtung mittels Diode, deren Ausgangsspannung sich als Spitzenwert abzüglich der Forward-Spannung der Diode berechnet und im nachgeschalteten Kondensator gepuffert wird. Abbildung [ref:hf_messkopf_1] zeigt einen selbstgebauten HF-Tastkopf, Abbildung [ref:hf_messkopf_2] den Schaltplan dazu.
+La misurazione delle tensioni RF avviene mediante una sonda RF tramite raddrizzamento a diodo e successivo livellamento della tensione continua risultante con un condensatore posto a valle. La figura [ref:hf_messkopf_0] mostra il principio di una sonda RF con raddrizzamento semplice e livellamento della tensione continua. La tensione RF viene terminata correttamente in impedenza all'ingresso tramite una resistenza (o una combinazione di resistenze). Successivamente avviene il raddrizzamento tramite diodo, la cui tensione di uscita si calcola come valore di picco meno la tensione di soglia del diodo e viene tamponata nel condensatore a valle. La figura [ref:hf_messkopf_1] mostra una sonda RF autocostruita, la figura [ref:hf_messkopf_2] lo schema elettrico corrispondente.
 
 <margin>
-[picture:576:hf_messkopf_0:Prinzip eines HF-Tastkopfes mit einfacher Gleichrichtung und Glättung der Gleichspannung]
-[photo:338:hf_messkopf_1:Selbstgebauter HF-Tastkopf von DL3JOP]
-[photo:339:hf_messkopf_2:Schaltplan HF-Tastkopf von DL3JOP]
+[picture:576:hf_messkopf_0:Principio di una sonda RF con raddrizzamento semplice e livellamento della tensione continua]
+[photo:338:hf_messkopf_1:Sonda RF autocostruita di DL3JOP]
+[photo:339:hf_messkopf_2:Schema elettrico sonda RF di DL3JOP]
 </margin>
 
 [question:AI608]
 
-Bei höheren HF-Leistungen muss ein entsprechend belastbares Dämpfungsglied vorgeschaltet werden, das einen Großteil der Senderausgangsleistung, die gemessen werden soll, aufnimmt. Das Dämpfungsglied ist bei der Berechnung der Leistung zu berücksichtigen.
+Per potenze RF più elevate deve essere inserito un attenuatore adeguatamente resistente, che assorbe la maggior parte della potenza di uscita del trasmettitore che deve essere misurata. L'attenuatore deve essere considerato nel calcolo della potenza.
 
 [question:AI609]
 
 ---
 
-Für eine möglichst genaue Messung von HF-Spannungen und -Leistungen muss die verwendete Messschaltung zunächst kalibriert werden. Dazu werden bekannte Referenzsignale eingespeist und die Abweichungen zwischen dem tatsächlichen und dem gemessenen Wert bestimmt. Aus diesen Abweichungen können frequenz- und pegelabhängige Korrekturwerte ermittelt und beispielsweise in einer Tabelle wie in [ref:a_frequenzgang_messwerte] gespeichert werden.
+Per una misurazione il più accurata possibile delle tensioni e potenze RF, il circuito di misura utilizzato deve prima essere calibrato. A tal fine vengono immessi segnali di riferimento noti e vengono determinate le deviazioni tra il valore reale e quello misurato. Da queste deviazioni si possono ricavare valori di correzione dipendenti dalla frequenza e dal livello e memorizzarli, ad esempio, in una tabella come in [ref:a_frequenzgang_messwerte].
 
-Bei einer späteren Messung wird der angezeigte Messwert mit dem entsprechenden Korrekturwert berichtigt. Werden die Messwerte in $\unit{\dBm}$ angegeben, kann z. B. die bei der Kalibrierung bestimmte Abweichung für die entsprechende Frequenz als Korrekturwert in $\unit{\dB}$ zum Messwert addiert werden.
+In una misurazione successiva, il valore misurato visualizzato viene corretto con il corrispondente valore di correzione. Se i valori di misura sono indicati in $\unit{\dBm}$, ad esempio, la deviazione determinata durante la calibrazione per la frequenza corrispondente può essere aggiunta come valore di correzione in $\unit{\dB}$ al valore misurato.
 
 <margin>
-| c: Frequenz in MHz | c: Sendeleistung $\qty{-40}{\dBm}$ | c: Sendeleistung $\qty{-20}{\dBm}$ |
+| c: Frequenza in MHz | c: Potenza di trasmissione $\qty{-40}{\dBm}$ | c: Potenza di trasmissione $\qty{-20}{\dBm}$ |
 | 10   | $\qty{-40,24}{\dBm}$ | $\qty{-20}{\dBm}$    |
 | 50   | $\qty{-40,24}{\dBm}$ | $\qty{-20}{\dBm}$    |
 | 100  | $\qty{-40,26}{\dBm}$ | $\qty{-20,12}{\dBm}$ |
@@ -44,53 +44,52 @@ Bei einer späteren Messung wird der angezeigte Messwert mit dem entsprechenden 
 | 1800 | $\qty{-41,47}{\dBm}$ | $\qty{-20,92}{\dBm}$ |
 | 1900 | $\qty{-43,1}{\dBm}$  | $\qty{-23,27}{\dBm}$ |
 | 2000 | $\qty{-42,34}{\dBm}$ | $\qty{-21,89}{\dBm}$ |
-[table:a_frequenzgang_messwerte:Gemessene Pegel in Abhängigkeit von der Frequenz für den HF-Tastkopf von DL3JOP]
+[table:a_frequenzgang_messwerte:Livelli misurati in funzione della frequenza per la sonda RF di DL3JOP]
 </margin>
 
-% Bemerkung:
-% Eine Angabe auf Hundertstel Dezibel genau scheint mir etwas praxisfremd zu sein. So genau kann man kaum
-% messen. Das kann im Unterricht einen Diskussionspunkt geben.
+% Nota:
+% Una indicazione precisa al centesimo di decibel mi sembra un po' lontana dalla pratica. Difficilmente si può misurare con tale precisione. Questo può fornire un punto di discussione durante la lezione.
 
 [question:AI612]
 
-Betrachten wir nun die Berechnung der Schaltungen im Detail. Bei HF-Tastköpfen mit nur einer Diode ist am Messausgang die Spitzenspannung der zugeführten HF-Spannung abzüglich der Forward-Spannung der verwendeten Diode und eines ggf. vorhandenen vorgeschalteten Spannungsteilers messbar. Ein HF-Tastkopf mit einfacher Gleichrichtung und anschließender Glättung wird wie folgt berechnet:
+Consideriamo ora il calcolo dei circuiti in dettaglio. Nelle sonde RF con un solo diodo, all'uscita di misura è misurabile la tensione di picco della tensione RF applicata meno la tensione di soglia del diodo utilizzato e di un eventuale partitore di tensione posto a monte. Una sonda RF con raddrizzamento semplice e successivo livellamento viene calcolata come segue:
 
-Das HF-Eingangssignal wird durch den vorhandenen Widerstand (oder Kombination aus Einzelwiderständen) am Eingang impedanzrichtig abgeschlossen. In der dargestellten Schaltung (vgl. Abbildung [ref:hf_messkopf_0]) wird die HF-Spannung durch den nachfolgenden Spannungsteiler halbiert (wobei dieser ebenfalls bzgl. der Impedanz wirksam ist). Anschließend erfolgt die Spitzenwert-Gleichrichtung mittels Diode, deren Ausgangsspannung sich als Spitzenwert abzüglich der Forward-Spannung der Diode berechnet und im nachgeschalteten Kondensator gepuffert wird.
+Il segnale di ingresso RF viene terminato correttamente in impedenza all'ingresso dalla resistenza presente (o combinazione di resistenze singole). Nel circuito rappresentato (cfr. figura [ref:hf_messkopf_0]) la tensione RF viene dimezzata dal successivo partitore di tensione (che è anch'esso efficace rispetto all'impedenza). Successivamente avviene il raddrizzamento del valore di picco tramite diodo, la cui tensione di uscita si calcola come valore di picco meno la tensione di soglia del diodo e viene tamponata nel condensatore a valle.
 
 ---
 
 [question:AI610]
 
 <tip>
-Bei allen Schaltungen mit HF-Messköpfen kann man pauschal davon ausgehen, dass der Eingangswiderstand $\qty{50}{\ohm}$ ist. Man muss es nicht nochmal nachrechnen sondern man kann diesen Schritt für die Prüfungsfragen überspringen.
+In tutti i circuiti con sonde RF si può generalmente assumere che la resistenza di ingresso sia $\qty{50}{\ohm}$. Non è necessario ricalcolarlo, ma si può saltare questo passaggio per le domande d'esame.
 </tip>
 
-Umgekehrt kann aus der gemessenen Gleichspannung die der Schaltung zugeführte Leistung berechnet werden. Probier aus, ob du auf die Lösung kommst!
+Viceversa, dalla tensione continua misurata si può calcolare la potenza fornita al circuito. Prova a vedere se riesci a trovare la soluzione!
 
 [question:AI611]
 
-Neben HF-Tastköpfen mit nur einer Diode gibt es Schaltungen mit zwei Dioden. Ihr Vorteil besteht darin, dass sowohl die positive als auch die negative Spitze des HF-Signals erfasst wird. Dadurch steht am Ausgang eine ungefähr doppelt so große Messspannung zur Verfügung wie bei einer einfachen Spitzenwertgleichrichtung. Dies ist insbesondere dann hilfreich, wenn kleine HF-Spannungen mit einem nachgeschalteten Gleichspannungsmessgerät erfasst werden sollen.
+Oltre alle sonde RF con un solo diodo, esistono circuiti con due diodi. Il loro vantaggio consiste nel fatto che vengono acquisiti sia il picco positivo che quello negativo del segnale RF. Di conseguenza, all'uscita è disponibile una tensione di misura approssimativamente doppia rispetto a un semplice raddrizzamento di picco. Questo è particolarmente utile quando si devono acquisire piccole tensioni RF con un voltmetro per tensione continua posto a valle.
 
 [question:AI605]
 [question:AI604]
 
-Die positive und die negative Spitze des HF-Signals werden dabei getrennt erfasst und in Kondensatoren gespeichert. Die beiden Spannungen addieren sich am Ausgang. Idealerweise entspricht die Ausgangsspannung damit der Spitze-Spitze-Spannung des HF-Signals:
+Il picco positivo e quello negativo del segnale RF vengono acquisiti separatamente e immagazzinati in condensatori. Le due tensioni si sommano all'uscita. Idealmente, la tensione di uscita corrisponde quindi alla tensione picco-picco del segnale RF:
 
 $U_\mathrm{A} \approx U_\mathrm{SS} = 2\hat U$
 
-In der realen Schaltung müssen zusätzlich die Durchlassspannungen der beiden Dioden berücksichtigt werden. Näherungsweise gilt daher:
+Nel circuito reale devono essere considerate anche le tensioni di soglia dei due diodi. Pertanto, approssimativamente vale:
 
 $U_\mathrm{A} \approx 2\hat U - 2U_\mathrm{F}$
 
-Soll aus der gemessenen Ausgangsspannung wieder auf die HF-Spannung geschlossen werden, ergibt sich:
+Se dalla tensione di uscita misurata si vuole risalire alla tensione RF, si ottiene:
 
 $\hat{U} \approx \frac{U_\mathrm{A}+2U_\mathrm{F}}{2}$
 
-Aus dem Spitzenwert kann anschließend der Effektivwert und daraus bei bekanntem Widerstand die HF-Leistung berechnet werden.
+Dal valore di picco si può poi calcolare il valore efficace e da esso, con resistenza nota, la potenza RF.
 
 [question:AI607]
 [question:AI606]
 
-Um anzuzeigen, dass ein Sender über seine Antenne Leistung abstrahlt, kann ein Feldstärkeanzeiger verwendet werden. Hierbei wird über eine Messantenne der Diode die empfangene HF zugeführt und durch die Diode gleichgerichtet. Anschließend wird die gleichgerichtete Spannung über HF-Drosseln einem Kondensator zugeführt, der die gleichgerichtete Spannung puffert. Die Anzeige erfolgt durch ein empfindliches Strommessgerät. Je höher der Zeigerausschlag des Messinstruments ausfällt, desto höher ist die an der Antenne gemessene HF-Feldstärke. Um exakte Messungen vornehmen zu können, muss sowohl die Messantenne als auch der Feldstärkemesser kalibriert werden.
+Per indicare che un trasmettitore irradia potenza attraverso la sua antenna, può essere utilizzato un indicatore di intensità di campo. In questo caso, l'RF ricevuta viene fornita al diodo tramite un'antenna di misura e raddrizzata dal diodo. Successivamente, la tensione raddrizzata viene fornita tramite induttanze RF a un condensatore, che tampona la tensione raddrizzata. La visualizzazione avviene tramite un amperometro sensibile. Più alto è il movimento dell'indicatore dello strumento di misura, maggiore è l'intensità di campo RF misurata all'antenna. Per effettuare misurazioni esatte, sia l'antenna di misura che il misuratore di intensità di campo devono essere calibrati.
 
 [question:AI613]

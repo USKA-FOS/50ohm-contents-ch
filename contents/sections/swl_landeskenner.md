@@ -1,26 +1,26 @@
-Der vordere Teil eines Rufzeichens enthält einen *Landeskenner*. Er hilft dem SWL, die gehörte Station geografisch einzuordnen. Die Zuordnung wird international durch die ITU geregelt.
+La parte iniziale di un nominativo contiene un *prefisso nazionale*. Questo aiuta l'ascoltatore SWL a identificare geograficamente la stazione ricevuta. L'assegnazione è regolamentata a livello internazionale dall'ITU.
 
-Für die DE-Prüfung sind insbesondere diese europäischen Landeskenner wichtig:
+Per l'esame DE sono particolarmente importanti questi prefissi europei:
 
 <margin>
-| l: Landeskenner | l: Land | l: Merkhilfe |
-| EA | Spanien | EspaniA |
-| F | Frankreich | Anfangsbuchstabe |
-| LX | Luxemburg | LuXemburg |
-| OE | Österreich | OEsterreich |
-| OK | Tschechien | |
-| ON | Belgien | |
-| PA | Niederlande | Franz. PAys-Bas |
-| SP | Polen | Schönes Polen |
-[table:swl_landeskenner_europa:Prüfungsrelevante europäische Landeskenner]
+| l: Prefisso nazionale | l: Paese | l: Aiuto mnemonico |
+| EA | Spagna | EspaniA |
+| F | Francia | Prima lettera |
+| LX | Lussemburgo | LuXemburgo |
+| OE | Austria | OEsterreich |
+| OK | Repubblica Ceca | |
+| ON | Belgio | |
+| PA | Paesi Bassi | Francese PAys-Bas |
+| SP | Polonia | Polonia Bella |
+[table:swl_landeskenner_europa:Prefissi europei rilevanti per l'esame]
 </margin>
 
 [question:BD303]
 [question:BD305]
 [question:BD311]
 
-Eine vollständige Landeskennerliste muss nicht auswendig gelernt werden. Beim praktischen Hören lohnt es sich, neue Präfixe nachzuschlagen und zusammen mit dem Land im Logbuch zu notieren. So wächst das Wissen mit jeder gehörten Station.
+Non è necessario imparare a memoria l'elenco completo dei prefissi nazionali. Durante l'ascolto pratico, è utile consultare nuovi prefissi e annotarli insieme al paese nel registro di ascolto. In questo modo, le conoscenze cresceranno con ogni stazione ricevuta.
 
 <attention>
-Spricht eine Station ein Rufzeichen mit vorangestelltem fremdem Landeskenner und Schrägstrich, kann sie sich vorübergehend in einem anderen Land befinden. Entscheidend ist immer das vollständig gehörte Rufzeichen.
+Se una stazione trasmette un nominativo con un prefisso estero seguito da una barra, può trovarsi temporaneamente in un altro paese. È sempre determinante il nominativo ricevuto per intero.
 </attention>

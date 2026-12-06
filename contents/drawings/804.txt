@@ -1,9 +1,9 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questa descrizione alternativa non è stata ancora verificata.
 
-1) Kurze Zusammenfassung:
-Ein I‑U‑Diagramm mit zwei Kennlinien: eine blaue, lineare Gerade (mit Widerstandssymbol) und eine orange, zunächst flache und dann steil ansteigende Kurve (mit Diodensymbol).
+1) Riepilogo breve:
+Un diagramma I‑U con due curve caratteristiche: una retta lineare blu (con simbolo di resistenza) e una curva arancione inizialmente piatta e poi ripida (con simbolo di diodo).
 
-2) Detaillierte Beschreibung:
-- Achsen: Waagerechte Achse mit Pfeil nach rechts und Beschriftung „U“, senkrechte Achse mit Pfeil nach oben und Beschriftung „I“. Auf der U‑Achse sind die Teilstriche mit „0,1 V“, „0,2 V“, „0,3 V“, „0,4 V“, „0,5 V“, „0,6 V“, „0,7 V“, „0,8 V“, „0,9 V“ und „1,0 V“ markiert. Die I‑Achse hat keine Zahlenmarken.
-- Blaue Kennlinie: Eine gerade, ansteigende Linie beginnt im Ursprung und verläuft schräg nach oben bis nahe „1,0 V“. In der linken Bildhälfte, oberhalb der U‑Achse, befindet sich ein blaues Widerstandssymbol (Rechteck mit waagerechten Anschlusslinien).
-- Orange Kennlinie: Eine Kurve liegt von „0,1 V“ bis etwa „0,6 V“ fast auf der U‑Achse und steigt ab ungefähr „0,7 V“ sehr steil nach oben; ihr oberes Ende wird am oberen Bildrand abgeschnitten. In der rechten Bildhälfte steht daneben ein orangefarbenes Diodensymbol (Dreieck, das nach rechts auf einen senkrechten Strich zeigt) mit waagerechten Anschlusslinien.
+2) Descrizione dettagliata:
+- Assi: Asse orizzontale con freccia verso destra e etichetta «U», asse verticale con freccia verso l’alto e etichetta «I». Sull’asse U sono marcati i valori «0,1 V», «0,2 V», «0,3 V», «0,4 V», «0,5 V», «0,6 V», «0,7 V», «0,8 V», «0,9 V» e «1,0 V». L’asse I non ha marcature numeriche.
+- Curva blu: Una linea retta crescente parte dall’origine e sale diagonalmente verso l’alto fino a quasi «1,0 V». Nella metà sinistra dell’immagine, sopra l’asse U, è presente un simbolo blu di resistenza (rettangolo con linee di connessione orizzontali).
+- Curva arancione: Una curva rimane quasi sull’asse U da «0,1 V» fino a circa «0,6 V» e sale molto ripidamente da circa «0,7 V»; la sua estremità superiore è tagliata al bordo superiore dell’immagine. Accanto, nella metà destra, è presente un simbolo arancione di diodo (triangolo rivolto a destra verso una linea verticale) con linee di connessione orizzontali.

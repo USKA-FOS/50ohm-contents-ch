@@ -1,7 +1,5 @@
-%ARK: Grundhelvetisierung und Fragen abgeglichen
-
-* Bandbreite eines Signals beschreibt die Differenz zwischen maximaler und minimaler Sendefrequenz einer Aussendung
-* Die Bandbreite wird in Hertz ($\unit{\hertz}$) gemessen
+* La larghezza di banda di un segnale descrive la differenza tra la frequenza di trasmissione massima e minima di un'emissione
+* La larghezza di banda viene misurata in hertz ($\unit{\hertz}$)
 
 ---
 [question:EA105]

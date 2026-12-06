@@ -1,160 +1,161 @@
-Ein sehr wichtiges und häufig verwendetes Bauteil in der Funktechnik und Elektronik ist der Kondensator. Wie in Abbildung [ref:e_kondensator_aufbau] dargestellt, besteht ein Kondensator prinzipiell aus zwei leitenden Flächen (Platten, Schichten bzw. Elektroden), die durch einen Isolator – das sogenannte Dielektrikum – voneinander getrennt sind.
+Un componente molto importante e ampiamente utilizzato nella tecnica radio e nell'elettronica è il condensatore. Come mostrato nella figura [ref:e_kondensator_aufbau], un condensatore è costituito fondamentalmente da due superfici conduttrici (piastre, strati o elettrodi) separate tra loro da un isolante, il cosiddetto materiale dielettrico.
 
 
 <margin>
-[picture:922:e_kondensator_aufbau:Prinzipieller Aufbau eines Kondensators]
+[picture:922:e_kondensator_aufbau:Struttura di principio di un condensatore]
 </margin>
 
-Die geometrischen Abmessungen bestimmen eine wichtige Eigenschaft eines Kondensators, es ist die Fähigkeit, Ladungen zu speichern. Diese Fähigkeit wird als Kapazität bezeichnet und hierfür wird der Formelbuchstabe $C$ verwendet. Je größer die Kapazität ist, umso mehr elektrische Ladungen $Q$ können gespeichert werden. Wenn die angelegte Spannung erhöht wird, werden auch mehr Ladungen gespeichert.
+Le dimensioni geometriche determinano una proprietà fondamentale di un condensatore: la capacità di immagazzinare cariche elettriche. Questa capacità viene chiamata capacità e viene indicata con la lettera $C$. Maggiore è la capacità, più cariche elettriche $Q$ possono essere immagazzinate. Se la tensione applicata viene aumentata, verranno immagazzinate anche più cariche.
 
-Die folgende Formel zeigt den Zusammenhang. 
+La formula seguente mostra la relazione tra queste grandezze:
 
-$Q = C \cdot U $ 
+$Q = C \cdot U $
 
-Diese Formel steht nicht in der Formelsammlung und wird auch nicht für die Prüfung benötigt.
+Questa formula non si trova nella raccolta di formule e non è necessaria per l'esame.
 
 <unit>
-Die Einheit der Ladung $Q$ ist $\unit{\ampere\second}$
+L'unità di misura della carica $Q$ è $\unit{\ampere\second}$.
 </unit>
 
 <unit>
-Die Einheit der Kapazität $C$ ist $\unit{\ampere\second\per\volt}$ oder kurz *Farad* $\unit{\farad}$ zu Ehren des englischen Naturforschers Michael Faraday (1791 - 1867). $\qty{1}{\farad}$ ist die Kapazität eines Kondensators, in dem eine Ladung von $\qty{1}{\ampere\second}$ bei einer Spannung von $\qty{1}{\volt}$ gespeichert wird.
+L'unità di misura della capacità $C$ è $\unit{\ampere\second\per\volt}$ o, in breve, *farad* $\unit{\farad}$ in onore del fisico inglese Michael Faraday (1791 - 1867). $\qty{1}{\farad}$ è la capacità di un condensatore in cui viene immagazzinata una carica di $\qty{1}{\ampere\second}$ a una tensione di $\qty{1}{\volt}$.
 </unit>
 
 [question:EA101]
 
-Wird an einen Kondensator eine Spannung angelegt, entsteht zwischen den leitenden Platten ein elektrisches Feld $E$. Diesen Zusammenhang haben wir bereits im Kapitel zum elektrischen Feld kennengelernt: Je höher die angelegte Spannung und je kleiner der Abstand zwischen den Platten ist, desto stärker ist das elektrische Feld. Mathematisch lässt sich dies ausdrücken durch:
+Se si applica una tensione a un condensatore, tra le piastre conduttrici si genera un campo elettrico $E$. Questa relazione è già stata trattata nel capitolo sul campo elettrico: maggiore è la tensione applicata e minore è la distanza tra le piastre, più intenso è il campo elettrico. Dal punto di vista matematico, questo può essere espresso come:
 
 $E = \frac{U}{d}$
 
-Zur Berechnung der Kondensatorkapazität aus den Abmessungen dient folgende Formel aus der Formelsammlung:
+Per calcolare la capacità del condensatore in base alle sue dimensioni, si utilizza la seguente formula tratta dalla raccolta di formule:
 
 ---
 
 $C = \frac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
-Im Folgenden sind die einzelnen Größen der Formel aufgeschlüsselt:
+Di seguito sono spiegate le singole grandezze della formula:
 
-- $A$ ist die gegenüberstehende Fläche der leitenden Platten
-- $d$ ist der Abstand zwischen den Flächen
-- $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$ ist die elektrische Feldkonstante, eine Naturkonstante
-- $\varepsilon_r$  (sprich: "Epsilon R") ist eine spezielle Eigenschaft des Isolators (Dielektrikum) ist die sogenannte relative Dielektrizitätszahl welche vom verwendeten Material abhängt. Die Tabelle [ref:e_Dielektrizitätszahl] mit Materialwerten findet man auch in der Formelsammlung.
+- $A$ è la superficie delle piastre conduttrici che si fronteggiano
+- $d$ è la distanza tra le piastre
+- $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$ è la costante dielettrica del vuoto, una costante naturale
+- $\varepsilon_r$ (si legge «Epsilon R») è una proprietà specifica dell'isolante (materiale dielettrico) ed è chiamata costante dielettrica relativa, che dipende dal materiale utilizzato. La tabella [ref:e_Dielektrizitätszahl] con i valori dei materiali è disponibile anche nella raccolta di formule.
 
 <margin>
-| Material | $\varepsilon_r$  |
-| Luft (trocken) | 1,00059 |
-| Voll-PE (Polyäthylen) | 2,29 |
-| Schaum-PE | 1,5 |
+| Materiale | $\varepsilon_r$ |
+| aria (secca) | 1,00059 |
+| PE solido (polietilene) | 2,29 |
+| schiuma PE | 1,5 |
 | PTFE (Teflon) | 2,0 |
-[table:e_Dielektrizitätszahl:Relative Dielektrizitätszahl $\varepsilon_r$ ]
+[table:e_Dielektrizitätszahl:Costante dielettrica relativa $\varepsilon_r$]
 </margin>
 
-Mit Hilfe der Formel kann man bereits eine Reihe von Prüfungsfragen lösen. Man stellt zunächst fest, dass die Spannung $U$ in der Formel nicht vorkommt. 
+Con l'aiuto di questa formula, è possibile risolvere una serie di domande d'esame. Innanzitutto, si nota che la tensione $U$ non compare nella formula.
 
 [question:EC205]
 
-Die Kapazität eines Kondensators sinkt, wenn der Plattenabstand größer wird. 
+La capacità di un condensatore diminuisce se aumenta la distanza tra le piastre.
 
 [question:EC204]
 [question:EC203]
 
 ---
 
-Betrachten wir zunächst den Kondensator im Gleichstromfall. In Abbildung [ref:e_stromkreis_kondensator] ist eine Schaltung zum Aufladen eines Kondensators dargestellt. Dabei wird angenommen, dass der Kondensator $C$ zunächst ungeladen ist, also noch keine elektrische Ladung gespeichert hat. Wird der Schalter geschlossen, so wird der Kondensator $C$ über einen Widerstand $R$ an eine Gleichspannungsquelle (Batterie) angeschlossen.
+Consideriamo ora il condensatore in corrente continua. Nella figura [ref:e_stromkreis_kondensator] è rappresentato un circuito per la carica di un condensatore. Si suppone che il condensatore $C$ sia inizialmente scarico, cioè non abbia ancora immagazzinato alcuna carica elettrica. Quando l'interruttore viene chiuso, il condensatore $C$ viene collegato a una sorgente di tensione continua (batteria) tramite una resistenza $R$.
 
-Durch die angelegte Spannung entsteht ein elektrisches Feld zwischen den Kondensatorplatten. Dieses Feld bewirkt eine Umlagerung von Ladungen: Elektronen werden vom negativen Pol der Spannungsquelle auf die angeschlossene Kondensatorplatte gedrückt, sodass sich dort ein Elektronenüberschuss bildet. Gleichzeitig werden Elektronen von der gegenüberliegenden Platte zum positiven Pol der Spannungsquelle abgezogen, wodurch dort ein Elektronenmangel entsteht. Obwohl kein Strom durch das Dielektrikum fließt, führt diese Ladungstrennung zur Aufladung des Kondensators. 
+Grazie alla tensione applicata, tra le piastre del condensatore si genera un campo elettrico. Questo campo provoca una ridistribuzione delle cariche: gli elettroni vengono spinti dal polo negativo della sorgente di tensione verso la piastra del condensatore collegata, creando un eccesso di elettroni su di essa. Contemporaneamente, gli elettroni vengono sottratti dalla piastra opposta verso il polo positivo della sorgente di tensione, generando una carenza di elettroni su di essa. Sebbene non ci sia passaggio di corrente attraverso il materiale dielettrico, questa separazione di cariche porta alla carica del condensatore.
 
 <margin>
-[picture:1015:e_stromkreis_kondensator:Stromkreis zum Aufladen eines Kondesators]
+[picture:1015:e_stromkreis_kondensator:Circuito per la carica di un condensatore]
 </margin>
 
 ---
 
-Das bedeutet: Zu Beginn fließt ein hoher Strom, der lediglich durch den Widerstand $R$ begrenzt wird. Mit der Zeit werden immer mehr Ladungen im Kondensator gespeichert. Dadurch nimmt der Strom kontinuierlich ab, während die Spannung $U_C$ am Kondensator ansteigt, bis dieser vollständig aufgeladen ist. In diesem Zustand fließt schließlich kein Strom mehr.
+Ciò significa che inizialmente scorre una corrente elevata, limitata solo dalla resistenza $R$. Con il passare del tempo, sempre più cariche vengono immagazzinate nel condensatore. Di conseguenza, la corrente diminuisce continuamente, mentre la tensione $U_C$ ai capi del condensatore aumenta fino a quando il condensatore è completamente carico. A questo punto, la corrente cessa del tutto.
 
-Dieser Vorgang erfolgt jedoch nicht schlagartig, sondern zeitlich verzögert. Die Kondensatorspannung steigt dabei nach einer sogenannten Exponentialfunktion an, wie in Abbildung [ref:e_ladekurve_c] gezeigt. Die Dauer dieses Ladevorgangs hängt vom vorgeschalteten Widerstand ab: Je größer der Widerstand ist, desto länger dauert es, bis der Kondensator „vollständig“ geladen ist. Mit einem Oszilloskop, wie in Abbildung [ref:e_lade_entladespannung_mit_oszilloskop] gezeigt, das wir bereits kennengelernt haben, lässt sich dieser zeitliche Verlauf anschaulich beobachten und untersuchen.
+Tuttavia, questo processo non avviene istantaneamente, ma con un ritardo temporale. La tensione del condensatore aumenta secondo una funzione esponenziale, come mostrato nella figura [ref:e_ladekurve_c]. La durata di questo processo di carica dipende dalla resistenza in serie: maggiore è la resistenza, più tempo impiega il condensatore a caricarsi «completamente». Con un oscilloscopio, come mostrato nella figura [ref:e_lade_entladespannung_mit_oszilloskop] e già trattato in precedenza, è possibile osservare e analizzare visivamente questo andamento temporale.
 
 <margin>
-[picture:185:e_ladekurve_c:Ladespannung eines Kondesators]
+[picture:185:e_ladekurve_c:Tensione di carica di un condensatore]
 </margin>
 
 <margin>
-[photo:247:e_lade_entladespannung_mit_oszilloskop:Lade-und Entladespannung an einem Kondensator]  
+[photo:247:e_lade_entladespannung_mit_oszilloskop:Tensione di carica e scarica di un condensatore]
 </margin>
- 
-Beim Entladevorgang fließt der Strom entgegen der Ladestromrichtung und die Spannung am Kondensator baut sich langsam ab.
+
+Durante la scarica, la corrente fluisce in direzione opposta a quella di carica e la tensione ai capi del condensatore diminuisce lentamente.
 
 [question:EC201]
 
-Im Fall von Wechselstrom und Wechselspannungen müssen wir einen weiteren wichtigen Aspekt berücksichtigen: Ein Kondensator verhält sich wie ein frequenzabhängiger Widerstand. Dieser lässt sich durch die Beziehung
+Nel caso di corrente alternata e tensioni alternate, dobbiamo considerare un ulteriore aspetto importante: un condensatore si comporta come una resistenza dipendente dalla frequenza. Questo può essere descritto dalla relazione
 
 $|X_C| = \frac{1}{\omega\cdot C} = \frac{1}{2\pi\cdot f \cdot C}$
 
-beschreiben und wird als kapazitiver Blindwiderstand $X_C$ bezeichnet (vgl. Formelsammlung).
+e viene chiamata reattanza capacitiva $X_C$ (cfr. raccolta di formule).
 
-Die genauen physikalischen Hintergründe dazu lernen wir erst im Abschnitt [sec:kondensator_2] kennen. Es ist es jedoch bereits jetzt wichtig zu wissen, dass der Widerstand eines Kondensators umgekehrt proportional von der Frequenz abhängt: Verringert man die Frequenz, so wird der kapazitive Blindwiderstand $X_C$ größer. Erhöht man hingegen die Frequenz, nimmt der Widerstand entsprechend ab.
+I dettagli fisici di questo comportamento verranno approfonditi solo nel corso di classe A. Tuttavia, per la classe E è già importante sapere che la resistenza di un condensatore è inversamente proporzionale alla frequenza: se si riduce la frequenza, la reattanza capacitiva $X_C$ aumenta. Se invece si aumenta la frequenza, la resistenza diminuisce di conseguenza.
 
 [question:EC202]
 
 ---
 
-Nun haben wir bereits einige grundlegende elektrische Eigenschaften eines Kondensators kennengelernt, und im Folgenden wollen wir uns noch mit den verschiedenen Bauformen beschäftigen. Die Abbildung [ref:e_kondensatorvarianten] zeigt verschiedene Kondensatorvarianten.
+Abbiamo già imparato alcune proprietà elettriche fondamentali di un condensatore e ora ci concentreremo sulle diverse varianti costruttive. La figura [ref:e_kondensatorvarianten] mostra diverse tipologie di condensatori.
 
 <margin>
-[photo:206:e_kondensatorvarianten:Kondensatorvarianten]
+[photo:206:e_kondensatorvarianten:Varianti di condensatori]
 </margin>
 
-Als Dielektrikum, also Isolatorschicht, können unterschiedliche Materialien verwendet werden:
+Come materiale dielettrico, cioè strato isolante, possono essere utilizzati materiali diversi:
 
-1. Luft beim Luftdrehkondensator oder Lufttrimmer
-2. Kunststofffolie beim Folienwickelkondensator
-3. Keramik für HF-Kondensatoren mit hoher Güte und bei SMD-Kondensatoren
-4. Metalloxid beim Elektrolytkondensator.
+1. Aria nei condensatori variabili o trimmer ad aria
+2. Pellicola di plastica nei condensatori a pellicola avvolti
+3. Ceramica per condensatori ad alta frequenza con alto fattore di qualità e nei condensatori SMD
+4. Ossido metallico nei condensatori elettrolitici.
 
-Je nach Aufbau unterscheidet man außerdem:
+A seconda della struttura, si distinguono inoltre:
 
-* Festkondensatoren in Form von Keramikkondensatoren, Folienkondensatoren und Elektrolytkondensatoren
-* Veränderliche Kondensatoren in Form von Drehkondensatoren und Trimmkondensatoren
+* Condensatori fissi come condensatori ceramici, a pellicola e elettrolitici
+* Condensatori variabili come condensatori variabili e trimmer
 
 ---
 
-*Luftkondensatoren* und *Keramikkondensatoren*, wie in Abbildung [ref:e_aufbau_keramik_c] gezeigt, werden z.B. gerne für HF-Filter verwendet. 
-[question:ED216] 
+I *condensatori ad aria* e i *condensatori ceramici*, come mostrato nella figura [ref:e_aufbau_keramik_c], vengono spesso utilizzati, ad esempio, per filtri ad alta frequenza.
+[question:ED216]
 
 <margin>
-[picture:923:e_aufbau_keramik_c: Keramikkondensator]
+[picture:923:e_aufbau_keramik_c: Condensatore ceramico]
 </margin>
 
-*Elektrolytkondensatoren* (kurz ELKO), wie in Abbildung [ref:e_spannungsfestigkeit_elkos] gezeigt, enthalten eine dünne, aufgerauhte ALU-Folie, die in einen Elektrolyten (z.B. Borax) eingetaucht ist. Dabei verursacht der Elektrolyt eine chemische Oxidation der Aluminiumoberfläche. Die entstehende Oxidschicht ist sehr dünn und deshalb steigt die Kapazität bei geringer Baugröße sehr stark an. Allerdings hat die dünne Schicht nur eine begrenzte Spannungsfestigkeit, die auf dem ELKO anggeben wird.
-Elektrolytkondensatoren dürfen nur an Gleichspannung betrieben werden. Die Polung ist deshalb zu beachten, da sich sonst die Oxidschicht abbaut und somit die Spannungsfestigkeit sinkt. Der Kondensator wird zerstört. Alle anderen Kondensatoren können auch an Wechselspannung angeschlossen werden.
+I *condensatori elettrolitici* (abbreviato ELKO) contengono una sottile lamina di alluminio ruvida immersa in un elettrolita (ad esempio borace). L'elettrolita provoca un'ossidazione chimica della superficie dell'alluminio. Lo strato di ossido che si forma è molto sottile e, di conseguenza, la capacità aumenta notevolmente a parità di dimensioni. Tuttavia, questo sottile strato ha una tenuta in tensione limitata, che viene indicata sull'ELKO stesso.
+I condensatori elettrolitici possono essere utilizzati solo con tensione continua. La polarità deve essere rispettata, poiché in caso contrario lo strato di ossido si degrada, riducendo la tenuta in tensione. Il condensatore viene distrutto. Tutti gli altri condensatori possono essere collegati anche a tensione alternata.
 [question:EC207]
 
+%<margin>
+%TODO: Immagine ELKO
+%</margin>
+
+Nei condensatori a pellicola avvolti, le materie plastiche vengono lavorate in processi speciali per ottenere pellicole estremamente sottili, dotate di elettrodi e poi avvolte in un rotolo o assemblate in strati singoli per formare un condensatore, come mostrato nella figura [ref:e_aufbau_wickel_c]. Insieme ai condensatori ceramici e ai condensatori elettrolitici, rappresentano una delle tipologie di condensatori più utilizzate.
+
 <margin>
-[photo:198:e_spannungsfestigkeit_elkos:Elektrolytkondensatoren mit den Spannungsfestigkeiten 16 Volt und 25 Volt]
+[picture:49:e_aufbau_wickel_c:Condensatore a pellicola avvolto]
 </margin>
 
-Für Folien-Wickelkondensatoren werden Kunststoffe in speziellen Verfahren zu extrem dünnen Folien verarbeitet, mit Elektroden versehen und anschließend entweder zu einem Wickel aufgewickelt oder aus einzelnen Lagen geschichtet und zu einem Kondensator zusammengefügt, wie in Abbildung [ref:e_aufbau_wickel_c] dargestellt. Neben Keramikkondensatoren und Elektrolytkondensatoren zählen sie zu den am häufigsten eingesetzten Kondensatorbauarten.
-
-<margin>
-[picture:49:e_aufbau_wickel_c:Folien-Wickelkondensator]
-</margin>
-
-Drehkondensatoren werden häufig in Endstufen und Anpassnetzwerken eingesetzt. Bei ihnen lässt sich die Kapazität einstellen, indem ein Teil der Kondensatorplatten auf einer isolierten Achse montiert ist und zwischen feststehenden Platten rotiert. Dadurch ändert sich die wirksame Überlappungsfläche der Platten und somit die Kapazität, wie in Abbildung [ref:e_drehkondensator] dargestellt. Trimmkondensatoren arbeiten nach einem ähnlichen Prinzip, sind jedoch nicht für eine regelmäßige Verstellung vorgesehen. Sie dienen vielmehr zum einmaligen oder gelegentlichen Abgleich von Schaltungen, etwa bei der Inbetriebnahme oder Kalibrierung.
+I condensatori variabili vengono spesso utilizzati negli stadi finali e nei circuiti di adattamento. In questi dispositivi, una parte delle piastre del condensatore è montata su un asse isolato e ruota tra piastre fisse. In questo modo, varia la superficie efficace di sovrapposizione delle piastre e, di conseguenza, la capacità, come mostrato nella figura [ref:e_drehkondensator]. I trimmer funzionano secondo un principio simile, ma non sono destinati a regolazioni frequenti. Servono piuttosto per la messa a punto occasionale o la calibrazione dei circuiti, ad esempio durante la messa in servizio.
 
 [question:EC206]
 
 <margin>
- [picture:840:e_drehkondensator:Aufbau eines Drehkondensators]
+[picture:840:e_drehkondensator:Struttura di un condensatore variabile]
 </margin>
 
-Die verwendeten Schaltzeichen für die verschiedenen Kondensatoren unterscheiden sich auch wie in Abbildung [ref:e_kondensator_schaltzeichen] dargestellt.
+I diversi simboli di circuito utilizzati per i vari tipi di condensatori sono mostrati nella figura [ref:e_kondensator_schaltzeichen].
 
 <margin>
-[picture:924:e_kondensator_schaltzeichen:Schaltzeichen verschiedener Kondensatorarten]
+[picture:924:e_kondensator_schaltzeichen:Simboli di circuito di diversi tipi di condensatori]
 
-Schaltzeichenzuordnung: 
-a) Festkondensator 
-b) gepolter Kondensator/ Elektrolytkondensator (Elko)/Tantalkondensator
-c) Drehkondensator (Drehko) 
-d) Trimmkondensator für Abgleichzwecke
+Assegnazione dei simboli di circuito:
+
+a) Condensatore fisso
+b) Condensatore polarizzato / condensatore elettrolitico (ELKO) / condensatore al tantalio
+c) Condensatore variabile (variabile)
+d) Trimmer per scopi di taratura
 </margin>

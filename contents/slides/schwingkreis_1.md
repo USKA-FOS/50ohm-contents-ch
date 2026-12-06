@@ -1,22 +1,22 @@
-* Kondensatoren und Spulen haben frequenzabhängige Widerstände
-* Damit sind passive Filterschaltungen möglich, um nur bestimmte Frequenzen passieren zu lassen
+* I condensatori e le bobine presentano resistenze dipendenti dalla frequenza
+* È possibile realizzare circuiti filtranti passivi per far passare solo determinate frequenze
 
 <fragment>
-*Zur Erinnerung*
-* Kondensator blockiert niedrige Frequenzen und  lässt hohe Frequenzen durch
-* Spule blockiert hohe Frequenzen und lässt niedrige Frequenzen durch
+*Per ricordare*
+* Il condensatore blocca le basse frequenze e lascia passare quelle alte
+* La bobina blocca le alte frequenze e lascia passare quelle basse
 </fragment>
 
 ---
-## Hochpass
+## Filtro passa-alto
 <left>
-* Bei niedrigen Frequenzen hat der Kondensator einen sehr hohen Widerstand
-* Schaltung wirkt wie ein frequenzabhängiger Spannungsteiler
-* $U_\text{A}$ ist dadurch sehr klein
+* Alle basse frequenze il condensatore presenta un’elevata impedenza
+* Il circuito agisce come un partitore di tensione dipendente dalla frequenza
+* $U_\text{A}$ risulta quindi molto piccola
 </left>
 <right>
-[picture:592:e_hochpass:Filtercharakteristik eines Hochpass]
-[picture:195:e_hochpass_rc:Hochpass aus Kondensator und Widerstand]
+[picture:592:e_hochpass:Caratteristica di un filtro passa-alto]
+[picture:195:e_hochpass_rc:Filtro passa-alto con condensatore e resistenza]
 </right>
 
 ---
@@ -26,25 +26,24 @@
 ---
 [question:ED212]
 <note>
-* Auch mit Kondensator und Spule möglich
+* Possibile anche con condensatore e bobina
 </note>
 ---
 [question:ED213]
 <note>
-* Bei niedrigen Frequenzen erzeugt die erste Spule fast einen Kurzschluss
+* Alle basse frequenze la prima bobina crea quasi un cortocircuito
 </note>
 
-
 ---
-## Tiefpass
+## Filtro passa-basso
 <left>
-* Bei niedrigen Frequenzen hat der Kondensator einen sehr hohen Widerstand
-* Schaltung wirkt wie ein frequenzabhängiger Spannungsteiler
-* $U_\text{A}$ ist dadurch sehr groß
+* Alle basse frequenze il condensatore presenta un’elevata impedenza
+* Il circuito agisce come un partitore di tensione dipendente dalla frequenza
+* $U_\text{A}$ risulta quindi molto grande
 </left>
 <right>
-[picture:591:e_hochpass:Filtercharakteristik eines Tiefpass]
-[picture:175:e_tiefpass_rc:Tiefpass aus Kondensator und Widerstand]
+[picture:591:e_hochpass:Caratteristica di un filtro passa-basso]
+[picture:175:e_tiefpass_rc:Filtro passa-basso con condensatore e resistenza]
 </right>
 
 ---
@@ -54,29 +53,29 @@
 ---
 [question:ED209]
 <note>
-* Auch mit Spule und Kondensator möglich
+* Possibile anche con bobina e condensatore
 </note>
 ---
 [question:ED210]
 <note>
-* Bei hohen Frequenzen erzeugt der erste Kondensator fast einen Kurzschluss
+* Alle alte frequenze il primo condensatore crea quasi un cortocircuito
 </note>
 
 ---
-## Serienschwingkreis
+## Circuito oscillante serie
 <left>
-* Es gibt eine Resonanzfrequenz, bei der der Wechselstromwiderstand (Impedanz) sehr gering ist
-* Bandpass, Saugkreis (eine Frequenz wird rausgesaugt)
+* Esiste una frequenza di risonanza alla quale l’impedenza è molto bassa
+* Filtro passa-banda, circuito trappola (una frequenza viene eliminata)
 </left>
 <right>
-%[picture:593:e_serienschwingkreis:Filtercharakteristik eines Serienschwingkreis]
-[picture:189:e_serienschwingkreis_z:Impedanzverlauf eines Serienschwingkreis]
-[picture:757:e_serienschwingkreis_cl:Serienschwingkreis aus Kondensator und Spule]
+%[picture:593:e_serienschwingkreis:Caratteristica di un circuito oscillante serie]
+[picture:189:e_serienschwingkreis_z:Andamento dell’impedenza di un circuito oscillante serie]
+[picture:757:e_serienschwingkreis_cl:Circuito oscillante serie con condensatore e bobina]
 </right>
 <note>
-* Es wird der Impedanzverlauf gezeigt
-* Die Filtercharakteristik ist in einer der kommenden Fragen
- </note>
+* Viene mostrato l’andamento dell’impedenza
+* La caratteristica del filtro sarà trattata in una delle prossime domande
+</note>
 
 ---
 [question:ED203]
@@ -85,23 +84,22 @@
 ---
 [question:ED215]
 
-
 ---
-## Parallelschwingkreis
+## Circuito oscillante parallelo
 <left>
-* Es gibt eine Resonanzfrequenz, bei der der Wechselstromwiderstand (Impedanz) sehr hoch ist
-* Bandsperre, Sperrkreis
+* Esiste una frequenza di risonanza alla quale l’impedenza è molto alta
+* Filtro elimina-banda, circuito trappola
 </left>
 <right>
-%[picture:594:e_parallelschwingkreis:Filtercharakteristik eines Parallelschwingkreis]
-[picture:190:e_parallelschwingkreis_z:Impedanzverlauf eines Parallelschwingkreis]
-[picture:755:e_parallelschwingkreis_cl:Parallelschwingkreis aus Kondensator und Spule]
+%[picture:594:e_parallelschwingkreis:Caratteristica di un circuito oscillante parallelo]
+[picture:190:e_parallelschwingkreis_z:Andamento dell’impedenza di un circuito oscillante parallelo]
+[picture:755:e_parallelschwingkreis_cl:Circuito oscillante parallelo con condensatore e bobina]
 </right>
 <note>
-* Es wird der Impedanzverlauf gezeigt
-* Die Filtercharakteristik ist in einer der kommenden Fragen
- </note>
- 
+* Viene mostrato l’andamento dell’impedenza
+* La caratteristica del filtro sarà trattata in una delle prossime domande
+</note>
+
 ---
 [question:ED204]
 ---
@@ -111,11 +109,10 @@
 ---
 [question:ED214]
 
-
 ---
-## Kondensatortyp
-* kein Elektrolyt, da diese nur bei Gleichspannung funktionieren
-* Keramik- oder Luftkondensatoren können für hohe Frequenzen eingesetzt werden
+## Tipo di condensatore
+* Non usare condensatori elettrolitici, poiché funzionano solo con tensione continua
+* I condensatori ceramici o a aria possono essere utilizzati per alte frequenze
 
 ---
 [question:ED216]

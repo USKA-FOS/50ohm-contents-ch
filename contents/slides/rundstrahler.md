@@ -1,22 +1,22 @@
-## Up- and Outer-Antenne
+## Antenna up-and-outer
 <left>
-[picture:659:n_up_and_outer:Up- and Outer-Antenne]
+[picture:659:n_up_and_outer:Antenna up-and-outer]
 </left>
 <right>
-* Ein Dipolschenkel wird senkrecht (*Strahler*), der andere waagerecht (*Radial*/*Gegengewicht*) ausgerichtet
-* Zusammen $\lambda / 2$ lang, also je $\lambda / 4$
-* Gehört zu den *Vertikalantennen*
+* Un ramo del dipolo viene orientato verticalmente (*radiatore*), l'altro orizzontalmente (*radiale*/*contrappeso*)
+* Lunghezza complessiva di $\lambda / 2$, quindi ciascuno $\lambda / 4$
+* Appartiene alle *antenne verticali*
 </right>
 <note>
-Nicht nur der Strahler strahlt ab, sondern das Gesamtgebilde aus Strahler und Gegengewicht. Auch an den Radials können hohe Feldstärken (Nahfeld) auftreten - deshalb bei der Betrachtung des Sicherheitsabstands mit berücksichtigen!
+Non è solo il radiatore a irradiare, ma l'intera struttura composta da radiatore e contrappeso. Anche sui radiali possono verificarsi elevate intensità di campo (campo vicino) - pertanto considerare questo aspetto nella valutazione della distanza di sicurezza!
 </note>
 
 ---
 
-Wird das Radial vervielfacht, entsteht eine *Groundplane-Antenne*
+Se si moltiplicano i radiali, si ottiene un'antenna *Groundplane*
 
 <note>
-Im UKW-Bereich werden Groundplane-Antennen gerne für Ortsverbindungen und Relaisfunk verwendet.
+Nella banda VHF le antenne Groundplane sono spesso utilizzate per comunicazioni locali e collegamenti via ripetitore.
 </note>
 
 ---
@@ -26,20 +26,21 @@ Im UKW-Bereich werden Groundplane-Antennen gerne für Ortsverbindungen und Relai
 [question:NG106]
 
 ---
-## Marconi-Antenne
+
+## Antenna Marconi
 
 <left>
-[picture:669:n_marconi_antenne:Marconi-Antenne]
+[picture:669:n_marconi_antenne:Antenna Marconi]
 
-[picture:544:n_schaltzeichen_erde:Schaltzeichen für Erde]
+[picture:544:n_schaltzeichen_erde:Simbolo elettrico della terra]
 </left>
 <right>
-* Radial wird durch den Erdboden ersetzt
-* Strahler weiterhin $\lambda / 4$ lang
-* Auch "gegen Erde erregte $\lambda / 4$-Vertikalantenne" genannt
+* Il radiale viene sostituito dal terreno
+* Il radiatore rimane lungo $\lambda / 4$
+* Detta anche «antenna verticale da $\lambda / 4$ eccitata contro terra»
 </right>
 <note>
-Praktisch z.B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen Drähten wie Radials einer Groundplane
+Ad esempio, con un picchetto di terra (asta metallica nel terreno) o con molti fili interrati come i radiali di un'antenna Groundplane
 </note>
 
 ---
@@ -50,10 +51,10 @@ Praktisch z.B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen 
 
 ---
 
-## Rundstrahler
-* Groundplane- und Marconi-Antenne strahlen gleichmäßig in alle Himmelsrichtungen
-* Im Gegensatz zu Richtantennen zum Erreichen von Stationen in unterschiedlichen Richtungen geeignet, ohne neu ausgerichtet werden zu müssen
-* Sollte möglichst hoch und rundherum frei positioniert werden, z.B. auf einem Mast oder dem Hausdach
+## Antenna omnidirezionale
+* Le antenne Groundplane e Marconi irradiano uniformemente in tutte le direzioni
+* Al contrario delle antenne direttive, sono adatte per raggiungere stazioni in direzioni diverse senza dover essere riorientate
+* Dovrebbero essere posizionate il più in alto possibile e libere da ostacoli tutt'intorno, ad esempio su un palo o sul tetto di una casa
 
 ---
 [question:NG110]
@@ -62,5 +63,5 @@ Praktisch z.B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen 
 [question:NG111]
 
 <note>
-Die in der falschen Antwort erwähnten *Magnetfußantennen* werden gerne für mobilen Funkbetrieb auf dem Autodach verwendet - das Autodach bildet dann das Gegengewicht
+Le *antenne a base magnetica* menzionate nella risposta errata vengono spesso utilizzate per comunicazioni mobili sul tetto dell'auto - il tetto dell'auto funge allora da contrappeso
 </note>

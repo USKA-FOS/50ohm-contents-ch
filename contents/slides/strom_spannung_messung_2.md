@@ -1,14 +1,14 @@
 <left>
-* Der Strom wird im Stromkreis eingeschleift gemessen
-* Die Spannung wird über den Widerstand gemessen
-* Der Widerstand im Voltmeter soll hochohmig sein $\rightarrow$ Strom nimmt den Weg des geringsten Widerstandes
+* La corrente viene misurata inserendo l'amperometro nel circuito
+* La tensione viene misurata ai capi della resistenza
+* La resistenza interna del voltmetro deve essere elevata $\rightarrow$ la corrente segue il percorso di minor resistenza
 </left>
 <right>
-[picture:238:e_strom_und_spannungsmessung:Korrekte Anordnung zur Messung von Strom und Spannung an einem Widerstand]
+[picture:238:e_strom_und_spannungsmessung:Disposizione corretta per la misura di corrente e tensione su una resistenza]
 </right>
 
 <note>
-* Wenn der Widerstand im Voltmeter niederohmig ist, wird dort mehr Strom durchfließen und die Messung am Amperemeter verfälschen
+* Se la resistenza interna del voltmetro è bassa, vi scorrerà una corrente maggiore che falserebbe la misura dell'amperometro
 </note>
 ---
 [question:EI101]

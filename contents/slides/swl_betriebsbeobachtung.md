@@ -1,23 +1,23 @@
-## CQ, DX, Contest und Pile-up
+## CQ, DX, Contest e Pile-up
 
-* *CQ*: allgemeiner Anruf
-* *DX*: große Entfernung oder weit entfernte Station
-* *Contest*: möglichst viele wertbare Verbindungen in begrenzter Zeit
-* *Pile-up*: viele Stationen rufen gleichzeitig eine begehrte Station
+* *CQ*: chiamata generale
+* *DX*: grande distanza o stazione lontana
+* *Contest*: ottenere il maggior numero possibile di collegamenti validi in un tempo limitato
+* *Pile-up*: molte stazioni chiamano contemporaneamente una stazione molto richiesta
 
 <note>
-Im Contest werden Rufzeichen oft sehr schnell genannt. Zunächst das sicher verstandene Fragment notieren und beim nächsten Durchgang vervollständigen.
+Nei contest i nominativi vengono spesso pronunciati molto velocemente. Annotare innanzitutto il frammento sicuramente compreso e completarlo al passaggio successivo.
 </note>
 
 ---
 
-### Split-Verkehr
+### Comunicazione in Split
 
-* Die gesuchte Station sendet und empfängt auf unterschiedlichen Frequenzen
-* Hinweise wie *up 5* geben den Abstand zur Antwortfrequenz an
-* Die gesuchte Station bleibt dadurch frei vom Pile-up hörbar
+* La stazione cercata trasmette e riceve su frequenze diverse
+* Indicazioni come *up 5* segnalano la distanza rispetto alla frequenza di risposta
+* La stazione cercata rimane così udibile senza essere disturbata dal pile-up
 
-[picture:672:swl_betriebsbeobachtung_split:Sendefrequenz einer gesuchten Station und die um 5 kHz höhere Antwortfrequenz]
+[picture:672:swl_betriebsbeobachtung_split:Frequenza di trasmissione di una stazione cercata e la frequenza di risposta superiore di 5 kHz]
 
 ---
 
@@ -25,12 +25,12 @@ Im Contest werden Rufzeichen oft sehr schnell genannt. Zunächst das sicher vers
 
 ---
 
-### Split aus Sicht des SWLs
+### Split dal punto di vista dell’SWL
 
-* Für den Hörbericht werden weiterhin beide Rufzeichen benötigt
-* Mit zwei VFOs kann zwischen Sende- und Antwortfrequenz gewechselt werden
-* Nur eindeutig verstandene Verbindungen werden dokumentiert
+* Per la segnalazione di ascolto sono comunque necessari entrambi i nominativi
+* Con due VFO è possibile passare tra la frequenza di trasmissione e quella di risposta
+* Vengono documentati solo i collegamenti chiaramente compresi
 
 <fragment>
-Manchmal nennt nur die DX-Station das vollständige Rufzeichen ihrer Gegenstation.
+A volte è la stazione DX a pronunciare il nominativo completo della stazione corrispondente.
 </fragment>

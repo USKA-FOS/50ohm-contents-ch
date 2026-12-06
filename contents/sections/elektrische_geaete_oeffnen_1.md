@@ -1,13 +1,13 @@
-Funkamateure dürfen Geräte öffnen und verändern. Zum eigenen Schutz gibt es einiges zu beachten. Das beginnt damit, dass man das Gerät von Netz trennt. Damit ist die Gefahr eines elektrischen Schlags aber noch nicht abgewendet!
+I radioamatori possono aprire e modificare gli apparecchi. Per la propria sicurezza, ci sono alcune precauzioni da osservare. Si inizia scollegando l’apparecchio dalla rete elettrica. Tuttavia, questo non elimina completamente il rischio di scosse elettriche!
 
 <danger>
-Arbeiten an der $\qty{230}{\volt}$-Netzseite eines Gerätes dürfen grundsätzlich nur von einer Elektrofachkraft durchgeführt werden!
+I lavori sulla parte dell’apparecchio alimentata a $\qty{230}{\volt}$ devono essere eseguiti esclusivamente da personale qualificato in elettrotecnica!
 </danger>
- 
-Wir müssen besonders auf die Kondensatoren im Netzteil achten. Sie speichern Energie, in Form von elektrischen Ladungen, auch dann noch, wenn sie von der Versorgungsspannung getrennt wurden. Die Dauer hängt von der Qualität der verwendeten Bauteile und von der äußeren Beschaltung ab.
+
+Dobbiamo prestare particolare attenzione ai condensatori nell’alimentatore. Essi immagazzinano energia sotto forma di cariche elettriche anche dopo essere stati scollegati dalla tensione di alimentazione. La durata dipende dalla qualità dei componenti utilizzati e dal circuito esterno.
 
 <danger>
-Bei allen Schaltnetzteilen liegt bei einem Teil der Kondensatoren eine sehr hohe Spannung an und damit auch an anderen Bauteilen des Stromkreises. *Bei Berührung besteht Lebensgefahr*. Dies gilt auch für einige Zeit nach der Trennung vom Stromnetz.
+Negli alimentatori a commutazione, una parte dei condensatori è sottoposta a una tensione molto elevata e, di conseguenza, anche altri componenti del circuito. *Al contatto sussiste pericolo di morte*. Questo vale anche per un certo periodo dopo lo scollegamento dalla rete elettrica.
 </danger>
 
 [question:EK203]

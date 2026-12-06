@@ -7,8 +7,8 @@
     xmax=15,
     ymin=-90,
     ymax=38,
-    xlabel={Eingangsleistung $P_\text{in}$},
-    ylabel={Ausgangsleistung $P_\text{out}$},
+    xlabel={potenza d’ingresso $P_\text{in}$},
+    ylabel={potenza d’uscita $P_\text{out}$},
     xtick={-50,-40,-30,-20,-10,0,10},
     ytick={-80,-60,-40,-20,0,20,30},
     yticklabels={},
@@ -26,19 +26,19 @@
 \def\PSAT{21}
 
 % ------------------------------------------------------------
-% Sättigungsleistung
+% saturazionesleistung
 % ------------------------------------------------------------
 \addplot[
-    green!90!black,
+    orange!90!black,
     very thick
 ] coordinates {
     (-50,\PSAT)
     (15,\PSAT)
 };
-\addlegendentry{Sättigung}
+\addlegendentry{saturazione}
 
 % ------------------------------------------------------------
-% Reales Grundsignal mit Kompression und Sättigung
+% Reales Gresignal mit Kompression e saturazione
 % ------------------------------------------------------------
 \addplot[
     DARCblue,
@@ -56,11 +56,11 @@
     (10,20.7)
     (15,20.95)
 };
-\addlegendentry{$f_1$ und $f_2$}
+\addlegendentry{$f_1$ e $f_2$}
 
 
 % ------------------------------------------------------------
-% Ideale Grundsignal-Gerade, extrapoliert
+% Ideale Gresignal-Gerade, extrapoliert
 % ------------------------------------------------------------
 \addplot[
     DARCblue,
@@ -73,7 +73,7 @@
 
 
 % ------------------------------------------------------------
-% Reale IM3-Produkte mit Kompression und gleicher Sättigung
+% Reale IM3-Produkte mit Kompression e gleicher saturazione
 % ------------------------------------------------------------
 \addplot[
     DARCred,
@@ -95,7 +95,7 @@
     (13,20.45)
     (15,20.85)
 };
-\addlegendentry{3. Ordnung}
+\addlegendentry{di 3° ordine}
 
 
 % ------------------------------------------------------------

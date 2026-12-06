@@ -1,23 +1,23 @@
-## Auswirkung von Reflektoren und Direktoren
+## Effetti di riflettori e direttori
 
-* Reflektoren und Direktoren beeinflussen nicht nur die Richtwirkung, sondern auch den Speisewiderstand einer Yagi‑Uda‑Antenne.
-* Ein Teil der vom Strahler ausgestrahlten Welle wird zurückreflektiert, wodurch sich der Speisewiderstand in Abhängigkeit vom Abstand der Elemente verändert.
+* I riflettori e i direttori non influenzano solo la direttività, ma anche l'impedenza di alimentazione di un'antenna Yagi-Uda.
+* Una parte dell'onda irradiata dal radiatore viene riflessa indietro, modificando l'impedenza di alimentazione in funzione della distanza tra gli elementi.
 
 ---
 [question:AG212]
 ---
-### Gewinn und Öffnungswinkel einer Yagi‑Uda‑Antenne
+### Guadagno e angolo di apertura di un'antenna Yagi-Uda
 
-* Mit zunehmender Länge (und damit höherem Gewinn) wird der Öffnungswinkel der Antenne schmaler.
-* Dies folgt dem Energieerhaltungssatz – es kann keine Energie "aus dem Nichts" erzeugt werden.
+* All'aumentare della lunghezza (e quindi del guadagno), l'angolo di apertura dell'antenna diventa più stretto.
+* Questo segue il principio di conservazione dell'energia: non è possibile generare energia «dal nulla».
 
 ---
 [question:AG222]
 ---
-### Kreuzyagi – Erzeugung zirkularer Polarisation
+### Antenna Yagi incrociata – generazione di polarizzazione circolare
 
-* Bei der Kreuzyagi werden zwei Yagi‑Uda‑Antennen um $\qty{90}{\degree}$ zueinander verdreht (z. B. eine horizontal, eine vertikal).
-* Durch Einspeisung eines um $\qty{90}{\degree}$ phasenverschobenen Signals oder Verschiebung einer Antenne um eine Viertelwellenlänge wird zirkulare Polarisation erzeugt.
+* In un'antenna Yagi incrociata, due antenne Yagi-Uda vengono ruotate di $\qty{90}{\degree}$ l'una rispetto all'altra (ad esempio, una orizzontale e una verticale).
+* Iniettando un segnale sfasato di $\qty{90}{\degree}$ o spostando un'antenna di un quarto di lunghezza d'onda, si ottiene una polarizzazione circolare.
 
 ---
 [question:AG126]

@@ -1,38 +1,46 @@
-In diesem Kapitel haben wir bereits einen Großteil der grundlegenden Bauteile in einem Schaltplan kennengelernt. Es fehlen aber noch drei wichtige Bauteile, deren Schaltzeichen man in der Prüfung erkennen soll. Die genaue Funktionsweise dieser Bauteile wird aber erst in den Kapiteln [sec:kondensator_1], [sec:spule_1] und [sec:transistor_1] behandelt.
+In questo capitolo abbiamo già conosciuto gran parte dei componenti fondamentali presenti in uno schema elettrico. Ne mancano però altri tre importanti, i cui simboli elettrici devono essere riconosciuti all’esame. Il loro funzionamento dettagliato verrà trattato nei capitoli [sec:kondensator_1], [sec:spule_1] e [sec:transistor_1].
 
-In der Abbildung [ref:n_bauelemente_kondensator] sieht man verschiedene Kondensatoren. Ein Kondensator speichert eine kleine Menge an Energie. Er besteht beispielsweise aus zwei parallelen Platten. Daran kann man auch gut das Schaltzeichen erkennen. 
+
+Nell’immagine [ref:n_bauelemente_kondensator] si vedono diversi condensatori. Un condensatore accumula una piccola quantità di energia. È composto, ad esempio, da due piastre parallele. Da ciò si può anche dedurre facilmente il simbolo elettrico.
 
 <margin>
-[photo:206:n_bauelemente_kondensator:Schaltzeichen und Bauformen von Kondensatoren]
+[photo:206:n_bauelemente_kondensator:Simboli elettrici e forme costruttive di condensatori]
 </margin>
 
 [question:NC201]
 
+
 ---
 
-In der Abbildung [ref:n_bauelemente_spule] sind verschiedene Spulen gezeigt. Eine Spule speichert wie der Kondensator eine kleine Menge Energie aber funktioniert technisch komplett anders als der Kondensator. Die Spule besteht im einfachsten Fall aus einem aufgewickelten Draht. Diesem ist das Schaltsymbol nachempfunden.
+Nell’immagine [ref:n_bauelemente_spule] sono mostrate diverse bobine. Una bobina, come il condensatore, accumula una piccola quantità di energia, ma funziona tecnicamente in modo completamente diverso. La bobina è composta, nel caso più semplice, da un filo avvolto. Il simbolo elettrico ne è una rappresentazione fedele.
 
 <margin>
-[photo:207:n_bauelemente_spule:Schaltzeichen und Bauformen von Spulen]
+[photo:207:n_bauelemente_spule:Simboli elettrici e forme costruttive di bobine]
 </margin>
 
 [question:NC301]
 
+
 ---
-In der Abbildung [ref:n_bauelemente_transistor] finden sich verschiedene Transistoren. Ein Transistor kann, je nach Verschaltung, als elektrischer Schalter oder als Verstärker eingesetzt werden. Das Schaltzeichen des Transistors ist in den Fragen bis jetzt das einzige Bauteil mit drei Anschlüssen.
+
+Nell’immagine [ref:n_bauelemente_transistor] si trovano diversi transistor. Un transistor, a seconda del circuito, può essere utilizzato come interruttore elettrico o come amplificatore. Il simbolo elettrico del transistor è l’unico componente con tre terminali che compare nelle domande del livello N.
 
 <margin>
-[photo:208:n_bauelemente_transistor:Schaltzeichen und Bauformen von Transistoren]
+[photo:208:n_bauelemente_transistor:Simboli elettrici e forme costruttive di transistor]
 </margin>
 
 
 [question:NC501]
 
-In Abbildung [ref:n_bauelemente_bauteile] sind nochmal alle Schaltzeichen zusammengefasst, die wir bereits kennengelernt haben.
+
+Nell’immagine [ref:n_bauelemente_bauteile] sono riassunti tutti i simboli elettrici che abbiamo già imparato a conoscere.
+
 
 [question:NB202]
 
-[picture:694:n_bauelemente_bauteile:Elektrische Bauteile, Messgeräte und ihre Schaltzeichen]
+
+[picture:694:n_bauelemente_bauteile:Componenti elettrici, strumenti di misura e loro simboli elettrici]
+
 
 <latexonly>
 \newpage

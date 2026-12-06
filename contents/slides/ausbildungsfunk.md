@@ -1,22 +1,22 @@
-%ARK: Grundhelvetisierung durchgeführt
+## Attività radio di addestramento
 
-## Ausbildungsfunkbetrieb mit Sprecherlaubnis des BAKOM
+Esiste un’eccezione che consente anche ai non radioamatori di trasmettere sulle frequenze radioamatoriali, a scopo di formazione.
 
-Funkamateurclubs können im Rahmen von Ausbildungskursen und und speziellen Events auf Gesuch hin vom BAKOM eine zeitlich befristete "Sprecherlaubnis" erhalten.
-Damit (und nur damit) dürfen auch Nicht-Funkamateure, also Personen ohne eigene Amateurfunkkonzession, unter Anleitung und Aufsicht eines konzessionierten Funkamateurs auf Amateurfunkfrequenzen senden.
+Tuttavia, ciò avviene sotto la diretta guida e supervisione di un radioamatore autorizzato di classe E o A.
 
 ---
 [question:VD303]
 
 ---
 
-### Abwicklung Ausbildungsfunkbetrieb
+### Svolgimento dell’attività radio di addestramento
 
-* Der Auszubildende benutzt das Rufzeichen des Ausbildners und hängt den Zusatz Operator <Name> an
-* Komplett: "HB9HSLU Operator Kevin"
+* L’allievo utilizza il nominativo del formatore aggiungendo il suffisso «/T»: DG2RON/T
+* La T viene pronunciata come Trainee
+* Completamente: «DG2RON Trainee»
 
 <note>
-* Ausgesprochen: HB9HSLU Operator Kevin
+* Pronuncia: DG2RON Trainee
 </note>
 
 ---

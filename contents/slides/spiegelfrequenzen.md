@@ -1,66 +1,66 @@
 <left>
-[picture:807:spiegelfrequenzen_mischen1:Mischvorgang mit Empfangsfrequenz $f_\text{e}$, Oszillatorfrequenz $f_\text{o}$ und der Zwischenfrequenz $f_\text{ZF}$]
+[picture:807:spiegelfrequenzen_mischen1:Processo di miscelazione con frequenza di ricezione $f_\text{e}$, frequenza dell’oscillatore $f_\text{o}$ e la frequenza intermedia $f_\text{ZF}$]
 
 $f_\text{ZF} = \left|f_\text{e} \pm f_\text{o}\right|$
 </left>
-<right>  
-Im Mischprozess zur $f_\text{ZF}$ werden prinzipbedingt immer zwei Empfangsfrequenzen ausgewählt
+<right>
+Nel processo di miscelazione per ottenere la $f_\text{ZF}$ vengono selezionate, per principio, sempre due frequenze di ricezione
 </right>
 
 ---
 <left>
-[picture:806:spiegelfrequenzen_fe1_fe2:Empfangsfrequenzen die beide zur selben $f_\text{ZF}$ führen]
+[picture:806:spiegelfrequenzen_fe1_fe2:Frequenze di ricezione che portano entrambe alla stessa $f_\text{ZF}$]
 </left>
 <right>
-* Gewünschte Empfangsfrequenz $f_\text{e1}\rightarrow$ Spiegelfrequenz $f_\text{e2}$
-* Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz $\rightarrow2 \cdot f_\text{ZF}$
+* Frequenza di ricezione desiderata $f_\text{e1}\rightarrow$ frequenza immagine $f_\text{e2}$
+* Distanza tra frequenza di ricezione desiderata e frequenza immagine $\rightarrow2 \cdot f_\text{ZF}$
 </right>
 ---
 <left>
-Oszillator schwingt oberhalb der Empfangsfrequenz
+Oscillatore oscilla al di sopra della frequenza di ricezione
 
 $\downarrow$
 
-Spiegelfrequenz bei ${2 \cdot f_\text{ZF}}$ oberhalb der Empfangsfrequenz
+Frequenza immagine a ${2 \cdot f_\text{ZF}}$ al di sopra della frequenza di ricezione
 </left>
 <right>
-Oszillator schwingt unterhalb der Empfangsfrequenz
+Oscillatore oscilla al di sotto della frequenza di ricezione
 
 $\downarrow$
 
-Spiegelfrequenz bei ${2 \cdot f_\text{ZF}}$ unterhalb der Empfangsfrequenz
+Frequenza immagine a ${2 \cdot f_\text{ZF}}$ al di sotto della frequenza di ricezione
 </right>
 
 ---
 
 $f_\text{S} = 2 \cdot f_\text{OSZ}\,-\,f_\text{E} =$
-$ \begin{cases}f_\text{OSZ}\,+\,f_\text{ZF} = f_\text{E}\,+\,2 \cdot f_\text{ZF} &\text{wenn } f_\text{E} \lt f_\text{OSZ} \\ f_\text{OSZ}\,-\,f_\text{ZF} = f_\text{E}\,-\,2 \cdot f_\text{ZF} &\text{wenn } f_\text{E} \gt f_\text{OSZ} \end{cases}$
+$ \begin{cases}f_\text{OSZ}\,+\,f_\text{ZF} = f_\text{E}\,+\,2 \cdot f_\text{ZF} &\text{se } f_\text{E} \lt f_\text{OSZ} \\ f_\text{OSZ}\,-\,f_\text{ZF} = f_\text{E}\,-\,2 \cdot f_\text{ZF} &\text{se } f_\text{E} \gt f_\text{OSZ} \end{cases}$
 
 ---
-## Spiegelfrequenzunterdrückung
+## Soppressione della frequenza immagine
 
 <left>
-[picture:808:spiegelfrequenzen_mischen2:Zusätzlicher Bandpassfilter zur Spiegelfrequenzunterdrückung]
+[picture:808:spiegelfrequenzen_mischen2:Filtro passa-banda aggiuntivo per la soppressione della frequenza immagine]
 </left>
 <right>
-* Ohne Unterdrückung kann die Spiegelfrequenz zu Empfangsstörungen führen
-* Vermeidung: Gewünschte Frequenz wird durch einen Bandpassfilter selektiert
-* Spiegelfrequenz wird möglichst maximal unterdrückt
+* Senza soppressione, la frequenza immagine può causare disturbi nella ricezione
+* Prevenzione: la frequenza desiderata viene selezionata tramite un filtro passa-banda
+* La frequenza immagine viene soppressa il più possibile
 </right>
 ---
-Maßnahme für eine möglichst hohe Unterdrückung:
-* Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz durch eine hohe ZF möglichst groß wählen
-* Bei einem großen Abstand kann ein hochwertiges Bandpassfilter leichter realisiert werden
+Misure per una soppressione il più efficace possibile:
+* Scegliere una distanza tra frequenza di ricezione desiderata e frequenza immagine il più ampia possibile, tramite una $f_\text{ZF}$ elevata
+* Con una distanza maggiore, è più facile realizzare un filtro passa-banda di qualità
 
 ---
 [question:AF201]
 ---
 [question:AF202]
 ---
-#### Lösungsweg
-* gegeben: $f_\text{OSZ} = \qty{134,9}{\mega\hertz}$
-* gegeben: $f_\text{E} = \qty{145,6}{\mega\hertz}$
-* gesucht: $f_\text{S}$
+#### Soluzione
+* dati: $f_\text{OSZ} = \qty{134,9}{\mega\hertz}$
+* dati: $f_\text{E} = \qty{145,6}{\mega\hertz}$
+* richiesto: $f_\text{S}$
 
 <fragment>
 $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{134,9}{\mega\hertz} - \qty{145,6}{\mega\hertz}\\ &= \qty{124,2}{\mega\hertz}\end{split}$
@@ -68,10 +68,10 @@ $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{
 ---
 [question:AF203]
 ---
-#### Lösungsweg
-* gegeben: $f_\text{OSZ} = \qty{39}{\mega\hertz}$
-* gegeben: $f_\text{E} = \qty{28,3}{\mega\hertz}$
-* gesucht: $f_\text{S}$
+#### Soluzione
+* dati: $f_\text{OSZ} = \qty{39}{\mega\hertz}$
+* dati: $f_\text{E} = \qty{28,3}{\mega\hertz}$
+* richiesto: $f_\text{S}$
 
 <fragment>
 $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{39}{\mega\hertz} - \qty{28,3}{\mega\hertz}\\ &= \qty{49,7}{\mega\hertz}\end{split}$
@@ -83,10 +83,10 @@ $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{
 ---
 [question:AF107]
 ---
-#### Lösungsweg
-* gegeben: $f_\text{OSZ} = \qty{24,94}{\mega\hertz}$
-* gegeben: $f_\text{E} = \qty{14,24}{\mega\hertz}$
-* gesucht: $f_\text{S}$
+#### Soluzione
+* dati: $f_\text{OSZ} = \qty{24,94}{\mega\hertz}$
+* dati: $f_\text{E} = \qty{14,24}{\mega\hertz}$
+* richiesto: $f_\text{S}$
 
 <fragment>
 $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{24,94}{\mega\hertz} - \qty{14,24}{\mega\hertz}\\ &= \qty{35,64}{\mega\hertz}\end{split}$
@@ -94,13 +94,13 @@ $\begin{split}f_\text{S} &= 2 \cdot f_\text{OSZ} - f_\text{E}\\ &= 2 \cdot \qty{
 ---
 [question:AF108]
 ---
-#### Lösungsweg
-* gegeben: $f_\text{ZF} = \qty{10,7}{\mega\hertz}$
-* gegeben: $f_\text{E} = \qty{28,5}{\mega\hertz}$
-* gesucht: $f_\text{S}$
+#### Soluzione
+* dati: $f_\text{ZF} = \qty{10,7}{\mega\hertz}$
+* dati: $f_\text{E} = \qty{28,5}{\mega\hertz}$
+* richiesto: $f_\text{S}$
 
 <fragment>
-Bei $f_\text{E} < f_\text{OSZ}$:
+Se $f_\text{E} < f_\text{OSZ}$:
 $\begin{split}f_\text{S} &= f_\text{E} + 2 \cdot f_\text{ZF}\\ &= \qty{28,5}{\mega\hertz} + 2 \cdot \qty{10,7}{\mega\hertz}\\ &= \qty{49,9}{\mega\hertz}\end{split}$
 </fragment>
 ---

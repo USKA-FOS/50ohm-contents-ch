@@ -1,18 +1,18 @@
-Die nationalen Amateurfunkverbände haben sich in der "International Amateur Radio Union" (IARU) [index:IARU] zusammengeschlossen. Durch die Zusammenarbeit in der IARU wird ein *weltweit geordnetes Nebeneinander der verschiedenen Betriebsarten auf den Amateurfunkbändern* erreicht. Neben der Interessenvertretung für alle Funkamateure gibt die IARU Bandpläne heraus. Diese enthalten wichtige Empfehlungen der IARU, die von jedem Funkamateur eingehalten werden sollen.
+Le associazioni nazionali di radioamatori si sono riunite nell'«International Amateur Radio Union» (IARU) [index:IARU]. Attraverso la collaborazione nell'IARU si ottiene una *coesistenza ordinata a livello mondiale delle diverse modalità operative sulle bande radioamatoriali*. Oltre alla rappresentanza degli interessi di tutti i radioamatori, l'IARU pubblica piani di banda. Questi contengono importanti raccomandazioni dell'IARU che ogni radioamatore dovrebbe rispettare.
 
 <margin>
-Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
+L'*USKA*, come associazione dei radioamatori svizzeri, è organizzata nell'International Amateur Radio Union (IARU) e vi rappresenta gli interessi dei suoi membri nella comunità mondiale dei radioamatori.
 
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+[Diventa ora membro dell'USKA!](https://uska.ch/de/uska-beitreten/)
 
 </margin>
 
 [question:BC201]
-Der IARU-Bandplan gliedert sich nach den Amateurfunkbändern. 
-Eines ist auf fast allen Bändern übrigens gleich geregelt. Bis auf wenige Ausnahmen ist der für Morsetelegrafie (CW) empfohlene Bereich am Bandanfang.
+Il piano di banda IARU è suddiviso secondo le bande radioamatoriali.
+Una cosa è regolata allo stesso modo su quasi tutte le bande. Con poche eccezioni, l'area consigliata per la telegrafia Morse (CW) si trova all'inizio della banda.
 
 [question:BC204]
 
-Die nächsten Abschnitte gehen auf die Bandpläne des $\qty{2}{\meter}$- und des $\qty{70}{\centi\meter}$-Bandes ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
+La prossima sezione tratta i piani di banda delle bande dei $\qty{2}{\meter}$ e $\qty{70}{\centi\meter}$. Questo però non è materia d'esame, ma è una conoscenza importante per l'attività radio.
 
-In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne geprüft, welches auf [sec:iaru_bandplan_70cm] beschrieben wird.
+Nell'esame di radioamatore viene testata solo la comprensione generale dei piani di banda IARU, descritta in [sec:iaru_bandplan_70cm].

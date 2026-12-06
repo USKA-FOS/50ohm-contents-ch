@@ -1,12 +1,12 @@
-* Die Wellenlänge $\lambda$ im Freiraum steht zur Frequenz $f$ in Relation mit der Lichtgeschwindigkeit $c_0$
-* Freiraum bedeutet: Vakuum, Luft
-* Lichtgeschwindigkeit $c_0 = \qty{299792458}{\meter\per\second}$
-* Im Amateurfunk rechnen wir mit $c = \qty{3e8}{\meter\per\second}$
+* La lunghezza d’onda $\lambda$ nello spazio libero è in relazione con la frequenza $f$ tramite la velocità della luce $c_0$
+* Spazio libero significa: vuoto, aria
+* Velocità della luce $c_0 = \qty{299792458}{\meter\per\second}$
+* Nel radioamatoriale si calcola con $c = \qty{3e8}{\meter\per\second}$
 
 $c = f\cdot \lambda \quad f = \dfrac{c}{\lambda} \quad \lambda = \dfrac{c}{f}$
 
 ---
-## Vereinfachung
+## Semplificazione
 
 $f = \dfrac{c}{\lambda} \quad \lambda = \dfrac{c}{f}$
 
@@ -18,18 +18,18 @@ $f[[\unit{\mega\hertz}]] \approx \dfrac{300}{\lambda[[\unit{\meter}]]} \quad \la
 $f[[\unit{\mega\hertz}]] = \frac{300}{80} = 3,75$
 ---
 <note>
-80m-Band
+Banda 80 m
 </note>
 ---
 [question:EB315]
 ---
-Umrechnen in die Grundeinheit $\unit{\meter}$:
+Conversione nell’unità fondamentale $\unit{\meter}$:
 $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$
 
 $f[[\unit{\mega\hertz}]] = \frac{300}{0,03} = \frac{300 \cdot 100}{3} = \num{10000}$
 
-% $f=\qty{10}{\giga\hertz}$, da $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
-$f=\qty{10}{\giga\hertz}$, da $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
+% $f=\qty{10}{\giga\hertz}$, poiché $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
+$f=\qty{10}{\giga\hertz}$, poiché $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
 
 
 ---
@@ -39,20 +39,20 @@ $\qty{10}{\centi\meter} = \qty{0,1}{\meter}$
 
 $f[[\unit{\mega\hertz}]]=\frac{300}{0,1}=3000$
 
-$\qty{3}{\giga\hertz}$, da $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
+$\qty{3}{\giga\hertz}$, poiché $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$
 
 ---
 [question:EB311]
 <note>
-$\qty{160}{\meter}$-Band, wenn man die Amateurfunkfrequenzen kennt
+Banda 160 m, se si conoscono le frequenze radioamatoriali
 </note>
 ---
 [question:EB312]
 <note>
-$\qty{15}{\meter}$-Band, auch wenn $\qty{14}{\meter}$-Band korrekter wäre
+Banda 15 m, anche se banda 14 m sarebbe più corretto
 </note>
 ---
 [question:EB313]
 <note>
-$\qty{10}{\meter}$-Band
+Banda 10 m
 </note>

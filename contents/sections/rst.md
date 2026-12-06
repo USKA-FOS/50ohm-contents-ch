@@ -1,47 +1,47 @@
-Die Qualität von Funkverbindungen hängt von mehreren Faktoren ab: Sendeleistungen, verwendete Antenne, Entfernung und nicht zuletzt die aktuellen Ausbreitungsbedingungen. Daher ist es oft interessant, zu erfahren, wie gut das eigene Signal bei der Empfangsstation ankommt. Um die Empfangsqualität zu beurteilen, gibt man einen Empfangsbericht, den sogenannten Rapport [index:Rapport]. Im Amateurfunk wird dafür in aller Regel das RST-System [index:RST-System] verwendet.
+La qualità dei collegamenti radio dipende da diversi fattori: la potenza di trasmissione, l’antenna utilizzata, la distanza e, non ultimo, le condizioni di propagazione attuali. Spesso è interessante sapere quanto bene il proprio segnale viene ricevuto dalla stazione ricevente. Per valutare la qualità della ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapport [index:Rapport]. Nel radioamatoriale si utilizza quasi sempre il sistema RST [index:RST-System].
 
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Display eines IC9700-Transceivers, hervorgehoben ist das S-Meter, das den aktuellen Empfangspegel anzeigt][index:S-Meter]
+[photo:123:n_rst_s-meter:Display di un ricetrasmettitore IC-9700, in evidenza l’S-metro che indica il livello di ricezione attuale][index:S-Meter]
 </margin>
 
 ---
 
-Ein Rapport nach dem RST-System besteht aus den folgenden drei Werten:
+Un rapporto secondo il sistema RST è composto dai seguenti tre valori:
 
-* R (Readability)[index:RST-System:Lesbarkeit]: Diese Zahl gibt die *Lesbarkeit* des Signals an und reicht von 1 bis 5. Unter der Lesbarkeit wird die Verständlichkeit verstanden. Eine höhere Zahl bedeutet eine bessere Verständlichkeit. Die Lesbarkeit wird subjektiv anhand von Faktoren wie Lautstärke, Klarheit, Störungen und Verzerrungen beurteilt. Anhaltspunkte für die Beurteilung finden sich in der Tabelle [ref:n_rst_r].
-* S (Signal Strength)[index:RST-System:Signalstärke]: Diese Zahl gibt die *Stärke des Signals* an und reicht von 1 bis 9. Eine höhere Zahl bedeutet eine höhere Signalstärke. Die Signalstärke wird normalerweise von der Empfangspegelanzeige (S-Meter) des Funkgeräts abgelesen. Viele S-Meter können auch Werte über 9 anzeigen. Die Anzeige solcher Werte erfolgt allerdings abweichend in Dezibel (dB) über Stufe 9. Der S-Wert im Rapport wird dann z. B. so angegeben: 9+20dB. An dieser Besonderheit ist auch das S-Meter am Funkgerät gut zu erkennen. Wie im Bild [ref:n_rst_s-meter] zu sehen ist, wird das S-Meter meist mit Werten von 1 bis 9 gefolgt von dB-Werten beschriftet.
-* T (Tone)[index:RST-System:Tonqualität]: Diese Zahl wird nur bei der Morsetelegrafie verwendet und gibt die *Qualität des Tons* an. Bei Sprechfunk wird dieser Wert weggelassen.
+* R (Readability)[index:RST-System:Leggibilità]: questo numero indica la *leggibilità* del segnale e va da 1 a 5. Con leggibilità si intende la comprensibilità. Un numero più alto indica una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Alcuni punti di riferimento per la valutazione sono riportati nella tabella [ref:n_rst_r].
+* S (Signal Strength)[index:RST-System:Intensità del segnale]: questo numero indica l’*intensità del segnale* e va da 1 a 9. Un numero più alto indica un segnale più forte. L’intensità del segnale viene solitamente letta dallo strumento di visualizzazione del livello di ricezione (S-metro) dell’apparecchio radio. Molti S-metri possono anche indicare valori superiori a 9. Tuttavia, la visualizzazione di tali valori avviene in modo diverso, in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato, ad esempio, come 9+20dB. Questa particolarità è ben riconoscibile anche nell’S-metro del ricetrasmettitore. Come mostrato nell’immagine [ref:n_rst_s-meter], l’S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
+* T (Tone)[index:RST-System:Qualità del tono]: questo numero viene utilizzato solo per la telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
 
-Einige Beispiele für mögliche Rapporte finden sich in Tabelle [ref:n_rst_beispiele].
+Alcuni esempi di possibili rapporti sono riportati nella tabella [ref:n_rst_beispiele].
 
 <webmargin>
-| l: Wert | l: Bereich | l: Bedeutung | X: Englisch |
-| R | 1 - 5 | Lesbarkeit | Readability |
-| S | 1 - 9 | Signalstärke | Signal Strength |
-| T | 1 - 9 | Tonqualität | Tone |
-[table:n_rst:Die Bestandteile des RST-Rapports]
+| l: Valore | l: Campo | l: Significato | X: Inglese |
+| R | 1 - 5 | Leggibilità | Readability |
+| S | 1 - 9 | Intensità del segnale | Signal Strength |
+| T | 1 - 9 | Qualità del tono | Tone |
+[table:n_rst:I componenti del rapporto RST]
 </webmargin>
 
 <webmargin>
-| l: R | X: Beurteilung | 
-| 1 | nicht lesbar |
-| 2 | zeitweise lesbar |
-| 3| mit Schwierigkeiten lesbar |
-| 4 | ohne Schwierigkeiten lesbar |
-| 5 | einwandfrei lesbar |
-[table:n_rst_r:Anhaltspunkte für die subjektive Bewertung der Lesbarkeit (Verständlichkeit)]
+| l: R | X: Valutazione | 
+| 1 | non leggibile |
+| 2 | leggibile solo occasionalmente |
+| 3 | leggibile con difficoltà |
+| 4 | leggibile senza difficoltà |
+| 5 | perfettamente leggibile |
+[table:n_rst_r:Punti di riferimento per la valutazione soggettiva della leggibilità]
 </webmargin>
 
 <webmargin>
-| X: Verständlichkeit | l: S-Meter | l: RST-Rapport |
-| einwandfrei | +20 dB | 59+20dB |
-| einwandfrei| 9 | 59 |
-| ohne Schwierigkeiten | 5 | 45 |
-| mit Schwierigkeiten | 3 | 33 |
-| unverständlich | 3 | 13 |
-[table:n_rst_beispiele:Beispiele für RST-Rapporte im Sprechfunk]
+| X: Comprensibilità | l: S-metro | l: Rapporto RST |
+| perfettamente | +20 dB | 59+20dB |
+| perfettamente | 9 | 59 |
+| senza difficoltà | 5 | 45 |
+| con difficoltà | 3 | 33 |
+| incomprensibile | 3 | 13 |
+[table:n_rst_beispiele:Esempi di rapporti RST nella radiotelefonia]
 </webmargin>
 
 [question:BE202]
@@ -49,7 +49,7 @@ Einige Beispiele für mögliche Rapporte finden sich in Tabelle [ref:n_rst_beisp
 
 ---
 <indepth>
-Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Mehr dazu gibts es in einem späteren Kapitel.
+La telegrafia Morse nel radioamatoriale viene indicata con CW, abbreviazione di «Continuous Wave». Maggiori informazioni sono disponibili in un capitolo successivo.
 </indepth>
 
 [question:BE211]
@@ -57,13 +57,12 @@ Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Me
 [question:NF103]
 [question:NF301]
 
-Bei den folgenden Fragen kommt es darauf an das S-Meter *richtig abzulesen*. In allen Fragen wird von einem Signal in Telefonie (Sprechfunk) ausgegangen. Der T-Wert entfällt deshalb. 
+Nelle domande seguenti è importante *leggere correttamente l’S-metro*. In tutte le domande si assume un segnale in telefonia (radiotelefonia). Il valore T viene quindi omesso.
 
 ---
 <indepth>
-Als SSB-Telefonie wird ein Übertragungsverfahren für den Sprechfunk bezeichnet. Andere Verfahren sind beispielsweise FM- oder AM-Telefonie.
+Con SSB-telefonia si intende un metodo di trasmissione per la radiotelefonia. Altri metodi sono, ad esempio, la telefonia FM o AM.
 </indepth>
-
 
 [question:BE204]
 [question:BE205]

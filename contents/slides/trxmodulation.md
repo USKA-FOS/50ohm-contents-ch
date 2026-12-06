@@ -1,23 +1,21 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
-
-* An vielen Funkgeräten gibt es einen Schalter, um die Modulationsart auszuwählen
-* Meistens ist dieser mit „Mode“ beschriftet und erlaubt beispielsweise zwischen CW, AM, FM und SSB zu wählen
+* Molti ricetrasmettitori hanno un interruttore per selezionare il tipo di modulazione
+* Spesso è etichettato con «Mode» e permette di scegliere tra CW, AM, FM e BL
 
 ---
 [question:NE102]
 <note>
-* PSK31, FT8, RTTY und Olivia sind keine Modulationsarten, sondern digitale Übertragungsverfahren, die später im Lehrgang kommen.
+* PSK31, FT8, RTTY e Olivia non sono tipi di modulazione, ma procedure di trasmissione digitale che verranno trattate più avanti nel corso.
 </note>
 
 ---
-* Bei SSB ist zu beachten, das richtige Seitenband (LSB oder USB) auszuwählen
-* Im Amateurfunk wird mit wenigen Ausnahmen unterhalb von $\qty{10}{\mega\hertz}$ das untere Seitenband und ab $\qty{10}{\mega\hertz}$ das obere Seitenband benutzt
+* Con la BL occorre assicurarsi di selezionare la banda laterale corretta (LSB o USB)
+* Nel servizio di radioamatore, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ si utilizza la banda laterale inferiore e al di sopra di $\qty{10}{\mega\hertz}$ la banda laterale superiore
 
 <note>
-* Empfehlung im IARU-Bandplan.
-* Eine Ausnahme sind digitale Übertragungsverfahren, wo auch unterhalb von 10 MHz USB verwendet wird.
-* FT8 verwendet immer USB.
-* Zusätzliches Wissen: Seefunk verwendet immer USB.
+* Raccomandazione secondo il piano di banda IARU.
+* Un'eccezione sono le procedure di trasmissione digitale, dove al di sotto di 10 MHz si utilizza anche USB.
+* La classe N può utilizzare sempre USB grazie alle bande consentite.
+* Approfondimento: la radiocomunicazione marittima utilizza sempre USB.
 </note>
 
 ---
@@ -36,15 +34,15 @@
 [question:NE210]
 
 ---
-## Falsches Seitenband
+## Banda laterale errata
 
-* Wenn bei SSB das falsche Seitenband gewählt wird, dann ist die Sprache völlig unverständlich
-* Ebenfalls ist es bei SSB wichtig, die Empfangsfrequenz sehr feinfühlig mit dem VFO-Drehknopf einzustellen
-* Schon kleine Abweichungen von der richtigen Frequenz führen dazu, dass die Sprache unverständlich wird
+* Se con la BL viene scelta la banda laterale errata, la voce risulta completamente incomprensibile
+* Inoltre, con la BL è importante regolare con precisione la frequenza di ricezione tramite la manopola del VFO
+* Anche piccole deviazioni dalla frequenza corretta rendono la voce incomprensibile
 
 <note>
-* Ursache liegt an der Spiegelung der Seitenbänder - Tiefe Töne werden zu hohe und umgekehrt.
-* Bei FM und AM kann der Träger zur Demodulation zu Hilfe genommen werden.
+* La causa risiede nella riflessione delle bande laterali: i toni bassi diventano alti e viceversa.
+* Con FM e AM si può utilizzare la portante per la demodulazione.
 </note>
 
 ---

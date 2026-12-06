@@ -1,41 +1,46 @@
-%ARK: Grundhelvetisierung durchgeführt
-
-* Funkamateurinnen HB3 und HB9 dürfen Kurse für die jeweilige Konzession unterrichten
-* Mit einer gültigen Sprechbewilligung des BAKOM dürfen Kursteilnehmende unter Aufsicht funken
-* Im Berechtigungsumfang des Ausbildners
-* Personengebundenes Rufzeichen + Operator Silvia
-* Klubstationsrufzeichen + Operator Silvia
+* I radioamatori di classe E e A sono automaticamente istruttori
+* Sotto supervisione
+* Nell'ambito delle competenze dell'istruttore
+* Nominativo personale + «/T» o «/Trainee»
+* Stazione di club + «/T» o «/Trainee»
 
 <note>
-* Es gibt keine speziellen Ausbildungsrufzeichen
+* Fino a fine 2028: nominativi di addestramento con DN1-DN8
 </note>
 
 ---
-[question:BD210]
----
-[question:BD209]
+[question:VD302]
 ---
 [question:BD211]
 ---
-
-## Ausbildungsfunkbetrieb ist Funkbetrieb …
-
-* für Personen, die nicht oder noch nicht im Besitz eines entsprechenden Fähigkeitszeugnisses sind
-* für die praktische Vorbereitung auf das Ablegen der Amateurfunkprüfung
-* für spezielle Events, besonders im Rahmen von MINT Veranstaltungen
-
+[question:VD304]
+---
+[question:BD210]
 ---
 
-## Ausbildner …
+## L'attività radio di addestramento è …
 
-* muss in unmittelbarer Nähe des Auszubildenden sein
-* bei Bedienung und Betriebsabwicklung anleiten
-* greift regulierend in den Ausbildungsfunkbetrieb ein
-* schaltet den Sender im Extremfall ab
-* muss im Besitz einer gültigen BAKOM-Sprecherlaubnis sein
+* per persone senza un certificato radioamatoriale corrispondente
+* non per trasmissioni dell'istruttore stesso
+* la preparazione pratica all'esame tecnico
+
+---
+[question:VD301]
+---
+
+## L'istruttore …
+
+* deve essere nelle immediate vicinanze dell'allievo
+* deve guidare nell'uso e nella gestione delle operazioni
+* interviene regolamentando l'attività radio di addestramento
+* in caso estremo, spegne il trasmettitore
+* deve fornire, su richiesta dell'UFCOM, informazioni sul «tipo e l'entità» dell'attività di addestramento
+
 
 <note>
-* Betreuung nicht über größere Entfernung
-* auch nicht über Funk
-* unmittelbare Anleitung und Aufsicht muss gewährleistet sein
+* Assistenza non a distanza
+* né tramite radio
+* la supervisione immediata e diretta deve essere garantita
 </note>
+---
+[question:VD305]

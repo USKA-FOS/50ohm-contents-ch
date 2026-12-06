@@ -1,26 +1,25 @@
-Im Amateurfunk gibt es unterschiedliche Arten von Rufzeichen. In der Schweiz wird ein solches jedem Funkamateur mit der Zulassung für den Amateurfunkdienst durch das BAKOM zugeteilt. Es ist weltweit eindeutig und darf nur persönlich durch den Funkamateur verwendet werden, dem es zugeteilt wurde.
+Nel radioamatoriale esistono diversi tipi di nominativi. In Svizzera, l'UFCOM assegna un nominativo a ogni radioamatore autorizzato al servizio di radioamatore. Esso è univoco a livello mondiale e può essere utilizzato esclusivamente dal radioamatore cui è stato assegnato.
 
 ---
 
-Ein Rufzeichen besteht aus drei Teilen: Präfix, Ziffer und Suffix. Das Präfix besteht in der Regel aus den ersten beiden Zeichen, z. B. DL oder 4U. Manchmal ist es aber auch nur ein Zeichen lang. Es folgt eine Ziffer von 0 bis 9. Den Abschluss bildet das Suffix mit mindestens einem weiteren Zeichen. Die Abbildung [ref:n_amateurfunkstrationen_aufbau_rufzeichen] gibt einen grafischen Überblick über den Rufzeichenaufbau.
-%DL wurde extra stehen gelassen, weil HB ja "Sonderstatus" hat. Zudem passt es dann auch zum Bild.
+Un nominativo è composto da tre parti: prefisso, cifra e suffisso. Il prefisso è solitamente costituito dai primi due caratteri, ad esempio DL o 4U. Talvolta, però, è composto da un solo carattere. Segue una cifra da 0 a 9. Il suffisso, infine, è composto da almeno un altro carattere. L'immagine [ref:n_amateurfunkstrationen_aufbau_rufzeichen] fornisce una panoramica grafica della struttura del nominativo.
+%DL è stato mantenuto per coerenza con l'immagine, poiché HB ha uno "status speciale".
 
 <margin>
-[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Aufbau Rufzeichen - K4EAX, WZ6Y, DL1FLO]
+[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Struttura del nominativo - K4EAX, WZ6Y, DL1FLO]
 </margin>
 
-Das Präfix ist länderspezifisch zugeordnet und kann zur Lokalisierung der Amateurfunkstation dienen. Die Präfixe werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) in den Radio Regulations (RR) festgelegt. Alle Mitgliedstaaten der ITU sind angehalten, diese in nationales Recht umzusetzen.
+Il prefisso è assegnato in modo specifico per ogni paese e può essere utilizzato per localizzare la stazione radioamatoriale. I prefissi sono definiti dall'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, ITU) nel regolamento delle radiocomunicazioni (RR). Tutti gli Stati membri dell'ITU sono tenuti a recepirli nella legislazione nazionale.
 
-
-Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen. HE wird für die Höramateure verwendet.
-% TODO Einzigartigkeit der Schweiz beschreiben, betreffs 1-9 für CH und 0 für FL.
+Per la Svizzera, il regolamento delle radiocomunicazioni prevede i prefissi HB e HE. HE viene utilizzato per i radioamatori uditori.
+% TODO Descrivere l'unicità della Svizzera, in particolare per CH (1-9) e FL (0).
 
 [question:VA406]
 [question:VA408]
 [question:VA409]
 
 ---
-% TODO Erklärung der Rufzeichenbildung
+% TODO Spiegazione della formazione dei nominativi
 
 [question:VA410]
 [question:VA411]

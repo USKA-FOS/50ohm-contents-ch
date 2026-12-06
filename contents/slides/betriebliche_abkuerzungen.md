@@ -1,24 +1,24 @@
 ---
-* Viele Abkürzungen stammen aus der Morsetelegrafie, da sie schneller zu senden sind als ausgeschriebene Wörter
-* Viele Abkürzungen sind in den Radio Regulations (RR) festgelegt
-  * Betriebliche Abkürzungen für Morsetelegrafie
-  * Q-Schlüssel (nächster Abschnitt)
-* Längst auch in der Telefonie und im allgemeinen Sprachgebrauch unter Funkamateuren gebräuchlich
-* Oftmals zurückzuführen auf Englische Begriffe
+* Molte abbreviazioni derivano dalla telegrafia Morse, poiché vengono trasmesse più velocemente delle parole scritte
+* Molte abbreviazioni sono definite nel regolamento delle radiocomunicazioni (RR)
+  * Abbreviazioni operative per la telegrafia Morse
+  * Codice Q (sezione successiva)
+* Oggi ampiamente utilizzate anche nella telefonia e nel linguaggio comune tra i radioamatori
+* Spesso derivano da termini inglesi
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 
-| c: Abkürzung | X: Bedeutung |
-| BK | Unterbrechung der Sendung; Formlose Übergabe (*B*rea*k*) |
-| CQ | Allgemeiner Anruf (vom Englischen "Seek You") |
-| CW | *C*ontinuous *W*ave (Synonym für Morsetelegraphie) |
-| K | Aufforderung zum Senden ("*K*ommen") |
-| PSE | Bitte, *P*lea*se* |
-| R | Received (Empfangsbestätigung, *R*oger) |
-| RX | Receiver (Empfänger) |
-| TX | Transmitter (Sender) |
-| TRX | Transceiver (Sendeempfänger) |
-[table:n_abkuerzungen:Zusammenfassung der Abkürzungen]
+| c: Abbreviazione | X: Significato |
+| BK | Interruzione della trasmissione; passaggio informale (*B*rea*k*) |
+| CQ | Chiamata generale (dall’inglese «Seek You») |
+| CW | *C*ontinuous *W*ave (sinonimo di telegrafia Morse) |
+| K | Invito a trasmettere («*K*ommen») |
+| PSE | Per favore, *P*lea*se* |
+| R | Ricevuto (conferma di ricezione, *R*oger) |
+| RX | Ricevitore (Receiver) |
+| TX | Trasmettitore (Transmitter) |
+| TRX | Trasmettitore-ricevitore (Trans*ceiver) |
+[table:n_abkuerzungen:Riepilogo delle abbreviazioni]
 
 ---
 [question:BB106]

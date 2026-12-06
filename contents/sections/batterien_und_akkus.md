@@ -1,63 +1,63 @@
-Wie wir schon gelernt haben, liefern Batterien  deshalb eine elektrische Spannung, weil darin Ladungen getrennt werden. Dies wird durch elektrochemische Vorgänge erreicht. Diese finden statt, sobald der Stromkreis geschlossen ist. Akkumulatoren, kurz Akkus genannt, funktionieren ganz ähnlich. Sie haben aber die Besonderheit, dass sie wiederaufladbar sind. Dabei wird Spannung an die Batterie angelegt und die elektrochemische Reaktion läuft umgekehrt ab. Anschließend kann das Entladen erneut beginnen. Batterien können hingegen nicht wieder aufgeladen werden, sondern sind nur einmal verwendbar.
+Come abbiamo già imparato, le batterie forniscono una tensione elettrica perché in esse vengono separate le cariche. Questo processo avviene grazie a reazioni elettrochimiche che si innescano non appena il circuito viene chiuso. Gli accumulatori, chiamati brevemente anche accu, funzionano in modo simile, ma hanno la particolarità di essere ricaricabili. In questo caso, viene applicata una tensione alla batteria e la reazione elettrochimica procede in senso inverso. Successivamente, è possibile iniziare nuovamente la scarica. Le batterie, invece, non possono essere ricaricate e sono utilizzabili una sola volta.
 
-In Handfunkgeräten werden meistens Akkus, manchmal aber auch Batterien eingesetzt. Um Funkstationen unabhängig vom Stromnetz, z. B. auf einem Fieldday, zu betreiben, werden häufig Akkus verwendet.
+Nei ricetrasmettitori portatili vengono impiegati perlopiù accu, ma a volte anche batterie. Per far funzionare le stazioni radio in modo indipendente dalla rete elettrica, ad esempio durante un Fieldday, si utilizzano spesso accu.
 
-Der Aufdruck auf Batterien (Abbildung [ref:n_Bat_AA]) kennzeichnet z. B. den Plus- bzw. Minuspol und weist auf polungsrichtigen Einsatz hin. Bei Batterien ist der Warnhinweis "Nicht wiederaufladbar" stets zu beachten.
+La scritta presente sulle batterie (Figura [ref:n_Bat_AA]) indica ad esempio il polo positivo e quello negativo e segnala l’importanza di rispettare la corretta polarità. Per le batterie, è fondamentale osservare sempre l’avvertenza «Non ricaricabile».
 
-Abbildung [ref:n_schaltzeichen_batt] zeigt das Schaltzeichen einer Batterie beziehungsweise eines Akkus. Der lange Strich im Schaltzeichen kennzeichnet den Plus-Pol, der kurze den Minus-Pol. Als Eselsbrücke gilt: ein Plus-Zeichen erfordert 2 Striche, ein Minus-Zeichen aber nur einen.
+La Figura [ref:n_schaltzeichen_batt] mostra il simbolo di circuito di una batteria o di un accu. La linea più lunga nel simbolo indica il polo positivo, quella più corta il polo negativo. Un utile trucco mnemonico è il seguente: un segno più (+) richiede due linee, mentre un segno meno (–) ne richiede solo una.
 
 [question:NB201]
 [question:NB203]
 
 <margin>
-[photo:89:n_Bat_AA:Eine Batterie mit Kennzeichnung der Pole und Warnhinweisen]
+[photo:89:n_Bat_AA:Una batteria con indicazione dei poli e avvertenze]
 </margin>
 
 <margin>
-[picture:517:n_schaltzeichen_batt:Schaltzeichen einer Batterie]
+[picture:517:n_schaltzeichen_batt:Simbolo di circuito di una batteria]
 </margin>
 
 <webindepth>
-Es gibt unterschiedlichste Batterien und Akkus mit verschiedenen Spannungen, Kapazitäten und Bauformen:
-* Häufige Spannungsangaben bei Batterien oder Akkus sind z. B. $\qty{1,5}{\volt}$ oder $\qty{9}{\volt}$. Es gibt sie aber auch mit anderen Spannungen. Ferngesteuerte Modellautos verwenden beispielsweise meist $\qty{7,2}{\volt}$. In akkubetriebenen Werkzeugen finden sich oftmals Akkus mit $\qty{18}{\volt}$, $\qty{20}{\volt}$ oder $\qty{40}{\volt}$.
-* Die Kapazität einer Batterie oder eines Akkus wird in Amperestunden ($\unit{\ampere\hour}$) angegeben. Hat ein Akku eine Kapazität von $\qty{5}{\ampere\hour}$ kann er für 5 Stunden einen Strom von einem Ampere fließen lassen - oder beispielsweise auch für 10 Stunden einen Strom von 0,5 Ampere oder einen Strom von $\qty{5}{\ampere}$ für nur eine Stunde. Bei Batterien fehlt oft die Angabe der Kapazität. Haushaltsübliche Batterien haben oft eine Kapazität von weniger als $\qty{5}{\ampere\hour}$. Große Akkus können auch $\qty{100}{\ampere\hour}$ oder mehr Kapazität aufweisen. Bei Akkus wird im Gegensatz zu Batterien praktisch immer die Kapazität angegeben.
-* Bei den Bauformen sind die zylinderförmigen AA- und AAA-Zellen sehr bekannt, die in den meisten Haushaltsgeräten eingesetzt werden. Es gibt aber gerade bei den Akkus alle möglichen Bauformen. Oftmals sogar Bauformen, die nur für ein einziges Gerät passen.
+Esistono batterie e accu di vario tipo, con tensioni, capacità e forme costruttive differenti:
+* Le tensioni più comuni per batterie o accu sono ad esempio $\qty{1,5}{\volt}$ o $\qty{9}{\volt}$. Tuttavia, ne esistono anche con altre tensioni. Ad esempio, i modellini radiocomandati utilizzano perlopiù $\qty{7,2}{\volt}$. Nei trapani a batteria si trovano spesso accu con $\qty{18}{\volt}$, $\qty{20}{\volt}$ o $\qty{40}{\volt}$.
+* La capacità di una batteria o di un accu viene indicata in amperora ($\unit{\ampere\hour}$). Se un accu ha una capacità di $\qty{5}{\ampere\hour}$, può erogare una corrente di un ampere per 5 ore, oppure ad esempio una corrente di 0,5 ampere per 10 ore, o una corrente di $\qty{5}{\ampere}$ solo per un’ora. Nelle batterie spesso non viene indicata la capacità. Le batterie di uso domestico hanno spesso una capacità inferiore a $\qty{5}{\ampere\hour}$. Gli accu di grandi dimensioni possono avere una capacità di $\qty{100}{\ampere\hour}$ o più. A differenza delle batterie, negli accu la capacità viene quasi sempre indicata.
+* Per quanto riguarda le forme costruttive, le celle cilindriche AA e AAA sono molto diffuse e vengono impiegate nella maggior parte dei dispositivi domestici. Tuttavia, soprattutto tra gli accu, esistono moltissime altre forme, spesso specifiche per un singolo apparecchio.
 </webindepth>
 
 <margin>
-[photo:209:batterien_und_akkus_sammlung:Verschiedene Batterien und Akkus]
+[photo:209:batterien_und_akkus_sammlung:Varie batterie e accu]
 </margin>
 
 <attention>
-Akkus sollten niemals komplett entladen werden. Diese sogenannte Tiefentladung kann den Akku beschädigen. Praktisch lässt sich die Entladung daran erkennen, dass die Spannung des Akkus nach und nach leicht absinkt. Die Stromentnahme muss beendet werden, bevor die vom Hersteller angegebene Mindestspannung unterschritten wird.
+Gli accu non devono mai essere completamente scaricati. Questa cosiddetta scarica profonda può danneggiare l’accu. In pratica, la scarica si riconosce dal fatto che la tensione dell’accu diminuisce gradualmente. L’erogazione di corrente deve essere interrotta prima che venga superata la tensione minima indicata dal produttore.
 </attention>
 
-Viele Geräte benötigen mehrere Batterien. In der Regel dient dies zur Spannungserhöhung, wenn die Spannung einer einzelnen Batterie von z. B. $\qty{1,5}{\volt}$ nicht für den Betrieb ausreicht. Im Batteriefach des Geräts werden diese in Serie verschaltet, sodass der Minuspol der vorhergehenden Batterie jeweils auf den Pluspol der nachfolgenden trifft. Die Spannung an den Enden dieser Kette berechnet sich wie folgt:
+Molti apparecchi richiedono più batterie. Di norma, questo serve per aumentare la tensione quando la tensione di una singola batteria, ad esempio $\qty{1,5}{\volt}$, non è sufficiente per il funzionamento. Nel vano batterie dell’apparecchio, queste vengono collegate in serie, in modo che il polo negativo della batteria precedente si colleghi al polo positivo di quella successiva. La tensione ai capi di questa catena si calcola come segue:
 
-$\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
+$\text{tensione totale} = \text{numero batterie} \cdot \text{tensione batteria}$
 
 [question:NB204]
 
 ---
 
-Generell gilt, dass bei Batterien und Akkus ein Kurzschluss verhindert werden sollte. Gerade bei leistungsfähigen, modernen Akkus besteht die Gefahr der Überhitzung. Diese können in Brand geraten oder durch den entstehenden Kurzschlusstrom einen Brand verursachen.
+In generale, occorre evitare cortocircuiti nelle batterie e negli accu. Soprattutto con accu moderni e ad alta potenza, esiste il rischio di surriscaldamento. Questi possono prendere fuoco o, a causa della corrente di cortocircuito generata, causare un incendio.
 
 <danger>
-Während bei Netzgeräten eine Sicherung im Fehlerfall den Stromfluss stoppen kann, fehlt dieser Schutzmechanismus bei Batterien bzw. Akkus meistens. Die Stromstärke, die Batterien und Akkus liefern können, übersteigt oftmals ein Vielfaches des Maximalstroms von Netzgeräten. Dies gilt insbesondere für hochkapazitive Akkus wie z. B. Autobatterien, die kurzzeitig $\qty{1000}{\ampere}$ und mehr Strom liefern können. Bei der Nutzung von externen, hochkapazitiven Akkus sollte unbedingt eine zusätzliche Sicherung vorgesehen werden, wie sie beispielsweise in Abbildung [ref:n_Bat_Sicherung] gezeigt wird!
-[photo:90:n_Bat_Sicherung:Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]
+Mentre negli alimentatori di rete, in caso di guasto, un fusibile può interrompere il flusso di corrente, questo meccanismo di protezione è perlopiù assente nelle batterie o negli accu. L’intensità di corrente che le batterie e gli accu possono erogare supera spesso di molte volte il valore massimo degli alimentatori di rete. Questo vale in particolare per gli accu ad alta capacità, come ad esempio le batterie delle auto, che possono erogare correnti di picco di $\qty{1000}{\ampere}$ o più. Quando si utilizzano accu esterni ad alta capacità, è assolutamente necessario prevedere un fusibile aggiuntivo, come quello mostrato nella Figura [ref:n_Bat_Sicherung]!
+[photo:90:n_Bat_Sicherung:Scatola di connessione con fusibili per auto e uscite protette contro l’inversione di polarità per la protezione di accu ad alta potenza]
 </danger>
 
-[question:ND110] 
+[question:ND110]
 
-Bei Akkus kommen unterschiedlichste Technologien zum Einsatz, die auf verschiedenen elektrochemischen Reaktionen basieren: Seit vielen Jahrzehnten werden Bleibatterien in Autos verwendet. Kleine, tragbare Geräte verwendeten früher Akkus mit Nickel und Cadmium (NiCd) und später dann die Nickel-Metallhydrid-Technologie (NiMH). Bei Mobiltelefonen, digitalen Kameras oder Notebooks dominieren heute Akkus mit Lithium-Ionen-Technologie. Im Amateurfunk werden zunehmend auch Lithium-Eisen-Phosphat-Mischungen (LiFePO4) verwendet.
+Nei accu vengono impiegate diverse tecnologie basate su reazioni elettrochimiche differenti: da decenni, le batterie al piombo vengono utilizzate nelle auto. Piccoli apparecchi portatili utilizzavano in passato accu al nichel e cadmio (NiCd) e in seguito la tecnologia nichel-metallo idruro (NiMH). Nei telefoni cellulari, nelle macchine fotografiche digitali o nei notebook, oggi dominano gli accu con tecnologia ioni di litio. Nel radioamatoriale vengono utilizzate sempre più spesso miscele di litio-ferro-fosfato (LiFePO4).
 
-Die Unterschiede der elektrochemischen Reaktionen sind beim Aufladen dieser verschiedenen Akkutypen zu berücksichtigen. Es müssen jeweils speziell für die Technologie angepasste Ladegeräte verwendet werden. Unsachgemäße Lade- und Entladevorgänge können zu Überhitzung der Akkus führen. Bei Berührung kann es dann zu gefährlichen Verbrennungen kommen. Auch Explosionen der Akkus und Brände sind durch Überhitzung möglich. Durch freiwerdende Flüssigkeiten kann es zu Verätzungen oder Vergiftungen kommen.
+Le differenze tra le reazioni elettrochimiche devono essere prese in considerazione durante la carica di questi diversi tipi di accu. È necessario utilizzare caricabatterie specifici per ogni tecnologia. Cariche e scariche non corrette possono causare il surriscaldamento degli accu. Al contatto, possono verificarsi pericolose ustioni. È inoltre possibile che gli accu esplodano o prendano fuoco a causa del surriscaldamento. Il rilascio di liquidi può provocare ustioni chimiche o avvelenamenti.
 
 <attention>
-Batterien und Akkus sind immer sachgerecht zu entsorgen. Sie gehören nicht in den Hausmüll! Dies wird durch das durchgestrichene Mülltonnensymbol gekennzeichnet (vergleiche Abbildung [ref:n_Bat_AA]).
+Le batterie e gli accu devono sempre essere smaltiti correttamente. Non vanno gettati nella spazzatura domestica! Questo è indicato dal simbolo del bidone della spazzatura barrato (si veda la Figura [ref:n_Bat_AA]).
 </attention>
 
-[question:NK306] 
+[question:NK306]
 
 <latexonly>
 \newpage

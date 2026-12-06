@@ -1,78 +1,78 @@
---- data-transition="none"
-### 1. Antenne
+--- data-transition=«none»
+### 1. Antenna
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Nimmt Vielzahl von Funkwellen auf
-* Leitet sie als elektrische Schwingungen weiter
-* Dieser Empfängertyp heißt *Geradeausempfänger*: Die Frequenz des Signals wird bis zum Demodulator nicht verändert
+* Riceve una molteplicità di onde radio
+* Le trasmette come oscillazioni elettriche
+* Questo tipo di ricevitore è detto *ricevitore a conversione diretta*: la frequenza del segnale non viene modificata fino al demodulatore
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 2. Bandpassfilter
+### 2. Filtro passa-banda
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Lässt nur gewünschten Frequenzbereich durch
-* Sperrt alle anderen ungewünschten Frequenzen
-* Symbol zeigt zwei durchgestrichene Wellen ober- und unterhalb der durchlassenden Welle
+* Lascia passare solo la banda di frequenza desiderata
+* Blocca tutte le altre frequenze indesiderate
+* Il simbolo mostra due onde barrate sopra e sotto l’onda che viene fatta passare
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 3. HF-Verstärker
+### 3. Amplificatore RF
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Verstärkt das herausgefilterte Signal
+* Amplifica il segnale filtrato
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 4. Demodulator
+### 4. Demodulatore
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Zurückgewinnung des ursprünglichen Signals aus dem modulierten Hochfrequenzträger, z.B. Sprachsignal
-* Ergebnis ist das Niederfrequenz-Signal (NF)
+* Recupero del segnale originale dal portante ad alta frequenza modulato, ad esempio il segnale vocale
+* Il risultato è il segnale in bassa frequenza (BF)
 </right>
 
 <note>
-* Symbol ist das Schaltzeichen einer Diode als wichtigster Bestandteil vieler Demodulatoren
-* Wird später im Kurs behandelt
+* Il simbolo è il simbolo di circuito di un diodo, componente principale di molti demodulatori
+* Verrà trattato in seguito nel corso
 </note>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 5. NF-Verstärker
+### 5. Amplificatore BF
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Verstärkt das demodulierte Signal
-* NF-Verstärker zum Verstärken des Signals für den Lautsprecher
+* Amplifica il segnale demodulato
+* Amplificatore BF per amplificare il segnale per l’altoparlante
 </right>
 
---- data-transition="none"
+--- data-transition=«none»
 
-### 6. Lautsprecher
+### 6. Altoparlante
 
 <left>
-[picture:736:aufbau_empfaenger_blockdiagramm:Blockdiagramm eines einfachen Empfängers]
+[picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Wandelt elektrische Schwingung in Schallwelle um
-* Signal wird wieder hörbar gemacht
+* Converte l’oscillazione elettrica in onda sonora
+* Il segnale diventa udibile
 </right>
 
 ---
@@ -80,12 +80,12 @@
 [question:NF201]
 
 ---
-## Empfindlichkeit
+## Sensibilità
 
-* Je nach Aufbau haben Empfänger unterschiedliche Eigenschaften
-* Wichtige Eigenschaft: *Empfindlichkeit*
-* Fähigkeit, schwache Signale zu empfangen
-* Je empfindlicher, umso schwächere Signale können empfangen werden
+* A seconda della struttura, i ricevitori hanno proprietà diverse
+* Proprietà importante: *sensibilità*
+* Capacità di ricevere segnali deboli
+* Più è sensibile, più segnali deboli possono essere ricevuti
 
 ---
 

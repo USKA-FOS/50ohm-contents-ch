@@ -1,29 +1,30 @@
-## Elektrische Ladung
+## Carica elettrica
 
-Strom über Zeit
+Corrente nel tempo
 
 $Q = I\cdot t$
-in Amperesekunde (As)
+in Amperesecondo (As)
 ---
 [question:AA102]
 ---
-## Elektrische Energie
+## Energia elettrica
 
-Leistung über Zeit
+Potenza nel tempo
 
 $W = P\cdot t$
-in Joule ($\unit{\joule}$) auf Sekunde bezogen oder Wattstunden ($\unit{\watt\hour}$)
+in Joule ($\unit{\joule}$) riferiti al secondo o Wattora ($\unit{\watt\hour}$)
 
 ---
 [question:AA103]
 ---
 [question:AB502]
 ---
-### Lösungsweg
-* gegeben: $U = \qty{230}{\volt}$
-* gegeben: $I = \qty{0,63}{\ampere}$
-* gegeben: $t = \qty{7}{\hour}$
-* gesucht: $W$
+### Procedimento di soluzione
+* dati: $U = \qty{230}{\volt}$
+* dati: $I = \qty{0,63}{\ampere}$
+* dati: $t = \qty{7}{\hour}$
+* cercato: $W$
+
 
 <fragment>
 $$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \cdot \qty{7}{\hour} = \qty{1,01}{\kilo\watt\hour}$$
@@ -32,11 +33,12 @@ $$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \c
 ---
 [question:AB503]
 ---
-### Lösungsweg
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $R = \qty{100}{\ohm}$
-* gegeben: $t = \qty{1}{\hour}$
-* gesucht: $W$
+### Procedimento di soluzione
+* dati: $U = \qty{10}{\volt}$
+* dati: $R = \qty{100}{\ohm}$
+* dati: $t = \qty{1}{\hour}$
+* cercato: $W$
+
 
 <fragment>
 $\begin{split} W = P\cdot t = \frac{U^2}{R} \cdot t = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} \cdot \qty{1}{\hour} &= \qty{1}{\watt\hour} \cdot \qty{3600}{\second\per\hour}\\ &= \qty{3600}{\joule}\end{split}$

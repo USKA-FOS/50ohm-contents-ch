@@ -1,12 +1,12 @@
-Im Abschnitt [sec:aurora_1] haben wir bereits Aurora kennengelernt: Wenn geladene Teilchen aus dem Sonnenwind in die Hochatmosphäre einkoppeln, entstehen zum einen Polarlichter, zum anderen werden Funkwellen gebrochen, was vor allem im VHF-Bereich ($\qty{6}{\meter}$ und $\qty{2}{\meter}$) für DX-Verbindungen genutzt wird. Für die HB9-Prüfung gibt es hierzu noch weitere vertiefende Fragen.
+Nella sezione [sec:aurora_1] abbiamo già conosciuto l'aurora: quando particelle cariche del vento solare penetrano nell'alta atmosfera, da un lato si creano le aurore polari, dall'altro le onde radio vengono rifratte, il che viene sfruttato soprattutto nella gamma VHF ($\qty{6}{\meter}$ e $\qty{2}{\meter}$) per collegamenti DX. Per l'esame HB9 ci sono qui ulteriori domande approfondite.
 
-Dabei solltest du dir folgende Dinge merken: 
+Dovresti ricordare le seguenti cose:
 
-* Die Aurora findet in der E-Region ($\num{90}$ bis $\qty{130}{\kilo\meter}$) in der Nähe der Pole statt.
-* Geladene Teilchen der Sonne dringen in die Atmosphäre ein.
-* Für uns in Europa ist die Polarregion im Norden.
-* Am besten eignet sich CW für Aurora.
-* Das Signal ist "flatternd" und "verbrummt“.
+* L'aurora si verifica nello strato E ($\num{90}$ fino a $\qty{130}{\kilo\meter}$) vicino ai poli.
+* Particelle cariche del Sole penetrano nell'atmosfera.
+* Per noi in Europa, la regione polare è a nord.
+* Il CW è il più adatto per l'aurora.
+* Il segnale è «fluttuante» e «affetto da ronzio».
 
 [question:AH302]
 [question:AH303]
@@ -18,16 +18,16 @@ Dabei solltest du dir folgende Dinge merken:
 
 <webonly>
 <margin>
-Das Ende eines CW-Aurora-QSOs zwischen GM4YXI und OK/DF7TR/P kann hier angehört werden:
+La fine di un QSO CW Aurora tra GM4YXI e OK/DF7TR/P può essere ascoltata qui:
 
 [include:applet_aurora]
 
-Ein SSB-Aurora-QSO gibt es auch auf [Youtube](https://50ohm.de/assb) zum Anhören.
+Un QSO SSB Aurora è anche disponibile su [Youtube](https://50ohm.de/assb) per l'ascolto.
 </margin>
 </webonly>
 
 <latexonly>
 <indepth>
-Ein Beispiel eines Aurora-CW-QSOs zwischen OH2MA und OH2LAK auf $\qty{50}{\mega\hertz}$ gibt es auf [Youtube](https://50ohm.de/acw). Hier kann man den sehr rauen und verauschten Ton der Morsezeichen hören. Ein SSB QSO gibt es auch auf [Youtube](https://50ohm.de/assb) zum Anhören.
+Un esempio di QSO CW Aurora tra OH2MA e OH2LAK su $\qty{50}{\mega\hertz}$ è disponibile su [Youtube](https://50ohm.de/acw). Qui si può sentire il tono molto grezzo e distorto dei caratteri Morse. Un QSO SSB è anche disponibile su [Youtube](https://50ohm.de/assb) per l'ascolto.
 </indepth>
 </latexonly>

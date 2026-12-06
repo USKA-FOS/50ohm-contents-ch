@@ -1,37 +1,37 @@
-Bei der Amplitudenmodulation (AM) sowie bei SSB wird die zu übertragende Information durch eine Änderung der Amplitude des Hochfrequenzträgers übertragen. Wir haben im Kapitel [sec:fm] bereits gelernt, dass bei der Frequenzmodulation (FM) die Amplitude des Trägers hingegen konstant bleibt - die Information wird hier durch eine Änderung der momentanen Frequenz des Trägers übertragen.
+Nella modulazione di ampiezza (AM) e nella SSB, l'informazione da trasmettere viene veicolata da una variazione dell'ampiezza della portante ad alta frequenza. Nel capitolo [sec:fm] abbiamo già appreso che nella modulazione di frequenza (FM) l'ampiezza della portante rimane invece costante: l'informazione viene trasmessa tramite una variazione della frequenza istantanea della portante.
 
-Abbildung [ref:e_frequenzmodulation_t] zeigt den zeitlichen Verlauf eines FM-Signals mit konstanter Amplitude. Ein FM-Signal ist daher daran zu erkennen, dass die Amplitude des Trägers (idealisiert) konstant bleibt, während sich seine momentane Frequenz in Abhängigkeit vom Modulationssignal fortlaufend ändert.
+La figura [ref:e_frequenzmodulation_t] mostra l'andamento temporale di un segnale FM con ampiezza costante. Un segnale FM è quindi riconoscibile dal fatto che l'ampiezza della portante (idealmente) rimane costante, mentre la sua frequenza istantanea varia continuamente in funzione del segnale di modulazione.
 
 <margin>
-[picture:906:e_frequenzmodulation_t:Zeitlicher Verlauf eines FM-Signals]
+[picture:906:e_frequenzmodulation_t:Andamento temporale di un segnale FM]
 </margin>
 
 [question:EE301]
 
 ---
 
-Abbildung [ref:e_frequenzmodulation_frequenzhub] zeigt beispielhaft ein NF-Sinussignal, das eine entsprechende Frequenzabweichung (Frequenzhub) eines Hochfrequenzträgers im Spektrum verursacht. Das heißt bei einem FM-Signal wird die Lautstärkeinformation durch die *Trägerfrequenzauslenkung (Frequenzhub)* übertragen. Eine lauteres NF-Signal würde zu einer größeren Trägerfrequenzauslenkung und somit einer höheren Bandbreite des FM-Signals führen .
+La figura [ref:e_frequenzmodulation_frequenzhub] mostra un esempio di segnale sinusoidale BF che provoca una corrispondente deviazione di frequenza (deviazione di frequenza portante) di una portante ad alta frequenza nello spettro. Ciò significa che in un segnale FM l'informazione di volume viene trasmessa tramite la *deviazione della frequenza portante*. Un segnale BF più intenso provocherebbe una maggiore deviazione della frequenza portante e quindi una larghezza di banda maggiore del segnale FM.
 
 <margin>
-[picture:827:e_frequenzmodulation_frequenzhub:Trägerauslenkung bei Frequenzmodulation]
+[picture:827:e_frequenzmodulation_frequenzhub:Deviazione della portante nella modulazione di frequenza]
 </margin>
 
 <indepth>
-Die belegte Bandbreite einer FM-Aussendung wird durch den Hub und die maximale Modulationsfrequenz bestimmt. In erster Näherung kann für kleinen Hub und niedrige Modulationsfrequenz die *Carson-Formel* angewendet werden. Sie gibt an in welcher Bandbreite sich $\qty{99}{\percent}$ der Sendeleistung befinden.
+La larghezza di banda occupata da un'emissione FM è determinata dalla deviazione e dalla frequenza massima di modulazione. In prima approssimazione, per deviazioni ridotte e basse frequenze di modulazione, si può applicare la *formula di Carson*. Essa indica in quale larghezza di banda si trova il $\qty{99}{\percent}$ della potenza di trasmissione.
 
 $B\approx2 \cdot \left(\Delta f_{\textrm{T}} + f_{\textrm{mod max}} \right)$
-  
-Dieses Thema wird genauer in [sec:fm_3] besprochen.
+
+Questo argomento viene trattato in modo più approfondito in [sec:fm_3].
 </indepth>
 
 [question:EE306]
 [question:EE304]
 
-Um die gesetzlichen Vorgaben hinsichtlich der belegten Bandbreite eines FM-Signals einzuhalten, wird in FM-Sendern das Mikrofonsignal zunächst in der Amplitude begrenzt (durch einen Begrenzerverstärker) und anschließend auf den Träger mittels FM aufmoduliert. Hierbei ist der Frequenzhub des Modulators bei maximaler Lautstärkeaussteuerung entweder festgelegt oder mittels eines Hub-Reglers einstellbar.
+Per rispettare i requisiti di legge relativi alla larghezza di banda occupata da un segnale FM, nel trasmettitore FM il segnale del microfono viene prima limitato in ampiezza (tramite un amplificatore limitatore) e poi modulato sulla portante tramite FM. In questo caso, la deviazione di frequenza del modulatore, in caso di massima escursione del volume, è fissata o regolabile tramite un regolatore di deviazione.
 
 [question:EE305]
 
-FM-Signale sind dadurch, dass die aufmodulierte Information nicht in der Amplitude, sondern lediglich in der Frequenz enthalten ist, gegenüber Amplitudenstörungen (z.B. durch Blitze, Zündanlagen, Motoren) relativ unempfindlich im Vergleich zu AM oder SSB. Hierdurch ergeben sich insbesondere beim Betrieb in Motorfahrzeugen und in gestörten Umgebungen Vorteile hinsichtlich der Störanfälligkeit.
+I segnali FM, poiché l'informazione modulata non è contenuta nell'ampiezza ma solo nella frequenza, sono relativamente poco sensibili ai disturbi di ampiezza (ad esempio causati da fulmini, impianti di accensione, motori) rispetto a AM o SSB. Ciò comporta vantaggi in termini di suscettibilità ai disturbi, in particolare durante l'uso in veicoli e in ambienti disturbati.
 
 [question:EE302]
 [question:EE303]

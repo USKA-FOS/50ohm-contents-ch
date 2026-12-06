@@ -1,29 +1,29 @@
 <left>
-[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW]
+[photo:75:n_mobilfunkgeraet:Installazione del pannello di controllo di un apparecchio radio VHF/UHF nella consolle centrale di un’automobile]
 </left>
 <right>
-* Während der Fahrt mit anderen Funkamateuren unterhalten
-* Tipps oder Verkehrsinformationen mitbekommen
-* Benutzung nur mit Freisprecheinrichtung
+* Durante la guida conversare con altri radioamatori
+* Ricevere consigli o informazioni sul traffico
+* Utilizzo solo con vivavoce
 </right>
 <note>
-Die Verkehrsinformationen kommen natürlich von anderen Funkamateuren, die ggf. ebenso mit dem Auto unterwegs sind und im gleichen Stau stecken
+Le informazioni sul traffico provengono naturalmente da altri radioamatori che, ad esempio, sono anch’essi in viaggio e bloccati nel traffico
 </note>
 ---
-## Einbau
+## Installazione
 <left>
-[photo:64:n_magnetfussantenne:Magnetfußantenne auf Fahrzeugdach]
-* Groundplane-Antenne mit Fahrzeugdach als Gegenelement
+[photo:64:n_magnetfussantenne:Antennna a magnete sul tetto dell’auto]
+* Antenna groundplane con il tetto metallico dell’auto come elemento opposto
 </left>
 <right>
-* Möglichst mittig auf dem metallischen Fahrzeugdach
-* Vorgaben des Fahrzeugherstellers beachten
-* Leitungen so kurz wie möglich und entfernt von anderen Fahrzeugleitungen
+* Posizionare possibilmente al centro del tetto metallico dell’auto
+* Rispettare le indicazioni del produttore del veicolo
+* Cavi il più corti possibile e lontano da altri cavi dell’auto
 </right>
 <note>
-* Manche Fahrzeughersteller haben Dokumente, in denen steht, wo eine Antenne verbaut werden sollte (insbesondere Fahrzeuge, die für den Polizei- und Rettungsdienst genutzt werden)
-* Magnetfuß hält ggf. bei hohen Geschwindigkeiten nicht
-* Bordelektronik könnte gestört werden
+* Alcuni produttori di veicoli hanno documenti che indicano dove installare un’antenna (in particolare per veicoli utilizzati per polizia e soccorso)
+* Il magnete potrebbe non reggere a velocità elevate
+* L’elettronica di bordo potrebbe essere disturbata
 </note>
 
 ---
@@ -36,20 +36,20 @@ Die Verkehrsinformationen kommen natürlich von anderen Funkamateuren, die ggf. 
 [question:NK309]
 
 ---
-## Achtung
+## Attenzione
 
 <left>
-[photo:76:n_Kabelsicherung:Stromkabel mit Sicherungshalter]
+[photo:76:n_Kabelsicherung:Filo di alimentazione con portafusibile]
 </left>
 <right>
-* Bordnetzspannung von $\qty{12}{\volt}$ oder $\qty{24}{\volt}$ scheint ungefährlich
-* Hohe Ströme sind möglich
-* Bei Kurzschluss sind Lichtbogen, Kabelbrand oder Fahrzeugbrand möglich
-* Sicherung des richtigen Werts für das Funkgerät verbauen
+* La tensione di rete di bordo di $\qty{12}{\volt}$ o $\qty{24}{\volt}$ sembra innocua
+* Sono possibili correnti elevate
+* In caso di cortocircuito sono possibili archi elettrici, incendio dei cavi o incendio del veicolo
+* Installare la protezione con il valore corretto per l’apparecchio radio
 </right>
 <note>
-* In einem späteren Kapitel mehr dazu
-* Sicherung am besten in Plus- und Minus-Leitung
+* In un capitolo successivo verranno fornite ulteriori informazioni
+* La protezione è meglio installarla sia sul cavo positivo che su quello negativo
 </note>
 
 ---

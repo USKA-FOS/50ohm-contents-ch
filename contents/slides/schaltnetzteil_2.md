@@ -1,28 +1,28 @@
 <left>
-[picture:35:e_schaltnetzteil:Prinzipschaltbild Schaltnetzteil]
+[picture:35:e_schaltnetzteil:Schema di principio dell’alimentatore switching]
 </left>
 <right>
-* Elektronischer Schalter E regelt eine konstante Ausgangsspannung
-* Schaltzeit wird variiert
-* Schalter ist länger geschlossen $\rightarrow$ mehr Energie zur Lastseite $\rightarrow$ Ausgangsspannung steigt an
-* Dieses ist der *Impulsbreitenmodulator*
+* L’interruttore elettronico E regola una tensione d’uscita costante
+* Il tempo di commutazione viene variato
+* L’interruttore rimane chiuso più a lungo → più energia verso il lato di carico → la tensione d’uscita aumenta
+* Questo è il *modulatore a larghezza d’impulso*
 </right>
 <note>
-Im vereinfachten Schaltbild fehlt die Rückführung der Ausgangsspannung an den Steuerblock E, damit die Regelschleife komplett wird.
+Nel diagramma semplificato manca il feedback della tensione d’uscita verso il blocco di controllo E, per completare il circuito di regolazione.
 </note>
 ---
 [question:AD311]
 ---
-### Galvanische Trennung
+### Separazione galvanica
 
 <left>
-* Trennung der Eingangs- und Ausgangsseite
-* Hält Störsignale der Schaltung von der Netzspannungseite fern
-* Andernfalls wirkt das Stromnetz wie eine Antenne
+* Separazione tra il lato d’ingresso e quello d’uscita
+* Tiene lontani dalla rete di alimentazione i segnali di disturbo del circuito
+* Altrimenti la rete elettrica agirebbe come un’antenna
 </left>
 <right>
 <fragment>
-[photo:277:a_störspektrum:Störspektrum eines Schaltnetzteils]
+[photo:277:a_störspektrum:Spettro di disturbo di un alimentatore switching]
 </fragment>
 </right>
 
@@ -32,15 +32,14 @@ Im vereinfachten Schaltbild fehlt die Rückführung der Ausgangsspannung an den 
 [question:AD313]
 ---
 <left>
-[picture:367:a-schaltnetzteilfilter:Filter am 230V Eingang eines Schaltnetzteils]
-Tiefpassfilter auf Eingangsseite
+[picture:367:a-schaltnetzteilfilter:Filtro passa-basso sul lato d’ingresso di un alimentatore switching]
 </left>
 <right>
-[photo:243:a_EMV Filter2: Filter direkt am 230 V  AC Spannungseingang]
+[photo:243:a_EMV Filter2: Filtro direttamente all’ingresso della tensione AC a 230 V]
 </right>
 <note>
-- PE darf nicht mit L1 oder N verbunden sein.
-- Drossel T darf keine Trafo-Funktion haben.
+- Il PE non deve essere collegato a L1 o N.
+- La bobina d’arresto T non deve avere funzione di trasformatore.
 </note>
 ---
 [question:AD314]

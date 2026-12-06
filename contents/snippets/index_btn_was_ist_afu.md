@@ -1,1 +1,1 @@
-Was ist Amateurfunk?
+Che cos'è il radioamatorismo?

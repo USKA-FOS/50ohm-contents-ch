@@ -1,14 +1,14 @@
-* Ein- und Ausschalten eines Trägers
-* Einführung eines *Morsealphabets* 1838 durch Samuel Morse, optimiert durch Friedrich Clemens Gerke
-* Morseprüfung lange Zeit Vorschrift für Funkamateure auf Kurzwelle
-* Seit Mitte der 1990er legen Länder fest, ob *Morseprüfung* notwendig ist
-* Erst seit 2003 ist die Morseprüfung in Deutschland freiwillig
+* Accensione e spegnimento di una portante
+* Introduzione di un *alfabeto Morse* nel 1838 da parte di Samuel Morse, ottimizzato da Friedrich Clemens Gerke
+* L'*esame di Morse* è stato a lungo un requisito per i radioamatori sulle onde corte
+* Dalla metà degli anni '90, i paesi stabiliscono se l'esame di Morse è necessario
+* Solo dal 2003 l'esame di Morse è facoltativo in Germania
 
 <note>
-Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese Betriebsart dort benutzt werden möchte.
+Ci sono paesi in cui l'esame di Morse è ancora necessario se si desidera utilizzare questa modalità operativa.
 </note>
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 | c: | l:  | c:  | l:  | c:  | l:  |
 | A | [morse:a] | K | [morse:k] | U | [morse:u] |
 | B | [morse:b] | L | [morse:l] | V | [morse:v] |
@@ -20,9 +20,9 @@ Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese 
 | H | [morse:h] | R | [morse:r] | Ö | [morse:ö] |
 | I | [morse:i] | S | [morse:s] | Ü | [morse:ü] |
 | J | [morse:j] | T | [morse:t] | ẞ | [morse:ß] |
-[table:n_morsetelegrafie_morsecode_buchstaben:Morsecode (Buchstaben)]
+[table:n_morsetelegrafie_morsecode_buchstaben:Codice Morse (Lettere)]
 
---- style="font-size: 0.7em;"
+--- style=«font-size: 0.7em;»
 | c:  | l:  | c:  | l:  | c:  | l:  | 
 | 0 | [morse:0] | 5 | [morse:5] | / | [morse:/] |
 | 1 | [morse:1] | 6 | [morse:6] | . | [morse:.] |
@@ -30,25 +30,25 @@ Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese 
 | 3 | [morse:3] | 8 | [morse:8] | ? | [morse:?] |
 | 4 | [morse:4] | 9 | [morse:9] | - | [morse:-] |
 |  |  |  |  | @ | [morse:@] |
-[table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Morsecode (Ziffern und Satzzeichen)]
+[table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Codice Morse (Numeri e segni di punteggiatura)]
 
 %TODO: Update to correct notation when morse generator can handle "double-characters"
 | l:  | l:  |
-| Unterbrechung (BK) | [morse:BK] |
-| Trennung innerhalb eines Durchgangs (BT, =) | [morse:=] |
-| Ende des Durchgangs (AR)  | [morse:AR] |
-| Ende der Sendung (SK) | [morse:SK] |
-| Korrektur | [morse:HH] |
-[table:n_morsetelegrafie_morsecode_spezial:Morsecode (besondere Zeichen, Auswahl)]
+| Interruzione (BK) | [morse:BK] |
+| Separazione all'interno di un passaggio (BT, =) | [morse:=] |
+| Fine del passaggio (AR)  | [morse:AR] |
+| Fine della trasmissione (SK) | [morse:SK] |
+| Correzione | [morse:HH] |
+[table:n_morsetelegrafie_morsecode_spezial:Codice Morse (caratteri speciali, selezione)]
 
 ---
 [question:VA304]
 ---
 
-## Geschwindigkeit
-* Morsezeichen können unterschiedlich schnell gegeben werden
-* Gegenstelle nicht mit der Geschwindigkeit überfordern
-* Faustregel: Nicht schneller geben als die Gegenstelle und nicht schneller, als man selbst aufnehmen kann
+## Velocità
+* I segnali Morse possono essere trasmessi a velocità diverse
+* Non sovraccaricare la stazione corrispondente con una velocità troppo elevata
+* Regola pratica: non trasmettere più velocemente della stazione corrispondente e non più velocemente di quanto si riesca a ricevere
 
 ---
 [question:BE117]

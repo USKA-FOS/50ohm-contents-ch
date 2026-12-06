@@ -1,21 +1,19 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+### Assistenza da parte dei radioamatori
 
-### Hilfeleistung durch Funkamateure
-
-* Funkamateure dürfen in Not- und Katastrophenfällen durch Übermittlung von Nachrichten für und an Dritte bei der Bewältigung einer Notlage unterstützen
-* Es besteht sogar eine *Pflicht zur Hilfeleistung*: Unterlassene Hilfeleistung ist nach Art. 128 StGB – Unterlassung der Nothilfe strafbar.
+* I radioamatori possono supportare la gestione di una situazione di emergenza trasmettendo messaggi per conto terzi in caso di emergenze e disastri
+* Esiste addirittura un *obbligo di prestare soccorso*: l’omissione di soccorso è punibile ai sensi dell’art. 323c del Codice penale tedesco (StGB)
 
 ---
 
-### Verhalten bei einer Notmeldung
+### Comportamento in caso di segnalazione di emergenza
 
-* Bei einer Notmeldung sollte man zunächst aufmerksam zuhören und alle wichtigen Informationen notieren
-* Hilfreich sind dabei die *5 W-Fragen*:
-  * *Wo* ist das Ereignis?
-  * *Wer* meldet es?
-  * *Was* ist geschehen?
-  * *Wie* viele Betroffene?
-  * *Warten* auf Rückfragen!
+* In caso di segnalazione di emergenza, è opportuno ascoltare attentamente e annotare tutte le informazioni importanti
+* A tal fine, sono utili le *5 domande W*:
+  * *Dove* si è verificato l’evento?
+  * *Chi* segnala?
+  * *Cosa* è successo?
+  * *Quante* persone sono coinvolte?
+  * *Aspettare* eventuali richieste di chiarimento!
 
 ---
 
@@ -23,10 +21,10 @@
 
 ---
 
-### Übernahme durch eine Rettungsorganisation
+### Presa in carico da parte di un’organizzazione di soccorso
 
-* Wird die Notmeldung von einer Rettungsorganisation beantwortet, hält man sich zurück um den Funkbetrieb nicht zu stören
-* Anweisungen der notrufenden Station oder einer Leitstation befolgen
+* Se la segnalazione di emergenza viene risposta da un’organizzazione di soccorso, ci si astiene dall’intervenire per non disturbare il traffico radio
+* Seguire le istruzioni della stazione che ha effettuato la chiamata o di una stazione di coordinamento
 
 ---
 
@@ -34,10 +32,10 @@
 
 ---
 
-### Falls zunächst niemand antwortet
+### Se inizialmente non risponde nessuno
 
-* Reagiert keine andere Funkstelle, beantwortet man den Ruf und informiert die Polizei oder Rettungsleitstelle
-* Meldung dabei vollständig und wörtlich weitergeben
+* Se nessuna stazione risponde, si risponde alla chiamata e si informa la polizia o la centrale operativa di soccorso
+* Trasmettendo la segnalazione in modo completo e letterale
 
 ---
 
@@ -45,23 +43,24 @@
 
 ---
 
-### Nach der Meldung an die zuständigen Stellen
+### Dopo la segnalazione alle autorità competenti
 
-* Idealerweise bleibt man erreichbar und gibt Informationen weiter, bis Hilfe eingetroffen ist
+* Idealmente, si rimane raggiungibili e si forniscono informazioni fino all’arrivo dei soccorsi
 
 ---
+
 [question:BF107]
 
 ---
 
-### Internationale Beteiligung
+### Partecipazione internazionale
 
-* Bei internationaler Beteiligung nutzt man UTC anstelle von lokaler Zeit
-  * Winterzeit: UTC = MEZ $-$ 1 Stunde, also MEZ = UTC + 1 Stunde
-  * Sommerzeit: UTC = MESZ $-$ 2 Stunden, also MESZ = UTC + 2 Stunden
+* In caso di partecipazione internazionale, si utilizza l’UTC invece dell’ora locale
+  * Ora solare: UTC = CET $-$ 1 ora, quindi CET = UTC + 1 ora
+  * Ora legale: UTC = CEST $-$ 2 ore, quindi CEST = UTC + 2 ore
 
 <note>
-Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfallkommunikation bereit
+Il Referato per la radioemergenza del DARC fornisce raccomandazioni per l’organizzazione delle comunicazioni di emergenza.
 </note>
 
 ---
@@ -70,13 +69,13 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-### Notzeichen
+### Segnali di emergenza
 
-* Die Notzeichen außerhalb des Amateurfunks sind SOS und MAYDAY
-  * Im Sprechfunk "Mayday", in der Telegrafie "SOS"
-* Dringlichkeits- und Sicherheitszeichen: PAN PAN und SÉCURITÉ
-* Diese Zeichen sind dem See- und Flugfunk vorbehalten und dürfen im Amateurfunk nicht verwendet werden
-* Es dürfen trotzdem Notrufe abgesetzt werden, z.B. mit den Begriffen "Notfall" oder "Emergency"
+* I segnali di emergenza al di fuori del servizio di radioamatore sono SOS e MAYDAY
+  * In radiotelefonia si usa «Mayday», in telegrafia «SOS»
+* Segnali di urgenza e sicurezza: PAN PAN e SÉCURITÉ
+* Questi segnali sono riservati al traffico marittimo e aereo e non possono essere utilizzati nel servizio di radioamatore
+* È comunque possibile trasmettere chiamate di emergenza, ad esempio utilizzando i termini «Notfall» o «Emergency»
 
 ---
 
@@ -88,27 +87,28 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-%[question:VD105]
+[question:VD105]
 
-%---
+---
 
 [question:BF103]
 
 ---
 
-###  Notfunkfrequenzen
+### Frequenze di emergenza radioamatoriale
 
-Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die für den Notfunkbetrieb frei zu halten sind:
+L’IARU ha definito le seguenti frequenze di emergenza radioamatoriale nei piani di banda per la regione ITU 1, che devono essere tenute libere per l’uso in caso di emergenza:
 % TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ im $\qty{80}{\meter}$-Band
-* $\qty{7110}{\kilo\hertz}$ im $\qty{40}{\meter}$-Band
-* $\qty{14300}{\kilo\hertz}$ im $\qty{20}{\meter}$-Band
-* $\qty{18160}{\kilo\hertz}$ im $\qty{17}{\meter}$-Band
-* $\qty{21360}{\kilo\hertz}$ im $\qty{15}{\meter}$-Band
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
+
 
 <note>
-Zusätzlich werden zum Beispiel bei Erdbeben von lokalen Organisationen weitere Frequenzen in den "Amateurfunkmedien" kommuniziert.
-  </note>
+Inoltre, in caso di terremoti, organizzazioni locali comunicano ulteriori frequenze nei «mezzi di comunicazione radioamatoriali».
+</note>
 
 ---
 

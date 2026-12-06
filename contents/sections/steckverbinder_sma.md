@@ -1,16 +1,17 @@
-Während man BNC-Steckverbinder immer weniger antrifft, kommen immer häufiger SMA-Steckverbinder zum Einsatz. Sie haben nur geringe Abmessungen und sind für sehr hohe Frequenzen geeignet. SMA-Steckverbinder finden sich auch häufig an Hochfrequenz-Messgeräten.
+Mentre i connettori BNC si incontrano sempre meno spesso, i connettori SMA stanno diventando sempre più diffusi. Hanno dimensioni molto ridotte e sono adatti a frequenze molto elevate. I connettori SMA si trovano spesso anche su strumenti di misura per alta frequenza.
 
 <margin>
-[photo:74:n_koaxsteckverbinder_sma:SMA-Stecker, hier stark vergrößert]
+[photo:74:n_koaxsteckverbinder_sma:Connettore SMA, qui fortemente ingrandito]
 </margin>
 
 <attention>
-Vom SMA-Steckverbinder gibt es eine besondere Variante, den *Reverse-SMA-Steckverbinder*. Das Besondere daran ist, dass der Mittelstift umgedreht (reverse) ist. Das bedeutet, dort wo im Stecker eigentlich ein Mittelstift ist, befindet sich eine Öffnung. Und dort wo sich in der Kupplung eigentlich die Öffnung befindet, ist der Mittelstift. Es kann leicht zu Verwechselungen zwischen SMA und Reverse-SMA kommen, da beide Varianten im Amateurfunk verwendet werden. Erschwerend kommt noch hinzu, dass bei Reverse-SMA die Bezeichnungen Stecker und Kupplung von der üblichen Norm abweichen: Der Reverse-SMA-Stecker hat keinen Mittelstift, sondern ausnahmsweise die Kupplung!
+Esiste una variante particolare del connettore SMA, il *connettore SMA inverso* (Reverse-SMA). La particolarità è che il perno centrale è invertito (reverse). Ciò significa che dove nello spinotto ci sarebbe normalmente un perno centrale, si trova un foro. E dove nella boccola ci sarebbe normalmente il foro, si trova il perno centrale. È facile confondere SMA e Reverse-SMA, poiché entrambe le varianti vengono utilizzate nel radioamatoriale. A complicare ulteriormente le cose, nei connettori Reverse-SMA le denominazioni di spinotto e boccola si discostano dalla norma abituale: lo spinotto Reverse-SMA non ha un perno centrale, ma eccezionalmente la boccola!
 </attention>
 
 [question:NG205]
 
-Für hohe und höchste Frequenzen sind N- und SMA-Steckverbindungs-Systeme am besten geeignet.
+
+Per frequenze elevate e altissime, i sistemi di connessione N e SMA sono i più adatti.
+
 
 [question:NG206]
-

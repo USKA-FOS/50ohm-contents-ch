@@ -1,37 +1,37 @@
-## HF-Steckverbinder
+## Connettori RF
 
-* Empfänger und Antenne werden meist mit einem Koaxialkabel verbunden
-* Der Innenleiter führt das Signal
-* Der Außenleiter schirmt die Verbindung ab
-* Der Steckverbinder führt beide Leiter zuverlässig weiter
+* Ricevitori e antenna vengono generalmente collegati tramite un cavo coassiale
+* Il conduttore interno trasporta il segnale
+* Il conduttore esterno scherma la connessione
+* Il connettore trasferisce entrambi i conduttori in modo affidabile
 
 <note>
-Für die DE-Prüfung müssen die vier Systeme PL, N, BNC und SMA an ihrer Form erkannt werden.
+Per l’esame DE è necessario riconoscere le quattro tipologie PL, N, BNC e SMA dalla loro forma.
 </note>
 
 ---
 
-### PL und N
+### PL e N
 
 <left>
 #### PL
 
-[photo:69:swl_steckverbinder_pl:PL-Stecker]
+[photo:69:swl_steckverbinder_pl:Connettore PL]
 
-* großes Schraubgewinde
-* häufig auf Kurzwelle und am $\qty{2}{\meter}$-Band
+* grande filettatura di serraggio
+* frequente in onde corte e nella banda dei $\qty{2}{\meter}$
 </left>
 <right>
 #### N
 
-[photo:73:swl_steckverbinder_n:N-Einbaubuchse und N-Stecker]
+[photo:73:swl_steckverbinder_n:Presa N e connettore N]
 
-* wetterfeste Schraubverbindung
-* gut für hohe Frequenzen geeignet
+* connessione a vite resistente alle intemperie
+* adatto a frequenze elevate
 </right>
 
 <note>
-PL und N nicht miteinander verwechseln. Ein PL-Stecker kann eine N-Buchse mechanisch beschädigen.
+Non confondere PL e N. Un connettore PL può danneggiare meccanicamente una presa N.
 </note>
 
 ---
@@ -44,27 +44,27 @@ PL und N nicht miteinander verwechseln. Ein PL-Stecker kann eine N-Buchse mechan
 
 ---
 
-### BNC und SMA
+### BNC e SMA
 
 <left>
 #### BNC
 
-[photo:71:swl_steckverbinder_bnc:BNC-Winkeladapter mit Stecker und Kupplung]
+[photo:71:swl_steckverbinder_bnc:Adattatore angolare BNC con connettore e accoppiatore]
 
-* Bajonettverschluss
-* kurze Drehung zum Verriegeln
+* attacco a baionetta
+* rotazione breve per il bloccaggio
 </left>
 <right>
 #### SMA
 
-[photo:74:swl_steckverbinder_sma:SMA-Stecker, stark vergrößert]
+[photo:74:swl_steckverbinder_sma:Connettore SMA, ingrandito]
 
-* sehr kleine Schraubverbindung
-* häufig an Handfunk- und SDR-Geräten
+* connessione a vite molto piccola
+* frequente su apparecchi radio portatili e SDR
 </right>
 
 <note>
-Beim SMA-Foto ausdrücklich auf die starke Vergrößerung hinweisen.
+Nel caso della foto SMA, specificare esplicitamente l’ingrandimento.
 </note>
 
 ---
@@ -77,13 +77,13 @@ Beim SMA-Foto ausdrücklich auf die starke Vergrößerung hinweisen.
 
 ---
 
-### Sicher verbinden
+### Collegamento sicuro
 
-* Stecker und Buchse müssen zum gleichen System gehören
-* Steckverbinder nicht verkanten oder mit Gewalt anziehen
-* SMA-Steckverbinder sind besonders klein und empfindlich
-* Gute Abschirmung und geringe Verluste bleiben auch beim Empfang wichtig
+* Connettore e presa devono appartenere allo stesso sistema
+* Non inclinare i connettori né serrarli con forza
+* I connettori SMA sono particolarmente piccoli e delicati
+* Una buona schermatura e perdite ridotte rimangono importanti anche in ricezione
 
 <note>
-Die zulässige Sendeleistung eines Steckverbinders ist für eine reine Empfangsstation nicht entscheidend. Frequenzbereich, mechanische Passung und Qualität der Verbindung bleiben wichtig.
+La potenza di trasmissione consentita di un connettore non è determinante per una stazione puramente ricevente. Rimangono importanti la banda di frequenza, l’adattamento meccanico e la qualità della connessione.
 </note>

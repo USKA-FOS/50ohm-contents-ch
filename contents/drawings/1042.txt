@@ -1,5 +1,5 @@
-Dieser Alt-Text wurde noch nicht überprüft.
+Questa descrizione alternativa non è stata ancora verificata.
 
-Zusammenfassung: Blockdiagramm mit einer horizontalen Leitung, einem quadratischen Block mit der Beschriftung „f“ und „2 f“, sowie Textangaben „f = 3,5 MHz“ links und „f = 7,0 MHz“ rechts.
+Riepilogo: Diagramma a blocchi con una linea orizzontale, un blocco quadrato etichettato "f" e "2 f", oltre a indicazioni di testo "f = 3,5 MHz" a sinistra e "f = 7,0 MHz" a destra.
 
-Detaillierte Beschreibung: Eine waagerechte Linie verläuft von links nach rechts. Am linken Ende steht neben einem kleinen offenen Kreis (Anschluss) der Text „f = 3,5 MHz“. In der Mitte befindet sich ein quadratischer Block, der durch eine diagonale Linie von unten links nach oben rechts geteilt ist; im oberen Dreieck steht „f“, im unteren Dreieck „2 f“. Die Linie führt rechts aus dem Block heraus zu einem weiteren kleinen offenen Kreis, daneben der Text „f = 7,0 MHz“.
+Descrizione dettagliata: Una linea orizzontale scorre da sinistra a destra. All'estremità sinistra, accanto a un piccolo cerchio aperto (connettore), si trova il testo "f = 3,5 MHz". Al centro si trova un blocco quadrato diviso da una linea diagonale dal basso a sinistra verso l'alto a destra; nel triangolo superiore è scritto "f", in quello inferiore "2 f". La linea prosegue verso destra fuori dal blocco fino a un ulteriore piccolo cerchio aperto, accanto al quale si trova il testo "f = 7,0 MHz".

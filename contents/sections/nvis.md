@@ -1,24 +1,24 @@
-Der im Abschnitt [sec:ionosphaere_3] eingeführte Begiff "NVIS" wird hier genauer behandelt. Liegt eine Sendefrequenz unter der kritischen Frequenz, dann wird selbst eine senkrecht nach oben gestrahlte Raumwelle noch von der Ionosphäre reflektiert. Entsprechend verschwindet die Tote Zone. Diesen Effekt kann man sich für Nahverbindungen zunutze machen, bei der die Bodenwelle das Ziel nicht mehr erreichen würde. Voraussetzung ist jedoch eine Kurzwellenantenne, die in möglichst steilem Winkel nach oben strahlt. Man spricht bei einer dann folgenden Reflektion in der Ionosphäre von *"NVIS"* aus dem Englischen: Near Vertical Incidence Skywave. Oder zu Deutsch: Raumwelle mit nahezu vertikalem Einfallswinkel.
+Se una frequenza di trasmissione è inferiore alla frequenza critica, allora anche un’onda spaziale irradiata verticalmente verso l’alto viene ancora riflessa dalla ionosfera. Di conseguenza, la zona morta scompare. Questo effetto può essere sfruttato per collegamenti a breve distanza, nei quali l’onda di terra non raggiungerebbe più la destinazione. Tuttavia, la condizione necessaria è disporre di un’antenna per onde corte che irradi verso l’alto con un angolo il più possibile ripido. In questo caso, si parla di riflessione nella ionosfera come *«NVIS»* dall’inglese: Near Vertical Incidence Skywave. Oppure, in tedesco: onda spaziale con angolo di incidenza quasi verticale.
 
 <indepth>
-Hinge man einen Horizontal-Dipol höher auf, dann würde aufgrund der Verzögerung bei der Reflektion und der damit einhergehenden Phasenverschiebung die reflektierte Welle teilweise zu einer Auslöschung in Richtung Zenit führen und entsprechend einen Gewinn in flacherer Abstrahlrichtung erwirken, was jedoch bei NVIS-Kommunikation gar nicht gewünscht ist. Ebenso ungeeignet sind Vertikalantennen, da diese einen flachen Abstrahlwinkel hätten.
+Se si montasse un dipolo orizzontale più in alto, a causa del ritardo nella riflessione e della conseguente sfasatura, l’onda riflessa porterebbe in parte a una cancellazione in direzione dello zenit e quindi a un guadagno in direzione di irradiazione più piatta, il che però non è affatto desiderato nella comunicazione NVIS. Allo stesso modo, sono poco adatte le antenne verticali, poiché queste avrebbero un angolo di irradiazione piatto.
 </indepth>
 
 ---
 
-Besonders im Notfunk haben NVIS-Verbindungen den Vorteil, dass sich Hindernisse (z. B. bergiges Gelände) überwinden lassen. Als Antennen geeignet sind Horizontal-Dipole, die in einer Aufbauhöhe von maximal einem Viertel Wellenlänge aufgehängt werden. Damit wirkt die Erdoberfläche als Reflektor und sorgt so für einen Gewinn in Richtung des Himmels, senkrecht nach oben (also in Richtung des Zenits).
+Nelle comunicazioni di emergenza, le connessioni NVIS hanno il vantaggio di poter superare ostacoli (ad esempio terreni montuosi). Antenne adatte sono i dipoli orizzontali, che vengono montati a un’altezza massima di un quarto della lunghezza d’onda. In questo modo, la superficie terrestre agisce da riflettore e garantisce quindi un guadagno in direzione del cielo, verticalmente verso l’alto (cioè verso lo zenit).
 
 <attention>
-NVIS ermöglicht regionale Funkverbindungen über Kurzwelle, ohne auf Relaisstationen oder andere Kommunikationsinfrastruktur angewiesen zu sein.
+Il NVIS può svolgere un ruolo importante nelle comunicazioni di emergenza, in particolare nelle regioni scarsamente popolate o nei paesi con grandi distanze. In questo modo è possibile stabilire collegamenti regionali su alcune centinaia di chilometri senza dover fare affidamento su stazioni di ripetizione o altre infrastrutture di comunicazione.
 
-In der Schweiz stellen die Alpen und die zahlreichen Täler besondere Herausforderungen für die Funkkommunikation dar. Gebirgszüge können direkte Funkverbindungen erschweren oder verhindern. NVIS kann hier eine sinnvolle Ergänzung zu anderen Notfunkverfahren sein, da sich damit auch Regionen erreichen lassen, die über direkte VHF- und UHF-Verbindungen nur schwer zugänglich sind. Gerade bei einem Ausfall der üblichen Kommunikationsinfrastruktur kann diese unabhängige Verbindungsmöglichkeit von Bedeutung sein.
+In Germania, tuttavia, le condizioni al contorno sono spesso diverse. A causa delle distanze relativamente brevi, dell’alta densità di popolazione e della fitta rete di ripetitori radioamatoriali, nelle comunicazioni di emergenza svolgono un ruolo importante soprattutto le bande VHF e UHF. In queste bande i collegamenti possono essere stabiliti sia direttamente che, se disponibili, tramite stazioni di ripetizione.
 
-Gleichzeitig spielen die VHF- und UHF-Bänder im Schweizer Notfunk eine wichtige Rolle. Mit Hand- und Mobilfunkgeräten lassen sich lokale und regionale Verbindungen direkt oder über verfügbare Relaisstationen herstellen. Diese Bänder ermöglichen den Einsatz kompakter, portabler Ausrüstung und sind deshalb für die Notfunkkommunikation von grosser Bedeutung.
-  
-Du interessierst dich für Notfunk und möchtest mehr darüber erfahren oder selbst mitmachen? Weitere Informationen findest du bei [USKA EmComm (Notfunk)](https://uska.ch/de/funkamateure/notfunk/).
+Un ulteriore vantaggio è la grande diffusione di apparecchiature corrispondenti: molti radioamatori possiedono un apparato portatile o mobile per la banda dei 2 metri e 70 centimetri. Inoltre, queste bande sono accessibili a tutte le classi di radioamatori tedeschi. Ciò consente a molti radioamatori di partecipare alle comunicazioni locali e regionali di emergenza con apparecchiature relativamente semplici e portatili.
+
+Ti interessa il radioemergenza e vuoi saperne di più o partecipare attivamente? Ulteriori informazioni le trovi presso il [Referato Radioemergenza del DARC](https://notfunk.darc.de).
 </attention>
 
-NVIS-Antennen sind also typischerweise horizontale Dipole, die in Relation zur verwendeten Wellenlänge vergleichsweise tief aufgehangen werden.
+Le antenne NVIS sono quindi tipicamente dipoli orizzontali che, in relazione alla lunghezza d’onda utilizzata, vengono montati a un’altezza relativamente bassa.
 
 [question:AG125]
 [question:AG224]

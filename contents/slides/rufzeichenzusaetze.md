@@ -1,100 +1,102 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und sinnvoll gruppiert
-
-Beim Funken von einem Standort anders als dem in der Zulassungsurkunde angegebenen Heimatstandort, kann ein Rufzeichenzusatz verwendet werden.
+Quando si trasmette da una postazione diversa da quella indicata nel certificato di autorizzazione come postazione principale, può essere utilizzato un suffisso del nominativo.
 <note>
-Die Angabe ist freiwillig. Kann aber für die Gegenstelle interessant sein, falls die Verbindung abbricht.
+L’indicazione è facoltativa, ma può essere utile per la stazione corrispondente in caso di interruzione del collegamento.
 </note>
 
---- style="font-size: 0.7em;"
-| l: Zusatz | l: Gesprochen | l: Bedeutung |
-| am | aeronautisch mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
-| mm | maritim mobil | An Bord eines Schiffs auf See |
-| m | mobil | Von einem Landfahrzeug oder einem Schiff auf Binnengewässern aus |
-| p | portabel | Zu Fuß unterwegs oder vorübergehend ortsfest |
-[table:n_rufzeichenzusaetze:Mögliche Rufzeichenzusätze]
+--- style=«font-size: 0.7em;»
+| l: Suffisso | l: Pronuncia | l: Significato |
+| am | aeronautico mobile | A bordo di un aeromobile in volo |
+| mm | marittimo mobile | A bordo di una nave in mare |
+| m | mobile | Da un veicolo terrestre o da una nave in acque interne |
+| p | portatile | In movimento a piedi o temporaneamente fisso |
+| R | Remote | Funzionamento remoto |
+| T | Trainee | Attività radio di addestramento |
+[table:n_rufzeichenzusaetze:Possibili suffissi del nominativo]
 
 <note>
-Es dürfen nur diese Zusätze verwendet werden. Keine anderen.
+Possono essere utilizzati solo questi suffissi. Nessun altro.
 </note>
 
---- style="font-size: 0.7em;"
-* Geschrieben mit "/"
-* Gesprochen direkt im Anschluss an das Rufzeichen oder mit "Stroke"
+--- style=«font-size: 0.7em;»
+* Scritti con «/»
+* Pronunciati direttamente dopo il nominativo o con «Stroke»
 
 <fragment>
-| l: Schreibweise | X: Aussprache |
-| HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobil |
-| HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portabel |
-| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritim Mobil |
-| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aeronautisch Mobil |
-[table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
+| l: Scrittura | X: Pronuncia |
+| DL1FLO/m | Delta Lima Uno Foxtrot Lima Oscar (Stroke) Mobile |
+| DM4EAX/p | Delta Mike Quattro Echo Alfa X-Ray (Stroke) Portatile |
+| DL1ASN/mm | Delta Lima Uno Alfa Sierra November (Stroke) Marittimo Mobile |
+| DG2RON/am | Delta Golf Due Romeo Oscar November (Stroke) Aeronautico Mobile |
+[table:n_rufzeichenzusaetze_sprechweise:Pronuncia dei suffissi del nominativo, «Stroke» è facoltativo e può essere omesso]
 
 </fragment>
 
 ---
-[question:VO020]
 
----
-## Aeronautisch Mobil
-* An Bord eines Luftfahrzeugs (Flugzeug, Heißluftballon, Zeppelin, o.ä.)
-* Muss sich komplett in der Luft befinden
-* Keine Verbindung zum Boden
-* Betrieb muss vom Luftfahrzeugführer erlaubt sein, jedoch nicht vom BAKOM genehmigt werden
+## Aeronautico Mobile
+* A bordo di un aeromobile (aereo, mongolfiera, dirigibile, ecc.)
+* Deve trovarsi completamente in volo
+* Nessun contatto con il suolo
+* L’operazione deve essere autorizzata dal pilota, ma non dalla BNetzA
 
----
-[question:VO022]
 ---
 [question:BD201]
 ---
 [question:BD202]
 ---
-[question:VN001]
----
-[question:VN002]
----
-[question:VN003]
----
-[question:VO031]
+[question:VE705]
 ---
 
-## Maritim Mobil
-* An Bord eines Wasserfahrzeugs (Motorboot, Segelyacht, o.ä.)
-* Außerhalb der 12-Meilen-Zone
-* Auf Flüssen, Seen oder ähnlichen Binnengewässern darf "/m" (mobil) verwendet werden
-* Betrieb muss vom Schiffsführer erlaubt sein, jedoch nicht vom BAKOM genehmigt werden
+## Marittimo Mobile
+* A bordo di un’imbarcazione (motore, vela, ecc.)
+* Al di fuori della zona delle 12 miglia nautiche
+* Su fiumi, laghi o simili acque interne può essere utilizzato «/m» (mobile)
+* L’operazione deve essere autorizzata dal comandante della nave, ma non dalla BNetzA
 
----
-[question:VO021]
 ---
 [question:BD205]
 ---
-[question:VO032]
+[question:VE706]
+---
+[question:VD115]
 ---
 
-## Mobil
-* In einem Landfahrzeug wie Auto oder Zug
-* Oder an Bord eines Schiffs auf Binnengewässern
+## Mobile
+* In un veicolo terrestre come auto o treno
+* Oppure a bordo di una nave in acque interne
 
 ---
 [question:BD203]
 ---
 [question:BD204]
 ---
-[question:VO023]
----
-[question:VO024]
----
-[question:VO030]
----
-[question:VO033]
----
 
-## Portabel
-* Station vorübergehend an einem Standort, der nicht auf der Zuteilungsurkunde eingetragen ist
-* z.B. in der Natur
-* Auch bei Bewegung (zu Fuß) mit tragbarem Funkgerät
+## Portatile
+* Stazione temporaneamente in una postazione non registrata nel certificato di autorizzazione
+* Ad esempio in natura
+* Anche in movimento (a piedi) con apparecchio radio portatile
 
 ---
 [question:BD206]
 ---
 [question:BD207]
+---
+
+## Remote
+* Operazione da una stazione remota
+* Opzionalmente «/R» o «/Remote»
+
+---
+[question:BD208]
+---
+
+## Trainee
+* Nell’attività radio di addestramento, «/T» o «/Trainee» è obbligatorio
+* Tutti gli altri suffissi sono facoltativi e possono essere omessi
+
+---
+[question:BD209]
+---
+[question:VD306]
+---
+[question:BD210]

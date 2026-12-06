@@ -1,54 +1,46 @@
-%ARK: Grundhelvetisierung durchgeführt, alte Fragen auskommentiert, neue Fragen eingefügt
+## Ricerca nell’ambiente domestico
 
-## Suche im eigenen Haushalt
-
-Häufige Ursachen
-* Wechselrichter von Solaranlagen
-* Schaltnetzteile
-* LED-Leuchten
+Cause frequenti:
+* Inverter di impianti fotovoltaici
+* Alimentatori switching
+* Lampade a LED
 * Powerline Communication
-* 
 
 <note>
-* Verursacher eingrenzen
-* Geräte abschalten
-* Sicherungen ausschalten
-* Powerline hat oft Filter für Afu-Bänder, aber unklar, ob die auch die Updates erhalten
+* Individuare la fonte del disturbo
+* Spegnere i dispositivi
+* Disattivare i fusibili
+* I dispositivi Powerline spesso includono filtri per le bande radioamatoriali, ma non è chiaro se ricevano anche gli aggiornamenti
 </note>
 
 ---
-%[question:VE307]
-[question:VU018]
+[question:VE307]
 
 ---
 
-## Hinnehmbare Störungen
+## Disturbi accettabili
 
-* Versuchen, die Grenzwerte von Geräten in der Nachbarschaft festzustellen
-* Werden die Grenzwerte (NISV, ETSI EN-301783) eingehalten, muss die Störung hingenommen werden
-* Evtl. hat der Nachbar Kooperationsbereitschaft zur Behebung
+* Cercare di determinare i limiti dei dispositivi presenti nei dintorni
+* Se i limiti (EMVG e FuAG) vengono rispettati, il disturbo deve essere accettato
+* Eventualmente, il vicino potrebbe essere disponibile a collaborare per risolverlo
 
 <note>
-* NISV, ETSI EN-301783: Verordnungen und Normen über die elektromagnetische Verträglichkeit
-* USKA EMV Gtuppe für elektromagnetische Verträglichkeit
-* Hier USKA-Werbung machen
+* EMVG: Legge sulla compatibilità elettromagnetica delle apparecchiature (EMVG)
+* FuAG: Legge sugli impianti radio
+* Il referato DARC per la compatibilità elettromagnetica dispone di strumenti di misura
+* Qui spazio per la pubblicità DARC
 </note>
 
 ---
-%[question:VE308]
-[question:VU019]
+[question:VE308]
 
 ---
 
-### USKA und BAKOM einbeziehen
+### Coinvolgere la Bundesnetzagentur
 
-* Eigene Wohnung oder eigenes Haus stromlos schalten, um sich selber als Störquelle auszuschließen 
-* Protokoll über Störungen erstellen
-* Zeitpunkt, Art der Störung und vermutete Quelle dokumentieren
-* Kontakt aufnehmen mit der USKA EMV-Gruppe
-* Meldung ans BAKOM 
+* Segnalazione di disturbo radio alla Bundesnetzagentur
+* Redigere un protocollo delle interferenze
+* Data, tipo e fonte presunta del disturbo
 
 ---
-%[question:VE309]
-[question:VU020]
-
+[question:VE309]

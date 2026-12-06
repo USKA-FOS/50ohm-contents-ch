@@ -1,38 +1,38 @@
-Schon seit Urzeiten haben Menschen versucht, Nachrichten über große Entfernungen zu übertragen. Ein sehr altes Übertragungsverfahren sind Rauchzeichen. Um weit sichtbare Rauchzeichen zu erhalten, wird einem offenen Feuer beispielsweise nasses Gras zugesetzt. Dadurch qualmt das Feuer stark.
+Fin dai tempi antichi, gli esseri umani hanno cercato di trasmettere messaggi su lunghe distanze. Un metodo di trasmissione molto antico è rappresentato dai segnali di fumo. Per ottenere segnali di fumo visibili a grande distanza, a un fuoco aperto viene aggiunto, ad esempio, dell’erba bagnata. In questo modo, il fuoco emette molto fumo.
 
 <margin>
-[photo:104:n_modulation_love:Nachrichtenübermittlung mit Rauchzeichen]
+[photo:104:n_modulation_love:Trasmissione di messaggi con segnali di fumo]
 </margin>
 
-Die Feuerstelle wird dann mit einer Decke abgedeckt, und der Rauch sammelt sich darunter. In bestimmten Abständen wird nun die Decke kurz angehoben, sodass Rauch frei wird. Wenn man sich vorher einigt, was unterschiedliche Abfolgen von Zeitabständen bedeuten, dann lassen sich so Nachrichten übertragen. Zwei Rauchwolken mit einer Minute Abstand könnten beispielsweise bedeuten, dass man sich schnell treffen möchte, und drei Rauchwolken mit jeweils 30 Sekunden Abstand könnten "CQ" bedeuten.
+Il focolare viene poi coperto con una coperta e il fumo si accumula al di sotto. A intervalli regolari, la coperta viene sollevata brevemente per far uscire il fumo. Se prima si è concordato cosa significano diverse sequenze di intervalli di tempo, è possibile trasmettere messaggi in questo modo. Ad esempio, due nuvole di fumo distanziate di un minuto potrebbero significare che si vuole incontrarsi velocemente, mentre tre nuvole di fumo distanziate ciascuna di 30 secondi potrebbero significare «CQ».
 
 ---
 
-Im Funk wird etwas Ähnliches gemacht. Statt Rauchzeichen gibt es Morsezeichen. In einem Funkgerät wird von einem Oszillator eine elektrische Schwingung erzeugt, z. B. mit $\qty{144,1}{\mega\hertz}$. Mit einer Taste wie in Abbildung [ref:n_cwtast] kann man dann dafür sorgen, dass diese elektrische Schwingung immer wieder kurzzeitig an den Antennenanschluss des Funkgerätes geleitet und von der Antenne als Funkwelle abgestrahlt wird. Man spricht davon, Morsezeichen zu *geben*. Beim Empfänger wird diese Funkwelle hörbar gemacht: Es ertönt ein Ton in dem Rhythmus, in dem die Taste gedrückt wird. Dieses Übertragungsverfahren wird auch als Continuous Wave (CW) bezeichnet.
-  
+Nel campo della radio si fa qualcosa di simile. Al posto dei segnali di fumo, si utilizzano i segnali Morse. In un apparecchio radio, un oscillatore genera una oscillazione elettrica, ad esempio a $\qty{144,1}{\mega\hertz}$. Con un tasto come quello mostrato in figura [ref:n_cwtast], si può fare in modo che questa oscillazione elettrica venga inviata ripetutamente e per brevi istanti al connettore dell’antenna dell’apparecchio radio e irradiata come onda radio dall’antenna. Si parla in questo caso di *trasmissione* di segnali Morse. Nel ricevitore, questa onda radio viene resa udibile: si sente un tono che segue il ritmo con cui viene premuto il tasto. Questo metodo di trasmissione è anche noto come Continuous Wave (CW).
+
 <margin>
-[photo:109:n_cwtast:Morsetasten]
+[photo:109:n_cwtast:Tasti Morse]
 </margin>
 
-Wenn man sich - wie bei den Rauchzeichen - vorher einigt, was bestimmte Abfolgen unterschiedlicher Zeitabstände bedeuten, dann lassen sich Nachrichten übertragen. Mitte des 19. Jahrhunderts hat man sich auf den bis heute üblichen Morsecode verständigt.
+Se, come nel caso dei segnali di fumo, si è concordato in precedenza cosa significano determinate sequenze di intervalli di tempo diversi, è possibile trasmettere messaggi. A metà del XIX secolo, si è giunti a un accordo sul codice Morse, ancora oggi in uso.
 
-Gibt man beispielsweise die Abfolge *lang, kurz, lang, kurz* steht dies für das "C" und *lang, lang, kurz, lang* bedeutet "Q". In Abbildung [ref:n_cqcq_horiz] ist die Aussendung einer Zeichenfolge "CQ" in Morsetelegrafie dargestellt. Den gesamten Morsecode lernen wir noch in einem späteren Kapitel kennen.
+Ad esempio, la sequenza *lungo, breve, lungo, breve* corrisponde alla lettera «C», mentre *lungo, lungo, breve, lungo* significa «Q». In figura [ref:n_cqcq_horiz] è rappresentata l’emissione di una sequenza di caratteri «CQ» in telegrafia Morse. Il codice Morse completo verrà appreso in un capitolo successivo.
 
 <margin>
-[photo:216:n_cqcq_horiz:"CQ CQ" in Morsetelegrafie]
+[photo:216:n_cqcq_horiz:«CQ CQ» in telegrafia Morse]
 </margin>
 
 ---
 
-Solche Übertragungsverfahren nennt man *Telegrafie*. Verfahren dieser Art haben etwas gemeinsam: Man muss ein *Hilfsmittel* erzeugen, z. B. den Rauch oder eine elektrische Schwingung, und *beeinflusst* diese dann gezielt, um eine Nachricht zu übertragen.
+Questi metodi di trasmissione vengono chiamati *telegrafia*. I procedimenti di questo tipo hanno qualcosa in comune: è necessario creare un *mezzo ausiliario*, ad esempio il fumo o un’oscillazione elettrica, e poi *modularlo* in modo mirato per trasmettere un messaggio.
 
-In der Fachsprache wird das Hilfsmittel, also der Rauch oder die elektrische Schwingung, als *Träger* bezeichnet, da er die Information vom Sender zum Empfänger trägt. Bei Trägern im Funk, die ja recht hohe Frequenzen verwenden, spricht man auch von einem Hochfrequenz-Träger, oder kurz HF-Träger. Das Verfahren, um den Träger zu verändern, also das Wedeln mit der Decke bzw. das rhythmische Ein- und Ausschalten der elektrischen Schwingung, nennt man *Modulation*. 
+Nel linguaggio tecnico, il mezzo ausiliario, cioè il fumo o l’oscillazione elettrica, viene chiamato *portante*, poiché trasporta l’informazione dal trasmettitore al ricevitore. Nei sistemi radio, che utilizzano frequenze piuttosto elevate, si parla anche di portante ad alta frequenza o, in breve, portante HF. Il procedimento per modificare la portante, cioè il movimento della coperta o l’accensione e spegnimento ritmico dell’oscillazione elettrica, viene chiamato *modulazione*.
 
 <wordorigin>
-Im Begriff *Telegrafie* stecken zwei altgriechische Wörter: τηλε (tele) bedeutet "fern" und γράφειν (graphein) soviel wie "schreiben" oder "zeichnen". *Modulation* kommt aus dem Lateinischen: Modulatio bedeutet dort Taktmaß bzw. Rhythmus.
+Nel termine *telegrafia* sono contenute due parole greche antiche: τηλε (tele) significa «lontano» e γράφειν (graphein) significa «scrivere» o «disegnare». *Modulazione* deriva dal latino: Modulatio significa lì misura del ritmo o ritmo.
 </wordorigin>
 
 [question:NE201]
 [question:NE101]
 
-Es gibt auch andere Möglichkeiten, wie man eine elektrische Schwingung modulieren kann. Beispielsweise kann die Amplitude (also die Stärke) oder auch die Periode einer Schwingung und damit ihre Frequenz verändert werden. Damit beschäftigen wir uns in den nächsten Abschnitten.
+Esistono anche altri modi per modulare un’oscillazione elettrica. Ad esempio, si può modificare l’ampiezza (cioè l’intensità) o il periodo di un’oscillazione e, di conseguenza, la sua frequenza. Di questo ci occuperemo nei prossimi paragrafi.

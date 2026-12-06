@@ -1,28 +1,26 @@
-[index:Strahlungsleistung]
+Nella classe N abbiamo già imparato a conoscere la *potenza irradiata effettiva* (ERP). A differenza dell'EIRP, questa non si riferisce a un radiatore isotropico, ma a un dipolo a semionda. Per il calcolo è rilevante solo la potenza che effettivamente arriva al punto di alimentazione dell'antenna. Le perdite nella linea di alimentazione, ad esempio dovute all'attenuazione del cavo, devono quindi essere sottratte dalla potenza di uscita del trasmettitore.
 
-Im Abschnitt [sec:effektive_strahlungsleistung_erp_1] haben wir bereits die *effektive Strahlungsleistung* (ERP) kennengelernt. Im Gegensatz zur EIRP bezieht sie sich nicht auf einen isotropen Strahler, sondern auf einen Halbwellendipol. Für die Berechnung ist nur die Leistung maßgeblich, die tatsächlich am Speisepunkt der Antenne ankommt. Verluste in der Speiseleitung, beispielsweise durch Kabeldämpfung, müssen daher von der Senderausgangsleistung abgezogen werden.
-
-Die effektive Strahlungsleistung ergibt sich aus der an der Antenne zugeführten Leistung und dem Antennengewinn in der betrachteten Richtung:
+La potenza irradiata effettiva si ottiene dalla potenza fornita all'antenna e dal guadagno d'antenna nella direzione considerata:
 
 $P_\mathrm{ERP}=P_\mathrm{Ant}\cdot G_\mathrm{d}$
 
-Dabei ist $G_\mathrm{d}$ der auf einen Halbwellendipol bezogene Antennengewinn als linearer Faktor.
+In questo caso, $G_\mathrm{d}$ è il guadagno d'antenna riferito a un dipolo a semionda, espresso come fattore lineare.
 
 [question:AG501]
 
-Die Leistung am Speisepunkt der Antenne lässt sich aus der Senderausgangsleistung und der Dämpfung der Speiseleitung bestimmen. Dazu wird die Dämpfung in einen linearen Dämpfungsfaktor $D$ umgerechnet. Bei einer Dämpfung von beispielsweise $\qty{10}{\dB}$ beträgt dieser Faktor $\num{0,1}$, sodass nur noch ein Zehntel der Senderleistung an der Antenne ankommt:
+La potenza al punto di alimentazione dell'antenna può essere determinata a partire dalla potenza di uscita del trasmettitore e dall'attenuazione della linea di alimentazione. Per fare ciò, l'attenuazione viene convertita in un fattore di attenuazione lineare $D$. Con un'attenuazione di, ad esempio, $\qty{10}{\dB}$, questo fattore è $\num{0,1}$, per cui solo un decimo della potenza del trasmettitore arriva all'antenna:
 
-$P_\mathrm{Ant}=D\cdot P_\mathrm{Sender}$
+$P_\mathrm{Ant}=D\cdot P_\mathrm{Trasmittitore}$
 
-Erst diese tatsächlich zugeführte Leistung wird anschließend mit dem Antennengewinn multipliziert, um die ERP zu berechnen.
+Solo questa potenza effettivamente fornita viene poi moltiplicata per il guadagno d'antenna per calcolare l'ERP.
 
 [question:AK104]
 
-Bei der nächsten Frage ist unbedingt auf die Rechenzeichen zu achten. Die Verluste werden von der Sendeleistung subtrahiert und danach mit dem Gewinnfaktor ($G_\mathrm{Antenne}$) multipliziert.
-Da die ERP berechnet werden soll, muss der Bezug auf einen Halbwellendipol erfolgen.
+Nella domanda successiva occorre prestare particolare attenzione ai segni delle operazioni. Le perdite vengono sottratte dalla potenza di trasmissione e poi moltiplicate per il fattore di guadagno ($G_\mathrm{Antenna}$).
+Poiché si deve calcolare l'ERP, il riferimento deve essere fatto a un dipolo a semionda.
 
 [question:AG502]
 
-Einen Hinweis auf die richtige Lösung der nächsten Frage gibt schon die [BAKOM Hilfstabelle Frequenzbänder](https://www.bakom.admin.ch/dam/de/sd-web/NMOiPhk4y4w5/hilfstabellen_frequenzbaender.pdf) und der Abschnitt [sec:antennengewinn]. Dort ist als maximale Leistung für das $\qty{630}{\meter}$-Band $\qty{5}{\watt}$ EIRP vorgegeben. Ein Halbwellendipol für diese Frequenz hätte eine Länge von etwa $\qty{315}{\meter}$ und ist daher für die meisten Funkamateure kaum realisierbar. In der Praxis kommen deshalb meist stark verkürzte Antennen zum Einsatz, deren Wirkungsgrad deutlich geringer ist als der eines unverkürzten Halbwellendipols. Ein Antennengewinn von $\qty{-20}{\dBd}$ ist daher durchaus plausibel. Da das verwendete Koaxialkabel nur eine geringe Länge hat, kann dessen Dämpfung in diesem Frequenzbereich vernachlässigt werden. Versuche nun, die folgende Frage zu lösen.
+Un suggerimento per la soluzione della domanda successiva è già fornito dalla [Allegato 1 dell'AFUV](https://50ohm.de/a1). Qui, per la banda dei $\qty{630}{\meter}$, è indicata una potenza massima di $\qty{1}{\watt}$ di ERP. Un dipolo a semionda per questa frequenza avrebbe una lunghezza di circa $\qty{315}{\meter}$ ed è quindi difficilmente realizzabile per la maggior parte dei radioamatori. In pratica, si utilizzano quindi antenne notevolmente accorciate, il cui rendimento è significativamente inferiore a quello di un dipolo a semionda non accorciato. Un guadagno d'antenna di $\qty{-20}{\dBd}$ è quindi del tutto plausibile. Poiché il cavo coassiale utilizzato ha una lunghezza ridotta, la sua attenuazione può essere trascurata in questa banda di frequenza. Prova ora a risolvere la domanda seguente.
 
 [question:AG503]

@@ -1,13 +1,13 @@
 ---
 
-* Modulationssignal wird durch Änderung der Frequenz auf den Träger aufmoduliert
-* Amplitude des Trägers wird nicht verändert und bleibt idealerweise konstant
+* Il segnale di modulazione viene impresso sulla portante modificando la frequenza
+* L'ampiezza della portante non viene modificata e rimane idealmente costante
 
 <left>
-[picture:711:n_fm_wasserfall:Signal einer FM-Amateurfunksendung (Sprache)]
+[picture:711:n_fm_wasserfall:Segnale di una trasmissione in FM (voce)]
 </left>
 <right>
-[picture:357:n_fm_frequenzmodulation:Frequenzmodulation]
+[picture:357:n_fm_frequenzmodulation:Modulazione di frequenza]
 </right>
 
 ---
@@ -21,27 +21,27 @@
 
 ---
 
-## Frequenzhub
+## Deviazione di frequenza portante
 
-* Je lauter in das Mikrofon gesprochen wird, umso größer die Änderung der Trägerfrequenz
-* Dadurch steigt auch die belegte Bandbreite der Aussendung
-* Maximalwert der Änderung der Trägerfrequenz wird als *Frequenzhub* oder kurz *Hub* bezeichnet
-* In der Praxis kommt Schmalband-FM (englisch Narrow-FM, kurz NFM) mit $\qty{12}{\kilo\hertz}$ Bandbreite zum Einsatz
+* Più forte è il volume della voce nel microfono, maggiore sarà la variazione della frequenza portante
+* Di conseguenza, aumenta anche la larghezza di banda occupata dall'emissione
+* Il valore massimo della variazione della frequenza portante viene definito come *deviazione di frequenza portante* o semplicemente *deviazione*
+* In pratica, si utilizza la FM a banda stretta (in inglese Narrow-FM, abbreviato in NFM) con una larghezza di banda di $\qty{12}{\kilo\hertz}$
 
 <note>
-Lauter in das Mikrofon sprechen &rarr; Amplitude des Modulationssignals wird größer
-Bandplan beachten, wo maximal 12 kHz Bandbreite belegt werden darf.
+Parlare più forte nel microfono &rarr; aumenta l'ampiezza del segnale BF
+Rispettare il piano di banda, dove è consentita una larghezza di banda massima di 12 kHz.
 </note>
 
 ---
 
-## Frequenzhub und Bandbreite
-* Hub wird wie die Bandbreite in $\unit{\hertz}$ angegeben, ist aber nicht dasselbe
-* Hub: maximale Änderung der Trägerfrequenz
-* $\text{Bandbreite} \approx 2 \cdot (\text{Hub} + \text{Bandbreite des NF-Signals})$
+## Deviazione e larghezza di banda
+* La deviazione viene espressa in $\unit{\hertz}$, come la larghezza di banda, ma non è la stessa cosa
+* Deviazione: variazione massima della frequenza portante
+* $\text{Larghezza di banda} \approx 2 \cdot (\text{Deviazione} + \text{Larghezza di banda del segnale BF})$
 
 <note>
-Beispiel: NF-Signal mit $\qty{3}{\kilo\hertz}$ Bandbreite, moduliert mit einem Hub von $\qty{3}{\kilo\hertz}$
+Esempio: segnale BF con larghezza di banda di $\qty{3}{\kilo\hertz}$, modulato con una deviazione di $\qty{3}{\kilo\hertz}$
 
 $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 </note>
@@ -51,11 +51,10 @@ $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 [question:BC216]
 
 ---
-
 [question:NE306]
 
 <note>
-Bei älteren Funkgeräten ist evtl. der Hub fest auf $\qty{25}{\kilo\hertz}$ eingestellt.
+Nei vecchi apparati radio, la deviazione potrebbe essere impostata fisicamente su $\qty{25}{\kilo\hertz}$.
 </note>
 
 ---
@@ -63,7 +62,7 @@ Bei älteren Funkgeräten ist evtl. der Hub fest auf $\qty{25}{\kilo\hertz}$ ein
 [question:NE304]
 
 <note>
-* Achtung: Amplitude des Modulationssignals wird geändert!
-* Amplitude des Trägers ändert sich nicht.
-* Bei Störungen schwankt nicht die Lautstärke des Sprachsignals.
+* Attenzione: viene modificata l'ampiezza del segnale di modulazione!
+* L'ampiezza della portante non cambia.
+* In caso di disturbi, non varia il volume del segnale vocale.
 </note>

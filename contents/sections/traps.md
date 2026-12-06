@@ -1,11 +1,11 @@
-Multibandantennen, die gezielt auf mehreren Bändern resonant sind, haben wir bereits kennengelernt, z. B. die endgespeiste Antenne mit 1:49-Transformator. Kommen wir wieder auf unser Beispiel aus dem Abschnitt [sec:strom_spannung_speisung_2] zurück: Ein mittengespeister Halbwellendipol kann neben seiner Grundfrequenz grundsätzlich auch auf ungeradzahligen Vielfachen dieser Frequenz resonant sein. So besitzt beispielsweise ein für das $\qty{80}{\meter}$-Band ausgelegter Dipol mit einer Grundfrequenz von $\qty{3,5}{\mega\hertz}$ weitere Resonanzen näherungsweise bei $\qty{10,5}{\mega\hertz}$ und $\qty{17,5}{\mega\hertz}$.
+Le antenne multibanda, che sono sintonizzate in modo mirato su più bande, le abbiamo già conosciute, ad esempio l'antenna alimentata in estremità con trasformatore 1:49. Torniamo al nostro esempio della sezione «Alimentazione in corrente e tensione II»: un dipolo a semionda alimentato al centro può essere sintonizzato, oltre che sulla sua frequenza fondamentale, anche su multipli dispari di questa frequenza. Ad esempio, un dipolo progettato per la banda degli 80 metri con una frequenza fondamentale di 3,5 MHz presenta ulteriori risonanze approssimativamente a 10,5 MHz e 17,5 MHz.
 
-Bei geradzahligen Vielfachen der Grundfrequenz, beispielsweise bei $\qty{7}{\mega\hertz}$ oder $\qty{14}{\mega\hertz}$, liegt am mittigen Speisepunkt dagegen ein Stromminimum und damit eine hohe Impedanz. Diese Frequenzen sind bei einem einfachen mittengespeisten Dipol daher nicht ohne Weiteres nutzbar. Eine Möglichkeit, zusätzliche Resonanzen gezielt auf solchen Frequenzen zu erzeugen, ist der sogenannte *Sperrkreis-Dipol*, der auch als *Trap-Dipol* bezeichnet wird.
+A multipli pari della frequenza fondamentale, ad esempio a 7 MHz o 14 MHz, nel punto di alimentazione centrale si ha invece un minimo di corrente e quindi un'alta impedenza. Queste frequenze non sono quindi utilizzabili senza ulteriori accorgimenti in un semplice dipolo alimentato al centro. Un modo per creare risonanze aggiuntive su queste frequenze è rappresentato dal cosiddetto *dipolo a circuito trappola*, anche noto come *dipolo con trappole*.
 
-Bei einem Sperrkreis-Dipol befindet sich in jeder Dipolhälfte mindestens ein Parallelschwingkreis aus einer Spule und einem Kondensator. Einen solchen Schwingkreis bezeichnet man als *Trap* (englisch für „Falle“). Ein Parallelschwingkreis ist bei seiner Resonanzfrequenz hochohmig (vgl. Abbildung [ref:a_sperrkreis]). Er wirkt dann als *Sperrkreis* und verhindert weitgehend, dass Strom in den weiter außen liegenden Teil des Dipols fließt. Dadurch kann derselbe Dipol auf mehreren Frequenzbändern unterschiedliche elektrische Längen besitzen.
+In un dipolo a circuito trappola, in ciascuna semionda del dipolo è presente almeno un circuito oscillante parallelo composto da una bobina e un condensatore. Un tale circuito oscillante viene chiamato trappola (dall'inglese *trap*). Un circuito oscillante parallelo è altamente resistivo alla sua frequenza di risonanza (cfr. figura [ref:a_sperrkreis]). Agisce quindi come *circuito trappola* e impedisce in gran parte che la corrente fluisca nella parte più esterna del dipolo. In questo modo, lo stesso dipolo può avere lunghezze elettriche diverse su più bande di frequenza.
 
 <margin>
-[picture:1036:a_sperrkreis:Qualitativer Frequenzgang eines Parallelschwingkreises (Sperrkreis)]
+[picture:1036:a_sperrkreis:Risposta in frequenza qualitativa di un circuito oscillante parallelo (circuito trappola)]
 </margin>
 
 [question:AG109]
@@ -13,45 +13,45 @@ Bei einem Sperrkreis-Dipol befindet sich in jeder Dipolhälfte mindestens ein Pa
 
 ---
 
-Wie sich ein Trap auf den Dipol auswirkt, hängt davon ab, wie die Betriebsfrequenz im Verhältnis zu seiner Resonanzfrequenz $f_\mathrm{res}$ liegt.
+L'effetto di una trappola sul dipolo dipende da come la frequenza operativa si rapporta alla sua frequenza di risonanza $f_\mathrm{res}$.
 
-* Bei $f=f_\mathrm{res}$ ist der Parallelschwingkreis hochohmig und wirkt als Sperrkreis. Der äußere Teil des Dipols wird dadurch weitgehend vom inneren Teil getrennt.
-* Bei $f<f_\mathrm{res}$ überwiegt die induktive Wirkung des Traps. Er wirkt ähnlich wie eine Verlängerungsspule und verlängert den Strahler elektrisch.
-* Bei $f>f_\mathrm{res}$ überwiegt die kapazitive Wirkung des Traps. Dadurch wird der Strahler elektrisch etwas verkürzt.
+* Quando $f=f_\mathrm{res}$, il circuito oscillante parallelo è altamente resistivo e agisce come circuito trappola. La parte esterna del dipolo viene così separata in gran parte da quella interna.
+* Quando $f<f_\mathrm{res}$, prevale l'effetto induttivo della trappola. Essa agisce in modo simile a una bobina di allungamento e allunga elettricamente il radiatore.
+* Quando $f>f_\mathrm{res}$, prevale l'effetto capacitivo della trappola. Il radiatore viene così leggermente accorciato elettricamente.
 
 <margin>
-In diesem Applet kann man die Wirkung eines Traps auf einen Dipol für verschiedene Frequenzen untersuchen:
+In questa applet è possibile esaminare l'effetto di una trappola su un dipolo per diverse frequenze:
 
 [include:applet_traps]
 </margin>
 
-Besonders anschaulich ist zunächst der Resonanzfall. Wird der Dipol bei der Resonanzfrequenz des Traps betrieben (z. B. $\qty{7.05}{\mega\hertz}$ in unserer Abbildung), ist der Parallelschwingkreis hochohmig. Es fließt daher nur wenig Strom in den äußeren Teil des Dipols. Der Dipol verhält sich näherungsweise so, als würde er an der Position des Traps enden.
+Particolarmente chiaro è inizialmente il caso di risonanza. Se il dipolo viene utilizzato alla frequenza di risonanza della trappola (ad esempio 7,05 MHz nell'immagine), il circuito oscillante parallelo è altamente resistivo. Quindi scorre poca corrente nella parte esterna del dipolo. Il dipolo si comporta approssimativamente come se terminasse nella posizione della trappola.
 
 [question:AG112]
 
-Dieser Zusammenhang kann für den Entwurf eines Zweiband-Dipols genutzt werden. Für das höherfrequente Band bestimmt der Abstand zwischen den beiden Traps im Wesentlichen die wirksame Dipollänge. Die äußeren Drahtstücke werden bei dieser Frequenz durch die Sperrwirkung der Traps weitgehend abgetrennt, als wären sie nicht da und der Dipol verhält sich wie ein kürzerer Dipol.
+Questa relazione può essere sfruttata per la progettazione di un dipolo a due bande. Per la banda a frequenza più alta, la distanza tra le due trappole determina in gran parte la lunghezza efficace del dipolo. A questa frequenza, i tratti di filo esterni vengono in gran parte isolati dall'effetto trappola, come se non ci fossero, e il dipolo si comporta come un dipolo più corto.
 
 [question:AG116]
 
 ---
 
-Wird der Dipol dagegen mit einer Frequenz *unterhalb* der Resonanzfrequenz des Traps betrieben (z. B. $\qty{3.5}{\mega\hertz}$ in unserer Abbildung), ist der Schwingkreis nicht mehr hochohmig. Seine induktive Wirkung überwiegt. Der Trap wirkt dadurch ähnlich wie eine Verlängerungsspule und verlängert den Dipol elektrisch. Dadurch kann der gesamte Dipol einschließlich der äußeren Drahtstücke für ein niedrigeres Frequenzband genutzt werden.
+Se invece il dipolo viene utilizzato a una frequenza *inferiore* alla frequenza di risonanza della trappola (ad esempio 3,5 MHz nell'immagine), il circuito oscillante non è più altamente resistivo. Il suo effetto induttivo prevale. La trappola agisce quindi in modo simile a una bobina di allungamento e allunga elettricamente il dipolo. In questo modo, l'intero dipolo, comprese le parti esterne di filo, può essere utilizzato per una banda a frequenza più bassa.
 
 [question:AG111]
 
 ---
 
-Bei einer Frequenz *oberhalb* der Resonanzfrequenz überwiegt dagegen die kapazitive Wirkung des Traps. Der Trap wirkt dadurch elektrisch verkürzend und er kann sogar auf z. B. $\qty{14}{\mega\hertz}$ resonant sein. Auch dieser Effekt sollte bei der Dimensionierung eines Sperrkreis-Dipols berücksichtigt werden.
+A una frequenza *superiore* alla frequenza di risonanza, prevale invece l'effetto capacitivo della trappola. La trappola agisce quindi come un accorciatore elettrico e può essere sintonizzata, ad esempio, sulla frequenza di 14 MHz. Anche questo effetto deve essere considerato nella progettazione di un dipolo a circuito trappola.
 
 [question:AG113]
 
 ---
 
-Durch mehrere Trap-Paare können Dipole für noch mehr Frequenzbänder aufgebaut werden. Dabei liegen die Traps für die höchsten Frequenzen am weitesten innen, weil hierfür die kürzeste wirksame Dipollänge benötigt wird.
+Con più coppie di trappole è possibile realizzare dipoli per ancora più bande di frequenza. Le trappole per le frequenze più alte sono posizionate più all'interno, poiché in questo caso è necessaria la lunghezza efficace più corta del dipolo.
 
-Der innerste Trap wird daher auf die höchste vorgesehene Frequenz abgestimmt. Das nächste weiter außen liegende Trap-Paar wird auf die nächstniedrigere Frequenz abgestimmt und so weiter. Je niedriger die Betriebsfrequenz ist, desto größere Teile des Dipols werden wirksam.
+La trappola più interna viene quindi sintonizzata sulla frequenza più alta prevista. La coppia di trappole successiva, più esterna, viene sintonizzata sulla frequenza immediatamente inferiore e così via. Più bassa è la frequenza operativa, più grandi sono le parti del dipolo che diventano operative.
 
 [question:AG115]
 [question:AG114]
 
-Traps werden nicht nur in Dipolantennen eingesetzt. Auch bei Richtantennen wie Yagi-Antennen können Sperrkreise in den einzelnen Elementen verwendet werden, um die Antenne auf mehreren Frequenzbändern nutzbar zu machen.
+Le trappole non vengono utilizzate solo nelle antenne dipolo. Anche nelle antenne direttive come le antenne Yagi, i circuiti trappola possono essere impiegati negli elementi individuali per rendere l'antenna utilizzabile su più bande di frequenza.

@@ -1,25 +1,25 @@
-* Wechselwirkungen mit anderen elektrischen Installationen und Geräten vermeiden
-* Insbesondere in der eigenen Wohnung und der der Nachbarn
-* Wechselwirkungen können auch den eigenen Funkempfang stören
-* Und im Sendebetrieb die Funktionsweise des Geräts stören
-* $\rightarrow$ Antenne möglichst im Außenbereich anbringen
+* Evitare interferenze con altre installazioni e dispositivi elettrici
+* In particolare all'interno della propria abitazione e di quella dei vicini
+* Le interferenze possono disturbare la ricezione radio
+* E, durante il funzionamento in trasmissione, il corretto funzionamento dell'apparecchio
+* $\rightarrow$ Posizionare l'antenna possibilmente all'esterno
 
 ---
 [question:EG223]
 ---
-## Installation Kurzwellenantenne
+## Installazione di un'antenna per onde corte
 
-* Am besten rechtwinklig vom Haus wegführen
-* Hauptstrahlrichtung zeigt nicht auf das Gebäude und das der Nachbarn
-* Weniger Störungen durch Einkopplung in die Leitungen im Haus
+* Conviene farla partire perpendicolarmente rispetto all'edificio
+* La direzione principale di irradiazione non deve puntare verso l'edificio proprio o quello dei vicini
+* Minori interferenze dovute all'accoppiamento con i cavi presenti nell'edificio
 
 ---
 [question:EJ110]
 ---
-## Installation Richtantenne
+## Installazione di un'antenna direzionale
 
-* Am besten so hoch und so weit weg wie möglich
-* Feldstärke in Hauptstrahlrichtung nimmt mit der Entfernung ab
+* Posizionarla il più in alto e il più lontano possibile
+* L'intensità di campo nella direzione principale di irradiazione diminuisce con la distanza
 
 ---
 [question:EG112]

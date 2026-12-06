@@ -1,63 +1,25 @@
-IN BEARBEITUNG
+Ma non solo le emissioni indesiderate irradiate dalle antenne possono causare interferenze. Anche il trasmettitore-ricevitore stesso o i suoi cavi di alimentazione possono irradiare oscillazioni ad alta frequenza sotto forma di onde radio. Può anche accadere che oscillazioni elettriche penetrino nella rete elettrica. Di conseguenza, anche se l'antenna è molto lontana, possono essere disturbati apparecchi elettronici che si trovano vicino a un trasmettitore-ricevitore o collegati alla rete elettrica nelle vicinanze.
 
-% Rechtsgrundlage VEMV: https://www.fedlex.admin.ch/eli/cc/2016/18/de
-% Rechtsgrundlage VNF: https://www.fedlex.admin.ch/eli/cc/2020/1024/de
-% BAKOM: https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen
-% Erwähnen: https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf
+In linea di principio, qualsiasi tipo di apparecchio elettronico può essere disturbato. Possibili conseguenze sono, ad esempio:
+* Rumori provenienti dagli altoparlanti
+* Guasto temporaneo dell'accesso a Internet o del Wi-Fi
+* Difficoltà nella ricezione radio o televisiva
+* Errori nel controllo degli impianti di riscaldamento
 
-Nicht nur unerwünschte Aussendungen, die über die Antenne abgestrahlt werden, können Störungen verursachen. Auch der Transceiver selbst oder seine Zuleitungen können hochfrequente Energie als Funkwellen abstrahlen. Ausserdem können hochfrequente Störsignale in das Stromnetz gelangen. Dadurch können selbst bei weit entfernter Antenne elektronische Geräte gestört werden, die sich in der Nähe des Transceivers befinden oder in der Nachbarschaft am Stromnetz angeschlossen sind.
+La legge sulla compatibilità elettromagnetica delle apparecchiature (EMVG) stabilisce, al fine di evitare tali interferenze, specifiche *requisiti di protezione per garantire la compatibilità elettromagnetica*, che devono essere rispettati da tutti i dispositivi tecnici. Da un lato, si richiede che nessun apparecchio generi interferenze così forti da impedire il funzionamento di altri apparecchi. Dall'altro, la legge richiede che tutti gli apparecchi abbiano un certo grado di immunità alle interferenze. Ciò significa che devono essere insensibili alle interferenze elettromagnetiche prevedibili.
 
-Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Mögliche Folgen sind beispielsweise:
-* Geräusche aus Lautsprechern
-* Vorübergehender Ausfall des Internetzugangs oder des WLAN
-* Probleme beim Radio- oder Fernsehempfang
-* Fehler in der Steuerung von Heizungen
+Questi requisiti di protezione devono essere rispettati anche dalle stazioni radioamatoriali. Tuttavia, la legge radioamatoriale concede ai radioamatori il privilegio di derogare, per quanto riguarda il secondo aspetto, cioè l'immunità alle interferenze di un impianto radioamatoriale, dai requisiti legali e di stabilire autonomamente quanto l'impianto debba essere immune alle interferenze.
 
-<law>
-
-- Die Rechtsgrundlage zur elektromagnetischen Verträglichkeit ist die **Verordnung über die elektromagnetische Verträglichkeit**
-[VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
-
-- Ausnahmen von der Konformitätsbewertung für Amateurfunkanlagen regelt Art. 25 der **Verordnung über Fernmeldeanlagen**
-[FAV](https://www.fedlex.admin.ch/eli/cc/2016/24/de)
-
-- Für auf dem Markt bereitgestellte Amateurfunkgeräte gilt der **Harmonisierte Europäische Standard**:
-[ETSI EN 301 489-15](https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf)
-
-- Massnahmen bei Störungen regelt Art. 15 der **Verordnung über die Nutzung des Funkfrequenzspektrums**
-[VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de)
-
-</law>
-
-Der Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3). nimmt Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte von der Verordnung VEMV und einer Konformitätserklärung gemäss FAV aus.
-
-*Was bedeutet das konkret?*
-
-**HB9 ist auch "Die Lizenz zum Basteln"**
-
-* Funkamateure mit einem CEPT-Fähigkeitszeugnis (HB9) dürfen selbst bauen und die eigenen Anlagen verändern.
-* Mit dem NOVICE-Fähigkeitszeugnis (HB3) dürfen nur im Handel erhältliche Geräte betrieben werden; der Senderteil darf nicht verändert werden.
-
-*Dürfen solche Geräte also beliebig stören?*
-
-Nein. Die Ausnahme ist kein Freibrief. Verursacht eine Anlage Störungen, kann das BAKOM die Ursache ermitteln und Massnahmen zu ihrer Behebung anordnen. Entspricht eine Anlage beispielsweise nicht dem Stand der Technik, können dem Betreiber die Kosten der Untersuchung verrechnet werden (Art. 15 VNF).
-
-Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anlage selbst baut oder verändert, muss selbst dafür sorgen, dass sie technisch einwandfrei arbeitet und unerwünschte Aussendungen möglichst gering bleiben.
-
-%TODO: Kontrolle durch rechtskundige Person erforderlich.
-%TODO: Gelten für Anlagen nach lit. c/d weitere verbindliche Grenzwerte für unerwünschte Aussendungen (RIR1101, Radioreglement)? Allenfalls beim BAKOM nachfragen.
-
-Auch die Störfestigkeit gehört zur elektromagnetischen Verträglichkeit. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
+[question:VC118]
+[question:VC120]
+[question:VC119]
 
 [question:VS001]
-%VS001 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden
 [question:VS002]
-%VS002 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015 über Fernmeldeanlagen für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen
 [question:VS003]
 [question:VS004]
-%VS004 Rechtsgrundlage: RIR1101 (https://www.ofcomnet.ch/api/RIR/1101) --> EN 301 489-15 (Zuordnung noch prüfen)
 
-Zu den wichtigsten Massnahmen für die elektromagnetische Verträglichkeit (EMV) gehören das *Abschirmen* und *Erden* von Geräten und Geräteteilen, in denen hochfrequente Schwingungen auftreten. Diese Massnahmen können in beide Richtungen wirken: Sie schützen vor Störungen durch andere Geräte und helfen zu vermeiden, dass andere Geräte gestört werden.
+Le misure più importanti per garantire la compatibilità elettromagnetica (EMC) richiesta sono la *schermatura* e la *messa a terra* di tutti gli apparecchi e delle loro parti in cui si verificano oscillazioni ad alta frequenza. Queste misure possono avere un effetto in entrambe le direzioni: da un lato proteggono dalle interferenze provenienti da altri apparecchi e dall'altro possono evitare di disturbare altri apparecchi.
 
 [question:NK101]
 [question:NJ101]

@@ -1,35 +1,29 @@
-%Es gbt in HB keine Fragen dazu. Die Information ist aber trotdem nützlich.
-%Dies entsprechnd im Inhalt erwähnen. ARK: OK
-%Mobilfuchsjagd entfernt, da es kaum noch gemacht wird. 
+Un’altra tipologia di gara è il *Radio Orienteering (ARDF)*. Si tratta di gare di radiolocalizzazione dette anche *Fuchsjagd* (caccia alla volpe) nei paesi di lingua tedesca. Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono trovare e raggiungere a piedi con l’ausilio di ricevitori di direzione. Vince chi per primo raggiunge il punto di arrivo dopo aver trovato tutte le volpi.
 
-Eine weitere Art von Wettbewerb ist das *Amateur Radio Direction Finding (ARDF)*. Es handelt sich dabei um Peilwettbewerbe, die im deutschsprachigen Raum meist als *Fuchsjagd* bezeichnet werden. Die "Füchse" sind kleine versteckte Sender, die von den Teilnehmern mittels Peilempfängern gefunden und zu Fuß angelaufen werden müssen. Gewonnen hat der Erste, der den Zielpunkt erreicht, nachdem er alle Füchse gefunden hat.
-
-Die Füchse senden in zeitlichem Wechsel - beispielsweise für eine Minute - jeweils ein anderes, spezielles Rufzeichen in CW-Morsetelegrafie aus. In der Tabelle [ref:ardf_morse_code] sind alle sechs Rufzeichen aufgeführt, die speziell für Fuchsjagdsender zugeteilt sind.
+Le volpi trasmettono a turno, ad esempio per un minuto ciascuna, un nominativo specifico in telegrafia Morse CW. Nella tabella [ref:ardf_morse_code] sono elencati tutti e sei i nominativi assegnati dalla Bundesnetzagentur specificamente per i trasmettitori delle volpi.
 
 <margin>
-[photo:190:n_ardf_fuchs:ARDF-Fuchs im Wald mit Wimpel und Zeitnehmer]
+[photo:190:n_ardf_fuchs:ARDF-Fuchs nel bosco con bandierina e cronometrista]
 </margin>
 
 <margin>
-| l: Rufzeichen | l: Morse-Code |
+| l: Nominativo | l: Codice Morse |
 | MO | [morse:mo] |
 | MOE | [morse:moe] |
 | MOI | [morse:moi] |
 | MOS | [morse:mos] |
 | MOH | [morse:moh] |
 | MO5 | [morse:mo5] |
-[table:ardf_morse_code:Rufzeichen der Fuchsjagdsender]
+[table:ardf_morse_code:Nominativi dei trasmettitori delle volpi]
 </margin>
 
 <tip>
-Um die Rufzeichen der Fuchsjagdsender aufnehmen zu können, braucht man keine Morsetelegrafie zu beherrschen. Es werden ausschließlich Zeichen verwendet, die nur aus langen Tönen (M, O) bzw. nur aus kurzen Tönen (E, I, S, H, 5) bestehen. Diese werden so langsam gesendet, dass man mitzählen kann.
+Per ricevere i nominativi delle volpi non è necessario conoscere la telegrafia Morse. Vengono utilizzati esclusivamente caratteri composti da toni lunghi (M, O) o solo da toni brevi (E, I, S, H, 5), trasmessi così lentamente da poter essere contati.
 </tip>
 
-%[question:BE313]
-%[question:BD109]
-Zum Peilen gibt es keine Prüfungsfragen. Dennoch ist es interessant, auch diesen Aspekt des Amateurfunks zu kennen.
-  
-%<indepth>
-%Eine besondere Variante der Fuchsjagd ist die *Mobilfuchsjagd*, bei der die Füchse aus Motorfahrzeugen %heraus gesucht werden.
-%</indepth>
+[question:BE313]
+[question:BD109]
 
+<indepth>
+Una variante particolare della caccia alla volpe è la *Mobilfuchsjagd*, in cui le volpi vengono cercate a partire da autoveicoli.
+</indepth>

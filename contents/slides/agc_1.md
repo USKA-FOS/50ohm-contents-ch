@@ -1,34 +1,34 @@
-* Automatische Verstärkungsregelung (Automatic-Gain-Control, *AGC*) regelt NF-Ausgangssignal bei schwankendem HF-Eingangssignal nach
-* Einsatz z.B. bei Fading
-* Lautstärkeschwankungen werden verringert
+* Il controllo automatico del guadagno (*AGC*, Automatic Gain Control) regola il segnale di uscita in BF in base al segnale di ingresso in HF variabile
+* Utilizzato ad esempio in caso di fading
+* Le fluttuazioni di volume vengono ridotte
 
 ---
-## Funktionsweise
+## Funzionamento
 
-* Erfassung des Empfangspegels am Ausgang des Empfängerzweigs
-* Damit wird die HF-Verstärkung geregelt
-* Beeinflussung der Empfangslautstärke nach der Demodulation
-* Anpassung des Ansprechsverhaltens (Ansprechzeit, Abfallzeit) möglich
+* Rilevamento del livello di ricezione all'uscita della sezione ricevente
+* In questo modo viene regolato il guadagno in HF
+* Influenza sul volume di ricezione dopo la demodulazione
+* Possibilità di adattare il comportamento di risposta (tempo di attivazione, tempo di disattivazione)
 <note>
-* Nicht verwechseln mit der Automatic-Level-Control (ALC) im Sender
+* Non confondere con il controllo automatico del livello (ALC, Automatic Level Control) nel trasmettitore
 </note>
 
 ---
-## AGC-Modi
+## Modalità AGC
 
 <left>
-* AGC Slow
-* AGC Normal
-* AGC Fast
-* AGC Off
+* AGC Lenta
+* AGC Normale
+* AGC Veloce
+* AGC Spenta
 </left>
 <right>
-* SSB: AGC Slow oder Normal
-* Morsen: AGC Normal oder Fast
-* Digimodes: AGC Fast oder Off
+* SSB: AGC Lenta o Normale
+* Morse: AGC Normale o Veloce
+* Modalità digitali: AGC Veloce o Spenta
 </right>
 <note>
-* Schnelleres Ansprechverhalten deshalb, damit starke Signale nicht schwache Signale überdecken können und die Regelung schnell nachführt
+* Un comportamento di risposta più rapido consente di evitare che segnali forti coprano quelli deboli e che la regolazione si adatti rapidamente
 </note>
 
 ---

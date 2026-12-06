@@ -1,51 +1,53 @@
-% TODO: Wenn der Fragenkatalog 4 kommt, dann fallen hier einige Fragen weg! 
+% TODO: Quando arriverà il nuovo questionario, alcune domande verranno eliminate!
 
-Den elektrischen Widerstand haben wir bereits im Zusammenhang mit dem ohmschen Gesetz kennengelernt. Widerstände können aus unterschiedlichen Materialien realisiert werden. Aus diesem Grund unterscheidet man verschiedene Widerstandsmaterialien, z. B.:
+Abbiamo già incontrato la resistenza elettrica nel contesto della legge di Ohm. Le resistenze possono essere realizzate con materiali diversi. Per questo motivo si distinguono diversi materiali per resistenze, ad esempio:
 
-- Drahtwiderstände
-- Kohleschichtwiderstände
-- Metallschichtwiderstände
-- Metalloxidschichtwiderstände
+
+- Resistenze a filo
+- Resistenze a strato di carbone
+- Resistenze a strato metallico
+- Resistenze a strato di ossido metallico
 - ...
 
 <margin>
-| l: Widerstand | X: Eigenschaft |
-| Drahtwiderstände | Hochlastwiderstände für niedrige Frequenzen |
-| Metallschichtwiderstände | Geringe Fertigungstoleranzen und Temperaturabhängigkeit, Präzisionswiderstände |
-| Metalloxidschichtwiderstände | Für Frequenzen oberhalb von $\qty{30}{\mega\hertz}$ |
-[table:e_eigenschaften_widerstaende:Übersicht der Eigenschaften]
+| l: Resistenza | X: Caratteristica |
+| Resistenze a filo | Resistenze di potenza per basse frequenze |
+| Resistenze a strato metallico | Bassa tolleranza di fabbricazione e dipendenza dalla temperatura, resistenze di precisione |
+| Resistenze a strato di ossido metallico | Per frequenze superiori a $\qty{30}{\mega\hertz}$ |
+[table:e_eigenschaften_widerstaende:Panoramica delle caratteristiche]
 </margin>
 
-Im Folgenden gehen wir auf diese Materialien genauer ein - eine Zusammenfassung ist in Tabelle [ref:e_eigenschaften_widerstaende].
+Nei paragrafi seguenti approfondiremo questi materiali; una sintesi è riportata nella tabella [ref:e_eigenschaften_widerstaende].
 
-*Drahtwiderstände* zählen zu den ältesten Formen elektrischer Widerstände. Aufgrund ihrer günstigen Eigenschaften – wie hoher Überlastbarkeit und geringem Temperaturkoeffizienten – werden sie auch heute noch eingesetzt. Häufig werden sie auch als Wickelwiderstände bezeichnet, da lackisolierter Widerstandsdraht, beispielsweise aus Manganin oder Konstantan, auf einen Wickelkörper aus Keramik aufgewickelt wird. Ein einfach gewickelter Drahtwiderstand wirkt jedoch stets auch als Spule und besitzt daher eine vergleichsweise hohe Induktivität. Auf Spulen gehen wir in einem späteren Kapitel noch genauer ein; vorweg sei jedoch erwähnt, dass dadurch die Impedanz des Widerstands frequenzabhängig wird. In der Funktechnik ist dieses Verhalten in der Regel unerwünscht. Deshalb eignen sich Drahtwiderstände vor allem als Hochlastwiderstände für Gleichstrom oder für Anwendungen mit niedrigen Frequenzen.
 
-%EC101 Hochlast niedrige Frequenz -> Drahtwiderstand
+Le *resistenze a filo* sono tra le forme più antiche di resistenze elettriche. Grazie alle loro proprietà vantaggiose – come l’elevata capacità di carico e il basso coefficiente di temperatura – vengono ancora utilizzate oggi. Spesso sono chiamate anche resistenze avvolte, poiché un filo resistivo isolato (ad esempio in manganina o costantana) viene avvolto su un supporto in ceramica. Tuttavia, una resistenza a filo avvolto in modo semplice funziona anche come bobina e presenta quindi un’elevata induttanza. Le bobine verranno trattate in un capitolo successivo; anticipiamo solo che, a causa di ciò, l’impedenza della resistenza diventa dipendente dalla frequenza. Nella tecnica radio questo comportamento è generalmente indesiderato. Pertanto, le resistenze a filo sono adatte principalmente come resistenze di potenza per corrente continua o per applicazioni a basse frequenze.
+
+%EC101 Resistenze di potenza per basse frequenze -> Resistenza a filo
 [question:EC101]
 
-Bei Kohleschichtwiderständen wird als Widerstandswerkstoff eine dünne Kohleschicht auf einen Träger aufgedampft. Kohleschichtwiderstände sind kostengünstig, weisen jedoch eine vergleichsweise große Fertigungstoleranz auf.
+Nelle resistenze a strato di carbone uno strato sottile di carbone viene depositato per evaporazione su un supporto. Le resistenze a strato di carbone sono economiche, ma presentano una tolleranza di fabbricazione relativamente ampia.
 
-Bei *Metalloxidschichtwiderständen* wird das Widerstandsmaterial in Form einer dünnen Schicht auf ein Trägermaterial aufgebracht. Diese Widerstandsart ist weitgehend induktionsarm und weist eine gute Temperaturstabilität auf, sodass sie sich besonders für den Einsatz bei höheren Frequenzen oberhalb von $\qty{30}{\mega\hertz}$ eignet.
+Nelle *resistenze a strato di ossido metallico* il materiale resistivo viene applicato sotto forma di uno strato sottile su un materiale di supporto. Questo tipo di resistenza è pressoché privo di induttanza e presenta una buona stabilità termica, il che le rende particolarmente adatte per l’impiego a frequenze più elevate, superiori a $\qty{30}{\mega\hertz}$.
 
-%EC103 induktionsarm 30Mhz - >Metalloxid
+%EC103 Prive di induttanza 30 MHz -> Resistenza a strato di ossido metallico
 [question:EC103]
 
-*Metallschicht*widerstände können mit hoher Genauigkeit das heißt mit geringer Fertigungstoleranz gefertigt werden. Sie eignen sich als Präzisionswiderstände. Sie sind temperaturunabhängig, allerdings weniger induktionsarm.
+Le *resistenze a strato metallico* possono essere prodotte con elevata precisione, cioè con bassa tolleranza di fabbricazione. Sono adatte come resistenze di precisione. Sono indipendenti dalla temperatura, ma meno prive di induttanza.
 
-%EC102 Präzisionswiderstand >Metallschichtwiderstand
+%EC102 Resistenza di precisione -> Resistenza a strato metallico
 [question:EC102]
 
 
-Künstliche Antennen, also Dummyloads, lernen wir im Abschnitt [sec:dummy_load_1] kennen. Für hohe Frequenzen (z. B. VHF) empfiehlt es sich, eine Dummyload vorzugsweise aus ungewendelten Metalloxidschichtwiderständen aufzubauen. Für niedrigere Frequenzen (z. B. $\qty{50}{\mega\hertz}$ oder $\qty{28}{\mega\hertz}$) können jedoch auch Kohleschichtwiderstände verwendet werden. Entscheidend ist vor allem, dass der Widerstand keine Windungen, also keine Eigeninduktivität besitzt und daher nicht als parasitäre Spule wirkt, denn eine solche Induktivität würde den Widerstandswert frequenzabhängig machen – genau das ist bei einer Dummyload unerwünscht. Der Widerstand soll unabhängig von der Frequenz stets etwa $\qty{50}{\ohm}$ betragen. Deshalb sollten _keine_ Drahtwiderstände verwendet werden. Auch die Eigenkapazität sollte aus diesem Grund möglichst gering sein. Zudem müssen die eingesetzten Widerstände ausreichend temperaturbeständig sein, da sie die aufgenommene Leistung in Wärme umsetzen.
+Le antenne artificiali, cioè i carichi fittizi, li abbiamo già incontrati nella classe N. Per alte frequenze (ad esempio VHF) si consiglia di costruire un carico fittizio preferibilmente con resistenze a strato di ossido metallico non avvolte. Per frequenze più basse (ad esempio $\qty{50}{\mega\hertz}$ o $\qty{28}{\mega\hertz}$) possono essere utilizzate anche resistenze a strato di carbone. Ciò che conta è soprattutto che la resistenza non abbia avvolgimenti, cioè non presenti induttanza propria, e quindi non si comporti come una bobina parassita, poiché una tale induttanza renderebbe il valore della resistenza dipendente dalla frequenza – proprio questo è indesiderato in un carico fittizio. La resistenza deve mantenere un valore di circa $\qty{50}{\ohm}$ indipendentemente dalla frequenza. Per questo motivo *non* devono essere utilizzate resistenze a filo. Anche la capacità parassita dovrebbe essere il più bassa possibile per questo motivo. Inoltre, le resistenze impiegate devono essere sufficientemente resistenti alla temperatura, poiché dissipano la potenza assorbita sotto forma di calore.
 
-%EC107 DL
+%EC107 Carico fittizio
 [question:EC107]
-%EC104 DL
+%EC104 Carico fittizio
 [question:EC104]
 
-Für die Lösung der folgenden Fragen muss man wissen, dass zehn parallel geschaltete Widerstände mit jeweils $\qty{500}{\ohm}$ zusammen einen Gesamtwiderstand von $\qty{50}{\ohm}$ ergeben. Auf diesen Zusammenhang gehen wir in einem späteren Kapitel noch genauer ein, wenn wir über Reihen- und Parallelschaltungen von Widerständen sprechen.
+Per risolvere le domande seguenti è necessario sapere che dieci resistenze da $\qty{500}{\ohm}$ collegate in parallelo danno una resistenza totale di $\qty{50}{\ohm}$. Approfondiremo questo concetto in un capitolo successivo, quando parleremo di collegamenti in serie e in parallelo di resistenze.
 
 %EC106
 [question:EC106]
-%EC105 DL
+%EC105 Carico fittizio
 [question:EC105]

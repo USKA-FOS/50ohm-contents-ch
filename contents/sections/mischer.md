@@ -1,65 +1,56 @@
-Mit Hilfe eines Mischers kann eine bestimmte Frequenz (bzw. ein Frequenzbereich mit definierter Bandbreite) in eine höhere oder niedrigere Frequenz umgesetzt werden. Dafür werden die Signale miteinander Multipliziert. 
-
-%  #21 beachten Formel fehlt in Formelsammlung
-%ARK: Zum Beantworten der Prüfungsfragen genügt die Formel aus der Formelsammlung
+Con l'aiuto di un mixer è possibile convertire una determinata frequenza (o una banda di frequenza con larghezza di banda definita) in una frequenza più alta o più bassa. A questo scopo, i segnali vengono moltiplicati tra loro.
 
 <indepth>
-Eine Multiplikation von Signalen im Zeitbereich führt zu einer Addition (bzw. Subtraktion) im Frequenzbereich. Dieser Zusammenhang lässt sich anschaulich mit der folgenden trigonometrischen Identität (etwas vereinfacht, die Faktoren $2\pi\cdot t$ wurden der Übersicht halber weggelassen) erklären:  
-  
+La moltiplicazione di segnali nel dominio del tempo porta a una somma (o sottrazione) nel dominio della frequenza. Questa relazione può essere spiegata in modo intuitivo con la seguente identità trigonometrica (semplificata, i fattori $2\pi\cdot t$ sono stati omessi per chiarezza):
+
 $\sin(f_1)\cdot\sin(f_2) = \frac{1}{2}\left(\cos(f_1-f_2)-\cos(f_1+f_2)\right)$
-  
-Werden zwei Sinussignale miteinander multipliziert – eines mit der Frequenz $f_1$ und eines mit der Frequenz $f_2$ – entstehen im Frequenzbereich zwei neue Cosinussignale (was nichts anderes als ein phasenverschobener Sinus ist). Diese liegen bei den Frequenzen $f_1 - f_2$ und $f_1 + f_2$. Man kann sich das so vorstellen, dass ein Frequenzanteil nach unten und ein weiterer nach oben verschoben wird. Genau dieses Prinzip macht sich der Mischer zunutze.
 
-Zum Beantworten der Prüfungsfragen genügt das Fazit aus obiger trigonometrischer Identität, nämlich die Formel aus der Formelsammlung:
+Se due segnali sinusoidali vengono moltiplicati tra loro – uno con frequenza $f_1$ e uno con frequenza $f_2$ – nel dominio della frequenza si generano due nuovi segnali cosinusoidali (che non sono altro che un seno sfasato). Questi si trovano alle frequenze $f_1 - f_2$ e $f_1 + f_2$. Si può immaginare che una componente di frequenza venga spostata verso il basso e un'altra verso l'alto. È proprio questo principio che sfrutta il mixer.
 
-$f_\text{z}=|f_\text{e}\pm f_\text{o}|$
-
-Bei der Digitalen Signalverarbeitung werden wir dann lernen, dass das Mischen, einer Multiplikation zweier Signale entspricht. 
-
-Dabei entstehen grundsätzlich immer zwei Frequenzkomponenten. In der Praxis ist jedoch meist nur eine davon erwünscht, weshalb im Anschluss an den Mischer geeignete Filter eingesetzt werden, um das gewünschte Mischprodukt zu selektieren. Genau genommen können bei der Differenzbildung auch negative Frequenzen auftreten, weshalb man im Allgemeinen den Betrag $| f_1 \pm f_2 |$ betrachtet.
+In questo processo si generano sempre due componenti di frequenza. In pratica, tuttavia, di solito solo una di queste è desiderata, motivo per cui dopo il mixer vengono utilizzati filtri adatti per selezionare il prodotto di miscelazione desiderato. In realtà, nella formazione della differenza possono anche verificarsi frequenze negative, motivo per cui in generale si considera il valore assoluto $| f_1 \pm f_2 |$.
 </indepth>
 
 ---
 
-Ein Mischer nutzt nichtlineare Bauelemente, beispielsweise Dioden, um Signale miteinander zu multiplizieren. Dabei entstehen sogenannte Mischprodukte, deren Frequenzen mathematisch der Summe und der Differenz der Frequenzen der Eingangssignale entsprechen.
+Un mixer utilizza componenti non lineari, ad esempio diodi, per moltiplicare tra loro i segnali. In questo modo si generano i cosiddetti prodotti di miscelazione, le cui frequenze corrispondono matematicamente alla somma e alla differenza delle frequenze dei segnali di ingresso.
 
-Aufgrund dieser Eigenschaft werden Mischer gezielt eingesetzt, um Signale in andere, gewünschte Frequenzbereiche umzusetzen – etwa zur Hoch- oder Heruntermischung in Sendern und Empfängern. In Blockschaltbildern wird ein Mischer, wie in Abbildung [ref:e_mischer] dargestellt, durch einen Kreis mit einem Multiplikationszeichen symbolisiert, das auf die multiplikative Wirkung dieser Baugruppe hinweist.
+Grazie a questa proprietà, i mixer vengono impiegati specificamente per convertire i segnali in altre bande di frequenza desiderate – ad esempio per la conversione verso l'alto o verso il basso in trasmettitori e ricevitori. Negli schemi a blocchi, un mixer viene rappresentato, come mostrato nella figura [ref:e_mischer], da un cerchio con un simbolo di moltiplicazione che indica l'effetto moltiplicativo di questo componente.
 
 <margin>
-[picture:903:e_mischer:Mischer]
+[picture:903:e_mischer:Mixer]
 </margin>
 
 ---
 
-Die an einem Ausgang eines Mischers erzeugten Frequenzen bestehen hierbei vorwiegend aus den beiden Mischprodukten der zugeführten Signale $f_\text{e}$, dem Eingangssignal und $f_\text{o}$ dem Signal was von einem Oszillator kommt. Hierbei ergeben sich zwei erwünschte Mischprodukte als Summe und Betrag der Differenz der zugeführten Signale:
+Le frequenze generate all'uscita di un mixer consistono principalmente nelle due componenti di miscelazione dei segnali forniti $f_\text{e}$, il segnale di ingresso, e $f_\text{o}$, il segnale proveniente da un oscillatore. In questo caso si ottengono due prodotti di miscelazione desiderati come somma e valore assoluto della differenza dei segnali forniti:
 
 $f_\text{z}=|f_\text{e}\pm f_\text{o}|$
 
-Wegen des $\pm$ muss eine Fallunterscheidung getroffen werden: Es ergibt sich somit $f_\text{z1} = f_\text{e}+f_\text{o}$ sowie $f_\text{z2}=|f_\text{e}-f_\text{o}|$.
+A causa del $\pm$ è necessario distinguere i casi: si ottengono quindi $f_\text{z1} = f_\text{e}+f_\text{o}$ e $f_\text{z2}=|f_\text{e}-f_\text{o}|$.
 
-Die Betragsstriche $|x|$ bedeuten, dass nur der Zahlenwert ohne Vorzeichen betrachtet wird. Ist $x$ negativ, wird es positiv gemacht. Ist $x$ bereits positiv, bleibt es unverändert.
+Le barre di valore assoluto $|x|$ indicano che viene considerato solo il valore numerico senza segno. Se $x$ è negativo, viene reso positivo. Se $x$ è già positivo, rimane invariato.
 
-Normalerweise wird nur eines der erwünschten Mischprodukte für die weitere Signalverarbeitung genutzt. Das andere Mischprodukt (sowie ggf. weitere unerwünschte Mischprodukte - siehe Vertiefung) müssen anschließend durch Filterung aus dem Signalgemisch entfernt werden.
+Normalmente, solo uno dei prodotti di miscelazione desiderati viene utilizzato per l'ulteriore elaborazione del segnale. L'altro prodotto di miscelazione (e possibilmente ulteriori prodotti di miscelazione indesiderati – vedi approfondimento) deve essere rimosso dal segnale misto mediante filtraggio.
 
 <indepth>
-Ein realer Mischer erzeugt neben den erwünschten Mischprodukten auch Mischprodukte höherer Ordnung wie z.B. $2 * f_\text{in1} + f_\text{in2}$ usw. Mischprodukte höherer Ordnung werden im Abschnitt [sec:intermodulation_kreuzmodulation] nochmals aufgegriffen. Diese unerwünschten Mischprodukte müssen anschließend ebenfalls durch geeignete Filter entfernt werden. Auch die beiden Eingangsfrequenzen sind bei realen Mischern in deren Ausgangssignal nicht vollständig unterdrückt und müssen bei der weiteren Signalverarbeitung berücksichtigt werden. Durch Verwendung eines balancierten Ringmischers (Balance-Mixer) können die beiden Eingangssignale im Ausgangssignal sehr stark unterdrückt werden, weshalb dieser Mischer-Typ häufig zum Einsatz kommt.
+Un mixer reale genera, oltre ai prodotti di miscelazione desiderati, anche prodotti di miscelazione di ordine superiore come ad esempio $2 * f_\text{in1} + f_\text{in2}$ e così via. Anche questi prodotti di miscelazione indesiderati devono essere rimossi in seguito mediante filtri adatti. Inoltre, nei mixer reali le due frequenze di ingresso non sono completamente soppresse nel segnale di uscita e devono essere prese in considerazione nell'ulteriore elaborazione del segnale. Utilizzando un mixer ad anello bilanciato (balance mixer), i due segnali di ingresso possono essere molto ben soppressi nel segnale di uscita, motivo per cui questo tipo di mixer viene spesso utilizzato.
 </indepth>
 
 [question:EF201]
 
-Bei dieser Frage müssen wir einfach nur die Oszilatorfrequenz einmal addieren und einmal subtrahieren und dabei den Betrag beachten.
+In questa domanda dobbiamo semplicemente sommare e sottrarre la frequenza dell'oscillatore e tenere conto del valore assoluto.
 
 $f_\text{z1} = f_\text{e}+f_\text{o} = \qty{21}{\mega\hertz} + \qty{31,7}{\mega\hertz} = \qty{52,7}{\mega\hertz}$
 
 $f_\text{z2}=|f_\text{e}-f_\text{o}| =|\qty{21}{\mega\hertz} - \qty{31,7}{\mega\hertz}| = |\qty{-10,7}{\mega\hertz}| = \qty{10,7}{\mega\hertz}$
 
-Die folgenden Fragen funktionieren nach dem gleichen Prinzip.
+Le domande seguenti funzionano secondo lo stesso principio.
 
 [question:EF202]
 [question:EF203]
 [question:EF204]
 [question:EF205]
 
-Da in Mischern verschiedenste Frequenzen durch den Mischvorgang erzeugt werden, müssen *Mischstufen immer sehr gut geschirmt werden*, damit von diesen keine Abstrahlung in andere Stufen oder Geräte erfolgen kann und insbesondere andere Funkdienste nicht gestört werden!
+Poiché nei mixer vengono generate svariate frequenze durante il processo di miscelazione, *le fasi di miscelazione devono essere sempre ben schermate*, in modo che da queste non avvenga alcuna irradiazione verso altre fasi o dispositivi e, in particolare, non vengano disturbati altri servizi di radiocomunicazione!
 
 [question:EF206]

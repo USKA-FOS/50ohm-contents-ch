@@ -1,14 +1,14 @@
-* Starke Signale werden reduziert
-* Leise Signale werden erhöht
-* Amplitude des demodulierten Signals wird konstant gehalten
-* $\rightarrow$ NF-Signal hat konstant gleiche Lautstärke
+* I segnali forti vengono ridotti
+* I segnali deboli vengono aumentati
+* L'ampiezza del segnale demodulato viene mantenuta costante
+* $\rightarrow$ Il segnale BF ha volume costante
 
 ---
-### Ohne AGC
+### Senza AGC
 
-* Starke Signale übersteuern die NF
-* Schwache Signale sind sehr leise
-* Lautstärke muss von Hand nachgeregelt werden
+* I segnali forti sovraccaricano il segnale BF
+* I segnali deboli sono molto silenziosi
+* Il volume deve essere regolato manualmente
 
 ---
 [question:AF224]

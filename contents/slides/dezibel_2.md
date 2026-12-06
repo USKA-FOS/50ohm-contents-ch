@@ -1,141 +1,183 @@
-## Dezibel
+## Decibel
 
-* Logarithmische Angabe von Verhältnissen, insbesondere bei Leistungen
-* Macht das Arbeiten mit kleinen und großen Leistungen einfacher
-* Verstärkungen und Dämpfungen lassen sich einfacher berechnen
+* Indicazione logaritmica di rapporti, in particolare per le potenze
+* Semplifica il lavoro con potenze piccole e grandi
+* Amplificazioni e attenuazioni possono essere calcolate più facilmente
+
+
 
 ---
 
-## Warum Dezibel?
+## Perché i decibel?
 
-[picture:877:e_signalkette:Signalkette mit drei Verstärken]
+[picture:877:e_signalkette:Catena di segnale con tre amplificatori]
 
-[picture:1053:e_signalkette_2:Signalkette mit zwei Verstärken und einem Dämpfungsglied]
+[picture:1053:e_signalkette_2:Catena di segnale con due amplificatori e un attenuatore]
 
---- style="font-size: 0.7em;"
-## Leistungspegel
 
-Faktor 10
+--- style=«font-size: 0.7em;»
 
-*Leistung bezogen auf $\qty{1}{\milli\watt}$*
+## Livello di potenza
+
+Fattore 10
+
+*Potenza riferita a $\qty{1}{\milli\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\milli\watt}}\right)\unit{\dBm}$
 <fragment>
-$\rightarrow\qty{0}{\dBm}$ liegt bei $P = \qty{1}{\milli\watt}$ vor
+$\rightarrow\qty{0}{\dBm}$ corrisponde a $P = \qty{1}{\milli\watt}$
 </fragment>
 
 <fragment>
-*Leistung bezogen auf $\qty{1}{\watt}$*
+*Potenza riferita a $\qty{1}{\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}$
 </fragment>
 <fragment>
-$\rightarrow\qty{0}{\dBW}$ liegt bei $P = \qty{1}{\watt}$ vor
+$\rightarrow\qty{0}{\dBW}$ corrisponde a $P = \qty{1}{\watt}$
 </fragment>
 
+
 ---
+
 [question:AD428]
+
 ---
-#### Lösungsweg
-* gegeben: $P_1 = \qty{38}{\watt}$
-* gegeben: $P_2 = \qty{2,5}{\watt}$
-* gesucht: $g$
+
+#### Procedimento di soluzione
+* dato: $P_1 = \qty{38}{\watt}$
+* dato: $P_2 = \qty{2,5}{\watt}$
+* cercato: $g$
+
 
 <fragment>
 $\begin{split} g &= \qty{10\cdot \log_{10}{\left(\frac{P_2}{P_1}\right)}}{\dB}\\ &= \qty{10\cdot \log_{10}{\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)}}{\dB} = \qty{11,8}{\dB} \end{split}$
 </fragment>
 
+
 ---
+
 [question:AA110]
 <note>
-Nur einsetzen
+Solo inserire
 </note>
+
 ---
+
 [question:AA105]
 
---- style="font-size: 0.7em;"
 
-## Spannungspegel
 
-Faktor $20$
+--- style=«font-size: 0.7em;»
+
+## Livello di tensione
+
+Fattore $20$
+
 
 $u = 20\cdot \log_{10}\left(\frac{U}{\qty{0,775}{\volt}}\right)\unit{\dBu}$
 
+
 <fragment>
-*Spannung bezogen auf $\qty{0,775}{\volt}$*
-$\rightarrow\qty{0}{\dBu}$ liegt bei $U = \qty{0,775}{\volt}$ vor
+*Tensione riferita a $\qty{0,775}{\volt}$*
+$\rightarrow\qty{0}{\dBu}$ corrisponde a $U = \qty{0,775}{\volt}$
 </fragment>
 <fragment>
-*Spannung bezogen auf $\qty{1}{\volt}$*
-$\rightarrow\qty{0}{\dBV}$ liegt bei $U = \qty{1}{\volt}$ vor
+*Tensione riferita a $\qty{1}{\volt}$*
+$\rightarrow\qty{0}{\dBV}$ corrisponde a $U = \qty{1}{\volt}$
 </fragment>
 <fragment>
-*Spannung bezogen auf $\qty{1}{\micro\volt}$*
-$\rightarrow\qty{0}{\dBuV}$ liegt bei $U = \qty{1}{\micro\volt}$ vor
+*Tensione riferita a $\qty{1}{\micro\volt}$*
+$\rightarrow\qty{0}{\dBuV}$ corrisponde a $U = \qty{1}{\micro\volt}$
 </fragment>
 
 <note>
-Details zur Berechnung des Faktor 20 sind im Online-Kurs. Kurzfassung: Im Spannungsverhältnis wird mit Quadraten gerechnet, was als Faktor vor den Logarithmus gezogen werden kann.
+I dettagli sul calcolo del fattore 20 sono nel corso online. In breve: nel rapporto di tensione si opera con i quadrati, che possono essere estratti come fattore dal logaritmo.
 </note>
+
+
 
 ---
 
 [question:AD427]
 
+
 ---
 
-#### Lösungsweg
-* gegeben: $U_1 = \qty{1}{\milli\volt}$
-* gegeben: $U_2 = \qty{4}{\milli\volt}$
-* gesucht: $g$
+#### Procedimento di soluzione
+* dato: $U_1 = \qty{1}{\milli\volt}$
+* dato: $U_2 = \qty{4}{\milli\volt}$
+* cercato: $g$
+
 
 <fragment>
 $\begin{split} g &= \qty{20\cdot \log_{10}{\left(\frac{U_2}{U_1}\right)}}{\dB}\\ &= \qty{20\cdot \log_{10}{\left(\frac{\qty{4}{\milli\volt}}{\qty{1}{\milli\volt}}\right)}}{\dB} = \qty{12}{\dB} \end{split}$
 </fragment>
 
+
+
 ---
 
 [question:AA111]
+
 
 ---
 
 [question:AA108]
 
+
+
 ---
 
-### Lösungsweg
-* gegeben: $p = \qty{20}{\dBW}$
-* gesucht: $P$
+### Procedimento di soluzione
+* dato: $p = \qty{20}{\dBW}$
+* cercato: $P$
+
 
 <fragment>
 $\begin{split} p &= 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}\\ \Rightarrow P &= 10^{\frac{p}{10}} \cdot \qty{1}{\watt} = 10^{\frac{\qty{20}{\dBW}}{10}} \cdot \qty{1}{\watt} = \qty{10^2}{\watt} \end{split}$
 </fragment>
+
 ---
+
 [question:AA107]
+
 ---
+
 [question:AA109]
+
 ---
-### Lösungsweg
+
+### Procedimento di soluzione
 
 $\qty{1}{\watt} = \qty{1000}{\milli\watt}$
-$\qty{10}{\dB} = \text{Faktor 10}$
+$\qty{10}{\dB} = \text{Fattore 10}$
 $\qty{1000}{\milli\watt} \cdot 10 = \qty{10000}{\milli\watt} = \qty{40}{\dBm}$
+
 ---
+
 [question:AA106]
+
 ---
-## Lösungsweg
+
+## Procedimento di soluzione
 * $\qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
 * $\qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 
 <note>
-Aus der Tabelle in der Formelsammlung
+Dalla tabella nella raccolta di formule
 </note>
 
+
 ---
+
 [question:AD426]
+
 ---
-#### Lösungsweg
-* gegeben: $g = \qty{16}{\dB}$
-* gegeben: $P_1 = \qty{1}{\watt}$
-* gesucht: $P_2$
+
+#### Procedimento di soluzione
+* dato: $g = \qty{16}{\dB}$
+* dato: $P_1 = \qty{1}{\watt}$
+* cercato: $P_2$
+
 
 <fragment>
 $g = \qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
@@ -144,16 +186,22 @@ $g = \qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
 $P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 </fragment>
 
+
 ---
+
 [question:AA112]
+
 ---
-### Lösungsweg
-* gegeben: $u = \qty{120}{\dBuV\per\meter}$
-* gesucht: $U$
+
+### Procedimento di soluzione
+* dato: $u = \qty{120}{\dBuV\per\meter}$
+* cercato: $U$
+
 
 <fragment>
 $\begin{split} u &= 20\cdot \log_{10}\left(\frac{U}{\qty{1}{\micro\volt}}\right)\unit{\dBuV}\\ \Rightarrow U &= 10^{\frac{u}{20}} \cdot \qty{1}{\micro\volt} = 10^{\frac{\qty{120}{\dBuV\per\meter}}{20}} \cdot \qty{1}{\micro\volt} = \qty{1}{\volt\per\meter} \end{split}$
 </fragment>
 <fragment>
-In der Literatur ist oft zu finden: $\qty{120}{\dBuV} = \qty{1}{\volt}$
+In letteratura si trova spesso: $\qty{120}{\dBuV} = \qty{1}{\volt}$
+
 </fragment>

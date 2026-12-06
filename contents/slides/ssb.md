@@ -1,31 +1,31 @@
 <left>
-[picture:482:n_seitenband_2:Amplitudenmodulation, Träger mit unterem (a) und oberem (b) Seitenband]
+[picture:482:n_seitenband_2:Modulazione di ampiezza, portante con banda laterale inferiore (a) e superiore (b)]
 </left>
 <right>
-* Bei Amplitudenmodulation zusätzlich zum Träger zwei Seitenbänder $\rightarrow$ unteres bzw. oberes Seitenband
-* "lower sideband" (*LSB*) und "upper sideband" (*USB*)
-* Der Träger selbst enthält gar keine Information
+* Nella modulazione di ampiezza oltre alla portante vengono trasmessi due bande laterali → banda laterale inferiore e banda laterale superiore
+* «lower sideband» (*LSB*) e «upper sideband» (*USB*)
+* La portante stessa non contiene alcuna informazione
 </right>
 <note>
-* Der Träger selbst enthält gar keine Information und die Information des Modulationssignals wird jeweils in den Seitenbändern übertragen.
+* La portante stessa non contiene alcuna informazione e l’informazione del segnale di modulazione viene trasmessa nelle bande laterali.
 </note>
 
 ---
 
 <left>
-* Es reicht also, nur ein Seitenband auszusenden und auf den Träger und das andere Seitenband zu verzichten
-* Gesamte Sendeleistung wird für die Übertragung der Information genutzt
-* Belegte Bandbreite entspricht der Bandbreite des aufmodulierten Signals
+* È quindi sufficiente trasmettere solo una banda laterale e rinunciare alla portante e all’altra banda laterale
+* L’intera potenza di trasmissione viene utilizzata per la trasmissione dell’informazione
+* La larghezza di banda occupata corrisponde alla larghezza di banda del segnale modulato
 </left>
 <right>
-[picture:743:n_seitenband_3:Seitenbänder bei AM, LSB und USB im Vergleich]
-*Einseitenbandmodulation* bzw. *single-sideband (SSB)*
+[picture:743:n_seitenband_3:Bande laterali in AM, confronto tra LSB e USB]
+*Modulazione a banda laterale unica* o *single-sideband (SSB)*
 </right>
 
 ---
-USB steht für *Upper Sideband*
+USB sta per *Upper Sideband*
 
-(im Deutschen wird es gerne mit Unteres Seitenband verwechselt)
+(in tedesco viene spesso confuso con banda laterale inferiore)
 
 ---
 [question:NE203]

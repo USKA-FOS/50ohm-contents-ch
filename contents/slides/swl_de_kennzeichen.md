@@ -1,42 +1,41 @@
-# Dein DE-Kennzeichen
+# Il tuo nominativo DE
 
-Ein DE-Kennzeichen besteht aus:
+Un nominativo DE è composto da:
 
-*DE* + *Ziffer* + *drei Buchstaben*
+*DE* + *cifra* + *tre lettere*
 
-Beispiel: **DE1SWL**
+Esempio: **DE1SWL**
 
-Damit kennzeichnest du dich als geprüfte Empfangsstation innerhalb von DARC und VFDB.
-
----
-
-# Kennzeichenbereiche
-
-| Bereich | Verwendung |
-| DE0AAA bis DE0PZZ | Deutsche Empfangsmeister |
-| DE0QAA bis DE0QZZ | Ausbildungsempfangsstationen |
-| DE0RAA bis DE0ZZZ | Deutsche Empfangsmeister |
-| DE1AAA bis DE9ZZZ | geprüfte SWLs |
+Con questo ti identifichi come stazione ricevente autorizzata all'interno di DARC e VFDB.
 
 ---
 
-# Vergabe des Kennzeichens
+# Fasce di nominativi
 
-- Die DARC-Geschäftsstelle vergibt das Kennzeichen und stellt die Urkunde aus.
-- Ein Wunschsuffix kann angegeben werden.
-- Ein Anspruch auf ein bestimmtes Kennzeichen besteht nicht.
-- Das Kennzeichen ist nicht übertragbar.
-- Es darf erst nach Ausstellung der Urkunde verwendet werden.
+| Fascia | Utilizzo |
+| DE0AAA a DE0PZZ | Campioni tedeschi di ricezione |
+| DE0QAA a DE0QZZ | Stazioni riceventi per la formazione |
+| DE0RAA a DE0ZZZ | Campioni tedeschi di ricezione |
+| DE1AAA a DE9ZZZ | SWL autorizzati |
 
 ---
 
-# Voraussetzungen und Gültigkeit
+# Assegnazione del nominativo
 
-Voraussetzung ist die Mitgliedschaft im DARC oder VFDB sowie beispielsweise:
+- L'ufficio del DARC assegna il nominativo e rilascia il certificato.
+- È possibile indicare un suffisso preferito.
+- Non esiste un diritto a un determinato nominativo.
+- Il nominativo non è trasferibile.
+- Può essere utilizzato solo dopo il rilascio del certificato.
 
-- eine bestandene DE-Prüfung
-- der Deutsche Empfangsmeister
-- eine Amateurfunkzulassung
+---
 
-Mit dem Ende der Mitgliedschaft erlischt auch das DE-Kennzeichen.
+# Requisiti e validità
 
+I requisiti includono l'iscrizione al DARC o al VFDB e, ad esempio:
+
+- un esame DE superato
+- il titolo di Campione tedesco di ricezione
+- un'autorizzazione per radioamatori
+
+Al termine dell'iscrizione, il nominativo DE decade.

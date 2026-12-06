@@ -1,8 +1,8 @@
-* Anbindung des Oszillators an ein externes, hochgenaues Referenzsignal
-* Primäroszillator OCXO wird über ein hochgenaues Referenzsignal von GPS langzeitstabilisiert
-* Kurzzeitstabilität stammt vom OCXO
-* Anwendung im GHz-Bereich
-* *GPSDO*: GPS Disciplined Oscillator
+* Collegamento dell'oscillatore a un segnale di riferimento esterno ad alta precisione
+* L'oscillatore primario OCXO viene stabilizzato a lungo termine tramite un segnale di riferimento ad alta precisione proveniente dal GPS
+* La stabilità a breve termine proviene dall'OCXO
+* Applicazione nella gamma dei GHz
+* *GPSDO*: Oscillatore disciplinato da GPS
 
 ---
 [question:AD606]

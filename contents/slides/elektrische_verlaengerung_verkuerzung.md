@@ -1,35 +1,35 @@
-## Antenne: Kapazitive und induktive Wirkung
+## Antenna: effetto capacitivo e induttivo
 
-* Ein Halbwellendipol bzw. eine gegenüber Erde erregte λ/4‑Antenne wirkt kapazitiv, wenn sie zu kurz ist, und induktiv, wenn sie zu lang ist.
-* Die abweichende Speiseimpedanz führt zu Fehlanpassung und einem schlechteren SWR.
-* Durch Einfügen eines Kondensators (elektrisch verkürzen) oder einer Verlängerungsspule (elektrisch verlängern) lässt sich die Impedanz wieder anpassen.
+* Un dipolo a semionda o un'antenna λ/4 eccitata rispetto alla terra si comporta in modo capacitivo se è troppo corta e in modo induttivo se è troppo lunga.
+* L'impedenza di alimentazione non corretta causa disadattamento e un SWR peggiore.
+* Inserendo un condensatore (accorciamento elettrico) o una bobina di allungamento (allungamento elettrico) è possibile adattare nuovamente l'impedenza.
 
 ---
 <left>
-[picture:650:a_antenne_verlaengerung:Antenne mit Spule]
+[picture:650:a_antenne_verlaengerung:Antenna con bobina]
 </left>
 <right>
-* Die Antenne ist durch Einfügen einer Spule elektrisch verlängert.
+* L'antenna è stata elettricamente allungata inserendo una bobina.
 </right>
 
 ---
 [question:AG106]
 ---
 <left>
-[picture:563:a_antenne_verkuerzung:Antenne mit Kondensator]
+[picture:563:a_antenne_verkuerzung:Antenna con condensatore]
 </left>
 <right>
-* Die Antenne ist durch Einfügen eines Kondensators elektrisch verkürzt.
+* L'antenna è stata elettricamente accorciata inserendo un condensatore.
 </right>
 
 ---
 [question:AG107]
 ---
-## Bestimmung der mechanischen Länge
+## Determinazione della lunghezza meccanica
 
-* Zunächst wird festgestellt, ob die Antenne mechanisch zu kurz oder zu lang ist.
-* Ist die Antenne zu kurz, benötigt man eine Verlängerungsspule.
-* Andernfalls ist ein Verkürzungskondensator zur Kompensation erforderlich.
+* Innanzitutto si verifica se l'antenna è meccanicamente troppo corta o troppo lunga.
+* Se l'antenna è troppo corta, è necessaria una bobina di allungamento.
+* Altrimenti, è richiesto un condensatore di accorciamento per la compensazione.
 
 ---
 [question:AG108]

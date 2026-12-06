@@ -1,35 +1,35 @@
-## Halbleiter
+## Semiconduttori
 
 <left>
-* Bestehen aus einer Gitterstruktur
-* 4 geteilte Elektronen auf der äußeren Schale
-* Sind eigentlich Isolatoren
-* Können durch Temperaturanstieg, Licht oder Dotierung zu Leitern werden
+* Sono composti da una struttura reticolare
+* 4 elettroni condivisi nello strato esterno
+* Normalmente sono isolanti
+* Possono diventare conduttori a causa di un aumento di temperatura, esposizione alla luce o drogaggio
 </left>
 <right>
-[picture:854:a_silizium_halbleiter:Silizium Halbleiterkristall]
+[picture:854:a_silizium_halbleiter:Struttura cristallina del silicio semiconduttore]
 </right>
 <note>
-Häufige Halbleitergrundstoffe: Silizium (Si), Germanium (Ge), Galliumarsenid (GaAs), Indiumphosphid (InP), Zinkoxid (ZnO)
+Sostanze semiconduttrici comuni: silicio (Si), germanio (Ge), arseniuro di gallio (GaAs), fosfuro di indio (InP), ossido di zinco (ZnO)
 </note>
 ---
 [question:AB104]
 ---
-## Dotierung
+## Drogaggio
 
-* "Verunreinigung" der Halbleiter
-* Stoffe mit 5 Elektronen auf der äußeren Schale $\rightarrow$ Elektronenüberschuss $\rightarrow$ *n-Dotierung*
-* Stoffe mit 3 Elektronen auf der äußeren Schale $\rightarrow$ Elektronenmangel ("Loch") $\rightarrow$ *p-Dotierung*
+* «Contaminazione» dei semiconduttori
+* Sostanze con 5 elettroni nello strato esterno $\rightarrow$ eccesso di elettroni $\rightarrow$ *drogaggio di tipo N*
+* Sostanze con 3 elettroni nello strato esterno $\rightarrow$ carenza di elettroni («lacuna») $\rightarrow$ *drogaggio di tipo P*
 
 ---
 <left>
-[picture:855:a_n_dotierung:n-Dotierung mit Phosphor]
+[picture:855:a_n_dotierung:Drogaggio di tipo N con fosforo]
 </left>
 <right>
-[picture:856:a_p_dotierung:p-Dotierung mit Bor]
+[picture:856:a_p_dotierung:Drogaggio di tipo P con boro]
 </right>
 <note>
-Löcher sind eigentlich nicht beweglich, aber durch den Elektronenfluss sieht es so aus, als ob sie sich bewegen würden
+Le lacune non sono in realtà mobili, ma a causa del flusso di elettroni sembra che si muovano
 </note>
 ---
 [question:AB105]
@@ -37,45 +37,45 @@ Löcher sind eigentlich nicht beweglich, aber durch den Elektronenfluss sieht es
 [question:AB106]
 ---
 [question:AB107]
---- style="font-size: 0.7em;"
-## Kombination
+--- style=«font-size: 0.7em;»
+## Combinazione
 
 <left>
-[picture:857:a_pn_uebergang:PN-Übergang]
-* n-dotierter Halbleiter an p-dotieren Halbleiter
-* Elektronen aus dem n-dotieren Gebiet wandern in das p-dotierte Gebiet $\rightarrow$ *Diffusion*
+[picture:857:a_pn_uebergang:Giunzione PN]
+* Semiconduttore drogato di tipo N accoppiato a uno di tipo P
+* Gli elettroni del semiconduttore di tipo N migrano verso quello di tipo P $\rightarrow$ *diffusione*
 </left>
 <right>
-* Es entsteht eine *Verarmungszone* oder *Sperrschicht*
-* Über der *Sperrschicht* liegt ein elektrisches Feld
-* Austausch stoppt, sobald das elektrische Feld für die Elektronen zu stark ist
+* Si forma una *zona di svuotamento* o *strato di sbarramento*
+* Sullo *strato di sbarramento* si genera un campo elettrico
+* Lo scambio si arresta quando il campo elettrico diventa troppo intenso per gli elettroni
 </right>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 [question:AB108]
---- style="font-size: 0.7em;"
-## pn-Diode in Durchlassrichtung
+--- style=«font-size: 0.7em;»
+## Diodo a giunzione PN in verso diretto
 
 <left>
-[picture:956:a_pn_uebergang_mit_spannung:PN-Übergang mit externer Spannung]
-* Anlegen einer Spannung am p-Gebiet (*Anode*)
-* Spannung muss positiver als am n-Gebiet (*Kathode*) sein
+[picture:956:a_pn_uebergang_mit_spannung:Giunzione PN con tensione esterna]
+* Applicazione di una tensione positiva al semiconduttore di tipo P (*anodo*)
+* La tensione deve essere maggiore di quella applicata al semiconduttore di tipo N (*catodo*)
 </left>
 <right>
-* Spannung zieht Elektronen über die Sperrschicht hinweg
-* Sperrschicht wird abgebaut und ein Strom fließt in *Durchlassrichtung*
+* La tensione attira gli elettroni attraverso lo strato di sbarramento
+* Lo strato di sbarramento si riduce e la corrente fluisce in *polarizzazione diretta*
 </right>
 ---
 [question:AC402]
 ---
-### pn-Diode im Sperrbetrieb
+### Diodo a giunzione PN in polarizzazione inversa
 <left>
-[picture:957:a_pn_uebergang_mit_spannung:PN-Übergang mit externer Spannung]
-* Positive Spannung an der Kathode
+[picture:957:a_pn_uebergang_mit_spannung:Giunzione PN con tensione esterna]
+* Tensione positiva applicata al catodo
 </left>
 <right>
-* Sperrschicht vergrößert sich
-* Stromfluß stoppt und die Diode sperrt
+* Lo strato di sbarramento si espande
+* Il flusso di corrente si arresta e il diodo blocca la corrente
 </right>
 ---
 [question:AB109]

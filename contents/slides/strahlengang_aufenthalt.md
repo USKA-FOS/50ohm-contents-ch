@@ -1,22 +1,23 @@
-* Insbesondere im Mikrowellenbereich werden Parabol- oder Helixantennen verwendet
-* Hoher Antennengewinn
-* Aus wenig Eingangsleistung wird eine hohe Strahlungsleistung
-* $\qty{20}{\dB}$ sind üblich $\rightarrow\qty{1}{\watt}$ Sendeleistung werden $\qty{100}{\watt}$ Strahlungsleistung
+* In particolare nella gamma delle microonde si utilizzano antenne paraboliche o elicoidali
+* Alto guadagno d’antenna
+* Da poca potenza d’ingresso si ottiene un’elevata potenza irradiata
+* $\qty{20}{\dB}$ sono valori usuali $\rightarrow\qty{1}{\watt}$ di potenza di trasmissione corrispondono a $\qty{100}{\watt}$ di potenza irradiata
 
 <note>
-* 20dB = Faktor 100
+* 20dB = fattore 100
 </note>
 
 ---
-* Hohe elektromagnetische Felder in der Strahlungskeule
-* Gefahr für Körper, insbesondere Augen, Gehirn und Hoden
-* Kann zu Erkrankungen dieser Organe führen
-* Die Strahlung ist nicht direkt zu spüren
-* *Der Aufenthalt im direkten Strahlengang von Sendeantennen ist zu vermeiden!*
+* Alti campi elettromagnetici nel lobo di radiazione
+* Pericolo per il corpo, in particolare per occhi, cervello e testicoli
+* Può causare danni a questi organi
+* La radiazione non è direttamente percepibile
+* *È vietato sostare nel percorso diretto delle antenne trasmittenti!*
 
 ---
 [question:EK201]
 
+
 <note>
-* Aufgrund der sehr unterhaltsamen Distraktoren können einige Antworten direkt ausgeschlossen werden
+* Grazie ai distrattori molto divertenti, alcune risposte possono essere escluse direttamente
 </note>

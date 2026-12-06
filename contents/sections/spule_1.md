@@ -1,113 +1,135 @@
-Das dritte passive Bauelement in der Funktechnik – nach Widerstand und Kondensator – ist die *Spule*. Verschiedene Spulenarten und Ihre Schaltsymbole sind in den Abbildungen [ref:e_spulen] und [ref:e_schaltsymbole_spulen] dargestellt. Wie wir bereits im Kapitel zum magnetischen Feld gelernt haben, wird in einer Spule ein Magnetfeld erzeugt, sobald ein elektrischer Strom durch die Spule fließt. Die einfachste Bauform einer Spule ist die sogenannte gerade *Zylinderspule*, wie sie in Abbildung [ref:e_spule_Aufbau] gezeigt wird.
+Il terzo componente passivo nella tecnica radio – dopo la resistenza e il condensatore – è la *bobina*. Nelle figure [ref:e_spulen] e [ref:e_schaltsymbole_spulen] sono illustrate diverse tipologie di bobine e i relativi simboli circuitali. Come già appreso nel capitolo sul campo magnetico, in una bobina viene generato un campo magnetico non appena una corrente elettrica fluisce al suo interno. La forma costruttiva più semplice di una bobina è la cosiddetta *bobina cilindrica*, rappresentata nella figura [ref:e_spule_Aufbau].
+
 
 <margin>
-[photo:207:e_spulen:Verschiedene Bauformen von Spulen]
-[picture:942:e_schaltsymbole_spulen:Schaltsymbole für unterschiedliche Spulenarten]
-[picture:948:e_spule_Aufbau:Aufbau einer Spule]
+[photo:207:e_spulen:Varie tipologie costruttive di bobine]
+[picture:942:e_schaltsymbole_spulen:Simboli circuitali per diverse tipologie di bobine]
+[picture:948:e_spule_Aufbau:Struttura di una bobina]
 </margin>
 
 ---
 
-Eine Zylinderspule hat eine sogenannte Induktivität $L$, welche sich nach folgender Formel berechnet:
+Una bobina cilindrica possiede una induttanza $L$, calcolabile con la seguente formula:
+
 
 $L = \frac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
-Betrachtet man den Aufbau einer Spule, dann findet man also folgende Größen:
-1. $\mu_0$ ist die magnetische Feldkonstante, eine Naturkonstante mit dem Wert $\qty{1,2566e-6}{\henry\per\meter}$. Den Wert kann man immer in der Formelsammlung nachschlagen.
-2. $\mu_r$ ist eine Materialkonstante, denn der Spulenkern kann aus einem speziellen Material bestehen, das magnetische Felder verstärken kann.
-3. Die Anzahl $N$ der Spulenwindungen aus Kupferlackdraht oder versilbertem Kupferdraht.
-4. $A_S$ gibt die Querschnittsfläche des Spulenkerns an.
-5. Spulenlänge $l$
+
+Analizzando la struttura di una bobina, si identificano le seguenti grandezze:
+1. $\mu_0$ è la permeabilità del vuoto, una costante naturale con valore $\qty{1,2566e-6}{\henry\per\meter}$. Il valore può essere sempre consultato nella raccolta di formule.
+2. $\mu_r$ è una costante del materiale, poiché il nucleo della bobina può essere realizzato in un materiale specifico in grado di amplificare i campi magnetici.
+3. Il numero $N$ di spire della bobina, realizzate con filo di rame smaltato o rame argentato.
+4. $A_S$ indica l’area della sezione trasversale del nucleo della bobina.
+5. Lunghezza della bobina $l$
+
 
 [question:EA102]
 
+
 <indepth>
-Der Formelbuchstabe $L$ wurde zu Ehren des Professors Emil Lenz (1804–1864) aus St. Petersburg gewählt, der die nach ihm benannte Lenzsche Regel formulierte.
+Il simbolo $L$ è stato scelto in onore del professore Emil Lenz (1804–1864) di San Pietroburgo, che formulò la legge di Lenz.
 </indepth>
 
+
 <unit>
-Eine Spule besitzt die Induktivität $L$ mit der Einheit $\qty{1}{\volt\second\per\ampere}$, die üblicherweise in *Henry* ($\unit{\henry}$) angegeben wird. Die Einheit ist nach dem amerikanischen Physiker *Joseph Henry* (1797–1878) benannt. Eine Induktivität von $\qty{1}{\henry}$ liegt vor, wenn eine Stromänderung von $\qty{1}{\ampere}$ innerhalb einer Sekunde eine Selbstinduktionsspannung von $\qty{1}{\volt}$ hervorruft. In der Praxis liegen die Werte von Induktivitäten meist deutlich darunter und werden typischerweise in $\unit{\milli\henry}$, $\unit{\micro\henry}$ oder $\unit{\nano\henry}$ angegeben.
+Una bobina possiede un’induttanza $L$ con unità di misura $\qty{1}{\volt\second\per\ampere}$, solitamente espressa in *henry* ($\unit{\henry}$). L’unità prende il nome dal fisico statunitense *Joseph Henry* (1797–1878). Un’induttanza di $\qty{1}{\henry}$ si verifica quando una variazione di corrente di $\qty{1}{\ampere}$ in un secondo genera una tensione di autoinduzione di $\qty{1}{\volt}$. In pratica, i valori delle induttanze sono generalmente molto inferiori e vengono tipicamente espressi in $\unit{\milli\henry}$, $\unit{\micro\henry}$ o $\unit{\nano\henry}$.
 </unit>
 
 ---
 
-Mithilfe der Formel und den folgenden qualitativen Zusammenhängen kann man bereits eine Reihe von Prüfungsfragen lösen:
+Utilizzando la formula e le seguenti relazioni qualitative, è possibile risolvere una serie di domande d’esame:
 
-1. Die Induktivität steigt quadratisch mit der Windungszahl. Wenn die Windungszahl verdoppelt wird, dann steigt die Induktivität auf das Vierfache.
-2. Wenn die Spule zusammengedrückt wird, dann steigt die Induktivität $L$.
-3. Wenn die Querschnittsfläche vergrößert wird, dann steigt die Induktivität $L$.
-4. Wenn das Magnetfeld in der Spule durch ein geeignetes, magnetisch leitfähiges Material (z.B. Eisen) verstärkt wird, dann steigt die Induktivität $L$.
+
+1. L’induttanza cresce quadraticamente con il numero di spire. Se il numero di spire raddoppia, l’induttanza quadruplica.
+2. Se la bobina viene compressa, l’induttanza $L$ aumenta.
+3. Se l’area della sezione trasversale viene aumentata, l’induttanza $L$ cresce.
+4. Se il campo magnetico nella bobina viene amplificato da un materiale ad alta permeabilità magnetica (ad esempio ferro), l’induttanza $L$ aumenta.
 
 [question:EC305]
 
-Wenn man die Spule staucht, dann wird $l$ verkleinert. Dadurch steigt die Induktivität $L$.
+
+Se la bobina viene compressa, $l$ diminuisce. Di conseguenza, l’induttanza $L$ aumenta.
+
 
 [question:EC306]
 
-Wenn man die Spulenlänge $l$ verdoppelt, dann muss sich die Induktivität $L$ halbieren.
+
+Se la lunghezza della bobina $l$ raddoppia, l’induttanza $L$ si dimezza.
+
 
 [question:EC307]
 
-Wenn die Anzahl der Windungen $N$ verdoppelt wird, dann vervierfacht sich die Induktivität $L$.
 
-Wenn die Windungszahl verringert wird, dann sinkt die Induktivität, aber selbst bei einer halben oder Viertelwindung und sogar bei einem geraden Stück Draht ist noch eine geringe parasitäre Induktivität vorhanden.
+Se il numero di spire $N$ raddoppia, l’induttanza $L$ quadruplica.
+
+
+Se il numero di spire viene ridotto, l’induttanza diminuisce, ma anche con mezza spira o un quarto di spira, e persino con un semplice filo dritto, è comunque presente una piccola induttanza parassita.
+
 
 [question:EC304]
 
+
 ---
 
-Als *ferromagnetisch* bezeichnen wir eine bestimmte Klasse an Materialien, die auf atomarer Ebene kleine Elementarmagnete enthalten, die sich unter dem Einfluss eines äußeren magnetischen Felds ausrichten und so die *magnetische Flussdichte* stark erhöhen (mit der wir uns an dieser Stelle aber noch nicht beschäftigen). Unter den reinen chemischen Elementen sind nur Eisen, Kobalt und Nickel ferromagnetisch.
+Con il termine *ferromagnetico* si indicano particolari materiali che, a livello atomico, contengono piccoli magneti elementari che, sotto l’influenza di un campo magnetico esterno, si allineano e aumentano notevolmente la *densità di flusso magnetico* (argomento che non tratteremo in questa sede). Tra gli elementi chimici puri, solo ferro, cobalto e nichel sono ferromagnetici.
+
 
 <indepth>
-$\mu_r$, man sagt auch relative Permeabilität, ist bei ferromagnetischen Materialien sehr groß (bei Eisen zum Beispiel im Bereich von $300\dots\num{10000}$).
+$\mu_r$, detta anche permeabilità relativa, nei materiali ferromagnetici è molto elevata (nel ferro, ad esempio, nell’ordine di $300\dots\num{10000}$).
 </indepth>
-
 
 [question:EB204]
 
-Wenn man ein ferromagnetisches Material wie Eisen in die Spule einführt, dann wird das Magnetfeld verstärkt und die Induktivität steigt. 
 
-Wenn wir in eine Zylinderspule einen Kern aus einem gut leitenden (nicht-ferromagnetischen) Metall wie Aluminium oder Kupfer einführen, dann sinkt die Induktivität der Spule hingegen. Das liegt daran, dass das hochfrequente Magnetfeld der Spule in den Kernen Ströme, sogenannte Wirbelströme, erzeugt ("induziert"). Diese sekundären Ströme erzeugen wiederum Magnetfelder, die dem Magnetfeld der Spule entgegenwirken. Deshalb sinkt die Induktivität. Das magnetische Feld im Inneren des Kerns wird dabei reduziert. 
+Se si inserisce un materiale ferromagnetico come il ferro nella bobina, il campo magnetico viene amplificato e l’induttanza aumenta. Se invece si inserisce un nucleo realizzato in un metallo buon conduttore (non ferromagnetico) come alluminio o rame, l’induttanza della bobina diminuisce. Questo accade perché il campo magnetico ad alta frequenza della bobina induce correnti, dette correnti parassite, nel nucleo. Queste correnti secondarie generano a loro volta campi magnetici che si oppongono a quelli della bobina. Per questo motivo l’induttanza diminuisce. Il campo magnetico all’interno del nucleo viene così ridotto.
 
-Die in der folgenden Frage als richtig betrachtete Antwort ist die, dass das Magnetfeld nicht in den Kern eindringen kann und deshalb der Querschnitt des Feldes verringert. Das ist aber nicht ganz das, was physikalisch passiert. Einfach die "richtige" Antwort merken. 
+La risposta considerata corretta nella domanda seguente è quella secondo cui il campo magnetico non può penetrare nel nucleo, riducendo così la sezione del campo. Tuttavia, questa non è esattamente ciò che accade fisicamente. Basta ricordare la «risposta corretta».
 
 [question:EB205]
 
+
 ---
 
-Schauen wir uns, wie beim Kondensator auch, zuerst das Gleichstromverhalten der Spule an: Die Spule wird über einen Vorwiderstand an eine Gleichspannungsquelle angeschlossen, wie in Abbildung [ref:e_spule_einschalten] dargestellt. Im Moment des Einschaltens wird der Stromanstieg zunächst verzögert, sodass der Strom nicht sprunghaft, sondern nur allmählich bis zu seinem Maximalwert ansteigt.
+Analizziamo, come già fatto per il condensatore, il comportamento della bobina in corrente continua. La bobina viene collegata a un generatore di tensione continua tramite una resistenza in serie, come illustrato nella figura [ref:e_spule_einschalten]. Al momento dell’accensione, l’aumento della corrente viene inizialmente ritardato, per cui la corrente non sale istantaneamente al suo valore massimo, ma gradualmente.
 
-Ursache hierfür ist die Lenzsche Regel: Beim Anstieg des Stroms erzeugt die Spule eine Selbstinduktionsspannung, die der Stromänderung – und damit der Ursache – entgegenwirkt. Dadurch wird der Stromanstieg begrenzt. Da zu Beginn noch kein Strom fließt, fällt zunächst nahezu die gesamte angelegte Spannung an der Spule ab. Mit zunehmendem Strom nimmt diese Induktionsspannung ab, während der Strom weiter ansteigt.
+La causa è la legge di Lenz: durante l’aumento della corrente, la bobina genera una tensione di autoinduzione che si oppone alla variazione di corrente – e quindi alla sua causa. Questo limita l’aumento della corrente. Poiché inizialmente non scorre corrente, inizialmente quasi tutta la tensione applicata cade sulla bobina. Con l’aumentare della corrente, questa tensione di induzione diminuisce mentre la corrente continua a salire.
 
-Ist der stationäre Zustand erreicht, verhält sich die Spule bei Gleichstrom näherungsweise wie ein Stück Draht. Die an ihr abfallende Spannung ist dann praktisch null. Der zeitliche Verlauf der Spannung an der Spule ist in Abbildung [ref:e_spule_einschalten_spannung] dargestellt.
+Una volta raggiunto lo stato stazionario, la bobina si comporta, in corrente continua, approssimativamente come un semplice filo. La tensione ai suoi capi è quindi praticamente nulla. L’andamento temporale della tensione sulla bobina è illustrato nella figura [ref:e_spule_einschalten_spannung].
+
 
 <margin>
-[picture:1016:e_spule_einschalten:Stromkreis zur Untersuchung einer Spule]
+[picture:1016:e_spule_einschalten:Circuito per lo studio di una bobina]
 </margin>
 <margin>
-[picture:186:e_spule_einschalten_spannung:Spannungsverlauf beim Einschalten]
+[picture:186:e_spule_einschalten_spannung:Andamento della tensione all’accensione]
 </margin>
 
 [question:EC301]
 
+
 ---
 
-Im Ausschaltmoment will die Selbstinduktionsspannung den Stromfluss aufrechterhalten. Die Spule wirkt dann als Generator, dessen Induktionsspannung entgegengesetzt zur vorherigen Polarität entsteht. Damit verhält sich die Spule exakt gegenteilig zum Kondensator. Diese Vorgänge kann man gut mithilfe eines Oszilloskops wie in Abbildung [ref:e_Spulenstrom] beobachten.
+Al momento dello spegnimento, la tensione di autoinduzione cerca di mantenere il flusso di corrente. La bobina si comporta quindi come un generatore, la cui tensione di induzione si genera con polarità opposta rispetto a quella precedente. La bobina si comporta quindi esattamente al contrario del condensatore. Questi fenomeni possono essere osservati agevolmente con un oscilloscopio, come illustrato nella figura [ref:e_Spulenstrom].
+
 
 <margin>
-[photo:257:e_Spulenstrom:Ein-und Ausschaltverhalten der Spulenspannung und des Spulenstroms]
+[photo:257:e_Spulenstrom:Comportamento della tensione e della corrente della bobina all’accensione e allo spegnimento]
 </margin>
 
-Man kann deshalb Spulen auch zur Verzögerung benutzen. In der folgenden Frage,  steigt der Stromfluss durch Lampe 2 langsamer an, als durch Lampe 1, da eine Spule vorgeschaltet ist, deren Selbstinduktionsspannung den Einschaltstrom nur langsam ansteigen lässt.
+Per questo motivo, le bobine possono essere utilizzate anche per introdurre un ritardo. Nella domanda seguente, la corrente attraverso la lampada 2 aumenta più lentamente rispetto a quella attraverso la lampada 1, poiché è presente una bobina in serie la cui tensione di autoinduzione limita lentamente l’aumento della corrente all’accensione.
 
 [question:EC302]
 
-Ähnlich wie beim Kondensator verhält sich eine Spule unterschiedlich, wenn sie an Gleichspannung oder an Wechselspannung angeschlossen wird. In der Funktechnik ist vor allem das Verhalten an Wechselspannung wichtig. Deshalb schauen wir uns nun das Wechselstromverhalten an. 
 
-Die Spule zeigt, ähnlich wie ein Kondensator, einen Wechselstromwiderstand $X_{\textrm{L}}$, das heißt, obwohl der Spulendraht nur einen sehr kleinen ohmschen Widerstand (Leiterwiderstand) besitzt, fließt ein Strom, der aber mit steigender Frequenz der Wechselspannung kleiner wird:
+Come per il condensatore, anche la bobina si comporta diversamente se collegata a tensione continua o alternata. Nella tecnica radio, è soprattutto importante il comportamento in corrente alternata. Per questo motivo, analizziamo ora il comportamento in corrente alternata.
+
+La bobina, analogamente al condensatore, presenta una impedenza $X_{\textrm{L}}$, vale a dire che, nonostante il filo della bobina possieda solo una piccola resistenza ohmica (resistenza del conduttore), scorre una corrente che diminuisce all’aumentare della frequenza della tensione alternata:
+
 
 $X_{L} = \omega \cdot L = 2\cdot\pi\cdot f \cdot L$
 
-Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt.
+
+Dalla formula si deduce che l’impedenza aumenta all’aumentare della frequenza e diminuisce al diminuire della frequenza.
+
 
 [question:EC303]

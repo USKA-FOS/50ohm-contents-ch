@@ -1,21 +1,21 @@
-Die Ausbreitung einer elektromagnetischen Welle erfolgt, wie wir gelernt haben, mit Lichtgeschwindigkeit. Im Freiraum ist dies die Vakuumlichtgeschwindigkeit; im Leiter müssen wir den Verkürzungsfaktor berücksichtigen.
+La propagazione di un’onda elettromagnetica avviene, come abbiamo imparato, alla velocità della luce. Nello spazio libero si tratta della velocità della luce nel vuoto; nel conduttore, dobbiamo tenere conto del fattore di velocità.
 
 <margin>
-[picture:442:a_kabel_phasenverschiebung:Koaxialkabel mit definierter Länge]
+[picture:442:a_kabel_phasenverschiebung:Cavo coassiale di lunghezza definita]
 
-| X: Leitungslänge  | X: Phasenverschiebung |
-| $\lambda/4$       | $\qty{90}{\degree}$   |
-| $\lambda/2$       | $\qty{180}{\degree}$  |
-| $3/4\cdot\lambda$ | $\qty{270}{\degree}$  |
-| $\lambda$         | $\qty{360}{\degree}$  |
-[table:a_kabel_phasenverschiebung_table:Phasenverschiebung in Abhängigkeit von der Leitungslänge]
+| X: Lunghezza della linea | X: Sfasamento |
+| $\lambda/4$ | $\qty{90}{\degree}$ |
+| $\lambda/2$ | $\qty{180}{\degree}$ |
+| $3/4\cdot\lambda$ | $\qty{270}{\degree}$ |
+| $\lambda$ | $\qty{360}{\degree}$ |
+[table:a_kabel_phasenverschiebung_table:Sfasamento in funzione della lunghezza della linea]
 </margin>
 
-Innerhalb eines Leiters kommt es daher zwischen Anfang und Ende der Leitung zu einer Zeitverzögerung, da die Ausbreitungsgeschwindigkeit nicht unendlich ist: Wenn bei der Übertragung einer Sinusschwingung zu einem Zeitpunkt die positive Spitzenspannung an einem Ende anliegt, dann liegt diese erst ein wenig später am anderen Ende an. Da sich Sinusschwingungen wiederholen, geben wir diese Verzögerung als Phasenverschiebung von $\qty{0}{\degree}$ bis $\qty{360}{\degree}$ an, wobei $\qty{360}{\degree}$ einer Schwingungsperiode entspricht. Aufgrund der Wiederholung der Welle entspricht $\qty{360}{\degree}$ daher wieder $\qty{0}{\degree}$.
+All’interno di un conduttore, tra l’inizio e la fine della linea si verifica quindi un ritardo temporale, poiché la velocità di propagazione non è infinita: se durante la trasmissione di un’oscillazione sinusoidale, in un determinato istante, la tensione di picco positiva è presente a un’estremità, essa sarà presente solo dopo un breve intervallo all’altra estremità. Poiché le oscillazioni sinusoidali si ripetono, esprimiamo questo ritardo come sfasamento da $\qty{0}{\degree}$ a $\qty{360}{\degree}$, dove $\qty{360}{\degree}$ corrisponde a un periodo di oscillazione. A causa della periodicità dell’onda, $\qty{360}{\degree}$ corrisponde quindi nuovamente a $\qty{0}{\degree}$.
 
-Bei den folgenden Prüfungsfragen wurde der Verkürzungsfaktor bereits berücksichtigt, da von der *elektrischen Länge* eines Koaxialkabels die Rede ist, weshalb das Kabel mechanisch länger sein kann. Wir können daher die Länge direkt in die Phasenverschiebung in Grad umrechnen: Eine Wellenlänge ($\lambda$) entspricht genau $\qty{360}{\degree}$, und Bruchteile davon entsprechend einer proportional kleineren Phasenverschiebung. So entspricht beispielsweise $\lambda / 2$ genau $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$ oder $\lambda / 4$ genau $\frac{\qty{360}{\degree}}{4} = \qty{90}{\degree}$. Die Tabelle [ref:a_kabel_phasenverschiebung_table] zeigt die Phasenverschiebung in Abhängigkeit von der Leitungslänge.
+Nelle seguenti domande d’esame, il fattore di velocità è già stato considerato, poiché si parla della *lunghezza elettrica* di un cavo coassiale, motivo per cui il cavo può essere meccanicamente più lungo. Possiamo quindi convertire direttamente la lunghezza nello sfasamento in gradi: una lunghezza d’onda ($\lambda$) corrisponde esattamente a $\qty{360}{\degree}$, e le frazioni di essa corrispondono a uno sfasamento proporzionalmente minore. Ad esempio, $\lambda / 2$ corrisponde esattamente a $\frac{\qty{360}{\degree}}{2} = \qty{180}{\degree}$, mentre $\lambda / 4$ corrisponde a $\frac{\qty{360}{\degree}}{4} = \qty{90}{\degree}$. La tabella [ref:a_kabel_phasenverschiebung_table] mostra lo sfasamento in funzione della lunghezza della linea.
 
 [question:AG407]
 [question:AG408]
 
-In den folgenden Abschnitten werden wir anschauen, wie diese Phasenverschiebung in der Praxis ausgenutzt werden kann.
+Nei paragrafi successivi esamineremo come questo sfasamento possa essere sfruttato nella pratica.

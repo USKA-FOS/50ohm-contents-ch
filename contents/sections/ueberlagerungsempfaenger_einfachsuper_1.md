@@ -1,39 +1,51 @@
-Als einfachsten Empfänger haben wir den Detektor-Empfänger im vorherigen Kapitel kennengelernt. Beim Detektor-Empfänger handelt es sich um einen sog. Geradeaus-Empfänger, den wir auch schon im Abschnitt [sec:detektorempfänger] kennen gelernt haben. Beim Geradeausempfänger wie in Abbildung [ref:e_geradeausempfänger] gezeigt, wird das Signal nach Empfang und ggf. Verstärkung nur noch demoduliert. Dieses Empfängerkonzept hat jedoch den Nachteil einer schlechten Selektivität (Trennschärfe). Um das zu verbessern könnte man den Eingangsfilterblock (2) aus mehreren Filtern kombinieren um die Trennschärfe zu erhöhen. Dann müssten aber beim Wechsel der Empfangsfrequenz alle diese Filter angepasst werden und das ist sehr aufwändig. Aus diesem Grund wurde der *Überlagerungsempfänger* (vgl. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper]) entwickelt, welcher in der Fachsprache auch *Superheterodyn* oder *Superhet* genannt wird.
+Come ricevitore più semplice abbiamo conosciuto nel capitolo precedente il ricevitore a rivelatore. Il ricevitore a rivelatore è un cosiddetto ricevitore lineare, che abbiamo già imparato a conoscere nella classe N. Nel ricevitore lineare, come mostrato nella figura [ref:e_geradeausempfänger], il segnale, dopo la ricezione e, se necessario, l’amplificazione, viene solo demodulato. Questo concetto di ricevitore presenta tuttavia lo svantaggio di una scarsa selettività (potere risolutivo). Per migliorare questo aspetto, si potrebbe combinare il blocco del filtro di ingresso (2) con più filtri per aumentare il potere risolutivo. Tuttavia, in tal caso, al variare della frequenza di ricezione tutti questi filtri dovrebbero essere adattati, il che risulta molto laborioso. Per questo motivo è stato sviluppato il *ricevitore supereterodina* (cfr. figura [ref:ueberlagerungsempfaenger_einfachsuper]), che nella terminologia tecnica viene anche chiamato *Superheterodyn* o semplicemente *Superhet*.
+
 
 <margin>
-[picture:736:e_geradeausempfänger:Geradeausempfänger]
+[picture:736:e_geradeausempfänger:Ricevitore lineare]
 </margin>
 
 <margin>
-[picture:803:ueberlagerungsempfaenger_einfachsuper:Überlagerungsempfänger mit Verstärkern]
+[picture:803:ueberlagerungsempfaenger_einfachsuper:Ricevitore supereterodina con amplificatori]
 </margin>
 
 ---
 
-Die Idee des Überlagerungsempfängers ist ebenso einfach wie genial. Anstelle abstimmbarer Filter wird ein variabler Oszillator (VFO) eingesetzt, mit dessen Hilfe das empfangene Signal zunächst auf eine feste Frequenz, die sogenannte Zwischenfrequenz $f_z$ (oft auch ZF genannt), umgesetzt wird. Für diese feste Zwischenfrequenz lassen sich sehr trennscharfe und hochwertige Filter realisieren. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper_filter] veranschaulicht dieses Prinzip.
+
+L’idea del ricevitore supereterodina è semplice quanto geniale. Al posto di filtri sintonizzabili, viene impiegato un oscillatore variabile (VFO), grazie al quale il segnale ricevuto viene prima convertito su una frequenza fissa, la cosiddetta frequenza intermedia $f_z$ (spesso chiamata anche IF). Per questa frequenza intermedia fissa è possibile realizzare filtri molto selettivi e di alta qualità. La figura [ref:ueberlagerungsempfaenger_einfachsuper_filter] illustra questo principio.
+
 
 <margin>
-[picture:913:ueberlagerungsempfaenger_einfachsuper_filter:Überlagerungsempfänger mit Filtern]
+[picture:913:ueberlagerungsempfaenger_einfachsuper_filter:Ricevitore supereterodina con filtri]
 </margin>
 
-Das Eingangsfilter lässt zunächst nur den gewünschten Frequenzbereich, beispielsweise den Kurzwellenbereich, passieren. Anschließend setzt ein Mischer das Eingangssignal zusammen mit der Frequenz des VFO auf die konstante Zwischenfrequenz um, zum Beispiel auf $\qty{455}{\kilo\hertz}$. Im konkreten Beispiel kann der VFO zwischen $\qty{3,455}{\mega\hertz}$ und $\qty{30,455}{\mega\hertz}$ eingestellt werden, um den gesamten Bereich der Kurzwelle heruntermischen zu können. Der entscheidende Vorteil des Überlagerungsempfängers gegenüber dem Geradeausempfänger liegt genau in dieser konstanten Zwischenfrequenz: Die Filterung des Signals kann optimal auf eine feste Frequenz abgestimmt werden, wodurch eine sehr hohe Selektivität, also Trennschärfe, erreicht wird.
+
+Il filtro di ingresso lascia passare inizialmente solo la banda di frequenza desiderata, ad esempio la banda delle onde corte. Successivamente, un mixer converte il segnale di ingresso insieme alla frequenza del VFO sulla frequenza intermedia costante, ad esempio $\qty{455}{\kilo\hertz}$. Nel caso specifico, il VFO può essere impostato tra $\qty{3,455}{\mega\hertz}$ e $\qty{30,455}{\mega\hertz}$ per poter convertire verso il basso l’intera banda delle onde corte. Il vantaggio decisivo del ricevitore supereterodina rispetto al ricevitore lineare risiede proprio in questa frequenza intermedia costante: la filtrazione del segnale può essere ottimamente sintonizzata su una frequenza fissa, ottenendo così un’elevata selettività, cioè un elevato potere risolutivo.
+
 
 ---
 
-Da die Filter nicht abstimmbar sein müssen, können sie hinsichtlich Bandbreite und Flankensteilheit gezielt optimiert werden, etwa durch den Einsatz von Quarz-, Keramik- oder digitalen Filtern. So lassen sich beispielsweise für Sprachübertragung (SSB) Filter mit einer Bandbreite von etwa $\qty{2,4}{\kilo\hertz}$ und für Telegrafie (CW) schmalbandige Filter mit etwa $\qty{300}{\hertz}$ einsetzen. Auch für andere Übertragungsverfahren wie AM, FM oder digitale Modi können entsprechend angepasste Filter verwendet werden.
 
-Durch dieses Konzept erreicht der Überlagerungsempfänger eine deutlich höhere Trennschärfe als der Geradeausempfänger. Ein weiterer Vorteil besteht darin, dass alle nachfolgenden Baugruppen stets mit derselben Zwischenfrequenz arbeiten und daher ebenfalls nicht abstimmbar ausgeführt werden müssen, was den Aufbau vereinfacht und die Empfangsqualität verbessert.
+Poiché i filtri non devono essere sintonizzabili, possono essere ottimizzati in modo mirato per quanto riguarda la larghezza di banda e la pendenza del fronte, ad esempio mediante l’impiego di filtri a quarzo, ceramici o digitali. In questo modo, ad esempio, per la trasmissione vocale (SSB) si possono utilizzare filtri con una larghezza di banda di circa $\qty{2,4}{\kilo\hertz}$ e per la telegrafia (CW) filtri a banda stretta con circa $\qty{300}{\hertz}$. Anche per altre modalità di trasmissione come AM, FM o modi digitali possono essere utilizzati filtri appositamente adattati.
+
+
+Grazie a questo concetto, il ricevitore supereterodina raggiunge un potere risolutivo notevolmente superiore rispetto al ricevitore lineare. Un ulteriore vantaggio consiste nel fatto che tutti i moduli successivi lavorano sempre con la stessa frequenza intermedia e quindi non devono essere realizzati come sintonizzabili, il che semplifica la struttura e migliora la qualità della ricezione.
+
 
 [question:EF102]
 
-Überlagerungsempfänger können mit einer oder mehreren Zwischenfrequenzen arbeiten. Im einfachsten Fall handelt es sich um einen Direktüberlagerungsempfänger, bei dem die Zwischenfrequenz die gewünschte NF-Frequenz ist. Zu diesem Zweck muss die Oszillatorfrequenz sehr nahe an der Empfangsfrequenz liegen.
+
+I ricevitori supereterodina possono funzionare con una o più frequenze intermedie. Nel caso più semplice si tratta di un ricevitore a conversione diretta, in cui la frequenza intermedia è la frequenza BF desiderata. A tal fine, la frequenza dell’oscillatore deve essere molto vicina alla frequenza di ricezione.
+
 
 [question:EF208]
 
-Ein Überlagerungsempfänger hat jedoch auch einige Nachteile, insbesondere das Auftreten sogenannter Spiegelfrequenzen. Diese Problematik sowie fortgeschrittene Empfängerkonzepte wie der Mehrfachsuper mit mehreren Zwischenfrequenzen werden wir erst im Abschnitt [sec:doppelueberlagerungsempfaenger_doppelsuper] genauer behandeln.
+
+Un ricevitore supereterodina presenta tuttavia anche alcuni svantaggi, in particolare la comparsa delle cosiddette frequenze immagine. Questa problematica, così come concetti avanzati di ricevitore come il multiplo supereterodina con più frequenze intermedie, verranno trattati in modo approfondito solo nella classe A.
+
 
 <indepth>
-Der Erfinder des Überlagerungsempfängers lässt sich nicht eindeutig benennen. Dies liegt unter anderem daran, dass seine Entwicklung in die Zeit des Ersten Weltkriegs fällt, in der alle beteiligten Kriegsparteien intensiv an der Verbesserung der Funk- und Radiotechnik arbeiteten. Unabhängig voneinander beschäftigten sich um das Jahr 1918 mehrere Forscher mit diesem Funktionsprinzip, darunter Edwin Armstrong in den USA, Lucien Lévy in Frankreich sowie Walter Schottky in Deutschland.
-  
-Der Begriff Heterodyn beziehungsweise Superheterodyn ist eine Wortneubildung. Er setzt sich aus dem lateinischen super („über“) sowie den griechischen Wörtern hetero („verschieden“) und dynamis („Kraft“ bzw. „Wirkung“) zusammen. Der Name beschreibt das grundlegende Funktionsprinzip des Überlagerungsempfängers: die Mischung zweier Signale unterschiedlicher Frequenz zur Erzeugung einer neuen Frequenz.
+L’inventore del ricevitore supereterodina non può essere identificato in modo univoco. Ciò è dovuto anche al fatto che il suo sviluppo risale al periodo della Prima guerra mondiale, durante il quale tutte le parti in conflitto lavoravano intensamente al miglioramento delle tecniche radiofoniche e di radiocomunicazione. A partire dal 1918 circa, diversi ricercatori, indipendentemente l’uno dall’altro, si dedicarono a questo principio di funzionamento, tra cui Edwin Armstrong negli Stati Uniti, Lucien Lévy in Francia e Walter Schottky in Germania.
+
+Il termine eterodina o supereterodina è una neoformazione lessicale. Deriva dal latino super («sopra») e dalle parole greche hetero («diverso») e dynamis («forza» o «effetto»). Il nome descrive il principio di funzionamento fondamentale del ricevitore supereterodina: la miscelazione di due segnali di frequenza diversa per generare una nuova frequenza.
 </indepth>

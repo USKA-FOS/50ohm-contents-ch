@@ -1,25 +1,25 @@
-Eine Empfangsantenne kann aus einem kurzen Draht im Zimmer bestehen oder als größere Außenanlage aufgebaut sein. Sobald eine Antenne im Freien montiert wird, müssen mechanische Sicherheit, Abstände und örtliche Vorschriften beachtet werden.
+Un'antenna ricevente può essere costituita da un semplice filo corto all'interno della stanza o da un impianto esterno più grande. Non appena un'antenna viene montata all'aperto, devono essere rispettate la sicurezza meccanica, le distanze e le normative locali.
 
-* Antennen und Masten müssen Wind und Wetter standhalten.
-* Zu Freileitungen und anderen Energieleitungen ist ein großer Sicherheitsabstand einzuhalten.
-* Für Blitzschutz und Potentialausgleich ist fachkundiger Rat (z. B. durch eine Blitzschutzfachkraft) erforderlich.
-* Wege, Nachbargrundstücke und öffentliche Flächen dürfen nicht gefährdet werden.
-* Miet-, Bau- und Denkmalschutzrecht müssen beachtet werden.
+* Le antenne e i pali devono resistere a vento e intemperie.
+* Deve essere mantenuta una grande distanza di sicurezza da linee aeree e altri conduttori di energia.
+* Per la protezione contro i fulmini e l'equipotenzialità è necessario il parere di un esperto (ad esempio un tecnico specializzato in protezione contro i fulmini).
+* Non devono essere messi in pericolo sentieri, proprietà dei vicini e aree pubbliche.
+* Devono essere rispettate le normative edilizie, di locazione e di tutela dei monumenti.
 
 <attention>
-Eine herabfallende Antenne oder die Annäherung an eine Stromleitung kann lebensgefährlich sein. Außenantennen nie allein und nie bei Gewitter auf- oder abbauen.
+Un'antenna che cade o l'avvicinamento a una linea elettrica può essere mortale. Non montare o smontare mai antenne esterne da soli o durante un temporale.
 </attention>
 
 ---
 
-Für Schäden gegenüber Dritten haftet grundsätzlich der Betreiber der Antennenanlage. Das gilt auch dann, wenn die Anlage nur zum Empfang genutzt wird.
+Per eventuali danni a terzi, il gestore dell'impianto di antenna è generalmente responsabile. Questo vale anche se l'impianto viene utilizzato solo per la ricezione.
 
 <tip>
-Mitglieder des DARC haben automatisch eine Haftpflichtversicherung für von ihnen betriebene Antennenanlagen, sofern sie vorschriftsmäßig aufgebaut sind. Die Versicherungsleistung ist bereits im Mitgliedsbeitrag enthalten.
+I membri del DARC hanno automaticamente una copertura assicurativa per le antenne da loro gestite, purché siano state installate correttamente. La copertura assicurativa è già inclusa nella quota associativa.
 
-Für den Einstieg ist eine kleine, sicher montierte Empfangsantenne besser als eine große improvisierte Konstruktion. Der örtliche DARC-Ortsverband kann bei Planung und Aufbau helfen.
+Per iniziare, una piccola antenna ricevente montata in modo sicuro è migliore di una grande struttura improvvisata. La sezione locale del DARC può aiutare nella pianificazione e nell'installazione.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Iscriviti ora al DARC!](https://50ohm.de/mw)
 </tip>
 
 [question:VE707]

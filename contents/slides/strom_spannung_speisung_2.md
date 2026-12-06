@@ -1,8 +1,8 @@
-## Stromspeisung bei ungeradzahligen Vielfachen
+## Alimentazione in corrente per multipli dispari
 
-* Mittengespeister Halbwellendipol  
-* Strom an Grundfrequenz und ungeraden Vielfachen  
-* Ungerade Frequenzen: zusätzliche Stromzufuhr
+* Dipolo a semionda alimentato al centro  
+* Corrente alla frequenza fondamentale e ai multipli dispari  
+* Frequenze dispari: alimentazione aggiuntiva in corrente
 
 ---
 
@@ -10,11 +10,11 @@
 
 ---
 
-## Spannungsspeisung bei geraden Vielfachen
+## Alimentazione in tensione per multipli pari
 
-* Bei geraden Vielfachen: Spannungsspeisung  
-* Speisepunkt liegt am Spannungsbauch  
-* Erzeugt hohe Spannung statt Strom
+* Per multipli pari: alimentazione in tensione  
+* Punto di alimentazione si trova al ventre di tensione  
+* Genera alta tensione invece di corrente
 
 ---
 

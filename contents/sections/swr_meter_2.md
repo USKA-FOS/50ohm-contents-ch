@@ -1,48 +1,48 @@
-Im Abschnitt [sec:swr_meter_1] haben wir das SWR-Meter und seine Anwendung bereits kennengelernt. Im HB9-Kurs wollen wir jetzt verstehen, wie ein Stehwellenmessgerät intern funktioniert. Ein SWR-Meter besteht in der Regel aus zwei Richtkopplern. Zu nächst wollen wir uns mit deren Funktionsweise vertraut machen. 
+Nella classe E abbiamo già imparato a conoscere il rosmetro e il suo utilizzo. Nella classe A vogliamo capire come funziona internamente un misuratore di ROS. Un rosmetro è composto solitamente da due accoppiatori direzionali. Prima di tutto vogliamo familiarizzare con il loro funzionamento.
 
-Ein *Richtkoppler* dient dazu, einen kleinen Teil eines HF-Signals aus einer Speiseleitung auszukoppeln. Seine Besonderheit besteht darin, dass er dabei unterscheiden kann, in welche Richtung sich die Welle auf der Leitung ausbreitet. Dazu wird das Signal auf zwei unterschiedliche Arten erfasst. Über eine kapazitive Kopplung wird eine Spannung $U_C$ gewonnen, die von der Spannung auf der Speiseleitung abhängt. Gleichzeitig erzeugt die induktive Kopplung eine Spannung $U_I$, die vom Strom auf der Speiseleitung abhängt. Der Richtkoppler wird so dimensioniert, dass die kapazitiv und induktiv gewonnenen Signalanteile an seinen Ausgängen gleich groß sind. An den beiden Ausgängen werden diese Anteile jedoch mit unterschiedlichem Vorzeichen miteinander kombiniert.
+Un *accoppiatore direzionale* serve a prelevare una piccola parte di un segnale RF da una linea di alimentazione. La sua particolarità consiste nel poter distinguere la direzione di propagazione dell'onda sulla linea. A questo scopo, il segnale viene rilevato in due modi diversi. Tramite un accoppiamento capacitivo si ottiene una tensione $U_C$ che dipende dalla tensione presente sulla linea di alimentazione. Allo stesso tempo, l'accoppiamento induttivo genera una tensione $U_I$ che dipende dalla corrente sulla linea di alimentazione. L'accoppiatore direzionale viene dimensionato in modo che le componenti del segnale ottenute per via capacitiva e induttiva siano di uguale ampiezza alle sue uscite. Tuttavia, alle due uscite queste componenti vengono combinate con segno opposto.
 
-Bei einer Welle, die sich in einer bestimmten Richtung auf der Leitung ausbreitet, z. B. von links nach rechts wie in Abbildung [ref:a_richtkoppler_rechts_links] dargestellt, addieren sich die kapazitiv und induktiv gewonnenen Spannungen an einem Ausgang. Am anderen Ausgang sind sie gegensinnig und heben sich im Idealfall gegenseitig auf. Das Signal erscheint daher hauptsächlich an nur einem der beiden Ausgänge.
+Per un'onda che si propaga in una direzione specifica sulla linea, ad esempio da sinistra a destra come mostrato nella figura [ref:a_richtkoppler_rechts_links], le tensioni ottenute per via capacitiva e induttiva si sommano a una delle uscite. All'altra uscita sono invece opposte e, in condizioni ideali, si annullano a vicenda. Il segnale appare quindi principalmente a una sola delle due uscite.
 
 <margin>
-[picture:1109:a_richtkoppler_rechts_links:Richtkoppler, die Welle läuft von links nach rechts]
+[picture:1109:a_richtkoppler_rechts_links:Accoppiatore direzionale, l'onda si propaga da sinistra a destra]
 </margin>
 
 ---
 
-Kehrt sich die Ausbreitungsrichtung der Welle um, wie z. B. von rechts nach links wie in Abbildung [ref:a_richtkoppler_rechts_links] dargestellt, kehrt sich auch die Richtung des Stroms relativ zur Spannung um. Dadurch ändert die induktiv gekoppelte Spannung $U_I$ ihr Vorzeichen, während sich die kapazitiv gekoppelte Spannung $U_C$ entsprechend der Leitungsspannung ergibt.
+Se la direzione di propagazione dell'onda si inverte, ad esempio da destra a sinistra come mostrato nella figura [ref:a_richtkoppler_rechts_links], anche la direzione della corrente rispetto alla tensione si inverte. Di conseguenza, la tensione accoppiata induttivamente $U_I$ cambia segno, mentre la tensione accoppiata capacitivamente $U_C$ dipende dalla tensione sulla linea.
 
 <margin>
-[picture:1110:a_richtkoppler_rechts_links:Richtkoppler, die Welle läuft von rechts nach links]
+[picture:1110:a_richtkoppler_rechts_links:Accoppiatore direzionale, l'onda si propaga da destra a sinistra]
 </margin>
 
-Damit vertauschen sich auch die beiden Ausgänge des Richtkopplers: Der Ausgang, an dem sich die beiden Anteile zuvor addiert haben, wird nun weitgehend ausgelöscht, während sie sich am anderen Ausgang addieren.
+In questo modo si invertono anche le due uscite dell'accoppiatore direzionale: l'uscita in cui precedentemente le componenti si sommavano viene ora ampiamente annullata, mentre all'altra uscita si sommano.
 
-Auf diese Weise kann ein Richtkoppler zwischen einer *vorlaufenden Welle* in Richtung Antenne und einer *rücklaufenden Welle* in Richtung Sender unterscheiden.
+In questo modo un accoppiatore direzionale può distinguere tra un'*onda in anticipo di fase* diretta verso l'antenna e un'*onda riflessa* diretta verso il trasmettitore.
 
 ---
 
-Diese Eigenschaft der Richtkoppler wird in einem *Stehwellenmessgerät* beziehungsweise *SWR-Meter* genutzt: Man misst hierzu die  die Ausgangsspannungen zweier in die Leitung eingeschleifter Richtkoppler, die in gegensätzlicher Richtung betrieben werden. Die HF-Spannungen an den Ausgängen der Richtkoppler werden mit Dioden gleichgerichtet und geglättet. Dadurch entstehen Gleichspannungen, die mit einem Messinstrument angezeigt werden können.
+Questa proprietà degli accoppiatori direzionali viene sfruttata in un *misuratore di ROS* o *rosmetro*: per misurare, si rilevano le tensioni di uscita di due accoppiatori direzionali inseriti nella linea e funzionanti in direzioni opposte. Le tensioni RF alle uscite degli accoppiatori direzionali vengono rettificate e filtrate con diodi. In questo modo si ottengono tensioni continue che possono essere visualizzate con uno strumento di misura.
 
 [question:AI401]
 
-Die Abbildung [ref:a_rswr_meter] zeigt den prinzipiellen Aufbau eines Stehwellenmessgeräts mit zwei Richtkopplern. Dabei nehmen wir an, dass sich der Sender auf der linken und die Antenne auf der rechten Seite befindet.
+La figura [ref:a_rswr_meter] mostra la struttura di principio di un rosmetro con due accoppiatori direzionali. Supponiamo che il trasmettitore si trovi sul lato sinistro e l'antenna su quello destro.
 
 [question:AI402]
 
-Der obere Leiter ist Teil der Speiseleitung zwischen Sender und Antenne. An ihm werden zwei Größen erfasst: Über die kapazitive Kopplung wird ein kleiner Anteil der HF-Spannung ausgekoppelt. Über die induktive Kopplung wird gleichzeitig ein Anteil gewonnen, der vom Strom auf der Speiseleitung abhängt.
+Il conduttore superiore fa parte della linea di alimentazione tra trasmettitore e antenna. Su di esso vengono rilevate due grandezze: tramite l'accoppiamento capacitivo viene prelevata una piccola parte della tensione RF. Contemporaneamente, tramite l'accoppiamento induttivo, viene ottenuta una componente che dipende dalla corrente sulla linea di alimentazione.
 
-Die jeweils nicht zur Messung verwendete Seite der Koppelleitung wird mit einem *Abschlusswiderstand* abgeschlossen. Dieser Widerstand entspricht näherungsweise dem Wellenwiderstand $Z_0$ der Koppelleitung. Dadurch wird die dort ankommende HF-Leistung aufgenommen und nicht wieder in die Koppelleitung zurückreflektiert. Solche Reflexionen würden die Trennung zwischen vorlaufender und rücklaufender Welle verschlechtern.
+Il lato della linea di accoppiamento non utilizzato per la misura viene terminato con una *resistenza di terminazione*. Questa resistenza corrisponde approssimativamente all'impedenza caratteristica $Z_0$ della linea di accoppiamento. In questo modo, la potenza RF che giunge viene assorbita e non riflessa nuovamente nella linea di accoppiamento. Tali riflessioni peggiorerebbero la separazione tra onda in anticipo di fase e onda riflessa.
 
-Diese beiden Signalanteile werden im Richtkoppler miteinander kombiniert. Für eine Welle, die vom Sender zur Antenne läuft, addieren sie sich in einem der beiden Koppler, während sie sich im anderen weitgehend gegenseitig aufheben. Bei einer Welle in der entgegengesetzten Richtung ist es genau umgekehrt.
+Queste due componenti del segnale vengono combinate nell'accoppiatore direzionale. Per un'onda che viaggia dal trasmettitore all'antenna, le componenti si sommano in uno dei due accoppiatori, mentre nell'altro si annullano quasi completamente. Per un'onda che viaggia nella direzione opposta, avviene il contrario.
 
-Die beiden nahezu spiegelbildlich aufgebauten Schaltungsteile können dadurch unterschiedliche Laufrichtungen erfassen:
+I due circuiti, costruiti quasi specularmente, possono quindi rilevare direzioni di propagazione diverse:
 
-* Der eine Richtkoppler liefert ein Signal proportional zur *vorlaufenden Welle* vom Sender zur Antenne.
-* Der andere Richtkoppler liefert ein Signal proportional zur *rücklaufenden Welle* von der Antenne zum Sender.
+* Un accoppiatore direzionale fornisce un segnale proporzionale all'*onda in anticipo di fase* dal trasmettitore all'antenna.
+* L'altro accoppiatore direzionale fornisce un segnale proporzionale all'*onda riflessa* dall'antenna al trasmettitore.
 
-Die ausgekoppelten Signale sind zunächst HF-Wechselspannungen. Die Dioden richten diese Spannungen gleich, und die Kondensatoren glätten sie. Dadurch entstehen Gleichspannungen, die mit den beiden Messwerken eines Kreuzzeigerinstruments angezeigt werden können, oder durch einen Mikrocontroller mit A/D-Umsetzer gemessern werden können. Die einstellbaren Widerstände dienen dabei zum Abgleich beziehungsweise zur Kalibrierung der Anzeige. Sie sind von den Abschlusswiderständen der Koppelleitungen zu unterscheiden, die für einen reflexionsarmen Abschluss mit $Z_0$ sorgen.
+I segnali prelevati sono inizialmente tensioni alternate RF. I diodi rettificano queste tensioni e i condensatori le filtrano. In questo modo si ottengono tensioni continue che possono essere visualizzate con le due lancette di un strumento a bobina mobile incrociata o misurate tramite un microcontrollore con convertitore digitale. Le resistenze regolabili servono per la regolazione o la calibrazione della visualizzazione. Vanno distinte dalle resistenze di terminazione delle linee di accoppiamento, che garantiscono una terminazione a bassa riflessione con $Z_0$.
 
 <margin>
-[picture:499:a_rswr_meter:SWR-Meter mit zwei Richtkopplern]
+[picture:499:a_rswr_meter:Rosmetro con due accoppiatori direzionali]
 </margin>

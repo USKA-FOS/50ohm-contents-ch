@@ -1,47 +1,100 @@
 <margin>
-[picture:542:n_digital_voice_repeaternetwork:Relaisnetzwerk für Digital Voice: Relais DB0FZ mit Internetanschluss, Hotspot DN9YI und Relais DB0HOB mit Richtfunkanbindung an DB0FZ]
+[picture:542:n_digital_voice_repeaternetwork:Rete per Voice digitale: stazione ripetitore DB0FZ con connessione a Internet, Hotspot DN9YI e stazione ripetitore DB0HOB con collegamento radio direzionale a DB0FZ]
 </margin>
 
-Auch Sprache kann digital übertragen werden, z. B. mit den Übertragungsverfahren DMR, D-Star, C4FM und M17. Dies kann, je nach Verfahren, mit einem Computer oder auch mit einem dafür geeigneten Funkgerät erfolgen. Damit kann man über vernetzte VHF- oder UHF-Relais mit Funkamateuren auf der ganzen Welt funken. Wenn zwei oder mehr Relais vernetzt sind, können Sendungen, die von einer der Relais empfangen wurden, über ein Netzwerk, z. B. das HAMNET oder das Internet, weitergeleitet und auf anderen verbundenen Stationen wieder ausgestrahlt werden. Um sich den Zugriff auf einen solchen Relaisverbund zu ermöglichen, kann man auch zu Hause einen sogenannten Hotspot betreiben. Solange keine entsprechende Genehmigung für eine fernbediente Station vorliegt, darf der Betrieb eines Hotspots nur als besetzte Station erfolgen, d. h. man muss den Sender abschalten, wenn er nicht vor Ort beaufsichtigt wird. Auf Kurzwelle werden digitale Sprachverbindungen hauptsächlich direkt hergestellt, beispielsweise mit FreeDV.
+Anche la voce può essere trasmessa in digitale, ad esempio con le tecniche di trasmissione DMR, D-Star, C4FM e M17. A seconda della tecnica utilizzata, ciò può avvenire tramite un computer o un apparecchio radio idoneo. In questo modo è possibile comunicare tramite stazioni ripetitore VHF o UHF collegate in rete con radioamatori in tutto il mondo. Se due o più stazioni ripetitore sono collegate in rete, le trasmissioni ricevute da una delle stazioni possono essere inoltrate tramite una rete, ad esempio HAMNET o Internet, e ritrasmesse da altre stazioni collegate. Per accedere a una tale rete di ripetitori, è possibile utilizzare anche un cosiddetto Hotspot a casa propria. Fintanto che non si dispone dell’autorizzazione corrispondente per una stazione telecomandata, l’utilizzo di un Hotspot può avvenire solo come stazione presidiata, cioè occorre spegnere il trasmettitore se non è supervisionato in loco. In onde corte, le connessioni vocali digitali vengono stabilite principalmente direttamente, ad esempio con FreeDV.
 
 <webmargin>
-| l: Abkürzung | X: Übertragungsverfahren |
+| l: Abbreviazione | X: Tecnica di trasmissione |
 | D-STAR | Digital Smart Technologies for Amateur Radio |
 | C4FM | Continuous 4-level frequency modulation |
 | DMR | Digital Mobile Radio |
-| M17 | Open-Source Übertragungsverfahren |
-[table:n_dv_uebertragungsverfahren:Häufig genutzte Übertragungsverfahren für digitalen Sprechfunk]
+| M17 | Tecnica di trasmissione open-source |
+[table:n_dv_uebertragungsverfahren:Tecniche di trasmissione più utilizzate per la radiotelefonia digitale]
 </webmargin>
 
 [question:NE404]
 
 ---
 
-Bei digitaler Sprachübertragung werden die Sprachsignale vor der Übertragung in einen Datenstrom umgewandelt. Mehrere solcher Datenströme können auch in schnell abwechselnder, periodischer Folge übertragen werden. Das nennt man TDMA (Time Division Multiple Access) oder Zeitmultiplexverfahren. So nutzen zwei oder mehr Sprachverbindungen quasi gleichzeitig dieselbe Frequenz. Für ein Funkgerät bedeutet das, dass es bei gedrückter PTT-Taste ständig schnell zwischen Sende- und Empfangsbetrieb umschalten muss, damit es den Takt nicht verliert. 
+Nella trasmissione digitale della voce, i segnali vocali vengono convertiti in un flusso di dati prima della trasmissione. Più flussi di dati di questo tipo possono essere trasmessi anche in rapida alternanza periodica. Questo metodo è denominato TDMA (Time Division Multiple Access) o multiplazione a divisione di tempo. In questo modo, due o più connessioni vocali utilizzano quasi contemporaneamente la stessa frequenza. Per un apparecchio radio, ciò significa che, premendo il tasto PTT, deve passare rapidamente e costantemente tra modalità di trasmissione e ricezione per non perdere il ritmo.
 
 <margin>
-[picture:474:n_digital_voice_tdma:TDMA mit drei Verbindungen auf einer Frequenz]
+[picture:474:n_digital_voice_tdma:TDMA con tre connessioni su una frequenza]
 </margin>
 
 <tip>
-Die meisten externen Leistungsverstärker können nicht so schnell zwischen Sende- und Empfangsbetrieb umschalten, wie es für TDMA notwendig wäre. Daher dürfen für DMR und andere Verfahren, die Zeitslots verwenden, ausschließlich dafür geeignete Leistungsverstärker verwendet werden. Ansonsten kommt es dazu, dass die Frequenz nicht nur während des eigenen Zeitslots belegt wird. Das kann Sendungen anderer Stationen auf derselben Frequenz stören.
+La maggior parte degli amplificatori di potenza esterni non è in grado di commutare tra modalità di trasmissione e ricezione abbastanza velocemente quanto richiesto dal TDMA. Pertanto, per DMR e altre tecniche che utilizzano slot temporali, devono essere impiegati esclusivamente amplificatori di potenza idonei. Altrimenti, la frequenza risulterebbe occupata non solo durante il proprio slot temporale, causando interferenze con le trasmissioni di altre stazioni sulla stessa frequenza.
 </tip>
 
 [question:NE403]
 
 ---
 
-Im Gegensatz zu analogen Sendungen, bei denen meist nur Frequenz und Modulationsart für die Herstellung einer Verbindung zu einem anderen Teilnehmer bekannt sein müssen, sind für digitale Sprache oft mehr Einstellungen zu berücksichtigen, beispielsweise Sprechgruppe, Raum oder Reflektor zum Zusammenschalten von Relaisfunkstellen oder der zu nutzende TDMA-Zeitschlitz.
+A differenza delle trasmissioni analogiche, in cui solitamente sono sufficienti la frequenza e il tipo di modulazione per stabilire una connessione con un altro partecipante, per la voce digitale spesso occorre considerare ulteriori impostazioni, ad esempio il gruppo di conversazione, la posizione o il riflettore per collegare stazioni ripetitore, oppure lo slot temporale TDMA da utilizzare.
 
 <indepth>
-Je nach Verfahren kann es auch eine Vielzahl weiterer Einstellungen geben, beispielsweise bei DMR den Color-Code, mit dem sich mehrere Nutzergruppen eine Frequenz teilen können, ohne sich gegenseitig zu hören. Solche Parameter müssen vor Beginn einer Verbindung korrekt am Gerät eingestellt werden, damit diese zustande kommt.
+A seconda della tecnica utilizzata, possono esserci numerose altre impostazioni, ad esempio per DMR il codice colore, che consente a più gruppi di utenti di condividere una frequenza senza interferire reciprocamente. Tali parametri devono essere impostati correttamente sull’apparecchio prima di iniziare una connessione affinché questa venga stabilita.
 </indepth>
 
 [question:NE402]
 
-Über VHF/UHF-Handfunksprechgeräte und über Relaisstellen werden neben FM-Sprechfunk oft auch die digitalen Verfahren DMR, D-Star oder C4FM verwendet.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sugli apparecchi portatili VHF/UHF e tramite stazioni ripetitore, oltre alla radiotelefonia FM, vengono spesso utilizzate anche le tecniche digitali DMR, D-Star o C4FM.
+
 
 [question:NE307]
+
 
 % TODO: Auf die Tabelle wird nicht eingegangen und sie ist nicht komplett ... 
 %<webmargin>

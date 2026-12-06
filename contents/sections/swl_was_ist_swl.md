@@ -1,23 +1,23 @@
-Ein *Short Wave Listener* [index:Kurzwellenhörer] hört Funkübertragungen und versucht, die empfangenen Stationen sicher zu identifizieren. Trotz der deutschen Bezeichnung *Kurzwellenhörer* beschränkt sich das Hobby nicht auf Kurzwelle: Interessante Signale gibt es ebenso auf dem $\qty{2}{\meter}$- und dem $\qty{70}{\centi\meter}$-Band, über Relaisfunkstellen, Baken oder Amateurfunksatelliten.
+Un *ascoltatore di onde corte* [index:Kurzwellenhörer] ascolta trasmissioni radio e cerca di identificare con sicurezza le stazioni ricevute. Nonostante la denominazione tedesca *Kurzwellenhörer*, questo hobby non si limita alle onde corte: segnali interessanti si trovano anche nella banda dei $\qty{2}{\meter}$ e dei $\qty{70}{\centi\meter}$, tramite stazioni ripetitori, beacon o satelliti radioamatoriali.
 
-Der Empfang von Amateurfunkaussendungen ist ohne Zulassung zum Amateurfunkdienst möglich. Eine Amateurfunkprüfung bei der Bundesnetzagentur wird erst benötigt, wenn man selbst als Funkamateur senden möchte.
+La ricezione di trasmissioni del servizio di radioamatore è possibile senza autorizzazione. Un esame per radioamatore presso l'Agenzia federale delle reti è necessario solo se si desidera trasmettere personalmente.
 
 [question:VD102]
 
-Die SWL-Tätigkeit ist trotzdem mehr als passives Zuhören. Beim Hören werden beide Rufzeichen einer Funkverbindung, Datum, Uhrzeit, Band, Übertragungsverfahren und Empfangsrapport notiert. Aus diesen Angaben entsteht ein Hörbericht. Stimmt er mit dem Logbuch der gehörten Station überein, kann diese ihn durch eine sogenannte QSL-Karte bestätigen.
+L'attività di ascolto non si limita però a un ascolto passivo. Durante l'ascolto, vengono annotati entrambi i nominativi di un collegamento radio, data, ora, banda, modalità di trasmissione e rapporto di ricezione. Da queste informazioni viene redatto un rapporto di ascolto. Se questo corrisponde al logbook della stazione ascoltata, quest'ultima può confermarlo tramite una cosiddetta QSL card.
 
-Eine Funkverbindung nennt man in der Amateurfunkwelt übrigens *QSO*. Eine Empfangsbestätigung wird als *QSL* bezeichnet. Deshalb auch der Name der QSL-Karte.
+In ambito radioamatoriale, un collegamento radio viene chiamato *QSO*. Una conferma di ricezione è indicata come *QSL*. Da qui il nome della QSL card.
 
 <tip>
-Ein Ortsverband ist ein guter Startpunkt: Dort gibt es Hilfe bei der Empfängerauswahl, beim Antennenbau, bei der DE-Prüfung und bei der QSL-Vermittlung.
+Un'associazione locale è un buon punto di partenza: lì si riceve aiuto nella scelta del ricevitore, nella costruzione dell'antenna, nell'esame DE e nella gestione delle QSL.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Diventa ora membro del DARC!](https://50ohm.de/mw)
 </tip>
 
 ---
 
-Als DARC-Mitglied kann man zunächst eine SWL-Nummer verwenden. Sie setzt sich aus dem Landeskenner DL, dem DOK des DARC-Ortsverbandes und der siebenstelligen Mitgliedsnummer zusammen, zum Beispiel *DL-B17/1234567*. Nach bestandener DE-Prüfung kann ein persönliches DE-Kennzeichen beantragt werden, z. B. *DE1EKA* oder *DE1JMU* .
+Come membro del DARC, si può inizialmente utilizzare un numero SWL. Esso è composto dal prefisso nazionale DL, dal DOK dell'associazione locale DARC e dal numero di socio a sette cifre, ad esempio *DL-B17/1234567*. Dopo aver superato l'esame DE, si può richiedere un nominativo DE personale, ad esempio *DE1EKA* o *DE1JMU*.
 
 <attention>
-Ein DE-Kennzeichen ist ein Hörerkennzeichen für DARC- und VFDB-Mitglieder. Es ist keine Sendegenehmigung und darf nicht als Amateurfunkrufzeichen zum Senden verwendet werden.
+Un nominativo DE è un contrassegno di ascoltatore per membri del DARC e del VFDB. Non è un'autorizzazione alla trasmissione e non può essere utilizzato come nominativo radioamatoriale per trasmettere.
 </attention>

@@ -1,10 +1,10 @@
 <left>
-* SMD: Surface Mounted Device
-* Widerstand in sehr kleiner Bauform
-* Letzte Stelle des aufgedruckten Widerstandswerts gibt die Zehnerpotenz an
+* SMD: Surface Mounted Device (componente montato in superficie)
+* Resistenza in formato molto ridotto
+* L'ultima cifra del valore stampato sulla resistenza indica la potenza di dieci
 </left>
 <right>
-[picture:529:e_smd_widerstand:SMD-Widerstand]
+[picture:529:e_smd_widerstand:Resistenza SMD]
 </right>
 
 ---

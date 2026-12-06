@@ -1,4 +1,4 @@
-Im Abschnitt [sec:verkuerzungsfaktor_1] haben wir den Verkürzungsfaktor kennengelernt. Bei bekanntem Verkürzungsfaktor lässt sich die Antennenlänge eines Halbwellendipols bzw. eines Viertel-Lambda-Schenkels einer Antenne leicht berechnen, in dem man die Hälfte bzw. ein Viertel der Wellenlänge mit dem Verkürzungsfaktor (meist $\num{0,95}$) multipliziert.
+Nella classe E abbiamo imparato a conoscere il fattore di velocità. Conoscendo il fattore di velocità, è facile calcolare la lunghezza dell’antenna di un dipolo a mezz’onda o di un ramo a un quarto di lunghezza d’onda di un’antenna, moltiplicando metà o un quarto della lunghezza d’onda per il fattore di velocità (solitamente $\num{0,95}$).
 
 [question:AG101]
 [question:AG102]
@@ -8,36 +8,36 @@ Im Abschnitt [sec:verkuerzungsfaktor_1] haben wir den Verkürzungsfaktor kenneng
 
 ---
 
-Der Verkürzungsfaktor bei Antennen ergibt sich daraus, dass die Drähte nicht unendlich dünn sind und sich somit eine zusätzliche Kapazität zwischen Leiter und Umgebung ausbildet.
+Il fattore di velocità nelle antenne deriva dal fatto che i fili non sono infinitamente sottili e si forma quindi una capacità aggiuntiva tra il conduttore e l’ambiente circostante.
 
 [question:AG202]
 
 ---
 
-Bei elektrischen Schleifenantennen gibt es im Gegensatz zum Verkürzungsfaktor einen Korrekturfaktor, der überraschenderweise einer *Verlängerung* entspricht.
+Nelle antenne a loop elettriche, a differenza del fattore di velocità, esiste un fattore di correzione che, sorprendentemente, corrisponde a una *estensione*.
 
 <indepth>
-  Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überlichtgeschwindigkeit* ausbreitet, sondern sich nur Punkte gleicher Phase mit entsprechender Geschwindigkeit bewegen (Phasengeschwindigkeit statt Gruppengeschwindigkeit). Die Phasengeschwindigkeit kann im Gegensatz zur Gruppengeschwindigkeit Werte über der Lichtgeschwindigkeit annehmen, da hier keine Informationen übertragen werden, sondern es sich vielmehr um eine Rechengröße handelt.
+  Un fattore di estensione <u>non</u> significa che l’onda si propaga a una velocità *superiore a quella della luce*, ma solo che i punti di uguale fase si muovono con una velocità corrispondente (velocità di fase invece di velocità di gruppo). La velocità di fase, a differenza della velocità di gruppo, può assumere valori superiori alla velocità della luce, poiché in questo caso non viene trasmessa alcuna informazione, ma si tratta piuttosto di una grandezza calcolata.
 </indepth>
 
 [question:AG118]
 
 ---
 
-Bei einer Paralleldrahtleitung befindet sich die elektromagnetische Welle weitgehend zwischen den Leitern und dringt aufgrund des Skineffekts auch nicht tief in das Metall ein, so dass der Verkürzungsfaktor annähernd $\num{1}$ entsprechend einer Freiraumausbreitung beträgt.
+In una linea a due fili paralleli, l’onda elettromagnetica si trova prevalentemente tra i conduttori e, a causa dell’effetto pelle, non penetra in profondità nel metallo, per cui il fattore di velocità è prossimo a $\num{1}$, corrispondente a una propagazione nello spazio libero.
 
-% TODO: Komma in Frage Q1636 nicht richtig dargestellt.
+% TODO: virgola nella domanda Q1636 non visualizzata correttamente.
 [question:AG313]
 
 ---
 
-Im Koaxialkabel befindet sich die elektromagnetische Welle weitgehend zwischen den Leitern im Dielektrikum und dringt ebenfalls aufgrund des Skineffekts nicht tief in den metallischen Leiter ein. Aus diesem Grunde spielt hier nur das Dielektrikum als Medium eine Rolle und die sonstige Geometrie des Kabels (z. B. Durchmesser) ist zu vernachlässigen. Der Verkürzungsfaktor berechnet sich dann wie folgt:
+Nel cavo coassiale, l’onda elettromagnetica si trova prevalentemente tra i conduttori nel materiale dielettrico e, sempre a causa dell’effetto pelle, non penetra in profondità nel conduttore metallico. Per questo motivo, qui conta solo il materiale dielettrico come mezzo e la geometria del cavo (ad esempio il diametro) può essere trascurata. Il fattore di velocità si calcola come segue:
 
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 
-Der Formelsammlung können wir für Polyethylen (ältere Schreibweise Polyäthylen) eine relative Dielektrizitätszahl von $\epsilon_\mathrm{r} = 2,29$ entnehmen.
+Dalla raccolta di formule possiamo ricavare per il polietilene una costante dielettrica relativa di $\epsilon_\mathrm{r} = 2,29$.
 
-% TODO: lt. Formelsammlung Polyäthylen, lt. Fragen Polyethylen. ARK: Klammer ergänzt)
+% TODO: secondo la raccolta di formule polietilene, secondo le domande polietilene
 
 [question:AG315]
 [question:AG316]

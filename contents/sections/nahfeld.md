@@ -1,108 +1,117 @@
- [index:Nahfeld] [index:Fernfeld]
+Il campo elettromagnetico di un'antenna può essere suddiviso, come illustrato nella figura [ref:a_nahfernfeld], in *campo vicino* nelle immediate vicinanze dell'antenna e *campo lontano* nelle zone più distanti. Il campo vicino viene ulteriormente suddiviso in *campo vicino reattivo* e *campo vicino radiativo*.
 
-Das elektromagnetische Feld einer Antenne lässt sich, wie in Abbildung [ref:a_nahfernfeld] dargestellt, in das *Nahfeld* in unmittelbarer Umgebung der Antenne und das weiter entfernte *Fernfeld* unterteilen. Das Nahfeld wird zusätzlich in das *reaktive Nahfeld* und das *strahlende Nahfeld* gegliedert.
 
-%<tip>
-%In den [Erläuterungen der Bewertungsverfahren nach BEMFV](https://50ohm.de/bemfv) hat die BNetzA die Begriffe und Verfahren für die Ermittlung der %Sicherheitsabstände erläutert.
-%[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
-%</tip>
+<tip>
+Nelle [spiegazioni delle procedure di valutazione secondo la BEMFV](https://50ohm.de/bemfv) l'Agenzia federale delle reti (BNetzA) ha chiarito i concetti e le procedure per la determinazione delle distanze di sicurezza.
+[photo:80:n_Bewertungsverfahren:In questo documento sono descritte le procedure di valutazione.]
+</tip>
 
-[picture:1113:a_nahfernfeld:Abstandsdefinitionen für Nahfeld und Fernfeld nach der Bundesnetzagentur (BNetzA).]
+[picture:1113:a_nahfernfeld:Definizioni delle distanze per campo vicino e campo lontano secondo l'Agenzia federale delle reti (BNetzA).]
+
 
 ---
 
-Nach der Formelsammlung erstreckt sich das reaktive Nahfeld bis zum Beginn des Fernfelds, also in einem Abstand von
+
+Secondo la definizione utilizzata nella figura dell'Agenzia federale delle reti (BNetzA), il campo vicino reattivo si estende fino a una distanza
+
 
 $d \le \dfrac{\lambda}{2 \cdot \pi}$
 
-von der Antenne, wobei $\lambda$ die Wellenlänge bezeichnet. Bei größeren Abständen beginnt das strahlende Nahfeld. Der Abstand dieser Grenze ist somit von der Wellenlänge abhängig. Bei einer Wellenlänge von beispielsweise $\qty{20}{\meter}$ ergibt sich:
+dall'antenna, dove $\lambda$ indica la lunghezza d’onda. A distanze maggiori inizia il campo vicino radiativo. La distanza di questa soglia dipende quindi dalla lunghezza d’onda. Ad esempio, con una lunghezza d’onda di $\qty{20}{\meter}$ si ottiene:
+
 
 $d = \frac{\qty{20}{\meter}}{2 \cdot \pi} \approx \qty{3,18}{\meter}$
 
-Das reaktive Nahfeld reicht in diesem Beispiel also bis zu einem Abstand von etwa $\qty{3,18}{\meter}$ von der Antenne.
 
-Im reaktiven Nahfeld einer Antenne weisen die elektrische Feldstärke und die magnetische Feldstärke keine konstante Phasenbeziehung zueinander auf. Was das genau bedeutet, wird in der nebenstehenden Vertiefung genauer erklärt. 
+In questo esempio, il campo vicino reattivo si estende quindi fino a circa $\qty{3,18}{\meter}$ dall'antenna.
+
+
+Nel campo vicino reattivo di un'antenna, l’intensità di campo elettrico e l’intensità di campo magnetico non presentano una relazione di fase costante tra loro. Cosa significhi esattamente questo viene spiegato in modo più approfondito nel riquadro a lato.
+
 
 [question:AK101]
 
-Schaut man sich den Verlauf des elektrischen und magnetischen Feldes für eine Dipolantenne über diese Bereiche in Abbildung [ref:a_dipol_feld_e_h] an, so erkennt man, dass die beiden Feldgrößen nicht die gleichen Beträge haben. Das elektrische Feld ist wesentlich stärker als das magnetische Feld. Bei einer magnetischen Loop-Antenne in Abbildung [ref:a_loop_feld_e_h] ist es genau umgekehrt: Das magnetische Feld ist wesentlich stärker als das elektrische Feld.
+
+Se si osservano l’andamento del campo elettrico e magnetico per un’antenna a dipolo in questi campi nella figura [ref:a_dipol_feld_e_h], si nota che le due grandezze di campo non hanno gli stessi valori. Il campo elettrico è notevolmente più intenso di quello magnetico. Con un’antenna a loop magnetica nella figura [ref:a_loop_feld_e_h] avviene esattamente il contrario: il campo magnetico è notevolmente più intenso di quello elettrico.
+
 
 <margin>
-[picture:1114:a_dipol_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]
-[picture:1115:a_loop_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]
+[picture:1114:a_dipol_feld_e_h:Andamento dell’intensità di campo elettrico e magnetico di un’antenna a dipolo nei campi vicino e lontano (scala logaritmica).]
+[picture:1115:a_loop_feld_e_h:Andamento dell’intensità di campo elettrico e magnetico di un’antenna a loop nei campi vicino e lontano (scala logaritmica).]
 </margin>
 
+
 <indepth>
-Für mathematisch Interessierte, die bereits mit komplexen Zahlen vertraut sind, soll hier vereinfacht erklärt werden, warum elektrische und magnetische Feldstärke im reaktiven Nahfeld keine ortsunabhängige Phasenbeziehung zueinander besitzen.
-Bei einem elektrisch kurzen Dipol setzen sich die Felder vereinfacht aus mehreren Anteilen zusammen:
+Per chi è interessato alla matematica e già familiarizzato con i numeri complessi, qui viene spiegato in modo semplificato perché l’intensità di campo elettrico e magnetico nel campo vicino reattivo non presentano una relazione di fase indipendente dalla posizione.
+Nel caso di un dipolo elettricamente corto, i campi possono essere semplificati come segue:
 
-$ \underline{E}(r)~=~\left( \underbrace{\frac{A}{r^3}}_{\text{quasistatisch}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induktiv}} + \underbrace{\frac{C}{r}}_{\text{Strahlung}} \right) e^{-jkr}$
 
-$ \underline{H}(r)~=~\left( \underbrace{j\,\frac{D}{r^2}}_{\text{induktiv}} + \underbrace{\frac{F}{r}}_{\text{Strahlung}} \right) e^{-jkr}. $
+$ \underline{E}(r)~=~\left( \underbrace{\frac{A}{r^3}}_{\text{quasi statico}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induttivo}} + \underbrace{\frac{C}{r}}_{\text{radiazione}} \right) e^{-jkr}$
 
-Die unterstrichenen Größen sind komplex und beschreiben neben der Stärke auch die Phase der jeweiligen Feldanteile. Faktoren wie $j$ oder $-j$ in den vollständigen Feldgleichungen entsprechen dabei Phasenverschiebungen von $\qty{90}{\degree}$ beziehungsweise $\qty{-90}{\degree}$.
 
-Da die einzelnen Anteile unterschiedlich schnell mit dem Abstand $r$ abnehmen, verändert sich ihr Verhältnis zueinander. Dadurch hängt auch die Phasendifferenz zwischen elektrischer und magnetischer Feldstärke im Nahfeld vom Abstand, von der Richtung und von der Antennenform ab.
+$ \underline{H}(r)~=~\left( \underbrace{j\,\frac{D}{r^2}}_{\text{induttivo}} + \underbrace{\frac{F}{r}}_{\text{radiazione}} \right) e^{-jkr}. $
 
-Für ein vollständiges Verständnis sind die einzelnen Vektorkomponenten der Feldgleichungen zu betrachten. Diese Zusammenhänge gehen deutlich über die Lerninhalte für die HB9-Konzession hinaus und sind für die Prüfung nicht relevant.
+
+Le grandezze sottolineate sono complesse e descrivono, oltre all’intensità, anche la fase dei rispettivi contributi di campo. Fattori come $j$ o $-j$ nelle equazioni complete del campo corrispondono a sfasamenti di $\qty{90}{\degree}$ o $\qty{-90}{\degree}$.
+
+
+Poiché i singoli contributi diminuiscono con la distanza $r$ a velocità diverse, il loro rapporto reciproco cambia. Di conseguenza, anche la differenza di fase tra intensità di campo elettrico e magnetico nel campo vicino dipende dalla distanza, dalla direzione e dalla forma dell’antenna.
+
+Per una comprensione completa, è necessario considerare le singole componenti vettoriali delle equazioni del campo. Questi concetti vanno ben oltre i contenuti di apprendimento della classe A e non sono rilevanti per l’esame.
 </indepth>
 
-Insbesondere im reaktiven Nahfeld können aufgrund der starken, mit zunehmendem Abstand rasch abfallenden elektrischen oder magnetischen Feldanteile, hohe lokale Feldstärken auftreten. Dieser Bereich wird als *reaktiv* bezeichnet, weil ein großer Teil der Feldenergie nicht abgestrahlt wird, sondern zwischen Antenne und Feld hin- und herpendelt. Genau wie bei einem Kondensator (elektrisches Feld) oder einer Spule (magnetisches Feld) wird die im reaktiven Nahfeld gespeicherte Energie nicht verbraucht, sondern phasenverschoben zur Antenne zurückgegeben – dieses Pendeln zwischen Feld und Antenne entspricht dem Blindanteil der Antennenimpedanz, während nur der Wirkanteil (Strahlungswiderstand) tatsächlich abgestrahlte Leistung beschreibt.
 
-Im *strahlenden Nahfeld* im Bereich
+In particolare nel campo vicino reattivo, a causa delle componenti di campo elettrico o magnetico forti e che diminuiscono rapidamente con la distanza, possono verificarsi elevate intensità di campo locali. Questa zona viene definita *reattiva* perché una grande parte dell’energia del campo non viene irradiata, ma oscilla avanti e indietro tra antenna e campo. Proprio come in un condensatore (campo elettrico) o in una bobina (campo magnetico), l’energia immagazzinata nel campo vicino reattivo non viene consumata, ma restituita all’antenna con sfasamento: questa oscillazione tra campo e antenna corrisponde alla componente reattiva dell’impedenza dell’antenna, mentre solo la componente attiva (resistenza di radiazione) descrive la potenza effettivamente irradiata.
+
+
+Nel *campo vicino radiativo*, nella zona
 
 $\frac{\lambda}{2\pi} < d < 4\cdot\lambda$
 
-treten die abgestrahlten Feldanteile zunehmend in den Vordergrund. Elektrische und magnetische Feldstärke nähern sich dabei in ihrem Verhältnis immer mehr den Verhältnissen im Fernfeld an. Die Antenne strahlt allerdings nicht erst in diesem Bereich, sondern bereits grundsätzlich; lediglich die reaktiven Feldanteile verlieren mit zunehmendem Abstand an Bedeutung. Für viele vereinfachte Betrachtungen kann das strahlende Nahfeld bereits ähnlich wie das Fernfeld behandelt werden. Darauf gehen wir später noch genauer ein.
 
-Das *Fernfeld* beginnt nach der hier verwendeten Definition bei einem Abstand von
+le componenti di campo irradiate acquistano progressivamente maggiore rilevanza. In questo caso, il rapporto tra intensità di campo elettrico e magnetico si avvicina sempre più a quello del campo lontano. Tuttavia, l’antenna irradia già da questa zona, ma solo le componenti di campo reattive perdono di importanza con l’aumentare della distanza. Per molte considerazioni semplificate, il campo vicino radiativo può già essere trattato in modo simile al campo lontano. Su questo torneremo in seguito in modo più approfondito.
+
+
+Il *campo lontano* inizia, secondo la definizione qui utilizzata, a una distanza
 
 $d \ge 4\cdot\lambda$
 
-von der Antenne. In diesem Bereich nehmen die elektrische und die magnetische Feldstärke jeweils proportional zu $\frac{1}{d}$ ab. Außerdem stehen beide Feldkomponenten in einem festen Verhältnis zueinander und besitzen eine konstante Phasenbeziehung.
+dall’antenna. In questa zona, l’intensità di campo elettrico e magnetico diminuiscono proporzionalmente a $\frac{1}{d}$. Inoltre, le due componenti di campo presentano un rapporto fisso tra loro e una relazione di fase costante.
+
 
 ---
 
-Das Verhältnis der Beträge von elektrischer und magnetischer Feldstärke wird als *Feldwellenwiderstand* bezeichnet:
+
+Il rapporto tra i valori assoluti di intensità di campo elettrico e magnetico viene definito come *impedenza d’onda*:
+
 
 $Z_\mathrm{F}(d)=\left|\frac{E(d)}{H(d)}\right|$
 
-Abbildung [ref:a_feldwellenwiderstand] zeigt, wie sich der Feldwellenwiderstand mit zunehmendem Abstand von der Antenne verändert. Im reaktiven Nahfeld hängt er stark von der Antennenform, der betrachteten Richtung und dem Abstand ab. Er kann dort deutlich größer oder kleiner als der Feldwellenwiderstand des freien Raums sein.
 
-Im strahlenden Nahfeld nähert sich das Verhältnis von elektrischer und magnetischer Feldstärke zunehmend dem Wert des freien Raums an. Im Fernfeld ist er schließlich konstant und beträgt näherungsweise:
+La figura [ref:a_feldwellenwiderstand] mostra come l’impedenza d’onda cambi con l’aumentare della distanza dall’antenna. Nel campo vicino reattivo, essa dipende fortemente dalla forma dell’antenna, dalla direzione considerata e dalla distanza. In questa zona può essere notevolmente maggiore o minore rispetto all’impedenza d’onda dello spazio libero.
+
+
+Nel campo vicino radiativo, il rapporto tra intensità di campo elettrico e magnetico si avvicina progressivamente al valore dello spazio libero. Nel campo lontano, infine, è costante e ammonta approssimativamente a:
+
 
 $Z_0 = \sqrt{\dfrac{\mu_0}{\varepsilon_0}} \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 
-Der Feldwellenwiderstand des freien Raums verknüpft die elektrischen und magnetischen Feldgrößen miteinander. Er ist ein Maß dafür, wie stark die elektrische Feldstärke im Verhältnis zur magnetischen Feldstärke ist. 
+
+L’impedenza d’onda dello spazio libero mette in relazione tra loro le grandezze di campo elettrico e magnetico. Essa rappresenta una misura di quanto l’intensità di campo elettrico sia forte rispetto a quella magnetica.
+
 
 [question:AK102]
 
-Den Wert des Feldwellenwiderstands des freien Raums - näherungsweise $\qty{377}{\ohm}$ - müssen wir uns merken, da wir ihn zur Herleitung einer Näherungsformel benötigen, die im Fernfeld die elektrische und die magnetische Feldstärke miteinander in Beziehung setzt. Daraus leiten wir die Näherungsformel zur Berechnung der elektrischen Feldstärke her. Die elektrische Feldstärke ermöglicht es uns dann, den erforderlichen Sicherheitsabstand abzuschätzen.
 
----
+Questo valore è importante ricordarlo, poiché ci servirà per derivare la formula approssimata.
 
-Die abgestrahlte Leistung verteilt sich im Fernfeld über die Oberfläche einer Kugel mit dem Radius $d$. Da diese $A=4\pi d^2$ beträgt, ergibt sich die Leistungsflussdichte zu
 
-$S = \frac{P_\text{EIRP}}{4\pi d^2}$
+Riassumiamo:
 
-Im Fernfeld gilt für die Effektivwerte der elektrischen Feldstärke $E$ und der magnetischen Feldstärke $H$:
+* Il campo lontano di una sorgente di radiazione è la zona in cui i vettori dell’intensità di campo elettrico (E), dell’intensità di campo magnetico (H) e la direzione di propagazione sono perpendicolari tra loro e non presentano differenze di fase. Inoltre, l’impedenza d’onda deve corrispondere a quella dello spazio libero.
+* Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda. Tuttavia, anche il tipo di antenna utilizzata e il suo ambiente giocano un ruolo importante. Nelle antenne a filo prevalentemente utilizzate nel radioamatoriale (ad esempio dipoli), il campo lontano si forma a una distanza di circa $4\cdot\lambda$.
 
-$S=E\cdot H=\frac{E^2}{Z_0}$
-
-Dabei ist $Z_0\approx\qty{377}{\ohm}$ der Feldwellenwiderstand des freien Raums. Durch Gleichsetzen und Umstellen erhalten wir:
-
-$E=\frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_\text{EIRP}}}{d}\approx\frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{d}$
-
-Wir fassen zusammen: 
-
-* Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) sowie die Ausbreitungsrichtung senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. Zusätzlich muss der Feldwellenwiderstand dem des freien Raums entsprechen.
-* Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Jedoch spielt die Art der verwendeten Antenne und deren Umgebung durchaus eine Rolle. Bei den im Amateurfunk überwiegend verwendeten Drahtantennen (z.B. Dipole) bildet sich das Fernfeld in einem Abstand von etwa $4\cdot\lambda$ aus. 
 
 <margin>
-[picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]
+[picture:1116:a_feldwellenwiderstand:Andamento dell’impedenza d’onda nei campi vicino e lontano (scala logaritmica).]
 </margin>
-
-<tip>
-Der Faktor $4\pi$ entsteht durch die Kugeloberfläche, über die sich die abgestrahlte Leistung im Fernfeld verteilt. Die Oberfläche einer Kugel mit dem Radius $d$ beträgt $A=4\pi d^2$.
-</tip>
-

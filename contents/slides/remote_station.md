@@ -1,70 +1,68 @@
-%ARK: Grundhelvetisierung überprüft, Fragen abgeglichen
+## Funzionamento remoto di stazioni radio
 
-## Remote-Betrieb von Funkstationen
-
-* Besteht aus mehreren Funktionsblöcken  
-* Moderne Geräte integrieren teilweise mehrere Blöcke  
-* Trennung zwischen Operator und Remote-Standort  
+* Composto da diversi blocchi funzionali
+* Gli apparecchi moderni integrano talvolta più blocchi
+* Separazione tra operatore e stazione remota
 
 ---
 
-### Blockschaltbild einer Remote-Station
+### Schema a blocchi di una stazione remota
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Logische Darstellung der Funktionsblöcke  
-* Steuerung, Netzwerkverbindung, Remote-Interface  
-* Transceiver und angeschlossene Geräte  
+* Rappresentazione logica dei blocchi funzionali
+* Controllo, connessione di rete, interfaccia remota
+* Trasmettitore-ricevitore e apparecchiature collegate
 </right>
 
 ---
 
-#### Computer und Bedienteil des Operators (Block 1)
+#### Computer e pannello di controllo dell’operatore (Blocco 1)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Wandelt Audio- und Steuersignale in Netzwerkpakete  
-* Empfangene Signale werden hör- und sichtbar gemacht  
+* Converte i segnali audio e di comando in pacchetti di rete
+* I segnali ricevuti vengono resi udibili e visibili
 </right>
 
 ---
 
-#### Netzwerk
+#### Rete
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Verbindet Operator mit Remote-Standort  
-* Nutzung des Internets möglich  
+* Collega l’operatore alla stazione remota
+* Possibile utilizzo di Internet
 </right>
 
 ---
 
-#### Remote-Interface am Remote-Standort (Block 2)
+#### Interfaccia remota presso la stazione remota (Blocco 2)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Setzt Netzwerkpakete in Steuer- und Audiosignale um  
-* Überträgt empfangene Audiosignale zum Operator zurück  
+* Converte i pacchetti di rete in segnali di comando e audio
+* Trasmette i segnali audio ricevuti all’operatore
 </right>
 
 ---
 
-#### Transceiver/Verstärker/Tuner/Antennenrotor (Block 3)
+#### Trasmettitore-ricevitore/amplificatore/tuner/rotore d’antenna (Blocco 3)
 
 <left>
-[picture:501:a_remotebetrieb:Blockschaltbild Remote Betrieb]
+[picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Werden über das Remote-Interface gesteuert  
-* Rückmeldung der Steuerbefehle erfolgt über das Netzwerk  
+* Vengono controllati tramite l’interfaccia remota
+* La conferma dei comandi di controllo avviene tramite la rete
 </right>
 
 ---
@@ -89,11 +87,11 @@
 
 ---
 
-### Verzögerungen im Remote-Betrieb
+### Ritardi nel funzionamento remoto
 
-* Netzwerk- und Verarbeitungszeiten führen zu Latenzen  
-* Codierung und Decodierung von Audiosignalen verursachen Verzögerungen  
-* Muss beim Funkbetrieb berücksichtigt werden  
+* I tempi di rete e di elaborazione causano latenze
+* La codifica e decodifica dei segnali audio introduce ritardi
+* Deve essere tenuto in considerazione durante il funzionamento radio
 
 ---
 
@@ -105,11 +103,11 @@
 
 ---
 
-### Watchdog zur Überwachung der Remote-Station
+### Watchdog per il monitoraggio della stazione remota
 
-* Verhindert unkontrollierten Zustand bei Verbindungsabbruch  
-* Regelmäßiger Austausch von Datenpaketen zwischen Station und Operator  
-* Bei fehlender Rückantwort wechselt der Transceiver in sicheren Zustand  
+* Evita stati incontrollati in caso di interruzione della connessione
+* Scambio regolare di pacchetti dati tra stazione e operatore
+* In caso di mancata risposta, il trasmettitore-ricevitore passa in uno stato sicuro
 
 ---
 
@@ -117,11 +115,11 @@
 
 ---
 
-### Fernabschaltung der Stromversorgung
+### Spegnimento remoto dell’alimentazione elettrica
 
-* Transceiver kann in einen undefinierten Zustand geraten  
-* Versorgungsspannung sollte aus der Ferne abschaltbar sein  
-* Lösung: IP-Steckdose zur Steuerung über das Netzwerk  
+* Il trasmettitore-ricevitore può entrare in uno stato indefinito
+* La tensione di alimentazione dovrebbe poter essere spenta da remoto
+* Soluzione: presa di rete intelligente per il controllo tramite rete
 
 ---
 
@@ -129,10 +127,10 @@
 
 ---
 
-### Störungen durch den Transceiver
+### Disturbi causati dal trasmettitore-ricevitore
 
-* Remote-Station kann durch eigene Signale gestört werden  
-* Entsprechende Maßnahmen zur Entstörung erforderlich  
+* La stazione remota può essere disturbata dai propri segnali
+* Sono necessarie misure adeguate per la soppressione dei disturbi
 
 ---
 

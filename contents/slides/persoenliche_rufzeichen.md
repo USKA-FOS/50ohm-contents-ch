@@ -1,79 +1,95 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt
+* Assegnati più frequentemente
+* In Germania esistono tre classi di autorizzazione
 
-* In der Schweiz gibt es zwei Zulassungsklassen
+1. Classe N (Entry Level License)
+2. Classe E (Novice)
+3. Classe A (Advanced)
 
-* HB3 (Novice)
-
-* HB9 (CEPT)
-
-* Die Klasse ist an der Ziffer erkennbar
-
-* Siehe [Merkblatt Amateurfunk](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
+* La classe è riconoscibile dal prefisso e dalla cifra
+* Vedi [piano dei nominativi](https://50ohm.de/rzp)
 
 <note>
-* In anderen Ländern - aber nicht allen - gibt es ähnliche Systeme
+* In altri paesi - ma non in tutti - esistono sistemi simili
 </note>
 ---
 
-| l: Klasse | X: Präfix und Ziffer |
-| Klasse Novice | HB3 |
-| Klasse CEPT | HB9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
-
----
-
-| l: Klasse | X: Rufzeichen |
-| Stationen mit Militärbezug | HB4 |
-| Kontestrufzeichen | HB1 / HB2 / HB5 / HB6 / HB7 / HB8 |
-| Sonderrufzeichen für Events| HB100EVENT|
-| Sonderrufzeichen für Vereine| HB9HSLU|
-[table:n_sonder_rufzeichen_beispiele:Beispiele für Sonderrufzeichen]
+<left>
+| l: Classe | X: Prefisso e cifra |
+| Classe N | DN9 |
+| Classe E | DO1 - DO9 |
+| | DA6 |
+| Classe A | DB1 - DD9 |
+| | DF1 - DH9 |
+| | DJ1 - DM9 |
+[table:n_persoenliche_rufzeichen_praefixe:Prefissi e cifre per nominativi personali]
+</left>
+<right>
+| l: Classe | X: Nominativo |
+| Classe N | DN9AAA, DN9BB |
+| Classe E | DO2AAA, DO2BB |
+| Classe A | DL3AAA, DL3BB |
+[table:n_persoenliche_rufzeichen_beispiele:Esempi di nominativi personali]
+</right>
 
 ---
 [question:BD105]
-
 ---
 [question:BD106]
 ---
-
-## Zulassung
-
-* Nach bestandener Prüfung beim BAKOM im eGovernment Portal [Rufzeichen Amateurfunk beantragen (Privatpersonen)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
-* Erst danach darf Funkbetrieb aufgenommen werden
-* Das Rufzeichen ist persönlich und ist nicht übertragbar
-
+[question:BD104]
 ---
 
-## Rufzeichen
+## Autorizzazione
 
-* Das Rufzeichen wird vom BAKOM zugeteilt
-%* Auf dem Antrag können Wunschrufzeichen angegeben werden
-%* In der [Rufzeichenliste der BNetzA](https://50ohm.de/rzl) oder in der [Webabfrage der BNetzA](https://50ohm.de/rza) nach freien Rufzeichen schauen
-%* Es gibt keinen Anspruch auf die Zuteilung eines bestimmten Rufzeichens
-%* Ohne Wunschrufzeichen wählt die BNetzA ein Rufzeichen aus
+* Dopo aver superato l'esame, presentare domanda presso la BNetzA per *autorizzazione alla partecipazione al servizio di radioamatore*
+* Si riceve quindi il certificato di autorizzazione con il nominativo personale
+* Solo dopo è possibile iniziare le trasmissioni radio
+* L'autorizzazione non è trasferibile
 
-%---
-%### Auswahl von Rufzeichen
-%
-%* Kurzschreibweise des Namens
-%* Initialen
-%* Gute Verständlichkeit beim Sprechen
-%* Einfache Morsetelegrafie
-%* Wortwitz
-
+<note>
+* Attualmente il certificato di autorizzazione è un PDF e viene inviato eventualmente via e-mail
+* L'iscrizione nell'elenco dei nominativi è determinante
+</note>
 ---
 
-## Änderung oder Einzug von Rufzeichen
+[question:VC107]
+---
 
-* In der Regel ändert das BAKOM ein Rufzeichen nicht
-%* Bei Änderungen von Regularien oder Zulassungsklassen kann es notwendig werden
-%* Bei Stellung eines neuen Antrags auf Zulassung zum Amateurfunkdienst wird ein neues Rufzeichen vergeben
+## Nominativo desiderato
+
+* Nella domanda è possibile indicare nominativi desiderati
+* Consultare l'[elenco dei nominativi della BNetzA](https://50ohm.de/rzl) o il [servizio di ricerca della BNetzA](https://50ohm.de/rza) per verificare la disponibilità
+* Non esiste un diritto alla concessione di un determinato nominativo
+* Senza indicazione di un nominativo desiderato, la BNetzA ne assegna uno
+
+<note>
+* È possibile indicare più nominativi
+* I nominativi possono essere stati assegnati nel frattempo
+</note>
 
 ---
-[question:VU002]
+### Selezione di un nominativo
+
+* Abbreviazione del nome
+* Iniziali
+* Buona comprensibilità durante la conversazione
+* Facilità di trasmissione in telegrafia Morse
+* Gioco di parole
 
 ---
-[question:VU006]
+[question:VD208]
+---
+
+## Modifica o revoca di un nominativo
+
+* In linea generale, la BNetzA non modifica un nominativo
+* In caso di modifiche normative o di classi di autorizzazione, può essere necessario
+* Presentando una nuova domanda di autorizzazione al servizio di radioamatore, viene assegnato un nuovo nominativo
+
+<note>
+* Esempio: passaggio dei nominativi della RDT
+* I nominativi di formazione DN1-8 verranno revocati in futuro
+</note>
 
 ---
-[question:VP001]
+[question:VC117]

@@ -1,31 +1,26 @@
-Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohne Verluste von der Antenne abstrahlen. Aus diesem Grund werden spezielle Antennenleitungen benötigt, die in der Fachsprache als Übertragungsleitungen bezeichnet werden.
+La potenza di trasmissione generata dal trasmettitore deve essere irradiata dall'antenna in modo il più completo possibile e senza perdite. Per questo motivo sono necessarie linee di antenna speciali, che nella terminologia tecnica vengono chiamate linee di trasmissione.
 
 <margin>
-[photo:65:n_Koax_Detail:Koaxialkabel im Detail]
+[photo:65:n_Koax_Detail:Cavo coassiale in dettaglio]
 </margin>
 
-Am weitesten verbreitet ist das *Koaxialkabel* (Abbildung [ref:n_Koax_Detail]). In der Umgangssprache wird häufig verkürzt von Koaxkabeln gesprochen. Koaxialkabel bestehen aus je einem voneinander isolierten Innen- und Außenleiter. Sie sind rohrförmig und mit einem Schutzmantel umgeben. Koaxialkabel gibt es in verschiedensten Ausführungen:
-* dick oder dünn
-* mit flexiblem oder starrem Innenleiter
-* mit Außenleitern aus Drahtgeflecht und/oder Folie oder sogar aus massivem Kupferrohr
-
-% Nach Ticket #20292449 erstmal entfernt
-%<margin>
-%Die *Dämpfung* kann mit dem Wasserstrahl aus einem Gartenschlauch veranschaulicht werden: Ist der Schlauch %kurz, so tritt am Ende ein kräftiger Wasserstrahl aus. Ist der Schlauch hingegen sehr lang, so ist der austretende %Wasserstrahl schwach.
-%</margin>
+Il tipo di linea di trasmissione più diffuso è il *cavo coassiale* (Figura [ref:n_Koax_Detail]). Nel linguaggio comune si parla spesso semplicemente di cavi coassiali. I cavi coassiali sono composti da un conduttore interno e uno esterno, isolati tra loro. Hanno una struttura tubolare e sono rivestiti da una guaina protettiva. Esistono cavi coassiali di varie tipologie:
+* spessi o sottili
+* con conduttore interno flessibile o rigido
+* con conduttore esterno in treccia metallica e/o lamina o addirittura in tubo di rame massiccio
 
 <margin>
-[photo:66:n_Koaxialkabel:Beispiele gebräuchlicher Koaxialkabel]
+[photo:66:n_Koaxialkabel:Diversi cavi coassiali]
 </margin>
 
-Aber auch im besten Koaxialkabel entsteht ein Verlust, weil ein Teil der Sendeleistung in Wärme umgesetzt wird. Wie hoch die Verluste einer Übertragungsleitung sind, gibt die sogenannte *Kabeldämpfung* an, die in Datenblättern meist in Dezibel ($\unit{\dB}$) je $\qty{100}{\meter}$ angegeben wird. Je länger ein Koaxialkabel ist, umso höher ist der Verlust durch Dämpfung. Auch die Frequenz der elektrischen Schwingung spielt eine Rolle: Mit zunehmender Frequenz steigt die Kabeldämpfung.
+Ma anche nel miglior cavo coassiale si verificano perdite, poiché una parte della potenza di trasmissione viene convertita in calore. Il livello delle perdite di una linea di trasmissione è indicato dalla cosiddetta *attenuazione del cavo*, che nei datasheet viene solitamente espressa in decibel ($\unit{\dB}$) per $\qty{100}{\meter}$. Più lungo è un cavo coassiale, maggiore è la perdita dovuta all'attenuazione. Anche la frequenza dell'oscillazione elettrica gioca un ruolo: all'aumentare della frequenza, aumenta l'attenuazione del cavo.
 
 [question:NG207]
 
-Eine weiteres wichtiges Merkmal von Übertragungsleitungen ist der sogenannte *Wellenwiderstand*, der in Ohm ($\unit{\ohm}$) angegeben wird. Dabei handelt es sich um eine Eigenschaft, die vom Aufbau der Leitung abhängt, unter anderem vom Abstand zwischen Innen- und Außenleiter. Die Länge der Leitung hat keine Auswirkung auf den Wellenwiderstand.
+Un'altra caratteristica importante delle linee di trasmissione è la cosiddetta *impedenza caratteristica*, espressa in ohm ($\unit{\ohm}$). Si tratta di una proprietà che dipende dalla struttura della linea, tra l'altro dalla distanza tra conduttore interno ed esterno. La lunghezza della linea non influisce sull'impedenza caratteristica.
 
-Wenn man Übertragungsleitungen mit unterschiedlichem Wellenwiderstand verbindet, dann kommt es an der Verbindungsstelle zu unerwünschten Reflexionen von hochfrequenten Schwingungen. Dadurch wird ein Teil der Sendeleistung zurück in den Sender reflektiert und kann daher nicht abgestrahlt werden und im schlimmsten Fall sogar den Sender beschädigen.
+Se si collegano linee di trasmissione con impedenza caratteristica diversa, nella zona di giunzione si verificano riflessioni indesiderate delle oscillazioni ad alta frequenza. Di conseguenza, una parte della potenza di trasmissione viene riflessa verso il trasmettitore e non può essere irradiata; nel peggiore dei casi, può addirittura danneggiare il trasmettitore.
 
-Der Antennenanschluss von Amateurfunkgeräten ist fast immer auf einen Wellenwiderstand von $\qty{50}{\ohm}$ ausgelegt. Entsprechend haben im Amateurfunk gängige Koaxialkabel einen Wellenwiderstand von $\qty{50}{\ohm}$. In der Fernsehtechnik sind auch Koaxialkabel mit einem Wellenwiderstand von $\qty{75}{\ohm}$ üblich. Seltener finden sich Koaxialkabel mit $\qty{60}{\ohm}$.
+La presa antenna dei dispositivi radioamatoriali è quasi sempre progettata per un'impedenza caratteristica di $\qty{50}{\ohm}$. Di conseguenza, i cavi coassiali comunemente utilizzati nel radioamatore hanno un'impedenza caratteristica di $\qty{50}{\ohm}$. Nella tecnica televisiva sono invece comuni cavi coassiali con un'impedenza caratteristica di $\qty{75}{\ohm}$. Più raramente si trovano cavi coassiali con $\qty{60}{\ohm}$.
 
 [question:NG201]

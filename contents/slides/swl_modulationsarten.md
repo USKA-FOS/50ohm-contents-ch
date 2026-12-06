@@ -1,43 +1,43 @@
-## Modulationsarten
+## Tipi di modulazione
 
-* Sprache, Töne oder Daten werden einer hochfrequenten Trägerwelle aufgeprägt
-* Dieser Vorgang heißt *Modulation*
-* Beim Empfang muss die passende Modulationsart gewählt werden
+* La voce, i suoni o i dati vengono impressi su un’onda portante ad alta frequenza
+* Questo processo si chiama *modulazione*
+* Durante la ricezione occorre selezionare il tipo di modulazione corretto
 
 <note>
-Die zwei grundlegenden Eigenschaften einer Schwingung wiederholen: Amplitude und Frequenz. Je nach Modulationsart wird eine dieser Eigenschaften verändert oder der Träger ein- und ausgeschaltet.
+Ricordiamo le due proprietà fondamentali di un’oscillazione: ampiezza e frequenza. A seconda del tipo di modulazione, una di queste proprietà viene modificata o la portante viene accesa e spenta.
 </note>
 
---- style="font-size: smaller;"
+--- style=«font-size: smaller;»
 
-### Anzeigen am Empfänger
+### Visualizzazioni sul ricevitore
 
-| l: Anzeige | l: Bedeutung | X: Typische Verwendung |
-| AM | Amplitudenmodulation | Rundfunk und einzelne Amateurfunkanwendungen |
-| LSB | unteres Seitenband von SSB | Sprechfunk auf Kurzwelle meist unterhalb von $\qty{10}{\mega\hertz}$ |
-| USB | oberes Seitenband von SSB | Sprechfunk meist oberhalb von $\qty{10}{\mega\hertz}$ und digitale Verfahren |
-| CW | Continuous Wave | Morsetelegrafie |
-| FM | Frequenzmodulation | Sprechfunk vor allem auf VHF und UHF |
+| l: Visualizzazione | l: Significato | X: Uso tipico |
+| AM | modulazione di ampiezza | Radiodiffusione e alcune applicazioni di radioamatore |
+| LSB | banda laterale inferiore di SSB | Radiotelefonia in onde corte, solitamente al di sotto di $\qty{10}{\mega\hertz}$ |
+| USB | banda laterale superiore di SSB | Radiotelefonia solitamente al di sopra di $\qty{10}{\mega\hertz}$ e procedure digitali |
+| CW | Continuous Wave | Telegrafia Morse |
+| FM | modulazione di frequenza | Radiotelefonia soprattutto in VHF e UHF |
 
 <note>
-Diese Kürzel werden später auch als betriebliche Abkürzungen behandelt.
+Queste sigle verranno trattate anche come abbreviazioni operative in seguito.
 </note>
 
 ---
 
-### Beispiel: Einseitenbandmodulation – SSB
+### Esempio: modulazione a banda laterale unica – SSB
 
-* Bei SSB wird nur ein Seitenband übertragen
-* Der Empfänger muss auf *LSB* oder *USB* eingestellt werden
-* Ein falsches Seitenband lässt Sprache verzerrt und unverständlich klingen
-* Die Frequenz muss genauer als bei AM oder FM abgestimmt werden
+* Con SSB viene trasmessa solo una banda laterale
+* Il ricevitore deve essere impostato su *LSB* o *USB*
+* Una banda laterale errata fa sì che la voce risulti distorta e incomprensibile
+* La frequenza deve essere sintonizzata con maggiore precisione rispetto ad AM o FM
 
 <fragment>
-Daumenregel: LSB unterhalb von $\qty{10}{\mega\hertz}$, USB oberhalb von $\qty{10}{\mega\hertz}$.
+Regola empirica: LSB al di sotto di $\qty{10}{\mega\hertz}$, USB al di sopra di $\qty{10}{\mega\hertz}$.
 </fragment>
 
 <note>
-Digitale Übertragungsverfahren werden in der Regel auch unterhalb von $\qty{10}{\mega\hertz}$ in USB empfangen. Klingt Sprache ungewöhnlich hoch oder tief, zuerst Seitenband und Frequenz kontrollieren.
+Le procedure di trasmissione digitale vengono generalmente ricevute al di sotto di $\qty{10}{\mega\hertz}$ in USB. Se la voce risulta insolita (troppo alta o troppo bassa), controllare prima la banda laterale e la frequenza.
 </note>
 
 ---
@@ -46,13 +46,13 @@ Digitale Übertragungsverfahren werden in der Regel auch unterhalb von $\qty{10}
 
 ---
 
-### Beispiel: Morsetelegrafie – CW
+### Esempio: telegrafia Morse – CW
 
-* *CW* steht für *Continuous Wave*
-* Ein unmodulierter Träger wird ein- und ausgeschaltet
-* Der Empfänger macht daraus einen hörbaren Ton
-* Die Folge kurzer und langer Töne bildet Morsezeichen
+* *CW* sta per *Continuous Wave*
+* Una portante non modulata viene accesa e spenta
+* Il ricevitore la converte in un tono udibile
+* La sequenza di toni brevi e lunghi forma i caratteri Morse
 
 <note>
-Die Bedeutung von CW als betriebliche Abkürzung wird später noch einmal aufgegriffen.
+Il significato di CW come abbreviazione operativa verrà ripreso in seguito.
 </note>
