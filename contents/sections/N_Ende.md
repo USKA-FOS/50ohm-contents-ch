@@ -225,7 +225,15 @@ $g &= 20 \cdot \log_{10}\left(\frac{U_1}{U_2}\right)$
 Test für lange Formel in marginale
 
 $W = P \cdot t = \frac{U^2}{R} \cdot t = \qty{1}{\watt} \cdot \qty{1}{\hour}= \qty{1}{\watt\hour}$
-  
+
+$E = \frac{\qty{300}{\volt}}{\qty{0,15}{\milli\meter}} = \frac{\qty{300}{\volt}}{\qty{0,00015}{\meter}} = \qty{2000000}{\volt\per\meter} = \qty{2000}{\kilo\volt\per\meter}$
+
+$R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + \dots$
+
+$R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
+
+$R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
+
 </margin>
 
 ---
