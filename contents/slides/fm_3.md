@@ -19,17 +19,17 @@ Wird später im Kapitel Sender nochmal betrachtet
 ---
 ### Störanfälligkeit
 
-* Die zu übertragende Information ist in der Änderung des Signals enthalten
+* Die zu übertragende Information ist in der Frequenzänderung des Trägers enthalten
 * Amplitudenschwankungen haben keine Auswirkungen
 * Intern wird oft ein Begrenzerverstärker eingesetzt
-* Unempfindlich gegenüber impulsförmigen Störungen durch Zündfunken, Elektromotoren o.ä.
+* Unempfindlich gegenüber impulsförmigen Störungen durch Zündfunken, Elektromotoren o. Ä. $\rightarrow$ gut geeignet für den Mobilbetrieb
 
 ---
 [question:AE302]
 ---
 ### Hub
 
-* Bestimmt, um welchen Betrag sich die Frequenz des Oszillators je nach Amplitude des modulierten Signals ändert
+* Bestimmt, um welchen Betrag sich die Frequenz des Oszillators je nach Amplitude des modulierenden Signals ändert
 * Größere Amplitude im NF-Signal $\leftrightarrow$ größere Auslenkung im Träger
 * Größerer Hub $\rightarrow$ größere Lautstärke im demodulierten Signal
 
@@ -50,7 +50,7 @@ $B \approx 2 \cdot \left(\Delta f_{\textrm{T}} + f_{\textrm{mod max}}\right)$
 </right>
 
 <note>
-Etwa 99% der Sendeleistung befinden sich in der Bandbreite
+Etwa $\qty{99}{\percent}$ der Sendeleistung befinden sich in der Bandbreite
 </note>
 ---
 [question:AE306]
@@ -89,7 +89,7 @@ $\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})
 * gesucht: $f_{\textrm{mod max}}$
 
 <fragment>
-$\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})\\ \Rightarrow f_{\textrm{mod max}} &= \frac{B}{2} - \Delta f_T\\ &= \frac{\qty{10}{\kilo\hertz}}{2} - \qty{2,5}{\kilo\hertz} = \qty{2,5}{\kilo\hertz} \end{split}$
+$\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})\\ \Rightarrow f_{\textrm{mod max}} &= \frac{B}{2} - \Delta f_{\textrm{T}}\\ &= \frac{\qty{10}{\kilo\hertz}}{2} - \qty{2,5}{\kilo\hertz} = \qty{2,5}{\kilo\hertz} \end{split}$
 </fragment>
 ---
 [question:AE312]
@@ -100,7 +100,9 @@ $\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})
 * gesucht: $\Delta f_{\textrm{T}}$
 
 <fragment>
-$\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})\\ \Rightarrow \Delta f_T &= \frac{B}{2} - f_{\textrm{mod max}}\\ &= \frac{\qty{10}{\kilo\hertz}}{2} - \qty{2,7}{\kilo\hertz} = \qty{2,3}{\kilo\hertz} \end{split}$
+$\begin{split} B &\approx 2 \cdot (\Delta f_{\textrm{T}} + f_{\textrm{mod max}})\\ \Rightarrow \Delta f_{\textrm{T}} &= \frac{B}{2} - f_{\textrm{mod max}}\\ &= \frac{\qty{10}{\kilo\hertz}}{2} - \qty{2,7}{\kilo\hertz} = \qty{2,3}{\kilo\hertz} \end{split}$
 </fragment>
 ---
 [question:AE310]
+---
+[question:AE314]
