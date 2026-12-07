@@ -1,24 +1,25 @@
+%ARK: Grundhelvetisierung kontrolliert. Der Begriff Klasse E passt hier.
+
 ## Modulazione polare: idea di base
 
 - $I(t)$ e $Q(t)$ vengono convertiti in ampiezza $A(t)$ e fase $\varphi(t)$.
-- La fase modula un portante HF con inviluppo costante.
-- L’ampiezza viene impressa separatamente tramite l’alimentazione dello stadio finale.
+- La fase modula una portante RF con inviluppo costante.
+- L'ampiezza viene applicata separatamente tramite l'alimentazione dello stadio finale.
 
-[picture:1117:polar_modulator:Schema a blocchi di un modulatore polare]
-
+[picture:1117:polar_modulator:schema a blocchi di un modulatore polare]
 
 ---
 
 ## Perché è utile?
 
-- Il segnale HF nel percorso di fase ha ampiezza costante.
-- Non è quindi necessaria una stadio finale lineare.
-- Si possono utilizzare stadi finali a commutazione efficienti, ad esempio di classe E con $\eta \approx \qtyrange{80}{90}{\percent}$.
+- Il segnale RF nel percorso di fase ha ampiezza costante.
+- Di conseguenza, non è necessario uno stadio finale lineare.
+- Si possono usare stadi finali a commutazione efficienti, ad esempio classe E con $\eta \approx \qtyrange{80}{90}{\percent}$.
 
 ---
 
-## Vantaggio nell’apparecchio radio
+## Vantaggio nell'apparecchio radio
 
-- Minore potenza dissipata significa meno calore e minor consumo di corrente.
-- Il raffreddamento e i dissipatori possono essere più piccoli, con un risparmio di peso.
-- Particolarmente interessante per apparecchi QRP, ma sempre più diffuso anche nei trasmettitori-ricevitori commerciali.
+- Meno potenza dissipata significa meno calore e minore consumo di corrente.
+- Il raffreddamento e i dissipatori possono essere più piccoli, consentendo di risparmiare peso.
+- Particolarmente attraente per apparecchi QRP, ma sempre più anche per trasmettitori-ricevitori commerciali.

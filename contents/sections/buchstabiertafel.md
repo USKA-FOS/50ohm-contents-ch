@@ -1,52 +1,51 @@
-Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto in caso di ricezione debole o disturbata, ciò può portare rapidamente a fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza una tavola fonetica [index:Buchstabiertafel], in cui a ogni lettera viene assegnata una parola in inglese. Al posto delle lettere si pronunciano le parole corrispondenti. Da HB3CGF si ottiene *Hotel Bravo Tre Charlie Golf Foxtrot* e da HB3EGF *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono chiaramente distinguibili.
+Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, si possono creare rapidamente fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Tre Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
 
-Esistono diverse tavole fonetiche, ad esempio quella tedesca, austriaca o svizzera, che utilizzano parole diverse. I radioamatori, per l'annuncio del nominativo, utilizzano la tavola fonetica internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviato ITU) introdusse per la prima volta nel 1927 una tavola fonetica internazionale [index:Buchstabiertafel:Internazionale] e la aggiornò più volte nel corso del tempo. La tavola fonetica internazionale attualmente in vigore è definita nell'allegato 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. Essa è riportata nella tabella [ref:n_buchstabiertafel]. Questa tavola viene utilizzata non solo nel radioamatoriale, ma anche, tra gli altri, nell'aviazione e dalla NATO.
+Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione internazionale delle telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è stabilito nell'appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Questo viene utilizzato non solo nel radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
 
 <margin>
-| c: lettera | l: parola | X: pronuncia |
+| c: Lettera | l: Parola | X: Pronuncia |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | CIA-RLI |
-| D | Delta | DEL-TA |
-| E | Echo | EC-KO |
-| F | Foxtrot | FOX-TROT |
+| C | Charlie | TSCHA-LI |
+| D | Delta | DELL-TA |
+| E | Echo | ECK-KO |
+| F | Foxtrot | FOX-TROTT |
 | G | Golf | GOLF |
-| H | Hotel | HO-TEL |
+| H | Hotel | HO-TELL |
 | I | India | IN-DI-AH |
-| J | Juliett | GIU-LI-ETT |
+| J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
 | M | Mike | MAIK |
 | N | November | NO-WEM-BER |
-| O | Oscar | OS-KAR |
+| O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | QUE-BECK |
-| R | Romeo | RO-ME-O |
+| Q | Quebec | KWE-BECK |
+| R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
-| T | Tango | TAN-GO |
-| U | Uniform | IU-NI-FORM |
-| V | Victor | WIK-TOR |
-| W | Whiskey | WIS-KI |
-| X | X-ray | EKS-RÄI |
-| Y | Yankee | IEN-KI |
-| Z | Zulu | SU-LU |
-[table:n_buchstabiertafel:La tavola fonetica ITU]
+| T | Tango | TÄNG-GO |
+| U | Uniform | JU-NI-FORM |
+| V | Victor | WICK-TOR |
+| W | Whiskey | WISS-KI |
+| X | X-ray | ÄX-RÄI |
+| Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
+[table:n_buchstabiertafel:L'alfabeto fonetico ITU]
 </margin>
 
-%YPA Attenzione in traduzione: adattare la riga 37 della lingua (F&I)!
-La tavola fonetica non include tuttavia le cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale, le cifre vengono pronunciate in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza l'inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
+L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale le cifre si pronunciano in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
 
-La tavola fonetica può naturalmente essere utilizzata anche per compitare altre parole, ad esempio un nome o un'indicazione di località. La tavola fonetica internazionale non include tuttavia le vocali tedesche con dieresi [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo» e la Ü come «Uniform Echo».
+L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o un'indicazione di luogo. L'alfabeto fonetico internazionale, tuttavia, non contiene le vocali con dieresi tedesche [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
 
-La tavola fonetica internazionale deve essere imparata a memoria. All'inizio può risultare difficile, ma più la si utilizza, più diventa fluida.
+L'alfabeto fonetico internazionale deve essere imparato a memoria. All'inizio può essere un po' difficile, ma più lo si utilizza, più diventa fluido.
 
 <tip>
-Nella pratica, per l'annuncio del nominativo si utilizzano anche altre varianti, ad esempio Nancy, Sugar, Ocean e Queen. Questo è consentito e viene fatto soprattutto per migliorare la comprensibilità, ad esempio quando si viene richiesti più volte e non si viene chiaramente compresi.
+Nella pratica, nell'annuncio del nominativo si varia anche con altre possibilità, ad esempio Nancy, Sugar, Ocean e Queen. Ciò è consentito e viene fatto soprattutto per aumentare la comprensibilità. Ad esempio, quando si chiede più volte conferma e si viene chiaramente fraintesi.
 </tip>
 
 
 
-%TODO spiegare "stroke"
+%TODO stroke erklären
 
 [question:BA103]
 [question:BA104]
@@ -58,3 +57,4 @@ Nella pratica, per l'annuncio del nominativo si utilizzano anche altre varianti,
 [question:BA102]
 [question:BA107]
 [question:BA108]
+

@@ -1,48 +1,77 @@
-%YPA: Attenersi all'edizione #11 di ARK.
+Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non riproducibile. Per una convivenza ordinata, pertanto, a livello internazionale e nazionale, bande di frequenza sono assegnate a diversi utenti.
 
-Come abbiamo appreso, la larghezza di banda occupata da un'emissione dipende dal tipo di modulazione e, nel caso della FM, anche dalla deviazione. Per le varie bande radioamatoriali sono definite larghezze di banda massime consentite. Queste si trovano nell'[allegato 1](https://50ohm.de/a1) del regolamento radioamatoriale, dal quale abbiamo già tratto anche i limiti di banda. Queste larghezze di banda non devono essere superate. Ogni radioamatore è responsabile personalmente del rispetto delle norme.
+<law>
+- L’[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de) contiene prescrizioni vincolanti per il radioamatoriale.
 
-<webmargin>
-| l: Intervalli di frequenza | l: Stato | X: Condizioni d'uso aggiuntive |
-| $\qtyrange{135,7}{137,8}{\kilo\hertz}$| S | 1 2 10 |
-| $\qtyrange{472}{479}{\kilo\hertz}$| S | 1 |
-| $\qtyrange{3500}{3800}{\kilo\hertz}$ | P | 3 |
-| $\qtyrange{10100}{10150}{\kilo\hertz}$ | S | 1 10 12 |
-| $\qtyrange{28}{29,7}{\mega\hertz}$ | P | 4 13 |
-| $\qtyrange{144}{146}{\mega\hertz}$ | P | 6 13 |
-| $\qtyrange{430}{440}{\mega\hertz}$ | P | 7 13 |
-[table:n_tab_afuv:Estratto AfuV allegato 1]
-</webmargin>
+- Le autorizzazioni basate su certificati di capacità sono stabilite in
+[OUS Art. 44–46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44).
 
-<webmargin>
-I numeri relativi alle condizioni d'uso aggiuntive nella tabella sopra indicata significano (i numeri non riportati sono irrilevanti per la larghezza di banda):
-* *1* Larghezza di banda massima consentita di un'emissione radioamatoriale: $\qty{800}{\hertz}$.
-* *3* Larghezza di banda massima consentita di un'emissione radioamatoriale: $\qty{2,7}{\kilo\hertz}$.
-* *4* Larghezza di banda massima consentita di un'emissione radioamatoriale al di sotto di $\qty{29}{\mega\hertz}$: $\qty{7}{\kilo\hertz}$, al di sopra di $\qty{29}{\mega\hertz}$: $\qty{40}{\kilo\hertz}$.
-* *6* Larghezza di banda massima consentita di un'emissione radioamatoriale: $\qty{40}{\kilo\hertz}$.
-* *7* Larghezza di banda massima consentita di un'emissione radioamatoriale: $\qty{2}{\mega\hertz}$; per trasmissioni televisive a modulazione di ampiezza: $\qty{7}{\mega\hertz}$.
-</webmargin>
+- Le bande di frequenza ammesse per HB3 e HB9 sono stabilite in
+[OUUS Art. 6 e Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4).
+Si noti che nelle note a piè di pagina sono indicate ulteriori restrizioni.
+</law>
 
-Le seguenti domande possono essere risolte tutte con l'aiuto delle note a piè di pagina nell'allegato 1 del regolamento radioamatoriale, che - come già menzionato - è disponibile come strumento durante l'esame. Consigliamo di familiarizzare con l'allegato prima dell'esame!
+I requisiti per partecipare al servizio di radioamatore sono descritti nell’[OUS Articolo 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Qui si distingue tra il *certificato di capacità di radioamatore* (HB9, CEPT) e la *licenza per principianti per radioamatori* (HB3, Novice). L’[OUS Articolo 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) stabilisce quali modalità operative sono consentite con quale certificato di capacità, e l’[OUS Articolo 46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_46) determina che l’UFCOM stabilisce quali bande di frequenza e come siano messe a disposizione del radioamatoriale.
 
-[question:VD738]
-[question:VD739]
-[question:VD740]
-[question:VD741]
-[question:VD742]
+Le bande di frequenza ammesse per il radioamatoriale sono poi stabilite nell’[OUUS Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) dell’[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS)](https://www.fedlex.admin.ch/eli/cc/2020/914/de), separatamente per la licenza HB9 e quella HB3 (vedi [sec:frequenzzuteilung]).
+
+Le emissioni possono occupare solo la larghezza di banda necessaria per una trasmissione impeccabile. Questo principio deriva dal Regolamento delle radiocomunicazioni (RR) dell’ITU, su cui si basa anche il piano nazionale di assegnazione delle frequenze (NaFZ) (Art. 3 OUS).
+
+A tal fine occorre prestare attenzione ai seguenti punti:
+
+* La modalità operativa scelta determina la larghezza di banda occupata: la CW richiede meno della SSB, la SSB meno della AM o FM.
+* L’intera emissione deve trovarsi all’interno delle bande di frequenza assegnate, quindi anche in prossimità dei limiti di banda.
+* Si dovrebbero rispettare le raccomandazioni del piano di banda IARU [sec:iaru_bandplan] riguardo alle modalità operative e alle larghezze di banda. La figura [ref:n_bandplan_20m] mostra la suddivisione delle modalità operative all’interno di una banda radioamatoriale, esemplificata per la banda dei 20 metri.
+* Emissioni indesiderate come emissioni spurie e armoniche devono essere evitate (vedi [sec:unerwuenschte_aussendungen_1]).
+
+<indepth>
+La larghezza di banda necessaria per un dato tipo di modulazione è l’ampiezza della banda di frequenza che è appena sufficiente per garantire la trasmissione di informazioni con la velocità e la qualità richieste in condizioni stabilite.
+
+**Formule di calcolo secondo il tipo di modulazione (ITU-R SM.1138)**
+La larghezza di banda necessaria ($B_n$) viene calcolata a seconda del tipo di modulazione con formule specifiche. Ecco i principali esempi standard:
+
+* *Modulazione di ampiezza (AM – doppia banda laterale, ad es. radiodiffusione):*
+  La formula è $B_n = 2 \cdot M$. Qui $M$ rappresenta la massima frequenza di modulazione in hertz (con una massima frequenza audio di 4,5 kHz, $B_n$ è quindi 9 kHz).
+  
+* *Modulazione a banda laterale unica (SSB, ad es. radioamatoriale):*
+  La formula è $B_n = M$. Viene trasmessa solo una banda laterale senza portante, dimezzando così la larghezza di banda (con una frequenza audio di 3 kHz, $B_n$ è esattamente 3 kHz).
+  
+* *Modulazione di frequenza (FM, ad es. radio FM o radiotelefonia):*
+  La formula è $B_n = 2 \cdot M + 2 \cdot D \cdot K$. Qui $M$ è la massima frequenza di modulazione, $D$ la massima deviazione di frequenza portante e $K$ un fattore di correzione (di solito $K = 1$).
+  
+* *Telegrafia Morse (CW – portante interrotta senza modulazione):*
+  La formula è $B_n = B \cdot K$. Qui $B$ è la velocità telegrafica in baud e $K$ un fattore per la sagomatura del segnale (tipicamente $K = 3$ fino a $5$).
+
+Mentre la **larghezza di banda necessaria** è un valore teorico di pianificazione, la **larghezza di banda occupata** descrive la distribuzione di potenza effettiva e misurabile di un trasmettitore reale nello spettro di frequenza.
+</indepth>
+
+
+%ARK: Creare immagine del piano di banda per 80 metri, poiché la sezione è per HB3!
+
+<tip>
+All’interno delle bande di frequenza assegnate, è consuetudine disporre le modalità operative in base alla larghezza di banda occupata.
+Questa non è una prescrizione ufficiale, ma una raccomandazione del piano di banda IARU (vedi [sec:iaru_bandplan]). Tuttavia, chi ignora questa consuetudine diventa estremamente impopolare sulle bande. La figura [ref:n_bandplan_20m] mostra l’esempio della banda dei 20 m.
+</tip>
+
+Come abbiamo imparato, la larghezza di banda di trasmissione occupata dipende dal tipo di modulazione e, nel caso della FM, anche dalla deviazione. A differenza di alcuni altri paesi, la Svizzera nell’Allegato 4 dell’OUUS per le bande radioamatoriali non stabilisce larghezze di banda massime ammissibili, ma solo le bande di frequenza, il loro status e la potenza massima del trasmettitore. Tanto più importanti sono il principio della larghezza di banda necessaria e le raccomandazioni sulle larghezze di banda del piano di banda IARU. Ogni radioamatore è personalmente responsabile del rispetto di queste prescrizioni nelle proprie emissioni.
 
 ---
 
-Bisogna fare particolare attenzione con le trasmissioni vicino ai limiti delle bande radioamatoriali. Un esempio: supponiamo che un segnale FM occupi una larghezza di banda di $\qty{15}{\kilo\hertz}$ e impostiamo il trasmettitore sul limite inferiore della banda dei $\qty{70}{\centi\meter}$, quindi a $\qty{430}{\mega\hertz}$. Il segnale di trasmissione si estende intorno alla frequenza portante, cioè $\qty{7,5}{\kilo\hertz}$ al di sotto e al di sopra di essa. Quindi si estenderebbe da $\qty{429,9925}{\mega\hertz}$ a $\qty{430,0075}{\mega\hertz}$. Poiché il segnale sarebbe quindi per metà al di fuori della banda, non possiamo premere PTT! Quindi, sia con la FM che con la AM, dobbiamo sempre mantenere una distanza dalla metà della larghezza di banda occupata rispetto al limite della banda.
+Bisogna prestare particolare attenzione alle trasmissioni in prossimità dei limiti delle bande radioamatoriali. Un esempio: supponiamo che un segnale FM occupi una larghezza di banda di $\qty{15}{\kilo\hertz}$ e impostiamo il trasmettitore sul limite inferiore della banda dei $\qty{70}{\centi\meter}$, cioè su $\qty{430}{\mega\hertz}$. Il segnale di trasmissione si trova attorno alla frequenza portante, cioè rispettivamente $\qty{7,5}{\kilo\hertz}$ al di sotto e al di sopra. Si estenderebbe quindi da $\qty{429,9925}{\mega\hertz}$ a $\qty{430,0075}{\mega\hertz}$. Poiché il segnale sarebbe così per metà al di fuori della banda, non possiamo premere PTT! Dobbiamo quindi, sia in FM che in AM, mantenere sempre almeno una distanza pari alla metà della larghezza di banda occupata dal limite della banda.
+
+<attention>
+[picture:908:n_bandbreite_falsch:Errato – Trasmettere al di fuori dei limiti di banda]
+[picture:909:n_bandbreite_richtig:Corretto – Trasmettere all’interno dei limiti di banda]
+</attention>
 
 <indepth>
-[picture:908:n_bandbreite_falsch:Sbagliato -- Trasmissione al di fuori dei limiti di banda]
-[picture:909:n_bandbreite_richtig:Giusto -- Trasmissione entro i limiti di banda]
+Con la SSB il comportamento al limite di banda è leggermente diverso. Qui il segnale si trova solo su un lato della frequenza portante (soppressa). Con LSB il segnale è completamente al di sotto della frequenza portante, con USB è completamente al di sopra. Quindi, se ad esempio si imposta come frequenza di trasmissione il limite superiore della banda, con LSB si potrebbe certamente trasmettere, poiché l’intero segnale rimane all’interno della banda. Con USB, tuttavia, non si potrebbe trasmettere lì, poiché l’intero segnale sarebbe al di fuori della banda.
 </indepth>
 
-<indepth>
-Con la SSB la situazione è leggermente diversa al limite della banda. In questo caso, il segnale si trova solo su un lato della frequenza portante (soppressa). Con LSB il segnale è completamente al di sotto della frequenza portante, mentre con USB è completamente al di sopra. Se, ad esempio, si imposta la frequenza di trasmissione sul limite superiore della banda, si potrebbe trasmettere con LSB senza problemi, poiché l'intero segnale rimane all'interno della banda. Con USB, invece, non si potrebbe trasmettere in quel punto, poiché l'intero segnale sarebbe al di fuori della banda.
-</indepth>
+[picture:10105:n_bandplan_80m:Banda degli 80 m secondo il piano di banda IARU Regione 1 con larghezze di banda massime]
+
+[picture:10104:n_bandplan_20m:Banda dei 20 m secondo il piano di banda IARU Regione 1 con larghezze di banda massime]
+La banda dei 20 metri non è consentita per HB3.
 
 [question:NE305]
 [question:BC225]

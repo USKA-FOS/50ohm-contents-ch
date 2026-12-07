@@ -1,6 +1,6 @@
-La banda di frequenza delle onde elettromagnetiche è molto ampia (Figura [ref:n_frequenzspektrum]). Per le onde radio viene utilizzata solo una parte di questo spettro [index:Spektrum], tipicamente la banda di frequenza compresa tra $\qty{30}{\kilo\hertz}$ e $\qty{300}{\giga\hertz}$. Nella tabella [ref:n_frequenzspektrum_bereiche] si può vedere quali frequenze sono assegnate a quali aree. Alle bande di frequenza [index:Spektrum:Frequenzbereiche] vengono assegnate abbreviazioni.
+La banda di frequenza delle onde elettromagnetiche è molto ampia (figura [ref:n_frequenzspektrum]). Per le onde radio viene utilizzata solo una parte di questo spettro [index:Spektrum], tipicamente la banda di frequenza compresa tra $\qty{30}{\kilo\hertz}$ e $\qty{300}{\giga\hertz}$. Nella tabella [ref:n_frequenzspektrum_bereiche] si può vedere quali frequenze sono assegnate a quali ambiti. Alle bande di frequenza [index:Spektrum:Frequenzbereiche] vengono assegnate delle abbreviazioni.
 
-%YPA: Nella nuova versione HB manca la denominazione inglese estesa, quindi manca anche il riferimento all'abbreviazione e inoltre alle risposte nelle domande esistenti. Con la colonna aggiuntiva (Bande) nella versione HB, l'elenco diventa troppo ampio per i margini. Anche una tabella nella colonna principale non è bella. Suggerimento: creare un elenco pulito e inserirlo come immagine. Nota: l'elenco viene utilizzato anche in 2.13 Bande radioamatoriali (eventualmente con un focus diverso).
+%YPA: Nella nuova versione HB manca la denominazione inglese estesa, quindi manca anche il riferimento all'abbreviazione e inoltre alle risposte nelle domande esistenti. Con la colonna aggiuntiva (Bande) nella versione HB la lista diventa troppo larga per il margine. Anche una tabella nella colonna principale non è bella. Suggerimento: creare una lista pulita e inserirla come immagine. Nota: la lista viene utilizzata anche in 2.13 Bande radioamatoriali (eventualmente con un altro focus).
 
 <webmargin>
 | r: | c: | r: | X: | l: |
@@ -22,11 +22,11 @@ La banda di frequenza delle onde elettromagnetiche è molto ampia (Figura [ref:n
 </webmargin>
 
 <margin>
-Nuovo elenco HB inclusa la denominazione inglese
+Nuova lista HB inclusa denominazione inglese
 </margin>
 
 <webmargin>
-| X:  | l:  | c:  | X:  | X:  |
+| l: | c: | l: | X: | X: |
 | Denominazione | Abbr. | Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Suddivisione metrica | Bande radioamatoriali |
 | Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Onde chilometriche (Onde lunghe) | 2200m |
 | Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Onde ettometriche (Onde medie/MW) | 630m, 160m |
@@ -39,9 +39,9 @@ Nuovo elenco HB inclusa la denominazione inglese
 </webmargin>
 
 
-Tentativo di un elenco più scalabile secondo il nuovo elenco HB. Per questo motivo non nel margine
+Tentativo di una lista più scalabile secondo la nuova lista HB. Perciò non nel margine
 
-| X:  | l:  | c:  | X:  | X:  |
+| l: | c: | l: | X: | X: |
 | Denominazione (ingl.) | Abbr. | Banda di frequenza (escluso limite inferiore; incluso limite superiore) | Suddivisione metrica | Bande radioamatoriali |
 | Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Onde chilometriche (Onde lunghe) | 2200m |
 | Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Onde ettometriche (Onde medie/MW) | 630m, 160m |
@@ -52,7 +52,7 @@ Tentativo di un elenco più scalabile secondo il nuovo elenco HB. Per questo mot
 | Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Onde millimetriche | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
 
-Elenco ordinato diversamente secondo il nuovo elenco HB (Tentativo)
+Lista ordinata diversamente secondo la nuova lista HB (Tentativo)
 %YPA: il mio preferito
 
 | X: | l: | c: | X: | X: |
@@ -81,7 +81,7 @@ Tentativo per intestazione su più righe
 *(escluso limite inferiore; incluso limite superiore)
 
 <margin>
-Elenco ordinato diversamente secondo il nuovo elenco HB (Tentativo nel margine)
+Lista ordinata diversamente secondo la nuova lista HB (Tentativo nel margine)
 </margin>
 
 <webmargin>
@@ -99,20 +99,22 @@ Elenco ordinato diversamente secondo il nuovo elenco HB (Tentativo nel margine)
 
 
 <indepth>
-High Frequency (HF) è anche chiamata Shortwave (SW). Da qui deriva il termine SWL per gli ascoltatori (Short Wave Listener). Si tratta di persone che ascoltano solo, ma non trasmettono.
+High Frequency (HF) è anche chiamata Shortwave (SW). Da qui deriva il termine SWL per gli ascoltatori radioamatoriali (Short Wave Listener). Si tratta di persone che ascoltano solamente, ma non trasmettono.
 </indepth>
 
-All'esame possono essere presenti domande da tutto l'elenco. Le domande visualizzate sono solo una selezione di come tali domande potrebbero essere formulate.
+All'esame possono comparire domande sull'intera lista. Le domande visualizzate costituiscono solo una selezione di come tali domande potrebbero essere formulate.
 % Tutte le domande sono dello stesso tipo. Non ci sono quelle con le vecchie formulazioni.
 
 [question:BC104]
 [question:BC105]
 [question:BC106]
 
-% spostato a 2.13 Bande radioamatoriali. Per le seguenti domande, è necessario essere in grado di assegnare le bande molto utilizzate alle rispettive aree. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, $\qty{2}{\meter}$ si trova nella banda VHF e $\qty{70}{\centi\meter}$ si trova nella banda UHF.[question:BC101][question:BC102][question:BC103]
+% spostato a 2.13 Bande radioamatoriali. Per le seguenti domande bisogna essere in grado di assegnare le bande molto utilizzate ai rispettivi ambiti. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, i $\qty{2}{\meter}$ si trovano nella banda VHF e i $\qty{70}{\centi\meter}$ si trovano nella banda UHF.[question:BC101][question:BC102][question:BC103]
 
 
-%YPA: Mi disturba che non ci siano informazioni aggiuntive sull'immagine. Ad esempio: cosa mostrano le singole "colonne", nessuna marcatura della banda delle onde radio. Preferirei un'immagine diversa/migliore/più significativa che non occupi così tanto spazio. Per questo motivo l'immagine 847 è stata spostata in basso, in modo che la tabella, che è l'argomento qui, sia più prominente.
+%YPA: Mi disturba che non ci siano informazioni aggiuntive sull'immagine. Ad esempio: cosa mostrano le singole "colonne", nessuna marcatura della banda delle onde radio. Preferirei un'immagine diversa/migliore/più significativa che non occupi così tanto spazio. Per questo motivo l'immagine 847 è stata spostata più in basso, in modo che la tabella, che è l'argomento qui, sia più prominente.
+%Questa immagine sarebbe meglio collocata in 2.6 Onde radio. Ma anche lì dovrebbe essere stabilito un riferimento. Ad esempio, la banda delle onde radio potrebbe essere marcata in qualche modo. Si potrebbe anche inserirla in orizzontale (più compatta e quindi più leggibile, anche se non so se sia più leggibile perché scritta più piccola). E perché in basso c'è f e in alto Lambda, e perché la luce è evidenziata così in modo prominente?
+
 <margin>
 [picture:847:n_frequenzspektrum:Spettro delle onde elettromagnetiche]
 </margin>
