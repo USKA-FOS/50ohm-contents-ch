@@ -39,7 +39,7 @@ Der Ausgang des Netzteils und die Verbindungsleitung zum Transceiver sind zweipo
 [picture:680:n_Netzgeraet_TRX:Anschluss von Netzgerät und TRX]
 </webmargin>
 
-Die Ausgangsklemmen für die Gleichspannung sind farbig ausgeführt: Rot steht für Plus und schwarz für Minus. Beim Anschluss der Verbindungsleitung zum Transceiver ist diese Polung unbedingt zu beachten. Ansonsten kann es zum Kurzschluss oder im Extremfall sogar zur Zerstörung des Transceivers kommen. Erst wenn alle Leitungen angeschlossen sind und die Polung kontrolliert wurde, sollte das Netzgerät eingeschaltet werden. 
+Die Ausgangsklemmen für die Gleichspannung sind farbig ausgeführt: Rot steht für Plus und schwarz für Minus. Beim Anschluss der Verbindungsleitung zum Transceiver ist diese Polung unbedingt zu beachten. Ansonsten kann es zum Kurzschluss oder im Extremfall sogar zur Zerstörung des Transceivers kommen. Das Netzgerät soll erst eingeschaltet werden, wenn alle Leitungen angeschlossen sind und die Polung kontrolliert wurde.
 
 [question:ND104]
 [question:ND103]
