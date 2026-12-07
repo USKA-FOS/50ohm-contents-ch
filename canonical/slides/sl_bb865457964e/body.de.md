@@ -54,7 +54,7 @@ $\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
 * Kapazität wird in Amperestunden ($\unit{\ampere\hour}$) angegeben
   * Batterien: oft keine Angabe, meist unter $\qty{5}{\ampere\hour}$
   * Akkus: fast immer angegeben, große Akkus auch $\qty{100}{\ampere\hour}$ oder mehr
-* Bauformen: bekannt sind zylindrische AA- und AAA-Zellen, bei Akkus gibt es aber auch viele geräte-spezifische Sonderformen
+* Bauformen: bekannt sind zylindrische AA- und AAA-Zellen, bei Akkus gibt es aber auch viele gerätespezifische Sonderformen
 
 ---
 
@@ -73,7 +73,7 @@ $\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
 * Akkus nie komplett entladen (Tiefentladung) - kann den Akku beschädigen
 </left>
 <right>
-[photo:90:n_Bat_Sicherung:Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]
+[photo:90:n_Bat_Sicherung:Anschlussbox mit Autosicherungen (Flachsicherungen) und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]
 </right>
 ---
 
@@ -90,6 +90,8 @@ $\text{Gesamtspannung} = \text{Anzahl Batterien} \cdot \text{Batteriespannung}$
 
 <note>
 Batterien und Akkus gehören nicht in den Hausmüll, sondern sind sachgerecht zu entsorgen (durchgestrichenes Mülltonnensymbol)
+
+In der Schweiz nehmen alle Verkaufsstellen Batterien und Akkus kostenlos zurück.
 </note>
 
 ---

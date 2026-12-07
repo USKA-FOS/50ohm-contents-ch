@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "stoerungen_vermeiden_oberschwingung",
-    "inline_label": "Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung",
-    "raw_marker": "[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]",
+    "inline_label": "Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung",
+    "raw_marker": "[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

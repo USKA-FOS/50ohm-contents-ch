@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "n_exterritoriale_stationen_polarstern",
-    "inline_label": "Die Amateurfunkstation an Bord des Forschungsschiff Polarstern verwendet das Rufzeichen DP0POL.",
-    "raw_marker": "[photo:125:n_exterritoriale_stationen_polarstern:Die Amateurfunkstation an Bord des Forschungsschiff Polarstern verwendet das Rufzeichen DP0POL.]",
+    "inline_label": "Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DP0POL.",
+    "raw_marker": "[photo:125:n_exterritoriale_stationen_polarstern:Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DP0POL.]",
     "relation_type": "embeds_photo",
     "sort_order": 2,
     "source_slot_key": "body_markdown",

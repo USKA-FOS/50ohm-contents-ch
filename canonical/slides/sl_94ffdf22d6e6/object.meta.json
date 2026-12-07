@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/unerwuenschte_aussendungen_3.md": "420909c6b2116c7278d97adcd5ba57a2bf764bc972ae0de8bd8ffeeacf5456bb"
+      },
+      "revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

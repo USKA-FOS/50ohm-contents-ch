@@ -3,22 +3,23 @@
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
 
     <p>
-    Premendo il pulsante "Attiva microfono", il microfono del browser
-    viene abilitato. Successivamente è possibile visualizzare lo spettro della propria voce. Premendo il pulsante "Disattiva microfono", il microfono del browser
-    viene disabilitato.
+    Mit der Schaltfläche „Mikrofon einschalten“ wird das Mikrofon des Browsers
+    aktiviert. Danach kann man das Spektrum der eigenen Sprache betrachten. Mit „Mikrofon ausschalten“ wird es wieder
+    deaktiviert.
     </p>
 
     <p>
-        <button onclick="start()">Attiva microfono</button>
-        <button onclick="stop()">Spegnere il microfono</button>
+        <button onclick="start()">Mikrofon einschalten</button>
+        <button onclick="stop()">Mikrofon ausschalten</button>
     </p>
 
     <p>
         <canvas id="Spectrum" style="max-height:200px;"></canvas>
     </p>
 
-    Ampiezza massima alla frequenza f = 
-    <div id="mainfrequency" style="display:inline-block;">0</div> Hz<br>
+    <p>
+        Bei eingeschaltetem Mikrofon wird die Frequenz mit der stärksten Amplitude angezeigt: $f$ =<span id="mainfrequency">–</span> $\unit{\hertz}$
+    </p>
 
     <script type="text/javascript">
 

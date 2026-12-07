@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/recht_zum_selbstbau.md": "dbd14fa5c45f45abc90da44a80e236f9db7e36fb5209c8612f38b52ee877776d"
+      },
+      "revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

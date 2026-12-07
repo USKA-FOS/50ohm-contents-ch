@@ -1,0 +1,28 @@
+{
+  "source_revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "post_import_source_comparison": {
+    "unchanged": 2278
+  },
+  "translation_scope_object_count": 64,
+  "translation_scope_node_count": 0,
+  "translation_preflight": {
+    "fr": {
+      "unit_count": 237,
+      "batch_count": 75,
+      "task_id": "content-fr-1e9aae9ec-20261207-deepseek-v3.2-v1"
+    },
+    "it": {
+      "unit_count": 237,
+      "batch_count": 75,
+      "task_id": "content-it-1e9aae9ec-20261207-deepseek-v3.2-v1"
+    }
+  },
+  "provider_calls_by_agent": 0,
+  "settings": {
+    "model": "deepseek/deepseek-v3.2",
+    "max_batch_items": 5,
+    "max_batch_chars": 7000,
+    "max_unit_source_chars": 12000,
+    "temperature": 0.1
+  }
+}

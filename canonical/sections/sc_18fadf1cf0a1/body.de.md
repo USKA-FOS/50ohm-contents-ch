@@ -20,7 +20,8 @@ Die spezifische Nutzung von Frequenzen für die folgenden Anwendungen muss dem B
 
 
 **Spezialanwendungen**
-Um eine störungsfreie Frequenznutzung auf der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA (Kontakt: mailto:qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
+
+Um eine störungsfreie Frequenznutzung auf der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA (Kontakt: [qrg@uska.ch](mailto:qrg@uska.ch)) wenden, die Sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das [eGov-Portal](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail) durchführen.
 
 <latexonly>
 \newpage

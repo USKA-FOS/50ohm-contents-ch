@@ -1,5 +1,60 @@
 [
   {
+    "inline_alias": "a_unerwuenschte_aussendungen_bandpassfilter",
+    "inline_label": "Frequenzgang eines Bandpassfilters",
+    "raw_marker": "[picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Frequenzgang eines Bandpassfilters]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "243",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AJ208]",
+    "relation_type": "references_question",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AJ208",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AJ211]",
+    "relation_type": "references_question",
+    "sort_order": 3,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AJ211",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AJ209]",
+    "relation_type": "references_question",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AJ209",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": "a_harmonische",
+    "inline_label": "Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)",
+    "raw_marker": "[picture:868:a_harmonische: Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "868",
+    "target_object_type": "drawing"
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
     "raw_marker": "[question:AJ204]",
@@ -13,12 +68,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AJ225]",
+    "raw_marker": "[question:AJ203]",
     "relation_type": "references_question",
-    "sort_order": 15,
+    "sort_order": 7,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AJ225",
+    "target_id_value": "AJ203",
     "target_object_type": "question"
   },
   {
@@ -35,56 +90,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AJ211]",
+    "raw_marker": "[question:AJ207]",
     "relation_type": "references_question",
-    "sort_order": 3,
+    "sort_order": 9,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AJ211",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": "a_unerwuenschte_aussendungen_bandpassfilter",
-    "inline_label": "Frequenzgang eines Bandpassfilters",
-    "raw_marker": "[picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Frequenzgang eines Bandpassfilters]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "243",
-    "target_object_type": "drawing"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AJ223]",
-    "relation_type": "references_question",
-    "sort_order": 13,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AJ223",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AJ209]",
-    "relation_type": "references_question",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AJ209",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AJ203]",
-    "relation_type": "references_question",
-    "sort_order": 7,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AJ203",
+    "target_id_value": "AJ207",
     "target_object_type": "question"
   },
   {
@@ -101,17 +112,6 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AJ222]",
-    "relation_type": "references_question",
-    "sort_order": 12,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AJ222",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
     "raw_marker": "[question:AJ219]",
     "relation_type": "references_question",
     "sort_order": 11,
@@ -123,23 +123,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AJ207]",
+    "raw_marker": "[question:AJ222]",
     "relation_type": "references_question",
-    "sort_order": 9,
+    "sort_order": 12,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AJ207",
+    "target_id_value": "AJ222",
     "target_object_type": "question"
   },
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AJ208]",
+    "raw_marker": "[question:AJ223]",
     "relation_type": "references_question",
-    "sort_order": 2,
+    "sort_order": 13,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AJ208",
+    "target_id_value": "AJ223",
     "target_object_type": "question"
   },
   {
@@ -154,14 +154,14 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "a_harmonische",
-    "inline_label": "Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)",
-    "raw_marker": "[picture:868:a_harmonische: Oberwellen (OW), Harmonische (Harm.) und Nebenaussendungen (NA)]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 5,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AJ225]",
+    "relation_type": "references_question",
+    "sort_order": 15,
     "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "868",
-    "target_object_type": "drawing"
+    "target_id_system": "question_code",
+    "target_id_value": "AJ225",
+    "target_object_type": "question"
   }
 ]

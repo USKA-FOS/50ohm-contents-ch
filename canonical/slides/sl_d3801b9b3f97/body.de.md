@@ -1,46 +1,55 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
---- style="font-size: smaller;"
-## Beim Senden
+## Störungen beim Senden
 
 <left>
 Funkwellen von
 * Antennen
 * Transceivern
 * Zuleitungen
+
+HF-Störsignale auch über das Stromnetz
 </left>
 <right>
-Elektrische Schwingungen gelangen in andere Leitungen
+Mögliche Folgen
 * Geräusche aus Lautsprechern
 * Internetausfall (z.B. WLAN)
-* Schwierigkeiten beim Radio- oder Fernsehempfang
+* Gestörter Radio- oder Fernsehempfang
 * Fehler in Heizungssteuerung
 </right>
 
 ---
-[question:VS001]
+[question:VS003]
+---
 
+## Rechtsgrundlagen
+
+* *Verordnung über die elektromagnetische Verträglichkeit* (VEMV)
+* Art. 3 VEMV: Bausätze und selbst gebaute Amateurfunkgeräte sind ausgenommen
+* Geräte aus dem Handel: FAV und ETSI EN 301 489-15
+
+---
+[question:VS001]
 ---
 [question:VS002]
-
 ---
-[question:VS003]
 
-----
+## Die Lizenz zum Basteln
 
-## Beim Senden
-
-* *Verordnung über die elektromagnetische Verträglichkeit* [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
-* Kein Gerät darf so starke Störungen erzeugen, dass andere Geräte nicht mehr funktionieren
+* HB9 (CEPT): eigene Anlagen selbst bauen und verändern
+* HB3 (NOVICE): nur Geräte aus dem Handel, Senderteil nicht verändern
 
 ---
 
-## Beim Empfang
+## Kein Freibrief
 
-* Geräte und Anlagen müssen eine gewisse Störfestigkeit aufweisen
-* Funkamateur darf Störfestigkeit der eigenen Geräte und Anlagen selbst bestimmen
-* Die Abweichung vom VEMV ist ein Privileg
+* Bei Störungen kann das BAKOM die Ursache ermitteln und Massnahmen anordnen
+* Kosten der Untersuchung können verrechnet werden (Art. 15 VNF)
+* Selbstbau verlangt Verantwortung: technisch einwandfrei, unerwünschte Aussendungen gering
+* Störfestigkeit liegt im eigenen Interesse
 
+---
+[question:VS004]
 ---
 ## Maßnahmen
 

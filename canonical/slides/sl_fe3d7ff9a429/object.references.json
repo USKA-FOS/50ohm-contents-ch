@@ -1,14 +1,14 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AI602]",
-    "relation_type": "references_question",
-    "sort_order": 3,
+    "inline_alias": "a_dummy_load",
+    "inline_label": "Dummy-Load aus mehreren Widerstandsketten",
+    "raw_marker": "[picture:47:a_dummy_load:Dummy-Load aus mehreren Widerstandsketten]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 1,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AI602",
-    "target_object_type": "question"
+    "target_id_system": "drawing_id",
+    "target_id_value": "47",
+    "target_object_type": "drawing"
   },
   {
     "inline_alias": null,
@@ -22,15 +22,15 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "a_dummy_load",
-    "inline_label": "Dummy-Load aus mehreren Widerstandsketten",
-    "raw_marker": "[picture:47:a_dummy_load:Dummy-Load aus mehreren Widerstandsketten]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 1,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AI602]",
+    "relation_type": "references_question",
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "47",
-    "target_object_type": "drawing"
+    "target_id_system": "question_code",
+    "target_id_value": "AI602",
+    "target_object_type": "question"
   },
   {
     "inline_alias": null,

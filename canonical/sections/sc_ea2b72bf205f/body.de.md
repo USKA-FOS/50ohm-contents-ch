@@ -1,6 +1,6 @@
 Wie wir bereits im Abschnitt [sec:fm_2] gelernt haben, befindet sich bei der Frequenzmodulation die Information des modulierenden Signals nicht in der Amplitude, sondern nur in der Frequenzänderung des Trägersignals. Daher müssen nur die Nulldurchgänge des Trägersignals im Empfänger ausgewertet werden. 
 
-Amplitudenschwankungen werden durch einen Begrenzerverstärker hierbei ausgeblendet. Daher ist Frequenzmodulation systembedingt unempfindlich gegenüber impulsförmigen Störungen der Amplitude, die z.B. durch Zündfunken, Elektromotoren o.ä. hervorgerufen werden. FM eignet sich daher gut für den Betrieb in Kraftfahrzeugen.
+Amplitudenschwankungen werden durch einen Begrenzerverstärker hierbei ausgeblendet. Daher ist Frequenzmodulation systembedingt unempfindlich gegenüber impulsförmigen Störungen der Amplitude, die z. B. durch Zündfunken, Elektromotoren o. Ä. hervorgerufen werden. FM eignet sich daher gut für den Mobilbetrieb im Fahrzeug.
 
 [question:AE302]
 
@@ -8,12 +8,12 @@ Jetzt werden wir uns anschauen, wie Frequenzmodulation in einem Sender erzeugt w
 
 ---
 
-Durch Änderung der Kapazität des frequenzbestimmenden Kondensators innerhalb eines Oszillators kann Frequenzmodulation erzeugt werden (vgl. [ref:fm_modulation_schaltung]). Beispielsweise kann mittels einer Kapazitätsdiode, die in Serie zu einem Schwingkreis oder Quarz liegt, Frequenzmodulation erzeugt werden. Die Amplitude der Niederfrequenz (NF), welche z.B. durch ein Mikrofon erzeugt wird, das an der Kapazitätsdiode anliegt, bestimmt hierbei direkt die Frequenzänderung des Oszillators.
+Durch Änderung der Kapazität des frequenzbestimmenden Kondensators innerhalb eines Oszillators kann Frequenzmodulation erzeugt werden (vgl. Abbildung [ref:fm_modulation_schaltung]). Beispielsweise kann mittels einer Kapazitätsdiode, die in Serie zu einem Schwingkreis oder Quarz liegt, Frequenzmodulation erzeugt werden. Die Amplitude der Niederfrequenz (NF), die z. B. von einem Mikrofon stammt und an der Kapazitätsdiode anliegt, bestimmt hierbei direkt die Frequenzänderung des Oszillators.
 
 [question:AE303]
 
 <margin>
-[picture:155:fm_modulation_schaltung:Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
+[picture:155:fm_modulation_schaltung:Einfache Schaltung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]
 </margin>
 
 Die Modulationsfrequenz beeinflusst hierbei, wie häufig sich die Frequenz des Oszillators ändert.

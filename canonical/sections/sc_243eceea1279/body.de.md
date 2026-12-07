@@ -8,7 +8,7 @@ Das Zählen geht in allen Zahlensystemen gleich (siehe Tabelle [ref:binaer_zahle
 
 ---
 
-Im Dezimalsystem ist die zweite Ziffer von rechts zehnmal so viel Wert wie sie selbst, hat also den Stellenwert $\num{10}$. Jede weiter links stehende Stelle ist jeweils zehnmal so viel Wert, wie die rechts daneben stehende. Beispielsweise bedeutet die Dezimalzahl $\num{5573}$ aus der Tabelle [ref:binaer_stellenwert_dezimal] also eigentlich $5 \cdot 1000 + 5 \cdot 100 + 7 \cdot 10 + 3 \cdot 1$.
+Im Dezimalsystem ist die zweite Ziffer von rechts zehnmal so viel Wert wie sie selbst, hat also den Stellenwert $\num{10}$. Jede weiter links stehende Stelle ist jeweils zehnmal so viel Wert wie die rechts daneben stehende. Beispielsweise bedeutet die Dezimalzahl $\num{5573}$ aus der Tabelle [ref:binaer_stellenwert_dezimal] also eigentlich $5 \cdot 1000 + 5 \cdot 100 + 7 \cdot 10 + 3 \cdot 1$.
 
 <margin>
 |c: |c: |c: |c: |
@@ -41,9 +41,9 @@ Im Binärsystem gibt es nur zwei Ziffern, nämlich $\num{0}$ und $\num{1}$. Wie 
 |c: |c: |c: |c: |c: |c: |c: |c: |
 | $\num{128}$ | $\num{64}$ | $\num{32}$ | $\num{16}$ | $\num{8}$ | $\num{4}$ | $\num{2}$ | $\num{1}$ |
 | $\num{1}$ | $\num{0}$ | $\num{0}$ | $\num{0}$ | $\num{1}$ | $\num{1}$ | $\num{1}$ | $\num{0}$ |
-[table:binar_stellenwert_dual:Stellenwerte der achtstelligen Dualzahl $\num{10001110}$]
+[table:binar_stellenwert_dual:Stellenwerte der achtstelligen Binärzahl $\num{10001110}$]
 
-Wenn man die Stellenwerte kennt, ist das Übertragen von Binärzahlen in das Dezimalsystem einfach. Nehmen wir ein Beispiel aus Tabelle [ref:binar_stellenwert_dual]. Die Bimärzahl $\num{10001110}$ soll in eine Dezimalzahl umgerechnet werden.
+Wenn man die Stellenwerte kennt, ist das Übertragen von Binärzahlen in das Dezimalsystem einfach. Nehmen wir ein Beispiel aus Tabelle [ref:binar_stellenwert_dual]. Die Binärzahl $\num{10001110}$ soll in eine Dezimalzahl umgerechnet werden.
 
 1. Man schreibt über jede Ziffer der Binärzahl ihren Stellenwert.
 2. Man addiert alle Stellenwerte, unter denen eine $\num{1}$ steht: $128+8+4+2=142$

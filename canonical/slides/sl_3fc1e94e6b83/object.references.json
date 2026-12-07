@@ -45,8 +45,8 @@
   },
   {
     "inline_alias": "binar_stellenwert_dual",
-    "inline_label": "Stellenwerte der achtstelligen Dualzahl $\\num{10001110}$",
-    "raw_marker": "[table:binar_stellenwert_dual:Stellenwerte der achtstelligen Dualzahl $\\num{10001110}$]",
+    "inline_label": "Stellenwerte der achtstelligen Binärzahl $\\num{10001110}$",
+    "raw_marker": "[table:binar_stellenwert_dual:Stellenwerte der achtstelligen Binärzahl $\\num{10001110}$]",
     "relation_type": "embeds_table",
     "sort_order": 5,
     "source_slot_key": "body_markdown",

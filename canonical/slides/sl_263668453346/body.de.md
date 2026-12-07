@@ -27,7 +27,7 @@ Relais auf dem Satelliten wird "Transponder" genannt
 
 <note>
 * z.B. Downlink auf $\qty{2}{\meter}$ und Uplink auf $\qty{70}{\centi\meter}$
-* Vertiefung zu Umlaufbahnen (LEO, MEO, GEO, HEO, Polar) im gleichen Abschnitt auf 50ohm.de
+* Vertiefung zu Umlaufbahnen (LEO, MEO, GEO, HEO, Polar) im gleichen Abschnitt auf https://50ohm.uska.ch/
 </note>
 
 ---
@@ -85,9 +85,12 @@ Satellitenantennen müssen ausgerichtet sein
 * Dürfen zum Zwecke der Verschleierung verschlüsselt werden
 * Damit können Dritte die Signale nicht mitlesen
 * Dient der Sicherheit der Satelliten vor Steuerkommandos von Unbefugten
-* In Deutschland gilt das auch für automatische und fernbediente Stationen sowie Remote-Stationen
 
 ---
 [question:VA303]
 ---
-[question:VD104]
+[question:VN026]
+
+% VD104 (DE-Recht: AFuV, Verschlüsselung auch für automatische und fernbediente Stationen) deaktiviert, ersetzt durch VN026 wie auf der Webseite.
+% ---
+% [question:VD104]
