@@ -1,5 +1,3 @@
-IN BEARBEITUNG
-
 % Rechtsgrundlage VEMV: https://www.fedlex.admin.ch/eli/cc/2016/18/de
 % Rechtsgrundlage VNF: https://www.fedlex.admin.ch/eli/cc/2020/1024/de
 % BAKOM: https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen
@@ -29,7 +27,7 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 
 </law>
 
-Der Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3). nimmt Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte von der Verordnung VEMV und einer Konformitätserklärung gemäss FAV aus.
+Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3) nimmt Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte von der Verordnung VEMV und einer Konformitätserklärung gemäss FAV aus.
 
 *Was bedeutet das konkret?*
 
