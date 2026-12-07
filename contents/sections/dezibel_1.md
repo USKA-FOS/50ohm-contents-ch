@@ -15,6 +15,14 @@ $a =\log_{10} (b) \qquad \text{falls} \qquad b=10^{a}$
 
 Der Logarithmus von $100$ beträgt $\log_{10}(100)=2$, da $10^2 = 100$ ist. Anders ausgedrückt: Die Zahl $100$ besitzt zwei Nullen.
 
+<attention>
+- Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung.  
+  Beispiele: Verstärker, Antenne mit Richtwirkung 
+
+- Ein negativer dB-Wert bedeutet einen Verlust, eine Abschwächung.
+  Beispiele: Koaxialkabel, Funkstrecke zu einem Satelliten 
+</attention>
+
 <warning>
 Ein technisch-wissenschaftlicher Taschenrechner bietet neben dem dekadischen Logarithmus (Beschriftung $\lg$ oder $\log$) auch den natürlichen Logarithmus *$\ln$* an, der als Basis die Eulersche Zahl *$e=\num{2,7182818}\dots$* hat. Nicht verwechseln!
 </warning>	
@@ -81,14 +89,6 @@ Durch Kombinieren obiger Werte lassen sich noch weitere Werte ohne Taschenrechne
 | ×1.5 | 2 | näherungsweise |
 [table:n_db_beispiele:dB Beispiele]
 </tip>
-
-<attention>
-- Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung.  
-  Beispiel: Verstärker, Antenne mit Richtwirkung 
-
-- Ein negativer dB-Wert bedeutet einen Verlust, eine Abschwächung.
-  Beispiel: Koaxialkabel, Funkstrecke zu einem Satelliten 
-</attention>
 
 [question:EA107]
 
