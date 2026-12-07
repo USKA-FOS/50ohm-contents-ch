@@ -1,42 +1,45 @@
+%ARK: Approccio alla elvetizzazione di base iniziato, da completare dal team del catalogo
+%ARK: Domande verificate e nuove domande utilizzate sul sito web qui inserite
+
 <left>
-* Attività radioamatoriale all’estero possibile in determinate condizioni
-* Accordi tra molti Stati
+* Operatività radioamatoriale all'estero possibile sotto determinate condizioni
+* Accordi tra molti stati
 </left>
 <right>
-* In caso di soggiorno temporaneo
-* Riconoscimento reciproco dei certificati di radioamatore
+* Durante il soggiorno temporaneo
+* Riconoscimento reciproco delle licenze radioamatoriali
 </right>
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 <left>
 * Stati membri della *Conferenza Europea delle Amministrazioni delle Poste e delle Telecomunicazioni* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT)
 * Diverse raccomandazioni nella tabella a destra
 </left>
 <right>
-| l: Raccomandazione CEPT | l: Spiegazione |
-| ECC Report 89 | Classe N |
-| ERC-Report 32 | Base per la raccomandazione ECC (05) 06 |
-| Raccomandazione ECC (05) 06 | Classe E |
-| T/R 61-01 | Classe A |
-| T/R 61-02 | HAREC |
-[table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
+| l: Raccomandazione CEPT | l: Spiegazione | HB |
+| ECC Report 89 | Classe N | nil |
+| ERC-Report 32 | Base per la raccomandazione ECC (05) 06 | |
+| ECC-Empfehlung (05) 06 | Classe E | HB3 |
+| T/R 61-01 | Classe A | HB9   |
+| T/R 61-02 | HAREC | |
+[table:n_funken_im_ausland_cept_empfehlungen:Raccomandazioni CEPT]
 </right>
 <note>
-Le raccomandazioni non devono essere imparate a memoria, ma è bene conoscere le normative più importanti
+Non è necessario memorizzare le raccomandazioni, ma si dovrebbero conoscere le regole più importanti
 </note>
 
 ---
 [question:VB104]
 ---
 
-## Attività radioamatoriale temporanea all’estero
-* Consentita solo negli Stati che applicano le normative CEPT
+## Operatività radioamatoriale temporanea all'estero
+* Può essere effettuata solo negli stati che applicano i regolamenti CEPT
 * Nessuna residenza fissa
-* Temporaneamente fino a 3 mesi
+* Temporaneo fino a 3 mesi
 
 <note>
-* Manuale di consultazione: [Elenco paesi CEPT](https://50ohm.de/cll) del DARC Referato Estero
-* Promuovere il DARC
+* Opera di consultazione: [Lista paesi CEPT](https://50ohm.de/cll) del dipartimento estero DARC
+* Fare pubblicità per USKA
 </note>
 ---
 [question:VB106]
@@ -47,74 +50,58 @@ Le raccomandazioni non devono essere imparate a memoria, ma è bene conoscere le
 ---
 
 ## Ulteriore riconoscimento CEPT
-* Esistono Stati che non appartengono alla CEPT ma applicano in tutto o in parte le sue normative
-* Esempi: Stati Uniti e Australia
+* Ci sono stati che non appartengono alla CEPT, ma applicano parzialmente o completamente i regolamenti
+* Esempi: USA e Australia
 
 ---
 [question:VB108]
 ---
 
-## Nominativi
-* Identificazione tramite prefisso aggiuntivo anteposto al proprio nominativo
-* Eventualmente a seconda della classe di radioamatore
-* Deve essere verificato prima dell’uso nel rispettivo Paese
+## Nominativo
+* Identificazione tramite prefisso aggiuntivo prima del proprio nominativo
+* Eventualmente a seconda della classe radioamatoriale
+* Deve essere verificato nel rispettivo paese prima dell'uso
 
 <note>
-La separazione con la barra obliqua viene pronunciata come «stroke»
+La separazione con la barra si pronuncia «stroke»
 </note>
 
 ---
 [question:BD213]
+
 <note>
-* Un nominativo tedesco di classe E riceve il prefisso svizzero Entry Level
-* L’Entry Level verrà spiegato nelle prossime slide
+* Il nominativo tedesco di classe E riceve il prefisso svizzero Entry Level
+* Entry Level sarà spiegato tra qualche slide
 </note>
+
 ---
 [question:BD214]
-<note>
-* Un nominativo tedesco di classe A riceve il prefisso svizzero HAREC
-* HAREC verrà spiegato nelle prossime slide
-</note>
-
----
-
-## Attività all’estero con classe N
-Non consentita
 
 <note>
-La Germania non ha ancora segnalato la classe N come licenza di livello base (Entry Level License) alla CEPT
+* Il nominativo tedesco di classe A riceve il prefisso svizzero HAREC
+* HAREC sarà spiegato tra qualche slide
 </note>
 
----
-[question:VB105]
----
+%## Operatività all'estero con classe N
+%Non consentita
 
-## Radioamatori stranieri in Germania
-* Normative CEPT reciproche
-* Attività radio temporanea fino a 3 mesi
-* Senza residenza fissa
-* A seconda della classe, prefisso *DL/* o *DO/*
+%<note>
+%La Germania non ha ancora comunicato la classe N alla CEPT come Entry Level License
+%</note>
 
 ---
 [question:VB110]
 ---
 [question:BD212]
 ---
-
-## Stazioni di club
-* Le normative CEPT si applicano solo ai nominativi personali
-* Le stazioni di club necessitano di un’autorizzazione ospite
-
+[question:VB116]
 ---
 
-## Autorizzazione ospite
-* Nei Paesi in cui non si applica la raccomandazione CEPT
-* Da richiedere all’autorità del Paese ospitante
-* Eventualmente può essere necessario richiedere anche un’autorizzazione per le apparecchiature radio
-
-<note>
-In questo caso il Referato Estero del DARC aiuta i suoi membri
-</note>
+## Radioamatori stranieri in Svizzera
+* Regolamenti CEPT reciproci
+* Operatività radio temporanea fino a 3 mesi
+* Senza residenza fissa
+* A seconda della classe prefisso *HB3/* o *HB9/*
 
 ---
 [question:VB114]
@@ -122,36 +109,74 @@ In questo caso il Referato Estero del DARC aiuta i suoi membri
 [question:VB113]
 ---
 
-## Normative nazionali
-* Nei Paesi CEPT esistono normative nazionali diverse
-* ad es. la banda dei $\qty{6}{\meter}$ consentita in Germania è limitata all’estero
-* Rispettare le disposizioni e le prescrizioni del Paese ospitante
+## Stazioni di club
+* I regolamenti CEPT si applicano solo ai nominativi personali
+* Le stazioni di club richiedono un permesso ospite
 
-<note>
-Molto apprezzati:
-* $\qty{20}{\meter}$ con classe E nei Paesi Bassi o
-* Tutte le bande OC con classe E in Danimarca
-* $\qty{1000}{\watt}$ PEP in onde corte con classe A in Danimarca
-</note>
+---
+
+## Autorizzazione ospite
+* Nei paesi in cui non viene applicata la raccomandazione CEPT
+* Da richiedere all'autorità del paese ospitante
+* Eventualmente deve essere ottenuta anche un'autorizzazione per le apparecchiature radio
+
+%<note>
+%Qui il dipartimento estero DARC aiuta i suoi membri
+%</note>
+
 ---
 [question:VB111]
 ---
 [question:VB112]
 ---
 
-## Trasferimento all’estero
-* Residenza superiore a 3 mesi o permanente all’estero
-* Semplificazione nella richiesta dell’autorizzazione per il servizio di radioamatore
-* Di solito non è richiesto un nuovo esame
-* Certificato di radioamatore di classe E $\rightarrow$ Certificato di esame armonizzato per radioamatori (HAREC)
-* Certificato di radioamatore di classe A $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
+## Regolamenti nazionali
+* Nei paesi CEPT esistono diversi regolamenti nazionali
+* Ad esempio, la banda dei $\qty{6}{\meter}$ autorizzata in Germania è limitata all'estero
+* Rispettare le disposizioni e le condizioni del paese ospitante
 
 <note>
-Esempio: Nella domanda di autorizzazione al servizio di radioamatore è presente un campo da spuntare in cui si dichiara se si possiede già un esame HAREC – in tal caso viene direttamente riconosciuto.
+Popolari:
+* $\qty{20}{\meter}$ con classe E nei Paesi Bassi o
+* Tutte le bande OC con classe E in Danimarca
+* $\qty{1000}{\watt}$ PEP onde corte con classe A in Danimarca
 </note>
 ---
 [question:VB102]
 ---
 [question:VB103]
 ---
+
+## Trasferimento all'estero
+* Residenza per più di 3 mesi o permanente all'estero
+* Domanda semplificata per l'autorizzazione radioamatoriale
+* Di solito nessun nuovo esame
+* Certificato di esame radioamatoriale classe E $\rightarrow$ Certificato di esame radioamatoriale CEPT-Novice
+* Certificato di esame radioamatoriale classe A $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
+
+<note>
+Esempio: Sul modulo di domanda per l'ammissione al servizio di radioamatore c'è un campo da spuntare se si possiede già un esame secondo HAREC - se sì, viene riconosciuto direttamente.
+</note>
+---
 [question:VB101]
+---
+[question:VB117]
+---
+[question:BD215]
+---
+[question:BD216]
+---
+[question:BD217]
+---
+[question:BD218]
+
+---
+[question:VO025]
+---
+[question:VO026]
+---
+[question:VO027]
+---
+[question:VO028]
+---
+[question:VB115]

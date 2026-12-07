@@ -2,7 +2,7 @@
 <left>
 * Ampiezza costante
 * Frequenza variabile
-* Relativamente insensibile ai disturbi di ampiezza (ad esempio, auto, fulmini)
+* Relativamente insensibile ai disturbi di ampiezza (es. veicoli a motore, fulmini)
 </left>
 <right>
 [picture:301:e_fm:Modulazione di frequenza]
@@ -18,8 +18,8 @@
 
 ## Deviazione di frequenza portante
 <left>
-* Le informazioni di volume nella FM vengono trasmesse tramite *deviazione della frequenza portante*
-* Segnale BF forte $\rightarrow$ deviazione maggiore $\rightarrow$ larghezza di banda maggiore
+* L'informazione del volume viene trasmessa nella FM attraverso la *deviazione della frequenza portante* (deviazione di frequenza portante)
+* Segnale BF forte $\rightarrow$ deviazione maggiore $\rightarrow$ larghezza di banda più ampia
 </left>
 <right>
 [picture:827:e_frequenzmodulation_frequenzhub:Deviazione della portante nella modulazione di frequenza]
@@ -34,7 +34,7 @@
 ## Modulazione
 * Per limitare la larghezza di banda, il segnale del microfono viene limitato in ampiezza
 * Questo segnale viene modulato sulla portante tramite FM
-* La deviazione di frequenza può essere fissa o regolabile tramite un regolatore di deviazione
+* La deviazione di frequenza portante può essere fissa o regolabile tramite un regolatore di deviazione
 
 ---
 [question:EE305]

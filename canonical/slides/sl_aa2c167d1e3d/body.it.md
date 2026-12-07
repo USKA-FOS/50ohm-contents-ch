@@ -1,30 +1,34 @@
-## Nominativi
+## Nominativo
 
 <left>
-[photo:167:rufzeichen_flugzeug:Velivolo con nominativo DEBPF]
+[photo:1006:rufzeichen_flugzeug:Aereo con il nominativo HB-PBW]
 </left>
 <right>
-* Le stazioni radio utilizzano nominativi per identificarsi
-* Sequenza di lettere e numeri
-* Ogni aeromobile e nave dotata di apparecchiature radio possiede un nominativo
+* Le stazioni radio utilizzano un nominativo per identificarsi
+* Sequenza di lettere e cifre
+* Ogni aereo e nave dotato di radio ha un nominativo
 </right>
 <note>
-Mostrare il nominativo DEBPF nell'immagine
+Mostrare il nominativo HB-PBW nell'immagine
 </note>
 
 ---
 
-### Nominativi radioamatoriali
+### Nominativo radioamatoriale
 
-* Il nominativo personale viene assegnato
-* Univoco a livello mondiale
-* Deve essere citato all'inizio e alla fine di ogni collegamento
-* E ogni 10 minuti nei collegamenti più lunghi
+* Viene assegnato un nominativo personale
+* Unico a livello mondiale
+* Deve essere annunciato all'inizio di ogni collegamento
+* E ogni 10 minuti durante collegamenti più lunghi
+
+<note>
+VVNF Art. 2, par. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
+</note>
 
 ---
 
-[question:VD207]
+[question:VO003]
 
 ---
 
-[question:VD205]
+[question:VO002]

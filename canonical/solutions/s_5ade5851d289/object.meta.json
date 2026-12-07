@@ -10,7 +10,9 @@
     }
   ],
   "languages": [
-    "de"
+    "de",
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -41,11 +43,11 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     }
   ],
   "source": {
@@ -60,7 +62,9 @@
       "sort_order": 0,
       "storage": {
         "files": {
-          "de": "body.de.md"
+          "de": "body.de.md",
+          "fr": "body.fr.md",
+          "it": "body.it.md"
         },
         "kind": "text_file"
       },

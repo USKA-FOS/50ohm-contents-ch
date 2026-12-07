@@ -1,12 +1,12 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, neue Fragen eingefügt
+
 ## Nominativi personali
 
-* Ogni radioamatore autorizzato al servizio di radioamatore in Germania
-* Il nominativo viene assegnato dalla BNetzA
-* Univoco a livello mondiale
-* Può essere utilizzato esclusivamente dal radioamatore a cui è stato assegnato
+* Ogni radioamatore autorizzato al servizio di radioamatore in Svizzera
+* Il nominativo viene assegnato dall'UFCOM
+* Unico a livello mondiale
+* Può essere utilizzato solo dal radioamatore assegnatario
 
----
-[question:VC116]
 ---
 
 ## Struttura dei nominativi
@@ -22,73 +22,82 @@ Tre parti:
 </right>
 
 <note>
-* Prefisso: uno o due caratteri, ad es. DL, 4U o K
+* Prefisso: da uno a due caratteri, es. DL, 4U o K
 * Cifra: da 0 a 9
-* Suffisso: almeno un altro carattere
+* Suffisso: almeno un ulteriore carattere
 </note>
 ---
 ## Prefisso
 
 * È assegnato in modo specifico per paese
-* Serve per localizzare le stazioni di radioamatore
-* Viene definito dall’Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, ITU)
-* È riportato nel regolamento delle radiocomunicazioni (RR)
-* Gli Stati membri devono recepirlo nella legislazione nazionale
+* Per la localizzazione delle stazioni radioamatoriali
+* Vengono stabiliti dall'Unione internazionale delle telecomunicazioni (International Telecommunication Union, ITU)
+* Sono indicati nel regolamento delle radiocomunicazioni (RR)
+* Gli Stati membri dovrebbero recepirli nella legislazione nazionale
 
 ---
 
-## Prefissi Germania
+## Prefissi Svizzera e Liechtenstein
 
-* DA a DR
-* Y2 a Y9
-  * in passato utilizzati per la RDT e ora molto raramente impiegati
+* HB3
+* HB9
+* HB0
 
 <note>
-* Y8 utilizzato per l’ultima volta durante i Campionati Mondiali di Radioamatore WRTC 2018
+* Prefissi secondo il regolamento delle radiocomunicazioni: HB e HE
+* HE è utilizzato per gli audiolesi
+* HB0: Liechtenstein
 </note>
 
 ---
 [question:VA406]
 ---
 
-## Nominativi personali in Germania
+## Nominativi personali Svizzera
 
 <left>
-* Prefisso di 2 lettere
+* 2 lettere di prefisso
 * una cifra
-* suffisso di 2-3 lettere
+* di norma 2-3 lettere di suffisso
 </left>
 <right>
 Esempi:
-* DL1ABC
-* DO5XYZ
-* DA0RC
+* HB3YPA
+* HB9ARK
+* HB0ABC
 </right>
 
 ---
-[question:VD203]
+[question:VA408]
+---
+
+[question:VA409]
+---
+
+[question:VA410]
+---
+
+[question:VA411]
+---
+
+[question:VA412]
 ---
 
 ## Altri nominativi
 
-* Stazioni di radioamatore a funzionamento remoto o automatico
+* Stazioni telecomandate e automatiche
 * Stazioni di club
 
----
-[question:VD202]
 ---
 
 ## Piano dei nominativi
 
-* In Germania gestito dalla BNetzA
-* Secondo il [piano dei nominativi](https://50ohm.de/rzp)
-* Lo scopo d’uso è riconoscibile dal prefisso, dalle cifre e dal suffisso
-* È disponibile durante l’esame
-* Dopo l’esame, informarsi regolarmente sulle modifiche
+* In Svizzera da parte dell'UFCOM
+%* Secondo [Piano dei nominativi](https://50ohm.de/rzp)
+%* Lo scopo d'uso riconoscibile in base a prefisso, cifre e suffisso
+%* È disponibile durante l'esame
+%* Dopo l'esame informarsi regolarmente sulle modifiche
 
 <note>
-* Familiarizzare con il documento, poiché è molto utile per numerose domande
+* Familiarizzare con il documento, poiché molto utile per diverse domande
 </note>
-
----
-[question:VD201]

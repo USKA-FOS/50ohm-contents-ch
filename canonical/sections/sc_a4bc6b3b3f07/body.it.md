@@ -1,9 +1,13 @@
-Un’altra tipologia di gara è il *Radio Orienteering (ARDF)*. Si tratta di gare di radiolocalizzazione dette anche *Fuchsjagd* (caccia alla volpe) nei paesi di lingua tedesca. Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono trovare e raggiungere a piedi con l’ausilio di ricevitori di direzione. Vince chi per primo raggiunge il punto di arrivo dopo aver trovato tutte le volpi.
+%Es gbt in HB keine Fragen dazu. Die Information ist aber trotdem nützlich.
+%Dies entsprechnd im Inhalt erwähnen. ARK: OK
+%Mobilfuchsjagd entfernt, da es kaum noch gemacht wird.
 
-Le volpi trasmettono a turno, ad esempio per un minuto ciascuna, un nominativo specifico in telegrafia Morse CW. Nella tabella [ref:ardf_morse_code] sono elencati tutti e sei i nominativi assegnati dalla Bundesnetzagentur specificamente per i trasmettitori delle volpi.
+Un altro tipo di competizione è il *Amateur Radio Direction Finding (ARDF)*. Si tratta di gare di radiogoniometria, chiamate solitamente *caccia alla volpe* nell'area germanofona. Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono individuare utilizzando ricevitori di direzione e raggiungere a piedi. Vince il primo che raggiunge il punto di arrivo dopo aver trovato tutte le volpi.
+
+Le volpi trasmettono in sequenza temporale - ad esempio per un minuto - ciascuna un diverso nominativo speciale in telegrafia Morse CW. Nella tabella [ref:ardf_morse_code] sono elencati tutti i sei nominativi assegnati specificamente ai trasmettitori per la caccia alla volpe.
 
 <margin>
-[photo:190:n_ardf_fuchs:ARDF-Fuchs nel bosco con bandierina e cronometrista]
+[photo:190:n_ardf_fuchs:Volpe ARDF nel bosco con bandierina e cronometrista]
 </margin>
 
 <margin>
@@ -14,16 +18,18 @@ Le volpi trasmettono a turno, ad esempio per un minuto ciascuna, un nominativo s
 | MOS | [morse:mos] |
 | MOH | [morse:moh] |
 | MO5 | [morse:mo5] |
-[table:ardf_morse_code:Nominativi dei trasmettitori delle volpi]
+[table:ardf_morse_code:Nominativi dei trasmettitori per la caccia alla volpe]
 </margin>
 
 <tip>
-Per ricevere i nominativi delle volpi non è necessario conoscere la telegrafia Morse. Vengono utilizzati esclusivamente caratteri composti da toni lunghi (M, O) o solo da toni brevi (E, I, S, H, 5), trasmessi così lentamente da poter essere contati.
+Per ricevere i nominativi dei trasmettitori per la caccia alla volpe non è necessario conoscere la telegrafia Morse. Vengono utilizzati esclusivamente caratteri composti solo da toni lunghi (M, O) o solo da toni brevi (E, I, S, H, 5). Questi vengono trasmessi così lentamente che si possono contare.
 </tip>
 
-[question:BE313]
-[question:BD109]
+%[question:BE313]
+%[question:BD109]
+Non ci sono domande d'esame sulla radiogoniometria. Tuttavia, è interessante conoscere anche questo aspetto della radioamatoriale.
 
-<indepth>
-Una variante particolare della caccia alla volpe è la *Mobilfuchsjagd*, in cui le volpi vengono cercate a partire da autoveicoli.
-</indepth>
+%<indepth>
+%Una variante speciale della caccia alla volpe è la *caccia alla volpe mobile*, in cui le volpi vengono cercate %da veicoli a motore.
+%</indepth>
+

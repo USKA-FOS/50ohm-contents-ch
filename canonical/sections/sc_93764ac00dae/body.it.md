@@ -1,10 +1,10 @@
-Dal capitolo [sec:halbleiter] è già nota la funzione base del diodo: permette il passaggio di corrente solo in una direzione, cioè quando la tensione applicata all'anodo ($U_a$) è maggiore della tensione al catodo ($U_k$), cfr. figura [ref:e_diode_u_i].
+Dal capitolo [sec:halbleiter] è già nota la funzione fondamentale del diodo: lascia passare la corrente solo in una direzione, cioè quando la tensione applicata all'anodo ($U_a$) è maggiore della tensione al catodo ($U_k$), cfr. figura [ref:e_diode_u_i].
 
 <margin>
 [picture:859:e_diode_u_i:Tensioni e corrente in un diodo con resistenza in serie]
 </margin>
 
-Matematicamente possiamo esprimere questa condizione così:
+Matematicamente possiamo scrivere questa condizione così:
 
 $U_d = U_a - U_k > 0$
 
@@ -19,19 +19,19 @@ La corrente del diodo è data da un'equazione esponenziale. Si dice «esponenzia
 
 $I_d = I_S \left(e^{\frac{U_d}{U_T}}-1\right)$
 
-$e$ è il cosiddetto numero di Eulero ($e\approx 2,718$), $U_T$ è una costante che a temperatura ambiente è circa $\qty{26}{\milli\volt}$.
+$e$ è il cosiddetto numero di Eulero ($e\approx 2,718$), $U_T$ è una costante che a temperatura ambiente vale circa $\qty{26}{\milli\volt}$.
 
-$I_S$ qui è la *corrente di saturazione inversa*, cioè la corrente molto piccola che scorre attraverso il diodo per tensioni negative. Il valore di $I_S$ dipende, oltre che da alcuni parametri del diodo come l'area del diodo, soprattutto dal materiale semiconduttore utilizzato. Per materiali come il germanio (Ge) con un piccolo *bandgap* (ci torneremo più in dettaglio nella sezione [sec:diode_2]), $I_S$ è maggiore; per materiali con bandgap maggiore, $I_S$ è minore.
+$I_S$ qui è la *corrente di saturazione inversa*, cioè la piccolissima corrente che scorre attraverso il diodo per tensioni negative. Il valore di $I_S$ dipende, oltre che da alcuni parametri del diodo come l'area del diodo, soprattutto dal materiale semiconduttore utilizzato. Per materiali come il germanio (Ge) con un piccolo *bandgap* (ci torneremo nella sezione [sec:diode_2]) $I_S$ è maggiore, per materiali con bandgap maggiore $I_S$ è minore.
 </indepth>
 
 [question:EC501]
 
-Considerando una caratteristica di un diodo nella figura [ref:e_diode_kennlinie_iu], la corrente del diodo per $U_d$ positivi aumenta bruscamente oltre una certa tensione. Questa tensione è anche chiamata *tensione di soglia* $U_{th}$, ma è solo un'espressione dei diversi $I_S$: più piccolo è $I_S$, più alta è la tensione di soglia.
+Considerando una caratteristica di un diodo nella figura [ref:e_diode_kennlinie_iu], la corrente del diodo per $U_d$ positivi aumenta bruscamente oltre una certa tensione. Questa tensione viene anche chiamata *tensione di soglia* $U_{th}$, ma è solo un'espressione dei diversi $I_S$: più piccolo è $I_S$, più alta è la tensione di soglia.
 
-Come riferimento per la tensione di soglia dei diodi, possiamo indicare per il germanio (Ge) circa $\qtyrange{0,2}{0,3}{\volt}$ e per il silicio (Si) circa $\qtyrange{0,6}{0,7}{\volt}$.
+Come valori indicativi per la tensione di soglia dei diodi possiamo indicare per il germanio (Ge) circa $\qtyrange{0,2}{0,3}{\volt}$ e per il silicio (Si) circa $\qtyrange{0,6}{0,7}{\volt}$.
 
 <attention>
-La tensione di soglia $U_{th}$ è anche chiamata *tensione di conduzione*, perché è solo oltre questa tensione che la corrente inizia a scorrere in modo significativo.
+La tensione di soglia $U_{th}$ viene anche chiamata *tensione di conduzione*, perché è solo a partire da questa tensione che la corrente inizia a scorrere in modo significativo.
 </attention>
 
 %<margin>
@@ -42,7 +42,7 @@ La tensione di soglia $U_{th}$ è anche chiamata *tensione di conduzione*, perch
 %</margin>
 % commentato perché il testo è distorto.
 
-I *diodi luminosi* (LED) sono diodi speciali in cui il materiale semiconduttore è tale da emettere luce quando il diodo è polarizzato in conduzione. Ciò è possibile solo con materiali specifici - non con Si e Ge. Il colore della luce è determinato dal bandgap. Maggiore è il bandgap, più corta è la lunghezza d'onda della luce, minore è la corrente di saturazione inversa e quindi più alta è la tensione di soglia. Pertanto, i LED rossi hanno circa $\qty{1,7}{\volt}$ di tensione di soglia e i LED verdi $\qty{2,5}{\volt}$. Le diverse caratteristiche sono mostrate nella figura [ref:e_diode_kennlinien].
+I *diodi luminosi* (LED) sono diodi speciali in cui il materiale semiconduttore è tale da emettere luce quando il diodo è polarizzato in conduzione. Ciò è possibile solo con determinati materiali - non con Si e Ge. Il colore della luce è determinato dal bandgap. Maggiore è il bandgap, più corta è la lunghezza d'onda della luce, minore è la corrente di saturazione inversa e quindi maggiore è la tensione di soglia. Pertanto, i LED rossi hanno una tensione di soglia di circa $\qty{1,7}{\volt}$ e i LED verdi di circa $\qty{2,5}{\volt}$. Le diverse caratteristiche sono mostrate nella figura [ref:e_diode_kennlinien].
 
 [question:EC513]
 [question:EC510]
@@ -62,7 +62,7 @@ I *diodi luminosi* (LED) sono diodi speciali in cui il materiale semiconduttore 
 [question:EC507]
 [question:EC508]
 
-Poiché i LED operano in polarizzazione diretta, è importante collegare una resistenza $R_V$ tra la sorgente di tensione $U$ e il LED. $R_V$ imposta la corrente desiderata $I$. In questo caso, va considerata la tensione di soglia $U_{th}$ del LED:
+Poiché i LED vengono utilizzati in polarizzazione diretta, è importante collegare una resistenza $R_V$ tra la sorgente di tensione $U$ e il LED. $R_V$ imposta la corrente desiderata $I$. In questo caso, va considerata la tensione di soglia $U_{th}$ del LED:
 
 $ I=\frac{U-U_{th}}{R_V}$
 
@@ -72,9 +72,9 @@ $ I=\frac{U-U_{th}}{R_V}$
 
 ---
 
-Nel nostro semplice modello, per $U_d$ negative scorre solo una piccola corrente inversa. Tuttavia, ciò non vale per tensioni molto negative. Ad un certo punto, il campo elettrico attraverso lo strato di sbarramento diventa troppo alto e il diodo «entra in rottura», la corrente in direzione inversa aumenta estremamente, come mostrato nella figura [ref:n_diode_kennlinie_uz].
+Nel nostro semplice modello, per $U_d$ negative scorre solo una piccola corrente inversa. Ciò però non vale per tensioni molto negative. A un certo punto il campo elettrico attraverso lo strato di sbarramento diventa troppo elevato e il diodo «va in breakdown», la corrente in direzione inversa aumenta estremamente, come mostrato nella figura [ref:n_diode_kennlinie_uz].
 
-Questa *rottura inversa* può avere diverse cause fisiche, che non possiamo trattare qui in dettaglio. La tensione alla quale avviene questa rottura è comunemente chiamata *tensione Zener* $U_z$, anche se l'effetto Zener (un effetto tunnel quantomeccanico) è solo un possibile meccanismo di rottura. I *diodi Zener* sono utilizzati per la stabilizzazione della tensione. In questo caso, è importante limitare la corrente di rottura con una resistenza in serie.
+Questo *breakdown inverso* può avere diverse cause fisiche, che non possiamo trattare qui in dettaglio. La tensione alla quale avviene questo breakdown è comunemente chiamata *tensione Zener* $U_z$, anche se l'effetto Zener (un effetto tunnel quantomeccanico) è solo uno dei possibili meccanismi di breakdown. I *diodi Zener* vengono utilizzati per la stabilizzazione della tensione. In questo caso è importante limitare la corrente di breakdown con una resistenza in serie.
 
 <margin>
 [picture:862:n_diode_kennlinie_uz:Caratteristica di un diodo Z]
@@ -82,7 +82,7 @@ Questa *rottura inversa* può avere diverse cause fisiche, che non possiamo trat
 
 ---
 
-Il simbolo elettrico di un diodo Zener (figura [ref:e_zener_symbol]) è quello di un diodo regolare, in cui la linea del catodo ha un'ulteriore estensione a $\qty{90}{\degree}$. Questo dovrebbe ricordare la «piegatura» della caratteristica nella rottura.
+Il simbolo elettrico di un diodo Zener (figura [ref:e_zener_symbol]) è quello di un diodo normale, in cui la linea del catodo ha un'ulteriore estensione a $\qty{90}{\degree}$. Questo dovrebbe ricordare la «piegatura» della caratteristica nel breakdown.
 
 <margin>
 [picture:860:e_zener_symbol:Simbolo elettrico di un diodo Zener]
@@ -95,7 +95,7 @@ Il simbolo elettrico di un diodo Zener (figura [ref:e_zener_symbol]) è quello d
 [question:EC521]
 [question:EC522]
 
-I diodi trattati finora erano diodi la cui proprietà di diodo deriva da una giunzione semiconduttore, che sarà trattata solo in [sec:diode_2]. Il *diodo Schottky* è un diodo le cui proprietà derivano da una giunzione metallo-semiconduttore. La tensione di soglia è circa la metà di quella di un diodo a semiconduttore convenzionale dello stesso materiale, o inferiore, a seconda della configurazione esatta della giunzione metallo-semiconduttore. I diodi Schottky sono utilizzati quando la tensione di soglia deve essere bassa, o come diodi di commutazione molto veloci.
+I diodi trattati finora erano diodi la cui proprietà di diodo deriva da una giunzione semiconduttore, che verrà trattata solo in [sec:diode_2]. Il *diodo Schottky* è un diodo le cui proprietà derivano da una giunzione metallo-semiconduttore. La tensione di soglia è circa la metà di quella di un diodo a semiconduttore convenzionale dello stesso materiale, o inferiore, a seconda della configurazione esatta della giunzione metallo-semiconduttore. I diodi Schottky vengono utilizzati quando la tensione di soglia deve essere bassa, o come diodi di commutazione molto veloci.
 
 [question:EC504]
 [question:EC505]
@@ -106,7 +106,7 @@ I diodi metallo-semiconduttore sono i più antichi componenti raddrizzatori a ba
 
 Riassumendo:
 
-I diodi permettono il passaggio di corrente solo in una direzione. Pertanto, sono adatti per la raddrizzatura della corrente alternata.
+I diodi lasciano passare la corrente solo in una direzione. Pertanto sono adatti per la raddrizzatura della corrente alternata.
 
 Tuttavia, ad alte tensioni inverse ($U_d < U_z$), la corrente in direzione inversa aumenta fortemente. Questo punto di funzionamento può essere utilizzato molto bene per la stabilizzazione della tensione (*diodo Zener*).
 

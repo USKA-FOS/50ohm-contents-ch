@@ -1,53 +1,46 @@
-* Con un registro di stazione (anche chiamato *libro di stazione*) è possibile documentare le proprie attività radio
-* Può essere tenuto in formato elettronico o cartaceo
-* La tenuta del registro è facoltativa
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
+* Con un registro di stazione (detto anche *diario di stazione*) è possibile documentare le proprie attività radio
+* Può essere tenuto elettronicamente o manualmente
+* La tenuta del registro di stazione è facoltativa
 
 <note>
-* Per i contest è spesso necessario inviare i registri
+* Per i contest spesso è necessario inviare i registri
 </note>
 
 ---
 
-I seguenti dati vengono generalmente registrati per ogni collegamento radio:
+I seguenti dati vengono solitamente registrati in un registro di stazione per ogni collegamento radio:
 * Nominativo della stazione corrispondente
 * Frequenza o banda
 * Data e ora
-* Modalità di trasmissione (ad esempio SSB, FT8, RTTY, ...)
+* Modalità di trasmissione (ad es. SSB, FT8, RTTY, ...)
 * Rapporto assegnato e ricevuto
 * Potenza di trasmissione utilizzata
-* Note (ad esempio nome del partner del QSO o stazione utilizzata)
+* Note (ad es. nome del partner del QSO o stazione propria utilizzata)
 
 ---
 [question:BG101]
 
 ---
-## Tenuta del registro obbligatoria
+## Tenuta obbligatoria del registro di stazione
 
-Tuttavia, può capitare di ricevere una richiesta da parte dell’Agenzia federale delle reti che impone la tenuta di un registro.
+Può però anche accadere di ricevere un'ingiunzione dall'UFCOM che obbliga a tenere un registro di stazione.
 
 * Per indagare sulle cause di interferenze
-* Per chiarire questioni tecniche relative alle frequenze
-
----
-[question:VD109]
----
-[question:VD108]
+* Per chiarire questioni di frequenza
 
 ---
 
-Ogni membro del DARC può utilizzare un registro elettronico basato sul web su [log.darc.de](https://50ohm.de/log) (basato su Wavelog), inclusa la sincronizzazione con eQSL, LoTW, QRZ e DCL
-
-<note>
-Promuovere l’adesione al DARC
-</note>
+Esistono vari registri elettronici, in parte basati sul web, ad esempio Wavelog, con sincronizzazione su eQSL, LoTW e QRZ.
 
 ---
-## Conservazione del registro
+## Conservazione del registro di stazione
 
-* In caso di tenuta obbligatoria del registro, questo deve rimanere accessibile per un certo periodo, indipendentemente dalla modalità di conservazione
-* Passaggio da cartaceo a elettronico: conservare il vecchio registro cartaceo
-* Passaggio da elettronico a cartaceo: conservare il vecchio computer con il software o stampare il registro
-* Cambio del software di gestione del registro: conservare il vecchio software o trasferire i dati, ad esempio con il formato ADIF
+* In caso di tenuta obbligatoria del registro, questo deve rimanere consultabile per un certo periodo, indipendentemente dal metodo di tenuta
+* Passaggio carta $\rightarrow$ elettronico: conservare il vecchio registro cartaceo
+* Passaggio elettronico $\rightarrow$ carta: mantenere il vecchio computer con il software o stampare il registro
+* Cambio del software di registro: mantenere il vecchio software o trasferire i dati, ad esempio con il formato di file ADIF
 
 ---
 
@@ -57,10 +50,19 @@ Promuovere l’adesione al DARC
 [question:BG103]
 
 ---
+[question:BG106]
+
+---
+[question:BG107]
+
+---
+[question:BG108]
+
 ## Tempo coordinato universale
 
-* Registrare gli orari in UTC (Tempo Coordinato Universale)
-* Non è necessario convertire gli orari tra fusi orari diversi
-* Nessun problema con l’ora legale/solare
-* Berlino in ora dell’Europa centrale (CET): UTC+1
-* Berlino in ora legale dell’Europa centrale (CEST): UTC+2
+* Registrare gli orari in UTC (Universal Time Coordinated)
+* Non è necessario convertire gli orari tra diversi fusi orari
+* Nessun problema con l'ora legale/invernale
+* Berlino rispetto al tempo dell'Europa centrale (CET): UTC+1
+* Berlino rispetto all'ora legale dell'Europa centrale (CEST): UTC+2
+

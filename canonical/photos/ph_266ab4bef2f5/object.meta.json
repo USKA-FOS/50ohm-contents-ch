@@ -23,7 +23,9 @@
     }
   },
   "languages": [
-    "de"
+    "de",
+    "fr",
+    "it"
   ],
   "metadata": {
     "asset": {
@@ -41,7 +43,9 @@
     },
     "reconstruction": {
       "description_canonical_files": {
-        "de": "1007.de.txt"
+        "de": "1007.de.txt",
+        "fr": "1007.fr.txt",
+        "it": "1007.it.txt"
       },
       "description_source_format": "single_description"
     },
@@ -75,11 +79,11 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     }
   ],
   "source": {
@@ -94,7 +98,9 @@
       "sort_order": 1,
       "storage": {
         "files": {
-          "de": "1007.de.txt"
+          "de": "1007.de.txt",
+          "fr": "1007.fr.txt",
+          "it": "1007.it.txt"
         },
         "kind": "description_file_bundle"
       },
@@ -106,7 +112,9 @@
       "sort_order": 2,
       "storage": {
         "files": {
-          "de": "1007.de.txt"
+          "de": "1007.de.txt",
+          "fr": "1007.fr.txt",
+          "it": "1007.it.txt"
         },
         "kind": "description_file_bundle"
       },

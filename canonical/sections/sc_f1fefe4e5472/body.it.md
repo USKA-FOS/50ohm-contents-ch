@@ -1,6 +1,12 @@
-Per la visualizzazione di un impianto radioamatoriale fisso, le distanze di protezione delle persone necessarie possono essere determinate con diversi metodi. Oltre al calcolo del campo lontano descritto sopra, sono ammessi anche misurazioni e simulazioni. I valori limite usuali per questo scopo li abbiamo già imparati nella classe E.
+[index:NISV]
 
-Poiché misurazioni e simulazioni sono difficilmente verificabili in modo significativo in un esame scritto, le domande d’esame seguenti si limitano a calcoli con la formula approssimativa. In tutti i quesiti è soddisfatta la condizione necessaria $d > \frac{\lambda}{2\pi}$. La verifica di questa condizione è già stata trattata nelle domande della classe E. Prova ora a risolvere i seguenti quesiti utilizzando la formula approssimativa del capitolo precedente.
+Per la dichiarazione di un impianto radioamatoriale fisso, le distanze di sicurezza per le persone necessarie possono essere determinate con vari metodi. Oltre al calcolo del campo lontano descritto sopra, sono ammesse anche misurazioni e simulazioni. I valori limite comuni per questo li abbiamo già conosciuti nella sezione [sec:personenschutzabstand_2].
+
+Poiché misurazioni e simulazioni sono difficili da interrogare in modo significativo in un esame scritto, le seguenti domande d'esame si limitano ai calcoli con la formula approssimativa. In tutti gli esercizi, la condizione necessaria $d > \frac{\lambda}{2\pi}$ è soddisfatta. La verifica di questa condizione è già stata trattata nelle domande delle sezioni [sec:personenschutzabstand] e [sec:personenschutzabstand_2]. Prova ora a risolvere i seguenti esercizi utilizzando la formula approssimata del capitolo precedente.
+
+<law>
+Le prescrizioni legali dell'*O*rdinanza sulla *R*adiazione *N*on *I*onizzante (**ORNI**) sono trattate nella sezione [sec:effektive_strahlungsleistung_erp_1].
+</law>
 
 ---
 
@@ -12,22 +18,18 @@ Poiché misurazioni e simulazioni sono difficilmente verificabili in modo signif
 [question:AK112]
 
 <indepth>
-Perché in questa sezione si fa riferimento ai metodi di modulazione RTTY e FM?
-Nella visualizzazione di un impianto radioamatoriale fisso (ai sensi del § 9 BEMFV), nella configurazione va inserito il fattore di conversione $\textrm{Faktor}_\textrm{FmodPers}$.
+**Influenza del metodo di modulazione**
 
-Con questo fattore, la potenza di picco (PEP) indicata viene convertita nella potenza media $P$. La potenza così corretta può essere utilizzata nella formula del campo lontano per calcolare la distanza di protezione delle persone.
+Nel calcolo della distanza di sicurezza per le persone, deve essere considerata la potenza di trasmissione rilevante per il rispettivo metodo di modulazione. La potenza di picco durante la modulazione (PEP) non corrisponde alla potenza di trasmissione media per ogni metodo di modulazione.
 
-RTTY e FM hanno il fattore $\num{1}$, come la maggior parte dei metodi di modulazione.
+Per RTTY e FM, per il calcolo si può utilizzare la potenza di trasmissione indicata per intero. Per altre modalità operative può essere necessaria una conversione.
+Per la Svizzera, sono determinanti i requisiti validi dell'Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI). Il calcolo deve garantire che i corrispondenti valori limite di immissione siano rispettati.
 </indepth>
-
-Nel § 8 BEMFV è stabilito, tra l’altro, che la distanza di sicurezza legata al sito deve trovarsi all’interno dell’area controllabile. Spesso questa distanza è definita dalle condizioni locali e non può essere modificata. In questi casi, la potenza massima di trasmissione deve essere adattata.
 
 [question:AK107]
 
-Nelle prossime tre domande, la procedura è più o meno la stessa. Per il calcolo dell’intensità di campo elettrica sono necessari la potenza al punto di alimentazione dell’antenna, il fattore di guadagno e la distanza.
+Per le tre domande successive, la procedura è più o meno la stessa. Per il calcolo dell'intensità di campo elettrico sono necessari la potenza al punto di alimentazione dell'antenna, il fattore di guadagno e la distanza.
 
 [question:AK113]
-
 [question:AK114]
-
 [question:AK115]

@@ -1,24 +1,21 @@
-Le stazioni radio utilizzano il nominativo [index:nominativo] per identificarsi. I nominativi consistono in una sequenza di lettere e cifre. Ad esempio, ogni aereo o nave dotato di apparecchiatura radio ha un proprio nominativo. Negli aerei, il nominativo è addirittura visibile dall’esterno. L’aereo nell’immagine [ref:rufzeichen_flugzeug] ha ad esempio il nominativo DEBPF. Lo scopo dei nominativi è facilitare il riconoscimento tra le stazioni radio.
+Le stazioni radio utilizzano i nominativi [index:Rufzeichen] per identificarsi. Un nominativo è composto da una sequenza di lettere e cifre. Ad esempio, ogni aereo o nave ha il proprio nominativo se è dotato di radio. Sugli aerei, il nominativo è addirittura visibile dall'esterno. L'aereo nella figura [ref:rufzeichen_flugzeug] ha ad esempio il nominativo HB-PBW. Lo scopo dei nominativi è di permettere il facile riconoscimento delle altre stazioni radio.
 
 
-% HB-TODO Sostituire la foto. Successivamente adattare il testo.
 <margin>
-[photo:167:rufzeichen_flugzeug:Aereo con il nominativo DEBPF]
+[photo:1006:rufzeichen_flugzeug:Aereo con il nominativo HB-PBW]
 </margin>
 
-Anche ogni radioamatore riceve un nominativo personale [index:nominativo:Personale], che è univoco a livello mondiale. I radioamatori devono comunicare il proprio nominativo all’inizio di ogni collegamento radio e ripeterlo ogni 10 minuti durante la conversazione.
-
-<tip>
-I 10 minuti non devono essere misurati con il cronometro. Nella pratica radioamatoriale quotidiana, spesso al cambio del microfono vengono pronunciati i nominativi dei due interlocutori, ma ciò non è necessario ad ogni cambio.
-</tip>
-
+Anche ogni radioamatore riceve un nominativo personale [index:Rufzeichen:Persönliches] assegnato, che è unico a livello mondiale. In Svizzera, i radioamatori devono annunciare il proprio nominativo all'inizio di ogni collegamento radio e ripeterlo ogni 10 minuti durante la comunicazione.
 [question:VO003]
 [question:VO002]
 
+<tip>
+I 10 minuti non devono essere misurati con un cronometro. Nella pratica radioamatoriale, spesso i nominativi dei due interlocutori vengono annunciati al passaggio del microfono. Ciò però non deve avvenire ad ogni passaggio di microfono.
+</tip>
 
-
----
-
-[question:VD207]
-[question:VD205]
-
+<law>
+[VVNF Art. 2, Abs. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+ 
+In altri paesi possono valere regole diverse.
+Ad esempio, in Liechtenstein, Germania e Austria deve essere annunciato anche alla fine del collegamento.
+</law>

@@ -1,71 +1,57 @@
+%ARK: Eseguita l'elvetizzazione di base, domande verificate
+
 ## Campi elettromagnetici
 
-* Le onde radio consistono di campi elettrici e magnetici che si propagano
-* Complessivamente definiti come *campi elettromagnetici*
-* Possibili valori elevati di intensità di campo in prossimità delle antenne!
-* Possono avere effetti dannosi sulle persone che vi si trovano
+* Le onde radio sono costituite da campi elettrici e magnetici che si propagano
+* In sintesi denominati *campi elettromagnetici*
+* Possibilmente alte intensità di campo in prossimità dell'antenna!
+* Possono avere un effetto dannoso sulle persone che vi si trovano
 
 ---
 
-* In particolare, i campi generati a potenze di trasmissione più elevate possono danneggiare il corpo umano
+* In particolare, i campi generati da potenze di trasmissione più elevate possono danneggiare il corpo umano
 * Possono anche interferire con dispositivi medici attivi, ad esempio pacemaker o pompe per insulina
-* Non deve esserci alcun pericolo per le persone a causa degli impianti di radioamatore
-* *Ogni radioamatore* deve conoscere le norme di *protezione delle persone nei campi elettromagnetici*
+* Non deve verificarsi alcun pericolo per le persone causato da impianti radioamatoriali
+* *Ogni radioamatore* deve conoscere la *protezione delle persone nei campi elettromagnetici*
 
 ---
 [question:NK201]
 
 ---
-## Compatibilità elettromagnetica ambientale (EMVU)
+## ORNI: Ordinanza sulla protezione dalle radiazioni non ionizzanti
 
-Il gestore della stazione radioamatoriale fissa è responsabile del rispetto della «compatibilità elettromagnetica ambientale» (EMVU).
+Il gestore di un impianto radioamatoriale è responsabile di garantire la protezione dalle radiazioni non ionizzanti.
 
 <note>
 * I valori limite devono essere rispettati
-* Dove si trovano i valori limite verrà spiegato a breve
+* Dove si trovano i valori limite, lo vedremo tra poco
 </note>
 
 ---
-[question:VE501]
+## ORNI: Ordinanza sulla protezione dalle radiazioni non ionizzanti
+
+I valori limite si trovano nell'
+
+* [Ordinanza sulla protezione dalle radiazioni non ionizzanti](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
+
+e le linee guida per l'attuazione si trovano nella documentazione dell'USKA per i suoi membri
+
+* [Calcolo delle emissioni (ORNI)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) nella scheda dati del sito NIS e nel calcolo delle emissioni per impianti radioamatoriali
+
+--- style="font-size: smaller;"
+## Procedura di verifica secondo l'ORNI
+
+* *I radioamatori garantiscono autonomamente e documentano prima della messa in servizio del loro impianto radio che non esiste alcun pericolo per le persone*
+* I radioamatori sono l'unico gruppo a godere del privilegio di eseguire questa procedura in autonomia
 
 ---
-
-[question:VE502]
-
----
-## BImSchV e BEMFV
-
-I valori limite si trovano nella
-
-* «26ª ordinanza di attuazione della legge federale sulla protezione contro le immissioni» (26. BImSchV)
-
-e nella
-
-* «Ordinanza sul procedimento di verifica per la limitazione dei campi elettromagnetici» (BEMFV)
+[question:VT006]
 
 ---
-[question:VE505]
-
---- style=«font-size: smaller;»
-## Procedimento di verifica secondo la BEMFV
-
-* Nella «Ordinanza sul procedimento di verifica per la limitazione dei campi elettromagnetici» (BEMFV) è descritto il procedimento di verifica
-* *Il radioamatore deve assicurare e documentare autonomamente, prima della messa in funzione, che non vi sia pericolo per le persone*
-* I radioamatori sono l'unica categoria a cui è concesso di eseguire autonomamente questo procedimento
-* Tutti gli altri gestori di stazioni radio devono avvalersi a pagamento della Bundesnetzagentur (BNetzA).
+[question:VT003]
 
 ---
-[question:VE503]
-
----
-[question:VE504]
-
----
-[question:VE511]
-
----
-
 * Si tratta della protezione delle persone!
-* Pertanto: il procedimento di verifica è una parte importante dell'esame per il radioamatore
-* Il procedimento di verifica viene trattato in modo più approfondito nei prossimi paragrafi
-* Tuttavia, è necessario solo quando la potenza irradiata dell'antenna supera un determinato valore
+* Pertanto: la procedura di verifica è una parte importante dell'esame di radioamatore
+* La procedura di verifica sarà trattata più in dettaglio nelle prossime sezioni
+* Ma è necessaria solo quando viene superato un certo valore della potenza irradiata (6 watt ERP) dell'antenna

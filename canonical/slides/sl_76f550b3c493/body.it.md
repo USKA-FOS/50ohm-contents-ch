@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung ausgeführt 
+
 ## Campo elettrico omogeneo
 
 <left>
@@ -10,8 +12,8 @@
 
 ---
 <left>
-* Alle due piastre elettricamente conduttrici viene collegato rispettivamente il polo positivo e negativo
-* Tra le piastre si forma un campo elettrico omogeneo (*campo E*)
+* Alle due piastre conduttrici vengono collegati rispettivamente il polo positivo e quello negativo
+* Tra le piastre si stabilisce un campo elettrico omogeneo (*campo E*)
 * Intensità del campo elettrico: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
 * Con $d$ come distanza tra le piastre
 </left>
@@ -19,8 +21,8 @@
 [picture:881:e_kondensator_homogenes_feld:Campo omogeneo in un condensatore a piastre]
 </right>
 <note>
-* Campo omogeneo: campo uniformemente diretto, poiché tutte le linee di campo sono parallele
-* La capacità viene calcolata solo nel corso A
+* campo omogeneo: campo uniformemente orientato, poiché tutte le linee di campo hanno la stessa direzione
+* La capacità verrà calcolata solo nel corso per HB9
 </note>
 
 ---
@@ -33,8 +35,8 @@
 ## Condensatore avvolto
 
 <left>
-* In un condensatore avvolto tra le due piastre come rivestimenti metallici viene inserito un *materiale dielettrico/isolante*
-* Vantaggi: risparmio di spazio e possibilità di avere una superficie di piastre maggiore
+* In un condensatore avvolto, tra le due piastre come rivestimenti metallici viene inserito un isolante come *materiale dielettrico/isolante*
+* Vantaggi: risparmio di spazio e possibilità di una superficie delle piastre maggiore
 </left>
 <right>
 [picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore avvolto]
@@ -43,13 +45,13 @@
 [question:EB103]
 ---
 [question:EB104]
---- style=«font-size: 0.7em;»
-### Procedimento di soluzione
+--- style="font-size: 0.7em;"
+### Procedimento risolutivo
 
-Il trucco qui è che la rigidità dielettrica corrisponde all'intensità del campo elettrico $E$.
+Il trucco qui è che la rigidità dielettrica è l'intensità del campo elettrico $E$.
 
 * Dati: $d = \qty{0,15}{\milli\meter}$ e $E = \qty{400}{\kilo\volt\per\centi\meter}$
-* Ricercato: $U$
+* Richiesto: $U$
 * Soluzione:
 
 $E = \frac{U}{d} \Rightarrow U = E\cdot d$
@@ -60,14 +62,14 @@ $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 ## Antenna verticale
 
 <left>
-* Anche in un'antenna si formano linee di campo elettriche
-* Le linee di campo di un'antenna verticale vanno dall'estremità «positiva» alla terra
+* Anche su un'antenna si formano linee di campo elettrico
+* Le linee di campo di un'antenna verticale vanno dall'«estremità positiva» alla terra
 </left>
 <right>
-[picture:884:e_feldlinien_vertikalantenne:Linee di campo in un'antenna verticale]
+[picture:884:e_feldlinien_vertikalantenne:Linee di campo su un'antenna verticale]
 </right>
 <note>
-* Per il corso E è sufficiente la semplice conoscenza
+* Per l'esame HB3 è sufficiente il riconoscimento
 </note>
 ---
 [question:EB105]

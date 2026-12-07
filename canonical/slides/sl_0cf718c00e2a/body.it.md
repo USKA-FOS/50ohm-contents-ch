@@ -1,9 +1,8 @@
-* Per studi sperimentali e tecnico-scientifici particolari
+%ARK: Elvetizzazione di base effettuata
+
+* Per studi speciali sperimentali e tecnico-scientifici
 * Limitati nel tempo e nell'ambito di autorizzazione
-* Vengono operati secondo § 16 comma 2 frase 2 AFuV
-* Classe A: DA5AA a DA5ZZZ
-* Classe E: DA4AA a DA4ZZZ
-* Da richiedere presso la BNetzA
+* Richiedono un'autorizzazione speciale dell'UFCOM.
 
 ---
 [question:BD102]

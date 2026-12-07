@@ -1,5 +1,7 @@
-* Molti ricetrasmettitori hanno un interruttore per selezionare il tipo di modulazione
-* Spesso è etichettato con «Mode» e permette di scegliere tra CW, AM, FM e BL
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+
+* Su molti apparati radio c'è un interruttore per selezionare il tipo di modulazione
+* Di solito è etichettato con «Mode» e permette ad esempio di scegliere tra CW, AM, FM e SSB
 
 ---
 [question:NE102]
@@ -8,14 +10,14 @@
 </note>
 
 ---
-* Con la BL occorre assicurarsi di selezionare la banda laterale corretta (LSB o USB)
-* Nel servizio di radioamatore, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ si utilizza la banda laterale inferiore e al di sopra di $\qty{10}{\mega\hertz}$ la banda laterale superiore
+* Con SSB bisogna fare attenzione a selezionare la banda laterale corretta (LSB o USB)
+* Nel radioamatoriale, con poche eccezioni, al di sotto dei $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e dai $\qty{10}{\mega\hertz}$ in su si usa la banda laterale superiore
 
 <note>
-* Raccomandazione secondo il piano di banda IARU.
-* Un'eccezione sono le procedure di trasmissione digitale, dove al di sotto di 10 MHz si utilizza anche USB.
-* La classe N può utilizzare sempre USB grazie alle bande consentite.
-* Approfondimento: la radiocomunicazione marittima utilizza sempre USB.
+* Raccomandazione nel piano delle bande IARU.
+* Un'eccezione sono le procedure di trasmissione digitale, dove al di sotto dei 10 MHz si usa anche USB.
+* FT8 usa sempre USB.
+* Conoscenza aggiuntiva: il servizio mobile marittimo usa sempre USB.
 </note>
 
 ---
@@ -36,13 +38,13 @@
 ---
 ## Banda laterale errata
 
-* Se con la BL viene scelta la banda laterale errata, la voce risulta completamente incomprensibile
-* Inoltre, con la BL è importante regolare con precisione la frequenza di ricezione tramite la manopola del VFO
-* Anche piccole deviazioni dalla frequenza corretta rendono la voce incomprensibile
+* Se con SSB si sceglie la banda laterale sbagliata, il parlato diventa completamente incomprensibile
+* Inoltre, con SSB è importante regolare la frequenza di ricezione con molta sensibilità tramite la manopola VFO
+* Anche piccole deviazioni dalla frequenza corretta portano a rendere il parlato incomprensibile
 
 <note>
-* La causa risiede nella riflessione delle bande laterali: i toni bassi diventano alti e viceversa.
-* Con FM e AM si può utilizzare la portante per la demodulazione.
+* La causa risiede nella riflessione delle bande laterali - i toni bassi diventano alti e viceversa.
+* Con FM e AM la portante può essere utilizzata per aiutare la demodulazione.
 </note>
 
 ---

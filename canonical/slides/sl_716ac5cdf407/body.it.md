@@ -1,7 +1,9 @@
+%ARK: Grundhelvetisierung controllata, domande verificate, tutte presenti, ordine diverso
+
 * La polarizzazione di un'antenna si riferisce all'orientamento del campo elettrico
-* Nella direzione del fascio principale
+* Nella direzione del lobo principale
 * Rispetto alla superficie terrestre
-* La direzione di polarizzazione non può sempre essere dedotta dalla forma costruttiva dell'antenna
+* La direzione di polarizzazione non può sempre essere riconosciuta dalla forma costruttiva dell'antenna
 
 <note>
 * Ad esempio Magloop o Delta-Loop
@@ -49,7 +51,7 @@
 <left>
 * La posizione del campo E indica la polarizzazione
 * Se il campo E si propaga circolarmente, si parla di polarizzazione circolare
-* Può essere destrorsa o sinistrorsa
+* È possibile la rotazione destrorsa e sinistrorsa
 * Dipende dalla forma costruttiva dell'antenna
 </left>
 <right>
@@ -57,3 +59,4 @@
 </right>
 ---
 [question:EB308]
+

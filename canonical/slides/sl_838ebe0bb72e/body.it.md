@@ -1,43 +1,42 @@
+%ARK: Elvetizzazione di base effettuata, domande verificate, vecchie domande rimosse
+%ARK: nuove domande inserite provvisoriamente secondo il commento sul sito web di YPA
+%ARK: Gli aspetti legali dovrebbero essere supportati da fonti.
+
 ### Violazioni e conseguenze
 
-* Le violazioni della legge sul radioamatore o del regolamento non sempre vengono sanzionate con multe
-* Le sanzioni più severe colpiscono i radioamatori quando vengono imposte restrizioni operative o addirittura un divieto di esercizio
+* Le violazioni delle disposizioni dell'UFCOM possono essere sanzionate.
+* Possibili misure sono ammonizioni, multe, confisca delle apparecchiature
+* Restrizioni operative o addirittura un divieto di esercizio
 
 ---
 
-* In caso di violazioni reiterate della legge sul radioamatore o del regolamento, può essere revocata anche l’autorizzazione all’esercizio – la sanzione più severa dell’UFCOM
-* Anche dopo la revoca dell’autorizzazione, si può continuare a definirsi radioamatori, ma si è esclusi dall’attività radioamatoriale
-* La revoca del certificato d’esame per radioamatori non è prevista: chi ha superato l’esame rimane radioamatore
-
+* In caso di violazioni continuate, la concessione di trasmissione può essere persino revocata - l'arma più severa dell'UFCOM
+* Anche dopo la revoca dell'autorizzazione si può continuare a chiamarsi radioamatore, ma si è esclusi dall'esercizio radioamatoriale
+* Non è prevista la revoca del certificato di esame radioamatoriale stesso - chi ha superato l'esame rimane radioamatore
+% ARK: Si prega di verificare queste affermazioni
 ---
-[question:VC122]
-
+[question:VQ001]
 ---
-[question:VC123]
-
+[question:VQ002]
+---
+[question:VQ003]
 ---
 
-Le infrazioni amministrative ai sensi della legge sul radioamatore (AFuG), § 9, sono:
+Le infrazioni amministrative sono:
 
-
-* Esercizio senza autorizzazione e quindi senza nominativo
-* Erogazione di servizi di telecomunicazione a fini commerciali
-* Trasmissione di messaggi per e da terzi
-
-<fragment>
-L’UFCOM può sanzionare una violazione con una sanzione pecuniaria.
-</fragment>
-
----
-[question:VC124]
-
----
-[question:VC125]
+* Esercizio senza autorizzazione e quindi senza nominativo («pirata»)
+* Prestazione commerciale di servizi di telecomunicazione
+* Trasmissione di messaggi per e a terzi
+* Utilizzo di frequenze senza assegnazione di frequenza
+* Utilizzo di frequenze al di fuori delle bande radioamatoriali assegnate
+* Superamento della potenza di trasmissione massima consentita
 
 ---
 
-* Un’infrazione amministrativa ai sensi della legge sulle telecomunicazioni (TKG) consiste nell’utilizzo di frequenze senza concessione
-* Se un radioamatore trasmette con il proprio impianto radioamatoriale al di fuori delle bande assegnate al servizio di radioamatore, utilizza la frequenza senza concessione e commette un’infrazione amministrativa
-
+[question:VQ004]
 ---
-[question:VE103]
+[question:VQ005]
+---
+[question:VQ006]
+---
+[question:VQ007]

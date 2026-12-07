@@ -1,7 +1,10 @@
+%ARK: Elvetizzazione di base effettuata, domande allineate con quelle sul sito web.
+%ARK: Le domande BC101, BC102 e BC103 non compaiono sul sito web. Poiché sono pertinenti, sono state lasciate sulle slide.
+
 * La banda di frequenza delle onde elettromagnetiche è molto ampia
 * Le onde radio utilizzano solo una parte di questo spettro
-* Generalmente tra $\qty{30}{\kilo\hertz}$ e $\qty{300}{\giga\hertz}$
-* Per l’esame sono importanti le bande tra $\qty{3}{\mega\hertz}$ e $\qty{3}{\giga\hertz}$ con le relative denominazioni
+* Solitamente tra $\qty{30}{\kilo\hertz}$ e $\qty{300}{\giga\hertz}$
+* Per l'esame sono importanti $\qty{3}{\mega\hertz}$-$\qty{3}{\giga\hertz}$ con le relative denominazioni
 
 ---
 
@@ -11,21 +14,21 @@
 * Vengono utilizzate abbreviazioni
 </note>
 
---- style=«font-size: 0.5em;»
+--- style="font-size: 0.5em;"
 | r: | c: | r: | X: | l: |
 | $\qty{30}{\kilo\hertz}$ | - | $\qty{300}{\kilo\hertz}$ | Low Frequency | LF |
-| | | | (Onde lunghe) | (OL) |
+| | | | (Onde lunghe) | (LW) |
 | $\qty{300}{\kilo\hertz}$ | - | $\qty{3000}{\kilo\hertz}$ | Medium Frequency | MF |
-| | | | (Onde medie) | (OM) |
+| | | | (Onde medie) | (MW) |
 | $\qty{3}{\mega\hertz}$ | - | $\qty{30}{\mega\hertz}$ | *High Frequency* | *HF* |
 | | | | Short Wave | SW |
 | | | | (Onde corte) | (OC) |
 | $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
-| | | | (Onde ultracorte) | (UKW) |
+| | | | (Ultra onde corte) | (UKW) |
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
 | | | | (Onde decimetriche) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
-| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
+| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extemely High Frequency | EHF |
 [table:n_frequenzspektrum_bereiche:Le bande di frequenza da $\qty{30}{\kilo\hertz}$ a $\qty{300}{\giga\hertz}$ e le loro denominazioni usuali.]
 ---
 [question:BC104]
@@ -35,16 +38,8 @@
 [question:BC106]
 ---
 [question:BC101]
-<note>
-Banda rilevante per la classe N
-</note>
 ---
 [question:BC102]
-<note>
-Banda rilevante per la classe N
-</note>
 ---
 [question:BC103]
-<note>
-Banda rilevante per la classe N
-</note>
+

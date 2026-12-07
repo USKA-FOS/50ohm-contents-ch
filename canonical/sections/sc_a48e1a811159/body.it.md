@@ -1,10 +1,9 @@
-I nominativi personali sono i nominativi radioamatoriali più comunemente assegnati. In Svizzera esistono due classi di autorizzazione distinte, ciascuna con aree specifiche nel piano dei nominativi. Le classi sono: CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può dedurre quali prefissi e cifre sono assegnati alle classi radioamatoriali. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] sono riportati alcuni esempi di nominativi personali delle due classi.
-
-*La maggior parte dei radioamatori in Svizzera possiede l’autorizzazione radioamatoriale CEPT, motivo per cui viene utilizzato l’intero blocco di lettere del primo suffisso.*
-
+I nominativi personali sono i più comunemente assegnati. In Svizzera esistono due diverse classi di autorizzazione, ciascuna con i propri ambiti nel piano dei nominativi. Le due classi sono CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può vedere quali prefissi e cifre sono assegnati alle classi di radioamatoriale. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] si trovano alcuni esempi di nominativi personali per le due classi. *La maggior parte dei radioamatori in Svizzera possiede l'autorizzazione radioamatoriale CEPT, motivo per cui per essa viene utilizzato anche l'intero blocco di lettere del primo carattere del suffisso.*
+% *Testo* eventualmente integrare altrove e/o modificare o eliminare.
 
 
 
+% eliminare il superfluo. È stato lasciato solo a scopo illustrativo, o ampliato.
 <margin>
 | l: Classe | X: Prefisso e cifra |
 | NOVICE | HB3 |
@@ -16,17 +15,15 @@ I nominativi personali sono i nominativi radioamatoriali più comunemente assegn
 </margin>
 
 
-
-
+% FL-CEPT ha ancora un suffisso di 2 caratteri?? Deve essere chiarito.
 <margin>
 | l: Classe | X: Nominativo |
 | CEPT | HB9AAA - HB9ZZZ |
 | NOVICE | HB3XAA - HB3YZZ |
 | FL-CEPT | HB0AA - HB0ZZ |
-| FL-NOVICE| HB0YAA - HB9YZZ |
+| FL-NOVICE| HB0YAA - HB0YZZ |
 [table:n_persoenliche_rufzeichen_beispiele:Esempi di nominativi personali]
 </margin>
-
 
 
 
@@ -34,20 +31,18 @@ I nominativi personali sono i nominativi radioamatoriali più comunemente assegn
 [question:BD106]
 
 
-
-Dopo aver superato l’esame, è possibile richiedere un nominativo radioamatoriale personale presso l’UFCOM. *Al termine dell’iter amministrativo, si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l’attività radio.* L’autorizzazione è strettamente personale e viene intestata al radioamatore indicato nel certificato. Non è trasferibile.
+Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale per il radioamatoriale. *Al termine dell'elaborazione si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è valida solo personalmente per il radioamatore iscritto nel certificato. Non è trasferibile.
+% *Testo* chiarire esattamente. YPA attualmente non sa se arriva ancora per posta o solo via eGov. Il documento della carta di credito arriva sicuramente per posta.
 
 [question:VU002]
 
-
 <law>
-Link diretto al portale eGov per la [richiesta di nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung).
+Link diretto all'eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 </law>
 
 ---
 
-
-L’UFCOM assegna i nominativi ai titolari di un attestato di idoneità in modo progressivo dalla serie attuale. Non è possibile richiedere nominativi specifici. Una volta assegnati, i nominativi non possono essere modificati.
+L'UFCOM assegna i nominativi ai titolari di un certificato di competenza in sequenza dalla serie di nominativi corrente. Non è possibile tenere conto di desideri riguardanti il nominativo. I nominativi una volta assegnati non possono essere cambiati.
 I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi prima di poter richiedere un nuovo nominativo CEPT (HB9).
 [question:VU006]
 [question:VP001]

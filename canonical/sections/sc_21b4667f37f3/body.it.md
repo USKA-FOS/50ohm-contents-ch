@@ -1,7 +1,7 @@
-Non solo un eventuale materiale dielettrico, ma anche le perdite ohmiche nel metallo del conduttore contribuiscono alle perdite nelle linee di alimentazione. Queste perdite ohmiche aumentano con la frequenza, poiché a frequenze più elevate la corrente fluisce sempre più solo sulla superficie del conduttore. Questo effetto viene chiamato «effetto pelle» (dall’inglese «skin», che significa «pelle»).
+Non solo un eventuale materiale dielettrico/isolante presente, ma anche le perdite ohmiche nel metallo del conduttore contribuiscono alle perdite sulle linee di alimentazione. Queste perdite ohmiche aumentano anch'esse con l'aumentare della frequenza, poiché all'aumentare della frequenza la corrente scorre sempre più solo sulla superficie del conduttore. Questo effetto lo chiamiamo «effetto pelle» dall'inglese «skin» per «pelle». Si parla anche di uno spostamento della corrente verso la superficie del conduttore. Per questo motivo a volte si utilizza filo argentato, un tubo di rame o un cavo per alta frequenza, costituito da molti fili singoli isolati tra loro.
 
 <indepth>
-La *causa dell’effetto pelle* risiede nel fatto che i campi elettromagnetici ad alta frequenza non possono penetrare profondamente in un conduttore metallico, poiché inducono nel conduttore correnti che si oppongono al campo. In un conduttore ideale, il campo all’interno sarebbe sempre completamente nullo e la corrente fluirebbe solo sulla superficie.
+La *causa dell'effetto pelle* è che i campi elettromagnetici ad alta frequenza non possono penetrare in profondità in un conduttore metallico, poiché inducono nel conduttore correnti che si oppongono al campo. Nel caso di conduttori ideali, all'interno sarebbero sempre completamente privi di campo e la corrente scorrerebbe solo sulla superficie.
 </indepth>
 
 [question:AG318]

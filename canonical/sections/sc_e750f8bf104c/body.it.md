@@ -1,23 +1,16 @@
-Abbiamo imparato: se un'antenna è perfettamente adattata alla linea di alimentazione (ad esempio un cavo coassiale), il rosmetro indica il valore 1. Questo è il caso migliore, poiché l'intera potenza di trasmissione viene assorbita dall'antenna e non viene riflessa alcuna potenza verso il trasmettitore. Se invece non è collegata alcuna antenna o la linea di trasmissione è interrotta o in corto circuito, il valore del ROS sale verso infinito ($\infty$). In questi casi, la potenza di trasmissione viene quasi completamente riflessa. Una riflessione totale di questo tipo può, nel caso peggiore, danneggiare lo stadio finale del trasmettitore. Approfondiamo ora l'argomento e prendiamo in considerazione anche valori compresi tra $\num{1}$ e $\infty$.
+%  #20 da considerare. Formula non nella raccolta di formule.
 
+Abbiamo imparato: se un'antenna è perfettamente adattata alla linea di alimentazione (ad esempio un cavo coassiale), il rosmetro indica il valore 1. Questo è il caso migliore possibile, poiché tutta la potenza di trasmissione viene assorbita dall'antenna e nessuna potenza viene riflessa verso il trasmettitore. Se invece non è collegata alcuna antenna o la linea di trasmissione è interrotta o in cortocircuito, il valore del ROS tende all'infinito ($\infty$). In questi casi, la potenza di trasmissione viene riflessa quasi completamente. Una tale riflessione totale può, nel peggiore dei casi, portare al danneggiamento dello stadio finale del trasmettitore. Qui approfondiamo ora l'argomento e conosciamo anche valori tra $\num{1}$ e $\infty$.
 
-Il rapporto d’onda stazionaria (ROS), indicato con il simbolo $s$, può essere calcolato a partire dalla potenza incidente $P_\text{V}$ e dalla potenza riflessa $P_\text{R}$ con la seguente relazione:
-
+Il rapporto d’onda stazionaria (ROS), come simbolo di formula $s$, può essere calcolato dalla potenza incidente $P_\text{V}$ e dalla potenza riflessa $P_\text{R}$. La relazione corrispondente è:
 
 $s = \frac{\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$
 
-
-Se, ad esempio, il trasmettitore emette una potenza di $P_\text{V}=\qty{100}{\watt}$ e vengono riflessi verso il trasmettitore $P_\text{R}=\qty{25}{\watt}$ dall'antenna, si ottiene:
-
+Se ad esempio il trasmettitore emette una potenza di $P_\text{V}=\qty{100}{\watt}$, e $P_\text{R}=\qty{25}{\watt}$ vengono riflessi dall'antenna in direzione del trasmettitore, si ottiene:
 
 $s = \frac{\sqrt{100}+\sqrt{25}}{\sqrt{100}-\sqrt{25}} = \frac{10+5}{10-5} = \frac{15}{5} = 3$
 
-
-Questo significa che un ROS di $\num{3}$ corrisponde a una riflessione di $\frac{\qty{25}{\watt}}{\qty{100}{\watt}}=\qty{25}{\percent}$.
-
-
-Ulteriori corrispondenze sono illustrate nella tabella [ref:e_swr_werte].
-
+Ciò significa che un ROS di $\num{3}$ corrisponde a una riflessione di $\frac{\qty{25}{\watt}}{\qty{100}{\watt}}=\qty{25}{\percent}$. Ulteriori corrispondenze sono mostrate nella tabella [ref:e_swr_werte].
 
 <margin>
 | l: ROS | l: Potenza riflessa |
@@ -37,55 +30,50 @@ Ulteriori corrispondenze sono illustrate nella tabella [ref:e_swr_werte].
 ---
 
 <tip>
-Per rispondere alle domande seguenti, è sufficiente sapere che un rapporto d’onda stazionaria di $\num{3}$ corrisponde a una riflessione del $\qty{25}{\percent}$ dell’energia, cioè l’onda riflessa trasmette un quarto dell’energia dell’onda incidente. Di conseguenza, solo $\qty{75}{\percent}$ dell’energia viene emessa alla fine della linea, ad esempio verso un'antenna o una resistenza di perdita (quindi non riflessa).
+Per rispondere alle seguenti domande è sufficiente sapere che un rapporto d’onda stazionaria di $\num{3}$ corrisponde a una riflessione del $\qty{25}{\percent}$ dell'energia, cioè l'onda riflessa trasporta un quarto dell'energia dell'onda incidente. Di conseguenza, solo il $\qty{75}{\percent}$ dell'energia viene emesso alla fine della linea, ad esempio a un'antenna o a una resistenza di perdita (quindi non riflesso).
 </tip>
 
 
-[question:EG401]
-[question:EG402]
-[question:EG403]
-
-
 <indepth>
-Derivazione della formula del ROS utilizzata qui, basata sulla raccolta di formule dell’UFCOM.
-È possibile utilizzare direttamente la formula sopra. Non è necessario comprendere la derivazione! 😉
+Derivazione della formula del ROS basata sulla potenza qui utilizzata, secondo la raccolta di formule dell'UFCOM.
+Si può anche semplicemente usare la formula sopra. Non è richiesta la comprensione della derivazione! 😉
 
+1. Base di partenza (raccolta di formule UFCOM)
 
-1. Base di partenza (raccolta di formule dell’UFCOM)
+La raccolta di formule dell'UFCOM definisce il rapporto d’onda stazionaria ($s$) e il coefficiente di riflessione ($|r|$) attraverso le seguenti due equazioni:
 
-La raccolta di formule dell’UFCOM definisce il rapporto d’onda stazionaria ($s$) e il coefficiente di riflessione ($|r|$) tramite le seguenti due equazioni:
+$s = \frac{1 + |r|}{1 - |r|}$
 
-
-$$s = \frac{1 + |r|}{1 - |r|}$$
-
-
-$$|r| = \frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}}$$
-
+$|r| = \frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}}$
 
 ---
 
 2. Derivazione
 
-Per semplificare la frazione per $s$ e sostituire $|r|$, si moltiplica mentalmente ogni termine al numeratore e al denominatore direttamente per $\sqrt{P_\text{d}}$. In questo modo, il denominatore di $|r|$ si semplifica immediatamente:
+Per semplificare la frazione per $s$ e sostituire il $|r|$, si moltiplica mentalmente ogni termine al numeratore e al denominatore direttamente per $\sqrt{P_\text{d}}$. In questo modo il denominatore di $|r|$ si cancella immediatamente:
 
+1. Dall'$1$ si ottiene:
 
-1. Da $1$ si ottiene:
-   $$1 \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{d}}$$
-2. Da $|r|$ si ottiene:
-   $$\frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}} \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{r}}$$
+$1 \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{d}}$
+   
+2. Dal $|r|$ si ottiene:
 
-Sostituendo questi termini direttamente nell’equazione del ROS, si ottiene immediatamente:
+$\frac{\sqrt{P_\text{r}}}{\sqrt{P_\text{d}}} \cdot \sqrt{P_\text{d}} = \sqrt{P_\text{r}}$
 
+Inserendo questi termini direttamente nell'equazione del ROS, si ottiene immediatamente:
 
-$$s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\text{r}}}$$
-
+$s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\text{r}}}$
 
 ---
 
-3. Adattamento alla notazione utilizzata qui
+3. Adattamento alla notazione qui utilizzata
 
-Sostituendo i nomi delle variabili ($s \rightarrow \text{ROS}$ e $P_\text{d} \rightarrow P_\text{v}$ per la potenza incidente), si ottiene esattamente la formula finale:
+Sostituendo i nomi delle variabili ($s \rightarrow \text{ROS}$ e $P_\text{d} \rightarrow P_\text{v}$ per la potenza diretta) si ottiene esattamente la formula obiettivo:
 
-
-$$\text{ROS} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$$
+$\text{ROS} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$
 </indepth>
+
+[question:EG401]
+[question:EG402]
+[question:EG403]
+

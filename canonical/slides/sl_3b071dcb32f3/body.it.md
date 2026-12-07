@@ -1,15 +1,17 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+
 <left>
-[picture:613:n_yagi_uda:Antenna Yagi-Uda con alimentazione al dipolo sull’elemento penultimo]
+[picture:613:n_yagi_uda:Antenna Yagi-Uda con alimentazione al dipolo sul penultimo elemento]
 </left>
 <right>
-* Davanti e dietro al dipolo vengono disposti con cura delle aste conduttrici
-* Concentra le onde radio in una direzione specifica
+* Davanti e dietro il dipolo vengono disposti asticelle conduttrici in modo intelligente
+* Concentra le onde radio in una determinata direzione
 * Appartiene alle *antenne direttive* $\rightarrow$ viene orientata verso la stazione corrispondente
 </right>
 <note>
-* La concentrazione è paragonabile alla luce di una torcia elettrica
-* Maggiori dettagli sull’antenna Yagi-Uda nel corso E/A
-* L’antenna Yagi-Uda prende il nome dai suoi inventori, gli scienziati giapponesi Hidetsugu Yagi e Shintaro Uda, che ne pubblicarono la scoperta per la prima volta nel 1926.
+* Concentrazione paragonabile alla luce di una torcia
+* Maggiori informazioni sull'antenna Yagi-Uda nel corso per HB9
+* L'antenna Yagi-Uda prende il nome dai suoi inventori, gli scienziati giapponesi Hidetsugu Yagi e Shintaro Uda, che pubblicarono per la prima volta la loro scoperta nel 1926.
 </note>
 
 ---

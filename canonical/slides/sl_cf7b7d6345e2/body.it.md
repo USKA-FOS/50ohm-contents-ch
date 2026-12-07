@@ -1,46 +1,46 @@
-* Alcune lettere sono difficili da distinguere tra loro
-* Ancora più difficile in caso di ricezione debole o disturbata
-* Durante l’alfabetizzazione possono verificarsi fraintendimenti
+* Alcune lettere sono difficili da distinguere l'una dall'altra
+* Ancora più difficile con una ricezione debole o scadente
+* Può portare a malintesi durante la compitazione
 
 <note>
-* Esempio: DM4EAX e DN4EAX
+* Esempio: HB3CGF e HB3EGF
 </note>
 
 ---
 
 ### Soluzione
 
-* Ogni lettera viene associata a una parola
-* Al posto della lettera si pronuncia la parola corrispondente
+* Ad ogni lettera viene assegnata una parola
+* Invece della lettera, viene pronunciata la parola
 
 ---
 
 ### Alfabeti fonetici
 
-* In Germania è noto l’alfabeto fonetico tedesco
-* Nel radioamatore si utilizza l’alfabeto fonetico internazionale secondo la disposizione 13/2005 dell’Agenzia federale delle reti (BNetzA)
-* Introdotto per la prima volta nel 1927 dall’Unione internazionale delle telecomunicazioni (ITU)
+* Esistono alfabeti fonetici nazionali (ad esempio quello svizzero)
+* I radioamatori utilizzano l'alfabeto fonetico internazionale per il nominativo
+* Prima introduzione nel 1927 da parte dell'International Telecommunication Union (ITU)
 * Allegato 14 del regolamento delle radiocomunicazioni (RR)
-* Viene utilizzato anche nell’aviazione, nella radiocomunicazione marittima e dalla NATO
+* Utilizzato anche in aviazione, radio marittima e dalla NATO
 
 <note>
-* ITU e regolamento delle radiocomunicazioni verranno approfonditi in seguito
+* ITU e regolamento delle radiocomunicazioni saranno approfonditi più avanti
 </note>
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
 <left>
 | c: Lettera | l: Parola | l: Pronuncia |
 | A | Alfa | AL-FA |
-| B | Bravo | BRA-VO |
-| C | Charlie | CIA-RLI |
-| D | Delta | DEL-TA |
-| E | Echo | E-CO |
-| F | Foxtrot | FOKS-TROT |
+| B | Bravo | BRA-WO |
+| C | Charlie | TSCHA-LI |
+| D | Delta | DELL-TA |
+| E | Echo | ECK-KO |
+| F | Foxtrot | FOX-TROTT |
 | G | Golf | GOLF |
-| H | Hotel | HO-TEL |
-| I | India | IN-DIA |
-| J | Juliett | GIU-LI-ETT |
+| H | Hotel | HO-TELL |
+| I | India | IN-DI-AH |
+| J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
 | M | Mike | MAIK |
@@ -48,43 +48,41 @@
 </left>
 <right>
 | c: Lettera | l: Parola | l: Pronuncia |
-| N | November | NO-VEM-BER |
-| O | Oscar | OS-KAR |
+| N | November | NO&#8209;WEM&#8209;BER |
+| O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | QUE-BEC |
-| R | Romeo | RO-MIO |
-| S | Sierra | SI-ER-RA |
-| T | Tango | TAN-GO |
-| U | Uniform | IU-NI-FORM |
-| V | Victor | WIK-TOR |
-| W | Whiskey | UIS-KI |
-| X | X-ray | EKS-RAY |
-| Y | Yankee | GIAN-KI |
-| Z | Zulu | SU-LU |
+| Q | Quebec | KWE-BECK |
+| R | Romeo | RO-MI-O |
+| S | Sierra | SIER-RA |
+| T | Tango | TÄNG-GO |
+| U | Uniform | JU-NI-FORM |
+| V | Victor | WICK-TOR |
+| W | Whiskey | WISS-KI |
+| X | X-ray | ÄX-RÄI |
+| Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
 [table:n_buchstabiertafel_2:L'alfabeto fonetico ITU]
 </right>
 
 <note>
-* Assicurarsi di trasmettere la pronuncia corretta
+* Trasmettere la pronuncia corretta
 </note>
 
 ---
 
 ### Cifre / Numeri
 
-* Le cifre nel traffico radio nazionale si trasmettono in tedesco
-* Nel traffico radio internazionale si utilizzano le parole inglesi
+* Le cifre nel traffico radio nazionale in tedesco
+* Nel traffico radio internazionale in inglese
 
 ---
 
 ### Ulteriori utilizzi
 
-* Può essere usato anche per l’alfabetizzazione di nomi o luoghi
-* Esistono varianti (Nancy, Sugar, Ocean, Queen, ecc.) che possono essere utilizzate in aggiunta
-* Le vocali con dieresi si trasmettono come AE, OE, UE e la doppia S come SS
+* Può essere utilizzato anche per compitare nomi o luoghi
+* Esistono varianti (Nancy, Sugar, Ocean, Queen,...) che possono essere utilizzate in aggiunta
+* Compitare le vocali con dieresi come Alfa Echo, Oscar Echo, Uniform Echo
 
----
-[question:VD206]
 ---
 [question:BA103]
 ---

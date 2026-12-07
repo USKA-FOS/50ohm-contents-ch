@@ -1,95 +1,79 @@
-* Assegnati più frequentemente
-* In Germania esistono tre classi di autorizzazione
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt
 
-1. Classe N (Entry Level License)
-2. Classe E (Novice)
-3. Classe A (Advanced)
+* In Svizzera ci sono due classi di autorizzazione
 
-* La classe è riconoscibile dal prefisso e dalla cifra
-* Vedi [piano dei nominativi](https://50ohm.de/rzp)
+* HB3 (Novice)
+
+* HB9 (CEPT)
+
+* La classe è riconoscibile dalla cifra
+
+* Vedi [Scheda informativa sul radioamatoriale](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
 
 <note>
-* In altri paesi - ma non in tutti - esistono sistemi simili
+* In altri paesi - ma non in tutti - ci sono sistemi simili
 </note>
 ---
 
-<left>
 | l: Classe | X: Prefisso e cifra |
-| Classe N | DN9 |
-| Classe E | DO1 - DO9 |
-| | DA6 |
-| Classe A | DB1 - DD9 |
-| | DF1 - DH9 |
-| | DJ1 - DM9 |
+| Classe Novice | HB3 |
+| Classe CEPT | HB9 |
 [table:n_persoenliche_rufzeichen_praefixe:Prefissi e cifre per nominativi personali]
-</left>
-<right>
+
+---
+
 | l: Classe | X: Nominativo |
-| Classe N | DN9AAA, DN9BB |
-| Classe E | DO2AAA, DO2BB |
-| Classe A | DL3AAA, DL3BB |
-[table:n_persoenliche_rufzeichen_beispiele:Esempi di nominativi personali]
-</right>
+| Stazioni con collegamento militare | HB4 |
+| Nominativi per contest | HB1 / HB2 / HB5 / HB6 / HB7 / HB8 |
+| Nominativi speciali per eventi| HB100EVENT|
+| Nominativi speciali per associazioni| HB9HSLU|
+[table:n_sonder_rufzeichen_beispiele:Esempi di nominativi speciali]
 
 ---
 [question:BD105]
+
 ---
 [question:BD106]
----
-[question:BD104]
 ---
 
 ## Autorizzazione
 
-* Dopo aver superato l'esame, presentare domanda presso la BNetzA per *autorizzazione alla partecipazione al servizio di radioamatore*
-* Si riceve quindi il certificato di autorizzazione con il nominativo personale
-* Solo dopo è possibile iniziare le trasmissioni radio
-* L'autorizzazione non è trasferibile
-
-<note>
-* Attualmente il certificato di autorizzazione è un PDF e viene inviato eventualmente via e-mail
-* L'iscrizione nell'elenco dei nominativi è determinante
-</note>
----
-
-[question:VC107]
----
-
-## Nominativo desiderato
-
-* Nella domanda è possibile indicare nominativi desiderati
-* Consultare l'[elenco dei nominativi della BNetzA](https://50ohm.de/rzl) o il [servizio di ricerca della BNetzA](https://50ohm.de/rza) per verificare la disponibilità
-* Non esiste un diritto alla concessione di un determinato nominativo
-* Senza indicazione di un nominativo desiderato, la BNetzA ne assegna uno
-
-<note>
-* È possibile indicare più nominativi
-* I nominativi possono essere stati assegnati nel frattempo
-</note>
+* Dopo il superamento dell'esame, richiedere all'UFCOM sul portale eGovernment [Richiedere un nominativo per il radioamatoriale (persone private)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschrizione)
+* Solo dopo è possibile iniziare l'attività radio
+* Il nominativo è personale e non è trasferibile
 
 ---
-### Selezione di un nominativo
 
-* Abbreviazione del nome
-* Iniziali
-* Buona comprensibilità durante la conversazione
-* Facilità di trasmissione in telegrafia Morse
-* Gioco di parole
+## Nominativo
 
----
-[question:VD208]
----
+* Il nominativo viene assegnato dall'UFCOM
+%* Sulla domanda si possono indicare nominativi desiderati
+%* Cercare nominativi disponibili nell'[elenco dei nominativi della BNetzA](https://50ohm.de/rzl) o nella [ricerca web della BNetzA](https://50ohm.de/rza)
+%* Non c'è diritto all'assegnazione di un nominativo specifico
+%* Senza nominativo desiderato, la BNetzA sceglie un nominativo
 
-## Modifica o revoca di un nominativo
-
-* In linea generale, la BNetzA non modifica un nominativo
-* In caso di modifiche normative o di classi di autorizzazione, può essere necessario
-* Presentando una nuova domanda di autorizzazione al servizio di radioamatore, viene assegnato un nuovo nominativo
-
-<note>
-* Esempio: passaggio dei nominativi della RDT
-* I nominativi di formazione DN1-8 verranno revocati in futuro
-</note>
+%---
+%### Scelta del nominativo
+%
+%* Abbreviazione del nome
+%* Iniziali
+%* Buona comprensibilità nel parlato
+%* Semplicità nella telegrafia Morse
+%* Giochi di parole
 
 ---
-[question:VC117]
+
+## Modifica o ritiro del nominativo
+
+* Di norma, l'UFCOM non modifica un nominativo
+%* In caso di modifiche delle normative o delle classi di autorizzazione può diventare necessario
+%* In caso di presentazione di una nuova domanda di autorizzazione al servizio di radioamatore viene assegnato un nuovo nominativo
+
+---
+[question:VU002]
+
+---
+[question:VU006]
+
+---
+[question:VP001]

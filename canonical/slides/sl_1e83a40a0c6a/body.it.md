@@ -1,29 +1,29 @@
-* Le comunicazioni radio avvengono sulla stessa frequenza
-* Solo una stazione può trasmettere – l’altra può solo ascoltare
-* In caso di trasmissione simultanea, nessuno sente nulla
-* È necessario conoscere le procedure operative corrette
+* Le connessioni radioamatoriali avvengono sulla stessa frequenza
+* Solo una parte può parlare – l'altra può solo ascoltare
+* Se si trasmette contemporaneamente, nessuno si sente
+* Sono necessarie conoscenze per una procedura operativa corretta
 
 ---
 
-### Procedura operativa nel servizio di radioamatore
+### Procedura nel radioamatoriale
 
-* Non ci sono prescrizioni vincolanti, tranne la menzione del nominativo
-* Tuttavia, è utile seguire le procedure operative standard
+* Non ci sono prescrizioni obbligatorie tranne l'indicazione del nominativo
+* Ha però senso orientarsi alla procedura operativa
 
 <note>
-* In altri servizi radio le procedure sono strettamente regolamentate, ad esempio nel radiofonia aeronautica, nella polizia, nei vigili del fuoco e nei servizi di soccorso
+* In altri servizi radio la procedura operativa è prescritta esattamente, ad es. radio aeronautica, polizia, vigili del fuoco, servizi di soccorso
 </note>
 
 ---
 
 ### Trovare una frequenza libera
 
-* Le frequenze sono condivise tra più utenti
-* Ascoltare prima se la frequenza è libera
-* Chiedere brevemente due o tre volte se la frequenza è libera
+* Le frequenze sono utilizzate in comune
+* Prima ascoltare se la frequenza è libera
+* Chiedere due o tre volte brevemente se la frequenza è libera
 
 <note>
-* A volte si sente solo una stazione, quindi è opportuno attendere un po’
+* A volte si sente solo una parte, quindi dare un po' di tempo di attesa
 </note>
 
 ---
@@ -32,23 +32,23 @@
 
 <fragment>
 #### Chiamata generale
-* Rivolta a *tutte* le stazioni
-* Inizia con l’abbreviazione internazionale *CQ*
+* È rivolta a *tutte* le stazioni
+* Inizia con l'abbreviazione internazionale *CQ*
 </fragment>
 
 <fragment>
 #### Chiamata mirata
-* Si attende risposta da una stazione specifica
+* Si attende una risposta da una stazione specifica
 </fragment>
 
 <fragment>
-Nella risposta si menziona prima il nominativo della stazione chiamante, poi il proprio
+Nella risposta si indica prima il nominativo della stazione chiamante, poi il proprio
 </fragment>
 
 <note>
-* Come al telefono si dice «chiamata»
-* CQ si pronuncia come «seek you»
-* In tedesco si dice anche «chiamata generale»
+* Si dice «chiamata» come al telefono
+* CQ più o meno come «seek you»
+* In tedesco anche «Chiamata generale»
 </note>
 
 ---
@@ -56,12 +56,12 @@ Nella risposta si menziona prima il nominativo della stazione chiamante, poi il 
 #### Chiamata generale
 
 <qso>
-Questa frequenza è libera? DL1PZ
+Questa frequenza è libera? HB9RW
 > *(nessuna risposta)*
-Questa frequenza è libera? DL1PZ
+Questa frequenza è libera? HB9RW
 > *(nessuna risposta)*
-CQ CQ qui è DL1PZ con una chiamata generale, qui è DL1PZ e ascolto.
-> DL1PZ qui è DL9MJ prego rispondere
+CQ CQ qui è HB9RW con una chiamata generale, qui è HB9RW e ascolta.
+> HB9RW qui è HB9CN prego risponda
 </qso>
 
 ---
@@ -69,8 +69,8 @@ CQ CQ qui è DL1PZ con una chiamata generale, qui è DL1PZ e ascolto.
 #### Chiamata mirata
 
 <qso>
-DL9MJ per DL1PZ prego rispondere
-> DL1PZ qui è DL9MJ
+HB9CN da HB9RW prego risponda
+> HB9RW qui è HB9CN
 </qso>
 
 ---
@@ -83,15 +83,15 @@ DL9MJ per DL1PZ prego rispondere
 [question:BE102]
 ---
 
-#### Comunicazione poco chiara
+#### Comprensione poco chiara
 
 <qso>
-D*(krschkrsch)*MJ per DK5WP, prego rispondere
-> Qui è DL9MJ, sono stato chiamato?
+H*(crshcrsh)*RW da HB9CN, prego risponda
+> Qui è HB9RW, sono stato chiamato?
 </qso>
 
 <fragment>
-Chiedere conferma di essere stati chiamati
+Chiedere conferma se si era stati chiamati
 </fragment>
 
 ---
@@ -100,8 +100,8 @@ Chiedere conferma di essere stati chiamati
 
 ### Concludere una chiamata
 
-* La frequenza viene lasciata alla stazione che ha effettuato la chiamata
-* Se la stazione che risponde viene chiamata da un’altra stazione durante la comunicazione, dovrebbe accordarsi con quest’ultima per spostarsi su un’altra frequenza, in modo da restituire la frequenza alla stazione precedente
+* La frequenza viene lasciata alla stazione chiamante
+* Se la stazione rispondente nel frattempo è stata chiamata da un'altra stazione, dovrebbe accordarsi con quest'ultima su un'altra frequenza per restituire la frequenza alla stazione precedente
 
 ---
 [question:BE108]
