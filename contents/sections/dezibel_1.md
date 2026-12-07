@@ -83,10 +83,10 @@ Durch Kombinieren obiger Werte lassen sich noch weitere Werte ohne Taschenrechne
 </tip>
 
 <attention>
-- Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung 
+- Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung.  
   Beispiel: Verstärker, Antenne mit Richtwirkung 
 
-- Ein negativer dB-Wert bedeutet einen Verlust, eine Abschwächung
+- Ein negativer dB-Wert bedeutet einen Verlust, eine Abschwächung.
   Beispiel: Koaxialkabel, Funkstrecke zu einem Satelliten 
 </attention>
 
