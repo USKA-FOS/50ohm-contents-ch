@@ -38,7 +38,7 @@ Es gibt Länder, in denen weiterhin eine Morseprüfung notwendig ist, wenn man d
 | Trennung innerhalb eines Durchgangs (BT, =) | [morse:=] |
 | Ende des Durchgangs (AR)  | [morse:AR] |
 | Ende der Sendung (SK) | [morse:SK] |
-| Fehler, Irrung | [morse:HH] |
+| Fehler, Irrung | [morse:correction] |
 [table:n_morsetelegrafie_morsecode_spezial:Morsecode (besondere Zeichen, Auswahl)]
 
 ---
