@@ -1,0 +1,27 @@
+id,language,source_text,proposal,selected,reviewer,reason,decision
+dtx_580d838213c6,fr,Datenbits für Baudot „Y“,Bits de données pour Baudot « Y »,Bits de données pour Baudot « Y »,Codex,Retain complete source-faithful proposal.,retained
+dtx_a307514e92fb,fr,Ruhezustand,État de repos,État de repos,Codex,Retain complete source-faithful proposal.,retained
+dtx_106ed687014d,fr,Zeichen „Y“ im Baudot Code,Caractère « Y » en code Baudot,Caractère « Y » en code Baudot,Codex,Retain complete source-faithful proposal.,retained
+dtx_ae9d5398df7b,fr,Startbit,Bit de départ,Bit de départ,Codex,Retain complete source-faithful proposal.,retained
+dtx_7c0523c40cfa,fr,Stopbit,Bit d'arrêt,Bit d'arrêt,Codex,Retain complete source-faithful proposal.,retained
+dtx_8bbac620b415,fr,in MHz,en MHz,en MHz,Codex,Retain complete source-faithful proposal.,retained
+dtx_4a8156c9b60f,fr,Alle Betriebsarten,Tous les modes de fonctionnement,Tous les modes de fonctionnement,Codex,Retain complete source-faithful proposal.,retained
+dtx_ea54aafd57ef,fr,vorwiegend SSB,principalement SSB,principalement SSB,Codex,Retain complete source-faithful proposal.,retained
+dtx_42be1f53d688,fr,Digital,Digital,Numérique,Codex,"Contextual terminology arbitration: technical radio mode; consistent with prior content arbitration retaining numérique rather than forcing glossary entry glo_4c4ef8495f4e (ai_approved, not official). Glossary unchanged.",adjusted
+dtx_1e54c5563291,fr,Digital und andere,Digital et autres,Numérique et autres,Codex,Same contextual terminology arbitration as Digital.,adjusted
+dtx_6ac20af2ca62,fr,Baken,Balises,Balises,Codex,Retain complete source-faithful proposal.,retained
+dtx_7e945bef4581,fr,Frequenz in,Fréquence en,Fréquence en,Codex,Retain complete source-faithful proposal.,retained
+dtx_1863a82ea8b6,fr,Grenzwert in dBc,Valeur limite en dBc,Valeur limite en dBc,Codex,Retain complete source-faithful proposal.,retained
+dtx_580d838213c6,it,Datenbits für Baudot „Y“,Bit di dati per Baudot «Y»,Bit di dati per Baudot «Y»,Codex,Retain complete source-faithful proposal.,retained
+dtx_a307514e92fb,it,Ruhezustand,Stato di riposo,Stato di riposo,Codex,Retain complete source-faithful proposal.,retained
+dtx_106ed687014d,it,Zeichen „Y“ im Baudot Code,Carattere «Y» nel codice Baudot,Carattere «Y» nel codice Baudot,Codex,Retain complete source-faithful proposal.,retained
+dtx_ae9d5398df7b,it,Startbit,Bit di start,Bit di start,Codex,Retain complete source-faithful proposal.,retained
+dtx_7c0523c40cfa,it,Stopbit,Bit di stop,Bit di stop,Codex,Retain complete source-faithful proposal.,retained
+dtx_8bbac620b415,it,in MHz,in MHz,in MHz,Codex,Retain complete source-faithful proposal.,retained
+dtx_4a8156c9b60f,it,Alle Betriebsarten,Tutte le modalità operative,Tutte le modalità operative,Codex,Retain complete source-faithful proposal.,retained
+dtx_ea54aafd57ef,it,vorwiegend SSB,prevalentemente SSB,prevalentemente SSB,Codex,Retain complete source-faithful proposal.,retained
+dtx_42be1f53d688,it,Digital,digitale,digitale,Codex,Retain complete source-faithful proposal.,retained
+dtx_1e54c5563291,it,Digital und andere,digitale e altre,digitale e altre,Codex,Retain complete source-faithful proposal.,retained
+dtx_6ac20af2ca62,it,Baken,Beacon,Radiofari,Codex,"Use the Italian radio term, consistent with Bakensender -> trasmettitore di radiofaro (glo_45cc3691111a), rather than retain the English loan.",adjusted
+dtx_7e945bef4581,it,Frequenz in,Frequenza in,Frequenza in,Codex,Retain complete source-faithful proposal.,retained
+dtx_1863a82ea8b6,it,Grenzwert in dBc,Limite in dBc,Limite in dBc,Codex,Retain complete source-faithful proposal.,retained

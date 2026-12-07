@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "phase": "source_verification_complete_provider_translation_pending",
+  "phase": "translation_arbitration_complete_source_exact_TeX_plan_validated",
   "source_import_audit": "review/source_imports/2026-12-06/german-source-import.json",
   "source_import_audit_sha256": "996fb13a4e44c598aabadf6637375128e5bc470a8fb8dab1951e14179ce154d4",
   "source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
