@@ -11,7 +11,7 @@
 ### Störung
 
 <left>
-[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
+[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
 </left>
 <right>
 * Grenzwerte durch Amateurfunkanlage überschritten
@@ -48,10 +48,10 @@
 ## Ursachenforschung
 
 * Prüfen auf Behebung mit eigenen Mitteln
-%* Falls Ursache nicht ermittelt oder Störung nicht beseitigt werden kann $\rightarrow$ Nachbarn auf das *BAKOM* hinweisen
+* Falls Ursache nicht ermittelt oder Störung nicht beseitigt werden kann $\rightarrow$ Nachbarn auf das *BAKOM* hinweisen
 
 <note>
-* Bei eigener Suche als USKA-Mitglied Hilfe bei den USKA-Spezialsten für elektromagnetische Verträglichkeit anfragen
+* Bei eigener Suche als USKA-Mitglied Hilfe bei den USKA-Spezialisten für elektromagnetische Verträglichkeit anfragen
 * Hier Werbung für USKA-Mitgliedschaft machen
 </note>
 ---
@@ -67,7 +67,7 @@
 ---
 ## Überprüfung
 
-Falls Amateurfunkaussendungen die Ursache der Probleme sind, wird in drei Fälle unterschieden
+Falls Amateurfunkaussendungen die Ursache der Probleme sind, werden drei Fälle unterschieden
 
 ---
 
