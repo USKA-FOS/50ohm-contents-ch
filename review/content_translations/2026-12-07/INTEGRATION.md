@@ -39,3 +39,11 @@ Preparation tests: 20 source-import/export/update-planning tests pass. The
 translation review, import and source-format tests passed earlier (118 tests).
 The staging wrapper validated FR and IT inputs without generating or publishing
 a full site. A complete production site build was not launched in this stage.
+
+## Pull requests
+
+- [Canonical integration #78](https://github.com/USKA-FOS/50ohm-contents-ch/pull/78) targets `design/object-centric-canonical`.
+- [French review refresh #79](https://github.com/USKA-FOS/50ohm-contents-ch/pull/79) targets `review/fr/main` and remains a draft because seven reserved sections would change.
+- [Italian review refresh #80](https://github.com/USKA-FOS/50ohm-contents-ch/pull/80) targets `review/it/main`.
+
+No PR has been merged. Review canonical first, then coordinate comparison baselines and eligibility updates before accepting review refreshes. Local primary working-tree changes were preserved; accepted canonical changes are committed on the integration branch, not silently applied to the target branch.

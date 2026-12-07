@@ -1,0 +1,26 @@
+{
+  "canonical": {
+    "number": 78,
+    "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/78",
+    "target": "design/object-centric-canonical",
+    "head": "integrate/content-translations-20261207"
+  },
+  "fr": {
+    "number": 79,
+    "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/79",
+    "target": "review/fr/main",
+    "head": "update/review-fr-20261207",
+    "draft": true
+  },
+  "it": {
+    "number": 80,
+    "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/80",
+    "target": "review/it/main",
+    "head": "update/review-it-20261207",
+    "draft": false
+  },
+  "merged": false,
+  "deployed": false,
+  "review_source_question_tag": "Revision_3.0.10",
+  "rollout_order": "Review canonical PR first; coordinate active FR reviewers, comparison baselines and eligibility changes before accepting review refresh PRs."
+}

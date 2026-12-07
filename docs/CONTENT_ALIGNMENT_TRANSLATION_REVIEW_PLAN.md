@@ -205,7 +205,7 @@ before the call. Record all actual new settings without credentials.
 
 Required sequence:
 
-1. Commit the glossary reference; preserve the five `official` terms and their
+1. Commit the glossary reference; preserve all `official` terms and their
    abbreviations. Prepare small units with source formatting/technical guards.
 2. Operator launches FR and IT translations independently, optionally in parallel.
    Persist every provider response before parsing; keep rejected attempts too.
