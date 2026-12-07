@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "phase": "source_verification_complete_provider_translation_pending",
+  "source_import_audit": "review/source_imports/2026-12-06/german-source-import.json",
+  "source_import_audit_sha256": "996fb13a4e44c598aabadf6637375128e5bc470a8fb8dab1951e14179ce154d4",
+  "source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "canonical_recovery_commit": "deb5bb48ccfdf8f0e4ea08fe84403875d204b1fb",
+  "glossary_commit": "f22d6dafa4d2b8f0ccc03ebfb415d9042bcb36ea",
+  "glossary_sha256": "257635c9b577522b1b5e2db392b5e6f82e0e458d63049c38bc0121b773dcd89a",
+  "drawing_count": 11,
+  "candidate_count": 68,
+  "candidate_handling_counts": {
+    "translate_new_label": 16,
+    "technical_label_unchanged": 15,
+    "reuse_reviewed_translation": 37
+  },
+  "new_translation_unit_count": 13,
+  "translation_input_sha256": "02da651f42530c7d659b2e5e3d5be80c5545032b2e6d2ce477b3d14cd90da197",
+  "candidate_decisions_sha256": "d93d2bf1f3fb28be66c690bd794271d6c5b24d6f70f3e3dd224aeff3b1acb4eb",
+  "drawings": [
+    {
+      "number": "648",
+      "object_id": "dr_ec2725d9655a",
+      "action": "changed",
+      "source_tex_sha256": "54b56f25414d258e741851a8a9b91de25eddf122b95f838347b41b6a3c26ccdd",
+      "source_svg_sha256": "a46cca0c3d5b42a1e03bc40cf035710209f97dd5c7408527a30396ecc2fb77b5",
+      "localized_before": {
+        "fr": {
+          "tex": "6c583269f79c1717b5e69f1811fbb5ae68f883f50958c3da83c5bf2dd655ffa9",
+          "svg": "67e22f3106be1d62ba5356db3ae8c6e4c0b24c5cf2b93ef0a268e55393551ca2"
+        },
+        "it": {
+          "tex": "13c48dda9348f1cd86f7f1fba613879d35a2bd208e451985edb0146659079674",
+          "svg": "af7805bb301c0a24fc02502ee0dd0d77d5c995b461f4ca8037b3a2cedb8a1afb"
+        }
+      }
+    },
+    {
+      "number": "868",
+      "object_id": "dr_c48dbd9046ee",
+      "action": "changed",
+      "source_tex_sha256": "a5c12c0381b5aa73d8f34801f9bd5218017b45516455be98cbf15e5f9fb377d4",
+      "source_svg_sha256": "9fe97f1c93c63335d8209a0800d4f8577c9c0ac7f036bf3bfe45f7a6d8e25c1f",
+      "localized_before": {
+        "fr": {
+          "tex": "440c8b64cc05e2bf92c284cedb2abe67c4e988bc0444837342b64559e96e8f65",
+          "svg": "ada9f74badda880ce4d97a88586fefeab98731b5ed04d443d82d5e8675507c93"
+        },
+        "it": {
+          "tex": "36f26a912e5a1dfa5514bfd60acddc96e7531b93bc3793ca96e95b63a2dbff31",
+          "svg": "7e1a556f91c65b4d01d69acf123d8072b76c2a1b811d0a3f21faac11710f6c2b"
+        }
+      }
+    },
+    {
+      "number": "918",
+      "object_id": "dr_135dc60f3de6",
+      "action": "changed",
+      "source_tex_sha256": "8dc06bfbaeb634d045ce50a1b1f5ca7d375ae6187d05ada587a3ce687c4fedaa",
+      "source_svg_sha256": "59e7918cdf65f38e2079720d13fb80bef124b20ab7a5e6528a2ccf090c7670f5",
+      "localized_before": {
+        "fr": {
+          "tex": "f43f54a0db1b6d9cfe6b6b117219d3a081fafa6a5805e64e6970c3a0da7d5725",
+          "svg": "fb8e47a007b3f661ab87c1922677bc02c78e08df95c92d066588b65dd2f6f6d2"
+        },
+        "it": {
+          "tex": "dacfaa52ea9e90be6b6298c84a7181632792d95b8527034ed7a23bd89bafc275",
+          "svg": "82f0c8cacd905df3285fa1cd063ff9811c7e2847ab7f3e75730e15379e56f8c7"
+        }
+      },
+      "substantive_change": "German attenuation threshold changed from 60 dB to 70 dB; both old localized variants still contain 60 dB and must be rebased."
+    },
+    {
+      "number": "1096",
+      "object_id": "dr_5a8847c584a7",
+      "action": "changed",
+      "source_tex_sha256": "33323d3b09746c44ac5f4220133d25237334c87355ac958d008da2fb73a0df9d",
+      "source_svg_sha256": "eeee4974bd77e368891a280c6780a99f854e76affc4b8f20b9a5b6e6bdbdd73d",
+      "localized_before": {
+        "fr": {
+          "tex": "2e0db92e70c9333437c2adbd6cb74010d4f6dc063b39cd3396f593c45cb10b16",
+          "svg": "c9c3a211060465d0537b9efadb5468cda4eeda555fd1ad3e06b10512f8e34d9b"
+        },
+        "it": {
+          "tex": "30cb1b7fbcf7572f656ad6ac02f9f760f09b5f1944e030a4d268bbd4fa77ba1d",
+          "svg": "e5b52bec1ba7db39ded2d326ea89224f5f33121693a0ada55130d6b8e25d5cb2"
+        }
+      }
+    },
+    {
+      "number": "1139",
+      "object_id": "dr_a5aed784bd78",
+      "action": "added",
+      "source_tex_sha256": "de18d263ef1f91444e5a916bed26a4788584704a14eb00aeac7fca1ea8994fc6",
+      "source_svg_sha256": "9ef6727170927922a41b9ffafd5e8fe5e7b5c836609c1256cc64f6290f087808",
+      "localized_before": {
+        "fr": {
+          "tex": null,
+          "svg": null
+        },
+        "it": {
+          "tex": null,
+          "svg": null
+        }
+      }
+    },
+    {
+      "number": "1140",
+      "object_id": "dr_322b5b7803a1",
+      "action": "added",
+      "source_tex_sha256": "85bf647bbdbe6234f4a4dd18eaa7f8760cfdc8909bdd7a6de4cdba0c0426f1eb",
+      "source_svg_sha256": "638e721a51a202a9df76887628fb1580d496ac06cbbe621500caa5550ecf4d18",
+      "localized_before": {
+        "fr": {
+          "tex": null,
+          "svg": null
+        },
+        "it": {
+          "tex": null,
+          "svg": null
+        }
+      },
+      "required_value": "50 dB, independently of the 70 dB value in drawing 918."
+    },
+    {
+      "number": "10101",
+      "object_id": "dr_3039187f43fa",
+      "action": "changed",
+      "source_tex_sha256": "9195faeeb3853eed6a8ee898a2f145917ae8c5f5c6b0d9ec009a1d6e833b4fc9",
+      "source_svg_sha256": "71ba9414f648209fd1855777b1b9010e16d50a3238874f04f2a9c271f1f974d4",
+      "localized_before": {
+        "fr": {
+          "tex": "c5f32151e7c596a93dda20a7588297bb458422529688eeb50a526cf516816d5a",
+          "svg": "8b227a1a534e735f5b6cd643cfb543b4ff33e50d72e914d520233f7060a17d76"
+        },
+        "it": {
+          "tex": "449a412543c7190f7d9d71a72eb871c4877cef87d3e62c07b06161c307808525",
+          "svg": "8566998d7bc2fe35c9f5f6f88b8fc7581f543e6555e47e298044d186de4cfacc"
+        }
+      }
+    },
+    {
+      "number": "10102",
+      "object_id": "dr_a7a7722dfbc9",
+      "action": "changed",
+      "source_tex_sha256": "10cbab2300ef456379eafd00ccc7193f59d8cc8e1c7a0fe3a3b12f3566a0cd91",
+      "source_svg_sha256": "36f695668100c420c44566dea57369dc0956e975a53f22722c24a74774f57b70",
+      "localized_before": {
+        "fr": {
+          "tex": "cb219fe67d16b4a08380a27acaf00c30a306c2b44f31fe4d482d13116685a5af",
+          "svg": "9c2a7710c86cb6f4aa3fc7e169f28dc0e37d471aefa0a60f102fbd02c52ec25b"
+        },
+        "it": {
+          "tex": "6dbc84e5d91c177451e654aa9d0bd408c5dd7c4c494cb5db0618cfede5d3fa32",
+          "svg": "27489059fe6728aa1432d731fa12982cb2b83b5ad63010fae8b55650647c2fa5"
+        }
+      }
+    },
+    {
+      "number": "10103",
+      "object_id": "dr_0d40d58699a3",
+      "action": "added",
+      "source_tex_sha256": "ec01cd5d14b48952ffe6f685f32e40b2bc2efc9d88b83d38c727e6559948bf36",
+      "source_svg_sha256": "95e70453279f913ea0af292c4ad2f3e2650f9f7dd3daad7aad3aaeffe331e606",
+      "localized_before": {
+        "fr": {
+          "tex": null,
+          "svg": null
+        },
+        "it": {
+          "tex": null,
+          "svg": null
+        }
+      }
+    },
+    {
+      "number": "10104",
+      "object_id": "dr_993d3f7a35c3",
+      "action": "added",
+      "source_tex_sha256": "3463f7046e09150cef3384011c8a311a5c931bc5cd6637f6de3b9646e35b69b9",
+      "source_svg_sha256": "b61cc4f5c5b7fbf26507c1262380e037c59f3d152949ab1d8313977f21dcf114",
+      "localized_before": {
+        "fr": {
+          "tex": null,
+          "svg": null
+        },
+        "it": {
+          "tex": null,
+          "svg": null
+        }
+      }
+    },
+    {
+      "number": "10105",
+      "object_id": "dr_38b902e5f181",
+      "action": "added",
+      "source_tex_sha256": "aaa5d50d50b902dadb07cec098c56b8c5a280c4ba308f31d8f14945d6565ffa2",
+      "source_svg_sha256": "75925135788662029fd502c3f8c79dddf87b82fdde46b8efaf140daa825470f8",
+      "localized_before": {
+        "fr": {
+          "tex": null,
+          "svg": null
+        },
+        "it": {
+          "tex": null,
+          "svg": null
+        }
+      }
+    }
+  ],
+  "provider_settings": {
+    "model": "deepseek/deepseek-v3.2",
+    "max_batch_items": 5,
+    "max_batch_chars": 7000,
+    "temperature": 0.1,
+    "temperature_note": "Explicit value matching the current content translation campaign; older drawing reports do not record temperature.",
+    "provider_preferences": "Previously observed empty preferences; actual routing is recorded by the provider caller."
+  },
+  "canonical_tex_or_svg_written": false,
+  "provider_calls": 0,
+  "required_order": [
+    "verify_and_translate_all_selected_drawing_TeX",
+    "render_and_visually_review_localized_SVGs",
+    "inspect_new_German_source_changes_including_local_correction_points_2_and_4",
+    "import_and_translate_new_source_changes_then_validate_canonical",
+    "refresh_review_branches_from_complete_accepted_state",
+    "build_and_publish_regular_site_release",
+    "generate_question_PDFs_with_tag_Revision_3.0.10"
+  ]
+}
