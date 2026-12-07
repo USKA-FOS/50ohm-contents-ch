@@ -7,7 +7,7 @@ In den Kapiteln zu Kondensatoren und Spulen haben wir bereits gelernt, dass beid
 
 Aus diesen Bauelementen lassen sich sogenannte passive Frequenzfilter aufbauen, die wir uns nun genauer ansehen. Im ersten Teil dieses Kapitels beschäftigen wir uns mit einfachen Filtern, nämlich Hoch- und Tiefpässen. Mit diesen Filtern lassen sich unerwünschte Frequenzbereiche ober- oder unterhalb einer Grenzfrequenz unterdrücken. Im zweiten Teil widmen wir uns anschließend komplexeren Filtern, wie zum Beispiel Bandpässen.
 
-Wir beginnen mit der Herleitung eines Tiefpasses als sogennantes *RC-Glied*. Ausgangspunkt ist im Schritt (1) die Schaltung eines Spannungsteilers, wie sie in Abbildung [ref:e_herleitung_tiefpass] dargestellt ist und die wir bereits kennengelernt haben. Wir erinnern uns daran, dass für einen Spannungsteiler folgendes gilt: 
+Wir beginnen mit der Herleitung eines Tiefpasses als sogenanntes *RC-Glied*. Ausgangspunkt ist im Schritt (1) die Schaltung eines Spannungsteilers, wie sie in Abbildung [ref:e_herleitung_tiefpass] dargestellt ist und die wir bereits kennengelernt haben. Wir erinnern uns daran, dass für einen Spannungsteiler folgendes gilt: 
 
 $\frac{U_1}{U_2} = \frac{R_1}{R_2}$
 
@@ -35,7 +35,7 @@ Die *Grenzfrequenz* ($f_\text{g}$) eines Tiefpasses ist die Frequenz, bei der da
 
 ---
 
-Bei einem Hochpass hingegen werden die tiefen Frequenzen stark gedämpft, während die hohen Frequenzen dieses Filter kaum gedämpft passieren. Dies erreicht man, in dem man Kondensator und Widerstand tauscht wie in Abbildung [ref:e_wiederstaende_hochpass] dargestellt. Der Frequenzgang eines Hochpasses ist qualitativ in [ref:e_hochpass_frequenzgang] gezeigt. Ein Anwendungsbeispiel für einen Hochpass ist die Verwendung in einer Antennenweiche, um z.B. den Kurzwellenbereich vor einem UKW-Empfänger wegzufiltern, um Störungen durch Kurzwellenbetrieb zu vermeiden.
+Bei einem Hochpass hingegen werden die tiefen Frequenzen stark gedämpft, während die hohen Frequenzen dieses Filter kaum gedämpft passieren. Dies erreicht man, indem man Kondensator und Widerstand tauscht wie in Abbildung [ref:e_wiederstaende_hochpass] dargestellt. Der Frequenzgang eines Hochpasses ist qualitativ in Abbildung [ref:e_hochpass_frequenzgang] gezeigt. Ein Anwendungsbeispiel für einen Hochpass ist die Verwendung in einer Antennenweiche, um z. B. den Kurzwellenbereich vor einem UKW-Empfänger wegzufiltern, um Störungen durch Kurzwellenbetrieb zu vermeiden.
 
 <margin>
 [picture:1025:e_wiederstaende_hochpass:Qualitatives Widerstandsverhalten im Hochpass-Spannungsteiler]
@@ -62,15 +62,15 @@ Auch bei Schaltungen mit Kondensator und Spule gilt folgende einfache Regel: Han
 
 ---
 
-In den folgenden Fragen geht es um eine praktische Anwendung unserer Filter. Natürlich können auch mehrere frequenzabhängige Bauteile in einer Schaltung verwendet werden, so dass der Übergang im Bereich der Grenzfrequenz steilflankiger wird. Welche Schaltung in den Folgenden zwei Fragen verwendet werden, solltest Du mit dem genannten Tipp nun leicht erkennen. 
+In den folgenden Fragen geht es um eine praktische Anwendung unserer Filter. Natürlich können auch mehrere frequenzabhängige Bauteile in einer Schaltung verwendet werden, so dass der Übergang im Bereich der Grenzfrequenz steilflankiger wird. Welche Schaltungen in den folgenden zwei Fragen verwendet werden, solltest Du mit dem genannten Tipp nun leicht erkennen. 
 
 [question:ED210]
 [question:ED213] 
 
-Ein weiteres Praxisbeispiel für eine Verkettung von Spulen und Kondensatoren als Filter, ist der am Rand erklärte Diplexer. 
+Ein weiteres Praxisbeispiel für eine Verkettung von Spulen und Kondensatoren als Filter ist der am Rand erklärte Diplexer. 
 
 <indepth>
-*Praxisbeispiel Diplexer:* Passive Hoch- und Tiefpässe werden auch in Frequenzweichen verwendet. Im untenstehenden Beispiel ist eine Schaltung für einen sog. Diplexer für $\qty{2}{\meter}$ und $\qty{70}{\centi\meter}$ zu sehen. Dieser kann verwendet werden, um z.B. ein $\qty{2}{\meter}$- und ein $\qty{70}{\centi\meter}$-Funkgerät an einer gemeinsamen Duoband-Antenne zu verwenden. Umgekehrt könnte man auch getrennte Antennen für $\qty{2}{\meter}$ und $\qty{70}{\centi\meter}$ an einem UKW-Duoband-Gerät verwenden, um z.B. für $\qty{2}{\meter}$-Direktfunk einen Rundstrahler und für $\qty{70}{\centi\meter}$-Relaisfunk eine Richtantenne zu verwenden. 
+*Praxisbeispiel Diplexer:* Passive Hoch- und Tiefpässe werden auch in Frequenzweichen verwendet. Im untenstehenden Beispiel ist eine Schaltung für einen sog. Diplexer für $\qty{2}{\meter}$ und $\qty{70}{\centi\meter}$ zu sehen. Dieser kann verwendet werden, um z. B. ein $\qty{2}{\meter}$- und ein $\qty{70}{\centi\meter}$-Funkgerät an einer gemeinsamen Duoband-Antenne zu verwenden. Umgekehrt könnte man auch getrennte Antennen für $\qty{2}{\meter}$ und $\qty{70}{\centi\meter}$ an einem UKW-Duoband-Gerät verwenden, um z. B. für $\qty{2}{\meter}$-Direktfunk einen Rundstrahler und für $\qty{70}{\centi\meter}$-Relaisfunk eine Richtantenne zu verwenden. 
 Vor dem $\qty{2}{\meter}$-Ausgang ist ein Tiefpass, vor dem $\qty{70}{\centi\meter}$-Ausgang ein Hochpass zu sehen - jeweils aus 5 frequenzabhängigen Bauteilen kombiniert. 
 [picture:939:e_circuit_diplexer:Schaltbild $\qty{2}{\meter}$-/$\qty{70}{\centi\meter}$-Diplexer]
 [photo:171:e_example_diplexer:Aufbaubeispiel]
@@ -82,13 +82,13 @@ Vor dem $\qty{2}{\meter}$-Ausgang ist ein Tiefpass, vor dem $\qty{70}{\centi\met
 Ein *Diplexer* trennt oder kombiniert unterschiedliche Frequenzbereiche, wie oben beschrieben. 
 
 Ein *Duplexer* ermöglicht gleichzeitiges Senden und Empfangen auf derselben Antenne, obwohl Sender und Empfänger auf nah beieinanderliegenden 
-Frequenzen arbeiten, wie z. Bsp. bei FM-Relais. In der Schweiz betreibt die [UHF-Gruppe HB9UF](https://www.hb9uf.ch/) neben anderen Betreibern solche Relaisstationen oder "repeater", wie sie im englischen Sprachgebrauch heissen.
+Frequenzen arbeiten, wie z. B. bei FM-Relais. In der Schweiz betreibt die [UHF-Gruppe HB9UF](https://www.hb9uf.ch/) neben anderen Betreibern solche Relais (englisch *Repeater*).
 
 </indepth>
 
 <indepth>
 [photo:320:e_tiefpass_selbstbau:Selbstgebautes Tiefpassfilter]
-Die oben genannten Filter lassen sich natürlich wunderbar für alle Frequenzbereiche selbst berechnen und bauen. In der Formelsammlung finden sich die benötigten Formeln, wobei es natürlich auch viele Bauvorschläge und Berechnungsprogramme gibt. Die benötigten Spulen lassen sich dazu oft leicht selbst herstellen. Hierfür reicht bei kleinen Spulenwerten ein kleiner Vorrat an $\qty{0,8}{\milli\meter}$-Kupferlackdraht für stabile Luftspulen aus. Bei großen Spulenwerten z.B. für die Kurzwellenbereiche kommt man mit $\qty{0,2}{\milli\meter}$-Kupferlackdraht und Kernmaterial mit entsprechenden $A_\text{L}$-Werten aus, um sich jederzeit die richtigen Werte selbst herstellen zu können. Die benötigten Größen, Wicklungen usw. bekommt man über Formelsammlung, Bauvorschläge oder Berechnungsprogramme ebenfalls meist leicht heraus.
+Die oben genannten Filter lassen sich natürlich wunderbar für alle Frequenzbereiche selbst berechnen und bauen. In der Formelsammlung finden sich die benötigten Formeln, wobei es natürlich auch viele Bauvorschläge und Berechnungsprogramme gibt. Die benötigten Spulen lassen sich dazu oft leicht selbst herstellen. Hierfür reicht bei kleinen Spulenwerten ein kleiner Vorrat an $\qty{0,8}{\milli\meter}$-Kupferlackdraht für stabile Luftspulen aus. Bei großen Spulenwerten z. B. für die Kurzwellenbereiche kommt man mit $\qty{0,2}{\milli\meter}$-Kupferlackdraht und Kernmaterial mit entsprechenden $A_\text{L}$-Werten aus, um sich jederzeit die richtigen Werte selbst herstellen zu können. Die benötigten Größen, Wicklungen usw. bekommt man über Formelsammlung, Bauvorschläge oder Berechnungsprogramme ebenfalls meist leicht heraus.
 </indepth>  
 
 ---
@@ -105,7 +105,7 @@ Die Anordnung von Spule und Kondensator kann dabei entweder in Serie oder parall
 
 ---
 
-Schaltet man Spule und Kondensator parallel und gibt zum Beispiel einen Rechteckimpuls auf diese Anordnung, gerät diese in Schwingung. Der aufgeladene Kondensator hat nun Energie im elektrischen Feld gespeichert, welches sich jedoch über die Spule abbaut. Durch den Stromfluss durch die Spule baut sich ein magnetisches Feld in ihr auf, was dem Stromfluss erst noch einen Widerstand entgegensetzt. Sobald das Magnetfeld jedoch aufgebaut ist, entlädt sich der Kondensator vollständig. Die Energie ist nun im Magnetfeld der Spule gespeichert. Da der Kondensator sich aber nicht weiter entladen und keinen Stromfluss aufrechterhalten kann, kann das Magnetfeld nicht aufrechterhalten werden. Das Magnetfeld der Spule entlädt sich und erzeugt eine Spannung in umgekehrter Richtung. Diese Spannung lädt den Kondensator nun in umgehrter Richtung auf, bis das Magnetfeld in der Spule abgebaut ist und dem elektrischen Feld im Kondensator keinen Widerstand mehr entgegensetzen kann. Der Vorgang beginnt anschließend erneut. 
+Schaltet man Spule und Kondensator parallel und gibt zum Beispiel einen Rechteckimpuls auf diese Anordnung, gerät diese in Schwingung. Der aufgeladene Kondensator hat nun Energie im elektrischen Feld gespeichert, welches sich jedoch über die Spule abbaut. Durch den Stromfluss durch die Spule baut sich ein magnetisches Feld in ihr auf, was dem Stromfluss erst noch einen Widerstand entgegensetzt. Sobald das Magnetfeld jedoch aufgebaut ist, entlädt sich der Kondensator vollständig. Die Energie ist nun im Magnetfeld der Spule gespeichert. Da der Kondensator sich aber nicht weiter entladen und keinen Stromfluss aufrechterhalten kann, kann das Magnetfeld nicht aufrechterhalten werden. Das Magnetfeld der Spule entlädt sich und erzeugt eine Spannung in umgekehrter Richtung. Diese Spannung lädt den Kondensator nun in umgekehrter Richtung auf, bis das Magnetfeld in der Spule abgebaut ist und dem elektrischen Feld im Kondensator keinen Widerstand mehr entgegensetzen kann. Der Vorgang beginnt anschließend erneut. 
 
 <margin>
 [include:applet_schwingkreis]
@@ -128,13 +128,13 @@ Der Betragsfrequenzgang eines Serienschwingkreises aus einem Widerstand, einer S
   
 $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
   
-Im Resonanzfall wenn $X_\text{C}$ = $X_\text{L}$ gilt bleibt nur der Widerstand $R$ übrig. Im Idealen Fall, wenn der Widerstand $R=\qty{0}{\ohm}$ ist der Widerstand sogar null. Wenn wir die Werte für $X_\text{L}$ und $X_\text{C}$ einsetzen erhalten wir:
+Im Resonanzfall, wenn $X_\text{C}$ = $X_\text{L}$ gilt, bleibt nur der Widerstand $R$ übrig. Im idealen Fall, wenn $R=\qty{0}{\ohm}$ ist, ist der Gesamtwiderstand sogar null. Wenn wir die Werte für $X_\text{L}$ und $X_\text{C}$ einsetzen, erhalten wir:
   
 $Z = \sqrt{R^2+\left(2\pi f \cdot L~-~\frac{1}{2\pi f \cdot C} \right)^2}$
   
 In der Formel kann man den Frequenzgang aus Abbildung [ref:e_rsk_frequenzgang] sehr schön sehen: Wenn man die Frequenz gegen $\qty{0}{\hertz}$ gehen lässt, dann fällt der Anteil der Spule weg und nur der Kondensator wirkt. Lässt man die Frequenz hingegen gegen unendlich gehen, dann wirkt nur die Spule und der Anteil des Kondensators verschwindet.
   
-Man kann die Resonanzfrequenz sogar berechnen. Wenn $X_\text{L} = X_\text{C}$ gilt kann man die Formel nach $f$ auflösen:
+Man kann die Resonanzfrequenz sogar berechnen. Wenn $X_\text{L} = X_\text{C}$ gilt, kann man die Formel nach $f$ auflösen:
   
 $2\pi f \cdot L = \frac{1}{2\pi f \cdot C}$
   
@@ -142,14 +142,14 @@ So ergibt sich die Formel:
   
 $f_0 = \frac{1}{2\pi \sqrt{L\cdot C}}$
   
-Die genaue Herleitung der Formeln kann man z. B. auf [Wikipedia](https://50ohm.de/schwk) nachlesen. Es sollte an dieser Stelle erwähnt werden, dass alle Frequenzgänge qualitativ aufgezeichnet sind und in der Realität ggf. etwas anders aussehen.
+Die genaue Herleitung der Formeln kann man z. B. auf [Wikipedia](https://de.wikipedia.org/wiki/Schwingkreis) nachlesen. Es sollte an dieser Stelle erwähnt werden, dass alle Frequenzgänge qualitativ aufgezeichnet sind und in der Realität ggf. etwas anders aussehen.
 </indepth>
 
 [question:ED205]
 
 ---
 
-Setzt man Kondensator und Spule zu einem *Parallelschwingkreis*, wie in Abbildung [ref:e_rp_schwingkreis]b zusammen, verhält es sich dagegen genau andersherum: Der Widerstand *$Z$* ist bei der Resonanzfrequenz der sehr hoch, vgl. Abbildung [ref:e_psk_frequenzgang]. Bei Frequenzen über der Resonanzfrequenz hat der Kondensator jedoch einen niedrigen Widerstand, so dass der Widerstand dieses Schwingkreises abnimmt. Bei Frequenzen unter der Resonanzfrequenz hat dagegen die Spule einen niedrigen Widerstand, so dass auch bei niedrigeren Frequenzen der Widerstand des Schwingkreises abnimmt. 
+Setzt man Kondensator und Spule zu einem *Parallelschwingkreis*, wie in Abbildung [ref:e_rp_schwingkreis]b zusammen, verhält es sich dagegen genau andersherum: Der Widerstand *$Z$* ist bei der Resonanzfrequenz sehr hoch, vgl. Abbildung [ref:e_psk_frequenzgang]. Bei Frequenzen über der Resonanzfrequenz hat der Kondensator jedoch einen niedrigen Widerstand, so dass der Widerstand dieses Schwingkreises abnimmt. Bei Frequenzen unter der Resonanzfrequenz hat dagegen die Spule einen niedrigen Widerstand, so dass auch bei niedrigeren Frequenzen der Widerstand des Schwingkreises abnimmt. 
 Bei Parallelschwingkreisen ist daher der Widerstand bei der Resonanzfrequenz am höchsten. Bei Frequenzen abseits der Resonanzfrequenz bestimmt das Bauteil mit dem geringeren Widerstand die Impedanz des Parallelschwingkreises. 
 
 <margin>
@@ -165,7 +165,7 @@ Je nachdem, wie Parallel- und Serienschwingkreise im Signalweg eingesetzt werden
 
 ---
 
-Beginnen wir zunächst mit den Schaltungen für *Bandsperren*. Dabei gibt es zwei Möglichkeiten, diese als Spannungsteiler aufzubauen: erstens den *Saugkreis* (vgl. Abbildung [ref:e_saugkreis]) und zweitens den *Sperrkreis* (vgl. Abbildung [ref:e_sperrkreis]). In den Abbildungen sind jeweils der frequenzabhängige Widerstand sowie die Ausgangsspannung dargestellt. Mithilfe unserer bekannten Regeln zum Spannungsteiler lassen sich diese Zusammenhänge ganz analog zu den zuvor behandelten RC-Gliedern herleiten und verstehen. Weil die Parallelschwingkreise in Resonanz einen hohen Widerstand haben, lassen sich diese gut als Sperrkreis seriell im Signalweg verwenden. Oder man verwendet den geringen Resonanzwiderstand eines Serienschwingkreises parallel zum Signalweg als Saugkreis. Oft wird aber auch hier beides in Kombination verwendet. Eine Anwendung für Bandsperren ist z.B. die Unterdrückung einzelner Bandbereiche, zum Beispiel wenn ein naheliegender UKW-Radiosender den Empfang stört.
+Beginnen wir zunächst mit den Schaltungen für *Bandsperren*. Dabei gibt es zwei Möglichkeiten, diese als Spannungsteiler aufzubauen: erstens den *Saugkreis* (vgl. Abbildung [ref:e_saugkreis]) und zweitens den *Sperrkreis* (vgl. Abbildung [ref:e_sperrkreis]). In den Abbildungen sind jeweils der frequenzabhängige Widerstand sowie die Ausgangsspannung dargestellt. Mithilfe unserer bekannten Regeln zum Spannungsteiler lassen sich diese Zusammenhänge ganz analog zu den zuvor behandelten RC-Gliedern herleiten und verstehen. Weil die Parallelschwingkreise in Resonanz einen hohen Widerstand haben, lassen sich diese gut als Sperrkreis seriell im Signalweg verwenden. Oder man verwendet den geringen Resonanzwiderstand eines Serienschwingkreises parallel zum Signalweg als Saugkreis. Oft wird aber auch hier beides in Kombination verwendet. Eine Anwendung für Bandsperren ist z. B. die Unterdrückung einzelner Bandbereiche, zum Beispiel wenn ein nahegelegener UKW-Radiosender den Empfang stört.
 
 [question:ED204]
 [question:ED214] 
@@ -178,7 +178,7 @@ Beginnen wir zunächst mit den Schaltungen für *Bandsperren*. Dabei gibt es zwe
 
 ---
 
-Die zweite Kategorie an Schaltungen die man aus Schwingkreisen entwickeln kann sind *Bandpässe*. Hier gibt es auch wieder zwei Möglichkeiten diese als Spannungsteiler aufzubauen: erstens den *Leitkreis* (vgl. Abbildung [ref:e_leitkreis]) und zweitens den *Bandpass* (vgl. Abbildung [ref:e_bandpass]). Auch hier erfolgt die Herleitung wie gewohnt über das Verhalten eines Spannungsteilers. Für einen Bandpass setzt man Parallelschwingkreise parallel zum Signalweg, da diese für Frequenzen abseits der Resonanz einen geringen Widerstand haben und diese sozusagen "kurzschließen". Ein Serienschwingkreis seriell im Signalweg sorgt für eine zusätzliche Dämpfung abseits der Resonanz, während dieser bei der gewünschten Frequenz einen geringen Widerstand hat.
+Die zweite Kategorie an Schaltungen, die man aus Schwingkreisen entwickeln kann, sind *Bandpässe*. Hier gibt es auch wieder zwei Möglichkeiten, diese als Spannungsteiler aufzubauen: erstens den *Leitkreis* (vgl. Abbildung [ref:e_leitkreis]) und zweitens den *Bandpass* (vgl. Abbildung [ref:e_bandpass]). Auch hier erfolgt die Herleitung wie gewohnt über das Verhalten eines Spannungsteilers. Für einen Bandpass setzt man Parallelschwingkreise parallel zum Signalweg, da diese für Frequenzen abseits der Resonanz einen geringen Widerstand haben und diese sozusagen "kurzschließen". Ein Serienschwingkreis seriell im Signalweg sorgt für eine zusätzliche Dämpfung abseits der Resonanz, während dieser bei der gewünschten Frequenz einen geringen Widerstand hat.
 
 [question:ED203]
 
@@ -189,7 +189,7 @@ Die zweite Kategorie an Schaltungen die man aus Schwingkreisen entwickeln kann s
 
 Ein naheliegendes Anwendungsbeispiel für Bandpässe ist ihr Einsatz in Empfängern, bei denen eine Vorfilterung bestimmter Frequenzbänder erforderlich ist. In diesem Fall wird ein Filter verwendet, das nur ein gewünschtes Frequenzband passieren lässt, während alle anderen Frequenzen gedämpft werden. Solche Bandpässe finden sich daher in nahezu jedem Empfänger, oft sogar separat für jedes einzelne Kurzwellenband. Für entsprechend hohe Leistungen ausgelegt, werden Bandpässe auch im Sendebetrieb eingesetzt, etwa bei gemeinsamen Contesten oder Fielddays, um gegenseitige Störungen zwischen benachbarten Stationen zu minimieren.
 
-Um Bandpässe und Bandsperren zu bauen, können also sowohl Serien- als auch Parallelschwingkreise verwendet werden. Entscheidend ist, dabei zu beachten, wie sich die jeweiligen Schwingkreise im Resonanzfall verhalten. Entsprechend ihres Verhaltens können diese seriell im oder parallel am Signalweg angebracht sein - ggf. sogar mehrfach miteinander kombiniert. 
+Um Bandpässe und Bandsperren zu bauen, können also sowohl Serien- als auch Parallelschwingkreise verwendet werden. Entscheidend ist, dabei zu beachten, wie sich die jeweiligen Schwingkreise im Resonanzfall verhalten. Entsprechend ihrem Verhalten können diese seriell im oder parallel am Signalweg angebracht sein - ggf. sogar mehrfach miteinander kombiniert. 
 
 In Filtern lassen sich als Kondensatoren nur bestimmte, geeignete Typen verwenden.
 Elektrolytkondensatoren eignen sich für HF-Schaltungen zum Beispiel nicht, da ihre Kapazität zum einen stark frequenzabhängig ist, zum anderen weil sie bei hohen Frequenzen einen hohen Innenwiderstand haben. Folienkondensatoren eignen sich dagegen nicht, weil diese durch ihre Wicklungen (Eigeninduktivität) besonders ab dem Kurzwellenbereich stark frequenzabhängig sind und eine schlechte Güte haben. 
