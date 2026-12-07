@@ -45,4 +45,11 @@ a full site. A complete production site build was not launched in this stage.
 - [French review refresh #79](https://github.com/USKA-FOS/50ohm-contents-ch/pull/79) targets `review/fr/main` and is ready for review after all test reservations were released.
 - [Italian review refresh #80](https://github.com/USKA-FOS/50ohm-contents-ch/pull/80) targets `review/it/main`.
 
-No PR has been merged. Review canonical first, then coordinate comparison baselines and eligibility updates before accepting review refreshes. Local primary working-tree changes were preserved; accepted canonical changes are committed on the integration branch, not silently applied to the target branch.
+ISQ explicitly requested merging review PRs #80 (IT) and #79 (FR); both are merged and their build/deploy workflows were in progress at the recorded check. Canonical PR #78 remains unmerged. Comparison baselines and eligibility server updates remain separate operations. Local primary working-tree changes were preserved; accepted canonical changes are committed on the integration branch, not silently applied to the target branch.
+
+## Review merge execution
+
+- IT #80: merge `208d5b3b57f303dec3d6ca18c0f674c365496fc8`, [build](https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/47889379903).
+- FR #79: merge `cbe405fb1bfb8246feab5d1ddac2a85688ea7886`, [build](https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/47889470111).
+
+Both merges used the reviewed head SHA and a merge commit, retaining the recorded pure export baseline as an ancestor. The operator follows the builds. No completion or successful deployment is claimed by this execution record.

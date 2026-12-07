@@ -3,8 +3,9 @@
 **Status: accepted German import and validated FR/IT translations consolidated on
 `integrate/content-translations-20261207`.** The canonical model has zero errors
 and zero warnings. Separate FR/IT review update PRs preserve initial manifests,
-deployment configuration and live review history; no PR has been merged and no
-site or workflow database has been updated by this integration stage.
+deployment configuration and review history. Review PRs #79 (FR) and #80 (IT)
+were merged at ISQ’s explicit request, triggering their build/deploy workflows.
+Canonical PR #78 remains unmerged; the agent has not modified workflow databases.
 
 The frozen German source is `f125dc928`; newer upstream commits are not included.
 Drawing TeX-label translation/SVG refresh and release publication remain separate

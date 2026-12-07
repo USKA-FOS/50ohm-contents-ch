@@ -3,26 +3,51 @@
     "number": 78,
     "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/78",
     "target": "design/object-centric-canonical",
-    "head": "integrate/content-translations-20261207"
+    "head": "integrate/content-translations-20261207",
+    "merged": false
   },
   "fr": {
     "number": 79,
     "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/79",
     "target": "review/fr/main",
     "head": "update/review-fr-20261207",
-    "draft": false
+    "draft": false,
+    "merged": true,
+    "merge_commit": "cbe405fb1bfb8246feab5d1ddac2a85688ea7886",
+    "builds_at_check": [
+      {
+        "conclusion": null,
+        "head_sha": "cbe405fb1bfb8246feab5d1ddac2a85688ea7886",
+        "html_url": "https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/47889470111",
+        "id": 47889470111,
+        "name": "Review Build & Deploy",
+        "status": "in_progress"
+      }
+    ]
   },
   "it": {
     "number": 80,
     "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/80",
     "target": "review/it/main",
     "head": "update/review-it-20261207",
-    "draft": false
+    "draft": false,
+    "merged": true,
+    "merge_commit": "208d5b3b57f303dec3d6ca18c0f674c365496fc8",
+    "builds_at_check": [
+      {
+        "conclusion": null,
+        "head_sha": "208d5b3b57f303dec3d6ca18c0f674c365496fc8",
+        "html_url": "https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/47889379903",
+        "id": 47889379903,
+        "name": "Review Build & Deploy",
+        "status": "in_progress"
+      }
+    ]
   },
   "merged": false,
-  "deployed": false,
+  "deployed": null,
   "review_source_question_tag": "Revision_3.0.10",
-  "rollout_order": "Review canonical PR first; coordinate comparison baselines and eligibility changes before accepting review refresh PRs. No FR/IT reservations or editorial review work remain.",
+  "rollout_order": "FR/IT review refreshes merged by explicit ISQ instruction. Canonical PR78 remains unmerged. Comparison baseline and eligibility server updates are separate operations.",
   "reservation_clearance": {
     "captured_at": "2026-12-07T18:10:50.697284+00:00",
     "operator_confirmation": "ISQ confirmed that the reservations were tests, no editorial review work was performed, and all reservations were released.",
@@ -47,5 +72,7 @@
     },
     "git_history_or_databases_reset": false,
     "new_german_snapshot_applied": false
-  }
+  },
+  "review_refreshes_merged": true,
+  "deployment_status": "Both Review Build & Deploy workflows in progress at check; completion not monitored by this operation."
 }
