@@ -2,7 +2,7 @@
 
 * Nell'ambito della tecnica radio, i dispositivi che operano mediante elaborazione del segnale digitale sono detti dispositivi SDR.
 * *SDR* sta per Software Defined Radio.
-* In questi dispositivi almeno una parte dell'elaborazione del segnale è realizzata in software.
+* In questi apparecchi almeno una parte dell'elaborazione del segnale è realizzata in software.
 * Ciò comporta un vantaggio di costo e offre una grande flessibilità.
 
 ---
@@ -15,7 +15,7 @@
 
 ---
 <left>
-* In questo processo, il segnale analogico viene campionato a intervalli di tempo fissi e mappato in un intervallo di valori digitale (ad es. da $\num{-128}$ a $\num{+127}$).
+* In questo processo, il segnale analogico viene campionato a intervalli di tempo fissi e mappato in un intervallo di valori digitali (ad es. da $\num{-128}$ a $\num{+127}$).
 * I singoli valori di segnale misurati sono chiamati campioni (samples).
 </left>
 <right>

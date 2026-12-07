@@ -36,7 +36,7 @@ Il termine *oscillatore* [index:oscillatore] deriva dalla parola latina oscillar
 
 ---
 
-Durante l'attività radio è necessario sapere esattamente su quale frequenza si trasmette. Per misurare la frequenza di trasmissione si utilizza quindi un frequenzimetro [index:frequenza:frequenzimetro], come ad esempio visibile nella figura [ref:frequenz_frequenzzaehler]. Nella costruzione e nella messa a punto degli apparecchi radio si usano i frequenzimetri per misurare se la frequenza di trasmissione corrisponde alla visualizzazione sull'apparecchio.
+Durante l'attività radio è necessario sapere esattamente su quale frequenza si trasmette. Per misurare la frequenza di trasmissione si utilizza quindi un frequenzimetro [index:frequenza:frequenzimetro], come è ad esempio visibile nella figura [ref:frequenz_frequenzzaehler]. Nella costruzione e nella messa a punto degli apparecchi radio si usano i frequenzimetri per misurare se la frequenza di trasmissione corrisponde alla visualizzazione sull'apparecchio.
 
 %Beim Bauen ... Stehen lassen trotz Bauverbot HB3?
 

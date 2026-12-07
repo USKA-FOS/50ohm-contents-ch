@@ -1,4 +1,4 @@
-[index:Magnetfeld] [index:magnetisches Feld]
+[index:Campo magnetico] [index:campo magnetico]
 
 Nel 1820, il fisico danese Hans Christian Ørsted osservò che l'ago di una bussola viene deviato quando una corrente elettrica scorre in un filo vicino. Questo effetto, inizialmente osservato con corrente continua, fornisce la base per gli elettromagneti e i motori elettrici. Può essere descritto utilizzando linee di campo magnetico – ad esempio, un ago della bussola si allinea lungo queste linee di campo.
 
@@ -19,7 +19,7 @@ La cosiddetta *intensità di campo* magnetico dipende sia dalla corrente generat
 $H(r) = \frac{I}{2\cdot\pi\cdot r}$
 
 <unit>
-Da questa equazione possiamo derivare direttamente l'unità dell'intensità di campo magnetico, ovvero $\unit{\ampere\per\metro}$.
+Da questa equazione possiamo derivare direttamente l'unità dell'intensità di campo magnetico, ovvero $\unit{\ampere\per\meter}$.
 </unit>
 
 [question:EA104]
@@ -34,7 +34,7 @@ All'interno di una bobina cilindrica, a differenza di un conduttore rettilineo, 
 
 [question:EB202]
 
-È importante notare che le linee di campo magnetico in una bobina cilindrica si chiudono anche all'esterno della bobina. Ciò crea un cosiddetto campo disperso. Questo *campo disperso* può essere ridotto modellando la bobina cilindrica lungo il suo asse longitudinale in un cerchio (o «toroid»), come avviene ad esempio in una bobina a nucleo toroidale (cfr. figura [ref:e_ringkern]). In questo caso, le linee di campo magnetico possono chiudersi completamente all'interno della bobina.
+È importante notare che le linee di campo magnetico in una bobina cilindrica si chiudono anche all'esterno della bobina. Ciò crea un cosiddetto campo disperso. Questo *campo disperso* può essere ridotto modellando la bobina cilindrica lungo il suo asse longitudinale in un cerchio (o «toroide»), come avviene ad esempio in una bobina a nucleo toroidale (cfr. figura [ref:e_ringkern]). In questo caso, le linee di campo magnetico possono chiudersi completamente all'interno della bobina.
 
 <margin>
 [picture:40:e_ringkern:Bobina a nucleo toroidale]
@@ -42,7 +42,7 @@ All'interno di una bobina cilindrica, a differenza di un conduttore rettilineo, 
 
 [question:EB203]
 
-Per questa domanda d'esame calcoliamo prima la circonferenza media di un anello con diametro medio $d$. Nel problema è $d=\qty{2,6}{\centi\meter}$. Bisogna prestare attenzione all'unità – è meglio tornare all'unità base $\unit{\metro}$.
+Per questa domanda d'esame calcoliamo prima la circonferenza media di un anello con diametro medio $d$. Nel problema è $d=\qty{2,6}{\centi\meter}$. Bisogna prestare attenzione all'unità – è meglio tornare all'unità base $\unit{\meter}$.
 
 La circonferenza media ($l_m$) risulta dalla seguente relazione:
 

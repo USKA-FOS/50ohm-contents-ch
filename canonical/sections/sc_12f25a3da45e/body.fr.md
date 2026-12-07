@@ -139,7 +139,7 @@ Pour les condensateurs à enroulement de film, les matières plastiques sont tra
 [picture:49:e_aufbau_wickel_c:Condensateur à enroulement de film]
 </margin>
 
-Les condensateurs variables rotatifs sont souvent utilisés dans les étages de puissance et les réseaux d'adaptation. Leur capacité peut être ajustée en montant une partie des plaques du condensateur sur un axe isolé qui tourne entre des plaques fixes. Cela modifie la surface de chevauchement effective des plaques et donc la capacité, comme le montre la figure [ref:e_drehkondensator]. Les condensateurs ajustables (trimmers) fonctionnent selon un principe similaire, mais ne sont pas conçus pour un réglage régulier. Ils servent plutôt à l'équilibrage unique ou occasionnel de circuits, par exemple lors de la mise en service ou de l'étalonnage.
+Les condensateurs variables rotatifs sont souvent utilisés dans les étages finaux et les réseaux d'adaptation. Leur capacité peut être ajustée en montant une partie des plaques du condensateur sur un axe isolé qui tourne entre des plaques fixes. Cela modifie la surface de chevauchement effective des plaques et donc la capacité, comme le montre la figure [ref:e_drehkondensator]. Les condensateurs ajustables (trimmers) fonctionnent selon un principe similaire, mais ne sont pas conçus pour un réglage régulier. Ils servent plutôt à l'équilibrage unique ou occasionnel de circuits, par exemple lors de la mise en service ou de l'étalonnage.
 
 [question:EC206]
 

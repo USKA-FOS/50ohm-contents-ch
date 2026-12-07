@@ -1,6 +1,6 @@
 [index:ORNI]
 
-Pour l'indication d'une installation de radioamateur fixe, les distances de sécurité requises pour les personnes peuvent être déterminées par différentes méthodes. Outre le calcul en champ lointain décrit ci-dessus, des mesures et des simulations sont également autorisées. Nous avons déjà rencontré les valeurs limites usuelles à cet effet dans la section [sec:personenschutzabstand_2].
+Lors de la déclaration d'une installation de radioamateur fixe, les distances de sécurité requises pour les personnes peuvent être déterminées par différentes méthodes. Outre le calcul en champ lointain décrit ci-dessus, des mesures et des simulations sont également autorisées. Nous avons déjà rencontré les valeurs limites usuelles à cet effet dans la section [sec:personenschutzabstand_2].
 
 Les mesures et simulations étant difficiles à interroger de manière pertinente dans un examen écrit, les questions d'examen suivantes se limitent aux calculs utilisant la formule approchée. Dans tous les exercices, la condition requise $d > \frac{\lambda}{2\pi}$ est satisfaite. La vérification de cette condition a déjà été traitée dans les questions des sections [sec:personenschutzabstand] et [sec:personenschutzabstand_2]. Essayez maintenant de résoudre les exercices suivants à l'aide de la formule approchée du chapitre précédent.
 

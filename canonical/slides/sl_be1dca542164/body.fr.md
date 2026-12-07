@@ -34,7 +34,7 @@ Exemple :
 ---
 
 ## Rayonnement
-* Dipôle de longueur correcte $\rightarrow$ bon rayonnement/capture de l’onde radio
+* Dipôle de longueur correcte $\rightarrow$ bon rayonnement/réception de l’onde radio
 * Sur des fréquences plus élevées ou plus basses, il fonctionne de moins en moins bien
 
 <note>

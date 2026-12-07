@@ -1,10 +1,10 @@
 %YPA an EXR:  Keine entsprechenden Fragen in HB. Verbindung Frequenz - Band trotzdem wichtig.  Die Listen in der Marginale sind nicht sehr hübsch. Irgend welcher sinnvoller, zweckmässiger, Inhalt muss erschaffen werden. BC101-103 von Frequenzspektrum 2.11 nach hierhin verschoben um Fragen dazu zu haben.
 %YPA an EXR: weiteren Text von Wellenlänge 2.7 nach hier verschoben, weil logischer.
 
-Per il funzionamento radio è importante sapere quali intervalli di frequenza possono essere utilizzati dai radioamatori. Questi intervalli sono anche chiamati bande. Si parla quindi di una banda di frequenza [index:Frequenzband], banda radioamatoriale o semplicemente banda, ad esempio la banda dei $\qty{2}{\meter}$.
+Per il funzionamento radio è importante sapere quali bande di frequenza possono essere utilizzate dai radioamatori. Questi intervalli sono anche chiamati bande. Si parla quindi di una banda di frequenza [index:Frequenzband], banda radioamatoriale o semplicemente banda, ad esempio la banda dei $\qty{2}{\meter}$.
 
 ---
-Quando si parla di intervalli di frequenza si utilizza la lunghezza d’onda arrotondata ($\lambda$ (Lambda)). Per questo motivo queste bande sono indicate in metri (o suoi sottomultipli).
+Quando si parla di bande di frequenza si utilizza la lunghezza d’onda arrotondata ($\lambda$ (Lambda)). Per questo motivo queste bande sono indicate in metri (o nei loro sottomultipli).
 
 <margin>
 Come convertire l'abbiamo già visto in altre sezioni.
@@ -29,7 +29,7 @@ Nella tabella [ref:n_funkwellen_baender] si trovano ad esempio tre bande radioam
 | $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qtyrange{10,7}{10,1}{\meter}$ | Banda dei $\qty{10}{\meter}$ |
 | $\qtyrange{144}{146}{\mega\hertz}$ | $\qtyrange{2,08}{2,05}{\meter}$ | Banda dei $\qty{2}{\meter}$ |
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{70}{68}{\centi\meter}$ | Banda dei $\qty{70}{\centi\meter}$ |
-[table:n_funkwellen_baender:Tre bande radioamatoriali, rilasciate per entrambe le classi]
+[table:n_funkwellen_baender:Tre bande radioamatoriali, autorizzate per entrambe le classi]
 </margin>
 
 <law>
@@ -38,7 +38,7 @@ Le denominazioni di queste bande sono definite nell'ITU RR Appendix 3.
 %Todo EXR: Link zu RR zufügen
 
 %übernommen von 2.11
-All'esame è necessario solo saper associare le bande molto utilizzate ai rispettivi intervalli di frequenza. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, i $\qty{2}{\meter}$ si trovano nella gamma VHF e i $\qty{70}{\centi\meter}$ nella gamma UHF.
+All'esame è necessario solo saper associare le bande molto utilizzate alle rispettive bande di frequenza. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, la banda dei $\qty{2}{\meter}$ si trova nella gamma VHF e la banda dei $\qty{70}{\centi\meter}$ si trova nella gamma UHF.
 [question:BC101]
 [question:BC102]
 [question:BC103]

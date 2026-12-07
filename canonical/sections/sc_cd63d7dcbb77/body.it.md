@@ -102,7 +102,7 @@ Per determinare il guadagno totale di un amplificatore di potenza multistadio, l
 
 [question:AF428]
   
-Inoltre nella sezione [sec:antennengewinn] conosciamo gli aggiunti $\unit{\dBd}$ e $\unit{\dBi}$, utilizzati per indicare i guadagni d'antenna. In questo caso il valore in decibel non si riferisce a una potenza o tensione, ma a un determinato radiatore di riferimento. Sono comuni $\unit{\dBi}$, riferito al radiatore sferico isotropo, e $\unit{\dBd}$, riferito al dipolo a semionda.
+Inoltre nella sezione [sec:antennengewinn] conosciamo i suffissi $\unit{\dBd}$ e $\unit{\dBi}$, utilizzati per indicare i guadagni d'antenna. In questo caso il valore in decibel non si riferisce a una potenza o tensione, ma a un determinato radiatore di riferimento. Sono comuni $\unit{\dBi}$, riferito al radiatore sferico isotropo, e $\unit{\dBd}$, riferito al dipolo a semionda.
 
 ---
 

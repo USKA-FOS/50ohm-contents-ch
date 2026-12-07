@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Sur de nombreux émetteurs-récepteurs, il y a un interrupteur pour sélectionner le type de modulation
+* Sur de nombreux appareils radio, il y a un interrupteur pour sélectionner le type de modulation
 * Il est le plus souvent étiqueté « Mode » et permet par exemple de choisir entre CW, AM, FM et BLU
 
 ---

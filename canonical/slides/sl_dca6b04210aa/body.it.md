@@ -1,6 +1,6 @@
 %ARK: Eseguita l'elvetizzazione di base
 
-* Le radioamateur HB3 e HB9 possono insegnare corsi per la rispettiva concessione
+* Le radioamatrici HB3 e HB9 possono insegnare corsi per la rispettiva concessione
 * Con una valida autorizzazione all’emissione dell'UFCOM, i partecipanti al corso possono trasmettere sotto supervisione
 * Nell'ambito di competenza del formatore
 * Nominativo personale + Operatore Silvia

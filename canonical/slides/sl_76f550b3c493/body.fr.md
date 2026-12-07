@@ -12,7 +12,7 @@
 
 ---
 <left>
-* Les pôles plus et moins sont connectés respectivement à deux plaques conductrices
+* Les pôles positif et négatif sont connectés respectivement à deux plaques conductrices
 * Un champ électrique homogène (*champ E*) s’établit entre les plaques
 * Intensité du champ électrique : $E = \dfrac{U}{d}$ en $\unit{\volt\per\meter}$
 * Avec $d$ comme distance entre les plaques
@@ -32,14 +32,14 @@
 ---
 [question:EB102]
 ---
-## Condensateur enroulé
+## Condensateur bobiné
 
 <left>
-* Dans un condensateur enroulé, un isolant est introduit comme *diélectrique / matériau isolant* entre les deux plaques qui sont les revêtements métalliques
+* Dans un condensateur bobiné, un isolant est introduit comme *diélectrique / matériau isolant* entre les deux plaques qui sont les revêtements métalliques
 * Avantages : gain de place et possibilité d’une plus grande surface de plaque
 </left>
 <right>
-[picture:49:e_wickelkondensator:Représentation schématique d’un condensateur enroulé]
+[picture:49:e_wickelkondensator:Représentation schématique d’un condensateur bobiné]
 </right>
 ---
 [question:EB103]

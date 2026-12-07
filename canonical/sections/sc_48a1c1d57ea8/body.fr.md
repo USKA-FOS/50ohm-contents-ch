@@ -12,7 +12,7 @@ Sous sa forme générale, la formule approchée s’écrit :
 
 $d = \frac{\sqrt{\frac{Z_0}{4\pi}\cdot P_{\textrm{EIRP}}}}{E}$
 
-Ici, $Z_0$ désigne l’impédance d’onde de l’espace libre. Comme nous l’avons vu dans le chapitre précédent, celle-ci se rapproche, avec l’augmentation de la distance à l’antenne, de la valeur du champ lointain
+Ici, $Z_0$ désigne l’impédance d’onde de l’espace libre. Comme nous l’avons vu dans le chapitre précédent, celle-ci se rapproche, avec l’augmentation de la distance à l’antenne, de la valeur en champ lointain
 
 $Z_0 \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 

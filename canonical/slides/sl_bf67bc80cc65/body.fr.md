@@ -12,7 +12,7 @@
 * Ou signal depuis la sortie audio d’un ordinateur
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 2. Amplificateur BF
 
@@ -23,7 +23,7 @@
 * Amplifie le signal BF du microphone ou de l’ordinateur
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 3. Mélangeur
 
@@ -38,7 +38,7 @@
 Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement à une multiplication des deux signaux. C’est pourquoi on retrouve aussi le symbole de multiplication dans le symbole en bloc du mélangeur. Le fonctionnement précis d’un mélangeur est traité dans le cours pour l’examen HB9.
 </note>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 4. Oscillateur
 
@@ -49,7 +49,7 @@ Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement �
 * Génère une oscillation haute fréquence de la fréquence d’émission
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 5. Filtre passe-bande
 
@@ -61,7 +61,7 @@ Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement �
 * Avec le filtre passe-bande, seules les fréquences souhaitées sont laissées passer
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 6. Amplificateur
 
@@ -72,7 +72,7 @@ Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement �
 * Amplifie le signal HF à la puissance d’émission souhaitée
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 7. Filtre passe-bas
 
@@ -84,7 +84,7 @@ Lorsqu’un mélangeur combine deux signaux, cela correspond mathématiquement �
 * Seules les fréquences souhaitées sont laissées passer
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 8. Antenne
 

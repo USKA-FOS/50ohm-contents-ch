@@ -9,7 +9,7 @@ Non pertinent pour HB
 <fragment>
 * Plan de situation
 * Plan de construction avec l’emplacement de montage des antennes
-* Informations sur le rayonnement de toutes les antennes
+* Informations sur les caractéristiques de rayonnement de toutes les antennes
 </fragment>
 </right>
 

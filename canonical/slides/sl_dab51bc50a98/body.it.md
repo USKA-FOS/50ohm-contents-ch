@@ -21,7 +21,7 @@ $C = \dfrac{Q}{U}$
 ## Capacità in base alla struttura
 
 <left>
-[picture:922:e_kondensator_aufbau:Prinzipieller Aufbau eines Kondensators]
+[picture:922:e_kondensator_aufbau:Struttura di principio di un condensatore]
   
 * La capacità può essere ottenuta attraverso la struttura
 
@@ -57,7 +57,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * La superficie viene modificata mediante rotazione $\rightarrow$ variazione della capacità
 </left>
 <right>
-[picture:840:e_kondensator_drehkondensator:Drehkondensator]
+[picture:840:e_kondensator_drehkondensator:Condensatore variabile]
 </right>
 <note>
 * Le armature possono essere anche segmenti circolari
@@ -77,7 +77,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * La polarità deve essere rispettata
 </left>
 <right>
-[photo:198:e_kondensator_elkos:Elektrolytkondensatoren mit Markierung des Minus-Pols]
+[photo:198:e_kondensator_elkos:Condensatori elettrolitici con indicazione del polo negativo]
 </right>
 
 ---
@@ -91,7 +91,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * La tensione aumenta rapidamente e poi si appiattisce verso la tensione applicata
 </left>
 <right>
-[picture:185:e_ladekurve_kondensator:Ladekurve eines Kondensators]
+[picture:185:e_ladekurve_kondensator:Curva di carica di un condensatore]
 </right>
 
 ---

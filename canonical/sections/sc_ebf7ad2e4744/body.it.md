@@ -43,7 +43,7 @@ L'origine di molte abbreviazioni risiede nella telegrafia Morse. L'abbreviazione
 </webmargin>
 
 
-L'origine del radioamatore è negli USA. Pertanto, molti dei nostri termini tecnici provengono dall'inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il Transmitter è abbreviato con TX, il Receiver con RX e il Transceiver, cioè il ricetrasmettitore, con TRX.
+L'origine dell'attività radioamatoriale si trova negli USA. Pertanto, molti dei nostri termini tecnici provengono dall'inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il Transmitter è abbreviato con TX, il Receiver con RX e il Transceiver, cioè il ricetrasmettitore, con TRX.
 
 [question:BB106]
 

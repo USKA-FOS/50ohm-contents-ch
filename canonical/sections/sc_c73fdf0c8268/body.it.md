@@ -30,7 +30,6 @@ Quando non è la tensione, ma la potenza dei dispositivi o il carico termico di 
 Per tensioni sinusoidali, il valore di picco o di cresta è circa 1,4 volte maggiore del valore efficace (vedi figura [ref:e_wechselspannung_kenngroessen]). Il calcolo esatto porta a una formula semplice:
 
 $U_{eff} = \frac{\hat{U}}{\sqrt{2}}$
-
 o
 
 $\hat{U} = U_{eff} \cdot \sqrt{2}$
@@ -51,7 +50,7 @@ $ U_\text{SS} = 2 \cdot \qty{230}{\volt} \cdot \sqrt{2} \approx \qty{651}{\volt}
 
 [question:EB402]
 
-Dopo lo stesso principio funzionano anche le due domande seguenti:
+Secondo lo stesso principio funzionano anche le due domande seguenti:
 
 [question:EB403]
 [question:EB404]
@@ -71,4 +70,4 @@ Nella prossima domanda si chiede indirettamente il valore efficace della tension
 
 [question:EB405]
 
-A proposito: tutto quanto scritto qui sulle tensioni alternate vale analogo per le correnti alternate.
+A proposito: tutto quanto scritto qui sulle tensioni alternate si applica analogamente alle correnti alternate.

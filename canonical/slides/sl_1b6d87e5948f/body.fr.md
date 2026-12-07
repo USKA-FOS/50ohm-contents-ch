@@ -1,7 +1,7 @@
 Certaines bandes de fréquences nous sont attribuées de manière primaire et d'autres de manière secondaire
-* *Primaire* signifie que nous avons la priorité sur les autres services de radiocommunication et ne devons pas accepter de brouillage de leur part
-* *Secondaire* signifie que nous, en tant que radioamateurs, ne devons pas brouiller les autres services de radiocommunication et devons accepter les brouillages de leur part
-* Le statut figure dans l'annexe 4 de l'ORC dans la colonne « Statut pour les liaisons terrestres »
+* *Primaire* signifie que nous avons la priorité sur les autres services de radiocommunication et ne devons pas accepter de perturbations de leur part
+* *Secondaire* signifie que nous, en tant que radioamateurs, ne devons pas perturber les autres services de radiocommunication et devons accepter les perturbations de leur part
+* Le statut figure dans l'annexe 4 de l'OOUS dans la colonne « Statut pour les liaisons terrestres »
 
 <note>
 Le b en exposant renvoie à la légende : La bande de fréquences est également mise à la disposition d'autres utilisateurs, qui ont la priorité lors de l'utilisation.
@@ -39,5 +39,5 @@ Le b en exposant renvoie à la légende : La bande de fréquences est également
 </right>
 
 <note>
-En Allemagne, le radioamateurisme y est en principe primaire, mais doit exceptionnellement accepter les brouillages causés par les appareils ISM.
+En Allemagne, le radioamateurisme y est en principe primaire, mais doit exceptionnellement accepter les perturbations causées par les appareils ISM.
 </note>

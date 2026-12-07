@@ -1,9 +1,9 @@
 La frequenza sull'apparecchio radio si imposta tramite una manopola o dei tasti. Dal ricevitore si sentono solo le stazioni che trasmettono sulla frequenza impostata. Le stazioni che trasmettono su frequenze più alte o più basse non sono udibili. Per scoprire se da qualche parte una stazione sta trasmettendo, bisogna «scorrere la banda» lentamente e ascoltare attentamente.
 
-Gli apparecchi radio moderni, oltre all'indicazione della frequenza, offrono anche la visualizzazione dello «spettro di ampiezza» [index:Amplitudenspektrum] e del «diagramma a cascata» [index:Wasserfalldiagramm]. Con questi si può vedere a colpo d'occhio se sopra o sotto la frequenza impostata ci sono altre stazioni che trasmettono e quanto sono forti. Entrambe le visualizzazioni rappresentano una banda di frequenza sull'asse orizzontale. Nelle figure si tratta di una porzione della banda dei $\qty{2}{\meter}$. Al centro di questo asse si trova la frequenza impostata, sulla quale qui si vede un forte segnale ricevuto.
+Gli apparecchi radio moderni, oltre alla visualizzazione della frequenza, offrono anche la visualizzazione dello «spettro di ampiezza» [index:Amplitudenspektrum] e del «diagramma a cascata» [index:Wasserfalldiagramm]. Con questi si può vedere a colpo d'occhio se sopra o sotto la frequenza impostata ci sono altre stazioni che trasmettono e quanto sono forti. Entrambe le visualizzazioni rappresentano una banda di frequenza sull'asse orizzontale. Nelle figure si tratta di una porzione della banda dei $\qty{2}{\meter}$. Al centro di questo asse si trova la frequenza impostata, sulla quale qui si vede un forte segnale ricevuto.
 
 <margin>
-[photo:95:n_wasserfall_starke_station:Display di un ICOM IC-9700 con indicazione di frequenza, spettro di ampiezza e diagramma a cascata. Viene ricevuta una stazione forte.]
+[photo:95:n_wasserfall_starke_station:Display di un ICOM IC-9700 con visualizzazione della frequenza, spettro di ampiezza e diagramma a cascata. Viene ricevuta una stazione forte.]
 </margin>
 
 ---

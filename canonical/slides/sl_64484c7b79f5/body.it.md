@@ -1,6 +1,6 @@
 * Le eruzioni solari con brillamenti al plasma ionizzano lo strato D
 * Elevata attenuazione dell'onda spaziale sulle onde corte
-* Possibile guasto totale dell'onda spaziale per pochi minuti fino a ore
+* Possibile guasto totale dell'onda spaziale da pochi minuti a qualche ora
 * Può verificarsi solo di giorno
 * Particolarmente forte durante il massimo delle macchie solari
 

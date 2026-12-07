@@ -8,7 +8,7 @@ La massima potenza di uscita del trasmettitore (PEP) ammessa è limitata:
 * Concessione di trasmissione HB9: 1000 watt
   
 * Su alcune bande di frequenza esistono *ulteriori restrizioni* per entrambe le classi di concessione, che devono essere rispettate.
-* Molte apparecchiature radio indicano l’attuale potenza di uscita del trasmettitore nel misuratore di potenza.
+* Molti apparecchi radio indicano l’attuale potenza di uscita del trasmettitore nel misuratore di potenza.
 
 <note>
 Termine per PEP: potenza di picco dell’inviluppo - il valore più alto misurato della potenza media di ogni periodo dell’oscillazione ad alta frequenza

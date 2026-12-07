@@ -34,10 +34,10 @@ $f_c$ è la frequenza critica alla quale i raggi radio che incidono perpendicola
 
 <left>
 * Dipende dalla ionizzazione nello strato D
-* Minore è l'attenuazione nello strato D, più onde radio basse possono attraversare questo strato e riflettersi sugli strati più alti
+* Minore è l'attenuazione nello strato D, più onde radio a frequenza più bassa possono attraversare questo strato e riflettersi sugli strati più alti
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Strati nell'atmosfera rilevanti per il radioamatoriale]
+[picture:731:e_atmosphaeren_schichten:Strati dell'atmosfera rilevanti per le attività radioamatoriali]
 </right>
 ---
 [question:EH209]

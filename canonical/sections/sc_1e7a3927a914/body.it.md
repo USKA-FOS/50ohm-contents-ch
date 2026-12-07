@@ -1,4 +1,4 @@
-Su molte apparecchiature radio c'è un interruttore per selezionare il tipo di modulazione da utilizzare. Di solito è etichettato con «Mode» e permette ad esempio di scegliere tra CW, AM, FM e SSB. Le apparecchiature radio che supportano solo un tipo di modulazione, ovviamente, non hanno un tale interruttore.
+Su molti apparecchi radio c'è un interruttore per selezionare il tipo di modulazione da utilizzare. Di solito è etichettato con «Mode» e permette ad esempio di scegliere tra CW, AM, FM e SSB. Gli apparecchi radio che supportano solo un tipo di modulazione, ovviamente, non hanno un tale interruttore.
 
 <webmargin>
 | l: Abbreviazione | X: Modalità |
@@ -16,7 +16,7 @@ Sapendo che SSB, FM e AM sono tipi di modulazione, la seguente domanda può esse
 
 ---
 
-Con SSB bisogna fare attenzione a selezionare la banda laterale corretta (LSB o USB). Nel radioamatoriale, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e a partire da $\qty{10}{\mega\hertz}$ si usa la banda laterale superiore. Questo è anche raccomandato nel piano delle bande IARU.
+Con SSB bisogna fare attenzione a selezionare la banda laterale corretta (LSB o USB). Nel servizio radioamatoriale, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e a partire da $\qty{10}{\mega\hertz}$ si usa la banda laterale superiore. Questo è anche raccomandato nel piano delle bande IARU.
 
 <attention>
 Con i metodi di trasmissione digitale, anche al di sotto di $\qty{10}{\mega\hertz}$ si utilizza sempre la banda laterale superiore!
@@ -30,7 +30,7 @@ Con i metodi di trasmissione digitale, anche al di sotto di $\qty{10}{\mega\hert
 
 ---
 
-Se con SSB si sceglie la banda laterale sbagliata, la voce diventa completamente incomprensibile. Inoltre, con SSB è importante regolare la frequenza di ricezione in modo molto sensibile con la manopola VFO. Anche piccole deviazioni dalla frequenza corretta fanno sì che la voce diventi incomprensibile.
+Se con SSB si sceglie la banda laterale sbagliata, la voce diventa completamente incomprensibile. Inoltre, con SSB è importante regolare la frequenza di ricezione con grande precisione con la manopola VFO. Anche piccole deviazioni dalla frequenza corretta fanno sì che la voce diventi incomprensibile.
 
 <indepth>
 Il fatto che la *scelta errata della banda laterale* in SSB porti a una voce incomprensibile è dovuto al fatto che le due bande laterali sono speculari. Mentre nella banda laterale superiore le basse frequenze vocali sono più in basso e le alte frequenze vocali più in alto, nella banda laterale inferiore è esattamente il contrario. Quindi, se si riceve con la banda laterale sbagliata, i toni originariamente bassi vengono riprodotti come toni alti e i toni originariamente alti come toni bassi.

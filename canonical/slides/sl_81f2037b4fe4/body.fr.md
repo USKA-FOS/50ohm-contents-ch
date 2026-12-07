@@ -43,7 +43,7 @@ Plus la tension de la diode est négative, plus la zone de charge d'espace s'ét
 * $\rightarrow$ *Écrêtage*
 
 <note>
-Les tensions de seuil sont matière du cours HB3
+Les tensions de seuil font partie du programme du cours HB3
 </note>
 
 --- style="font-size: smaller;"

@@ -10,7 +10,7 @@ Un problème que nous souhaitons approfondir maintenant est que les bandes radio
 
 ---
 
-C’est pourquoi un convertisseur doit parfois être commutable, comme le montre la figure [ref:a_konverter], pour pouvoir convertir des bandes de fréquences plus larges. Par exemple, si l’on veut convertir une bande de $\qtyrange{436}{440}{\mega\hertz}$, soit une bande passante de $\qty{4}{\mega\hertz}$, vers une bande de $\qtyrange{28}{30}{\mega\hertz}$ avec $\qty{2}{\mega\hertz}$ (en supposant que la fréquence de l’oscillateur se situe en dessous du signal utile), il faut deux plages de fréquences commutables : la première de $\qtyrange{436}{438}{\mega\hertz}$ et la seconde de $\qtyrange{438}{440}{\mega\hertz}$. 
+C’est pourquoi un convertisseur doit parfois être commutable, comme le montre la figure [ref:a_konverter], pour pouvoir convertir des bandes de fréquences plus larges. Par exemple, si l’on veut convertir une bande de $\qtyrange{436}{440}{\mega\hertz}$, soit une bande passante de $\qty{4}{\mega\hertz}$, vers une bande de $\qtyrange{28}{30}{\mega\hertz}$ d’une largeur de $\qty{2}{\mega\hertz}$ (en supposant que la fréquence de l’oscillateur se situe en dessous du signal utile), il faut deux bandes de fréquences commutables : la première de $\qtyrange{436}{438}{\mega\hertz}$ et la seconde de $\qtyrange{438}{440}{\mega\hertz}$. 
 
 <margin>
 [picture:85:a_konverter:Convertisseur avec commutation de la fréquence de l’oscillateur]

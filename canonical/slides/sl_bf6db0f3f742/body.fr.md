@@ -8,10 +8,10 @@ La puissance de sortie de l'émetteur maximale autorisée (PEP) est limitée :
 * Licence d'émission HB9 : 1000 watts
   
 * Sur certaines bandes de fréquences, il existe pour les deux classes de licence *des restrictions supplémentaires* à respecter.
-* De nombreux émetteurs-récepteurs affichent la puissance de sortie de l'émetteur actuelle sur le Power-Meter.
+* De nombreux appareils radio affichent la puissance de sortie de l'émetteur actuelle sur le Power-Meter.
 
 <note>
-Terme pour PEP : puissance crête de l'enveloppe - la valeur mesurée la plus élevée de la puissance moyenne de chaque période de l'oscillation haute fréquence
+Terme pour PEP : puissance de crête de l'enveloppe - la valeur mesurée la plus élevée de la puissance moyenne de chaque période de l'oscillation haute fréquence
 </note>
 
 ---

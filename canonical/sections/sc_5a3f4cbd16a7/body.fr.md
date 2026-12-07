@@ -1,9 +1,9 @@
 %Lors du traitement, noter que BE116 est réactivée, ou revient, ou reste. (a été supprimée par erreur)
 
-En radioamateurisme, il existe également des compétitions appelées *contest*. En résumé, l'objectif de chaque contest est d'établir le plus de liaisons radio possible dans un temps limité. Les contestes servent à la compétition sportive, mais aussi à améliorer sa propre station de radioamateur et son organisation opérationnelle. Chaque contest est soumis à des règles définies par l'organisateur dans un *règlement*.
+En radioamateurisme, il existe également des compétitions appelées *contest*. En résumé, l'objectif de chaque contest est d'établir le plus de liaisons radio possible dans un temps limité. Les contests servent à la compétition sportive, mais aussi à améliorer sa propre station de radioamateur et son organisation opérationnelle. Chaque contest est soumis à des règles définies par l'organisateur dans un *règlement*.
 
 <indepth>
-Les contestes se déroulent sur différentes bandes et avec divers modes de transmission. Selon le règlement, on peut contacter tous les participants ou seulement certaines stations. Dans certains contestes, certaines stations, par exemple d'un pays ou d'une région spécifique, rapportent plus de points. Dans d'autres contestes, comme le Fieldday-Contest de l'IARU Région 1, seules les stations portables sont prises en compte dans le classement.
+Les contests se déroulent sur différentes bandes et avec divers modes de transmission. Selon le règlement, on peut contacter tous les participants ou seulement certaines stations. Dans certains contests, certaines stations, par exemple d'un pays ou d'une région spécifique, rapportent plus de points. Dans d'autres contests, comme le Fieldday-Contest de l'IARU Région 1, seules les stations portables sont prises en compte dans le classement.
 </indepth>
 
 ---

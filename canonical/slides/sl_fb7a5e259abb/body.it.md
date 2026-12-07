@@ -18,7 +18,7 @@
 
 ## Deviazione di frequenza portante
 <left>
-* L'informazione del volume viene trasmessa nella FM attraverso la *deviazione della frequenza portante* (deviazione di frequenza portante)
+* L'informazione del volume viene trasmessa in FM attraverso la *deviazione di frequenza portante* (deviazione di frequenza portante)
 * Segnale BF forte $\rightarrow$ deviazione maggiore $\rightarrow$ larghezza di banda più ampia
 </left>
 <right>

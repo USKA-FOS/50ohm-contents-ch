@@ -35,7 +35,7 @@ Les désignations par lettres remontent à une classification systématique pré
 * Le courant de repos résulte du choix du point de fonctionnement
 * Il circule même sans signal d'entrée
 * Il influence l'efficacité d'un amplificateur
-* Augmente la puissance dissipée thermique
+* Augmente la puissance thermique dissipée
 * Diminue le rendement
 
 --- style="font-size: smaller;"

@@ -14,7 +14,7 @@ Per sopprimere un forte segnale indesiderato già prima dell'ingresso del ricevi
 La robustezza ai grandi segnali di un ricevitore può essere descritta dal cosiddetto punto di intercezione del terzo ordine (IP3). È una misura del punto in cui i prodotti di miscelazione indesiderati del terzo ordine raggiungono il valore di ampiezza del segnale d'ingresso. Più alto è l'IP3 di un ricevitore, maggiori sono i segnali che può ancora elaborare senza disturbi.
 
 <indepth>
-In questa approfondimento consideriamo l'IP3 come parametro caratteristico per la robustezza ai grandi segnali di un ricevitore. In generale, i prodotti di miscelazione nascono da non linearità in amplificatori, mixer o altri stadi del ricevitore. Con due segnali d'ingresso $f_1$ e $f_2$ possono sorgere prodotti di intermodulazione della forma
+In questo approfondimento consideriamo l'IP3 come parametro caratteristico per la robustezza ai grandi segnali di un ricevitore. In generale, i prodotti di miscelazione nascono da non linearità in amplificatori, mixer o altri stadi del ricevitore. Con due segnali d'ingresso $f_1$ e $f_2$ possono sorgere prodotti di intermodulazione della forma
 
 $f_\text{mix} = \left| m \cdot f_1 \pm n \cdot f_2 \right|$
 

@@ -12,7 +12,7 @@
 * Oppure segnale dall'uscita audio di un computer
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 2. Amplificatore di bassa frequenza
 
@@ -23,7 +23,7 @@
 * Amplifica il segnale BF dal microfono o dal computer
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 3. Mixer
 
@@ -38,7 +38,7 @@
 Quando un mixer combina due segnali, ciò corrisponde matematicamente a una moltiplicazione dei due segnali. Per questo motivo il simbolo a blocco per il mixer contiene anche una croce di moltiplicazione. Il funzionamento dettagliato di un mixer è argomento del corso per l'esame HB9.
 </note>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 4. Oscillatore
 
@@ -49,7 +49,7 @@ Quando un mixer combina due segnali, ciò corrisponde matematicamente a una molt
 * Genera un'oscillazione ad alta frequenza della frequenza di trasmissione
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 5. Filtro passa-banda
 
@@ -61,7 +61,7 @@ Quando un mixer combina due segnali, ciò corrisponde matematicamente a una molt
 * Con il filtro passa-banda passano solo le frequenze desiderate
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 6. Amplificatore
 
@@ -72,7 +72,7 @@ Quando un mixer combina due segnali, ciò corrisponde matematicamente a una molt
 * Amplifica il segnale HF alla potenza di trasmissione desiderata
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 7. Filtro passa-basso
 
@@ -84,7 +84,7 @@ Quando un mixer combina due segnali, ciò corrisponde matematicamente a una molt
 * Solo le frequenze desiderate vengono fatte passare
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ### 8. Antenna
 

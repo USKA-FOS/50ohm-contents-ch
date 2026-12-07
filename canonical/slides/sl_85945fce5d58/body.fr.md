@@ -45,7 +45,7 @@ Trois parties :
 
 <note>
 * Préfixes selon le règlement des radiocommunications : HB et HE
-* HE est utilisé pour les radioamateurs sourds
+* HE est utilisé pour les radioécouteurs
 * HB0 : Liechtenstein
 </note>
 

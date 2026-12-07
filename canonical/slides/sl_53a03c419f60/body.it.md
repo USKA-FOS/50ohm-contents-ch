@@ -51,7 +51,7 @@
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Trasforma i pacchetti di rete in segnali di controllo e audio  
+* Trasforma i pacchetti di rete in segnali di comando e audio  
 * Trasmette i segnali audio ricevuti all'operatore  
 </right>
 

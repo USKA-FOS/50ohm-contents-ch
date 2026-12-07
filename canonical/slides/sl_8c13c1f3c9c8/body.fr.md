@@ -2,9 +2,9 @@
 
 ### Contest
 
-* En radioamateurisme, il existe également des compétitions, appelées *contest*.
+* En radioamateurisme, il existe également des compétitions, appelées contest.
 * Objectif : établir le plus grand nombre de liaisons radio dans un temps limité.
-* Les *contest* servent à la compétition sportive, mais aussi à améliorer sa propre station de radioamateur et son exploitation.
+* Les contest servent à la compétition sportive, mais aussi à améliorer sa propre station de radioamateur et son exploitation.
 * Les règles sont fixées par l’organisateur dans un *règlement*.
 
 ---
@@ -16,7 +16,7 @@
 * On reconnaît souvent les stations de contest au fait que le nom de la compétition ou simplement « CONTEST » est intégré dans l’appel CQ.
 * Par exemple : « CQ FD » ou « CQ Ruhrgebietscontest » ou « CQ Contest ».
 * En télégraphie, on utilise CQ TEST.
-* Exemple : HB9HQ participe portatif au *Fieldday contest* en télégraphie $\rightarrow$ « CQ FD HB9HQ/P TEST »
+* Exemple : HB9HQ participe en portable au Fieldday contest en télégraphie $\rightarrow$ « CQ FD HB9HQ/P TEST »
 
 <note>
 CQ Test ne correspond pas à la réalisation d’un essai, par exemple pour tester une antenne.
@@ -28,7 +28,7 @@ CQ Test ne correspond pas à la réalisation d’un essai, par exemple pour test
 ---
 ### Règlement
 
-* Définit la période et les plages de fréquences à utiliser.
+* Définit la période et les bandes de fréquences à utiliser.
 * Définit les informations qui doivent être échangées lors de chaque liaison, par exemple l’indicatif d’appel, le rapport et le locator Maidenhead.
 * Définit les règles de notation.
 * Si les règles ne sont pas respectées $\rightarrow$ la liaison n’est pas comptabilisée ou des points sont déduits.

@@ -29,8 +29,8 @@ Molto di più nel corso HB9
 
 <left>
 * Anodo e catodo
-* Polo positivo all'anodo e polo negativo al catodo: *diodo conduce*
-* Polo positivo al catodo e polo negativo all'anodo: *diodo blocca*
+* Polo positivo all'anodo e polo negativo al catodo: *il diodo conduce*
+* Polo positivo al catodo e polo negativo all'anodo: *il diodo è bloccato*
 </left>
 <right>
 [picture:666:n_halbleiter_diode_merkhilfe:aiuto mnemonico diodo]
@@ -51,7 +51,7 @@ Molto di più nel corso HB9
 <left>
 * Diodo luminoso, «light-emitting diode»
 * Si illumina non appena la corrente lo attraversa
-* Simbolo circuitale: diodo con due frecce aggiuntive verso l'esterno
+* Schema elettrico: diodo con due frecce aggiuntive verso l'esterno
 * Si comporta come un diodo, ma si illumina
 </left>
 <right>

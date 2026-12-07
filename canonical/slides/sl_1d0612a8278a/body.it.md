@@ -160,7 +160,7 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 ---
 
 ## Rapporto
-* L'intensità del segnale ricevuta (S) è quella del relè
+* L'intensità del segnale ricevuto (S) è quella del relè
 * Viene omessa
 * Solo la leggibilità (R) viene valutata nel rapporto
 * Non è consuetudine confermare i QSO via relè con una QSL

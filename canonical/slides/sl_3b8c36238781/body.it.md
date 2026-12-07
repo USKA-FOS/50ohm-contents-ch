@@ -21,5 +21,5 @@
 ## Vantaggio nell'apparecchio radio
 
 - Meno potenza dissipata significa meno calore e minore consumo di corrente.
-- Il raffreddamento e i dissipatori possono essere più piccoli, il che risparmia peso.
+- Il raffreddamento e i dissipatori possono essere più piccoli, consentendo di risparmiare peso.
 - Particolarmente attraente per apparecchi QRP, ma sempre più anche per trasmettitori-ricevitori commerciali.

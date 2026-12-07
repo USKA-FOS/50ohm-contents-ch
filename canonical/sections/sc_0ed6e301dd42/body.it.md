@@ -1,4 +1,4 @@
-Con le basi sull'ionosfera, l'attività delle macchie solari, la cosiddetta «zona morta» e le principali regioni ionosferiche, ci siamo già occupati nelle domande per l'esame HB3. Il principio fondamentale era che la radiazione UV emessa dal Sole ionizza le molecole nell'ionosfera.
+Abbiamo già trattato le basi dell'ionosfera, dell'attività delle macchie solari, della cosiddetta «zona morta» e delle principali regioni ionosferiche nelle domande per l'esame HB3. Il principio fondamentale era che la radiazione UV emessa dal Sole ionizza le molecole nell'ionosfera.
 
 [question:AH101]
 
@@ -20,7 +20,7 @@ Questa dipendenza dall'ora del giorno ha un grande effetto sulla propagazione de
 
 Una banda che per le connessioni DX funziona praticamente sempre bene e in modo affidabile è la banda dei $\qty{20}{\meter}$, che, come la banda dei $\qty{40}{\meter}$, è riservata agli HB9. Per le connessioni DX sono vantaggiose le antenne che irradiano in modo piatto.
 
-Proprio per le connessioni all'interno della Svizzera, ad esempio da San Gallo a Ginevra, la banda degli $\qty{80}{\meter}$ mostra, nelle ore notturne e al primo mattino, specialmente con bassa assorbimento ionosferico, una performance affidabile. Le antenne che irradiano verticalmente verso l'alto sono allora vantaggiose. Si utilizza una tecnica radio chiamata **Near Vertical Incidence Skywave (NVIS)**, che viene trattata in dettaglio nella sezione [sec:nvis].
+Proprio per le connessioni all'interno della Svizzera, ad esempio da San Gallo a Ginevra, la banda degli $\qty{80}{\meter}$ mostra, nelle ore notturne e al primo mattino, specialmente con basso assorbimento ionosferico, una performance affidabile. Le antenne che irradiano verticalmente verso l'alto sono allora vantaggiose. Si utilizza una tecnica radio chiamata **Near Vertical Incidence Skywave (NVIS)**, che viene trattata in dettaglio nella sezione [sec:nvis].
 
 [question:AH201]
 
@@ -41,7 +41,7 @@ Per misurare l'attività solare ci sono due metodi comuni: il conteggio delle ma
 
 [question:AH102]
 
-Un altro aspetto che gioca un ruolo nella rifrazione nelle regioni menzionate è la polarizzazione. La polarizzazione di un'onda elettromagnetica cambia durante la propagazione per onda spaziale, in particolare a causa della rotazione di Faraday, dei fenomeni di riflessione nell'ionosfera e degli effetti di multipath. Ciò fa sì che la polarizzazione ricevuta spesso non corrisponda più a quella originariamente trasmessa.
+Un altro aspetto che gioca un ruolo nella rifrazione nelle regioni menzionate è la polarizzazione. La polarizzazione di un'onda elettromagnetica cambia durante la propagazione per onda spaziale, in particolare a causa della rotazione di Faraday, dei fenomeni di riflessione nell'ionosfera e degli effetti di multipath. Ciò fa sì che la polarizzazione ricevuta spesso non corrisponda più a quella emessa originariamente.
 
 [question:AH219]
 

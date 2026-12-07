@@ -35,7 +35,7 @@ A meno che non si prenda «una scossa».
 * In una batteria, una cella solare o una turbina eolica
 * Le cariche cercano di ricongiungersi
 * È presente una *tensione* elettrica
-* I dispositivi per separare le cariche si chiamano *sorgenti di tensione*
+* Gli apparecchi per separare le cariche si chiamano *sorgenti di tensione*
 
 ---
 

@@ -22,7 +22,7 @@ Mostrare il nominativo HB-PBW nell'immagine
 * E ogni 10 minuti durante collegamenti più lunghi
 
 <note>
-VVNF Art. 2, par. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
+OUUS Art. 2, par. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
 </note>
 
 ---

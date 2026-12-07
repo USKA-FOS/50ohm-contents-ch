@@ -3,7 +3,7 @@
 Poiché le radiofrequenze sono una risorsa disponibile in modo limitato, un utilizzo efficiente di questa risorsa è indispensabile per il funzionamento delle società di comunicazione moderne. La legge sulle telecomunicazioni (LTC) contiene pertanto un mandato diretto all’organo incaricato della gestione delle frequenze (UFCOM), di adottare misure adeguate per garantire un utilizzo efficiente e privo di interferenze (art. 25 cpv. 1 LTC)
 
 ---
-Nella legge sulle telecomunicazioni [index:Fernmeldegesetz] (LTC) è sancito il principio secondo cui ogni utilizzo di una frequenza richiede una precedente *assegnazione di frequenza* [index:Frequenzzuteilung]. Può trattarsi di un’assegnazione individuale o di un’assegnazione generale. Un’assegnazione individuale [index:Frequenzzuteilung:Einzelzuteilung] si ha ad esempio quando le frequenze sono assegnate a un’azienda per il funzionamento della radio. Un’assegnazione generale [index:Frequenzzuteilung:Allgemeinzuteilung] invece può essere effettuata per il pubblico o anche per un determinato gruppo di persone, ad esempio per i radioamatori. Le assegnazioni sono documentate nel «Piano nazionale di assegnazione delle frequenze» (NaFZ) dell’UFCOM.
+Nella legge sulle telecomunicazioni [index:Fernmeldegesetz] (LTC) è sancito il principio secondo cui ogni utilizzo di una frequenza richiede una precedente *assegnazione di frequenza* [index:Frequenzzuteilung]. Può trattarsi di un’assegnazione individuale o di un’assegnazione generale. Un’assegnazione individuale [index:Frequenzzuteilung:Einzelzuteilung] si ha ad esempio quando le frequenze sono assegnate a un’azienda per il servizio radio aziendale. Un’assegnazione generale [index:Frequenzzuteilung:Allgemeinzuteilung] invece può essere effettuata per il pubblico o anche per un determinato gruppo di persone, ad esempio per i radioamatori. Le assegnazioni sono documentate nel «Piano nazionale di assegnazione delle frequenze» (NaFZ) dell’UFCOM.
 
 <indepth>
 [«Piano nazionale di assegnazione delle frequenze» (NaFZ)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf) 
@@ -43,7 +43,7 @@ Qui si accede direttamente al sistema per la segnalazione per [Utilizzo speciale
 
 ---
 <law>
-Qui si accede direttamente alla [tabella di riferimento](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) come viene emesso all’esame.
+Qui si accede direttamente alla [tabella di riferimento](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) come viene distribuita all’esame.
 
 Poiché nell’articolo 6 dell’OUUS è definito chi può utilizzare queste frequenze e lì si fa riferimento alla lista nell’allegato 4, anche la lista porta il «titolo» art. 6 OUUS, sebbene sia strettamente parlando l’allegato 4 dell’OUUS.
 </law>
@@ -52,7 +52,7 @@ Poiché nell’articolo 6 dell’OUUS è definito chi può utilizzare queste fre
 [photo:1004:hb9_frequenzen:Estratto della tabella di riferimento]
 </margin>
 
-L’UFCOM designa l’«allegato 4» anche come «tabella di riferimento». Questo perché questa tabella viene distribuita all’esame e può essere utilizzata per rispondere alle domande. Di conseguenza non è necessario conoscere a memoria le esatte condizioni d’uso, ma solo saper interpretare correttamente la tabella. Con la «tabella di riferimento» si possono rispondere alle seguenti domande.
+L’UFCOM designa l’«allegato 4» anche come «tabella di riferimento». Questo perché questa tabella viene distribuita all’esame e può essere utilizzata per rispondere alle domande. Di conseguenza non è necessario conoscere a memoria le esatte condizioni d’uso, ma solo saper interpretare correttamente la tabella. Con la «tabella di riferimento» si può rispondere alle seguenti domande.
 
 % der folgende Satz muss spätestens mit den zukünftigen Bedingungen hier stehen: Es ist zu beachten, dass dies nur Musterfragen sind, damit man eine Vorstellung hat, wie solche Fragen aussehen könnten. An der Prüfung können auch Fragen zu anderen Frequenzen oder Nutzungsbedingungen gestellt werden.
 % Alternative: Den Satz heute schon platzieren, dafür nur noch 3-4 Fragen hier und im Katalog haben.

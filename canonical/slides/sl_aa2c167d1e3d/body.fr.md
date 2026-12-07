@@ -22,7 +22,7 @@ Montrer l’indicatif d’appel HB-PBW sur l’image
 * Et toutes les 10 minutes lors de liaisons plus longues
 
 <note>
-VVNF Art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.
+OOUS Art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.
 </note>
 
 ---

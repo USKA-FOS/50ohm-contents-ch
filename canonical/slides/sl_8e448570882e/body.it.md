@@ -8,7 +8,7 @@
 <note>
 * Autoregolamentazione del servizio di radioamatore
 * L’USKA rappresenta i radioamatori svizzeri nell’IARU
-* Ci si può diventare membri dell’USKA: https://uska.ch/de/uska-beitreten/
+* Si può diventare membri dell’USKA: https://uska.ch/de/uska-beitreten/
 </note>
 
 ---

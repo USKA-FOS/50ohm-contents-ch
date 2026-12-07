@@ -1,4 +1,4 @@
-* Le connessioni radioamatoriali avvengono sulla stessa frequenza
+* I collegamenti radio avvengono sulla stessa frequenza
 * Solo una parte può parlare – l'altra può solo ascoltare
 * Se si trasmette contemporaneamente, nessuno si sente
 * Sono necessarie conoscenze per una procedura operativa corretta
@@ -11,7 +11,7 @@
 * Ha però senso orientarsi alla procedura operativa
 
 <note>
-* In altri servizi radio la procedura operativa è prescritta esattamente, ad es. radio aeronautica, polizia, vigili del fuoco, servizi di soccorso
+* In altri servizi di radiocomunicazione la procedura operativa è prescritta esattamente, ad es. radio aeronautica, polizia, vigili del fuoco, servizi di soccorso
 </note>
 
 ---
@@ -60,7 +60,7 @@ Questa frequenza è libera? HB9RW
 > *(nessuna risposta)*
 Questa frequenza è libera? HB9RW
 > *(nessuna risposta)*
-CQ CQ qui è HB9RW con una chiamata generale, qui è HB9RW e ascolta.
+CQ CQ qui è HB9RW con una chiamata generale, qui è HB9RW in ascolto.
 > HB9RW qui è HB9CN prego risponda
 </qso>
 
@@ -91,7 +91,7 @@ H*(crshcrsh)*RW da HB9CN, prego risponda
 </qso>
 
 <fragment>
-Chiedere conferma se si era stati chiamati
+Chiedere se ci si riferiva a noi
 </fragment>
 
 ---

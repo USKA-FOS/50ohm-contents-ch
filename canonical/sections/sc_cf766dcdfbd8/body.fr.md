@@ -41,7 +41,7 @@ L'[USKA EmComm (radio d'urgence)](https://uska.ch/de/funkamateure/notfunk/) four
 [Devenez membre de l'USKA dès maintenant !](https://uska.ch/de/uska-beitreten/)
 </tip>
 
-Pour la question suivante, rappelons-nous la conversion de l'heure d'été d'Europe centrale en UTC. Il s'applique : UTC = CEST moins 2 heures. Inversement, CEST = UTC + 2 heures.
+Pour la question suivante, rappelons-nous la conversion de l'heure d'été d'Europe centrale en UTC. On a : UTC = CEST moins 2 heures. Inversement, CEST = UTC + 2 heures.
 
 [question:BF108]
 

@@ -52,11 +52,11 @@ Per il traffico radio di una stazione del servizio mobile marittimo o aeronautic
 <indepth>
 Con un *segnale di soccorso*, una stazione del servizio mobile marittimo o aeronautico a bordo di una nave o di un aeromobile comunica di trovarsi in difficoltà. In radiotelefonia si usa «Mayday»; in telegrafia è «SOS». I *segnali di urgenza e sicurezza*, invece, vengono utilizzati in situazioni meno minacciose.
 
-Poiché tutti questi segnali non possono essere utilizzati nel radioamatoriale, in caso di emergenza è consigliabile utilizzare altri termini pertinenti, come «Notfall» o «Emergency», per attirare l'attenzione su di sé.
+Poiché tutti questi segnali non possono essere utilizzati nell'attività radioamatoriale, in caso di emergenza è consigliabile utilizzare altri termini pertinenti, come «Notfall» o «Emergency», per attirare l'attenzione su di sé.
 </indepth>
 
 %L'ordinanza sul radioamatoriale è la legge tedesca. Base giuridica per il divieto di SOS/MAYDAY OUS Art 47 cpv.2
-L'uso di questi segnali di soccorso, urgenza o sicurezza è vietato nel radioamatoriale. Ciò non significa, tuttavia, che non si possano effettuare chiamate di soccorso. Si deve solo fare attenzione a non utilizzare, ad esempio, MAYDAY.
+L'uso di questi segnali di soccorso, urgenza o sicurezza è vietato nell'attività radioamatoriale. Ciò non significa, tuttavia, che non si possano effettuare chiamate di soccorso. Si deve solo fare attenzione a non utilizzare, ad esempio, MAYDAY.
 
 [question:BF101]
 [question:BF102]
@@ -65,11 +65,11 @@ L'uso di questi segnali di soccorso, urgenza o sicurezza è vietato nel radioama
 
 La IARU ha stabilito per la regione ITU 1 le seguenti frequenze di emergenza nei piani di banda, da mantenere libere per il traffico radio in caso di catastrofi:
 % TODO: In realtà le indicazioni di banda sono superflue. Ma se c'è solo la frequenza, gli spazi tra le righe diventano enormi
-* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\metro}$
-* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\metro}$
-* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\metro}$
-* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\metro}$
-* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\metro}$
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
 
 [question:BF109]
 

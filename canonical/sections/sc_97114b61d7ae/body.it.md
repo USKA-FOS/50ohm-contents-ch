@@ -10,7 +10,7 @@ Normalmente un radioamatore gestisce la propria stazione in modo autonomo e in l
 ---
 
 <law>
-Le condizioni sono descritte nell'opuscolo sul radioamatoriale dell'UFCOM:
+Le condizioni sono descritte nell'opuscolo sull'attività radioamatoriale dell'UFCOM:
 * [1.3 Gestione di stazioni non presidiate](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (pagina 4)
 * [1.7 Stazioni telecomandate](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (pagina 5)
 

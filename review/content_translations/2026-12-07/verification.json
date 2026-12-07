@@ -1,0 +1,625 @@
+{
+  "mode": "read_only",
+  "scope": "Accepted German source import object IDs",
+  "global_summary": {
+    "pairs": 2306,
+    "findings": 89,
+    "errors": 34,
+    "review_signals": 55
+  },
+  "scope_findings": [
+    {
+      "id": "294790c99c9b7a84",
+      "source_file": "sections/sc_080226b3b97b/body.de.md",
+      "target_file": "sections/sc_080226b3b97b/body.fr.md",
+      "language": "fr",
+      "source_sha256": "7fee198188c5385dadec542eb1acef4167359f41a8fcb9df1623362516653132",
+      "target_sha256": "9539fb1820b6222f883bf0083ac0cf3563db1e409ce2e582fbfe2d42c18c0f0c",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 8,
+      "target_count": 7,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "92bcc24e6f3d18aa",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "fb393d12bd005b15078558d0b196d930a6410016f81a3e39350bfaecaffd3bcd",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 15,
+      "target_count": 13,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "0458be9002692217",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "fb393d12bd005b15078558d0b196d930a6410016f81a3e39350bfaecaffd3bcd",
+      "category": "added_formatting",
+      "severity": "error",
+      "kind": "markdown_list",
+      "source_count": 0,
+      "target_count": 1,
+      "target_spans": [
+        {
+          "kind": "markdown_list",
+          "start": 7391,
+          "end": 7394
+        }
+      ],
+      "reason": "German line 189 and both targets contain the same numbered paragraph. Unbalanced dollar examples in this sandbox section change the prose-mask range; no list was introduced.",
+      "disposition": "false_positive_source_math_mask"
+    },
+    {
+      "id": "29d29663eab6feca",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "fb393d12bd005b15078558d0b196d930a6410016f81a3e39350bfaecaffd3bcd",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_strong",
+      "source_count": 9,
+      "target_count": 8,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "5a3992d671144b50",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "91fa8d60f75e5d248e69eb99ce885a9effa593755a883537ef07a6a11a490edb",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 15,
+      "target_count": 13,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "45248d848ab2a56e",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "91fa8d60f75e5d248e69eb99ce885a9effa593755a883537ef07a6a11a490edb",
+      "category": "added_formatting",
+      "severity": "error",
+      "kind": "markdown_list",
+      "source_count": 0,
+      "target_count": 1,
+      "target_spans": [
+        {
+          "kind": "markdown_list",
+          "start": 7093,
+          "end": 7096
+        }
+      ],
+      "reason": "German line 189 and both targets contain the same numbered paragraph. Unbalanced dollar examples in this sandbox section change the prose-mask range; no list was introduced.",
+      "disposition": "false_positive_source_math_mask"
+    },
+    {
+      "id": "4ae3c68db7a042be",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "target_sha256": "91fa8d60f75e5d248e69eb99ce885a9effa593755a883537ef07a6a11a490edb",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_strong",
+      "source_count": 9,
+      "target_count": 8,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "ab3f47d7a26a2907",
+      "source_file": "sections/sc_0d0ab08b4432/body.de.md",
+      "target_file": "sections/sc_0d0ab08b4432/body.it.md",
+      "language": "it",
+      "source_sha256": "c7a74d86596f2005266713b5e9942bda351469ffced724ea9844f9d61f9adb05",
+      "target_sha256": "dc35772fe6e32c33a390b04455e2afb6db247e4af0ff52111bf747b336269e12",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 4,
+      "target_count": 5,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "aa9df1ebe2d67b39",
+      "source_file": "sections/sc_312f53d1d731/body.de.md",
+      "target_file": "sections/sc_312f53d1d731/body.it.md",
+      "language": "it",
+      "source_sha256": "29f36327d31cbb8444b0ef2e606dba650a20c2f73558cd15f7c955caec66d65f",
+      "target_sha256": "6d40abb329ae047103303148835ace4ef6c91424b28a30e193c396cdadaa327e",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 2,
+      "target_count": 3,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "1220b800c0d63481",
+      "source_file": "sections/sc_50a407d84c1d/body.de.md",
+      "target_file": "sections/sc_50a407d84c1d/body.fr.md",
+      "language": "fr",
+      "source_sha256": "5900a4c4a0d625af6f824ad1bc0e21afe52566e42e9841b856b5e39c7702733d",
+      "target_sha256": "69199567dcbf856d5ab143c71c5a286a237af5943eb4082300c25aba77c8d37f",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 9,
+      "target_count": 10,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "c8cf29870cf8736a",
+      "source_file": "sections/sc_5a961fe0475b/body.de.md",
+      "target_file": "sections/sc_5a961fe0475b/body.fr.md",
+      "language": "fr",
+      "source_sha256": "9a881f9569fdf48403187c1042df1616b8ec79d582d50b88a786e2537de17765",
+      "target_sha256": "2f2b459c8877c07a2be1e97d595d2a08fd979adefb17dbf8d6e88f412668c995",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 4,
+      "target_count": 3,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "98bf4a5178987d94",
+      "source_file": "sections/sc_6a07c44d86cf/body.de.md",
+      "target_file": "sections/sc_6a07c44d86cf/body.fr.md",
+      "language": "fr",
+      "source_sha256": "26a77d0e26cc69845ae78717576bdefa80b1092832182a0fa1f98d1a4bb296ac",
+      "target_sha256": "fc0508997eb41eb0ad2f78cf5683cea52a5efbfa0c604158cf4dd75623676b73",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 2,
+      "target_count": 62,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "588155b6c59e5e5c",
+      "source_file": "sections/sc_842f32115304/body.de.md",
+      "target_file": "sections/sc_842f32115304/body.fr.md",
+      "language": "fr",
+      "source_sha256": "22c34aa73a5dc442c3c9ec76b6aef70b6838e86f2af89c6b045a71eb4827754d",
+      "target_sha256": "635c67b020a3471b13096fca6862c88deffae86c137754a8805b27ff23c79bf0",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 8,
+      "target_count": 54,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "33f1d19724a95b47",
+      "source_file": "sections/sc_8df5737577d0/body.de.md",
+      "target_file": "sections/sc_8df5737577d0/body.fr.md",
+      "language": "fr",
+      "source_sha256": "04111c2ba67dc4d2e4bc55f0f8b097778264d835852278d33f948c450a549cc9",
+      "target_sha256": "c74e5806220215cd8fdbbac9a6318c145e8591ea2bdec3b537f52c0785cf6617",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 7,
+      "target_count": 107,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "3415dcaf74e71a7a",
+      "source_file": "sections/sc_9004a722f484/body.de.md",
+      "target_file": "sections/sc_9004a722f484/body.fr.md",
+      "language": "fr",
+      "source_sha256": "4113309120e1f0178897abba34a7152f883f912b7c4c343d47206e84c3a1e25e",
+      "target_sha256": "1c094e209b5fec2f9e06e79c06f2ea6b67959ef745e839d80bfc07fad942a5d8",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 7,
+      "target_count": 82,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "e0ed2395f1129dbd",
+      "source_file": "sections/sc_9e22cbc1199d/body.de.md",
+      "target_file": "sections/sc_9e22cbc1199d/body.fr.md",
+      "language": "fr",
+      "source_sha256": "f4c91ae504f149b607c507390556fbec8d9c546bec829609d5747d43b1edbeae",
+      "target_sha256": "e6b4b29f2da8e3458c293c562e13e7c9a91ec13973271302acb8c41ceebc14d5",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 3,
+      "target_count": 2,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "a1acc1cc3bb6767d",
+      "source_file": "sections/sc_ad70b396c02c/body.de.md",
+      "target_file": "sections/sc_ad70b396c02c/body.fr.md",
+      "language": "fr",
+      "source_sha256": "0dc6a6a05091db5971cb4cfef63f4d6efec3de02d4961f23ea2ee3de0709bc8f",
+      "target_sha256": "33878975c235de70f1c63c54ff7e6f3aa5ba35269e65b523eb770d08709b8187",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 5,
+      "target_count": 7,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "4680ad9703c77dd3",
+      "source_file": "sections/sc_c73fdf0c8268/body.de.md",
+      "target_file": "sections/sc_c73fdf0c8268/body.fr.md",
+      "language": "fr",
+      "source_sha256": "142d4fe6aa16430647f7cbbdcdd0313022b3fb64e4be6314b19254c77e236639",
+      "target_sha256": "9164439537d578a8db881679ff1f793ba0b3ea7c268feaeee0ce19719cf0aded",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 3,
+      "target_count": 26,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "ba80e39358ca8b30",
+      "source_file": "sections/sc_c7ea04be7c1c/body.de.md",
+      "target_file": "sections/sc_c7ea04be7c1c/body.it.md",
+      "language": "it",
+      "source_sha256": "cf0c08e5a9cf29651ecab878ed00ec5848629ec6a1d7a19209706a26b870d119",
+      "target_sha256": "2366ec762c5a7be1c6251967013e5e65be71c746da4c2618d1cee39ac6b877e2",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 7,
+      "target_count": 93,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "d6b39de9b25f7af4",
+      "source_file": "slides/sl_0c8f0203b539/body.de.md",
+      "target_file": "slides/sl_0c8f0203b539/body.fr.md",
+      "language": "fr",
+      "source_sha256": "cbc8e1b216fb3a4dcf612c70d100f6387af9b840c1db5ea2acb68763544819be",
+      "target_sha256": "cabb8a28c82182ca4cd446340936070a233adc7dd753d98e35c32ee8c54187f2",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 7,
+      "target_count": 37,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "3697ffa67a150748",
+      "source_file": "slides/sl_0c8f0203b539/body.de.md",
+      "target_file": "slides/sl_0c8f0203b539/body.it.md",
+      "language": "it",
+      "source_sha256": "cbc8e1b216fb3a4dcf612c70d100f6387af9b840c1db5ea2acb68763544819be",
+      "target_sha256": "26573a1ce05bef68540e690cf45445fca6d60c8fe990d89168af3db5bb074444",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 7,
+      "target_count": 6,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "451dca912470373c",
+      "source_file": "slides/sl_18a39acdcafa/body.de.md",
+      "target_file": "slides/sl_18a39acdcafa/body.fr.md",
+      "language": "fr",
+      "source_sha256": "6349985e36920ee3b8f80c0223d2262fad997709cdf6d5b1572d0c705f382c23",
+      "target_sha256": "46e9db4405d32eb717aa19af7c245bcc0144f4ffb4ba18d5fad7c3b89c2a516d",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 1,
+      "target_count": 11,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "dc375f5b000c0dc5",
+      "source_file": "slides/sl_2b89a218de70/body.de.md",
+      "target_file": "slides/sl_2b89a218de70/body.it.md",
+      "language": "it",
+      "source_sha256": "547f31edfb9b8596c820271bae9131488bd927a26bd1fe2879c6a0ed62b39482",
+      "target_sha256": "8588ddbcbce5b672239ca5d3900a1aa597c597b7ad2e5717903507b2880b8461",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 2,
+      "target_count": 1,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "340b44356e5ba5a0",
+      "source_file": "slides/sl_502729d58dbc/body.de.md",
+      "target_file": "slides/sl_502729d58dbc/body.fr.md",
+      "language": "fr",
+      "source_sha256": "48151ba04145515623c0b67a22fb79ba6082030014327a1b7ee9c477b961e759",
+      "target_sha256": "27c4a456db782a22f24380b2f0ce39790a3dc1de86d92d7c76078ae2130201f8",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 2,
+      "target_count": 4,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "ec9b1962cdee3576",
+      "source_file": "slides/sl_8da9674b8f04/body.de.md",
+      "target_file": "slides/sl_8da9674b8f04/body.fr.md",
+      "language": "fr",
+      "source_sha256": "df6eefee73e2fe9cd8613c5fe0b829d68e19d35ca9e4a0d30f8c5862010406d9",
+      "target_sha256": "e6362823f817bf1a754d0240a774a9e6283ec3270d56e1b476f90cbc9bd2ff5f",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 4,
+      "target_count": 3,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "38dc4f14bffc148a",
+      "source_file": "slides/sl_e86097096fbe/body.de.md",
+      "target_file": "slides/sl_e86097096fbe/body.fr.md",
+      "language": "fr",
+      "source_sha256": "880ec6ddab53b45de5f48fd07af33605d812252f95eb6b6a705645fb21e48e9d",
+      "target_sha256": "9ed058b2e784b6af4183081519443f246696ee5d8db8aec96b28070fb3f5ca06",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 3,
+      "target_count": 4,
+      "reason": "Align the actual translated source concepts; counts alone do not establish a defect or authorize a correction.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "f661b609f5099ce6",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.fr.html",
+      "language": "fr",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "4a948d472cb680397ce35d3adc47f38e8a9a624fea464535c5f0fb98a0fe81cc",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "« texte » (U+00A0 spaces)",
+      "target_spans": [
+        {
+          "start": 9380,
+          "end": 9408,
+          "text": "« Jusqu’où puis-je aller ? »",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "ad5850a9a9a792d0",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.fr.html",
+      "language": "fr",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "4a948d472cb680397ce35d3adc47f38e8a9a624fea464535c5f0fb98a0fe81cc",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "« texte » (U+00A0 spaces)",
+      "target_spans": [
+        {
+          "start": 9421,
+          "end": 9477,
+          "text": "« Quelle distance puis-je couvrir avec quelle classe ? »",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "28e592e163f99f9c",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.fr.html",
+      "language": "fr",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "4a948d472cb680397ce35d3adc47f38e8a9a624fea464535c5f0fb98a0fe81cc",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "« texte » (U+00A0 spaces)",
+      "target_spans": [
+        {
+          "start": 9582,
+          "end": 9615,
+          "text": "« Combien coûte un ordinateur ? »",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "1621989fcb0d1048",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.fr.html",
+      "language": "fr",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "4a948d472cb680397ce35d3adc47f38e8a9a624fea464535c5f0fb98a0fe81cc",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "« texte » (U+00A0 spaces)",
+      "target_spans": [
+        {
+          "start": 9748,
+          "end": 9792,
+          "text": "« À quel point l’examen est-il difficile ? »",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "da09bbc9276bd554",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.fr.html",
+      "language": "fr",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "4a948d472cb680397ce35d3adc47f38e8a9a624fea464535c5f0fb98a0fe81cc",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 5,
+      "target_count": 4,
+      "reason": "A source quotation is absent or merged in translation. Bilingual review must distinguish a missing real citation from quotation usage specific to German; never add quotes solely to equalize counts. Human-approved differences are recorded with source/target hashes.",
+      "disposition": "human_review_signal_not_automatic_error"
+    },
+    {
+      "id": "4cd13d66231f5749",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.it.html",
+      "language": "it",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "b5ff75e823c5711e36d6b49ebe0f5bfd2dacdc9af0711fc2c8e437f3dcdd447e",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "«testo» (no interior edge spaces)",
+      "target_spans": [
+        {
+          "start": 9115,
+          "end": 9153,
+          "text": "\"Fino a che distanza si può arrivare?\"",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "5b5798a53b83ea9d",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.it.html",
+      "language": "it",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "b5ff75e823c5711e36d6b49ebe0f5bfd2dacdc9af0711fc2c8e437f3dcdd447e",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "«testo» (no interior edge spaces)",
+      "target_spans": [
+        {
+          "start": 9162,
+          "end": 9221,
+          "text": "\"Quanto lontano posso arrivare con una determinata classe?\"",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "db098f72724ba9cd",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.it.html",
+      "language": "it",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "b5ff75e823c5711e36d6b49ebe0f5bfd2dacdc9af0711fc2c8e437f3dcdd447e",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "«testo» (no interior edge spaces)",
+      "target_spans": [
+        {
+          "start": 9319,
+          "end": 9346,
+          "text": "\"Quanto costa un computer?\"",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "54e4fbd887ad6049",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.it.html",
+      "language": "it",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "b5ff75e823c5711e36d6b49ebe0f5bfd2dacdc9af0711fc2c8e437f3dcdd447e",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "«testo» (no interior edge spaces)",
+      "target_spans": [
+        {
+          "start": 9458,
+          "end": 9487,
+          "text": "\"Quanto è difficile l’esame?\"",
+          "line": 151
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    },
+    {
+      "id": "e68f091a8bacd50f",
+      "source_file": "static_pages/sp_7e18d4441432/body.de.html",
+      "target_file": "static_pages/sp_7e18d4441432/body.it.html",
+      "language": "it",
+      "source_sha256": "e2cc3fb2ef9ec105368057378f66523851d594ce4421958461d55751811ea7aa",
+      "target_sha256": "b5ff75e823c5711e36d6b49ebe0f5bfd2dacdc9af0711fc2c8e437f3dcdd447e",
+      "category": "quotation_typography",
+      "severity": "error",
+      "expected": "«testo» (no interior edge spaces)",
+      "target_spans": [
+        {
+          "start": 17793,
+          "end": 17803,
+          "text": "\"peggiore\"",
+          "line": 166
+        }
+      ],
+      "reason": "These exact quotations already occur in the existing target HTML; they were not translated in this scoped campaign.",
+      "disposition": "pre_existing_unchanged_segment"
+    }
+  ],
+  "new_unexplained_errors": 0,
+  "inherited_errors": 9,
+  "false_positive_errors": 2,
+  "model": {
+    "object_count": 2368,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": [],
+    "valid": true
+  }
+}

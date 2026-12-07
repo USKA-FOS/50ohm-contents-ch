@@ -87,7 +87,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ## Courbe de charge
 
 <left>
-* Un condensateur vide est connecté à une tension continue
+* Un condensateur déchargé est connecté à une tension continue
 * La tension monte rapidement puis s'aplatit vers la tension appliquée
 </left>
 <right>

@@ -1,4 +1,4 @@
-Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non riproducibile. Per una convivenza ordinata, pertanto, a livello internazionale e nazionale, intervalli di frequenza sono assegnati a diversi utenti.
+Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non riproducibile. Per una convivenza ordinata, pertanto, a livello internazionale e nazionale, bande di frequenza sono assegnate a diversi utenti.
 
 <law>
 - L’[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de) contiene prescrizioni vincolanti per il radioamatoriale.
@@ -6,21 +6,21 @@ Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non r
 - Le autorizzazioni basate su certificati di capacità sono stabilite in
 [OUS Art. 44–46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44).
 
-- Gli intervalli di frequenza ammessi per HB3 e HB9 sono stabiliti in
+- Le bande di frequenza ammesse per HB3 e HB9 sono stabilite in
 [OUUS Art. 6 e Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4).
 Si noti che nelle note a piè di pagina sono indicate ulteriori restrizioni.
 </law>
 
-I requisiti per partecipare al servizio di radioamatore sono descritti nell’[OUS Articolo 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Qui si distingue tra il *certificato di capacità di radioamatore* (HB9, CEPT) e la *licenza per principianti per radioamatori* (HB3, Novice). L’[OUS Articolo 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) stabilisce quali modalità operative sono consentite con quale certificato di capacità, e l’[OUS Articolo 46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_46) determina che l’UFCOM stabilisce quali intervalli di frequenza e come siano messi a disposizione del radioamatoriale.
+I requisiti per partecipare al servizio di radioamatore sono descritti nell’[OUS Articolo 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Qui si distingue tra il *certificato di capacità di radioamatore* (HB9, CEPT) e la *licenza per principianti per radioamatori* (HB3, Novice). L’[OUS Articolo 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) stabilisce quali modalità operative sono consentite con quale certificato di capacità, e l’[OUS Articolo 46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_46) determina che l’UFCOM stabilisce quali bande di frequenza e come siano messe a disposizione del radioamatoriale.
 
-Gli intervalli di frequenza ammessi per il radioamatoriale sono poi stabiliti nell’[OUUS Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) dell’[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS)](https://www.fedlex.admin.ch/eli/cc/2020/914/de), separatamente per la licenza HB9 e quella HB3 (vedi [sec:frequenzzuteilung]).
+Le bande di frequenza ammesse per il radioamatoriale sono poi stabilite nell’[OUUS Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) dell’[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS)](https://www.fedlex.admin.ch/eli/cc/2020/914/de), separatamente per la licenza HB9 e quella HB3 (vedi [sec:frequenzzuteilung]).
 
 Le emissioni possono occupare solo la larghezza di banda necessaria per una trasmissione impeccabile. Questo principio deriva dal Regolamento delle radiocomunicazioni (RR) dell’ITU, su cui si basa anche il piano nazionale di assegnazione delle frequenze (NaFZ) (Art. 3 OUS).
 
 A tal fine occorre prestare attenzione ai seguenti punti:
 
 * La modalità operativa scelta determina la larghezza di banda occupata: la CW richiede meno della SSB, la SSB meno della AM o FM.
-* L’intera emissione deve trovarsi all’interno degli intervalli di frequenza assegnati, quindi anche in prossimità dei limiti di banda.
+* L’intera emissione deve trovarsi all’interno delle bande di frequenza assegnate, quindi anche in prossimità dei limiti di banda.
 * Si dovrebbero rispettare le raccomandazioni del piano di banda IARU [sec:iaru_bandplan] riguardo alle modalità operative e alle larghezze di banda. La figura [ref:n_bandplan_20m] mostra la suddivisione delle modalità operative all’interno di una banda radioamatoriale, esemplificata per la banda dei 20 metri.
 * Emissioni indesiderate come emissioni spurie e armoniche devono essere evitate (vedi [sec:unerwuenschte_aussendungen_1]).
 
@@ -53,7 +53,7 @@ All’interno delle bande di frequenza assegnate, è consuetudine disporre le mo
 Questa non è una prescrizione ufficiale, ma una raccomandazione del piano di banda IARU (vedi [sec:iaru_bandplan]). Tuttavia, chi ignora questa consuetudine diventa estremamente impopolare sulle bande. La figura [ref:n_bandplan_20m] mostra l’esempio della banda dei 20 m.
 </tip>
 
-Come abbiamo imparato, la larghezza di banda di trasmissione occupata dipende dal tipo di modulazione e, nel caso della FM, anche dalla deviazione. A differenza di alcuni altri paesi, la Svizzera nell’Allegato 4 dell’OUUS per le bande radioamatoriali non stabilisce larghezze di banda massime ammissibili, ma solo gli intervalli di frequenza, il loro status e la potenza massima del trasmettitore. Tanto più importanti sono il principio della larghezza di banda necessaria e le raccomandazioni sulle larghezze di banda del piano di banda IARU. Ogni radioamatore è personalmente responsabile del rispetto di queste prescrizioni nelle proprie emissioni.
+Come abbiamo imparato, la larghezza di banda di trasmissione occupata dipende dal tipo di modulazione e, nel caso della FM, anche dalla deviazione. A differenza di alcuni altri paesi, la Svizzera nell’Allegato 4 dell’OUUS per le bande radioamatoriali non stabilisce larghezze di banda massime ammissibili, ma solo le bande di frequenza, il loro status e la potenza massima del trasmettitore. Tanto più importanti sono il principio della larghezza di banda necessaria e le raccomandazioni sulle larghezze di banda del piano di banda IARU. Ogni radioamatore è personalmente responsabile del rispetto di queste prescrizioni nelle proprie emissioni.
 
 ---
 

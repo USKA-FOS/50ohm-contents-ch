@@ -18,7 +18,7 @@ Se la direzione di propagazione dell'onda si inverte, ad esempio da destra a sin
 
 In questo modo, le due uscite dell'accoppiatore direzionale si scambiano: l'uscita in cui le due componenti si sommano precedentemente viene ora in gran parte cancellata, mentre si sommano all'altra uscita.
 
-In questo modo, un accoppiatore direzionale può distinguere tra un'*onda in anticipo di fase* verso l'antenna e un'*onda riflessa* verso il trasmettitore.
+In questo modo, un accoppiatore direzionale può distinguere tra un'*onda incidente* verso l'antenna e un'*onda riflessa* verso il trasmettitore.
 
 ---
 
@@ -32,13 +32,13 @@ La figura [ref:a_rswr_meter] mostra la struttura di principio di un misuratore d
 
 Il conduttore superiore fa parte della linea di alimentazione tra trasmettitore e antenna. Su di esso vengono rilevate due grandezze: attraverso l'accoppiamento capacitivo viene disaccoppiata una piccola parte della tensione RF. Attraverso l'accoppiamento induttivo viene ottenuta contemporaneamente una parte che dipende dalla corrente sulla linea di alimentazione.
 
-Il lato della linea di accoppiamento non utilizzato per la misurazione viene terminato con una *resistenza di terminazione*. Questa resistenza corrisponde approssimativamente all'impedenza caratteristica $Z_0$ della linea di accoppiamento. In questo modo, la potenza RF che arriva viene assorbita e non riflessa nuovamente nella linea di accoppiamento. Tali riflessioni peggiorerebbero la separazione tra l'onda in anticipo di fase e quella riflessa.
+Il lato della linea di accoppiamento non utilizzato per la misurazione viene terminato con una *resistenza di terminazione*. Questa resistenza corrisponde approssimativamente all'impedenza caratteristica $Z_0$ della linea di accoppiamento. In questo modo, la potenza RF che arriva viene assorbita e non riflessa nuovamente nella linea di accoppiamento. Tali riflessioni peggiorerebbero la separazione tra l'onda incidente e quella riflessa.
 
 Queste due componenti del segnale vengono combinate nell'accoppiatore direzionale. Per un'onda che viaggia dal trasmettitore all'antenna, si sommano in uno dei due accoppiatori, mentre nell'altro si annullano in gran parte a vicenda. Per un'onda nella direzione opposta, è esattamente il contrario.
 
 Le due parti del circuito costruite quasi specularmente possono quindi rilevare diverse direzioni di propagazione:
 
-* Un accoppiatore direzionale fornisce un segnale proporzionale all'*onda in anticipo di fase* dal trasmettitore all'antenna.
+* Un accoppiatore direzionale fornisce un segnale proporzionale all'*onda incidente* dal trasmettitore all'antenna.
 * L'altro accoppiatore direzionale fornisce un segnale proporzionale all'*onda riflessa* dall'antenna al trasmettitore.
 
 I segnali disaccoppiati sono inizialmente tensioni alternate RF. I diodi raddrizzano queste tensioni e i condensatori le livellano. Ciò produce tensioni continue che possono essere visualizzate con i due meccanismi di misura di uno strumento a lancette incrociate, o misurate da un microcontrollore con convertitore A/D. Le resistenze regolabili servono per la taratura o la calibrazione della visualizzazione. Devono essere distinte dalle resistenze di terminazione delle linee di accoppiamento, che assicurano una terminazione a bassa riflessione con $Z_0$.

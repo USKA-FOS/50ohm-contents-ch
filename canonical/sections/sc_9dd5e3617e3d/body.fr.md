@@ -1,7 +1,7 @@
 Comme déjà montré dans la section [sec:gleichrichter_1], une seule diode ne laisse passer que la demi-onde positive. Pour obtenir une tension continue utilisable, il faut au moins un condensateur supplémentaire qui lisse la tension de sortie pulsée (voir le circuit [ref:a_einweggleichrichtung_c]).
 
 <margin>
-[picture:795:a_einweggleichrichtung_c:Redressement monophasé avec condensateur]
+[picture:795:a_einweggleichrichtung_c:Redressement mono-alternance avec condensateur]
 </margin>
 
 ---
@@ -43,5 +43,5 @@ Il faut ensuite tenir compte du rapport de transformation $5 : 1$ du transformat
 %ARK:Der Parameter running=true bewirkt einen sofortigen Start der Simulation.
 %ARK:Der Parameter ctz bezeichnet die simulierte Schaltung. 
 
-Avec la [simulation suivante d'un redressement monophasé](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWcMBMcUHYMGZIA4UA2ATmIxAUgoqoQFMBaMMAKADcQU89OFDPuIACzYUUcDRCikVWdAQsAKgJ4o+wvFRFitUaGIYwhxSpCGRCfQnjD5s4aBjAjLkYmpTZsJYo3IxSYhYAEw0qNX5CFCFefjFgugAzAEMAVwAbABcWAGMQKJiI-OjhUXEYeHso6CFjUS4iShRibz04VgB3MNKxAp6oFgAnEBw49VH+qls4Fi6+oomiyFnimO0R1vXlgAcQTXD1ff77WRWJ9aOts9aio6WWXaFNWO71k4HdsAwx/i/+N/KKz+Ly4qnUyy6wPWoMmD26YHcq3AiPeEKRCN6JXuXSeU0RuJeywA9uBejEtNgEDFCOY9BApiwScx8uTSlTwIQ5BBuYzwEgaeIROywJy6ZxwLyeAKKeznjAIPZWEA&running=true), on peut suivre de manière illustrative le comportement du redresseur monophasé du circuit [ref:a_einweggleichrichtung_c]. L'ondulation résiduelle, comme montrée dans la figure [ref:a_Restwelligkeit], peut également être observée. 
+Avec la [simulation suivante d'un redressement mono-alternance](https://www.falstad.com/circuit/circuitjs.html?ctz=CQAgjCAMB0l3BWcMBMcUHYMGZIA4UA2ATmIxAUgoqoQFMBaMMAKADcQU89OFDPuIACzYUUcDRCikVWdAQsAKgJ4o+wvFRFitUaGIYwhxSpCGRCfQnjD5s4aBjAjLkYmpTZsJYo3IxSYhYAEw0qNX5CFCFefjFgugAzAEMAVwAbABcWAGMQKJiI-OjhUXEYeHso6CFjUS4iShRibz04VgB3MNKxAp6oFgAnEBw49VH+qls4Fi6+oomiyFnimO0R1vXlgAcQTXD1ff77WRWJ9aOts9aio6WWXaFNWO71k4HdsAwx-i-+N-KKz+Ly4qnUyy6wPWoMmD26YHcq3AiPeEKRCN6JXuXSeU0RuJeywA9uBejEtNgEDFCOY9BApiwScx8uTSlTwIQ5BBuYzwEgaeIROywJy6ZxwLyeAKKeznjAIPZWEA&running=true), on peut suivre de manière illustrative le comportement du redresseur mono-alternance du circuit [ref:a_einweggleichrichtung_c]. L'ondulation résiduelle, comme montrée dans la figure [ref:a_Restwelligkeit], peut également être observée. 
 </indepth>

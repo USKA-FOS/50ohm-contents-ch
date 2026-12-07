@@ -8,7 +8,7 @@
 
 * La classe est reconnaissable au chiffre
 
-* Voir [Fiche d’information Radioamateur](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
+* Voir [Fiche d’information sur le radioamateurisme](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
 
 <note>
 * Dans d’autres pays – mais pas tous – il existe des systèmes similaires

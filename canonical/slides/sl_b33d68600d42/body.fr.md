@@ -29,7 +29,7 @@ Plus de détails dans les sections à venir
 
 * Tous *les équipements radio produits en série et disponibles dans le commerce* doivent respecter *les exigences et normes fondamentales
 * Déclaration de conformité UE (*marquage CE*) à établir avant la mise sur le marché
-* Seules les installations fournies par le marché peuvent alors être mises en service
+* Seules les installations mises à disposition sur le marché peuvent alors être mises en service
 
 <note>
 * Appareils radioamateurs fabriqués commercialement

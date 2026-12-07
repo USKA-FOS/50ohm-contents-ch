@@ -45,7 +45,7 @@ Tre parti:
 
 <note>
 * Prefissi secondo il regolamento delle radiocomunicazioni: HB e HE
-* HE è utilizzato per gli audiolesi
+* HE è utilizzato per i radioascoltatori
 * HB0: Liechtenstein
 </note>
 

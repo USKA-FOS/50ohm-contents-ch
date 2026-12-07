@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Su molti apparati radio c'è un interruttore per selezionare il tipo di modulazione
+* Su molti apparecchi radio c'è un interruttore per selezionare il tipo di modulazione
 * Di solito è etichettato con «Mode» e permette ad esempio di scegliere tra CW, AM, FM e SSB
 
 ---
@@ -11,7 +11,7 @@
 
 ---
 * Con SSB bisogna fare attenzione a selezionare la banda laterale corretta (LSB o USB)
-* Nel radioamatoriale, con poche eccezioni, al di sotto dei $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e dai $\qty{10}{\mega\hertz}$ in su si usa la banda laterale superiore
+* Nel servizio radioamatoriale, con poche eccezioni, al di sotto dei $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e dai $\qty{10}{\mega\hertz}$ in su si usa la banda laterale superiore
 
 <note>
 * Raccomandazione nel piano delle bande IARU.
@@ -39,8 +39,8 @@
 ## Banda laterale errata
 
 * Se con SSB si sceglie la banda laterale sbagliata, il parlato diventa completamente incomprensibile
-* Inoltre, con SSB è importante regolare la frequenza di ricezione con molta sensibilità tramite la manopola VFO
-* Anche piccole deviazioni dalla frequenza corretta portano a rendere il parlato incomprensibile
+* Inoltre, con SSB è importante regolare la frequenza di ricezione con grande precisione tramite la manopola VFO
+* Anche piccole deviazioni dalla frequenza corretta rendono il parlato incomprensibile
 
 <note>
 * La causa risiede nella riflessione delle bande laterali - i toni bassi diventano alti e viceversa.

@@ -20,7 +20,7 @@ Les blocs surlignés en bleu dans la figure [ref:a_sdr_sender] représentent les
 
 ---
 
-Pour un récepteur, le processus fonctionne à l'inverse : l'antenne reçoit le signal, qui est amplifié par un amplificateur de puissance. Ensuite, la démodulation est effectuée par un démodulateur I/Q pour extraire les symboles. Le dé-mappeur réassocie ces symboles aux données binaires d'origine. Puis, le décodeur de canal prend en charge la tâche de détecter et de corriger les erreurs qui auraient pu survenir pendant la transmission. Enfin, le décodeur de source décompresse les données pour restaurer le signal d'origine, qui est ensuite reconverti en un signal analogique par un convertisseur numérique-analogique et peut par exemple être envoyé vers un haut-parleur via un amplificateur.
+Pour un récepteur, le processus fonctionne à l'inverse : l'antenne reçoit le signal, qui est amplifié par un amplificateur de puissance. Ensuite, la démodulation est effectuée par un démodulateur I/Q pour extraire les symboles. Le dé-mappeur réassocie ces symboles aux données binaires d'origine. Puis, le décodeur de canal prend en charge la tâche de détecter et de corriger les erreurs qui auraient pu survenir pendant la transmission. Enfin, le décodeur de source décompresse les données pour restaurer le signal d'origine, qui est ensuite reconverti en un signal analogique par un convertisseur D/A et peut par exemple être envoyé vers un haut-parleur via un amplificateur.
 
 Nous résumons le traitement numérique du signal dans le récepteur en trois étapes :
 

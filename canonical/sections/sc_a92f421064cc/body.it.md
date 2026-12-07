@@ -33,5 +33,5 @@ Il *collegamento della calza del coassiale* al punto centrale del dipolo ripiega
 [question:AG424]
 
 <attention>
-Sebbene il circuito complessivo risulti in una trasformazione di impedenza 1:4, nella linea di deviazione stessa non viene effettuata alcuna trasformazione di impedenza.
+Sebbene il circuito complessivo comporti una trasformazione di impedenza 1:4, nella linea di deviazione stessa non viene effettuata alcuna trasformazione di impedenza.
 </attention>

@@ -15,3 +15,9 @@ FR review workflow already contains 11 reserved sections and 13 audit events. IT
 ## Remaining independent work
 
 Embedded drawing TeX labels and localized SVG refresh are a separate, unfinished workflow. The present translation campaign covers textual descriptions but does not claim to translate those TeX labels. Do not describe this snapshot as aligned with German commits newer than the frozen source. Review branch baselines and workflow eligibility need coordinated server updates when the review PRs are accepted.
+
+## Verification
+
+All 464 FR and 463 IT cached units match the frozen German source exactly and pass the unit-level formatting contract before writes. Guarded arbitration dry-run and apply both report 334 findings, 263 unique corrected fields, 50 rejected findings and no unresolved decisions. German source hashes remain unchanged. The canonical model has zero errors and zero warnings.
+
+The whole-canonical formatting audit has 34 errors and 55 review signals. Within this campaign, nine errors are unchanged quotation styles in existing HTML segments not retranslated by this campaign; two are false positives caused by unbalanced dollar examples in the German sandbox section (the numbered paragraph exists in all languages). The other 23 errors are outside the selected object scope. `verification.json` records each scoped disposition: there are no unexplained newly introduced hard errors. This audit does not certify the semantic quality of unchanged historical content.

@@ -41,7 +41,7 @@ Se invece il dipolo è operato con una frequenza *inferiore* alla frequenza di r
 
 ---
 
-Per una frequenza *superiore* alla frequenza di risonanza, prevale invece l'effetto capacitivo della trappola. La trappola agisce quindi accorciando elettricamente e può persino essere risonante, ad esempio, a $\qty{14}{\mega\hertz}$. Anche questo effetto dovrebbe essere considerato nella progettazione di un dipolo a circuito trappola.
+Per una frequenza *superiore* alla frequenza di risonanza, prevale invece l'effetto capacitivo della trappola. La trappola agisce quindi accorciando elettricamente il dipolo e può persino essere risonante, ad esempio, a $\qty{14}{\mega\hertz}$. Anche questo effetto dovrebbe essere considerato nella progettazione di un dipolo a circuito trappola.
 
 [question:AG113]
 

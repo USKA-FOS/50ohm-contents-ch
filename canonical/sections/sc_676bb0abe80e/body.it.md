@@ -17,7 +17,7 @@ Possiamo immaginarlo come un sistema di coordinate e leggere la durata del perio
 [question:EI301]
 
 <tip>
-Per misurazioni semplici, molti oscilloscopi digitali hanno un tasto AUTO. Quando lo si preme, alcune impostazioni vengono applicate automaticamente e solitamente appare un'immagine stabile dei segnali applicati. La visualizzazione può essere spostata in orizzontale. Una manopola con questa funzione è spesso etichettata come X-Posizione. Per leggere la durata del periodo, si sposta un punto caratteristico come uno zero-crossing su una linea verticale della griglia e si conta quante parti di scala corrispondono a un periodo.
+Per misurazioni semplici, molti oscilloscopi digitali hanno un tasto AUTO. Quando lo si preme, alcune impostazioni vengono applicate automaticamente e solitamente appare un'immagine stabile dei segnali applicati. La visualizzazione può essere spostata in orizzontale. Una manopola con questa funzione è spesso etichettata come X-Posizione. Per leggere la durata del periodo, si sposta un punto caratteristico come un passaggio per lo zero su una linea verticale della griglia e si conta quante parti di scala corrispondono a un periodo.
 </tip>
 
 ---
@@ -42,7 +42,7 @@ $f = \dfrac{1}{\qty{250}{\nano\second}} = \qty{4}{\mega\hertz}$
 
 ---
 
-A volte i segnali vengono deformati involontariamente. Ciò accade, ad esempio, quando viene immessa una tensione d’ingresso troppo elevata in un amplificatore. Si dice allora che l'amplificatore è sovramodulato e il suo segnale di uscita è distorto. Distorsioni forti come nella figura [ref:e_oszilloskop_verzerrt] possono essere rilevate con un oscilloscopio. Per valutare i segnali audio nel radioamatoriale questo di solito è sufficiente.
+A volte i segnali vengono deformati involontariamente. Ciò accade, ad esempio, quando viene immessa una tensione d’ingresso troppo elevata in un amplificatore. Si dice allora che l'amplificatore è sovramodulato e il suo segnale di uscita è distorto. Distorsioni forti come nella figura [ref:e_oszilloskop_verzerrt] possono essere rilevate con un oscilloscopio. Per valutare i segnali audio nel settore radioamatoriale questo di solito è sufficiente.
 
 <margin>
 [photo:215:e_oszilloskop_verzerrt:segnale di ingresso sinusoidale (sopra) e segnale di uscita distorto di un amplificatore sovramodulato]

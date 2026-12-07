@@ -11,7 +11,7 @@ Cause frequenti
 
 <note>
 * Delimitare la fonte di disturbo
-* Spegnere i dispositivi
+* Spegnere gli apparecchi
 * Disinserire gli interruttori automatici
 * Il Powerline spesso ha filtri per le bande radioamatoriali, ma non è chiaro se ricevano anche gli aggiornamenti
 </note>
@@ -44,7 +44,7 @@ Cause frequenti
 
 * Disalimentare la propria abitazione o casa per escludere se stessi come fonte di disturbo
 * Redigere un protocollo dei disturbi
-* Documentare momento, tipo di disturbo e fonte presunta
+* Documentare il momento, tipo di disturbo e fonte presunta
 * Contattare il gruppo USKA EMC
 * Segnalare all'UFCOM
 

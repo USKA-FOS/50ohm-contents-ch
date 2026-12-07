@@ -5,7 +5,7 @@ La primissima misura in caso di disturbo della ricezione dovrebbe avvenire press
 [question:VU018]
 ---
 
-Se si può escludere la propria abitazione, si continua a cercare nel vicinato. Una volta individuata la fonte del disturbo, si dovrebbe cercare di stabilire se l'apparecchio disturbante supera i limiti consentiti. Se i limiti vengono rispettati, si può solo contare sulla volontà di collaborazione volontaria del vicino, poiché in linea di principio dobbiamo accettare i disturbi se l'apparecchio che li causa rispetta i requisiti legali.
+Se si può escludere la propria abitazione, si continua a cercare nel vicinato. Una volta individuata la fonte del disturbo, si dovrebbe cercare di stabilire se l'apparecchio disturbante supera i limiti consentiti. Se i limiti vengono rispettati, si può solo contare sulla volontà di collaborazione del vicino, poiché in linea di principio dobbiamo accettare i disturbi se l'apparecchio che li causa rispetta i requisiti legali.
 
 <tip>
   
@@ -28,6 +28,6 @@ Nella *misurazione di apparecchi disturbanti*, la USKA può supportare i suoi so
 Presso la [USKA](https://uska.ch/de/) ci sono specialisti EMC di livello 1 e di livello 2. Gli specialisti EMC di livello 1 sono responsabili nelle sezioni USKA per le questioni EMC dei soci di sezione e
 vengono supportati da un piccolo gruppo di specialisti EMC di livello 2 della USKA.
 
-Come ultima risorsa rimane la [segnalazione di guasto](https://www.egov.swiss/de/funk/stoerungsmeldung-beschrizione) all'UFCOM. Se non si può più evitare, ci si dovrebbe preparare di conseguenza. Può essere molto utile annotare quando si verificano quali disturbi, per poterlo comunicare all'UFCOM. Anche le fonti sospette dovrebbero essere indicate.
+Come ultima risorsa rimane la [segnalazione di guasto](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) all'UFCOM. Se non si può più evitare, ci si dovrebbe preparare di conseguenza. Può essere molto utile annotare quando si verificano quali disturbi, per poterli comunicare all'UFCOM. Anche le fonti sospette dovrebbero essere indicate.
 
 [question:VU020]

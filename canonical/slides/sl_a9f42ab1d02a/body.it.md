@@ -3,7 +3,7 @@
 ## Cause dei disturbi
 
 * Componenti di frequenza indesiderate, non sufficientemente soppresse
-* Apparecchi schermati o messi a terra in modo insufficiente
+* Apparecchi insufficientemente schermati o messi a terra in modo insufficiente
 * Le emissioni desiderate stesse
 
 ---
@@ -23,8 +23,8 @@
 ### Influenza disturbante
 
 <left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Afflusso tramite l'antenna ricevente]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Afflusso diretto in un apparecchio]
+[picture:744:stoerungen_vermeiden_einstrahlung:Irradiazione tramite l'antenna ricevente]
+[picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiazione diretta in un apparecchio]
 </left>
 <right>
 [picture:747:stoerungen_vermeiden_einstroemung:Afflusso tramite cavi di collegamento]
@@ -87,7 +87,7 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 ### 2° caso
 
 * L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* L'intensità di campo presso l'apparecchio interessato è inferiore alla compatibilità garantita dall'immunità ai disturbi
+* L'intensità di campo presso l'apparecchio interessato è inferiore al livello di compatibilità definito dall'immunità ai disturbi
 * L'apparecchio interessato *non rispetta l'immunità ai disturbi*
 * La responsabilità della risoluzione spetta al gestore dell'apparecchio interessato
 * Il radioamatore può continuare il funzionamento in trasmissione senza modifiche

@@ -1,4 +1,4 @@
-Nella valutazione della larghezza di banda di un'emissione radio, tra l'altro, si considera la larghezza di banda occupata. È definita nel regolamento delle radiocomunicazioni internazionale (Radio Regulations) dell'ITU al punto 1.153 e costituisce anche per il traffico radiofonico in Svizzera la base tecnica determinante.
+Nella valutazione della larghezza di banda di un'emissione radio, tra l'altro, si considera la larghezza di banda occupata. È definita nel regolamento internazionale delle radiocomunicazioni (Radio Regulations) dell'ITU al punto 1.153 e costituisce anche per il traffico radiofonico in Svizzera la base tecnica determinante.
 
 In questo caso, il $\qty{99}{\percent}$ della potenza di trasmissione deve trovarsi entro i limiti della larghezza di banda richiesta. Pertanto, al massimo lo $\qty{0,5}{\percent}$ della potenza di trasmissione può ricadere sulle gamme di frequenza adiacenti al di sotto e al di sopra del segnale trasmesso.
 

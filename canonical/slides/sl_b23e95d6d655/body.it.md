@@ -38,7 +38,7 @@
 [question:AH202]
 ---
 * La banda dei $\qty{40}{\meter}$ è una banda affidabile per le comunicazioni
-* Così come la banda dei $\qty{20}{\meter}$ è riservata agli HB9
+* Come la banda dei $\qty{20}{\meter}$ è riservata agli HB9
 * La banda dei $\qty{40}{\meter}$ è particolarmente adatta per le comunicazioni su lunghe distanze all'interno dell'Europa, ad esempio da Berna a Copenaghen
 
 ---

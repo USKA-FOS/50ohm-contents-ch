@@ -1,7 +1,7 @@
 ## Il primo passo
 
 <left>
-[photo:117:n_erste_schritte_transceiver:Un trasmettitore-ricevitore (apparecchio radio) per il radioamatoriale]
+[photo:117:n_erste_schritte_transceiver:Un trasmettitore-ricevitore (apparecchio radio) per l'attività radioamatoriale]
 </left>
 <right>
 * Chiunque può acquistare e possedere apparecchi radio
@@ -43,9 +43,9 @@ Andare in trasmissione (premere il tasto PTT)
 
 ### Conoscenze matematiche di base
 
-* Nel radioamatoriale sono necessarie conoscenze di base in matematica
-* In particolare le quattro operazioni e la proporzionalità
-* A seconda della classe, è necessaria più conoscenza
+* Nell'attività radioamatoriale sono necessarie conoscenze di base in matematica
+* In particolare le quattro operazioni e la regola del tre
+* A seconda della classe, sono necessarie maggiori conoscenze
 * Il corso fornisce supporto, ma non può trasmettere tutte le conoscenze necessarie
 
 ---

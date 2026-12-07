@@ -16,8 +16,8 @@
 ## Polarisation horizontale
 
 <left>
-* La position du champ E indique la polarisation
-* Si le champ E se propage horizontalement, on parle de polarisation horizontale
+* La position du champ électrique indique la polarisation
+* Si le champ électrique se propage horizontalement, on parle de polarisation horizontale
 * Cela dépend de la forme de construction de l'antenne
 </left>
 <right>
@@ -34,8 +34,8 @@
 ## Polarisation verticale
 
 <left>
-* La position du champ E indique la polarisation
-* Si le champ E se propage verticalement, on parle de polarisation verticale
+* La position du champ électrique indique la polarisation
+* Si le champ électrique se propage verticalement, on parle de polarisation verticale
 * Cela dépend de la forme de construction de l'antenne
 </left>
 <right>
@@ -49,8 +49,8 @@
 ## Polarisation circulaire
 
 <left>
-* La position du champ E indique la polarisation
-* Si le champ E se propage de manière circulaire, on parle de polarisation circulaire
+* La position du champ électrique indique la polarisation
+* Si le champ électrique se propage de manière circulaire, on parle de polarisation circulaire
 * Elle peut être tournante à droite ou à gauche
 * Cela dépend de la forme de construction de l'antenne
 </left>

@@ -39,7 +39,7 @@ Per trovare rapidamente un corrispondente radio
 * Tuttavia, può essere utilizzata l'intera area «SSB»
 
 ---
-## Aree di frequenza riservate
+## Bande di frequenza riservate
 
 * Uplink e downlink satellitari («satellite uplink», «satellite downlink»)
 * Beacon («beacons»)

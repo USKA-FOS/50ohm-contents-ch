@@ -1,6 +1,6 @@
 [index:Elektrisches Feld]
 
-Il fenomeno fisico che rende possibile il segnale radio è il campo elettromagnetico. Il fatto che questo campo possa propagarsi nello spazio vuoto, senza un mezzo di supporto, è stata una delle scoperte più significative del XIX secolo.
+Il fenomeno fisico che rende possibili i segnali radio è il campo elettromagnetico. Il fatto che questo campo possa propagarsi nello spazio vuoto, senza un mezzo di supporto, è stata una delle scoperte più significative del XIX secolo.
 
 <margin>
 Per lungo tempo la fisica ha creduto nell'esistenza di un «etere», presente ovunque, in cui le onde elettromagnetiche si propagano come il suono nell'aria. Questa idea era sbagliata, ma nel linguaggio comune il termine è rimasto, ad esempio, ci sediamo al ricevitore e *ascoltiamo nell'etere*.
@@ -33,7 +33,7 @@ Dall'equazione $E = \frac{U}{d}$ si ricava anche l'unità di misura dell'intensi
 
 ---
 
-Per calcolare l'intensità del campo elettrico in un condensatore a piastre, dobbiamo conoscere la tensione applicata e la distanza tra le piastre. I condensatori a piastre sono ampiamente utilizzati negli adattatori d'antenna.
+Per calcolare l'intensità del campo elettrico in un condensatore a piastre, dobbiamo conoscere la tensione applicata e la distanza tra le piastre. I condensatori a piastre sono ampiamente utilizzati negli accordatori d'antenna.
 
 <danger>
 In queste domande è essenziale prestare attenzione all'unità di misura corretta!
@@ -45,7 +45,7 @@ Qui si può semplicemente calcolare con la formula di cui sopra:
 
 $E = \frac{\qty{9}{\volt}}{\qty{0,6}{\centi\meter}} = \frac{\qty{9}{\volt}}{\qty{0,006}{\meter}} = \qty{1500}{\volt\per\meter}$
 
-Possiamo immaginarci un *condensatore a film* come un condensatore a piastre con piastre molto larghe, che sono state avvolte. Tra le piastre c'è però uno strato isolante, il *materiale dielettrico/isolante*. Esso aumenta la *capacità* del condensatore — la capacità di immagazzinare cariche. Tuttavia, il materiale dielettrico non influisce sul calcolo dell'intensità del campo all'interno.
+Possiamo immaginarci un *condensatore ad avvolgimento* come un condensatore a piastre con piastre molto larghe, che sono state avvolte. Tra le piastre c'è però uno strato isolante, il *materiale dielettrico/isolante*. Esso aumenta la *capacità* del condensatore — la capacità di immagazzinare cariche. Tuttavia, il materiale dielettrico non influisce sul calcolo dell'intensità del campo all'interno.
 
 [question:EB103]
 
@@ -53,9 +53,9 @@ Anche per questa domanda utilizziamo nuovamente la nostra formula:
 
 $E = \frac{\qty{300}{\volt}}{\qty{0,15}{\milli\meter}} = \frac{\qty{300}{\volt}}{\qty{0,00015}{\meter}} = \qty{2000000}{\volt\per\meter} = \qty{2000}{\kilo\volt\per\meter}$
 
-I materiali dielettrici possono sopportare solo un'intensità di campo elettrico limitata prima di perdere la loro capacità di isolamento. L'intensità di campo limite alla quale ciò avviene è chiamata anche *intensità di campo di perforazione*. Se conosciamo l'intensità di campo di perforazione e lo spessore del materiale dielettrico, possiamo calcolare la tensione massima che il condensatore può sopportare.
+I materiali dielettrici possono sopportare solo un'intensità di campo elettrico limitata prima di perdere la loro capacità di isolamento. L'intensità di campo limite alla quale ciò avviene è chiamata anche *intensità di campo di scarica disruptiva*. Se conosciamo l'intensità di campo di scarica disruptiva e lo spessore del materiale dielettrico, possiamo calcolare la tensione massima che il condensatore può sopportare.
 
-Se l'intensità di campo di perforazione è $E_d$ e lo spessore del materiale dielettrico è *d*, allora la tensione di rottura è:
+Se l'intensità di campo di scarica disruptiva è $E_d$ e lo spessore del materiale dielettrico è *d*, allora la tensione di scarica disruptiva è:
 
 $U_d =E_d \cdot d$
 

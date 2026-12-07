@@ -1,7 +1,7 @@
 Una tecnica particolare, spesso utilizzata dalle stazioni ricercate, è il traffico in split. In questo caso, la stazione ricercata riceve su una frequenza diversa da quella su cui trasmette. La stazione che chiama CQ annuncia il traffico in split indicando la frequenza o la banda di frequenza in cui riceve. Le indicazioni sono sempre fornite in $\unit{\kilo\hertz}$.
 
 <indepth>
-Un *vantaggio del traffico in split* è che la stazione particolare rimane chiaramente ricevibile e non finisce essa stessa «sommersa» nel pile-up.
+Un *vantaggio del traffico in split* è che la stazione ricercata rimane chiaramente ricevibile e non finisce essa stessa «sommersa» nel pile-up.
 </indepth>
 
 ---
@@ -24,7 +24,7 @@ Tuttavia, più spesso una stazione ricercata non indicherà solo una singola fre
 </margin>
 
 <indepth>
-Il *trucco della banda di frequenza* nel traffico in split è che nessuno sa su quale frequenza la stazione ricercata stia ascoltando in quel momento. Quindi bisogna scegliere a fortuna una frequenza da questo intervallo e rispondere lì. Per la stazione che chiama CQ, il vantaggio è che può distinguere meglio i singoli nominativi, poiché solo una piccola parte degli radioamatori interessati colpisce la frequenza corretta.
+Il *trucco della banda di frequenza* nel traffico in split è che nessuno sa su quale frequenza la stazione ricercata stia ascoltando in quel momento. Quindi bisogna scegliere a caso una frequenza da questo intervallo e rispondere lì. Per la stazione che chiama CQ, il vantaggio è che può distinguere meglio i singoli nominativi, poiché solo una piccola parte dei radioamatori interessati trova la frequenza corretta.
 </indepth>
 
 [question:BE309]

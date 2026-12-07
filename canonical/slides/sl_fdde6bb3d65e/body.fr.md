@@ -27,7 +27,7 @@
 ---
 [question:AF223]
 ---
-### Robustesse aux grands signaux IP3
+### Résistance aux signaux forts IP3
 
 * Point d'interception du troisième ordre IP3
 * Mesure du point où les produits de mélange indésirables du troisième ordre atteignent l'amplitude du signal d'entrée

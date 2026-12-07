@@ -12,7 +12,7 @@ In forma generale, la formula approssimativa è:
 
 $d = \frac{\sqrt{\frac{Z_0}{4\pi}\cdot P_{\textrm{EIRP}}}}{E}$
 
-Qui $Z_0$ indica l'impedenza d’onda dello spazio libero. Come abbiamo visto nel capitolo precedente, questa si avvicina, con l'aumentare della distanza dall'antenna, al valore del campo lontano
+Qui $Z_0$ indica l'impedenza d’onda dello spazio libero. Come abbiamo visto nel capitolo precedente, questa si avvicina, con l'aumentare della distanza dall'antenna, al valore in campo lontano
 
 $Z_0 \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 

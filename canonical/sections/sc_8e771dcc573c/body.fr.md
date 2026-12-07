@@ -19,7 +19,7 @@ Lien direct vers la [Notice sur le radioamateurisme](https://www.bakom.admin.ch/
 
 ---
 
-Le tableau [ref:n_besondere_anlaesse] montre qu'il existe une multitude de possibilités pour mener des activités radio. L'activation d'une station spéciale peut apporter beaucoup de plaisir tant à l'activant qu'aux collectionneurs. L'activant est l'opérateur d'une station spéciale. Le collectionneur essaie d'atteindre le plus grand nombre possible de ces stations spéciales.
+Le tableau [ref:n_besondere_anlaesse] montre qu'il existe une multitude de possibilités pour mener des activités radio. L'activation d'une station spéciale peut apporter beaucoup de plaisir tant à l'activateur qu'aux collectionneurs. L'activateur est l'opérateur d'une station spéciale. Le collectionneur essaie d'atteindre le plus grand nombre possible de ces stations spéciales.
 
 
 %TODO: HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26).

@@ -16,8 +16,8 @@
 ## Polarizzazione orizzontale
 
 <left>
-* La posizione del campo E indica la polarizzazione
-* Se il campo E si propaga orizzontalmente, si parla di polarizzazione orizzontale
+* La posizione del campo elettrico indica la polarizzazione
+* Se il campo elettrico si propaga orizzontalmente, si parla di polarizzazione orizzontale
 * Dipende dalla forma costruttiva dell'antenna
 </left>
 <right>
@@ -34,8 +34,8 @@
 ## Polarizzazione verticale
 
 <left>
-* La posizione del campo E indica la polarizzazione
-* Se il campo E si propaga verticalmente, si parla di polarizzazione verticale
+* La posizione del campo elettrico indica la polarizzazione
+* Se il campo elettrico si propaga verticalmente, si parla di polarizzazione verticale
 * Dipende dalla forma costruttiva dell'antenna
 </left>
 <right>
@@ -49,8 +49,8 @@
 ## Polarizzazione circolare
 
 <left>
-* La posizione del campo E indica la polarizzazione
-* Se il campo E si propaga circolarmente, si parla di polarizzazione circolare
+* La posizione del campo elettrico indica la polarizzazione
+* Se il campo elettrico si propaga circolarmente, si parla di polarizzazione circolare
 * È possibile la rotazione destrorsa e sinistrorsa
 * Dipende dalla forma costruttiva dell'antenna
 </left>

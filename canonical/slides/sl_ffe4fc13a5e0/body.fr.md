@@ -24,7 +24,7 @@
 | | | | Short Wave | SW |
 | | | | (Ondes courtes) | (OC) |
 | $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
-| | | | (Ultra haute fréquence) | (UHF) |
+| | | | (Onde ultracourte) | (UKW) |
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
 | | | | (Ondes décimétriques) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |

@@ -8,7 +8,7 @@ Poiché i filtri effettivamente disponibili non sono perfetti, le emissioni inde
 
 <indepth>
 % TODO: Rendere specifico per l'edizione
-Anche se i regolamenti del radioamatoriale richiedono solo in generale che le emissioni indesiderate siano limitate al minimo possibile, esistono norme che indicano valori limite specifici. Queste vengono trattate nella sezione [sec:unerwuenschte_aussendungen_3].
+Anche se i regolamenti radioamatoriali richiedono solo in generale che le emissioni indesiderate siano limitate al minimo possibile, esistono norme che indicano valori limite specifici. Queste vengono trattate nella sezione [sec:unerwuenschte_aussendungen_3].
 </indepth>
 
 [question:NJ201]

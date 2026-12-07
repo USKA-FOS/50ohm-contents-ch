@@ -19,7 +19,7 @@ I seguenti dati vengono solitamente annotati in un registro di stazione per ogni
 
 ---
 
-Molti radioamatori tengono volontariamente un registro di stazione. Può però anche succedere di ricevere un'ingiunzione dall'UFCOM che obbliga a tenere un registro di stazione, ad esempio per determinare le cause di interferenze o per chiarire questioni di frequenza.
+Molti radioamatori tengono volontariamente un registro di stazione. Può però anche succedere di ricevere un'ingiunzione dall'UFCOM che obbliga a tenere un registro di stazione, ad esempio per determinare le cause di disturbo o per chiarire questioni di frequenza.
 
 [question:BG101]
 [question:VN022]
@@ -44,13 +44,13 @@ Se ad esempio si passa da un registro di stazione tenuto manualmente su carta a 
 
 ---
 
-Nel registro di stazione, gli orari dovrebbero sempre essere inseriti nel tempo coordinato universale, solitamente indicato come *UTC* (da Universal Time Coordinated). Questo serve affinché l'orario dei collegamenti radio attraverso diversi fusi orari non debba essere convertito. Ad esempio, quando a Berlino sono le 8:00 ora locale, a New York sono solo le 2:00 ora locale. Per entrambi, però, sono le 07:00 UTC. Con l'UTC, in tutto il mondo è sempre la stessa ora.
+Nel registro di stazione, gli orari dovrebbero sempre essere inseriti nel tempo universale coordinato, solitamente indicato come *UTC* (da Universal Time Coordinated). Questo serve affinché l'orario dei collegamenti radio attraverso diversi fusi orari non debba essere convertito. Ad esempio, quando a Berlino sono le 8:00 ora locale, a New York sono solo le 2:00 ora locale. Per entrambi, però, sono le 07:00 UTC. Con l'UTC, in tutto il mondo è sempre la stessa ora.
 
 <indepth>
 Nel 1972 è stato introdotto l'UTC come tempo universale e uniforme in tutto il mondo.
 </indepth>
 
-Il modo in cui la nostra ora locale viene convertita in UTC dipende dal fatto che sia in vigore l'ora legale. Durante l'ora solare vale per noi il *tempo dell'Europa centrale (CET)*. Per convertirlo in UTC, bisogna sottrarre un'ora. Quando in estate viene utilizzato il *tempo estivo dell'Europa centrale (CEST)*, bisogna invece sottrarre due ore.
+Il modo in cui la nostra ora locale viene convertita in UTC dipende dal fatto che sia in vigore l'ora legale. Durante l'ora solare vale per noi l'*ora dell'Europa centrale (CET)*. Per convertirla in UTC, bisogna sottrarre un'ora. Quando in estate viene utilizzata l'*ora legale dell'Europa centrale (CEST)*, bisogna invece sottrarre due ore.
 
 Un esempio: a Winterthur sono le 9:00 CET. Per convertirlo in UTC, bisogna sottrarre un'ora. Sono quindi le 08:00 UTC. Se invece a Winterthur sono le 9:00 CEST, allora bisogna sottrarre due ore. Sono quindi le 7:00 UTC. Per convertire al contrario l'UTC in ora locale, bisogna aggiungere un'ora (CET) o due ore (CEST).
 

@@ -1,7 +1,7 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
 * Avec un journal de trafic (aussi appelé *journal de station*), on a la possibilité de documenter ses activités radio
-* Peut être tenu électroniquement ou manuscrit
+* Peut être tenu électroniquement ou sous forme manuscrite
 * La tenue d'un journal de trafic est facultative
 
 <note>

@@ -19,7 +19,7 @@
 </right>
 
 <note>
-Spiegare agli strati come ciò modifica la distanza di salto
+Spiegare come gli strati modificano la distanza di salto
 </note>
 
 ---

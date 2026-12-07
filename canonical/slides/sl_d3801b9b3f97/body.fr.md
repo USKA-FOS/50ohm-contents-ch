@@ -6,7 +6,7 @@
 <left>
 Ondes radio de
 * Antennes
-* Transceivers
+* émetteurs-récepteurs
 * Câbles d'alimentation
 </left>
 <right>

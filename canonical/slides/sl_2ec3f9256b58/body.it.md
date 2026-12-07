@@ -8,7 +8,7 @@
 
 * La classe è riconoscibile dalla cifra
 
-* Vedi [Scheda informativa sul radioamatoriale](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
+* Vedi [Scheda informativa sul servizio radioamatoriale](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
 
 <note>
 * In altri paesi - ma non in tutti - ci sono sistemi simili
@@ -38,7 +38,7 @@
 
 ## Autorizzazione
 
-* Dopo il superamento dell'esame, richiedere all'UFCOM sul portale eGovernment [Richiedere un nominativo per il radioamatoriale (persone private)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschrizione)
+* Dopo il superamento dell'esame, richiedere all'UFCOM sul portale eGovernment [Richiedere un nominativo per il servizio radioamatoriale (persone private)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 * Solo dopo è possibile iniziare l'attività radio
 * Il nominativo è personale e non è trasferibile
 

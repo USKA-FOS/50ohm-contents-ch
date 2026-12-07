@@ -1,13 +1,13 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
 * Pour les différentes bandes de radioamateur, les limites de bande et les puissances d'émission sont fixées
-* Les largeurs de bande autorisées se trouvent dans le règlement des radiocommunications
+* Les bandes passantes autorisées se trouvent dans le règlement des radiocommunications
 
 --- style="font-size: 0.7em;"
 
 <left>
 * Il faut être particulièrement attentif lors des émissions à proximité des limites des bandes de radioamateur
-* Supposons qu'un signal FM ait une largeur de $\qty{15}{\kilo\hertz}$ et que nous émettions sur $\qty{430}{\mega\hertz}$
+* Supposons qu'un signal FM ait une bande passante de $\qty{15}{\kilo\hertz}$ et que nous émettions sur $\qty{430}{\mega\hertz}$
 * Le signal d'émission se situe respectivement à $\qty{7,5}{\kilo\hertz}$ en dessous et au-dessus
 * Il s'étendrait donc de $\qty{429,9925}{\mega\hertz}$ à $\qty{430,0075}{\mega\hertz}$
 </left>

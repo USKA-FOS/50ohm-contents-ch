@@ -119,7 +119,7 @@ $B = \mu_0 \cdot \mu_r \cdot H$
 Dove $\mu_0$ corrisponde alla permeabilità del vuoto $\qty{1,2566e-6}{\volt\second\per\ampere\meter}$ e $\mu_r$ sta per la permeabilità relativa del materiale del nucleo nella bobina. Per l'aria viene utilizzato il fattore $1$ (vedi raccolta di formule - voce: Permeabilità del vuoto; permeabilità relativa).
 </indepth>
 
-Per schermare un campo magnetico serve un materiale magneticamente ben conduttivo, per esempio banda stagnata. La figura [ref:a_abschirmbecher] mostra un esempio di bobine con schermo. Gli schermi metallici contengono bobine con un nucleo in ferrite regolabile, che viene avvitato dall'alto attraverso l'apertura con un cacciavite. In questo modo cambia l'induttanza della bobina.
+Per schermare un campo magnetico serve un materiale magneticamente ben conduttivo, per esempio banda stagnata. La figura [ref:a_abschirmbecher] mostra un esempio di bobine con schermo. Gli schermi metallici contengono bobine con un nucleo in ferrite regolabile, che può essere avvitato o svitato dall'alto attraverso l'apertura con un cacciavite. In questo modo cambia l'induttanza della bobina.
 
 [question:AC210]
 

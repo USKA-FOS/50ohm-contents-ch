@@ -7,11 +7,11 @@
 
 La radioamatoriale non può essere utilizzata a fini economici. È quindi, ad esempio, vietato offrire l'uso della radioamatoriale dietro compenso o utilizzare la radioamatoriale per accordi in un'azienda, ad esempio come radio taxi.
 
-Sono inoltre esplicitamente vietate le *comunicazioni con rilevanza giuridica*. Due esempi:
+Sono inoltre esplicitamente vietate le *comunicazioni relative a negozi giuridici*. Due esempi:
 
 Lo scambio di informazioni sui prezzi è consentito («Utilizzo un Yaesu FT-991A. Attualmente costa circa 700 franchi sul mercato dell'usato.»). L'offerta concreta, la negoziazione o la conclusione di una vendita, invece, costituiscono un atto giuridico e sono quindi vietate («Ho un Yaesu FT-991A. Chi offre per primo 700 franchi lo ottiene. Affare?»).
 
-Le informazioni puramente associative senza incentivi finanziari sono normali attività radio («La nostra associazione organizza una festa. Siamo lieti di visitatori e aiutanti.»). La promessa di controprestazioni (buoni, denaro, prestazioni gratuite) rende però l'appello un'offerta con rilevanza giuridica non ammessa («La nostra associazione cerca ancora aiutanti per la festa. Chi dà una mano riceve vitto gratuito.»).
+Le informazioni puramente associative senza incentivi finanziari sono normali attività radio («La nostra associazione organizza una festa. Siamo lieti di accogliere visitatori e aiutanti.»). La promessa di controprestazioni (buoni, denaro, prestazioni gratuite) rende però l'appello un'offerta relativa a un negozio giuridico non ammessa («La nostra associazione cerca ancora aiutanti per la festa. Chi dà una mano riceve vitto gratuito.»).
 [question:VN016]
 
 

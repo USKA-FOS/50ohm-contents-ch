@@ -9,14 +9,14 @@
   * Bloque toutes les fréquences au-dessus et en dessous
 
 <note>
-* Ne pas générer de brouillage dans d'autres bandes radio
+* Ne pas générer de perturbations dans d'autres bandes radio
 * Ne pas perturber les voisins avec la radio et la télévision
 * Les filtres ne sont pas parfaits, donc limiter au minimum possible
 </note>
 
 ---
 
-* L'Office fédéral de la communication (OFCOM) suisse réglemente les exigences techniques applicables aux installations radio afin de prévenir les brouillages dans le spectre des fréquences. En radioamateurisme, des prescriptions strictes s'appliquent concernant les émissions indésirables (comme les harmoniques ou les oscillations parasites)
+* L'Office fédéral de la communication (OFCOM) suisse réglemente les exigences techniques applicables aux installations radio afin de prévenir les perturbations dans le spectre des fréquences. En radioamateurisme, des prescriptions strictes s'appliquent concernant les émissions indésirables (comme les harmoniques ou les oscillations parasites)
 * Les *émissions indésirables* doivent être limitées au minimum possible
 * Il existe d'autres normes et règlements pour les valeurs limites spécifiques, qui sont traités dans le cours HB9. (RIR, CEPT, ETSI)
 

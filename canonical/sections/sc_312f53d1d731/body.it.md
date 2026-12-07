@@ -1,10 +1,10 @@
-Nella sezione [sec:wellenlaenge] abbiamo appreso la relazione tra la frequenza ($f$) e la lunghezza d’onda ($\lambda$). Lì sono state fornite due equazioni dimensionali appositamente adattate.
+Nella sezione [sec:wellenlaenge] abbiamo appreso la relazione tra la frequenza ($f$) e la lunghezza d’onda ($\lambda$). Lì sono state fornite due equazioni tra grandezze appositamente adattate.
 % Inserire questa frase nella precedente quando le formule sono nella raccolta. "... dalla raccolta di formule per l'esame..."
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{oppure} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 <indepth>
-Le equazioni in cui è già indicata l'unità in cui devono essere espressi i valori si chiamano *equazioni dimensionali adattate*.
+Le equazioni in cui è già indicata l'unità in cui devono essere espressi i valori si chiamano *equazioni tra grandezze adattate*.
 </indepth>
 
 In realtà, però, si tratta di una sola equazione, rispettivamente risolta, nel primo caso, per la frequenza e, nel secondo caso, per la lunghezza d’onda.

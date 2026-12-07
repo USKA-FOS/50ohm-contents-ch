@@ -28,7 +28,7 @@ I seguenti dati vengono solitamente registrati in un registro di stazione per og
 Può però anche accadere di ricevere un'ingiunzione dall'UFCOM che obbliga a tenere un registro di stazione.
 
 * Per indagare sulle cause di interferenze
-* Per chiarire questioni di frequenza
+* Per chiarire questioni tecniche relative alla frequenza
 
 ---
 

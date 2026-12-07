@@ -1,7 +1,7 @@
 %ARK: Grundhelvetisierung durchgeführt 
 
 <left>
-[picture:716:n_Wasserfall0:Segnale di una stazione radio AM (voce / musica)]
+[picture:716:n_Wasserfall0:Segnale di un trasmettitore radio AM (voce / musica)]
 </left>
 <right>
 * Il segnale di modulazione viene modulato sulla portante modificando l'ampiezza

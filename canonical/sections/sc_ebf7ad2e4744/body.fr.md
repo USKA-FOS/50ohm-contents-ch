@@ -43,12 +43,12 @@ L’origine de nombreuses abréviations se trouve dans la télégraphie Morse. L
 </webmargin>
 
 
-L’origine du radioamateurisme se trouve aux États-Unis. C’est pourquoi beaucoup de nos termes techniques viennent de l’anglais américain, par exemple *transmitter* au lieu d’émetteur et *receiver* au lieu de récepteur. Le *transmitter* est abrégé TX, le *receiver* RX et le *transceiver*, c’est-à-dire l’émetteur-récepteur, TRX.
+L’origine du radioamateurisme se trouve aux États-Unis. C’est pourquoi beaucoup de nos termes techniques viennent de l’anglais américain, par exemple transmitter au lieu d’émetteur et receiver au lieu de récepteur. Le transmitter est abrégé TX, le receiver RX et le transceiver, c’est-à-dire l’émetteur-récepteur, TRX.
 
 [question:BB106]
 
-Nous avons déjà rencontré l’abréviation CW pour *Continuous Wave*, généralement utilisée pour la télégraphie Morse par mise en marche et arrêt d’une porteuse haute fréquence.
+Nous avons déjà rencontré l’abréviation CW pour Continuous Wave, généralement utilisée pour la télégraphie Morse par mise en marche et arrêt d’une porteuse haute fréquence.
 
 [question:BB107]
 
-Nous avons déjà abordé une série d’abréviations de la télégraphie : le « R » (*received*, ou *roger*) comme accusé de réception au début d’un échange est l’un des rares signes utilisés exclusivement en télégraphie. Il en va de même pour le signe « K ». Un moyen mnémotechnique est « Kommen » comme invitation à transmettre. Pour « BK », « *B*rea*k* » s’impose comme aide-mémoire. Le tableau [ref:n_abkuerzungen] résume à nouveau les principales abréviations pour l’examen.
+Nous avons déjà abordé une série d’abréviations de la télégraphie : le « R » (received, ou roger) comme accusé de réception au début d’un échange est l’un des rares signes utilisés exclusivement en télégraphie. Il en va de même pour le signe « K ». Un moyen mnémotechnique est « Kommen » comme invitation à transmettre. Pour « BK », « *B*rea*k* » s’impose comme aide-mémoire. Le tableau [ref:n_abkuerzungen] résume à nouveau les principales abréviations pour l’examen.

@@ -1,6 +1,6 @@
 Nella modulazione di ampiezza (AM) e nella SSB, l'informazione da trasmettere viene trasmessa attraverso una variazione dell'ampiezza della portante a radiofrequenza. Nel capitolo [sec:fm] abbiamo già appreso che nella modulazione di frequenza (FM) l'ampiezza della portante rimane invece costante - l'informazione viene qui trasmessa attraverso una variazione della frequenza istantanea della portante.
 
-La figura [ref:e_frequenzmodulation_t] mostra l'andamento temporale di un segnale FM con ampiezza costante. Un segnale FM è quindi riconoscibile dal fatto che l'ampiezza della portante rimane (idealizzata) costante, mentre la sua frequenza istantanea cambia continuamente in dipendenza dal segnale di modulazione.
+La figura [ref:e_frequenzmodulation_t] mostra l'andamento temporale di un segnale FM con ampiezza costante. Un segnale FM è quindi riconoscibile dal fatto che l'ampiezza della portante rimane (idealizzata) costante, mentre la sua frequenza istantanea cambia continuamente in funzione del segnale di modulazione.
 
 <margin>
 [picture:906:e_frequenzmodulation_t:Andamento temporale di un segnale FM]

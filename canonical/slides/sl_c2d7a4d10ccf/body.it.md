@@ -25,7 +25,7 @@
 
 ### Presa in carico da parte di un'organizzazione di soccorso
 
-* Se la chiamata di soccorso viene risposta da un'organizzazione di soccorso, ci si tiene in disparte per non disturbare il traffico radio.
+* Se la chiamata di soccorso viene presa in carico da un'organizzazione di soccorso, ci si tiene in disparte per non disturbare il traffico radio.
 * Seguire le istruzioni della stazione che ha lanciato l'allarme o di una centrale operativa.
 
 ---
@@ -72,10 +72,10 @@ Il dipartimento per le comunicazioni di emergenza del DARC fornisce raccomandazi
 
 ### Segnali di soccorso
 
-* I segnali di soccorso al di fuori del radioamatoriale sono SOS e MAYDAY.
+* I segnali di soccorso al di fuori dell'attività radioamatoriale sono SOS e MAYDAY.
   * In radiotelefonia «Mayday», in telegrafia «SOS».
 * Segnali di urgenza e sicurezza: PAN PAN e SÉCURITÉ.
-* Questi segnali sono riservati alla radio marittima e aeronautica e non possono essere utilizzati nel radioamatoriale.
+* Questi segnali sono riservati alla radio marittima e aeronautica e non possono essere utilizzati nell'attività radioamatoriale.
 * È comunque possibile lanciare chiamate di soccorso, ad esempio con i termini «Notfall» o «Emergency».
 
 ---
@@ -98,7 +98,7 @@ Il dipartimento per le comunicazioni di emergenza del DARC fornisce raccomandazi
 
 ### Frequenze per le comunicazioni di emergenza
 
-L'IARU ha stabilito i seguenti piani di banda per la Regione ITU 1 le seguenti frequenze per le comunicazioni di emergenza, che devono essere mantenute libere per il traffico di emergenza:
+L'IARU ha stabilito per la Regione ITU 1 le seguenti frequenze per le comunicazioni di emergenza nei piani di banda, che devono essere mantenute libere per il traffico di emergenza:
 % TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
 * $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$.
 * $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$.

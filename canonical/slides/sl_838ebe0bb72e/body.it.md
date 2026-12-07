@@ -5,7 +5,7 @@
 ### Violazioni e conseguenze
 
 * Le violazioni delle disposizioni dell'UFCOM possono essere sanzionate.
-* Possibili misure sono ammonizioni, multe, confisca delle apparecchiature
+* Possibili misure sono ammonizioni, multe, confisca degli apparecchi
 * Restrizioni operative o addirittura un divieto di esercizio
 
 ---

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "human_validated_pending_canonical_import",
+  "stage": "human_validated_applied_on_integration_branch",
   "generated_at": "2026-12-07T16:55:08.278833+00:00",
   "reviewer": "Codex",
   "review_sha256": "4c618cb00a389a7787935493a1ea8b263e190a29181dc8b3d3582bd3ef7f6f29",
@@ -15,7 +15,7 @@
   "human_decision_count": 0,
   "pending_findings": [],
   "provider_calls": 0,
-  "canonical_applied": false,
+  "canonical_applied": true,
   "method": "Every finding examined against German source, candidate, glossary and DARCdown syntax. Independent corrections merged by field. Original Luna proposals retained unchanged.",
   "checks": [
     {
@@ -20440,5 +20440,6 @@
       122,
       123
     ]
-  }
+  },
+  "validated_workbook_sha256": "1a09895ed0ceb6a526a0e6bace34f7e25f92671dc93a7d034474699c3867c6bb"
 }

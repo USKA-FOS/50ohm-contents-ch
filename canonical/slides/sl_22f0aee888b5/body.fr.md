@@ -34,7 +34,7 @@ La parole peut aussi être transmise numériquement
 </right>
 
 <note>
-Sans autorisation pour une station télécommandée, un hotspot ne peut être exploité qu'en tant que station occupée, c'est-à-dire avec arrêt lorsqu'il n'est pas surveillé
+Sans autorisation pour une station télécommandée, un hotspot ne peut être exploité qu'en tant que station avec opérateur, c'est-à-dire avec arrêt lorsqu'il n'est pas surveillé
 </note>
 
 --- style="font-size: smaller;"
@@ -44,7 +44,7 @@ Time Division Multiple Access – multiplexage temporel
 
 <left>
 * Les signaux vocaux sont convertis en flux de données avant la transmission
-* Transmission de plusieurs flux de données en succession rapide
+* Transmission de plusieurs flux de données en succession rapide et alternée
 * Deux liaisons vocales ou plus utilisent quasiment simultanément la même fréquence
 </left>
 <right>

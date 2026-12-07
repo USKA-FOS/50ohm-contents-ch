@@ -1,5 +1,5 @@
 
-Affinché il ricevitore possa sintonizzarsi sull'inizio della trasmissione e sapere da dove iniziare a decodificare il segnale, nella maggior parte dei metodi viene eseguita preventivamente una sincronizzazione. In questo modo, trasmettitore e ricevitore sono d'accordo e la corrispondenza temporale è stabilita.
+Affinché il ricevitore possa sincronizzarsi con l'inizio della trasmissione e sapere da dove iniziare a decodificare il segnale, nella maggior parte dei metodi viene eseguita preventivamente una sincronizzazione. In questo modo, trasmettitore e ricevitore sono d'accordo e la corrispondenza temporale è stabilita.
 
 <wordorigin>
 **Spiegazione del termine:**
@@ -8,7 +8,7 @@ Affinché il ricevitore possa sintonizzarsi sull'inizio della trasmissione e sap
 </wordorigin>
 
 <indepth>
-Affinché un ricevitore possa riprodurre correttamente i dati, deve essere eseguita con successo una
+Affinché un ricevitore possa riprodurre correttamente i dati, devono essere eseguite con successo una
 
 - sincronizzazione di bit e una
 - sincronizzazione di parola.

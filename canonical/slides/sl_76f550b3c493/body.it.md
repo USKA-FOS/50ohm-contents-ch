@@ -32,14 +32,14 @@
 ---
 [question:EB102]
 ---
-## Condensatore avvolto
+## Condensatore ad avvolgimento
 
 <left>
-* In un condensatore avvolto, tra le due piastre come rivestimenti metallici viene inserito un isolante come *materiale dielettrico/isolante*
+* In un condensatore ad avvolgimento, tra le due piastre come rivestimenti metallici viene inserito un isolante come *materiale dielettrico/isolante*
 * Vantaggi: risparmio di spazio e possibilità di una superficie delle piastre maggiore
 </left>
 <right>
-[picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore avvolto]
+[picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore ad avvolgimento]
 </right>
 ---
 [question:EB103]

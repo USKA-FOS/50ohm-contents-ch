@@ -14,7 +14,7 @@ I 10 minuti non devono essere misurati con un cronometro. Nella pratica radioama
 </tip>
 
 <law>
-[VVNF Art. 2, Abs. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[OUUS Art. 2, Abs. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
  
 In altri paesi possono valere regole diverse.
 Ad esempio, in Liechtenstein, Germania e Austria deve essere annunciato anche alla fine del collegamento.

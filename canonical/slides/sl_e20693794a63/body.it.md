@@ -20,7 +20,7 @@ I dettagli seguiranno nel corso HB9, ci concentriamo sulle proprietà positive:
 Ma: dove c'è luce, c'è anche ombra.
 
 * A causa delle alte frequenze possono verificarsi *disturbi ad alta frequenza*, particolarmente fastidiosi nella gamma delle onde corte.
-* Per gli alimentatori progettati per il radioamatoriale questo non è più un problema, mentre lo è per gli alimentatori nell'elettronica di consumo.
+* Per gli alimentatori progettati per l'uso radioamatoriale questo non è più un problema, mentre lo è per gli alimentatori nell'elettronica di consumo.
 
 ---
 

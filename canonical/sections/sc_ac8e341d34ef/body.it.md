@@ -1,4 +1,4 @@
-Nella sezione [sec:verkuerzungsfaktor_1] abbiamo conosciuto il fattore di velocità. Conoscendo il fattore di velocità, la lunghezza dell'antenna di un dipolo a mezz'onda o di un braccio a quarto d'onda di un'antenna si calcola facilmente moltiplicando la metà o un quarto della lunghezza d’onda per il fattore di velocità (solitamente $\num{0,95}$).
+Nella sezione [sec:verkuerzungsfaktor_1] abbiamo conosciuto il fattore di velocità. Conoscendo il fattore di velocità, la lunghezza dell'antenna di un dipolo a semionda o di un braccio a quarto d'onda di un'antenna si calcola facilmente moltiplicando la metà o un quarto della lunghezza d’onda per il fattore di velocità (solitamente $\num{0,95}$).
 
 [question:AG101]
 [question:AG102]

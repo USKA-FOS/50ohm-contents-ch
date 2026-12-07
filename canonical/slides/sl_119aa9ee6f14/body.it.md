@@ -3,12 +3,12 @@
 * Assegnazione individuale
   * A un'azienda, ad es. radio operativa
 * Assegnazione generale
-  * Pubblico o a un determinato gruppo di persone, ad es. radioamatori
+  * Al pubblico o a un determinato gruppo di persone, ad es. radioamatori
 * Documentato nel Piano nazionale di assegnazione delle frequenze (NaFZ) dell'UFCOM
 
 ---
 
-* Il radioamatoriale può essere svolto solo sulle frequenze assegnate
+* L'attività radioamatoriale può essere svolta solo sulle frequenze assegnate
 * Le bande di frequenza sono sì concordate a livello internazionale
 * *Ma* le disposizioni nazionali sono determinanti
 
@@ -19,7 +19,7 @@
 ---
 ## Bande di frequenza per il servizio di radioamatore
 
-* Sono regolamentate in Svizzera nell'allegato 4 della *VVNF*
+* Sono regolamentate in Svizzera nell'allegato 4 della *OUUS*
 * Due tabelle: Licenza radioamatoriale (HB9) e NOVICE (HB3)
 * Trasmissione solo sulle frequenze assegnate alla licenza
 
@@ -38,11 +38,11 @@
 ## Tabella di riferimento
 
 <left>
-[photo:1004:hb9_frequenze:Estratto della tabella di riferimento]
+[photo:1004:hb9_frequenzen:Estratto della tabella di riferimento]
 </left>
 <right>
-* Allegato 4 VVNF = «tabella di riferimento»
-* Viene emesso durante l'esame
+* Allegato 4 OUUS = «tabella di riferimento»
+* Viene consegnata durante l'esame
 * Non imparare a memoria, ma saperlo leggere correttamente
 </right>
 

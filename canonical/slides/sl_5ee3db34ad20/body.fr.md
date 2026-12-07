@@ -144,15 +144,15 @@ C'est pourquoi dans cet exemple, la plage de tension est divisée par 15 et non 
 [question:AF610]
 
 ---
-## Convertisseurs A/N et N/A dans la RSD
+## Convertisseurs A/N et N/A dans le SDR
 
 * Les convertisseurs A/N numérisent les signaux d'entrée analogiques
 * Les échantillons peuvent ensuite être traités digitalement
 * Les convertisseurs N/A en génèrent à nouveau des signaux analogiques si nécessaire
-* Ce principe est utilisé à de nombreux endroits dans les récepteurs et émetteurs-récepteurs RSD
+* Ce principe est utilisé à de nombreux endroits dans les récepteurs et émetteurs-récepteurs SDR
 
 <note>
-Une RSD est un exemple typique de l'interaction entre la conversion A/N, le traitement digital du signal et la conversion N/A.
+Une SDR est un exemple typique de l'interaction entre la conversion A/N, le traitement digital du signal et la conversion N/A.
 
 Le signal analogique est d'abord numérisé. Ensuite, par exemple, le filtrage, la démodulation ou la modulation peuvent être effectués digitalement. Si un signal analogique doit ensuite être généré à nouveau, un convertisseur N/A est utilisé.
 </note>

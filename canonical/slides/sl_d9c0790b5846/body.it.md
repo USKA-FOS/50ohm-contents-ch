@@ -18,7 +18,7 @@
 
 ## Affiliazione USKA
 
-* USKA = L'organizzazione svizzera di radioamatoriale
+* USKA = L'organizzazione svizzera di radioamatori
 * L'associazione di radioamatori per i radioamatori svizzeri
 * Si impegna per le frequenze, la formazione e la nuova generazione
 * Un'adesione sostiene attivamente questo lavoro
@@ -28,7 +28,7 @@
 ## Sezioni USKA (gruppi locali)
 
 * Trova la [sezione](https://uska.ch/de/funkamateure/die-uska/sektionen/) più vicina sul sito web dell'USKA
-* I membri locali facilitano l'ingresso nel hobby
+* I membri locali facilitano l'ingresso nell'hobby
 * Le sezioni («gruppi locali») organizzano incontri regolari
 
 ---
@@ -36,7 +36,7 @@
 ## Membri collettivi dell'USKA
 
 * Sono [associazioni di radioamatori](https://uska.ch/de/funkamateure/die-uska/kollektivmitglieder/) affiliate all'USKA
-* Associazioni indipendenti, squadre di contest, stazioni club di università e altre istituzioni con un legame con la radioamatoriale
+* Associazioni indipendenti, squadre di contest, stazioni club di università e altre istituzioni con un legame con l'attività radioamatoriale
 
 ---
 

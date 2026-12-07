@@ -1,7 +1,7 @@
 ## International Amateur Radio Union
 
 * Regroupement d'associations nationales de radioamateurs
-* *Cohabitation mondiale ordonnée des différents modes de fonctionnement dans les bandes radioamateurs*
+* *Cohabitation mondiale ordonnée des différents modes de fonctionnement dans les bandes radioamateur*
 * Publient un plan de bandes IARU
 * Les radioamateurs doivent le respecter
 

@@ -19,7 +19,7 @@
 </right>
 
 <note>
-Expliquer aux couches comment cela modifie la distance de saut
+Expliquer comment les couches modifient la distance de saut
 </note>
 
 ---

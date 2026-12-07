@@ -33,10 +33,10 @@ In una linea di $\frac{\lambda}{4}$ *aperta* all'estremità, l'impedenza all'est
 
 [question:AG411]
 
-Viceversa, una linea *cortocircuitata* all'estremità possiede all'estremità della linea l'impedanza $\qty{0}{\ohm}$. Dopo una distanza di $\frac{\lambda}{4}$ all'ingresso della linea si presenta un massimo di tensione e un minimo di corrente. L'impedenza di ingresso diventa quindi molto grande ($Z_\mathrm{in} \rightarrow \infty$). Un cortocircuito all'estremità della linea viene così trasformato approssimativamente in un circuito aperto da una linea lunga $\frac{\lambda}{4}$.
+Viceversa, una linea *cortocircuitata* all'estremità possiede all'estremità della linea l'impedenza $\qty{0}{\ohm}$. Dopo una distanza di $\frac{\lambda}{4}$ all'ingresso della linea si presenta un massimo di tensione e un minimo di corrente. L'impedenza di ingresso diventa quindi molto grande ($Z_\mathrm{in} \rightarrow \infty$). Un cortocircuito all'estremità della linea viene così trasformato approssimativamente in un circuito aperto da una linea lunga $\frac{\lambda}{4}$.
 
 <indepth>
-Il comportamento di una linea di $\frac{\lambda}{4}$ può essere paragonato anche a quello di circuiti risonanti. Una linea di $\frac{\lambda}{4}$ aperta possiede all'ingresso un'impedenza molto piccola e si comporta lì in modo simile a un *circuito risonante serie in risonanza*. Una linea di $\frac{\lambda}{4}$ cortocircuitata possiede invece all'ingresso un'impedenza molto grande e si comporta in modo simile a un *circuito risonante parallelo in risonanza*.
+Il comportamento di una linea di $\frac{\lambda}{4}$ può essere paragonato anche a quello di circuiti oscillanti. Una linea di $\frac{\lambda}{4}$ aperta possiede all'ingresso un'impedenza molto piccola e si comporta lì in modo simile a un *circuito oscillante serie in risonanza*. Una linea di $\frac{\lambda}{4}$ cortocircuitata possiede invece all'ingresso un'impedenza molto grande e si comporta in modo simile a un *circuito oscillante parallelo in risonanza*.
 </indepth>
 
 Nella prossima sezione [sec:impedanztransformation] esamineremo come effettuare trasformazioni di impedenza mirate con l'aiuto di linee di $\frac{\lambda}{4}$.

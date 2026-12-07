@@ -35,7 +35,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 * La corrente di riposo risulta dalla scelta del punto di funzionamento
 * Scorre anche senza segnale di ingresso
 * Influenza l'efficienza di un amplificatore
-* Aumenta la potenza dissipata termica
+* Aumenta la potenza termica dissipata
 * Riduce il rendimento
 
 --- style="font-size: smaller;"

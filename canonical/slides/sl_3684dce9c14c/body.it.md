@@ -1,6 +1,6 @@
 ## Normalmente
 * Il radioamatore gestisce la propria stazione in loco
-* Determina la frequenza, il momento e la durata delle trasmissioni
+* Determina la frequenza, il momento e la durata delle emissioni
 
 <fragment>
 Inoltre: stazioni telecomandate e non presidiate

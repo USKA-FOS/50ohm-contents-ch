@@ -1,6 +1,6 @@
 È anche possibile distribuire un flusso di dati su più portanti, che si trovano su frequenze diverse ma vicine. Tuttavia, le portanti non possono essere posizionate arbitrariamente vicine tra loro, poiché a causa delle inevitabili bande laterali, hanno una certa larghezza.
 
-Nella tecnica di multiplazione di frequenza ortogonale (Orthogonal Frequency-Division Multiplexing, OFDM), le singole portanti vengono ora posizionate esattamente alla distanza in cui un'interferenza reciproca (il cosiddetto «diafonia») viene evitata il più possibile.
+Nella tecnica di multiplazione di frequenza ortogonale (Orthogonal Frequency-Division Multiplexing, OFDM), le singole portanti vengono ora posizionate esattamente alla distanza in cui un'interferenza reciproca (la cosiddetta «diafonia») viene evitata il più possibile.
 
 Più alta è la velocità di simbolo per portante, maggiore deve essere la distanza tra le portanti. Per questo motivo, spesso si sceglie una velocità di simbolo più piccola per ogni singola portante, in modo che possano trovare posto più portanti. La quantità di informazione trasmessa rimane qui la stessa, perché sebbene per portante possa essere trasmessa meno informazione, possono essere utilizzate più portanti affiancate. Una maggiore distanza tra le portanti è ad esempio utile per rendere il segnale più tollerante agli errori di frequenza, sia a causa di deviazioni di frequenza tra trasmettitore e ricevitore, sia a causa dell'effetto Doppler con trasmettitori o ricevitori in movimento.
 

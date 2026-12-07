@@ -23,7 +23,7 @@
 <left>
 * Il diodo a capacità variabile utilizza la capacità attraverso la zona di carica spaziale
 * Non deve scorrere corrente continua
-* Viene operato in polarizzazione inversa
+* Viene utilizzato in polarizzazione inversa
 </left>
 <right>
 <fragment>
@@ -43,7 +43,7 @@ Più negativa è la tensione del diodo, più si espande la zona di carica spazia
 * $\rightarrow$ *Clipping*
 
 <note>
-Le tensioni di soglia sono materia del corso HB3
+Le tensioni di soglia fanno parte del programma del corso HB3
 </note>
 
 --- style="font-size: smaller;"

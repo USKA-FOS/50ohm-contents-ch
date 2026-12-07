@@ -1,4 +1,4 @@
-**50ohm.uska.ch est encore en structure.**
+**50ohm.uska.ch est encore en cours de structuration.**
 
 La version en langue allemande est actuellement en cours de traitement.
 Les versions française et italienne suivront ensuite.

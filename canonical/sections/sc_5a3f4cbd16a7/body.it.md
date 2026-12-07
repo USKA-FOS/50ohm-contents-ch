@@ -1,6 +1,6 @@
 %Durante la lavorazione, notare che BE116 viene riattivato, o ritorna, o rimane. (è stato cancellato per errore)
 
-Nella radioamatoriale si svolgono anche competizioni, chiamate *contest*. In sintesi, l'obiettivo di ogni contest è stabilire il maggior numero possibile di collegamenti radio in un tempo limitato. I contest servono per la competizione sportiva, ma anche per migliorare la propria stazione radioamatoriale e la procedura operativa. Ogni contest è soggetto a regole, stabilite dall'organizzatore in un *bando*.
+Nell'attività radioamatoriale si svolgono anche competizioni, chiamate *contest*. In sintesi, l'obiettivo di ogni contest è stabilire il maggior numero possibile di collegamenti radio in un tempo limitato. I contest servono per la competizione sportiva, ma anche per migliorare la propria stazione radioamatoriale e la procedura operativa. Ogni contest è soggetto a regole, stabilite dall'organizzatore in un *bando*.
 
 <indepth>
 I contest si svolgono su diverse bande e con varie modalità di trasmissione. A seconda del bando, si possono contattare tutti i partecipanti o solo determinate stazioni. In alcuni contest, determinate stazioni, ad esempio di un paese o di una regione specifica, danno più punti. In altri contest, come nel Fieldday-Contest della IARU Region 1, si viene valutati solo con una stazione portatile.
@@ -8,7 +8,7 @@ I contest si svolgono su diverse bande e con varie modalità di trasmissione. A 
 
 ---
 
-Le chiamate nell'ambito di un contest contengono sempre l'indicazione «Contest» o in telegrafia «Test». Da ciò si riconosce immediatamente che la stazione che chiama partecipa a un contest. Ad esempio, se HB9HQ partecipa portatile al popolare Fieldday-Contest in telegrafia, la sua chiamata potrebbe essere «CQ FD HB9HQ/P TEST».
+Le chiamate nell'ambito di un contest contengono sempre l'indicazione «Contest» o in telegrafia «Test». Da ciò si riconosce immediatamente che la stazione che chiama partecipa a un contest. Ad esempio, se HB9HQ partecipa portatile al popolare Fieldday-Contest in telegrafia, il suo nominativo potrebbe essere «CQ FD HB9HQ/P TEST».
 
 <indepth>
 In telegrafia, *TEST* non significa che qualcuno stia effettuando una prova, ad esempio testando la propria antenna, ma indica la partecipazione a un contest.

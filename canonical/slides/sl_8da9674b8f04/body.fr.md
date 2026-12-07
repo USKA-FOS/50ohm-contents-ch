@@ -2,7 +2,7 @@
 
 ### Le trafic split en détail
 
-* Le trafic split est la méthode la plus utilisée pour permettre à de nombreux appels d'établir une liaison.
+* Le trafic split est la méthode la plus utilisée pour permettre à de nombreux appelants d'établir une liaison.
 * Dans ce cas, la station recherchée reçoit sur une fréquence différente de celle sur laquelle elle émet.
 * La station qui appelle CQ annonce le trafic split en indiquant la fréquence ou la bande de fréquences sur laquelle elle reçoit.
 * Les indications sont toujours données en kHz.

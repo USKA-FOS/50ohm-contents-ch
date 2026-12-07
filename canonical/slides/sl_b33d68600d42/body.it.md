@@ -29,7 +29,7 @@ Maggiori informazioni nelle prossime sezioni
 
 * Tutti gli *impianti radio prodotti in serie e disponibili in commercio* devono rispettare i *requisiti e le norme fondamentali
 * Dichiarazione di conformità UE (*marchio CE*) da redigere prima dell'immissione sul mercato
-* Solo allora gli impianti forniti dal mercato possono essere messi in funzione
+* Solo allora gli impianti messi a disposizione sul mercato possono essere messi in funzione
 
 <note>
 * Apparecchi radioamatoriali prodotti commercialmente

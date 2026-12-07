@@ -5,7 +5,7 @@
 
 ---
 
-* Nella pratica, le velocità di trasmissione dati raggiungibili differiscono notevolmente a seconda della procedura di trasmissione e delle condizioni radio.
+* Nella pratica, le velocità di trasmissione dati raggiungibili differiscono notevolmente a seconda del metodo di trasmissione e delle condizioni radio.
 * WLAN e 5G supportano, in condizioni ottimali, velocità di trasmissione dati fino all'ordine dei gigabit al secondo.
 * FT8, invece, può essere utilizzato anche in condizioni difficili, ma trasmette solo pochi bit al secondo.
 

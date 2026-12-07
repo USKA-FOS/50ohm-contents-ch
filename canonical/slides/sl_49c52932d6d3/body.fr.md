@@ -1,10 +1,10 @@
 <left>
-[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:Carte QSL de la station de club avec l'indicatif spécial DA200TF à l'occasion du 200e anniversaire de Theodor Fontane]
+[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:Carte QSL de la station de club avec l'indicatif d'appel spécial DA200TF à l'occasion du 200e anniversaire de Theodor Fontane]
 </left>
 <right>
-* Les associations de radioamateurs peuvent demander des indicatifs spéciaux avec un suffixe de 4 à 7 caractères
+* Les associations de radioamateurs peuvent demander des indicatifs d'appel spéciaux avec un suffixe de 4 à 7 caractères
 * Par ex. pour des événements historiques, des fêtes de ville ou des événements sportifs
-* Le monde entier de la radioamateur peut participer à l'événement
+* Le monde entier du radioamateurisme peut participer à l'événement
 </right>
 
 ---
@@ -19,14 +19,14 @@
 
 ## International
 * Il peut aussi y avoir des stations spéciales à l'étranger
-* Les indicatifs peuvent avoir d'autres prescriptions
+* Les indicatifs d'appel peuvent avoir d'autres prescriptions
 
 --- style="font-size: 0.7em;"
-| l: Indicatif | l: Attribution | X: Événement |
+| l: Indicatif d’appel | l: Attribution | X: Événement |
 | DL1250BRET | 2017 | 1250 ans de la ville de Bretten |
 | DL500BIER | 2016 | 500 ans de la loi de pureté allemande sur la bière |
 | DF13DEJU | 2019 | Premier vol du Junkers F 13 |
-| DL73AFUG | 2022 | 73e anniversaire de la loi sur la radioamateur |
+| DL73AFUG | 2022 | 73e anniversaire de la loi sur le radioamateurisme |
 | DB50AFZ | 2022 | 50 ans du centre de radioamateur |
 | DP44N44T | 2022 | 44 ans de la section locale N44 |
 | DC0YOTA | 2021 | Youngsters On The Air |

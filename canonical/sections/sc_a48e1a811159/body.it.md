@@ -1,4 +1,4 @@
-I nominativi personali sono i più comunemente assegnati. In Svizzera esistono due diverse classi di autorizzazione, ciascuna con i propri ambiti nel piano dei nominativi. Le due classi sono CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può vedere quali prefissi e cifre sono assegnati alle classi di radioamatoriale. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] si trovano alcuni esempi di nominativi personali per le due classi. *La maggior parte dei radioamatori in Svizzera possiede l'autorizzazione radioamatoriale CEPT, motivo per cui per essa viene utilizzato anche l'intero blocco di lettere del primo carattere del suffisso.*
+I nominativi personali sono i più comunemente assegnati. In Svizzera esistono due diverse classi di autorizzazione, ciascuna con i propri ambiti nel piano dei nominativi. Le due classi sono CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può vedere quali prefissi e cifre sono assegnati alle classi radioamatoriali. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] si trovano alcuni esempi di nominativi personali per le due classi. *La maggior parte dei radioamatori in Svizzera possiede l'autorizzazione radioamatoriale CEPT, motivo per cui per essa viene utilizzato anche l'intero blocco di lettere del primo carattere del suffisso.*
 % *Testo* eventualmente integrare altrove e/o modificare o eliminare.
 
 
@@ -31,7 +31,7 @@ I nominativi personali sono i più comunemente assegnati. In Svizzera esistono d
 [question:BD106]
 
 
-Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale per il radioamatoriale. *Al termine dell'elaborazione si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è valida solo personalmente per il radioamatore iscritto nel certificato. Non è trasferibile.
+Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale di radioamatore. *Al termine dell'elaborazione si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è strettamente personale e vale solo per il radioamatore indicato nel certificato. Non è trasferibile.
 % *Testo* chiarire esattamente. YPA attualmente non sa se arriva ancora per posta o solo via eGov. Il documento della carta di credito arriva sicuramente per posta.
 
 [question:VU002]

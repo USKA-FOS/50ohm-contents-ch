@@ -1,6 +1,6 @@
 % ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Nella calcolazione considerare solo l'energia che arriva all'antenna
+* Nel calcolo considerare solo l'energia che arriva all'antenna
 * Sottrarre le perdite $a$ dovute a cavi, connettori o altri componenti
 * Solo poi moltiplicare per il fattore di guadagno
 * Seguono varie formule generali per ERP ed EIRP
@@ -96,7 +96,7 @@ Guadagno: $\qty{10}{\dB}$, quindi anche fattore $\num{10}$
 
 <note>
 * $\qty{10}{\dB}$ di perdita è un fattore $\num{10}$, quindi all'antenna arrivano $\qty{10}{\watt}$ ERP
-* Fattore da ERP a EIRP è $\num{1,64}$
+* Il fattore da ERP a EIRP è $\num{1,64}$
 </note>
 ---
 [question:EG506]

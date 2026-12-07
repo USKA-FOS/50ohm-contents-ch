@@ -1,16 +1,16 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und sinnvoll gruppiert
 
-Quando si opera da una località diversa dalla sede principale indicata nella licenza, è possibile utilizzare un suffisso al nominativo.
+Quando si opera da una località diversa dalla sede principale indicata nel certificato di autorizzazione, è possibile utilizzare un suffisso al nominativo.
 <note>
 L'indicazione è facoltativa. Può però essere interessante per la stazione corrispondente, nel caso in cui il collegamento radio si interrompa.
 </note>
 
 --- style="font-size: 0.7em;"
 | l: Suffisso | l: Pronuncia | l: Significato |
-| am | aeronautisch mobil | A bordo di un aeromobile in volo |
-| mm | maritim mobil | A bordo di una nave in mare |
-| m | mobil | Da un veicolo terrestre o da una nave in acque interne |
-| p | portabel | In movimento a piedi o temporaneamente in una posizione fissa |
+| am | mobile aeronautico | A bordo di un aeromobile in volo |
+| mm | mobile marittimo | A bordo di una nave in mare |
+| m | mobile | Da un veicolo terrestre o da una nave in acque interne |
+| p | portatile | In movimento a piedi o temporaneamente in una posizione fissa |
 [table:n_rufzeichenzusaetze:Suffissi possibili per il nominativo]
 
 <note>
@@ -23,10 +23,10 @@ Possono essere utilizzati solo questi suffissi. Nessun altro.
 
 <fragment>
 | l: Scrittura | X: Pronuncia |
-| HB9FRV/m | Hotel Bravo Nove Foxtrott Romeo Victor (Stroke) Mobil |
-| HB9EVT/p | Hotel Bravo Nove Echo Victor Tango (Stroke) Portabel |
-| HB9HQ/mm | Hotel Bravo Nove Hotel Quebec (Stroke) Maritim Mobil |
-| HB9XYZ/am| Hotel Bravo Nove X-Ray Yankee Zulu (Stroke) Aeronautisch Mobil |
+| HB9FRV/m | Hotel Bravo Nove Foxtrott Romeo Victor (Stroke) Mobile |
+| HB9EVT/p | Hotel Bravo Nove Echo Victor Tango (Stroke) Portatile |
+| HB9HQ/mm | Hotel Bravo Nove Hotel Quebec (Stroke) Mobile marittimo |
+| HB9XYZ/am| Hotel Bravo Nove X-Ray Yankee Zulu (Stroke) Mobile aeronautico |
 [table:n_rufzeichenzusaetze_sprechweise:Pronuncia dei suffissi del nominativo, «Stroke» è opzionale e può essere omesso]
 
 </fragment>
@@ -35,7 +35,7 @@ Possono essere utilizzati solo questi suffissi. Nessun altro.
 [question:VO020]
 
 ---
-## Aeronautisch Mobil
+## Mobile aeronautico
 * A bordo di un aeromobile (aereo, mongolfiera, dirigibile, ecc.)
 * Deve trovarsi completamente in volo
 * Nessun collegamento con il suolo
@@ -57,10 +57,10 @@ Possono essere utilizzati solo questi suffissi. Nessun altro.
 [question:VO031]
 ---
 
-## Maritim Mobil
+## Mobile marittimo
 * A bordo di un mezzo navale (motoscafo, barca a vela, ecc.)
 * Al di fuori delle 12 miglia nautiche
-* Su fiumi, laghi o simili acque interne è possibile utilizzare «/m» (mobil)
+* Su fiumi, laghi o simili acque interne è possibile utilizzare «/m» (mobile)
 * L'operazione deve essere autorizzata dal comandante della nave, ma non necessita di approvazione da parte dell'UFCOM
 
 ---
@@ -71,7 +71,7 @@ Possono essere utilizzati solo questi suffissi. Nessun altro.
 [question:VO032]
 ---
 
-## Mobil
+## Mobile
 * In un veicolo terrestre come un'auto o un treno
 * Oppure a bordo di una nave in acque interne
 
@@ -89,8 +89,8 @@ Possono essere utilizzati solo questi suffissi. Nessun altro.
 [question:VO033]
 ---
 
-## Portabel
-* Stazione temporaneamente in una località non registrata sulla licenza
+## Portatile
+* Stazione temporaneamente in una località non registrata sul certificato di assegnazione
 * Ad esempio, in natura
 * Anche durante il movimento (a piedi) con apparecchio radio portatile
 

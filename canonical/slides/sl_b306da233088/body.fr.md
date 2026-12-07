@@ -4,13 +4,13 @@
 <left>
 La fonction peut être imaginée ainsi :
 * Au moyen d'un canal de commande, le débit d'un barrage est régulé
-* Si aucun eau ne coule dans le canal de commande, le barrage est fermé
+* Si aucune eau ne coule dans le canal de commande, le barrage est fermé
 </left>
 <right>
 [picture:835:e_transistor_wehr_geschlossen:Canal de commande ferme complètement le barrage]
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ## De la diode au transistor
 <left>
@@ -21,7 +21,7 @@ La fonction peut être imaginée ainsi :
 [picture:837:e_transistor_wehr_halb_offen:Canal de commande ouvre le barrage à moitié]
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ## De la diode au transistor
 <left>
@@ -71,7 +71,7 @@ Mnémonique pour PNP $\rightarrow$ Pointe Vers la Plaque
 ---
 
 ### Interrupteur ou amplificateur ?
-* La commande peut être réglée de sorte que le transistor bloque ou soit complètement saturé, on parle alors d'un transistor de commutation.
+* La commande peut être réglée de sorte que le transistor bloque ou conduise complètement, on parle alors d'un transistor de commutation.
 * La commande peut être réglée de sorte que le transistor soit commandé de manière continue, on parle alors d'un amplificateur.
 
 ---

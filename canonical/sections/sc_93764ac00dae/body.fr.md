@@ -85,7 +85,7 @@ Cette *rupture inverse* peut avoir diverses causes physiques que nous ne pouvons
 Le symbole électrique d'une diode Zener (figure [ref:e_zener_symbol]) est celui d'une diode régulière, dont le trait de la cathode reçoit un prolongement supplémentaire à $\qty{90}{\degree}$. Cela doit rappeler le « coude » de la caractéristique lors de la rupture.
 
 <margin>
-[picture:860:e_zener_symbol:Schaltsymbol einer Zenerdiode]
+[picture:860:e_zener_symbol:Symbole électrique d'une diode Zener]
 </margin>
 
 

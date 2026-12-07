@@ -20,7 +20,7 @@ Per le antenne direzionali (dette in inglese Beams) esistono le cosiddette mappe
 
 Come mostrato nella figura [ref:a_beam_karte], la distanza da Berlino all'Australia sul percorso breve attraverso l'Asia orientale è di circa $\qty{16000}{\kilo\meter}$ con un azimut di circa $\qty{75}{\degree}$. Se si sceglie invece il percorso lungo, si orienta l'antenna a $\qty{255}{\degree}$ coprendo quasi $\qty{24000}{\kilo\meter}$ – il percorso del segnale passa quindi attraverso il Sud America e il Pacifico meridionale.
 
-Sebbene la figura [ref:a_beam_karte] non sia stata creata per Chiasso, ma per Berlino, con essa si possono rispondere approssimativamente alle seguenti domande. Chi vuole la massima precisione trova su Internet fonti per creare una mappa di fascio per la propria posizione. Nell'esame purtroppo non è disponibile una mappa di fascio come ausilio. Raccomandiamo quindi di memorizzare gli angoli approssimativi dei continenti – questo è utile anche successivamente per il funzionamento radiofonico sulle onde corte.
+Sebbene la figura [ref:a_beam_karte] non sia stata creata per Chiasso, ma per Berlino, con essa si può rispondere approssimativamente alle seguenti domande. Chi vuole la massima precisione trova su Internet fonti per creare una mappa di fascio per la propria posizione. Nell'esame purtroppo non è disponibile una mappa di fascio come ausilio. Raccomandiamo quindi di memorizzare gli angoli approssimativi dei continenti – questo è utile anche successivamente per il funzionamento radiofonico sulle onde corte.
 
 [question:AH217]
 [question:AH218]

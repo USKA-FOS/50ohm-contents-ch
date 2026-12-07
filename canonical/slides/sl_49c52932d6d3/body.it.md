@@ -22,7 +22,7 @@
 * I nominativi possono avere altre prescrizioni
 
 --- style="font-size: 0.7em;"
-| l: Rufzeichen | l: Zuteilung | X: Ereignis |
+| l: Nominativo | l: Assegnazione | X: Evento |
 | DL1250BRET | 2017 | 1250 anni della città di Bretten |
 | DL500BIER | 2016 | 500 anni del Deutsches Reinheitsgebot |
 | DF13DEJU | 2019 | Primo volo dello Junkers F 13 |

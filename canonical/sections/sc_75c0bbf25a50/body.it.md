@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-Un alimentatore a commutazione (in inglese switched-mode power supply) converte una tensione alternata in una tensione continua stabilizzata. Per fare ciò, prima raddrizza la tensione d’ingresso, poi la commuta molto rapidamente accendendola e spegnendola, la trasforma così efficientemente alla tensione desiderata e infine la livella. Vedremo nel dettaglio come funziona nel corso HB9 nel capitolo [sec:schaltnetzteil_2].
+Un alimentatore a commutazione (in inglese switched-mode power supply) converte una tensione alternata in una tensione continua stabilizzata. Per fare ciò, prima raddrizza la tensione d’ingresso, poi la commuta molto rapidamente accendendola e spegnendola, la trasforma così efficientemente nella tensione desiderata e infine la livella. Vedremo nel dettaglio come funziona nel corso HB9 nel capitolo [sec:schaltnetzteil_2].
 
 <margin>
 [photo:308:e_Ferritkerntrafo im Schaltnetzteils:Vista interna di un alimentatore a commutazione per $\qty{13,8}{\volt}$ e $\qty{35}{\ampere}$ con un piccolo trasformatore a nucleo di ferrite tra i due dissipatori, peso $\qty{2}{\kilo\gram}$]

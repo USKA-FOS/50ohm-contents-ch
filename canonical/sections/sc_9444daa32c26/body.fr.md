@@ -6,7 +6,7 @@ Lorsqu'une station de radioamateur est exploitée en dehors du territoire souver
 
 Des exemples de stations extraterritoriales sont la Station spatiale internationale (ISS), la station de recherche Neumayer III en Antarctique et le navire de recherche Polarstern avec les indicatifs DP0ISS, DP0GVN et DP0POL.
 
-La Station spatiale internationale (ISS) utilise différents indicatifs selon le module, le pays et le mode d'exploitation :
+La Station spatiale internationale (ISS) utilise différents indicatifs selon le module, le pays et le mode de fonctionnement :
 - NA1SS : USA (souvent utilisé dans le module Columbus)
 - RS0ISS : Russie (module de service Zvezda, entre autres pour SSTV)
 - DP0ISS : Allemagne

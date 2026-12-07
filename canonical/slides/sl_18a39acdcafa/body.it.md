@@ -10,7 +10,7 @@
 </right>
 <note>
 * Vantaggio: Collegamento della linea di alimentazione non al punto centrale, ma a un'estremità
-* Una parte della linea di alimentazione viene spesso utilizzata come contrappeso $\rightarrow$ può causare interferenze
+* Una parte della linea di alimentazione viene spesso utilizzata come contrappeso $\rightarrow$ può causare disturbi
 * Evitabile ad esempio con un radiale di $\lambda / 4$ come contrappeso, una buona connessione a terra o un'induttanza di modo comune
 * I dispositivi di adattamento fanno già parte del materiale di HB3 e saranno approfonditi nel corso HB9
 </note>

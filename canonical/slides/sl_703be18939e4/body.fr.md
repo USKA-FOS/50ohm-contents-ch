@@ -20,7 +20,7 @@ Introduire le mot *émetteur-récepteur* : mot-valise formé de Transmitter (ém
 ### Un radioamateur peut émettre
 
 <left>
-[photo:118:n_erste_schritte_ptt:Microphone main avec touche PTT (en haut à gauche)]
+[photo:118:n_erste_schritte_ptt:Microphone à main avec touche PTT (en haut à gauche)]
 </left>
 
 <right>
@@ -32,7 +32,7 @@ Passer en émission (appuyer sur la touche PTT)
 
 <note>
 * PTT : push to talk
-* encore un point
+* encore un point de liste
 </note>
 
 ---

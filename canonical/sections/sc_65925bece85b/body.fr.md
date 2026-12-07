@@ -6,13 +6,13 @@ Un indicatif d’appel se compose de trois parties : préfixe, chiffre et suffix
 %DL a été laissé exprès, car HB a un "statut spécial". De plus, cela correspond alors à l’image.
 
 <margin>
-[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Structure indicatif d’appel - K4EAX, WZ6Y, DL1FLO]
+[picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Structure de l’indicatif d’appel - K4EAX, WZ6Y, DL1FLO]
 </margin>
 
 Le préfixe est attribué spécifiquement à un pays et peut servir à localiser la station de radioamateur. Les préfixes sont définis par l’Union internationale des télécommunications (International Telecommunication Union, ITU) dans le règlement des radiocommunications (RR). Tous les États membres de l’UIT sont tenus de les transposer en droit national.
 
 
-Pour la Suisse, les préfixes HB et HE sont prévus dans le règlement des radiocommunications. HE est utilisé pour les radioamateurs auditifs.
+Pour la Suisse, les préfixes HB et HE sont prévus dans le règlement des radiocommunications. HE est utilisé pour les radioamateurs à l’écoute.
 % TODO Décrire l’unicité de la Suisse, concernant 1-9 pour CH et 0 pour FL.
 
 [question:VA406]

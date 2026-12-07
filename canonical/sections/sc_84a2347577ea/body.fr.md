@@ -1,6 +1,6 @@
 Dans de nombreux domaines de la technique des hautes fréquences, les rapports de puissance jouent un rôle important, comme pour le gain d'une antenne ou d'un amplificateur, ou pour l'atténuation d'un câble. Jusqu'à présent, nous avons découvert ces relations sous la forme de facteurs simples, par exemple : « L'antenne a un gain d'un facteur $2$ ».
 
-Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Par exemple, un récepteur ondes courtes possède un facteur d'amplification total de $\num{1000000000000}$, c'est-à-dire un un suivi de douze zéros. Avec de tels nombres, les calculs deviennent rapidement confus, et on commence inévitablement à compter les zéros.
+Ces rapports peuvent prendre des valeurs numériques très grandes ou très petites. Par exemple, un récepteur d'ondes courtes possède un facteur d'amplification total de $\num{1000000000000}$, c'est-à-dire une unité suivie de douze zéros. Avec de tels nombres, les calculs deviennent rapidement confus, et on commence inévitablement à compter les zéros.
 
 Pour simplifier, il existe cependant un outil mathématique pour ce « comptage de zéros » : les logarithmes. Avec leur aide, on peut également transformer des multiplications en additions et des divisions en soustractions. Cela rend les calculs avec de grands nombres très simples.
 
@@ -46,7 +46,7 @@ Le recueil de formules donne la formule suivante pour convertir un rapport de pu
 
 $g = 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\unit{\dB}$
 
-Où $P_1$ correspond à la puissance d'entrée et $P_2$ à la puissance de sortie. Supposons maintenant que nous ayons un amplificateur qui amplifie la puissance d'entrée $P_1=\qty{50}{\watt}$ à $P_2=\qty{100}{\watt}$, c'est-à-dire la double. Selon notre formule, on obtient le facteur d'amplification suivant en $\unit{\dB}$ :
+Où $P_1$ correspond à la puissance d'entrée et $P_2$ à la puissance de sortie. Supposons maintenant que nous ayons un amplificateur qui amplifie la puissance d'entrée $P_1=\qty{50}{\watt}$ à $P_2=\qty{100}{\watt}$, c'est-à-dire le double. Selon notre formule, on obtient le facteur d'amplification suivant en $\unit{\dB}$ :
 
 $g = 10\cdot \log_{10}\left(\frac{\qty{100}{\watt}}{\qty{50}{\watt}}\right)\unit{\dB} = 10\cdot \log_{10}\left(2\right)\unit{\dB} = 10\cdot \qty{0.301}{\dB} \approx \qty{3}{\dB}$
 

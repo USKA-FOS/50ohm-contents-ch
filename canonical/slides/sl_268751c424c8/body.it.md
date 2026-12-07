@@ -9,7 +9,7 @@ Non rilevante per HB
 <fragment>
 * Planimetria
 * Disegno costruttivo con il punto di montaggio delle antenne
-* Informazioni sul diagramma di radiazione di tutte le antenne
+* Informazioni sulle caratteristiche di irradiazione di tutte le antenne
 </fragment>
 </right>
 

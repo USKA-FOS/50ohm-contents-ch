@@ -10,7 +10,7 @@ La funzione può essere immaginata così:
 [picture:835:e_transistor_wehr_geschlossen:Il canale di controllo chiude completamente la diga]
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ## Dal diodo al transistor
 <left>
@@ -21,7 +21,7 @@ La funzione può essere immaginata così:
 [picture:837:e_transistor_wehr_halb_offen:Il canale di controllo apre la diga a metà]
 </right>
 
---- data-transition=«none»
+--- data-transition="none"
 
 ## Dal diodo al transistor
 <left>
@@ -105,7 +105,7 @@ Poiché oltre alla corrente di collettore anche la corrente di base scorre attra
 
 --- style="font-size: smaller;"
 
-###  Quando conduce il transistor NPN?
+### Quando conduce il transistor NPN?
 La tensione base-emettitore è sufficiente e si trova a un potenziale positivo?
 Qui bisogna prestare attenzione ai segni e ripensarli per i segni negativi, esempi:
 

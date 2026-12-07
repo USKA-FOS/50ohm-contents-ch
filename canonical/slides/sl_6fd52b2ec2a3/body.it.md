@@ -84,7 +84,7 @@ HB9ARK DE HB4CY = UR RST 599 599 = HB9ARK DE HB4CY K
 </qso>
 
 <fragment>
-HB9ARK da HB4CY Il tuo segnale è con il valore RST 599, ripeto, 599. HB9ARK da HB4CY - Rispondi!
+HB9ARK da HB4CY Il tuo segnale ha un rapporto RST di 599, ripeto, 599. HB9ARK da HB4CY - Rispondi!
 </fragment>
 
 <fragment>

@@ -1,7 +1,7 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
 * Objectif lors de la construction d'une installation radio : seule l'antenne doit rayonner ou capter les signaux
-* Pour cela, des lignes blindées conviennent, p. ex. câble coaxial
+* Pour cela, des lignes blindées conviennent, p. ex. un câble coaxial
 * Dans l'idéal, elles ne rayonnent pas elles-mêmes et ne captent pas de rayonnement
 
 ---
@@ -33,7 +33,7 @@ Les courants de gaine sont liés à l'effet de peau, traité dans le cours HB9
 ## Prévenir les courants de gaine
 
 * Par un *symétriseur*, un balun (balanced-unbalanced)
-* Ou pour l'atténuation, enrouler le câble coaxial sur un tore en ferrite
+* Ou pour l'atténuation, enrouler le câble coaxial autour d'un noyau de ferrite
 
 ---
 [question:EG407]

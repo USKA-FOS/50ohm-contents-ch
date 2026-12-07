@@ -1,6 +1,6 @@
 Il est également possible de répartir un flux de données sur plusieurs porteuses situées à des fréquences différentes mais proches. Cependant, les porteuses ne peuvent pas être placées arbitrairement près les unes des autres, car elles présentent une certaine largeur en raison des bandes latérales qui se forment inévitablement.
 
-Dans le procédé de multiplexage en fréquence orthogonal (Orthogonal Frequency-Division Multiplexing, OFDM), les porteuses individuelles sont placées précisément à la distance où les interférences mutuelles (un « diaphonie ») sont évitées autant que possible.
+Dans le procédé de multiplexage en fréquence orthogonal (Orthogonal Frequency-Division Multiplexing, OFDM), les porteuses individuelles sont placées précisément à la distance où les interférences mutuelles (une « diaphonie ») sont évitées autant que possible.
 
 Plus le débit de symboles par porteuse est élevé, plus l'espacement des porteuses doit être grand. Pour cette raison, on choisit souvent un débit de symboles plus faible pour chaque porteuse individuelle, afin de pouvoir placer davantage de porteuses côte à côte. La quantité d'information transmise reste ici la même, car bien que moins d'information puisse être transmise par porteuse, plus de porteuses peuvent être utilisées simultanément. Un espacement plus grand entre les porteuses est par exemple utile pour rendre le signal plus tolérant aux erreurs de fréquence, qu'elles soient dues à des écarts de fréquence entre l'émetteur et le récepteur, ou à l'effet Doppler avec des émetteurs ou récepteurs en mouvement.
 

@@ -7,6 +7,6 @@ Per la domanda seguente è utile sapere che l'attenuazione del cavo aumenta con 
 
 [question:AG308]
 
-In particolare, i materiali dielettrici/isolanti o i rivestimenti in plastica contribuiscono all'attenuazione dei segnali ad alta frequenza. Pertanto, le linee bifilari con il minor materiale dielettrico/isolante possibile tra i conduttori sono particolarmente a bassa attenuazione.
+In particolare, i materiali dielettrici/isolanti o i rivestimenti in plastica contribuiscono all'attenuazione dei segnali ad alta frequenza. Pertanto, le linee bifilari con il minor materiale dielettrico/isolante possibile tra i conduttori presentano un'attenuazione particolarmente bassa.
 
 [question:AG311]

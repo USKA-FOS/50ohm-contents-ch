@@ -90,7 +90,7 @@ Seuls ces suffixes sont autorisés. Aucun autre.
 ---
 
 ## Portable
-* Station temporairement à un site non inscrit sur le certificat d'attribution
+* Station temporairement installée sur un site non inscrit sur le certificat d'attribution
 * Par exemple, en pleine nature
 * Également en mouvement (à pied) avec un appareil radio portable
 

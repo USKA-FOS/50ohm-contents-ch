@@ -42,7 +42,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 * $\rightarrow$ l'induttanza è molto maggiore con un numero di spire più elevato
 </left>
 <right>
-* $\mu_0 = \qty{1,2566e-6}{\henry\per\metro}$: permeabilità del vuoto
+* $\mu_0 = \qty{1,2566e-6}{\henry\per\meter}$: permeabilità del vuoto
 * $\mu_r$: permeabilità relativa, dipendente dal nucleo della bobina (aria $\approx 1$)
 * $N$: numero di spire
 * $A_S$: area della sezione trasversale della bobina
@@ -69,7 +69,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 ### Flusso di corrente attraverso una bobina
 
 <left>
-* La corrente impiega più tempo attraverso la bobina
+* La corrente impiega più tempo a passare attraverso la bobina
 * Prima si accende Lampada$_1$
 * Più tardi si accende Lampada$_2$
 </left>
@@ -89,7 +89,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 <left>
 * Una bobina viene collegata a tensione continua
-* La tensione diminuisce bruscamente e si annulla nel tempo
+* La tensione diminuisce bruscamente e tende a zero nel tempo
 </left>
 <right>
 [picture:186:e_einschaltkurve_spule:Andamento temporale di una tensione continua su una bobina]

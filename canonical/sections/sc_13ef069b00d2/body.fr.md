@@ -1,10 +1,10 @@
-Pour évaluer la bande passante d'une émission radio, on considère notamment la largeur de bande occupée. Elle est définie dans le règlement international des radiocommunications (Radio Regulations) de l'UIT sous le numéro 1.153 et constitue également la base technique déterminante pour les communications radio en Suisse.
+Pour évaluer la bande passante d'une émission radio, on considère notamment la bande passante occupée. Elle est définie dans le règlement international des radiocommunications (Radio Regulations) de l'UIT sous le numéro 1.153 et constitue également la base technique déterminante pour les communications radio en Suisse.
 
-Ici, $\qty{99}{\percent}$ de la puissance d'émission doivent se trouver à l'intérieur des limites de la largeur de bande requise. Ainsi, au maximum $\qty{0,5}{\percent}$ de la puissance d'émission peut se situer sur les plages de fréquences adjacentes en dessous et au-dessus du signal émis.
+Ici, $\qty{99}{\percent}$ de la puissance d'émission doivent se trouver à l'intérieur des limites de la bande passante requise. Ainsi, au maximum $\qty{0,5}{\percent}$ de la puissance d'émission peut se situer sur les plages de fréquences adjacentes en dessous et au-dessus du signal émis.
 
-La largeur de bande occupée doit être distinguée de la largeur de bande nécessaire. Cette dernière désigne la bande de fréquences qui est juste suffisante pour la transmission de l'information avec la vitesse et la qualité requises.
+La bande passante occupée doit être distinguée de la bande passante nécessaire. Cette dernière désigne la bande de fréquences qui est juste suffisante pour la transmission de l'information avec la vitesse et la qualité requises.
 
-Le respect d'une largeur de bande occupée aussi étroite que possible est particulièrement important pour les émissions FM. Une excursion de fréquence porteuse trop grande ou une fréquence de modulation trop élevée peut entraîner un élargissement du signal émis et ainsi perturber les canaux radio voisins.
+Le respect d'une bande passante occupée aussi étroite que possible est particulièrement important pour les émissions FM. Une excursion de fréquence porteuse trop grande ou une fréquence de modulation trop élevée peut entraîner un élargissement du signal émis et ainsi perturber les canaux radio voisins.
 
 <margin>
 [picture:1121:bandbreite_leistungsverteilung:Répartition de la puissance d'une émission]

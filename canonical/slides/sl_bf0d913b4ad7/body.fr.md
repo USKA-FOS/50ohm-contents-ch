@@ -22,7 +22,7 @@ Calcul précis : $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sq
 
 ## ROS-mètre
 
-Mesure simultanément la puissance d'émission vers l'antenne et la puissance réfléchie, la puissance réfléchie
+Mesure simultanément la puissance d'émission vers l'antenne et la puissance réfléchie
 
 <left>
 [photo:144:swr_meter:Un simple ROS-mètre pour déterminer le rapport d’ondes stationnaires]

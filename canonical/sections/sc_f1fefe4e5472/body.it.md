@@ -1,4 +1,4 @@
-[index:NISV]
+[index:ORNI]
 
 Per la dichiarazione di un impianto radioamatoriale fisso, le distanze di sicurezza per le persone necessarie possono essere determinate con vari metodi. Oltre al calcolo del campo lontano descritto sopra, sono ammesse anche misurazioni e simulazioni. I valori limite comuni per questo li abbiamo già conosciuti nella sezione [sec:personenschutzabstand_2].
 

@@ -11,7 +11,7 @@
 * Mais il est logique de s’orienter sur la procédure de trafic
 
 <note>
-* Dans d’autres services radio, la procédure de trafic est précisément prescrite, p. ex. radio aéronautique, police, pompiers, services de secours
+* Dans d’autres services de radiocommunication, la procédure de trafic est précisément prescrite, p. ex. radio aéronautique, police, pompiers, services de secours
 </note>
 
 ---

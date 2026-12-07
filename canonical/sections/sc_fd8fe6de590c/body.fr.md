@@ -1,8 +1,8 @@
 [index:Strahlungsleistung]
 
-Dans la section [sec:effektive_strahlungsleistung_erp_1], nous avons déjà fait connaissance avec la *puissance rayonnée efficace* (ERP). Contrairement à l'EIRP, elle ne se réfère pas à un radiateur isotrope, mais à un dipôle demi-onde. Pour le calcul, seule la puissance qui arrive effectivement au point d'alimentation de l'antenne est déterminante. Les pertes dans la ligne d’alimentation, par exemple dues à l'atténuation du câble, doivent donc être soustraites de la puissance de sortie de l'émetteur.
+Dans la section [sec:effektive_strahlungsleistung_erp_1], nous avons déjà fait connaissance avec la *puissance rayonnée effective* (ERP). Contrairement à l'EIRP, elle ne se réfère pas à un radiateur isotrope, mais à un dipôle demi-onde. Pour le calcul, seule la puissance qui arrive effectivement au point d'alimentation de l'antenne est déterminante. Les pertes dans la ligne d’alimentation, par exemple dues à l'atténuation du câble, doivent donc être soustraites de la puissance de sortie de l'émetteur.
 
-La puissance rayonnée efficace résulte de la puissance fournie à l'antenne et du gain d'antenne dans la direction considérée :
+La puissance rayonnée effective résulte de la puissance fournie à l'antenne et du gain d'antenne dans la direction considérée :
 
 $P_\mathrm{ERP}=P_\mathrm{Ant}\cdot G_\mathrm{d}$
 
@@ -18,7 +18,7 @@ C'est seulement cette puissance effectivement fournie qui est ensuite multiplié
 
 [question:AK104]
 
-Pour la question suivante, il faut absolument faire attention aux signes de calcul. Les pertes sont soustraites de la puissance d'émission et ensuite multipliées par le facteur de gain ($G_\mathrm{Antenne}$).
+Pour la question suivante, il faut absolument faire attention aux signes de calcul. Les pertes sont soustraites de la puissance d'émission, qui est ensuite multipliée par le facteur de gain ($G_\mathrm{Antenne}$).
 Puisque l'ERP doit être calculée, la référence doit se faire à un dipôle demi-onde.
 
 [question:AG502]

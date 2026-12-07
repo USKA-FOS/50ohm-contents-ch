@@ -7,7 +7,7 @@
 
 <left>
 * Bisogna prestare particolare attenzione alle emissioni in prossimità dei limiti delle bande radioamatoriali
-* Supponiamo che un segnale FM sia largo $\qty{15}{\kilo\hertz}$ e trasmettiamo su $\qty{430}{\mega\hertz}$
+* Supponiamo che un segnale FM abbia una larghezza di banda di $\qty{15}{\kilo\hertz}$ e trasmettiamo su $\qty{430}{\mega\hertz}$
 * Il segnale trasmesso si trova rispettivamente $\qty{7,5}{\kilo\hertz}$ al di sotto e al di sopra
 * Si estenderebbe quindi da $\qty{429,9925}{\mega\hertz}$ a $\qty{430,0075}{\mega\hertz}$
 </left>

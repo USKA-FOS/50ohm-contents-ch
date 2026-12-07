@@ -14,7 +14,7 @@ Per rispondere alle domande d'esame è sufficiente la conclusione della suddetta
 
 $f_\text{z}=|f_\text{e}\pm f_\text{o}|$
 
-Nell'elaborazione digitale dei segnali impareremo poi che il mixing corrisponde a una moltiplicazione di due segnali.
+Nell'elaborazione digitale del segnale impareremo poi che il mixing corrisponde a una moltiplicazione di due segnali.
 
 In linea di principio, si generano sempre due componenti di frequenza. Nella pratica, tuttavia, di solito è desiderata solo una di esse, motivo per cui dopo il mixer vengono utilizzati filtri appropriati per selezionare il prodotto di miscelazione desiderato. In senso stretto, nella formazione della differenza possono anche apparire frequenze negative, motivo per cui in generale si considera il valore assoluto $| f_1 \pm f_2 |$.
 </indepth>
@@ -60,6 +60,6 @@ Le seguenti domande funzionano secondo lo stesso principio.
 [question:EF204]
 [question:EF205]
 
-Poiché nei mixer vengono generate frequenze molto diverse attraverso il processo di miscelazione, *gli stadi di miscelazione devono essere sempre ben schermati*, in modo che da questi non possa avvenire alcuna irradiazione verso altri stadi o dispositivi e in particolare per non disturbare altri servizi di radiocomunicazione!
+Poiché nei mixer vengono generate frequenze molto diverse attraverso il processo di miscelazione, *gli stadi miscelatori devono essere sempre ben schermati*, in modo che da questi non possa avvenire alcuna irradiazione verso altri stadi o dispositivi e in particolare per non disturbare altri servizi di radiocomunicazione!
 
 [question:EF206]

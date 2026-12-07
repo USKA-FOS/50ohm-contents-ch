@@ -51,7 +51,7 @@ Beaucoup plus à ce sujet dans le cours HB9
 <left>
 * Diode électroluminescente, « light-emitting diode »
 * S’allume dès qu’un courant la traverse
-* Symbole de circuit : diode avec deux flèches supplémentaires vers l’extérieur
+* Schéma électrique : diode avec deux flèches supplémentaires vers l’extérieur
 * Se comporte comme une diode, mais émet de la lumière
 </left>
 <right>

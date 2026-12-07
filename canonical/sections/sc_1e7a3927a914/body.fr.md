@@ -1,4 +1,4 @@
-Sur de nombreux émetteurs-récepteurs, il y a un interrupteur pour sélectionner le type de modulation à utiliser. Il est généralement étiqueté « Mode » et permet par exemple de choisir entre CW, AM, FM et SSB. Les émetteurs-récepteurs qui ne prennent en charge qu'un seul type de modulation n'ont bien sûr pas un tel interrupteur.
+Sur de nombreux appareils radio, il y a un interrupteur pour sélectionner le type de modulation à utiliser. Il est généralement étiqueté « Mode » et permet par exemple de choisir entre CW, AM, FM et SSB. Les appareils radio qui ne prennent en charge qu'un seul type de modulation n'ont bien sûr pas un tel interrupteur.
 
 <webmargin>
 | l: Abkürzung | X: Mode |
@@ -10,7 +10,7 @@ Sur de nombreux émetteurs-récepteurs, il y a un interrupteur pour sélectionne
 [table:n_sendearten:Types de modulation fréquemment utilisés]
 </webmargin>
 
-Avec la connaissance que SSB, FM et AM sont des types de modulation, la question suivante peut être facilement répondue. La plupart des autres termes mentionnés dans la question ne sont d'ailleurs pas des types de modulation, mais des procédés de transmission numérique, que nous aborderons en partie plus tard.
+Sachant que SSB, FM et AM sont des types de modulation, il est facile de répondre à la question suivante. La plupart des autres termes mentionnés dans la question ne sont d'ailleurs pas des types de modulation, mais des procédés de transmission numérique, que nous aborderons en partie plus tard.
 
 [question:NE102]
 
@@ -33,7 +33,7 @@ Pour les procédés de transmission numérique, la bande latérale supérieure e
 Si la mauvaise bande latérale est choisie en SSB, la parole devient totalement incompréhensible. De même, en SSB, il est important de régler la fréquence de réception très finement avec le bouton rotatif VFO. De petits écarts par rapport à la fréquence correcte suffisent à rendre la parole incompréhensible.
 
 <indepth>
-Le fait que le *mauvais choix de la bande latérale* en SSB conduise à une parole incompréhensible est dû au fait que les deux bandes latérales sont en miroir. Alors que dans la bande latérale supérieure, les basses fréquences vocales sont plus bas et les hautes fréquences vocales plus haut, c'est exactement l'inverse dans la bande latérale inférieure. Ainsi, si on reçoit avec la mauvaise bande latérale, les sons normalement graves sont reproduits comme des sons aigus et les sons normalement aigus comme des sons graves.
+Le fait que le *mauvais choix de la bande latérale* en SSB conduise à une parole incompréhensible est dû au fait que les deux bandes latérales sont en miroir. Alors que dans la bande latérale supérieure, les basses fréquences vocales sont plus basses et les hautes fréquences vocales plus hautes, c'est exactement l'inverse dans la bande latérale inférieure. Ainsi, si on reçoit avec la mauvaise bande latérale, les sons normalement graves sont reproduits comme des sons aigus et les sons normalement aigus comme des sons graves.
 
 En revanche, avec l'AM ou la FM, des fréquences légèrement décalées passent pratiquement inaperçues, car le récepteur peut utiliser la porteuse pour la démodulation, c'est-à-dire la restitution du signal vocal. En SSB, il n'y a cependant pas de porteuse. C'est pourquoi en SSB, la fréquence doit être réglée aussi précisément que possible pour que la voix sonne correctement.
 </indepth>

@@ -1,4 +1,4 @@
-%ARK : Héltétisation de base effectuée
+%ARK : Helvétisation de base effectuée
 
 <left>
 * Station de radioamateur en dehors du territoire souverain d'un pays
@@ -14,7 +14,7 @@
 <left>
 Exemples :
 * Station spatiale internationale (ISS)
-* Selon le module, le pays et le mode d'exploitation NA1SS, RS0ISS, DP0ISS, OR4ISS, IR0ISS
+* Selon le module, le pays et le mode de fonctionnement NA1SS, RS0ISS, DP0ISS, OR4ISS, IR0ISS
 * Station de recherche Neumayer III en Antarctique : DP0GVN
 * Navire de recherche Polarstern : DP0POL
 </left>

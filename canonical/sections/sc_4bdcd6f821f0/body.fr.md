@@ -1,4 +1,4 @@
-Sur la plaque signalétique des appareils électriques, la consommation de puissance est généralement indiquée. Par exemple, on pourrait trouver la mention $\qty{7}{\watt}$ sur une source lumineuse LED ou $\qty{425}{\watt}$ sur un aspirateur.
+Sur la plaque signalétique des appareils électriques, la puissance absorbée est généralement indiquée. Par exemple, on pourrait trouver la mention $\qty{7}{\watt}$ sur une source lumineuse LED ou $\qty{425}{\watt}$ sur un aspirateur.
 
 De même, chaque résistance dissipe de la puissance électrique. Dès qu'un courant traverse une résistance, l'énergie électrique est convertie en énergie thermique, c'est-à-dire en chaleur. Plus le courant est grand, plus de chaleur est émise vers l'environnement. C'est pourquoi de nombreux appareils électriques chauffent pendant leur fonctionnement. La puissance électrique indique la quantité d'énergie électrique convertie en un certain temps. L'unité de la puissance est le watt, abrégé $\unit{\watt}$.
 

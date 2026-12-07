@@ -10,7 +10,7 @@
 ---
 
 * Les champs générés notamment à des puissances d'émission plus élevées peuvent endommager le corps humain
-* Peuvent aussi perturber les aides corporelles actives, par exemple les stimulateurs cardiaques ou les pompes à insuline
+* Peuvent aussi perturber les dispositifs médicaux actifs, par exemple les stimulateurs cardiaques ou les pompes à insuline
 * Il ne doit y avoir aucun danger pour les personnes provenant des installations de radioamateur
 * *Chaque radioamateur* doit connaître la *protection des personnes dans les champs électromagnétiques*
 
@@ -54,4 +54,4 @@ et des aides à la mise en œuvre se trouvent dans les documents de l'USKA pour 
 * Il s'agit de la protection des personnes !
 * C'est pourquoi : la procédure de vérification est une partie importante de l'examen de radioamateur
 * La procédure de vérification est traitée plus en détail dans les sections suivantes
-* Mais elle n'est nécessaire qu'en cas de dépassement d'une certaine valeur de la puissance rayonnée (6 watts PIRE) de l'antenne
+* Mais elle n'est nécessaire qu'en cas de dépassement d'une certaine valeur de la puissance rayonnée (6 watts ERP) de l'antenne

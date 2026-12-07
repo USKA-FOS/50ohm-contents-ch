@@ -8,7 +8,7 @@
 ---
 ### Champ proche réactif
 
-* Dans le champ proche réactif, il n’y a pas de relation de phase constante entre l’intensité de champ électrique et magnétique
+* Dans le champ proche réactif, il n’y a pas de relation de phase constante entre l’intensité du champ électrique et l’intensité du champ magnétique
 
 ---
 [question:AK101]
@@ -16,7 +16,7 @@
 ---
 ## Champ lointain et relation de phase constante
 
-* Une relation de phase constante entre l’intensité de champ électrique et magnétique ne s’établit que dans le champ lointain
+* Une relation de phase constante entre l’intensité du champ électrique et l’intensité du champ magnétique ne s’établit que dans le champ lointain
 * Le véritable champ lointain ne commence qu’à partir de $4\cdot\lambda$
 * Si la formule d’approximation du champ lointain est utilisée dans le champ proche rayonnant, on obtient une intensité de champ plus élevée et conservatrice
 * Ceci ne s’applique pas aux antennes magnétiques et très courtes
@@ -41,7 +41,7 @@
 
 ## Définition du champ lointain
 
-* Dans le champ lointain, les vecteurs de l’intensité de champ électrique (E), de l’intensité de champ magnétique (H) et de la direction de propagation sont perpendiculaires entre eux
+* Dans le champ lointain, les vecteurs de l’intensité du champ électrique (E), de l’intensité du champ magnétique (H) et de la direction de propagation sont perpendiculaires entre eux
 * Il n’y a pas de différence de phase entre E et H
 * L’impédance d’onde correspond à celle de l’espace libre
 

@@ -31,7 +31,7 @@ Anche la voce può essere trasmessa in digitale
 <right>
 * Ripetitori interconnessi, ad esempio tramite HAMNET o Internet $\rightarrow$ raggiungibili in tutto il mondo
 * Accesso anche da casa tramite un *hotspot*
-* In onde corte spesso diretto, ad esempio con FreeDV
+* Sulle onde corte spesso diretto, ad esempio con FreeDV
 </right>
 
 <note>

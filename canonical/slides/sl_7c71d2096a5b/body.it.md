@@ -8,7 +8,7 @@
 ---
 ### Campo vicino reattivo
 
-* Nel campo vicino reattivo non esiste una relazione di fase costante tra l'intensità di campo elettrica e magnetica
+* Nel campo vicino reattivo non esiste una relazione di fase costante tra l'intensità del campo elettrico e l'intensità del campo magnetico
 
 ---
 [question:AK101]
@@ -16,7 +16,7 @@
 ---
 ## Campo lontano e relazione di fase costante
 
-* Una relazione di fase costante tra l'intensità di campo elettrica e magnetica si stabilisce solo nel campo lontano
+* Una relazione di fase costante tra l'intensità del campo elettrico e l'intensità del campo magnetico si stabilisce solo nel campo lontano
 * Il vero campo lontano inizia solo a partire da $4\cdot\lambda$
 * Se si utilizza la formula approssimata del campo lontano nel campo vicino radiante, si ottiene un'intensità di campo più elevata e conservativa
 * Ciò non vale per le antenne magnetiche e molto corte
@@ -41,7 +41,7 @@
 
 ## Definizione del campo lontano
 
-* Nel campo lontano, i vettori dell'intensità di campo elettrica (E), dell'intensità di campo magnetica (H) e della direzione di propagazione sono perpendicolari tra loro
+* Nel campo lontano, i vettori dell'intensità del campo elettrico (E), dell'intensità del campo magnetico (H) e della direzione di propagazione sono perpendicolari tra loro
 * Non ci sono differenze di fase tra E e H
 * L'impedenza d’onda corrisponde a quella dello spazio libero
 

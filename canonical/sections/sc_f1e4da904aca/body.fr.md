@@ -19,7 +19,7 @@ Les données suivantes sont généralement enregistrées dans un journal de traf
 
 ---
 
-De nombreux radioamateurs tiennent volontairement un journal de trafic. Mais il peut aussi arriver de recevoir une injonction de l'OFCOM qui oblige à tenir un journal de trafic, par exemple pour déterminer les causes de brouillage ou clarifier des questions de fréquence.
+De nombreux radioamateurs tiennent volontairement un journal de trafic. Mais il peut aussi arriver de recevoir une injonction de l'OFCOM qui oblige à tenir un journal de trafic, par exemple pour déterminer les causes de perturbation ou clarifier des questions de fréquence.
 
 [question:BG101]
 [question:VN022]
@@ -50,7 +50,7 @@ Les heures doivent toujours être inscrites dans le journal en temps universel c
 En 1972, l'UTC a été introduit comme heure universelle et uniforme dans le monde entier.
 </indepth>
 
-La conversion de notre heure locale en UTC dépend de l'heure d'été. Pendant l'heure d'hiver, c'est le *temps moyen de l'Europe centrale (CET)* qui s'applique chez nous. Pour le convertir en UTC, il faut soustraire une heure. Lorsqu'on utilise l'*heure d'été d'Europe centrale (CEST)* en été, il faut cependant soustraire 2 heures.
+La conversion de notre heure locale en UTC dépend de l'heure d'été. Pendant l'heure d'hiver, c'est l'*heure d'Europe centrale (CET)* qui s'applique chez nous. Pour le convertir en UTC, il faut soustraire une heure. Lorsqu'on utilise l'*heure d'été d'Europe centrale (CEST)* en été, il faut cependant soustraire 2 heures.
 
 Un exemple : À Winterthur, il est 9:00 CET. Pour convertir cela en UTC, il faut soustraire une heure. Il est donc 08:00 UTC. Mais s'il est 9:00 CEST à Winterthur, alors il faut soustraire deux heures. Il est alors 7:00 UTC. Pour convertir l'UTC en heure locale dans l'autre sens, il faut ajouter une heure (CET) ou deux heures (CEST).
 

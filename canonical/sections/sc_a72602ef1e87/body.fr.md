@@ -1,20 +1,20 @@
 % Texte original du DARC : La station distante est définie selon le §2 n° 6a AFuV comme suit : « *exploitation à distance : l'exploitation sans présence sur place, télécommandée, d'une station fixe de radioamateur sous le contrôle continu, indirect et complet d'un radioamateur autorisé à participer au service d'amateur, y compris le réglage des fréquences utilisées pour l'émission et la réception et la détermination du moment et de la durée des émissions de radioamateurisme.* »
 % Existe-t-il une définition, ou une base juridique, dans HB, à part la notice 1.7 ? Là où cela est pertinent, le texte peut également être repris à titre informatif sans base juridique
 
-<marge>
-[image:668:n_remotestation:Station distante]
-</marge>
+<margin>
+[picture:668:n_remotestation:Station distante]
+</margin>
 
 L'utilisation de stations distantes permet aux radioamateurs d'exploiter une station à un autre emplacement, par exemple lorsqu'une station propre ne peut être réalisée au domicile. L'ensemble de la commande, la mise en marche et l'arrêt de l'émetteur, le réglage de la fréquence, la transmission des signaux d'émission et de réception, s'effectuent ici à distance, par exemple via Internet. L'utilisation partagée d'une station distante est possible dans certaines circonstances, que nous aborderons plus loin.
 
 [question:VU010]
 
 ---
-<loi>
+<law>
 Lien direct vers eGov pour la [déclaration d'une station distante](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 Notice radioamateur de l'OFCOM : [1.7 Stations télécommandées](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (page 5)
-</loi>
+</law>
 
 
 %Notice 1.7 Stations télécommandées

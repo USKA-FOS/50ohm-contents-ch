@@ -10,7 +10,7 @@ Dans la figure [ref:n_bauelemente_kondensator], on voit différents condensateur
 
 ---
 
-Dans la figure [ref:n_bauelemente_spule], différentes bobines sont montrées. Une bobine stocke, comme le condensateur, une petite quantité d’énergie mais fonctionne techniquement complètement différemment du condensateur. La bobine consiste au cas le plus simple en un fil enroulé. Le symbole électrique s’en inspire.
+Dans la figure [ref:n_bauelemente_spule], différentes bobines sont montrées. Une bobine stocke, comme le condensateur, une petite quantité d’énergie mais fonctionne techniquement complètement différemment du condensateur. Dans le cas le plus simple, la bobine est constituée d’un fil enroulé. Le symbole électrique s’en inspire.
 
 <margin>
 [photo:207:n_bauelemente_spule:Symboles de circuit et formes de construction de bobines]

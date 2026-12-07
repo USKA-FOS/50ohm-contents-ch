@@ -1,9 +1,9 @@
 %YPA: Quali nominativi vogliamo usare per l'esempio di QSO?
 %YPA: si dice chiamata? Non chiamata?
 
-I collegamenti radio [index:Funkverbindung] avvengono solitamente in modo reciproco su una frequenza. Ciò significa che una stazione trasmette mentre l'altra ascolta. Se entrambe trasmettono contemporaneamente, nessuna delle due sente. Pertanto è importante che ci sia un certo ordine nello svolgimento di un collegamento radio, la cosiddetta procedura operativa [index:Betriebsabwicklung].
+I collegamenti radio [index:Funkverbindung] avvengono solitamente in modo alternato su una frequenza. Ciò significa che una stazione trasmette mentre l'altra ascolta. Se entrambe trasmettono contemporaneamente, nessuna delle due sente. Pertanto è importante che ci sia un certo ordine nello svolgimento di un collegamento radio, la cosiddetta procedura operativa [index:Betriebsabwicklung].
 
-In molti servizi radio la procedura operativa è prescritta in modo molto preciso, ad esempio nelle comunicazioni aeree, nella polizia, nei vigili del fuoco o nei servizi di soccorso. Nella radioamatoriale non ci sono prescrizioni vincolanti per la procedura operativa. È sufficiente annunciare correttamente il nominativo. Ma anche nella radioamatoriale ha senso orientarsi alla consueta procedura operativa e conoscere le abbreviazioni comuni. Per questo esiste anche una parte d'esame separata «Conoscenze operative».
+In molti servizi di radiocomunicazione la procedura operativa è prescritta in modo molto preciso, ad esempio nelle comunicazioni aeree, nella polizia, nei vigili del fuoco o nei servizi di soccorso. Nell'attività radioamatoriale non ci sono prescrizioni vincolanti per la procedura operativa. È sufficiente annunciare correttamente il nominativo. Ma anche nell'attività radioamatoriale ha senso orientarsi alla consueta procedura operativa e conoscere le abbreviazioni comuni. Per questo esiste anche una parte d'esame separata «Conoscenze operative».
 
 Tutti i radioamatori utilizzano insieme le frequenze disponibili. Qui vale il principio: chi prima arriva, prima macina. Pertanto, prima di iniziare un collegamento radio, si dovrebbe ascoltare per un po' di tempo se la frequenza non è già utilizzata da un'altra stazione. Per essere assolutamente sicuri, si dovrebbe poi chiedere brevemente due o tre volte se la frequenza è libera.
 

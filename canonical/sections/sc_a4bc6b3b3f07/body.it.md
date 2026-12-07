@@ -2,9 +2,9 @@
 %Dies entsprechnd im Inhalt erwähnen. ARK: OK
 %Mobilfuchsjagd entfernt, da es kaum noch gemacht wird.
 
-Un altro tipo di competizione è il *Amateur Radio Direction Finding (ARDF)*. Si tratta di gare di radiogoniometria, chiamate solitamente *caccia alla volpe* nell'area germanofona. Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono individuare utilizzando ricevitori di direzione e raggiungere a piedi. Vince il primo che raggiunge il punto di arrivo dopo aver trovato tutte le volpi.
+Un altro tipo di competizione è il *Amateur Radio Direction Finding (ARDF)*. Si tratta di gare di radiogoniometria, chiamate solitamente *caccia alla volpe* nell'area germanofona. Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono individuare utilizzando ricevitori per la radiogoniometria e raggiungere a piedi. Vince il primo che raggiunge il punto di arrivo dopo aver trovato tutte le volpi.
 
-Le volpi trasmettono in sequenza temporale - ad esempio per un minuto - ciascuna un diverso nominativo speciale in telegrafia Morse CW. Nella tabella [ref:ardf_morse_code] sono elencati tutti i sei nominativi assegnati specificamente ai trasmettitori per la caccia alla volpe.
+Le volpi trasmettono a turno - ad esempio per un minuto - ciascuna un nominativo speciale diverso in telegrafia Morse CW. Nella tabella [ref:ardf_morse_code] sono elencati tutti e sei i nominativi assegnati specificamente ai trasmettitori per la caccia alla volpe.
 
 <margin>
 [photo:190:n_ardf_fuchs:Volpe ARDF nel bosco con bandierina e cronometrista]
@@ -27,7 +27,7 @@ Per ricevere i nominativi dei trasmettitori per la caccia alla volpe non è nece
 
 %[question:BE313]
 %[question:BD109]
-Non ci sono domande d'esame sulla radiogoniometria. Tuttavia, è interessante conoscere anche questo aspetto della radioamatoriale.
+Non ci sono domande d'esame sulla radiogoniometria. Tuttavia, è interessante conoscere anche questo aspetto dell'attività radioamatoriale.
 
 %<indepth>
 %Una variante speciale della caccia alla volpe è la *caccia alla volpe mobile*, in cui le volpi vengono cercate %da veicoli a motore.

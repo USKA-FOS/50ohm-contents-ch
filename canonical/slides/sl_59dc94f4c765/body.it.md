@@ -4,8 +4,8 @@
 ### Caccia alla volpe (ARDF)
 
 * Un altro tipo di competizione è l'Amateur Radio Direction Finding (ARDF).
-* Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono individuare tramite ricevitori di rilevamento e raggiungere a piedi.
-* Le volpi trasmettono a turno, in alternanza temporale, uno dei seguenti nominativi in telegrafia Morse CW: MO, MOE, MOI, MOS, MOH o MO5.
+* Le «volpi» sono piccoli trasmettitori nascosti che i partecipanti devono individuare tramite ricevitori goniometrici e raggiungere a piedi.
+* Le volpi trasmettono a turno, ciascuna un nominativo diverso tra i seguenti in telegrafia Morse CW: MO, MOE, MOI, MOS, MOH o MO5.
 * Vince chi per primo trova tutte le volpi e raggiunge il punto di arrivo.
 
 ---
@@ -36,4 +36,4 @@
 %---
 %[question:BD109]
 Per il rilevamento direzionale non ci sono domande d'esame.
-Tuttavia è interessante conoscere anche questo aspetto del radioamatoriale.
+Tuttavia è interessante conoscere anche questo aspetto dell'attività radioamatoriale.

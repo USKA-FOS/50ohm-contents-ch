@@ -11,7 +11,7 @@
 * Rifrazione delle onde corte, che consente la comunicazione mondiale
 </left>
 <right>
-[picture:731:e_atmosphaeren_schichten:Strati atmosferici rilevanti per la radioamatoriale]
+[picture:731:e_atmosphaeren_schichten:Strati atmosferici rilevanti per l'attività radioamatoriale]
 </right>
 
 ---

@@ -21,14 +21,14 @@ De plus, un couplage électromagnétique plus important peut survenir, notamment
 Le câble coaxial, que nous avons déjà rencontré dans les sections [sec:uebertragungsleitungen] et [sec:uebertragungsleitungen_2], se présente comme un câble blindé. Il existe de nombreuses variantes de câbles coaxiaux. La question suivante examine les *propriétés haute fréquence* des câbles coaxiaux, c’est-à-dire leurs caractéristiques électriques vis-à-vis des hautes fréquences. Il s’agit essentiellement :
 
 * de l’impédance caractéristique,
-* de l’affaiblissement du câble et du
+* de l’atténuation du câble et du
 * facteur de vélocité,
 
 que nous allons examiner de plus près. Le rayon de courbure, en revanche, est une propriété mécanique qui indique à quel point le câble peut être plié dans une courbe. La perte de retour indique le nombre de réflexions présentes, ce qui dépend de la charge connectée à la ligne et n’est donc pas une caractéristique du câble.
 
 [question:AG303]
 
-Le facteur de vélocité est déterminé par le diélectrique / matériau isolant situé entre l’âme et la tresse. C’est là que se trouve la majeure partie de l’onde électromagnétique conduite par le câble. Le choix du diélectrique / matériau isolant détermine la vitesse à laquelle une onde peut se propager dans le câble. La vitesse de propagation dans le câble coaxial est inférieure à la vitesse de la lumière dans l’espace libre. Les matériaux courants pour le diélectrique sont le polyéthylène (PE) et le téflon (PTFE). La moussage crée en quelque sorte un mélange avec l’air, ce qui réduit l’affaiblissement du câble.
+Le facteur de vélocité est déterminé par le diélectrique / matériau isolant situé entre l’âme et la tresse. C’est là que se trouve la majeure partie de l’onde électromagnétique conduite par le câble. Le choix du diélectrique / matériau isolant détermine la vitesse à laquelle une onde peut se propager dans le câble. La vitesse de propagation dans le câble coaxial est inférieure à la vitesse de la lumière dans l’espace libre. Les matériaux courants pour le diélectrique sont le polyéthylène (PE) et le téflon (PTFE). Le moussage crée en quelque sorte un mélange avec l’air, ce qui réduit l’atténuation du câble.
 
 [question:AG314]
 [question:AG302]

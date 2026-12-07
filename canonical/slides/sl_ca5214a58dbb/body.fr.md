@@ -3,12 +3,12 @@
 </left>
 <right>
 * Station d’un club de radioamateur = *station de club*
-* Indicatif propre : *indicatif de club*
+* Indicatif d’appel propre : *indicatif d’appel de club*
 </right>
 
 ---
 
-## Indicatif de club
+## Indicatif d’appel de club
 
 * Uniquement pour les clubs de radioamateur
 * Suffixe à deux chiffres
@@ -21,7 +21,7 @@
 
 * Copie des statuts du club
 * Composition actuelle du comité
-* Nom et indicatif du responsable technique
+* Nom et indicatif d’appel du responsable technique
   * Doit être titulaire d’un certificat de capacité CEPT (HB9)
 
 ---
@@ -42,9 +42,9 @@
 [question:VU009]
 ---
 
-## Indicatifs de concours et militaires
+## Indicatifs d’appel de concours et militaires
 
-* Les clubs peuvent demander des indicatifs de concours supplémentaires
+* Les clubs peuvent demander des indicatifs d’appel de concours supplémentaires
   * HB1… / HB2… / HB5… / HB6… / HB7… / HB8…
 * HB4… : uniquement pour les clubs et les stations à vocation militaire
 

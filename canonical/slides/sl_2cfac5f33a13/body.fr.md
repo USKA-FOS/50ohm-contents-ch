@@ -89,7 +89,7 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 <left>
 * Une bobine est connectée à une tension continue
-* La tension diminue fortement et s’égalise avec le temps à 0
+* La tension diminue fortement et tend vers 0 au fil du temps
 </left>
 <right>
 [picture:186:e_einschaltkurve_spule:Évolution temporelle d’une tension continue aux bornes d’une bobine]

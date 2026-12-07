@@ -33,7 +33,7 @@ De l'équation $E = \frac{U}{d}$ découle également l'*unité* de l'*intensité
 
 ---
 
-Pour calculer l'*intensité du champ électrique* dans un *condensateur à plaques*, nous devons connaître la *tension* appliquée et la *distance entre les plaques*. Les *condensateurs à plaques* sont fréquemment utilisés dans les dispositifs d'adaptation d'*antenne*.
+Pour calculer l'*intensité du champ électrique* dans un *condensateur à plaques*, nous devons connaître la *tension* appliquée et la *distance entre les plaques*. Les *condensateurs à plaques* sont fréquemment utilisés dans les coupleurs d'*antenne*.
 
 <danger>
 Pour ces questions, il faut absolument faire attention à la bonne *unité* !

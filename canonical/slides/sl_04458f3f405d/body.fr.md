@@ -1,4 +1,4 @@
-%ARK: Approche d'hélvétisation de base commencée, à compléter par l'équipe du catalogue
+%ARK: Approche d'helvétisation de base commencée, à compléter par l'équipe du catalogue
 %ARK: Questions vérifiées et nouvelles questions utilisées sur le site web insérées ici
 
 <left>

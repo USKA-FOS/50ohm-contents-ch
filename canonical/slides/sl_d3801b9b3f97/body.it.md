@@ -6,7 +6,7 @@
 <left>
 Onde radio da
 * Antenne
-* Transceiver
+* trasmettitori-ricevitori
 * Cavi di alimentazione
 </left>
 <right>

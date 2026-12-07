@@ -1,4 +1,4 @@
-Anche nella radioamatoriale vengono utilizzate molte tecniche di trasmissione digitale. Una molto semplice l'abbiamo già discussa. Nella telegrafia Morse con Continuous Wave (CW) una portante viene accesa e spenta secondo un determinato ritmo. Ci sono quindi solo due livelli, $\qty{0}{\percent}$ e $\qty{100}{\percent}$ dell'ampiezza massima. La trasmissione è quindi digitale.
+Anche nell'ambito radioamatoriale vengono utilizzate molte tecniche di trasmissione digitale. Ne abbiamo già discussa una molto semplice. Nella telegrafia Morse con Continuous Wave (CW) una portante viene accesa e spenta secondo un determinato ritmo. Ci sono quindi solo due livelli, $\qty{0}{\percent}$ e $\qty{100}{\percent}$ dell'ampiezza massima. La trasmissione è quindi digitale.
 
 La telegrafia Morse è la più antica tecnica di trasmissione utilizzata nelle radiocomunicazioni. I primi trasmettitori radio non conoscevano altro metodo. L'unico modo per trasmettere informazioni era accendere e spegnere ripetutamente il trasmettitore con un tasto. Al ricevitore questo viene percepito come un tono che si accende e si spegne secondo il ritmo dato.
 
@@ -60,7 +60,7 @@ Cliccando si sente il corrispondente carattere Morse.
 [table:n_morsetelegrafie_morsecode_spezial:Codice Morse (caratteri speciali, selezione)]
 </webmargin>
 
-Per lungo tempo è stato prescritto in tutto il mondo che ogni radioamatore dovesse superare un esame di Morse prima di poter trasmettere in onde corte. Dagli anni '90 ogni paese può decidere autonomamente se richiedere un esame di Morse. Nella maggior parte dei paesi, anche in Svizzera, non è richiesto alcun esame di Morse. Sebbene siano state inventate tecniche di trasmissione per la voce, le immagini e persino il video, la telegrafia Morse viene praticata ancora oggi nella radioamatoriale. Ha il suo fascino speciale, comunicare in tutto il mondo con mezzi semplicissimi.
+Per lungo tempo è stato prescritto in tutto il mondo che ogni radioamatore dovesse superare un esame di Morse prima di poter trasmettere in onde corte. Dagli anni '90 ogni paese può decidere autonomamente se richiedere un esame di Morse. Nella maggior parte dei paesi, anche in Svizzera, non è richiesto alcun esame di Morse. Sebbene siano state inventate tecniche di trasmissione per la voce, le immagini e persino il video, la telegrafia Morse viene praticata ancora oggi nell'ambito radioamatoriale. Ha il suo fascino speciale, comunicare in tutto il mondo con mezzi semplicissimi.
 
 [question:VA304]
 

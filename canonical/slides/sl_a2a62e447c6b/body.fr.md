@@ -62,7 +62,7 @@
 ---
 ## Surmodulation
 
-* Champs électromagnétiques élevés dus à des puissances d'émission élevées ou dans la zone de rayonnement d'une antenne
+* Intensités de champ élevées dues à des puissances d'émission élevées ou dans la zone de rayonnement d'une antenne
 * Les récepteurs et étages de réception peuvent être surmodulés
 * Réduit la sensibilité du récepteur jusqu'au blocage
 

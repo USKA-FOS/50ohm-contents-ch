@@ -1,5 +1,5 @@
 * Toute utilisation d'une fréquence nécessite une *attribution de fréquence* préalable
-* Ancré dans la loi sur les télécommunications (LTC)
+* Ancrée dans la loi sur les télécommunications (LTC)
 * Attribution individuelle
   * À une entreprise, p. ex. radiocommunication professionnelle
 * Attribution générale
@@ -19,7 +19,7 @@
 ---
 ## Bandes de fréquences pour le service d'amateur
 
-* Sont réglementées en Suisse dans l'annexe 4 de la *VVNF*
+* Sont réglementées en Suisse dans l'annexe 4 de la *OOUS*
 * Deux tableaux : licence radioamateur (HB9) et NOVICE (HB3)
 * Émission uniquement sur les fréquences assignées à la licence
 
@@ -41,8 +41,8 @@
 [photo:1004:hb9_frequenzen:Extrait du tableau d'aide]
 </left>
 <right>
-* Annexe 4 VVNF = « tableau d'aide »
-* Est émis à l'examen
+* Annexe 4 OOUS = « tableau d'aide »
+* Est remis lors de l'examen
 * Ne pas apprendre par cœur, mais savoir le lire correctement
 </right>
 

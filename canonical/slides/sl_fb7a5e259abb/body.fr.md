@@ -18,11 +18,11 @@
 
 ## Excursion de fréquence porteuse
 <left>
-* L’information de volume est transmise en FM par la *déviation de la fréquence porteuse* (excursion de fréquence porteuse)
+* L’information de volume est transmise en FM par l’*excursion de fréquence porteuse* (excursion de fréquence porteuse)
 * Signal BF fort $\rightarrow$ excursion plus grande $\rightarrow$ bande passante plus élevée
 </left>
 <right>
-[picture:827:e_frequenzmodulation_frequenzhub:Déviation de la porteuse en modulation de fréquence]
+[picture:827:e_frequenzmodulation_frequenzhub:Excursion de la porteuse en modulation de fréquence]
 </right>
 
 ---
@@ -34,7 +34,7 @@
 ## Modulation
 * Pour limiter la bande passante, le signal du microphone est limité en amplitude
 * Ce signal module la porteuse par FM
-* L’excursion de fréquence peut être fixe ou réglable à l’aide d’un potentiomètre d’excursion
+* L’excursion de fréquence porteuse peut être fixe ou réglable à l’aide d’une commande d’excursion
 
 ---
 [question:EE305]

@@ -1,4 +1,4 @@
-%ARK: Elicitizzazione di base effettuata
+%ARK: Elvetizzazione di base effettuata
 
 <left>
 * Stazione radioamatoriale al di fuori del territorio sovrano di un paese
@@ -14,7 +14,7 @@
 <left>
 Esempi:
 * Stazione Spaziale Internazionale (ISS)
-* A seconda del modulo, paese e modalità di funzionamento NA1SS, RS0ISS, DP0ISS, OR4ISS, IR0ISS
+* A seconda del modulo, paese e modalità operative NA1SS, RS0ISS, DP0ISS, OR4ISS, IR0ISS
 * Stazione di ricerca Neumayer III in Antartide: DP0GVN
 * Nave da ricerca Polarstern: DP0POL
 </left>

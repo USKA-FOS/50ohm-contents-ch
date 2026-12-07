@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Le antenne hanno una resistenza di alimentazione o di punto di alimentazione, dipendente dalla disposizione esatta degli elementi dell’antenna
+* Le antenne hanno una resistenza di alimentazione o una resistenza al punto di alimentazione, dipendente dalla disposizione esatta degli elementi dell’antenna
 * Se questa non corrisponde all’impedenza caratteristica della linea di alimentazione, si verifica una *riflessione*
 * La potenza di trasmissione viene riflessa verso l’apparecchio radio $\rightarrow$ non può essere irradiata dall’antenna
 * Se la resistenza di alimentazione dell’antenna e l’impedenza caratteristica della linea di alimentazione coincidono, si ha *adattamento*
@@ -22,7 +22,7 @@ Calcolo esatto: $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqr
 
 ## Rosmetro
 
-Misura simultaneamente la potenza di trasmissione verso l’antenna e la potenza riflessa, riflessa
+Misura simultaneamente la potenza di trasmissione verso l’antenna e la potenza riflessa
 
 <left>
 [photo:144:swr_meter:Un semplice rosmetro per determinare il rapporto d’onda stazionaria]
@@ -92,7 +92,7 @@ Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rappor
 ## Elevata attenuazione del cavo
 
 * Riduce il segnale riflesso
-* Porta a una falsificazione della misurazione
+* Porta a un’alterazione della misurazione
 * Ad esempio con cavo lungo
 * Il segnale viene attenuato sia in andata che in ritorno
 

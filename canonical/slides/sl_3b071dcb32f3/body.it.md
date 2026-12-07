@@ -6,7 +6,7 @@
 <right>
 * Davanti e dietro il dipolo vengono disposti asticelle conduttrici in modo intelligente
 * Concentra le onde radio in una determinata direzione
-* Appartiene alle *antenne direttive* $\rightarrow$ viene orientata verso la stazione corrispondente
+* Appartiene alle *antenne direzionali* $\rightarrow$ viene orientata verso la stazione corrispondente
 </right>
 <note>
 * Concentrazione paragonabile alla luce di una torcia

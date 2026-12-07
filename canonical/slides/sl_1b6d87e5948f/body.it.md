@@ -1,10 +1,10 @@
 Alcune bande di frequenza ci sono assegnate come primarie e altre come secondarie
-* *Primario* significa che abbiamo la precedenza rispetto ad altri servizi di radiocomunicazione e non dobbiamo tollerare interferenze da questi
-* *Secondario* significa che noi, come radioamatori, non dobbiamo disturbare altri servizi di radiocomunicazione e dobbiamo tollerare interferenze da questi
-* Lo stato è indicato nell'appendice 4 della VVNF nella colonna «Status für terrestrische Verbindungen»
+* *Primario* significa che abbiamo la precedenza rispetto ad altri servizi di radiocomunicazione e non dobbiamo tollerare disturbi da questi
+* *Secondario* significa che noi, come radioamatori, non dobbiamo disturbare altri servizi di radiocomunicazione e dobbiamo tollerare disturbi da questi
+* Lo stato è indicato nell'appendice 4 della OUUS nella colonna «Status für terrestrische Verbindungen»
 
 <note>
-Il pedice b rimanda alla legenda: La banda di frequenza è disponibile anche per altri utenti, che hanno la precedenza nell'utilizzo.
+La b in apice rimanda alla legenda: La banda di frequenza è disponibile anche per altri utenti, che hanno la precedenza nell'utilizzo.
 </note>
 
 ---
@@ -24,20 +24,20 @@ Il pedice b rimanda alla legenda: La banda di frequenza è disponibile anche per
 
 <left>
 * «*I*ndustrial, *S*cientific and *M*edical Band»
-* Parte della banda radioamatoriale dei $\qty{70}{\centi\metro}$
+* Parte della banda radioamatoriale dei $\qty{70}{\centi\meter}$
 * Molti elettrodomestici la utilizzano
-* In Svizzera il radioamatoriale è secondario lì
+* In Svizzera il servizio radioamatoriale è secondario
 </left>
 
 <right>
-  * Apertori di porte di garage
+  * Apriporta per garage
   * Stazioni meteorologiche wireless
   * Chiavi per auto
-  * Antifurti
+  * Immobilizzatori
   * Sensori di pressione dei pneumatici
   * …
 </right>
 
 <note>
-In Germania il radioamatoriale è in linea di principio primario lì, ma deve eccezionalmente tollerare interferenze da dispositivi ISM.
+In Germania il servizio radioamatoriale è in linea di principio primario, ma deve eccezionalmente tollerare disturbi da dispositivi ISM.
 </note>

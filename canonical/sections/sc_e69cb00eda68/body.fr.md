@@ -14,7 +14,7 @@ Il n’est pas nécessaire de mesurer les 10 minutes avec un chronomètre. Dans 
 </tip>
 
 <law>
-[VVNF Art. 2, al. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[OOUS Art. 2, al. 1](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
  
 D’autres pays peuvent avoir des règles différentes.
 Au Liechtenstein, en Allemagne et en Autriche, par exemple, il doit également être donné à la fin de la liaison.

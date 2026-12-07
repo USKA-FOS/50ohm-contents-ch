@@ -100,7 +100,7 @@ BK QSL = VY 73 DE HB4CY SK
 </qso>
 
 <fragment>
-Me revoilà. Je confirme la réception. Très meilleures salutations de HB4CY. Fin de la liaison.
+Me revoilà. Je confirme la réception. Bien des salutations de HB4CY. Fin de la liaison.
 </fragment>
 
 

@@ -39,7 +39,7 @@ Pour trouver rapidement un correspondant radio
 * Mais toute la zone « SSB » peut être utilisée
 
 ---
-## Plages de fréquences réservées
+## Bandes de fréquences réservées
 
 * Liaison montante et descendante des satellites (« satellite uplink », « satellite downlink »)
 * Balises (« beacons »)

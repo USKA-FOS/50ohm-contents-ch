@@ -1,10 +1,10 @@
 %YPA an EXR:  Keine entsprechenden Fragen in HB. Verbindung Frequenz - Band trotzdem wichtig.  Die Listen in der Marginale sind nicht sehr hübsch. Irgend welcher sinnvoller, zweckmässiger, Inhalt muss erschaffen werden. BC101-103 von Frequenzspektrum 2.11 nach hierhin verschoben um Fragen dazu zu haben.
 %YPA an EXR: weiteren Text von Wellenlänge 2.7 nach hier verschoben, weil logischer.
 
-Pour l'exploitation radio, il est important de savoir quelles plages de fréquence peuvent être utilisées par les radioamateurs. Ces plages sont également appelées bandes. On parle alors de bande de fréquence [index:Frequenzband], bande radioamateur ou simplement bande, par exemple la bande des $\qty{2}{\meter}$.
+Pour l'exploitation radio, il est important de savoir quelles bandes de fréquences peuvent être utilisées par les radioamateurs. Ces plages sont également appelées bandes. On parle alors de bande de fréquences [index:Frequenzband], bande radioamateur ou simplement bande, par exemple la bande des $\qty{2}{\meter}$.
 
 ---
-Lorsqu'on parle de plages de fréquence, on utilise la longueur d’onde arrondie ($\lambda$ (lambda)). C'est pourquoi ces bandes sont indiquées en mètres (ou ses sous-unités).
+Lorsqu'on parle de bandes de fréquences, on utilise la longueur d’onde arrondie ($\lambda$ (lambda)). C'est pourquoi ces bandes sont indiquées en mètres (ou dans leurs sous-unités).
 
 <margin>
 Nous avons déjà vu dans d'autres sections comment effectuer cette conversion.
@@ -38,7 +38,7 @@ Les désignations de ces bandes sont définies dans l'Appendice 3 des RR de l'UI
 %Todo EXR: Link zu RR zufügen
 
 %übernommen von 2.11
-À l'examen, il suffit de pouvoir attribuer les bandes très fréquemment utilisées aux plages de fréquence respectives. La bande des $\qty{10}{\meter}$ appartient encore aux ondes courtes, $\qty{2}{\meter}$ se situe dans la gamme VHF et $\qty{70}{\centi\meter}$ dans la gamme UHF.
+À l'examen, il suffit de pouvoir attribuer les bandes très fréquemment utilisées aux bandes de fréquences respectives. La bande des $\qty{10}{\meter}$ appartient encore aux ondes courtes, $\qty{2}{\meter}$ se situe dans la gamme VHF et $\qty{70}{\centi\meter}$ dans la gamme UHF.
 [question:BC101]
 [question:BC102]
 [question:BC103]
@@ -56,10 +56,10 @@ C'était autrefois une boîte à astuces : Pour ces questions, il n'est vraimen
 
 les 2 images dans la marge
 <margin>
-[picture:749:amateuerfunkbaender_2:Plages de fréquence en radioamateurisme sous $\qty{300}{\mega\hertz}$]
+[picture:749:amateuerfunkbaender_2:Bandes de fréquences en radioamateurisme sous $\qty{300}{\mega\hertz}$]
 </margin>
 <margin>
-[picture:750:amateuerfunkbaender_1:Plages de fréquence en radioamateurisme au-dessus de $\qty{300}{\mega\hertz}$]
+[picture:750:amateuerfunkbaender_1:Bandes de fréquences en radioamateurisme au-dessus de $\qty{300}{\mega\hertz}$]
 </margin>
 
 [question:VD709]

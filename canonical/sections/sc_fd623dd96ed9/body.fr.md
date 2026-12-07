@@ -3,7 +3,7 @@ Comme nous l’avons déjà appris dans la section [sec:fusspunktimpedanz_1], un
 À partir d’une hauteur d’installation d’environ une longueur d’onde, l’impédance d’alimentation se rapproche de la valeur en espace libre. Selon la hauteur d’installation exacte et l’environnement, elle se situe typiquement dans la plage d’environ $\qtyrange{65}{75}{\ohm}$, comme représenté dans la figure [ref:e_fusspunktimpedanz_dipol].
 
 <margin>
-[picture:788:e_fusspunktimpedanz_dipol:Impédance au point d’alimentation d’un dipôle en fonction de la hauteur d’installation (Simulé avec NECPP)]
+[picture:788:e_fusspunktimpedanz_dipol:Impédance au point d’alimentation d’un dipôle en fonction de la hauteur d’installation (Simulée avec NECPP)]
 </margin>
 
 ---

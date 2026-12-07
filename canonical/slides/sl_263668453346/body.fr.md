@@ -5,7 +5,7 @@
 * Ils font le tour de la terre sur des orbites circulaires ou elliptiques et à différentes altitudes
 * Premier satellite de radioamateur dès 1961 (OSCAR 1)
 * OSCAR : « Orbiting Satellite Carrying Amateur Radio »
-* Jusqu'à aujourd'hui, plusieurs centaines de satellites (ont été) en orbite
+* Plusieurs centaines de satellites ont été en orbite
 </right>
 <note>
 * 4 ans après Spoutnik
@@ -22,8 +22,8 @@ Le relais sur le satellite est appelé « transpondeur »
 * Liaison montante : liaison radio de la terre vers le satellite
 * Liaison descendante : liaison radio du satellite vers la terre
 * Bandes de fréquence différentes pour la liaison montante et descendante
-* Séparation plus simple du signal d'émission et de réception
-* La taille de construction des filtres est réduite
+* Séparation plus simple du signal d'émission et du signal reçu
+* La taille des filtres est réduite
 
 <note>
 * Par ex. liaison descendante sur $\qty{2}{\meter}$ et liaison montante sur $\qty{70}{\centi\meter}$
@@ -57,7 +57,7 @@ Les antennes de satellite doivent être orientées
 * $\qty{270}{\degree}$ ouest
 </right>
 
----  data-transition=« none »
+---  data-transition="none"
 
 ## Azimut et élévation
 Les antennes de satellite doivent être orientées
@@ -80,7 +80,7 @@ Les antennes de satellite doivent être orientées
 ---
 
 ## Signaux de commande
-* Dans le service d'amateur, il y a une obligation de langage ouvert
+* Dans le service d'amateur, il y a une obligation d'utiliser un langage clair
 * Exception : les signaux de commande entre les stations terriennes et les satellites de radioamateur
 * Ils peuvent être chiffrés à des fins de dissimulation
 * Ainsi, des tiers ne peuvent pas lire les signaux

@@ -1,6 +1,6 @@
-Sulla targhetta degli apparecchi elettrici è solitamente indicato il consumo di potenza. Ad esempio, su una fonte luminosa a LED si potrebbe trovare l'indicazione $\qty{7}{\watt}$ o $\qty{425}{\watt}$ su un aspirapolvere.
+Sulla targhetta degli apparecchi elettrici è solitamente indicata la potenza assorbita. Ad esempio, su una fonte luminosa a LED si potrebbe trovare l'indicazione $\qty{7}{\watt}$ o $\qty{425}{\watt}$ su un aspirapolvere.
 
-Anche su ogni resistenza viene convertita potenza elettrica. Non appena una corrente attraversa una resistenza, l'energia elettrica viene trasformata in energia termica, cioè in calore. Più grande è la corrente, più calore viene emesso nell'ambiente. Per questo motivo anche molti apparecchi elettrici si riscaldano durante il funzionamento. La potenza elettrica indica quanta energia elettrica viene convertita in un certo tempo. L'unità della potenza è il watt, abbreviato $\unit{\watt}$.
+Anche in ogni resistenza viene convertita potenza elettrica. Non appena una corrente attraversa una resistenza, l'energia elettrica viene trasformata in energia termica, cioè in calore. Più grande è la corrente, più calore viene emesso nell'ambiente. Per questo motivo anche molti apparecchi elettrici si riscaldano durante il funzionamento. La potenza elettrica indica quanta energia elettrica viene convertita in un determinato intervallo di tempo. L'unità della potenza è il watt, abbreviato $\unit{\watt}$.
 
 [question:NA204]
 [question:NA211]

@@ -19,9 +19,9 @@
 * Direttamente all'uscita del trasmettitore
 * Senza dispositivi aggiuntivi, filtri o cavi
 * In SSB $\rightarrow$ con modulazione
-* Modulazione a uno o due toni, ma non voce
+* Eccitazione a uno o due toni, ma non con la voce
 * Misurazione della massima *potenza d’inviluppo* (PEP)
-* Potenza di picco del trasmettitore alla massima modulazione
+* Potenza di picco del trasmettitore alla massima eccitazione
 * Potenza al picco più alto di un'oscillazione ad alta frequenza
 
 ---

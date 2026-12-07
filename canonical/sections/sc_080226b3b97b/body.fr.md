@@ -18,7 +18,7 @@ Si la direction de propagation de l'onde s'inverse, par exemple de droite à gau
 
 Les deux sorties du coupleur directionnel sont alors inversées : la sortie où les deux parties s'ajoutaient auparavant est maintenant largement annulée, tandis qu'elles s'additionnent à l'autre sortie.
 
-De cette manière, un coupleur directionnel peut distinguer une *onde en avance de phase* vers l'antenne d'une *onde réfléchie* vers l'émetteur.
+De cette manière, un coupleur directionnel peut distinguer une *onde incidente* vers l'antenne d'une *onde réfléchie* vers l'émetteur.
 
 ---
 
@@ -32,13 +32,13 @@ La figure [ref:a_rswr_meter] montre la structure de principe d'un ROS-mètre ave
 
 Le conducteur supérieur fait partie de la ligne d’alimentation entre l'émetteur et l'antenne. Deux grandeurs y sont captées : par couplage capacitif, une petite partie de la tension HF est découplée. Par couplage inductif, une partie dépendant du courant sur la ligne d’alimentation est simultanément obtenue.
 
-Le côté de la ligne de couplage non utilisé pour la mesure est terminé par une *résistance de terminaison*. Cette résistance correspond approximativement à l'impédance caractéristique $Z_0$ de la ligne de couplage. Ainsi, la puissance HF arrivant là est absorbée et n'est pas réfléchie dans la ligne de couplage. De telles réflexions dégraderaient la séparation entre l'onde en avance de phase et l'onde réfléchie.
+Le côté de la ligne de couplage non utilisé pour la mesure est terminé par une *résistance de terminaison*. Cette résistance correspond approximativement à l'impédance caractéristique $Z_0$ de la ligne de couplage. Ainsi, la puissance HF arrivant là est absorbée et n'est pas réfléchie dans la ligne de couplage. De telles réflexions dégraderaient la séparation entre l'onde incidente et l'onde réfléchie.
 
 Ces deux parties de signal sont combinées dans le coupleur directionnel. Pour une onde allant de l'émetteur vers l'antenne, elles s'additionnent dans l'un des deux coupleurs, tandis qu'elles s'annulent largement dans l'autre. Pour une onde dans la direction opposée, c'est exactement l'inverse.
 
 Les deux parties de circuit construites presque en miroir peuvent ainsi détecter différentes directions de propagation :
 
-* Un coupleur directionnel fournit un signal proportionnel à l'*onde en avance de phase* de l'émetteur vers l'antenne.
+* Un coupleur directionnel fournit un signal proportionnel à l'*onde incidente* de l'émetteur vers l'antenne.
 * L'autre coupleur directionnel fournit un signal proportionnel à l'*onde réfléchie* de l'antenne vers l'émetteur.
 
 Les signaux découplés sont d'abord des tensions alternatives HF. Les diodes redressent ces tensions, et les condensateurs les lissent. Il en résulte des tensions continues qui peuvent être affichées avec les deux mécanismes de mesure d'un instrument à aiguilles croisées, ou mesurées par un microcontrôleur avec un convertisseur numérique. Les résistances ajustables servent à équilibrer ou à l'étalonnage de l'affichage. Elles sont à distinguer des résistances de terminaison des lignes de couplage, qui assurent une terminaison à faible réflexion avec $Z_0$.

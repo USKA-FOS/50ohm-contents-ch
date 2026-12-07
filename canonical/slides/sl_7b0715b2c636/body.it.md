@@ -2,7 +2,7 @@
 
 ### Pile-Up
 
-* Quando una stazione speciale o rara chiama, la notizia si diffonde spesso rapidamente via Internet
+* Quando si chiama una stazione speciale o rara, la notizia si diffonde spesso rapidamente via Internet
 * Molti radioamatori cercano quindi di rispondere contemporaneamente alle chiamate di questa stazione $\rightarrow$ *Pile-Up*
 * Il termine Pile-Up deriva dal verbo inglese «to pile up», che significa più o meno «accumularsi».
 * Ciò che si accumula qui sono i sempre più numerosi radioamatori che perseguono tutti lo stesso obiettivo: stabilire un collegamento con la stazione ambita.
