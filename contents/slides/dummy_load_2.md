@@ -11,7 +11,7 @@
 ---
 
 * Identische Widerstandswerte sorgen für gleichmäßige Verteilung der Verlustleistung
-* Berechnung erfolgt nach dem Ohmschen Gesetz und den Regeln für Reihen- und Parallelschaltungen
+* Berechnung erfolgt nach dem ohmschen Gesetz und den Regeln für Reihen- und Parallelschaltungen
 
 ---
 [question:AI601]
@@ -20,18 +20,18 @@
 #### Lösungsweg
 <left>
 * gegeben: $R = \qty{150}{\ohm}$
-* gegeben: $R_S = 4\cdot \qty{150}{\ohm} = \qty{600}{\ohm}$
+* gegeben: $N_\mathrm{S} = 4$ (in Reihe je Zweig)
+* gegeben: $P_R = \qty{1}{\watt}$
 </left>
 <right>
-* gegeben: $R_{ges} = \qty{50}{\ohm}$
-* gegeben: $P_R = \qty{1}{\watt}$
-* gesucht: $n$ Widerstände, $P$
+* gegeben: $R_\mathrm{ges} = \qty{50}{\ohm}$
+* gesucht: Anzahl $n$ der Widerstände, $P$
 </right>
 
 <fragment>
-Reihen mit je 4 Widerständen:
-$\frac{1}{R_{ges}} = n_S \cdot \frac{1}{R_S} \Rightarrow n_S = \frac{R_S}{R_{ges}} = \frac{\qty{600}{\ohm}}{\qty{50}{\ohm}} = 12$
-$n = 4 \cdot n_S = 4 \cdot 12 = 48$ 
+Anzahl paralleler Zweige aus $R_\mathrm{ges} = \frac{N_\mathrm{S}}{N_\mathrm{P}} \cdot R$:
+$N_\mathrm{P} = \frac{N_\mathrm{S} \cdot R}{R_\mathrm{ges}} = \frac{4 \cdot \qty{150}{\ohm}}{\qty{50}{\ohm}} = 12$
+$n = N_\mathrm{S} \cdot N_\mathrm{P} = 4 \cdot 12 = 48$
 </fragment>
 <fragment>
 $P = n \cdot P_R = 48 \cdot \qty{1}{\watt} = \qty{48}{\watt}$
