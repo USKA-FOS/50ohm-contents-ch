@@ -172,6 +172,11 @@ Das ist der Test ob $ links korrekt ausgeben wird
 
 $\qty{1}{\hertz} = \frac{1}{\unit{\second}}$
 
+Neuer Test wo auf der Zeile etwas ausgegeben wird ($ \...) vs ($\...) eine Formel obendran 
+
+$ \qty{1}{\hertz} = \frac{1}{\unit{\second}}$
+
+
 ---
 
 **Erkenntnisse:**
