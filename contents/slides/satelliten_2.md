@@ -13,7 +13,7 @@
 <left>
 * *1. Ellipsengesetz:* Bahn ist eine Ellipse, die Erde steht in einem Brennpunkt
 * *2. Flächengesetz:* Im Perigäum schneller, im Apogäum langsamer
-* *3. Umlaufgesetz:* $T^2 \propto a^3$
+* *3. Umlaufgesetz:* $T^2/a^3$ ist konstant
 </left>
 <right>
 [picture:10100:a_kepler_ellipse:Kepler Ellipse mit Satellit im Umlauf]
