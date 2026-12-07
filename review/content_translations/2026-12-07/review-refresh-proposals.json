@@ -10,7 +10,7 @@
     "url": "https://github.com/USKA-FOS/50ohm-contents-ch/pull/79",
     "target": "review/fr/main",
     "head": "update/review-fr-20261207",
-    "draft": true
+    "draft": false
   },
   "it": {
     "number": 80,
@@ -22,5 +22,30 @@
   "merged": false,
   "deployed": false,
   "review_source_question_tag": "Revision_3.0.10",
-  "rollout_order": "Review canonical PR first; coordinate active FR reviewers, comparison baselines and eligibility changes before accepting review refresh PRs."
+  "rollout_order": "Review canonical PR first; coordinate comparison baselines and eligibility changes before accepting review refresh PRs. No FR/IT reservations or editorial review work remain.",
+  "reservation_clearance": {
+    "captured_at": "2026-12-07T18:10:50.697284+00:00",
+    "operator_confirmation": "ISQ confirmed that the reservations were tests, no editorial review work was performed, and all reservations were released.",
+    "database_access": "read_only",
+    "languages": {
+      "fr": {
+        "section_count": 380,
+        "assigned_count": 0,
+        "nonblank_stage_count": 0,
+        "audit_counts": {
+          "audit_log": 28
+        }
+      },
+      "it": {
+        "section_count": 380,
+        "assigned_count": 0,
+        "nonblank_stage_count": 0,
+        "audit_counts": {
+          "audit_log": 0
+        }
+      }
+    },
+    "git_history_or_databases_reset": false,
+    "new_german_snapshot_applied": false
+  }
 }

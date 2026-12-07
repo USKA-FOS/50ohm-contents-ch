@@ -10,7 +10,7 @@ The source-import audit selects 230 objects and one structure node. Translation 
 
 The question source for review exports is Revision_3.0.10, with all 1665 Italian questions approved; French question review remains partial (527 approved, 1138 pending). This content operation does not change question text or question review states.
 
-FR review workflow already contains 11 reserved sections and 13 audit events. IT contains no progress or audit events. Review updates must preserve this state and all deployment configuration. PR preparation does not reset databases, update comparison originals, merge or deploy.
+ISQ confirmed that the French reservations were tests and released them all. A subsequent read-only check confirms zero assignments and blank stages in all 380 sections for FR and IT. French audit history (28 events) is preserved; no editorial corrections were performed. PR preparation does not reset databases, update comparison originals, merge or deploy.
 
 ## Remaining independent work
 
@@ -29,11 +29,10 @@ with no reviewer-only changes or three-way conflicts at the recorded remote tip.
 Both exported question catalogs exactly match Revision_3.0.10. Deployment
 workflows, build configuration and initial export manifests are unchanged.
 
-French proposed changes touch seven currently reserved sections:
-`formeln_umstellen`, `frequenz`, `frequenzzuteilung`, `funkwellen`, `wasserfall`,
-`wellenlaenge` and `wellenlaenge_2`. Its PR must remain a draft until coordinated
-with reviewers. Git submission and workflow reservation are different evidence.
-No database, deployed site or comparison worktree was modified.
+The French reservation-related draft hold is cleared: all test reservations
+were released and ISQ confirmed no editorial work. `reservation-clearance.json`
+records the read-only verification. No database, deployed site or comparison
+worktree was modified by the agent.
 
 Preparation tests: 20 source-import/export/update-planning tests pass. The
 translation review, import and source-format tests passed earlier (118 tests).
@@ -43,7 +42,7 @@ a full site. A complete production site build was not launched in this stage.
 ## Pull requests
 
 - [Canonical integration #78](https://github.com/USKA-FOS/50ohm-contents-ch/pull/78) targets `design/object-centric-canonical`.
-- [French review refresh #79](https://github.com/USKA-FOS/50ohm-contents-ch/pull/79) targets `review/fr/main` and remains a draft because seven reserved sections would change.
+- [French review refresh #79](https://github.com/USKA-FOS/50ohm-contents-ch/pull/79) targets `review/fr/main` and is ready for review after all test reservations were released.
 - [Italian review refresh #80](https://github.com/USKA-FOS/50ohm-contents-ch/pull/80) targets `review/it/main`.
 
 No PR has been merged. Review canonical first, then coordinate comparison baselines and eligibility updates before accepting review refreshes. Local primary working-tree changes were preserved; accepted canonical changes are committed on the integration branch, not silently applied to the target branch.

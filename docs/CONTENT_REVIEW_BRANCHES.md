@@ -23,11 +23,11 @@ The operator confirmed the current FR/IT exports were tool tests with no human
 work. For the planned alignment operation, refreshing/recreating them as the
 first real review cycle is authorized after translation. Prefer new commits on
 the existing branches, preserving deployment configuration and test history.
-A fresh server check on 7 December found 11 French reservations and 13 audit
-events; Italian review remains empty. Preserve that French activity. Review PRs
-must be coordinated with active reviewers before merge; keep the initial export
-manifest and update only the accepted synchronization baseline. Never initialize
-an existing workflow database again.
+ISQ confirmed that the French reservations were tests and released them all.
+A subsequent read-only server check confirms zero assignments and blank stages
+for all 380 sections in both languages. The 28 French audit events remain as
+test history, not evidence of editorial corrections. Keep initial manifests and
+audit history; never initialize an existing workflow database again.
 
 ## Eligibility and isolation
 
@@ -285,7 +285,7 @@ Each update records a pure export baseline commit for a later coordinated
 `original` worktree update. Preparing or pushing a PR branch does not change
 workflow databases or trigger the deployment restricted to review/*/main.
 
-FR has active reservations. Before merging its PR, fetch again and recompute
-the plan if reviewers have committed changes. Preserve reservations and audit
-history, and coordinate content and comparison-baseline updates. IT requires
-the same remote-tip guard even though its current workflow is empty.
+FR and IT now have no reservations or review stages. Before merging, fetch
+again and recompute the plan if reviewers have committed changes. Preserve
+audit history and coordinate content, eligibility and comparison-baseline
+updates. The reservation-related draft hold on the French PR is cleared.

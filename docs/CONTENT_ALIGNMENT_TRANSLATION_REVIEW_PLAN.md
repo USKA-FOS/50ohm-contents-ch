@@ -8,8 +8,10 @@ site or workflow database has been updated by this integration stage.
 
 The frozen German source is `f125dc928`; newer upstream commits are not included.
 Drawing TeX-label translation/SVG refresh and release publication remain separate
-pending steps. FR now has 11 reserved sections, seven touched by the proposed
-refresh, so coordinate before merging its draft PR. Do not reset review progress.
+pending steps. ISQ released all test reservations and confirmed no editorial
+review work. A read-only check confirms zero FR/IT assignments and blank stages;
+the French PR no longer needs the reservation-related draft hold. Preserve audit
+history and coordinate the comparison-baseline and eligibility update at rollout.
 Execution guidance remains staged, using `pushd`/`popd` from the orchestrator.
 
 ## 1. Objective and scope
