@@ -1,7 +1,7 @@
 Beim Betrieb von Sendern – insbesondere von leistungsstarken Sendern – kann es zu verschiedenen Beeinflussungen elektronischer Geräte und Anlagen kommen. Solche *störenden Beeinflussungen* und einige grundlegende Handlungshinweise haben wir bereits im Kapitel [sec:stoerungen_vermeiden] kennengelernt. Ziel ist es, diese Beeinflussungen möglichst zu vermeiden oder ihre Ursachen durch geeignete Gegenmaßnahmen zu beseitigen. In dieser Lektion wollen wir uns Ursachen und Gegenmaßnahmen genauer ansehen. Grundsätzlich können elektronische Geräte auf zwei Arten beeinflusst werden:
 
 - *Einstrahlung* liegt vor, wenn Hochfrequenz über die Empfangsantenne (Abbildung [ref:e_antenne_einstrahlung]) oder wegen eines ungenügend geschirmten Gehäuses (Abbildung [ref:e_direkteinstrahlung]) direkt in die Elektronik eines Gerätes gelangt und dort zu Beeinflussungen führt.
-- *Einströmungen* liegen vor, wenn Hochfrequenz über Leitungen oder Kabel in ein Gerät gelangen wie z.B. über die Netzzuleitung, Antennenzuleitung, Lautsprecherkabel etc. (Abbildung [ref:e_einstroemung])
+- *Einströmungen* liegen vor, wenn Hochfrequenz über Leitungen oder Kabel in ein Gerät gelangt wie z.B. über die Netzzuleitung, Antennenzuleitung, Lautsprecherkabel etc. (Abbildung [ref:e_einstroemung])
 
 <margin>
 [picture:744:e_antenne_einstrahlung:Einstrahlung über die Empfangsantenne]
@@ -28,7 +28,7 @@ Auch beim gesetzeskonformen Betrieb eines Senders können bei Empfängern in unm
 [question:EJ103]
 [question:EJ112]
 
-Oft werden störende Beeinflussungen in der Nachbarschaft mit dem Betrieb einer Amateurfunkstation in Verbindung gebracht. Für den Nachweis eines evtl. Zusammenhangs durch Aussendungen der Amateurfunkstation ist die Auswertung und ggf. Führung eines Logbuchs über getätigte Aussendungen und Verbindungen sehr hilfreich. Hierdurch kann auch ggf. ausgeschlossen werden, dass vermutete Beeinflussungen in der Nachbarschaft auf die Amateurfunkstelle zurückzuführen sind.
+Oft werden störende Beeinflussungen in der Nachbarschaft mit dem Betrieb einer Amateurfunkstation in Verbindung gebracht. Für den Nachweis eines evtl. Zusammenhangs durch Aussendungen der Amateurfunkstation ist die Auswertung und ggf. Führung eines Logbuchs über getätigte Aussendungen und Verbindungen sehr hilfreich. Hierdurch kann auch ggf. ausgeschlossen werden, dass vermutete Beeinflussungen in der Nachbarschaft auf die Amateurfunkstation zurückzuführen sind.
 
 [question:EJ122]
 
@@ -61,19 +61,19 @@ Diese Maßnahmen wollen wir im Folgenden genauer betrachten.
 Damit störende Beeinflussungen von Geräten vermieden werden, sollte ein Funkamateur stets nur die für eine *zufriedenstellende Kommunikation erforderliche Sendeleistung* für seine Aussendungen verwenden.
 
 [question:EJ104]
-[question:EJ105]
+%[question:EJ105]
 
 Treten in einer Empfangsanlage mehrere starke Empfangssignale gleichzeitig auf (z.B. durch den Empfang eines lokalen Senders eines anderen Funkdienstes und einer starken Amateurfunkstation in der Nachbarschaft) können im Empfänger unerwünschte Harmonische und deren Mischprodukte durch die Übersteuerung der Empfangsstufen des Empfängers entstehen. Dies nennt man *Intermodulation*. Durch Intermodulation werden *Phantomsignale* hervorgerufen, die nur bei Vorhandensein der beteiligten Signale entstehen.
 
 [question:EJ120]
 
-Selbst in einer abgeschalteten Stereoanlage können starke HF-Signale durch Gleichrichtung in der NF-Endstufe an nichtlinearen Bauteilen wie Transistoren zu hörbaren Geräuschen in den Lautsprechern führen. Auch korrodierte Kontakte zwischen Metallen (Metall-Oxide) haben die Eigenschaft, dass sie Gleichricht-Effekte durch Nichlinearitäten  bilden können. Hierdurch können bei Aussendungen der Amateurfunkstation unerwünschte Mischprodukte auf der Sende- oder der Empfangsseite entstehen, die zu einer störenden Beeinflussung des Fernseh- und Radioempfangs führen können.
+Selbst in einer abgeschalteten Stereoanlage können starke HF-Signale durch Gleichrichtung in der NF-Endstufe an nichtlinearen Bauteilen wie Transistoren zu hörbaren Geräuschen in den Lautsprechern führen. Auch korrodierte Kontakte zwischen Metallen (Metall-Oxide) haben die Eigenschaft, dass sie Gleichricht-Effekte durch Nichtlinearitäten bilden können. Hierdurch können bei Aussendungen der Amateurfunkstation unerwünschte Mischprodukte auf der Sende- oder der Empfangsseite entstehen, die zu einer störenden Beeinflussung des Fernseh- und Radioempfangs führen können.
 
 [question:EJ113]
 [question:EJ121]
 
 
-Nicht alle störenden Beeinflussungen lassen sich durch Maßnahmen auf der Sendeseite beheben. Oft ist auch das beeinflusste Gerät selbst nicht für den jeweiligen Einsatzort geeignet, erfüllt geltende gesetzliche Vorgaben nicht oder Zuleitungen und Abschirmungen sind nicht ausreichend gegen hochfrequente Einstrahlungen oder Einströmungen dimensioniert. In solchen Fällen bietet es sich an, Betroffenen Maßnahmen vorzuschlagen, so dass die Probeleme behoben werden können.
+Nicht alle störenden Beeinflussungen lassen sich durch Maßnahmen auf der Sendeseite beheben. Oft ist auch das beeinflusste Gerät selbst nicht für den jeweiligen Einsatzort geeignet, erfüllt geltende gesetzliche Vorgaben nicht oder Zuleitungen und Abschirmungen sind nicht ausreichend gegen hochfrequente Einstrahlungen oder Einströmungen dimensioniert. In solchen Fällen bietet es sich an, Betroffenen Maßnahmen vorzuschlagen, so dass die Probleme behoben werden können.
 
 Eine mögliche Maßnahme besteht darin, HF-Baugruppen möglichst durch ein geschlossenes Metallgehäuse zu schirmen.
 
@@ -91,7 +91,7 @@ Insbesondere Filter können auf der Seite des beeinflussten Gerätes (TV, DVB-T2
 [question:EJ116]
 [question:EJ117]
 
-Oft wird das Sendesignal einer Amateurfunkstation in örtlicher Nähe zu anderen Geräten über den Schirm von Koaxialkabeln oder Zuleitungen in gestörte Empfänger oder Geräte eingekoppelt. Wenn es hierbei zu beeinflussungen kommt sollte auf den Zuleitungen zum beeinflussten Gerät ein sog. *Mantelwellensperre* installiert werden. Eine Mantelwellensperre blockiert *Gleichtaktströme* auf dem Mantel und dem Innenleiter des beeinflussten Gerätes. Als Mantelwellensperren werden typischerweise Ringkerne oder Klappringkerne aus Ferrit verwendet. Eine weitere Möglichkeit, um Beeinflussungen bei Steuerleitungen von elektrischen Anlagen und Geräten zu vermeiden ist die Verwendung von geschirmten Steuerkabeln (z.B. bei Türsprechanlagen, Telefonleitungen etc.)
+Oft wird das Sendesignal einer Amateurfunkstation in örtlicher Nähe zu anderen Geräten über den Schirm von Koaxialkabeln oder Zuleitungen in gestörte Empfänger oder Geräte eingekoppelt. Wenn es hierbei zu Beeinflussungen kommt, sollte auf den Zuleitungen zum beeinflussten Gerät eine sog. *Mantelwellensperre* installiert werden. Eine Mantelwellensperre blockiert *Gleichtaktströme* auf dem Mantel und dem Innenleiter des beeinflussten Gerätes. Als Mantelwellensperren werden typischerweise Ringkerne oder Klappringkerne aus Ferrit verwendet. Eine weitere Möglichkeit, um Beeinflussungen bei Steuerleitungen von elektrischen Anlagen und Geräten zu vermeiden ist die Verwendung von geschirmten Steuerkabeln (z.B. bei Türsprechanlagen, Telefonleitungen etc.)
 
 [question:EJ118]
 [question:EJ119]
