@@ -1,31 +1,31 @@
-Invece che al centro, è possibile collegare il cavo dell’antenna a un’estremità del dipolo [ref:n_antennenformen_schaltbild_endfed]. In questo caso, l’antenna viene chiamata *antenna a alimentazione terminale* o, in breve, *End-Fed*.
+Invece che al centro, il cavo dell'antenna può essere collegato anche a un'estremità del dipolo [ref:n_antennenformen_schaltbild_endfed]. Questa antenna viene chiamata *antenna alimentata all'estremità* o, in breve, *End-Fed*.
 
 <margin>
-[picture:615:n_antennenformen_schaltbild_endfed:Schema di un’antenna a alimentazione terminale]
+[picture:615:n_antennenformen_schaltbild_endfed:Schema di un'antenna alimentata all'estremità]
 </margin>
 
-Una forma costruttiva comune è il dipolo a semionda a alimentazione terminale. La lunghezza del filo è quindi di $\lambda / 2$, corrispondente alla lunghezza totale del normale dipolo a semionda. Affinché l’antenna funzioni, è necessario utilizzare un apposito adattatore d’impedenza.
+Una forma costruttiva frequente è il dipolo a semionda alimentato all'estremità. La lunghezza del filo è allora $\lambda / 2$, corrispondente alla lunghezza totale del normale dipolo a semionda. Affinché l'antenna funzioni, deve essere utilizzato un adattatore speciale.
 
 <indepth>
-% TODO: Specifico per edizione
-L’*adattatore d’impedenza* è necessario perché, a differenza delle antenne presentate finora, questa antenna non dispone dell’impedenza di alimentazione corretta.
-Ciò che è e come funziona verrà trattato nel prosieguo di questo capitolo. Il funzionamento di un adattatore d’impedenza viene spiegato nel corso per la classe E.
+% TODO: Rendere specifico per l'edizione
+L'*adattatore* è necessario perché, a differenza delle antenne presentate finora, questa antenna non ha la giusta impedenza di alimentazione.
+Di cosa si tratta, lo tratteremo nel corso di questo capitolo. Come funziona un adattatore è spiegato nelle sezioni [sec:strom_spannung_speisung_1] e [sec:antennenformen_2].
 </indepth>
 
 <indepth>
-L’End-Fed è una forma costruttiva di antenna molto diffusa. Il suo vantaggio principale consiste nel fatto che il collegamento della linea di alimentazione non avviene al centro, ma a una delle estremità.
+L'End-Fed è una forma costruttiva di antenna molto apprezzata. Ha il vantaggio che il collegamento della linea di alimentazione non avviene al punto centrale, ma a una delle estremità.
 </indepth>
 
 <indepth>
-Dov’è il *contrappeso nell’antenna End-Fed*? Abbiamo imparato che un’antenna è sempre composta da due parti. Nell’antenna a alimentazione terminale, spesso una parte della linea di alimentazione viene utilizzata come contrappeso. Tuttavia, ciò può causare interferenze con dispositivi elettrici e anche all’interno della propria stazione radio. Tali interferenze possono essere evitate utilizzando un radiale lungo $\lambda / 4$ come contrappeso, un buon collegamento a terra e l’impiego di un’induttanza di modo comune.
+Dov'è il *contrappeso nell'antenna End-Fed*? Abbiamo imparato che un'antenna è sempre composta da due parti. Nell'antenna alimentata all'estremità, spesso una parte della linea di alimentazione viene utilizzata come contrappeso. Ciò può però causare interferenze con dispositivi elettrici e anche con la propria stazione radio. Tali interferenze possono essere evitate, ad esempio, utilizzando un radiale lungo $\lambda / 4$ come contrappeso, un buon collegamento a terra e l'uso di un'induttanza di modo comune.
 </indepth>
 
 [question:NG107]
 
-Nelle bande delle onde corte vengono spesso utilizzate antenne a alimentazione terminale particolarmente lunghe. Un’antenna a alimentazione terminale il cui filo supera $\lambda$ di lunghezza viene chiamata *antenna a filo lungo*. Nelle bande VHF/UHF, di norma non vengono utilizzate antenne a filo lungo.
+Nella banda delle onde corte vengono spesso utilizzate antenne alimentate all'estremità particolarmente lunghe. Un'antenna alimentata all'estremità il cui filo è più lungo di $\lambda$ si chiama *antenna a filo lungo*. Nella banda VHF/UHF di solito non si usano antenne a filo lungo.
 
 <indepth>
-Il termine *antenna a filo lungo* viene talvolta usato in modo errato anche per indicare il dipolo a semionda a alimentazione terminale, sebbene questo sia più corto di $\lambda$.
+Il termine *antenna a filo lungo* viene talvolta usato erroneamente anche per il dipolo a semionda alimentato all'estremità, sebbene questo sia più corto di $\lambda$.
 </indepth>
 
 [question:NG109]

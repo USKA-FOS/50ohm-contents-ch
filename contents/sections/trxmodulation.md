@@ -1,33 +1,26 @@
-Sulla maggior parte dei ricetrasmettitori è presente un interruttore per selezionare il tipo di modulazione da utilizzare. Solitamente è etichettato con «Mode» e consente di scegliere tra CW, AM, FM e SSB. I ricetrasmettitori che supportano un solo tipo di modulazione, ovviamente, non hanno un simile interruttore.
+Su molti apparecchi radio c'è un interruttore per selezionare il tipo di modulazione da utilizzare. Di solito è etichettato con «Mode» e permette ad esempio di scegliere tra CW, AM, FM e SSB. Gli apparecchi radio che supportano solo un tipo di modulazione, ovviamente, non hanno un tale interruttore.
 
 <webmargin>
-| l: Abbreviazione | X: Mode |
+| l: Abbreviazione | X: Modalità |
 | CW | Telegrafia |
 | AM | Modulazione di ampiezza |
 | FM | Modulazione di frequenza |
-| LSB | SSB banda laterale inferiore («lower sideband») |
+| LSB | SSB banda laterale inferiore («lower sideband»)|
 | USB | SSB banda laterale superiore («upper sideband») |
-[table:n_sendearten:Tipi di modulazione comunemente utilizzati]
+[table:n_sendearten:Tipi di modulazione usati frequentemente]
 </webmargin>
 
-Conoscendo il fatto che SSB, FM e AM sono tipi di modulazione, la seguente domanda può essere risposta facilmente. La maggior parte degli altri termini menzionati nella domanda, tra l'altro, non sono tipi di modulazione, ma metodi di trasmissione digitale, che affronteremo solo in seguito.
+Sapendo che SSB, FM e AM sono tipi di modulazione, la seguente domanda può essere facilmente risolta. La maggior parte degli altri termini menzionati nella domanda, tra l'altro, non sono tipi di modulazione, ma metodi di trasmissione digitale, di cui parleremo in parte più avanti.
 
 [question:NE102]
 
 ---
 
-Nel caso di SSB, occorre selezionare la corretta banda laterale (LSB o USB). Nel radioamatoriale, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ viene utilizzata la banda laterale inferiore e a partire da $\qty{10}{\mega\hertz}$ la banda laterale superiore. Questo è anche quanto raccomandato nel piano delle bande IARU.
+Con SSB bisogna fare attenzione a selezionare la banda laterale corretta (LSB o USB). Nel servizio radioamatoriale, con poche eccezioni, al di sotto di $\qty{10}{\mega\hertz}$ si usa la banda laterale inferiore e a partire da $\qty{10}{\mega\hertz}$ si usa la banda laterale superiore. Questo è anche raccomandato nel piano delle bande IARU.
 
 <attention>
-Nei metodi di trasmissione digitale viene sempre utilizzata la banda laterale superiore anche al di sotto di $\qty{10}{\mega\hertz}$!
+Con i metodi di trasmissione digitale, anche al di sotto di $\qty{10}{\mega\hertz}$ si utilizza sempre la banda laterale superiore!
 </attention>
-
-%[class:N]
-%<tip>
-% Suggerimento non applicabile a HB3 e commentato.
-%Grazie alle bande consentite, nella classe N è sempre possibile utilizzare USB.
-%</tip>
-%[/class]
 
 [question:NE209]
 [question:BC202]
@@ -37,12 +30,12 @@ Nei metodi di trasmissione digitale viene sempre utilizzata la banda laterale su
 
 ---
 
-Quando si utilizza SSB e viene scelta la banda laterale errata, la voce risulta completamente incomprensibile. Inoltre, con SSB è importante regolare con precisione la frequenza di ricezione utilizzando la manopola VFO. Anche piccole deviazioni dalla frequenza corretta rendono la voce incomprensibile.
+Se con SSB si sceglie la banda laterale sbagliata, la voce diventa completamente incomprensibile. Inoltre, con SSB è importante regolare la frequenza di ricezione con grande precisione con la manopola VFO. Anche piccole deviazioni dalla frequenza corretta fanno sì che la voce diventi incomprensibile.
 
 <indepth>
-La *scelta errata della banda laterale* in SSB porta a una voce incomprensibile perché le due bande laterali sono speculari. Mentre nella banda laterale superiore le frequenze vocali basse sono più basse e quelle alte più alte, nella banda laterale inferiore avviene esattamente il contrario. Se quindi si riceve con la banda laterale sbagliata, i toni bassi originali vengono riprodotti come toni alti e quelli alti come toni bassi.
+Il fatto che la *scelta errata della banda laterale* in SSB porti a una voce incomprensibile è dovuto al fatto che le due bande laterali sono speculari. Mentre nella banda laterale superiore le basse frequenze vocali sono più in basso e le alte frequenze vocali più in alto, nella banda laterale inferiore è esattamente il contrario. Quindi, se si riceve con la banda laterale sbagliata, i toni originariamente bassi vengono riprodotti come toni alti e i toni originariamente alti come toni bassi.
 
-Con AM o FM, invece, lievi deviazioni di frequenza non vengono quasi percepite, poiché nel ricevitore si utilizza la portante per la demodulazione, cioè per la ricostruzione del segnale vocale. Con SSB, invece, non esiste alcuna portante. Pertanto, con SSB è necessario centrare il più possibile la frequenza affinché la voce risulti corretta.
+Con AM o FM, invece, lievi deviazioni di frequenza sono praticamente impercettibili, poiché nel ricevitore la portante può essere utilizzata per la demodulazione, cioè per la ricostruzione del segnale vocale. In SSB, tuttavia, non c'è una portante. Pertanto, in SSB la frequenza deve essere impostata il più accuratamente possibile affinché la voce suoni correttamente.
 </indepth>
 
 [question:NE212]

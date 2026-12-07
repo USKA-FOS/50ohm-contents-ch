@@ -1,0 +1,5 @@
+Questo testo alternativo non è stato ancora verificato.
+
+1) Riassunto breve: Diagramma dello spettro con frequenza fondamentale f0 e altre tre linee («prima AS», «seconda AS», «terza AS»), nonché una marcatura tratteggiata «≥ 50 dB» tra due livelli.
+
+2) Descrizione dettagliata: Un sistema di coordinate con asse y «A» e asse x «f». A sinistra c'è una spessa linea verticale nera in corrispondenza di «f0», sotto la quale è etichettata «1. Harm.». A destra di essa ci sono tre linee verticali arancioni, sotto l'asse x etichettate rispettivamente con «prima AS 2. Harm.», «seconda AS 3. Harm.» e «terza AS 4. Harm.»; le altezze delle linee diminuiscono verso destra. Sopra la prima linea arancione sono disegnate due linee orizzontali tratteggiate arancioni; tra di esse scorre una freccia verticale a doppia punta con la scritta «≥ 50 dB». Il livello tratteggiato superiore si trova all'altezza della linea nera in f0, quello inferiore all'altezza della prima linea arancione («prima AS»).

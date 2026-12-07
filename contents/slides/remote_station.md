@@ -1,8 +1,10 @@
+%ARK: Grundhelvetisierung überprüft, Fragen abgeglichen
+
 ## Funzionamento remoto di stazioni radio
 
-* Composto da diversi blocchi funzionali
-* Gli apparecchi moderni integrano talvolta più blocchi
-* Separazione tra operatore e stazione remota
+* È composto da più blocchi funzionali  
+* I dispositivi moderni integrano parzialmente più blocchi  
+* Separazione tra operatore e sito remoto  
 
 ---
 
@@ -12,21 +14,21 @@
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Rappresentazione logica dei blocchi funzionali
-* Controllo, connessione di rete, interfaccia remota
-* Trasmettitore-ricevitore e apparecchiature collegate
+* Rappresentazione logica dei blocchi funzionali  
+* Controllo, connessione di rete, interfaccia remota  
+* Trasmettitore-ricevitore e dispositivi collegati  
 </right>
 
 ---
 
-#### Computer e pannello di controllo dell’operatore (Blocco 1)
+#### Computer e pannello di controllo dell'operatore (Blocco 1)
 
 <left>
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Converte i segnali audio e di comando in pacchetti di rete
-* I segnali ricevuti vengono resi udibili e visibili
+* Converte segnali audio e di comando in pacchetti di rete  
+* I segnali ricevuti vengono resi udibili e visibili  
 </right>
 
 ---
@@ -37,32 +39,32 @@
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Collega l’operatore alla stazione remota
-* Possibile utilizzo di Internet
+* Collega l'operatore al sito remoto  
+* È possibile utilizzare Internet  
 </right>
 
 ---
 
-#### Interfaccia remota presso la stazione remota (Blocco 2)
+#### Interfaccia remota presso il sito remoto (Blocco 2)
 
 <left>
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Converte i pacchetti di rete in segnali di comando e audio
-* Trasmette i segnali audio ricevuti all’operatore
+* Trasforma i pacchetti di rete in segnali di comando e audio  
+* Trasmette i segnali audio ricevuti all'operatore  
 </right>
 
 ---
 
-#### Trasmettitore-ricevitore/amplificatore/tuner/rotore d’antenna (Blocco 3)
+#### Trasmettitore-ricevitore/Amplificatore/Tuner/Rotore d’antenna (Blocco 3)
 
 <left>
 [picture:501:a_remotebetrieb:Schema a blocchi funzionamento remoto]
 </left>
 <right>
-* Vengono controllati tramite l’interfaccia remota
-* La conferma dei comandi di controllo avviene tramite la rete
+* Vengono controllati tramite l'interfaccia remota  
+* Il feedback dei comandi di controllo avviene attraverso la rete  
 </right>
 
 ---
@@ -89,9 +91,9 @@
 
 ### Ritardi nel funzionamento remoto
 
-* I tempi di rete e di elaborazione causano latenze
-* La codifica e decodifica dei segnali audio introduce ritardi
-* Deve essere tenuto in considerazione durante il funzionamento radio
+* I tempi di rete e di elaborazione causano latenze  
+* La codifica e decodifica dei segnali audio provocano ritardi  
+* Deve essere considerato durante l'attività radio  
 
 ---
 
@@ -105,9 +107,9 @@
 
 ### Watchdog per il monitoraggio della stazione remota
 
-* Evita stati incontrollati in caso di interruzione della connessione
-* Scambio regolare di pacchetti dati tra stazione e operatore
-* In caso di mancata risposta, il trasmettitore-ricevitore passa in uno stato sicuro
+* Previene uno stato incontrollato in caso di interruzione della connessione  
+* Scambio regolare di pacchetti di dati tra stazione e operatore  
+* In assenza di risposta, il trasmettitore-ricevitore passa a uno stato sicuro  
 
 ---
 
@@ -115,11 +117,11 @@
 
 ---
 
-### Spegnimento remoto dell’alimentazione elettrica
+### Spegnimento remoto dell'alimentazione elettrica
 
-* Il trasmettitore-ricevitore può entrare in uno stato indefinito
-* La tensione di alimentazione dovrebbe poter essere spenta da remoto
-* Soluzione: presa di rete intelligente per il controllo tramite rete
+* Il trasmettitore-ricevitore può entrare in uno stato indefinito  
+* La tensione di alimentazione dovrebbe essere disattivabile da remoto  
+* Soluzione: presa IP per il controllo tramite rete  
 
 ---
 
@@ -127,10 +129,10 @@
 
 ---
 
-### Disturbi causati dal trasmettitore-ricevitore
+### Interferenze causate dal trasmettitore-ricevitore
 
-* La stazione remota può essere disturbata dai propri segnali
-* Sono necessarie misure adeguate per la soppressione dei disturbi
+* La stazione remota può essere disturbata dai propri segnali  
+* Sono necessarie misure appropriate di soppressione delle interferenze  
 
 ---
 

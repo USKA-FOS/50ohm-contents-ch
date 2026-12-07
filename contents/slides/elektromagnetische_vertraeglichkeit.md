@@ -1,95 +1,65 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
---- style=«font-size: smaller;»
-
-## Durante la trasmissione
+--- style="font-size: smaller;"
+## In trasmissione
 
 <left>
-Le onde radio emesse da:
-* antenne
-* trasmettitori
-* linee di alimentazione
+Onde radio da
+* Antenne
+* trasmettitori-ricevitori
+* Cavi di alimentazione
 </left>
 <right>
-Possono indurre oscillazioni elettriche in altre linee:
-* rumori dagli altoparlanti
-* interruzione di internet (ad esempio Wi-Fi)
-* difficoltà nella ricezione radio o televisiva
-* malfunzionamenti nei sistemi di controllo del riscaldamento
+Oscillazioni elettriche penetrano in altri cavi
+* Rumori dagli altoparlanti
+* Interruzione di Internet (ad es. WLAN)
+* Difficoltà nella ricezione radio o televisiva
+* Errori nel controllo del riscaldamento
 </right>
 
+---
+[question:VS001]
 
+---
+[question:VS002]
+
+---
+[question:VS003]
+
+----
+
+## In trasmissione
+
+* *Ordinanza sulla compatibilità elettromagnetica* [OCEM](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
+* Nessun apparecchio può generare disturbi così forti da impedire il funzionamento di altri apparecchi
 
 ---
 
-## Durante la trasmissione
+## In ricezione
 
-* Rispetto dei *requisiti di protezione per garantire la compatibilità elettromagnetica* ai sensi della *legge sulla compatibilità elettromagnetica degli apparecchi (EMVG)*
-* Nessun apparecchio deve generare disturbi tali da impedire il corretto funzionamento di altri dispositivi
-
-
-
----
-
-[question:VC118]
-
-
-
+* Gli apparecchi e gli impianti devono possedere una certa immunità ai disturbi
+* Il radioamatore può determinare autonomamente l'immunità ai disturbi dei propri apparecchi e impianti
+* La deviazione dall'OCEM è un privilegio
 
 ---
-
-## Durante la ricezione
-
-* Gli apparecchi e gli impianti devono garantire una certa immunità ai disturbi
-* Il radioamatore può determinare autonomamente l’immunità dei propri apparecchi e impianti
-* La deroga rispetto all’EMVG rappresenta un privilegio
-
-
-
----
-
-[question:VC120]
-
-
-
-
----
-
-[question:VC119]
-
-
-
-
----
-
 ## Misure
 
-Per garantire il rispetto della compatibilità elettromagnetica (EMV) prescritta:
+Per rispettare la prescritta compatibilità elettromagnetica (EMC)
 
-* Schermatura
-* Messa a terra
+* Schermare
+* Mettere a terra
 
-dei dispositivi e delle loro parti che operano con oscillazioni ad alta frequenza.
+tutti gli apparecchi e le parti di apparecchi con oscillazioni ad alta frequenza.
 
 <fragment>
 Protezione dai disturbi in entrambe le direzioni
 </fragment>
 
-
-
 ---
-
 [question:NK101]
 
-
-
-
 ---
-
 [question:NJ101]
 
-
-
-
 ---
-
 [question:NK102]

@@ -1,39 +1,58 @@
-* Ogni utilizzo di frequenza richiede una previa *assegnazione della frequenza*
-* Regolamentato dalla legge tedesca sulle telecomunicazioni (TKG)
+* Ogni utilizzo di una frequenza richiede una precedente *assegnazione di frequenza*
+* Sancito nella legge sulle telecomunicazioni (LTC)
 * Assegnazione individuale
-  * A un’azienda, ad esempio per il radio servizio aziendale
+  * A un'azienda, ad es. radio operativa
 * Assegnazione generale
-  * Per il pubblico, ad esempio per il servizio di radioamatore
+  * Al pubblico o a un determinato gruppo di persone, ad es. radioamatori
+* Documentato nel Piano nazionale di assegnazione delle frequenze (NaFZ) dell'UFCOM
 
 ---
 
-* Il servizio di radioamatore può essere esercitato solo sulle frequenze assegnate
-* Le bande di frequenza sono concordate a livello internazionale
-* *Tuttavia*, le normative nazionali sono vincolanti
+* L'attività radioamatoriale può essere svolta solo sulle frequenze assegnate
+* Le bande di frequenza sono sì concordate a livello internazionale
+* *Ma* le disposizioni nazionali sono determinanti
 
 ---
-[question:VE102]
+[question:VO034]
 ---
-[question:VD701]
----
-[question:VC110]
+[question:VO037]
 ---
 ## Bande di frequenza per il servizio di radioamatore
 
-* In Germania sono regolamentate nell’allegato 1 del *regolamento sul servizio di radioamatore (AFuV)*
-* Trasmissioni solo sulle frequenze assegnate alla classe di certificato posseduta
-* Ulteriori condizioni d’uso vincolanti
-* Esistono disposizioni e comunicazioni integrative vincolanti
-* Vengono pubblicate nel bollettino ufficiale e sul sito web dell’Agenzia federale delle reti (BNetzA)
+* Sono regolamentate in Svizzera nell'allegato 4 della *OUUS*
+* Due tabelle: Licenza radioamatoriale (HB9) e NOVICE (HB3)
+* Trasmissione solo sulle frequenze assegnate alla licenza
 
 ---
-[photo:99:n_frequenzbereiche_afuv_anlage_1:Panoramica tabellare, Allegato 1, AFuV (correzione necessaria nelle potenze per la classe N)]
+## Condizioni d'uso
 
-<note>
-Nella classe N, nella tabella ufficiale sono indicate «6,1 W ERP» per le bande dei 2 m e 70 cm. Tecnicamente equivalente, ma con una base di calcolo diversa. La grafica qui deve essere aggiornata.
-</note>
+* Ad es. potenza massima
+* In parte solo utilizzo secondario: non disturbare il servizio primario
+* Per alcune frequenze è necessaria una segnalazione all'UFCOM (elettronica)
+
 ---
-[question:VD101]
+[question:VN008]
 ---
-[question:VD702]
---
+[question:VN009]
+---
+## Tabella di riferimento
+
+<left>
+[photo:1004:hb9_frequenzen:Estratto della tabella di riferimento]
+</left>
+<right>
+* Allegato 4 OUUS = «tabella di riferimento»
+* Viene consegnata durante l'esame
+* Non imparare a memoria, ma saperlo leggere correttamente
+</right>
+
+---
+[photo:1005:Legende_zu_Verweiszeichen:Legenda dei simboli di riferimento]
+---
+[question:VO004]
+---
+[question:VO005]
+---
+[question:VO010]
+---
+[question:VO019]
