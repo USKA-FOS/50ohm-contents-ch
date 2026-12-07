@@ -1,13 +1,15 @@
 <left>
-[photo:127:n_linkstrecken_db0fc:Wartungsarbeiten am HAMNET-Knoten DB0FC, im Vordergrund die Richtantenne für die Linkstrecke zu DB0BWL]
+[photo:1003:n_linkstrecken_HB9:Standort Titlis Anlage der SWISS-ARTG, Dieter HB9CJD am Einrichten des HAMNET-Links nach HB9BA (Weissenstein), ein 85 cm Spiegel für 5 GHz]
 </left>
 <right>
-* Fest eingerichtete Funkverbindung zwischen zwei Amateurfunkstellen
-* Automatisch arbeitende Station
-* Benötigt eigene Zulassung mit Rufzeichen durch das BAKOM 
+* Fest eingerichtete Funkverbindung zwischen zwei Amateurfunkstationen
+* Unbediente Station
+* Meldung an das BAKOM (eGov)
+* Rufzeichen der Kategorie HB9 erforderlich
+* Technischer Leiter permanent erreichbar
 </right>
 <note>
-* z.B. zwischen Relaisfunkstellen oder HAMNET-Knoten
+* z.B. zwischen Relais oder HAMNET-Knoten
 </note>
 
 ---
