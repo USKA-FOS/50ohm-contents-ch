@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "phase": "translation_arbitration_complete_source_exact_TeX_plan_validated",
+  "phase": "localized_TeX_and_SVG_complete_agent_visual_inspection_passed",
   "source_import_audit": "review/source_imports/2026-12-06/german-source-import.json",
   "source_import_audit_sha256": "996fb13a4e44c598aabadf6637375128e5bc470a8fb8dab1951e14179ce154d4",
   "source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
@@ -216,8 +216,7 @@
     "temperature_note": "Explicit value matching the current content translation campaign; older drawing reports do not record temperature.",
     "provider_preferences": "Previously observed empty preferences; actual routing is recorded by the provider caller."
   },
-  "canonical_tex_or_svg_written": false,
-  "provider_calls": 0,
+  "canonical_tex_or_svg_written": true,
   "required_order": [
     "verify_and_translate_all_selected_drawing_TeX",
     "render_and_visually_review_localized_SVGs",
@@ -226,5 +225,6 @@
     "refresh_review_branches_from_complete_accepted_state",
     "build_and_publish_regular_site_release",
     "generate_question_PDFs_with_tag_Revision_3.0.10"
-  ]
+  ],
+  "provider_calls_by_agent": 0
 }

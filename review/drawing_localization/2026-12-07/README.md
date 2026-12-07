@@ -11,3 +11,9 @@ Use the existing external-content translation caller with DeepSeek, separately f
 Before any canonical write, run a read-only plan and validate exact source fragments, complete label coverage, protected formulas/numbers/commands, and unchanged geometry. Commit the recovery baseline, apply the validated substitutions only, render the selected localized SVGs with the existing renderer, and inspect the images visually. Preserve raw provider responses, translation decisions, hashes, source and render audits.
 
 Only after drawings are complete, inspect newer review/de/main commits and check whether points 2 (netzgeraet_1 link) and 4 (sprachsignale damaged tail) of GERMAN_CANONICAL_LOCAL_CORRECTIONS_2026-12-06.de.md were corrected. Update canonical and validate any new translations before refreshing review branches, releasing sites and generating question PDFs tagged Revision_3.0.10. Do not call the alignment complete while any stage is pending.
+
+## Completed localization
+
+Both operator DeepSeek runs returned all 13 new labels. Codex retained 23 proposals and adjusted three (French numérique / numérique et autres; Italian radiofari). See label_arbitration.csv. Source-exact substitutions were validated and applied to 22 TeX files. All 22 SVGs rendered successfully; all 11 German TeX/SVG pairs remain byte-identical. Drawing 918 now uses 70 dB in both translations; drawing 1140 retains 50 dB.
+
+All 22 localized images passed agent visual inspection for truncation and obstructive overlap. Human review remains pending (to_be_reviewed). Root review states for new drawings 1139 and 10103 were aligned with their completed localized assets; the render report records these four transitions. The interrupted initial render was resumed without discarding completed output. See tex-import-applied.json and render-report.json for exact source/target hashes and validation evidence.
