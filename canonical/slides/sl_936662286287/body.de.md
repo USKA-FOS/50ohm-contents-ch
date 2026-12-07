@@ -1,7 +1,10 @@
+%ARK: Grundhelvetisierung durchgeführt 
+
 <left>
-* Amateurfunkstelle außerhalb des Hoheitsgebiets der BRD
+* Amateurfunkstation außerhalb des Hoheitsgebiets eines Landes
 * Und kein anderes Land hat an diesem Standort ein Hoheitsgebiet
-* Rufzeichen aus dem Block DP0AA bis DP2ZZZ
+* Deutschland vergibt Rufzeichen aus dem Block DP0AA bis DP2ZZZ
+* Ein aktuelles Schweizer Beispiel ist dazu nicht bekannt 
 </left>
 <right>
 [photo:126:n_exterritoriale_stationen_neumeyer_station:Auf der Polarforschungsstation Neumayer III befindet sich die Amateurfunkstation DP0GVN.]
@@ -10,7 +13,8 @@
 ---
 <left>
 Beispiele:
-* Internationale Raumstation (ISS): DP0ISS
+* Internationale Raumstation (ISS)
+* Je nach Modul, Land und Betriebsart NA1SS, RS0ISS, DP0ISS, OR4ISS,IR0ISS
 * Neumayer III-Forschungsstation in der Antarktis: DP0GVN
 * Forschungsschiff Polarstern: DP0POL
 </left>

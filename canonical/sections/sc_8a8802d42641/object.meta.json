@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/wasserfall.md": "2e7e984b7e7630c618825332804b7db6ba3cd49b3728ebad15c43726ce456931"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

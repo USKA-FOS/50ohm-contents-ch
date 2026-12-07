@@ -1,13 +1,13 @@
 [
   {
-    "inline_alias": "e_stromverteilungen",
+    "inline_alias": "a_stromverteilungen",
     "inline_label": null,
-    "raw_marker": "[ref:e_stromverteilungen]",
+    "raw_marker": "[ref:a_stromverteilungen]",
     "relation_type": "references_embedded_alias",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "inline_alias",
-    "target_id_value": "e_stromverteilungen",
+    "target_id_value": "a_stromverteilungen",
     "target_object_type": null
   },
   {
@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "a_stromverteilungen",
-    "inline_label": "Stromverteilungen bei verschiedenen Grundfrequenzen",
-    "raw_marker": "[picture:1050:a_stromverteilungen:Stromverteilungen bei verschiedenen Grundfrequenzen]",
+    "inline_label": "Stromverteilungen bei verschiedenen Vielfachen derselben Grundfrequenz",
+    "raw_marker": "[picture:1050:a_stromverteilungen:Stromverteilungen bei verschiedenen Vielfachen derselben Grundfrequenz]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

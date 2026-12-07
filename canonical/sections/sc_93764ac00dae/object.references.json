@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "e_diode_kennlinie_iu",
-    "inline_label": "Kennline einer Diode",
-    "raw_marker": "[picture:861:e_diode_kennlinie_iu:Kennline einer Diode]",
+    "inline_label": "Kennlinie einer Diode",
+    "raw_marker": "[picture:861:e_diode_kennlinie_iu:Kennlinie einer Diode]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
@@ -133,8 +133,8 @@
   },
   {
     "inline_alias": "e_diode_kennlinien",
-    "inline_label": "Kennlinen verschiedener Dioden",
-    "raw_marker": "[picture:858:e_diode_kennlinien:Kennlinen verschiedener Dioden]",
+    "inline_label": "Kennlinien verschiedener Dioden",
+    "raw_marker": "[picture:858:e_diode_kennlinien:Kennlinien verschiedener Dioden]",
     "relation_type": "embeds_drawing",
     "sort_order": 13,
     "source_slot_key": "body_markdown",
@@ -232,8 +232,8 @@
   },
   {
     "inline_alias": "n_diode_kennlinie_uz",
-    "inline_label": "Kennline einer Z-Diode",
-    "raw_marker": "[picture:862:n_diode_kennlinie_uz:Kennline einer Z-Diode]",
+    "inline_label": "Kennlinie einer Z-Diode",
+    "raw_marker": "[picture:862:n_diode_kennlinie_uz:Kennlinie einer Z-Diode]",
     "relation_type": "embeds_drawing",
     "sort_order": 22,
     "source_slot_key": "body_markdown",

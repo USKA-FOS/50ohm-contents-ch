@@ -2,6 +2,28 @@
   {
     "inline_alias": null,
     "inline_label": null,
+    "raw_marker": "[question:NA204]",
+    "relation_type": "references_question",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "NA204",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:NA211]",
+    "relation_type": "references_question",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "NA211",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
     "raw_marker": "[question:NA210]",
     "relation_type": "references_question",
     "sort_order": 3,
@@ -13,12 +35,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:NB606]",
+    "raw_marker": "[question:NB601]",
     "relation_type": "references_question",
-    "sort_order": 7,
+    "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "NB606",
+    "target_id_value": "NB601",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:NB602]",
+    "relation_type": "references_question",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "NB602",
     "target_object_type": "question"
   },
   {
@@ -35,12 +68,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:NB601]",
+    "raw_marker": "[question:NB606]",
     "relation_type": "references_question",
-    "sort_order": 4,
+    "sort_order": 7,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "NB601",
+    "target_id_value": "NB606",
     "target_object_type": "question"
   },
   {
@@ -63,39 +96,6 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "NB605",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:NA211]",
-    "relation_type": "references_question",
-    "sort_order": 2,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "NA211",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:NA204]",
-    "relation_type": "references_question",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "NA204",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:NB602]",
-    "relation_type": "references_question",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "NB602",
     "target_object_type": "question"
   }
 ]

@@ -1,49 +1,5 @@
 [
   {
-    "inline_alias": "am_detektor_antenne",
-    "inline_label": null,
-    "raw_marker": "[ref:am_detektor_antenne]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 3,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "am_detektor_antenne",
-    "target_object_type": null
-  },
-  {
-    "inline_alias": "am_detektor_diode",
-    "inline_label": "Gleichgerichtetes Signal an der Diode",
-    "raw_marker": "[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 8,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "801",
-    "target_object_type": "drawing"
-  },
-  {
-    "inline_alias": "am_detektor_antenne",
-    "inline_label": "Signal an der Antenne",
-    "raw_marker": "[picture:800:am_detektor_antenne:Signal an der Antenne]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 7,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "800",
-    "target_object_type": "drawing"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EF101]",
-    "relation_type": "references_question",
-    "sort_order": 10,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EF101",
-    "target_object_type": "question"
-  },
-  {
     "inline_alias": "am_detektor",
     "inline_label": null,
     "raw_marker": "[ref:am_detektor]",
@@ -52,17 +8,6 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "inline_alias",
     "target_id_value": "am_detektor",
-    "target_object_type": null
-  },
-  {
-    "inline_alias": "am_detektor_diode",
-    "inline_label": null,
-    "raw_marker": "[ref:am_detektor_diode]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "am_detektor_diode",
     "target_object_type": null
   },
   {
@@ -77,15 +22,26 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": "am_detektor_kopfhoerer",
-    "inline_label": "Hörbares NF Signal",
-    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 9,
+    "inline_alias": "am_detektor_antenne",
+    "inline_label": null,
+    "raw_marker": "[ref:am_detektor_antenne]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "802",
-    "target_object_type": "drawing"
+    "target_id_system": "inline_alias",
+    "target_id_value": "am_detektor_antenne",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "am_detektor_diode",
+    "inline_label": null,
+    "raw_marker": "[ref:am_detektor_diode]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "am_detektor_diode",
+    "target_object_type": null
   },
   {
     "inline_alias": "am_detektor_kopfhoerer",
@@ -108,5 +64,49 @@
     "target_id_system": "drawing_id",
     "target_id_value": "799",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "am_detektor_antenne",
+    "inline_label": "Signal an der Antenne",
+    "raw_marker": "[picture:800:am_detektor_antenne:Signal an der Antenne]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 7,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "800",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "am_detektor_diode",
+    "inline_label": "Gleichgerichtetes Signal an der Diode",
+    "raw_marker": "[picture:801:am_detektor_diode:Gleichgerichtetes Signal an der Diode]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 8,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "801",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "am_detektor_kopfhoerer",
+    "inline_label": "Hörbares NF Signal",
+    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 9,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "802",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EF101]",
+    "relation_type": "references_question",
+    "sort_order": 10,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EF101",
+    "target_object_type": "question"
   }
 ]

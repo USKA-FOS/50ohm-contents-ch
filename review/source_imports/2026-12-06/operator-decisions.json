@@ -1,0 +1,1693 @@
+{
+  "workflow": "german_source_import_operator_decisions",
+  "source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "previous_accepted_source_revision": "8e5925e10df365fc226cc93562d9ed548061b5aa",
+  "canonical_head_before": "bb61575896861a77c5733e31015f4d5a5ec8ff7d",
+  "authorization": "ISQ: create German explanation for the 23 local differences, then import the rest; 2026-12-06",
+  "imported_candidate_count": 231,
+  "preserved_local_object_count": 23,
+  "decisions": [
+    {
+      "object_id": "dr_3039187f43fa",
+      "object_type": "drawing",
+      "source_key": "10101",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_a7a7722dfbc9",
+      "object_type": "drawing",
+      "source_key": "10102",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_0d40d58699a3",
+      "object_type": "drawing",
+      "source_key": "10103",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_993d3f7a35c3",
+      "object_type": "drawing",
+      "source_key": "10104",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_38b902e5f181",
+      "object_type": "drawing",
+      "source_key": "10105",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_5a8847c584a7",
+      "object_type": "drawing",
+      "source_key": "1096",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_a5aed784bd78",
+      "object_type": "drawing",
+      "source_key": "1139",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_322b5b7803a1",
+      "object_type": "drawing",
+      "source_key": "1140",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_058ac7499a64",
+      "object_type": "drawing",
+      "source_key": "36",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_9e96ab1c4f2e",
+      "object_type": "drawing",
+      "source_key": "38",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_fbb9743f9445",
+      "object_type": "drawing",
+      "source_key": "490",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_0e455aa883b2",
+      "object_type": "drawing",
+      "source_key": "52",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_031732aa0426",
+      "object_type": "drawing",
+      "source_key": "526",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_5dfc13e95c43",
+      "object_type": "drawing",
+      "source_key": "527",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_146a01eb3de2",
+      "object_type": "drawing",
+      "source_key": "53",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_f59f1597f9d9",
+      "object_type": "drawing",
+      "source_key": "55",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_9db7520bd29c",
+      "object_type": "drawing",
+      "source_key": "56",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_9c4ab0a8c1e2",
+      "object_type": "drawing",
+      "source_key": "57",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_891459c1602b",
+      "object_type": "drawing",
+      "source_key": "578",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_492efcf7212d",
+      "object_type": "drawing",
+      "source_key": "580",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_06b1dc0b86f0",
+      "object_type": "drawing",
+      "source_key": "586",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_027c89feddc8",
+      "object_type": "drawing",
+      "source_key": "587",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_377d9355b400",
+      "object_type": "drawing",
+      "source_key": "588",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_c498a610c6c4",
+      "object_type": "drawing",
+      "source_key": "627",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_ec2725d9655a",
+      "object_type": "drawing",
+      "source_key": "648",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_f6c0f34633f6",
+      "object_type": "drawing",
+      "source_key": "75",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_c48dbd9046ee",
+      "object_type": "drawing",
+      "source_key": "868",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_06d4aa56068c",
+      "object_type": "drawing",
+      "source_key": "880",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "dr_135dc60f3de6",
+      "object_type": "drawing",
+      "source_key": "918",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "dr_4c2d757adb3f",
+      "object_type": "drawing",
+      "source_key": "952",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "ph_920d7d8dbf46",
+      "object_type": "photo",
+      "source_key": "1006",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "ph_266ab4bef2f5",
+      "object_type": "photo",
+      "source_key": "1007",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "ph_79bafcfd5256",
+      "object_type": "photo",
+      "source_key": "1008",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "ph_5f340acf618d",
+      "object_type": "photo",
+      "source_key": "1009",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0a9323bdb8e4",
+      "object_type": "section_article",
+      "source_key": "N_Ende",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_d741352d4e47",
+      "object_type": "section_article",
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_3896cbeb43e2",
+      "object_type": "section_article",
+      "source_key": "amateurfunkbaender",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_820e62893509",
+      "object_type": "section_article",
+      "source_key": "antennengewinn",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a4bc6b3b3f07",
+      "object_type": "section_article",
+      "source_key": "ardf",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_25df6f887925",
+      "object_type": "section_article",
+      "source_key": "aufbau_sender",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_146a46c69ace",
+      "object_type": "section_article",
+      "source_key": "baken",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_1e9a2f2b3df0",
+      "object_type": "section_article",
+      "source_key": "bandbreite",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_3491100ebf6d",
+      "object_type": "section_article",
+      "source_key": "bandbreite_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_13ef069b00d2",
+      "object_type": "section_article",
+      "source_key": "bandreite_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f263f31dc805",
+      "object_type": "section_article",
+      "source_key": "bauelemente",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_8e771dcc573c",
+      "object_type": "section_article",
+      "source_key": "besondere_anlaesse",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_ebf7ad2e4744",
+      "object_type": "section_article",
+      "source_key": "betriebliche_abkuerzungen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a5c3b61f8b50",
+      "object_type": "section_article",
+      "source_key": "betriebsabwicklung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a85423b7a8ea",
+      "object_type": "section_article",
+      "source_key": "buchstabiertafel",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_5a3f4cbd16a7",
+      "object_type": "section_article",
+      "source_key": "contest",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_de1e20d6827a",
+      "object_type": "section_article",
+      "source_key": "dac_adc",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_d18f536663f1",
+      "object_type": "section_article",
+      "source_key": "datenuebertragungsrate",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_690a8c028b0a",
+      "object_type": "section_article",
+      "source_key": "detektorempfänger",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_84a2347577ea",
+      "object_type": "section_article",
+      "source_key": "dezibel_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_cd63d7dcbb77",
+      "object_type": "section_article",
+      "source_key": "dezibel_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a9a0e7388ebf",
+      "object_type": "section_article",
+      "source_key": "digimode_ssb",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_768f4d172129",
+      "object_type": "section_article",
+      "source_key": "digital_iq",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_2aa461dfc249",
+      "object_type": "section_article",
+      "source_key": "digital_voice",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_b665c11e6e87",
+      "object_type": "section_article",
+      "source_key": "digitale_filter",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_93764ac00dae",
+      "object_type": "section_article",
+      "source_key": "diode_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_842f32115304",
+      "object_type": "section_article",
+      "source_key": "e_feld",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_fd8fe6de590c",
+      "object_type": "section_article",
+      "source_key": "effektive_strahlungsleistung_erp_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f997d7f8d84f",
+      "object_type": "section_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_5f56eaefb3fa",
+      "object_type": "section_article",
+      "source_key": "empfangsstoerungen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_226244a8e05a",
+      "object_type": "section_article",
+      "source_key": "endgespeiste_antennen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_6f1be62c3ecf",
+      "object_type": "section_article",
+      "source_key": "erste_schritte",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_18fadf1cf0a1",
+      "object_type": "section_article",
+      "source_key": "experimentelle_studien",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_9444daa32c26",
+      "object_type": "section_article",
+      "source_key": "exterritoriale_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_97114b61d7ae",
+      "object_type": "section_article",
+      "source_key": "fernbediente_automatische_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_797064d61b8d",
+      "object_type": "section_article",
+      "source_key": "fm_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_312f53d1d731",
+      "object_type": "section_article",
+      "source_key": "formeln_umstellen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0d0ab08b4432",
+      "object_type": "section_article",
+      "source_key": "frequenz",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0114c6ca37f1",
+      "object_type": "section_article",
+      "source_key": "frequenzspektrum",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_824560ac8da3",
+      "object_type": "section_article",
+      "source_key": "frequenzzuteilung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_b536f0cb344e",
+      "object_type": "section_article",
+      "source_key": "funkfernschreiben",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_bf2f60b2adc8",
+      "object_type": "section_article",
+      "source_key": "funkwellen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_fd623dd96ed9",
+      "object_type": "section_article",
+      "source_key": "fusspunktimpedanz_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_20c5f4d6f5c4",
+      "object_type": "section_article",
+      "source_key": "gewerblich",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_9dd5e3617e3d",
+      "object_type": "section_article",
+      "source_key": "gleichrichter_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0be779c64f0a",
+      "object_type": "section_article",
+      "source_key": "h_feld",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_134d420146a5",
+      "object_type": "section_article",
+      "source_key": "iaru_bandplan",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_42401bb35c7a",
+      "object_type": "section_article",
+      "source_key": "iaru_bandplan_2m",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_c765d61109c3",
+      "object_type": "section_article",
+      "source_key": "intermodulation_kreuzmodulation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_4b0e090676fd",
+      "object_type": "section_article",
+      "source_key": "ionosphaere_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0ed6e301dd42",
+      "object_type": "section_article",
+      "source_key": "ionosphaere_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_88d0e2e3bc56",
+      "object_type": "section_article",
+      "source_key": "kabeldaempfung_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_12f25a3da45e",
+      "object_type": "section_article",
+      "source_key": "kondensator_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_84ff90c064ea",
+      "object_type": "section_article",
+      "source_key": "langer_kurzer_weg_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_497e1d651de6",
+      "object_type": "section_article",
+      "source_key": "lecherleitung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_4bdcd6f821f0",
+      "object_type": "section_article",
+      "source_key": "leistung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f1e4da904aca",
+      "object_type": "section_article",
+      "source_key": "logbuch",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_50aee8e0f614",
+      "object_type": "section_article",
+      "source_key": "mischer",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_9004a722f484",
+      "object_type": "section_article",
+      "source_key": "modulatoren",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_ad70b396c02c",
+      "object_type": "section_article",
+      "source_key": "moegel_dellinger_effekt",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_b8fdbf4429bc",
+      "object_type": "section_article",
+      "source_key": "morsetelegrafie",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_acb495fcab51",
+      "object_type": "section_article",
+      "source_key": "muf_luf_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_48a1c1d57ea8",
+      "object_type": "section_article",
+      "source_key": "naeherungsformel_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_ae65e22f3827",
+      "object_type": "section_article",
+      "source_key": "nahfeld",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_e2401fb6ada2",
+      "object_type": "section_article",
+      "source_key": "netzgeraet_1",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "sc_cf766dcdfbd8",
+      "object_type": "section_article",
+      "source_key": "notfunk",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_82d84a31980c",
+      "object_type": "section_article",
+      "source_key": "nvis",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_4c4d78539045",
+      "object_type": "section_article",
+      "source_key": "ofdm",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_676bb0abe80e",
+      "object_type": "section_article",
+      "source_key": "oszilloskop_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a48e1a811159",
+      "object_type": "section_article",
+      "source_key": "persoenliche_rufzeichen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f1fefe4e5472",
+      "object_type": "section_article",
+      "source_key": "personenschutzabstand_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a66455eda1ad",
+      "object_type": "section_article",
+      "source_key": "photovoltaik",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_ec6240d50cb7",
+      "object_type": "section_article",
+      "source_key": "pileup",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_50a407d84c1d",
+      "object_type": "section_article",
+      "source_key": "qsl_karten",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_e0d436170f7a",
+      "object_type": "section_article",
+      "source_key": "reihe_parallel_kondensator",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "sc_b64d33f83668",
+      "object_type": "section_article",
+      "source_key": "relaisfunkstellen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a72602ef1e87",
+      "object_type": "section_article",
+      "source_key": "remote_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_e69cb00eda68",
+      "object_type": "section_article",
+      "source_key": "rufzeichen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_65925bece85b",
+      "object_type": "section_article",
+      "source_key": "rufzeichenaufbau",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_75c0bbf25a50",
+      "object_type": "section_article",
+      "source_key": "schaltnetzteil_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_7fdfca446180",
+      "object_type": "section_article",
+      "source_key": "sende_empfangsketten",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_21b4667f37f3",
+      "object_type": "section_article",
+      "source_key": "skineffekt",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_236f167ba664",
+      "object_type": "section_article",
+      "source_key": "spannungsquelle",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_c73fdf0c8268",
+      "object_type": "section_article",
+      "source_key": "spitze_effektiv_wert",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_5a961fe0475b",
+      "object_type": "section_article",
+      "source_key": "split_betrieb",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_7eab3bcc63c6",
+      "object_type": "section_article",
+      "source_key": "sprachsignale",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "sc_9e22cbc1199d",
+      "object_type": "section_article",
+      "source_key": "spule_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_6a07c44d86cf",
+      "object_type": "section_article",
+      "source_key": "ssb_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f6de3314ac14",
+      "object_type": "section_article",
+      "source_key": "sstv",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_061dabd90ec9",
+      "object_type": "section_article",
+      "source_key": "stoerungen_elektronischer_geraete_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_600f9f769313",
+      "object_type": "section_article",
+      "source_key": "strom_spannung_messung_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_773e1fe4be7f",
+      "object_type": "section_article",
+      "source_key": "strom_spannung_speisung_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_e750f8bf104c",
+      "object_type": "section_article",
+      "source_key": "swr_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_c968948f4d09",
+      "object_type": "section_article",
+      "source_key": "swr_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_080226b3b97b",
+      "object_type": "section_article",
+      "source_key": "swr_meter_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_8d8770185d29",
+      "object_type": "section_article",
+      "source_key": "synchronisation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_c2bf3ff2f018",
+      "object_type": "section_article",
+      "source_key": "tote_zone_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_c7ea04be7c1c",
+      "object_type": "section_article",
+      "source_key": "transistor_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_fee62951ffce",
+      "object_type": "section_article",
+      "source_key": "transverter_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_61d96097333f",
+      "object_type": "section_article",
+      "source_key": "traps",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_1e7a3927a914",
+      "object_type": "section_article",
+      "source_key": "trxmodulation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_797351326ad0",
+      "object_type": "section_article",
+      "source_key": "ueberlagerungsempfaenger_einfachsuper_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_b79fade4cf56",
+      "object_type": "section_article",
+      "source_key": "uebertragungsleitungen_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a92f421064cc",
+      "object_type": "section_article",
+      "source_key": "umwegleitung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_09e3efe1f021",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_8df5737577d0",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_40ae517fd9a2",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_ac8e341d34ef",
+      "object_type": "section_article",
+      "source_key": "verkuerzungsfaktor_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_a3ec4624b718",
+      "object_type": "section_article",
+      "source_key": "vna_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_522132cd3988",
+      "object_type": "section_article",
+      "source_key": "vorwort",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_8a8802d42641",
+      "object_type": "section_article",
+      "source_key": "wasserfall",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_4bf134a6b809",
+      "object_type": "section_article",
+      "source_key": "wellenlaenge",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_8e4cf50a46aa",
+      "object_type": "section_article",
+      "source_key": "wellenlaenge_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_0795c881f319",
+      "object_type": "section_article",
+      "source_key": "widerstand_materialien",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sc_f52786c86aab",
+      "object_type": "section_article",
+      "source_key": "widerstandsfarbcode",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_d9c0790b5846",
+      "object_type": "slide_article",
+      "source_key": "N_Ende",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_63ee5a385962",
+      "object_type": "slide_article",
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_e32055e8875e",
+      "object_type": "slide_article",
+      "source_key": "am",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_3065151a2d8c",
+      "object_type": "slide_article",
+      "source_key": "anschrift",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_59dc94f4c765",
+      "object_type": "slide_article",
+      "source_key": "ardf",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_bf67bc80cc65",
+      "object_type": "slide_article",
+      "source_key": "aufbau_sender",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_2b89a218de70",
+      "object_type": "slide_article",
+      "source_key": "ausbildungsfunk",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_dca6b04210aa",
+      "object_type": "slide_article",
+      "source_key": "ausbildungsrufzeichen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_bf6db0f3f742",
+      "object_type": "slide_article",
+      "source_key": "ausgangsleistung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a2ba6f1e7d4d",
+      "object_type": "slide_article",
+      "source_key": "bandbreite",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_c3b3c78113af",
+      "object_type": "slide_article",
+      "source_key": "bandbreite_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_6f160695fd55",
+      "object_type": "slide_article",
+      "source_key": "bandreite_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_548c3dfc92ef",
+      "object_type": "slide_article",
+      "source_key": "bauelemente",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_49c52932d6d3",
+      "object_type": "slide_article",
+      "source_key": "besondere_anlaesse",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_1e83a40a0c6a",
+      "object_type": "slide_article",
+      "source_key": "betriebsabwicklung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_3fc1e94e6b83",
+      "object_type": "slide_article",
+      "source_key": "binaer",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_cf7b7d6345e2",
+      "object_type": "slide_article",
+      "source_key": "buchstabiertafel",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_8c13c1f3c9c8",
+      "object_type": "slide_article",
+      "source_key": "contest",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_5ee3db34ad20",
+      "object_type": "slide_article",
+      "source_key": "dac_adc",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_4eb8d8ecd726",
+      "object_type": "slide_article",
+      "source_key": "datenuebertragungsrate",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_b9c927b05c41",
+      "object_type": "slide_article",
+      "source_key": "detektorempfänger",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_f528c382a0fa",
+      "object_type": "slide_article",
+      "source_key": "digimode_ssb",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_22f0aee888b5",
+      "object_type": "slide_article",
+      "source_key": "digital_voice",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a03a49110222",
+      "object_type": "slide_article",
+      "source_key": "digitale_signalverarbeitung_einleitung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_81f2037b4fe4",
+      "object_type": "slide_article",
+      "source_key": "diode_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_be1dca542164",
+      "object_type": "slide_article",
+      "source_key": "dipol",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_76f550b3c493",
+      "object_type": "slide_article",
+      "source_key": "e_feld",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a4d32f6a3a1b",
+      "object_type": "slide_article",
+      "source_key": "effektive_strahlungsleistung_erp_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_d3801b9b3f97",
+      "object_type": "slide_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_2012153a591d",
+      "object_type": "slide_article",
+      "source_key": "empfangsstoerungen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_18a39acdcafa",
+      "object_type": "slide_article",
+      "source_key": "endgespeiste_antennen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_703be18939e4",
+      "object_type": "slide_article",
+      "source_key": "erste_schritte",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_0cf718c00e2a",
+      "object_type": "slide_article",
+      "source_key": "experimentelle_studien",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_936662286287",
+      "object_type": "slide_article",
+      "source_key": "exterritoriale_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_3684dce9c14c",
+      "object_type": "slide_article",
+      "source_key": "fernbediente_automatische_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_fb7a5e259abb",
+      "object_type": "slide_article",
+      "source_key": "fm_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a240a15d0898",
+      "object_type": "slide_article",
+      "source_key": "frequenz",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_ffe4fc13a5e0",
+      "object_type": "slide_article",
+      "source_key": "frequenzspektrum",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_119aa9ee6f14",
+      "object_type": "slide_article",
+      "source_key": "frequenzzuteilung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_04458f3f405d",
+      "object_type": "slide_article",
+      "source_key": "funken_im_ausland",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_6fd52b2ec2a3",
+      "object_type": "slide_article",
+      "source_key": "funkfernschreiben",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_502729d58dbc",
+      "object_type": "slide_article",
+      "source_key": "gleich_und_wechselspannung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_baec08935cd4",
+      "object_type": "slide_article",
+      "source_key": "gleichrichter_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_e50538afb0d9",
+      "object_type": "slide_article",
+      "source_key": "halbleiter",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_8e448570882e",
+      "object_type": "slide_article",
+      "source_key": "iaru_bandplan",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_539acd57970b",
+      "object_type": "slide_article",
+      "source_key": "iaru_bandplan_2m",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_fdde6bb3d65e",
+      "object_type": "slide_article",
+      "source_key": "intermodulation_kreuzmodulation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_0c8f0203b539",
+      "object_type": "slide_article",
+      "source_key": "ionosphaere_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_b23e95d6d655",
+      "object_type": "slide_article",
+      "source_key": "ionosphaere_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_ca5214a58dbb",
+      "object_type": "slide_article",
+      "source_key": "klubstationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_dab51bc50a98",
+      "object_type": "slide_article",
+      "source_key": "kondensator_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_0f7ea42e8e9b",
+      "object_type": "slide_article",
+      "source_key": "leistung_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_8a3f17689e07",
+      "object_type": "slide_article",
+      "source_key": "logbuch",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_747f93e112d1",
+      "object_type": "slide_article",
+      "source_key": "mantelwellen_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_64484c7b79f5",
+      "object_type": "slide_article",
+      "source_key": "moegel_dellinger_effekt",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_8482eb0c0752",
+      "object_type": "slide_article",
+      "source_key": "muf_luf_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_7180856265e9",
+      "object_type": "slide_article",
+      "source_key": "muf_luf_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_7c71d2096a5b",
+      "object_type": "slide_article",
+      "source_key": "nahfeld",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_c2d7a4d10ccf",
+      "object_type": "slide_article",
+      "source_key": "notfunk",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_0707769eb257",
+      "object_type": "slide_article",
+      "source_key": "oszillatoren",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_2ec3f9256b58",
+      "object_type": "slide_article",
+      "source_key": "persoenliche_rufzeichen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_98bcd1638ae9",
+      "object_type": "slide_article",
+      "source_key": "personenschutzabstand",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_7b0715b2c636",
+      "object_type": "slide_article",
+      "source_key": "pileup",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_e86097096fbe",
+      "object_type": "slide_article",
+      "source_key": "polarisation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_716ac5cdf407",
+      "object_type": "slide_article",
+      "source_key": "polarisation_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_e8373e2f3c9f",
+      "object_type": "slide_article",
+      "source_key": "polarisation_3",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_3b8c36238781",
+      "object_type": "slide_article",
+      "source_key": "polarmodulation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_1b6d87e5948f",
+      "object_type": "slide_article",
+      "source_key": "primaerer_sekundaerer_funkdienst",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_52b3a7a9e88c",
+      "object_type": "slide_article",
+      "source_key": "qsl_karten",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_b33d68600d42",
+      "object_type": "slide_article",
+      "source_key": "recht_zum_selbstbau",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_1d0612a8278a",
+      "object_type": "slide_article",
+      "source_key": "relaisfunkstellen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_53a03c419f60",
+      "object_type": "slide_article",
+      "source_key": "remote_station",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_d7de39e29ddc",
+      "object_type": "slide_article",
+      "source_key": "remote_stationen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_aa2c167d1e3d",
+      "object_type": "slide_article",
+      "source_key": "rufzeichen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_85945fce5d58",
+      "object_type": "slide_article",
+      "source_key": "rufzeichenaufbau",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_6377ea1b93ef",
+      "object_type": "slide_article",
+      "source_key": "rufzeichenzusaetze",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_263668453346",
+      "object_type": "slide_article",
+      "source_key": "satelliten",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_e20693794a63",
+      "object_type": "slide_article",
+      "source_key": "schaltnetzteil_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_693aecdbbbe7",
+      "object_type": "slide_article",
+      "source_key": "sendeleistung_klasse_n",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_6e8711d37827",
+      "object_type": "slide_article",
+      "source_key": "senderausgangsleistung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_8da9674b8f04",
+      "object_type": "slide_article",
+      "source_key": "split_betrieb",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_080ba388bcdc",
+      "object_type": "slide_article",
+      "source_key": "sprungdistanz_2",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_2cfac5f33a13",
+      "object_type": "slide_article",
+      "source_key": "spule_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_90e1d7d79a74",
+      "object_type": "slide_article",
+      "source_key": "sstv",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_268751c424c8",
+      "object_type": "slide_article",
+      "source_key": "standortbescheinigung",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a2a62e447c6b",
+      "object_type": "slide_article",
+      "source_key": "stoerungen_elektronischer_geraete_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a9f42ab1d02a",
+      "object_type": "slide_article",
+      "source_key": "stoerungen_vermeiden",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_bf0d913b4ad7",
+      "object_type": "slide_article",
+      "source_key": "swr",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_a5a214d2ea7c",
+      "object_type": "slide_article",
+      "source_key": "tote_zone_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_b306da233088",
+      "object_type": "slide_article",
+      "source_key": "transistor_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_92c70d4b175b",
+      "object_type": "slide_article",
+      "source_key": "trxmodulation",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_08aacf0082a0",
+      "object_type": "slide_article",
+      "source_key": "ueberlagerungsempfaenger_einfachsuper_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_1f8d7c8aec73",
+      "object_type": "slide_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_83bf2b8fdf91",
+      "object_type": "slide_article",
+      "source_key": "verstaerker_klasse",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_838ebe0bb72e",
+      "object_type": "slide_article",
+      "source_key": "verstoesse_und_folgen",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sl_3b071dcb32f3",
+      "object_type": "slide_article",
+      "source_key": "yagi_uda_1",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sn_42fca989b299",
+      "object_type": "snippet",
+      "source_key": "index_content",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "s_63d4bd39b4f5",
+      "object_type": "solution_article",
+      "source_key": "AF428",
+      "decision": "preserve_canonical"
+    },
+    {
+      "object_id": "s_8b9755f42bb0",
+      "object_type": "solution_article",
+      "source_key": "AG503",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "s_13c027bfe08e",
+      "object_type": "solution_article",
+      "source_key": "AI509",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "s_f861f8dbdb5d",
+      "object_type": "solution_article",
+      "source_key": "AJ203",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "s_18e5cbf0ad0d",
+      "object_type": "solution_article",
+      "source_key": "AJ204",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "s_5ade5851d289",
+      "object_type": "solution_article",
+      "source_key": "AJ208",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "sp_7e18d4441432",
+      "object_type": "static_page",
+      "source_key": "infos",
+      "decision": "to_be_imported"
+    },
+    {
+      "object_id": "ed_46880388a260",
+      "object_type": "curriculum_structure",
+      "source_key": "HB",
+      "decision": "to_be_imported"
+    }
+  ],
+  "preserved_local_objects": [
+    {
+      "object_id": "dr_058ac7499a64",
+      "object_type": "drawing",
+      "source_key": "36",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_9e96ab1c4f2e",
+      "object_type": "drawing",
+      "source_key": "38",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_fbb9743f9445",
+      "object_type": "drawing",
+      "source_key": "490",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_0e455aa883b2",
+      "object_type": "drawing",
+      "source_key": "52",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_031732aa0426",
+      "object_type": "drawing",
+      "source_key": "526",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_5dfc13e95c43",
+      "object_type": "drawing",
+      "source_key": "527",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_146a01eb3de2",
+      "object_type": "drawing",
+      "source_key": "53",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_f59f1597f9d9",
+      "object_type": "drawing",
+      "source_key": "55",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_9db7520bd29c",
+      "object_type": "drawing",
+      "source_key": "56",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_9c4ab0a8c1e2",
+      "object_type": "drawing",
+      "source_key": "57",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_891459c1602b",
+      "object_type": "drawing",
+      "source_key": "578",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_492efcf7212d",
+      "object_type": "drawing",
+      "source_key": "580",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_06b1dc0b86f0",
+      "object_type": "drawing",
+      "source_key": "586",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_027c89feddc8",
+      "object_type": "drawing",
+      "source_key": "587",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_377d9355b400",
+      "object_type": "drawing",
+      "source_key": "588",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_c498a610c6c4",
+      "object_type": "drawing",
+      "source_key": "627",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_f6c0f34633f6",
+      "object_type": "drawing",
+      "source_key": "75",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_06d4aa56068c",
+      "object_type": "drawing",
+      "source_key": "880",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "dr_4c2d757adb3f",
+      "object_type": "drawing",
+      "source_key": "952",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "sc_e2401fb6ada2",
+      "object_type": "section_article",
+      "source_key": "netzgeraet_1",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "sc_e0d436170f7a",
+      "object_type": "section_article",
+      "source_key": "reihe_parallel_kondensator",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "sc_7eab3bcc63c6",
+      "object_type": "section_article",
+      "source_key": "sprachsignale",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    },
+    {
+      "object_id": "s_63d4bd39b4f5",
+      "object_type": "solution_article",
+      "source_key": "AF428",
+      "reason": "Explicitly excluded by operator pending review-source adoption; source unchanged since accepted baseline"
+    }
+  ],
+  "overlaps": [
+    {
+      "source_key": "digital_iq",
+      "resolution": "Import new German notation $10\\ \\mathrm{MS/s}$ under the full-source mandate."
+    },
+    {
+      "source_key": "AI509",
+      "resolution": "Both fix 1450 MHz to 1450 Hz; remaining difference is final newline. Import source bytes."
+    }
+  ],
+  "unmodeled_source_files": [
+    {
+      "source_path": "contents/AJ203.md",
+      "sha256": "17d8fe40aa312ff03ad15d1be09afa0383e9ac110843613265c2c22b1612ffd6",
+      "evidence_file": "review/source_imports/2026-12-06/upstream-orphan-AJ203.md",
+      "disposition": "Preserved as evidence, not a configured generator input; no reference found in contents/ or toc/. Active solution contents/solutions/AJ203.md is imported."
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
 * Mit einem Logbuch (auch *Stationstagebuch* genannt) hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren
 * Kann elektronisch oder handschriftlich geführt werden
 * Die Führung eines Logbuchs ist freiwillig
@@ -23,24 +25,14 @@ Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung f
 ---
 ## Verpflichtende Logbuchführung
 
-Es kann aber auch dazu kommen, dass man eine Aufforderung der Bundesnetzagentur erhält, die einen verpflichtet, ein Logbuch zu führen.
+Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen.
 
 * Zur Untersuchung von Störungsursachen
 * Zur Klärung frequenztechnischer Fragen
 
 ---
-[question:VD109]
 
----
-[question:VD108]
-
----
-
-Jedes DARC-Mitglied kann ein elektronisches, webbasiertes Logbuch auf [log.darc.de](https://50ohm.de/log) nutzen (basierend auf Wavelog), inkl. Synchronisierung mit eQSL, LoTW, QRZ und DCL
-
-<note>
-Hier DARC-Mitgliedschaft bewerben
-</note>
+Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
 
 ---
 ## Aufbewahrung des Logbuchs
@@ -58,6 +50,14 @@ Hier DARC-Mitgliedschaft bewerben
 [question:BG103]
 
 ---
+[question:BG106]
+
+---
+[question:BG107]
+
+---
+[question:BG108]
+
 ## Koordinierte Weltzeit
 
 * Zeiten in UTC (Universal Time Coordinated) führen

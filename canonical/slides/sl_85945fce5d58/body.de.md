@@ -1,12 +1,12 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, neue Fragen eingefügt
+
 ## Personengebundene Rufzeichen
 
-* Jeder Funkamateur mit Zulassung zum Amateurfunkdienst in Deutschland
-* Rufzeichen wird durch die BNetzA zugeteilt
+* Jeder Funkamateur mit Zulassung zum Amateurfunkdienst in der Schweiz
+* Rufzeichen wird durch das BAKOM zugeteilt
 * Weltweit eindeutig
 * Darf nur durch den zugeteilten Funkamateur benutzt werden
 
----
-[question:VC116]
 ---
 
 ## Aufbau von Rufzeichen
@@ -33,62 +33,71 @@ Drei Teile:
 * Zur Lokalisierung von Amateurfunkstationen
 * Werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) festgelegt
 * Stehen in den Radio Regulations (RR)
-* Mitgliedsstaaten sollen dieses in nationales Recht umsetzen
+* Mitgliedsstaaten sollen diese in nationales Recht umsetzen
 
 ---
 
-## Präfixe Deutschland
+## Präfixe Schweiz und Liechtenstein
 
-* DA bis DR
-* Y2 bis Y9
-  * früher DDR und werden nur noch sehr selten verwendet
+* HB3
+* HB9
+* HB0
 
 <note>
-* Y8 Zuletzt bei der Amateurfunkweltmeisterschaft WRTC 2018
+* Präfixe laut Radio Regulations: HB und HE
+* HE wird für Höramateure verwendet
+* HB0: Liechtenstein
 </note>
 
 ---
 [question:VA406]
 ---
 
-## Personengebundene Rufzeichen Deutschland
+## Personengebundene Rufzeichen Schweiz
 
 <left>
 * 2 Buchstaben Präfix
 * eine Ziffer
-* 2-3 Buchstaben Suffix
+* in der Regel 2-3 Buchstaben Suffix
 </left>
 <right>
 Beispiele:
-* DL1ABC
-* DO5XYZ
-* DA0RC
+* HB3YPA
+* HB9ARK
+* HB0ABC
 </right>
 
 ---
-[question:VD203]
+[question:VA408]
+---
+
+[question:VA409]
+---
+
+[question:VA410]
+---
+
+[question:VA411]
+---
+
+[question:VA412]
 ---
 
 ## Weitere Rufzeichen
 
-* Fernbediente und automatisch arbeitende Amateurfunkstellen
+* Fernbediente und automatische Stationen
 * Klubstationen
 
----
-[question:VD202]
 ---
 
 ## Rufzeichenplan
 
-* In Deutschland durch die BNetzA
-* Nach [Rufzeichenplan](https://50ohm.de/rzp)
-* Verwendungszweck erkennbar anhand von Präfix, Ziffern und Suffix
-* Steht während der Prüfung zur Verfügung
-* Nach der Prüfung regelmäßig über Änderungen informieren
+* In der Schweiz durch das BAKOM
+%* Nach [Rufzeichenplan](https://50ohm.de/rzp)
+%* Verwendungszweck erkennbar anhand von Präfix, Ziffern und Suffix
+%* Steht während der Prüfung zur Verfügung
+%* Nach der Prüfung regelmäßig über Änderungen informieren
 
 <note>
 * Mit Dokument vertraut machen, da sehr hilfreich für etliche Fragen
 </note>
-
----
-[question:VD201]

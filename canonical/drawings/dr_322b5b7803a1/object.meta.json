@@ -1,0 +1,133 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "dr_322b5b7803a1",
+  "identifiers": [
+    {
+      "id_system": "drawing_id",
+      "id_value": "1140",
+      "preferred": true
+    },
+    {
+      "id_system": "file_stem",
+      "id_value": "1140",
+      "preferred": false
+    }
+  ],
+  "language_variants": {
+    "de": {
+      "asset_files": {
+        "svg": "1140.de.svg",
+        "tex": "1140.de.tex"
+      },
+      "review_state": "imported_approved"
+    }
+  },
+  "languages": [
+    "de"
+  ],
+  "metadata": {
+    "asset": {
+      "description_source_path": "contents/drawings/1140.txt",
+      "svg_path": "contents/drawings/1140.svg",
+      "tex_path": "contents/drawings/1140.tex"
+    },
+    "language_asset": {
+      "de.svg": {
+        "canonical_file": "1140.de.svg",
+        "source_path": "contents/drawings/1140.svg"
+      },
+      "de.tex": {
+        "canonical_file": "1140.de.tex",
+        "source_path": "contents/drawings/1140.tex"
+      }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {
+      "description_canonical_files": {
+        "de": "1140.de.txt"
+      },
+      "description_source_format": "single_description"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/drawings/1140.svg": "638e721a51a202a9df76887628fb1580d496ac06cbbe621500caa5550ecf4d18",
+        "contents/drawings/1140.tex": "85bf647bbdbe6234f4a4dd18eaa7f8760cfdc8909bdd7a6de4cdba0c0426f1eb",
+        "contents/drawings/1140.txt": "cb7fc34d1fe19329c3ffcb5ab7cd581bd8b0dcba843fee838b649a490d1f9ae4"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
+  "object_type": "drawing",
+  "reconstruction": {
+    "strategy": "render_drawing_assets_and_description",
+    "targets": [
+      {
+        "asset_key": "svg_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/1140.svg"
+      },
+      {
+        "asset_key": "tex_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/1140.tex"
+      },
+      {
+        "kind": "rendered_description_file",
+        "path": "contents/drawings/1140.txt",
+        "slot_keys": [
+          "short_description",
+          "long_description"
+        ]
+      }
+    ]
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_translated"
+    },
+    {
+      "language": "it",
+      "state": "to_be_translated"
+    }
+  ],
+  "source": {
+    "format": "grouped_asset",
+    "key": "1140",
+    "path": "contents/drawings/1140"
+  },
+  "text_slots": [
+    {
+      "slot_key": "short_description",
+      "slot_type": "plain_text",
+      "sort_order": 1,
+      "storage": {
+        "files": {
+          "de": "1140.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "drawing:dr_322b5b7803a1"
+    },
+    {
+      "slot_key": "long_description",
+      "slot_type": "plain_text",
+      "sort_order": 2,
+      "storage": {
+        "files": {
+          "de": "1140.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "drawing:dr_322b5b7803a1"
+    }
+  ]
+}

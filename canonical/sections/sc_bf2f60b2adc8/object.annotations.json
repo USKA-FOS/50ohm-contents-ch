@@ -1,13 +1,5 @@
 [
   {
-    "annotation_key": "Feldstärke",
-    "annotation_type": "index_term",
-    "annotation_value": null,
-    "raw_marker": "[index:Feldstärke]",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown"
-  },
-  {
     "annotation_key": "Elektromagnetische Welle",
     "annotation_type": "index_term",
     "annotation_value": null,
@@ -21,6 +13,14 @@
     "annotation_value": null,
     "raw_marker": "[index:Lichtgeschwindigkeit]",
     "sort_order": 2,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Feldstärke",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Feldstärke]",
+    "sort_order": 4,
     "source_slot_key": "body_markdown"
   }
 ]

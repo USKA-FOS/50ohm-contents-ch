@@ -24,15 +24,15 @@
     },
     "fr": {
       "asset_files": {
-        "tex": "10102.fr.tex",
-        "svg": "10102.fr.svg"
+        "svg": "10102.fr.svg",
+        "tex": "10102.fr.tex"
       },
       "review_state": "to_be_reviewed"
     },
     "it": {
       "asset_files": {
-        "tex": "10102.it.tex",
-        "svg": "10102.it.svg"
+        "svg": "10102.it.svg",
+        "tex": "10102.it.tex"
       },
       "review_state": "to_be_reviewed"
     }
@@ -57,21 +57,21 @@
         "canonical_file": "10102.de.tex",
         "source_path": "contents/drawings/10102.tex"
       },
-      "fr.tex": {
-        "canonical_file": "10102.fr.tex",
-        "source_path": "contents/drawings/10102.tex"
-      },
-      "it.tex": {
-        "canonical_file": "10102.it.tex",
-        "source_path": "contents/drawings/10102.tex"
-      },
       "fr.svg": {
         "canonical_file": "10102.fr.svg",
         "source_path": "contents/drawings/10102.svg"
       },
+      "fr.tex": {
+        "canonical_file": "10102.fr.tex",
+        "source_path": "contents/drawings/10102.tex"
+      },
       "it.svg": {
         "canonical_file": "10102.it.svg",
         "source_path": "contents/drawings/10102.svg"
+      },
+      "it.tex": {
+        "canonical_file": "10102.it.tex",
+        "source_path": "contents/drawings/10102.tex"
       }
     },
     "lifecycle": {
@@ -87,11 +87,11 @@
     },
     "source_tracking": {
       "files": {
-        "contents/drawings/10102.svg": "5a9ee1d12be5f472d6e2f39d58a863d7b103e2a8c75a0b66a1f5b97e39d6776d",
-        "contents/drawings/10102.tex": "73b336a62bddfe0168b910b6357d06e6073dfc8856908d4a3084edb0a8e78306",
+        "contents/drawings/10102.svg": "36f695668100c420c44566dea57369dc0956e975a53f22722c24a74774f57b70",
+        "contents/drawings/10102.tex": "10cbab2300ef456379eafd00ccc7193f59d8cc8e1c7a0fe3a3b12f3566a0cd91",
         "contents/drawings/10102.txt": "4d08c944919003b4de1e26426c797829d9e323bd98597ad90360453dc9052aef"
       },
-      "revision": "1b1bc3d6adcdb0bc3ae49ce997414d66cfc1c564",
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
       "status": "active"
     }
   },

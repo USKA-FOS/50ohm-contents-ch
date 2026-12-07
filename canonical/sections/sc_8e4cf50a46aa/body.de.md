@@ -1,8 +1,10 @@
+% Der Erklärtext zu den Fragen nimmt dauernd Bezug zu den Afu-Bändern. Erstens geht es hier um de Anwenung von $f = \frac{c_0}{\lambda}$ und nicht um das "Raten" von Frequenzen oder Bänder und zweitens wurden die Bändern noch gar nicht behandelt. Dass kommt er 4 Sectionn später. ENtweder man zieht 2.13 Amateurfunkbänder vor, dann kann man das so lassen, oder man textet hier um.
+
 Im Abschnitt [sec:formeln_umstellen] haben wir bereits gesehen, wie wir den Zusammenhang zwischen Frequenz $f$, Wellenlänge $\lambda$ und Lichtgeschwindigkeit im Freiraum $c_0$ 
 
 $f = \frac{c_0}{\lambda}$
 
-bzw. als zugeschnittene Größengleichung
+bzw. als zugeschnittene Grössengleichung
 
 $f[\unit{\mega\hertz}] = \frac{300}{\lambda[\unit{\meter}]}$
 
@@ -12,7 +14,7 @@ In diesem Abschnitt betrachten wir praktische Anwendungen. Versuche zunächst im
 
 [question:EB314]
 
-Bei den ersten Fragen geht es darum, für eine gegebene Wellenlänge die Frequenz zu bestimmen. Bei der ersten Frage ist die Wellenlänge als $\qty{80}{\meter}$ angegeben. Das $\qty{80}{\meter}$-Amateurfunkband geht von $\qtyrange{3,5}{3,8}{\mega\hertz}$. Die Antwortmöglichkeiten liegen alle in dem Bereich, sodass wir den Taschenrechner bemühen müssen:
+Bei den ersten Fragen geht es darum, für eine gegebene Wellenlänge die Frequenz zu bestimmen. Die Wellenlänge ist als $\qty{80}{\meter}$ angegeben. Das $\qty{80}{\meter}$-Amateurfunkband geht von $\qtyrange{3,5}{3,8}{\mega\hertz}$. Die Antwortmöglichkeiten liegen alle in dem Bereich, sodass wir den Taschenrechner bemühen müssen:
 
 $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 
@@ -20,10 +22,11 @@ $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 
 [question:EB315]
 
-Bei dieser Frage ist die Wellenlänge $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
+Bei dieser Frage ist die Wellenlänge in Milimeter angegeben. Für die Formel benötigen wir aber Meter. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
 
 <attention>
 Achte beim Einsetzen von Werten in eine Formel stets darauf, die Grundeinheiten zu verwenden. Das bedeutet, dass Werte gegebenenfalls umgerechnet werden müssen – zum Beispiel von Millimetern in Meter.
+Dabei immer gut darauf achten keine Nullen zu verlieren beziehungsweise das Komma richtig zu verschieben.
 </attention>
 
 $f[\unit{\mega\hertz}] = \frac{300}{0,03} = \frac{300 \cdot 100}{3} = \num{10000}$
