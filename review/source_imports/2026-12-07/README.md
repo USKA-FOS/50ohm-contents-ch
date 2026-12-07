@@ -172,3 +172,9 @@ uv run --locked python -m question_pipeline.run_canonical_content_translation \
 popd >/dev/null
 popd >/dev/null
 ```
+
+## Retrieval timestamp and scope confirmation
+
+Retrieved `review/de/main` on **7 December 2026 at 20:24:14 CET** (Git remote-tracking reflog); source tip itself was committed at20:13:38CET. Import audit generated at20:27:00CET. These are separate events; the source commit date is not the retrieval time. The previous integration commit at18:54:30CET still used the frozen6December20:10:17CET source.
+
+All104sourcechanges are modifications, with no additions or deletions. All104incomingfilehashes match the imported canonical. The64contentobjects produce237uniqueunits per language:61complete slot groups,171split-textunits and5HTMLsegments. No duplicate IDs or unexplained scope expansion. See retrieval-and-scope-verification.json. Future source refreshes must record the retrieval time, frozen SHA and import time separately before translation.

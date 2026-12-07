@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_remote": "origin",
+  "source_branch": "review/de/main",
+  "source_revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "source_commit_timestamp": "2026-12-07T20:13:38+01:00",
+  "fetched_at": "2026-12-07T20:24:14+01:00",
+  "fetch_timestamp_evidence": "Git remote-tracking reflog: fetch origin: fast-forward; corroborated by FETCH_HEAD mtime.",
+  "imported_at": "2026-12-07T20:27:00+01:00",
+  "import_timestamp_evidence": "generated_at in accepted German source import audit",
+  "timezone": "Europe/Zurich",
+  "preceding_source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "preceding_source_commit_timestamp": "2026-12-06T20:10:17+01:00",
+  "preceding_import_audit_generated_at": "2026-12-06T22:07:11+01:00",
+  "previous_integration_commit_timestamp": "2026-12-07T18:54:30+01:00",
+  "timeline_note": "The previous integration commit applied translations against the frozen 6 December source; it was not a fresh retrieval of the 7 December review source.",
+  "verified_at": "2026-12-07T20:07:40.013890+00:00",
+  "verification": {
+    "source_diff_file_status_counts": {
+      "modified": 104,
+      "added": 0,
+      "deleted": 0
+    },
+    "incoming_file_hashes_matched": 104,
+    "imported_content_objects": 64,
+    "already_identical_files": 40,
+    "unique_translation_units_per_language": 237,
+    "translation_unit_types_per_language": {
+      "content_slot_group": 61,
+      "split_text_unit": 171,
+      "html_segment": 5
+    },
+    "latest_content_modification_relative_to_previous_integration": {
+      "before_or_at_2026_12_07_18_54_30": 50,
+      "after": 14
+    },
+    "conclusion": "No unexplained count inflation, duplicate translation IDs or missing incoming source file. Translation commands use the exact accepted 64-object scope and frozen source bytes."
+  }
+}
