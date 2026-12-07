@@ -1,7 +1,9 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
 * Für die verschiedenen Amateurfunkbänder sind jeweils die Bandgrenzen und Sendeleistungen festgelegt
-* Die zulässigen Bandbreiten findet man in den Radio Regulations 
+* Die VVNF (Anhang 4) legt keine maximalen Bandbreiten fest
+* Grundsatz: nur die notwendige Bandbreite belegen (RR der ITU)
+* Bandbreitenempfehlungen des IARU-Bandplans einhalten
 
 --- style="font-size: 0.7em;"
 

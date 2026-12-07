@@ -11,7 +11,7 @@ Das Spektrum der elektromagnetischen Wellen stellt eine wertvolle, nicht vermehr
 Man beachte, dass in den Fussnoten zusätzliche Einschränkungen gegeben sind. 
 </law>
 
-Die Voraussetzungen für die Teilnahme am Amateurfunkdienst sind in [VNV Artikel 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) beschrieben. Dort werden das *Fähigkeitszeugnis für den Amateurfunk* (HB9, CEPT) und der *Einsteigerausweis für Funkamateurinnen und Funkamateure* (HB3, Novice) unterschieden.  [VNV Artikel 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) legt fest, welche Betriebsarten mit welchem Fähigkeitszeugnis erlaubt sind, und  [VNV Artikel 46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_46) bestimmt, dass das BAKOM festlegt, welche Frequenzbereiche wie dem Amateurfunk zur Verfügung stehen.
+Die Voraussetzungen für die Teilnahme am Amateurfunkdienst sind in [VNF Artikel 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) beschrieben. Dort werden das *Fähigkeitszeugnis für den Amateurfunk* (HB9, CEPT) und der *Einsteigerausweis für Funkamateurinnen und Funkamateure* (HB3, Novice) unterschieden. [VNF Artikel 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) legt fest, welche Betriebsarten mit welchem Fähigkeitszeugnis erlaubt sind, und [VNF Artikel 46](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_46) bestimmt, dass das BAKOM festlegt, welche Frequenzbereiche wie dem Amateurfunk zur Verfügung stehen.
 
 Die für den Amateurfunk zulässigen Frequenzbereiche sind dann in [VVNF Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der [Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VVNF)](https://www.fedlex.admin.ch/eli/cc/2020/914/de) festgelegt, getrennt für die HB9- und die HB3-Lizenz (siehe [sec:frequenzzuteilung]).
 
@@ -21,7 +21,7 @@ Dabei ist auf folgende Punkte zu achten:
 
 * Die gewählte Betriebsart bestimmt die belegte Bandbreite: CW benötigt weniger als SSB, SSB weniger als AM oder FM.
 * Die gesamte Aussendung muss innerhalb der zugeteilten Frequenzbereiche liegen, also auch in der Nähe der Bandgrenzen.
-* Die Empfehlungen des IARU-Bandplans [sec:iaru_bandplan] zu Betriebsarten und Bandbreiten sollen eingehalten werden. Die Abbildung [ref:n_bandplan_20m] zeigt die Aufteilung der Betriebsarten innerhalb eines Amateurfunkbands exemplarisch für das 20-Meterband. 
+* Die Empfehlungen des IARU-Bandplans [sec:iaru_bandplan] zu Betriebsarten und Bandbreiten sollen eingehalten werden. Die Abbildungen [ref:n_bandplan_80m] und [ref:n_bandplan_20m] zeigen die Aufteilung der Betriebsarten innerhalb eines Amateurfunkbands exemplarisch für das 80-m-Band und das 20-m-Band (nur HB9). 
 * Unerwünschte Aussendungen wie Nebenaussendungen und Oberwellen müssen vermieden werden (siehe [sec:unerwuenschte_aussendungen_1]).
 
 <indepth>
@@ -30,7 +30,7 @@ Die notwendige Bandbreite für eine gegebene Modulationsart ist die Breite des F
 **Berechnungsformeln nach Modulationsart (ITU-R SM.1138)**
 Die notwendige Bandbreite ($B_n$) wird je nach Modulationsart mit spezifischen Formeln berechnet. Hier sind die wichtigsten Standardbeispiele:
 
-* *Amplitudenmodulation (AM – Zweiseitenband, z. B. Rundfunk):*
+* *Amplitudenmodulation (AM – Zweiseitenband, z. B. Radio auf Mittel- und Kurzwelle):*
   Die Formel lautet $B_n = 2 \cdot M$. Dabei steht $M$ für die höchste Modulationsfrequenz in Hertz (bei einer maximalen Audiofrequenz von 4,5 kHz beträgt $B_n$ also 9 kHz).
   
 * *Einseitenbandmodulation (SSB, z. B. Amateurfunk):*
@@ -46,14 +46,12 @@ Während die **notwendige Bandbreite** ein theoretischer Planungswert ist, besch
 </indepth>
 
 
-%ARK: Bild Bandplan für 80-Meter erstellen, da der Abschnitt für HB3 ist!
-
 <tip>
 Innerhalb der zugewiesenen Frequenzbänder ist es üblich, Betriebsarten nach belegter Bandbreite anzuordnen.
-Das ist keine behördliche Vorschrift, sondern eine Empfehlung des IARU-Bandplans (siehe [sec:iaru_bandplan]). Wer sich jedoch über diese Usanz hinwegsetzt, macht sich auf den Bändern äusserst unbeliebt. Abbildung [ref:n_bandplan_20m] zeigt das Beispiel des 20-m-Bands.
+Das ist keine behördliche Vorschrift, sondern eine Empfehlung des IARU-Bandplans (siehe [sec:iaru_bandplan]). Wer sich jedoch über diese Usanz hinwegsetzt, macht sich auf den Bändern äusserst unbeliebt. Abbildung [ref:n_bandplan_80m] zeigt das Beispiel des 80-m-Bands, Abbildung [ref:n_bandplan_20m] dasjenige des 20-m-Bands.
 </tip>
 
-Wie wir gelernt haben, hängt die belegte Sendebandbreite von der Modulationsart und bei FM auch noch vom Hub ab. Anders als in manchen anderen Ländern legt die Schweiz im Anhang 4 der VVNF für die Amateurfunkbänder keine maximal zulässigen Bandbreiten fest, sondern nur die Frequenzbereiche, ihren Status und die maximale Senderleistung. Umso wichtiger sind der Grundsatz der notwendigen Bandbreite und die Bandbreitenempfehlungen des IARU-Bandplans. Jeder Funkamateur ist selbst dafür verantwortlich, dass seine Aussendungen diese Vorgaben einhalten.
+Wie wir gelernt haben, hängt die belegte Sendebandbreite von der Modulationsart und bei FM auch noch vom Hub ab. Anders als in manchen anderen Ländern legt die Schweiz im Anhang 4 der VVNF für die Amateurfunkbänder keine maximal zulässigen Bandbreiten fest, sondern nur die Frequenzbereiche, ihren Status und die maximale Senderleistung. Umso wichtiger sind der Grundsatz der notwendigen Bandbreite und die Bandbreitenempfehlungen des IARU-Bandplans. Alle Funkamateurinnen und Funkamateure sind selbst dafür verantwortlich, dass ihre Aussendungen diese Vorgaben einhalten.
 
 ---
 
@@ -70,8 +68,7 @@ Bei SSB verhält es sich an der Bandgrenze ein wenig anders. Hier ist das Signal
 
 [picture:10105:n_bandplan_80m:80-m-Band nach IARU-Bandplan Region 1 mit maximalen Bandbreiten]
 
-[picture:10104:n_bandplan_20m:20-m-Band nach IARU-Bandplan Region 1 mit maximalen Bandbreiten]
-Das 20_Meterband ist für HB3 nicht zuläsig.
+[picture:10104:n_bandplan_20m:20-m-Band nach IARU-Bandplan Region 1 mit maximalen Bandbreiten (für HB3 nicht zugelassen)]
 
 [question:NE305]
 [question:BC225]
