@@ -1,14 +1,16 @@
 # Content alignment, translation and human-review integration plan
 
-**Status: German canonical import applied on 6 December 2026.**
-ISQ explicitly approved preserving the 23 documented local differences and
-importing all remaining candidates. The accepted audit records 231 imported
-entries (230 objects and the HB structure), 23 preserved objects and no model
-validation errors. No real branch merge, translation or site publication has
-been performed in this step. Fresh FR/IT initialization remains authorized
-after alignment and translation.
-Execution proceeds one approved checkpoint at a time, with French guidance
-and copy-pasteable commands from the orchestrator using `pushd`/`popd`.
+**Status: accepted German import and validated FR/IT translations consolidated on
+`integrate/content-translations-20261207`.** The canonical model has zero errors
+and zero warnings. Separate FR/IT review update PRs preserve initial manifests,
+deployment configuration and live review history; no PR has been merged and no
+site or workflow database has been updated by this integration stage.
+
+The frozen German source is `f125dc928`; newer upstream commits are not included.
+Drawing TeX-label translation/SVG refresh and release publication remain separate
+pending steps. FR now has 11 reserved sections, seven touched by the proposed
+refresh, so coordinate before merging its draft PR. Do not reset review progress.
+Execution guidance remains staged, using `pushd`/`popd` from the orchestrator.
 
 ## 1. Objective and scope
 

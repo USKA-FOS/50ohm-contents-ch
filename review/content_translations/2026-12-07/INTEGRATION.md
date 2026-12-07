@@ -21,3 +21,21 @@ Embedded drawing TeX labels and localized SVG refresh are a separate, unfinished
 All 464 FR and 463 IT cached units match the frozen German source exactly and pass the unit-level formatting contract before writes. Guarded arbitration dry-run and apply both report 334 findings, 263 unique corrected fields, 50 rejected findings and no unresolved decisions. German source hashes remain unchanged. The canonical model has zero errors and zero warnings.
 
 The whole-canonical formatting audit has 34 errors and 55 review signals. Within this campaign, nine errors are unchanged quotation styles in existing HTML segments not retranslated by this campaign; two are false positives caused by unbalanced dollar examples in the German sandbox section (the numbered paragraph exists in all languages). The other 23 errors are outside the selected object scope. `verification.json` records each scoped disposition: there are no unexplained newly introduced hard errors. This audit does not certify the semantic quality of unchanged historical content.
+
+## Review PR proposals
+
+Each language update has 240 canonical changes and 4070 unchanged payload files,
+with no reviewer-only changes or three-way conflicts at the recorded remote tip.
+Both exported question catalogs exactly match Revision_3.0.10. Deployment
+workflows, build configuration and initial export manifests are unchanged.
+
+French proposed changes touch seven currently reserved sections:
+`formeln_umstellen`, `frequenz`, `frequenzzuteilung`, `funkwellen`, `wasserfall`,
+`wellenlaenge` and `wellenlaenge_2`. Its PR must remain a draft until coordinated
+with reviewers. Git submission and workflow reservation are different evidence.
+No database, deployed site or comparison worktree was modified.
+
+Preparation tests: 20 source-import/export/update-planning tests pass. The
+translation review, import and source-format tests passed earlier (118 tests).
+The staging wrapper validated FR and IT inputs without generating or publishing
+a full site. A complete production site build was not launched in this stage.
