@@ -16,6 +16,8 @@ $a =\log_{10} (b) \qquad \text{falls} \qquad b=10^{a}$
 Der Logarithmus von $100$ beträgt $\log_{10}(100)=2$, da $10^2 = 100$ ist. Anders ausgedrückt: Die Zahl $100$ besitzt zwei Nullen.
 
 <attention>
+Ein dB-Wert drückt ein Leistungs- oder Spannungsverhältnis aus.
+
 - Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung.  
   Beispiele: Verstärker, Antenne mit Richtwirkung 
 
