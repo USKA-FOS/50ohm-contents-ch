@@ -1,6 +1,6 @@
 Sinusförmige Wechselspannungen ändern ihren Wert fortlaufend. Um sie besser beschreiben zu können, wollen wir uns im Folgenden drei wichtige Kenngrößen ansehen:
 
-1. $\hat{U}$: Den Spitzenwert eine Wechselspannung
+1. $\hat{U}$: der Spitzenwert einer Wechselspannung
 2. $U_\text{SS}$: der Spitze-Spitze-Wert 
 3. $U_\text{eff}$: der Effektivwert
 
@@ -16,14 +16,14 @@ Der *Spitzenwert* einer Wechselspannung $\hat{U}$ entspricht der Amplitude, die 
 [photo:198:e_spannungsfestigkeit_elkos:Elektrolytkondensatoren mit den Spannungsfestigkeiten 16 Volt und 25 Volt]
 </margin>
 
-Eine weitere Kenngröße ist der *Spitze-Spitze-Wert*. Das ist der Unterschied zwischen dem höchsten und dem niedrigsten Ausschlag. Für Sinusförmige Wechselspannungen gilt:
+Eine weitere Kenngröße ist der *Spitze-Spitze-Wert*. Das ist der Unterschied zwischen dem höchsten und dem niedrigsten Ausschlag. Für sinusförmige Wechselspannungen gilt:
 
 $U_\text{SS} = 2\cdot \hat{U}$
  
 [question:EB406]
 [question:EB407]
 
-Wenn nicht die Spannungs-, sondern die Leistung von Geräten oder die Wärmebelastung von Bauteilen und Leitungen im Vordergrund steht, ist der Spitzenwert nicht hilfreich. Für diesen Fall hat man den *Effektivwert* definiert. Der Effektivwert einer Wechselspannung entspricht dem Wert einer Gleichspannung, die einen ohmschen Widerstand genauso stark erwärmen würde. 
+Wenn nicht die Spannung, sondern die Leistung von Geräten oder die Wärmebelastung von Bauteilen und Leitungen im Vordergrund steht, ist der Spitzenwert nicht hilfreich. Für diesen Fall hat man den *Effektivwert* definiert. Der Effektivwert einer Wechselspannung entspricht dem Wert einer Gleichspannung, die einen ohmschen Widerstand genauso stark erwärmen würde. 
 
 ---
 
