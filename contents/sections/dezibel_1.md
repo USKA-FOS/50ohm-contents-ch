@@ -20,7 +20,7 @@ Ein technisch-wissenschaftlicher Taschenrechner bietet neben dem dekadischen Log
 </warning>	
 
 <margin>
-| c:dB | c:≈ Leistungsfaktor |
+| c:dB | c:≈ Leistungsverhältnis |
 | $0$ | $1$ |
 | $1,5$ | $\sqrt{2} = 1,41$ |
 | $2,15$ | $1,64$ |
@@ -29,7 +29,7 @@ Ein technisch-wissenschaftlicher Taschenrechner bietet neben dem dekadischen Log
 | $6$ | $4$ |
 | $10$ | $10$ |
 | $20$ | $100$ |
-[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\unit{\dB}$]
+[table:e_dezibel_leistungsverhältnisse:Wichtige Leistungsverhältnisse in $\unit{\dB}$]
 </margin>
 
 Vom dekadischen Logarithmus ist das *Bel* ($\unit{\bel}$) abgeleitet. Der Name ehrt den amerikanischen Gehörlosenlehrer und Telefonpionier, *Alexander Graham Bell*. Im obigen Beispiel hätten wir auch schreiben können:
@@ -50,7 +50,7 @@ Wobei $P_1$ der Eingangsleistung entspricht und $P_2$ der Ausgangsleistung. Nehm
 
 $g = 10\cdot \log_{10}\left(\frac{\qty{100}{\watt}}{\qty{50}{\watt}}\right)\unit{\dB} = 10\cdot \log_{10}\left(2\right)\unit{\dB} = 10\cdot \qty{0.301}{\dB} \approx \qty{3}{\dB} $
 
-Für HB3 ist es zunächst ausreichend, den Dezibelwert für den Leistungsfaktor $2$ zu kennen. Die Formelsammlung enthält dazu eine Tabelle, die auch in Tabelle [ref:e_dezibel_leistungsfaktoren] dargestellt ist. Daraus lässt sich ablesen, dass ein Leistungsfaktor von $2$ einem Dezibelwert von $\qty{3}{\dB}$ entspricht. Das ausführliche Rechnen mit Dezibelwerten wird erst im Abschnitt [sec:dezibel_2] behandelt.
+Für HB3 ist es zunächst ausreichend, den Dezibelwert für das Leistungsverhältnis $2$ zu kennen. Die Formelsammlung enthält dazu eine Tabelle, die auch in Tabelle [ref:e_dezibel_leistungsverhältnisse] dargestellt ist. Daraus lässt sich ablesen, dass ein Leistungsverhältnis von $2$ einem Dezibelwert von $\qty{3}{\dB}$ entspricht. Das ausführliche Rechnen mit Dezibelwerten wird erst im Abschnitt [sec:dezibel_2] behandelt.
 
 <tip>
 Ganz ohne Taschenrechner lassen sich Dezibelwerte abschätzen, die auf "$0$" enden: Einfach die letzte Null zuhalten, die Ziffer gibt dann die Anzahl der Nullen des Verhältnisfaktors an. Beispiel: $\qty{30}{\dB} \rightarrow 3 \rightarrow 3~\text{Nullen} \rightarrow \text{Verhältnisfaktor}~1000$!
@@ -59,7 +59,7 @@ Ganz ohne Taschenrechner lassen sich Dezibelwerte abschätzen, die auf "$0$" end
 <indepth>
 Einige weitere Dezibelwerte lassen sich mit nachfolgender Tabelle auch ganz ohne Taschenrechner abschätzen:
   
-| c:dB | l:Faktor | c:dB | l:Faktor |
+| c:dB | l:Faktor | c:dB | l:Verhältnis |
 | -3 | 0.5 | +3 | 2 |
 | -6 | 0.25 | +6 | 4 |
 | -10 | 1/10 | +10 | 10 |
@@ -81,6 +81,14 @@ Durch Kombinieren obiger Werte lassen sich noch weitere Werte ohne Taschenrechne
 | ×1.5 | 2 | näherungsweise |
 [table:n_db_beispiele:dB Beispiele]
 </tip>
+
+<attention>
+- Ein positiver dB-Wert bedeutet einen Gewinn, eine Verstärkung 
+  Beispiel: Verstärker, Antenne mit Richtwirkung 
+
+- Ein negativer dB-Wert bedeutet einen Verlust, eine Abschwächung
+  Beispiel: Koaxialkabel, Funkstrecke zu einem Satelliten 
+</attention>
 
 [question:EA107]
 
