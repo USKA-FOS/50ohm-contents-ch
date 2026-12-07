@@ -1,7 +1,7 @@
-Wie wir im Kapitel Amateurfunkstationen erklärt haben, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der Landeskennerliste der [ITU](https://50ohm.de/itu), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
+Wie wir im Kapitel Amateurfunkstationen erklärt haben, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der Landeskennerliste der [ITU](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
 
 % Die Karte gut kontrollieren oder eine verwenden ohne Einfärbung und den Text anpassen. Di karte ist überhaupt nicht "hübsch" mit ihren zT abgeschnittenen Präfixen.
-In der Abbildung [ref:n_internationale_landeskenner_eu] sind die wichtigsten Landeskenner in Europa zusammengestellt. Die markierte Länder kommen im Fragenkatalog vor. Die anderen Länder dienen als Hintergrundwissen.
+In der Abbildung [ref:n_internationale_landeskenner_eu] sind die wichtigsten Landeskenner in Europa zusammengestellt. Die markierten Länder kommen im Fragenkatalog vor. Die anderen Länder dienen als Hintergrundwissen.
 
 <webmargin>
 [picture:656:n_internationale_landeskenner_eu:Landeskenner in Europa]
@@ -23,7 +23,7 @@ Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So m
 | ES | | Estland |
 | EU | | Belarus |
 | F | Frankreich | Frankreich |
-| G | Großbritannien | Vereintes Königreich |       
+| G | Großbritannien | Vereinigtes Königreich |       
 | HBØ | Hohe Berge (klein) | Liechtenstein |
 | HB9 | Hohe Berge (groß) | Schweiz |
 | HV | Heiliger Vater | Vatikan |
