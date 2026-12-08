@@ -18,7 +18,7 @@ Wer einem Menschen, den er verletzt hat, oder einem Menschen, der in unmittelbar
 
 <law>
 Das korrekte Verhalten bei einer Notfunkkommunikation ist in der
-[Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](   https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) im Art. 47 geregelt.
+[Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) im Art. 47 geregelt.
 </law>
 
 <tip>
@@ -47,7 +47,7 @@ Für die folgende Frage erinnern wir uns noch einmal an die Umrechnung von mitte
 
 ---
 
-Für den Funkverkehr einer Station des Flug- oder Seefunkdienstes gibt es die international festgelegten *Notzeichen "Mayday" und "SOS"*.  Weiterhin gibt es sogenannte *Dringlichkeits- und Sicherheitszeichen*. Dazu gehören u. a. "PAN PAN" und "SÉCURITÉ".
+Für den Funkverkehr einer Station des Flug- oder Seefunkdienstes gibt es die international festgelegten *Notzeichen "Mayday" und "SOS"*. Weiterhin gibt es sogenannte *Dringlichkeits- und Sicherheitszeichen*. Dazu gehören u. a. "PAN PAN" und "SÉCURITÉ".
 
 <indepth>
 Mit einem *Notzeichen* teilt eine Station des See- oder Flugfunkdienstes an Bord eines Schiffs oder Flugzeugs mit, dass es sich in Not befindet. Im Sprechfunk wird dafür "Mayday" verwendet; in Telegrafie ist es "SOS". *Dringlichkeits- und Sicherheitszeichen* werden hingegen in weniger bedrohlichen Situationen verwendet.
