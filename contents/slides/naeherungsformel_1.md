@@ -3,7 +3,7 @@
 * Berechnung der elektrischen Feldstärke
 * Im Abstand zu einem Strahler
 * Bei gegebener Leistung und Gewinn
-* Gilt nur im Freiraum <br/> ($d > \frac{\lambda}{2\pi}$)
+* Gilt nur im Fernfeld <br/> ($d > \frac{\lambda}{2\pi}$)
 </left>
 <right>
 $\begin{split} E &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{d} \end{split}$
@@ -51,7 +51,7 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}\\ &
 Liegen die errechneten $\qty{5}{\meter}$ nicht im Nahfeld für das $\qty{10}{\meter}$-Band aus der Frage?
 
 <fragment>
-$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &\gtrapprox \qty{1,6}{\meter} \end{split}$
+$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &> \qty{1,6}{\meter} \end{split}$
 </fragment>
 
 ---
@@ -59,7 +59,7 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 ---
 ### Lösung
 
-* Personenschutz-Sicherheitsabstand gilt nur im Freiraum
+* Personenschutz-Sicherheitsabstand gilt nur im Fernfeld
 * $d > \frac{\lambda}{2\pi}$
 * $\qty{160}{\meter}$-Band: $\qty{25,5}{\meter}$
 * $\qty{80}{\meter}$-Band: $\qty{12,7}{\meter}$
