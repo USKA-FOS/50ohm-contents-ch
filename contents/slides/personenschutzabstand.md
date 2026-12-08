@@ -18,9 +18,9 @@
 [question:NK201]
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
+## NISV: Verordnung über den Schutz vor nichtionisierender Strahlung
 
-Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes vor nicht-ionisierender Strahlung verantwortlich.
+Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes vor nichtionisierender Strahlung verantwortlich.
 
 <note>
 * Grenzwerte müssen eingehalten werden
@@ -28,11 +28,11 @@ Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes v
 </note>
 
 ---
-## NISV: Verordnung über den Schutz vor nicht-ionisierender Strahlung
+## NISV: Verordnung über den Schutz vor nichtionisierender Strahlung
 
 Grenzwerte finden sich in der
 
-* [Verordnung über den Schutz vor nicht-ionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
+* [Verordnung über den Schutz vor nichtionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
 
 und Handreichungen zur Umsetzung finden sich in den Unterlagen der USKA für ihre Mitglieder
 
