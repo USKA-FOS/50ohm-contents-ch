@@ -21,7 +21,7 @@ Bei der Quantisierung wird dagegen die Wertachse diskretisiert: Ein gemessener W
 
 ## Analoges Signal
 
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Wert- und zeitkontinuierliches Signal]
 
 * Zu jedem beliebigen Zeitpunkt ist ein Signalwert vorhanden
 * Der Signalwert kann beliebige Zwischenwerte annehmen
@@ -32,10 +32,10 @@ Bei der Quantisierung wird dagegen die Wertachse diskretisiert: Ein gemessener W
 ## Sampling
 
 <left>
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
+[picture:408:a_wertkont_zeitkont:Wert- und zeitkontinuierliches Signal]
 </left>
 <right>
-[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und Zeitdiskretes Signal]
+[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und zeitdiskretes Signal]
 </right>
 
 <fragment>
@@ -131,10 +131,10 @@ Liegt der tatsächliche Wert zwischen zwei möglichen Stufen, wird er einer geei
 ## Wertkontinuierlich und wertdiskret
 
 <left>
-[picture:410:a_wertdisk_zeitkont:Wertdiskretes und Zeitkontinuierliches Signal]
+[picture:410:a_wertdisk_zeitkont:Wertdiskretes und zeitkontinuierliches Signal]
 </left>
 <right>
-[picture:411:a_wertdisk_zeitdisk:Wert- und Zeitdiskretes Signal]
+[picture:411:a_wertdisk_zeitdisk:Wert- und zeitdiskretes Signal]
 </right>
 
 * Links: Werte sind bereits diskret, die Zeit ist noch kontinuierlich

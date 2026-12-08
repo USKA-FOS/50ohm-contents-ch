@@ -13,8 +13,8 @@ Die Samples stellen jeweils nur den Momentanzustand des Signals zum Zeitpunkt de
 Die Abbildung [ref:a_wertkont_zeitdisk] zeigt ein solches ideal abgetastetes Signal. Es ist *zeitdiskret*, da nur zu bestimmten Abtastzeitpunkten Werte vorliegen. Die einzelnen Samples können zunächst jedoch noch beliebige Werte annehmen und sind daher *wertkontinuierlich*.
 
 <margin>
-[picture:408:a_wertkont_zeitkont:Wert- und Zeitkontinuierliches Signal]
-[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und Zeitdiskretes Signal]
+[picture:408:a_wertkont_zeitkont:Wert- und zeitkontinuierliches Signal]
+[picture:409:a_wertkont_zeitdisk:Wertkontinuierliches und zeitdiskretes Signal]
 </margin>
 
 [question:AF601]
@@ -51,15 +51,15 @@ Soll eine mit dem analogen Dimmer eingestellte Helligkeit mit dem Stufenschalter
 </tip>
 
 <margin>
-[picture:410:a_wertdisk_zeitkont:Wertdiskretes und Zeitkontinuierliches Signal]
-[picture:411:a_wertdisk_zeitdisk:Wert- und Zeitdiskretes Signal]
+[picture:410:a_wertdisk_zeitkont:Wertdiskretes und zeitkontinuierliches Signal]
+[picture:411:a_wertdisk_zeitdisk:Wert- und zeitdiskretes Signal]
 </margin>
 
 [question:AF602]
 [question:AF604]
 
 <indepth>
-Hier gibt es die Möglichkeit das Ganze nochmal auszuprobieren. Ein zeitkontinuierliches Sinus-Signal wird von einem AD-Umsetzer digitalisiert und anschließend wieder von einem DA-Umsetzer in ein zeitkontinuierliches, aber immer noch wertdiskretes, analoges Signal gewandelt. An den Reglern kann man die Zeitquantisierung und die Wertquantisierung der AD/DA-Umsetzer einstellen.
+Hier gibt es die Möglichkeit, das Ganze noch einmal auszuprobieren. Ein zeitkontinuierliches Sinus-Signal wird von einem A/D-Wandler digitalisiert und anschließend wieder von einem D/A-Wandler in ein zeitkontinuierliches, aber immer noch wertdiskretes, analoges Signal gewandelt. An den Reglern kann man die Zeitquantisierung und die Wertquantisierung der A/D- und D/A-Wandler einstellen.
 
 [include:quantisierung_und_sampling]
 </indepth>
