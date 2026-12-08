@@ -6,7 +6,7 @@
 * In den meisten Fällen kann das strahlende Nahfeld wie das Fernfeld behandelt werden
 
 ---
-### Reaktives Nahfeld
+## Reaktives Nahfeld
 
 * Im reaktiven Nahfeld besteht keine konstante Phasenbeziehung zwischen elektrischer und magnetischer Feldstärke
 
@@ -22,14 +22,14 @@
 * Dies gilt nicht für magnetische und sehr kurze Antennen
 
 ---
-### Übergang vom reaktiven Nahfeld zum strahlenden Nahfeld
+## Übergang vom reaktiven Nahfeld zum strahlenden Nahfeld
 
 * Der Übergang ist abhängig von der Wellenlänge
 * Erfüllte Bedingung: $d > \frac{\lambda}{2\pi}$
 * Beispiel: Bei $\lambda = \qty{20}{\meter}$ liegt der Übergang bei ca. $d \approx \qty{3,18}{\meter}$
 
 ---
-### Personenschutzabstände im Fernfeld
+## Personenschutzabstände im Fernfeld
 
 * Im Fernfeld kann eine Näherungsformel zur Berechnung von Personenschutzabständen angewendet werden
 * Formel: $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
@@ -39,6 +39,7 @@
 ---
 [question:AK103]
 
+---
 ## Definition des Fernfelds
 
 * Im Fernfeld stehen die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) und der Ausbreitungsrichtung senkrecht aufeinander
@@ -46,14 +47,14 @@
 * Der Feldwellenwiderstand entspricht dem des freien Raums
 
 ---
-### Grenze zwischen Nahfeld und Fernfeld
+## Grenze zwischen Nahfeld und Fernfeld
 
 * Die Grenze ist primär abhängig von der Wellenlänge
 * Bei Drahtantennen (z. B. Dipole) bildet sich das Fernfeld typischerweise ab einem Abstand von etwa $4\cdot\lambda$
 * Übergangsbedingung im Nahfeld: $d > \frac{\lambda}{2\pi}$; bei $\lambda = \qty{20}{\meter}$ ca. $d \approx \qty{3,18}{\meter}$
 
 ---
-### Anwendung der Fernfeld-Näherungsformel
+## Anwendung der Fernfeld-Näherungsformel
 
 * Die Näherungsformel $d = \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}$ gilt für die meisten Antennenformen
 * Sie wird angewendet, wenn der berechnete Sicherheitsabstand im strahlenden Nahfeld oder im Fernfeld liegt
