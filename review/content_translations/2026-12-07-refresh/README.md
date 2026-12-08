@@ -61,3 +61,25 @@ The glossary is explicitly outside this apply: its general revision is deferred.
 Global source-format audit:29hard scanner errors;27outside this64-object refresh,2known false positives in the German N_Ende sandbox because deliberately unbalanced dollar examples hide a source numbered list. No unexplained hard error in scope. Seven review signals are classified individually in verification.json; merged synonymous emphasis and source-specific word quotation are not forced to match raw counts.
 
 FRFrequenzgang captions now use réponse(s) en fréquence; Leitkreis uses circuit passe-bande série / circuito passa-banda serie. Glossary remains unchanged by explicit ISQ instruction. No question-pool payload or question review status was changed by this content operation.
+
+## Publication verification — 8 December2026
+
+The regular three-language release Beta-2026-12-08 was built from canonical
+commit386879832 and question-pool Revision_3.0.10. All artifact hashes, relative
+search indexes and selected localized drawing hashes passed verification.
+Drawing-review contains917drawings. Generated whitespace from existing
+templates was retained; no cosmetic rewriting was applied to generated HTML.
+
+PDFs completed two LuaLaTeX passes: DE417pages, FR418pages, IT414pages.
+No missing characters; residual underfull boxes DE8/IT41 and one French TOC
+overfull4.57323pt=1.607mm. Pages3and10 were visually checked in each language.
+The French TOC overflow is small and corresponds to the previously accepted
+visual condition; no change to layout or canonical content was made.
+
+Corrective review refresh PRs81(FR) and82(IT) each contain85changed payloads
+with zero reviewer conflicts. Full local builds, searches, source-language
+navigation and language-specific widgets/diff routes passed. The pure export
+baselines are recorded in publication-verification.json and each proposal's
+review/updates/2026-12-08.json. Live databases and original comparison worktrees
+are unchanged. Merge and baseline/gate rollout remain separate from release
+publication; current proposed eligibility is340allowed/40blocked.
