@@ -1,17 +1,17 @@
 %ARK: Grundhelvetisierung durchgeführt
 
-* Im Bereich der Funktechnik spricht man bei Geräten, die mittels digitaler Signalverarbeitung arbeiten von sogenannten SDR-Geräten.
-* *SDR* steht dabei  für Software Defined Radio.
+* Im Bereich der Funktechnik spricht man bei Geräten, die mittels digitaler Signalverarbeitung arbeiten, von sogenannten SDR-Geräten.
+* *SDR* steht dabei für Software Defined Radio.
 * In diesen Geräten ist zumindest ein Teil der Signalverarbeitung in Software realisiert.
-* Dieses hat einen Kostenvorteil und bringt eine große Flexibilität mit sich.
+* Das hat einen Kostenvorteil und bringt eine große Flexibilität mit sich.
 
 ---
 [question:EF603]
 ---
-## A/D-Umsetzer
+## A/D-Wandler
 
 * Damit die Daten digital verarbeitet werden können, müssen sie zunächst digitalisiert werden.
-* Dazu wird das analoge Signal mittels eines Analog-Digital Umsetzers (A/D-Umsetzer) in digitale Werte umgesetzt.
+* Dazu wird das analoge Signal mittels eines Analog-Digital-Wandlers (A/D-Wandler) in digitale Werte umgesetzt.
 
 ---
 <left>
@@ -28,9 +28,9 @@
 ---
 [question:EF602]
 ---
-## D/A-Umsetzer
+## D/A-Wandler
 
-* Nach der digitalen Verarbeitung des Signals wird es in einem Digital-Analog-Umsetzer (D/A-Umsetzer) wieder in ein analoges Signal verwandelt.
+* Nach der digitalen Verarbeitung des Signals wird es in einem Digital-Analog-Wandler (D/A-Wandler) wieder in ein analoges Signal verwandelt.
 
 ---
 [question:EF601]
