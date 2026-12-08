@@ -1,3 +1,6 @@
+%ARK: Ansatz zur Grundhelvetisierung angefangen, Bitte durch das Katalogteam zu ergänzen
+%ARK: Fragen abgeglichen und neue Fragen, die auf der Webseite verwendet werden, hier eingefügt
+
 <left>
 * Funkbetrieb im Ausland unter bestimmten Voraussetzungen möglich
 * Abkommen zwischen vielen Staaten
@@ -9,15 +12,14 @@
 
 --- style="font-size: 0.7em;"
 <left>
-* Mitgliedsstaaten der *Europäische Konferenz der Verwaltungen für Post und Telekommunikation* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT)
+* Mitgliedsstaaten der *Europäischen Konferenz der Verwaltungen für Post und Telekommunikation* (Conférence Européenne des Administrations des Postes et des Télécommunications, CEPT)
 * Mehrere Empfehlungen in der Tabelle rechts
 </left>
 <right>
 | l: CEPT-Empfehlung | l: Erläuterung |
-| ECC Report 89 | Klasse N |
 | ERC-Report 32 | Grundlage für ECC-Empfehlung (05) 06 |
-| ECC-Empfehlung (05) 06 | Klasse E |
-| T/R 61-01 | Klasse A |
+| ECC-Empfehlung (05) 06 | HB3 |
+| T/R 61-01 | HB9 |
 | T/R 61-02 | HAREC |
 [table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
 </right>
@@ -36,7 +38,7 @@ Die Empfehlungen muss man nicht auswendig lernen, aber die wichtigsten Regelunge
 
 <note>
 * Nachschlagewerk: [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferats
-* Werbung für DARC machen
+* Werbung für USKA machen
 </note>
 ---
 [question:VB106]
@@ -55,7 +57,7 @@ Die Empfehlungen muss man nicht auswendig lernen, aber die wichtigsten Regelunge
 ---
 
 ## Rufzeichen
-* Kennzeichnung durch zusätzlichen Rufzeichenpräfix vor eigenem Rufzeichen
+* Kennzeichnung durch zusätzliches Rufzeichenpräfix vor eigenem Rufzeichen
 * Ggf. je nach Amateurfunkklasse
 * Muss vor Verwendung im jeweiligen Land nachgeschlagen werden
 
@@ -65,40 +67,45 @@ Die Trennung mit dem Schrägstrich wird "stroke" gesprochen
 
 ---
 [question:BD213]
+
 <note>
-* Deutsches Klasse-E-Rufzeichen erhält Schweizer Entry Level Präfix
-* Entry Level wird ein paar Folien später erklärt
+* CEPT-Novice-Genehmigung (ECC-Empfehlung (05) 06) $\rightarrow$ Präfix HB3/
+* CEPT-Novice wird ein paar Folien später erklärt
 </note>
+
 ---
 [question:BD214]
+
 <note>
-* Deutsches Klasse-A-Rufzeichen erhält Schweizer HAREC Präfix
+* CEPT-Genehmigung (T/R 61-01) $\rightarrow$ Präfix HB9/
 * HAREC wird ein paar Folien später erklärt
 </note>
 
----
+%## Auslandsbetrieb mit Klasse N
+%Nicht erlaubt
 
-## Auslandsbetrieb mit Klasse N
-Nicht erlaubt
-
-<note>
-Deutschland hat die Klasse N noch nicht bei der CEPT als Entry Level License gemeldet
-</note>
-
----
-[question:VB105]
----
-
-## Ausländische Funkamateure in Deutschland
-* Gegenseitige CEPT-Regelungen
-* Vorübergehender Funkbetrieb bis 3 Monate
-* Ohne festen Wohnsitz
-* Je nach Klasse Präfix *DL/* oder *DO/*
+%<note>
+%Deutschland hat die Klasse N noch nicht bei der CEPT als Entry Level License gemeldet
+%</note>
 
 ---
 [question:VB110]
 ---
 [question:BD212]
+---
+[question:VB116]
+---
+
+## Ausländische Funkamateure der Schweiz
+* Gegenseitige CEPT-Regelungen
+* Vorübergehender Funkbetrieb bis 3 Monate
+* Ohne festen Wohnsitz
+* Je nach Klasse Präfix *HB3/* oder *HB9/*
+
+---
+[question:VB114]
+---
+[question:VB113]
 ---
 
 ## Klubstationen
@@ -112,46 +119,64 @@ Deutschland hat die Klasse N noch nicht bei der CEPT als Entry Level License gem
 * Bei der Behörde des Gastlandes beantragen
 * Ggf. muss auch für Funkgeräte eine entsprechende Erlaubnis eingeholt werden
 
-<note>
-Hier hilft das DARC-Auslandsreferat seinen Mitgliedern
-</note>
+%<note>
+%Hier hilft das DARC-Auslandsreferat seinen Mitgliedern
+%</note>
 
----
-[question:VB114]
----
-[question:VB113]
----
-
-## Nationale Regelungen
-* In CEPT-Ländern gibt es unterschiedliche nationale Regelungen
-* z.B. ist das in Deutschland freigegebene $\qty{6}{\meter}$-Band im Ausland beschränkt
-* Bestimmungen und Auflagen des Gastlandes beachten
-
-<note>
-Beliebt:
-* $\qty{20}{\meter}$ mit Klasse E in den Niederlanden oder
-* Alle KW-Bänder mit Klasse E in Dänemark
-* $\qty{1000}{\watt}$ PEP Kurzwelle mit Klasse A in Dänemark
-</note>
 ---
 [question:VB111]
 ---
 [question:VB112]
 ---
 
-## Umzug ins Ausland
-* Wohnsitz länger als 3 Monate oder dauerhaft im Ausland
-* Vereinfachte Beantragung der Amateurfunkzulassung
-* Meistens keine erneute Prüfung
-* Klasse E Amateurfunkzeugnis $\rightarrow$ CEPT-Novice-Amateurfunk-Prüfungsbescheinigung
-* Klasse A Amateurfunkzeugnis $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
+## Nationale Regelungen
+* In CEPT-Ländern gibt es unterschiedliche nationale Regelungen
+* z.B. ist das in der Schweiz für HB9 freigegebene $\qty{6}{\meter}$-Band im Ausland nicht automatisch erlaubt
+* Bestimmungen und Auflagen des Gastlandes beachten
 
-<note>
-Beispiel: Auf dem Antrag zur Zulassung zum Amateurfunkdienst ist ein Feld zum Ankreuzen, ob man bereits eine Prüfung nach HAREC besitzt - wenn ja, wird das direkt anerkannt.
-</note>
+% Notiz aus DE-Fassung (deutsche Klassen E/A), vor Übernahme für HB3/HB9 prüfen:
+%<note>
+%Beliebt:
+%* $\qty{20}{\meter}$ mit Klasse E in den Niederlanden oder
+%* Alle KW-Bänder mit Klasse E in Dänemark
+%* $\qty{1000}{\watt}$ PEP Kurzwelle mit Klasse A in Dänemark
+%</note>
 ---
 [question:VB102]
 ---
 [question:VB103]
 ---
+
+## Umzug ins Ausland
+* Wohnsitz länger als 3 Monate oder dauerhaft im Ausland
+* Vereinfachte Beantragung der Amateurfunkzulassung
+* Meistens keine erneute Prüfung
+* HB3-Einsteigerausweis $\rightarrow$ CEPT-Novice-Amateurfunk-Prüfungsbescheinigung
+* HB9-Fähigkeitszeugnis $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
+
+<note>
+Bei der Beantragung im Ausland die HAREC- bzw. CEPT-Novice-Bescheinigung vorlegen; sie wird in der Regel direkt anerkannt.
+</note>
+---
 [question:VB101]
+---
+[question:VB117]
+---
+[question:BD215]
+---
+[question:BD216]
+---
+[question:BD217]
+---
+[question:BD218]
+
+---
+[question:VO025]
+---
+[question:VO026]
+---
+[question:VO027]
+---
+[question:VO028]
+---
+[question:VB115]

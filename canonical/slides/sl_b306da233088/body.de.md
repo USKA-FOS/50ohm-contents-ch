@@ -1,9 +1,10 @@
---- data-transition="none"
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Reihenfolge belassen
+
 ## Von der Diode zum Transistor
 <left>
 Die Funktion kann man sich so vorstellen:
 * Mittels eines Steuerkanals wird der Durchfluss eines Wehrs geregelt
-* Fließt kein Wasser im Steuerkanal ist das Wehr geschlossen
+* Fließt kein Wasser im Steuerkanal, ist das Wehr geschlossen
 </left>
 <right>
 [picture:835:e_transistor_wehr_geschlossen:Steuerkanal schließt Wehr komplett]
@@ -83,7 +84,7 @@ Merksatz für PNP $\rightarrow$ Pfeil Nach Platte
 ---
 
 ## Ansteuerspannung und deren Polarität
-Je Art des bipolaren Transistor hat man verschiedene Polaritäten.
+Je nach Art des Bipolartransistors gelten verschiedene Polaritäten.
 
 * Bei einem NPN-Transistor benötigt man zum Durchschalten eine positive Steuerspannung.
 * Bei einem PNP-Transistor benötigt man zum Durchschalten eine negative Steuerspannung.
@@ -104,7 +105,7 @@ Da neben dem Kollektorstrom auch der Basisstrom durch den Transistor fließt, fl
 
 --- style="font-size: smaller;"
 
-###  Wann schaltet der NPN Transistor durch?
+###  Wann schaltet der NPN-Transistor durch?
 Ist die Basis-Emitter-Spannung ausreichend und liegt sie im positiven Potential vor?
 Hier muss man auf die Vorzeichen achten und bei negativen Vorzeichen umdenken, Beispiele:
 
@@ -127,7 +128,7 @@ $U_{ BE } = U_{ B } - U_{ E }$
 
 --- style="font-size: smaller;"
 
-### Wann schaltet der PNP Transistor durch?
+### Wann schaltet der PNP-Transistor durch?
 Ist die Basis-Emitter-Spannung ausreichend und liegt sie im negativen Potential vor?
 Hier muss man auf die Vorzeichen achten und bei negativen Vorzeichen umdenken, Beispiele:
 
@@ -151,7 +152,7 @@ $U_{ BE } = U_{ B } - U_{ E }$
 ---
 
 ## Typen von Transistoren
-Die bisher behandelten Transistoren nennt man *Bipolare Transistoren*. Sie sind die Art der Transistoren, die in den 50er Jahren eine technische Revolution einläuteten und die Elektronenröhre ablösten. Im Gegensatz zu den stromgesteuerten Bipolartransistoren sind *Feldeffekttransistoren (FET)* spannungsgesteuert, es fließt also kein Steuerstrom in ihn hinein. Mit diesen werden wir uns im Klasse A Kurs intensiver auseinandersetzen.
+Die bisher behandelten Transistoren nennt man *Bipolare Transistoren*. Sie sind die Art der Transistoren, die in den 50er Jahren eine technische Revolution einläuteten und die Elektronenröhre ablösten. Im Gegensatz zu den stromgesteuerten Bipolartransistoren sind *Feldeffekttransistoren (FET)* spannungsgesteuert, es fließt also kein Steuerstrom in sie hinein. Mit diesen werden wir uns im HB9-Kurs im Abschnitt *Transistor II* intensiver auseinandersetzen.
 
 ---
 

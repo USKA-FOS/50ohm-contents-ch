@@ -2,7 +2,7 @@
 Auch Sprache kann digital übertragen werden
 * z. B. mit den Übertragungsverfahren D-STAR, C4FM, DMR oder M17
 * Geeignetes Funkgerät dafür notwendig
-* Bei Handfunkgeräten üblicherweise DMR und D-STAR
+* Bei Handfunkgeräten üblicherweise DMR, D-STAR oder C4FM
 </left>
 <right>
 | l: Abkürzung | X: Übertragungsverfahren |
@@ -22,19 +22,19 @@ Auch Sprache kann digital übertragen werden
 [question:NE307]
 
 ---
-### Repeaternetzwerk für Digital Voice
+### Relaisnetzwerk für Digital Voice
 
 <left>
-[picture:542:n_digital_voice_repeaternetwork:Repeaternetzwerk für Digital Voice - Relaisfunkstelle DB0FZ mit Internetanschluss, Hotspot DN9YI und Relaisfunkstelle DB0HOB mit Richtfunkanbindung an DB0FZ]
+[picture:542:n_digital_voice_repeaternetwork:Relaisnetzwerk für Digital Voice - Relais DB0FZ mit Internetanschluss, Hotspot DN9YI und Relais DB0HOB mit Richtfunkanbindung an DB0FZ]
 </left>
 <right>
-* Vernetzte Relaisfunkstellen, z.B. über HAMNET oder Internet $\rightarrow$ weltweit erreichbar
+* Vernetzte Relais, z.B. über HAMNET oder Internet $\rightarrow$ weltweit erreichbar
 * Zugriff auch von zu Hause über einen *Hotspot* möglich
 * Auf Kurzwelle meist direkt, z.B. mit FreeDV
 </right>
 
 <note>
-Ohne Genehmigung für eine fernbediente Station darf ein Hotspot nur als besetzte Station betrieben werden, also mit Abschaltung, wenn er nicht beaufsichtigt wird
+Ohne Meldung als fernbediente Station beim BAKOM darf ein Hotspot nur beaufsichtigt betrieben werden
 </note>
 
 --- style="font-size: smaller;"
@@ -62,7 +62,7 @@ Time Division Multiple Access – Zeitmultiplexverfahren
 Es sind für digitale Sprache oft mehr Einstellungen zu berücksichtigen als bei einer FM-Verbindung. Zum Beispiel:
 
 * Sprechgruppe (Talkgroup)
-* Raum oder Reflektor zum Zusammenschalten von Relaisfunkstellen
+* Raum oder Reflektor zum Zusammenschalten von Relais
 * TDMA-Zeitschlitz
 * Color-Code
 

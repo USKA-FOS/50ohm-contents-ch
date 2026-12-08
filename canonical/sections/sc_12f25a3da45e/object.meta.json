@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/kondensator_1.md": "da8f7d9d891a9f19ba3898dcd8e52ab1f38cb6231b779ef3e788240bb1a76b80"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

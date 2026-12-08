@@ -1,25 +1,14 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EC206]",
-    "relation_type": "references_question",
-    "sort_order": 7,
+    "inline_alias": "e_kondensator_aufbau",
+    "inline_label": "Prinzipieller Aufbau eines Kondensators",
+    "raw_marker": "[picture:922:e_kondensator_aufbau:Prinzipieller Aufbau eines Kondensators]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 1,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EC206",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EC201]",
-    "relation_type": "references_question",
-    "sort_order": 11,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EC201",
-    "target_object_type": "question"
+    "target_id_system": "drawing_id",
+    "target_id_value": "922",
+    "target_object_type": "drawing"
   },
   {
     "inline_alias": null,
@@ -35,17 +24,6 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EC204]",
-    "relation_type": "references_question",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EC204",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
     "raw_marker": "[question:EC205]",
     "relation_type": "references_question",
     "sort_order": 3,
@@ -55,15 +33,48 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "e_kondensator_aufbau",
-    "inline_label": "Prinzipieller Aufbau eines Kondensators",
-    "raw_marker": "[picture:922:e_kondensator_aufbau:Prinzipieller Aufbau eines Kondensators]",
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EC203]",
+    "relation_type": "references_question",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EC203",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EC204]",
+    "relation_type": "references_question",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EC204",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": "e_kondensator_drehkondensator",
+    "inline_label": "Drehkondensator",
+    "raw_marker": "[picture:840:e_kondensator_drehkondensator:Drehkondensator]",
     "relation_type": "embeds_drawing",
-    "sort_order": 1,
+    "sort_order": 6,
     "source_slot_key": "body_markdown",
     "target_id_system": "drawing_id",
-    "target_id_value": "922",
+    "target_id_value": "840",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EC206]",
+    "relation_type": "references_question",
+    "sort_order": 7,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EC206",
+    "target_object_type": "question"
   },
   {
     "inline_alias": "e_kondensator_elkos",
@@ -88,17 +99,6 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "e_kondensator_drehkondensator",
-    "inline_label": "Drehkondensator",
-    "raw_marker": "[picture:840:e_kondensator_drehkondensator:Drehkondensator]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 6,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "840",
-    "target_object_type": "drawing"
-  },
-  {
     "inline_alias": "e_ladekurve_kondensator",
     "inline_label": "Ladekurve eines Kondensators",
     "raw_marker": "[picture:185:e_ladekurve_kondensator:Ladekurve eines Kondensators]",
@@ -112,12 +112,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EC203]",
+    "raw_marker": "[question:EC201]",
     "relation_type": "references_question",
-    "sort_order": 4,
+    "sort_order": 11,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EC203",
+    "target_id_value": "EC201",
     "target_object_type": "question"
   },
   {

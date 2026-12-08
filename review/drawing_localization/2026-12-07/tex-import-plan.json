@@ -1,0 +1,1492 @@
+{
+  "mode": "dry_run",
+  "drawing_count": 11,
+  "localized_tex_count": 22,
+  "decisions": [
+    {
+      "id": "dtx_580d838213c6",
+      "language": "fr",
+      "source_text": "Datenbits für Baudot „Y“",
+      "proposal": "Bits de données pour Baudot « Y »",
+      "selected": "Bits de données pour Baudot « Y »",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_a307514e92fb",
+      "language": "fr",
+      "source_text": "Ruhezustand",
+      "proposal": "État de repos",
+      "selected": "État de repos",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_106ed687014d",
+      "language": "fr",
+      "source_text": "Zeichen „Y“ im Baudot Code",
+      "proposal": "Caractère « Y » en code Baudot",
+      "selected": "Caractère « Y » en code Baudot",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_ae9d5398df7b",
+      "language": "fr",
+      "source_text": "Startbit",
+      "proposal": "Bit de départ",
+      "selected": "Bit de départ",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_7c0523c40cfa",
+      "language": "fr",
+      "source_text": "Stopbit",
+      "proposal": "Bit d'arrêt",
+      "selected": "Bit d'arrêt",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_8bbac620b415",
+      "language": "fr",
+      "source_text": "in MHz",
+      "proposal": "en MHz",
+      "selected": "en MHz",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_4a8156c9b60f",
+      "language": "fr",
+      "source_text": "Alle Betriebsarten",
+      "proposal": "Tous les modes de fonctionnement",
+      "selected": "Tous les modes de fonctionnement",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_ea54aafd57ef",
+      "language": "fr",
+      "source_text": "vorwiegend SSB",
+      "proposal": "principalement SSB",
+      "selected": "principalement SSB",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_42be1f53d688",
+      "language": "fr",
+      "source_text": "Digital",
+      "proposal": "Digital",
+      "selected": "Numérique",
+      "reviewer": "Codex",
+      "reason": "Contextual terminology arbitration: technical radio mode; consistent with prior content arbitration retaining numérique rather than forcing glossary entry glo_4c4ef8495f4e (ai_approved, not official). Glossary unchanged.",
+      "decision": "adjusted"
+    },
+    {
+      "id": "dtx_1e54c5563291",
+      "language": "fr",
+      "source_text": "Digital und andere",
+      "proposal": "Digital et autres",
+      "selected": "Numérique et autres",
+      "reviewer": "Codex",
+      "reason": "Same contextual terminology arbitration as Digital.",
+      "decision": "adjusted"
+    },
+    {
+      "id": "dtx_6ac20af2ca62",
+      "language": "fr",
+      "source_text": "Baken",
+      "proposal": "Balises",
+      "selected": "Balises",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_7e945bef4581",
+      "language": "fr",
+      "source_text": "Frequenz in",
+      "proposal": "Fréquence en",
+      "selected": "Fréquence en",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_1863a82ea8b6",
+      "language": "fr",
+      "source_text": "Grenzwert in dBc",
+      "proposal": "Valeur limite en dBc",
+      "selected": "Valeur limite en dBc",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_580d838213c6",
+      "language": "it",
+      "source_text": "Datenbits für Baudot „Y“",
+      "proposal": "Bit di dati per Baudot «Y»",
+      "selected": "Bit di dati per Baudot «Y»",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_a307514e92fb",
+      "language": "it",
+      "source_text": "Ruhezustand",
+      "proposal": "Stato di riposo",
+      "selected": "Stato di riposo",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_106ed687014d",
+      "language": "it",
+      "source_text": "Zeichen „Y“ im Baudot Code",
+      "proposal": "Carattere «Y» nel codice Baudot",
+      "selected": "Carattere «Y» nel codice Baudot",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_ae9d5398df7b",
+      "language": "it",
+      "source_text": "Startbit",
+      "proposal": "Bit di start",
+      "selected": "Bit di start",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_7c0523c40cfa",
+      "language": "it",
+      "source_text": "Stopbit",
+      "proposal": "Bit di stop",
+      "selected": "Bit di stop",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_8bbac620b415",
+      "language": "it",
+      "source_text": "in MHz",
+      "proposal": "in MHz",
+      "selected": "in MHz",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_4a8156c9b60f",
+      "language": "it",
+      "source_text": "Alle Betriebsarten",
+      "proposal": "Tutte le modalità operative",
+      "selected": "Tutte le modalità operative",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_ea54aafd57ef",
+      "language": "it",
+      "source_text": "vorwiegend SSB",
+      "proposal": "prevalentemente SSB",
+      "selected": "prevalentemente SSB",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_42be1f53d688",
+      "language": "it",
+      "source_text": "Digital",
+      "proposal": "digitale",
+      "selected": "digitale",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_1e54c5563291",
+      "language": "it",
+      "source_text": "Digital und andere",
+      "proposal": "digitale e altre",
+      "selected": "digitale e altre",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_6ac20af2ca62",
+      "language": "it",
+      "source_text": "Baken",
+      "proposal": "Beacon",
+      "selected": "Radiofari",
+      "reviewer": "Codex",
+      "reason": "Use the Italian radio term, consistent with Bakensender -> trasmettitore di radiofaro (glo_45cc3691111a), rather than retain the English loan.",
+      "decision": "adjusted"
+    },
+    {
+      "id": "dtx_7e945bef4581",
+      "language": "it",
+      "source_text": "Frequenz in",
+      "proposal": "Frequenza in",
+      "selected": "Frequenza in",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    },
+    {
+      "id": "dtx_1863a82ea8b6",
+      "language": "it",
+      "source_text": "Grenzwert in dBc",
+      "proposal": "Limite in dBc",
+      "selected": "Limite in dBc",
+      "reviewer": "Codex",
+      "reason": "Retain complete source-faithful proposal.",
+      "decision": "retained"
+    }
+  ],
+  "runs": {
+    "fr": {
+      "task_id": "drawing-tex-fr-f125dc928-20261207-deepseek-v3.2-v1",
+      "unit_count": 13,
+      "report_sha256": "36ad5fe1c698de8e8c0bae97025ca5c8c81f68ada9eb190e33e24bb8b52c9799",
+      "payload_sha256": {
+        "dtx_106ed687014d.json": "52fa3445b842430714b21403005d32d1237abc2ad0cf3b74647172a7e1c27af7",
+        "dtx_1863a82ea8b6.json": "23a5bd7130a67cb15034cdd6701221a4d20e89907677e91137acb7262abc9a00",
+        "dtx_1e54c5563291.json": "2990f9a1b6b31b38d0cb54140bba90a017b3f04da4045a9f6785f4aa3fe958b9",
+        "dtx_42be1f53d688.json": "7ee00763c6c9888506d41aa40ad47390528944e59122ac78e14b200e368c168b",
+        "dtx_4a8156c9b60f.json": "0a4ffc6e0d3216aebabb6c7b16476db7c00a75006cbd1df67b8a58ecd0bef188",
+        "dtx_580d838213c6.json": "4537c62ab908582e84d04de44bd43fca65b4bc2171c37eb83c36f4eac38393e6",
+        "dtx_6ac20af2ca62.json": "c4e4b1d098d575c3ae711643d5c14c13e022602f7600533de819efb98ae53735",
+        "dtx_7c0523c40cfa.json": "5cfb2d748c215d1fea364a37cf681ce6948e35c00a02e0f5012a123cd41fa27c",
+        "dtx_7e945bef4581.json": "abb6cef520ff68006b01f2f6ec174c561ed228e94661ff32f8f2a9b32d56e011",
+        "dtx_8bbac620b415.json": "fd8a3833b859861033f0d04056c1a598e577b4f7f904c6d8e8c3bd4f293f5195",
+        "dtx_a307514e92fb.json": "ff41ac2d1504a8971273acb591320d55d441254eb6f699de98f7a66760c1c441",
+        "dtx_ae9d5398df7b.json": "fd4f672d6e7e41beb5d41f7edc3a47b6607273b533ac721b603abe647b56bf37",
+        "dtx_ea54aafd57ef.json": "bcb57192da61aa169f8cbae10448479f2916de972f159b58f05d647e1b6e65cf"
+      },
+      "raw_response_count": 0
+    },
+    "it": {
+      "task_id": "drawing-tex-it-f125dc928-20261207-deepseek-v3.2-v1",
+      "unit_count": 13,
+      "report_sha256": "5361c262ddd9a86f0ee3781e02b5ceeac2f7fd127d71eb073c00221dd38e3299",
+      "payload_sha256": {
+        "dtx_106ed687014d.json": "e95fc817cc4436a0bc7e4e585250b899c072606e107b48ecf0a8a52659c4904f",
+        "dtx_1863a82ea8b6.json": "f369a769df088bc13893019bffc5f1bbd5bb57f4e301c55104fca86e0e73295a",
+        "dtx_1e54c5563291.json": "86a1e9dbe0ae98639d1853d89fcb297f8637ae02efba23cec768e30b470a2feb",
+        "dtx_42be1f53d688.json": "0df2ad801ffed909fde7bc0e1ca76d95bd4c3823a082634072c5bb5b77382de6",
+        "dtx_4a8156c9b60f.json": "117abff16cc561e11023f33a631b3a71c6699fbdb2a201638e0115d89cd881db",
+        "dtx_580d838213c6.json": "b452b52028e4020f0be9e68834af5ce1221b2aec8f59fb13e479f760fa7dadef",
+        "dtx_6ac20af2ca62.json": "44a2a9bc3af01b4d68e471ad5b77a5a58d9243bc7ac338c0aef1f7f6657186c8",
+        "dtx_7c0523c40cfa.json": "c6f5b674b93ba77987fa53c93ae9852d55a1c0aed49d6cbbd7a6d5fb5d01e99c",
+        "dtx_7e945bef4581.json": "befb87b28f04617a657ff114a79738dd761f4bf09fbbfdff6a24fb29a6554c6f",
+        "dtx_8bbac620b415.json": "d2f9009a69241854903ae50740696290b8054e88e367da6edb3a066181bc0936",
+        "dtx_a307514e92fb.json": "29d669d9a3b0bf018297a5c1ba72612aa865da3b6e274b9b614f141b02c76051",
+        "dtx_ae9d5398df7b.json": "6733156606e057d6f957b49733dcfc47019162b86c3206c8c3bcb7578ae42479",
+        "dtx_ea54aafd57ef.json": "1cc27318b0f57816c8338041e3c951b8faf1f4adec711aef66f35a58bc6d117e"
+      },
+      "raw_response_count": 0
+    }
+  },
+  "files": [
+    {
+      "number": "648",
+      "language": "fr",
+      "object_id": "dr_ec2725d9655a",
+      "target": "canonical/drawings/dr_ec2725d9655a/648.fr.tex",
+      "before_sha256": "6c583269f79c1717b5e69f1811fbb5ae68f883f50958c3da83c5bf2dd655ffa9",
+      "after_sha256": "7e7ca3621b0449659a5f8494924db64c3920d3fd82d661940cee58967a6b2eaa",
+      "source_sha256": "54b56f25414d258e741851a8a9b91de25eddf122b95f838347b41b6a3c26ccdd",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 949,
+          "end": 1001,
+          "source": "{Relais Uetliberg\\\\HB9UF\\\\[1pt]Shift: $-7{,}6\\,$MHz}",
+          "target": "{Relais Uetliberg\\\\HB9UF\\\\[1pt]Décalage : $-7{,}6\\,$MHz}",
+          "source_candidate": "Relais Uetliberg HB9UF [1pt]Shift: MHz",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 4324,
+          "end": 4369,
+          "source": "{$f_1$ = 438,650 MHz\\\\(Eingabe) TSQ 71,9\\,Hz}",
+          "target": "{$f_1$ = 438,650 MHz\\\\(entrée) TSQ 71,9\\,Hz}",
+          "source_candidate": "= 438,650 MHz (Eingabe) TSQ 71,9 Hz",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 4430,
+          "end": 4462,
+          "source": "{$f_2$ = 431,050 MHz\\\\(Ausgabe)}",
+          "target": "{$f_2$ = 431,050 MHz\\\\(sortie)}",
+          "source_candidate": "= 431,050 MHz (Ausgabe)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 5084,
+          "end": 5181,
+          "source": "{Eingabe = Relais empf\\\"angt (Nutzer sendet) $\\cdot$ Ausgabe = Relais sendet (Nutzer empf\\\"angt)}",
+          "target": "{Entrée = le relais reçoit (l’utilisateur émet) $\\cdot$ sortie = le relais émet (l’utilisateur reçoit)}",
+          "source_candidate": "Eingabe = Relais empf\\\"angt (Nutzer sendet) Ausgabe = Relais sendet (Nutzer empf\\\"angt)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 5235,
+          "end": 5339,
+          "source": "{Handfunkger\\\"at: Halbduplex -- sendet \\textbf{oder} empf\\\"angt, gesteuert per Push-to-Talk (PTT)-Taste}",
+          "target": "{Émetteur-récepteur portatif : semi-duplex -- émet \\textbf{ou} reçoit, commandé par la touche Push-to-Talk (PTT)}",
+          "source_candidate": "Handfunkger\\\"at: Halbduplex -- sendet oder empf\\\"angt, gesteuert per Push-to-Talk (PTT)-Taste",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "648",
+      "language": "it",
+      "object_id": "dr_ec2725d9655a",
+      "target": "canonical/drawings/dr_ec2725d9655a/648.it.tex",
+      "before_sha256": "13c48dda9348f1cd86f7f1fba613879d35a2bd208e451985edb0146659079674",
+      "after_sha256": "7dbe4068cf06b83d36fa552fe12c22a0d5015b956b807bc764866d4b8a9940f2",
+      "source_sha256": "54b56f25414d258e741851a8a9b91de25eddf122b95f838347b41b6a3c26ccdd",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 949,
+          "end": 1001,
+          "source": "{Relais Uetliberg\\\\HB9UF\\\\[1pt]Shift: $-7{,}6\\,$MHz}",
+          "target": "{Ripetitore Uetliberg\\\\HB9UF\\\\[1pt]Offset: $-7{,}6\\,$MHz}",
+          "source_candidate": "Relais Uetliberg HB9UF [1pt]Shift: MHz",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 4324,
+          "end": 4369,
+          "source": "{$f_1$ = 438,650 MHz\\\\(Eingabe) TSQ 71,9\\,Hz}",
+          "target": "{$f_1$ = 438,650 MHz\\\\(ingresso) TSQ 71,9\\,Hz}",
+          "source_candidate": "= 438,650 MHz (Eingabe) TSQ 71,9 Hz",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 4430,
+          "end": 4462,
+          "source": "{$f_2$ = 431,050 MHz\\\\(Ausgabe)}",
+          "target": "{$f_2$ = 431,050 MHz\\\\(uscita)}",
+          "source_candidate": "= 431,050 MHz (Ausgabe)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 5084,
+          "end": 5181,
+          "source": "{Eingabe = Relais empf\\\"angt (Nutzer sendet) $\\cdot$ Ausgabe = Relais sendet (Nutzer empf\\\"angt)}",
+          "target": "{Ingresso = il ripetitore riceve (l’utente trasmette) $\\cdot$ uscita = il ripetitore trasmette (l’utente riceve)}",
+          "source_candidate": "Eingabe = Relais empf\\\"angt (Nutzer sendet) Ausgabe = Relais sendet (Nutzer empf\\\"angt)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 5235,
+          "end": 5339,
+          "source": "{Handfunkger\\\"at: Halbduplex -- sendet \\textbf{oder} empf\\\"angt, gesteuert per Push-to-Talk (PTT)-Taste}",
+          "target": "{Ricetrasmettitore portatile: semiduplex -- trasmette \\textbf{o} riceve, comandato dal tasto Push-to-Talk (PTT)}",
+          "source_candidate": "Handfunkger\\\"at: Halbduplex -- sendet oder empf\\\"angt, gesteuert per Push-to-Talk (PTT)-Taste",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "868",
+      "language": "fr",
+      "object_id": "dr_c48dbd9046ee",
+      "target": "canonical/drawings/dr_c48dbd9046ee/868.fr.tex",
+      "before_sha256": "440c8b64cc05e2bf92c284cedb2abe67c4e988bc0444837342b64559e96e8f65",
+      "after_sha256": "440c8b64cc05e2bf92c284cedb2abe67c4e988bc0444837342b64559e96e8f65",
+      "source_sha256": "a5c12c0381b5aa73d8f34801f9bd5218017b45516455be98cbf15e5f9fb377d4",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 722,
+          "end": 739,
+          "source": "{Oberwellen (OW)}",
+          "target": "{Harmoniques supérieures (HS)}",
+          "source_candidate": "Oberwellen (OW)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 831,
+          "end": 835,
+          "source": "{NA}",
+          "target": "{émissions non essentielles}",
+          "source_candidate": "NA",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 926,
+          "end": 930,
+          "source": "{NA}",
+          "target": "{émissions non essentielles}",
+          "source_candidate": "NA",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1450,
+          "end": 1474,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "source_candidate": "1. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1533,
+          "end": 1550,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{1ère HS\\\\H2}",
+          "source_candidate": "1. OW 2. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1609,
+          "end": 1626,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{2ème HS\\\\H3}",
+          "source_candidate": "2. OW 3. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1685,
+          "end": 1702,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{3ème HS\\\\H4}",
+          "source_candidate": "3. OW 4. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "868",
+      "language": "it",
+      "object_id": "dr_c48dbd9046ee",
+      "target": "canonical/drawings/dr_c48dbd9046ee/868.it.tex",
+      "before_sha256": "36f26a912e5a1dfa5514bfd60acddc96e7531b93bc3793ca96e95b63a2dbff31",
+      "after_sha256": "36f26a912e5a1dfa5514bfd60acddc96e7531b93bc3793ca96e95b63a2dbff31",
+      "source_sha256": "a5c12c0381b5aa73d8f34801f9bd5218017b45516455be98cbf15e5f9fb377d4",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 722,
+          "end": 739,
+          "source": "{Oberwellen (OW)}",
+          "target": "{Armoniche superiori (AS)}",
+          "source_candidate": "Oberwellen (OW)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 831,
+          "end": 835,
+          "source": "{NA}",
+          "target": "{emissioni spurie}",
+          "source_candidate": "NA",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 926,
+          "end": 930,
+          "source": "{NA}",
+          "target": "{emissioni spurie}",
+          "source_candidate": "NA",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1450,
+          "end": 1474,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "source_candidate": "1. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1533,
+          "end": 1550,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{prima AS\\\\H2}",
+          "source_candidate": "1. OW 2. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1609,
+          "end": 1626,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{seconda AS\\\\H3}",
+          "source_candidate": "2. OW 3. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1685,
+          "end": 1702,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{terza AS\\\\H4}",
+          "source_candidate": "3. OW 4. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "918",
+      "language": "fr",
+      "object_id": "dr_135dc60f3de6",
+      "target": "canonical/drawings/dr_135dc60f3de6/918.fr.tex",
+      "before_sha256": "f43f54a0db1b6d9cfe6b6b117219d3a081fafa6a5805e64e6970c3a0da7d5725",
+      "after_sha256": "52c2e00f4f70c5a7c52721d41a1dd426eeff20c2493f5100f95b01b5faca9063",
+      "source_sha256": "8dc06bfbaeb634d045ce50a1b1f5ca7d375ae6187d05ada587a3ce687c4fedaa",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 742,
+          "end": 766,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "source_candidate": "1. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 825,
+          "end": 842,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{1ère HS\\\\H2}",
+          "source_candidate": "1. OW 2. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 901,
+          "end": 918,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{2ème HS\\\\H3}",
+          "source_candidate": "2. OW 3. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 977,
+          "end": 994,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{3ème HS\\\\H4}",
+          "source_candidate": "3. OW 4. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "918",
+      "language": "it",
+      "object_id": "dr_135dc60f3de6",
+      "target": "canonical/drawings/dr_135dc60f3de6/918.it.tex",
+      "before_sha256": "dacfaa52ea9e90be6b6298c84a7181632792d95b8527034ed7a23bd89bafc275",
+      "after_sha256": "7e46ba255913eba0418a2da0f3cfe7c2bf03c64400bfc03d0f9829cfbaba0311",
+      "source_sha256": "8dc06bfbaeb634d045ce50a1b1f5ca7d375ae6187d05ada587a3ce687c4fedaa",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 742,
+          "end": 766,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "source_candidate": "1. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 825,
+          "end": 842,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{prima AS\\\\H2}",
+          "source_candidate": "1. OW 2. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 901,
+          "end": 918,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{seconda AS\\\\H3}",
+          "source_candidate": "2. OW 3. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 977,
+          "end": 994,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{terza AS\\\\H4}",
+          "source_candidate": "3. OW 4. Harm.",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "1096",
+      "language": "fr",
+      "object_id": "dr_5a8847c584a7",
+      "target": "canonical/drawings/dr_5a8847c584a7/1096.fr.tex",
+      "before_sha256": "2e0db92e70c9333437c2adbd6cb74010d4f6dc063b39cd3396f593c45cb10b16",
+      "after_sha256": "b90375c6b361a183c1d1bd47645390c7d22787942925071686957bb76832ae28",
+      "source_sha256": "33323d3b09746c44ac5f4220133d25237334c87355ac958d008da2fb73a0df9d",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 189,
+          "end": 221,
+          "source": "{Eingangsleistung $P_\\text{in}$}",
+          "target": "{puissance d’entrée $P_\\text{in}$}",
+          "source_candidate": "Eingangsleistung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 234,
+          "end": 267,
+          "source": "{Ausgangsleistung $P_\\text{out}$}",
+          "target": "{puissance de sortie $P_\\text{out}$}",
+          "source_candidate": "Ausgangsleistung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 876,
+          "end": 887,
+          "source": "{Sättigung}",
+          "target": "{saturation}",
+          "source_candidate": "Sättigung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1288,
+          "end": 1305,
+          "source": "{$f_1$ und $f_2$}",
+          "target": "{$f_1$ et $f_2$}",
+          "source_candidate": "und",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2051,
+          "end": 2063,
+          "source": "{3. Ordnung}",
+          "target": "{du 3e ordre}",
+          "source_candidate": "3. Ordnung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "1096",
+      "language": "it",
+      "object_id": "dr_5a8847c584a7",
+      "target": "canonical/drawings/dr_5a8847c584a7/1096.it.tex",
+      "before_sha256": "30cb1b7fbcf7572f656ad6ac02f9f760f09b5f1944e030a4d268bbd4fa77ba1d",
+      "after_sha256": "17c2b35012e9c2ce48efbe9e5c453cca0d1773529706dc9eeff2544bcbdbc351",
+      "source_sha256": "33323d3b09746c44ac5f4220133d25237334c87355ac958d008da2fb73a0df9d",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 189,
+          "end": 221,
+          "source": "{Eingangsleistung $P_\\text{in}$}",
+          "target": "{potenza d’ingresso $P_\\text{in}$}",
+          "source_candidate": "Eingangsleistung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 234,
+          "end": 267,
+          "source": "{Ausgangsleistung $P_\\text{out}$}",
+          "target": "{potenza d’uscita $P_\\text{out}$}",
+          "source_candidate": "Ausgangsleistung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 876,
+          "end": 887,
+          "source": "{Sättigung}",
+          "target": "{saturazione}",
+          "source_candidate": "Sättigung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1288,
+          "end": 1305,
+          "source": "{$f_1$ und $f_2$}",
+          "target": "{$f_1$ e $f_2$}",
+          "source_candidate": "und",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2051,
+          "end": 2063,
+          "source": "{3. Ordnung}",
+          "target": "{di 3° ordine}",
+          "source_candidate": "3. Ordnung",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "1139",
+      "language": "fr",
+      "object_id": "dr_a5aed784bd78",
+      "target": "canonical/drawings/dr_a5aed784bd78/1139.fr.tex",
+      "before_sha256": null,
+      "after_sha256": "70199b57d7cc76860a1ab39d4eaf49cc63a5c427f9cac2c688e9ab4d281209d2",
+      "source_sha256": "de18d263ef1f91444e5a916bed26a4788584704a14eb00aeac7fca1ea8994fc6",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 499,
+          "end": 531,
+          "source": "{Frequenz in \\unit{\\mega\\hertz}}",
+          "target": "{Fréquence en \\unit{\\mega\\hertz}}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 544,
+          "end": 562,
+          "source": "{Grenzwert in dBc}",
+          "target": "{Valeur limite en dBc}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "1139",
+      "language": "it",
+      "object_id": "dr_a5aed784bd78",
+      "target": "canonical/drawings/dr_a5aed784bd78/1139.it.tex",
+      "before_sha256": null,
+      "after_sha256": "772bec896d7287e84ac0908c382b6daefa696da4d6f296ce27b6cca9cd9cfed7",
+      "source_sha256": "de18d263ef1f91444e5a916bed26a4788584704a14eb00aeac7fca1ea8994fc6",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 499,
+          "end": 531,
+          "source": "{Frequenz in \\unit{\\mega\\hertz}}",
+          "target": "{Frequenza in \\unit{\\mega\\hertz}}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 544,
+          "end": 562,
+          "source": "{Grenzwert in dBc}",
+          "target": "{Limite in dBc}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "1140",
+      "language": "fr",
+      "object_id": "dr_322b5b7803a1",
+      "target": "canonical/drawings/dr_322b5b7803a1/1140.fr.tex",
+      "before_sha256": null,
+      "after_sha256": "6bbd54eb06445f8f675a71df09cb1c104538e1196751d6fa5e0f5fa8a88b4700",
+      "source_sha256": "85bf647bbdbe6234f4a4dd18eaa7f8760cfdc8909bdd7a6de4cdba0c0426f1eb",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 807,
+          "end": 831,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 890,
+          "end": 907,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{1ère HS\\\\H2}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 966,
+          "end": 983,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{2ème HS\\\\H3}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1042,
+          "end": 1059,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{3ème HS\\\\H4}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "1140",
+      "language": "it",
+      "object_id": "dr_322b5b7803a1",
+      "target": "canonical/drawings/dr_322b5b7803a1/1140.it.tex",
+      "before_sha256": null,
+      "after_sha256": "ee555d8bf6c02038ef394910cd8192a5711d2c47735c6c588d71858ba1ca4ac4",
+      "source_sha256": "85bf647bbdbe6234f4a4dd18eaa7f8760cfdc8909bdd7a6de4cdba0c0426f1eb",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 807,
+          "end": 831,
+          "source": "{$f_\\text{0}$\\\\1. Harm.}",
+          "target": "{$f_\\text{0}$\\\\H1}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 890,
+          "end": 907,
+          "source": "{1. OW\\\\2. Harm.}",
+          "target": "{prima AS\\\\H2}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 966,
+          "end": 983,
+          "source": "{2. OW\\\\3. Harm.}",
+          "target": "{seconda AS\\\\H3}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1042,
+          "end": 1059,
+          "source": "{3. OW\\\\4. Harm.}",
+          "target": "{terza AS\\\\H4}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10101",
+      "language": "fr",
+      "object_id": "dr_3039187f43fa",
+      "target": "canonical/drawings/dr_3039187f43fa/10101.fr.tex",
+      "before_sha256": "c5f32151e7c596a93dda20a7588297bb458422529688eeb50a526cf516816d5a",
+      "after_sha256": "025cd6df9395580824b4a1997777ecfd0de9b85468fd650bddde732402cf59fb",
+      "source_sha256": "9195faeeb3853eed6a8ee898a2f145917ae8c5f5c6b0d9ec009a1d6e833b4fc9",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 140,
+          "end": 184,
+          "source": "{Höhe der Umlaufbahn über der Erde $h$ [km]}",
+          "target": "{altitude de l’orbite au-dessus de la Terre $h$ [km]}",
+          "source_candidate": "Höhe der Umlaufbahn über der Erde [km]",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 197,
+          "end": 217,
+          "source": "{Umlaufzeit $T$ [h]}",
+          "target": "{période orbitale $T$ [h]}",
+          "source_candidate": "Umlaufzeit [h]",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 496,
+          "end": 554,
+          "source": "{Umlaufzeit eines Satelliten in Abhängigkeit der Bahnhöhe}",
+          "target": "{période orbitale d’un satellite en fonction de l’altitude orbitale}",
+          "source_candidate": "Umlaufzeit eines Satelliten in Abhängigkeit der Bahnhöhe",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 956,
+          "end": 998,
+          "source": "{LEO: $h=400$ km,\\quad $T\\approx1{,}54$ h}",
+          "target": "{LEO : $h=400$ km,\\quad $T\\approx1{,}54$ h}",
+          "source_candidate": "LEO: km, h",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1199,
+          "end": 1246,
+          "source": "{MEO: $h=20\\,200$ km,\\quad $T\\approx11{,}97$ h}",
+          "target": "{MEO : $h=20\\,200$ km,\\quad $T\\approx11{,}97$ h}",
+          "source_candidate": "MEO: km, h",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1458,
+          "end": 1512,
+          "source": "{geostationär:\\\\ $h=35\\,786$ km\\\\ $T\\approx23{,}93$ h}",
+          "target": "{géostationnaire :\\\\ $h=35\\,786$ km\\\\ $T\\approx23{,}93$ h}",
+          "source_candidate": "geostationär: km h",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "10101",
+      "language": "it",
+      "object_id": "dr_3039187f43fa",
+      "target": "canonical/drawings/dr_3039187f43fa/10101.it.tex",
+      "before_sha256": "449a412543c7190f7d9d71a72eb871c4877cef87d3e62c07b06161c307808525",
+      "after_sha256": "e64cd7d708a66781a2670ff1e7f21a875674e72ee1a0ab20d26ea0a891c76e98",
+      "source_sha256": "9195faeeb3853eed6a8ee898a2f145917ae8c5f5c6b0d9ec009a1d6e833b4fc9",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 140,
+          "end": 184,
+          "source": "{Höhe der Umlaufbahn über der Erde $h$ [km]}",
+          "target": "{altezza dell’orbita sopra la Terra $h$ [km]}",
+          "source_candidate": "Höhe der Umlaufbahn über der Erde [km]",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 197,
+          "end": 217,
+          "source": "{Umlaufzeit $T$ [h]}",
+          "target": "{periodo orbitale $T$ [h]}",
+          "source_candidate": "Umlaufzeit [h]",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 496,
+          "end": 554,
+          "source": "{Umlaufzeit eines Satelliten in Abhängigkeit der Bahnhöhe}",
+          "target": "{periodo orbitale di un satellite in funzione dell’altitudine orbitale}",
+          "source_candidate": "Umlaufzeit eines Satelliten in Abhängigkeit der Bahnhöhe",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1458,
+          "end": 1512,
+          "source": "{geostationär:\\\\ $h=35\\,786$ km\\\\ $T\\approx23{,}93$ h}",
+          "target": "{geostazionario:\\\\ $h=35\\,786$ km\\\\ $T\\approx23{,}93$ h}",
+          "source_candidate": "geostationär: km h",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "10102",
+      "language": "fr",
+      "object_id": "dr_a7a7722dfbc9",
+      "target": "canonical/drawings/dr_a7a7722dfbc9/10102.fr.tex",
+      "before_sha256": "cb219fe67d16b4a08380a27acaf00c30a306c2b44f31fe4d482d13116685a5af",
+      "after_sha256": "e3dcab5fcab0704ad58452d354d063cffdbef77e0367b80caf9ea9bbf0e74c8b",
+      "source_sha256": "10cbab2300ef456379eafd00ccc7193f59d8cc8e1c7a0fe3a3b12f3566a0cd91",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 1241,
+          "end": 1253,
+          "source": "\\text{Strom}",
+          "target": "\\text{écoulement}",
+          "source_candidate": "Strom",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1260,
+          "end": 1272,
+          "source": "\\text{Feder}",
+          "target": "\\text{ressort}",
+          "source_candidate": "Feder",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1369,
+          "end": 1404,
+          "source": "{\\small kein Durchfluss (sperrend)}",
+          "target": "{\\small aucun écoulement (bloquant)}",
+          "source_candidate": "kein Durchfluss (sperrend)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1462,
+          "end": 1543,
+          "source": "{\\small Geschlossen \\\\ \\small (Kraft unterhalb Schwellwert -- Analogie: $U<U_S$)}",
+          "target": "{\\small Fermé \\\\ \\small (force sous le seuil -- analogie : $U<U_S$)}",
+          "source_candidate": "Geschlossen (Kraft unterhalb Schwellwert -- Analogie: )",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2485,
+          "end": 2497,
+          "source": "\\text{Strom}",
+          "target": "\\text{écoulement}",
+          "source_candidate": "Strom",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2504,
+          "end": 2516,
+          "source": "\\text{Feder}",
+          "target": "\\text{ressort}",
+          "source_candidate": "Feder",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2698,
+          "end": 2727,
+          "source": "{\\small Durchfluss (leitend)}",
+          "target": "{\\small écoulement (passant)}",
+          "source_candidate": "Durchfluss (leitend)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2785,
+          "end": 2859,
+          "source": "{\\small Offen \\\\ \\small (Kraft oberhalb Schwellwert -- Analogie: $U>U_S$)}",
+          "target": "{\\small Ouvert \\\\ \\small (force au-dessus du seuil -- analogie : $U>U_S$)}",
+          "source_candidate": "Offen (Kraft oberhalb Schwellwert -- Analogie: )",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "10102",
+      "language": "it",
+      "object_id": "dr_a7a7722dfbc9",
+      "target": "canonical/drawings/dr_a7a7722dfbc9/10102.it.tex",
+      "before_sha256": "6dbc84e5d91c177451e654aa9d0bd408c5dd7c4c494cb5db0618cfede5d3fa32",
+      "after_sha256": "8b57649df8c544ddf75635b15e0786a54af96bd6c03554ace784f63b0a8ce403",
+      "source_sha256": "10cbab2300ef456379eafd00ccc7193f59d8cc8e1c7a0fe3a3b12f3566a0cd91",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 1241,
+          "end": 1253,
+          "source": "\\text{Strom}",
+          "target": "\\text{flusso}",
+          "source_candidate": "Strom",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1260,
+          "end": 1272,
+          "source": "\\text{Feder}",
+          "target": "\\text{molla}",
+          "source_candidate": "Feder",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1369,
+          "end": 1404,
+          "source": "{\\small kein Durchfluss (sperrend)}",
+          "target": "{\\small nessun flusso (bloccato)}",
+          "source_candidate": "kein Durchfluss (sperrend)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 1462,
+          "end": 1543,
+          "source": "{\\small Geschlossen \\\\ \\small (Kraft unterhalb Schwellwert -- Analogie: $U<U_S$)}",
+          "target": "{\\small Chiuso \\\\ \\small (forza sotto la soglia -- analogia: $U<U_S$)}",
+          "source_candidate": "Geschlossen (Kraft unterhalb Schwellwert -- Analogie: )",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2485,
+          "end": 2497,
+          "source": "\\text{Strom}",
+          "target": "\\text{flusso}",
+          "source_candidate": "Strom",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2504,
+          "end": 2516,
+          "source": "\\text{Feder}",
+          "target": "\\text{molla}",
+          "source_candidate": "Feder",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2698,
+          "end": 2727,
+          "source": "{\\small Durchfluss (leitend)}",
+          "target": "{\\small flusso (in conduzione)}",
+          "source_candidate": "Durchfluss (leitend)",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        },
+        {
+          "start": 2785,
+          "end": 2859,
+          "source": "{\\small Offen \\\\ \\small (Kraft oberhalb Schwellwert -- Analogie: $U>U_S$)}",
+          "target": "{\\small Aperto \\\\ \\small (forza sopra la soglia -- analogia: $U>U_S$)}",
+          "source_candidate": "Offen (Kraft oberhalb Schwellwert -- Analogie: )",
+          "basis": "Existing localized label at dfd95c966; current German layout and non-label bytes retained."
+        }
+      ]
+    },
+    {
+      "number": "10103",
+      "language": "fr",
+      "object_id": "dr_0d40d58699a3",
+      "target": "canonical/drawings/dr_0d40d58699a3/10103.fr.tex",
+      "before_sha256": null,
+      "after_sha256": "3a06710ca5ac48ca4a0eab0f98d049dbc30a6d8897ee89d0e446f4b2fa0cd84a",
+      "source_sha256": "ec01cd5d14b48952ffe6f685f32e40b2bc2efc9d88b83d38c727e6559948bf36",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 238,
+          "end": 251,
+          "source": "{Ruhezustand}",
+          "target": "{État de repos}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 739,
+          "end": 783,
+          "source": "{Zeichen „Y“ im Baudot Code  1  0  1  0  1 }",
+          "target": "{Caractère « Y » en code Baudot  1  0  1  0  1 }",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 910,
+          "end": 936,
+          "source": "{Datenbits für Baudot „Y“}",
+          "target": "{Bits de données pour Baudot « Y »}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1026,
+          "end": 1036,
+          "source": "{Startbit}",
+          "target": "{Bit de départ}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1107,
+          "end": 1116,
+          "source": "{Stopbit}",
+          "target": "{Bit d'arrêt}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10103",
+      "language": "it",
+      "object_id": "dr_0d40d58699a3",
+      "target": "canonical/drawings/dr_0d40d58699a3/10103.it.tex",
+      "before_sha256": null,
+      "after_sha256": "bb585ea7db7f0199f1d370f030052d8d4121310bed868a99381b96549bda8d25",
+      "source_sha256": "ec01cd5d14b48952ffe6f685f32e40b2bc2efc9d88b83d38c727e6559948bf36",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 238,
+          "end": 251,
+          "source": "{Ruhezustand}",
+          "target": "{Stato di riposo}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 739,
+          "end": 783,
+          "source": "{Zeichen „Y“ im Baudot Code  1  0  1  0  1 }",
+          "target": "{Carattere «Y» nel codice Baudot  1  0  1  0  1 }",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 910,
+          "end": 936,
+          "source": "{Datenbits für Baudot „Y“}",
+          "target": "{Bit di dati per Baudot «Y»}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1026,
+          "end": 1036,
+          "source": "{Startbit}",
+          "target": "{Bit di start}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1107,
+          "end": 1116,
+          "source": "{Stopbit}",
+          "target": "{Bit di stop}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10104",
+      "language": "fr",
+      "object_id": "dr_993d3f7a35c3",
+      "target": "canonical/drawings/dr_993d3f7a35c3/10104.fr.tex",
+      "before_sha256": null,
+      "after_sha256": "5e789a69aac526bc053f0cfacfa8de935ec5b90c46c54290c6be6781267e7f9d",
+      "source_sha256": "3463f7046e09150cef3384011c8a311a5c931bc5cd6637f6de3b9646e35b69b9",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 935,
+          "end": 999,
+          "source": "{Alle Betriebsarten\\\\{\\footnotesize (vorwiegend SSB)}\\\\2,7\\,kHz}",
+          "target": "{Tous les modes de fonctionnement\\\\{\\footnotesize (principalement SSB)}\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1083,
+          "end": 1101,
+          "source": "{Digital\\\\500\\,Hz}",
+          "target": "{Numérique\\\\500\\,Hz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1159,
+          "end": 1166,
+          "source": "{Baken}",
+          "target": "{Balises}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1240,
+          "end": 1270,
+          "source": "{Digital und andere\\\\2,7\\,kHz}",
+          "target": "{Numérique et autres\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1380,
+          "end": 1392,
+          "source": "{$f$ in MHz}",
+          "target": "{$f$ en MHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10104",
+      "language": "it",
+      "object_id": "dr_993d3f7a35c3",
+      "target": "canonical/drawings/dr_993d3f7a35c3/10104.it.tex",
+      "before_sha256": null,
+      "after_sha256": "6d8ad7ad4edbff622a0475a7649810ed7af7a61d84954efad40d274c13ae8dde",
+      "source_sha256": "3463f7046e09150cef3384011c8a311a5c931bc5cd6637f6de3b9646e35b69b9",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 935,
+          "end": 999,
+          "source": "{Alle Betriebsarten\\\\{\\footnotesize (vorwiegend SSB)}\\\\2,7\\,kHz}",
+          "target": "{Tutte le modalità operative\\\\{\\footnotesize (prevalentemente SSB)}\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1083,
+          "end": 1101,
+          "source": "{Digital\\\\500\\,Hz}",
+          "target": "{digitale\\\\500\\,Hz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1159,
+          "end": 1166,
+          "source": "{Baken}",
+          "target": "{Radiofari}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1240,
+          "end": 1270,
+          "source": "{Digital und andere\\\\2,7\\,kHz}",
+          "target": "{digitale e altre\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1380,
+          "end": 1392,
+          "source": "{$f$ in MHz}",
+          "target": "{$f$ in MHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10105",
+      "language": "fr",
+      "object_id": "dr_38b902e5f181",
+      "target": "canonical/drawings/dr_38b902e5f181/10105.fr.tex",
+      "before_sha256": null,
+      "after_sha256": "6d4e79eb394f679d847ddd355f6b1e4a8506e0ad1269a70ae49479ff5798fcc8",
+      "source_sha256": "aaa5d50d50b902dadb07cec098c56b8c5a280c4ba308f31d8f14945d6565ffa2",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 783,
+          "end": 847,
+          "source": "{Alle Betriebsarten\\\\{\\footnotesize (vorwiegend SSB)}\\\\2,7\\,kHz}",
+          "target": "{Tous les modes de fonctionnement\\\\{\\footnotesize (principalement SSB)}\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1078,
+          "end": 1104,
+          "source": "{Digital\\\\200\\,/\\,500\\,Hz}",
+          "target": "{Numérique\\\\200\\,/\\,500\\,Hz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1176,
+          "end": 1206,
+          "source": "{Digital und andere\\\\2,7\\,kHz}",
+          "target": "{Numérique et autres\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1314,
+          "end": 1326,
+          "source": "{$f$ in MHz}",
+          "target": "{$f$ en MHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    },
+    {
+      "number": "10105",
+      "language": "it",
+      "object_id": "dr_38b902e5f181",
+      "target": "canonical/drawings/dr_38b902e5f181/10105.it.tex",
+      "before_sha256": null,
+      "after_sha256": "544762d1b45ca46e4ac5a1ed2f9e5385638a20940726c5bfb27836490012ae8d",
+      "source_sha256": "aaa5d50d50b902dadb07cec098c56b8c5a280c4ba308f31d8f14945d6565ffa2",
+      "code_outside_labels_exact": true,
+      "math_spans_within_labels_exact": true,
+      "linebreak_count_unchanged": true,
+      "replacements": [
+        {
+          "start": 783,
+          "end": 847,
+          "source": "{Alle Betriebsarten\\\\{\\footnotesize (vorwiegend SSB)}\\\\2,7\\,kHz}",
+          "target": "{Tutte le modalità operative\\\\{\\footnotesize (prevalentemente SSB)}\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1078,
+          "end": 1104,
+          "source": "{Digital\\\\200\\,/\\,500\\,Hz}",
+          "target": "{digitale\\\\200\\,/\\,500\\,Hz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1176,
+          "end": 1206,
+          "source": "{Digital und andere\\\\2,7\\,kHz}",
+          "target": "{digitale e altre\\\\2,7\\,kHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        },
+        {
+          "start": 1314,
+          "end": 1326,
+          "source": "{$f$ in MHz}",
+          "target": "{$f$ in MHz}",
+          "basis": "Reviewed new label or established harmonic-label translation."
+        }
+      ]
+    }
+  ],
+  "provider_calls_by_agent": 0,
+  "updated_drawings": [
+    {
+      "canonical_reference": "canonical/drawings/dr_ec2725d9655a",
+      "number": "648"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_c48dbd9046ee",
+      "number": "868"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_135dc60f3de6",
+      "number": "918"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_5a8847c584a7",
+      "number": "1096"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_a5aed784bd78",
+      "number": "1139"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_322b5b7803a1",
+      "number": "1140"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_3039187f43fa",
+      "number": "10101"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_a7a7722dfbc9",
+      "number": "10102"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_0d40d58699a3",
+      "number": "10103"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_993d3f7a35c3",
+      "number": "10104"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_38b902e5f181",
+      "number": "10105"
+    }
+  ]
+}

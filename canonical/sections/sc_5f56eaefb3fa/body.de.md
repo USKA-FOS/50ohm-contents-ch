@@ -2,22 +2,33 @@ Es können allerdings nicht nur andere durch unsere Amateurfunkstation gestört 
 
 Die allererste Maßnahme bei einer Störung des Empfangs sollte bei uns selbst stattfinden. Häufig stammt die Störung nämlich von einem Gerät aus dem eigenen Haushalt.
 
-[question:VE307]
 [question:VU018]
 ---
 
 Kann man den eigenen Haushalt ausschließen, sucht man in der Nachbarschaft weiter. Hat man die Störungsquelle ausfindig gemacht, sollte man versuchen festzustellen, ob das störende Gerät die zulässigen Grenzwerte überschreitet. Werden die Grenzwerte eingehalten, kann man nur auf die freiwillige Kooperationsbereitschaft des Nachbarn setzen, da wir grundsätzlich Störungen hinnehmen müssen, wenn das verursachende Gerät die gesetzlichen Anforderungen einhält.
 
 <tip>
-Bei der *Messung von störenden Geräten* können Mitglieder mit Fachwissen und Messgeräten von den Referenten für elektromagnetische Verträglichkeit des DARC unterstützt werden.
+  
+EMV: Elektromagnetische Verträglichkeit
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+EMC: Electromagnetic Compatibility (englische Bezeichnung für EMV)
+
 </tip>
 
-[question:VE308]
+<tip>
+Bei der *Messung von störenden Geräten* kann die USKA ihre Mitglieder unterstützen mit ihren
+[EMC-Spezialisten](https://uska.ch/de/mitglieder/emc/) und der
+[EMC-Fachstelle](https://uska.ch/de/mitglieder/emc/emc-fachstelle/). Diese Stellen haben Fachwissen und Messgeräte.
+
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+</tip>
+
 [question:VU019]
 
-Als letztes Mittel bleibt, die Funkstörungsannahme der Bundesnetzagentur zu kontaktieren. Ist dieses nicht mehr zu vermeiden, sollte man sich entsprechend vorbereiten. Es kann sehr hilfreich sein zu notieren, wann welche Störungen auftreten, damit man dies der Bundesnetzagentur mitteilen kann. Auch vermutete Quellen sollten benannt werden.
+Bei der [USKA](https://uska.ch/de/)  gibt es EMC-Level 1 und EMC-Level 2 Spezialisten. EMC-Level 1 Spezialisten sind in den USKA-Sektionen zuständig für EMC-Belange der Sektionsmitglieder und
+sie werden von einem kleinen Kreis der EMC-Level-2 Spezialisten der USKA
+unterstützt. 
 
-[question:VE309]
+Als letztes Mittel bleibt, die [Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) an das BAKOM. Ist diese nicht mehr zu vermeiden, sollte man sich entsprechend vorbereiten. Es kann sehr hilfreich sein zu notieren, wann welche Störungen auftreten, damit man dies dem BAKOM mitteilen kann. Auch vermutete Quellen sollten benannt werden.
+
 [question:VU020]

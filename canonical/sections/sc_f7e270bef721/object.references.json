@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "dummy_load_aufbau1",
-    "inline_label": "Die fertige 50ohm.de Dummyload",
-    "raw_marker": "[photo:340:dummy_load_aufbau1:Die fertige 50ohm.de Dummyload]",
+    "inline_label": "Die fertige 50ohm.de-Dummy-Load",
+    "raw_marker": "[photo:340:dummy_load_aufbau1:Die fertige 50ohm.de-Dummy-Load]",
     "relation_type": "embeds_photo",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "dummy_load_aufbau2",
-    "inline_label": "Aufbau der 50ohm.de Dummyload",
-    "raw_marker": "[photo:341:dummy_load_aufbau2:Aufbau der 50ohm.de Dummyload]",
+    "inline_label": "Aufbau der 50ohm.de-Dummy-Load",
+    "raw_marker": "[photo:341:dummy_load_aufbau2:Aufbau der 50ohm.de-Dummy-Load]",
     "relation_type": "embeds_photo",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

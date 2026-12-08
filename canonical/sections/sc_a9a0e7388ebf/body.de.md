@@ -19,8 +19,17 @@ Slow-Scan Television (SSTV) bezeichnet die Übertragung von Standbildern mithilf
 
 Im Gegensatz dazu steht Amateur Television (ATV), bei dem Bewegtbilder – also echtes Fernsehen – übertragen werden. Aufgrund der deutlich höheren Informationsmenge erfordert ATV eine wesentlich größere Bandbreite, typischerweise mehrere Megahertz, oft $\qty{6}{\mega\hertz}$ oder mehr. Aus diesem Grund ist ATV auf den Kurzwellenbändern nicht realisierbar und wird erst in höheren Frequenzbereichen eingesetzt, meist ab dem $\qty{70}{\centi\meter}$-Band aufwärts oder z.B. im $\unit{\giga\hertz}$-Bereich über QO-100. Dort stehen ausreichend breite Frequenzbereiche zur Verfügung, um die für Bewegtbildübertragungen notwendige Bandbreite bereitzustellen.
 
+<law>
+Fernsehen (ATV/SSTV) ist gemäss [VNV Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) nur für HB9-er zulässig ist.
+</law>
+
 [question:EE415]
 
 <margin>
 [photo:84:e_digimode_ssb_sstv:Bestätigung eines SSTV Verbindung an F1BIB von ON1GA mit dem RST 575 und zusätzlich dem ursprünglich empfangenen Bild]
 </margin>
+
+<indepth>
+Bei ATV wird heute DVB-T eingesetzt. 
+Eine Amateurfunkvereinugung, die sich intensiv mit ATV befasst ist neben einer kleinen Gruppe HB9-er um HB9ATV und HB9TV der British Amateur Television Club  [BATC](https://batc.org.uk/)
+</indepth>

@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/slides/polarmodulation.md": "5f4902294ccf6d129f93dd75025c4fb27fef6407bb7b77d47b468193c3234616"
+        "contents/slides/polarmodulation.md": "023c669f4553e5bc67ee605832ebf56f2026f94d3fa9fbfff5b3e3c4db7b6781"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.md",
-          "it": "body.it.md",
-          "fr": "body.fr.md"
+          "fr": "body.fr.md",
+          "it": "body.it.md"
         },
         "kind": "text_file"
       },

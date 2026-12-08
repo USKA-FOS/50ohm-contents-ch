@@ -1,14 +1,14 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EK204]",
-    "relation_type": "references_question",
-    "sort_order": 3,
+    "inline_alias": "n_feinsicherungen",
+    "inline_label": "Feinsicherungen",
+    "raw_marker": "[photo:88:n_feinsicherungen:Feinsicherungen]",
+    "relation_type": "embeds_photo",
+    "sort_order": 1,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EK204",
-    "target_object_type": "question"
+    "target_id_system": "photo_id",
+    "target_id_value": "88",
+    "target_object_type": "photo"
   },
   {
     "inline_alias": "n_feinsicherung",
@@ -22,14 +22,14 @@
     "target_object_type": "table_object"
   },
   {
-    "inline_alias": "n_feinsicherungen",
-    "inline_label": "Feinsicherungen",
-    "raw_marker": "[photo:88:n_feinsicherungen:Feinsicherungen]",
-    "relation_type": "embeds_photo",
-    "sort_order": 1,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EK204]",
+    "relation_type": "references_question",
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
-    "target_id_system": "photo_id",
-    "target_id_value": "88",
-    "target_object_type": "photo"
+    "target_id_system": "question_code",
+    "target_id_value": "EK204",
+    "target_object_type": "question"
   }
 ]

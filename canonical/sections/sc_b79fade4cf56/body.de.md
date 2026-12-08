@@ -1,4 +1,4 @@
-In der Klasse E haben wir bereits die Paralleldraht-Speiseleitung, auch Hühnerleiter genannt, kennengelernt (vgl. Abbildung [ref:a_huenerleiter]). Diese besteht aus zwei parallel verlaufenden Leitern. Zweidrahtleitungen verhalten sich, sofern sie symmetrisch gespeist und belastet werden, auch hinsichtlich ihrer Strom- und Spannungsverteilung symmetrisch. Das bedeutet, dass Strom und Spannung an einer bestimmten Stelle auf beiden Leitern jeweils den gleichen Betrag, aber entgegengesetzte Vorzeichen besitzen, wie in Abbildung [ref:a_zweidrahtleitung] dargestellt.
+Im Abschnitt [sec:uebertragungsleitungen_2] haben wir bereits die Paralleldraht-Speiseleitung, auch Hühnerleiter genannt, kennengelernt (vgl. Abbildung [ref:a_huenerleiter]). Diese besteht aus zwei parallel verlaufenden Leitern. Zweidrahtleitungen verhalten sich, sofern sie symmetrisch gespeist und belastet werden, auch hinsichtlich ihrer Strom- und Spannungsverteilung symmetrisch. Das bedeutet, dass Strom und Spannung an einer bestimmten Stelle auf beiden Leitern jeweils den gleichen Betrag, aber entgegengesetzte Vorzeichen besitzen, wie in Abbildung [ref:a_zweidrahtleitung] dargestellt.
 
 <margin>
 [photo:324:a_huenerleiter:Hühnerleiter, auch als Zweidrahtleitung bezeichnet]
@@ -18,7 +18,7 @@ Besonders im Nahfeld anderer Leitungen oder elektrischer Geräte kann zudem eine
 
 [question:AG301]
 
-Als geschirmtes Kabel bietet sich das Koaxialkabel an, welches wir auch in der Klasse E bereits kennengelernt haben. Koaxialkabel gibt es in verschiedensten Ausführungen. In der folgenden Frage werden die *Hochfrequenzeigenschaften* von Koaxialkabeln, also deren elektrischen Eigenschaften hinsichtlich hoher Frequenzen betrachtet. Dies sind im Wesentlichen:
+Als geschirmtes Kabel bietet sich das Koaxialkabel an, welches wir in den Abschnitten [sec:uebertragungsleitungen] und [sec:uebertragungsleitungen_2] bereits kennengelernt haben. Koaxialkabel gibt es in verschiedensten Ausführungen. In der folgenden Frage werden die *Hochfrequenzeigenschaften* von Koaxialkabeln, also deren elektrischen Eigenschaften hinsichtlich hoher Frequenzen betrachtet. Dies sind im Wesentlichen:
 
 * der Wellenwiderstand,
 * die Kabeldämpfung und der

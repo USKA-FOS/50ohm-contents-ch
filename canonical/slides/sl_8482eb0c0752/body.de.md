@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und neue Fragen EH220 und EH221 dazugefügt
+
 ## Maximal Usable Frequency (MUF)
 
 <left>
@@ -18,7 +20,7 @@ $f_c$ ist die kritische Frequenz bei der senkrecht auf die Ionosphäre auftreten
 
 <note>
 * sin(α) = 1 → MUF = f_c
-* In Klasse E keine Berechnung, nur Verständnisfragen
+* Für HB3: keine Berechnung, nur Verständnisfragen
 </note>
 
 ---
@@ -39,3 +41,10 @@ $f_c$ ist die kritische Frequenz bei der senkrecht auf die Ionosphäre auftreten
 </right>
 ---
 [question:EH209]
+
+---
+[question:EH220]
+
+---
+[question:EH221]
+

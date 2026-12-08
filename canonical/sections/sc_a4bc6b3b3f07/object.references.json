@@ -22,15 +22,15 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:BD109]",
-    "relation_type": "references_question",
-    "sort_order": 11,
+    "inline_alias": "ardf_morse_code",
+    "inline_label": "Rufzeichen der Fuchsjagdsender",
+    "raw_marker": "[table:ardf_morse_code:Rufzeichen der Fuchsjagdsender]",
+    "relation_type": "embeds_table",
+    "sort_order": 9,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "BD109",
-    "target_object_type": "question"
+    "target_id_system": "table_id",
+    "target_id_value": "ardf_morse_code",
+    "target_object_type": "table_object"
   },
   {
     "inline_alias": null,
@@ -44,14 +44,14 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "ardf_morse_code",
-    "inline_label": "Rufzeichen der Fuchsjagdsender",
-    "raw_marker": "[table:ardf_morse_code:Rufzeichen der Fuchsjagdsender]",
-    "relation_type": "embeds_table",
-    "sort_order": 9,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:BD109]",
+    "relation_type": "references_question",
+    "sort_order": 11,
     "source_slot_key": "body_markdown",
-    "target_id_system": "table_id",
-    "target_id_value": "ardf_morse_code",
-    "target_object_type": "table_object"
+    "target_id_system": "question_code",
+    "target_id_value": "BD109",
+    "target_object_type": "question"
   }
 ]

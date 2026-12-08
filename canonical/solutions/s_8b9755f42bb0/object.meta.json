@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/solutions/AG503.md": "8ca8caa1171a6e42758c840a0bd18a263a9266b7d7f023f51f574e845592fb40"
+        "contents/solutions/AG503.md": "fd6e552df499cdb3a83578fd7056f8bb4898090912681cfe57cd96dcf38b775c"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.md",
-          "it": "body.it.md",
-          "fr": "body.fr.md"
+          "fr": "body.fr.md",
+          "it": "body.it.md"
         },
         "kind": "text_file"
       },

@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "e_flachstecksicherungen",
-    "inline_label": "Kfz Flachstecksicherungen",
-    "raw_marker": "[photo:295:e_flachstecksicherungen:Kfz Flachstecksicherungen]",
+    "inline_label": "Flachstecksicherungen für Autos",
+    "raw_marker": "[photo:295:e_flachstecksicherungen:Flachstecksicherungen für Autos]",
     "relation_type": "embeds_photo",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

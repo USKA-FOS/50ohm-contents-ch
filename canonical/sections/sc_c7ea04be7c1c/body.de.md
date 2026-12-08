@@ -8,7 +8,7 @@ Der *Bipolartransistor* wird im Englischen auch BJT: Bipolar Junction Transistor
 
 Die ideale Funktion aller Transistortypen, und auch der Elektronenröhre, ist die einer *spannungsgesteuerten Stromquelle*: mit einer möglichst kleinen Spannungsänderung am Eingang soll eine möglichst große Stromänderung am Ausgang bewirkt werden.
 
-Der Bipolartransistor hat drei Anschlüsse, die Emitter, Basis und Kollektor genannt werden. Der Emitter sendet Ladungsträger in die Basis - beim NPN-Bipolartransistor sind das *Elektronen*, beim PNP-Bipolartransistor Defektelektronen, auch *Löcher* genannt. Die Physik hinter diesen Begriffen werden wir erst in der Ausbildung für die Klasse A besprechen. Diese Ladungsträger durchqueren die Basis und werden vom Kollektor wieder aufgesammelt. 
+Der Bipolartransistor hat drei Anschlüsse, die Emitter, Basis und Kollektor genannt werden. Der Emitter sendet Ladungsträger in die Basis - beim NPN-Bipolartransistor sind das *Elektronen*, beim PNP-Bipolartransistor Defektelektronen, auch *Löcher* genannt. Die Physik hinter diesen Begriffen werden wir erst im Abschnitt [sec:transistor_2] besprechen. Diese Ladungsträger durchqueren die Basis und werden vom Kollektor wieder aufgesammelt. 
 
 ---
 
@@ -59,7 +59,7 @@ $U_\mathrm{T}$ ist bei Raumtemperatur etwa $\qty{26}{\milli\volt}$.
 $I_\mathrm{S}$ bezeichnet den sogenannten Sättigungs-Sperrstrom eines Bipolartransistors. Er ist ein charakteristischer Bauteilparameter und steht in engem Zusammenhang mit der Emitter-Basis-Diode. Dabei handelt es sich um einen sehr kleinen Leckstrom, der auch dann durch den Transistor fließt, wenn die Basis-Emitter-Strecke nicht leitend ist.
 </indepth>
 
-Der Basisstrom $I_\mathrm{B}$ hat in weiten Betriebsbereichen die gleiche Spannungsabhängig wie der Kollektorstrom, sodass das Verhältnis von Kollektorstrom und Basisstrom konstant ist:
+Der Basisstrom $I_\mathrm{B}$ hat in weiten Betriebsbereichen die gleiche Spannungsabhängigkeit wie der Kollektorstrom, sodass das Verhältnis von Kollektorstrom und Basisstrom konstant ist:
 
 $\frac{I_\mathrm{C}}{I_\mathrm{B}} = B$
 
@@ -74,7 +74,7 @@ Zunächst fließt kein Wasser im kleinen Kanal. Das Wehr im großen Kanal ist ge
   
 [picture:837:e_transistor_wehr_halb_offen:Steuerkanal öffnet Wehr halb]
 
-Dann beginnt Wasser im kleinen Kanal zu fließen, dem Steuerkanal. Das Wasser hebt die Klappe an, die wiederum das Wehr betätigt - auch im Hauptkanal beginnt, Wasser zu fließen.
+Dann beginnt Wasser im kleinen Kanal zu fließen, dem Steuerkanal. Das Wasser hebt die Klappe an, die wiederum das Wehr betätigt - auch im Hauptkanal beginnt Wasser zu fließen.
   
 [picture:836:e_transistor_wehr_geoeffnet:Steuerkanal öffnet Wehr komplett]
 
@@ -93,7 +93,7 @@ Der Spannungsarbeitspunkt von Transistoren wird meist über die Kollektor-Emitte
 
 $U_\mathrm{CE} = U_\mathrm{CB} + U_\mathrm{BE}$
 
-Neben den hier überwiegend behandelten Bipolartransistoren gibt es vor allem auch *Feldeffekttransistoren*, die physikalisch anders funktionieren, aber nach außen die selbe Grundfunktion (spannungsgesteuerte Stromquelle) haben. In Form der MOSFETs beherrschen sie unsere Elektronik, denn sie sind millionen- bis milliardenfach in den integrierten Schaltkreisen der Digitalelektronik enthalten.
+Neben den hier überwiegend behandelten Bipolartransistoren gibt es vor allem auch *Feldeffekttransistoren*, die physikalisch anders funktionieren, aber nach außen dieselbe Grundfunktion (spannungsgesteuerte Stromquelle) haben. In Form der MOSFETs beherrschen sie unsere Elektronik, denn sie sind millionen- bis milliardenfach in den integrierten Schaltkreisen der Digitalelektronik enthalten.
 
 <indepth>
 MOSFET steht für *metal-oxide-semiconductor field effect transistor*, dt. Metall-Oxid-Halbleiter-Feldeffekttransistor

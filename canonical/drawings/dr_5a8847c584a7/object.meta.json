@@ -87,11 +87,11 @@
     },
     "source_tracking": {
       "files": {
-        "contents/drawings/1096.svg": "88ec45d72d9cb9a056f5e0e648490703770f3bba0f5d7bda2cfc3dc674768fe6",
-        "contents/drawings/1096.tex": "15aed9159a01310835b655456bde291a5fc5302c5032090596129e93d8dcfac7",
+        "contents/drawings/1096.svg": "eeee4974bd77e368891a280c6780a99f854e76affc4b8f20b9a5b6e6bdbdd73d",
+        "contents/drawings/1096.tex": "33323d3b09746c44ac5f4220133d25237334c87355ac958d008da2fb73a0df9d",
         "contents/drawings/1096.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
       "status": "active"
     }
   },

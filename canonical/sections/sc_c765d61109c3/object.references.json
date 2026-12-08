@@ -99,11 +99,22 @@
     "target_object_type": "drawing"
   },
   {
+    "inline_alias": "a_zweitontest",
+    "inline_label": null,
+    "raw_marker": "[ref:a_zweitontest]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 10,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "a_zweitontest",
+    "target_object_type": null
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
     "raw_marker": "[question:AF221]",
     "relation_type": "references_question",
-    "sort_order": 10,
+    "sort_order": 11,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "AF221",
@@ -114,7 +125,7 @@
     "inline_label": null,
     "raw_marker": "[question:AF220]",
     "relation_type": "references_question",
-    "sort_order": 11,
+    "sort_order": 12,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "AF220",

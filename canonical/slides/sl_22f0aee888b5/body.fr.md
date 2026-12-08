@@ -1,8 +1,8 @@
 <left>
 La parole peut également être transmise de manière numérique
-* Par exemple avec les procédés de transmission D-STAR, C4FM, DMR ou M17
-* Nécessite un appareil radio adapté
-* Pour les talkies-walkies, généralement DMR et D-STAR
+* par exemple avec les procédés de transmission D-STAR, C4FM, DMR ou M17
+* Un appareil radio adapté est nécessaire
+* Pour les émetteurs-récepteurs portatifs, on utilise généralement DMR, D-STAR ou C4FM
 </left>
 <right>
 | l: Abréviation | X: Procédé de transmission |
@@ -10,7 +10,7 @@ La parole peut également être transmise de manière numérique
 | C4FM | Continuous 4-level frequency modulation |
 | DMR | Digital Mobile Radio |
 | M17 | Procédé de transmission open source |
-[table:n_dv_uebertragungsverfahren:Procédés de transmission numériques pour la radiotéléphonie les plus utilisés]
+[table:n_dv_uebertragungsverfahren:Procédés de transmission fréquemment utilisés pour la radiotéléphonie numérique]
 </right>
 
 ---
@@ -25,30 +25,30 @@ La parole peut également être transmise de manière numérique
 ### Réseau de relais pour la voix numérique
 
 <left>
-[picture:542:n_digital_voice_repeaternetwork:Réseau de relais pour la voix numérique - Station relais DB0FZ avec connexion Internet, hotspot DN9YI et station relais DB0HOB avec liaison par faisceau hertzien vers DB0FZ]
+[picture:542:n_digital_voice_repeaternetwork:Réseau de relais pour la voix numérique - Relais DB0FZ avec connexion Internet, Hotspot DN9YI et relais DB0HOB avec liaison radio directionnelle vers DB0FZ]
 </left>
 <right>
-* Stations relais interconnectées, par exemple via HAMNET ou Internet $\rightarrow$ accessibles dans le monde entier
+* Relais interconnectés, par ex. via HAMNET ou Internet $\rightarrow$ accessibles dans le monde entier
 * Accès également possible depuis chez soi via un *hotspot*
-* En ondes courtes, généralement directement, par exemple avec FreeDV
+* En ondes courtes, généralement en direct, par ex. avec FreeDV
 </right>
 
 <note>
-Sans autorisation pour une station télécommandée, un hotspot ne peut être exploité qu’en tant que station occupée, c’est-à-dire avec extinction en cas d’absence de surveillance
+Sans déclaration en tant que station télécommandée auprès de l'OFCOM, un hotspot ne peut être utilisé que sous surveillance
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 ## TDMA
 
 Time Division Multiple Access – multiplexage temporel
 
 <left>
 * Les signaux vocaux sont convertis en un flux de données avant la transmission
-* Transmission de plusieurs flux de données en alternance rapide
-* Deux ou plusieurs communications vocales utilisent quasi simultanément la même fréquence
+* Transmission de plusieurs flux de données en succession rapide
+* Deux ou plusieurs liaisons vocales utilisent quasiment simultanément la même fréquence
 </left>
 <right>
-[picture:474:n_digital_voice_tdma:TDMA avec trois communications sur une même fréquence]
+[picture:474:n_digital_voice_tdma:TDMA avec trois liaisons sur une fréquence]
 </right>
 
 ---
@@ -57,12 +57,12 @@ Time Division Multiple Access – multiplexage temporel
 
 ---
 
-## Paramètres
+## Réglages
 
-Pour la voix numérique, il faut souvent prendre en compte plus de paramètres que pour une communication FM. Par exemple :
+Pour la parole numérique, il faut souvent prendre en compte plus de réglages que pour une liaison FM. Par exemple :
 
-* Groupe de discussion (Talkgroup)
-* Espace ou réflecteur pour interconnecter des stations relais
+* Groupe de conversation (Talkgroup)
+* Salle ou réflecteur pour l'interconnexion de relais
 * Créneau temporel TDMA
 * Code des couleurs
 

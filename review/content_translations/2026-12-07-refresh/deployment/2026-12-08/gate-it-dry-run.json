@@ -1,0 +1,65 @@
+{
+  "mode": "dry_run",
+  "language": "it",
+  "manifest_sha256": "93e6e7c930b121f6c24f54ab1d0b320051788269418a2e528dae0abd97372a30",
+  "before_snapshot_sha256": "b188417caa5cef9db035805bab0474b221772a25a6c7db8f10cc2cc18626faf1",
+  "after_snapshot_sha256": "b188417caa5cef9db035805bab0474b221772a25a6c7db8f10cc2cc18626faf1",
+  "section_count": 380,
+  "changes": [
+    {
+      "id": "frequenzspektrum",
+      "before": "Gesperrt",
+      "after": "Freigegeben"
+    },
+    {
+      "id": "amateurfunkbaender",
+      "before": "Gesperrt",
+      "after": "Freigegeben"
+    },
+    {
+      "id": "dx",
+      "before": "Gesperrt",
+      "after": "Freigegeben"
+    },
+    {
+      "id": "spitze_effektiv_wert",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    },
+    {
+      "id": "transistor_1",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    },
+    {
+      "id": "batterien_und_akkus",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    },
+    {
+      "id": "unerwuenschte_aussendungen_1",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    },
+    {
+      "id": "sende_empfangsketten",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    },
+    {
+      "id": "polarmodulation",
+      "before": "Freigegeben",
+      "after": "Gesperrt"
+    }
+  ],
+  "target_status_counts": {
+    "Freigegeben": 340,
+    "Gesperrt": 40
+  },
+  "audit_rows_before": 0,
+  "audit_rows_after": 0,
+  "users_sha256_before": "7f47a589dd222d3e6c2155a3a494f3c8a461034329e8f01687b771637eea14ad",
+  "users_sha256_after": "7f47a589dd222d3e6c2155a3a494f3c8a461034329e8f01687b771637eea14ad",
+  "protected_stage_assignment_and_timestamps_preserved": true,
+  "backup_sha256": null
+}

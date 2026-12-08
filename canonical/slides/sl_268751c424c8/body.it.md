@@ -1,12 +1,15 @@
+%ARK: Elvetizzazione di base non possibile, poiché non esiste equivalente in HB. -> Eliminare
+Non rilevante per HB
+
 <left>
-* Una certificazione di ubicazione sostituisce la visualizzazione e può essere rilasciata *a pagamento su richiesta* dalla BNetzA
-* Il radioamatore deve fornire tutta la documentazione e le informazioni necessarie per il calcolo
+* Un certificato di ubicazione sostituisce la notifica e può essere rilasciato *su richiesta a pagamento* dalla BNetzA
+* Il radioamatore deve fornire tutti i documenti e le informazioni necessari per il calcolo
 </left>
 <right>
 <fragment>
 * Planimetria
-* Disegno costruttivo con indicazione del punto di montaggio delle antenne
-* Informazioni sul comportamento di irradiazione di tutte le antenne
+* Disegno costruttivo con il punto di montaggio delle antenne
+* Informazioni sulle caratteristiche di irradiazione di tutte le antenne
 </fragment>
 </right>
 
@@ -15,10 +18,10 @@
 
 ---
 
-## Certificazione di ubicazione obbligatoria
+## Certificato di ubicazione obbligatorio
 
-* Nel caso in cui nel luogo della stazione radioamatoriale siano già presenti impianti fissi che necessitano di certificazione di ubicazione
-* Ad esempio, impianti commerciali come quelli della telefonia mobile
+* Nel luogo della stazione radioamatoriale si trova già un impianto radio fisso che richiede un certificato di ubicazione
+* Ad esempio, impianti commerciali come la telefonia mobile
 
 ---
 [question:VE519]

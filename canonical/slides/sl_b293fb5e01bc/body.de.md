@@ -3,7 +3,7 @@
 
 <fragment>
 *Zur Erinnerung*
-* Kondensator blockiert niedrige Frequenzen und  lässt hohe Frequenzen durch
+* Kondensator blockiert niedrige Frequenzen und lässt hohe Frequenzen durch
 * Spule blockiert hohe Frequenzen und lässt niedrige Frequenzen durch
 </fragment>
 
@@ -15,7 +15,7 @@
 * $U_\text{A}$ ist dadurch sehr klein
 </left>
 <right>
-[picture:592:e_hochpass:Filtercharakteristik eines Hochpass]
+[picture:592:e_hochpass:Filtercharakteristik eines Hochpasses]
 [picture:195:e_hochpass_rc:Hochpass aus Kondensator und Widerstand]
 </right>
 
@@ -43,7 +43,7 @@
 * $U_\text{A}$ ist dadurch sehr groß
 </left>
 <right>
-[picture:591:e_hochpass:Filtercharakteristik eines Tiefpass]
+[picture:591:e_tiefpass:Filtercharakteristik eines Tiefpasses]
 [picture:175:e_tiefpass_rc:Tiefpass aus Kondensator und Widerstand]
 </right>
 
@@ -70,7 +70,7 @@
 </left>
 <right>
 %[picture:593:e_serienschwingkreis:Filtercharakteristik eines Serienschwingkreis]
-[picture:189:e_serienschwingkreis_z:Impedanzverlauf eines Serienschwingkreis]
+[picture:189:e_serienschwingkreis_z:Impedanzverlauf eines Serienschwingkreises]
 [picture:757:e_serienschwingkreis_cl:Serienschwingkreis aus Kondensator und Spule]
 </right>
 <note>
@@ -94,7 +94,7 @@
 </left>
 <right>
 %[picture:594:e_parallelschwingkreis:Filtercharakteristik eines Parallelschwingkreis]
-[picture:190:e_parallelschwingkreis_z:Impedanzverlauf eines Parallelschwingkreis]
+[picture:190:e_parallelschwingkreis_z:Impedanzverlauf eines Parallelschwingkreises]
 [picture:755:e_parallelschwingkreis_cl:Parallelschwingkreis aus Kondensator und Spule]
 </right>
 <note>
@@ -114,7 +114,7 @@
 
 ---
 ## Kondensatortyp
-* kein Elektrolyt, da diese nur bei Gleichspannung funktionieren
+* Keine Elektrolytkondensatoren: Kapazität stark frequenzabhängig, bei HF hoher Innenwiderstand
 * Keramik- oder Luftkondensatoren können für hohe Frequenzen eingesetzt werden
 
 ---

@@ -75,5 +75,27 @@
     "target_id_system": "question_code",
     "target_id_value": "AD304",
     "target_object_type": "question"
+  },
+  {
+    "inline_alias": "a_einweggleichrichtung_c",
+    "inline_label": null,
+    "raw_marker": "[ref:a_einweggleichrichtung_c]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 8,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "a_einweggleichrichtung_c",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "a_Restwelligkeit",
+    "inline_label": null,
+    "raw_marker": "[ref:a_Restwelligkeit]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 9,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "a_Restwelligkeit",
+    "target_object_type": null
   }
 ]

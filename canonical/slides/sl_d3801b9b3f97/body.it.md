@@ -1,95 +1,74 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
---- style=«font-size: smaller;»
-
-## Durante la trasmissione
+## Disturbi durante la trasmissione
 
 <left>
-Le onde radio emesse da:
+Onde radio da
 * antenne
-* trasmettitori
+* trasmettitori-ricevitori
 * linee di alimentazione
+
+Segnali di disturbo HF anche attraverso la rete elettrica
 </left>
 <right>
-Possono indurre oscillazioni elettriche in altre linee:
-* rumori dagli altoparlanti
-* interruzione di internet (ad esempio Wi-Fi)
-* difficoltà nella ricezione radio o televisiva
-* malfunzionamenti nei sistemi di controllo del riscaldamento
+Possibili conseguenze
+* Rumori dagli altoparlanti
+* Interruzione di Internet (ad es. WLAN)
+* Ricezione radio o televisiva disturbata
+* Errori nel controllo del riscaldamento
 </right>
 
+---
+[question:VS003]
+---
 
+## Base legale
+
+* *Ordinanza sulla compatibilità elettromagnetica* (OCEM)
+* Art. 3 OCEM: kit di costruzione e apparecchi radioamatoriali autocostruiti sono esclusi
+* Apparecchi commerciali: FAV e ETSI EN 301 489-15
+
+---
+[question:VS001]
+---
+[question:VS002]
+---
+
+## La licenza per sperimentare
+
+* HB9 (CEPT): costruire e modificare autonomamente i propri impianti
+* HB3 (NOVICE): solo apparecchi commerciali, non modificare la sezione trasmittente
 
 ---
 
-## Durante la trasmissione
+## Non è un lasciapassare
 
-* Rispetto dei *requisiti di protezione per garantire la compatibilità elettromagnetica* ai sensi della *legge sulla compatibilità elettromagnetica degli apparecchi (EMVG)*
-* Nessun apparecchio deve generare disturbi tali da impedire il corretto funzionamento di altri dispositivi
-
-
-
----
-
-[question:VC118]
-
-
-
+* In caso di interferenze, l'UFCOM può accertare la causa e ordinare provvedimenti
+* I costi dell'indagine possono essere addebitati (Art. 15 OUS)
+* L'autocostruzione richiede responsabilità: tecnicamente impeccabile, emissioni indesiderate ridotte
+* L'immunità ai disturbi è nel proprio interesse
 
 ---
-
-## Durante la ricezione
-
-* Gli apparecchi e gli impianti devono garantire una certa immunità ai disturbi
-* Il radioamatore può determinare autonomamente l’immunità dei propri apparecchi e impianti
-* La deroga rispetto all’EMVG rappresenta un privilegio
-
-
-
+[question:VS004]
 ---
-
-[question:VC120]
-
-
-
-
----
-
-[question:VC119]
-
-
-
-
----
-
 ## Misure
 
-Per garantire il rispetto della compatibilità elettromagnetica (EMV) prescritta:
+Per rispettare la prescritta compatibilità elettromagnetica (EMC)
 
-* Schermatura
-* Messa a terra
+* Schermare
+* Mettere a terra
 
-dei dispositivi e delle loro parti che operano con oscillazioni ad alta frequenza.
+tutti gli apparecchi e le parti di apparecchi con oscillazioni ad alta frequenza.
 
 <fragment>
 Protezione dai disturbi in entrambe le direzioni
 </fragment>
 
-
-
 ---
-
 [question:NK101]
 
-
-
-
 ---
-
 [question:NJ101]
 
-
-
-
 ---
-
 [question:NK102]

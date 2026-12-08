@@ -7,9 +7,19 @@ Bei Empfang eines Notrufs sollte man sich konzentrieren und alle aufgenommenen I
 * Anweisungen der notrufenden Station oder der Leitstation (wenn vorhanden) befolgen!
 * Meldungen vollständig und wörtlich an Rettungsdienst, Feuerwehr oder Polizei weitermelden!
 
-<attention>
-Es besteht *Pflicht zur Hilfeleistung*. Der § 323c des Strafgesetzbuchs stellt unterlassene Hilfeleistung unter Strafe: "Wer bei Unglücksfällen oder gemeiner Gefahr oder Not nicht Hilfe leistet, obwohl dies erforderlich und ihm den Umständen nach zuzumuten, insbesondere ohne erhebliche eigene Gefahr und ohne Verletzung anderer wichtiger Pflichten möglich ist, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft."
-</attention>
+%Gesetzesgrundlage in HB bisher nicht geprüft. Abklärung nötig.
+%Die Schweizer Bestimmung ist enger gefasst. Sie begründet keine allgemeine strafrechtliche Pflicht, bei %jedem Unglücksfall oder jeder Notsituation Hilfe zu leisten. Sie greift insbesondere bei unmittelbarer %Lebensgefahr.
+
+<law>
+Art. 128 StGB – Unterlassung der Nothilfe
+
+Wer einem Menschen, den er verletzt hat, oder einem Menschen, der in unmittelbarer Lebensgefahr schwebt, nicht hilft, obwohl es ihm den Umständen nach zugemutet werden könnte, wer andere davon abhält, Nothilfe zu leisten, oder sie dabei behindert, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+</law>
+
+<law>
+Das korrekte Verhalten bei einer Notfunkkommunikation ist in der
+[Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](   https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) im Art. 47 geregelt.
+</law>
 
 <tip>
 Die *5 W-Fragen* können dabei helfen, alle wichtigen Informationen zu einem Notfall zu übermitteln:
@@ -26,9 +36,9 @@ Die *5 W-Fragen* können dabei helfen, alle wichtigen Informationen zu einem Not
 [question:BF107]
 
 <tip>
-Das [Notfunkreferat des DARC](https://50ohm.de/rnf) stellt Empfehlungen für die Organisation von Notfallkommunikation bereit und hält diese auf aktuellem Stand.
+Das [USKA EmComm (Notfunk)](https://uska.ch/de/funkamateure/notfunk/) stellt Empfehlungen für die Organisation von Notfallkommunikation bereit und hält diese auf aktuellem Stand.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
 </tip>
 
 Für die folgende Frage erinnern wir uns noch einmal an die Umrechnung von mitteleuropäischer Sommerzeit in UTC. Es gilt: UTC = MESZ minus 2 Stunden. Entsprechend ist andersherum MESZ = UTC + 2 Stunden.
@@ -44,12 +54,13 @@ Mit einem *Notzeichen* teilt eine Station des See- oder Flugfunkdienstes an Bord
 
 Da alle diese Zeichen im Amateurfunk nicht verwendet werden dürfen, bietet es sich im Notfall an, andere einschlägige Begriffe, wie "Notfall" oder "Emergency" zu verwenden, um auf sich aufmerksam zu machen.
 </indepth>
- 
-Der Gebrauch dieser Not-, Dringlichkeits- oder Sicherheitszeichen ist im Amateurfunk durch die Amateurfunkverordnung verboten. Das bedeutet aber nicht, dass keine Notrufe abgesetzt werden dürften. Es ist lediglich darauf zu achten, dabei beispielsweise nicht MAYDAY zu verwenden.
+
+%Amateurfunkverordnung ist das Deutsche Gesetz. Gesetzesgrundlage für SOS/MAYDAY Verbot VNF Art 47 Abs.2
+Der Gebrauch dieser Not-, Dringlichkeits- oder Sicherheitszeichen ist im Amateurfunk verboten. Das bedeutet aber nicht, dass keine Notrufe abgesetzt werden dürften. Es ist lediglich darauf zu achten, dabei beispielsweise nicht MAYDAY zu verwenden.
 
 [question:BF101]
 [question:BF102]
-[question:VD105]
+%[question:VD105]
 [question:BF103]
 
 Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die bei Katastrophenfällen für den Funkbetrieb frei zu halten sind:

@@ -1,0 +1,167 @@
+{
+  "verified_at": "2026-12-08T09:01:22.543212+00:00",
+  "canonical_payload_commit": "3868798321431f3084738c4192e7333e62196919",
+  "question_tag": "Revision_3.0.10",
+  "question_commit": "6d9b1d960ffaf04561889cce5af076b025b5bd09",
+  "release_id": "Beta-2026-12-08",
+  "release_commit": "ba1d6b21bf1b1c807a40c3f235e77af9e4bd3bff",
+  "site_validation": {
+    "mode": "read_only",
+    "release_id": "Beta-2026-12-08",
+    "sources": {
+      "contents": {
+        "repository": "USKA-FOS/50ohm-contents-ch",
+        "commit": "3868798321431f3084738c4192e7333e62196919",
+        "tags": [],
+        "dirty": false,
+        "worktree_sha256": "44d3c6bb7774c690fa1b76562031a509f90f386b4e66483af344ab23fe1ab61b"
+      },
+      "questions": {
+        "repository": "USKA-FOS/50ohm-question-pool",
+        "commit": "6d9b1d960ffaf04561889cce5af076b025b5bd09",
+        "tags": [
+          "Revision_3.0.10"
+        ],
+        "dirty": false,
+        "worktree_sha256": "f6500190517dddede6866cd7c5837cb66ce3f7d26a228f04e92a4ae5fa413460"
+      },
+      "generator": {
+        "repository": "USKA-FOS/50ohm-generator",
+        "commit": "c604ccac2d6723bfc2eeb37d1b45ba477728a96b",
+        "tags": [],
+        "dirty": false,
+        "worktree_sha256": "c5e25fab87be464b0fc540718c94632015c801a00d47158e7e3fff67595474f4"
+      }
+    },
+    "languages": {
+      "de": {
+        "files": 4347,
+        "artifact_sha256": "b2ee2bbd8d677ee72579aad3a525a3b3bd1148b33f5a2aa933bc5db3a1317cc7",
+        "search": "passed",
+        "review_widgets_disabled": true,
+        "selected_drawing_hashes_verified": 10,
+        "unused_drawings_not_copied_by_generator": [
+          "10102"
+        ]
+      },
+      "fr": {
+        "files": 4347,
+        "artifact_sha256": "fe54ad4a11ee0c2a1877b996a6e818a8abbc6cfdf67c510afc503cfa61db3b41",
+        "search": "passed",
+        "review_widgets_disabled": true,
+        "selected_drawing_hashes_verified": 10,
+        "unused_drawings_not_copied_by_generator": [
+          "10102"
+        ]
+      },
+      "it": {
+        "files": 4347,
+        "artifact_sha256": "11c26e327a9fa30040452fe1f387d9237067e7e9afd518992276643ff32b4686",
+        "search": "passed",
+        "review_widgets_disabled": true,
+        "selected_drawing_hashes_verified": 10,
+        "unused_drawings_not_copied_by_generator": [
+          "10102"
+        ]
+      }
+    },
+    "drawing_review_manifest_sha256": "1f2ff5509dcc3f067cd8a8e232e92b29ac66a92e4cb2a98a5dc367672c712b44"
+  },
+  "pdfs": {
+    "de": {
+      "sha256": "45a700feec510c4c5c1083cc45005b6f6089d4c63f67e48c5a0456ae56bdb78e",
+      "pages": 417,
+      "missing_characters": [],
+      "overfull": [],
+      "underfull_count": 8,
+      "compile_passes": 2,
+      "visual_sample_pages": [
+        3,
+        10
+      ],
+      "visual_review": "Question page10 inspected: readable formulas, labels and answers without overlap.",
+      "artifact_name": "question_pool_de_Revision_3.0.10.pdf"
+    },
+    "fr": {
+      "sha256": "e8fbf4d24f5166eb1c458b1d9b24ebcfdba250405afd45f364d42b0d84b9de10",
+      "pages": 418,
+      "missing_characters": [],
+      "overfull": [
+        {
+          "pt": 4.57323,
+          "mm": 1.607
+        }
+      ],
+      "underfull_count": 0,
+      "compile_passes": 2,
+      "visual_sample_pages": [
+        3,
+        10
+      ],
+      "visual_review": "Question page10 inspected: readable formulas, labels and answers without overlap.",
+      "artifact_name": "question_pool_fr_Revision_3.0.10.pdf"
+    },
+    "it": {
+      "sha256": "6c749b8ccc3b387b90556a7970c849d86f13fe7bdaacb0c36b3189520a3f3a68",
+      "pages": 414,
+      "missing_characters": [],
+      "overfull": [],
+      "underfull_count": 41,
+      "compile_passes": 2,
+      "visual_sample_pages": [
+        3,
+        10
+      ],
+      "visual_review": "Question page10 inspected: readable formulas, labels and answers without overlap.",
+      "artifact_name": "question_pool_it_Revision_3.0.10.pdf"
+    }
+  },
+  "review_refreshes": {
+    "fr": {
+      "pull_request": 81,
+      "head_commit": "3268f93064067e4b6f2d3acc70271fa1307ef84e",
+      "pure_export_baseline_commit": "2af79d35878af61eac0f6d30dd3f9bc161da462e",
+      "three_way_counts": {
+        "unchanged": 4225,
+        "canonical_change": 85
+      },
+      "local_validation": {
+        "language": "fr",
+        "build_exit_code": 0,
+        "search": "passed",
+        "german_language_button": true,
+        "section_widget_language": "fr",
+        "diff_baselines": [
+          "original",
+          "review"
+        ],
+        "databases_modified": false
+      }
+    },
+    "it": {
+      "pull_request": 82,
+      "head_commit": "d50088b00ebfffbb2f6a101cad1766402dbc84d8",
+      "pure_export_baseline_commit": "5022cf45f033e75792ff91a42a15e7b0b04d0550",
+      "three_way_counts": {
+        "unchanged": 4225,
+        "canonical_change": 85
+      },
+      "local_validation": {
+        "language": "it",
+        "build_exit_code": 0,
+        "search": "passed",
+        "german_language_button": true,
+        "section_widget_language": "it",
+        "diff_baselines": [
+          "original",
+          "review"
+        ],
+        "databases_modified": false
+      }
+    }
+  },
+  "glossary_modified": false,
+  "workflow_databases_modified": false,
+  "immutable_original_worktrees_modified": false,
+  "review_refreshes_merged": false
+}

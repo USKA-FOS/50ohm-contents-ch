@@ -3,9 +3,9 @@ Der Amateurfunkdienst hat in einigen zugewiesenen Frequenzbereichen primäre und
 * *Sekundär* [index:Frequenzzuteilung:Sekundär] bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen.
 
 ---
-<indepth>
+<law>
 [Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums"
-</indepth>
+</law>
 
 Welcher Status dem Amateurfunkdienst in der Schweiz in den einzelnen Frequenzbereichen zugewiesen wurde, kann in der *Spalte 2* der Frequenzbänder-Liste Anhang 4 der VVNF abgelesen werden. Der Buchstabe b steht für Sekundär. So steht es in der Legende unterhalb der Listen für beide Zulassungen.
 

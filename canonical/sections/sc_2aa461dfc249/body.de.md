@@ -1,8 +1,8 @@
 <margin>
-[picture:542:n_digital_voice_repeaternetwork:Repeaternetzwerk für Digital Voice: Relaisfunkstelle DB0FZ mit Internetanschluss, Hotspot DN9YI und Relaisfunkstelle DB0HOB mit Richtfunkanbindung an DB0FZ]
+[picture:542:n_digital_voice_repeaternetwork:Relaisnetzwerk für Digital Voice: Relais DB0FZ mit Internetanschluss, Hotspot DN9YI und Relais DB0HOB mit Richtfunkanbindung an DB0FZ]
 </margin>
 
-Auch Sprache kann digital übertragen werden, z. B. mit den Übertragungsverfahren DMR, D-Star, C4FM und M17. Dies kann, je nach Verfahren, mit einem Computer oder auch mit einem dafür geeigneten Funkgerät erfolgen. Damit kann man über vernetzte VHF- oder UHF-Relaisfunkstellen mit Funkamateuren auf der ganzen Welt funken. Wenn zwei oder mehr Relaisfunkstellen vernetzt sind, können Sendungen, die von einer der Funkstellen empfangen wurden, über ein Netzwerk, z. B. das HAMNET oder das Internet, weitergeleitet und auf anderen verbundenen Stationen wieder ausgestrahlt werden. Um sich den Zugriff auf einen solchen Relaisverbund zu ermöglichen, kann man auch zu Hause einen sogenannten Hotspot betreiben. Solange keine entsprechende Genehmigung für eine fernbediente Station vorliegt, darf der Betrieb eines Hotspots nur als besetzte Station erfolgen, d. h. man muss den Sender abschalten, wenn er nicht vor Ort beaufsichtigt wird. Auf Kurzwelle werden digitale Sprachverbindungen hauptsächlich direkt hergestellt, beispielsweise mit FreeDV.
+Auch Sprache kann digital übertragen werden, z. B. mit den Übertragungsverfahren DMR, D-Star, C4FM und M17. Dies kann, je nach Verfahren, mit einem Computer oder auch mit einem dafür geeigneten Funkgerät erfolgen. Damit kann man über vernetzte VHF- oder UHF-Relais mit Funkamateuren auf der ganzen Welt funken. Wenn zwei oder mehr Relais vernetzt sind, können Sendungen, die von einem der Relais empfangen wurden, über ein Netzwerk, z. B. das HAMNET oder das Internet, weitergeleitet und auf anderen verbundenen Stationen wieder ausgestrahlt werden. Um sich den Zugriff auf einen solchen Relaisverbund zu ermöglichen, kann man auch zu Hause einen sogenannten Hotspot betreiben. Ein Hotspot darf nur beaufsichtigt betrieben werden, d. h. man muss ihn abschalten, wenn man nicht vor Ort ist, es sei denn, er ist beim BAKOM als fernbediente Station gemeldet. Auf Kurzwelle werden digitale Sprachverbindungen hauptsächlich direkt hergestellt, beispielsweise mit FreeDV.
 
 <webmargin>
 | l: Abkürzung | X: Übertragungsverfahren |
@@ -31,7 +31,7 @@ Die meisten externen Leistungsverstärker können nicht so schnell zwischen Send
 
 ---
 
-Im Gegensatz zu analogen Sendungen, bei denen meist nur Frequenz und Modulationsart für die Herstellung einer Verbindung zu einem anderen Teilnehmer bekannt sein müssen, sind für digitale Sprache oft mehr Einstellungen zu berücksichtigen, beispielsweise Sprechgruppe, Raum oder Reflektor zum Zusammenschalten von Relaisfunkstellen oder der zu nutzende TDMA-Zeitschlitz.
+Im Gegensatz zu analogen Sendungen, bei denen meist nur Frequenz und Modulationsart für die Herstellung einer Verbindung zu einem anderen Teilnehmer bekannt sein müssen, sind für digitale Sprache oft mehr Einstellungen zu berücksichtigen, beispielsweise Sprechgruppe, Raum oder Reflektor zum Zusammenschalten von Relais oder der zu nutzende TDMA-Zeitschlitz.
 
 <indepth>
 Je nach Verfahren kann es auch eine Vielzahl weiterer Einstellungen geben, beispielsweise bei DMR den Color-Code, mit dem sich mehrere Nutzergruppen eine Frequenz teilen können, ohne sich gegenseitig zu hören. Solche Parameter müssen vor Beginn einer Verbindung korrekt am Gerät eingestellt werden, damit diese zustande kommt.
@@ -39,7 +39,7 @@ Je nach Verfahren kann es auch eine Vielzahl weiterer Einstellungen geben, beisp
 
 [question:NE402]
 
-Über VHF/UHF-Handfunksprechgeräte und über Relaisstellen werden neben FM-Sprechfunk oft auch die digitalen Verfahren DMR, D-Star oder C4FM verwendet.
+Über VHF/UHF-Handfunksprechgeräte und über Relais werden neben FM-Sprechfunk oft auch die digitalen Verfahren DMR, D-Star oder C4FM verwendet.
 
 [question:NE307]
 

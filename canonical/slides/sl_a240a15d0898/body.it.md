@@ -1,18 +1,20 @@
+%ARK: Eseguita l'elvetizzazione di base e rimossa la domanda VD723, poiché non utilizzata sul sito web
+
 ## Tensione alternata
 
 * La tensione alternata nella rete elettrica oscilla 50 volte al secondo
 * Il numero di oscillazioni al secondo si chiama frequenza
-* L’unità di misura è l’hertz, con l’abbreviazione $\unit{\hertz}$
+* L'unità è l'hertz con l'abbreviazione $\unit{\hertz}$
 * $\qty{1}{\hertz}\rightarrow$ 1 oscillazione al secondo
 * La rete elettrica ha una frequenza di $\qty{50}{\hertz}$
 
 ---
-## Unità di misura: hertz
+## Unità hertz
 
 * Misura la frequenza
 * $\qty{1}{\hertz}\rightarrow$ 1 oscillazione al secondo
 * Prende il nome dal fisico tedesco Heinrich Rudolf Hertz
-* Nel 1886 riuscì per la prima volta a produrre e dimostrare onde elettromagnetiche
+* Nel 1886 generò per primo onde elettromagnetiche e riuscì a dimostrarne l'esistenza
 
 <fragment>
 $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
@@ -27,10 +29,10 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 
 ## Oscillazioni elevate
 
-* Nelle comunicazioni radio si utilizzano oscillazioni molto più elevate
-* Ad esempio: $\qty{144000000}{\hertz}$
+* Nella radio si lavora con oscillazioni molto più elevate
+* Ad esempio $\qty{144000000}{\hertz}$
 * Abbreviazione: $\qty{144}{\mega\hertz}$ (megahertz)
-* Il prefisso dell’unità di misura «$\unit{\mega\,}$» viene anteposto a «$\unit{\hertz}$»
+* Prefisso dell'unità «$\unit{\mega\,}$» posto prima di «$\unit{\hertz}$»
 * Il valore viene moltiplicato per un milione
 
 ---
@@ -47,30 +49,32 @@ $$\qty{1}{\hertz} = \frac{1}{\unit{s}}$$
 
 ---
 
-## Frequenze classe N
+## Frequenze concessione HB3
 
-Nella classe N è consentito utilizzare tre bande di frequenza:
-* $\qty{28}{\mega\hertz}$ fino a $\qty{29,7}{\mega\hertz}$
-* $\qty{144}{\mega\hertz}$ fino a $\qty{146}{\mega\hertz}$
-* $\qty{430}{\mega\hertz}$ fino a $\qty{440}{\mega\hertz}$
+Con la concessione HB3 possono essere utilizzate cinque bande di frequenza
+* $\qty{1.81}{\mega\hertz}$ a $\qty{2.00}{\mega\hertz}$
+* $\qty{3.5}{\mega\hertz}$ a $\qty{3.8}{\mega\hertz}$
+* $\qty{21.0}{\mega\hertz}$ a $\qty{21.45}{\mega\hertz}$
+* $\qty{144}{\mega\hertz}$ a $\qty{146}{\mega\hertz}$
+* $\qty{430}{\mega\hertz}$ a $\qty{440}{\mega\hertz}$
 
 <fragment>
-Nella classe E e A sono previste ulteriori bande di frequenza
+Per la concessione HB9 si aggiungono ulteriori bande di frequenza
 </fragment>
 
 ---
 
-[question:VD723]
+%[question:VD723]
 
 ---
 
 ## Oscillatore
 
 * Un oscillatore genera oscillazioni elettriche in un apparecchio radio
-* Durante la trasmissione, le oscillazioni vengono inviate all’antenna e irradiate come onde radio
+* Durante la trasmissione, le oscillazioni vengono inviate all'antenna e irradiate come onde radio
 
 <note>
-Dal latino «oscillare»: dondolare
+Latino «oscillare»: dondolare
 </note>
 
 ---
@@ -85,9 +89,9 @@ Dal latino «oscillare»: dondolare
 [photo:150:frequenz_frequenzzaehler:Frequenzimetro che misura $\qty{29,6}{\mega\hertz}$]
 </left>
 <right>
-* Durante la trasmissione è necessario utilizzare una frequenza precisa
-* La misurazione viene effettuata con un frequenzimetro
-* Durante la costruzione, per la taratura della visualizzazione sull’apparecchio radio
+* Durante la trasmissione si deve utilizzare una frequenza precisa
+* La misurazione avviene con un frequenzimetro
+* Durante la costruzione, per la regolazione della visualizzazione sull'apparecchio radio
 </right>
 
 ---

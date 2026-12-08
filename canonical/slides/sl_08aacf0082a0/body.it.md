@@ -1,16 +1,17 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+
 <left>
 * Processo di miscelazione con una frequenza dell’oscillatore
 * *Frequenza intermedia* costante
-* Migliore *selettività* del segnale ricevuto
+* *Selettività* (selettività) più elevata
 * I filtri non devono essere variabili
-* Maggiore *selettività*
 </left>
 <right>
-[picture:803:ueberlagerungsempfaenger_einfachsuper:Ricevitore supereterodina (Einfachsuper); per chiarezza, i filtri necessari sono inclusi negli stadi amplificatori]
+[picture:803:ueberlagerungsempfaenger_einfachsuper:Ricevitore supereterodina (supereterodina semplice); i filtri necessari sono inclusi negli stadi amplificatori per chiarezza]
 </right>
 <note>
-* I filtri non variabili possono essere costruiti in modo ottimale
-* Il termine «super» nel nome deriva dal latino «super»
+* I filtri non variabili possono essere costruiti meglio
+* Il «super» nel nome deriva dal latino «über»
 </note>
 
 ---
@@ -19,10 +20,10 @@
 
 ## Frequenza intermedia
 
-* Una frequenza su cui avviene la miscelazione per l’elaborazione successiva
-* Nel caso più semplice, la BF $\rightarrow$ ricevitore a conversione diretta
-* Con la BF, la frequenza dell’oscillatore deve essere vicina alla frequenza di ricezione
-* La classe A tratta i ricevitori supereterodina con più frequenze intermedie
+* Una frequenza sulla quale si effettua la miscelazione per l'ulteriore elaborazione
+* Nel caso più semplice la BF $\rightarrow$ ricevitore a conversione diretta
+* Per la BF, la frequenza dell’oscillatore deve essere vicina alla frequenza di ricezione
+* Il corso HB9 tratta ricevitori supereterodina multipli con più frequenze intermedie
 
 ---
 [question:EF208]

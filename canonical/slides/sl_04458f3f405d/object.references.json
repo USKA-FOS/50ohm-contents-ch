@@ -90,20 +90,9 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:VB105]",
-    "relation_type": "references_question",
-    "sort_order": 9,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "VB105",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
     "raw_marker": "[question:VB110]",
     "relation_type": "references_question",
-    "sort_order": 10,
+    "sort_order": 9,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "VB110",
@@ -114,10 +103,21 @@
     "inline_label": null,
     "raw_marker": "[question:BD212]",
     "relation_type": "references_question",
-    "sort_order": 11,
+    "sort_order": 10,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "BD212",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VB116]",
+    "relation_type": "references_question",
+    "sort_order": 11,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VB116",
     "target_object_type": "question"
   },
   {
@@ -195,6 +195,116 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "VB101",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VB117]",
+    "relation_type": "references_question",
+    "sort_order": 19,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VB117",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:BD215]",
+    "relation_type": "references_question",
+    "sort_order": 20,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "BD215",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:BD216]",
+    "relation_type": "references_question",
+    "sort_order": 21,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "BD216",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:BD217]",
+    "relation_type": "references_question",
+    "sort_order": 22,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "BD217",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:BD218]",
+    "relation_type": "references_question",
+    "sort_order": 23,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "BD218",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VO025]",
+    "relation_type": "references_question",
+    "sort_order": 24,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VO025",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VO026]",
+    "relation_type": "references_question",
+    "sort_order": 25,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VO026",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VO027]",
+    "relation_type": "references_question",
+    "sort_order": 26,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VO027",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VO028]",
+    "relation_type": "references_question",
+    "sort_order": 27,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VO028",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VB115]",
+    "relation_type": "references_question",
+    "sort_order": 28,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VB115",
     "target_object_type": "question"
   }
 ]

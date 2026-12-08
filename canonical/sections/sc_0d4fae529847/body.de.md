@@ -15,7 +15,7 @@ Seit 1961 gehören dazu auch Amateurfunksatelliten. Diese werden als OSCAR bezei
 
 In diesem Kapitel lernen wir "Was ist ein Amateurfunksatellit?" und "Wie bewegt er sich?". Im Kapitel [sec:satelliten_2] erfahren wir dann "Wie mache ich tatsächlich eine Satellitenfunkverbindung?"
 
-Die mitgeführten Relaisfunkstellen werden als "Transponder" bezeichnet. Die Eingabefrequenz, also die Funkstrecke von der Erde zum Satelliten, wird im Satellitenfunk als "Uplink" bezeichnet. Die Ausgabefrequenz, also die Funkstrecke vom Satelliten zur Erde, wird hingegen "Downlink" genannt. Für Uplink und Downlink werden oftmals unterschiedliche Frequenzbänder benutzt, weil dies eine einfachere Entkopplung von Sende- und Empfangssignal ermöglicht.
+Die mitgeführten Relais werden als "Transponder" bezeichnet. Die Eingabefrequenz, also die Funkstrecke von der Erde zum Satelliten, wird im Satellitenfunk als "Uplink" bezeichnet. Die Ausgabefrequenz, also die Funkstrecke vom Satelliten zur Erde, wird hingegen "Downlink" genannt. Für Uplink und Downlink werden oftmals unterschiedliche Frequenzbänder benutzt, weil dies eine einfachere Entkopplung von Sende- und Empfangssignal ermöglicht.
 
 <indepth>
 Verschiedene Flughöhen und Umlaufbahnen von Satelliten ermöglichen eine breite Palette von Satellitenanwendungen, angefangen von Kommunikation über Navigation bis hin zu wissenschaftlicher Forschung und Erdbeobachtung. Im Folgenden stellen wir die wichtigsten Flughöhen bzw. Umlaufbahnen vor.

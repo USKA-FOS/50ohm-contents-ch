@@ -910,6 +910,30 @@ def ensure_clean_canonical(canonical_root: Path = CANONICAL_ROOT) -> None:
         raise RuntimeError("Refusing incremental import because canonical/ has uncommitted changes.")
 
 
+def finalize_applied_scope(report: dict[str, Any]) -> None:
+    """Keep downstream translation/media selection limited to accepted changes."""
+    for change in report["changes"]:
+        if change["action"] == "unchanged" or change.get("imported"):
+            continue
+        change.setdefault("candidate_translation_required", change["translation_required"])
+        change.setdefault("candidate_media_review_required", change["media_review_required"])
+        change["translation_required"] = False
+        change["media_review_required"] = False
+    report["translation_object_ids"] = sorted(
+        change["object_id"] for change in report["changes"]
+        if change.get("imported") and change["translation_required"]
+    )
+    approved_editions = {
+        str(change["source_key"]) for change in report["changes"]
+        if change.get("imported") and change["object_type"] == "curriculum_structure"
+    }
+    report["translation_node_ids"] = sorted({
+        node_id for entry in report["structures"]
+        if str(entry["edition"]) in approved_editions
+        for node_id in entry["pending_node_ids"]
+    })
+
+
 def run_import(
     source_root: Path,
     *,
@@ -984,6 +1008,7 @@ def run_import(
         report["removed_object_count"] = sum(1 for change in report["changes"] if change.get("removed"))
         report["removed_file_count"] = sum(int(change.get("removed_file_count", 0)) for change in report["changes"])
         report["post_validation"] = {"object_count": post_validation["object_count"], "error_count": 0}
+        finalize_applied_scope(report)
     if report_path is None:
         revision_label = re.sub(r"[^0-9A-Za-z._-]", "_", report["source_revision"][:40])
         root = ACCEPTED_REPORT_ROOT if apply else WORK_REPORT_ROOT

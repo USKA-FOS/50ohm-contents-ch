@@ -7,10 +7,13 @@ Für den Funkbetrieb ist es wichtig zu wissen, welche Frequenzbereiche durch Fun
 Wenn man über Frequenzbereiche spricht wird die gerundete Wellenlänge ($\lambda$ (Lambda)) verwendet. Dehalb werden diese Bänder in Meter (oder dessen Untereinheiten) angeben.
 
 <margin>
-Wie man das umrechnet haben wir in den vorausgegangenen Abschnitten schon gesehen.
+Wie man das umrechnet haben wir in anderen Abschnitten schon gesehen.
 
-$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad\quad\quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
+$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 </margin>
+
+
+
 
 Hier kommt jetzt nochmal die Tabelle aus [sec:frequenzspektrum] ins Spiel. In der Tabelle wir der Bezug von der Frequenz zu den Metern bereits aufgeführt.
 
@@ -28,6 +31,11 @@ In der Tabelle [ref:n_funkwellen_baender] finden sich beispielsweise drei Amateu
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{70}{68}{\centi\meter}$ | $\qty{70}{\centi\meter}$-Band |
 [table:n_funkwellen_baender:Drei Amateurfunkbänder, die für beide Klassen freigegeben sind]
 </margin>
+
+<law>
+Die Bezeichngen dieser Bänder sind in den ITU RR Appendix 3 definiert.
+</law>
+%Todo EXR: Link zu RR zufügen
 
 %übernommen von 2.11
 An der Prüfung muss man nur die sehr häufig genutzen Bänder, den jeweiligen Frequenzbereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.

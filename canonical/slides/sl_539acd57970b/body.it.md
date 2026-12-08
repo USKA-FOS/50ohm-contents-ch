@@ -1,73 +1,52 @@
 * Suddivisione della banda in diversi segmenti di frequenza
-* Procedure di trasmissione preferite e utilizzo
+* Procedure di trasmissione e utilizzo preferiti
 
 ---
 
-[photo:102:n_iaru_bandplan_2m:Pianificazione delle bande IARU $\qty{2}{\meter}$]
+[photo:102:n_iaru_bandplan_2m:Piano delle bande IARU $\qty{2}{\meter}$]
 
 ---
 
 ## Frequenza di chiamata
 
-Per trovare rapidamente partner radio
+Per trovare rapidamente un corrispondente radio
 
-* Radiotelefonia FM («chiamata FM»)
-* Telefonia digitale («chiamata voce digitale»)
+* Radiotelefonia FM («FM calling»)
+* Telefonia digitale («digital voice calling»)
+* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
 
 <note>
 * La radiotelefonia FM è analogica
-* Le procedure di trasmissione digitali possono essere qualsiasi cosa digitale
-* Maggiori dettagli nel corso
+* La telefonia digitale riassume tutte le procedure di radiotelefonia digitale
+* Maggiori informazioni più avanti nel corso
 </note>
 
----
-[question:BC205]
----
-[question:BC207]
 ---
 
 ## Cambio di frequenza
 
 * Mantenere libere le frequenze di chiamata per le chiamate
-* Dopo l'instaurazione del collegamento, spostarsi su un'altra frequenza
-* Utilizzare una frequenza utile tratta dalla pianificazione delle bande
+* Dopo l'instaurazione del collegamento, accordarsi per un'altra frequenza
+* Prendere una frequenza utile dal piano delle bande
 * Cambiare frequenza
 
 ---
-[question:BC209]
----
-
 ## Telefonia SSB analogica
 
 * Non esiste una frequenza di chiamata
-* Al suo posto esiste un *centro di attività* o *center of activity*
-* Le chiamate devono avvenire nelle vicinanze di questa frequenza
-* Tuttavia, è possibile utilizzare l'intera banda «SSB»
+* Invece, un *centro di attività* o *center of activity*
+* Le chiamate dovrebbero avvenire nell'intorno di questa frequenza
+* Tuttavia, può essere utilizzata l'intera area «SSB»
 
 ---
-[question:BC211]
----
-[question:BC210]
----
-
 ## Bande di frequenza riservate
 
-* Collegamenti uplink e downlink per satelliti («satellite uplink», «satellite downlink»)
+* Uplink e downlink satellitari («satellite uplink», «satellite downlink»)
 * Beacon («beacons»)
-* Stazioni ripetitori, ingresso e uscita («repeater input», «repeater output»)
+* Stazioni ripetitrici, ingresso e uscita («repeater input», «repeater output»)
 * Comunicazione spaziale («space communication»)
 * Telegrafia Morse («CW»)
 
 <note>
-* Evitare di utilizzare queste bande per altri tipi di collegamenti
+* Collegamenti di altro tipo su queste aree dovrebbero essere evitati
 </note>
----
-[question:BC214]
----
-[question:BC215]
----
-[question:BC218]
----
-[question:BC217]
----
-[question:BC213]

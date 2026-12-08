@@ -1,21 +1,20 @@
-### Indirizzo e modifiche
+%ARK: Grundhelvetisierung duchgeführt
 
-* Le modifiche al nome o all’indirizzo devono essere comunicate tempestivamente alla BNetzA *dopo* la variazione
-* In questo modo la BNetzA può essere sempre raggiunta per corrispondenza
+### Indirizzo e cambio di indirizzo
+
+* Le modifiche al nome o all'indirizzo devono essere comunicate all'UFCOM immediatamente *dopo* la modifica
+* In questo modo l'UFCOM può raggiungervi in qualsiasi momento per posta
 
 ---
 [question:VD113]
 
 ---
 
-* Se si è incerti sul nome di un radioamatore tedesco, è possibile effettuare una ricerca del nominativo sul sito Internet della BNetzA
-* Qui vengono visualizzati il nominativo, il nome e, se non diversamente indicato, l’indirizzo
-* Le stesse informazioni sono disponibili anche nella lista dei nominativi scaricabile come documento PDF
-
---- data-background-iframe=«https://ans.bundesnetzagentur.de/Amateurfunk/Rufzeichen.aspx» data-background-interactive
+* Se si è incerti sul nome di un corrispondente radio, si può cercare il nominativo sul sito internet QRZ.COM
+* Lì vengono visualizzati il nominativo, il nome e, salvo opposizione, l'indirizzo
 
 <note>
-Integrazione del sito web per la ricerca dei nominativi
+Inclusione del sito web per la ricerca del nominativo
 </note>
 
 ---

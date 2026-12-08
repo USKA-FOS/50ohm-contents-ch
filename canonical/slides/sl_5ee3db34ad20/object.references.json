@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "a_adc_4bit",
-    "inline_label": "Sinussignal digitalisiert durch einen 4-Bit-A/D-Umsetzer und anschließende D/A-Umsetzung",
-    "raw_marker": "[picture:300:a_adc_4bit:Sinussignal digitalisiert durch einen 4-Bit-A/D-Umsetzer und anschließende D/A-Umsetzung]",
+    "inline_label": "Sinussignal digitalisiert durch einen 4-Bit-A/D-Wandler und anschließende D/A-Wandlung",
+    "raw_marker": "[picture:300:a_adc_4bit:Sinussignal digitalisiert durch einen 4-Bit-A/D-Wandler und anschließende D/A-Wandlung]",
     "relation_type": "embeds_drawing",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "a_adc_12bit",
-    "inline_label": "Sinussignal digitalisiert durch einen 12-Bit-A/D-Umsetzer und anschließende D/A-Umsetzung",
-    "raw_marker": "[picture:299:a_adc_12bit:Sinussignal digitalisiert durch einen 12-Bit-A/D-Umsetzer und anschließende D/A-Umsetzung]",
+    "inline_label": "Sinussignal digitalisiert durch einen 12-Bit-A/D-Wandler und anschließende D/A-Wandlung",
+    "raw_marker": "[picture:299:a_adc_12bit:Sinussignal digitalisiert durch einen 12-Bit-A/D-Wandler und anschließende D/A-Wandlung]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

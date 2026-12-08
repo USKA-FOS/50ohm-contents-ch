@@ -1,11 +1,21 @@
-* Pour des études expérimentales et scientifiques particulières
-* Limitées dans le temps et en termes de portée d'autorisation
-* Sont exploitées conformément au § 16 alinéa 2 phrase 2 AFuV
-* Classe A : DA5AA à DA5ZZZ
-* Classe E : DA4AA à DA4ZZZ
-* À demander auprès de l'ANFR
+%ARK: Grundhelvetisierung durchgeführt 
+%Inhalt an die Webseite angepasst: Meldung spezielle Frequenznutzung (CH) statt experimentelle Studien (DE)
 
----
-[question:BD102]
----
-[question:VD116]
+## Déclaration d’utilisation spéciale de fréquences
+* Déclaration à l’OFCOM (eGov) nécessaire pour :
+  * Installations non surveillées, p. ex. relais
+  * Installations télécommandées (stations distantes)
+  * Liaisons par satellite (p. ex. QO-100 avec plus de $\qty{20}{\watt}$)
+  * Stations de concours
+* Coordination des fréquences recommandée au préalable
+
+<note>
+* Coordination des fréquences : USKA, [qrg@uska.ch](mailto:qrg@uska.ch), sur une base volontaire
+* Ensuite déclaration via le [portail eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+</note>
+
+% BD102/VD116 (DE-Recht: DA5-Rufzeichen, § 16 AFuV) deaktiviert, auf der Webseite bereits gelöscht.
+% ---
+% [question:BD102]
+% ---
+% [question:VD116]

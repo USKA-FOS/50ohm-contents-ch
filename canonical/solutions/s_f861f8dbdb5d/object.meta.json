@@ -1,0 +1,74 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "s_f861f8dbdb5d",
+  "identifiers": [
+    {
+      "id_system": "file_stem",
+      "id_value": "AJ203",
+      "preferred": true
+    }
+  ],
+  "languages": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/solutions/AJ203.md": "575184a0408318e1b11dd9acc7f611c8e4b21d3322ea5f26401f81721ebbbb3b"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
+  "object_type": "solution_article",
+  "reconstruction": {
+    "strategy": "replace_source_file",
+    "targets": [
+      {
+        "kind": "localized_text_file",
+        "path": "contents/solutions/AJ203.md"
+      }
+    ]
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_reviewed"
+    },
+    {
+      "language": "it",
+      "state": "to_be_reviewed"
+    }
+  ],
+  "source": {
+    "format": "md",
+    "key": "AJ203",
+    "path": "contents/solutions/AJ203.md"
+  },
+  "text_slots": [
+    {
+      "slot_key": "body_markdown",
+      "slot_type": "markdown",
+      "sort_order": 0,
+      "storage": {
+        "files": {
+          "de": "body.de.md",
+          "fr": "body.fr.md",
+          "it": "body.it.md"
+        },
+        "kind": "text_file"
+      },
+      "translation_group_key": null
+    }
+  ]
+}
