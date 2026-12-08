@@ -1,13 +1,13 @@
-%ARK: Approccio alla elvetizzazione di base iniziato, da completare dal team del catalogo
-%ARK: Domande verificate e nuove domande utilizzate sul sito web qui inserite
+%ARK: Approccio alla base elvetizzazione iniziato, da completare dal team del catalogo
+%ARK: Domande verificate e nuove domande utilizzate sul sito web inserite qui
 
 <left>
 * Operatività radioamatoriale all'estero possibile sotto determinate condizioni
-* Accordi tra molti stati
+* Accordo tra molti stati
 </left>
 <right>
 * Durante il soggiorno temporaneo
-* Riconoscimento reciproco delle licenze radioamatoriali
+* Riconoscimento reciproco dei certificati di radioamatore
 </right>
 
 --- style="font-size: 0.7em;"
@@ -16,12 +16,11 @@
 * Diverse raccomandazioni nella tabella a destra
 </left>
 <right>
-| l: Raccomandazione CEPT | l: Spiegazione | HB |
-| ECC Report 89 | Classe N | nil |
-| ERC-Report 32 | Base per la raccomandazione ECC (05) 06 | |
-| ECC-Empfehlung (05) 06 | Classe E | HB3 |
-| T/R 61-01 | Classe A | HB9   |
-| T/R 61-02 | HAREC | |
+| l: Raccomandazione CEPT | l: Spiegazione |
+| ERC-Report 32 | Base per la raccomandazione ECC (05) 06 |
+| ECC-Raccomandazione (05) 06 | HB3 |
+| T/R 61-01 | HB9 |
+| T/R 61-02 | HAREC |
 [table:n_funken_im_ausland_cept_empfehlungen:Raccomandazioni CEPT]
 </right>
 <note>
@@ -33,12 +32,12 @@ Non è necessario memorizzare le raccomandazioni, ma si dovrebbero conoscere le 
 ---
 
 ## Operatività radioamatoriale temporanea all'estero
-* Può essere effettuata solo negli stati che applicano i regolamenti CEPT
+* Può essere effettuata solo in stati che applicano le normative CEPT
 * Nessuna residenza fissa
 * Temporaneo fino a 3 mesi
 
 <note>
-* Opera di consultazione: [Lista paesi CEPT](https://50ohm.de/cll) del dipartimento estero DARC
+* Opera di consultazione: [Lista dei paesi CEPT](https://50ohm.de/cll) del dipartimento estero del DARC
 * Fare pubblicità per USKA
 </note>
 ---
@@ -50,7 +49,7 @@ Non è necessario memorizzare le raccomandazioni, ma si dovrebbero conoscere le 
 ---
 
 ## Ulteriore riconoscimento CEPT
-* Ci sono stati che non appartengono alla CEPT, ma applicano parzialmente o completamente i regolamenti
+* Esistono stati che non appartengono alla CEPT, ma applicano parzialmente o completamente le normative
 * Esempi: USA e Australia
 
 ---
@@ -58,35 +57,35 @@ Non è necessario memorizzare le raccomandazioni, ma si dovrebbero conoscere le 
 ---
 
 ## Nominativo
-* Identificazione tramite prefisso aggiuntivo prima del proprio nominativo
-* Eventualmente a seconda della classe radioamatoriale
+* Identificazione tramite un prefisso aggiuntivo prima del proprio nominativo
+* Eventualmente a seconda della classe di radioamatore
 * Deve essere verificato nel rispettivo paese prima dell'uso
 
 <note>
-La separazione con la barra si pronuncia «stroke»
+La separazione con la barra obliqua si pronuncia «stroke»
 </note>
 
 ---
 [question:BD213]
 
 <note>
-* Il nominativo tedesco di classe E riceve il prefisso svizzero Entry Level
-* Entry Level sarà spiegato tra qualche slide
+* Autorizzazione CEPT-Novice (ECC-Raccomandazione (05) 06) $\rightarrow$ Prefisso HB3/
+* CEPT-Novice verrà spiegato tra qualche slide
 </note>
 
 ---
 [question:BD214]
 
 <note>
-* Il nominativo tedesco di classe A riceve il prefisso svizzero HAREC
-* HAREC sarà spiegato tra qualche slide
+* Autorizzazione CEPT (T/R 61-01) $\rightarrow$ Prefisso HB9/
+* HAREC verrà spiegato tra qualche slide
 </note>
 
 %## Operatività all'estero con classe N
 %Non consentita
 
 %<note>
-%La Germania non ha ancora comunicato la classe N alla CEPT come Entry Level License
+%La Germania non ha ancora comunicato la classe N alla CEPT come licenza di livello base (Entry Level License)
 %</note>
 
 ---
@@ -98,7 +97,7 @@ La separazione con la barra si pronuncia «stroke»
 ---
 
 ## Radioamatori stranieri in Svizzera
-* Regolamenti CEPT reciproci
+* Normative CEPT reciproche
 * Operatività radio temporanea fino a 3 mesi
 * Senza residenza fissa
 * A seconda della classe prefisso *HB3/* o *HB9/*
@@ -110,18 +109,18 @@ La separazione con la barra si pronuncia «stroke»
 ---
 
 ## Stazioni di club
-* I regolamenti CEPT si applicano solo ai nominativi personali
-* Le stazioni di club richiedono un permesso ospite
+* Le normative CEPT valgono solo per i nominativi personali
+* Le stazioni di club richiedono un'autorizzazione ospite
 
 ---
 
 ## Autorizzazione ospite
-* Nei paesi in cui non viene applicata la raccomandazione CEPT
+* In paesi in cui non viene applicata la raccomandazione CEPT
 * Da richiedere all'autorità del paese ospitante
-* Eventualmente deve essere ottenuta anche un'autorizzazione per le apparecchiature radio
+* Eventualmente deve essere ottenuta anche un'autorizzazione corrispondente per le apparecchiature radio
 
 %<note>
-%Qui il dipartimento estero DARC aiuta i suoi membri
+%Qui il dipartimento estero del DARC aiuta i suoi membri
 %</note>
 
 ---
@@ -130,17 +129,18 @@ La separazione con la barra si pronuncia «stroke»
 [question:VB112]
 ---
 
-## Regolamenti nazionali
-* Nei paesi CEPT esistono diversi regolamenti nazionali
-* Ad esempio, la banda dei $\qty{6}{\meter}$ autorizzata in Germania è limitata all'estero
+## Normative nazionali
+* Nei paesi CEPT esistono diverse normative nazionali
+* Ad esempio, la banda dei $\qty{6}{\meter}$ rilasciata in Svizzera per HB9 non è automaticamente consentita all'estero
 * Rispettare le disposizioni e le condizioni del paese ospitante
 
-<note>
-Popolari:
-* $\qty{20}{\meter}$ con classe E nei Paesi Bassi o
-* Tutte le bande OC con classe E in Danimarca
-* $\qty{1000}{\watt}$ PEP onde corte con classe A in Danimarca
-</note>
+% Nota dalla versione DE (classi tedesche E/A), verificare prima dell'adozione per HB3/HB9:
+%<note>
+%Popolari:
+%* $\qty{20}{\meter}$ con classe E nei Paesi Bassi o
+%* Tutte le bande OC con classe E in Danimarca
+%* $\qty{1000}{\watt}$ PEP onde corte con classe A in Danimarca
+%</note>
 ---
 [question:VB102]
 ---
@@ -148,14 +148,14 @@ Popolari:
 ---
 
 ## Trasferimento all'estero
-* Residenza per più di 3 mesi o permanente all'estero
+* Residenza all'estero per più di 3 mesi o permanente
 * Domanda semplificata per l'autorizzazione radioamatoriale
 * Di solito nessun nuovo esame
-* Certificato di esame radioamatoriale classe E $\rightarrow$ Certificato di esame radioamatoriale CEPT-Novice
-* Certificato di esame radioamatoriale classe A $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
+* Licenza per principianti HB3 $\rightarrow$ Certificato d'esame radioamatoriale CEPT-Novice
+* Certificato di abilitazione HB9 $\rightarrow$ Harmonized Amateur Radio Examination Certificate (HAREC)
 
 <note>
-Esempio: Sul modulo di domanda per l'ammissione al servizio di radioamatore c'è un campo da spuntare se si possiede già un esame secondo HAREC - se sì, viene riconosciuto direttamente.
+Quando si fa domanda all'estero, presentare il certificato HAREC o CEPT-Novice; di solito viene riconosciuto direttamente.
 </note>
 ---
 [question:VB101]

@@ -1,11 +1,11 @@
 <left>
-[photo:124:n_satellit_oscar1:Modello del primo satellite radioamatoriale OSCAR 1, che nel 1961 per 22 giorni trasmise un segnale pilota nella banda dei $\qty{2}{\meter}$ dall'orbita terrestre e fu ascoltato da 570 radioamatori di 28 paesi]
+[photo:124:n_satellit_oscar1:Modello del primo satellite radioamatoriale OSCAR 1, che nel 1961 trasmise per 22 giorni un segnale faro nella banda dei $\qty{2}{\meter}$ dall'orbita terrestre e fu ricevuto da 570 radioamatori di 28 paesi]
 </left>
 <right>
 * Orbitano attorno alla Terra su traiettorie circolari o ellittiche e a diverse altitudini
 * Primo satellite radioamatoriale già nel 1961 (OSCAR 1)
 * OSCAR: «Orbiting Satellite Carrying Amateur Radio»
-* Fino ad oggi, diverse centinaia di satelliti sono stati in orbita
+* Fino ad oggi (sono stati) diversi centinaia di satelliti in orbita
 </right>
 <note>
 * 4 anni dopo lo Sputnik
@@ -22,12 +22,12 @@ Il relè sul satellite è chiamato «transponder»
 * Uplink: collegamento radio dalla Terra al satellite
 * Downlink: collegamento radio dal satellite alla Terra
 * Bande di frequenza diverse per uplink e downlink
-* Separazione più semplice tra segnale di trasmissione e segnale ricevuto
-* Le dimensioni dei filtri vengono ridotte
+* Separazione più semplice tra segnale trasmesso e segnale ricevuto
+* Le dimensioni costruttive dei filtri sono ridotte
 
 <note>
-* ad es. Downlink su $\qty{2}{\meter}$ e Uplink su $\qty{70}{\centi\meter}$
-* Approfondimento sulle orbite (LEO, MEO, GEO, HEO, polare) nella stessa sezione su 50ohm.de
+* Ad esempio, downlink sui $\qty{2}{\meter}$ e uplink sui $\qty{70}{\centi\meter}$
+* Approfondimento sulle orbite (LEO, MEO, GEO, HEO, polari) nella stessa sezione su https://50ohm.uska.ch/
 </note>
 
 ---
@@ -41,7 +41,7 @@ Il relè sul satellite è chiamato «transponder»
 ---
 
 ## Azimut ed elevazione
-Le antenne satellitari devono essere orientate
+Le antenne per satelliti devono essere orientate
 
 <left>
 *Azimut*
@@ -60,7 +60,7 @@ Le antenne satellitari devono essere orientate
 ---  data-transition="none"
 
 ## Azimut ed elevazione
-Le antenne satellitari devono essere orientate
+Le antenne per satelliti devono essere orientate
 
 <left>
 *Elevazione*
@@ -80,14 +80,17 @@ Le antenne satellitari devono essere orientate
 ---
 
 ## Segnali di comando
-* Nel servizio di radioamatore esiste l'obbligo di usare un linguaggio chiaro
+* Nel servizio di radioamatore vige l'obbligo della lingua aperta
 * Eccezione: segnali di comando tra stazioni di terra e satelliti radioamatoriali
 * Possono essere cifrati a scopo di occultamento
-* In questo modo terzi non possono leggere i segnali
+* In questo modo terzi non possono intercettare i segnali
 * Serve a proteggere i satelliti da comandi di controllo da parte di non autorizzati
-* In Germania questo vale anche per le stazioni automatiche, telecomandate e remote
 
 ---
 [question:VA303]
 ---
-[question:VD104]
+[question:VN026]
+
+% VD104 (DE-Recht: AFuV, Verschlüsselung auch für automatische und fernbediente Stationen) disattivato, sostituito da VN026 come sul sito web.
+% ---
+% [question:VD104]

@@ -2,16 +2,16 @@
 
 <left>
 * Il valore di picco di un'oscillazione sinusoidale corrisponde all'ampiezza
-* Dalla linea zero al valore più alto
-* Valore picco-picco dal valore più basso a quello più alto
+* Dalla linea zero al valore massimo
+* Valore picco-picco dal valore più basso al valore più alto
 </left>
 <right>
-[picture:834:e_spitze_effektiv_wert_bezeichnungen_sinus:Periodo, tensione di picco, tensione efficace e tensione picco-picco]
+[picture:834:e_spitze_effektiv_wert_bezeichnungen_sinus:Durata del periodo, tensione di picco, tensione efficace e tensione picco-picco]
 </right>
 
 ---
 
-Valore picco-picco nelle tensioni sinusoidali
+Valore picco-picco per tensioni sinusoidali
 
 $U_{SS} = 2\cdot \hat{U}$
 
@@ -23,12 +23,12 @@ $U_{SS} = 2\cdot \hat{U}$
 ---
 ## Valore efficace
 
-In una tensione alternata, il valore che in una resistenza produce una potenza equivalente a quella di una tensione continua
+Valore di una tensione continua che in una resistenza dissipa la stessa potenza della tensione alternata
 
-[picture:725:e_effektivwert_230v:Valore efficace e valore di picco della tensione nella rete domestica]
+[picture:725:e_effektivwert_230v:Valore efficace e valore di picco della tensione domestica]
 
 ---
-Nelle tensioni sinusoidali (senza derivazione)
+Per tensioni sinusoidali (senza derivazione)
 
 $\hat{U} = U_{eff}\cdot \sqrt{2}$
 
@@ -85,5 +85,5 @@ $\hat{U} = \qty{230}{\volt}\cdot 1,41 \approx \qty{325}{\volt}$
 [question:EB402]
 
 <note>
-* Risultato del calcolo precedente &times;2
+* Risultato precedente &times;2
 </note>
