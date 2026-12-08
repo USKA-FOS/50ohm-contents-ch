@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-12-08T09:33:22.238977+00:00",
+  "operation": "accepted_FR_IT_review_refresh",
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "canonical_payload_commit": "3868798321431f3084738c4192e7333e62196919",
+  "frozen_german_source": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "question_tag": "Revision_3.0.10",
+  "merged_pull_requests": {
+    "fr": 81,
+    "it": 82
+  },
+  "deployment_runs": {
+    "fr": 48026631030,
+    "it": 48027268889
+  },
+  "original_before": {
+    "fr": "5e55cf713918b45144805c79941cd9fec9a32357",
+    "it": "a1d4eacad23e4229695d3b4aa2bf5602d8e67f55"
+  },
+  "deployed_refs": {
+    "fr": {
+      "review": "d9a42d3f1aa971674f17adb4920e7697d44071ec",
+      "original": "2af79d35878af61eac0f6d30dd3f9bc161da462e"
+    },
+    "it": {
+      "review": "7bdf01c670cc8a7bdfc9cf326fdd8b77fd9c807d",
+      "original": "5022cf45f033e75792ff91a42a15e7b0b04d0550"
+    }
+  },
+  "workflow_update": "Only status available/blocked changed; all other review-row fields, users and pre-existing audit rows preserved; nine explicit audit entries appended per language.",
+  "backups": "SQLite online backups retained privately on server; directory0700/database0600; checksums in applied reports; no databases or personal records copied into Git.",
+  "gate_refresh_source_sha256": "36cf455ad8b89e49ee3d08d28add73b877514afc063b375814b8beecc924a97c",
+  "local_fixture_checks": [
+    "dry_run",
+    "stale_snapshot_rejected",
+    "reviewer_activity_rejected",
+    "private_backup",
+    "existing_history_preserved",
+    "users_preserved",
+    "idempotent_retry",
+    "transaction_rollback_on_audit_failure"
+  ],
+  "german_workflow_modified_by_operation": false,
+  "german_audit_observation": {
+    "before": {
+      "audit_log": 1724
+    },
+    "after": {
+      "audit_log": 1726
+    },
+    "note": "German review activity continued independently during the operation; no DE database, worktree, service or site was modified."
+  },
+  "authentication": "Review static sites retain existing Basic Auth (401 without credentials); workflow widgets respond200 with login UI; authenticated OAuth interaction not exercised by agent."
+}

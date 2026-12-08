@@ -83,3 +83,12 @@ baselines are recorded in publication-verification.json and each proposal's
 review/updates/2026-12-08.json. Live databases and original comparison worktrees
 are unchanged. Merge and baseline/gate rollout remain separate from release
 publication; current proposed eligibility is340allowed/40blocked.
+
+## Review rollout completed — 8 December2026
+
+ISQ subsequently authorized fusion and rollout of PR81/82. Both deployment
+workflows succeeded. The accepted pure export baselines are now installed as
+original; both live workflow databases have340available/40blocked sections.
+Users and existing review history were preserved, with nine gate-change audit
+entries appended per language. See deployment/2026-12-08/ for accepted dry-run,
+apply, backup checksums and server verification. The German instance is unchanged.
