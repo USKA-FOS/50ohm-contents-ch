@@ -1,24 +1,22 @@
---- style="font-size: smaller;"
+## Filter bei der A/D- und D/A-Wandlung
 
-## Filter bei der A/D- und D/A-Umsetzung
+[picture:1131:a_adc_dac_filter:A/D- und D/A-Wandlung mit Anti-Aliasing- und Rekonstruktionsfilter]
 
-[picture:1131:a_adc_dac_filter:A/D- und D/A-Umsetzung mit Anti-Aliasing- und Rekonstruktionsfilter]
-
-* Vor dem A/D-Umsetzer: *Anti-Aliasing-Filter*
-* Nach dem D/A-Umsetzer: *Rekonstruktionsfilter*
+* Vor dem A/D-Wandler: *Anti-Aliasing-Filter*
+* Nach dem D/A-Wandler: *Rekonstruktionsfilter*
 * Beide Filter unterdrücken unerwünschte Frequenzanteile
 
 <note>
 Die Abbildung zeigt die gesamte Signalkette von einem analogen Eingangssignal über die digitale Signalverarbeitung bis zurück zu einem analogen Ausgangssignal.
 
-Vor dem A/D-Umsetzer befindet sich das Anti-Aliasing-Filter. Hinter dem D/A-Umsetzer befindet sich das Rekonstruktionsfilter.
+Vor dem A/D-Wandler befindet sich das Anti-Aliasing-Filter. Hinter dem D/A-Wandler befindet sich das Rekonstruktionsfilter.
 
 Warum beide Filter benötigt werden, schauen wir uns nun genauer an.
 </note>
 
 ---
 
-## Aliasing am A/D-Umsetzer
+## Aliasing am A/D-Wandler
 
 * Für die Abtastung gilt: $f_\mathrm{S}>2\cdot f_\mathrm{max}$
 * Am Eingang können auch unerwünschte höhere Frequenzen vorhanden sein
@@ -37,19 +35,19 @@ Diesen Effekt haben wir bereits beim Abtasttheorem kennengelernt.
 
 ## Anti-Aliasing-Filter
 
-[picture:1131:a_adc_dac_filter_aa:A/D- und D/A-Umsetzung mit Anti-Aliasing- und Rekonstruktionsfilter]
+[picture:1131:a_adc_dac_filter_aa:A/D- und D/A-Wandlung mit Anti-Aliasing- und Rekonstruktionsfilter]
 
-* Das Filter befindet sich *vor* dem A/D-Umsetzer
+* Das Filter befindet sich *vor* dem A/D-Wandler
 * Es begrenzt den Frequenzbereich des Eingangssignals
 * Tiefpass- oder Bandpassfilter können eingesetzt werden
 * Kritische Frequenzanteile müssen ausreichend unterdrückt werden
 
 <fragment>
-Insbesondere dürfen Frequenzen oberhalb von $\frac{f_\mathrm{S}}{2}$ nicht ungehindert zum A/D-Umsetzer gelangen.
+Insbesondere dürfen Frequenzen oberhalb von $\frac{f_\mathrm{S}}{2}$ nicht ungehindert zum A/D-Wandler gelangen.
 </fragment>
 
 <note>
-Das Anti-Aliasing-Filter verhindert, dass Frequenzen zum A/D-Umsetzer gelangen, für die die Samplingrate nicht ausreichend hoch ist.
+Das Anti-Aliasing-Filter verhindert, dass Frequenzen zum A/D-Wandler gelangen, für die die Samplingrate nicht ausreichend hoch ist.
 
 Je nach Anwendung kann dazu beispielsweise ein Tiefpass- oder Bandpassfilter eingesetzt werden. Für Sprachsignale kann beispielsweise ein Bandpass sinnvoll sein.
 
@@ -68,17 +66,17 @@ Entscheidend ist, dass Frequenzanteile, die zu Aliasing führen könnten, vor de
 ## Abtastratengenerator
 
 <left>
-[picture:1132:a_anit_alias:Anti-Aliasing-Filter, A/D-Umsetzer und Taktgenerator]
+[picture:1132:a_anit_alias:Anti-Aliasing-Filter, A/D-Wandler und Taktgenerator]
 </left>
 <right>
-* Der A/D-Umsetzer benötigt einen Takt für die Abtastung
+* Der A/D-Wandler benötigt einen Takt für die Abtastung
 * Der Takt legt die Zeitpunkte der einzelnen Samples fest
 * Seine Frequenz bestimmt die Samplingrate
 * Die Taktrate kann fest oder steuerbar sein
 </right>
 
 <note>
-Der Abtastratengenerator gibt vor, wann der A/D-Umsetzer jeweils ein neues Sample aufnimmt.
+Der Abtastratengenerator gibt vor, wann der A/D-Wandler jeweils ein neues Sample aufnimmt.
 
 Seine Frequenz bestimmt damit unmittelbar die Samplingrate. Die Taktrate kann fest vorgegeben oder beispielsweise durch einen Mikrocontroller gesteuert werden.
 </note>
@@ -91,7 +89,7 @@ Seine Frequenz bestimmt damit unmittelbar die Samplingrate. Die Taktrate kann fe
 
 ## Zurück zum analogen Signal
 
-* Der D/A-Umsetzer erzeugt aus digitalen Samples wieder analoge Spannungswerte
+* Der D/A-Wandler erzeugt aus digitalen Samples wieder analoge Spannungswerte
 * Die Werte werden in festen zeitlichen Abständen ausgegeben
 * Am Ausgang entsteht zunächst kein ideal glatter Signalverlauf
 * Scharfe Übergänge enthalten hohe Frequenzanteile
@@ -99,7 +97,7 @@ Seine Frequenz bestimmt damit unmittelbar die Samplingrate. Die Taktrate kann fe
 <note>
 Auf der Ausgangsseite findet der umgekehrte Vorgang statt.
 
-Der D/A-Umsetzer gibt die einzelnen digitalen Werte als analoge Spannungswerte aus. Durch die zeitdiskrete Ausgabe entsteht zunächst kein ideal glatter Verlauf.
+Der D/A-Wandler gibt die einzelnen digitalen Werte als analoge Spannungswerte aus. Durch die zeitdiskrete Ausgabe entsteht zunächst kein ideal glatter Verlauf.
 
 Insbesondere scharfe Kanten und Übergänge enthalten zusätzliche hochfrequente Signalanteile.
 </note>
@@ -115,7 +113,7 @@ Insbesondere scharfe Kanten und Übergänge enthalten zusätzliche hochfrequente
 [picture:299:a_adc_12bit:Signal nach dem Rekonstruktionsfilter]
 </right>
 
-* Das Rekonstruktionsfilter befindet sich *hinter* dem D/A-Umsetzer
+* Das Rekonstruktionsfilter befindet sich *hinter* dem D/A-Wandler
 * Es lässt den gewünschten Nutzfrequenzbereich passieren
 * Unerwünschte höherfrequente Signalanteile werden unterdrückt
 * Tiefpass- oder Bandpassfilter können eingesetzt werden
@@ -125,7 +123,7 @@ Dadurch entsteht wieder ein möglichst sauberes analoges Ausgangssignal.
 </fragment>
 
 <note>
-Das Rekonstruktionsfilter entfernt unerwünschte höherfrequente Signalanteile am Ausgang des D/A-Umsetzers.
+Das Rekonstruktionsfilter entfernt unerwünschte höherfrequente Signalanteile am Ausgang des D/A-Wandlers.
 
 Links ist ein Signal vor der Filterung dargestellt. Die deutlich sichtbaren Kanten enthalten hohe Frequenzanteile.
 
