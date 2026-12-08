@@ -2,7 +2,7 @@
 * Ciò rende possibili circuiti di filtraggio passivi per far passare solo determinate frequenze
 
 <fragment>
-*Per ricordo*
+*Come promemoria*
 * Il condensatore blocca le basse frequenze e lascia passare le alte frequenze
 * La bobina blocca le alte frequenze e lascia passare le basse frequenze
 </fragment>

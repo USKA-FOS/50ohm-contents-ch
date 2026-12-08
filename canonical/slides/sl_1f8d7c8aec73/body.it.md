@@ -9,16 +9,16 @@
   * Blocca tutte le frequenze al di sopra e al di sotto
 
 <note>
-* Non creare interferenze in altre bande radio
+* Non creare disturbi in altre bande radio
 * Non disturbare i vicini con radio e televisione
 * I filtri non sono perfetti, quindi limitare al minimo possibile
 </note>
 
 ---
 
-* L'Ufficio federale delle comunicazioni (UFCOM) svizzero regola i requisiti tecnici per gli impianti radio per prevenire interferenze nello spettro di frequenza. Nel radioamatoriale si applicano requisiti rigorosi per quanto riguarda le emissioni indesiderate (come armoniche o oscillazioni parassite)
+* L'Ufficio federale delle comunicazioni (UFCOM) svizzero regola i requisiti tecnici per gli impianti radio per prevenire disturbi nello spettro di frequenza. Nel servizio radioamatoriale si applicano requisiti rigorosi per quanto riguarda le emissioni indesiderate (come armoniche o oscillazioni parassite)
 * *Le emissioni indesiderate* devono essere limitate al minimo possibile
-* Esistono ulteriori norme e regolamenti per i limiti specifici, trattati nel corso HB9. (RIR, CEPT, ETSI)
+* Esistono ulteriori norme e regolamenti per i valori limite specifici, trattati nel corso HB9. (RIR, CEPT, ETSI)
 
 ---
 [question:NJ201]

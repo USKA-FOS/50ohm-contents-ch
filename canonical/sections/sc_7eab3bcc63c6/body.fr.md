@@ -1,6 +1,6 @@
-Dans la suite, nous nous intéressons principalement à la modulation de la parole. Pour cela, nous devons d’abord comprendre ce qui constitue la parole. Lorsque nous parlons, de nombreux sons graves et aigus, ainsi que silencieux et forts, sont produits sous forme d’ondes sonores. Nous appelons cela un *signal vocal*.
+Dans la suite, nous nous intéressons principalement à la modulation de la parole. Pour cela, nous devons d’abord comprendre ce qui constitue la parole. Lorsque nous parlons, de nombreux sons graves et aigus, faibles et forts, sont produits sous forme d’ondes sonores. Nous appelons cela un *signal vocal*.
 
-Lorsque nous parlons dans un microphone, celui-ci convertit le signal vocal. Les sons graves et aigus, ainsi que silencieux et forts, deviennent des oscillations électriques lentes et rapides avec une amplitude petite et grande. Le signal vocal n’est plus présent sous forme d’onde sonore, mais sous forme d’oscillation électrique et peut être traité dans l’appareil radio.
+Lorsque nous parlons dans un microphone, celui-ci convertit le signal vocal. Les sons graves et aigus, ainsi que silencieux et forts, deviennent des oscillations électriques lentes et rapides avec de petites et de grandes amplitudes. Le signal vocal n’est plus présent sous forme d’onde sonore, mais sous forme d’oscillation électrique et peut être traité dans l’appareil radio.
 
 <webmargin>
 [picture:742:n_sprachspektrum:Parole humaine dans le spectre d’amplitude, les sons graves à gauche et les sons aigus à droite]

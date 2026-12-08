@@ -95,7 +95,7 @@ Il simbolo elettrico di un diodo Zener (figura [ref:e_zener_symbol]) è quello d
 [question:EC521]
 [question:EC522]
 
-I diodi trattati finora erano diodi la cui proprietà di diodo deriva da una giunzione semiconduttore, che verrà trattata solo in [sec:diode_2]. Il *diodo Schottky* è un diodo le cui proprietà derivano da una giunzione metallo-semiconduttore. La tensione di soglia è circa la metà di quella di un diodo a semiconduttore convenzionale dello stesso materiale, o inferiore, a seconda della precisa configurazione della giunzione metallo-semiconduttore. I diodi Schottky vengono utilizzati quando la tensione di soglia deve essere bassa, o come diodi di commutazione molto veloci.
+I diodi trattati finora erano diodi la cui proprietà di diodo deriva da una giunzione a semiconduttore, che verrà trattata solo in [sec:diode_2]. Il *diodo Schottky* è un diodo le cui proprietà derivano da una giunzione metallo-semiconduttore. La tensione di soglia è circa la metà di quella di un diodo a semiconduttore convenzionale dello stesso materiale, o inferiore, a seconda della precisa configurazione della giunzione metallo-semiconduttore. I diodi Schottky vengono utilizzati quando la tensione di soglia deve essere bassa, o come diodi di commutazione molto veloci.
 
 [question:EC504]
 [question:EC505]

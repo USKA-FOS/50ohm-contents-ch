@@ -1,8 +1,8 @@
 %ARK: helvetizzato (FAV/VEMV invece di FuAG, HB3/HB9 invece delle classi N/E/A), domande classificate secondo il catalogo CH
 
-I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell'Ordinanza sugli impianti di telecomunicazione (FAV). Per i radioamatori, tuttavia, si applicano delle eccezioni: i titolari di un certificato di competenza per la radioamatoriale (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
+I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell'Ordinanza sugli impianti di telecomunicazione (FAV). Per i radioamatori, tuttavia, si applicano delle eccezioni: i titolari di un certificato di capacità di radioamatore (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
 
-I titolari di un permesso per principianti (HB3), invece, possono utilizzare solo *apparecchi radio disponibili in commercio*. Sono consentite modifiche ai loro apparecchi, ma non alla sezione trasmittente.
+I titolari di una licenza per principianti (HB3), invece, possono utilizzare solo *apparecchi radio disponibili in commercio*. Sono consentite modifiche ai loro apparecchi, ma non alla sezione trasmittente.
 
 [question:VN018]
 [question:VN019]

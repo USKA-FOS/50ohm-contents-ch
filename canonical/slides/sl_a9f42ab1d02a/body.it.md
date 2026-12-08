@@ -23,8 +23,8 @@
 ### Influenza disturbante
 
 <left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Afflusso tramite l'antenna ricevente]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Afflusso diretto in un apparecchio]
+[picture:744:stoerungen_vermeiden_einstrahlung:Irradiazione tramite l'antenna ricevente]
+[picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiazione diretta in un apparecchio]
 </left>
 <right>
 [picture:747:stoerungen_vermeiden_einstroemung:Afflusso tramite linee di collegamento]
@@ -87,9 +87,9 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 ### 2° caso
 
 * L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* L'intensità di campo sul dispositivo interessato è inferiore alla compatibilità data dall'immunità ai disturbi
-* Il dispositivo interessato *non rispetta l'immunità ai disturbi*
-* La responsabilità della risoluzione spetta al gestore del dispositivo interessato
+* L'intensità di campo sull'apparecchio interessato è inferiore alla compatibilità data dall'immunità ai disturbi
+* L'apparecchio interessato *non rispetta l'immunità ai disturbi*
+* La responsabilità della risoluzione spetta al gestore dell'apparecchio interessato
 * Il radioamatore può continuare il funzionamento in trasmissione senza modifiche
 * Cercare una soluzione consensuale
 
@@ -98,13 +98,13 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 ### 3° caso
 
 * L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* Il dispositivo interessato *rispetta l'immunità ai disturbi*
+* L'apparecchio interessato *rispetta l'immunità ai disturbi*
 * Caso di conflitto: l'UFCOM è autorizzato a trovare una soluzione *in collaborazione con tutte le parti coinvolte*
 ---
 
 ## Ordinanze dell'UFCOM senza collaborazione
 
-* Per proteggere dispositivi di ricezione e trasmissione che servono a scopi di sicurezza
+* Per proteggere apparecchi di ricezione e trasmissione che servono a scopi di sicurezza
 * Per proteggere le reti pubbliche di telecomunicazione, ad esempio la rete telefonica
 * Per proteggere l'incolumità fisica di una persona o beni di valore significativo
 

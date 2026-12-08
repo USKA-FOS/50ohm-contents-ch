@@ -54,7 +54,7 @@ $\text{tensione totale} = \text{numero di batterie} \cdot \text{tensione della b
 * La capacità è indicata in amperora ($\unit{\ampere\hour}$)
   * Batterie: spesso non indicata, di solito sotto $\qty{5}{\ampere\hour}$
   * Accumulatori: quasi sempre indicata, grandi accumulatori anche $\qty{100}{\ampere\hour}$ o più
-* Forme costruttive: note sono le celle cilindriche AA e AAA, ma per gli accumulatori esistono anche molte forme speciali specifiche per dispositivo
+* Forme costruttive: note sono le celle cilindriche AA e AAA, ma per gli accumulatori esistono anche molte forme speciali specifiche per il dispositivo
 
 ---
 
@@ -63,14 +63,14 @@ $\text{tensione totale} = \text{numero di batterie} \cdot \text{tensione della b
 * Evitare!
 * Per gli accumulatori rischio di surriscaldamento
 * Pericolo di incendio
-* A differenza degli alimentatori, spesso manca un fusibile
+* A differenza degli alimentatori di rete, spesso manca un fusibile
 
 ---
 
 <left>
 * Accumulatori ad alta capacità come le batterie per auto possono fornire brevemente $\qty{1000}{\ampere}$ e più
 * Per accumulatori esterni ad alta capacità prevedere un fusibile aggiuntivo
-* Non scaricare mai completamente gli accumulatori (scarica profonda) - può danneggiare l'accumulatore
+* Non scaricare mai completamente gli accumulatori (scarica profonda) - ciò può danneggiarli
 </left>
 <right>
 [photo:90:n_Bat_Sicherung:Scatola di connessione con fusibili per auto (fusibili piatti) e uscite protette da inversione di polarità per proteggere accumulatori potenti]
@@ -84,9 +84,9 @@ $\text{tensione totale} = \text{numero di batterie} \cdot \text{tensione della b
 ## Uso improprio
 
 * Negli accumulatori sono impiegate diverse tecnologie chimiche
-* Durante la ricarica utilizzare caricatori adattati
+* Durante la ricarica utilizzare caricabatterie adeguati
 * Pericolo di surriscaldamento, esplosione o incendio
-* Ciò può causare ustioni, corrosioni e avvelenamenti
+* Ciò può causare ustioni, ustioni chimiche e avvelenamenti
 
 <note>
 Le batterie e gli accumulatori non vanno gettati nei rifiuti domestici, ma devono essere smaltiti correttamente (simbolo del bidone della spazzatura barrato)

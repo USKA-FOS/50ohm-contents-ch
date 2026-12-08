@@ -103,7 +103,7 @@ Le armoniche superiori e le armoniche si formano sempre quando si creano deviazi
 
 * Si verifica in prossimità immediata del segnale di trasmissione  
 * Difficile da sopprimere con filtri  
-* Formazione dovuta all'amplificazione del microfono sovraeccitata  
+* Formazione dovuta a un'amplificazione eccessiva del microfono  
 * Allarga involontariamente il segnale di trasmissione (emissione spuria, prodotti secondari, «splatter»)  
 
 ---
@@ -112,7 +112,7 @@ Le armoniche superiori e le armoniche si formano sempre quando si creano deviazi
 
 ---
 
-## Interferenze da tensione di alimentazione instabile
+## Disturbi dovuti a tensione di alimentazione instabile
 
 * Alimentatori scadenti generano tensione di ronzio  
 * Può portare a emissioni AM  

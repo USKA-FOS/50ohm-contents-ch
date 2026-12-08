@@ -31,7 +31,7 @@ La maggior parte degli amplificatori di potenza esterni non può passare dalla m
 
 ---
 
-A differenza delle trasmissioni analogiche, per le quali di solito devono essere note solo la frequenza e il tipo di modulazione per stabilire una connessione con un altro partecipante, per la voce digitale spesso devono essere considerate più impostazioni, ad esempio il gruppo vocale, la stanza o il riflettore per l'interconnessione dei relè o lo slot temporale TDMA da utilizzare.
+A differenza delle trasmissioni analogiche, per le quali di solito devono essere note solo la frequenza e il tipo di modulazione per stabilire una connessione con un altro partecipante, per la voce digitale spesso devono essere considerate più impostazioni, ad esempio il gruppo di conversazione, la stanza o il riflettore per l'interconnessione dei relè o lo slot temporale TDMA da utilizzare.
 
 <indepth>
 A seconda del metodo, può esserci anche una serie di altre impostazioni, ad esempio in DMR il codice colore, con cui più gruppi di utenti possono condividere una frequenza senza ascoltarsi a vicenda. Tali parametri devono essere impostati correttamente sull'apparecchio prima di iniziare una connessione affinché questa possa stabilirsi.

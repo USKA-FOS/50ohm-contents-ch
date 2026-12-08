@@ -1,8 +1,8 @@
 %ARK: helvetisé (FAV/VEMV au lieu de FuAG, HB3/HB9 au lieu des classes N/E/A), questions classées selon le catalogue suisse
 
-Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (FAV). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de capacité pour la radioamateur (HB9) sont autorisés à exploiter *des installations d’émission disponibles dans le commerce, fabriquées par eux-mêmes ou converties pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
+Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (FAV). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de capacité pour le service radioamateur (HB9) sont autorisés à exploiter *des installations d’émission disponibles dans le commerce, fabriquées par eux-mêmes ou converties pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
 
-Les titulaires d’un permis débutant (HB3), en revanche, ne peuvent exploiter que *des installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais pas à la partie émettrice.
+Les titulaires d’une licence d’initiation (HB3), en revanche, ne peuvent exploiter que *des installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais pas à la partie émettrice.
 
 [question:VN018]
 [question:VN019]

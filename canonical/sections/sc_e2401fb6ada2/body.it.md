@@ -1,4 +1,4 @@
-Un alimentatore converte la tensione alternata di $\qty{230}{\volt}$ dalla presa di corrente in una tensione continua più bassa (figura [ref:n_netzgeraet]). Nella radioamatoriale utilizziamo spesso alimentatori che forniscono alla loro uscita una tensione continua di $\qty{13,8}{\volt}$, ad esempio per alimentare un trasmettitore-ricevitore.
+Un alimentatore converte la tensione alternata di $\qty{230}{\volt}$ dalla presa di corrente in una tensione continua più bassa (figura [ref:n_netzgeraet]). Nel radioamatorismo utilizziamo spesso alimentatori che forniscono alla loro uscita una tensione continua di $\qty{13,8}{\volt}$, ad esempio per alimentare un trasmettitore-ricevitore.
 
 <margin>
 [picture:740:n_netzgeraet:Alimentatore]

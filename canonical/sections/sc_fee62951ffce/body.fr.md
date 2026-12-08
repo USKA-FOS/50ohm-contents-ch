@@ -28,9 +28,9 @@ Pour la seconde sous-bande de $\qtyrange{438}{440}{\mega\hertz}$, on obtient la 
 
 $f_\mathrm{OSZ} = \qty{440}{\mega\hertz} - \qty{30}{\mega\hertz} = \qty{438}{\mega\hertz} - \qty{28}{\mega\hertz} = \qty{410}{\mega\hertz}$
 
-Si cette fréquence de l’oscillateur est générée par multiplication de fréquence, il faut en tenir compte lors du calcul inverse de la fréquence requise du quartz oscillateur en divisant.
+Si cette fréquence de l’oscillateur est générée par multiplication de fréquence, il faut en tenir compte lors du calcul inverse de la fréquence requise de l’oscillateur à quartz en divisant.
 
-Si les $\qty{408}{\mega\hertz}$ ou $\qty{410}{\mega\hertz}$ calculés ci-dessus sont obtenus par multiplication par neuf de la fréquence du quartz oscillateur, on obtient les deux fréquences du quartz oscillateur : $f_\mathrm{Quarz,1}=\frac{\qty{408}{\mega\hertz}}{9} = \qty{45,333}{\mega\hertz}$ et $f_\mathrm{Quarz,2}=\frac{\qty{410}{\mega\hertz}}{9} = \qty{45,556}{\mega\hertz}$ (arrondies).
+Si les $\qty{408}{\mega\hertz}$ ou $\qty{410}{\mega\hertz}$ calculés ci-dessus sont obtenus par multiplication par neuf de la fréquence de l’oscillateur à quartz, on obtient les deux fréquences de l’oscillateur à quartz : $f_\mathrm{Quarz,1}=\frac{\qty{408}{\mega\hertz}}{9} = \qty{45,333}{\mega\hertz}$ et $f_\mathrm{Quarz,2}=\frac{\qty{410}{\mega\hertz}}{9} = \qty{45,556}{\mega\hertz}$ (arrondies).
 
 Avec ces connaissances, nous pouvons maintenant traiter les tâches suivantes.
 

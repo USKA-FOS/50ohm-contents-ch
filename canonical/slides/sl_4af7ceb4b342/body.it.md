@@ -1,5 +1,5 @@
 <left>
-[photo:1003:n_linkstrecken_HB9:Impianto SWISS-ARTG sul Titlis, Dieter HB9CJD durante l'installazione del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio da 85 cm per 5 GHz]
+[photo:1003:n_linkstrecken_HB9:Impianto SWISS-ARTG sul Titlis, Dieter HB9CJD durante l'installazione del collegamento HAMNET verso HB9BA (Weissenstein), una parabola da 85 cm per 5 GHz]
 </left>
 <right>
 * Collegamento radio permanentemente installato tra due stazioni radioamatoriali
@@ -19,7 +19,7 @@
 * Insieme formano l'HAMNET (Highspeed Amateurradio Multimedia NETwork)
 
 <note>
-* In parte router WLAN, la cui frequenza è stata leggermente modificata per operare nella banda Afu di $\qty{2,4}{\giga\hertz}$ o $\qty{5}{\giga\hertz}$
+* In parte router WLAN, la cui frequenza è stata leggermente modificata per operare nelle bande radioamatoriali dei $\qty{2,4}{\giga\hertz}$ o dei $\qty{5}{\giga\hertz}$
 * Bande dei $\unit{\giga\hertz}$ più alte con maggiore larghezza di banda sono in fase di realizzazione
 * Possibili collegamenti di oltre $\qty{100}{\kilo\meter}$
 * Eventualmente dare un'occhiata alla [mappa HamnetDB](https://hamnetdb.net/map.cgi)

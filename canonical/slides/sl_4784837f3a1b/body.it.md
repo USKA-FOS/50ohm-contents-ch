@@ -29,7 +29,7 @@ Esempi:
 
 ---
 
-[picture:699:netzmaske:Indirizzo IPv4 e maschera di rete in notazione decimale e binaria]
+[picture:699:netzmaske:Indirizzo IPv4 e maschera di sottorete in notazione decimale e binaria]
 
 * Una maschera di sottorete specifica la suddivisione di un indirizzo IP in parte di rete e parte di host, rappresentando tutti i bit della parte di rete come 1.
 
@@ -40,14 +40,14 @@ Esempi:
 * La notazione con la barra, ad esempio 192.168.111.90/24
 
 <note>
-Il numero dopo la barra indica il numero di uno nella maschera di sottorete.
+Il numero dopo la barra indica il numero di bit a 1 nella maschera di sottorete.
 </note>
 
 ---
 
 [picture:706:netzwerk:Sezione di un'infrastruttura di rete]
 
-* I dispositivi di rete possono comunicare direttamente tra loro solo all'interno della propria rete locale.
+* Gli apparecchi di rete possono comunicare direttamente tra loro solo all'interno della propria rete locale.
 
 --- data-transition="none"
 

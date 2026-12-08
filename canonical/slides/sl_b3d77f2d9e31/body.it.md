@@ -106,7 +106,7 @@ $L_{FS}=20\log_{10}\left(\dfrac{4\pi d}{\lambda}\right)$
 | Cavo e connettori TX | $\qty{-1}{\dB}$ |
 | Guadagno antenna di trasmissione | $\qty{+3}{\dBi}$ |
 | EIRP | $\qty{+32}{\dBm}$ |
-| Attenuazione spazio libero ($\qty{2000}{\kilo\meter}$) | $\qty{-141,7}{\dB}$ |
+| Attenuazione nello spazio libero ($\qty{2000}{\kilo\meter}$) | $\qty{-141,7}{\dB}$ |
 
 <note>
 * Esempio: Downlink di un CubeSat LEO nella banda dei 2 m, frequenza $\qty{145,9}{\mega\hertz}$
@@ -135,7 +135,7 @@ $L_{FS}=20\log_{10}\left(\dfrac{4\pi d}{\lambda}\right)$
 ## Antenne e polarizzazione
 * La direzione verso il satellite cambia continuamente
 * Antenne con guadagno e direttività adeguati
-* Antenne fortemente direttive da inseguire
+* Orientare le antenne fortemente direttive seguendo il satellite
 * La polarizzazione può ruotare durante il sorvolo
 * Polarizzazione lineare o circolare
 
@@ -169,5 +169,5 @@ $L_{FS}=20\log_{10}\left(\dfrac{4\pi d}{\lambda}\right)$
 * Pianificare sorvoli, inseguire automaticamente apparecchio radio e antenne
 
 <note>
-* In Svizzera, [AMSAT-HB](https://amsat-hb.org/) si occupa di radioamatoriale via satellite
+* In Svizzera, [AMSAT-HB](https://amsat-hb.org/) si occupa di attività radioamatoriali via satellite
 </note>

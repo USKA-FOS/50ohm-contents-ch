@@ -9,7 +9,7 @@ Nos appareils sont généralement protégés par des fusibles miniatures, un sou
 * Diazed/Neozed
 * Fusibles haute tension
 
-La figure [ref:e_flachstecksicherungen] montre des fusibles à lames du domaine automobile, qui sont également utilisés en radioamateurisme. Dans les équipements radio commerciaux, ces fusibles sont intégrés directement dans le câble avec un porte-fusible (cf. figure [ref:e_sicherungshalter]).
+La figure [ref:e_flachstecksicherungen] montre des fusibles à lames du domaine automobile, qui sont également utilisés en radioamateurisme. Dans les appareils radio commerciaux, ces fusibles sont intégrés directement dans le câble avec un porte-fusible (cf. figure [ref:e_sicherungshalter]).
 
 <margin>
 [photo:295:e_flachstecksicherungen:Fusibles à lames pour voitures]

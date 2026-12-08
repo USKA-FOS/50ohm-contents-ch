@@ -23,7 +23,7 @@ $U_{SS} = 2\cdot \hat{U}$
 ---
 ## Valore efficace
 
-Valore di una tensione continua che in una resistenza dissipa la stessa potenza della tensione alternata
+Valore di una tensione continua che in una resistenza ohmica dissipa la stessa potenza della tensione alternata
 
 [picture:725:e_effektivwert_230v:Valore efficace e valore di picco della tensione domestica]
 

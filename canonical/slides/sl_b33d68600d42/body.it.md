@@ -1,12 +1,12 @@
 %ARK: Eseguita l'elvetizzazione di base, rimosse le vecchie domande, inserite nuove domande
 
-* Gli impianti trasmittenti devono normalmente soddisfare la OFCOM
+* Gli impianti trasmittenti devono normalmente soddisfare l'OIT
 * HB9 può utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati*
 * Privilegio grazie all'esame tecnicamente impegnativo
 * HB3: solo impianti disponibili in commercio, modifiche non alla sezione trasmittente
 
 <note>
-OFCOM: Ordinanza sugli impianti di telecomunicazione
+OIT: Ordinanza sugli impianti di telecomunicazione
 </note>
 
 ---
@@ -37,14 +37,14 @@ Maggiori dettagli nelle sezioni successive
 
 ---
 
-## Requisiti per le apparecchiature radio
+## Requisiti per gli apparecchi radio
 
-* Tutti gli *impianti radio prodotti in serie e disponibili in commercio* devono rispettare i *requisiti fondamentali della OFCOM*
+* Tutti gli *impianti radio prodotti in serie e disponibili in commercio* devono rispettare i *requisiti fondamentali dell'OIT*
 * Redigere una dichiarazione di conformità prima dell'immissione sul mercato
-* Solo allora gli impianti forniti dal mercato possono essere messi in servizio
+* Solo allora gli impianti messi a disposizione sul mercato possono essere messi in servizio
 
 <note>
-* Vale anche per le apparecchiature per radioamatori prodotte commercialmente
+* Vale anche per gli apparecchi radioamatoriali prodotti commercialmente
 * Marcatura CE: il produttore dichiara la conformità ai requisiti dell'UE
 </note>
 
@@ -57,10 +57,10 @@ Maggiori dettagli nelle sezioni successive
 ## Autocostruzione
 
 * Eccezione: impianti radio *autocostruiti e modificati* da radioamatori
-* Non devono soddisfare i requisiti della OFCOM
+* Non devono soddisfare i requisiti dell'OIT
 * Non rientrano nell'OEMC
-* Il radioamatore è responsabile dell'assenza di interferenze
-* Trasferimento solo a HB9
+* Il radioamatore è responsabile dell'assenza di disturbi
+* Cessione solo a HB9
 
 <note>
 OEMC: Ordinanza sulla compatibilità elettromagnetica

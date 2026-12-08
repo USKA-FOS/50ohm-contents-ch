@@ -11,7 +11,7 @@
 ## Fonti per i prefissi nazionali
 
 * Elenchi dei prefissi nazionali dell'ITU
-* Manuali di radioamatore
+* Manuali per radioamatori
 * Internet
 * vari elenchi dei nominativi
 

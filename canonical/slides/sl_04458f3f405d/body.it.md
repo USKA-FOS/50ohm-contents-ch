@@ -34,7 +34,7 @@ Non è necessario memorizzare le raccomandazioni, ma si dovrebbero conoscere le 
 ## Operatività radioamatoriale temporanea all'estero
 * Può essere effettuata solo in stati che applicano le normative CEPT
 * Nessuna residenza fissa
-* Temporaneo fino a 3 mesi
+* Temporanea fino a 3 mesi
 
 <note>
 * Opera di consultazione: [Lista dei paesi CEPT](https://50ohm.de/cll) del dipartimento estero del DARC

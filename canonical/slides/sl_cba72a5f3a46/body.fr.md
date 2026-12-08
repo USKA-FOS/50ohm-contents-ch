@@ -9,7 +9,7 @@
 
 ---
 
-* Après qu'un fusible miniature a déclenché et que la cause a été éliminée, il faut le remplacer.
+* Après qu'un fusible miniature s'est déclenché et que la cause a été éliminée, il faut le remplacer.
 * Les fusibles défectueux *ne doivent être remplacés que par des fusibles identiques* !
 * Il faut veiller à la fois à *l'intensité du courant* et à la *caractéristique de déclenchement*, qui indique la rapidité de déclenchement d'un fusible (rapide, temporisé, lent).
 

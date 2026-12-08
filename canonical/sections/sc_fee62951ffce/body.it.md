@@ -2,7 +2,7 @@ Nella sezione [sec:transverter_1] abbiamo già conosciuto i convertitori e i tra
 
 [question:AF301]
 
-Un problema, che ora vogliamo approfondire, è che le bande radioamatoriali hanno larghezze diverse. Ad esempio, la banda dei $\qty{70}{\centi\meter}$ da $\qtyrange{430}{440}{\mega\hertz}$ con una larghezza di $\qty{10}{\mega\hertz}$ è notevolmente più ampia della banda dei $\qty{10}{\metro}$ da $\qtyrange{28}{29,7}{\mega\hertz}$ con una larghezza di $\qty{1,7}{\mega\hertz}$. Di conseguenza, un convertitore che trasforma la banda di frequenza da $\qtyrange{430}{440}{\mega\hertz}$ nella banda di frequenza da $\qtyrange{28}{30}{\mega\hertz}$ non può coprire l'intera larghezza di banda della banda dei $\qty{70}{\centi\meter}$.
+Un problema, che ora vogliamo approfondire, è che le bande radioamatoriali hanno larghezze diverse. Ad esempio, la banda dei $\qty{70}{\centi\meter}$ da $\qtyrange{430}{440}{\mega\hertz}$ con una larghezza di $\qty{10}{\mega\hertz}$ è notevolmente più ampia della banda dei $\qty{10}{\meter}$ da $\qtyrange{28}{29,7}{\mega\hertz}$ con una larghezza di $\qty{1,7}{\mega\hertz}$. Di conseguenza, un convertitore che trasforma la banda di frequenza da $\qtyrange{430}{440}{\mega\hertz}$ nella banda di frequenza da $\qtyrange{28}{30}{\mega\hertz}$ non può coprire l'intera larghezza di banda della banda dei $\qty{70}{\centi\meter}$.
 
 <margin>
 [picture:651:a_konverter_2:Up-converter per QO-100]
@@ -28,9 +28,9 @@ Per il secondo sottointervallo da $\qtyrange{438}{440}{\mega\hertz}$ risulta la 
 
 $f_\mathrm{OSZ} = \qty{440}{\mega\hertz} - \qty{30}{\mega\hertz} = \qty{438}{\mega\hertz} - \qty{28}{\mega\hertz} = \qty{410}{\mega\hertz}$
 
-Se questa frequenza dell’oscillatore viene generata mediante moltiplicazione di frequenza, occorre tenerne conto nel calcolo a ritroso della frequenza necessaria dell'oscillatore al quarzo, dividendo.
+Se questa frequenza dell’oscillatore viene generata mediante moltiplicazione di frequenza, occorre tenerne conto nel calcolo a ritroso della frequenza necessaria dell'oscillatore a quarzo, dividendo.
 
-Se i $\qty{408}{\mega\hertz}$ o $\qty{410}{\mega\hertz}$ calcolati sopra vengono ottenuti moltiplicando per nove la frequenza dell'oscillatore al quarzo, le due frequenze dell'oscillatore al quarzo risultano $f_\mathrm{Quarz,1}=\frac{\qty{408}{\mega\hertz}}{9} = \qty{45,333}{\mega\hertz}$ e $f_\mathrm{Quarz,2}=\frac{\qty{410}{\mega\hertz}}{9} = \qty{45,556}{\mega\hertz}$ (ciascuna arrotondata).
+Se i $\qty{408}{\mega\hertz}$ o $\qty{410}{\mega\hertz}$ calcolati sopra vengono ottenuti moltiplicando per nove la frequenza dell'oscillatore a quarzo, le due frequenze dell'oscillatore a quarzo risultano $f_\mathrm{Quarz,1}=\frac{\qty{408}{\mega\hertz}}{9} = \qty{45,333}{\mega\hertz}$ e $f_\mathrm{Quarz,2}=\frac{\qty{410}{\mega\hertz}}{9} = \qty{45,556}{\mega\hertz}$ (ciascuna arrotondata).
 
 Con questa conoscenza possiamo ora affrontare i seguenti esercizi.
 

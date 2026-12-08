@@ -1,4 +1,4 @@
-Nous, les humains, sommes habitués à utiliser les dix chiffres de $\num{0}$ à $\num{9}$. On parle d'un système décimal.
+Nous, les humains, sommes habitués à utiliser les dix chiffres de $\num{0}$ à $\num{9}$. On parle d'un système en base dix ou système décimal.
 
 Pour les ordinateurs, il est en revanche plus simple de travailler avec seulement $\num{2}$ chiffres : le $\num{0}$ et le $\num{1}$. Cela correspond à deux états : par exemple, éteint et allumé, « transistor bloqué » et « transistor passant » ou encore $\qty{0}{\volt}$ et $\qty{5}{\volt}$. Il en résulte un système de numération binaire ou système dual.
 

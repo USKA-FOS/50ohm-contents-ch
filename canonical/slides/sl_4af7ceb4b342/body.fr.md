@@ -1,9 +1,9 @@
 <left>
-[photo:1003:n_linkstrecken_HB9:Site Titlis installation SWISS-ARTG, Dieter HB9CJD en train de configurer le lien HAMNET vers HB9BA (Weissenstein), un miroir de 85 cm pour 5 GHz]
+[photo:1003:n_linkstrecken_HB9:Site Titlis installation SWISS-ARTG, Dieter HB9CJD en train de configurer le lien HAMNET vers HB9BA (Weissenstein), une parabole de 85 cm pour 5 GHz]
 </left>
 <right>
 * Liaison radio établie de manière fixe entre deux stations de radioamateurisme
-* Station non surveillée
+* Station non desservie
 * Déclaration à l'OFCOM (eGov)
 * Indicatif d'appel de la catégorie HB9 requis
 * Responsable technique joignable en permanence

@@ -3,7 +3,7 @@ La radio via satellite è già trattata nel corso HB3 tra le normative fondament
 </attention>
 
 <margin>
-[photo:124:n_satellit_oscar1:Modello del primo satellite radioamatoriale OSCAR 1, che nel 1961 trasmise per 22 giorni dal suo orbito terrestre un segnale pilota nella banda dei $\qty{2}{\meter}$, ascoltato da 570 radioamatori di 28 paesi]
+[photo:124:n_satellit_oscar1:Modello del primo satellite radioamatoriale OSCAR 1, che nel 1961 trasmise per 22 giorni dalla sua orbita terrestre un segnale pilota nella banda dei $\qty{2}{\meter}$, ascoltato da 570 radioamatori di 28 paesi]
 </margin>
 
 ---

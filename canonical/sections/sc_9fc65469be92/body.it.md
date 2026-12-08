@@ -4,7 +4,7 @@
 
 Nel capitolo [sec:linkstrecken] abbiamo appreso le basi dei collegamenti radio e le pertinenti normative dell'UFCOM. Qui ci occupiamo ora specificamente della tecnica di HAMNET.
 
-Un ruolo particolare nella radioamatoriale è svolto da HAMNET – una rete riservata esclusivamente ai radioamatori. HAMNET (Highspeed Amateurradio Multimedia Network) è una rete basata su IP sviluppata e gestita da radioamatori. Nel suo funzionamento assomiglia a Internet, ma utilizza prevalentemente collegamenti radio per la trasmissione dei dati.
+Un ruolo particolare nel radioamatorismo è svolto da HAMNET – una rete riservata esclusivamente ai radioamatori. HAMNET (Highspeed Amateurradio Multimedia Network) è una rete basata su IP sviluppata e gestita da radioamatori. Nel suo funzionamento assomiglia a Internet, ma utilizza prevalentemente collegamenti radio per la trasmissione dei dati.
 
 Originariamente concepito come sostituto graduale della rete Packet-Radio esistente dagli anni '80, HAMNET l'ha ormai quasi completamente rimpiazzata. Le veloci connessioni dati tra i singoli punti di accesso e nodi sono realizzate principalmente attraverso le bande delle microonde di 6 cm, 9 cm e 13 cm. Per accedere a HAMNET è necessaria una linea di vista libera verso un nodo HAMNET con accesso utente, nonché un adeguato trasmettitore-ricevitore WLAN con antenna direzionale.
 
@@ -41,7 +41,7 @@ A volte le reti vengono assegnate a una cosiddetta classe, anche se questo siste
 
 ---
 
-La maggior parte dei dispositivi di rete richiede una notazione diversa, cioè la subnet mask (vedi figura [ref:netzmaske]). Sono 32 bit nella stessa notazione degli indirizzi IP. I bit che rappresentano la parte di rete sono contrassegnati con un 1 e i bit della parte host con uno 0. La maschera di rete inizia quindi con tanti uno quanti è lunga la parte di rete. Il resto viene riempito con zeri. Le reti domestiche e le piccole reti aziendali utilizzano quasi sempre la maschera di rete 255.255.255.0, che significa la stessa cosa di /24.
+La maggior parte dei dispositivi di rete richiede una notazione diversa, cioè la subnet mask (vedi figura [ref:netzmaske]). È composta da 32 bit nella stessa notazione degli indirizzi IP. I bit che rappresentano la parte di rete sono contrassegnati con un 1 e i bit della parte host con uno 0. La maschera di rete inizia quindi con tanti uno quanti sono i bit della parte di rete. Il resto viene riempito con zeri. Le reti domestiche e le piccole reti aziendali utilizzano quasi sempre la maschera di rete 255.255.255.0, che significa la stessa cosa di /24.
 
 I dispositivi di rete possono comunicare direttamente tra loro solo all'interno della propria rete locale. Lo riconoscono dal fatto che dalla loro stessa combinazione di indirizzo IP e subnet mask risulta la stessa parte di rete del partner. In tutti gli altri casi inviano i dati a un router. Questa è una stazione intermedia che collega due o più reti tra loro. Se un apparecchio è collegato direttamente a più reti, ha un proprio indirizzo IP in ciascuna di esse.
 

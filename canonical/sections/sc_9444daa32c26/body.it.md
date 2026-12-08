@@ -6,7 +6,7 @@ Quando una stazione radioamatoriale viene gestita al di fuori del territorio sov
 
 Esempi di stazioni extraterritoriali sono la Stazione Spaziale Internazionale (ISS), la stazione di ricerca Neumayer III in Antartide e la nave da ricerca Polarstern con i nominativi DP0ISS, DP0GVN e DP0POL.
 
-La Stazione Spaziale Internazionale (ISS) utilizza vari nominativi a seconda del modulo, del paese e della modalità operativa:
+La Stazione Spaziale Internazionale (ISS) utilizza vari nominativi a seconda del modulo, del paese e delle modalità operative:
 - NA1SS: USA (spesso utilizzato nel modulo Columbus)
 - RS0ISS: Russia (modulo di servizio Zvezda, tra l'altro anche per SSTV)
 - DP0ISS: Germania

@@ -7,7 +7,7 @@ La funzione può essere immaginata così:
 * Se non scorre acqua nel canale di controllo, la chiusa è chiusa
 </left>
 <right>
-[picture:835:e_transistor_wehr_geschlossen:Canale di controllo chiude completamente la chiusa]
+[picture:835:e_transistor_wehr_geschlossen:Il canale di controllo chiude completamente la chiusa]
 </right>
 
 --- data-transition="none"
@@ -18,7 +18,7 @@ La funzione può essere immaginata così:
 * Se scorre un po' d'acqua nel canale di controllo, la chiusa si apre a metà
 </left>
 <right>
-[picture:837:e_transistor_wehr_halb_offen:Canale di controllo apre la chiusa a metà]
+[picture:837:e_transistor_wehr_halb_offen:Il canale di controllo apre la chiusa a metà]
 </right>
 
 --- data-transition="none"
@@ -29,7 +29,7 @@ La funzione può essere immaginata così:
 * Se scorre più acqua nel canale di controllo, la chiusa è completamente aperta
 </left>
 <right>
-[picture:836:e_transistor_wehr_geoeffnet:Canale di controllo apre completamente la chiusa]
+[picture:836:e_transistor_wehr_geoeffnet:Il canale di controllo apre completamente la chiusa]
 </right>
 
 ---

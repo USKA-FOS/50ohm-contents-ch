@@ -120,7 +120,7 @@ Valeurs typiques :
 
 <left>
 * Normalement, la tension inverse maximale d'une diode est d'environ $\qty{1000}{\volt}$
-* Pour les diodes Zener, une claquage se produit selon le type entre $\qty{3}{\volt}$ et $\qty{100}{\volt}$
+* Pour les diodes Zener, un claquage se produit selon le type entre $\qty{3}{\volt}$ et $\qty{100}{\volt}$
 * Elles servent à la stabilisation de tension
 </left>
 <right>

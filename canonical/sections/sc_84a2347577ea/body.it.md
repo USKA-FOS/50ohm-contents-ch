@@ -7,7 +7,7 @@ In parole semplici, esiste però uno strumento matematico per questo «contare g
 ---
 
 Si è quindi diffusa la consuetudine di esprimere i rapporti di potenza su una scala logaritmica.
-Il logaritmo è l'operazione inversa dell'elevamento a potenza. Nel radioamatoriale utilizziamo di solito il logaritmo decimale («logaritmi in base dieci») in base $10$:
+Il logaritmo è l'operazione inversa dell'elevamento a potenza. Nel radioamatorismo utilizziamo di solito il logaritmo decimale («logaritmi in base dieci») in base $10$:
 
 ---
 

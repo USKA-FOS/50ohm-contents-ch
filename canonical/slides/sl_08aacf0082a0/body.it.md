@@ -3,7 +3,7 @@
 <left>
 * Processo di miscelazione con una frequenza dell’oscillatore
 * *Frequenza intermedia* costante
-* *Selettività* (trennschärfe) più elevata
+* *Selettività* (selettività) più elevata
 * I filtri non devono essere variabili
 </left>
 <right>
@@ -20,7 +20,7 @@
 
 ## Frequenza intermedia
 
-* Una frequenza sulla quale viene miscelato per l'ulteriore elaborazione
+* Una frequenza sulla quale si effettua la miscelazione per l'ulteriore elaborazione
 * Nel caso più semplice la BF $\rightarrow$ ricevitore a conversione diretta
 * Per la BF, la frequenza dell’oscillatore deve essere vicina alla frequenza di ricezione
 * Il corso HB9 tratta ricevitori supereterodina multipli con più frequenze intermedie

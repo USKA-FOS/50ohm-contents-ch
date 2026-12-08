@@ -8,7 +8,7 @@ Le *transistor bipolaire* est appelé en anglais BJT : Bipolar Junction Transist
 
 La fonction idéale de tous les types de transistors, et aussi du tube électronique, est celle d'une *source de courant commandée en tension* : avec une variation de tension aussi petite que possible à l'entrée, on doit provoquer une variation de courant aussi grande que possible à la sortie.
 
-Le transistor bipolaire a trois connexions, appelées émetteur, base et collecteur. L'émetteur envoie des porteurs de charge dans la base - pour le transistor bipolaire NPN ce sont des *électrons*, pour le transistor bipolaire PNP des trous d'électrons, aussi appelés *trous*. La physique derrière ces termes, nous ne l'aborderons que dans la section [sec:transistor_2]. Ces porteurs de charge traversent la base et sont à nouveau collectés par le collecteur.
+Le transistor bipolaire a trois connexions, appelées émetteur, base et collecteur. L'émetteur envoie des porteurs de charge dans la base - pour le transistor bipolaire NPN ce sont des *électrons*, pour le transistor bipolaire PNP des lacunes, aussi appelées *trous*. La physique derrière ces termes, nous ne l'aborderons que dans la section [sec:transistor_2]. Ces porteurs de charge traversent la base et sont à nouveau collectés par le collecteur.
 
 ---
 

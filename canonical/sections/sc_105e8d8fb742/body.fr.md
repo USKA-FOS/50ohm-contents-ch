@@ -45,7 +45,7 @@ La séparation entre le préfixe étranger et son propre indicatif d’appel doi
 [question:BD214]
 
 
-Sur la base des règlements de la CEPT, les radioamateurs étrangers peuvent effectuer des émissions en Suisse. Selon la classe à laquelle l’autorisation de radioamateurisme du pays d’origine est attribuée en Suisse, il doit ajouter le préfixe *HB3/* ou *HB9/* devant son indicatif d’appel personnel.
+Sur la base des règlements de la CEPT, les radioamateurs étrangers peuvent effectuer des émissions en Suisse. Selon la classe à laquelle l’autorisation de radioamateurisme du pays d’origine est attribuée en Suisse, ils doivent ajouter le préfixe *HB3/* ou *HB9/* devant leur indicatif d’appel personnel.
 
 [question:VB110]
 [question:BD212]

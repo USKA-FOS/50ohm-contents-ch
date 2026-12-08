@@ -103,7 +103,7 @@ Les harmoniques supérieures et les harmoniques se forment toujours lorsque des 
 
 * Apparaît à proximité immédiate du signal d'émission  
 * Difficile à supprimer par des filtres  
-* Formation par amplification de microphone surmodulée  
+* Formation due à une amplification excessive du microphone  
 * Élargit involontairement le signal d'émission (émission secondaire, produits secondaires, « splatter »)  
 
 ---

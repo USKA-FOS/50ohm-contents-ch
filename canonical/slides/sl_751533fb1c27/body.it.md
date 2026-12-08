@@ -47,7 +47,7 @@ Ci sono paesi in cui è ancora necessario un esame di Morse se si desidera utili
 
 ## Velocità
 * I segnali Morse possono essere inviati a velocità diverse
-* Non sovraccaricare la stazione corrispondente con la velocità
+* Non sovraccaricare la stazione corrispondente con una velocità eccessiva
 * Regola pratica: Non inviare più velocemente della stazione corrispondente e non più velocemente di quanto si possa ricevere
 
 ---

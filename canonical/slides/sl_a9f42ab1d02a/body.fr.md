@@ -23,8 +23,8 @@
 ### Influence perturbatrice
 
 <left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Afflux via l'antenne de réception]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Afflux direct dans un appareil]
+[picture:744:stoerungen_vermeiden_einstrahlung:Rayonnement via l'antenne de réception]
+[picture:746:stoerungen_vermeiden_direkteinstrahlung:Rayonnement direct dans un appareil]
 </left>
 <right>
 [picture:747:stoerungen_vermeiden_einstroemung:Afflux via les câbles de connexion]

@@ -5,7 +5,7 @@
 * Orbitano attorno alla Terra su traiettorie circolari o ellittiche e a diverse altitudini
 * Primo satellite radioamatoriale già nel 1961 (OSCAR 1)
 * OSCAR: «Orbiting Satellite Carrying Amateur Radio»
-* Fino ad oggi (sono stati) diversi centinaia di satelliti in orbita
+* Fino ad oggi, diverse centinaia di satelliti sono o sono stati in orbita
 </right>
 <note>
 * 4 anni dopo lo Sputnik

@@ -40,14 +40,14 @@ Exemples :
 * La notation avec la barre oblique, par exemple 192.168.111.90/24
 
 <note>
-Le nombre après la barre oblique indique le nombre de uns dans le masque de sous-réseau.
+Le nombre après la barre oblique indique le nombre de bits à 1 dans le masque de sous-réseau.
 </note>
 
 ---
 
 [picture:706:netzwerk:Extrait d'une infrastructure réseau]
 
-* Les équipements réseau ne peuvent communiquer directement entre eux qu'au sein de leur propre réseau local.
+* Les appareils réseau ne peuvent communiquer directement entre eux qu'au sein de leur propre réseau local.
 
 --- data-transition="none"
 

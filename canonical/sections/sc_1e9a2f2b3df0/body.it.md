@@ -1,4 +1,4 @@
-Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non riproducibile. Per una convivenza ordinata, pertanto, a livello internazionale e nazionale sono stati assegnati intervalli di frequenza a diversi utenti.
+Lo spettro delle onde elettromagnetiche costituisce una risorsa preziosa e non incrementabile. Per una convivenza ordinata, pertanto, a livello internazionale e nazionale sono stati assegnati intervalli di frequenza a diversi utenti.
 
 <law>
 - L’[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de) contiene prescrizioni vincolanti per il radioamatoriale.
@@ -55,7 +55,7 @@ Come abbiamo imparato, la larghezza di banda di trasmissione occupata dipende da
 
 ---
 
-Occorre prestare particolare attenzione alle trasmissioni in prossimità dei limiti delle bande radioamatoriali. Un esempio: supponiamo che un segnale FM occupi una larghezza di banda di $\qty{15}{\kilo\hertz}$ e impostiamo il trasmettitore sul limite inferiore della banda dei $\qty{70}{\centi\metro}$, cioè su $\qty{430}{\mega\hertz}$. Il segnale di trasmissione si trova attorno alla frequenza portante, quindi rispettivamente $\qty{7,5}{\kilo\hertz}$ sotto e sopra. Si estenderebbe quindi da $\qty{429,9925}{\mega\hertz}$ a $\qty{430,0075}{\mega\hertz}$. Poiché il segnale sarebbe così per metà al di fuori della banda, non possiamo premere PTT! Dobbiamo quindi, con la FM, ma anche con l’AM, mantenere sempre almeno una distanza pari alla metà della larghezza di banda occupata dal limite della banda.
+Occorre prestare particolare attenzione alle trasmissioni in prossimità dei limiti delle bande radioamatoriali. Un esempio: supponiamo che un segnale FM occupi una larghezza di banda di $\qty{15}{\kilo\hertz}$ e impostiamo il trasmettitore sul limite inferiore della banda dei $\qty{70}{\centi\meter}$, cioè su $\qty{430}{\mega\hertz}$. Il segnale di trasmissione si trova attorno alla frequenza portante, quindi rispettivamente $\qty{7,5}{\kilo\hertz}$ sotto e sopra. Si estenderebbe quindi da $\qty{429,9925}{\mega\hertz}$ a $\qty{430,0075}{\mega\hertz}$. Poiché il segnale sarebbe così per metà al di fuori della banda, non possiamo premere PTT! Dobbiamo quindi, con la FM, ma anche con l’AM, mantenere sempre almeno una distanza pari alla metà della larghezza di banda occupata dal limite della banda.
 
 <attention>
 [picture:908:n_bandbreite_falsch:Errato – Trasmettere al di fuori dei limiti di banda]

@@ -1,11 +1,11 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
-## Interferenze durante la trasmissione
+## Disturbi durante la trasmissione
 
 <left>
 Onde radio da
 * antenne
-* transceiver
+* trasmettitori-ricevitori
 * linee di alimentazione
 
 Segnali di disturbo HF anche attraverso la rete elettrica
@@ -44,7 +44,7 @@ Possibili conseguenze
 ## Non è un lasciapassare
 
 * In caso di interferenze, l'UFCOM può accertare la causa e ordinare provvedimenti
-* I costi dell'indagine possono essere addebitati (Art. 15 ONF)
+* I costi dell'indagine possono essere addebitati (Art. 15 OUS)
 * L'autocostruzione richiede responsabilità: tecnicamente impeccabile, emissioni indesiderate ridotte
 * L'immunità ai disturbi è nel proprio interesse
 
@@ -58,10 +58,10 @@ Per rispettare la prescritta compatibilità elettromagnetica (EMC)
 * Schermare
 * Mettere a terra
 
-di tutti gli apparecchi e componenti con oscillazioni ad alta frequenza.
+tutti gli apparecchi e le parti di apparecchi con oscillazioni ad alta frequenza.
 
 <fragment>
-Protezione dalle interferenze in entrambe le direzioni
+Protezione dai disturbi in entrambe le direzioni
 </fragment>
 
 ---

@@ -1,6 +1,6 @@
 --- style="font-size: smaller;"
 * Les convertisseurs/transverters mélangent le signal utile avec une fréquence de l’oscillateur ; celle-ci est souvent générée par multiplication de fréquence
-* Si la fréquence de l’oscillateur est inférieure au signal utile, la fréquence plus élevée du signal utile peut être directement mélangée vers la fréquence de sortie plus élevée du convertisseur/transverter
+* Si la fréquence de l’oscillateur est inférieure au signal utile, il est possible de mélanger directement la fréquence plus élevée du signal utile pour obtenir la fréquence de sortie plus élevée du convertisseur/transverter
 * Si la fréquence de l’oscillateur est supérieure au signal utile, un signal BLU est inversé (USB $\rightarrow$ LSB et LSB $\rightarrow$ USB)
 
 ---

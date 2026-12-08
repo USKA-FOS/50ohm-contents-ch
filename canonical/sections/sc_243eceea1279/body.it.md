@@ -52,7 +52,7 @@ Se si conoscono i valori posizionali, convertire i numeri binari nel sistema dec
 [question:EA207]
 [question:EA208]
 
-Su carta si possono scrivere numeri binari con tanti bit quanti se ne necessitano. Nell'elettronica digitale è diverso. L'hardware o il software impongono un numero fisso di posizioni, chiamato anche larghezza. Ad esempio, microcontrollori o computer hanno spesso larghezze di $\num{8}$, $\num{16}$, $\num{32}$ o $\qty{64}{\text{Bits}}$. Nella rappresentazione, i numeri binari vengono spesso riempiti con zeri davanti fino a raggiungere questa larghezza. Il valore del numero non cambia.
+Su carta si possono scrivere numeri binari con tanti bit quanti se ne necessitano. Nell'elettronica digitale è diverso. L'hardware o il software impongono un numero fisso di posizioni, chiamato anche larghezza. Ad esempio, microcontrollori o computer hanno spesso larghezze di $\num{8}$, $\num{16}$, $\num{32}$ o $\qty{64}{\text{bit}}$. Nella rappresentazione, i numeri binari vengono spesso riempiti con zeri davanti fino a raggiungere questa larghezza. Il valore del numero non cambia.
 
 [question:EA205]
 

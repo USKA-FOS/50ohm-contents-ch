@@ -34,7 +34,7 @@
 ## Intermodulazione
 
 * Quando sono presenti più segnali di ricezione forti
-* Ad esempio trasmettitori TV e una potente stazione radioamatoriale nelle vicinanze
+* Ad esempio un trasmettitore TV e una potente stazione radioamatoriale nelle vicinanze
 * Genera armoniche indesiderate e i loro prodotti di miscelazione
 * L'intermodulazione provoca segnali fantasma
 
@@ -60,7 +60,7 @@
 ---
 ## Sovraeccitazione
 
-* Elevata intensità di campo dovuta ad alte potenze di trasmissione o nella zona di irradiazione di un'antenna
+* Elevate intensità di campo dovute ad alte potenze di trasmissione o nella zona di irradiazione di un'antenna
 * I ricevitori e gli stadi di ricezione possono essere sovramodulati
 * Riduce la sensibilità del ricevitore fino al blocco
 
@@ -104,11 +104,11 @@
 [question:EJ117]
 ---
 
-## Soppressori di correnti di mantello
+## Induttanze di modo comune
 
 * Il segnale di trasmissione della stazione radioamatoriale viene accoppiato nel ricevitore o negli apparecchi nelle vicinanze tramite la schermatura di cavi coassiali o di alimentazione
-* Installare *soppressori di correnti di mantello* nei cavi di alimentazione degli apparecchi
-* Chiamati anche *bobina d'arresto*
+* Installare *induttanze di modo comune* nei cavi di alimentazione degli apparecchi
+* Chiamate anche *bobine d'arresto*
 * Nuclei toroidali o ferriti a clip
 * Altra possibilità: utilizzare cavi di controllo schermati
 
@@ -124,7 +124,7 @@
 ## Logbook
 
 * Se si sospetta che l'impianto radioamatoriale sia la fonte del disturbo
-* Tenere una documentazione volontaria
+* Fornire volontariamente una prova
 * Escludere l'impianto radioamatoriale come fonte di disturbo
 
 ---

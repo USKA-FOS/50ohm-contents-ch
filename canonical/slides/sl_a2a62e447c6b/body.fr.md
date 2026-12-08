@@ -60,7 +60,7 @@
 ---
 ## Surmodulation
 
-* Champs électromagnétiques élevés dus à de fortes puissances d'émission ou dans la zone de rayonnement d'une antenne
+* Intensités de champ élevées dues à de fortes puissances d'émission ou dans la zone de rayonnement d'une antenne
 * Les récepteurs et étages de réception peuvent être surmodulés
 * Réduit la sensibilité du récepteur jusqu'au blocage
 
@@ -104,10 +104,10 @@
 [question:EJ117]
 ---
 
-## Bloqueurs de courant de gaine
+## Selfs de mode commun
 
 * Le signal d'émission de la station de radioamateur est injecté dans les récepteurs ou appareils proches via la tresse des câbles coaxiaux ou des câbles d'alimentation
-* Installer des *bloqueurs de courant de gaine* sur les câbles d'alimentation des appareils
+* Installer des *selfs de mode commun* sur les câbles d'alimentation des appareils
 * Aussi appelés *bobines d'arrêt*
 * Noyaux toroïdaux ou ferrites à pince
 * Autre possibilité : utiliser des câbles de commande blindés
@@ -124,7 +124,7 @@
 ## Journal de trafic
 
 * Si l'installation de radioamateur est suspectée d'être la source de perturbation
-* Tenir une preuve volontaire
+* Fournir volontairement une preuve
 * Exclure l'installation de radioamateur comme source de perturbation
 
 ---

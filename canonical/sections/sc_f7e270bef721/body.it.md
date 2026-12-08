@@ -22,7 +22,7 @@ Il carico fittizio 50ohm.de possiede inoltre un raddrizzatore del valore di picc
 [photo:340:dummy_load_aufbau1:Il carico fittizio 50ohm.de completato]
 [photo:341:dummy_load_aufbau2:Struttura del carico fittizio 50ohm.de]
 
-*Nota:* Vuoi anche costruire un carico fittizio QRP 50ohm.de? Allora puoi ordinarlo come kit di montaggio presso [DARC-Verlag](https://darcverlag.de/50Ohm-Dummy-Load-DIY-Kit-Bausatz).
+*Pubblicità:* Vuoi anche costruire un carico fittizio QRP 50ohm.de? Allora puoi ordinarlo come kit di montaggio presso [DARC-Verlag](https://darcverlag.de/50Ohm-Dummy-Load-DIY-Kit-Bausatz).
 </margin>
 
 % ARK: Questo riferimento al DARC è stato lasciato intenzionalmente.

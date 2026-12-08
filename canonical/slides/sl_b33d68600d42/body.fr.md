@@ -1,12 +1,12 @@
 %ARK: Grundhelvetisierung durchgeführt, alte Fragen entfernt, neue Fragen eingefügt
 
-* Les installations d’émission doivent normalement satisfaire à l'OFCOM
+* Les installations d’émission doivent normalement satisfaire à l'OIT
 * HB9 peut exploiter *des installations d’émission disponibles dans le commerce, fabriquées ou modifiées par soi-même*
 * Privilège grâce à un examen techniquement exigeant
 * HB3 : uniquement des installations disponibles dans le commerce, pas de modifications sur la partie émettrice
 
 <note>
-OFCOM : Ordonnance sur les installations de télécommunication
+OIT : Ordonnance sur les installations de télécommunication
 </note>
 
 ---
@@ -37,14 +37,14 @@ Plus à ce sujet dans les sections à venir
 
 ---
 
-## Exigences pour les équipements radio
+## Exigences pour les appareils radio
 
-* Tous les *équipements radio disponibles dans le commerce, fabriqués en série* doivent respecter les *exigences fondamentales de l'OFCOM*
+* Tous les *équipements radio disponibles dans le commerce, fabriqués en série* doivent respecter les *exigences fondamentales de l'OIT*
 * Déclaration de conformité à établir avant la mise sur le marché
-* Seules les installations fournies par le marché peuvent alors être mises en service
+* Seules les installations mises à disposition sur le marché peuvent alors être mises en service
 
 <note>
-* S'applique également aux équipements de radioamateur fabriqués commercialement
+* S'applique également aux appareils radioamateurs fabriqués commercialement
 * Marquage CE : le fabricant déclare la conformité aux exigences de l'UE
 </note>
 
@@ -57,13 +57,13 @@ Plus à ce sujet dans les sections à venir
 ## Autoconstruction
 
 * Exception : les équipements radio *autoconstruits et modifiés* par des radioamateurs
-* Ne doivent pas satisfaire aux exigences de l'OFCOM
-* Ne relèvent pas de l'OEMC
+* Ne doivent pas satisfaire aux exigences de l'OIT
+* Ne relèvent pas de l'OCEM
 * Le radioamateur est responsable de l'absence de brouillage
-* Transmission uniquement à HB9
+* Cession uniquement à HB9
 
 <note>
-OEMC : Ordonnance sur la compatibilité électromagnétique
+OCEM : Ordonnance sur la compatibilité électromagnétique
 </note>
 
 ---

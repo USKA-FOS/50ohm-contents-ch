@@ -29,7 +29,7 @@ Esistono batterie e accumulatori molto diversi con tensioni, capacità e forme d
 </margin>
 
 <attention>
-Gli accumulatori non dovrebbero mai essere completamente scaricati. Questa cosiddetta scarica profonda può danneggiare l'accumulatore. Praticamente, la scarica può essere riconosciuta dal fatto che la tensione dell'accumulatore diminuisce gradualmente. Il prelievo di corrente deve essere interrotto prima che venga superata la tensione minima specificata dal produttore.
+Gli accumulatori non dovrebbero mai essere completamente scaricati. Questa cosiddetta scarica profonda può danneggiare l'accumulatore. Praticamente, la scarica può essere riconosciuta dal fatto che la tensione dell'accumulatore diminuisce gradualmente. Il prelievo di corrente deve essere interrotto prima che si scenda al di sotto della tensione minima specificata dal produttore.
 </attention>
 
 Molti apparecchi necessitano di più batterie. Di solito, ciò serve ad aumentare la tensione quando la tensione di una singola batteria, ad esempio di $\qty{1,5}{\volt}$, non è sufficiente per il funzionamento. Nel vano batterie dell'apparecchio, queste sono collegate in serie, in modo che il polo negativo della batteria precedente incontri rispettivamente il polo positivo di quella successiva. La tensione agli estremi di questa catena si calcola come segue:

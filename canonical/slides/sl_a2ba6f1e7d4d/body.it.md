@@ -1,7 +1,7 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
 * Per le diverse bande radioamatoriali sono definite rispettivamente i limiti di banda e le potenze di trasmissione
-* La VVNF (Allegato 4) non stabilisce larghezze di banda massime
+* La OUUS (Allegato 4) non stabilisce larghezze di banda massime
 * Principio: occupare solo la larghezza di banda necessaria (RR dell'ITU)
 * Rispettare le raccomandazioni sulla larghezza di banda del piano delle bande IARU
 

@@ -71,4 +71,4 @@ Il est important que la tension continue $\qty{0,7}{\volt}$ ainsi que la tension
 
 [question:EB405]
 
-Au fait : tout ce qui est écrit ici sur les tensions alternatives vaut analogique pour les courants alternatifs.
+Au fait : tout ce qui est écrit ici sur les tensions alternatives s'applique de manière analogue aux courants alternatifs.
