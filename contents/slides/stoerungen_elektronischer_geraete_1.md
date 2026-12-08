@@ -1,5 +1,5 @@
 * I trasmettitori potenti causano vari disturbi e interferenze su apparecchi e impianti elettronici
-* Obiettivo: evitare i disturbi o eliminarne le cause con contromisure
+* Obiettivo: evitare i disturbi o eliminarne le cause tramite contromisure
 
 ---
 ## Afflusso
@@ -12,7 +12,7 @@
 ---
 ## Irraggiamento
 
-* L'alta frequenza penetra nell'elettronica a causa di schermature insufficienti del contenitore
+* L'alta frequenza penetra nell'elettronica a causa di un contenitore schermato in modo insufficiente
 * Ciò provoca disturbi
 
 ---
@@ -21,7 +21,7 @@
 ## Interferenza disturbante
 
 * Può verificarsi presso un ricevitore nelle vicinanze nonostante il funzionamento conforme alla legge di un trasmettitore
-* I comandi dei cancelli automatici o le chiavi auto a radiofrequenza non funzionano più come al solito
+* I comandi per cancelli automatici o le chiavi auto radio non funzionano più come al solito
 * Disturbo delle luci a LED
 
 ---
@@ -34,9 +34,9 @@
 ## Intermodulazione
 
 * Quando sono presenti più segnali di ricezione forti
-* Ad esempio trasmettitori TV e una potente stazione radioamatoriale nelle vicinanze
+* Ad esempio un trasmettitore TV e una potente stazione radioamatoriale nelle vicinanze
 * Genera armoniche indesiderate e i loro prodotti di miscelazione
-* L'intermodulazione produce segnali fantasma
+* L'intermodulazione provoca segnali fantasma
 
 ---
 [question:EJ120]
@@ -58,11 +58,9 @@
 ---
 [question:EJ104]
 ---
-[question:EJ105]
----
 ## Sovraeccitazione
 
-* Elevate intensità di campo dovute ad alte potenze di trasmissione o nella zona di radiazione di un'antenna
+* Elevate intensità di campo dovute ad alte potenze di trasmissione o nella zona di irradiazione di un'antenna
 * I ricevitori e gli stadi di ricezione possono essere sovramodulati
 * Riduce la sensibilità del ricevitore fino al blocco
 
@@ -86,10 +84,12 @@
 ## Aiuto tra vicini
 
 * Offrire aiuto al vicino
-* Coinvolgere l'autorità solo come ultima risorsa
+* Coinvolgere l'UFCOM solo come ultima risorsa
 
 ---
 [question:EJ124]
+---
+[question:VN004]
 ---
 ## Filtri
 
@@ -104,11 +104,11 @@
 [question:EJ117]
 ---
 
-## Soppressori di corrente di mantello
+## Induttanze di modo comune
 
-* Il segnale di trasmissione della stazione radioamatoriale viene accoppiato nello schermo dei cavi coassiali o delle linee di alimentazione verso ricevitori o apparecchi nelle vicinanze
-* Installare *soppressori di corrente di mantello* nelle linee di alimentazione degli apparecchi
-* Chiamati anche *bobina d’arresto*
+* Il segnale di trasmissione della stazione radioamatoriale viene accoppiato nel ricevitore o negli apparecchi nelle vicinanze tramite la schermatura di cavi coassiali o di alimentazione
+* Installare *induttanze di modo comune* nei cavi di alimentazione degli apparecchi
+* Chiamate anche *bobine d'arresto*
 * Nuclei toroidali o ferriti a clip
 * Altra possibilità: utilizzare cavi di controllo schermati
 
@@ -124,16 +124,8 @@
 ## Logbook
 
 * Se si sospetta che l'impianto radioamatoriale sia la fonte del disturbo
-* Tenere una registrazione volontaria
+* Fornire volontariamente una prova
 * Escludere l'impianto radioamatoriale come fonte di disturbo
 
 ---
 [question:EJ122]
----
-## Condizioni di ricezione scadenti
-
-* Ad esempio antenna TV da interno per la ricezione
-* Utilizzare un'antenna esterna con pre-filtri appropriati
-
----
-[question:EJ123]

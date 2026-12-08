@@ -3,9 +3,9 @@
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
 
     <p>
-    Premendo il pulsante "Attiva microfono", il microfono del browser
-    viene abilitato. Successivamente è possibile visualizzare lo spettro della propria voce. Premendo il pulsante "Disattiva microfono", il microfono del browser
-    viene disabilitato.
+    Con il pulsante «Attiva microfono» viene attivato il microfono del browser.
+    Successivamente è possibile osservare lo spettro della propria voce. Con «Disattiva microfono» viene
+    disattivato nuovamente.
     </p>
 
     <p>
@@ -17,8 +17,9 @@
         <canvas id="Spectrum" style="max-height:200px;"></canvas>
     </p>
 
-    Ampiezza massima alla frequenza f = 
-    <div id="mainfrequency" style="display:inline-block;">0</div> Hz<br>
+    <p>
+        Con il microfono attivato, viene visualizzata la frequenza con l'ampiezza maggiore: $f$ =<span id="mainfrequency">–</span> $\unit{\hertz}$
+    </p>
 
     <script type="text/javascript">
 

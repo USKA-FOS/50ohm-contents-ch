@@ -1,9 +1,9 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, gelöschte Fragen entfernt
 
-## Cause dei disturbi
+## Motivi dei disturbi
 
 * Componenti di frequenza indesiderate, non sufficientemente soppresse
-* Apparecchi insufficientemente schermati o messi a terra in modo insufficiente
+* Apparecchi schermati o messi a terra in modo insufficiente
 * Le emissioni desiderate stesse
 
 ---
@@ -14,8 +14,8 @@
 [picture:745:stoerungen_vermeiden_oberschwingung:Disturbo della ricezione DVB-T2 di un televisore causato dall'armonica di un'emissione radioamatoriale]
 </left>
 <right>
-* Limiti superati dall'impianto radioamatoriale
-* Ad esempio, un'armonica
+* Valori limite superati dall'impianto radioamatoriale
+* Ad esempio, armonica
 </right>
 
 ---
@@ -27,8 +27,8 @@
 [picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiazione diretta in un apparecchio]
 </left>
 <right>
-[picture:747:stoerungen_vermeiden_einstroemung:Afflusso tramite cavi di collegamento]
-* I limiti sono rispettati
+[picture:747:stoerungen_vermeiden_einstroemung:Afflusso tramite linee di collegamento]
+* I valori limite sono rispettati
 * Le vie possono presentarsi singolarmente o insieme
 </right>
 
@@ -36,7 +36,7 @@
 
 ## Gestione dei disturbi
 
-* Evitare conflitti con i vicini
+* Evitare conflitti di vicinato
 * Offrire cortesemente aiuto per l'eliminazione del disturbo
 
 ---
@@ -48,10 +48,10 @@
 ## Ricerca delle cause
 
 * Verificare se è possibile risolvere con i propri mezzi
-%* Se la causa non può essere individuata o il disturbo non può essere eliminato $\rightarrow$ indirizzare i vicini all'*UFCOM*
+* Se la causa non può essere determinata o il disturbo non può essere eliminato $\rightarrow$ indirizzare il vicino all'*UFCOM*
 
 <note>
-* Nella ricerca personale, come membro USKA, richiedere aiuto agli specialisti USKA per la compatibilità elettromagnetica
+* Nella propria ricerca, come membro USKA, richiedere aiuto agli specialisti USKA per la compatibilità elettromagnetica
 * Qui fare pubblicità per l'adesione all'USKA
 </note>
 ---
@@ -59,10 +59,10 @@
 
 ---
 
-## Indagine
+## Determinazione
 
-* Può richiedere del tempo
-* Per preservare la pace nel vicinato, ridurre la potenza di trasmissione
+* Può richiedere un certo tempo
+* Per preservare la pace del vicinato, ridurre la potenza di trasmissione
 
 ---
 ## Verifica
@@ -76,7 +76,7 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 * L'impianto radioamatoriale viene gestito *in modo non conforme alle norme*
 * Ad esempio, a causa di emissioni indesiderate troppo forti
 * Eventuale imposizione di una limitazione operativa da parte dell'UFCOM
-* Possibile una limitazione della potenza di trasmissione
+* È possibile una limitazione della potenza di trasmissione
 
 <note>
 * Ad esempio, a causa di emissioni indesiderate troppo forti
@@ -87,11 +87,11 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 ### 2° caso
 
 * L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* L'intensità di campo presso l'apparecchio interessato è inferiore al livello di compatibilità definito dall'immunità ai disturbi
+* L'intensità di campo sull'apparecchio interessato è inferiore alla compatibilità data dall'immunità ai disturbi
 * L'apparecchio interessato *non rispetta l'immunità ai disturbi*
 * La responsabilità della risoluzione spetta al gestore dell'apparecchio interessato
 * Il radioamatore può continuare il funzionamento in trasmissione senza modifiche
-* Cercare una soluzione concordata
+* Cercare una soluzione consensuale
 
 ---
 
@@ -104,11 +104,11 @@ Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre c
 
 ## Ordinanze dell'UFCOM senza collaborazione
 
-* Per la protezione di apparecchi riceventi e trasmittenti che servono scopi di sicurezza
-* Per la protezione delle reti pubbliche di telecomunicazione, ad esempio la rete telefonica
-* Per la protezione della vita e dell'incolumità di una persona o di beni di valore significativo
+* Per proteggere apparecchi di ricezione e trasmissione che servono a scopi di sicurezza
+* Per proteggere le reti pubbliche di telecomunicazione, ad esempio la rete telefonica
+* Per proteggere l'incolumità fisica di una persona o beni di valore significativo
 
 <note>
-* Esempio: stazione radioamatoriale vicino a un ospedale
+* Esempio: stazione radioamatoriale accanto a un ospedale
 * Limitazioni di potenza in una determinata direzione
 </note>
