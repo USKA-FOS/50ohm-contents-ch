@@ -66,7 +66,7 @@
 ## Circuit résonant série
 <left>
 * Il existe une fréquence de résonance à laquelle l'impédance est très faible
-* Passe-bande, circuit bouchon (une fréquence est aspirée)
+* Passe-bande, circuit réjecteur (une fréquence est aspirée)
 </left>
 <right>
 %[picture:593:e_serienschwingkreis:Caractéristique de filtrage d'un circuit résonant série]

@@ -148,11 +148,11 @@ La dérivation exacte des formules peut être consultée par exemple sur [Wikipe
 
 ---
 
-Si l'on assemble un *condensateur* et une *bobine* en un *circuit résonant parallèle*, comme dans la figure [ref:e_rp_schwingkreis]b, le comportement est exactement inverse : l'*impédance* *$Z$* est très élevée à la *fréquence de résonance*, cf. figure [ref:e_psk_frequenzgang]. Pour les fréquences supérieures à la fréquence de résonance, le condensateur présente cependant une faible résistance, de sorte que l'impédance de ce circuit résonant diminue. Pour les fréquences inférieures à la fréquence de résonance, c'est la bobine qui présente une faible résistance, de sorte que l'impédance du circuit résonant diminue également à basse fréquence.
-Dans les circuits résonants parallèles, l'impédance est donc maximale à la fréquence de résonance. Pour les fréquences éloignées de la fréquence de résonance, c'est le *composant* présentant la plus faible résistance qui détermine l'impédance du circuit résonant parallèle.
+Si l'on assemble un condensateur et une bobine en un *circuit résonant parallèle*, comme dans la figure [ref:e_rp_schwingkreis]b, le comportement est exactement inverse : l'impédance *$Z$* est très élevée à la fréquence de résonance, cf. figure [ref:e_psk_frequenzgang]. Pour les fréquences supérieures à la fréquence de résonance, le condensateur présente cependant une faible résistance, de sorte que l'impédance de ce circuit résonant diminue. Pour les fréquences inférieures à la fréquence de résonance, c'est la bobine qui présente une faible résistance, de sorte que l'impédance du circuit résonant diminue également à basse fréquence.
+Dans les circuits résonants parallèles, l'impédance est donc maximale à la fréquence de résonance. Pour les fréquences éloignées de la fréquence de résonance, c'est le composant présentant la plus faible résistance qui détermine l'impédance du circuit résonant parallèle.
 
 <margin>
-[picture:1036:e_psk_frequenzgang:Caractéristique fréquentielle qualitative d'un circuit résonant parallèle]
+[picture:1036:e_psk_frequenzgang:Réponse en fréquence qualitative d'un circuit résonant parallèle]
 </margin>
 
 [question:ED206] 
@@ -164,26 +164,26 @@ Selon la manière dont les circuits résonants parallèles et série sont placé
 
 ---
 
-Commençons d'abord par les *circuits* pour les *bandes bloquantes*. Il existe deux possibilités de les construire en tant que *diviseur de tension* : premièrement le *circuit bouchon* (cf. figure [ref:e_saugkreis]) et deuxièmement le *circuit bouchon* (cf. figure [ref:e_sperrkreis]). Les figures montrent respectivement la *résistance* dépendante de la fréquence ainsi que la *tension de sortie*. À l'aide de nos règles connues pour le *diviseur de tension*, ces relations peuvent être dérivées et comprises de manière tout à fait *analogique* aux circuits RC traités précédemment. Parce que les circuits résonants parallèles ont une *résistance* élevée à la résonance, ils peuvent être bien utilisés comme *circuit bouchon* en série dans le trajet du signal. Ou bien on utilise la faible *résistance* de résonance d'un circuit résonant série en parallèle avec le trajet du signal comme *circuit bouchon*. Mais ici aussi, les deux sont souvent utilisés en combinaison. Une application pour les bandes bloquantes est par exemple la *suppression* de *plages de fréquences* individuelles, par exemple lorsqu'un émetteur radio FM proche perturbe la *réception*.
+Commençons d'abord par les circuits pour les *filtres coupe-bande*. Il existe deux possibilités de les construire en tant que diviseur de tension : premièrement le *circuit réjecteur* (cf. figure [ref:e_saugkreis]) et deuxièmement le *circuit bouchon* (cf. figure [ref:e_sperrkreis]). Les figures montrent respectivement la résistance dépendante de la fréquence ainsi que la tension de sortie. À l'aide de nos règles connues pour le diviseur de tension, ces relations peuvent être dérivées et comprises de manière tout à fait analogue aux circuits RC traités précédemment. Parce que les circuits résonants parallèles ont une résistance élevée à la résonance, ils peuvent être bien utilisés comme circuit bouchon en série dans le trajet du signal. Ou bien on utilise la faible résistance de résonance d'un circuit résonant série en parallèle avec le trajet du signal comme circuit réjecteur. Mais ici aussi, les deux sont souvent utilisés en combinaison. Une application pour les filtres coupe-bande est par exemple la suppression de plages de fréquences individuelles, par exemple lorsqu'un émetteur radio FM proche perturbe la réception.
 
 [question:ED204]
 [question:ED214] 
 [question:ED215]
 
 <margin>
-[picture:1038:e_saugkreis:Caractéristiques fréquentielles qualitatives d'un circuit bouchon]
-[picture:1040:e_sperrkreis:Caractéristiques fréquentielles qualitatives d'un circuit bouchon]
+[picture:1038:e_saugkreis:Réponses en fréquence qualitatives d'un circuit réjecteur]
+[picture:1040:e_sperrkreis:Réponses en fréquence qualitatives d'un circuit bouchon]
 </margin>
 
 ---
 
-La deuxième catégorie de circuits que l'on peut développer à partir de circuits oscillants sont les *passe-bandes*. Là encore, il existe deux possibilités pour les construire comme diviseurs de tension : premièrement le *circuit parallèle* (cf. figure [ref:e_leitkreis]) et deuxièmement le *passe-bande* (cf. figure [ref:e_bandpass]). Ici aussi, la dérivation s'effectue comme d'habitude via le comportement d'un diviseur de tension. Pour un passe-bande, on place des circuits oscillants parallèles en parallèle avec le trajet du signal, car ceux-ci présentent une faible résistance pour les fréquences éloignées de la résonance et les « court-circuitent » pour ainsi dire. Un circuit oscillant série placé en série dans le trajet du signal provoque une atténuation supplémentaire en dehors de la résonance, tandis qu'il présente une faible résistance à la fréquence souhaitée.
+La deuxième catégorie de circuits que l'on peut développer à partir de circuits oscillants sont les *passe-bandes*. Là encore, il existe deux possibilités pour les construire comme diviseurs de tension : premièrement le *circuit passe-bande série* (cf. figure [ref:e_leitkreis]) et deuxièmement le *passe-bande* (cf. figure [ref:e_bandpass]). Ici aussi, la dérivation s'effectue comme d'habitude via le comportement d'un diviseur de tension. Pour un passe-bande, on place des circuits oscillants parallèles en parallèle avec le trajet du signal, car ceux-ci présentent une faible résistance pour les fréquences éloignées de la résonance et les « court-circuitent » pour ainsi dire. Un circuit oscillant série placé en série dans le trajet du signal provoque une atténuation supplémentaire en dehors de la résonance, tandis qu'il présente une faible résistance à la fréquence souhaitée.
 
 [question:ED203]
 
 <margin>
-[picture:1039:e_leitkreis:Caractéristiques fréquentielles qualitatives d'un circuit oscillant]
-[picture:1041:e_bandpass:Caractéristiques fréquentielles qualitatives d'un passe-bande]
+[picture:1039:e_leitkreis:Réponses en fréquence qualitatives d'un circuit passe-bande série]
+[picture:1041:e_bandpass:Réponses en fréquence qualitatives d'un filtre passe-bande]
 </margin>
 
 Un exemple d'application évident pour les passe-bandes est leur utilisation dans les récepteurs, lorsqu'un préfiltrage de certaines bandes de fréquences est nécessaire. Dans ce cas, on utilise un filtre qui ne laisse passer qu'une bande de fréquences souhaitée, tandis que toutes les autres fréquences sont atténuées. De tels passe-bandes se trouvent donc dans presque tous les récepteurs, souvent même séparément pour chaque bande d'ondes courtes. Conçus pour des puissances correspondantes élevées, les passe-bandes sont également utilisés en fonctionnement en émission, par exemple lors de concours communs ou de journées sur le terrain, afin de minimiser les interférences mutuelles entre stations voisines.

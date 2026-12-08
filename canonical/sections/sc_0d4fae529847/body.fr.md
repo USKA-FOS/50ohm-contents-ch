@@ -59,7 +59,7 @@ Lors de l'utilisation de la communication par satellite, l'orientation des anten
 </margin>
 
 <wordorigin>
-Le terme *Azimut* vient de l'arabe *as-sumūt* (« les chemins »). *Élévation* dérive du latin *elevare* (« élever »).
+Le terme *Azimut* vient de l'arabe *as-sumūt* (« les chemins »). *Élévation* dérive du latin elevare (« élever »).
 </wordorigin>
 
 [question:BE413]

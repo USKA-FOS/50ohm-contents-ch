@@ -66,7 +66,7 @@
 ## Circuito risonante serie
 <left>
 * Esiste una frequenza di risonanza alla quale l'impedenza è molto bassa
-* Filtro passa-banda, circuito trappola (una frequenza viene risucchiata)
+* Filtro passa-banda, circuito trappola serie (una frequenza viene risucchiata)
 </left>
 <right>
 %[picture:593:e_serienschwingkreis:Risposta in frequenza di un circuito risonante serie]
@@ -90,7 +90,7 @@
 ## Circuito risonante parallelo
 <left>
 * Esiste una frequenza di risonanza alla quale l'impedenza è molto elevata
-* Filtro elimina-banda, circuito trappola
+* Filtro elimina-banda, circuito trappola parallelo
 </left>
 <right>
 %[picture:594:e_parallelschwingkreis:Risposta in frequenza di un circuito risonante parallelo]

@@ -53,3 +53,11 @@ H1 asks to align Saugkreis/Sperrkreis with approved ED214/ED215 translations in 
 ISQ approved integration and entered the Leitkreis correction in the workbook: circuit passe-bande série (Italian equivalent circuito passa-banda serie). The follow-up fixes Frequenzgang as réponse en fréquence; five French figure captions and the Leitkreis label/body are updated in the approved supplementary plan. Original operator input is preserved byte-for-byte in human_decisions.xlsx; review_validated.xlsx is the consolidated importer input.
 
 The glossary is explicitly outside this apply: its general revision is deferred. The accepted candidate layer,73Luna findings(67mergedfields), and six supplementary fields must be applied sequentially with stale-content guards and accepted audits. No German wording or media is changed by this translation application.
+
+## Applied and verified
+
+237cachedunits per language reconstructed64FRand64ITpayloads. Native guarded review import applied67mergedcomplete-field corrections from73accepted findings(12rejected). Six supplementary fields were then applied after before/sourcehash checks.136complete language fields across all64objects match the approved final values exactly. The German payload tree has no differences from the pre-application state. Canonical model:2368objects,0errors,0warnings.
+
+Global source-format audit:29hard scanner errors;27outside this64-object refresh,2known false positives in the German N_Ende sandbox because deliberately unbalanced dollar examples hide a source numbered list. No unexplained hard error in scope. Seven review signals are classified individually in verification.json; merged synonymous emphasis and source-specific word quotation are not forced to match raw counts.
+
+FRFrequenzgang captions now use réponse(s) en fréquence; Leitkreis uses circuit passe-bande série / circuito passa-banda serie. Glossary remains unchanged by explicit ISQ instruction. No question-pool payload or question review status was changed by this content operation.

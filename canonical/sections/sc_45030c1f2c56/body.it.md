@@ -164,25 +164,25 @@ A seconda di come i circuiti risonanti paralleli e in serie vengono inseriti nel
 
 ---
 
-Iniziamo con i *circuiti* per le *bande di blocco*. Esistono due modi per costruirle come *partitore di tensione*: primo, il *circuito trappola* (vedi figura [ref:e_saugkreis]) e secondo, il *circuito trappola* (vedi figura [ref:e_sperrkreis]). Nelle figure sono mostrate la *resistenza* dipendente dalla frequenza e la *tensione d’uscita*. Utilizzando le nostre regole note per il *partitore di tensione*, queste relazioni possono essere derivate e comprese in modo del tutto *analogico* ai circuiti RC trattati in precedenza. Poiché i circuiti risonanti paralleli hanno un’alta *resistenza* in risonanza, possono essere utilizzati bene come *circuito trappola* in serie nel percorso del segnale. Oppure si utilizza la bassa *resistenza* di risonanza di un circuito risonante serie in parallelo al percorso del segnale come *circuito trappola*. Spesso, però, anche qui vengono utilizzati entrambi in combinazione. Un'applicazione per le bande di blocco è, ad esempio, la *soppressione* di singole *gamme di frequenza*, per esempio quando una stazione radio FM vicina disturba la *ricezione*.
+Iniziamo con i circuiti per le *filtri elimina-banda*. Esistono due modi per costruirle come partitore di tensione: primo, il *circuito trappola serie* (vedi figura [ref:e_saugkreis]) e secondo, il *circuito trappola parallelo* (vedi figura [ref:e_sperrkreis]). Nelle figure sono mostrate la resistenza dipendente dalla frequenza e la tensione d’uscita. Utilizzando le nostre regole note per il partitore di tensione, queste relazioni possono essere derivate e comprese in modo del tutto analogo ai circuiti RC trattati in precedenza. Poiché i circuiti risonanti paralleli hanno un’alta resistenza in risonanza, possono essere utilizzati bene come circuito trappola parallelo in serie nel percorso del segnale. Oppure si utilizza la bassa resistenza di risonanza di un circuito risonante serie in parallelo al percorso del segnale come circuito trappola serie. Spesso, però, anche qui vengono utilizzati entrambi in combinazione. Un'applicazione per le filtri elimina-banda è, ad esempio, la soppressione di singole gamme di frequenza, per esempio quando una stazione radio FM vicina disturba la ricezione.
 
 [question:ED204]
 [question:ED214] 
 [question:ED215]
 
 <margin>
-[picture:1038:e_saugkreis:Andamenti di frequenza qualitativi di un circuito trappola]
-[picture:1040:e_sperrkreis:Andamenti di frequenza qualitativi di un circuito trappola]
+[picture:1038:e_saugkreis:Andamenti di frequenza qualitativi di un circuito trappola serie]
+[picture:1040:e_sperrkreis:Andamenti di frequenza qualitativi di un circuito trappola parallelo]
 </margin>
 
 ---
 
-La seconda categoria di circuiti che si possono sviluppare dai circuiti oscillanti sono i *filtri passa-banda*. Anche qui ci sono due possibilità per costruirli come partitore di tensione: primo il *circuito di conduzione* (cfr. figura [ref:e_leitkreis]) e secondo il *filtro passa-banda* (cfr. figura [ref:e_bandpass]). Anche qui la derivazione avviene come al solito attraverso il comportamento di un partitore di tensione. Per un filtro passa-banda si mettono circuiti oscillanti in parallelo in parallelo al percorso del segnale, poiché questi per frequenze lontane dalla risonanza hanno una bassa resistenza e quindi le «cortocircuitano» per così dire. Un circuito oscillante serie in serie nel percorso del segnale provoca un'attenuazione aggiuntiva lontano dalla risonanza, mentre alla frequenza desiderata ha una bassa resistenza.
+La seconda categoria di circuiti che si possono sviluppare dai circuiti oscillanti sono i *filtri passa-banda*. Anche qui ci sono due possibilità per costruirli come partitore di tensione: primo il *circuito passa-banda serie* (cfr. figura [ref:e_leitkreis]) e secondo il *filtro passa-banda* (cfr. figura [ref:e_bandpass]). Anche qui la derivazione avviene come al solito attraverso il comportamento di un partitore di tensione. Per un filtro passa-banda si mettono circuiti oscillanti in parallelo in parallelo al percorso del segnale, poiché questi per frequenze lontane dalla risonanza hanno una bassa resistenza e quindi le «cortocircuitano» per così dire. Un circuito oscillante serie in serie nel percorso del segnale provoca un'attenuazione aggiuntiva lontano dalla risonanza, mentre alla frequenza desiderata ha una bassa resistenza.
 
 [question:ED203]
 
 <margin>
-[picture:1039:e_leitkreis:Risposte in frequenza qualitative di un circuito di conduzione]
+[picture:1039:e_leitkreis:Risposte in frequenza qualitative di un circuito passa-banda serie]
 [picture:1041:e_bandpass:Risposte in frequenza qualitative di un filtro passa-banda]
 </margin>
 

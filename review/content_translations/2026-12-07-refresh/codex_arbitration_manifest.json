@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "human_validated_pending_canonical_apply",
+  "stage": "human_validated_applied_on_integration_branch",
   "generated_at": "2026-12-07T21:43:25.939556+00:00",
   "reviewer": "Codex",
   "review_task_id": "content-review-1e9aae9ec-20261207-luna-filtered-v1",
@@ -17,7 +17,7 @@
   "human_decision_count": 0,
   "supplementary_proposal_count": 6,
   "supplementary_proposals_require_approval": true,
-  "canonical_applied": false,
+  "canonical_applied": true,
   "provider_calls": 0,
   "method": "All85Luna findings compared with source, candidates, configured glossary and source-owned markup. Independent accepted corrections merged by field. Original proposals preserved unchanged. Supplementary source-format and terminology proposals kept separate from Luna findings.",
   "additional_repairs_in_selected_fields": [
