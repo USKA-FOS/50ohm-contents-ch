@@ -6,18 +6,6 @@
 $d=\dfrac{\sqrt{30\,\Omega\cdot P_A\cdot G_i}}{E}$
 </fragment>
 
---- style="font-size: 0.7em;"
-#### Zusatzinformation zu Modulationsverfahren in der Sicherheitsabstandberechnung
-
-* Bei der Anzeige einer ortsfesten Amateurfunkanlage (nach § 9, BEMFV) muss der Umrechnungsfaktor $\textrm{Faktor}_\textrm{FmodPers}$ eingetragen werden
-* Dieser Faktor wandelt die angegebene Spitzenleistung (PEP) in die mittlere Leistung um, welche in der Fernfeldformel zur Berechnung des Sicherheitsabstands verwendet wird
-* Die meisten Modulationsverfahren haben hierbei den Faktor $\num{1}$
-* ATV: Faktor $\num{0,38}$
-
-<note>
-DIN EN 50413, für Amateurfunk relevant nur ATV mit $\num{0,38}$ und SATV mit $\num{0,54}$
-</note>
-
 ---
 
 [question:AK106]
