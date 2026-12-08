@@ -1,46 +1,55 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
---- style="font-size: smaller;"
-## In trasmissione
+## Disturbi durante la trasmissione
 
 <left>
 Onde radio da
-* Antenne
+* antenne
 * trasmettitori-ricevitori
-* Cavi di alimentazione
+* linee di alimentazione
+
+Segnali di disturbo HF anche attraverso la rete elettrica
 </left>
 <right>
-Oscillazioni elettriche penetrano in altri cavi
+Possibili conseguenze
 * Rumori dagli altoparlanti
 * Interruzione di Internet (ad es. WLAN)
-* Difficoltà nella ricezione radio o televisiva
+* Ricezione radio o televisiva disturbata
 * Errori nel controllo del riscaldamento
 </right>
 
 ---
-[question:VS001]
+[question:VS003]
+---
 
+## Base legale
+
+* *Ordinanza sulla compatibilità elettromagnetica* (OCEM)
+* Art. 3 OCEM: kit di costruzione e apparecchi radioamatoriali autocostruiti sono esclusi
+* Apparecchi commerciali: FAV e ETSI EN 301 489-15
+
+---
+[question:VS001]
 ---
 [question:VS002]
-
 ---
-[question:VS003]
 
-----
+## La licenza per sperimentare
 
-## In trasmissione
-
-* *Ordinanza sulla compatibilità elettromagnetica* [OCEM](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
-* Nessun apparecchio può generare disturbi così forti da impedire il funzionamento di altri apparecchi
+* HB9 (CEPT): costruire e modificare autonomamente i propri impianti
+* HB3 (NOVICE): solo apparecchi commerciali, non modificare la sezione trasmittente
 
 ---
 
-## In ricezione
+## Non è un lasciapassare
 
-* Gli apparecchi e gli impianti devono possedere una certa immunità ai disturbi
-* Il radioamatore può determinare autonomamente l'immunità ai disturbi dei propri apparecchi e impianti
-* La deviazione dall'OCEM è un privilegio
+* In caso di interferenze, l'UFCOM può accertare la causa e ordinare provvedimenti
+* I costi dell'indagine possono essere addebitati (Art. 15 OUS)
+* L'autocostruzione richiede responsabilità: tecnicamente impeccabile, emissioni indesiderate ridotte
+* L'immunità ai disturbi è nel proprio interesse
 
+---
+[question:VS004]
 ---
 ## Misure
 

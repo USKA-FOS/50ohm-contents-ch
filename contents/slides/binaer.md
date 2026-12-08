@@ -1,7 +1,7 @@
 <left>
 *Sistema decimale*
-* Gli esseri umani sono abituati a usare le dieci cifre da $\num{0}$ a $\num{9}$
-* Si parla di un sistema a base dieci o decimale
+* Gli esseri umani sono abituati a utilizzare le dieci cifre da $\num{0}$ a $\num{9}$
+* Si parla di un sistema in base dieci o sistema decimale
 </left>
 <right>
 *Sistema binario*
@@ -31,7 +31,7 @@
 
 ## Conversione
 
-Numeri binari in numeri decimali con l'esempio di $\num{10001110}$
+Numeri binari in numeri decimali usando l'esempio di $\num{10001110}$
 
 |c: |c: |c: |c: |c: |c: |c: |c: |
 | $2^7$ | $2^6$ | $2^5$ | $2^4$ | $2^3$ | $2^2$ | $2^1$ | $2^0$ |
@@ -45,7 +45,7 @@ $128 + 8 + 4 + 2 = 142$
 
 <note>
 * Spiegare con questo esempio
-* Sommare i valori decimali sotto i quali c'è un $\num{1}$ binario
+* Sommare i valori decimali sotto i quali si trova un $\num{1}$ binario
 </note>
 
 ---

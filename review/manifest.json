@@ -10,14 +10,14 @@
     "exporter_sha256": "077340c088605d73a907b549ff8cd01de90d81a135af3407c3c08d02e6143134"
   },
   "last_sync_source": {
-    "contents_commit": "265628b5a7420cdb74755bd58b30588f714e5e8e",
+    "contents_commit": "3868798321431f3084738c4192e7333e62196919",
     "questions_commit": "6d9b1d960ffaf04561889cce5af076b025b5bd09",
     "generator_commit": "c604ccac2d6723bfc2eeb37d1b45ba477728a96b",
     "exporter_sha256": "e91a257ccd99dcf0924d4fec91be9cbf01996612cd2deec3004120e56fbd287e",
-    "questions_tag": "Revision_3.0.10",
-    "canonical_tree": "5afefbd31d1511238021464fa2544ad891608656"
+    "canonical_tree": "d0ee0ec7be79b4874d10724cb44d6d8b116b38e0",
+    "questions_tag": "Revision_3.0.10"
   },
-  "german_gate_snapshot_at": "2026-12-07T17:51:43.551084+00:00",
+  "german_gate_snapshot_at": "2026-12-08T08:48:41.099137+00:00",
   "allowed_german_stages": [
     "1F",
     "2A",
@@ -2361,7 +2361,7 @@
       "order_num": 17,
       "title": "Interferenze indesiderate su dispositivi elettronici I",
       "german_stage": "1F",
-      "german_updated_at": "2026-11-12 19:59:49.148845",
+      "german_updated_at": "2026-12-07 18:14:02.703713",
       "status": "Freigegeben",
       "reason": "german_first_review_completed"
     },
@@ -2521,7 +2521,7 @@
       "order_num": 11,
       "title": "Reti a commutazione di pacchetto",
       "german_stage": "1F",
-      "german_updated_at": "2026-11-16 18:41:39.436292",
+      "german_updated_at": "2026-12-07 20:15:57.513602",
       "status": "Freigegeben",
       "reason": "german_first_review_completed"
     },
@@ -2670,10 +2670,10 @@
       "group_id": "16",
       "order_num": 26,
       "title": "Catene di trasmissione e ricezione",
-      "german_stage": "1F",
-      "german_updated_at": "2026-10-22 08:07:51.046611",
-      "status": "Freigegeben",
-      "reason": "german_first_review_completed"
+      "german_stage": "1A",
+      "german_updated_at": "2026-12-07 20:31:08.974781",
+      "status": "Gesperrt",
+      "reason": "german_first_review_pending_or_unknown"
     },
     {
       "id": "vielfachzugriff",
@@ -2710,10 +2710,10 @@
       "group_id": "16",
       "order_num": 30,
       "title": "Modulazione polare",
-      "german_stage": "1F",
-      "german_updated_at": "2026-10-04 18:22:19.563777",
-      "status": "Freigegeben",
-      "reason": "german_first_review_completed"
+      "german_stage": "1A",
+      "german_updated_at": "2026-12-07 21:21:24.827365",
+      "status": "Gesperrt",
+      "reason": "german_first_review_pending_or_unknown"
     },
     {
       "id": "digitale_signalverarbeitung_einleitung",
@@ -4488,7 +4488,7 @@
       "sha256": "9af66917f373b8d285c14a4bece3615adf30ccdc1883e75b1ded5998b4d61967"
     },
     "contents/drawings/10101.tex": {
-      "sha256": "449a412543c7190f7d9d71a72eb871c4877cef87d3e62c07b06161c307808525"
+      "sha256": "e64cd7d708a66781a2670ff1e7f21a875674e72ee1a0ab20d26ea0a891c76e98"
     },
     "contents/drawings/718.tex": {
       "sha256": "349c99aefc2ca1d329ad3be2a77c1e7d18d267e7b15611ed5f83c4adff227135"
@@ -4572,7 +4572,7 @@
       "sha256": "81b8b5504ff62a71453589d201ba01a6f8164d67776321abe634c0864b0f22a0"
     },
     "contents/drawings/1140.svg": {
-      "sha256": "638e721a51a202a9df76887628fb1580d496ac06cbbe621500caa5550ecf4d18"
+      "sha256": "e83b9cd6e78caf24e8c51e66bad8b4a2cf86a53cff85af8f35fc2618a87c16a4"
     },
     "contents/drawings/680.tex": {
       "sha256": "89bb6c7e225c9efd8248651957018e33a59fc6ac7435ce06e4764bf290850886"
@@ -4737,7 +4737,7 @@
       "sha256": "d902bde854a310f49240a3f7c45925d9240f9d3c568949323d6932438485c771"
     },
     "contents/drawings/918.tex": {
-      "sha256": "dacfaa52ea9e90be6b6298c84a7181632792d95b8527034ed7a23bd89bafc275"
+      "sha256": "7e46ba255913eba0418a2da0f3cfe7c2bf03c64400bfc03d0f9829cfbaba0311"
     },
     "contents/drawings/436.txt": {
       "sha256": "c4a325c06ad8dbc73988f49e874393b670fb599602b0984915afe27b352b2b6d"
@@ -4824,7 +4824,7 @@
       "sha256": "be7046a3965380e7dad480e7cba1955ae6efb9d37d542dba0030f6ee6ec3d5ff"
     },
     "contents/drawings/10101.svg": {
-      "sha256": "8566998d7bc2fe35c9f5f6f88b8fc7581f543e6555e47e298044d186de4cfacc"
+      "sha256": "40b0dc5464015cfa7549a4c61c366c1f67a01daeea45834a622e1178a342126e"
     },
     "contents/drawings/579.svg": {
       "sha256": "fc8ebbb3bb464a296ae2b3f3f9391c3bb5ba1154586b1d43b691d5f22f7e35e3"
@@ -4950,7 +4950,7 @@
       "sha256": "d6723d1cc60e094b3fa7d77c3dd3fe3a58c1a890bf8e877e68e911fd12ac12e8"
     },
     "contents/drawings/1139.svg": {
-      "sha256": "9ef6727170927922a41b9ffafd5e8fe5e7b5c836609c1256cc64f6290f087808"
+      "sha256": "fa52c66370d55d4ed771254bf59337c691269dd055417f74f15df79b99c49f77"
     },
     "contents/drawings/345.tex": {
       "sha256": "d9eda926b7da41452aeff0827433fd8cbf8fdec8acbdbde30aef3c33294ab0b4"
@@ -5163,7 +5163,7 @@
       "sha256": "cb1c26f7fa3f70c5f8cd38324dd474f67f5cdb1a8b20d8c637669cf53dc794b2"
     },
     "contents/drawings/1096.tex": {
-      "sha256": "30cb1b7fbcf7572f656ad6ac02f9f760f09b5f1944e030a4d268bbd4fa77ba1d"
+      "sha256": "17c2b35012e9c2ce48efbe9e5c453cca0d1773529706dc9eeff2544bcbdbc351"
     },
     "contents/drawings/615.txt": {
       "sha256": "735d8b82073507a8d7eb8d049503ebb15c455ef91f31094b91c0a550f10b9bbb"
@@ -6276,7 +6276,7 @@
       "sha256": "3c8002f44e8a0cbd57d74bcac05a3dfd763eebf72b1a178366f7ae7fe3ba068e"
     },
     "contents/drawings/648.svg": {
-      "sha256": "af7805bb301c0a24fc02502ee0dd0d77d5c995b461f4ca8037b3a2cedb8a1afb"
+      "sha256": "f10e2bd24d81153a11075495da14a640f8f4401ac7aff3751a582fd40781f7c2"
     },
     "contents/drawings/559.txt": {
       "sha256": "39fa231c2ec583427a47f037083675a7abeae5b5e64176943306c4c4afc988ed"
@@ -7239,7 +7239,7 @@
       "sha256": "0f2b1571d470e5a430e85930540a88df9c8933d628f23f34409781dd989335ba"
     },
     "contents/drawings/10105.tex": {
-      "sha256": "aaa5d50d50b902dadb07cec098c56b8c5a280c4ba308f31d8f14945d6565ffa2"
+      "sha256": "544762d1b45ca46e4ac5a1ed2f9e5385638a20940726c5bfb27836490012ae8d"
     },
     "contents/drawings/814.tex": {
       "sha256": "81f95a8daa0cc9c9af0fb07d5963a22acd29e540f45b7b3174def2a8d63dfc8b"
@@ -7854,7 +7854,7 @@
       "sha256": "468014f2a66a51e3e9bc4d394a10eae05abd10929d315ff94d5e98778e4c022e"
     },
     "contents/drawings/10102.tex": {
-      "sha256": "6dbc84e5d91c177451e654aa9d0bd408c5dd7c4c494cb5db0618cfede5d3fa32"
+      "sha256": "8b57649df8c544ddf75635b15e0786a54af96bd6c03554ace784f63b0a8ce403"
     },
     "contents/drawings/819.txt": {
       "sha256": "c651d9d7f4b627ff30256e9f7253559d18198b7070fee00b7c8a7656aa7e52b6"
@@ -8073,7 +8073,7 @@
       "sha256": "7c2865ff4a802abb524e7bda5aedaa2f9d8f3c2da296ebf77ab970a1d63fc7f9"
     },
     "contents/drawings/1139.tex": {
-      "sha256": "de18d263ef1f91444e5a916bed26a4788584704a14eb00aeac7fca1ea8994fc6"
+      "sha256": "772bec896d7287e84ac0908c382b6daefa696da4d6f296ce27b6cca9cd9cfed7"
     },
     "contents/drawings/613.svg": {
       "sha256": "e9c43999aba0565266df8bef9ec0ee4643f5ca35b6c9b75f0e0c83faf18c6d7b"
@@ -8085,7 +8085,7 @@
       "sha256": "f375ec0779b7def7fc8b900e1bf20b940e815cbebfb3faae0e10af1fbabd8ed7"
     },
     "contents/drawings/10102.svg": {
-      "sha256": "27489059fe6728aa1432d731fa12982cb2b83b5ad63010fae8b55650647c2fa5"
+      "sha256": "dc1dcb0cf73d14fac6c910b48775a357a2afcb9157180da6349168398ad205ae"
     },
     "contents/drawings/594.txt": {
       "sha256": "831ceccecccdf27a0cf94b9fa50b367ef4c3dc765163ace10acd688dcc02c5ee"
@@ -8610,7 +8610,7 @@
       "sha256": "c2598e0c062e76d7fa0472bcd1acc7caee3f61cf85848baac527130d1ddccb13"
     },
     "contents/drawings/918.svg": {
-      "sha256": "82f0c8cacd905df3285fa1cd063ff9811c7e2847ab7f3e75730e15379e56f8c7"
+      "sha256": "46dfa1129ba47c9e142ef9640d90553d9cec332f1c6936e9429a00ec125844be"
     },
     "contents/drawings/381.tex": {
       "sha256": "cbd16e937516b0c0d0992549cfd5e31a0c0e4a470ecc130c7c44bc94754b099f"
@@ -9399,7 +9399,7 @@
       "sha256": "0a728f52e2b1954671175ef2d806dc94f49480fd771a13dec06fd75ef0e1cf5b"
     },
     "contents/drawings/868.svg": {
-      "sha256": "7e1a556f91c65b4d01d69acf123d8072b76c2a1b811d0a3f21faac11710f6c2b"
+      "sha256": "288478afe1a60a8d2961d1e16517c069cdb5b8ae318781ecd5b6635f2ba892a4"
     },
     "contents/drawings/883.svg": {
       "sha256": "57f5229bc68e6778accf844869130e95a4711667830d748c3907e2baec16bb2a"
@@ -9435,7 +9435,7 @@
       "sha256": "c08a01f5ddc1674b03eeb91ca74f30ca14f4e4e1bdc86f6c7902d701acc0f7f6"
     },
     "contents/drawings/10103.tex": {
-      "sha256": "ec01cd5d14b48952ffe6f685f32e40b2bc2efc9d88b83d38c727e6559948bf36"
+      "sha256": "bb585ea7db7f0199f1d370f030052d8d4121310bed868a99381b96549bda8d25"
     },
     "contents/drawings/549.txt": {
       "sha256": "07e7b3aebcf1fc236fcd78015a9b54067445b5a00b4788333a36c4be11e34326"
@@ -9594,7 +9594,7 @@
       "sha256": "86fca431ffc03ba646245f71d50ef9617124a65fd40582a9666497db0d0fc365"
     },
     "contents/drawings/10105.svg": {
-      "sha256": "75925135788662029fd502c3f8c79dddf87b82fdde46b8efaf140daa825470f8"
+      "sha256": "1053ea161d5908c6b0ba441dafd0ff7aa4f3271a33753a93eb97df4268e41b68"
     },
     "contents/drawings/927.tex": {
       "sha256": "2e376ed5fc4094f9d94f13bffd0163b0a30c68dbb4078bf4fd4aefa416e36b73"
@@ -10236,7 +10236,7 @@
       "sha256": "02da547cebc0f3e174c62b34a4f6accf8120dda395f8c98b0c3b904ae7e5f430"
     },
     "contents/drawings/10104.tex": {
-      "sha256": "3463f7046e09150cef3384011c8a311a5c931bc5cd6637f6de3b9646e35b69b9"
+      "sha256": "6d8ad7ad4edbff622a0475a7649810ed7af7a61d84954efad40d274c13ae8dde"
     },
     "contents/drawings/665.tex": {
       "sha256": "a717369b1b3a3a23493e47ea782d07c5c60f5bf3e14c94b50d46e8820318e364"
@@ -10251,7 +10251,7 @@
       "sha256": "f1c4755de8c49341fa6935471ae72b9505afec2844f79ddfb882876d2b65d769"
     },
     "contents/drawings/1096.svg": {
-      "sha256": "e5b52bec1ba7db39ded2d326ea89224f5f33121693a0ada55130d6b8e25d5cb2"
+      "sha256": "7eeecd65f60f1efde02cffbdb571478a4b8629eb0925524950496c1d3f2eba89"
     },
     "contents/drawings/1045.tex": {
       "sha256": "cea49bcb4b89d9266e837cbfaecd2c9631f7bfd7cb1a78ec4fc705417c823fb0"
@@ -10473,7 +10473,7 @@
       "sha256": "78cdef560c212d084e2dd4fd6e66dd664da433482bd1e438eef4093a277395d2"
     },
     "contents/drawings/10104.svg": {
-      "sha256": "b61cc4f5c5b7fbf26507c1262380e037c59f3d152949ab1d8313977f21dcf114"
+      "sha256": "96f956199adbcff82592f2981378170856657be6c1703b3f30cac861cab0d6e6"
     },
     "contents/drawings/968.txt": {
       "sha256": "2bbde430d32ecb52865117ddb380a79b4a8f9b0b41c3ebe5ffd36c1dbc9007fc"
@@ -11667,7 +11667,7 @@
       "sha256": "44afe65af44682e82c9a9fef2e4466cbca5bf455668cb45cd7c626bf6d443aa5"
     },
     "contents/drawings/10103.svg": {
-      "sha256": "95e70453279f913ea0af292c4ad2f3e2650f9f7dd3daad7aad3aaeffe331e606"
+      "sha256": "f00c126f5afa9fd8bf0c6eda798e69ed32ca7fd801464321f30314582b85e14f"
     },
     "contents/drawings/57.svg": {
       "sha256": "563d4be3f608e3838fe30a52485ca9d4fe14c4f7778fa24c3fa6b2c89a02bca6"
@@ -11775,7 +11775,7 @@
       "sha256": "01bcb88610f979b107c7628add78c86669a880fa334963694b5d9e3b94eb1976"
     },
     "contents/drawings/1140.tex": {
-      "sha256": "85bf647bbdbe6234f4a4dd18eaa7f8760cfdc8909bdd7a6de4cdba0c0426f1eb"
+      "sha256": "ee555d8bf6c02038ef394910cd8192a5711d2c47735c6c588d71858ba1ca4ac4"
     },
     "contents/drawings/1123.tex": {
       "sha256": "2b011546b78496f903cb45f12c2e2e136d962ff2726f3349e4398fb0d44483fa"
@@ -12255,7 +12255,7 @@
       "sha256": "4701a894a42e109759c4a15e67166434983117f557f4421a3189f391b45b0157"
     },
     "contents/drawings/648.tex": {
-      "sha256": "13c48dda9348f1cd86f7f1fba613879d35a2bd208e451985edb0146659079674"
+      "sha256": "7dbe4068cf06b83d36fa552fe12c22a0d5015b956b807bc764866d4b8a9940f2"
     },
     "contents/drawings/47.txt": {
       "sha256": "bfc1433dc8eac8fc158b74f3ad8c0dd78f7a3cfc85fd6926419a79520bed8787"
@@ -14700,13 +14700,13 @@
       "german_sha256": "23b3c68df12b8f59ce87eb162fb34fe859fb889b3307e250c3b8a577e5b4340f"
     },
     "contents/sections/sprachsignale.md": {
-      "sha256": "24ffc1c8abe3371cd0b0e5ea03a81719f2dbda6369fe8878d167ff9486192dcf",
+      "sha256": "defb2f6a4aaa4077b4a1a2c837f685dbc4a9918b787ef1694f7d11fd007f1dfd",
       "object_id": "sc_7eab3bcc63c6",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_7eab3bcc63c6/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "24ffc1c8abe3371cd0b0e5ea03a81719f2dbda6369fe8878d167ff9486192dcf",
-      "german_sha256": "9a21caa8fe91d46fac3aa1132f31d4e2bf0781d1db17ab73bbf83683c4edfe2f"
+      "canonical_sha256": "defb2f6a4aaa4077b4a1a2c837f685dbc4a9918b787ef1694f7d11fd007f1dfd",
+      "german_sha256": "021f73d5dead624170c6086ece2679612cc356fbc5dc92c1b4869943639215e4"
     },
     "contents/sections/pileup.md": {
       "sha256": "bead90ee3a11b8859a42ae55b9bd0cceb48b3b11dba20701d5389c742fba841f",
@@ -14772,22 +14772,22 @@
       "german_sha256": "50868095ffcd7acdaa988428ad96787bba75a279a304b70540c346cd66d03713"
     },
     "contents/sections/diode_1.md": {
-      "sha256": "435e3b2ce393e5debf77b1ababc08c167cacd08bd0f43775ff8418d05397c11b",
+      "sha256": "c08039edc1eb1134fad4103b1481656d440839ce3a479673e34a30ca4af2130f",
       "object_id": "sc_93764ac00dae",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_93764ac00dae/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "435e3b2ce393e5debf77b1ababc08c167cacd08bd0f43775ff8418d05397c11b",
-      "german_sha256": "bf028e7accad93521f09f407fb9a8b9414fdd0a1f70c86c1baeb3a2dbe3ddd9d"
+      "canonical_sha256": "c08039edc1eb1134fad4103b1481656d440839ce3a479673e34a30ca4af2130f",
+      "german_sha256": "c53d84d97d45f156988fe73aee153754434a6c40ceb26208ed50ccb8777f041a"
     },
     "contents/sections/elektromagnetische_vertraeglichkeit.md": {
-      "sha256": "982e8af206d46a233d5b00d9e180729f5aea277a4da6ac50c5adedfbcc2f148e",
+      "sha256": "b3642c764a1e8f9ea2e53c2da2211d398776670119e9d4e46bcf5b5f43ab1ddd",
       "object_id": "sc_f997d7f8d84f",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_f997d7f8d84f/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "982e8af206d46a233d5b00d9e180729f5aea277a4da6ac50c5adedfbcc2f148e",
-      "german_sha256": "1de52893d2ee5561b9567170726ea4169903e655509666f8db39f7115d967976"
+      "canonical_sha256": "b3642c764a1e8f9ea2e53c2da2211d398776670119e9d4e46bcf5b5f43ab1ddd",
+      "german_sha256": "3c9f7a1965ee09652f60d55a0be6b0c3dd2b23cf4540ac4fe9edd8c7539be7cb"
     },
     "contents/sections/statische_aufladung.md": {
       "sha256": "7feb584170ee8c66ffe778a91d99cdc7a3e6c5a1155f66de657100d62a402595",
@@ -14871,13 +14871,13 @@
       "german_sha256": "109019b4a3e3a11d08f32eb1810803ba6bf19528d6af17c2b181cbaaec1aa554"
     },
     "contents/sections/batterien_und_akkus.md": {
-      "sha256": "9c4eed6e3eb3dfc0edc485f97b1f6cf34db49a9c47e66bd0ba24c641807ce1a6",
+      "sha256": "857aa58f5f706ab97d5e95e64f978e8d3a7fe2c25a039d020d95b92fa5d2197a",
       "object_id": "sc_8162bd5007c7",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_8162bd5007c7/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "9c4eed6e3eb3dfc0edc485f97b1f6cf34db49a9c47e66bd0ba24c641807ce1a6",
-      "german_sha256": "09c3375ec7fc6681eec330bbc2010bd6bc841d9d487f63f1f31f05f428f60e3c"
+      "canonical_sha256": "857aa58f5f706ab97d5e95e64f978e8d3a7fe2c25a039d020d95b92fa5d2197a",
+      "german_sha256": "90334151d032c092afb42bafcba812087499156c07941210574e75c66c2188fc"
     },
     "contents/sections/swl_ionosphaere.md": {
       "sha256": "c2fd0035921a3a5d7be74486794438c4364069a3efda44d963d8157fb6f29ba0",
@@ -14979,13 +14979,13 @@
       "german_sha256": "3f7b44dae9a75d599bf2d9d18b5338b78be63a37f113e7005e3774af75e01b0b"
     },
     "contents/sections/linkstrecken.md": {
-      "sha256": "0d33c10fe7b7cbc46e4c379e63b028bbd3b70b192647d413076923f97324292f",
+      "sha256": "631e64709f735369d799124458abed0365b8874d0f80375ffbc725df7655b369",
       "object_id": "sc_cab080e35968",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_cab080e35968/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "0d33c10fe7b7cbc46e4c379e63b028bbd3b70b192647d413076923f97324292f",
-      "german_sha256": "084b974a0baf4489ff6116ad30f3539a8e31d59d2b9afbb02ce00a7f7cb8fc2b"
+      "canonical_sha256": "631e64709f735369d799124458abed0365b8874d0f80375ffbc725df7655b369",
+      "german_sha256": "338cd16dcffe512277b50047103cee9ead4ad192faf2b99dad3faf4485425320"
     },
     "contents/sections/notfunk.md": {
       "sha256": "b7cf5bd818a76299a707f6666218dea61ec78d6fcc8c63e75bc03784766052e3",
@@ -15078,13 +15078,13 @@
       "german_sha256": "05c24fcd60310f45f6bcaf37fabf3478691c0b66215d044c72874143d9b8f2cd"
     },
     "contents/sections/morsetelegrafie.md": {
-      "sha256": "1b9f87d2e5b8d67e88806abe79b9d362f8f5aefdc01bda0b8a0c75dfc78fbdf7",
+      "sha256": "4abf502b4179e72c676b03dbf9141658438227db866cf8eac299567ba67741e2",
       "object_id": "sc_b8fdbf4429bc",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_b8fdbf4429bc/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "1b9f87d2e5b8d67e88806abe79b9d362f8f5aefdc01bda0b8a0c75dfc78fbdf7",
-      "german_sha256": "d2affaa9554d032799b568d9b41670c5e7058793b6904c98269c0206a3624ea7"
+      "canonical_sha256": "4abf502b4179e72c676b03dbf9141658438227db866cf8eac299567ba67741e2",
+      "german_sha256": "e539f9741ae919bea4c23eb9edea1cde43e24fd30458bc3a85f9f87a9a2f4daa"
     },
     "contents/sections/frequenzspektrum.md": {
       "sha256": "21eb595b3553206ac2391e5e5222cfc50edee422c81eb1459049d5319e5a5bd0",
@@ -15186,13 +15186,13 @@
       "german_sha256": "47fde9b797f26ba81c91deeb36e2c65f51464f879c7c8b9ec45dc97c2a0ed3b9"
     },
     "contents/sections/dummy_load_2.md": {
-      "sha256": "da58e087fcc803162d25c3a1a5f1c8296de4a3dcfde9e77a3bdd9ed31beed737",
+      "sha256": "7edf9d746e7c3d68aad97446cc253b825b8d3606233be3cf7417e95f88b2b8e0",
       "object_id": "sc_f7e270bef721",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_f7e270bef721/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "da58e087fcc803162d25c3a1a5f1c8296de4a3dcfde9e77a3bdd9ed31beed737",
-      "german_sha256": "79874670d6dfa039bb41ce425761e23135c04115609af4fb8fe71fe120fb48f5"
+      "canonical_sha256": "7edf9d746e7c3d68aad97446cc253b825b8d3606233be3cf7417e95f88b2b8e0",
+      "german_sha256": "b9559b92626f19a8ff5ca684ba2f085994b95f7e143a6b4dd2cd0e0aa6d3499f"
     },
     "contents/sections/sprungdistanz_2.md": {
       "sha256": "fc0eeb64e55244fd98a88146aebce73c7b488ec9a0eaa2def65d557b7e154c03",
@@ -15393,13 +15393,13 @@
       "german_sha256": "c1882caafa82bea404ccf6dda3f9266de406055ae0564169b106b012981c3442"
     },
     "contents/sections/unerwuenschte_aussendungen_3.md": {
-      "sha256": "762604ea318a5f17f2a4827daba60d3dcef2e6c457c3556930a2da382ce0a041",
+      "sha256": "1522613663c9bf4dae62240e71638821e27b2ce7fbe0412e3302a63cd2184d58",
       "object_id": "sc_40ae517fd9a2",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_40ae517fd9a2/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "762604ea318a5f17f2a4827daba60d3dcef2e6c457c3556930a2da382ce0a041",
-      "german_sha256": "9d260e7c6b64619bb4f8d42049207c9f3a9d6db56cc0e7064f16083f06d70e76"
+      "canonical_sha256": "1522613663c9bf4dae62240e71638821e27b2ce7fbe0412e3302a63cd2184d58",
+      "german_sha256": "f1a0db561d434289686fb8a66bd206e8153c8bb71823e10df7dae3a6cc08eefb"
     },
     "contents/sections/vox.md": {
       "sha256": "2706d3d4318cfebf9bb8e881e0c5fd7a48e6606321bdaca2308b932e0597ce4b",
@@ -15663,13 +15663,13 @@
       "german_sha256": "47fa888e14e8beb87de8298f65f7173a681aea9e1e608e2198d13b016ddc8b05"
     },
     "contents/sections/satelliten_2.md": {
-      "sha256": "81e332ba8e31554cda4c968aca3e7f2f522edc1c85e6253e843223213c518867",
+      "sha256": "832f86827e7dfd421ce3e27f590604ebf62c0fd2f6d5bf53e51f1b6867479671",
       "object_id": "sc_0c04e7b7b366",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_0c04e7b7b366/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "81e332ba8e31554cda4c968aca3e7f2f522edc1c85e6253e843223213c518867",
-      "german_sha256": "7a4b58e61afde7cdd45e11a7cea2e8cd4b55bdb4dfbb8420ef506172016b481e"
+      "canonical_sha256": "832f86827e7dfd421ce3e27f590604ebf62c0fd2f6d5bf53e51f1b6867479671",
+      "german_sha256": "33c15ddf486f7cd60dbb07a8e844c16251af1a53028b1b4e370a1355f5bb4f2a"
     },
     "contents/sections/moegel_dellinger_effekt.md": {
       "sha256": "5b035492e7d02c4c4083658edceb354df628f757b7784955c908443f19e61694",
@@ -15681,13 +15681,13 @@
       "german_sha256": "0dc6a6a05091db5971cb4cfef63f4d6efec3de02d4961f23ea2ee3de0709bc8f"
     },
     "contents/sections/binaer.md": {
-      "sha256": "dfb220e4c0bda97298eef28084100f6ac7c47aaf0339f71203ee623b343703c2",
+      "sha256": "f1112b87ca31e1f90195a17aab0ba0103d8379262f61665192ce50e39e865104",
       "object_id": "sc_243eceea1279",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_243eceea1279/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "dfb220e4c0bda97298eef28084100f6ac7c47aaf0339f71203ee623b343703c2",
-      "german_sha256": "d7ab73a8e9a12e6a0b7f30123a61e0b176dddc15575aa95c6a362e312fa12560"
+      "canonical_sha256": "f1112b87ca31e1f90195a17aab0ba0103d8379262f61665192ce50e39e865104",
+      "german_sha256": "99cccdc41e681148c1751e2760e960e242e803d8f4987b6d3ecb18b5f91bdcf0"
     },
     "contents/sections/swl_relais.md": {
       "sha256": "768ac487707a60bfe5caae9ce4376e8aee04df00fb548ab7e6b0aa8808b60562",
@@ -15753,13 +15753,13 @@
       "german_sha256": "34e4958fc0e93445a50d32e2d6c3529c5eff69483b84356cc0296fee537d5f0a"
     },
     "contents/sections/funken_im_ausland.md": {
-      "sha256": "3299393b628662a3e8a9aea7a8556413114b3edb7b0759023b7381b0c8bf8a57",
+      "sha256": "ceee1e98bd72fffb7a7ebfa7497a0c8d4a0363e74d16e5b8311f4f7435989b5b",
       "object_id": "sc_105e8d8fb742",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_105e8d8fb742/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "3299393b628662a3e8a9aea7a8556413114b3edb7b0759023b7381b0c8bf8a57",
-      "german_sha256": "f614d9f7267f257819bfa420f758d77cacd87fff88aa9e7a52c1784358aba305"
+      "canonical_sha256": "ceee1e98bd72fffb7a7ebfa7497a0c8d4a0363e74d16e5b8311f4f7435989b5b",
+      "german_sha256": "81fe1bea31c952071fac0b1af84d7d58a028867f13545349cbd266ae73009f8c"
     },
     "contents/sections/oszilloskop_2.md": {
       "sha256": "697af94083348bdff6c2380ec8b836fd028ec637798dcee6607bac2a232ad412",
@@ -15960,13 +15960,13 @@
       "german_sha256": "85c7ba48470aba4945ff0c3544fda5a4896c025ead7c1096f580cdee77e7b019"
     },
     "contents/sections/transverter_2.md": {
-      "sha256": "55894982ee60190ea0661c2f6b31ae254e00eb5e77d68e3daab187d8ee53ddcd",
+      "sha256": "c4e626c674f01beb3bfa51bb7c0c1d34a9e150deb93d60a7483257b1f70132ef",
       "object_id": "sc_fee62951ffce",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_fee62951ffce/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "55894982ee60190ea0661c2f6b31ae254e00eb5e77d68e3daab187d8ee53ddcd",
-      "german_sha256": "865d640d783ff2bd9c71467d2cc39dc810d4c949bb61d5f5c4739007b1f292eb"
+      "canonical_sha256": "c4e626c674f01beb3bfa51bb7c0c1d34a9e150deb93d60a7483257b1f70132ef",
+      "german_sha256": "3c1c693d6adff9e010b46d5406521e537ec2cb77b57f8975a7a63a8241995820"
     },
     "contents/sections/snr_rauschzahl.md": {
       "sha256": "c2b5c7f70e7666adb1ee2a3e59a70f42cf518007214ed64835dac37d0f260d2c",
@@ -16131,13 +16131,13 @@
       "german_sha256": "4787185a69378b4e6508bbe50af6bfb05032d8f0d812c3827efd86bbe9dd654c"
     },
     "contents/sections/primaerer_sekundaerer_funkdienst.md": {
-      "sha256": "580ffb19a4694ccccce226d85dea4c5dc6de8d459e951293cf81040fd1524f60",
+      "sha256": "ed87ded5f2625dcf8d54b057f7307b569cc1551b8d624cc06ef6f761709e9ec2",
       "object_id": "sc_c4ed2daa817d",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_c4ed2daa817d/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "580ffb19a4694ccccce226d85dea4c5dc6de8d459e951293cf81040fd1524f60",
-      "german_sha256": "bded28cb6e5f8e193add518b4ad58f183c9e69fb73fd1dd47a82b35f9fd83981"
+      "canonical_sha256": "ed87ded5f2625dcf8d54b057f7307b569cc1551b8d624cc06ef6f761709e9ec2",
+      "german_sha256": "5f95229d7628d8d6c7af8483d87b32611bdf7ee242181bb24a16d7cf0c0e02cd"
     },
     "contents/sections/uebertrager_2.md": {
       "sha256": "9d8059d68fb59b9dee65a9d25c580eb7695362d0c98a01bfd6d749b39ff94242",
@@ -16302,13 +16302,13 @@
       "german_sha256": "f629529f8af9f944b2d8c5782c732e9506c690a0e22215de08a82e4c87e1ec24"
     },
     "contents/sections/transistor_1.md": {
-      "sha256": "2366ec762c5a7be1c6251967013e5e65be71c746da4c2618d1cee39ac6b877e2",
+      "sha256": "a8a8ab5607f6e68904acff35a86ec62e15a08c104ba6c3e8a728d795e4ecf6ba",
       "object_id": "sc_c7ea04be7c1c",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_c7ea04be7c1c/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "2366ec762c5a7be1c6251967013e5e65be71c746da4c2618d1cee39ac6b877e2",
-      "german_sha256": "cf0c08e5a9cf29651ecab878ed00ec5848629ec6a1d7a19209706a26b870d119"
+      "canonical_sha256": "a8a8ab5607f6e68904acff35a86ec62e15a08c104ba6c3e8a728d795e4ecf6ba",
+      "german_sha256": "834365353e882a1d3d0cbf6f13d5cc5089b9bd2dfdba3b015ac6621fe317ccae"
     },
     "contents/sections/gleichrichter_1.md": {
       "sha256": "79b26319124869343939c166bc0c29f0affb86b8c7e962fdca117d63c13d7a57",
@@ -16320,13 +16320,13 @@
       "german_sha256": "0d4d1f44a0b711c34a71d1b1bce150a01df1b5abaf0192511873e0dad1b5db0c"
     },
     "contents/sections/stoerungen_elektronischer_geraete_1.md": {
-      "sha256": "223cc8cb2bc9325ff6f38b0e53bb8c35b784a5f2a1bf15e16b6f5b74dd6c37e4",
+      "sha256": "720ce704bbebc622eb01cb520065092fded3b85e842535c116bc796ab726d4ac",
       "object_id": "sc_061dabd90ec9",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_061dabd90ec9/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "223cc8cb2bc9325ff6f38b0e53bb8c35b784a5f2a1bf15e16b6f5b74dd6c37e4",
-      "german_sha256": "bb11ca664cc3a397a0abdf410de9d6a9bffb1df8daebe8783fadc8f18675b25b"
+      "canonical_sha256": "720ce704bbebc622eb01cb520065092fded3b85e842535c116bc796ab726d4ac",
+      "german_sha256": "68b0972bb5202cac6af63b71c768554f0623b1be584b32e9c26c8e35f740e0e6"
     },
     "contents/sections/troposphaere_2.md": {
       "sha256": "16032f0c751a638026844864e9af3c029bb4eb36f1877b0630ce97331e83e255",
@@ -16536,13 +16536,13 @@
       "german_sha256": "79eec494f43da374228d57580cfc7cc392e1d44c7b9aa324d00f5f161507a000"
     },
     "contents/sections/paketvermittelte_netzwerke.md": {
-      "sha256": "f4c9bf7a412dab3d69487c9ed252d0af2f495cff46fa29dd28f1bde31014a8b6",
+      "sha256": "2595e2c52c145b66300019ab125989f96d0009c41412a5fb1c25ad2c92aa3330",
       "object_id": "sc_9fc65469be92",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_9fc65469be92/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "f4c9bf7a412dab3d69487c9ed252d0af2f495cff46fa29dd28f1bde31014a8b6",
-      "german_sha256": "16d68c0a32f160ad6c5e32d47763b9db0cf7a10388d697121e6dd17e55236493"
+      "canonical_sha256": "2595e2c52c145b66300019ab125989f96d0009c41412a5fb1c25ad2c92aa3330",
+      "german_sha256": "208247befa8c023f0bb5e0b8e6b6b598b8392fdd1a53a85a3fc6372ed29f5542"
     },
     "contents/sections/strom_spannung_messung_3.md": {
       "sha256": "60132032432a884d1a658d2f0a987541b82cdfcd54926bfdb604f82f9491c270",
@@ -16644,13 +16644,13 @@
       "german_sha256": "e61ba1a946fbf9809ee55fe12c55991dfd7fc9b939d7c4b597574723e5214c3f"
     },
     "contents/sections/spitze_effektiv_wert.md": {
-      "sha256": "1f3a9ebec0a4658ef6ab81b74191f831c4c12b1d5923d2f6732c49c04e044ae5",
+      "sha256": "85d8c2b56a7de94984e3b8d752574e93a27b439870da7a318085881667ea13b1",
       "object_id": "sc_c73fdf0c8268",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_c73fdf0c8268/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "1f3a9ebec0a4658ef6ab81b74191f831c4c12b1d5923d2f6732c49c04e044ae5",
-      "german_sha256": "142d4fe6aa16430647f7cbbdcdd0313022b3fb64e4be6314b19254c77e236639"
+      "canonical_sha256": "85d8c2b56a7de94984e3b8d752574e93a27b439870da7a318085881667ea13b1",
+      "german_sha256": "c7821cc7cd41c16cb5e9a7d22d24a1679c053fea6cdca42bb3a4112dfb7fcfb6"
     },
     "contents/sections/wasserfall.md": {
       "sha256": "26186f0b77b892779de8e687deb5a8687c127ea1f8f3bf6bc98192c2f5bd74e6",
@@ -16716,13 +16716,13 @@
       "german_sha256": "a841767570c56dc26f0259530995852f88e84e90de3add5ba498627b3e205c30"
     },
     "contents/sections/digital_voice.md": {
-      "sha256": "7e57b992d4f8255e44e6b1fb0a0f2f3640b0117c5a3a6788278c9ce6465f0e04",
+      "sha256": "6a1fcf14c3132f2b8b7ca23d4947975879b7c4c515bb45c306241e59549dfe03",
       "object_id": "sc_2aa461dfc249",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_2aa461dfc249/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "7e57b992d4f8255e44e6b1fb0a0f2f3640b0117c5a3a6788278c9ce6465f0e04",
-      "german_sha256": "ca6f6c91f2335ef998dbf3356eb37a6f08d41ab89359eb891fca1fbafb54b459"
+      "canonical_sha256": "6a1fcf14c3132f2b8b7ca23d4947975879b7c4c515bb45c306241e59549dfe03",
+      "german_sha256": "4548e1bd2f0f5dc57d94ffed7f02ad1f46e7f7c42a269678fb7b5f0003162fe7"
     },
     "contents/sections/remote_stationen.md": {
       "sha256": "41c825299cce446b26f227f22b45745efcf0f9b909bc353cd89d123a79630311",
@@ -16788,13 +16788,13 @@
       "german_sha256": "353d2e54211a0921345cc1314982b1f3216df656561065c4d852f47a6d138e93"
     },
     "contents/sections/exterritoriale_stationen.md": {
-      "sha256": "3a74f4420903b8c90b29fb229fda56e92f7ec56189142145bd287427a57a469b",
+      "sha256": "da2a53a620b1ac76628a7af92563fadb740b5fbc18d800e2a08eaa4cf86786a8",
       "object_id": "sc_9444daa32c26",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_9444daa32c26/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "3a74f4420903b8c90b29fb229fda56e92f7ec56189142145bd287427a57a469b",
-      "german_sha256": "cd9be3f148011854c19cd516d6c939875b62a5edef69f299e39ac45c5bb9f4c5"
+      "canonical_sha256": "da2a53a620b1ac76628a7af92563fadb740b5fbc18d800e2a08eaa4cf86786a8",
+      "german_sha256": "73922b9a638f3919dd765d895e6b42e36f9633610eaf5d842668d5362c758374"
     },
     "contents/sections/oszillator_schaltungen.md": {
       "sha256": "e7ceb388a938059abf5e595550244d6dbb7959cd4dd444041e8d619905e5f0c4",
@@ -17067,13 +17067,13 @@
       "german_sha256": "ae78baf9f45bd8045ae2b4a89c2e8f3447d6dd8a5d7a85adec34b507da935ae1"
     },
     "contents/sections/internationale_landeskenner.md": {
-      "sha256": "cf63a0ec59190f82729bc3442d2ea2764617ed8f31e9d7ab1af9597698584eb8",
+      "sha256": "cf2157d4e65170e99e200698004b9dac712d75e46ad15e78551e6c59ffb8e846",
       "object_id": "sc_0c91d4f63a9d",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_0c91d4f63a9d/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "cf63a0ec59190f82729bc3442d2ea2764617ed8f31e9d7ab1af9597698584eb8",
-      "german_sha256": "376d6eda5283bd6f36f46d9df3c8761ca6621ea2739e7f7eae873b765b7f73c9"
+      "canonical_sha256": "cf2157d4e65170e99e200698004b9dac712d75e46ad15e78551e6c59ffb8e846",
+      "german_sha256": "f97c0bc423e8a7dfe2346702165fffe1e18ec9a726befb8ecabaceb21939e962"
     },
     "contents/sections/sporadic_e_2.md": {
       "sha256": "1015316b2b184d446496a1a10755ba692305e1bf69e87a97fe91c05f8706b979",
@@ -17310,13 +17310,13 @@
       "german_sha256": "8d9fef82bd4436fda15e999e97809428ae1c913effde33173cf5098f989ad9e0"
     },
     "contents/sections/fm_3.md": {
-      "sha256": "63fa70ba6bdc1c589fff9fe39ce07811f244386bd595a4d51a8a1cffc69daf65",
+      "sha256": "d91526628551d5d2cd05be25044d91df006a8cc4f5d375a139e3dfe01c3567bf",
       "object_id": "sc_ea2b72bf205f",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_ea2b72bf205f/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "63fa70ba6bdc1c589fff9fe39ce07811f244386bd595a4d51a8a1cffc69daf65",
-      "german_sha256": "0be9d16a8d6bc26836fa9a8b9ec91eec6096e47d8c22571e82ad5847cffe324c"
+      "canonical_sha256": "d91526628551d5d2cd05be25044d91df006a8cc4f5d375a139e3dfe01c3567bf",
+      "german_sha256": "addd6098a792350b2f49b31102bf34a5345412bea6c6acc189529db5302f659a"
     },
     "contents/sections/spannungsstabilisierung.md": {
       "sha256": "7817ca9c1bbc61171163cfa1f1bcb6a0db5a0db43710141d16e5e477a2e3fdf7",
@@ -17337,13 +17337,13 @@
       "german_sha256": "3c27a3220c87f6f4e0c54c95b635b39d60564a2342ca99f80a47f8ea933f718e"
     },
     "contents/sections/unerwuenschte_aussendungen_1.md": {
-      "sha256": "307d24f0257bf57eb2b1476c66051cc0ec19630feca85200404074aa81f571aa",
+      "sha256": "6d7aab49f2af3371052b6894fd67131bfe154e8ccd9a45b1308d4262d0aa43b4",
       "object_id": "sc_09e3efe1f021",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_09e3efe1f021/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "307d24f0257bf57eb2b1476c66051cc0ec19630feca85200404074aa81f571aa",
-      "german_sha256": "fad7ce68207dda0753dcfcadb502c4c461c5cf0dd1554265908303a547def195"
+      "canonical_sha256": "6d7aab49f2af3371052b6894fd67131bfe154e8ccd9a45b1308d4262d0aa43b4",
+      "german_sha256": "d1377030397440296f5e0a4249225fbf219cfda8b8a4bcdb69326b9fd2951d2c"
     },
     "contents/sections/uebertragungsleitungen.md": {
       "sha256": "582e93b7bf164915257fbd8e3f03347d3e41a9f97c76dcefc372db80c2ff1b96",
@@ -17481,13 +17481,13 @@
       "german_sha256": "bcf523167ac117f8d232a5da22bc3ee9f170151f80e6b8e7cd612b08d678a888"
     },
     "contents/sections/ueberlagerungsempfaenger_einfachsuper_1.md": {
-      "sha256": "444493ecfc62e3bb04b77e6c876b312888930a8366ec36bb583f5a58693a4926",
+      "sha256": "b8b6517a4ec043ad988fb1a0aca1a69079a0362f78352709664b10aceb9136dd",
       "object_id": "sc_797351326ad0",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_797351326ad0/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "444493ecfc62e3bb04b77e6c876b312888930a8366ec36bb583f5a58693a4926",
-      "german_sha256": "f2896fe8a1469e353153bbb50249487a11486613b059ef8870aa890d48e981eb"
+      "canonical_sha256": "b8b6517a4ec043ad988fb1a0aca1a69079a0362f78352709664b10aceb9136dd",
+      "german_sha256": "3a596c1c11c6765291203dd02e23f875234fa744fa79bbfe3f172bc610ba88cd"
     },
     "contents/sections/scatter.md": {
       "sha256": "e4e93e7f0ca7d99a41b2fb5b1e704b8f8aa2052af55b3cd1cdb285a3957dbb7a",
@@ -17652,13 +17652,13 @@
       "german_sha256": "7f1982cf64cb62722fafe72cfbcce2b8a7f542e0e1b1bac6385755c07c5f8a01"
     },
     "contents/sections/recht_zum_selbstbau.md": {
-      "sha256": "9ac03ca18abf328971d7f73e383714030d3179ae24298e82960fac6faa36ad76",
+      "sha256": "72897fd6a207ed6486cb855de053df86c4141a6baa3243258ba0515ffa4690b0",
       "object_id": "sc_1188e80863d0",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_1188e80863d0/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "9ac03ca18abf328971d7f73e383714030d3179ae24298e82960fac6faa36ad76",
-      "german_sha256": "6504e45bdb87ac8e150b56b1b071fe995371599a62189e39df9cf460c8a38db5"
+      "canonical_sha256": "72897fd6a207ed6486cb855de053df86c4141a6baa3243258ba0515ffa4690b0",
+      "german_sha256": "dbd14fa5c45f45abc90da44a80e236f9db7e36fb5209c8612f38b52ee877776d"
     },
     "contents/sections/steckverbinder_sma.md": {
       "sha256": "03f5e8645b1a84b15ca14909712d883eb404c87cf3f1121451c357e3cce6031d",
@@ -17670,13 +17670,13 @@
       "german_sha256": "e5d173612dab3d54747154e6bec3ce8f4a6463db461c6c379b9dc85088e6fc6c"
     },
     "contents/sections/schwingkreis_1.md": {
-      "sha256": "4172cfe60193001ccb48d73b932ff76e382a1a0b5e56a3cf510286757c242d34",
+      "sha256": "913ff0bfe098f6d2ea26dfc037bc90295a5e71adab4d641346e8690a0e40b8bf",
       "object_id": "sc_45030c1f2c56",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_45030c1f2c56/body.de.md",
       "export_language": "de",
-      "canonical_sha256": "f0886f396639e3de05e7c5d75f44f17c50e9f075fc939ddc940d385cb9d45c8f",
-      "german_sha256": "f0886f396639e3de05e7c5d75f44f17c50e9f075fc939ddc940d385cb9d45c8f"
+      "canonical_sha256": "cc1fcb6ebb3407a110e6834df752d4460ea47fa2d958cbc56fe3f88f8c7f86a1",
+      "german_sha256": "cc1fcb6ebb3407a110e6834df752d4460ea47fa2d958cbc56fe3f88f8c7f86a1"
     },
     "contents/sections/abtasttheorem.md": {
       "sha256": "e7bafa1411518a99828cdfe25b7e71b34893e80b3419c161dcf98c13e1544516",
@@ -17688,13 +17688,13 @@
       "german_sha256": "668d7dbb128fc7e8627ad0386ec23eb768145c090885398b2a98e94b6d006af9"
     },
     "contents/sections/sicherungen.md": {
-      "sha256": "fff234eb33d2370a204078a428031b1accc6c6b3c5f1d37cc304f6c49b442218",
+      "sha256": "e4cf3887d23cb47f88d75044a2f25ee8628ebf7d9aa82f699febe48b4502fcef",
       "object_id": "sc_1503fd364f40",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_1503fd364f40/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "fff234eb33d2370a204078a428031b1accc6c6b3c5f1d37cc304f6c49b442218",
-      "german_sha256": "d52690465a9f5433a307886219b077810ffb892a8d94cb1d39c9b886539f12fc"
+      "canonical_sha256": "e4cf3887d23cb47f88d75044a2f25ee8628ebf7d9aa82f699febe48b4502fcef",
+      "german_sha256": "0aa5ea1c6c326a6c79e6b8d6d4e807a871b7a7058b78131e53f6b0785cb778b2"
     },
     "contents/sections/agc_1.md": {
       "sha256": "9e4ae50c90525f38ded13d20580144d1935c3e60611e2a802e9d80292879e82f",
@@ -17841,13 +17841,13 @@
       "german_sha256": "4f8f0087f231fd00686f8026377377ffb21a0897de4d88d315a96e61fdb73d6a"
     },
     "contents/sections/netzgeraet_1.md": {
-      "sha256": "74544a48a30f57197220aa11432368df5fca8ef57afa8b37f75f0087833d675d",
+      "sha256": "4ec623c40a1d12f5ce79a5382a446f7b0811d519c77a267912923e7ff85747d5",
       "object_id": "sc_e2401fb6ada2",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_e2401fb6ada2/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "74544a48a30f57197220aa11432368df5fca8ef57afa8b37f75f0087833d675d",
-      "german_sha256": "c03fcc2f076e8c7ec87b8f1a7d43f79205e863da2092fbe55dab2eee2fc301f0"
+      "canonical_sha256": "4ec623c40a1d12f5ce79a5382a446f7b0811d519c77a267912923e7ff85747d5",
+      "german_sha256": "3474f29f3e269694b516ed0c8ec7eaa19ac6636fa05c09de60e2178fb32de326"
     },
     "contents/sections/am_2.md": {
       "sha256": "40b94437a8399d79f813cc88ccbe463d218c815f1662b2bebbc51c8a3bfa6933",
@@ -17895,13 +17895,13 @@
       "german_sha256": "87792209b0af817c5059ac613dd4bdbd4b84e4669a23bd56c45a275b9f71e339"
     },
     "contents/sections/experimentelle_studien.md": {
-      "sha256": "ec53b1f728cbd9c7fe84e74998d271a76323429703c5a7738d348001ea4445b3",
+      "sha256": "c3ae31be4382850c52027588f34caac37a4efd7f19ce3670de70b6ebed3ad22f",
       "object_id": "sc_18fadf1cf0a1",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_18fadf1cf0a1/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "ec53b1f728cbd9c7fe84e74998d271a76323429703c5a7738d348001ea4445b3",
-      "german_sha256": "5cc7bdab1d8a770d61af24db5e2f7d786c21ec7abafd789ba1a6c07b31895a72"
+      "canonical_sha256": "c3ae31be4382850c52027588f34caac37a4efd7f19ce3670de70b6ebed3ad22f",
+      "german_sha256": "060eb543400c942f1acd08919ea167a5ccd136047b4755f27dc3deaf73036a38"
     },
     "contents/sections/ueberlagerungsempfaenger_einfachsuper_2.md": {
       "sha256": "e39f2e818ca0be03b426efdc7382540cf004e3cfee6a79a8b4bbf9054bdecad2",
@@ -17913,22 +17913,22 @@
       "german_sha256": "ae9cacd0f7ddcb49ca637daf3db28fc0f4671798254a6e354cabe637d25a9a1a"
     },
     "contents/sections/N_Ende.md": {
-      "sha256": "91fa8d60f75e5d248e69eb99ce885a9effa593755a883537ef07a6a11a490edb",
+      "sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4",
       "object_id": "sc_0a9323bdb8e4",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_0a9323bdb8e4/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "91fa8d60f75e5d248e69eb99ce885a9effa593755a883537ef07a6a11a490edb",
-      "german_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0"
+      "canonical_sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4",
+      "german_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea"
     },
     "contents/sections/bandbreite.md": {
-      "sha256": "137b66665c1916c0c587409e4311848ad8ca5bad0ae8c01d51f17e622493a689",
+      "sha256": "b7ef2f23a0835e3eafecaa4978c67076fac13733277f1a671b515905c7524668",
       "object_id": "sc_1e9a2f2b3df0",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_1e9a2f2b3df0/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "137b66665c1916c0c587409e4311848ad8ca5bad0ae8c01d51f17e622493a689",
-      "german_sha256": "52efefd52cd24dd1c42cc765d05155036ab61bf73cd87961fc02d22748e35e9d"
+      "canonical_sha256": "b7ef2f23a0835e3eafecaa4978c67076fac13733277f1a671b515905c7524668",
+      "german_sha256": "8380ff1ce4286939cef3a2e4adfbeb9f13e4b85c74b9a48859c46d0d894dc3a2"
     },
     "contents/sections/swl_betriebsbeobachtung.md": {
       "sha256": "65c7f92186efdb8e5003f14f4e07797392e73c2a75e07c4cc7e191758643a111",
@@ -17985,13 +17985,13 @@
       "german_sha256": "393311dc57aeaab16bd2a5d459fa7117414d446711af8b572c9e34b3ee428377"
     },
     "contents/sections/satelliten.md": {
-      "sha256": "a18501b6b636bb509507412756f6be5f99076ea89c35da4cea8c2ea56312232d",
+      "sha256": "86a960ddbd0b367e1a319b1334c54f9e098ceb1cbc858d187f99777674ee5990",
       "object_id": "sc_0d4fae529847",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_0d4fae529847/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "a18501b6b636bb509507412756f6be5f99076ea89c35da4cea8c2ea56312232d",
-      "german_sha256": "0efa9ebe0554c27c024208d44d8c6866abf6dbc298bfd4b90492c847049f4515"
+      "canonical_sha256": "86a960ddbd0b367e1a319b1334c54f9e098ceb1cbc858d187f99777674ee5990",
+      "german_sha256": "096bb4f0f410b21b4e15bb6733c0740d8dfda25ded3d7cde089d6553717ca608"
     },
     "contents/sections/rufzeichenzusaetze.md": {
       "sha256": "d0eab07ed618a7418cf81e38c4fcee13c4afd798cb2d9f6a305d0b3a4b0a1764",
@@ -18057,13 +18057,13 @@
       "german_sha256": "99c48c3302e5da3f44a1b0737bef394c16fc8ddfd53e58b830a9b1603d67f9ea"
     },
     "contents/sections/dezibel_2.md": {
-      "sha256": "a6e0f209516f441680fc2552499988053d27f747722993abf06c2ddcda299f69",
+      "sha256": "816d6facde05982f60a4e5e66a9799c5c19f6f0a65d766a3fab43fa923baa9dd",
       "object_id": "sc_cd63d7dcbb77",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_cd63d7dcbb77/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "a6e0f209516f441680fc2552499988053d27f747722993abf06c2ddcda299f69",
-      "german_sha256": "bf83e6db02ef5c4396bc42d0479d661039d1a084a26972d92feabbedf1155ca3"
+      "canonical_sha256": "816d6facde05982f60a4e5e66a9799c5c19f6f0a65d766a3fab43fa923baa9dd",
+      "german_sha256": "b41766a82540e4e758d750167a5b7e5424447034c41eab038de9a765189871d0"
     },
     "contents/sections/oszillator_gpsdo.md": {
       "sha256": "84a419cfcc942bb73dc2a9396a624a6bf982743f2d9d017c5cd0672953b5b68b",
@@ -18210,13 +18210,13 @@
       "german_sha256": "5216e3f18aabe29c4c5cb3593cfdc06d717c6858018bd346c4a8c21469030c32"
     },
     "contents/sections/qsl_karten.md": {
-      "sha256": "78e845216f119e1ba9dd176bbdb48c1b11be4503c7ebc270087be6eb3fcc89d5",
+      "sha256": "dd8fd7749746514111fbba50a53164896f8be74c8aa4db87c019189306e03f79",
       "object_id": "sc_50a407d84c1d",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_50a407d84c1d/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "78e845216f119e1ba9dd176bbdb48c1b11be4503c7ebc270087be6eb3fcc89d5",
-      "german_sha256": "5900a4c4a0d625af6f824ad1bc0e21afe52566e42e9841b856b5e39c7702733d"
+      "canonical_sha256": "dd8fd7749746514111fbba50a53164896f8be74c8aa4db87c019189306e03f79",
+      "german_sha256": "2137bba432fbf0cfd0a40991243fdb4b85017b8528701a2c2d1ccba552b27252"
     },
     "contents/sections/swl_erste_empfangsstation.md": {
       "sha256": "02c199e670f9815a8cc38c124e4142a3713db65b0ed6c64f172668a4eccba52a",
@@ -18237,13 +18237,13 @@
       "german_sha256": "d4967a69974128420836515d395b19e07a58f03221fd8d455376750b72a7e1e6"
     },
     "contents/sections/dezibel_1.md": {
-      "sha256": "388d13c0e8fe4e8f7f6a82c8d0b931d2d9502e31d07243b4c28aac23a5c752fa",
+      "sha256": "e2e4b1e28ad1545b5f046d74f0ceff6ed030816b3fac485a8c60bbbc12693f62",
       "object_id": "sc_84a2347577ea",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/sections/sc_84a2347577ea/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "388d13c0e8fe4e8f7f6a82c8d0b931d2d9502e31d07243b4c28aac23a5c752fa",
-      "german_sha256": "53c7c6d68e31e574980e24a34bdbf2af0453c2b7dba5bd6827f9d1c3e638e50b"
+      "canonical_sha256": "e2e4b1e28ad1545b5f046d74f0ceff6ed030816b3fac485a8c60bbbc12693f62",
+      "german_sha256": "206847f8c33771d9b28fa3364669928a6df820e6b7a48754c765ca5eae71cd3d"
     },
     "contents/sections/rst.md": {
       "sha256": "f380a13fbee3f50335fd869efaf004602cc7af2352364b25c9d58808153657e5",
@@ -18399,13 +18399,13 @@
       "german_sha256": "5c18d8d060301460e9a89c479b7f936d84dbd3b107ee3487ebbb76ecfafe2d6c"
     },
     "contents/slides/sprachsignale.md": {
-      "sha256": "22ee3748115603b4f65be490d0d373de955d8962c552fadf4ecf7d0dd3787b7e",
+      "sha256": "3898e4d498357b485c43df85d0b0778b1d5e31bc61b185ed9a4571846704c1e1",
       "object_id": "sl_7beb5fc56e17",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_7beb5fc56e17/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "22ee3748115603b4f65be490d0d373de955d8962c552fadf4ecf7d0dd3787b7e",
-      "german_sha256": "902e28677c0668adc3fdd206baf5bd9c9f3d3dfa0f8129acb23023653f1548ad"
+      "canonical_sha256": "3898e4d498357b485c43df85d0b0778b1d5e31bc61b185ed9a4571846704c1e1",
+      "german_sha256": "f519c62ec489062c17e1f251e1b24fd2a9d55b2e2262b6352ef0a5e52ca4c32c"
     },
     "contents/slides/pileup.md": {
       "sha256": "425d57ea1316d6a3f052734dd39534859c4a9251f9ba10353ae79d270cdad06a",
@@ -18471,22 +18471,22 @@
       "german_sha256": "fc69d561c2787f5806b8c5c12451c11dfe643843f43fc77eb7393bbd48ba69bb"
     },
     "contents/slides/diode_1.md": {
-      "sha256": "3f333bb5c77f63af6619cdef4e00ce4d677b7f10d389cb5c2a26211346ec6b33",
+      "sha256": "ad7d41c9a52e0a4f1f302ff2c77be99775390150ee486cb47f0faaacbbcabd5b",
       "object_id": "sl_cd811d3f78a1",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_cd811d3f78a1/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "3f333bb5c77f63af6619cdef4e00ce4d677b7f10d389cb5c2a26211346ec6b33",
-      "german_sha256": "7eaa8bbafcaa908160fb846374d8f36d150511e253654211f54407f6449acf1d"
+      "canonical_sha256": "ad7d41c9a52e0a4f1f302ff2c77be99775390150ee486cb47f0faaacbbcabd5b",
+      "german_sha256": "b75d811605568ed573d94b6d6df083d67c4dfe1ee79bfa28b41579f36514d5b1"
     },
     "contents/slides/elektromagnetische_vertraeglichkeit.md": {
-      "sha256": "7a8752476f0007689e95b1b6a4f65ce60122f07d39d7288fa00ffa968140629c",
+      "sha256": "ae5abd236d394739929fb4279e1c1add9094f4cb68ba1bd9d1e5e036e51595f9",
       "object_id": "sl_d3801b9b3f97",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_d3801b9b3f97/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "7a8752476f0007689e95b1b6a4f65ce60122f07d39d7288fa00ffa968140629c",
-      "german_sha256": "f03e14eac30d1f4394fed3888b4338bdd11b125bfe3e0b92f7d2c644900717b3"
+      "canonical_sha256": "ae5abd236d394739929fb4279e1c1add9094f4cb68ba1bd9d1e5e036e51595f9",
+      "german_sha256": "49390a611851507a41755c8eb40b88ab2b54d13ac78d42ea11951c9dfecff6e9"
     },
     "contents/slides/statische_aufladung.md": {
       "sha256": "6f54e671040431d57291ff4ae2ef4cbd8850200485ec5a504a90f369ad79cc04",
@@ -18570,13 +18570,13 @@
       "german_sha256": "880ec6ddab53b45de5f48fd07af33605d812252f95eb6b6a705645fb21e48e9d"
     },
     "contents/slides/batterien_und_akkus.md": {
-      "sha256": "09fea07e877828027691e41a18c9b3e1740d9626841ac9698ec1e8cd732e0602",
+      "sha256": "b62f412b7dad1d7b3affe8a77cd03cf15376852b8088110f8d87c02e0b07fac7",
       "object_id": "sl_bb865457964e",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_bb865457964e/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "09fea07e877828027691e41a18c9b3e1740d9626841ac9698ec1e8cd732e0602",
-      "german_sha256": "2360690a2822c9c53af957ebfb75fec8a7396680eea90e5ead38c5a90746e1c1"
+      "canonical_sha256": "b62f412b7dad1d7b3affe8a77cd03cf15376852b8088110f8d87c02e0b07fac7",
+      "german_sha256": "a16c97f4d1b6ae48c58d5f2c31e7d2be852d74d2d3a9ff30675a1c8c76e53346"
     },
     "contents/slides/swl_ionosphaere.md": {
       "sha256": "cf33b46175df2444da15020735e1869b446ddfb5778519b6a46d59d22e0c12f7",
@@ -18678,13 +18678,13 @@
       "german_sha256": "ec5835243d6bc6f2333824cf6cd2fcb479be8ff2ab555a2150b73b5b503cd746"
     },
     "contents/slides/linkstrecken.md": {
-      "sha256": "fda696f81426c43bae51e0141b80c018f771d60c4a9e6f6b19b61a49194df8ea",
+      "sha256": "fd6ebb1cadb7f258d3fca81d3df048c45f85c32d465c05218ef165590fb9e077",
       "object_id": "sl_4af7ceb4b342",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_4af7ceb4b342/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "fda696f81426c43bae51e0141b80c018f771d60c4a9e6f6b19b61a49194df8ea",
-      "german_sha256": "6b9e4958328b1104562d8eb9997a41803d677095289f5dfe7f129fc8daa79f3b"
+      "canonical_sha256": "fd6ebb1cadb7f258d3fca81d3df048c45f85c32d465c05218ef165590fb9e077",
+      "german_sha256": "dd9410be6c093041829135dc25d615867b7b957c179da8c2ffd1788f2283d3bb"
     },
     "contents/slides/notfunk.md": {
       "sha256": "7a3bfd17a5e94f4e96ee521339835180e9dee752bb478d49d9cc95e084ab40e4",
@@ -18777,13 +18777,13 @@
       "german_sha256": "116f38bf5893df1cac46d82c2bdd98b2b044e6ac217011cfc876b5891ff60897"
     },
     "contents/slides/morsetelegrafie.md": {
-      "sha256": "07790e232e4952a268e39c2f95634963c1f91ad975fb1bf8b503dccf0c0b11c6",
+      "sha256": "fd7da23fb91a715a84c0b06289cfeff16d34190f7479275562f6507058cdaba1",
       "object_id": "sl_751533fb1c27",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_751533fb1c27/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "07790e232e4952a268e39c2f95634963c1f91ad975fb1bf8b503dccf0c0b11c6",
-      "german_sha256": "179f8a3a84bc5dd48d91a0b46c6f906feca1ed56e2604989e53be2f9f96fd4e8"
+      "canonical_sha256": "fd7da23fb91a715a84c0b06289cfeff16d34190f7479275562f6507058cdaba1",
+      "german_sha256": "3e116e8fcc24467831f961031758fc2e93b98f56bfd03a09e2cc8cdfe1f35a9b"
     },
     "contents/slides/frequenzspektrum.md": {
       "sha256": "a8513dabac65bbb1c50f02a837ab7e7d2428241526a07259d3035602997d21bf",
@@ -18885,13 +18885,13 @@
       "german_sha256": "547f31edfb9b8596c820271bae9131488bd927a26bd1fe2879c6a0ed62b39482"
     },
     "contents/slides/dummy_load_2.md": {
-      "sha256": "75d4266922d70ea0fa167959ad5864b1592d555b2b050926923a856c1c68ac9b",
+      "sha256": "bebacfe5b1002b0fa636942908756e2b52b26cfa6938c9cf6617da8409ced0d5",
       "object_id": "sl_fe3d7ff9a429",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_fe3d7ff9a429/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "75d4266922d70ea0fa167959ad5864b1592d555b2b050926923a856c1c68ac9b",
-      "german_sha256": "33097978146aeed41908a71cfa19e59a4b8591e2731073d6cb67b60794efe5e0"
+      "canonical_sha256": "bebacfe5b1002b0fa636942908756e2b52b26cfa6938c9cf6617da8409ced0d5",
+      "german_sha256": "c6a5ecfdff0098edb3ad03a67b2b5bf521014382bffa64dec8cd7041ff893fed"
     },
     "contents/slides/sprungdistanz_2.md": {
       "sha256": "350519793a4a133923375f4e837f97010fecc9a73ef6c0dd61fd0b83280d1837",
@@ -18975,13 +18975,13 @@
       "german_sha256": "414a1694f2ce8c8f8e8f6c3e14b60ab0d16f2740676ef1bf21763ca4c7537064"
     },
     "contents/slides/stoerungen_vermeiden.md": {
-      "sha256": "c91e65c370f49e5f7aa49ff335fc208e7b32da48c5aeac876fa21e0c142f3fb2",
+      "sha256": "aeb561c54dac29fd7b1575592913522ebed756736876debef04b0d3e751ffd7d",
       "object_id": "sl_a9f42ab1d02a",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_a9f42ab1d02a/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "c91e65c370f49e5f7aa49ff335fc208e7b32da48c5aeac876fa21e0c142f3fb2",
-      "german_sha256": "2d5f8146c2ee63ef535fb793878a7edfbd5de885f7ff07c81d87da3a990557b7"
+      "canonical_sha256": "aeb561c54dac29fd7b1575592913522ebed756736876debef04b0d3e751ffd7d",
+      "german_sha256": "235ddbd518d518ee3b101831996f74536303d211a0e8b33936b95497678cc8fc"
     },
     "contents/slides/aufbau_empfaenger.md": {
       "sha256": "c31079eb48b8a85a0f194dabbc23017718e3438778b35988743c9f487450ef9f",
@@ -19092,13 +19092,13 @@
       "german_sha256": "26c1b83b6ffdfd1329e0a72735b5c6bb817e666bfc7ed8f2b157cab3e91f274c"
     },
     "contents/slides/unerwuenschte_aussendungen_3.md": {
-      "sha256": "a6894a8c768b71cb5ae2359a91dcf1f550e497c75007f4eed9eec8277c4bfd45",
+      "sha256": "285df5f1c986a1172d7db49d07f710a9cb16f60ee9e15555336bb5d4d1890568",
       "object_id": "sl_94ffdf22d6e6",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_94ffdf22d6e6/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "a6894a8c768b71cb5ae2359a91dcf1f550e497c75007f4eed9eec8277c4bfd45",
-      "german_sha256": "8bfc6fad7fb069112be603dd4dc78f1a4900b502695a56a43e38f41e96cc6bf2"
+      "canonical_sha256": "285df5f1c986a1172d7db49d07f710a9cb16f60ee9e15555336bb5d4d1890568",
+      "german_sha256": "420909c6b2116c7278d97adcd5ba57a2bf764bc972ae0de8bd8ffeeacf5456bb"
     },
     "contents/slides/vox.md": {
       "sha256": "627edf4bb0ecabf0942246b8941e30556a85c517544119c1e4926828cfbebcd6",
@@ -19362,13 +19362,13 @@
       "german_sha256": "7c7f5808499bd414e1f163e682c5980d1c5c9b02d13433d5a0b960e8b731c4fa"
     },
     "contents/slides/satelliten_2.md": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "c05296cfea3839f40a22c85e2a240c9dc106e7397dc3522b68bb42566be459a2",
       "object_id": "sl_b3d77f2d9e31",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_b3d77f2d9e31/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "german_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "canonical_sha256": "c05296cfea3839f40a22c85e2a240c9dc106e7397dc3522b68bb42566be459a2",
+      "german_sha256": "a0129b22975dc5df873df618777e9b55505c0c662d285d3dbb1302b624a7ca81"
     },
     "contents/slides/moegel_dellinger_effekt.md": {
       "sha256": "a0071b20feb34fcbdd3b2822ce663d3a9a65c40949abfebc51377dbab56fd1f0",
@@ -19380,13 +19380,13 @@
       "german_sha256": "b2afe214d2f8fd322e4b8320b544092863745123f868ab2d889874dd91ba6fc2"
     },
     "contents/slides/binaer.md": {
-      "sha256": "2a8bc39cab4948b37c25c7ec90b1b778c7585f38b2831b9f7bca7bbcc5d7f81b",
+      "sha256": "7d52c21b575e4a32447079f364b555beabd5bda9a83799d2cce9492155d009b6",
       "object_id": "sl_3fc1e94e6b83",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_3fc1e94e6b83/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "2a8bc39cab4948b37c25c7ec90b1b778c7585f38b2831b9f7bca7bbcc5d7f81b",
-      "german_sha256": "d7584411c9be55d0e28507a87ceb500c668067933b22bf7f8d1ea2214cb943cc"
+      "canonical_sha256": "7d52c21b575e4a32447079f364b555beabd5bda9a83799d2cce9492155d009b6",
+      "german_sha256": "5160dae090d55825aec6e04f5af8ebdf465151824f963d7cedf292c43f47325e"
     },
     "contents/slides/swl_relais.md": {
       "sha256": "94bef543254cb95e70d59b571fb4be989e9d04889c25a10d21d1f90b4bd836cf",
@@ -19452,13 +19452,13 @@
       "german_sha256": "327fb6cb39f2e202d680846a47dae3f4ab299318f75137421cfaabd47434017c"
     },
     "contents/slides/funken_im_ausland.md": {
-      "sha256": "6d2d6abe7fbcf36f2f236f5fe5ade2c48e2d6f70bc2b77936553a6fecf1c8645",
+      "sha256": "eb90a0ab89d1509e717846fcb91e0103f7ec80e398e369c48ebc4007e76f25a4",
       "object_id": "sl_04458f3f405d",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_04458f3f405d/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "6d2d6abe7fbcf36f2f236f5fe5ade2c48e2d6f70bc2b77936553a6fecf1c8645",
-      "german_sha256": "66edcfdce0f107941060ea2be4b753935ed6085515b650d452416f7c3c05b06f"
+      "canonical_sha256": "eb90a0ab89d1509e717846fcb91e0103f7ec80e398e369c48ebc4007e76f25a4",
+      "german_sha256": "1917ef5f49fa726ab71affcb5d03073684a1779d8ad26ca46b89a5f41941ca2e"
     },
     "contents/slides/oszilloskop_2.md": {
       "sha256": "d425d8454379b52548fe1db5040929f8156a7184579ef5958aa47d2142798c55",
@@ -19659,13 +19659,13 @@
       "german_sha256": "4a209c18653ab87a029cbd8419c27f9da47949a76bd99283c285313e3f2671c4"
     },
     "contents/slides/transverter_2.md": {
-      "sha256": "bd3386a2f141dbba4847251c78c782e1d9b1b6cd22450185228b37f93e9e7984",
+      "sha256": "c35513881cacfa1d66a727bb577ef961774722396d7c4d2d8ec0e4922e84bfbb",
       "object_id": "sl_e4c1a5812476",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_e4c1a5812476/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "bd3386a2f141dbba4847251c78c782e1d9b1b6cd22450185228b37f93e9e7984",
-      "german_sha256": "19a04798407c305ad558ed858b95618950d5645e26c419276965652ec0e462e3"
+      "canonical_sha256": "c35513881cacfa1d66a727bb577ef961774722396d7c4d2d8ec0e4922e84bfbb",
+      "german_sha256": "1f752c9b6144ee99121502befedc85e5325a5a02affd409ff916cfb28b602fdd"
     },
     "contents/slides/snr_rauschzahl.md": {
       "sha256": "d5a16c5c68730ecdcc606fd92489d7a692cecfbdbce8970e13ae48451066a482",
@@ -20001,13 +20001,13 @@
       "german_sha256": "4c543ee5fdad48ba05f65a3dec3e9bffafab70fc6eba3e7c16d24af9eddf447b"
     },
     "contents/slides/transistor_1.md": {
-      "sha256": "6a3c20c20b9272cbb27fdec791a1e370ad4723b01dedfdda01965230aeb8e54c",
+      "sha256": "cb4543fc0d9ac807c0b6f421e4f9c41521db0b04f7496d57b0d737340e95e689",
       "object_id": "sl_b306da233088",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_b306da233088/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "6a3c20c20b9272cbb27fdec791a1e370ad4723b01dedfdda01965230aeb8e54c",
-      "german_sha256": "bbf885787881b79036d11564a8e3dbe8cc558a2e61baab137b698a12bb7e514f"
+      "canonical_sha256": "cb4543fc0d9ac807c0b6f421e4f9c41521db0b04f7496d57b0d737340e95e689",
+      "german_sha256": "fdeb10a75b4f395a8c64eeef4b1170c7f2468800e207654417d2a9ba12b86833"
     },
     "contents/slides/gleichrichter_1.md": {
       "sha256": "a0ba0e7c78c3de77afef27caff84e8d51ae3517bc73ff6c7cd1b390f2f6af293",
@@ -20019,13 +20019,13 @@
       "german_sha256": "4092ee85abfc5eed0376b99d0b91c1677a67f9dd9b788d4aa9a1f1c5f93ad624"
     },
     "contents/slides/stoerungen_elektronischer_geraete_1.md": {
-      "sha256": "3ae2426a8d18518913a203433ad7a9f92098ce03899160649f5bb6d434fe72f2",
+      "sha256": "0ec597a8b8e7d197aec73ccd7f917f17cc58625f3e7a4414f7484531cb04090f",
       "object_id": "sl_a2a62e447c6b",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_a2a62e447c6b/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "3ae2426a8d18518913a203433ad7a9f92098ce03899160649f5bb6d434fe72f2",
-      "german_sha256": "3dcc79d63c07bd4c633eec470fb9a3d1b9b7cc3d5da7e4f1f7c15a22d610c937"
+      "canonical_sha256": "0ec597a8b8e7d197aec73ccd7f917f17cc58625f3e7a4414f7484531cb04090f",
+      "german_sha256": "12a34c8884ab8ebc5e9a0e14074f6fd8fc75adbe2f17999adc7bdc6e88474f6a"
     },
     "contents/slides/troposphaere_2.md": {
       "sha256": "b6afc3adddc834b0a24c57d60c6cb333610f4a1107a6c9dfb0919525bfb374e6",
@@ -20235,13 +20235,13 @@
       "german_sha256": "b117ca74bb409e4de3eedfc56d567f2365520f8a84ccff062260e9d6bc563854"
     },
     "contents/slides/paketvermittelte_netzwerke.md": {
-      "sha256": "367f78852264966f975f3a09c3e7a7f3ab7e28173fc8ba8904663bda7fd5a5d1",
+      "sha256": "b086bb20fe92d19982d04e3c8793cfa0ba284e5571cfcf99bbec8f4356adeda8",
       "object_id": "sl_4784837f3a1b",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_4784837f3a1b/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "367f78852264966f975f3a09c3e7a7f3ab7e28173fc8ba8904663bda7fd5a5d1",
-      "german_sha256": "f96b152407b9e3e126b1e45e4c9ad7e06cc0d0bebbab9d8b3863be53d0bc41d0"
+      "canonical_sha256": "b086bb20fe92d19982d04e3c8793cfa0ba284e5571cfcf99bbec8f4356adeda8",
+      "german_sha256": "1b1d1d71cce4cf921257404013a0aea2aea84d1e8a0301dbcefca0d1b8ab04ac"
     },
     "contents/slides/strom_spannung_messung_3.md": {
       "sha256": "0c0200e6c591209c0359c9a7819f59b49a1c08fc60d582b555c47bea56484fb8",
@@ -20343,13 +20343,13 @@
       "german_sha256": "d75505c451ac51b4d213b2e6e790bd5632f5ec304e089cd7d2c4b76e256ced4b"
     },
     "contents/slides/spitze_effektiv_wert.md": {
-      "sha256": "3e368f7f7b48dde3a596d5e7d15c5490581f577f030ada91093680384093ea62",
+      "sha256": "3d7654b91c8cbbab28a4bbedd06d130e9bfa3006ddfc2053f143fdd7fb6b25f2",
       "object_id": "sl_b65d815d0e80",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_b65d815d0e80/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "3e368f7f7b48dde3a596d5e7d15c5490581f577f030ada91093680384093ea62",
-      "german_sha256": "af157c2f97402c34e6a4af6a8983e4e3294d8f160cad7bafc5d64a7fb20c16f0"
+      "canonical_sha256": "3d7654b91c8cbbab28a4bbedd06d130e9bfa3006ddfc2053f143fdd7fb6b25f2",
+      "german_sha256": "4a98059603e608cc657c6e0c8e6ad3bfc2366c3fe4b4267e746dccaca7620abe"
     },
     "contents/slides/wasserfall.md": {
       "sha256": "efef4fbb64053f4b4367c980ea072711f1f86a4686e421ddcd333012211baece",
@@ -20415,13 +20415,13 @@
       "german_sha256": "674a8194057155e73af3e63f40526c8c4c971de85047466d43eaf2273e03d3b3"
     },
     "contents/slides/digital_voice.md": {
-      "sha256": "d94d90ef2e720d71a27ec4c367a84aa9a34c3a35196621cd3cebf5c5cc497364",
+      "sha256": "890c191fe75811e1664861d49d1395df9b0dead4ef0a6e289c8f31f8f146c8a3",
       "object_id": "sl_22f0aee888b5",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_22f0aee888b5/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "d94d90ef2e720d71a27ec4c367a84aa9a34c3a35196621cd3cebf5c5cc497364",
-      "german_sha256": "e9c9f528dc00a0f23326928740dc597901fe6b61c2fa9a882a7f75f15ad0ea31"
+      "canonical_sha256": "890c191fe75811e1664861d49d1395df9b0dead4ef0a6e289c8f31f8f146c8a3",
+      "german_sha256": "6a1eda0eee01590f0d792374d872586488b20629b2add4544289e39704aa8f01"
     },
     "contents/slides/remote_stationen.md": {
       "sha256": "9b8b3314b7eb7d408198a45f8593b2949b94a69d800bf8053bf9bc523fa82613",
@@ -20487,13 +20487,13 @@
       "german_sha256": "1887cb0890925780fbcce23efc32a3bdfd006b7fd3c21eacaf24c33de15c967a"
     },
     "contents/slides/exterritoriale_stationen.md": {
-      "sha256": "a6df36872cf3aedb2072b0eb226d2fba847ecec655f35f6a0cf1b4394667a7c2",
+      "sha256": "50ab9c3fe28543610aef371bb0dcf72b57994d9d56fdedeb2010fa09d6097888",
       "object_id": "sl_936662286287",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_936662286287/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "a6df36872cf3aedb2072b0eb226d2fba847ecec655f35f6a0cf1b4394667a7c2",
-      "german_sha256": "ab9ec51809b5f5e611dcbc4e908cd047e01c953223bea9f5af5010263dca12df"
+      "canonical_sha256": "50ab9c3fe28543610aef371bb0dcf72b57994d9d56fdedeb2010fa09d6097888",
+      "german_sha256": "5775d08d0a86bb3aab18dd7bb668e0198a122fb1c9e6545678bd5bc5a3848739"
     },
     "contents/slides/oszillator_schaltungen.md": {
       "sha256": "b9e520f191f5c10d46ce585a8ec7871c2eff1fe878d24b5deae2c9063cd50ab3",
@@ -20775,13 +20775,13 @@
       "german_sha256": "7d664f6dd42d423bc9e250164f5e9c83f7da815b3e7d16e68abdc7c284f5f990"
     },
     "contents/slides/internationale_landeskenner.md": {
-      "sha256": "4e67aa010966d3d55058dc43034e3005081a572bd66c5ef54125113b898cdbe8",
+      "sha256": "9948066bdacac072897f7dc9e4f019a16615f202dc50dc86ef4da1179b7e3617",
       "object_id": "sl_a514bfc28558",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_a514bfc28558/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "4e67aa010966d3d55058dc43034e3005081a572bd66c5ef54125113b898cdbe8",
-      "german_sha256": "16a58662f383f8535c2a0a5aae9a7f342076ab7f84f8b3f9ad72e9400000c077"
+      "canonical_sha256": "9948066bdacac072897f7dc9e4f019a16615f202dc50dc86ef4da1179b7e3617",
+      "german_sha256": "aa783bcf7b1e994cc190a5550a025b5bd79ce27ad202c5679a5216df70d6ffd1"
     },
     "contents/slides/sporadic_e_2.md": {
       "sha256": "d0cf2ea2739ce77ebb13485263e57ea023fa5a939224ca58fbefdd771dbc5afd",
@@ -21018,13 +21018,13 @@
       "german_sha256": "50512840ca8d67532b2879efb12f73d3be8416303d532f104ad9c9b42a6b5426"
     },
     "contents/slides/fm_3.md": {
-      "sha256": "445439026bea72511899d6261e380f4eb2116e45cbe8d937326a2eb4958ae9a0",
+      "sha256": "17ae70d20d3d3df3efd415ba96c44832f8b04234bec9c7c70e438f3cfc2be2b1",
       "object_id": "sl_06514b6b77bb",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_06514b6b77bb/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "445439026bea72511899d6261e380f4eb2116e45cbe8d937326a2eb4958ae9a0",
-      "german_sha256": "c03f0eaaea5b60f10799ab50d9c763b9f809ee6363511ad4b8270055e5b84248"
+      "canonical_sha256": "17ae70d20d3d3df3efd415ba96c44832f8b04234bec9c7c70e438f3cfc2be2b1",
+      "german_sha256": "f9a17435ef39e9d4d19643a1223c7e86feae1e40f1f1c1e3630adb02343dd98a"
     },
     "contents/slides/spannungsstabilisierung.md": {
       "sha256": "a6f465c11c650204ef27b66430742dc5647bf10d31be27ab1abe76d5857362a9",
@@ -21045,13 +21045,13 @@
       "german_sha256": "70227b2226a0a8a169c2e474fd1873765d548549befb06cd19c0a1d2987bd9ec"
     },
     "contents/slides/unerwuenschte_aussendungen_1.md": {
-      "sha256": "424ac7b4dc89dd6925bb47dcda2854210793aa6b28f6c09f2dd2dbb60efa6a71",
+      "sha256": "16efa85e2c65c2cda92d7428b084f2c0d299f089527cf65c152dd48424369149",
       "object_id": "sl_1f8d7c8aec73",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_1f8d7c8aec73/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "424ac7b4dc89dd6925bb47dcda2854210793aa6b28f6c09f2dd2dbb60efa6a71",
-      "german_sha256": "01b37bae672f851cf3bcb5bec62ff1db796f0ce10dacb49c0418d323b7148ad0"
+      "canonical_sha256": "16efa85e2c65c2cda92d7428b084f2c0d299f089527cf65c152dd48424369149",
+      "german_sha256": "ba42d0c1ed3d22cb95532f2f7167e9cf83027faa8650e4475bf6800a5d05c35f"
     },
     "contents/slides/uebertragungsleitungen.md": {
       "sha256": "163c0a225ae24954b8a41445bae8ba8cfbc9bc205ca30daf83f406450a555a91",
@@ -21189,13 +21189,13 @@
       "german_sha256": "9e34f138148ac550e71630da6ca14394b161bb8545d8614ec2103ed829e09e18"
     },
     "contents/slides/ueberlagerungsempfaenger_einfachsuper_1.md": {
-      "sha256": "1d9a534e036d09621d02fb154bfbef798d65f33380f1adf32e25e1add3838439",
+      "sha256": "871feff02af7382fd2b1d1b37e1633a010b077e6fdc604f1d74f2b91059d75a6",
       "object_id": "sl_08aacf0082a0",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_08aacf0082a0/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "1d9a534e036d09621d02fb154bfbef798d65f33380f1adf32e25e1add3838439",
-      "german_sha256": "320b84d251d59582f7178caf15308795e542d063e1bf8f0355b3db4edd6a6204"
+      "canonical_sha256": "871feff02af7382fd2b1d1b37e1633a010b077e6fdc604f1d74f2b91059d75a6",
+      "german_sha256": "c97368598bbf88442527700ce98d3b9d1a1c98efb7371c7b77c9155f76f17664"
     },
     "contents/slides/scatter.md": {
       "sha256": "52dea5127c820a4385cc6eca34610a75d5fb5b0745c713e8c2b54e0a17daf0fb",
@@ -21360,13 +21360,13 @@
       "german_sha256": "f85141766f3837f4dd926290ad9d2ff3b045dfc7334a62632ec57042840f904d"
     },
     "contents/slides/recht_zum_selbstbau.md": {
-      "sha256": "38095b822c3dca16747163f106ade071a2d6c808e394c486360ff16cf01d46bf",
+      "sha256": "5e76a128e11b73a6881c0b8af64d8e5f96daeff6e80af1e041de92cdf73c9868",
       "object_id": "sl_b33d68600d42",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_b33d68600d42/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "38095b822c3dca16747163f106ade071a2d6c808e394c486360ff16cf01d46bf",
-      "german_sha256": "a839d396c55d649add51751c47447ccbd7f845a4514d9b425978cc96196ee44e"
+      "canonical_sha256": "5e76a128e11b73a6881c0b8af64d8e5f96daeff6e80af1e041de92cdf73c9868",
+      "german_sha256": "1d5b31cbebfdc9cc5e06323e2c86b4237523b127e34965dd790970743fae44fe"
     },
     "contents/slides/steckverbinder_sma.md": {
       "sha256": "abda53705515e3b476d6a3a1e47c9329be699e6b7842715b6965a6145310be93",
@@ -21378,13 +21378,13 @@
       "german_sha256": "b8b68002a403c0043dfeb5d8ef6a70d34db3595e8b5caaacc1d77ecf97a10412"
     },
     "contents/slides/schwingkreis_1.md": {
-      "sha256": "ca9c4b8ab34b9ba468aa9ff87a902d1656020c250de3331d1e4f303e4bd0b4ac",
+      "sha256": "bd4b948be3acd35bb467c3efc6c1f061945ac6959d366aaf5268af11c5296fe7",
       "object_id": "sl_b293fb5e01bc",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_b293fb5e01bc/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "ca9c4b8ab34b9ba468aa9ff87a902d1656020c250de3331d1e4f303e4bd0b4ac",
-      "german_sha256": "b7a39581c093626cb0a87062d14dfa50fa4c82b4fed85aee6831008797237e1a"
+      "canonical_sha256": "bd4b948be3acd35bb467c3efc6c1f061945ac6959d366aaf5268af11c5296fe7",
+      "german_sha256": "3c16a1b3ba4746e7c61b6befb3c455f4c03af893b38513b8633659cb56870dac"
     },
     "contents/slides/abtasttheorem.md": {
       "sha256": "9231307537a68dbad42e23fdb23e469873f729d44b7bc324b7dcddd88cfcf6df",
@@ -21396,13 +21396,13 @@
       "german_sha256": "de007f9af3eb83225430ad7c630b2a42ef94eace276a3b05e2bdce855eabb081"
     },
     "contents/slides/sicherungen.md": {
-      "sha256": "b7542051c35a39200ebe9adbd8038bf1c93771c86bb393b3a1bc5a008ab8df85",
+      "sha256": "65003591c190d23db7021ff02abedb12dc508c3b7f7618a4c67c0ba04ebbdf5e",
       "object_id": "sl_cba72a5f3a46",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_cba72a5f3a46/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "b7542051c35a39200ebe9adbd8038bf1c93771c86bb393b3a1bc5a008ab8df85",
-      "german_sha256": "4a5d98bc5087e6ee645404c189d37057024b7a29540d5871f8e0b24e9a7466b1"
+      "canonical_sha256": "65003591c190d23db7021ff02abedb12dc508c3b7f7618a4c67c0ba04ebbdf5e",
+      "german_sha256": "000982332bb0a5b4273a9a9ee0d5c33ec8841e93121c59c9b2c4165c39d72e29"
     },
     "contents/slides/agc_1.md": {
       "sha256": "2d7396c6161a407d76084f83a21410e5df4f5c173cdd46a33af9c21526447aa9",
@@ -21603,13 +21603,13 @@
       "german_sha256": "ed5ce9ed35fafeb87d572bd3b07ef17e084458b5137a1ba9cd2194e98fb9ef37"
     },
     "contents/slides/experimentelle_studien.md": {
-      "sha256": "a38224b33cd5016e978926b23dc2d7be7a437c37458a599648a7607f0b0c347d",
+      "sha256": "110bd4c22c4b697755bc74b90ad0b82a88ff9fe8cfa0c0450cee0a3e2610fc85",
       "object_id": "sl_0cf718c00e2a",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_0cf718c00e2a/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "a38224b33cd5016e978926b23dc2d7be7a437c37458a599648a7607f0b0c347d",
-      "german_sha256": "ced5a0a9169c0dda88a14da1c6ff490e1689c06d62dab4414af5656c621cb522"
+      "canonical_sha256": "110bd4c22c4b697755bc74b90ad0b82a88ff9fe8cfa0c0450cee0a3e2610fc85",
+      "german_sha256": "df3c06152b5e8bd710a86d7c7bde8382e68add8f188b2fc73ba8df5bff18a2d1"
     },
     "contents/slides/ueberlagerungsempfaenger_einfachsuper_2.md": {
       "sha256": "1313c8ea6c2dc98e7c7cb35d6fea76e3bfccf7379808bb81df0812428c7e5f65",
@@ -21630,13 +21630,13 @@
       "german_sha256": "1afcb1cfc25166e186917ae3f862895b7cc41560fbbcc385d1e5c4977468c12a"
     },
     "contents/slides/bandbreite.md": {
-      "sha256": "aa794c381068e1273790d5da17a9348d149e1be163f38ffffce869bf8e1ed7ea",
+      "sha256": "2a2bee102d1b44339a53524f4c436b3dc41eb0003dc327a4963d87c772e9f718",
       "object_id": "sl_a2ba6f1e7d4d",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_a2ba6f1e7d4d/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "aa794c381068e1273790d5da17a9348d149e1be163f38ffffce869bf8e1ed7ea",
-      "german_sha256": "8950e830011f4c5098e67b9d71f4bbb6e0cb370d95c8f5eefd9b2a4706823d4a"
+      "canonical_sha256": "2a2bee102d1b44339a53524f4c436b3dc41eb0003dc327a4963d87c772e9f718",
+      "german_sha256": "e5c76c113347aae042127688229a21625bb4bc6ef459881c9cb4cfeedfe382d1"
     },
     "contents/slides/swl_betriebsbeobachtung.md": {
       "sha256": "0a66f56baf65fcd38dab659e818974e725768a3704d22896a9fd1017683263de",
@@ -21693,13 +21693,13 @@
       "german_sha256": "a3f29f0aba1675dbaff0c5915de1e65950489346a113b080e962f3beffa518e1"
     },
     "contents/slides/satelliten.md": {
-      "sha256": "2ae07b20db5ad8604e8ee0dfce7cb643b7ae5704641e363c32c15e8de84fc2d4",
+      "sha256": "a189fee84e2ae6909620cd28487af301f96c3d3f138acc69ea6182cd668d85bc",
       "object_id": "sl_263668453346",
       "slot_key": "body_markdown",
       "canonical_file": "canonical/slides/sl_263668453346/body.it.md",
       "export_language": "it",
-      "canonical_sha256": "2ae07b20db5ad8604e8ee0dfce7cb643b7ae5704641e363c32c15e8de84fc2d4",
-      "german_sha256": "fa976f7947cc5cc6f5983c363b06daaa89659686f826b6bf7dfb3fa0b15eaa0a"
+      "canonical_sha256": "a189fee84e2ae6909620cd28487af301f96c3d3f138acc69ea6182cd668d85bc",
+      "german_sha256": "2caa64b4b60837a99ccddd62314fc45d6fd9f111f9f2ca691790a72b5c3c8905"
     },
     "contents/slides/rufzeichenzusaetze.md": {
       "sha256": "e520dd14b8e968f10ccb51994e555a69b9981a4741ae1bb4434fab200348140e",
@@ -23604,13 +23604,13 @@
       "german_sha256": "f81a7e493bc103d8d038d1c9b84a4828473c9fe62aaa01a74ade2b45328c7494"
     },
     "contents/html/spektrum_sprachsignale.html": {
-      "sha256": "b34d44ee69fe415ae0ce70b67d0890196fa02ac7151c22e4b7e24293864e2929",
+      "sha256": "e916f1746c8a9ee238b6e948bb4169bc344c350204fabcb7a061944587961eb1",
       "object_id": "in_93b2a1ea372b",
       "slot_key": "body_html",
       "canonical_file": "canonical/html_includes/in_93b2a1ea372b/body.it.html",
       "export_language": "it",
-      "canonical_sha256": "b34d44ee69fe415ae0ce70b67d0890196fa02ac7151c22e4b7e24293864e2929",
-      "german_sha256": "06b738405bf88ea10aeb8adefa419a7404ca46fa8f72df375a66c728e838a0d8"
+      "canonical_sha256": "e916f1746c8a9ee238b6e948bb4169bc344c350204fabcb7a061944587961eb1",
+      "german_sha256": "18d9736590be4054a99b96ba612f7572fdf894961fcc2275d351bd7da4b5e976"
     },
     "contents/html/applet_nyquist.html": {
       "sha256": "0782580dbfc91c6204c88b04573ffd3025a4606da1cf7b808b5391586ee50df0",
@@ -23929,5 +23929,5 @@
     }
   },
   "baseline_policy": "initial-export.json is immutable; manifest.json records the last accepted synchronization",
-  "last_sync_at": "2026-12-07T18:02:05.972441+00:00"
+  "last_sync_at": "2026-12-08T08:53:57.216520+00:00"
 }
