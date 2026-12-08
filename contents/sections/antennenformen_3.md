@@ -6,10 +6,10 @@ Für die Anpassung einer solchen endgespeisten Antenne gibt es verschiedene Mög
 * Transformator zur Impedanzanpassung
 * Zeppelinantenne
 
-Eine Möglichkeit der Anpassung ist der bereits besprochene Fuchskreis (vgl. Abbildung [ref:a_fuchskreis]). Dabei handelt es sich um einen Parallelschwingkreis, der auf die Betriebsfrequenz abgestimmt wird. Er transformiert die niedrige Impedanz der Speiseleitung auf die hohe Speiseimpedanz der endgespeisten Halbwellantenne und gleicht zugleich vorhandene Blindanteile aus.
+Eine Möglichkeit der Anpassung ist der bereits besprochene Fuchskreis (vgl. Abbildung [ref:a_fuchskreis]). Dabei handelt es sich um einen Parallelschwingkreis, der auf die Betriebsfrequenz abgestimmt wird. Er transformiert die niedrige Impedanz der Speiseleitung auf die hohe Speiseimpedanz der endgespeisten Halbwellenantenne und gleicht zugleich vorhandene Blindanteile aus.
 
 <margin>
-[picture:310:a_fuchskreis:Fuchskreis zur Anpassung einer endgespeisten Halbwellantenne]
+[picture:310:a_fuchskreis:Fuchskreis zur Anpassung einer endgespeisten Halbwellenantenne]
 </margin>
 
 [question:AG419]
@@ -19,23 +19,23 @@ Eine Möglichkeit der Anpassung ist der bereits besprochene Fuchskreis (vgl. Abb
 Eine andere Möglichkeit ist ein Transformator (vgl. Abbildung [ref:a_unun_1_49]) mit einem Übersetzungsverhältnis von $ü = 1:7$. Da sowohl Spannung als auch Strom um den Faktor $\num{7}$ multipliziert bzw. dividiert werden, ergibt sich für den Widerstand eine Transformation von $1:7^2 = 1:49$ entsprechend $(1 \cdot \qty{50}{\ohm}) : (49 \cdot \qty{50}{\ohm}) = \qty{50}{\ohm} : \qty{2450}{\ohm}$.
 
 <margin>
-[photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellantenne]
+[photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellenantenne]
 [picture:315:a_endspeisung_1:Endgespeister Halbwellendipol mit Pigtail]
 [picture:260:a_endspeisung_2:Endgespeister Halbwellendipol mit Koaxialkabel als Gegengewicht]
 </margin>
 
 <attention>
-Hinsichtlich der *Impedanztransformation* (Transformation des Widerstands) geht das Windungsverhältnis eines Transformators im Quadrat ein, d.h. ein Transformator mit einem Windungsverhältnis von 1:7 sorgt für eine 1:49-Impedanztransformation. Bei Baluns und Un-Uns ist oft nicht angegeben, ob es sich um das Windungs- oder das Impedanzverhältnis handelt. Es besteht also die Möglichkeit der Verwechselung. Üblich ist die Angabe des Impedanzverhältnisses. Bei einem Transformator mit einem Windungsverhältnis ($ü$) von 1:7 spricht man dann z. B. von einem 1:49-Un-Un.
+Hinsichtlich der *Impedanztransformation* (Transformation des Widerstands) geht das Windungsverhältnis eines Transformators im Quadrat ein, d. h. ein Transformator mit einem Windungsverhältnis von 1:7 sorgt für eine 1:49-Impedanztransformation. Bei Baluns und Un-Uns ist oft nicht angegeben, ob es sich um das Windungs- oder das Impedanzverhältnis handelt. Es besteht also die Möglichkeit der Verwechslung. Üblich ist die Angabe des Impedanzverhältnisses. Bei einem Transformator mit einem Windungsverhältnis ($ü$) von 1:7 spricht man dann z. B. von einem 1:49-Un-Un.
 </attention>
 
-Als Gegengewicht wird oft ein kurzes Drahtende (mindestens ein zwanzigstel der Wellenlänge), vgl. Abbildung [ref:a_endspeisung_1] oder ein Teil der koaxialen Zuleitung (mindests $\qty{0.05}{\lambda}$) verwendet, vgl. Abbildung [ref:a_endspeisung_2]. Eine Mantelwellensperre (Abkürzung MWS) verhindert, dass das weitere Zuleitungskabel zum Teil der Antenne wird.
+Als Gegengewicht wird oft ein kurzes Drahtende (mindestens ein Zwanzigstel der Wellenlänge), vgl. Abbildung [ref:a_endspeisung_1], oder ein Teil der koaxialen Zuleitung (mindestens $\qty{0.05}{\lambda}$) verwendet, vgl. Abbildung [ref:a_endspeisung_2]. Eine Mantelwellensperre (Abkürzung MWS) verhindert, dass das weitere Zuleitungskabel zum Teil der Antenne wird.
 
 [question:AG123]
 [question:AG124]
 
 ---
 
-Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung der Länge $\lambda / 4$ verwendet werden. Dann spricht man von einer *Zeppelinantenne* (vgl. Abbildung [ref:a_zeppelinantenne]). Wie eine Leitung eine Impedanz transformiert werden wir in einem späteren Abschnitt noch genauer betrachten.
+Anstelle eines Fuchskreises oder Transformators kann auch eine Zweidrahtleitung der Länge $\lambda / 4$ verwendet werden. Dann spricht man von einer *Zeppelinantenne* (vgl. Abbildung [ref:a_zeppelinantenne]). Wie eine Leitung eine Impedanz transformiert, werden wir in einem späteren Abschnitt noch genauer betrachten.
 
 Die Bezeichnung geht auf den Einsatz dieser Antennen an Luftschiffen zurück. Durch die $\lambda / 4$ lange Zweidrahtleitung tritt die hohe Spannung erst an ihrem Ende und damit weit entfernt vom gasgefüllten Luftschiff auf (vgl. Abbildung [ref:a_zeppelinantenne_foto]).
 
@@ -48,7 +48,7 @@ Die Bezeichnung geht auf den Einsatz dieser Antennen an Luftschiffen zurück. Du
 
 ---
 
-Ebenso wie bei einem endgespeisten Halbwellendipol kann auch bei anderen Antennenformen eine Speiseleitung mit abweichendem Wellenwiderstand zur Anpassung verwendet werden. Im Abschnitt  [sec:antennenformen_2] haben wir bereits die Ganzwellen-Schleifen-Antennen kennengelernt; darunter auch die Delta-Loop und die Quad-Antenne. Eine Delta-Loop-Antenne (vgl. Abbildung [ref:a_delta_loop]) hat bei gleichlangen Schenkeln eine Speiseimpedanz von etwa $\qty{100}{\ohm}$. Durch Einfügen einer $\lambda / 4$-Leitung mit einem Wellenwiderstand von $\qty{75}{\ohm}$ erfolgt eine Transformation auf die im Amateurfunk üblichen $\qty{50}{\ohm}$.
+Ebenso wie bei einem endgespeisten Halbwellendipol kann auch bei anderen Antennenformen eine Speiseleitung mit abweichendem Wellenwiderstand zur Anpassung verwendet werden. Im Abschnitt [sec:antennenformen_2] haben wir bereits die Ganzwellen-Schleifen-Antennen kennengelernt; darunter auch die Delta-Loop und die Quad-Antenne. Eine Delta-Loop-Antenne (vgl. Abbildung [ref:a_delta_loop]) hat bei gleichlangen Schenkeln eine Speiseimpedanz von etwa $\qty{100}{\ohm}$. Durch Einfügen einer $\lambda / 4$-Leitung mit einem Wellenwiderstand von $\qty{75}{\ohm}$ erfolgt eine Transformation auf die im Amateurfunk üblichen $\qty{50}{\ohm}$.
 
 <margin>
 [picture:311:a_delta_loop:Delta-Loop-Antenne]
@@ -65,7 +65,7 @@ Führt man die Ganzwellenschleife als Quadrat aus, dann muss die Länge jeder Se
 [question:AG119]
 
 <attention>
-Wie beim Dipol weicht die mechanische Länge einer Ganzwellen-Schleifenantenne von der elektrischen Länge ab. Im Gegensatz zum Verkürzungsfaktor bei Dipolen gibt es bei Ganzwellenschleifen hingegen überraschenderweise einen *Verlängerungsfaktor*, d.h. die Antenne muss wenige Prozent länger sein, als eine Wellenlänge im Freiraum wäre.
+Wie beim Dipol weicht die mechanische Länge einer Ganzwellen-Schleifenantenne von der elektrischen Länge ab. Im Gegensatz zum Verkürzungsfaktor bei Dipolen gibt es bei Ganzwellenschleifen hingegen überraschenderweise einen *Verlängerungsfaktor*, d. h. die Antenne muss wenige Prozent länger sein, als eine Wellenlänge im Freiraum wäre.
 </attention>
 
 ---
@@ -87,8 +87,8 @@ Da Frequenzbänder unterschiedliche Ausbreitungsbedingungen zu unterschiedlichen
 Dass eine Antenne resonant ist, bedeutet noch nicht, dass sie auch eine gute Abstrahlcharakteristik aufweist. Oftmals ist es gewünscht, eine möglichst flache Abstrahlung zu erreichen. Bei gegenüber Erde erregten Vertikalantennen ergibt sich eine Länge von ca. $5/8 \lambda$ als Optimum.
 
 <indepth>
-Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$ nicht resonant. Resonanzen ergeben sich nur bei $1/4$, $3/4$, $5/4$ usw. Daher ist eine Anpassung notig. Dies wird in der Regel durch Einfügen einer Spule erreicht, welche die elektrische Länge von $5/8$ auf $6/8$ (also $3/4$) verlängert. Solche Spulen sieht man oft bei Antennen für den KFZ-Bereich.
-% TODO: Bild VHF oder CB-KFZ-Antenne
+Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$ nicht resonant. Resonanzen ergeben sich nur bei $1/4$, $3/4$, $5/4$ usw. Daher ist eine Anpassung nötig. Dies wird in der Regel durch Einfügen einer Spule erreicht, welche die elektrische Länge von $5/8$ auf $6/8$ (also $3/4$) verlängert. Solche Spulen sieht man oft bei Antennen für Motorfahrzeuge.
+% TODO: Bild VHF oder CB-Fahrzeugantenne
 </indepth>
 
 <attention>
