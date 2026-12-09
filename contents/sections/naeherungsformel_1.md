@@ -13,17 +13,19 @@ Das liegt daran, dass nur im Fernfeld das elektrische und das magnetische Feld e
 <indepth>
 Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke ($E$) und der magnetischen Feldstärke ($H$) senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. 
 
-Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Angaben zur Berechnung der Feldstärke finden sich in der [Immissionsberechnung der USKA](https://uska.ch/de/download/immissionsberechnung-d-08-02-03-rev-a/).
-
-Ausführliche Informationen zur Erstellung einer konkreten Emissionserklärung findet man bei der USKA unter [**Emissions-Berechnung**](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) und die Vorgehensweise ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
-
-[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
-
-% Entfernte deutsche Quelle: [Erläuterungen zur BEMFV](https://50ohm.de/ebemfv)
+Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge.
 
 Das Nahfeld unterteilt sich in das *reaktive* und das *strahlende Nahfeld*. Praktisch ist, dass im strahlenden Nahfeld trotzdem die Formel für das Fernfeld verwendet werden kann. Das liegt daran, dass die Näherungsformel hier sehr konservative Abschätzungen liefert, das heißt die tatsächlichen Feldstärken sind geringer als die errechneten. Man ist auf der sicheren Seite. 
   
 Mit der Formel $ d > \frac{\lambda}{2\pi} $ stellen wir also sicher, dass wir außerhalb des *reaktiven Nahfelds* sind.
+
+Ausführliche Informationen zur Erstellung einer konkreten Emissionserklärung findet man bei der USKA unter [**Emissions-Berechnung**](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) und die Vorgehensweise ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
+
+Angaben zur Berechnung der Feldstärke finden sich in der [Immissionsberechnung der USKA](https://uska.ch/de/download/immissionsberechnung-d-08-02-03-rev-a/).
+
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+
+% Entfernte deutsche Quelle: [Erläuterungen zur BEMFV](https://50ohm.de/ebemfv)
 </indepth>
 
 %TODO Applet basteln: https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-wellen/versuche/dipolstrahlung-animation
