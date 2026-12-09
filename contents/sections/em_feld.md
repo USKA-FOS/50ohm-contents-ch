@@ -36,7 +36,7 @@ Experimentell wurde die Existenz des elektromagnetischen Felds allerdings erst m
 <indepth>
 Da in obiger Vertiefung die Maxwell'schen Gleichungen gezeigt werden, soll hier die spezielle Symbolik erklärt werden:
 
-Der *Nabla-Operator* ∇ ist ein mathematisches Werkzeug, das beschreibt, wie sich ein Feld (z. B. ein elektrisches oder magnetisches Feld) von Ort zu Ort verändert. Je nachdem, wie er verwendet wird, zeigt er an, wo Feldlinien entstehen oder enden, oder ob sie sich um einen Punkt herum drehen.
+Der *Nabla-Operator* ∇ ist ein mathematisches Werkzeug, das beschreibt, wie sich ein Feld (z. B. ein elektrisches oder magnetisches Feld) von Ort zu Ort verändert. Je nachdem, wie er verwendet wird, zeigt er an, wo Feldlinien entstehen oder enden, oder ob sie sich um einen Punkt herum drehen.
 
 Der Punkt ⋅ bedeutet *Divergenz*. Sie beschreibt, ob an einem Punkt Feldlinien entstehen oder verschwinden.
 
