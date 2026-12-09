@@ -1,11 +1,11 @@
 [index:NISV]
 
-Bei der Anzeige einer ortsfesten Amateurfunkanlage können die erforderlichen Personenschutzabstände mit verschiedenen Verfahren ermittelt werden. Neben der oben beschriebenen Fernfeldberechnung sind auch Messungen und Simulationen zulässig. Die dafür üblichen Grenzwerte haben wir bereits im Abschnitt [sec:personenschutzabstand_2] kennengelernt. 
+Bei der Emissionserklärung für eine Amateurfunkanlage können die erforderlichen Personenschutzabstände mit verschiedenen Verfahren ermittelt werden. Neben der im vorherigen Abschnitt beschriebenen Fernfeldberechnung sind auch Messungen und Simulationen zulässig. Die dafür üblichen Grenzwerte haben wir bereits im Abschnitt [sec:personenschutzabstand_2] kennengelernt. 
 
-Da sich Messungen und Simulationen in einer schriftlichen Prüfung nur schwer sinnvoll abfragen lassen, beschränken sich die folgenden Prüfungsfragen auf Berechnungen mit der Näherungsformel. Bei allen Aufgaben ist die dafür erforderliche Bedingung $d > \frac{\lambda}{2\pi}$ erfüllt. Die Überprüfung dieser Bedingung wurde bereits in den Fragen zu den Abschnitten [sec:personenschutzabstand] und [sec:personenschutzabstand_2] behandelt. Versuche nun, die folgenden Aufgaben mithilfe der Näherungsformel aus dem vorherigen Kapitel zu lösen.
+Da sich Messungen und Simulationen in einer schriftlichen Prüfung nur schwer sinnvoll abfragen lassen, beschränken sich die folgenden Prüfungsfragen auf Berechnungen mit der Näherungsformel. Bei allen Aufgaben ist die dafür erforderliche Bedingung $d > \frac{\lambda}{2\pi}$ erfüllt. Die Überprüfung dieser Bedingung wurde bereits in den Fragen zu den Abschnitten [sec:personenschutzabstand] und [sec:personenschutzabstand_2] behandelt. Versuche nun, die folgenden Aufgaben mithilfe der Näherungsformel aus dem vorherigen Abschnitt zu lösen.
 
 <law>
-Die gesetzlichen Vorgaben der *N*icht *I*onisierenden *S*trahlungs *V*erordnung (**NISV**) wird im Abschnitt [sec:effektive_strahlungsleistung_erp_1] behandelt. 
+Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender Strahlung (**NISV**) werden im Abschnitt [sec:effektive_strahlungsleistung_erp_1] behandelt. 
 </law>
 
 ---
@@ -23,12 +23,13 @@ Die gesetzlichen Vorgaben der *N*icht *I*onisierenden *S*trahlungs *V*erordnung 
 Bei der Berechnung des Personenschutzabstands muss die für das jeweilige Modulationsverfahren massgebende Sendeleistung berücksichtigt werden. Die Spitzenleistung bei der Modulation (PEP) entspricht nicht bei jedem Modulationsverfahren der mittleren Sendeleistung.
 
 Bei RTTY und FM kann für die Berechnung mit der vollen angegebenen Sendeleistung gerechnet werden. Bei anderen Betriebsarten kann eine Umrechnung erforderlich sein.
+
 Für die Schweiz sind die geltenden Anforderungen der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) massgebend. Die Berechnung muss sicherstellen, dass die entsprechenden Immissionsgrenzwerte eingehalten werden.
 </indepth>
 
 [question:AK107]
 
-Bei den drei nächsten Fragen ist die Vorgehensweise mehr oder weniger gleich. Für die Berechnung der elektrischen Feldstärke wird Leistung am Speisepunkt der Antenne, der Gewinnfaktor und die Entfernung gebraucht.
+Bei den drei nächsten Fragen ist die Vorgehensweise mehr oder weniger gleich. Für die Berechnung der elektrischen Feldstärke wird die Leistung am Speisepunkt der Antenne, der Gewinnfaktor und die Entfernung gebraucht.
 
 [question:AK113]
 [question:AK114]
