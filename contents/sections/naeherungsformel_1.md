@@ -13,10 +13,18 @@ Das liegt daran, dass nur im Fernfeld das elektrische und das magnetische Feld e
 <indepth>
 Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke ($E$) und der magnetischen Feldstärke ($H$) senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. 
 
+<<<<<<< HEAD
 %ARK TODO: Links an neue USKA Webseite anpassen.
 
 Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Angaben zur Berechnung der Feldstärke finden sich im [Formelblatt zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/wp-content/uploads/2016/06/Formelblatt_d_08-02-21).
 Ausführliche Informationen zur Erstellung einer konkreten Emissionserklärung findet man bei der USKA unter [**Emissions-Berechnung**](https://uska.ch/de/download/formelblatt-d-08-02-21/?wpdmdl=5375&refresh=6b180b5b5cc7f1796737883) und die Vorgehensweise ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/wp-content/uploads/2016/06/Wegleitung_d_08-03-02_Rev_A-1.pdf) beschrieben.
+=======
+Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Angaben zur Berechnung der Feldstärke finden sich in der [Immissionsberechnung der USKA](https://uska.ch/de/download/immissionsberechnung-d-08-02-03-rev-a/).
+
+Ausführliche Informationen zur Erstellung einer konkreten Emissionserklärung findet man bei der USKA unter [**Emissions-Berechnung**](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) und die Vorgehensweise ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
+
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+>>>>>>> 6d36dee92 (Näherungsformel I (20.12): USKA-Links aktualisiert)
 
 % Entfernte deutsche Quelle: [Erläuterungen zur BEMFV](https://50ohm.de/ebemfv)
 
