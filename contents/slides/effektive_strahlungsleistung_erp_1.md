@@ -18,7 +18,7 @@ Kurze Wiederholung zu Antennen:
 * Gewinnfaktor $\num{2}$: Antenne strahlt in Hauptstrahlrichtung doppelt so stark wie ein Halbwellendipol in seine Hauptstrahlrichtung
 
 <note>
-* Anstelle von Gewinnfaktor wird oft "Gewinn in Dezibel ($\unit{dB}$)" angegeben
+* Anstelle von Gewinnfaktor wird oft "Gewinn in Dezibel ($\unit{\dB}$)" angegeben
 * Das ist Stoff für die HB3-Prüfung
 </note>
 
@@ -31,7 +31,7 @@ Kurze Wiederholung zu Antennen:
 * Entspricht der Leistung, die man in einen Halbwellendipol einspeisen müsste, damit dieser genauso stark wie die betrachtete Antenne abstrahlt
 
 ---
-Beispiel: $\qty{5}{\watt}$ auf eine Antenne mit Gewinnfaktor $\num{2}$ ergibt die effektive Strahlungsleistung von $\qty{10}{\watt}$
+Beispiel: $\qty{5}{\watt}$ auf eine Antenne mit Gewinnfaktor $\num{2}$ ergibt die effektive Strahlungsleistung von $\qty{10}{\watt}$ ERP
 
 <note>
 9-Element Yagi-Uda kann einen Gewinnfaktor von 10 haben, also $\qty{100}{\watt}$ Eingangsleistung sind $\qty{1000}{\watt}$ ERP
