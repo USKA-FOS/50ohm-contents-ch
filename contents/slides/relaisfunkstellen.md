@@ -1,7 +1,7 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt 
 
 <left>
-[picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung einer Relaisfunkstelle mit Nutzern]
+[picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung eines Relais mit Nutzern]
 </left>
 <right>
 * Ermöglicht eine größere Reichweite als bei direkter Verbindung
@@ -96,8 +96,8 @@ Beispiel eines $\qty{70}{\centi\meter}$-Relais:
 
 ## Besondere Einstellungen
 * Ggf. sind weitere Einstellungen (z. B. Subton mit CTCSS) für die Verbindung zum Relais notwendig
-* Diese Informationen sind in Repeaterverzeichnissen, auf Webseiten oder beim Relaisverantwortlichen erhältlich
-* Neben FM-Repeatern gibt es welche für digitale Sprache wie DMR oder D-Star
+* Diese Informationen sind in Relaisverzeichnissen, auf Webseiten oder beim Relaisverantwortlichen erhältlich
+* Neben FM-Relais gibt es welche für digitale Sprache wie DMR oder D-Star
 
 <note>
 Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
@@ -113,7 +113,7 @@ Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
 * Der benötigte Platz im Frequenzspektrum
 * Wide-FM: $\qty{25}{\kilo\hertz}$
 * Narrow-FM: $\qty{12,5}{\kilo\hertz}$
-* Repeater mögen Narrow-FM, da sonst Signale verzerrt sind und benachbarte Frequenzen gestört werden
+* Relais mögen Narrow-FM, da sonst Signale verzerrt sind und benachbarte Frequenzen gestört werden
 
 ---
 [question:BE407]
@@ -128,7 +128,7 @@ Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
 [question:BE417]
 ---
 
-## Funkbetrieb auf Repeatern
+## Funkbetrieb über Relais
 * Kurze Durchgänge
 * keine CQ-Rufe, nur das eigene Rufzeichen nennen
 * beim Auftasten zum Testen immer das eigene Rufzeichen nennen
