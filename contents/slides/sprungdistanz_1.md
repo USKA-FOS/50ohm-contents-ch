@@ -3,7 +3,7 @@
 * Je steiler meine Antenne nach oben strahlt, umso kürzer ist die Sprungdistanz
 </left>
 <right>
-[picture:872:e_sprungdistanz:Sprungdistanz in Abhängigkeit des Winkels]
+[picture:872:e_sprungdistanz:Sprungdistanz in Abhängigkeit vom Winkel]
 </right>
 ---
 [include:sprungdistanz_applet]
