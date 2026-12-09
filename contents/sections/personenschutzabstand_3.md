@@ -1,6 +1,6 @@
 [index:NISV]
 
-Bei der Emissionserklärung für eine Amateurfunkanlage können die erforderlichen Personenschutzabstände mit verschiedenen Verfahren ermittelt werden. Neben der im vorherigen Abschnitt beschriebenen Fernfeldberechnung sind auch Messungen und Simulationen zulässig. Die dafür üblichen Grenzwerte haben wir bereits im Abschnitt [sec:personenschutzabstand_grenzwerte] kennengelernt. 
+Bei der Emissionserklärung für eine Amateurfunkanlage können die erforderlichen Personenschutzabstände mit verschiedenen Verfahren ermittelt werden. Neben der im vorherigen Abschnitt beschriebenen Fernfeldberechnung sind auch Messungen und Simulationen zulässig. Die dafür üblichen Grenzwerte haben wir bereits in den Abschnitten [sec:personenschutzabstand_2] und [sec:personenschutzabstand_grenzwerte] kennengelernt. 
 
 Da sich Messungen und Simulationen in einer schriftlichen Prüfung nur schwer sinnvoll abfragen lassen, beschränken sich die folgenden Prüfungsfragen auf Berechnungen mit der Näherungsformel. Bei allen Aufgaben ist die dafür erforderliche Bedingung $d > \frac{\lambda}{2\pi}$ erfüllt. Die Überprüfung dieser Bedingung wurde bereits in den Fragen zu den Abschnitten [sec:naeherungsformel_1] und [sec:naeherungsformel_2] behandelt. Versuche nun, die folgenden Aufgaben mithilfe der Näherungsformel aus dem vorherigen Abschnitt zu lösen.
 
