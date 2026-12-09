@@ -1,4 +1,4 @@
- [index:Nahfeld] [index:Fernfeld]
+[index:Nahfeld] [index:Fernfeld]
 
 Das elektromagnetische Feld einer Antenne lässt sich, wie in Abbildung [ref:a_nahfernfeld] dargestellt, in das *Nahfeld* in unmittelbarer Umgebung der Antenne und das weiter entfernte *Fernfeld* unterteilen. Das Nahfeld wird zusätzlich in das *reaktive Nahfeld* und das *strahlende Nahfeld* gegliedert.
 
@@ -21,7 +21,7 @@ $d = \frac{\qty{20}{\meter}}{2 \cdot \pi} \approx \qty{3,18}{\meter}$
 
 Das reaktive Nahfeld reicht in diesem Beispiel also bis zu einem Abstand von etwa $\qty{3,18}{\meter}$ von der Antenne.
 
-Im reaktiven Nahfeld einer Antenne weisen die elektrische Feldstärke und die magnetische Feldstärke keine konstante Phasenbeziehung zueinander auf. Was das genau bedeutet, wird in der folgenden Vertiefung genauer erklärt. 
+Im reaktiven Nahfeld einer Antenne weisen die elektrische Feldstärke und die magnetische Feldstärke keine konstante Phasenbeziehung zueinander auf. Was das bedeutet, erklärt die folgende Vertiefung. 
 
 [question:AK101]
 
