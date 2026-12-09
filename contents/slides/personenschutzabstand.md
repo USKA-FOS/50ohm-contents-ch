@@ -27,16 +27,16 @@ Der Betreiber einer Amateurfunkanlage ist für die Sicherstellung des Schutzes v
 * Wo die Grenzwerte stehen, kommt gleich
 </note>
 
----
+--- style="font-size: smaller;"
 ## NISV: Verordnung über den Schutz vor nichtionisierender Strahlung
 
 Grenzwerte finden sich in der
 
 * [Verordnung über den Schutz vor nichtionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
 
-und Handreichungen zur Umsetzung finden sich in den Unterlagen der USKA für ihre Mitglieder
+und Hilfsmittel zur Umsetzung finden sich in den Unterlagen der USKA für ihre Mitglieder
 
-* [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) im NIS-Standortdatenblatt und der Emissionsberechnung für Amateurfunkanlagen
+* [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) mit NIS-Standortdatenblatt
 
 --- style="font-size: smaller;"
 ## Nachweisverfahren nach NISV
