@@ -1,4 +1,4 @@
-Die Qualität von Funkverbindungen hängt von mehreren Faktoren ab: Sendeleistungen, verwendete Antenne, Entfernung und nicht zuletzt die aktuellen Ausbreitungsbedingungen. Daher ist es oft interessant, zu erfahren, wie gut das eigene Signal bei der Empfangsstation ankommt. Um die Empfangsqualität zu beurteilen, gibt man einen Empfangsbericht, den sogenannten Rapport [index:Rapport]. Im Amateurfunk wird dafür in aller Regel das RST-System [index:RST-System] verwendet.
+Die Qualität von Funkverbindungen hängt von mehreren Faktoren ab: Sendeleistung, verwendete Antenne, Entfernung und nicht zuletzt die aktuellen Ausbreitungsbedingungen. Daher ist es oft interessant, zu erfahren, wie gut das eigene Signal bei der Empfangsstation ankommt. Um die Empfangsqualität zu beurteilen, gibt man einen Empfangsbericht, den sogenannten Rapport [index:Rapport]. Im Amateurfunk wird dafür in aller Regel das RST-System [index:RST-System] verwendet.
 
 [question:BE201]
 
@@ -49,7 +49,7 @@ Einige Beispiele für mögliche Rapporte finden sich in Tabelle [ref:n_rst_beisp
 
 ---
 <indepth>
-Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Mehr dazu gibts es in einem späteren Kapitel.
+Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Mehr dazu gibt es in einem späteren Kapitel.
 </indepth>
 
 [question:BE211]
@@ -57,7 +57,7 @@ Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Me
 [question:NF103]
 [question:NF301]
 
-Bei den folgenden Fragen kommt es darauf an das S-Meter *richtig abzulesen*. In allen Fragen wird von einem Signal in Telefonie (Sprechfunk) ausgegangen. Der T-Wert entfällt deshalb. 
+Bei den folgenden Fragen kommt es darauf an, das S-Meter *richtig abzulesen*. In allen Fragen wird von einem Signal in Telefonie (Sprechfunk) ausgegangen. Der T-Wert entfällt deshalb. 
 
 ---
 <indepth>
