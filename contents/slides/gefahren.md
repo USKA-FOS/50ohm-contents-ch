@@ -64,7 +64,7 @@
 
 * Kondensatoren können hohe Spannungen speichern
 * Es können in abgeschalteten Geräten noch gefährliche Spannungen anliegen
-* Beim Öffnen von Geräten erfahrenen Funkamateur oder Elektrofachkraft zu Hilfe holen
+* Beim Öffnen von Geräten einen erfahrenen Funkamateur oder eine Elektrofachperson zu Hilfe holen
 
 ---
 

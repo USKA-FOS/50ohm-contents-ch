@@ -2,7 +2,7 @@ Eine Empfangsantenne kann aus einem kurzen Draht im Zimmer bestehen oder als gr�
 
 * Antennen und Masten müssen Wind und Wetter standhalten.
 * Zu Freileitungen und anderen Energieleitungen ist ein großer Sicherheitsabstand einzuhalten.
-* Für Blitzschutz und Potentialausgleich ist fachkundiger Rat (z. B. durch eine Blitzschutzfachkraft) erforderlich.
+* Für Blitzschutz und Potentialausgleich ist fachkundiger Rat (z. B. durch eine Blitzschutz-Fachperson) erforderlich.
 * Wege, Nachbargrundstücke und öffentliche Flächen dürfen nicht gefährdet werden.
 * Miet-, Bau- und Denkmalschutzrecht müssen beachtet werden.
 

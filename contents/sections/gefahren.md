@@ -36,7 +36,7 @@ Die *5 Sicherheitsregeln der Elektrotechnik* sollten für alle Arbeiten an elekt
 </attention>
 
 <danger>
-In vielen Geräten sind Kondensatoren verbaut, die hohe Spannungen speichern können. Es können daher auch in abgeschalteten Geräten noch gefährliche Spannungen anliegen! *Geräte sollten daher nur geöffnet werden, wenn man genau weiß, was man tut.* Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachkraft helfen lassen.
+In vielen Geräten sind Kondensatoren verbaut, die hohe Spannungen speichern können. Es können daher auch in abgeschalteten Geräten noch gefährliche Spannungen anliegen! *Geräte sollten daher nur geöffnet werden, wenn man genau weiß, was man tut.* Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachperson helfen lassen.
 </danger>
 
 
