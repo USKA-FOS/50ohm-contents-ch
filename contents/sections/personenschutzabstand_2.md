@@ -1,26 +1,28 @@
-Jede ortsfeste Amateurfunkanlage muss bei einer Äquivalenten Isotropen Strahlungsleistung (EIRP) von $\qty{10}{\watt}$ oder mehr bei der BNetzA, nach § 9 BEMFV, angezeigt werden. Dies hat vor Aufnahme des Funkbetriebs zu geschehen. Der Funkamateur hat dabei den Nachweis zu erbringen, dass er die Grenzwerte einhält und die dazu notwendigen Sicherheitsabstände ermittelt hat und dass sie innerhalb des kontrollierten Bereichs liegen. Umgangssprachlich wird dies von Funkamateuren als *Selbsterklärung* bezeichnet.
+Sendet eine ortsfeste Amateurfunkanlage mit einer effektiven Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP, muss der Funkamateur rechnerisch nachweisen, dass die Immissionsgrenzwerte der NISV eingehalten werden (NIS-Immissionsberechnung bzw. *Emissionserklärung*). Massgebend sind $\qty{6}{\watt}$ ERP – nicht $\qty{6}{\watt}$ Sendeleistung!
 
-Auf eine Selbsterklärung kann nur verzichtet werden, wenn die Äquivalente Isotrope Strahlungsleistung (EIRP) *kleiner* als $\qty{10}{\watt}$ EIRP ist - nicht $\qty{10}{\watt}$ Sendeleistung, auch nicht $\qty{10}{\watt}$ ERP!
+% Entfernte deutsche Regelung: Anzeige bei der BNetzA nach § 9 BEMFV ab 10 W EIRP ("Selbsterklärung")
 
-Selbst ohne genaue Rechnung wird schnell deutlich, dass die Kombination aus $\qty{6}{\watt}$ Sendeleistung und einem Antennengewinn von $\qty{13}{\dBd}$ (Faktor $\num{20}$) in der folgenden Frage den Grenzwert von $\qty{10}{\watt}$ EIRP deutlich überschreitet.
+Selbst ohne genaue Rechnung wird schnell deutlich, dass die Kombination aus $\qty{6}{\watt}$ Sendeleistung und einem Antennengewinn von $\qty{13}{\dBd}$ (Faktor $\num{20}$) in der folgenden Frage den Grenzwert von $\qty{6}{\watt}$ ERP deutlich überschreitet.
 
 <indepth>
 Zur Übung kann man das trotzdem rechnen: Wir nutzen erneut die Formel aus der Formelsammlung: 
 
-$P_\mathrm{EIRP} = P_\mathrm{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}} = \qty{6}{\watt} \cdot 10^{\frac{\qty{13}{\dBd}+\qty{2,15}{\dB}}{\qty{10}{\dB}}} \approx \qty{197}{\watt}$
+$P_\mathrm{ERP} = P_\mathrm{Sender} \cdot 10^{\frac{g_d-a}{\qty{10}{\dB}}} = \qty{6}{\watt} \cdot 10^{\frac{\qty{13}{\dBd}}{\qty{10}{\dB}}} \approx \qty{120}{\watt}$
 
-Auch diese Rechnung lässt sich wieder leicht im Kopf durchführen, indem man den Gesamtgewinn in einzelne sinnvolle Anteile zerlegt:
+Auch diese Rechnung lässt sich wieder leicht im Kopf durchführen, indem man den Gewinn in einzelne sinnvolle Anteile zerlegt:
   
-$\qty{13}{\dBd} + \qty{2,15}{\dB} = \qty{10}{\dBd} + \qty{3}{\dB} + \qty{2,15}{\dB}$
+$\qty{13}{\dBd} = \qty{10}{\dB} + \qty{3}{\dB}$
 
 So ergibt sich:
 
-$P_\mathrm{EIRP} = \qty{6}{\watt} \cdot 10 \cdot 2 \cdot 1,64 \approx \qty{197}{\watt}$
+$P_\mathrm{ERP} = \qty{6}{\watt} \cdot 10 \cdot 2 = \qty{120}{\watt}$
 </indepth>
 
 [question:EK104]
   
-In der [Anleitung zur Durchführung der Anzeige ortsfester Amateurfunkanlagen nach §9 der BEMFV](https://50ohm.de/abemfv) ist genau festgelegt, was unter dem Sicherheitsabstand zu verstehen ist. Der standortbezogene Sicherheitsabstand beschreibt den erforderlichen Abstand zwischen der Bezugsantenne und dem Bereich, in dem die geltenden Grenzwerte eingehalten werden müssen. Dabei sind auch die relevanten Feldstärken umliegender ortsfester Funkanlagen zu berücksichtigen.
+In der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) der USKA ist beschrieben, wie der Sicherheitsabstand ermittelt wird. Die Immissionsgrenzwerte müssen überall eingehalten sein, wo sich Menschen aufhalten können (NISV Art. 13).
+
+% Entfernte deutsche Quelle: [Anleitung zur Durchführung der Anzeige ortsfester Amateurfunkanlagen nach §9 der BEMFV](https://50ohm.de/abemfv)
 
 Wichtig ist dabei: Der Sicherheitsabstand bezieht sich nicht auf einen einzelnen Punkt der Antenne, sondern auf die gesamte Antennenstruktur. Mit anderen Worten, für jeden Punkt der Antenne muss sichergestellt sein, dass außerhalb des berechneten Sicherheitsabstands die Grenzwerte eingehalten werden.
 
