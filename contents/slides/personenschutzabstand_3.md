@@ -26,7 +26,7 @@
 ---
 ## Gültigkeit der Näherungsformel
 
-* Sicherheitsabstand muss im Fernfeld liegen:  
+* Sicherheitsabstand muss ausserhalb des reaktiven Nahfelds liegen:  
 
 <fragment>
 $d > \dfrac{\lambda}{2\pi}$  
