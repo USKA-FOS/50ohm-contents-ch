@@ -3,7 +3,7 @@
 * Bei ortsfesten Amateurfunkanlagen wird der Sicherheitsabstand mittels Fernfeldformel ermittelt
 
 <fragment>
-$d=\dfrac{\sqrt{30\,\Omega\cdot P_A\cdot G_i}}{E}$
+$d=\dfrac{\sqrt{\qty{30}{\ohm}\cdot P_A\cdot G_i}}{E}$
 </fragment>
 
 ---
@@ -27,7 +27,7 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ \Righta
 
 ---
 ## Sicherheitsabstand: Berücksichtigung der Kabeldämpfung
-* Zuerst wird die effektive isotrope Strahlungsleistung (EIRP) berechnet  
+* Zuerst wird die äquivalente isotrope Strahlungsleistung (EIRP) berechnet  
 
 <fragment>
 $P_\text{EIRP} = P_S\cdot10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
