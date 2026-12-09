@@ -1,6 +1,6 @@
-Antennenanlagen erhöhen in der Regel nicht die Wahrscheinlichkeit, dass ein Blitz einschlägt, aber wenn er einschlägt wird vermutlich eine vorhandene exponierte Antenne das Ziel sein. Deshalb müssen Antennenanlagen auf oder an Gebäuden geerdet bzw. in ein vorhandenes Blitzschutzsystem integriert werden.
+Antennenanlagen erhöhen in der Regel nicht die Wahrscheinlichkeit, dass ein Blitz einschlägt, aber wenn er einschlägt, wird vermutlich eine vorhandene exponierte Antenne das Ziel sein. Deshalb müssen Antennenanlagen auf oder an Gebäuden geerdet bzw. in ein vorhandenes Blitzschutzsystem integriert werden.
 
-Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit der Schutz erhalten bleibt, muss man wissen was man tut. Änderungen müssen deshalb Fachleute vornehmen. Soll eine Verbindung mit einer vorhanden Blitzschutzanlage hergestellt werden, ist dies mit einer *Blitzschutz-Fachperson* zu besprechen und nach deren Vorgabe installieren zu lassen.
+Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit der Schutz erhalten bleibt, muss man wissen, was man tut. Änderungen müssen deshalb Fachleute vornehmen. Soll eine Verbindung mit einer vorhandenen Blitzschutzanlage hergestellt werden, ist dies mit einer *Blitzschutz-Fachperson* zu besprechen und nach deren Vorgabe installieren zu lassen.
 
 [question:EK211]
 [question:EK209]
@@ -9,7 +9,7 @@ Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit 
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Elektrofachpersonen die über eine entsprechende Ausbildung verfügen vorgenommen werden!
+Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollten nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Blitzschutz- bzw. Elektrofachpersonen, die über eine entsprechende Ausbildung verfügen, vorgenommen werden!
 </danger>
 
 % TODO: Muss es ersetzt werden. Vergleichbares von electrosuisse wird noch gesucht. 
@@ -25,7 +25,7 @@ Häufig geht ein Blitz nur in der Nähe unserer Station nieder. Das ist weniger 
 [photo:191:e_ueberspannung_blitz:Durch Überspannung völlig zerstörter Kondensator in einem Netzteil. Ursache war ein Blitzeinschlag in der Nähe der Station. Hier kam die Überspannung über das Stromnetz.]
 </margin>
 
-Wie können wir unsere Geräte vor Überspannungen durch Blitze schützen? Es gibt Blitzschutz-Zwischenstecker für Koaxkabel, die mittels einer Gasentladungsröhre Überspannungen ableiten oder man kann die Antennenzuleitung nach dem Funkbetrieb direkt erden. In beiden Fällen braucht man eine Erdungsleitung (massiver Draht, keine Litze) deren Querschnitt den Electrosuisse-Vorgaben entspricht. Jede vorhandene Gebäudeerdung kann genutzt werden.
+Wie können wir unsere Geräte vor Überspannungen durch Blitze schützen? Es gibt Blitzschutz-Zwischenstecker für Koaxkabel, die mittels einer Gasentladungsröhre Überspannungen ableiten, oder man kann die Antennenzuleitung nach dem Funkbetrieb direkt erden. In beiden Fällen braucht man eine Erdungsleitung (massiver Draht, keine Litze), deren Querschnitt den Electrosuisse-Vorgaben entspricht. Jede vorhandene Gebäudeerdung kann genutzt werden, wenn die Arbeiten durch eine Blitzschutz-Fachperson ausgeführt werden.
 
 
 [question:EK216]
