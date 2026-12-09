@@ -1,6 +1,6 @@
 ## Benötigte Formeln
 
-Zu nutzende Formel aus den Hilfsmitteln der Bundesnetzagentur zur Berechnung der Feldstärke im Fernfeld:
+Zu nutzende Formel aus der Formelsammlung des BAKOM zur Berechnung der Feldstärke im Fernfeld:
 
 $E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}$ 
 
