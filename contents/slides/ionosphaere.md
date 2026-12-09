@@ -18,12 +18,12 @@
 ## Sonnenzyklus
 
 <left>
-[picture:729:n_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährige Sonnenzyklus schwankt]
+[picture:729:n_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährigen Sonnenzyklus schwankt]
 </left>
 <right>
 * Ausbreitungsbedingungen wechseln täglich und nach Jahreszeit
 * Sonnenflecken haben einen großen Einfluss
-* Alle 11 Jahre treten starke Sonnenflecken auf
+* Etwa alle 11 Jahre treten besonders viele Sonnenflecken auf
 * Mehr elektromagnetische Strahlung und Materie in der Ionosphäre
 </right>
 
@@ -34,7 +34,7 @@
 ## Tote Zone
 
 <left>
-[picture:741:n_ionosphaere_tote_zone:Die Tote Zone, die für die Bodenwelle zu nah und für die Raumwelle zu weit weg ist.]
+[picture:741:n_ionosphaere_tote_zone:Die Tote Zone, die für die Bodenwelle zu weit weg und für die Raumwelle zu nah ist.]
 </left>
 <right>
 * Auf Kurzwelle kann es zu einer *Toten Zone* kommen
