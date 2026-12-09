@@ -13,7 +13,9 @@
 ---
 ## Achtung
 
-Wenn eine Antenne eine Energieversorgungsleitung berührt,  besteht akute Gefahr von lebensgefährlichen Stromschlägen!
+Wenn eine Antenne eine Energieversorgungsleitung berührt,
+* besteht akute Gefahr von lebensgefährlichen Stromschlägen!
+* können gefährlich hohe Spannungen in die Funkanlage gelangen.
 
 ---
 [question:NK311]
