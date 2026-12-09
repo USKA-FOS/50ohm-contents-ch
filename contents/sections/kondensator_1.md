@@ -1,5 +1,4 @@
 Un composant très important et fréquemment utilisé en technique radio et en électronique est le condensateur. Comme illustré dans la figure [ref:e_kondensator_aufbau], un condensateur est constitué en principe de deux surfaces conductrices (plaques, couches ou électrodes), séparées l'une de l'autre par un isolant – le diélectrique.
-**TEST_1**
 
 <margin>
 [picture:922:e_kondensator_aufbau:Structure de principe d'un condensateur]
