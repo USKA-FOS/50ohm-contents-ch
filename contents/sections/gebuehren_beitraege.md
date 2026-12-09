@@ -1,16 +1,7 @@
-Ohne finanzielle Beiträge geht es im Amateurfunk leider nicht. Nach dem TKG und dem EMVG müssen Funkamateure jährliche Beiträge zahlen, die in der Frequenzschutzbeitragsverordnung (FSBeitrV) im Detail festgelegt werden. Die FSBeitrV beschränkt die Zahlung auf Funkamateure mit Zulassung. Die Zahlungsaufforderung erhält man per Gebührenbescheid von der Bundesnetzagentur.
+Ohne Gebühren geht es auch im Amateurfunk nicht. Sie sind in der [Fernmeldegebührenverordnung (GebV-FMG)](https://www.fedlex.admin.ch/eli/cc/2020/1028/de) festgelegt und werden vom BAKOM erhoben.
 
-[question:VE701]
+Für die Amateurfunkprüfung (Einsteigerausweis HB3 oder Fähigkeitszeugnis HB9) bezahlt man eine Grundgebühr von 75 Franken sowie 40 Franken für das Fach «Technik» und 10 Franken für das Fach «rechtliche Vorschriften». Die Prüfungsgebühren sind im Voraus zu bezahlen. Für die Zuteilung des Rufzeichens verlangt das BAKOM einmalig 110 Franken, ab dem folgenden Jahr für die Verwaltung des Rufzeichens jährlich 50 Franken.
 
-[question:VE702]
+Wer die fälligen Gebühren nicht bezahlt, riskiert, dass das BAKOM das Rufzeichen widerruft (Art. 11 der [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV)](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_11)).
 
-Neben den laufenden Gebühren fallen weitere Gebühren an, die in der "Besonderen Gebührenverordnung BNetzA (BNetzABGebV)" geregelt sind. Dazu gehören z. B. Gebühren für die Amateurfunkprüfungen und natürlich auch die Gebühr für die Erteilung der Zulassung.
-
-Wenn man eine Gebühr nicht bezahlt, dann treibt der Staat diese nach dem Verwaltungs-Vollstreckungsgesetz (VwVG) ein. Nach dem Gesetz hat die BNetzA unterschiedliche Vollstreckungsmöglichkeiten.
-
-[question:VE703]
-
-[question:VE704]
-
-
-
+Die Beträge entsprechen dem Stand 2024. Aktuelle Angaben findet man in der GebV-FMG und auf der [Amateurfunkseite des BAKOM](https://www.bakom.admin.ch/de/amateurfunk).

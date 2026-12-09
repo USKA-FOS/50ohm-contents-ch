@@ -1,28 +1,12 @@
-### Gebühren und Beiträge
+## Gebühren (GebV-FMG)
 
-* Nach dem TKG und dem EMVG müssen Funkamateure jährliche Beiträge zahlen
-* Details legt die Frequenzschutzbeitragsverordnung (FSBeitrV) fest
-* Die FSBeitrV beschränkt die Zahlung auf Funkamateure mit Zulassung
-* Die Zahlungsaufforderung erhält man per Gebührenbescheid von der Bundesnetzagentur
-
----
-[question:VE701]
-
----
-[question:VE702]
+* Prüfung: 75 Fr. Grundgebühr + 40 Fr. Technik + 10 Fr. Vorschriften
+* Rufzeichen: einmalig 110 Fr., danach jährlich 50 Fr.
+* Erhoben vom BAKOM
 
 ---
 
-* Neben den laufenden Beiträgen fallen weitere Gebühren an, geregelt in der "Besonderen Gebührenverordnung BNetzA (BNetzABGebV)"
-* Dazu gehören z. B. Gebühren für die Amateurfunkprüfung und für die Erteilung der Zulassung
+## Nicht bezahlt?
 
----
-
-* Wird eine Gebühr nicht bezahlt, treibt der Staat diese nach dem Verwaltungs-Vollstreckungsgesetz (VwVG) ein
-* Die Bundesnetzagentur hat dabei unterschiedliche Vollstreckungsmöglichkeiten
-
----
-[question:VE703]
-
----
-[question:VE704]
+* Das BAKOM kann das Rufzeichen widerrufen (Art. 11 AEFV)
+* Beträge: Stand 2024, aktuelle Werte beim BAKOM
