@@ -8,11 +8,11 @@ Das Maidenhead-Locator-System ist nach der *Stadt Maidenhead* benannt, die westl
 [photo:4:n_locator_welt:Maidenhead-Locator weltweit. Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
 </margin>
 
-Im Folgenden wird der Aufbau des Maidenhead-Locator-Systems erläutert. Zugleich versuchen wir den Maidenhead-Locator für die DARC-Geschäftsstelle zu ermitteln, die sich in Baunatal bei Kassel in Hessen befindet.
+Im Folgenden wird der Aufbau des Maidenhead-Locator-Systems erläutert. Zugleich versuchen wir den Maidenhead-Locator für das Bundeshaus in Bern zu ermitteln.
 
 ---
 
-In einem ersten Schritt teilt das Maidenhead-Locator-System die Oberfläche der Erde in 18 mal 18 gleich große Bereiche auf, die als *Felder* (englisch *fields*) bezeichnet werden. Jedem Feld ist eine Buchstabenkombination von AA bis RR zugeordnet (Abbildung [ref:n_locator_welt]). Der erste Buchstabe zählt beginnend mit A vom 180. Längengrad von Westen nach Osten hoch bis zum R. Der zweite Buchstabe fängt bei A am Südpol an und endet mit R am Nordpol. Auf der Karte wird also von links unten beginnend nach rechts oben gezählt. Die DARC-Geschäftsstelle liegt im Feld JO.
+In einem ersten Schritt teilt das Maidenhead-Locator-System die Oberfläche der Erde in 18 mal 18 gleich große Bereiche auf, die als *Felder* (englisch *fields*) bezeichnet werden. Jedem Feld ist eine Buchstabenkombination von AA bis RR zugeordnet (Abbildung [ref:n_locator_welt]). Der erste Buchstabe zählt beginnend mit A vom 180. Längengrad von Westen nach Osten hoch bis zum R. Der zweite Buchstabe fängt bei A am Südpol an und endet mit R am Nordpol. Auf der Karte wird also von links unten beginnend nach rechts oben gezählt. Das Bundeshaus liegt im Feld JN.
 
 <margin>
 [photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
@@ -21,21 +21,21 @@ In einem ersten Schritt teilt das Maidenhead-Locator-System die Oberfläche der 
 
 ---
 
-Jedes dieser Felder wird wiederum in 10 x 10 kleinere Felder aufgeteilt, die "squares" (Quadrate) genannt werden. Jedes Quadrat erhält eine zweistellige Zahl zugewiesen. Dabei wird ähnlich der Felder von links nach rechts und von unten nach oben nummeriert (Abbildung [ref:n_locator_jo]). Die DARC-Geschäftsstelle liegt innerhalb des Feldes JO im Quadrat 41.
+Jedes dieser Felder wird wiederum in 10 x 10 kleinere Felder aufgeteilt, die "squares" (Quadrate) genannt werden. Jedes Quadrat erhält eine zweistellige Zahl zugewiesen. Dabei wird ähnlich wie bei den Feldern von links nach rechts und von unten nach oben nummeriert, wie die Abbildung [ref:n_locator_jo] am Beispiel des Feldes JO zeigt. Das Bundeshaus liegt innerhalb des Feldes JN im Quadrat 36.
 
 <indepth>
 Eigentlich sind die Quadrate (squares) des Maidenhead-Locator gar keine Quadrate, da die Erdoberfläche gekrümmt ist. Trotzdem werden sie so bezeichnet.
 </indepth>
 
-Jedes Quadrat wird nun wiederum in Unter-Quadrate aufgeteilt, die nach der gleichen Logik wie die Felder mit Buchstaben versehen sind, allerdings von AA bis XX. Die DARC-Geschäftsstelle liegt im Feld JO, Quadrat 41, Unter-Quadrat RG.
+Jedes Quadrat wird nun wiederum in Unter-Quadrate aufgeteilt, die nach der gleichen Logik wie die Felder mit Buchstaben versehen sind, allerdings von AA bis XX. Das Bundeshaus liegt im Feld JN, Quadrat 36, Unter-Quadrat RW.
 
-| X: Bezeichnung | l: Übersetzung | l: Alternative Bez. | c: | c: z.B. |
-| Field | Feld | Größtfeld | AA-RR | JO |
-| Square | Quadrat | Großfeld | 00-99 | 41 |
-| Subsquare | Unter-Quadrat | Kleinfeld | AA-XX | RG |
+| X: Bezeichnung | l: Übersetzung | l: Alternative Bez. | c: | c: z. B. |
+| Field | Feld | Größtfeld | AA-RR | JN |
+| Square | Quadrat | Großfeld | 00-99 | 36 |
+| Subsquare | Unter-Quadrat | Kleinfeld | AA-XX | RW |
 [table:n_locator_stufen:Die einzelnen Stufen des Maidenhead-Locators]
 
-Um einen Maidenhead-Locator zu bilden, werden für einen gewünschten Standort die Bezeichnung für das Feld, das Quadrat und das Unter-Quadrat hintereinander gefügt. Die DARC-Geschäftsstelle befindet sich also im Locator JO41RG.
+Um einen Maidenhead-Locator zu bilden, werden für einen gewünschten Standort die Bezeichnung für das Feld, das Quadrat und das Unter-Quadrat hintereinander gefügt. Das Bundeshaus in Bern befindet sich also im Locator JN36RW.
 
 [include:maidenhead]
 

@@ -1,6 +1,6 @@
 ## Problemstellung
 
-* Standort mitteilen, z.B. für Entfernungsmessungen
+* Standort mitteilen, z. B. für Entfernungsmessungen
 * Es ist nicht immer eine Stadt in der Nähe
 * GPS-Koordinaten sind zu lang
 * Oft ist ein ungefährer Standort ausreichend
@@ -11,7 +11,7 @@
 
 <left>
 * Erdoberfläche wird in $\num{18662400}$ Kästchen eingeteilt
-* Ein Kästchen entspricht in Deutschland grob einer Genauigkeit von $\qty{5}{\kilo\meter}\times\qty{5}{\kilo\meter}$
+* Ein Kästchen entspricht in der Schweiz grob $\qty{6}{\kilo\meter}\times\qty{5}{\kilo\meter}$
 * Diese Kästchen werden Subsquares genannt
 * Übergeordnet sind Squares und Fields
 </left>
@@ -32,16 +32,16 @@ Es sind die Squares des Feldes JO gezeigt
 </note>
 
 --- style="font-size: 0.7em;"
-## Stufen des Maidenhead Locators
+## Stufen des Maidenhead-Locators
 
-| X: Bezeichnung | l: Übersetzung | l: Alternative Bez. | c: | c: z.B. |
-| Field | Feld | Größtfeld | AA-RR | JO |
-| Square | Quadrat | Großfeld | 00-99 | 41 |
-| Subsquare | Unter-Quadrat | Kleinfeld | AA-XX | RG |
+| X: Bezeichnung | l: Übersetzung | l: Alternative Bez. | c: | c: z. B. |
+| Field | Feld | Größtfeld | AA-RR | JN |
+| Square | Quadrat | Großfeld | 00-99 | 36 |
+| Subsquare | Unter-Quadrat | Kleinfeld | AA-XX | RW |
 [table:n_locator_stufen:Die einzelnen Stufen des Maidenhead-Locators]
 
 <fragment>
-Daraus ergibt sich dann zum Beispiel *JO41RG* für die DARC Geschäftsstelle in Baunatal bei Kassel
+Daraus ergibt sich dann zum Beispiel *JN36RW* für das Bundeshaus in Bern
 </fragment>
 <note>
 * Noch kleinere Felder sind möglich

@@ -3,11 +3,11 @@
     <script src="https://www.50ohm.de/assets/leaflet/leaflet.js"></script>
     <script src="https://www.50ohm.de/assets/leaflet/L.Maidenhead.js"></script>
 
-    Mit dieser interkativen Karte, kann man sich die Maidenhead-Locators anschauen. Wenn du immer weiter Reinzoomst kommst du zur DARC Geschäftsstelle.
+    Mit dieser interaktiven Karte kann man sich die Maidenhead-Locators anschauen. Wenn du immer weiter hineinzoomst, kommst du zum Bundeshaus in Bern.
     <div id="map" style="width:100%; min-width: 600px; height: 400px; position: relative;"></div>
 
     <script>
-        const map = L.map('map').setView([51.266975978176504, 9.426289780347057], 2);
+        const map = L.map('map').setView([46.9466, 7.4440], 2);
 
         const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 19,
