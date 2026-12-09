@@ -1,5 +1,5 @@
 <left>
-* Die Bodenwelle reicht über den sichtbaren Horizont raus
+* Die Bodenwelle reicht über den sichtbaren Horizont hinaus
 * Folgt der Erdkrümmung
 * Am besten für Frequenzen unter $\qty{3}{\mega\hertz}$
 </left>
@@ -11,7 +11,7 @@
 ## Reichweite
 
 * Reichweite ist von Frequenz und Bodenbeschaffenheit abhängig
-* Langwelle ($\qtyrange{30}{300}{\kilo\hertz}$) bis zu $\qty{1000}{\kilo\meter}$, Mittelwelle ($\qty{300}{\kilo\hertz}--\qty{3}{\mega\hertz}$) bis zu $\qty{250}{\kilo\meter}$
+* Langwelle ($\qtyrange{30}{300}{\kilo\hertz}$) bis zu $\qty{1000}{\kilo\meter}$, Mittelwelle ($\qty{300}{\kilo\hertz}$ – $\qty{3}{\mega\hertz}$) bis zu $\qty{250}{\kilo\meter}$
 * Gut nutzbar im $\qty{160}{\meter}$-Band
 * Im $\qty{10}{\meter}$-Band für Kommunikation im Stadtbereich nutzbar
 * VHF und höhere Frequenzen vernachlässigbar
