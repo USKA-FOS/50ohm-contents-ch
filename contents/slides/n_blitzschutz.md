@@ -2,19 +2,15 @@
 
 * Antennen sind durch direkte Blitzeinschläge gefährdet
 * Schutzmaßnahmen nach *anerkannten Regeln der Technik* ergreifen
-* Es gibt vom VDE die Norm VDE 0185-305
+* Normen von *Electrosuisse* beachten, für Blitzschutzsysteme die SN 414022
 
 <note>
-* VDE: Verband der Elektrotechnik Elektronik und Informationstechnik e. V.
-* weltweit tätige Organisation
-* geben VDE-Normen zur Unfallverhütung raus
-* VDE-Normen sind teuer, aber es gibt Literatur, die die Inhalte der Normen beschreiben
+* Electrosuisse: Verband für Elektro-, Energie- und Informationstechnik
+* gibt in der Schweiz die Normen für elektrische Sicherheit heraus
+* Normen sind kostenpflichtig, es gibt aber Literatur, die die Inhalte beschreibt
 </note>
 
 --- 
 ## Achtung
 
-Arbeiten an einem Blitzschutzsystem sollten ausschließlich durch Blitzschutzfachkräfte vorgenommen werden, die über eine entsprechende Ausbildung verfügen!
-
----
-[question:VE603]
+Arbeiten an einem Blitzschutzsystem sollten ausschließlich durch Fachpersonen für Blitzschutz vorgenommen werden, die über eine entsprechende Ausbildung verfügen!
