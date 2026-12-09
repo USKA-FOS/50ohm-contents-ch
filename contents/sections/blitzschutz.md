@@ -1,4 +1,4 @@
-Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstelle, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene des Gebäudes verbunden sein.  Bei vielen Geräten findet man dafür auf der Rückseite einen spezieller Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
+Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstelle, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene des Gebäudes verbunden sein. Bei vielen Geräten findet man dafür auf der Rückseite einen speziellen Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
 
 Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspannung zwischen den einzelnen Geräten entstehen kann. Unter *Erdung* versteht man, dass z. B. aufgrund eines Defekts auftretende unerwünschte elektrische Ströme vom Gehäuse in die Erde abgeleitet werden können.
 
@@ -8,10 +8,8 @@ Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspan
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Elektrofachpersonen die über eine entsprechende Ausbildung verfügen vorgenommen werden!
+Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Den Anschluss von Potentialausgleich und Erdung überlässt man am besten einer Elektrofachperson. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
 </danger>
-
-[question:VE604]
 
 <latexonly>
 \newpage

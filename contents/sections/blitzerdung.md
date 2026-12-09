@@ -9,7 +9,7 @@ Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit 
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem und der Anschluss von Potentialausgleich und Erdung sollten nur vorgenommen werden, wenn man genau weiß, was man tut. Deswegen dürfen sie ausschließlich von Blitzschutz- bzw. Elektrofachpersonen, die über eine entsprechende Ausbildung verfügen, vorgenommen werden!
+Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Den Anschluss von Potentialausgleich und Erdung überlässt man am besten einer Elektrofachperson. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
 </danger>
 
 % TODO: Muss es ersetzt werden. Vergleichbares von electrosuisse wird noch gesucht. 
