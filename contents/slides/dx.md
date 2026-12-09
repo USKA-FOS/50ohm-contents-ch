@@ -7,7 +7,7 @@
 ## DX Kurzwelle
 <left>
 * Kontakt mit Funkamateuren von einem anderen Kontinent
-* Funkamateure vom selben Kontinent sollten nicht antworten
+* Funkamateure vom selben Kontinent sollten nicht antworten
 </left>
 <right>
 <qso>

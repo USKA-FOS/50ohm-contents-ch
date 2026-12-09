@@ -3,7 +3,7 @@
 * Bei der Berechnung nur die Energie berücksichtigen, die an der Antenne ankommt
 * Verluste $a$ durch Kabel, Stecker oder andere Bauteile abziehen
 * Erst dann mit dem Gewinnfaktor multiplizieren
-* Es folgen diverse allgemeine Formeln für ERP und EIRP
+* Es folgen diverse allgemeine Formeln für ERP und EIRP
 
 ---
 ### ERP

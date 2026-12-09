@@ -1,4 +1,4 @@
-## International Amateur Radio Union
+## International Amateur Radio Union
 
 * Zusammenschluss nationaler Amateurfunkverbände
 * *Weltweit geordnetes Nebeneinander der verschiedenen Betriebsarten auf den Amateurfunkbändern*

@@ -12,9 +12,9 @@
 [question:AB212]
 --- style="font-size: 0.7em;"
 ### Kenngrößen von Solarzellen
-| l: Bezeichnung       | c: Abkürzung  | X: Erklärung   |
+| l: Bezeichnung       | c: Abkürzung  | X: Erklärung   |
 | Leerlaufspannung | ${U}_{OC}$ |Ist die Spannung, die ohne Last bei voller Sonneneinstrahlung anliegt. |
-| Kurzschlussstrom | ${I}_{SC}$  |Ist der Strom, welcher bei einem Kurzschluss am Ausgang, bei voller Sonneneinstrahlung, fließen wird.| 
+| Kurzschlussstrom | ${I}_{SC}$  |Ist der Strom, welcher bei einem Kurzschluss am Ausgang, bei voller Sonneneinstrahlung, fließen wird.| 
 [table:a_solarzelle:Kenngrößen von Solarzellen]
 ---
 ### Zusammenschaltung von Solarzellen
