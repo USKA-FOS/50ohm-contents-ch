@@ -18,7 +18,7 @@ Zur Berechnung der einzuhaltenden Abstände gibt es im Mitgliederbereich der USK
 Darüber hinaus ist *kein Anlagegrenzwert* einzuhalten, solange die Betriebsdauer *unter 800 Stunden pro Jahr* liegt. Dies ist bei Amateurfunkanwendungen praktisch immer der Fall. Sendet eine Anlage ausnahmsweise doch mehr, so muss sie an Orten mit empfindlicher Nutzung (OMEN) einen Anlagegrenzwert einhalten. Dieser beträgt bei Langwellen- und Mittelwellensendern $\qty{8,5}{\volt\per\meter}$ und für alle übrigen Frequenzbänder $\qty{3,0}{\volt\per\meter}$.
 [Quellenangabe](https://www.bafu.admin.ch/de/amateurfunk-als-elektrosmog-quelle)
 
-Als "Orte Mit Empfindlicher Nutzung" (OMEN) gelten Orte, an denen sich Personen regelmässig während längerer Zeit aufhalten.
+Als *Orte mit empfindlicher Nutzung* (OMEN) gelten Orte, an denen sich Personen regelmässig während längerer Zeit aufhalten.
 </law>
 
 ---
