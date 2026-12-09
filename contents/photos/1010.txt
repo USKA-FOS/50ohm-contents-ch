@@ -1,0 +1,3 @@
+1) Kurzbeschreibung: Landkarte von Mitteleuropa und dem Mittelmeerraum mit hellblauen Meeren und hellen Landflächen, überlagert von einem gleichmässigen roten Raster, dessen Felder jeweils mit einem Code aus den Buchstaben „JN“ und zwei Ziffern beschriftet sind.
+
+2) Ausführliche Beschreibung: Die Abbildung zeigt das Feld JN des Maidenhead-Locator-Systems: eine Landkarte von Frankreich, der Schweiz, Süddeutschland, Österreich, Norditalien, Slowenien, Kroatien und Bosnien bis nach Süditalien, Korsika und Sardinien. Die Karte ist von einem gleichmässigen Raster aus roten Linien überlagert, das das Feld in 10 mal 10 Quadrate von JN00 (links unten) bis JN99 (rechts oben) teilt. Die Schweiz mit Bern liegt im Quadrat JN36.

@@ -15,13 +15,13 @@ Im Folgenden wird der Aufbau des Maidenhead-Locator-Systems erläutert. Zugleich
 In einem ersten Schritt teilt das Maidenhead-Locator-System die Oberfläche der Erde in 18 mal 18 gleich große Bereiche auf, die als *Felder* (englisch *fields*) bezeichnet werden. Jedem Feld ist eine Buchstabenkombination von AA bis RR zugeordnet (Abbildung [ref:n_locator_welt]). Der erste Buchstabe zählt beginnend mit A vom 180. Längengrad von Westen nach Osten hoch bis zum R. Der zweite Buchstabe fängt bei A am Südpol an und endet mit R am Nordpol. Auf der Karte wird also von links unten beginnend nach rechts oben gezählt. Das Bundeshaus liegt im Feld JN.
 
 <margin>
-[photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
+[photo:1010:n_locator_jn:Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende]
 </margin>
 
 
 ---
 
-Jedes dieser Felder wird wiederum in 10 x 10 kleinere Felder aufgeteilt, die "squares" (Quadrate) genannt werden. Jedes Quadrat erhält eine zweistellige Zahl zugewiesen. Dabei wird ähnlich wie bei den Feldern von links nach rechts und von unten nach oben nummeriert, wie die Abbildung [ref:n_locator_jo] am Beispiel des Feldes JO zeigt. Das Bundeshaus liegt innerhalb des Feldes JN im Quadrat 36.
+Jedes dieser Felder wird wiederum in 10 x 10 kleinere Felder aufgeteilt, die "squares" (Quadrate) genannt werden. Jedes Quadrat erhält eine zweistellige Zahl zugewiesen. Dabei wird ähnlich wie bei den Feldern von links nach rechts und von unten nach oben nummeriert (Abbildung [ref:n_locator_jn]). Das Bundeshaus liegt innerhalb des Feldes JN im Quadrat 36.
 
 <indepth>
 Eigentlich sind die Quadrate (squares) des Maidenhead-Locator gar keine Quadrate, da die Erdoberfläche gekrümmt ist. Trotzdem werden sie so bezeichnet.

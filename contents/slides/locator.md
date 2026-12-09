@@ -25,7 +25,7 @@
 </note>
 
 ---
-[photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]
+[photo:1010:n_locator_jn:Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende]
 
 <note>
 Es sind die Squares des Feldes JO gezeigt
