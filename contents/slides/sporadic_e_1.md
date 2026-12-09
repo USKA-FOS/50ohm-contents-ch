@@ -4,8 +4,8 @@
 <right>
 * Im Sommer mit größeren Reichweiten ($\qtyrange{1000}{2000}{\kilo\meter}$)
 * Refraktionen (Brechungen) an ionisierten Bereichen
-* Treten in $\qtyrange{100}{110}{\kilo\meter}$ in der E-Schicht auf
-* Tritt zufällig und schwer vorhersagbar auf
+* Treten in $\qtyrange{100}{110}{\kilo\meter}$ Höhe in der E-Schicht auf
+* Treten zufällig und schwer vorhersagbar auf
 * Sehr kleine Bereiche
 </right>
 
