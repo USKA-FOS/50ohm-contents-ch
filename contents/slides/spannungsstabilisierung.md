@@ -1,6 +1,6 @@
 * Eingangsspannung kann variieren
 * Beispielsweise bei durch Akku betriebenen Geräten
-* Empfindliche Baugruppen (z.B. Oszillatoren) würden die Frequenz ändern
+* Empfindliche Baugruppen (z. B. Oszillatoren) würden ihre Frequenz ändern
 * Abhilfe: Spannungsstabilisierung
 
 ---
@@ -34,7 +34,7 @@ $P_{\mathrm{in}} = U_{\mathrm{in}} \cdot I_{\mathrm{in}} = U_{\mathrm{in}} \cdot
 $\eta = \frac{P_L}{P_{\mathrm{in}}} = \frac{\qty{47}{\milli\watt}}{\qty{345}{\milli\watt}} \approx \num{0,14}$
 </fragment>
 ---
-## Linarer Spannungsregler
+## Linearer Spannungsregler
 
 <left>
 [picture:985:a_spannungsregler_linear:Schaltbild eines linearen Spannungsreglers]
@@ -82,7 +82,7 @@ $\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot 
 </left>
 <right>
 * Ausgelegt als IC
-* Arbeiten wie linare Spannungsregler mit sehr genauer Spannungsreferenzquelle und optimaler elektronischer Regelung
+* Arbeiten wie lineare Spannungsregler mit sehr genauer Spannungsreferenzquelle und optimaler elektronischer Regelung
 * Auch bei starker Schwankung auf der Eingangsseite ist die Ausgangsseite sehr stabil
 </right>
 
@@ -100,7 +100,7 @@ $\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot 
 * gesucht: $P_V$
 
 <fragment>
-$I = \frac{U_{\mathrm{in}}}{R_L} = \frac{\qty{5}{\volt}}{\qty{10}{\ohm}} = \qty{500}{\milli\ampere}$
+$I = \frac{U_{\mathrm{out}}}{R_L} = \frac{\qty{5}{\volt}}{\qty{10}{\ohm}} = \qty{500}{\milli\ampere}$
 </fragment>
 <fragment>
 $U_{IC1} = U_{\mathrm{in}} - U_{\mathrm{out}} = \qty{13,8}{\volt} - \qty{5}{\volt} = \qty{8,8}{\volt}$
