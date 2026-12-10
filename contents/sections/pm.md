@@ -31,9 +31,9 @@ Die beiden Modulationsarten FM und PM stehen in einem engen Zusammenhang: Die Ph
 
 $f_i(t) = f_c + \frac{1}{2\pi} \cdot \frac{d\varphi(t)}{dt}$
 
-Das bedeutet, die Frequenzabweichung vom Träger ist proportional zur zeitlichen Ableitung der Phase.
+Das bedeutet, die Frequenzabweichung vom Träger ist proportional zur zeitlichen Ableitung der Phase. Die *Ableitung* gibt an, wie schnell sich eine Größe mit der Zeit ändert, also die Steigung ihrer Kurve in jedem Augenblick. Ändert sich die Phase schnell, weicht die Frequenz stark von der Trägerfrequenz ab; bleibt die Phase konstant, ist die Ableitung null und das Signal schwingt genau mit $f_c$.
 
-Es ist also möglich, die Frequenzmodulation durch Phasenmodulation zu realisieren, indem das Nutzsignal $m(t)$ integriert wird:
+Es ist also möglich, die Frequenzmodulation durch Phasenmodulation zu realisieren, indem das Nutzsignal $m(t)$ integriert wird. Das *Integral* ist die Umkehrung der Ableitung: Es summiert die Werte von $m(t)$ über die Zeit auf.
 
 $\varphi(t) = 2\pi \int m(t) \, dt$
 
