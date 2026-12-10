@@ -1,3 +1,4 @@
+--- style="font-size: 0.8em;"
 ## Frequenzmessung bei Empfängern
 
 * Empfangsfrequenz lässt sich meist nicht direkt messen, da kein Messpunkt vorhanden ist  
@@ -39,19 +40,22 @@ SSB-Sender erzeugen ohne Modulation kein Signal. Um ihre Sendefrequenz zu messen
 
 ---
 
+## Messung mit dem Oszilloskop
+
 * Die Frequenzmessung mittels Oszilloskop ist nur ein Notbehelf, da diese Geräte selten eine so genaue Zeitbasis wie Frequenzzähler haben.
 
 ---
 
 [question:AI503]
 
----
+--- style="font-size: 0.8em;"
+## Torzeit
 
-* Einfache Frequenzzähler arbeiten fast immer mit einer sogenannten *Torzeit*  
+* Einfache Frequenzzähler arbeiten häufig mit einer sogenannten *Torzeit*  
 * Das Gerät schaltet den Eingang für eine bestimmte Zeit ein, zählt die Perioden und berechnet daraus die Frequenz  
 * Eine Torzeit von $\qty{1}{\second}$ liefert direkt die Frequenz in $\unit{\hertz}$  
 * Kurze Torzeit: schnelle Aktualisierung
-* Lange Torzeit: höhere Messgenauigkeit
+* Lange Torzeit: feinere Frequenzauflösung
 
 ---
 
