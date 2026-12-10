@@ -1,16 +1,18 @@
-[picture:438:a_oszillator_dds:Blockschaltung zu Direkte digitale Synthese]
+### DDS
+
+[picture:1082:a_oszillator_dds:Blockschaltbild einer direkten digitalen Synthese (DDS)]
 
 * Erzeugung periodischer, bandbegrenzter Signale mit hoher Frequenzauflösung
 * Stand der Technik zur Signalerzeugung
 * Frequenz ist sehr fein einstellbar
-* FM und PM kann direkt erzeugt werden
+* FM und PM können direkt erzeugt werden
 
 --- style="font-size: smaller;"
-[picture:438:a_oszillator_dds:Blockschaltung zu Direkte digitale Synthese]
+[picture:1082:a_oszillator_dds:Blockschaltbild einer direkten digitalen Synthese (DDS)]
 
 * Taktgenerator mit fester Frequenz lässt einen Adresszähler hochzählen
 * Bei Überlauf startet der Adresszähler von vorne
-* Aus einer Sinus-Lookup-Table wird ein vordefinierter digitaler Sinuswert herausgegeben
+* Aus einer Sinus-Lookup-Table wird ein vordefinierter digitaler Sinuswert ausgegeben
 * Dieser Wert wird über ein Register in einem D/A-Wandler in ein analoges Signal umgewandelt
 
 <note>

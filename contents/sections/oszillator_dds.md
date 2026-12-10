@@ -4,7 +4,7 @@ Die *Direkte Digitale Synthese*, englisch *Direct Digital Synthesis* oder kurz D
 [picture:1082:a_dds_aufbau:Blockschaltbild einer DDS (Direct Digital Synthesizer)]
 </margin>
 
-Der grundlegende Aufbau einer DDS ist in [ref:a_dds_aufbau] dargestellt. Ein Taktgenerator erzeugt ein Taktsignal mit einer festen Frequenz $f_\mathrm{Takt}$. Mit jedem Takt erhöht ein Phasenakkumulator [index:DDS:Phasenakkumulator], vereinfacht auch Adresszähler genannt, seinen aktuellen Phasenwert um das Phaseninkrement $K$:
+Der grundlegende Aufbau einer DDS ist in Abbildung [ref:a_dds_aufbau] dargestellt. Ein Taktgenerator erzeugt ein Taktsignal mit einer festen Frequenz $f_\mathrm{Takt}$. Mit jedem Takt erhöht ein Phasenakkumulator [index:DDS:Phasenakkumulator], vereinfacht auch Adresszähler genannt, seinen aktuellen Phasenwert um das Phaseninkrement $K$:
 
 $\varphi_{n+1} = \varphi_n + K$
 
@@ -12,15 +12,15 @@ Das Phaseninkrement $K$ wird auch als *Tuning Word* bezeichnet. Es bestimmt, um 
 
 ---
 
-Durch das folgende Beispiel wird es anschaulich dargestellt: Bei einem Phaseninkrement von $K=1$ wird der Phasenwert mit jedem Takt um genau einen Schritt erhöht ($\varphi_{n+1} = \varphi_n + 1$). Die Sinustabelle wird dadurch schrittweise durchlaufen. Ist eine vollständige Periode erzeugt, wird der Adresszähler zurückgesetzt und der Phasenakkumulator beginnt erneut von vorne. Das entstehende Ausgangssignal ist in [ref:a_dds_phaseninkrement_k1] dargestellt.
+Ein Beispiel macht dies anschaulich: Bei einem Phaseninkrement von $K=1$ wird der Phasenwert mit jedem Takt um genau einen Schritt erhöht ($\varphi_{n+1} = \varphi_n + 1$). Die Sinustabelle wird dadurch schrittweise durchlaufen. Ist eine vollständige Periode erzeugt, wird der Adresszähler zurückgesetzt und der Phasenakkumulator beginnt erneut von vorne. Das entstehende Ausgangssignal ist in Abbildung [ref:a_dds_phaseninkrement_k1] dargestellt.
 
 <margin>
-[picture:1083:a_dds_phaseninkrement_k1:Vergleichssignal]
+[picture:1083:a_dds_phaseninkrement_k1:Ausgangssignal bei Phaseninkrement $K=1$]
 </margin>
 
 ---
 
-Wird das Phaseninkrement auf $K=2$ verdoppelt, erhöht sich der Phasenwert mit jedem Takt um zwei Schritte ($\varphi_{n+1} = \varphi_n + 2$). Dadurch wird nur jeder zweite Phasenwert aufgerufen und die Sinustabelle doppelt so schnell durchlaufen. Die Periodendauer des Ausgangssignals halbiert sich und seine Frequenz verdoppelt sich. Dies ist in [ref:a_dds_phaseninkrement_k2] dargestellt.
+Wird das Phaseninkrement auf $K=2$ verdoppelt, erhöht sich der Phasenwert mit jedem Takt um zwei Schritte ($\varphi_{n+1} = \varphi_n + 2$). Dadurch wird nur jeder zweite Phasenwert aufgerufen und die Sinustabelle doppelt so schnell durchlaufen. Die Periodendauer des Ausgangssignals halbiert sich und seine Frequenz verdoppelt sich. Dies ist in Abbildung [ref:a_dds_phaseninkrement_k2] dargestellt.
 
 <margin>
 [picture:1084:a_dds_phaseninkrement_k2:Doppeltes Phaseninkrement und doppelte Ausgangsfrequenz]
