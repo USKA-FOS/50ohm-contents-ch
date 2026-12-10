@@ -6,7 +6,7 @@ Materialien lassen sich in drei Gruppen einteilen:
 
 <note>
 * Leiter und Nichtleiter kommen auf den nächsten Folien
-* Halbleiter kommt etwas später im Abschnitt nach den Widerständen
+* Halbleiter kommen etwas später im Abschnitt nach den Widerständen
 </note>
 
 ---
