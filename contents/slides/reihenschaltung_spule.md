@@ -4,7 +4,7 @@
 $L_{\mathrm{ges}} = L_1 + L_2 + L_3 + \dots$
 </left>
 <right>
-* Bei einer Spule in Reihenschaltung addieren sich die Induktivitäten
+* Bei Spulen in Reihenschaltung addieren sich die Induktivitäten
 * Mehrere Spulen hintereinander $\rightarrow$ Wicklung wird verlängert
 </right>
 
@@ -13,4 +13,4 @@ $L_{\mathrm{ges}} = L_1 + L_2 + L_3 + \dots$
 ---
 #### Lösungsweg
 
-$L_{\mathrm{ges}} = \qty{2200}{\nano\henry} + \qty{0,033}{\milli\henry} + \qty{150}{\micro\henry} = \qty{185,2}{\micro\henry}$
+$\begin{split} L_{\mathrm{ges}} &= \qty{2200}{\nano\henry} + \qty{0,033}{\milli\henry} + \qty{150}{\micro\henry} \\ &= \qty{2,2}{\micro\henry} + \qty{33}{\micro\henry} + \qty{150}{\micro\henry} = \qty{185,2}{\micro\henry}\end{split}$
