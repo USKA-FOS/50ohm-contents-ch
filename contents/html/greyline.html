@@ -3,7 +3,7 @@
 <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
 <p>
   <div id="mapbox" width="100%">
-    <canvas id="map">
+    <canvas id="map" style="display: block; margin: 0 auto;">
         Your browser does not support HTML5 canvas.
     </canvas>
 </div>
@@ -11,10 +11,11 @@
 Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
 <div id="slidebox" style="width: 100%;">
     <input type="range" class="slider" value="0" min="0" max="24" id="time" style="width: 100%;">
-    <button onclick="drawDayNightMap(true)">Zurücksetzen</button>
+    <button id="greyline_reset">Zurücksetzen</button>
 </div>
 
 <script>
+(function () {
     // Source: Henning Umland, http://www.celnav.de/longterm.htm
     // (C) 2011 g/christensen (gchristnsn@gmail.com)
     // Adopted by DL9MJ
@@ -791,8 +792,7 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
             GHAmoon = trunc(GHAAtrue - RAmoon);
         }
     }
-</script>
-<script>
+
     // (C) 2011 g/christensen (gchristnsn@gmail.com)
     // Adopted by DL9MJ
 
@@ -800,10 +800,22 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
     var mapImage = new Image(); 
     var mapbox = document.getElementById("mapbox");
     var canvas = document.getElementById("map");
-    var mapWidth = mapbox.getBoundingClientRect().width;
-    var mapHeight = mapWidth/2;
-    canvas.width = mapWidth;
-    canvas.height = mapHeight;
+    var mapWidth = 0;
+    var mapHeight = 0;
+    var drawn = false;
+
+    // Kartengrösse erst messen, wenn das Applet sichtbar ist (in Foliensätzen ist die Folie beim Laden verborgen)
+    function resizeMap()
+    {
+        var width = Math.min(mapbox.clientWidth, 720);
+        if (width === 0 || width === mapWidth) return false;
+        mapWidth = width;
+        mapHeight = mapWidth/2;
+        canvas.width = mapWidth;
+        canvas.height = mapHeight;
+        adjustParameters();
+        return true;
+    }
 
     var slider = document.getElementById("time");
 
@@ -875,13 +887,20 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
 
     function init()
     {
-        adjustParameters();
+        resizeMap();
+        if (window.ResizeObserver) {
+            new ResizeObserver(function () {
+                if (resizeMap() && mapImage.complete) drawDayNightMap(!drawn);
+            }).observe(mapbox);
+        }
         mapImage.onload = function () { drawDayNightMap(true) };
         mapImage.src = "pictures/809.svg";
     }
     
     function drawDayNightMap(current = true)
     {
+        if (mapWidth === 0) return;
+        drawn = true;
         clearCanavs();
         var ctx = map.getContext("2d");	
     
@@ -934,9 +953,10 @@ Aktuelle Zeit: <div id="twl" style="display:inline-block;">time</div>
         // Mond, falls man ihn mal braucht: 
         //drawCircle(ctx, pixelX(GHAmoon), pixelY(DECmoon), 5, "#FFFFFF");
     }		
-</script>
-<script language="javascript">
-	window.onload=init;
+
+    document.getElementById("greyline_reset").addEventListener("click", function () { drawDayNightMap(true); });
+    window.addEventListener("load", init);
+})();
 </script>
 </div>
 </html>

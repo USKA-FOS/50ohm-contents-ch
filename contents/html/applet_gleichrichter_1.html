@@ -4,36 +4,38 @@ Mit dem folgenden Applet kann man beide Halbperioden getrennt anschauen.<br><br>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
 
-    <button id="button0">Keine Aktion</button>
-    <button id="button1">1. Halbperiode</button>
-    <button id="button2">2. Halbperiode</button>
+    <button id="gr1_button0">Keine Aktion</button>
+    <button id="gr1_button1">1. Halbperiode</button>
+    <button id="gr1_button2">2. Halbperiode</button>
 
-    <img id="GR1" width="100%"/>
+    <img id="gr1_bild" width="100%"/>
     
     <script>
+    (function () {
         const image = [
             "pictures/959.svg",
             "pictures/960.svg",
             "pictures/961.svg",
         ];
 
-        document.getElementById('button0').addEventListener('click', function() {
+        document.getElementById('gr1_button0').addEventListener('click', function() {
             cycle(0);
         });
 
-        document.getElementById('button1').addEventListener('click', function() {
+        document.getElementById('gr1_button1').addEventListener('click', function() {
             cycle(1);
         });
 
-        document.getElementById('button2').addEventListener('click', function() {
+        document.getElementById('gr1_button2').addEventListener('click', function() {
             cycle(2);
         });
 
         function cycle(index = 0) {
-            document.querySelector('#GR1').src = image[index];
+            document.querySelector('#gr1_bild').src = image[index];
         }
 
         cycle(0);
 
+    })();
     </script>
 </html>
