@@ -26,8 +26,8 @@
 <right>
 * Arbeitspunkt wird über $R_{\textrm{BIAS}}$ eingestellt
 * Kondensatoren isolieren Gleichspannung
-* Anschluss 2 und 4 liegen auf Masse gegenüber $U_{\textrm{CC}}$
-* Anschluss 1 ist offen
+* Anschlüsse 2 und 4 liegen auf Masse
+* Anschluss 1: HF-Eingang, Anschluss 3: HF-Ausgang und Versorgung
 * $U_{\textrm{CC}}$ fällt über $R_{\textrm{BIAS}}$ und MMIC ab
 </right>
 <note>
@@ -61,13 +61,13 @@ $R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \
 
 ---
 [question:AF427]
----
+--- style="font-size: 0.8em;"
 #### Lösungsweg
 * gegeben: $U = \qty{9}{\volt}$
 * gegeben: $R_{\textrm{BIAS}} = \qty{470}{\ohm}$
 * gegeben: $U_{\textrm{D}} = \qty{4}{\volt}$
 * gesucht: $P$
-* Ansatz: Strom durch $R_{\textrm{BIAS}}$ ist überall gleich, weil kein anderer ohmschmer Verbraucher in der Schaltung vorhanden ist
+* Ansatz: Strom durch $R_{\textrm{BIAS}}$ ist überall gleich, weil kein anderer ohmscher Verbraucher in der Schaltung vorhanden ist
 
 <fragment>
 $I_{\textrm{D}} = \frac{U_{\textrm{BIAS}}}{R_{\textrm{BIAS}}} = \frac{U-U_{\textrm{D}}}{R_{\textrm{BIAS}}} = \frac{\qty{9}{\volt}-\qty{4}{\volt}}{\qty{470}{\ohm}} = \qty{10,64}{\milli\ampere}$
