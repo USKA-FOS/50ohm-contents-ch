@@ -11,9 +11,9 @@ Neben den bekannten Bleiakkus (Pb) und Nickel-Metallhydrid-Akkus (NiMH) setzen w
 % * Balance Stecker: JST-XH
 % * Entlastung Stecker: $\qty{5.5}{\milli\meter}$ Kugel-Stecker
 
-Die für uns wichtigsten Kenndaten sind die Nennspannung $\qty{13,2}{\volt}$ und die Verschaltung 4S1P. Das bedeutet, dass 4 Zellen in Serie (Reihe) und 1-mal parallel, also alle 4 Zellen in Serie geschaltet sind. Üblicherweise besitzen LiFePO4-Zellen eine Nennspannung von $\qty{3,2}{\volt}$ bis $\qty{3,3}{\volt}$. Und somit ergibt sich $\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$.
+Die für uns wichtigsten Kenndaten sind die Nennspannung $\qty{13,2}{\volt}$ und die Verschaltung 4S1P. Das bedeutet: 4 Zellen sind in Serie (Reihe) geschaltet (4S), und es gibt nur einen solchen Strang (1P). Üblicherweise besitzen LiFePO4-Zellen eine Nennspannung von $\qty{3,2}{\volt}$ bis $\qty{3,3}{\volt}$. Somit ergibt sich $\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$.
 
-Bei einem 4S2P sind insgesamt 8 Zellen verbaut. 4 in Serie und das 2-mal parallel. Dies würde dann eine Spannung von $\qty{13,2}{\volt}$, aber eine Kapazität von $\qty{8400}{\milli\ampere\hour}$ ergeben.
+Bei einem 4S2P-Akku sind insgesamt 8 Zellen verbaut: je 4 Zellen in Serie, und zwei solche Stränge sind parallel geschaltet. Dies ergibt eine Spannung von $\qty{13,2}{\volt}$, aber eine Kapazität von $\qty{8400}{\milli\ampere\hour}$.
 
 </indepth>
 
