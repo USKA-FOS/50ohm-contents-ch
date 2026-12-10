@@ -29,7 +29,7 @@ Multipliziert man Zähler und Nenner mit $\omega C$, vereinfacht sich der Ausdru
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{1 + R^2\omega^2 C^2}}$
 
-Die Grenzfrequenz ist so definiert, dass die Ausgangsspannung auf den Faktor $\frac{1}{\sqrt{2}} \approx 0{,}707$ des ursprünglichen Wertes abgefallen ist. Dies entspricht etwa $\qty{70}{\percent}$ der Ausgangsspannung bzw. einem Pegelabfall von $\qty{3}{\dB}$.
+Die Grenzfrequenz ist so definiert, dass die Ausgangsspannung auf den Faktor $\frac{1}{\sqrt{2}} \approx 0{,}707$ des ursprünglichen Wertes abgefallen ist. Dies entspricht etwa $\qty{70}{\percent}$ des ursprünglichen Wertes bzw. einem Pegelabfall von $\qty{3}{\dB}$.
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{2}}$
 
@@ -70,7 +70,7 @@ $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
 
 ---
 
-Wenn der Blindwiderstand der Spule genau so groß ist wie der Blindwiderstand des Kondensators, also $X_\text{L} = X_\text{C}$, dann ergibt sich für die Impedanz:
+Wenn der Blindwiderstand der Spule genauso groß ist wie der Blindwiderstand des Kondensators, also $X_\text{L} = X_\text{C}$, dann ergibt sich für die Impedanz:
 
 $Z=\sqrt{R^2+\left(0\right)^2}=\sqrt{R^2}=R$
 
@@ -119,7 +119,7 @@ Die Resonanzfrequenz von Parallelschwingkreisen wird genau wie bei Serienschwing
 ---
 
 Um die Resonanzfrequenz von Schwingkreisen zu verändern, kann entweder die Induktivität der Spule oder die Kapazität des Kondensators im Schwingkreis verändert werden.
-Wie aus der Thomsonschen Schwingkreisformel ersichtlich befinden sich die Größen $L$ und $C$ jeweils unter dem Bruchstrich. Hierdurch bewirkt eine Vergrößerung von $L$ oder $C$ eine Verringerung der Schwingkreisfrequenz, da der Nenner der Formel größer wird. Bei einer Verkleinerung von $L$ und $C$ gilt umgekehrt, dass die Resonanzfrequenz des Schwingkreises sich vergrößert.
+Wie aus der Thomsonschen Schwingkreisformel ersichtlich, befinden sich die Größen $L$ und $C$ jeweils unter dem Bruchstrich. Hierdurch bewirkt eine Vergrößerung von $L$ oder $C$ eine Verringerung der Schwingkreisfrequenz, da der Nenner der Formel größer wird. Bei einer Verkleinerung von $L$ oder $C$ gilt umgekehrt, dass die Resonanzfrequenz des Schwingkreises sich vergrößert.
 
 <indepth>
 Die Quadratwurzel hat auf diesen Zusammenhang keinen Einfluss, da die Wurzel aus einer größeren Zahl ebenfalls eine größere Zahl ist. Der Zusammenhang hierbei ist jedoch nicht linear.
@@ -153,12 +153,12 @@ Die Bandbreite ergibt sich aus der Differenz zwischen oberer und unterer Grenzfr
 
 $ B = f_\mathrm{o} - f_\mathrm{u} $
 
-[question:AD220]
-
 Dabei sind:
 
 - $f_\mathrm{o}$: obere Grenzfrequenz
 - $f_\mathrm{u}$: untere Grenzfrequenz
+
+[question:AD220]
 
 Die $\qty{-3}{\dB}$-Bandbreite wird verwendet, um die Eignung eines Filters für bestimmte Betriebsarten zu beschreiben:
 
@@ -172,9 +172,9 @@ Bei der folgenden Frage muss nicht der $\qty{-3}{\dB}$-Punkt, sondern die Bandbr
 
 [question:AD219]
 
-Die Güte eines Schwingkreises (im Englischen Q-Faktor) wird durch das Verhältnis der Blindwiderstände von Kapazität und Induktivität im Resonanzfall zum ohmschen Verlustwiderstand bestimmt. Wenn ein Schwingkreis keinerlei ohmschen Verlustwiderstände enthalten würde, so wäre dessen Q-Faktor unendlich. Reale Bauteile sind jedoch immer verlustbehaftet. Induktivitäten haben immer einen ohmschen Verlustwiderstand, Kapazitäten haben dielektrische Verluste, die sich ebenfalls als ohmscher Widerstand auswirken. Je größer die ohmschen Widerstände in einem Schwingkreis sind, desto geringer wird dessen Q-Faktor. Für Filter mit hoher Güte und steilen Flanken werden häufig Quarzfilter eingesetzt.
+Die Güte eines Schwingkreises (im Englischen Q-Faktor) wird durch das Verhältnis der Blindwiderstände von Kapazität und Induktivität im Resonanzfall zum ohmschen Verlustwiderstand bestimmt. Wenn ein Schwingkreis keinerlei ohmsche Verlustwiderstände enthalten würde, so wäre dessen Q-Faktor unendlich. Reale Bauteile sind jedoch immer verlustbehaftet. Induktivitäten haben immer einen ohmschen Verlustwiderstand, Kapazitäten haben dielektrische Verluste, die sich ebenfalls als ohmscher Widerstand auswirken. Je größer die ohmschen Widerstände in einem Schwingkreis sind, desto geringer wird dessen Q-Faktor. Für Filter mit hoher Güte und steilen Flanken werden häufig Quarzfilter eingesetzt.
 
-Für die Berechnung des Q-Faktors verwenden wir die entsprechenden Formeln aus der Formelsammlung je nachdem ob es sich um einen Parallel- oder Serienschwingkreis handelt:
+Für die Berechnung des Q-Faktors verwenden wir die entsprechenden Formeln aus der Formelsammlung, je nachdem, ob es sich um einen Parallel- oder Serienschwingkreis handelt:
 
 Für den Serienschwingkreis gilt im Resonanzfall ($X_\text{L} = X_\text{C}$):
 
@@ -225,11 +225,11 @@ erfolgen. Der Grad der Kopplung bestimmt die gegenseitige Beeinflussung und dami
 [picture:184:a_gekoppelte_schwingkreise:Kopplung von Schwingkreisen]
 </margin>
 
-Bei loser und unterkritischer Kopplung gibt es kaum eine gegenseitige Beeinflussung; Dafür ist die Durchlassdämpfung der Anordnung relativ hoch und die Bandbreite relativ gering.
+Bei loser und unterkritischer Kopplung gibt es kaum eine gegenseitige Beeinflussung; dafür ist die Durchlassdämpfung der Anordnung relativ hoch und die Bandbreite relativ gering.
 
 Bei kritischer Kopplung beeinflussen sich beide Schwingkreise gerade so, dass eine im Durchlassbereich flache Durchlasskurve mit geringer Dämpfung entsteht und diese im gewünschten Durchlassbereich völlig eben ist (Plateau). Die Bandbreite der Anordnung ist hierbei größer als bei loser und unterkritischer Kopplung. Hieran ist eine kritische Kopplung auch gut zu erkennen.
 
-Bei überkritischer Kopplung ist die gegenseitige Beeinflussung der beiden Schwingkreise sehr stark, was zu einer starken Änderung beider Resonanzfrequenzen und damit zu einer großen Bandbreite führt. Hierdurch wird die Durchlasskurve im Durchlassbereich stark verzerrt und es bilden sich links und rechts der Mittenfrequenz zwei Resonanzpunkte. Die Durchlasskurve bekommt eine "Delle". Hieran ist die überkritische Kopplung gut zu erkennen.
+Bei überkritischer Kopplung ist die gegenseitige Beeinflussung der beiden Schwingkreise sehr stark, was zu einer starken Änderung beider Resonanzfrequenzen und damit zu einer großen Bandbreite führt. Hierdurch wird die Durchlasskurve im Durchlassbereich stark verzerrt, und es bilden sich links und rechts der Mittenfrequenz zwei Resonanzpunkte. Die Durchlasskurve bekommt eine "Delle". Hieran ist die überkritische Kopplung gut zu erkennen.
 
 [question:AD227] 
 [question:AD228] 

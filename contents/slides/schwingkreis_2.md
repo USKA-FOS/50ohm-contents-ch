@@ -95,19 +95,19 @@ $X_\text{C} = X_\text{L}$
 Impedanzen sind gleich groß.
 
 <fragment>
-Resonanzfrequenz mit Thomsonsche Schwingkreisformel:
+Resonanzfrequenz mit der Thomsonschen Schwingkreisformel:
 
 $f_0 = \frac{1}{2 \pi \cdot \sqrt{L \cdot C}}$
 </fragment>
 
 <note>
-William Thomson, später Lord Kelvin, in 1853
+William Thomson, später Lord Kelvin, im Jahr 1853
 </note>
 ---
 
 
 [question:AD208]
----
+--- style="font-size: 0.8em;"
 #### Lösungsweg
 * gegeben: $L = \qty{1,2}{\micro\henry}$
 * gegeben: $C = \qty{6,8}{\pico\farad}$
@@ -193,7 +193,7 @@ Induktivität vergrößern
 [question:AD216]
 ---
 [question:AD217]
----
+--- style="font-size: smaller;"
 ### Spannungsgesteuerter Schwingkreis
 
 [picture:752:a_schwingkreis_potentiometer:Veränderung der Kapazität durch einen Varicap]
