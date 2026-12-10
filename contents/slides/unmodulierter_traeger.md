@@ -1,3 +1,5 @@
+### Eigenschaften
+
 <left>
 * Einfachste Form eines HF-Signals
 * Konstante Amplitude, Frequenz und Phasenlage
