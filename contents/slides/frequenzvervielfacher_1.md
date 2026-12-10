@@ -1,7 +1,9 @@
+### Frequenzvervielfachung
+
 <left>
 * Ein Oszillator schwingt nur auf einer Frequenz
 * Um eine höhere Frequenz zu erhalten, kann diese ganzzahlig vervielfacht werden
-* Rechts unten im Blockschaltbild ist der Multiplikator
+* Im Vervielfacher-Block steht rechts unten der Faktor (z. B. 2 f)
 </left>
 <right>
 [picture:316:e_frequenzvervielfacher:Frequenzvervielfacher nach einem Oszillator]
