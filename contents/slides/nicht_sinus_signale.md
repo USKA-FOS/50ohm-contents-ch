@@ -5,7 +5,7 @@
 * Diese Vielfachen nennt man Harmonische
 
 --- style="font-size: smaller;"
-### Darstellung in Frequenzspektrum
+### Darstellung im Frequenzspektrum
 
 <left>
 [picture:869:zusammenhang_oberwellen_harmonische:Zusammenhang zwischen Oberwellen und Harmonischen]
@@ -19,7 +19,7 @@
 <note>
 Je nach Signalverzerrung entstehen mehr geradzahlige oder ungeradzahlige Harmonische.
 Rechtecksignale (z. B. durch Verstärkerübersteuerung) enthalten vorrangig ungeradzahlige Harmonische.
-Sägezahnsignale enthalten überwiegend geradzahlige Harmonische.
+Sägezahnsignale enthalten sowohl geradzahlige als auch ungeradzahlige Harmonische.
 </note>
 
 --- style="font-size: smaller;"
