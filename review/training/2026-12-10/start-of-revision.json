@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "prepare_training_reset_baselines",
+  "date": "2026-12-10",
+  "repository": "USKA-FOS/50ohm-contents-ch",
+  "baselines": [
+    {
+      "language": "fr",
+      "review_branch": "review/fr/main",
+      "tag": "Start_of_Revision_fr",
+      "commit": "42d47cf18345708212e6244a548f3b43da792932",
+      "source_commit": "3268f93064067e4b6f2d3acc70271fa1307ef84e",
+      "retained_changes": {
+        "path": "generator_extra_content/fr/labels.json",
+        "added_keys": [
+          "diff_heading",
+          "diff_loading",
+          "diff_missing_file",
+          "diff_error"
+        ]
+      },
+      "validation": "all other tracked files identical to the specified source commit"
+    },
+    {
+      "language": "it",
+      "review_branch": "review/it/main",
+      "tag": "Start_of_Revision_it",
+      "commit": "54d3a7195109b9d2f37ccd085cc5af8be5dcb517",
+      "source_commit": "d50088b00ebfffbb2f6a101cad1766402dbc84d8",
+      "retained_changes": {
+        "path": "generator_extra_content/it/labels.json",
+        "added_keys": [
+          "diff_heading",
+          "diff_loading",
+          "diff_missing_file",
+          "diff_error"
+        ]
+      },
+      "validation": "all other tracked files identical to the specified source commit"
+    }
+  ],
+  "live_review_branches_reset": false,
+  "workflow_databases_modified": false,
+  "german_instance_modified": false,
+  "database_reset_policy": "Preserve users, roles, localized catalog and section eligibility; discard only confirmed training progress after private backup and a maintenance window. No clean database baseline designated by this operation.",
+  "sandbox_repository": "USKA-FOS/50ohm-contents-ch-CItests-sandbox",
+  "sandbox_action": "none; archival awaits operator confirmation"
+}
