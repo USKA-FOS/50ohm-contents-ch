@@ -155,8 +155,9 @@ by this document or by the baseline tag creation.
 ## Independent sandbox repository
 
 `USKA-FOS/50ohm-contents-ch-CItests-sandbox` is a separate fork, not a review
-branch. Archiving it makes it read-only without deleting its history. Archival
-is pending operator confirmation and is unrelated to resetting FR/IT reviews.
+branch. Archiving it makes it read-only without deleting its history. It was
+archived on 10 December 2026 at the operator’s request. This is unrelated to
+resetting FR/IT reviews.
 Do not archive/delete `review/fr/main` or `review/it/main`: both remain active.
 Their fixed language-specific tags are in the main content repository; there
 is no need to create matching tags in the sandbox fork.
