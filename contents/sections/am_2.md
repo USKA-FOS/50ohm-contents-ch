@@ -25,7 +25,7 @@ Bei realen Sendern kann die Übermodulation außerdem zu Begrenzung und damit zu
 
 ---
 
-Der Modulationsgrad berechnet sich nach folgender Formel (inkl. Abbildung [ref:modulationsgrad] in der Formelsammlung):
+Der Modulationsgrad berechnet sich nach folgender Formel (vgl. Abbildung [ref:modulationsgrad] und Formelsammlung):
 
 $m = \frac{\hat{U}_\mathrm{mod}}{\hat{U}_\mathrm{T}}$
 
