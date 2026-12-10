@@ -20,7 +20,8 @@
 
 [question:AD501]
 
----
+--- style="font-size: 0.7em;"
+### Signal am Punkt X
 
 <left>
 [picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator mit ZF-Eingangssignal]
@@ -28,7 +29,7 @@
 [picture:146:demodulator_huellkurvendemodulator_am_abbx:Demoduliertes Signal am Punkt X]
 </left>
 <right>
-* Anschluss X: Anzeige der gleichgerichteten Spitzenspannung  
+* Anschluss X: gleichgerichtete Spitzenspannung  
 * Leichter Abfall der Spannung durch parallele Entladung  
 * Hüllkurve entspricht der aufmodulierten NF, überlagert mit einem Sägezahnsignal  
 * Nachfilterung entfernt den Trägeranteil
@@ -38,7 +39,7 @@
 
 [question:AD502]
 
---- style="font-size: smaller;"
+--- style="font-size: 0.75em;"
 ### FM-Demodulation
 
 <left>
@@ -60,14 +61,14 @@
 
 ---
 
-####  FM-Demodulation mittels PLL  
+### FM-Demodulation mittels PLL  
 
 <left>
 [picture:77:a_fm_demodulation_pll:Blockschaltbild einer FM-Demodulation mittels PLL]
 </left>
 <right>
 * PLL nutzt einen spannungsgesteuerten Oszillator (VCO), der dem Eingangssignal folgt  
-* Regelspannung entspricht der FM-Modulation (aufmodulierte NF)
+* Regelspannung entspricht der aufmodulierten NF
 * Signalabgriff zur weiteren NF-Verarbeitung
 </right>
 
@@ -80,7 +81,7 @@
 
 * SSB-Demodulation mittels Produktdetektor  
 * Ringmischer mischt die Zwischenfrequenz (ZF) mit einem Beat Frequency Oscillator (BFO)  
-* Entstehendes Mischprodukt ist das gewünschte SSB-NF-Signal  
+* Eines der Mischprodukte ist das gewünschte NF-Signal  
 * BFO muss exakt auf den unterdrückten Träger abgestimmt sein
 
 ---
