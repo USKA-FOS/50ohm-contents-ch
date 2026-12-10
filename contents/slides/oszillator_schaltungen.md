@@ -1,4 +1,6 @@
-* Eines der wichtigsten Schaltungen im Amateurfunk
+### Oszillatoren
+
+* Eine der wichtigsten Schaltungen im Amateurfunk
 * Erzeugung von hochfrequenten Schwingungen in Sendern und Empfängern
 * Herz eines jeden Funkgeräts
 
@@ -35,10 +37,10 @@ Transistorschaltungen kommen etwas später im Kapitel
 </left>
 <right>
 * Schwingkreis durch Quarz ersetzt
-* Quarz kann in Grundfrequenz oder auf Harmonische schwingen $\rightarrow$ Verstärker muss frequenzselektiv z.B. mit Schwingkreis dafür ausgelegt sein
+* Quarz kann auf der Grundfrequenz oder auf Harmonischen (Obertönen) schwingen $\rightarrow$ Verstärker muss frequenzselektiv z.B. mit Schwingkreis dafür ausgelegt sein
 </right>
 <note>
-Hier ist kein weiterer Schwingkreis vorhanden, also wird der Quarz in Grundfrequenz betrieben
+Hier ist kein weiterer Schwingkreis vorhanden, also wird der Quarz auf der Grundfrequenz betrieben
 </note>
 
 ---

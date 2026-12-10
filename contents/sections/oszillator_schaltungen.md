@@ -20,7 +20,7 @@ Bei der Schaltung handelt es sich um einen Oszillator in Kollektorschaltung, da 
 [question:AD614]
 [question:AD616]
 
-Zur Erhöhung der Frequenzstabilität eines Oszillators kann dessen frequenzbestimmende Komponente (Schwingkreis) durch einen Quarz ersetzt werden. Quarze können sowohl bei ihrer Grundfrequenz als auch auf ihren harmonischen Frequenzen (Oberschwingungen/Obertöne) zum Schwingen angeregt werden. Damit ein Quarz jedoch auf einer Oberschwingung betrieben werden kann, muss der Verstärker frequenzselektiv (z.B. durch Verwendung eines Schwingkreises) ausgelegt sein. Ist dieser nicht vorhanden, so kann man daraus ersehen, dass der Quarz auf seiner Grundfrequenz betrieben wird (siehe Abbildung [ref:a_oszillator_schaltungen_quarzoszillator] ).
+Zur Erhöhung der Frequenzstabilität eines Oszillators kann dessen frequenzbestimmende Komponente (Schwingkreis) durch einen Quarz ersetzt werden. Quarze können sowohl bei ihrer Grundfrequenz als auch auf ihren harmonischen Frequenzen (Oberschwingungen/Obertöne) zum Schwingen angeregt werden. Damit ein Quarz jedoch auf einer Oberschwingung betrieben werden kann, muss der Verstärker frequenzselektiv (z.B. durch Verwendung eines Schwingkreises) ausgelegt sein. Ist dieser nicht vorhanden, so kann man daraus ersehen, dass der Quarz auf seiner Grundfrequenz betrieben wird (siehe Abbildung [ref:a_oszillator_schaltungen_quarzoszillator]).
 
 <margin>
 [picture:497:a_oszillator_schaltungen_quarzoszillator:Schaltung eines Quarzoszillators in Kollektorschaltung mit Betrieb des Quarzes auf Grundfrequenz]  
@@ -32,9 +32,9 @@ Das Oszillatorsignal sollte immer am niederohmigsten Punkt eines Oszillators aus
 
 [question:AD610]
 
-Einem Oszillator sollte immer eine sog. Pufferstufe nachgeschaltet werden, die dafür sorgt, dass der Oszillator von weiteren Schaltungsteilen entkoppelt wird und in seiner Frequenz nicht durch Belastung des Ausgangs beeinflusst wird. Eine Pufferstufe ist meist als Kollektorschaltung ausgelegt (Emitterfolger) und hat eine hohe Eingangsimpedanz, die den Oszillator nur minimal belastet. An dessen Ausgang kann das Oszillatorsignal dann niederohmig weiterverarbeitet werden.
+Einem Oszillator sollte immer eine sog. Pufferstufe nachgeschaltet werden, die dafür sorgt, dass der Oszillator von weiteren Schaltungsteilen entkoppelt wird und in seiner Frequenz nicht durch Belastung des Ausgangs beeinflusst wird. Eine Pufferstufe ist meist als Kollektorschaltung ausgelegt (Emitterfolger) und hat eine hohe Eingangsimpedanz, die den Oszillator nur minimal belastet. An deren Ausgang kann das Oszillatorsignal dann niederohmig weiterverarbeitet werden.
 
-Messungen an Oszillatoren sollten immer nach der Pufferstufe durchgeführt werden, da ansonsten der Oszillator mit parasitären Kapazitäten belastet wird und in dessen Frequenz hierdurch beeinflusst wird.
+Messungen an Oszillatoren sollten immer nach der Pufferstufe durchgeführt werden, da ansonsten der Oszillator mit parasitären Kapazitäten belastet wird und dadurch in seiner Frequenz beeinflusst wird.
 
 [question:AD615]
 [question:AD619]
