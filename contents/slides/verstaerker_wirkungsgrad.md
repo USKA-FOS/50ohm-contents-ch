@@ -1,4 +1,6 @@
-* Verhältnis von Ausgangsleistung zur zugeführten Gleichstromleistung
+### Definition
+
+* Verhältnis der HF-Ausgangsleistung zur zugeführten Gleichstromleistung
 * Maximal $1$ bzw. $\qty{100}{\percent}$
 
 ---
