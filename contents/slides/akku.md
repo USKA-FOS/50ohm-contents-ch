@@ -22,8 +22,8 @@ Die häufigsten Akku-Typen im Amateurfunk:
 
 Beispiele:
 
-* 4S1P: 4 Zellen in Serie, 1 in Parallel
-* 4S2P: 4 Zellen in Serie, 2 in Parallel
+* 4S1P: 4 Zellen in Serie, 1 Strang
+* 4S2P: 4 Zellen in Serie, 2 Stränge parallel
 
 <fragment>
 Pro Zelle ca. $\qty{3,2}{\volt}$ bis $\qty{3,3}{\volt}$, also<br/>$\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$
@@ -68,7 +68,7 @@ Entladestrom = $30 \cdot \frac{1}{\unit{\hour}} \cdot \qty{4,2}{\ampere\hour} = 
 </fragment>
 
 <fragment>
-Der Akku wäre in 128 Sekunden entladen.
+Der Akku wäre in 120 Sekunden entladen.
 </fragment>
 
 <note>
