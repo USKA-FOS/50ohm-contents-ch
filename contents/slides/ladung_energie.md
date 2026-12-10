@@ -12,7 +12,7 @@ in Amperesekunde (As)
 Leistung über Zeit
 
 $W = P\cdot t$
-in Joule ($\unit{\joule}$) auf Sekunde bezogen oder Wattstunden ($\unit{\watt\hour}$)
+in Joule ($\unit{\joule} = \unit{\watt\second}$) oder Wattstunden ($\unit{\watt\hour}$)
 
 ---
 [question:AA103]
