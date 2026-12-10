@@ -18,8 +18,8 @@
 [picture:616:n_messgeraete_strommessung:Strommessung]
 </right>
 <note>
-* Strommessgeräte haben keinen Widerstand
-* Beim Messen des Stroms an einer Batterie wird Kurzschluss verursacht
+* Strommessgeräte haben nur einen sehr kleinen Widerstand
+* Direkt an den Polen einer Batterie angeschlossen, verursacht das Messgerät einen Kurzschluss
 * Kann die Feinsicherung im Messgerät zerstören
 </note>
 
