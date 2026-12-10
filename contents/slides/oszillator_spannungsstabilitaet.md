@@ -1,3 +1,5 @@
+### Betriebsspannung
+
 * Frequenz eines VFOs ist von der Betriebsspannung abhängig
 * Verändert Arbeitspunkt von Transistoren
 * $\rightarrow$ Stabilisierung der Betriebsspannung
