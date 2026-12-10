@@ -1,3 +1,5 @@
+### Rauchzeichen
+
 <left>
 [photo:104:n_modulation_love:Nachrichtenübermittlung mit Rauchzeichen]
 </left>
@@ -26,10 +28,13 @@ Beispiel: 3 Rauchwolken mit jeweils 30 Sekunden Abstand bedeuten "CQ"
 </right>
 <note>
 * Morsezeichen werden "gegeben"
-* Das ganze wird als Continuous Wave (CW) bezeichnet
+* Das Ganze wird als Continuous Wave (CW) bezeichnet
 </note>
 
 ---
+
+### Morsecode
+
 [photo:216:n_cqcq_horiz:"CQ CQ" in Morsetelegrafie]
 
 * Einigung darauf, was bestimmte Abfolgen unterschiedlicher Zeitabstände bedeuten
@@ -45,7 +50,7 @@ Beispiel:
 
 ## Telegrafie
 * Übertragungsverfahren mit Hilfsmittel
-* Rauch oder elektrische Schwingung wird so beeinflusst, um eine Nachricht zu übertragen
+* Rauch oder elektrische Schwingung wird gezielt beeinflusst, um eine Nachricht zu übertragen
 * Das Hilfsmittel ist der *Träger*
 * Im Funk aufgrund hoher Frequenzen auch *Hochfrequenz-Träger* oder *HF-Träger*
 * Verfahren zum Ändern des Trägers ist die *Modulation*
