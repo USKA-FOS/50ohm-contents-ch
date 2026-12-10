@@ -5,7 +5,7 @@ Wird das obere Seitenband (USB) verwendet und die empfangene Stimme klingt zu ho
 </tip>
 
 <indepth>
-Wieso will man überhaupt die Empfangsfrequenz geringfügig gegenüber der Sendefrequenz verstellen? Es sollte doch ausreichen, dass beide Stationen dieselbe Frequenz zum Senden und zum Empfangen einstellen. In der Praxis ist es aber leider so, dass die tatsächliche Sendefrequenz eines Transceiver geringfügig von der eingestellten Frequenz abweicht.
+Wieso will man überhaupt die Empfangsfrequenz geringfügig gegenüber der Sendefrequenz verstellen? Es sollte doch ausreichen, dass beide Stationen dieselbe Frequenz zum Senden und zum Empfangen einstellen. In der Praxis ist es aber leider so, dass die tatsächliche Sendefrequenz eines Transceivers geringfügig von der eingestellten Frequenz abweicht.
 
 Würde man nun zur Korrektur sowohl die Empfangs- als auch die Sendefrequenz ändern, würde einen die Gegenstation auch wieder auf einer geringfügig abweichenden Frequenz empfangen und dann ihrerseits wieder die Frequenz ändern. Dies würde sich immer weiter fortsetzen und man würde "über das Band wandern". Verwendet man jedoch die RIT, muss die Einstellung im besten Fall nur einmal für eine Gegenstation vorgenommen werden.
 

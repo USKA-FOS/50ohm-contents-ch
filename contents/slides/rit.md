@@ -1,9 +1,12 @@
+--- style="font-size: 0.8em;"
+## Aufgabe
+
 * Hört sich in SSB die Gegenstation zu hoch oder tief an $\rightarrow$ *Empfangsfrequenz* korrigieren
 * Dazu den Regler *RIT* (Receiver Incremental Tuning) verwenden
   * Bei manchen Funkgeräten "Clarifier" oder "CLAR RX"
-* Beim Verstellen der *Sendefrequenz* versteht mich die Gegenstation schlecht
+* Würde man stattdessen die *Sendefrequenz* verstellen, hört die Gegenstation einen verstimmt
 * Ursache sind nicht ganz genaue Oszillatoren in Funkgeräten oder Frequenzanzeigefehler
-* Ändern beide Stationen jedes Mal die Sendefrequenz entsteht "über das Band wandern"
+* Ändern beide Stationen jedes Mal die Sendefrequenz, "wandern" sie über das Band
 
 ---
 
