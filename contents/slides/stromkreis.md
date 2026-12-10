@@ -41,13 +41,13 @@ Schließt man das Ventil, ist der Wasserkreislauf unterbrochen und das Wasserrad
 
 [question:NB701]
 
----
+--- style="font-size: 0.8em;"
 
 ## Widerstand
 
 <left>
 * Begrenzt den Stromfluss
-* Wandelt Strom in Wärme um
+* Wandelt elektrische Energie in Wärme um
 * Stromkreis immer mit Widerstand betreiben!
   * Ansonsten entsteht ein Kurzschluss
   * Großer Strom kann fließen und Spannungsquelle oder Kabel können überhitzen

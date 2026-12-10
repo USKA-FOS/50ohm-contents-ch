@@ -1,4 +1,4 @@
-Stromkreise bilden die Grundlage der gesamten Elektrotechnik und spielen deshalb auch im Amateurfunk eine große Rolle. Grundsätzlich haben wir den Stromkreis schon kennengelernt. Schließt man an eine Stromquelle wie eine Batterie einen Verbraucher an, also z. B. eine Lampe, dann haben wir den Stromkreis geschlossen und es fließt Strom.
+Stromkreise bilden die Grundlage der gesamten Elektrotechnik und spielen deshalb auch im Amateurfunk eine große Rolle. Grundsätzlich haben wir den Stromkreis schon kennengelernt. Schließt man an eine Spannungsquelle wie eine Batterie einen Verbraucher an, also z. B. eine Lampe, dann haben wir den Stromkreis geschlossen und es fließt Strom.
 
 <margin>
 [picture:667:n_stromkreis_wasserkreislauf:Wasserkreislauf]
@@ -6,14 +6,14 @@ Stromkreise bilden die Grundlage der gesamten Elektrotechnik und spielen deshalb
 
 Um das Ganze zu veranschaulichen, schauen wir uns zunächst einen ähnlichen Sachverhalt an. Die Abbildung [ref:n_stromkreis_wasserkreislauf] zeigt einen Wasserkreislauf, bei dem Folgendes passiert:
 1. Eine Pumpe erzeugt Druck und pumpt damit das Wasser nach oben
-2. Das Wasser strömt durch ein offenes Ventil durch
+2. Das Wasser strömt durch ein offenes Ventil
 3. Ein Wasserrad wird vom fließenden Wasser angetrieben
 
 Abschließend ist der Druck abgebaut und das Wasser kann durch die Pumpe erneut hochgepumpt werden. Schließt man das Ventil, so wird der Wasserkreislauf unterbrochen, und das Wasserrad läuft nicht mehr.
 
 ---
 
-Ein Stromkreis wie in der Abbildung [ref:n_stromkreis_geschlossen] funktioniert so ähnlich wie der Wasserkreislauf. Auch wenn die Analogie des Wasserkreislaufs nur ein Modell ist und nicht für alle Sachverhalte in der Elektrotechnik herangezogen werden darf, kann es beim Verständnis des Stromkreises helfen.
+Ein Stromkreis wie in der Abbildung [ref:n_stromkreis_geschlossen] funktioniert so ähnlich wie der Wasserkreislauf. Auch wenn die Analogie des Wasserkreislaufs nur ein Modell ist und nicht für alle Sachverhalte in der Elektrotechnik herangezogen werden darf, kann sie beim Verständnis des Stromkreises helfen.
 
 <margin>
 [picture:662:n_stromkreis_geschlossen:Geschlossener Stromkreis]
@@ -37,7 +37,7 @@ Die Aufgabe des Ventils übernimmt ein *Schalter*. Mit diesem kann man den Strom
 
 ---
 
-In unserem Wasserbeispiel bremst das Wasserrad den Wasserfluss. Analog dazu wird im elektrischen Beispiel der Stromfluss durch einen *Widerstand* ($R$) gebremst. Ein Widerstand ist ein künstlicher Verbraucher, der Strom in Wärme umwandelt. Er hat nur den Zweck, den Stromfluss zu begrenzen. Verschiedene Arten von Widerständen sind in der Abbildung [ref:n_stromkreis_widerstand] dargestellt.
+In unserem Wasserbeispiel bremst das Wasserrad den Wasserfluss. Analog dazu wird im elektrischen Beispiel der Stromfluss durch einen *Widerstand* ($R$) gebremst. Ein Widerstand ist ein künstlicher Verbraucher, der elektrische Energie in Wärme umwandelt. Er hat nur den Zweck, den Stromfluss zu begrenzen. Verschiedene Arten von Widerständen sind in der Abbildung [ref:n_stromkreis_widerstand] dargestellt.
 
 [question:NC101]
 
@@ -51,7 +51,7 @@ Damit kein Kurzschluss entsteht, darf ein Stromkreis nicht nur aus Draht und ges
 
 [question:NB702]
 
-Die folgende Frage ist etwas knifflig. Man könnte meinen, dass Strom fließen kann, da ein Plus-Pol mit einem Minus-Pol verbunden ist. Das reicht jedoch nicht, da sich die getrennten Ladungen innerhalb einer Spannungsquelle ausgleichen wollen. Damit das möglich ist, muss der Stromkreis vom Plus-Pol einer Spannungsquelle zum Minus-Pol *derselben* Spannungsquelle führen. Merke: Nur in einem geschlossenen Stromkreis kann Strom fließen!
+Die folgende Frage ist etwas knifflig. Man könnte meinen, dass Strom fließen kann, da ein Pluspol mit einem Minuspol verbunden ist. Das reicht jedoch nicht, da sich die getrennten Ladungen innerhalb einer Spannungsquelle ausgleichen wollen. Damit das möglich ist, muss der Stromkreis vom Pluspol einer Spannungsquelle zum Minuspol *derselben* Spannungsquelle führen. Merke: Nur in einem geschlossenen Stromkreis kann Strom fließen!
 
 <margin>
 [photo:203:n_stromkreis_widerstand:Schaltzeichen und Bauformen von Widerständen]
