@@ -1,4 +1,4 @@
-Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen *analogen* und *digitalen* Verfahren. Digital bedeutet, dass etwas in Stufen erfolgt, also nur bestimmte Werte annehmen kann und keine Werte dazwischen kennt (Abbildung [ref:n_digital_einleitung_digitales_signal]). Analog hingegen steht dafür, dass etwas kontinuierlich ist, also auch beliebige Zwischenwerte annehmen kann [ref:n_digital_einleitung_analoges_signal]).
+Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen *analogen* und *digitalen* Verfahren. Digital bedeutet, dass etwas in Stufen erfolgt, also nur bestimmte Werte annehmen kann und keine Werte dazwischen kennt (Abbildung [ref:n_digital_einleitung_digitales_signal]). Analog hingegen steht dafür, dass etwas kontinuierlich ist, also auch beliebige Zwischenwerte annehmen kann (Abbildung [ref:n_digital_einleitung_analoges_signal]).
 
 <margin>
 [picture:411:n_digital_einleitung_digitales_signal:Digitales Signal (abgestuft)]

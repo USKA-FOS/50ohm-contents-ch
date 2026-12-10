@@ -1,3 +1,6 @@
+--- style="font-size: 0.8em;"
+## Analog und digital
+
 <left>
 Bei der Informationsübertragung unterscheidet man grundsätzlich zwischen analogen und digitalen Verfahren.
 
@@ -14,6 +17,7 @@ analogos (altgriechisch): entsprechend, gleichartig, verhältnismäßig, passend
 </note>
 
 ---
+## Digitale Übertragung im Funk
 
 * Im Funk z.B. durch feste Amplitudenstufen (25 %, 50 %, 75 %, 100 %) erreichbar
 * Viele Übertragungsverfahren im Alltag arbeiten mittlerweile digital
