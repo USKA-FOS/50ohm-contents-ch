@@ -7,7 +7,7 @@
 * Können durch Temperaturanstieg, Licht oder Dotierung zu Leitern werden
 </left>
 <right>
-[picture:854:a_silizium_halbleiter:Silizium Halbleiterkristall]
+[picture:854:a_silizium_halbleiter:Silizium-Halbleiterkristall]
 </right>
 <note>
 Häufige Halbleitergrundstoffe: Silizium (Si), Germanium (Ge), Galliumarsenid (GaAs), Indiumphosphid (InP), Zinkoxid (ZnO)
@@ -42,8 +42,8 @@ Löcher sind eigentlich nicht beweglich, aber durch den Elektronenfluss sieht es
 
 <left>
 [picture:857:a_pn_uebergang:PN-Übergang]
-* n-dotierter Halbleiter an p-dotieren Halbleiter
-* Elektronen aus dem n-dotieren Gebiet wandern in das p-dotierte Gebiet $\rightarrow$ *Diffusion*
+* n-dotierter Halbleiter an p-dotierten Halbleiter
+* Elektronen aus dem n-dotierten Gebiet wandern in das p-dotierte Gebiet $\rightarrow$ *Diffusion*
 </left>
 <right>
 * Es entsteht eine *Verarmungszone* oder *Sperrschicht*
@@ -75,7 +75,7 @@ Löcher sind eigentlich nicht beweglich, aber durch den Elektronenfluss sieht es
 </left>
 <right>
 * Sperrschicht vergrößert sich
-* Stromfluß stoppt und die Diode sperrt
+* Stromfluss stoppt und die Diode sperrt
 </right>
 ---
 [question:AB109]
