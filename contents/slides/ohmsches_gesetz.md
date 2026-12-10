@@ -28,7 +28,7 @@ Kurze Wiederholung:
 $\dfrac{U}{I} = \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{\volt}}{\qty{0,002}{\ampere}} = \dfrac{\qty{5}{\volt}}{\qty{0,0005}{\ampere}} = \qty{10000}{\volt\per\ampere}$
 </fragment>
 <fragment>
-Proportionalität: $I$ ist proportional zu $U$ mit *Proportionalitätsfaktor* $\num{10000}$
+Proportionalität: $U$ ist proportional zu $I$ mit *Proportionalitätsfaktor* $\num{10000}$
 </fragment>
 <note>
 Der *Proportionalitätsfaktor* ist das zahlenmäßige Verhältnis zweier Größen, die proportional zueinander sind.
@@ -51,7 +51,7 @@ Der Widerstand ist das *Verhältnis von Spannung und Strom*
 $ R = \dfrac{U}{I} $
 
 <note>
-Der deutsche Physiker *Georg Simon Ohm* hat im Jahre 1826 den Zusammenhang zwischen der elektrischer Spannung, dem elektrischem Strom und dem Widerstand entdeckt. Ihm zu Ehren wird die Formel $ R = \frac{U}{I} $ als Ohmsches Gesetz bezeichnet.
+Der deutsche Physiker *Georg Simon Ohm* hat im Jahre 1826 den Zusammenhang zwischen der elektrischen Spannung, dem elektrischen Strom und dem Widerstand entdeckt. Ihm zu Ehren wird die Formel $ R = \frac{U}{I} $ als Ohmsches Gesetz bezeichnet.
 </note>
 
 ---
