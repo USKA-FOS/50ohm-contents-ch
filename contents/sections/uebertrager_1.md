@@ -1,6 +1,6 @@
 Warum gibt es ein $\qty{230}{\volt}$-Wechselspannungsnetz? Wechselspannung bietet gegenüber Gleichspannung einen entscheidenden Vorteil: Sie lässt sich mithilfe von Transformatoren einfach und mit geringen Verlusten auf andere Spannungswerte umsetzen. Dadurch ist eine effiziente Anpassung der Spannung für Übertragung und Nutzung möglich.
 
-Auf Grund der Selbstinduktion in Spulen lässt sich Energie bei Wechselspannung zwischen zwei Spulen, wie in Abbildung [ref:e_netztrafo] gezeigt, übertragen. Es entsteht ein neues Bauelement, der *Übertrager* oder *Transformator*, kurz *Trafo*. Er besteht aus zwei Spulen, die über einen Eisen- oder Ferritkern magnetisch gekoppelt sind. Damit die Seiten auseinandergehalten werden können, spricht man von Primärseite mit der Windungszahl $N_P$ und der Sekundärseite mit der Windungszahl $N_S$.
+Aufgrund der gegenseitigen Induktion (Gegeninduktion) zwischen Spulen lässt sich Energie bei Wechselspannung zwischen zwei Spulen, wie in Abbildung [ref:e_netztrafo] gezeigt, übertragen. Es entsteht ein neues Bauelement, der *Übertrager* oder *Transformator*, kurz *Trafo*. Er besteht aus zwei Spulen, die über einen Eisen- oder Ferritkern magnetisch gekoppelt sind. Damit die Seiten auseinandergehalten werden können, spricht man von der Primärseite mit der Windungszahl $N_P$ und der Sekundärseite mit der Windungszahl $N_S$.
 
 <margin>
 [picture:1017:e_netztrafo:Schaltbild Transformator]
@@ -33,19 +33,19 @@ $\begin{align*}ü = \frac{15}{1} = 15 &= \frac{\qty{230}{\volt}}{U_S} &\quad\qua
 
 [question:EC402]
 
-Wir stellen erstmal fest, dass $N_P = 5\cdot N_S$ und das $U_P = \qty{230}{\volt}$ gegeben ist. Gesucht ist wieder die Spannung $U_S$.
+Wir stellen erstmal fest, dass $N_P = 5\cdot N_S$ und dass $U_P = \qty{230}{\volt}$ gegeben ist. Gesucht ist wieder die Spannung $U_S$.
 
 $ü = \frac{5\cdot N_S}{N_S} = \frac{\qty{230}{\volt}}{U_S}$ 
 
-Die $N_S$ kürzen sich weg so bleibt nur übrig:
+Die $N_S$ kürzen sich weg, sodass nur übrig bleibt:
 
 $ü = 5 = \frac{\qty{230}{\volt}}{U_S}$ 
 
 Wir multiplizieren auf beiden Seiten mit $U_S$ und teilen auf beiden Seiten durch 5.
 
-$U_S = \frac{\qty{230}{\volt}}{5}$ 
+$U_S = \frac{\qty{230}{\volt}}{5} = \qty{46}{\volt}$ 
 
-Bei der Folgenden Frage ist die Sekundärwindungszahl gesucht. 
+Bei der folgenden Frage ist die Sekundärwindungszahl gesucht. 
 
 [question:EC403]
 
