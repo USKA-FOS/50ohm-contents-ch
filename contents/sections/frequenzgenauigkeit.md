@@ -22,6 +22,7 @@ Dabei ist $f$ die betrachtete Frequenz und $a$ die relative Frequenzgenauigkeit.
   Hinweis bzgl. Umrechnung/Darstellung von 10er Potenzen:
   
   $1 \cdot {\num{10^{-2}}} = \frac{1}{\num{10^2}}$
+
   $1 \cdot {\num{10^{-6}}} = \frac{1}{\num{10^6}}$
   
   usw.

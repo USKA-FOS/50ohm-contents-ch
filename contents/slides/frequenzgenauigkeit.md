@@ -1,11 +1,12 @@
+--- style="font-size: 0.8em;"
 ## Genauigkeit von Frequenzen und Messbereichen
 
-* Genauigkeitsangaben erfolgen in $\unit{\percent}$ (z.B. ${1 \cdot \num{10^{-2}}}$) oder in parts per million ($\qty{1}{\ppm} = {1 \cdot \num{10^{-6}}}$)
+* Genauigkeitsangaben erfolgen in $\unit{\percent}$ ($\qty{1}{\percent} = {1 \cdot \num{10^{-2}}}$) oder in parts per million ($\qty{1}{\ppm} = {1 \cdot \num{10^{-6}}}$)
 * Manchmal wird auch direkt in Exponentialschreibweise angegeben, z.B. ${1 \cdot \num{10^{-7}}}$
 * Die angegebene Genauigkeit wird mit der Frequenz multipliziert, um die mögliche Abweichung von Messwerten oder Anzeigen zu berechnen
 
 <note>
-Hinweis bzgl. Umrechnung/Darstellung von 10er Potenzen:
+Hinweis zur Umrechnung und Darstellung von Zehnerpotenzen:
 
 $1 \cdot \num{10^{-2}} = \frac{1}{\num{10^2}}$
 $1 \cdot \num{10^{-6}} = \frac{1}{\num{10^6}}$
@@ -35,7 +36,7 @@ $\begin{split}f_{\mathrm{min}} &= f\,-\,f \cdot \frac{10}{\num{10^6}}\\ &= \qty{
 </fragment>
 ---
 #### Lösungsweg Teil 2
-* gegeben: $f = 14,200.\qty{000}{\mega\hertz}$
+* gegeben: $f = \qty{14,200000}{\mega\hertz}$
 * gegeben: $\textrm{Abw.} = \qty{10}{\ppm}$
 * gesucht: $f_{\mathrm{min}}, f_{\mathrm{max}}$
 
