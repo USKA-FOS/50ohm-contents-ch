@@ -66,7 +66,7 @@ $C_{\mathrm{ges}} = C_{1} + C_{2} + C_{3}$
 
 --- style="font-size: 0.7em;"
 
-### Variante 1: Zwei Parallel und dazu einer in Reihe
+### Variante 1: Zwei parallel und dazu einer in Reihe
 
 <left>
 * Hier berechnet man zuerst die Parallelschaltung von $C_{2}$ und $C_{3}$
@@ -75,7 +75,7 @@ $C_{\mathrm{ges,p}} = C_{2} + C_{3}$
 
 * Danach berechnet man die Reihenschaltung von $C_{1}$ und $C_{\mathrm{ges,p}}$
 
-$C_{\mathrm{ges}} = \frac{C_{1} \cdot C_{\mathrm{ges,p}}}{C_{1} + C_{Gp}}$
+$C_{\mathrm{ges}} = \frac{C_{1} \cdot C_{\mathrm{ges,p}}}{C_{1} + C_{\mathrm{ges,p}}}$
 </left>
 <right>
 [picture:820:e_gemischt_variante_1:Gemischte Schaltung - Variante 1]
@@ -95,7 +95,7 @@ $C_{\mathrm{ges}} = \frac{C_{1} \cdot C_{\mathrm{ges,p}}}{C_{1} + C_{Gp}}$
 
 --- style="font-size: 0.7em;"
 
-### Variante 2: Zwei in Reihe und dazu einer Parallel
+### Variante 2: Zwei in Reihe und dazu einer parallel
 
 <left>
 * Hier berechnet man zuerst die Reihenschaltung von $C_{1}$ und $C_{2}$
@@ -104,7 +104,7 @@ $C_{\mathrm{ges,r}} = \frac{C_{1} \cdot C_{2}}{C_{1} + C_{2}}$
 
 * Danach berechnet man die Parallelschaltung von $C_{3}$ und $C_{\mathrm{ges,r}}$
 
-$C_{\mathrm{ges}} = \frac{C_{3} \cdot C_{\mathrm{ges,r}}}{C_{3} + C_{\mathrm{ges,r}}}$
+$C_{\mathrm{ges}} = C_{3} + C_{\mathrm{ges,r}}$
 </left>
 <right>
 [picture:457:e_gemischt_variante_2:Gemischte Schaltung - Variante 2]
