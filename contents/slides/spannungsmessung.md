@@ -60,5 +60,5 @@ Serienschaltung von Batterien
 [question:NB206]
 
 <note>
-Spannungen können sich bei umgekehrter Serienschaltung von Batterien auch Subtrahieren
+Spannungen können sich bei umgekehrter Serienschaltung von Batterien auch subtrahieren
 </note>
