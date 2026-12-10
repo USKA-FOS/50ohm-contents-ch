@@ -9,7 +9,7 @@
 </right>
 ---
 [question:AB302]
----
+--- style="font-size: 0.8em;"
 ### Phasenverschiebung
 
 <left>
