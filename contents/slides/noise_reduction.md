@@ -1,3 +1,5 @@
+## Rauschen und Störimpulse
+
 <left>
 * Empfangssignal gestört durch Rauschen oder Impulse
 * Schwaches Signal mit Rauschanteilen
