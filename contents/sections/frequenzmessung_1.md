@@ -2,7 +2,7 @@ Funkgeräte müssen manchmal neu abgeglichen werden, zum Beispiel nach Reparatur
 
 [question:EI501]
 
-Abbildung [ref:e_frequenzzaehler1] zeigt das Display eines Frequenzzählers. Die abgesetzte Drei ganz rechts steht wie bei manchen Taschenrechnern für $\num{10^3}$. Also misst der Zähler die Frequenz $\qty{455}\cdot \qty{10^3}{\hertz}$ oder $\qty{455}{\kilo\hertz}$. Neuere Messgeräte zeigen statt der Zehnerpotenz den Einheitenvorsatz direkt an.
+Abbildung [ref:e_frequenzzaehler1] zeigt das Display eines Frequenzzählers. Die abgesetzte Drei ganz rechts steht wie bei manchen Taschenrechnern für $\num{10^3}$. Der Zähler misst also die Frequenz $\qty{455}\cdot \qty{10^3}{\hertz}$ oder $\qty{455}{\kilo\hertz}$. Neuere Messgeräte zeigen statt der Zehnerpotenz den Einheitenvorsatz direkt an.
 
 <margin>
 [photo:187:e_frequenzzaehler1:Display eines Frequenzzählers, der $\qty{455}\cdot \qty{10^3}{\hertz}$ anzeigt]
@@ -19,7 +19,7 @@ Die Frequenz $\qty{455}{\kilo\hertz}$ kommt häufig als Zwischenfrequenz von Üb
 
 ---
 
-In Abgleichanleitungen wird oft verlangt, eine Frequenz bis auf eine bestimmte Abweichung genau einzustellen, zum Beispiel $\pm\qty{10}{\hertz}$. In solchen Fällen ist es hilfreich, sich den Stellenwert der einzelnen Ziffern vor Augen zu führen. Die vom Messgerät angezeigte Zehnerpotenz, also bei $\qty{455}{\kilo\hertz}$ der Wert $\num{10^3}$ oder $\num{1000}$, gilt immer für die Stelle direkt vor dem Komma. Die Stelle links davon steht dann für $\qty{10}{\kilo\hertz}$ oder $\qty{10^4}{\hertz}$ und die Stelle noch eins weiter links, im Beispiel die Vier, für $\qty{100}{\kilo\hertz}$ oder $\qty{10^5}{\hertz}$. Nach rechts geht es in die andere Richtung.
+In Abgleichanleitungen wird oft verlangt, eine Frequenz bis auf eine bestimmte Abweichung genau einzustellen, zum Beispiel $\pm\qty{10}{\hertz}$. In solchen Fällen ist es hilfreich, sich den Stellenwert der einzelnen Ziffern vor Augen zu führen. Die vom Messgerät angezeigte Zehnerpotenz, also bei $\qty{455}{\kilo\hertz}$ der Wert $\num{10^3}$ oder $\num{1000}$, gilt immer für die Stelle direkt vor dem Komma. Die Stelle links davon steht dann für $\qty{10}{\kilo\hertz}$ oder $\qty{10^4}{\hertz}$ und die Stelle noch eine weiter links, im Beispiel die Vier, für $\qty{100}{\kilo\hertz}$ oder $\qty{10^5}{\hertz}$. Nach rechts geht es in die andere Richtung.
 
  In Abbildung [ref:e_frequenzzaehler_stellen] sehen wir ein Beispiel mit einer höheren Frequenz.
   
@@ -28,7 +28,7 @@ In Abgleichanleitungen wird oft verlangt, eine Frequenz bis auf eine bestimmte A
 </margin>
 
 <attention>
-Eingänge von Frequenzzählern können einen hohen Innenwiderstand haben. Das kennen wir von Spannungsmessern und Oszilloskopen. Es kommen aber auch Anschlüsse mit $\qty{50}{\ohm}$ vor. Sie sind meistens besonders empfindlich und der in der Bedienungsanleitung des Zählers angegebene Höchstwert für Spannung oder Leistung darf keinesfalls überschritten werden.
+Eingänge von Frequenzzählern können einen hohen Innenwiderstand haben. Das kennen wir von Spannungsmessern und Oszilloskopen. Es kommen aber auch Anschlüsse mit $\qty{50}{\ohm}$ vor. Sie sind meistens besonders empfindlich, und der in der Bedienungsanleitung des Zählers angegebene Höchstwert für Spannung oder Leistung darf keinesfalls überschritten werden.
 </attention>
 
 [question:EI502]
@@ -38,6 +38,6 @@ Frequenzzähler werden für einen bestimmten Wertebereich gebaut, zum Beispiel $
 
 %TODO Bild Frequenzteiler
 
-Häufig teilen Vorteiler die Frequenz durch zehn. Wenn man an den Eingang so eines 10:1-Teilers $\qty{2,4}{\giga\hertz}$ anlegt, zeigt der Frequenzzähler dahinter $\qty{240}{\mega\hertz}$ an.
+Häufig teilen Vorteiler die Frequenz durch zehn. Wenn man an den Eingang eines solchen 10:1-Teilers $\qty{2,4}{\giga\hertz}$ anlegt, zeigt der Frequenzzähler dahinter $\qty{240}{\mega\hertz}$ an.
 
 [question:EI504]
