@@ -1,10 +1,10 @@
 Die Frequenz eines Oszillators ist stets von der Umgebungstemperatur abhängig, da sich die Eigenschaften der verwendeten Bauelemente mit der Temperatur verändern. Bei Transistoren und Dioden betrifft dies beispielsweise den Verstärkungsfaktor, die Schwellspannung und die Kapazitäten. Auch passive Bauelemente wie Kondensatoren, Widerstände und insbesondere Schwingquarze weisen temperaturabhängige elektrische Eigenschaften auf.
 
-Um die Frequenz eines Oszillators möglichst stabil zu halten, sollte er im Gerät gut von anderen Wärme- und Kältequellen möglichst thermisch abgeschirmt werden. Dies kann z.B. durch einen möglichst großen Abstand zu internen und externen Wärme- und Kältequellen sowie Luftströmungen erfolgen. Zudem ist ein Quarzoszillator gegenüber einem RC-, LC- oder VCO-Oszillator vorzuziehen, da er aufgrund der hohen Güte des Quarzes eine deutlich höhere Frequenzstabilität aufweist.
+Um die Frequenz eines Oszillators möglichst stabil zu halten, sollte er im Gerät möglichst gut von anderen Wärme- und Kältequellen thermisch abgeschirmt werden. Dies kann z.B. durch einen möglichst großen Abstand zu internen und externen Wärme- und Kältequellen sowie Luftströmungen erfolgen. Zudem ist ein Quarzoszillator gegenüber einem RC-, LC- oder VCO-Oszillator vorzuziehen, da er aufgrund der hohen Güte des Quarzes eine deutlich höhere Frequenzstabilität aufweist.
 
 [question:AF215]
 
-Es gibt verschiedene arten von Quarzoszillatoren, die sich in ihrer Frequenzstabilität unterscheiden:
+Es gibt verschiedene Arten von Quarzoszillatoren, die sich in ihrer Frequenzstabilität unterscheiden:
 
 * Der einfachste Quarzoszillator (vgl. Abbildung [ref:a_xo]) wird als *XO* bezeichnet, kurz für Crystal Oscillator.
 * Ein *TCXO* (Temperature Compensated Crystal Oscillator) gleicht Temperatureinflüsse durch zusätzliche Bauelemente in der Oszillatorschaltung aus, sodass sich deren temperaturabhängige Effekte innerhalb des üblichen Betriebstemperaturbereichs weitgehend gegenseitig kompensieren.

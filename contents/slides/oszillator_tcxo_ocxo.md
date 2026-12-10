@@ -1,3 +1,5 @@
+### Temperaturabhängigkeit
+
 * Oszillatoren haben eine Temperaturabhängigkeit
 * Insbesondere Transistoren und Dioden
 * Aber auch Kondensatoren, Widerstände und Schwingquarze
@@ -28,7 +30,7 @@
 * Künstliche Stabilisierung der Umgebungstemperatur
 * Thermoisoliertes Gehäuse
 * Heizt auf eine bestimmte Temperatur auf
-* *OCXO*: Oven Controlled Crystal Oszillator
+* *OCXO*: Oven Controlled Crystal Oscillator
 
 ---
 [question:AF215]
@@ -43,7 +45,7 @@
 
 * Die Oszillatorfrequenz wird für die Sende- und Empfangsfrequenz oft vervielfacht
 * Eine kleine Abweichung der Oszillatorfrequenz führt nach Vervielfachung zu einer hohen Abweichung
-* Insbesondere im SHF-Bereich und höheren Frequenzen sehr relevant
+* Insbesondere im SHF-Bereich und bei höheren Frequenzen sehr relevant
 
 ---
 [question:AD604]
