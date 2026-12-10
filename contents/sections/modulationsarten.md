@@ -1,6 +1,6 @@
 Erinnern wir uns zurück. Wir haben zwei wichtige Eigenschaften einer elektrischen Schwingung kennengelernt:
 * *Amplitude:* Der maximale Abstand von der Nulllinie bis zum höchsten oder tiefsten Punkt der Schwingung
-* *Frequenz:* Die Anzahl der Schwingungen pro Zeit, die sich aus der Periodendauer ergibt
+* *Frequenz:* Die Anzahl der Schwingungen pro Zeiteinheit, die sich aus der Periodendauer ergibt
 
 <margin>
 [picture:790:n_schwingung:Schwingung]
