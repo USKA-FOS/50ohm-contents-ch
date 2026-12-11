@@ -1,3 +1,5 @@
+--- style="font-size: 0.8em;"
+
 ## Vorwärtsfehlerkorrektur (FEC)
 
 * Erkennt der Empfänger einen Fehler (z. B. mittels Prüfbits), kann er um eine erneute Übertragung bitten  
@@ -22,6 +24,8 @@
 
 ---
 
+## Die Datenbits
+
 <left>
 [picture:683:hamming1:Übertragung von 11 Bits]
 </left>
@@ -32,6 +36,8 @@
 
 ---
 
+## Bitpositionen benennen
+
 <left>
 [picture:682:hamming2:Alphabetische Benennung der Bitpositionen]
 </left>
@@ -40,6 +46,8 @@
 </right>
 
 ---
+
+## Neuordnung mit Paritätsbits
 
 <left>
 [picture:684:hamming3:Neuordnung mit zusätzlichen Bits]
@@ -50,15 +58,19 @@
 
 ---
 
+## Vier Paritätsbits
+
 <left>
 [picture:685:hamming4:Vier Parity Bits im Hamming-Code]
 </left>
 <right>
-* Anstelle eines einzelnen Prüfbit werden vier Parity Bits ($p_1$–$p_4$) eingesetzt  
+* Anstelle eines einzelnen Prüfbits werden vier Parity Bits ($p_1$–$p_4$) eingesetzt  
 * Diese decken unterschiedliche Bereiche der Datenbits ab – ähnlich einem Kreuzworträtsel
 </right>
 
 ---
+
+## Prüfgruppen
 
 <left>
 [picture:686:hamming5:Zuweisung der Parity-Bereiche]
@@ -69,21 +81,25 @@
 
 ---
 
+## Paritätsbits berechnen
+
 <left>
 [picture:687:hamming6:Berechnung der Parity Bits (Even Parity)]
 </left>
 <right>
 * Für jeden Bereich wird das Parity Bit mittels Even Parity berechnet  
-* Tritt ein Fehler auf, können die fehlerhaften Bereiche identifiziert und korrigiert werden
+* Tritt ein Fehler auf, lässt sich das fehlerhafte Bit bestimmen und korrigieren
 </right>
 
----
+--- style="font-size: 0.8em;"
+
+## Fehler lokalisieren
 
 <left>
-[picture:687:hamming6:Berechnung der Parity Bits (Even Parity)]
+[picture:687:hamming6_2:Berechnung der Parity Bits (Even Parity)]
 </left>
 <right>
-* Durch die Kombination der Parity-Bereiche lässt sich der fehlerhafte Bit-Standort bestimmen  
+* Durch die Kombination der Parity-Bereiche lässt sich die Position des fehlerhaften Bits bestimmen  
 * Beispiel: Wird ein bestimmtes Bit (z. B. Bit $k$) während der Übertragung verändert, schlagen alle zugehörigen Paritätsprüfungen fehl – der Fehler liegt also bei Bit $k$
 </right>
 

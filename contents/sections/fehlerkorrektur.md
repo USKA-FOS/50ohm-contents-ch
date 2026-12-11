@@ -8,27 +8,27 @@ Wie das im Detail funktionieren kann, zeigt die nebenstehende Vertiefung am Beis
 <indepth>
 Der Hamming-Code ist ein Fehlerkorrekturverfahren, das mehrere Paritätsbits verwendet. Nehmen wir an, wir wollen die folgenden $\num{11}$ Datenbits übertragen:
 
-[picture:683:hamming1: ]
+[picture:683:hamming1:Die 11 zu übertragenden Datenbits]
 
 Damit ein einzelner Bitfehler nicht nur erkannt, sondern auch korrigiert werden kann, müssen wir feststellen können, an welcher Stelle der Fehler aufgetreten ist. Dazu betrachten wir zunächst die Positionen der einzelnen Bits und benennen sie alphabetisch:
 
-[picture:682:hamming2: ]
+[picture:682:hamming2:Alphabetische Benennung der Bitpositionen]
 
 Nun ordnen wir die Datenbits etwas anders an und fügen vier zusätzliche Paritätsbits $p_1$ bis $p_4$ hinzu:
 
-[picture:684:hamming3: ]
+[picture:684:hamming3:Neuordnung mit vier zusätzlichen Paritätsbits]
 
 Die vier Paritätsbits überprüfen unterschiedliche, sich überlappende Gruppen von Bits:
 
-[picture:685:hamming4: ]
+[picture:685:hamming4:Vier Paritätsbits im Hamming-Code]
 
 Jedes Paritätsbit sichert dabei eine bestimmte Gruppe ab:
 
-[picture:686:hamming5: ]
+[picture:686:hamming5:Die vier Prüfgruppen]
 
 Für jede dieser Gruppen berechnen wir nun das zugehörige Paritätsbit mit *Even Parity*:
 
-[picture:687:hamming6: ]
+[picture:687:hamming6:Berechnete Paritätsbits (Even Parity)]
 
 Tritt bei der Übertragung ein einzelner Bitfehler auf, schlagen bestimmte Paritätsprüfungen fehl. Aus der Kombination der fehlgeschlagenen Prüfungen lässt sich bestimmen, an welcher Position der Fehler aufgetreten ist. Das fehlerhafte Bit kann anschließend umgekehrt und damit korrigiert werden.
 
