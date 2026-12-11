@@ -7,10 +7,10 @@ Für die folgenden Fragen ist zunächst der Faktor zu ermitteln, mit dem die Lei
 <margin>
 | c:dB | c:≈ Leistungsfaktor |
 | $\num{0}$ | $\num{1}$ |
-| $\num{1,5}$ | $\sqrt{2} = 1,41$ |
+| $\num{1,5}$ | $\sqrt{2} \approx 1,41$ |
 | $\num{2,15}$ | $\num{1,64}$ |
 | $\num{3}$ | $\num{2}$ |
-| $\num{5}$ | $\sqrt{10} = 3,16$ |
+| $\num{5}$ | $\sqrt{10} \approx 3,16$ |
 | $\num{6}$ | $\num{4}$ |
 | $\num{10}$ | $\num{10}$ |
 | $\num{20}$ | $\num{100}$ |
@@ -30,7 +30,7 @@ Unter den Kabelverlusten versteht man alle Verluste, die in Kabeln entstehen. Zu
 [picture:202:e_kabeldaempfung_diagramm:Kabeldämpfungsdiagramm im Anhang der Formelsammlung]
 </margin>
 
-In einem Kabeldämpfungsdiagramm, wie der Formelsammlung beiliegend, finden wir Dämpfungen verschiedener Kabel in Abhängigkeit der Frequenz. Die Dämpfung ist oft in Bezug auf $\qty{100}{\meter}$ angegeben. Ist ein Kabel kürzer, dann können wir die Dämpfung in $\unit{\dB}$ entsprechend umrechnen. Hierzu teilen wir die tatsächliche Kabellänge durch $\qty{100}{\meter}$ und multiplizieren das Ergebnis mit der Dämpfung, die ein $\qty{100}{\meter}$ langes Kabel hätte.
+In einem Kabeldämpfungsdiagramm, wie es der Formelsammlung beiliegt, finden wir Dämpfungen verschiedener Kabel in Abhängigkeit von der Frequenz. Die Dämpfung ist oft in Bezug auf $\qty{100}{\meter}$ angegeben. Ist ein Kabel kürzer, dann können wir die Dämpfung in $\unit{\dB}$ entsprechend umrechnen. Hierzu teilen wir die tatsächliche Kabellänge durch $\qty{100}{\meter}$ und multiplizieren das Ergebnis mit der Dämpfung, die ein $\qty{100}{\meter}$ langes Kabel hätte.
 
 [question:EG312]
 [question:EG311]
