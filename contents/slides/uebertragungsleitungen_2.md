@@ -7,40 +7,37 @@
 
 ---
 [question:EG301]
----
+--- style="font-size: 0.8em;"
 ## Leitungen
 
-<left>
-* Paralleldraht-Speiseleitung
-* Koaxialkabel
-</left>
-<right>
-* Das Koaxialkabel vermeidet unerwünschte Abstrahlung
+* Wichtige HF-Leitungen: Koaxialkabel und Paralleldraht-Speiseleitung („Hühnerleiter“)
+* Das Koaxialkabel vermeidet bei bestimmungsgemäßem Einsatz unerwünschte Abstrahlung
 * Unerwünschte Abstrahlungen können durch *Mantelwellen* auftreten
 * Mantelwellen lassen sich durch Mantelwellensperren unterdrücken
-</right>
+
 <note>
 * Mehr zu Mantelwellen später
 </note>
+
 ---
 [question:EG302]
 ---
 ## Einkopplungen
 
-* Kabel, die direkt neben Koaxialkabel verlegt werden, können Einkopplungen erfahren
+* Kabel, die direkt neben Koaxialkabeln verlegt werden, können Einkopplungen erfahren
 * Dadurch gelangt Hochfrequenz beispielsweise ins Stromnetz
-* Und Leistung zur Antenne geht verloren
+* Ein Teil der Leistung erreicht die Antenne nicht
 
 ---
 [question:EG306]
----
-### Unsymmetrische Speiseleitung
+--- style="font-size: 0.8em;"
+## Unsymmetrische Speiseleitung
 
 <left>
 [photo:65:e_uebertragungsleitungen_koaxialkabel:Geöffnetes Koaxialkabel aus Mantel, Schirmung, Dielektrikum und Innenleiter]
 </left>
 <right>
-* Wie bei Antennen, ist eine Speiseleitung unsymmetrisch, wenn unterschiedliche Spannungen anliegen
+* Wie bei Antennen ist eine Speiseleitung unsymmetrisch, wenn unterschiedliche Spannungen anliegen
 * Beim Koaxialkabel sind die beiden Leiter unterschiedlich geformt
 * Der Schirm weist gegenüber der Erde keine Spannung auf
 </right>
@@ -52,10 +49,11 @@
 
 * Im Koaxialkabel treten im Dielektrikum Verluste auf
 * Es kann bei hohen Spannungen zu einem Durchschlag kommen
+* Paralleldraht-Speiseleitung: geringere Dämpfung und höhere Spannungsfestigkeit
 
 ---
 [question:EG305]
----
+--- style="font-size: 0.8em;"
 ## Koaxialstecker
 
 <left>
