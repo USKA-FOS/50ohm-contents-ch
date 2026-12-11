@@ -2,8 +2,8 @@
 
 * Zusätzliches Prüfbit (Parity Bit) wird an Daten angehängt  
 * Zwei Varianten:  
-* *Even Parity*: Anzahl der Einsen wird auf gerade Anzahl festgelegt  
-* *Odd Parity*: Anzahl der Einsen wird auf ungerade Anzahl festgelegt  
+  * *Even Parity*: Anzahl der Einsen wird auf gerade Anzahl festgelegt  
+  * *Odd Parity*: Anzahl der Einsen wird auf ungerade Anzahl festgelegt  
 * Sender und Empfänger müssen sich über das verwendete Verfahren einigen
 
 ---
@@ -21,13 +21,15 @@
 
 ---
 
+## Even Parity: Prüfbit gesetzt
+
 <left>
 [picture:678:even_parity:Das Byte mit Even Parity Bit]
 </left>
 <right>
 * Das Prüfbit wurde auf $\num{1}$ gesetzt  
-* Das resultierende Byte hat eine gerade Anzahl an Einsen
-* Bei einer Fehlerübertragung stimmt das Prüfbit nicht mehr
+* Das Datenwort mit Prüfbit hat eine gerade Anzahl an Einsen
+* Bei einem Übertragungsfehler stimmt das Prüfbit nicht mehr
 </right>
 
 ---
@@ -35,7 +37,7 @@
 ## Even Parity: Beispiel 2
 
 <left>
-[picture:679:even_parity:Byte mit Even Parity]
+[picture:679:even_parity_2:Byte mit Even Parity]
 </left>
 <right>
 * Ursprüngliches Byte: 4 Einsen (gerade)  
@@ -62,11 +64,11 @@
 ## Erweiterte Fehlererkennung
 
 * Zusätzliche Prüfbits können Mehrbitfehler erkennen  
-* Bei variablen Nachrichten werden oft Prüfsummenverfahren wie die *zyklische Redundanzprüfung (CRC)* eingesetzt  
+* Bei Nachrichten variabler Länge werden oft Prüfsummenverfahren wie die *zyklische Redundanzprüfung (CRC)* eingesetzt  
 * CRC erkennt Fehler bis auf eine gewisse Restwahrscheinlichkeit
 
 <note>
-Wird bei der IBAN oder bei Ausweisnummern eingesetzt
+Ähnliche Prüfziffernverfahren werden bei der IBAN oder bei Ausweisnummern eingesetzt.
 </note>
 
 ---
