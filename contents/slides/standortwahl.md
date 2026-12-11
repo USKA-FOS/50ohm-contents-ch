@@ -1,7 +1,10 @@
+--- style="font-size: 0.8em;"
+## Standortwahl
+
 * Wechselwirkungen mit anderen elektrischen Installationen und Geräten vermeiden
-* Insbesondere in der eigenen Wohnung und der der Nachbarn
+* Insbesondere in der eigenen Wohnung und bei den Nachbarn
 * Wechselwirkungen können auch den eigenen Funkempfang stören
-* Und im Sendebetrieb die Funktionsweise des Geräts stören
+* Im Sendebetrieb können andere Geräte gestört werden
 * $\rightarrow$ Antenne möglichst im Außenbereich anbringen
 
 ---
@@ -10,7 +13,7 @@
 ## Installation Kurzwellenantenne
 
 * Am besten rechtwinklig vom Haus wegführen
-* Hauptstrahlrichtung zeigt nicht auf das Gebäude und das der Nachbarn
+* Hauptstrahlrichtung zeigt nicht auf das eigene Gebäude und das der Nachbarn
 * Weniger Störungen durch Einkopplung in die Leitungen im Haus
 
 ---
