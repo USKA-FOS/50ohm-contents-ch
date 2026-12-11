@@ -1,13 +1,13 @@
 ## Gegentaktsignal und Mantelwellen
 
 * Idealerweise fließen im Innen- und Außenleiter eines Koaxialkabels gleich große, entgegengesetzte Ströme
-* Deren Summe ist Null – reines Gegentaktsignal
+* Deren Summe ist null – reines Gegentaktsignal
 * Reines Gegentaktsignal verhindert das Auftreten von Mantelwellen
 
 ---
-### Gleichtaktsignal und Mantelstrom
+## Gleichtaktsignal und Mantelstrom
 
-* Ist die Stromsumme ungleich Null, entsteht ein Gleichtaktsignal
+* Ist die Stromsumme ungleich null, entsteht ein Gleichtaktsignal
 * Gleichtaktanteil fließt auf der Außenseite des Außenleiters als Mantelstrom
 * Mantelstrom erzeugt eine Mantelwelle um das Kabel
 
@@ -15,7 +15,7 @@
 [question:AG425]
 
 ---
-### Stromkompensierte Drossel
+## Stromkompensierte Drossel
 
 * Koaxialkabel, um einen Ferritkern gewickelt, unterdrückt Mantelwellen
 * Diese Bauform wird als stromkompensierte Drossel bezeichnet
@@ -30,14 +30,14 @@
 * Strom, der in einen Pol hineinfließt, fließt nahezu gleich groß aus dem anderen – Gleichtaktanteil entfällt
 
 <note>
-Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil nicht vollständig unterdrückt
+Zwischen den Windungen und zwischen den Wicklungen bilden sich Kapazitäten, die den Gleichtaktanteil nicht vollständig unterdrücken lassen
 </note>
 
 ---
 [question:AJ115]
 
----
-### HF-Spannungen und Mantelwellen
+--- style="font-size: 0.8em;"
+## HF-Spannungen und Mantelwellen
 
 * Fehlen HF-Gleichtaktsignale: Außenleiter zeigt keine hochfrequente Spannung gegenüber Erde
 * Bei Gegentaktsignalen bildet sich das elektrische Feld ausschließlich zwischen Innen- und Außenleiter
@@ -51,7 +51,7 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 * Verbindung der Antennenschenkel mit den Leitern des Koaxialkabels führt zu einer HF-Spannung am Außenleiter
 
 ---
-### Einfluss der Erdung bei Antennen
+## Einfluss der Erdung bei Antennen
 
 * Gut geerdete Antennen (z. B. Groundplane mit abgestimmten oder vergrabenen Radialen) haben nahezu $\qty{0}{\volt}$ am Speisepunkt
 * Schlecht geerdete Groundplane-Antennen können anfällig für Mantelwellen sein
@@ -65,11 +65,11 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 ---
 [question:AG427]
 
----
-### Spannungsbalun / Spartransformator
+--- style="font-size: 0.7em;"
+## Spannungsbalun / Spartransformator
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungsbaluns]
 </left>
 <right>
 * Bei vollständig symmetrischen Antennen kann ein Spannungsbalun die Ströme im Koaxialkabel symmetrieren
@@ -77,13 +77,14 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 </right>
 
 ---
+## Impedanztransformation 1:4
 
 <left>
-[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungbaluns]
+[picture:447:a_mantelwellen_spannungsbalun:Aufbau eines Spannungsbaluns]
 </left>
 <right>
-* Verdopplung der Spannung ($ü = 2$) und Halbierung des Stroms führen zu einer 1:4 Impedanztransformation
-* An ein $\qty{50}{\ohm}$ Koaxialkabel wird idealerweise eine Antenne mit ca. $\qty{200}{\ohm}$ angeschlossen
+* Verdopplung der Spannung ($ü = 2$) und Halbierung des Stroms führen zu einer 1:4-Impedanztransformation
+* An ein $\qty{50}{\ohm}$-Koaxialkabel wird idealerweise eine Antenne mit ca. $\qty{200}{\ohm}$ angeschlossen
 </right>
 
 ---
@@ -92,7 +93,7 @@ Zwischen den Spulenwindungen bildet sich Kapazität, die den Gleichtaktanteil ni
 ---
 [question:AG422]
 
----
+--- style="font-size: 0.8em;"
 ## Einschränkungen der Mantelwellensperre
 
 
