@@ -21,7 +21,7 @@ Einige im Amateurfunk häufiger anzutreffende Koaxialsteckverbinder müssen für
 * SMA
 
 <indepth>
-Da Koaxialkabel *unterschiedliche Kabeldurchmesser* aufweisen, muss drauf geachtet werden, einen zum Kabeldurchmesser passenden Steckverbinder zu verwenden. Nicht jeder Steckverbinder passt zu allen Kabelstärken und einige Steckverbinder sind in unterschiedlichen Ausführungen für verschiedene Kabeldurchmesser erhältlich. 
+Da Koaxialkabel *unterschiedliche Kabeldurchmesser* aufweisen, muss darauf geachtet werden, einen zum Kabeldurchmesser passenden Steckverbinder zu verwenden. Nicht jeder Steckverbinder passt zu allen Kabelstärken und einige Steckverbinder sind in unterschiedlichen Ausführungen für verschiedene Kabeldurchmesser erhältlich. 
 </indepth>
 
 Welcher Steckverbinder für einen bestimmten Einsatzzweck gewählt wird, hängt insbesondere vom genutzten Frequenzbereich und der Sendeleistung, aber auch vom verwendeten Kabeltyp ab. Steckverbinder sollten den gleichen *Wellenwiderstand* wie das Koaxialkabel haben, um unerwünschte Reflexionen zu vermeiden.
