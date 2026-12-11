@@ -32,7 +32,7 @@ Dadurch kann bereits mit einer vergleichsweise kleinen Anzahl unterschiedlicher 
 --- style="font-size: 0.7em;"
 ## Beispiel: 8-QAM
 
-[picture:702:a_8qam:Signalverlauf eines 8QAM-Signals, je Symbol mit Amplitude ($\num{0,5}$ bzw. $\num{1}$), Phasenlage und 3-stelliger Bitfolge]
+[picture:702:a_8qam:Signalverlauf eines 8-QAM-Signals, je Symbol mit Amplitude ($\num{0,5}$ bzw. $\num{1}$), Phasenlage und 3-stelliger Bitfolge]
 
 * $\num{8}$ verschiedene Symbole
 * Jedes Symbol besitzt eine bestimmte Amplitude und Phasenlage
@@ -48,7 +48,7 @@ Jedem Symbol ist durch das Mapping eine dreistellige Bitfolge zugeordnet. Da ach
 ## Beispiel: 16-QAM
 
 <left>
-[picture:1061:a_16qam:I-Q-Diagramm für ein 16-QAM-Mapping]
+[picture:1061:a_16qam:I/Q-Diagramm für ein 16-QAM-Mapping]
 </left>
 <right>
 * $\num{16}$ verschiedene Signalpunkte
@@ -232,7 +232,7 @@ Mit geeigneten I- und Q-Signalen lässt sich außerdem ein Einseitenbandsignal e
 
 ---
 
-## Nicht nur digitale Modulation
+## Universeller I/Q-Modulator
 
 * Derselbe I/Q-Modulator kann viele unterschiedliche Modulationsverfahren erzeugen
 * Lediglich die Verläufe von *I* und *Q* müssen anders berechnet werden
