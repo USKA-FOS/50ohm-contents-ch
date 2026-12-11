@@ -1,22 +1,24 @@
-## Auswirkung von Reflektoren und Direktoren
+--- style="font-size: 0.8em;"
+## Speisewiderstand
 
-* Reflektoren und Direktoren beeinflussen nicht nur die Richtwirkung, sondern auch den Speisewiderstand einer Yagi‑Uda‑Antenne.
-* Ein Teil der vom Strahler ausgestrahlten Welle wird zurückreflektiert, wodurch sich der Speisewiderstand in Abhängigkeit vom Abstand der Elemente verändert.
+* Reflektor und Direktoren beeinflussen nicht nur die Richtwirkung, sondern auch den Speisewiderstand
+* Der Strahler regt in den parasitären Elementen Ströme an, deren Felder auf den Strahler zurückwirken
+* Diese Kopplung hängt von Abständen und Längen der Elemente ab
 
 ---
 [question:AG212]
 ---
-### Gewinn und Öffnungswinkel einer Yagi‑Uda‑Antenne
+## Gewinn und Öffnungswinkel
 
-* Mit zunehmender Länge (und damit höherem Gewinn) wird der Öffnungswinkel der Antenne schmaler.
+* Mit mehr Direktoren und größerer Boomlänge steigt der Gewinn, der Öffnungswinkel wird kleiner.
 * Dies folgt dem Energieerhaltungssatz – es kann keine Energie "aus dem Nichts" erzeugt werden.
 
 ---
 [question:AG222]
----
-### Kreuzyagi – Erzeugung zirkularer Polarisation
+--- style="font-size: 0.8em;"
+## Kreuzyagi
 
-* Bei der Kreuzyagi werden zwei Yagi‑Uda‑Antennen um $\qty{90}{\degree}$ zueinander verdreht (z. B. eine horizontal, eine vertikal).
+* Bei der Kreuzyagi werden zwei Yagi‑Uda‑Antennen um $\qty{90}{\degree}$ um die Strahlungsachse gegeneinander verdreht (z. B. eine horizontal, eine vertikal).
 * Durch Einspeisung eines um $\qty{90}{\degree}$ phasenverschobenen Signals oder Verschiebung einer Antenne um eine Viertelwellenlänge wird zirkulare Polarisation erzeugt.
 
 ---
