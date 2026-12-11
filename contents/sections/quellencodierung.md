@@ -8,6 +8,6 @@ Zum Beispiel sind MP3 für Musik, JPEG für Bilder sowie MPEG-4 für Videos beka
 [picture:675:quellencodierer:Quellencodierer]
 </margin>
 
-Abbildung [ref:quellencodierer] zeigt ein Symbol für einen Quellencodierer. Der Block stellt dar, dass die Menge an Information reduziert wird.
+Abbildung [ref:quellencodierer] zeigt ein Symbol für einen Quellencodierer. Der Block stellt dar, dass die Datenmenge reduziert wird.
 
 [question:AE408]
