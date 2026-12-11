@@ -6,9 +6,9 @@ Für die Impedanzanpassung bzw. Impedanztransformation gibt es verschiedene Mög
 * $\frac{\lambda}{4}$-Leitungen oder
 * Anpassnetzwerke aus Spulen und Kondensatoren.
 
-Transformatoren haben wir bereits bei der endgespeisten Antenne mit 1:49 Unun kennengelernt. Im Folgenden betrachten wir deshalb zwei weitere Möglichkeiten genauer: die Impedanztransformation mit $\frac{\lambda}{4}$-Leitungen aus dem Vorherigen Abschnitt und die Anpassung mit LC-Netzwerken. Schauen wir zunächst nochmal auf die Transformationsleitungen, hier ist es übrigens egal ob wir eine symmetrische Speiseleitung oder eine unsymmetrische Koaxialleitung verwenden, die Transformation funktioniert in beiden Fällen:
+Transformatoren haben wir bereits bei der endgespeisten Antenne mit 1:49-Un-Un kennengelernt. Im Folgenden betrachten wir deshalb zwei weitere Möglichkeiten genauer: die Impedanztransformation mit $\frac{\lambda}{4}$-Leitungen aus dem vorherigen Abschnitt und die Anpassung mit LC-Netzwerken. Schauen wir zunächst noch einmal auf die Transformationsleitungen. Hier ist es übrigens egal, ob wir eine symmetrische Speiseleitung oder eine unsymmetrische Koaxialleitung verwenden, die Transformation funktioniert in beiden Fällen:
 
-Bei einer Leitung, deren elektrische Länge $\lambda/4$ beträgt, werden Wirkwiderstände, die kleiner als der Wellenwiderstand der Leitung sind, zu Widerständen die größer als der Wellenwiderstand der Leitung sind. Umgekehrt werden Wirkwiderstände, die größer als der Wellenwiderstand der Leitung sind, zu Widerständen die kleiner als der Wellenwiderstand sind. Diesen Umstand macht man sich z.B. zunutze, um  hochohmige Antennen auf ein niederohmiges System ($\qty{50}{\ohm}$) anzupassen.
+Bei einer Leitung, deren elektrische Länge $\lambda/4$ beträgt, werden Wirkwiderstände, die kleiner als der Wellenwiderstand der Leitung sind, zu Widerständen, die größer als der Wellenwiderstand der Leitung sind. Umgekehrt werden Wirkwiderstände, die größer als der Wellenwiderstand der Leitung sind, zu Widerständen, die kleiner als der Wellenwiderstand sind. Diesen Umstand macht man sich z.B. zunutze, um hochohmige Antennen auf ein niederohmiges System ($\qty{50}{\ohm}$) anzupassen.
 
 [question:AG410]
 [question:AG409]
@@ -24,7 +24,7 @@ Für die folgenden Fragen erinnern wir uns daran, dass ein Halbwellendipol strom
 [question:AG414]
 [question:AG415]
 
-Möchte man auf einen bestimmten Widerstandswert transformieren, so ergibt sich der dazu notwendige Wellenwiderstand aus dem geometrischen Mittel aus Lastwiderstand $Z_\mathrm{A}$ und gewünschtem Speisewiderstand $Z_\mathrm{E}$ am anderen Ende des Kabels:
+Möchte man auf einen bestimmten Widerstandswert transformieren, so ergibt sich der dazu notwendige Wellenwiderstand aus dem geometrischen Mittel von Lastwiderstand $Z_\mathrm{A}$ und gewünschtem Speisewiderstand $Z_\mathrm{E}$ am anderen Ende des Kabels:
 
 $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
 
