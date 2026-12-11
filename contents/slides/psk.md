@@ -155,10 +155,10 @@ Solange ein verrauschter Punkt im Entscheidungsbereich des ursprünglich gesende
 
 Mit „Erneut übertragen“ wird derselbe Bitstrom nochmals mit neuem Rauschen übertragen. Dadurch kann man gut erkennen, dass trotz gleicher gesendeter Symbole jedes Mal etwas andere Empfangswerte entstehen.
 
-Mit zunehmendem Rauschen steigt die Wahrscheinlichkeit für Symbol- und damit Bitfehler. Durch geeignete Kanalkodierung können viele solcher Fehler erkannt und korrigiert werden.
+Mit zunehmendem Rauschen steigt die Wahrscheinlichkeit für Symbol- und damit Bitfehler. Durch geeignete Kanalcodierung können viele solcher Fehler erkannt und korrigiert werden.
 </note>
 
----
+--- style="font-size: 0.8em;"
 
 ## ASK und PSK im Konstellationsdiagramm
 
@@ -168,4 +168,4 @@ Mit zunehmendem Rauschen steigt die Wahrscheinlichkeit für Symbol- und damit Bi
 * Bei *PSK* unterscheiden sich die Symbole durch ihre Phasenlage
   * gleicher Abstand vom Ursprung
   * unterschiedlicher Winkel
-* Bei PSK liegen die Signalpunkte daher bei gleicher Amplitude auf einem Kreis.
+* Bei PSK liegen die Signalpunkte daher bei gleicher Amplitude auf einem Kreis
