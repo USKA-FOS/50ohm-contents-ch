@@ -6,7 +6,7 @@ Ist die Summe des Signals hingegen ungleich null, dann ist ein sogenanntes *Glei
 
 Dass ein um einen Ferritkern gewickeltes Koaxialkabel zur Unterdrückung von Mantelwellen geeignet ist, haben wir bereits gelernt. Dies ist eine Form der sogenannten *stromkompensierten Drossel*.
 
-Eine Drossel ist eine Spule, die hochfrequente Ströme blockieren soll. Die stromkompensierte Drossel ist eine Bauform der Drosselspule, bei der zwei getrennte Wicklungen auf denselben Magnetkern gewickelt werden. Hierbei wird die stromkompensierte Drossel so beschaltet, dass Gegentaktsignale, d. h. Signale, bei denen der Strom in der einen Wicklung genau entgegengesetzt zu dem in der anderen Wicklung fließt und ansonsten die gleiche Größe aufweist, kein Magnetfeld im Kern erzeugen. Die stromkompensierte Drossel lässt also Gegentaktsignale ungehindert hindurch. Gleichtaktanteile jedoch, also z. B. Ströme, die nur auf dem Außenleiter und damit nur in einer Wicklung fließen, werden durch die Induktivität blockiert.
+Eine Drossel ist eine Spule, die hochfrequente Ströme blockieren soll. Die stromkompensierte Drossel ist eine Bauform der Drosselspule, bei der zwei getrennte Wicklungen auf denselben Magnetkern gewickelt werden. Hierbei wird die stromkompensierte Drossel so beschaltet, dass Gegentaktsignale, d. h. Signale, bei denen der Strom in der einen Wicklung genau entgegengesetzt zu dem in der anderen Wicklung fließt und ansonsten die gleiche Größe aufweist, kein Magnetfeld im Kern induzieren. Die stromkompensierte Drossel lässt also Gegentaktsignale ungehindert hindurch. Gleichtaktanteile jedoch, also z. B. Ströme, die nur auf dem Außenleiter und damit nur in einer Wicklung fließen, werden durch die Induktivität blockiert.
 
 [question:AG426]
 
