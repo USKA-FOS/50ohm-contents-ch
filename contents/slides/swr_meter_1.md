@@ -1,3 +1,6 @@
+--- style="font-size: 0.8em;"
+## SWR-Meter
+
 <left>
 * Misst die Leitungsanpassung
 * Wie gut stimmt der Wellenwiderstand mit dem Speisewiderstand der Antenne oder der Impedanz des Transceivers überein?
@@ -13,10 +16,11 @@
 [question:EI402]
 ---
 [question:EI403]
----
+--- style="font-size: 0.8em;"
+## Messposition
 
 <left>
-* Messung der Antennenanpassung: So nah wie möglich an die Antenne, um Veränderungen der Speiseleitung auszuschließen
+* Messung der Antennenanpassung: So nah wie möglich an der Antenne, um den Einfluss der Speiseleitung auszuschließen
 * Messung der gesamten Anlage: So nah wie möglich hinter dem Sender
 </left>
 <right>
