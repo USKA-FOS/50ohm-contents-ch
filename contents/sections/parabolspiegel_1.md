@@ -6,7 +6,7 @@ Die sogenannten *Mikrowellen* haben nichts mit dem Einheitenvorsatz "Mikro-" zu 
 
 ---
 
-Bei diesen Wellenlängen eignet sich die Bauform eines Parabolspiegels besonders. Hierbei macht man sich zu Nutze, dass eine parabolisch geformte Metalloberfläche (oder ein hinreichend engmaschiges Gitter) für parallel einfallende Wellen wie ein Spiegel wirkt, diese jedoch aufgrund der Krümmung des Spiegels in einem Punkt vor dem Spiegel bündelt
+Bei diesen Wellenlängen eignet sich die Bauform eines Parabolspiegels besonders. Hierbei macht man sich zunutze, dass eine parabolisch geformte Metalloberfläche (oder ein hinreichend engmaschiges Gitter) für parallel einfallende Wellen wie ein Spiegel wirkt, diese jedoch aufgrund der Krümmung des Spiegels in einem Punkt vor dem Spiegel bündelt.
 
 <indepth>
 Unter einer *Parabel* versteht man in der Mathematik eine Kurve, also den Graphen, der durch eine quadratische Gleichung (z. B. $y = x^2$) beschrieben wird. Ein Paraboloid ist die Oberfläche, die sich durch Rotation einer solchen Parabel ergibt.
