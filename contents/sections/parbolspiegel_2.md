@@ -1,4 +1,4 @@
-Im Punkt vor dem Parabolspiegel wo die Wellen gebündelt werden, wird die sogenannte *Erregerantenne* platziert. Da Parabolspiegel wie bereits erläutert vor allem für Mikrowellen eingesetzt werden, werden vor allem jene Antennen als Erregerantenne eingesetzt, die im Mikrowellenbereich geeignet sind. Neben Dipolen sind dies *Helixantennen*, die eine zirkulare Polarisation erzeugen, und auch *Hornstrahler*, die z. B. mit einem Hohlleiter gespeist werden können.
+Im Brennpunkt vor dem Parabolspiegel, in dem die Wellen gebündelt werden, wird die sogenannte *Erregerantenne* (Feed) platziert. Da Parabolspiegel wie bereits erläutert vor allem für Mikrowellen eingesetzt werden, kommen als Erregerantennen vor allem Antennen zum Einsatz, die im Mikrowellenbereich geeignet sind. Neben Dipolen sind dies *Helixantennen*, die eine zirkulare Polarisation erzeugen, und auch *Hornstrahler*, die z. B. mit einem Hohlleiter gespeist werden können.
 
 <margin>
 [picture:850:a_parabol:Parabolspiegel mit Erregerantenne]
@@ -14,7 +14,7 @@ Im Punkt vor dem Parabolspiegel wo die Wellen gebündelt werden, wird die sogena
 
 Zur Beantwortung der folgenden Fragen kann die Formel für den Gewinn einer Parabolantenne aus der Formelsammlung herangezogen werden:
 
-$ g_{\mathrm{i}} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right)^2 \cdot \eta \right]~\unit{\dB} $
+$ g_{\mathrm{i}} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right)^2 \cdot \eta \right]~\unit{\dBi} $
 
 [question:AG226]
 [question:AG227]
