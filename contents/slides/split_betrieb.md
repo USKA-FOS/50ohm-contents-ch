@@ -1,17 +1,18 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
-### Split-Verkehr im Detail
+## Split-Verkehr im Detail
 
-* Split-Verkehr ist die am Meisten genutzte Methode um vielen Anrufen eine Verbindung zu ermöglichen.
-* Dabei empfängt die begehrte Station auf einer anderen Frequenz als sie sendet.
-* Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt.
-* Die Angaben erfolgen immer in kHz.
+* Split-Verkehr ist die am meisten genutzte Methode, um vielen Anrufern eine Verbindung zu ermöglichen
+* Dabei empfängt die begehrte Station auf einer anderen Frequenz, als sie sendet
+* Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt
+* Die Angaben erfolgen immer in kHz
 
 <note>
-Ein Vorteil am Split-Verkehr ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
+Ein Vorteil des Split-Verkehrs ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
 </note>
 
 ---
+## Antwort auf einer Frequenz
 
 * "5 up" bedeutet: Die rufende Station hört $\qty{5}{\kilo\hertz}$ oberhalb ihrer eigenen Sendefrequenz
 * Beispiel: Sendet die Station auf $\qty{28410}{\kilo\hertz}$, muss man auf $\qty{28415}{\kilo\hertz}$ antworten
@@ -24,7 +25,8 @@ Ein Vorteil am Split-Verkehr ist, dass die besondere Station klar zu empfangen b
 ---
 [question:BE310]
 
----
+--- style="font-size: 0.7em;"
+## Antwort in einem Frequenzbereich
 
 * Häufiger wird ein ganzer Frequenzbereich angegeben, z. B. "split up 28420 to 28430" oder kurz "tuning 420 to 430 up"
 * Bedeutet: Die Station empfängt auf wechselnden Frequenzen im angegebenen Bereich
