@@ -397,7 +397,7 @@
         },
         {
             "title": "Amateurfunkstationen",
-            "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relaisfunkstellen, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen an besonderen Orten wie Satelliten oder der Antarktis.",
+            "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen an besonderen Orten wie Satelliten oder der Antarktis.",
             "ident": "nea_amateurfunkstationen",
             "video_url": null,
             "sections": [
@@ -510,7 +510,7 @@
         },
         {
             "title": "Internationaler Funkbetrieb",
-            "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Urlaubsreise.",
+            "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Ferienreise.",
             "ident": "nea_internationaler_funkbetrieb",
             "video_url": null,
             "sections": [
@@ -963,7 +963,7 @@
         },
         {
             "title": "Strom- und Spannungsversorgung",
-            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus. Auch die Gefahren vom elektrischen Strom werden behandelt.",
+            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus. Auch die Gefahren des elektrischen Stroms werden behandelt.",
             "ident": "nea_strom_spannungsversorgung",
             "video_url": null,
             "sections": [
@@ -1259,7 +1259,7 @@
         },
         {
             "title": "Modulation",
-            "abstract": "In diesem Kapitel beschäftigen wir uns damit, dass es durch die sogenannte Modulation möglich ist, Informationen wie die menschliche Sprache, auf eine Funkwelle aufzuprägen. Dabei lernen die grundlegenden Modulationsarten AM, FM und SSB kennen.",
+            "abstract": "In diesem Kapitel beschäftigen wir uns damit, dass es durch die sogenannte Modulation möglich ist, Informationen wie die menschliche Sprache auf eine Funkwelle aufzuprägen. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
             "ident": "nea_modulation",
             "video_url": null,
             "sections": [
@@ -1773,7 +1773,7 @@
         },
         {
             "title": "Logbuch und QSL-Karten",
-            "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSO-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch von der Bundesnetzagentur angeordnet, um Störungen nachzugehen.",
+            "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSL-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch vom BAKOM angeordnet, um Störungen nachzugehen.",
             "ident": "nea_logbuch_und_qsl_karten",
             "video_url": null,
             "sections": [
@@ -1795,7 +1795,7 @@
         },
         {
             "title": "Digitale Übertragungsverfahren",
-            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen, was digital von analog unterscheidet, die Grundlagen von Telegrafie und Funkfernschreiben und welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben.",
+            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen, was digital von analog unterscheidet, und die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
             "ident": "nea_digitale_uebertragungsverfahren",
             "video_url": null,
             "sections": [
@@ -2013,7 +2013,7 @@
         },
         {
             "title": "Digitale Signalverarbeitung",
-            "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist.",
+            "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist. Wir lernen, wie analoge Signale abgetastet und digitalisiert werden, was das Abtasttheorem besagt und wie digitale Filter, die Fourier-Transformation und die I/Q-Verarbeitung in modernen Funkgeräten eingesetzt werden.",
             "ident": "nea_digitale_signalverarbeitung",
             "video_url": null,
             "sections": [
@@ -2084,7 +2084,7 @@
         },
         {
             "title": "Betriebsabwicklung",
-            "abstract": "Nachdem schon am Anfang des Kurses die Grundlagen der Betriebsabwicklung behandelt wurden, geht es in diesem Kapitel um die Betriebsabwicklung unter besonderen Umständen. Konkret beschäftigen wir uns mit dem speziellen Prozedere wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, mit Amateurfunkwettbewerben, dem Amateurfunk-Peilsport, Bildübertragungen und dem Funkbetrieb in Not- und Katastrophenfällen.",
+            "abstract": "Nachdem schon am Anfang des Kurses die Grundlagen der Betriebsabwicklung behandelt wurden, geht es in diesem Kapitel um die Betriebsabwicklung unter besonderen Umständen. Konkret beschäftigen wir uns mit dem speziellen Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, mit Amateurfunkwettbewerben, dem Amateurfunk-Peilsport, Bildübertragungen und dem Funkbetrieb in Not- und Katastrophenfällen.",
             "ident": "nea_betriebsabwicklung",
             "video_url": null,
             "sections": [
@@ -2134,7 +2134,7 @@
         },
         {
             "title": "Antennen und Übertragungsleitungen",
-            "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wird neben den wichtigsten Antennenbauformen auch Themen wie den Einbau von Antennenanlagen in Kraftfahrzeuge, den Schutz von Personen vor elektromagnetischer Strahlung und die Sicherheit beim Aufbau und Betrieb einer Antennenanlage.",
+            "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wir neben den wichtigsten Antennenbauformen auch Themen wie Übertragungsleitungen, Steckverbinder, das Stehwellenverhältnis (SWR), Messgeräte und den Einbau von Antennenanlagen in Motorfahrzeuge.",
             "ident": "nea_antennen_uebertragungsleitungen",
             "video_url": null,
             "sections": [
@@ -2527,7 +2527,7 @@
         },
         {
             "title": "Personenschutzabstand",
-            "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert gesetzliche Grenzwerte sowie Anzeige- und Genehmigungspflichten und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
+            "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert die Grenzwerte der NISV sowie die Pflicht, deren Einhaltung zu dokumentieren, und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
             "ident": "nea_personenschutzabstand",
             "video_url": null,
             "sections": [
@@ -2739,7 +2739,7 @@
         },
         {
             "title": "Gesetze und Vorschriften",
-            "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtige rechtlichen Grundlagen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
+            "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
             "ident": "nea_gesetze_und_vorschriften",
             "video_url": null,
             "sections": [
@@ -2810,7 +2810,7 @@
         },
         {
             "title": "Abkürzungen",
-            "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen werden in diesem Kapitel vorgestellt.",
+            "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen werden in diesem Kapitel vorgestellt, außerdem der Maidenhead-Locator zur Angabe des Standorts.",
             "ident": "nea_abkuerzungen",
             "video_url": null,
             "sections": [
