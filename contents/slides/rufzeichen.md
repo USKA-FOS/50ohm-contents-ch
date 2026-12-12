@@ -14,12 +14,12 @@ Rufzeichen HB-PBW im Bild zeigen
 
 ---
 
-### Amateurfunkrufzeichen
+## Amateurfunkrufzeichen
 
 * Persönliches Rufzeichen wird zugeteilt
 * Weltweit eindeutig
 * Muss am Anfang jeder Verbindung genannt werden
-* Und alle 10 Minuten bei längeren Verbindungen
+* Danach alle 10 Minuten wiederholen
 
 <note>
 VVNF Art. 2, Abs. 1. In Liechtenstein, Deutschland und Österreich zusätzlich am Ende der Verbindung.
