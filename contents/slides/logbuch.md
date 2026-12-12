@@ -1,14 +1,17 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
+## Logbuch
+
 * Mit einem Logbuch (auch *Stationstagebuch* genannt) hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren
 * Kann elektronisch oder handschriftlich geführt werden
-* Die Führung eines Logbuchs ist freiwillig
+* Die Führung eines Logbuchs ist grundsätzlich freiwillig, das BAKOM kann sie aber anordnen
 
 <note>
 * Für Conteste müssen oft Logbücher eingereicht werden
 </note>
 
----
+--- style="font-size: 0.8em;"
+## Inhalt eines Logbuchs
 
 Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
 * Rufzeichen der Gegenstation
@@ -31,8 +34,16 @@ Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die
 * Zur Klärung frequenztechnischer Fragen
 
 ---
+[question:VN022]
 
-Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
+---
+[question:VN023]
+
+---
+
+## Elektronische Logbücher
+
+Es gibt verschiedene elektronische, teils webbasierte Logbücher, z. B. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
 
 ---
 ## Aufbewahrung des Logbuchs
@@ -50,6 +61,15 @@ Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavel
 [question:BG103]
 
 ---
+## Koordinierte Weltzeit
+
+* Zeiten in UTC (Universal Time Coordinated) führen
+* Uhrzeiten über unterschiedliche Zeitzonen müssen nicht umgerechnet werden
+* Keine Probleme mit Sommer-/Winterzeit
+* Schweiz im Winter, Mitteleuropäische Zeit (MEZ): UTC+1
+* Schweiz im Sommer, Mitteleuropäische Sommerzeit (MESZ): UTC+2
+
+---
 [question:BG106]
 
 ---
@@ -57,12 +77,3 @@ Es gibt verschiedene elektronische, teils webbasierte, Logbücher, z. Bsp. Wavel
 
 ---
 [question:BG108]
-
-## Koordinierte Weltzeit
-
-* Zeiten in UTC (Universal Time Coordinated) führen
-* Uhrzeiten über unterschiedliche Zeitzonen müssen nicht umgerechnet werden
-* Keine Probleme mit Sommer-/Winterzeit
-* Berlin zu Mitteleuropäischer Zeit (MEZ): UTC+1
-* Berlin zu Mitteleuropäischer Sommerzeit (MESZ): UTC+2
-
