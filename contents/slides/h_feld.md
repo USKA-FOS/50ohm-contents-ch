@@ -1,10 +1,10 @@
 ## Stromdurchflossener Leiter
 
 <left>
-* Fließt Strom durch einen Leiter, bilden sich konzentrische, magnetische Felder um den Leiter
+* Fließt Strom durch einen Leiter, bilden sich konzentrische magnetische Feldlinien um den Leiter
 </left>
 <right>
-Grafik eines stromdurchflossenen Leiters mit konzentrischen magnetischen Feldlinien kommt noch
+[picture:833:e_konzentrisch:Konzentrische magnetische Feldlinien um einen stromdurchflossenen Leiter]
 </right>
 ---
 [question:EB201]
@@ -12,7 +12,7 @@ Grafik eines stromdurchflossenen Leiters mit konzentrischen magnetischen Feldlin
 ## Homogenes magnetisches Feld
 
 <left>
-* Wird ein stromdurchflossener Leiter zu einer Zylinderspule aufgewickelt, entsteht im inneren ein homogenes magnetisches Feld (*H-Feld*)
+* Wird ein stromdurchflossener Leiter zu einer Zylinderspule aufgewickelt, entsteht im Inneren ein homogenes magnetisches Feld (*H-Feld*)
 * Eine Spule speichert magnetische Energie
 </left>
 <right>
@@ -20,28 +20,30 @@ Grafik eines stromdurchflossenen Leiters mit konzentrischen magnetischen Feldlin
 * Einheit: $\unit{\ampere\per\meter}$
 </right>
 <note>
-* H-Feld von magnetische Feldstärke H ein paar Folien weiter
+* H-Feld steht für die magnetische Feldstärke $H$ (Formel ein paar Folien weiter)
 </note>
 
 ---
-[question:EB202]
----
 [question:EA104]
+---
+[question:EB202]
 ---
 ## Ringkern
 
 <left>
 * Leiter wird auf einen magnetisch leitenden Ringkern gewickelt, z.B. Eisen
-* Vorteile: Platzsparend und stabiler
+* Vorteile: kaum Streufeld, platzsparend
 </left>
 <right>
 [picture:40:e_ringkern:Ringkernspule]
 </right>
 
 ---
+## Magnetische Feldstärke
+
 <left>
 * Magnetische Feldstärke $H = \dfrac{I\cdot N}{l_m}$ in $\unit{\ampere\per\meter}$
-* mit $N$ als Wicklungsanzahl und $l_m$ mittlere Länge des Rings
+* mit $N$ als Windungszahl und $l_m$ als mittlere Länge des Rings
 </left>
 <right>
 [picture:40:e_ringkern:Ringkernspule]
