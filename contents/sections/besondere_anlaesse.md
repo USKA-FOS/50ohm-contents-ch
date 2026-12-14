@@ -1,4 +1,4 @@
-Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können Amateurfunkvereine in der Schweiz Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
+Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können *Amateurfunkvereine* in der Schweiz Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
 
 Diese speziellen Rufzeichen werden vom BAKOM für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich. Das Suffix kann, im Gegensatz zu den bisher erwähnten Rufzeichen, aus Ziffern und Buchstaben bestehen. Das letzte Zeichen muss immer ein Buchstabe sein. So sind zum Beispiel auch Kombinationen wie HB100USKA möglich.
 
@@ -12,9 +12,9 @@ Funkamateure haben national und international die Möglichkeit, Sonderstationen 
 % EXR/EVT: gibt es Beschränkungen? kommen die aus den grundsätzlichen Rufzeichenaufbau-Vorgaben?
 
 <law>
-Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Sonderrufzeichens.
+Direktlink ins eGov zur [Beantragung eines Sonderrufzeichens](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung)
   
-Direktlink zum [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) wo das unter 1.1.4 beschrieben ist.
+Merkblatt Amateurfunk; Kapitel 1.1.4: [Sonderrufzeichen](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
 ---
@@ -22,7 +22,7 @@ Direktlink zum [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk
 Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
 
 
-%TODO: HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26).
+%TODO: HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26; Nachfrage 14.12.26).
 <webmargin>
 | l: Rufzeichen | l: Zuteilung | X: Ereignis |
 | HB100USKA | 2017 | 1250 Jahre Stadt Bretten |
