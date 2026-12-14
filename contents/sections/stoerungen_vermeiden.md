@@ -17,7 +17,7 @@ Eine Störung liegt vor, wenn die Amateurfunkstation unerwünschte Frequenzantei
 
 Störungen oder störende Beeinflussungen von Geräten können für die betroffenen Personen natürlich mit Unannehmlichkeiten verbunden sein. Wenn die Probleme nur im eigenen Haushalt auftreten, kann man damit vielleicht noch gut umgehen. Wenn es jedoch zu Störungen bei Geräten von Nachbarn kommt, wird es schon schwieriger.
 
-Wenn wir von einem solchen Problem in unserer Umgebung erfahren, sollten wir immer in Betracht ziehen, dass sie mit unserer Amateurfunkanlage im Zusammenhang stehen könnte. Daher sollte ein Funkamateur in solchen Fällen anbieten, zu prüfen, ob er der Verursacher ist.
+Wenn wir von einem solchen Problem in unserer Umgebung erfahren, sollten wir immer in Betracht ziehen, dass sie mit unserer Amateurfunkanlage im Zusammenhang stehen könnte. Daher sollte ein Funkamateur in solchen Fällen anbieten, bei der Suche und Beseitingung der Ursache zu helfen.
 
 [question:NJ102]
 
@@ -27,8 +27,8 @@ Bei störenden Beeinflussungen kommt es hingegen - obwohl die Grenzwerte für un
 * Direkteinstrahlung in elektrische Geräte
 * Einströmungen über Anschlussleitungen
 
-% TODO Editionsspezifisch anpassen:
-Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und die nachfolgende Behebung. Mögliche Maßnahmen werden im Kurs für Klasse E behandelt.
+% entsprechende Section einfügen.
+Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und die nachfolgende Behebung. Mögliche Maßnahmen werden in [sec:XY] behandelt.
 
 [picture:744:stoerungen_vermeiden_einstrahlung:Einstrahlung über die Empfangsantenne]
 [picture:746:stoerungen_vermeiden_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
@@ -37,12 +37,20 @@ Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und d
 
 ---
 
-Man sollte nun nach der Ursache suchen und prüfen, ob man das Problem mit eigenen Mitteln beheben kann. Möglicherweise kann die Ursache allerdings nicht ermittelt bzw. das Problem nicht beseitigt werden. Dann ist es ratsam, den Nachbarn darauf hinzuweisen, dass er sich an die Funkstörungsannahme der Bundesnetzagentur wenden kann.
+Man sollte nun nach der Ursache suchen und prüfen, ob man das Problem mit eigenen Mitteln beheben kann. Möglicherweise kann die Ursache allerdings nicht ermittelt bzw. das Problem nicht beseitigt werden. Dann ist es ratsam, den Nachbarn zu empfehlen, beim BAKOM eine Störungsmeldung zu machen. Dies muss der Betroffene selber machen.
+
+<law>
+Das ist ein Mustertext mit dem Kommando (law). Das generiert den blauen Kasten «Gesetzliche Grundlage».
+Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, Merkblatt BAKOM, etc.
+[angezeigter Text](Direktlink zur Zielseite)
+
+Direkter Link zur ([Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung)
+</law>
 
 <tip>
-Die Suche nach der Ursache von elektromagnetischen Störungen kann sich kompliziert gestalten. Mitglieder des DARC können sich Unterstützung bei den *Referenten für elektromagnetische Verträglichkeit* holen, die es in den Distrikten und auch vielen Ortsverbänden des DARC gibt.
+Die Suche nach der Ursache von elektromagnetischen Störungen kann sich kompliziert gestalten. Mitglieder des USKA können sich Unterstützung bei der *[EMC Fachstelle](https://uska.ch/de/mitglieder/emc/emc-fachstelle/)* holen.
 
-[Jetzt Mitglied im DARC werden!](https://50ohm.de/mw)
+[Jetzt Mitglied bei der USKA werden!](https://uska.ch/de/entdecken/mitglied-werden/)
 </tip>
 
 [question:VE302]
