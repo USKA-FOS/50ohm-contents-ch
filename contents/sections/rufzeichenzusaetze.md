@@ -1,3 +1,5 @@
+%EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"?
+
 Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden können. Andere Zusätze dürfen nicht verwendet werden. 
 
 | l: Zusatz | l: Gesprochen | X: Bedeutung |
