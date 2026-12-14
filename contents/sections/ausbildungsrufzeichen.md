@@ -11,7 +11,7 @@ Wie in [sec:ausbildungsfunk] erklärt, kann das Rufzeichen von Klubstationen zu 
 
 ---
 <law>
-[BAKOM-Merkblatt; Kapitel 1.2 Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+BAKOM-Merkblatt; Kapitel 1.2 [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 
   
 Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
