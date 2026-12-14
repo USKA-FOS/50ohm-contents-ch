@@ -88,7 +88,7 @@
 </left>
 <right>
 * Für jeden Bereich wird das Parity Bit mittels Even Parity berechnet  
-* Tritt ein Fehler auf, lässt sich das fehlerhafte Bit bestimmen und korrigieren
+* Tritt ein einzelner Bitfehler auf, lässt sich das fehlerhafte Bit bestimmen und korrigieren
 </right>
 
 --- style="font-size: 0.8em;"
