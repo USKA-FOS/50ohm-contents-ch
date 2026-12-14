@@ -24,13 +24,11 @@ $\begin{split} P &= U \cdot \frac{U}{R}\\P&=\frac{U^2}{R}.\end{split}$
 
 Diese Gleichung lösen wir nach $U^2$ auf, indem wir beide Seiten mit R multiplizieren:
 
-$\begin{align*} P &= \frac{U^2}{R} &\quad\quad\quad &|~\cdot R\\ U^2 &= P \cdot R.\end{align*}$
-
 $\begin{align*} P &= \frac{U^2}{R} &\quad\quad\quad &|~\cdot R\\ U^2 &= P \cdot R\end{align*}$
 
 Nun möchten wir die Spannung $U$ bestimmen. Dazu wenden wir die Umkehroperation des Quadrierens an, nämlich das Ziehen der Quadratwurzel. Dadurch erhalten wir:
 
-$\begin{align*} U^2 &= P \cdot R &\quad\quad\quad &|~\sqrt{~~}\\ U &= \sqrt{P \cdot R}.\end{align*}$
+$\begin{align*} U^2 &= P \cdot R &\quad\quad\quad &|~\sqrt{~~}\\ U &= \sqrt{P \cdot R}\end{align*}$
 
 In einigen Prüfungsfragen ist es wichtig, die richtigen Zusammenhänge zu erkennen. Mithilfe der Formelsammlung lässt sich die korrekte Lösung jederzeit herleiten.
 
