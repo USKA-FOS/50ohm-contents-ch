@@ -14,10 +14,12 @@ Für die andere Frage erinnern wir uns an die Regeln, dass Spannungsmessgeräte 
 
 ---
 
-Im Folgenden wollen wir uns zwei Kenngrößen beim Messen ansehen, die oft verwechselt werden:
+Im Folgenden wollen wir uns einige Kenngrössen und Begriffe beim Messen ansehen, die oft verwechselt oder gleichgesetzt werden:
 
 - Auflösung
-- Messgenauigkeit (auch Toleranz oder Fehler genannt)
+- Messgenauigkeit
+- Toleranz
+- Messfehler
 
 Die *Auflösung* bezeichnet die kleinste Änderung der Messgröße, die ein Gerät noch anzeigen kann. Beispiel: Ein Multimeter mit einer Auflösung von $\qty{0,1}{\volt}$ zeigt sowohl bei $\qty{10,51}{\volt}$ als auch bei $\qty{10,53}{\volt}$ den Wert $\qty{10,5}{\volt}$ an. Der Unterschied zwischen den beiden Werten ist kleiner als die Auflösung. Ein Gerät mit $\qty{0,01}{\volt}$ Auflösung kann hingegen beide Werte unterscheiden. Die Auflösung wird in der Regel vom Hersteller des Messgeräts angegeben.
 
