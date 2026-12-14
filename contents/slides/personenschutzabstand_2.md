@@ -10,7 +10,7 @@
 ## Sicherheitsabstand
 
 * Nachweis nach NISV (Verordnung über den Schutz vor nichtionisierender Strahlung)
-* Fernfeldberechnung ist für das Fernfeld möglich
+* Nachweis mit der Fernfeldberechnung (Näherungsformel) möglich
 * Näherungsformel gilt ab $d > \frac{\lambda}{2\pi}$ (strahlendes Nahfeld und Fernfeld)
 * Bei Berechnung mit der Fernfeldnäherung gilt der Sicherheitsabstand von jedem Punkt der Antenne
 
