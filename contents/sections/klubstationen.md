@@ -10,7 +10,6 @@ In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gib
 ---
 <margin>
 | l: Rufzeichen | l: | l: | X: Klasse |
-| HB9AA | - | HB9ZZ | Vereinsrufzeichen |
 | HB1AA | - | HB1ZZ | Contestrufzeichen |
 | HB2AA | - | HB2ZZ | Contestrufzeichen |
 | HB4AA | - | HB4ZZ | Vereinsrufzeichen mit Militärbezug |
@@ -18,6 +17,7 @@ In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gib
 | HB6AA | - | HB6ZZ | Contestrufzeichen |
 | HB7AA | - | HB7ZZ | Contestrufzeichen |
 | HB8AA | - | HB8ZZ | Contestrufzeichen |
+| **HB9AA** | - | **HB9ZZ** | normale Vereinsrufzeichen |
 [table:klubstation_rufzeichen:Rufzeichen für Klubstationen]
 </margin>
 
@@ -28,16 +28,13 @@ Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch
 
 % Muster für externe Verlinkung. Welchen Begriff soll der Link sein?
 %tbd welche Schreibweise besser ist. Oder noch eine andere. 
-%Todo. Alle Law mit Link ins eGov entsprechned anpassen. 
+%Todo. Alle Law-Boxen mit Link ins eGov entsprechned anpassen. 
+%Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+%[Direktlink ins eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
 
 ---
 <law>
-Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
-
-[Direktlink ins eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
-
-Direktlink ins eGov zur [zur Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
-
+Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
 </law>
 
 
