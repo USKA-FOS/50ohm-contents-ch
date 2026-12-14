@@ -12,8 +12,8 @@ Normalerweise betreibt ein Funkamateur seine Station selbst und vor Ort: Er sitz
 
 <law>
 Die Bedingungen sind im Merkblatt Amateurfunk des BAKOM beschrieben:
-* [1.3 Betrieb von unbedienten Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (Seite 4)
-* [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (Seite 5)
+* [1.3 Betrieb von unbedienten Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) 
+* [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5)
 
 Direktlink ins eGov zur [Pflicht-Meldung](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 </law>
