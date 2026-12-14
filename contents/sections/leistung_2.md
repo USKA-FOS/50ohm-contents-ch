@@ -11,7 +11,7 @@ Dazu betrachten wir die Schaltung in Abbildung [ref:e_leistung_r]. Sie zeigt, wi
 ---
 
 <tip>
-Die hergeleiteten Formeln sind auch übersichtlich in der [Formelsammlung des BAKOM](https://www.bakom.admin.ch/dam/de/sd-web/ooOLDCmCmEmX/formelsammlung.pdf) zu finden. 
+In der [Formelsammlung des BAKOM](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) sind nur die Grundformeln zu finden. Das Umstellen von einfachen Formeln gehört zum Prüfungsstoff und muss beherrscht werden. An der Prüfung steht Notizpapier zur Verfügung.
 </tip>
   
 Zunächst stellen wir dazu die Gleichung des ohmschen Gesetzes nach dem Strom um:
