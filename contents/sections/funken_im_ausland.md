@@ -6,8 +6,8 @@ Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_ce
 <margin>
 | l: CEPT-Empfehlung | X: Erläuterung |
 | ERC-Report 32 | Grundlage für ECC Report (05) 06 |
-| ECC-Empfehlung (05) 06 | HB3 |
-| T/R 61-01 | HB9 |
+| ECC-Empfehlung (05) 06 | HB3 (CEPT-NOVICE)|
+| T/R 61-01 | HB9 (CEPT-Full Licence)|
 | T/R 61-02 | HAREC |
 [table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
 </margin>
