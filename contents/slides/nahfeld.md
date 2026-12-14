@@ -29,12 +29,12 @@
 * Beispiel: Bei $\lambda = \qty{20}{\meter}$ liegt der Übergang bei ca. $d \approx \qty{3,18}{\meter}$
 
 ---
-## Personenschutzabstände im Fernfeld
+## Näherungsformel für Personenschutzabstände
 
-* Im Fernfeld kann eine Näherungsformel zur Berechnung von Personenschutzabständen angewendet werden
+* Personenschutzabstände lassen sich mit einer Näherungsformel berechnen
 * Formel: $d = \dfrac{\sqrt{\qty{30}{\ohm}\cdot P_{\textrm{EIRP}}}}{E}$
 * Gilt für die meisten Antennenformen, wenn $d > \frac{\lambda}{2\pi}$ erfüllt ist
-* Bei kleinen Antennen oder Sicherheitsabständen im Nahfeld ist die Formel nicht anwendbar
+* Bei kleinen Antennen oder Sicherheitsabständen im reaktiven Nahfeld ist die Formel nicht anwendbar
 
 ---
 [question:AK103]
@@ -51,7 +51,7 @@
 
 * Die Grenze ist primär abhängig von der Wellenlänge
 * Bei Drahtantennen (z. B. Dipole) bildet sich das Fernfeld typischerweise ab einem Abstand von etwa $4\cdot\lambda$
-* Übergangsbedingung im Nahfeld: $d > \frac{\lambda}{2\pi}$; bei $\lambda = \qty{20}{\meter}$ ca. $d \approx \qty{3,18}{\meter}$
+* Übergang vom reaktiven zum strahlenden Nahfeld: $d > \frac{\lambda}{2\pi}$; bei $\lambda = \qty{20}{\meter}$ ca. $d \approx \qty{3,18}{\meter}$
 
 ---
 ## Anwendung der Fernfeld-Näherungsformel
