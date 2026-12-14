@@ -397,7 +397,7 @@
         },
         {
             "title": "Amateurfunkstationen",
-            "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen an besonderen Orten wie Satelliten oder der Antarktis.",
+            "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen in Satelliten.",
             "ident": "nea_amateurfunkstationen",
             "video_url": null,
             "sections": [
@@ -963,7 +963,7 @@
         },
         {
             "title": "Strom- und Spannungsversorgung",
-            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus. Auch die Gefahren des elektrischen Stroms werden behandelt.",
+            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus kennen. Auch die Gefahren des elektrischen Stroms werden behandelt.",
             "ident": "nea_strom_spannungsversorgung",
             "video_url": null,
             "sections": [
@@ -1259,7 +1259,7 @@
         },
         {
             "title": "Modulation",
-            "abstract": "In diesem Kapitel beschäftigen wir uns damit, dass es durch die sogenannte Modulation möglich ist, Informationen wie die menschliche Sprache auf eine Funkwelle aufzuprägen. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
+            "abstract": "In diesem Kapitel beschäftigen wir uns damit, wie Informationen – beispielsweise die menschliche Sprache – durch die sogenannte Modulation auf eine Funkwelle aufgeprägt werden können. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
             "ident": "nea_modulation",
             "video_url": null,
             "sections": [
@@ -1795,7 +1795,7 @@
         },
         {
             "title": "Digitale Übertragungsverfahren",
-            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen, was digital von analog unterscheidet, und die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
+            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen die Unterschiede zwischen analog und digital sowie die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
             "ident": "nea_digitale_uebertragungsverfahren",
             "video_url": null,
             "sections": [
@@ -2084,7 +2084,7 @@
         },
         {
             "title": "Betriebsabwicklung",
-            "abstract": "Nachdem schon am Anfang des Kurses die Grundlagen der Betriebsabwicklung behandelt wurden, geht es in diesem Kapitel um die Betriebsabwicklung unter besonderen Umständen. Konkret beschäftigen wir uns mit dem speziellen Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, mit Amateurfunkwettbewerben, dem Amateurfunk-Peilsport, Bildübertragungen und dem Funkbetrieb in Not- und Katastrophenfällen.",
+            "abstract": "In diesem Kapitel beschäftigen wir uns mit der Betriebsabwicklung unter besonderen Umständen. Konkret geht es um das spezielle Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, sowie um Amateurfunkwettbewerbe, Bildübertragungen und den Funkbetrieb in Not- und Katastrophenfällen.",
             "ident": "nea_betriebsabwicklung",
             "video_url": null,
             "sections": [
@@ -2739,7 +2739,7 @@
         },
         {
             "title": "Gesetze und Vorschriften",
-            "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
+            "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen kennen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
             "ident": "nea_gesetze_und_vorschriften",
             "video_url": null,
             "sections": [
