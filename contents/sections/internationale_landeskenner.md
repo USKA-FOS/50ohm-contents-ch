@@ -1,6 +1,6 @@
-Wie wir im Kapitel Amateurfunkstationen erklärt haben, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der Landeskennerliste der [ITU](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
+Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der Landeskennerliste der [ITU](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
 
-% Die Karte gut kontrollieren oder eine verwenden ohne Einfärbung und den Text anpassen. Di karte ist überhaupt nicht "hübsch" mit ihren zT abgeschnittenen Präfixen.
+% Die Karte gut kontrollieren oder eine verwenden ohne Einfärbung und den Text anpassen. Die Karte ist überhaupt nicht "hübsch" mit ihren zT abgeschnittenen Präfixen.
 In der Abbildung [ref:n_internationale_landeskenner_eu] sind die wichtigsten Landeskenner in Europa zusammengestellt. Die markierten Länder kommen im Fragenkatalog vor. Die anderen Länder dienen als Hintergrundwissen.
 
 <webmargin>
@@ -12,6 +12,7 @@ In der Abbildung [ref:n_internationale_landeskenner_eu] sind die wichtigsten Lan
 Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Eselsbrücken gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:n_europaeische_landeskenner_eselsbruecken] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:n_internationale_landeskenner_eselsbruecken] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Eselsbrücken. 
 % Der folgende Satz mag stimmen, find ich aber nicht gut. Auch wenn es hier um auswendiglernen geht. Ich finde es fragwürdig, wenn eine Lernplattform Tipps zum "spicken" gibt. Zudem funktioniet das sowieso nicht, wenn das nur Musterfragen sind.
 % Wenn man sich die hervorgehobenen Landeskenner gut merkt, kann man mit dem Ausschlussverfahren alle Fragen im Fragenkatalog über die Landeskenner beantworten.
+%Eselsbrücke in 3. Spalte, weil die ist ja optional zu lernen
 
 <webmargin>
 | l: Landeskenner | l: Eselsbrücke | X: Land |
