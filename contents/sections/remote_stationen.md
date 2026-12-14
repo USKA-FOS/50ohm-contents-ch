@@ -1,5 +1,6 @@
 % OriginalText von DARC: Die Remotestation ist nach §2 Nr. 6a AFuV wie folgt definiert: "*Remote-Betrieb: der unbesetzte, fernbediente Betrieb einer ortsfesten  Amateurfunkstelle unter ununterbrochener, mittelbarer und vollständiger Kontrolle eines zur Teilnahme am Amateurfunkdienst zugelassenen Funkamateurs, einschließlich der Einstellung der für den Sende- und Empfangsbetrieb genutzten Frequenzen und Bestimmung von Zeitpunkt und Dauer der Amateurfunk-Aussendungen.*"
 % Gibt es in HB eine Definition, bzw Rechtsgrundlage, ausser Merkblatt 1.7? Wo sinnvoll kann der Text auch ohne Rechtsgrundlage als Information übernommen werden
+%Merkblatt 1.7 Fernbediente Stationen: Abgesetzte Stationen, die über das Internet fernbedient werden, unterliegen der Meldepflicht an das BAKOM. Diese muss vor der Inbetriebnahme beim BAKOM gemeldet werden. Aus dem Gesuch muss der genaue Standort der Anlage, der Name und das Rufzeichen des verantwortlichen technischen Leiters hervorgehen. Die Bewilligung für fernbediente Stationen wird auch an Einzelpersonen, die Inhaber einer entsprechenden Berechtigung sind, erteilt.
 
 <margin>
 [picture:668:n_remotestation:Remotestation]
@@ -15,11 +16,6 @@ Direktlink ins eGov zur [Meldung einer Remotestation](https://www.egov.swiss/de/
 
 Merkblatt Amateurfunk des BAKOM: [1.7 Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5) (Seite 5)
 </law>
-
-
-%Merkblatt 1.7 Fernbediente Stationen
-Abgesetzte Stationen, die über das Internet fernbedient werden, unterliegen der Meldepflicht an das BAKOM. Diese muss vor der Inbetriebnahme beim BAKOM gemeldet werden. Aus dem Gesuch muss der genaue Standort der Anlage, der Name und das Rufzeichen des verantwortlichen technischen Leiters hervorgehen. Die Bewilligung für fernbediente Stationen wird auch an Einzelpersonen, die Inhaber einer entsprechenden Berechtigung sind, erteilt.
-
 
 [question:VN005] 
 [question:VN027]
