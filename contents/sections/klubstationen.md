@@ -34,7 +34,7 @@ Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch
 
 ---
 <law>
-Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie für Contest- und Sonderrufzeichen für Amateurfunkvereine.
 </law>
 
 
