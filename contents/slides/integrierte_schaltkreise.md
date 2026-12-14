@@ -27,7 +27,7 @@
 * Arbeitspunkt wird über $R_{\textrm{BIAS}}$ eingestellt
 * Kondensatoren isolieren Gleichspannung
 * Anschlüsse 2 und 4 liegen auf Masse
-* Anschluss 1: HF-Eingang, Anschluss 3: HF-Ausgang und Versorgung
+* Anschluss 1: HF-Eingang, Anschluss 3: HF-Ausgang und Versorgung (Bias)
 * $U_{\textrm{CC}}$ fällt über $R_{\textrm{BIAS}}$ und MMIC ab
 </right>
 <note>
