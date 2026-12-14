@@ -6,7 +6,7 @@ Diese kann man schnell zum Sicherheitsabstand $d$ umstellen:
 
 $ d = \frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{E} $
 
-Die Formelsammlung hat noch einen Hinweis, dass die obige Formel erst für Berechnungen im Fernfeld (bzw. strahlenden Nahfeld) ab $ d > \frac{\lambda}{2\pi} $ gilt.
+Die Formelsammlung hat noch einen Hinweis, dass die obige Formel erst ausserhalb des reaktiven Nahfelds, also im strahlenden Nahfeld und im Fernfeld, ab $ d > \frac{\lambda}{2\pi} $ gilt.
 
 Das liegt daran, dass nur im Fernfeld das elektrische und das magnetische Feld eine feste, konstante Phasenbeziehung zueinander aufweisen. Im reaktiven Nahfeld kann es hingegen lokal zu starken Überhöhungen sowohl des elektrischen als auch des magnetischen Feldes kommen. Diese Effekte lassen sich mit den Näherungsformeln für das Fernfeld nicht zuverlässig erfassen. Für Berechnungen im reaktiven Nahfeld, also für Abstände $d \le \frac{\lambda}{2\pi}$, sind daher in der Regel numerische Simulationen, z. B. mit [EZNEC](https://www.eznec.com/) oder [Grasp/TICRA Student-Edition](https://www.ticra.com/software/ticra-tools-student-edition/) erforderlich. Diese Simulationsprogramme können auch das Fernfeld berechnen. Der Umgang mit numerischen Simulatoren ist für die Prüfung nicht relevant; er kann aber später in der Praxis für die Beurteilung von Antennen Bedeutung erlangen. Die Näherungsformel liefert mit Einschränkungen (nicht bei magnetischen Antennen, nicht bei sehr kurzen Antennen) auch im strahlenden Nahfeld brauchbare Ergebnisse.
 
