@@ -17,7 +17,7 @@ Bei der Betrachtung von Vielfachen der Grundfrequenz eines Signals unterscheiden
 
 <margin>
 | l: Vielfaches der Grundfrequenz | l: Harmonische | l: Oberwelle |
-| $f_0$ | 1 | ~ |
+| $f_0$ | 1 | – |
 | $2 \cdot f_0$ | 2 | 1 |
 | $3 \cdot f_0$ | 3 | 2 |
 | $4 \cdot f_0$ | 4 | 3 |
