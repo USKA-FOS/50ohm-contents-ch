@@ -33,10 +33,7 @@ Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielz
 | HB100IARU | 2025 | 100 Jahre International Amateur Radio Union (IARU) |
 | HB25ESAF | 2025 | Eidgenössisches Schwing- und Älplerfest 2025 |
 | HB200LF | 2026 | 200. Geburtstag von Louis Favre, Erbauer des Gotthard-Eisenbahntunnels |
-
-
-
-[table:n_besondere_anlaesse:Beispiele für Sonderstationen]
+[table:n_besondere_anlaesse:Beispiele für Sonderrufzeichen]
 </webmargin>
 
 [question:BD114]
