@@ -38,7 +38,9 @@ Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix ge
 
 
 <attention>
-Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen soll durch das Wort „stroke“ erfolgen!
+Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen muss durch das Zeichen “/” (Telegrafie) oder das Wort “stroke” (Telefonie) getrennt werden!
+
+"Stroke" ist die im britischen Englisch gebräuchliche Bezeichnung für den Schrägstrich (/), der insbesondere in der IT auch hierzulande als "Slash" bekannt ist.
 </attention>
 
 [question:BD213]
