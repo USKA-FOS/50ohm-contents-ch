@@ -2,6 +2,10 @@
 Der Satellitenfunk wird im HB3-Kurs bereits unter den grundlegenden Vorschriften und der Betriebstechnik behandelt. Die weiterführenden technischen Aspekte werden im HB9-Kurs im Kapitel [sec:satelliten_2] vertieft.
 </attention>
 
+<attention>
+In diesem Kapitel lernen wir "Was ist ein Amateurfunksatellit?" und "Wie bewegt er sich?". Im Kapitel [sec:satelliten_2] erfahren wir dann "Wie mache ich tatsächlich eine Satellitenfunkverbindung?" und die weiterführenden technischen Aspekte werden vertieft.
+</attention>
+
 <margin>
 [photo:124:n_satellit_oscar1:Modell des ersten Amateurfunksatelliten OSCAR 1, der 1961 für 22 Tage aus dem Orbit der Erde eine Bake im $\qty{2}{\meter}$-Band sendete und von 570 Funkamateuren aus 28 Ländern gehört wurde]
 </margin>
