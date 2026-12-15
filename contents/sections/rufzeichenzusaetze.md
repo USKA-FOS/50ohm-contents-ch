@@ -12,6 +12,11 @@ Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause au
 
 Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann der Zusatz sofort nach dem Rufzeichen gesprochen werden oder mit dem Wort "Stroke" an das Rufzeichen angehängt werden. In der Tabelle [ref:n_rufzeichenzusaetze_sprechweise] finden sich Beispiele für die Schreib- und Sprechweise.
 
+---
+<indepth>
+"Stroke" ist die im britischen Englisch gebräuchliche Bezeichnung für den Schrägstrich (/), der insbesondere in der IT auch hierzulande als "Slash" bekannt ist.
+</indepth>
+
 | l: Schreibweise | X: Aussprache |
 | HB9AOI/p | Hotel Bravo Neun Alpha Oscar India (Stroke) Portabel |
 | HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
