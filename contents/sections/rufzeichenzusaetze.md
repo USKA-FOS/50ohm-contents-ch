@@ -9,13 +9,13 @@ Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause au
 | p | portabel | Zu Fuß unterwegs oder vorübergehend ortsfest |
 [table:n_rufzeichenzusaetze:Mögliche Rufzeichenzusätze]
 
-
-Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann der Zusatz sofort nach dem Rufzeichen gesprochen werden oder mit dem Wort "Stroke" an das Rufzeichen angehängt werden. In der Tabelle [ref:n_rufzeichenzusaetze_sprechweise] finden sich Beispiele für die Schreib- und Sprechweise.
-
 ---
 <indepth>
 "Stroke" ist die im britischen Englisch gebräuchliche Bezeichnung für den Schrägstrich (/), der insbesondere in der IT auch hierzulande als "Slash" bekannt ist.
 </indepth>
+
+Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann der Zusatz sofort nach dem Rufzeichen gesprochen werden oder mit dem Wort "Stroke" an das Rufzeichen angehängt werden. In der Tabelle [ref:n_rufzeichenzusaetze_sprechweise] finden sich Beispiele für die Schreib- und Sprechweise.
+
 
 | l: Schreibweise | X: Aussprache |
 | HB9AOI/p | Hotel Bravo Neun Alpha Oscar India (Stroke) Portabel |
