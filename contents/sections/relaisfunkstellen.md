@@ -30,11 +30,9 @@ Merkblatt Amateurfunk des BAKOM; Kapitel 1.3: [Betrieb von unbedienten Stationen
 In der Schweiz dürfen nur Amateurfunkvereine unbediente Stationen, also auch Relais, betreiben.
 
 Amateurfunkvereine, die eine unbediente Station errichten möchten, unterliegen der Meldepflicht an das BAKOM (Registrierung). Diese muss vor der Inbetriebnahme beim BAKOM eingeholt werden.
-Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen,empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA [Kontakt:](qrg@uska.ch) wenden, die sie auf freiwilliger Basis
-%TODO: USKA Link korrigieren 
-
-dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
+Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA [Kontakt:](qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
 % Sollte das auf die "einführende Infoseite"?
+%TODO: USKA Link korrigieren 
 [question:VN007]
 
 
