@@ -20,13 +20,13 @@ CQ DX
 ---
 [question:BE114]
 <note>
-HB9AFN ist eine Station aus der Schweiz
+HB9AOI ist eine Station aus der Schweiz
 </note>
 
 ---
 [question:BB105]
 <note>
-80m Band ist in der Nacht offen für DX-Verbindungen (Raumwelle statt Bodenwelle)
+Das 80-m-Band ist in der Nacht offen für DX-Verbindungen (Raumwelle statt Bodenwelle)
 </note>
 
 ---
@@ -72,9 +72,10 @@ Rufe Stationen in Australien oder Neuseeland
 ## Englische Sprache
 * Internationale Verbindungen werden in der Regel in Englisch geführt
 * Antwort auf Englisch geben
+* Ruft eine Station auf Deutsch: auf Deutsch antworten
 
 <note>
-Es kann sich später im Gespräch immer noch auf eine andere Sprache geeinigt werden
+Man kann sich später im Gespräch immer noch auf eine andere Sprache einigen
 </note>
 
 ---
@@ -82,8 +83,8 @@ Es kann sich später im Gespräch immer noch auf eine andere Sprache geeinigt we
 ---
 
 ## Unbeantworteter CQ DX
-* Bleibt ein CQ DX Ruf lange Zeit unbeantwortet
-* Empfehlung: Wechseln auf normalen CQ Ruf
+* Bleibt ein CQ-DX-Ruf lange Zeit unbeantwortet
+* Empfehlung: Wechseln auf normalen CQ-Ruf
 * Kontakt zu Stationen aus der Umgebung aufnehmen
 
 ---
@@ -95,7 +96,7 @@ Es kann sich später im Gespräch immer noch auf eine andere Sprache geeinigt we
 
 <note>
 * Bestimmte Regionen haben eigene Präfixe
-* z.B. von seltenen Inseln, unerschlossenen Regionen oder Länder mit geringer Funkaktivität
+* z. B. von seltenen Inseln, unerschlossenen Regionen oder Ländern mit geringer Funkaktivität
 </note>
 
 ---
@@ -104,9 +105,9 @@ Es kann sich später im Gespräch immer noch auf eine andere Sprache geeinigt we
 
 ## Gründe für eine DX-Pedition
 * Es gibt Diplomprogramme, bei denen mit unterschiedlichen Ländern gearbeitet werden muss
-* Dafür benötigt man nachweislich Funkverbindungen mit 100 unterschiedlichen Ländern
+* Für das DXCC-Diplom benötigt man bestätigte Verbindungen mit mindestens 100 Ländern
 * Mit DX-Peditionen können fehlende Länder ergänzt werden
 
 <note>
-z.B. DX Century Club (DXCC)
+z. B. DX Century Club (DXCC)
 </note>

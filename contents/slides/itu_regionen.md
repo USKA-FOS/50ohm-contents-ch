@@ -4,10 +4,10 @@
 <right>
 * Weltweite Koordinierung von Funkfrequenzen getrennt nach 3 Regionen
 * Durch ITU geregelt
-* Nötig, um unterschiedliche Zuweisungen von Frequenzbereichen zu Funkdiensten vorzunehmen
+* Nötig, um unterschiedliche Zuweisungen von Frequenzbereichen an Funkdienste vorzunehmen
 </right>
 <note>
-* Antarktis ist besonders auf drei Regionen aufgeteilt
+* Die Antarktis hat einen besonderen Status: Sie ist auf alle drei Regionen aufgeteilt
 </note>
 
 ---
