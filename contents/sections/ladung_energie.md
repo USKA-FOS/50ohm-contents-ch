@@ -4,6 +4,8 @@ Die elektrische Ladung (auch *Elektrizitätsmenge* genannt) ist eine grundlegend
 Die elektrische Ladung hat das Formelzeichen $Q$ und die Einheit Coulomb ($\unit{\coulomb}$).
 Ein Coulomb ist definiert als die Ladungsmenge, die bei einem Strom von $\qty{1}{\ampere}$ innerhalb von $\qty{1}{\second}$ transportiert wird:
 $\qty{1}{\coulomb} = \qty{1}{\ampere} \cdot \qty{1}{\second}$
+
+Meisten wird anstatt Coulomb (C) einfach As verwendet, dies vereinfacht auch die Einheitenkontrolle bei Berechnungen.
 </unit>
 
 Elektrische Ladung allein beschreibt jedoch noch keine Energie. Erst in Verbindung mit einer elektrischen Spannung wird deutlich, wie viel Energie mit einer bestimmten Ladungsmenge übertragen oder gespeichert werden kann. Genau dieser Zusammenhang wird zum Beispiel bei Batterien und Akkumulatoren genutzt: Sie speichern elektrische Energie, indem sie elektrische Ladung auf unterschiedlichen elektrischen Potenzialen trennen.
