@@ -33,14 +33,14 @@ $\rightarrow\qty{0}{\dBW}$ liegt bei $P = \qty{1}{\watt}$ vor
 
 ---
 [question:AD428]
----
+--- style="font-size: 0.8em;"
 #### Lösungsweg
 * gegeben: $P_1 = \qty{2,5}{\watt}$ (Eingangsleistung)
 * gegeben: $P_2 = \qty{38}{\watt}$ (Ausgangsleistung)
 * gesucht: $g$
 
 <fragment>
-$\begin{split} g &= 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}(15{,}2)\,\unit{\dB} = \qty{11,8}{\dB} \end{split}$
+$\begin{split} g &= 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}(15{,}2)\,\unit{\dB} \approx \qty{11,8}{\dB} \end{split}$
 </fragment>
 
 ---

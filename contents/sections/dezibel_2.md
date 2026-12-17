@@ -8,10 +8,10 @@ Im Abschnitt [sec:dezibel_1] haben wir bereits das Dezibel als Werkzeug zum Besc
 | $-3$ | $\num{0,5}$ |
 | $-1$ | $\num{0,79}$ |
 | $0$ | $\num{1}$ |
-| $1,5$ | $\sqrt{2} = \num{1,41}$ |
+| $1,5$ | $\sqrt{2} \approx \num{1,41}$ |
 | $2,15$ | $\num{1,64}$ |
 | $3$ | $\num{2}$ |
-| $5$ | $\sqrt{10} = \num{3,16}$ |
+| $5$ | $\sqrt{10} \approx \num{3,16}$ |
 | $6$ | $\num{4}$ |
 | $10$ | $\num{10}$ |
 | $20$ | $\num{100}$ |
