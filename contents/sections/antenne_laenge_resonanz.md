@@ -1,4 +1,4 @@
-Wie wir bei der $5/8 \lambda$-Antenne gesehen haben, werden Drahtlängen nicht immer so gewählt, dass sie von sich aus resonant sind. Grundsätzlich können Antennen beliebige Längen aufweisen, sofern man diese entsprechend an die Speiseleitung anpasst. Dies kann z.B. durch ein Anpassgerät bzw. Tuner erfolgen.
+Wie in [sec:antennenformen_2] bei der $5/8 \lambda$-Antenne beschrieben ist, werden Drahtlängen nicht immer so gewählt, dass sie von sich aus resonant sind. Grundsätzlich können Antennen beliebige Längen aufweisen, sofern man diese entsprechend an die Speiseleitung anpasst. Dies kann z.B. durch ein Anpassgerät bzw. Tuner erfolgen.
 
 [question:EG102]
 
