@@ -16,4 +16,4 @@ Die folgende Frage lässt sich leicht mit der Formelsammlung beantworten, indem 
 
 [question:EG109]
 
-$l = \frac{5}{8} \cdot \frac{\qty{300}{\mega\meter\per\second}}{\qty{28,5}{\mega\hertz}} \approx \qty{6,58}{\meter}$
+$l = \frac{\qty{300}{\mega\meter\per\second}}{\qty{28,5}{\mega\hertz}} \cdot \frac{5}{8} \approx \qty{6,58}{\meter}$

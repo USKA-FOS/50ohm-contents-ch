@@ -13,7 +13,7 @@
 
 Statt der ungefähren Wellenlänge des 10-m-Bands wird die exakte Wellenlänge aus der Frequenz berechnet.
 
-$\begin{split} l &= \frac{5}{8} \cdot \frac{\qty{300}{\mega\meter\per\second}}{\qty{28,5}{\mega\hertz}}\\ &\approx \frac{5}{8} \cdot \qty{10,53}{\meter} \approx \qty{6,58}{\meter} \end{split}$
+$\begin{split} l &= \frac{\qty{300}{\mega\meter\per\second}}{\qty{28,5}{\mega\hertz}} \cdot \frac{5}{8}\\ &\approx \qty{10,53}{\meter} \cdot \frac{5}{8} \approx \qty{6,58}{\meter} \end{split}$
 
 ---
 
