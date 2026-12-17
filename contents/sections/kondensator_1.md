@@ -4,7 +4,7 @@ Un composant très important et fréquemment utilisé en technique radio et en �
 [picture:922:e_kondensator_aufbau:Structure de principe d'un condensateur]
 </margin>
 
-Les dimensions géométriques déterminent sa capacité à stocker des charges. Elle est appelée capacité et désignée par la lettre $C$. Plus la capacité est grande, plus on peut stocker de charges électriques $Q$. Si la tension appliquée est augmentée, davantage de charges sont stockées.
+Les dimensions géométriques déterminent sa capacité à stocker des charges désignée par la lettre $C$. Plus la capacité est grande, plus on peut stocker de charges électriques $Q$. Si la tension appliquée est augmentée, davantage de charges sont stockées.
 
 La formule suivante montre la relation.
 
