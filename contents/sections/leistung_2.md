@@ -16,11 +16,11 @@ In der [Formelsammlung des BAKOM](https://www.bakom.admin.ch/de/amateurfunk-prue
   
 Zunächst stellen wir dazu die Gleichung des ohmschen Gesetzes nach dem Strom um:
 
-$\begin{align*} U &= R \cdot I &\quad\quad\quad &|~: R\\ \frac{U}{R} &= \frac{\cancel{R} \cdot I}{\cancel{R}}\\[1.5ex] I &= \frac{U}{R}.\end{align*}$
+$\begin{align*} U &= R \cdot I &\quad\quad\quad &|~: R\\ \frac{U}{R} &= \frac{\cancel{R} \cdot I}{\cancel{R}}\\[1.5ex] I &= \frac{U}{R} \end{align*}$
 
 Setzen wir diesen Ausdruck für $I$ in unsere Leistungsformel ein, so ergibt sich:
 
-$\begin{split} P &= U \cdot \frac{U}{R}\\P&=\frac{U^2}{R}.\end{split}$
+$\begin{split} P &= U \cdot \frac{U}{R}\\P&=\frac{U^2}{R} \end{split}$
 
 Diese Gleichung lösen wir nach $U^2$ auf, indem wir beide Seiten mit R multiplizieren:
 
@@ -38,11 +38,11 @@ Auch für den Strom $I$ lässt sich durch Einsetzen des ohmschen Gesetzes in die
 
 Wir starten mit den beiden Gleichungen $P = U \cdot I$ und $U = R \cdot I$. Setzt man die zweite Gleichung in die erste für $U$ ein, ergibt sich:
 
-$\begin{split} P &= R \cdot I \cdot I\\ P &= I^2 \cdot R.\end{split}$
+$\begin{split} P &= R \cdot I \cdot I\\ P &= I^2 \cdot R \end{split}$
 
 Wir lösen nach $I^2$ auf, indem wir beide Seiten durch R teilen: 
 
-$\begin{align*} P &= I^2 \cdot R &\quad\quad\quad &|~:~R\\ I^2 &= \frac{P}{R}.\end{align*}$
+$\begin{align*} P &= I^2 \cdot R &\quad\quad\quad &|~:~R\\ I^2 &= \frac{P}{R} \end{align*}$
 
 Im letzen Schritt ziehen wir dann die Wurzel:
 
@@ -68,7 +68,7 @@ $R = \frac{P}{I^2}$
 
 Alle zuvor vorgestellten Zusammenhänge der Gleichspannungstechnik zwischen Leistung, Strom und Spannung gelten auch für Wechselstrom. Allerdings müssen dabei die Effektivwerte von Strom und Spannung verwendet werden. Im Kapitel [sec:spitze_effektiv_wert] wird erklärt, wie man aus dem Spitzenwert den Effektivwert berechnet: 
 
-$U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}\text{ bzw. }\hat{U} = U_\text{eff} \cdot \sqrt{2}$
+$U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}\quad \text{ bzw. }\quad \hat{U} = U_\text{eff} \cdot \sqrt{2}$
 
 [question:EB503]
 
