@@ -16,7 +16,7 @@ Möchte man ein spezielles Land erreichen, kann anstelle von "CQ DX" auch geziel
 [question:BE113]
 
 Wer internationale Verbindungen sucht, ruft in aller Regel in englischer Sprache. Entsprechend sollte auch eine Antwort in Englisch erfolgen. HB9KW könnte beispielsweise einen englischsprachigen CQ-Ruf von EA6VQ mit "EA6VQ, this is HB9KW calling you" beantworten. Ruft eine Station dagegen in deutscher Sprache, antwortet man entsprechend auf Deutsch, z. B. "OE1XYZ, es ruft Sie HB9KW, bitte kommen".
-% YPA: mit der Änderung der Frage funktioniert der Inhalt nicht mehr. Diese Fragen müsste in jede Landessprache geändert werden. Auch der Inhalt müsste immer angepasst werden. Ist das sinnvoll? Antrag: zurück zum Original (mit HB-Call)
+
 [question:BE104]
 
 Wenn man feststellt, dass der eigene "CQ DX"-Ruf lange Zeit unbeantwortet bleibt, wäre es eine gute Möglichkeit, einfach auf einen normalen CQ-Ruf zu wechseln und Kontakt zu Stationen aus der Umgebung aufzunehmen.
