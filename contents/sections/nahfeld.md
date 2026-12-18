@@ -105,6 +105,8 @@ Wir fassen zusammen:
 * Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Jedoch spielt die Art der verwendeten Antenne und deren Umgebung durchaus eine Rolle. Bei den im Amateurfunk überwiegend verwendeten Drahtantennen (z. B. Dipole) bildet sich das Fernfeld in einem Abstand von etwa $4\cdot\lambda$ aus. 
 
 <tip>
-Der Faktor $4\pi$ entsteht durch die Kugeloberfläche, über die sich die abgestrahlte Leistung im Fernfeld verteilt. Die Oberfläche einer Kugel mit dem Radius $d$ beträgt $A=4\pi d^2$.
+Der Faktor $4\pi$ entsteht durch die Kugeloberfläche, über die sich die abgestrahlte Leistung im Fernfeld verteilt. Die Oberfläche einer Kugel mit dem Radius $d$ beträgt:
+
+$A = 4\pi \cdot d^2$
 </tip>
 
