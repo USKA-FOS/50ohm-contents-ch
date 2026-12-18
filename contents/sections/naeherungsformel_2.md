@@ -10,7 +10,7 @@ erfüllt ist, wir uns also außerhalb des reaktiven Nahfelds befinden. Im Folgen
 
 In allgemeiner Form lautet die Näherungsformel:
 
-$d = \frac{\sqrt{\frac{Z_0}{4\pi}\cdot P_{\textrm{EIRP}}}}{E}$
+$d = \frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_{\textrm{EIRP}}}}{E}$
 
 Dabei bezeichnet $Z_0$ den Feldwellenwiderstand des freien Raums. Wie wir im Abschnitt [sec:nahfeld] gesehen haben, nähert sich dieser mit zunehmendem Abstand von der Antenne dem Fernfeldwert
 
@@ -32,4 +32,4 @@ Für magnetische Antennen und elektrisch sehr kurze Antennen gilt dies jedoch ni
 
 [question:AK103]
 
-Für die Berechnung der Personenschutzabstände kann ausserhalb des reaktiven Nahfelds die bekannte Näherungsformel verwendet werden. Dadurch lassen sich aufwendige Messungen oder Simulationen häufig vermeiden. Besonders im Portabelbetrieb ermöglicht sie eine schnelle überschlägliche Abschätzung des erforderlichen Sicherheitsabstands.
+Für die Berechnung der Personenschutzabstände kann ausserhalb des reaktiven Nahfelds – ausser bei magnetischen und elektrisch sehr kurzen Antennen – die bekannte Näherungsformel verwendet werden. Dadurch lassen sich aufwendige Messungen oder Simulationen häufig vermeiden. Besonders im Portabelbetrieb ermöglicht sie eine schnelle überschlägliche Abschätzung des erforderlichen Sicherheitsabstands.
