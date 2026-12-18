@@ -11,7 +11,7 @@ Il termine *trasmettitore-ricevitore* [index:Transceiver] è formato dalle due p
 Per acquistare in Svizzera un apparecchio radioamatoriale in grado di trasmettere, bisogna essere in possesso di un nominativo. Questo viene rilasciato ai titolari di un certificato di capacità valido. Il certificato di capacità, che si ottiene dopo aver superato l'esame, da solo non è sufficiente per l'acquisto di un apparecchio radio. Per legge, non basta nemmeno il solo nominativo. Bisogna dimostrare, mediante la fattura relativa alla tassa amministrativa dell'anno in corso, di essere ancora titolari di tale nominativo. Inoltre, al momento della vendita deve sempre essere rilasciata una ricevuta contenente i dati degli apparecchi, il nome e il nominativo dell'acquirente. Queste regole valgono sia per le vendite nei negozi sia per quelle tra privati.
 
 <indepth>
-Qui si trova il testo completo della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/de#art_7)
+Qui si trova il testo completo della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/it#art_7)
 </indepth>
 
 %YPA La domanda dovrebbe essere precisata (apparecchio trasmittente)
