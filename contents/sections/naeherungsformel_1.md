@@ -19,7 +19,7 @@ Das Nahfeld unterteilt sich in das *reaktive* und das *strahlende Nahfeld*. Prak
   
 Mit der Formel $ d > \frac{\lambda}{2\pi} $ stellen wir also sicher, dass wir außerhalb des *reaktiven Nahfelds* sind.
 
-Die USKA unterstützt dich bei der Erstellung einer konkreten Emissionserklärung:
+Die USKA unterstützt ihre Mitglieder bei der Erstellung einer konkreten Emissionserklärung für die eigene Amateurfunkstation:
 Wie man dabei vorgeht, ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
 Wie die Feldstärke berechnet wird, zeigt die [Immissionsberechnung der USKA](https://uska.ch/de/download/immissionsberechnung-d-08-02-03-rev-a/).
 Für die Berechnung selbst stehen im Mitgliederbereich unter [Emissions-Berechnung](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) Programme und Excel-Tabellen bereit (nur für USKA-Mitglieder).
