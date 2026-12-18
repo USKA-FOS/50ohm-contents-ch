@@ -33,7 +33,7 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 [table:n_buchstabiertafel:L'alfabeto fonetico ITU]
 </margin>
 
-L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale, ad esempio in Ticino, le cifre si pronunciano nella lingua locale, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
+L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale le cifre si pronunciano nella lingua locale, ad esempio in Ticino Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
 
 L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o nome di località. L'alfabeto fonetico internazionale, tuttavia, non contiene le vocali tedesche con dieresi (Umlaut) [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
 
