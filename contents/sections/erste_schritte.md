@@ -1,4 +1,4 @@
-Cosa può fare un radioamatore che tutti gli altri non possono fare? Chiunque può acquistare e possedere ricevitori (receiver) per il radioamatoriale senza alcuna autorizzazione. Anche installare un sistema di antenne e collegarlo al ricevitore non è un problema, purché si rispettino le norme edilizie. Allo stesso modo, ascoltare le trasmissioni radioamatoriali è permesso a tutti, senza bisogno di una licenza per il radioamatoriale!
+Cosa può fare un radioamatore che tutti gli altri non possono fare? Chiunque può acquistare e possedere ricevitori (receiver) per radioamatori senza alcuna autorizzazione. Anche l'installazione di un sistema di antenne e il suo collegamento al ricevitore sono consentiti, purché si rispettino le norme edilizie. Allo stesso modo, chiunque può ascoltare le trasmissioni radioamatoriali senza bisogno di un'autorizzazione!
 
 Ma solo un radioamatore può *possedere* un trasmettitore (transmitter) per il radioamatoriale e *trasmettere* sulle frequenze radioamatoriali.
 
@@ -8,7 +8,7 @@ Il termine *trasmettitore-ricevitore* [index:Transceiver] è formato dalle due p
 
 ---
 
-Per acquistare in Svizzera un apparecchio radioamatoriale in grado di trasmettere, bisogna essere in possesso di un nominativo. Questo viene rilasciato solo a chi ha superato con successo l'esame per il radioamatoriale. Il certificato di abilità, che si ottiene dopo aver superato l'esame, da solo *non* è sufficiente per l'acquisto di un apparecchio radio. Per legge, non basta nemmeno il solo nominativo. Bisogna dimostrare, con la <fattura per la tassa di gestione dell'anno in corso>, di essere ancora in possesso di questo nominativo. Inoltre, alla vendita deve sempre essere rilasciata una ricevuta, sulla quale sono registrati sia gli apparecchi, sia il nome e il nominativo dell'acquirente. Queste regole valgono sia nei negozi che nelle vendite private.
+Per acquistare in Svizzera un apparecchio radioamatoriale in grado di trasmettere, bisogna essere in possesso di un nominativo. Questo viene rilasciato ai titolari di un certificato di capacità valido. Il certificato di capacità, che si ottiene dopo aver superato l'esame, da solo non è sufficiente per l'acquisto di un apparecchio radio. Per legge, non basta nemmeno il solo nominativo. Bisogna dimostrare, mediante la fattura relativa alla tassa amministrativa dell'anno in corso, di essere ancora titolari di tale nominativo. Inoltre, al momento della vendita deve sempre essere rilasciata una ricevuta contenente i dati degli apparecchi, il nome e il nominativo dell'acquirente. Queste regole valgono sia per le vendite nei negozi sia per quelle tra privati.
 
 <indepth>
 Qui si trova il testo completo della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/de#art_7)
