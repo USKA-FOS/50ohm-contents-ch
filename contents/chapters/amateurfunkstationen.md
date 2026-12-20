@@ -1,0 +1,1 @@
+In questo capitolo ci occupiamo delle diverse tipologie di stazioni radioamatoriali e dei loro nominativi. Impareremo cosa sono le stazioni di club, le stazioni remote, i ripetitori, le stazioni beacon e i collegamenti diretti, e ci occuperemo anche di stazioni radioamatoriali in luoghi particolari come i satelliti o l'Antartide.

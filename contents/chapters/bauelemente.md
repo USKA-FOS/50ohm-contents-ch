@@ -1,0 +1,1 @@
+Questo capitolo illustra le proprietà fondamentali e l'interazione dei principali componenti elettronici come i condensatori, le bobine, i diodi, i transistor e i circuiti integrati. Costituisce la base per comprendere i circuiti elettronici e la loro funzione nei trasmettitori, nei ricevitori e in altri apparecchi radio.

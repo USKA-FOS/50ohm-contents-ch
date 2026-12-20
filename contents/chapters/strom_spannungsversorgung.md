@@ -1,0 +1,1 @@
+Gli apparati radio devono essere alimentati con tensione e corrente elettrica per funzionare. In questo capitolo apprendiamo i fondamenti dell’alimentazione elettrica tramite alimentatori di rete, batterie e accumulatori. Vengono inoltre trattati i pericoli derivanti dalla corrente elettrica.

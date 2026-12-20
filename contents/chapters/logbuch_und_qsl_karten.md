@@ -1,0 +1,1 @@
+Molti radioamatori registrano ogni collegamento radio in un registro di stazione e inviano ai corrispondenti le cosiddette cartoline QSL per confermare i contatti avvenuti. Talvolta la tenuta del registro di stazione viene prescritta dall'Agenzia federale delle reti per indagare su eventuali interferenze.

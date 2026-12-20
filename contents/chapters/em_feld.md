@@ -1,0 +1,1 @@
+Questo capitolo introduce i concetti fondamentali dei campi elettrici e magnetici e mostra come entrambi formino insieme un campo elettromagnetico. In questo modo, crea le basi fisiche per la comprensione delle onde radio, delle antenne e della propagazione elettromagnetica.

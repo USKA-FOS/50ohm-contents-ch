@@ -1,0 +1,1 @@
+La radioamatoriale è soggetta a leggi nazionali e altre normative, per lo più basate su accordi internazionali. In questo capitolo impareremo tutte le basi giuridiche importanti per i radioamatori che non sono state trattate nel corso finora.

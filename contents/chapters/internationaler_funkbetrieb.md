@@ -1,0 +1,1 @@
+Grazie alle numerose bande di frequenza disponibili nel radioamatoriale, i contatti radio non si limitano al vicino di casa. Il mondo intero è il nostro vicino! Per le onde radio non esistono confini: possono raggiungere ogni angolo del pianeta. Questo capitolo tratta dei collegamenti radio all'estero e dell'attività radio all'estero, ad esempio durante un viaggio di vacanza.

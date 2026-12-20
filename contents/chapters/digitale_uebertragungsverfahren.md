@@ -1,0 +1,1 @@
+Questo capitolo tratta delle procedure di trasmissione digitale. Impareremo a distinguere il digitale dall'analogico, le basi della telegrafia e della radiotelescrivente, nonché le procedure digitali utilizzate per le trasmissioni vocali e le loro peculiarità.
