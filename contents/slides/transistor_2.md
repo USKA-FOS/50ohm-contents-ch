@@ -64,22 +64,6 @@ Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
 </note>
 ---
 [question:AC518]
----
-### Arbeitspunktstabilisation
-
-<left>
-[picture:361:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
-</left>
-<right>
-* Arbeitspunkt wird über den Spannungsteiler eingestellt
-* Querstrom durch $R_2$ soll so hoch sein, damit der Basisstrom keinen großen Einfluss auf den Arbeitspunkt hat
-</right>
-<note>
-Kollektorstrom hängt exponentiell von der Basis-Emitter-Spannung ab; Toleranz der Widerstände kann große Auswirkungen auf den Kollektorstrom haben. Starke Temperaturabhängigkeit im Transistor kann Kollektorstrom beeinflussen.
-</note>
-
----
-[question:AC516]
 
 --- style="font-size: smaller;"
 #### Lösungsweg
@@ -106,6 +90,28 @@ $I_{\textrm{R1}} = I_{\textrm{B}} + I_{\textrm{R2}} = I_{\textrm{B}} + 10 \cdot 
 <fragment>
 $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{110}{\micro\ampere}} \approx \qty{85,5}{\kilo\ohm}$
 </fragment>
+
+---
+### Arbeitspunktstabilisation
+
+<left>
+[picture:361:a_bauteile_arbeitspunkteinstellung:Transistorschaltung mit Basisspannungsteiler]
+</left>
+<right>
+* Arbeitspunkt wird über den Spannungsteiler eingestellt
+* Querstrom durch $R_2$ soll so hoch sein, damit der Basisstrom keinen großen Einfluss auf den Arbeitspunkt hat
+</right>
+<note>
+Kollektorstrom hängt exponentiell von der Basis-Emitter-Spannung ab; Toleranz der Widerstände kann große Auswirkungen auf den Kollektorstrom haben. Starke Temperaturabhängigkeit im Transistor kann Kollektorstrom beeinflussen.
+</note>
+
+---
+[question:AC516]
+---
+#### Lösungsweg
+* Querstrom durch $R_2$ etwa 10-mal grösser als der Basisstrom $I_{\textrm{B}}$
+* Der Basisstrom belastet den Spannungsteiler dann nur wenig → die Basisspannung bleibt nahezu konstant
+* Der Arbeitspunkt bleibt stabil, auch wenn sich $B$ oder die Temperatur ändern
 
 ---
 [question:AC517]
