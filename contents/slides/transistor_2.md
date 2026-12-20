@@ -165,7 +165,7 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 ---
 #### Lösungsweg
 
-* $R_2$ ist stromlos $\rightarrow$ Basis ist über $R_1$ ist mit der Betriebsspannung verbunden
+* $R_2$ ist stromlos $\rightarrow$ Basis ist über $R_1$ mit der Betriebsspannung verbunden
 * Aufgrund der Dimensionierung ist der Basisstrom nun 11-fach höher als geplant
 * Kollektorstrom wird stark ansteigen $\rightarrow$ Spannungsabfall an $R_{\textrm{C}}$ steigt stark
 * $U_{\textrm{CE}}$ sinkt auf den Sättigungswert von ca. $\qty{0,1}{\volt}$
