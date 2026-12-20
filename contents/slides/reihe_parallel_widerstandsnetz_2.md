@@ -28,7 +28,7 @@ $U = R_{\mathrm{ges}} \cdot I = \qty{15}{\kilo\ohm} \cdot \qty{2}{\milli\ampere}
 
 ---
 [question:AD107]
----
+--- style="font-size: smaller;"
 
 #### Lösungsweg
 * gegeben: $R_1 = R_2 = R_3 = \qty{10}{\kilo\ohm}$
@@ -36,11 +36,11 @@ $U = R_{\mathrm{ges}} \cdot I = \qty{15}{\kilo\ohm} \cdot \qty{2}{\milli\ampere}
 * gesucht: $I_3$
 
 <fragment>
-$R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
+$\begin{split}R_{\mathrm{ges}} &= R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3}\\ &= \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}\end{split}$
 </fragment>
 
 <fragment>
-$\frac{U_3}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_3 = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U = \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt}$
+$\begin{split}\frac{U_3}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_3 &= \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U\\ &= \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt}\end{split}$
 </fragment>
 
 <fragment>
