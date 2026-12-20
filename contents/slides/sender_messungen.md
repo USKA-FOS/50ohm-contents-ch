@@ -113,7 +113,7 @@ $\begin{split}P_E &= \frac{U_{E,eff}^2}{R}\\ \Rightarrow U_{E,eff} &= \sqrt{P_E 
 
 <left>
 <fragment>
-$\begin{split}U_S &= U_{E,eff} \cdot \sqrt{2}\\ &= \qty{7,071}{\volt} \cdot 1,414\\ &= \qty{10,07}{\volt}\end{split}$
+$\begin{split}U_S &= U_{E,eff} \cdot \sqrt{2}\\ &= \qty{7,125}{\volt} \cdot 1,414\\ &= \qty{10,07}{\volt}\end{split}$
 </fragment>
 </left>
 <right>
