@@ -8,6 +8,15 @@ Da sich Messungen und Simulationen in einer schriftlichen Prüfung nur schwer si
 Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender Strahlung (**NISV**) werden im Abschnitt [sec:effektive_strahlungsleistung_erp_1] behandelt. 
 </law>
 
+<attention>
+**Senderleistung, ERP und EIRP nicht verwechseln**
+
+* Senderleistung $P_\mathrm{S}$: die Leistung am Ausgang des Transceivers. Davon gehen alle Rechnungen aus.
+* ERP: $P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\frac{g_d - a}{10}}$, mit dem Gewinn in dBd, also bezogen auf den Halbwellendipol.
+* EIRP: $P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_d + 2,15 - a}{10}} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$, mit dem Gewinn in dBi, also bezogen auf den Kugelstrahler.
+* Daraus folgt $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$ (+2,15 dB).
+</attention>
+
 ---
 
 [question:AK106]
