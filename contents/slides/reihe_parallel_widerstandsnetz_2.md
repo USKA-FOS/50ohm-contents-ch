@@ -8,14 +8,16 @@ Kirchhoff'sche Gesetze
 </note>
 ---
 [question:AD106]
----
+
+--- style="font-size: smaller;"
 #### Lösungsweg
 * gegeben: $R_1 = R_2 = R_3 = \qty{10}{\kilo\ohm}$
-* gegeben: $I_3 = I_2 = \qty{1}{\milli\ampere}$
+* gegeben: $I_3 = \qty{1}{\milli\ampere}$
+* wegen $R_2 = R_3$: $I_2 = I_3 = \qty{1}{\milli\ampere}$
 * gesucht: $U$
 
 <fragment>
-$R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
+$\small R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
 </fragment>
 <fragment>
 $I = I_2 + I_3 = \qty{1}{\milli\ampere} + \qty{1}{\milli\ampere} = \qty{2}{\milli\ampere}$

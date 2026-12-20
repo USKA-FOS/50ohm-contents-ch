@@ -148,12 +148,12 @@ $P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 [question:AA112]
 ---
 ### Lösungsweg
-* gegeben: $u = \qty{120}{\dBuV\per\meter}$
-* gesucht: $U$
+* gegeben: $e = \qty{120}{\dBuV\per\meter}$
+* gesucht: $E$
 
 <fragment>
-$\begin{split} u &= 20\cdot \log_{10}\left(\frac{U}{\qty{1}{\micro\volt}}\right)\unit{\dBuV}\\ \Rightarrow U &= 10^{\frac{u}{20}} \cdot \qty{1}{\micro\volt} = 10^{\frac{\qty{120}{\dBuV\per\meter}}{20}} \cdot \qty{1}{\micro\volt} = \qty{1}{\volt\per\meter} \end{split}$
+$\begin{split} e &= 20\cdot \log_{10}\left(\frac{E}{\qty{1}{\micro\volt\per\meter}}\right)\unit{\dBuV\per\meter}\\ \Rightarrow E &= 10^{\frac{e}{20}} \cdot \qty{1}{\micro\volt\per\meter}\\ &= 10^{\frac{120}{20}} \cdot \qty{1}{\micro\volt\per\meter} = \qty{1}{\volt\per\meter} \end{split}$
 </fragment>
 <fragment>
-In der Literatur ist oft zu finden: $\qty{120}{\dBuV} = \qty{1}{\volt}$
+In der Literatur ist oft zu finden: $\qty{120}{\dBuV\per\meter} = \qty{1}{\volt\per\meter}$
 </fragment>

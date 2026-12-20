@@ -1,3 +1,5 @@
+Die dritte Oberwelle ist die vierte Harmonische: Die Grundwelle ist die erste Harmonische, die erste Oberwelle die zweite Harmonische usw.
+
 Die vierte Harmonische hat die vierfache Frequenz der Grundfrequenz:
 
 $f_4 = 4 \cdot f_0$
