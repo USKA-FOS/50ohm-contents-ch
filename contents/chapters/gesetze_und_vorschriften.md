@@ -1,0 +1,1 @@
+Le radioamateurisme est soumis à des lois nationales et autres règlements, qui reposent en grande partie sur des accords internationaux. Dans ce chapitre, nous apprenons toutes les bases juridiques importantes pour les radioamateurs qui n'ont pas encore été abordées au cours de la formation jusqu'à présent.

@@ -1,0 +1,1 @@
+Dans ce premier chapitre, nous posons les bases des connaissances nécessaires pour le futur radioamateur. Nous nous concentrons sur les connaissances requises pour établir une première liaison en trafic radio de formation, sous la direction et la supervision d'un radioamateur.

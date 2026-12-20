@@ -2,8 +2,7 @@
   "chapters": [
     {
       "title": "Premiers pas",
-      "abstract": "Dans ce premier chapitre, nous posons les bases des connaissances nécessaires pour le futur radioamateur. Nous nous concentrons sur les connaissances requises pour établir une première liaison en trafic radio de formation, sous la direction et la supervision d'un radioamateur.",
-      "ident": "nea_erste_schritte",
+      "ident": "erste_schritte",
       "video_url": null,
       "sections": [
         {
@@ -73,8 +72,7 @@
     },
     {
       "title": "Oscillations électriques et ondes radio",
-      "abstract": "Ce chapitre présente les bases physiques des oscillations électriques et des ondes électromagnétiques, fondements de la technique radio. Il traite de la relation entre la tension, la fréquence, la longueur d’onde (λ) et le spectre, ainsi que leur représentation et leur description mathématique. Enfin, il aborde le classement pratique des ondes radio dans le spectre des fréquences, l’attribution des fréquences et les bandes d’amateur.",
-      "ident": "nea_elektrische_schwingungen_funkwellen",
+      "ident": "elektrische_schwingungen_funkwellen",
       "video_url": null,
       "sections": [
         {
@@ -200,8 +198,7 @@
     },
     {
       "title": "Propagation des ondes",
-      "abstract": "Ce chapitre décrit comment les ondes radio se propagent dans des conditions atmosphériques et ionosphériques réelles. Il traite des différents mécanismes de propagation tels que l'onde de sol, l'onde spatiale et la réfraction, ainsi que de leur dépendance à l'heure de la journée, à la saison et à l'activité solaire. Il explique également des effets typiques comme le fading, les zones mortes, la distance de saut ainsi que la MUF (fréquence maximale utilisable) et la LUF (fréquence minimale utilisable), qui sont déterminants pour la liaison radio pratique.",
-      "ident": "nea_wellenausbreitung",
+      "ident": "wellenausbreitung",
       "video_url": null,
       "sections": [
         {
@@ -397,8 +394,7 @@
     },
     {
       "title": "Stations radioamateurs",
-      "abstract": "Dans ce chapitre, nous abordons les différents types de stations radioamateurs et leurs indicatifs d’appel. Nous découvrons ce que sont les stations de club, les stations à distance, les relais, les balises et les liaisons, ainsi que les stations radioamateurs situées dans des lieux particuliers comme les satellites ou l’Antarctique.",
-      "ident": "nea_amateurfunkstationen",
+      "ident": "amateurfunkstationen",
       "video_url": null,
       "sections": [
         {
@@ -510,8 +506,7 @@
     },
     {
       "title": "Exploitation radio internationale",
-      "abstract": "Grâce aux nombreuses bandes de fréquences dont nous disposons en radioamateurisme, les contacts radio ne se limitent pas au voisin d'à côté. Le monde entier est notre voisin ! Pour les ondes radio, il n'y a pas de frontières : elles peuvent atteindre n'importe quel point du globe. Ce chapitre traite des liaisons radio à l'étranger et de l'exploitation radio à l'étranger, par exemple lors d'un voyage de vacances.",
-      "ident": "nea_internationaler_funkbetrieb",
+      "ident": "internationaler_funkbetrieb",
       "video_url": null,
       "sections": [
         {
@@ -546,8 +541,7 @@
     },
     {
       "title": "Courant, tension, résistance, puissance, énergie",
-      "abstract": "Ce chapitre présente les grandeurs électriques fondamentales : courant, tension, résistance, puissance et énergie, et montre leurs relations physiques. Il traite de la manipulation sûre des circuits électriques, de la mesure des grandeurs électriques, de la loi d’Ohm ainsi que des composants et de leurs propriétés. Il introduit également des concepts pratiques comme le courant alternatif, le décibel et les symboles de circuit, essentiels pour comprendre les circuits radio et électroniques modernes.",
-      "ident": "nea_strom_spannung_widerstand_leistung_energie",
+      "ident": "strom_spannung_widerstand_leistung_energie",
       "video_url": null,
       "sections": [
         {
@@ -764,8 +758,7 @@
     },
     {
       "title": "Champ électromagnétique",
-      "abstract": "Ce chapitre introduit les concepts fondamentaux des champs électriques et magnétiques et montre comment ceux-ci forment ensemble un champ électromagnétique. Il établit ainsi les bases physiques pour comprendre les ondes radio, les antennes et la propagation électromagnétique.",
-      "ident": "nea_em_feld",
+      "ident": "em_feld",
       "video_url": null,
       "sections": [
         {
@@ -793,8 +786,7 @@
     },
     {
       "title": "Composants électroniques",
-      "abstract": "Ce chapitre présente les propriétés fondamentales et le fonctionnement des principaux composants électroniques tels que les condensateurs, les bobines, les diodes, les transistors et les circuits intégrés. Il constitue la base pour comprendre les circuits électroniques et leur rôle dans les émetteurs, récepteurs et autres appareils radio.",
-      "ident": "nea_bauelemente",
+      "ident": "bauelemente",
       "video_url": null,
       "sections": [
         {
@@ -892,8 +884,7 @@
     },
     {
       "title": "Montages en série et en parallèle de composants",
-      "abstract": "Ce chapitre traite des règles fondamentales des montages en série et en parallèle de composants. L’objectif est de comprendre le comportement des réseaux simples et mixtes, et de calculer systématiquement des grandeurs comme les résistances totales, les tensions et les courants.",
-      "ident": "nea_reihen_parallelschaltung",
+      "ident": "reihen_parallelschaltung",
       "video_url": null,
       "sections": [
         {
@@ -963,8 +954,7 @@
     },
     {
       "title": "Alimentations en courant et en tension",
-      "abstract": "Les postes radio doivent être alimentés en tension et en courant pour fonctionner. Ce chapitre présente les bases de l’alimentation électrique à l’aide de blocs d’alimentation, de batteries et d’accumulateurs. Il traite également des dangers liés au courant électrique.",
-      "ident": "nea_strom_spannungsversorgung",
+      "ident": "strom_spannungsversorgung",
       "video_url": null,
       "sections": [
         {
@@ -1090,8 +1080,7 @@
     },
     {
       "title": "Circuits de base",
-      "abstract": "Ce chapitre présente les modules de base de la technique radio nécessaires à la génération, au traitement et à la conversion des signaux haute fréquence. Il s'agit notamment de filtres et de circuits oscillants, d'oscillateurs, de mélangeurs, de multiplicateurs de fréquence, ainsi que d'amplificateurs et de convertisseurs de fréquence. Ces modules constituent la base des structures modernes d'émetteurs et de récepteurs.",
-      "ident": "nea_grundlegende_schaltungen",
+      "ident": "grundlegende_schaltungen",
       "video_url": null,
       "sections": [
         {
@@ -1259,8 +1248,7 @@
     },
     {
       "title": "Modulation",
-      "abstract": "Ce chapitre explique comment la modulation permet de transmettre des informations, comme la voix humaine, sur une onde radio. Les principales techniques de modulation, AM, FM et BLU, y sont présentées.",
-      "ident": "nea_modulation",
+      "ident": "modulation",
       "video_url": null,
       "sections": [
         {
@@ -1400,8 +1388,7 @@
     },
     {
       "title": "Récepteur",
-      "abstract": "Ce chapitre traite de la structure de base des récepteurs radio ainsi que de leurs principaux modules et fonctions. Différents concepts de récepteurs sont présentés et des propriétés centrales telles que la sélectivité, le contrôle de gain, le comportement au bruit et la synthèse de fréquence sont expliquées. L'objectif est de comprendre l'interaction des différents étages d'un récepteur et leur influence sur la réception.",
-      "ident": "nea_empfaenger",
+      "ident": "empfaenger",
       "video_url": null,
       "sections": [
         {
@@ -1625,8 +1612,7 @@
     },
     {
       "title": "Émetteur",
-      "abstract": "Dans ce chapitre, nous abordons la structure de base d'un émetteur radio ainsi que le fonctionnement de ses différents modules. Sont notamment traités la puissance de sortie, la limitation de puissance, les instruments de mesure et les charges, ainsi que la formation et l'évitement des émissions indésirables. Un autre point central porte sur la compatibilité électromagnétique et la gestion responsable des perturbations en fonctionnement en émission.",
-      "ident": "nea_sender",
+      "ident": "sender",
       "video_url": null,
       "sections": [
         {
@@ -1773,8 +1759,7 @@
     },
     {
       "title": "Journal de trafic et cartes QSL",
-      "abstract": "De nombreux radioamateurs consignent chaque liaison radio dans un journal de trafic et envoient à leurs correspondants des cartes QSL pour confirmer les contacts établis. Parfois, la tenue du journal de trafic est même exigée par l'Agence fédérale des réseaux pour enquêter sur d'éventuelles perturbations.",
-      "ident": "nea_logbuch_und_qsl_karten",
+      "ident": "logbuch_und_qsl_karten",
       "video_url": null,
       "sections": [
         {
@@ -1795,8 +1780,7 @@
     },
     {
       "title": "Procédés de transmission numériques",
-      "abstract": "Ce chapitre traite des procédés de transmission numériques. Nous apprenons ce qui distingue le numérique de l'analogique, les bases de la télégraphie et du radiotélétype, ainsi que les procédés numériques utilisés pour les transmissions vocales et leurs particularités.",
-      "ident": "nea_digitale_uebertragungsverfahren",
+      "ident": "digitale_uebertragungsverfahren",
       "video_url": null,
       "sections": [
         {
@@ -2013,8 +1997,7 @@
     },
     {
       "title": "Traitement numérique du signal",
-      "abstract": "Ce chapitre présente les bases et les applications du traitement numérique du signal, essentiel pour le traitement moderne de l'information.",
-      "ident": "nea_digitale_signalverarbeitung",
+      "ident": "digitale_signalverarbeitung",
       "video_url": null,
       "sections": [
         {
@@ -2084,8 +2067,7 @@
     },
     {
       "title": "Déroulement des opérations",
-      "abstract": "Après avoir abordé dès le début du cours les bases du déroulement des opérations, ce chapitre traite du déroulement des opérations dans des circonstances particulières. Plus précisément, nous nous intéressons à la procédure spéciale lorsqu'une station est appelée simultanément par de nombreuses autres stations, aux concours de radioamateurisme, au sport de pistage radioamateur, aux transmissions d'images et aux opérations radio en cas d'urgence et de catastrophe.",
-      "ident": "nea_betriebsabwicklung",
+      "ident": "betriebsabwicklung",
       "video_url": null,
       "sections": [
         {
@@ -2134,8 +2116,7 @@
     },
     {
       "title": "Antennes et lignes de transmission",
-      "abstract": "Ce chapitre traite de tout ce qui concerne les antennes et les câbles d'antenne. Outre les formes de construction d'antennes les plus importantes, il aborde également des sujets tels que l'installation d'antennes dans les véhicules, la protection des personnes contre les rayonnements électromagnétiques et la sécurité lors de la construction et de l'exploitation d'une installation d'antenne.",
-      "ident": "nea_antennen_uebertragungsleitungen",
+      "ident": "antennen_uebertragungsleitungen",
       "video_url": null,
       "sections": [
         {
@@ -2527,8 +2508,7 @@
     },
     {
       "title": "Distance de protection des personnes",
-      "abstract": "Ce chapitre traite de la protection des personnes contre les champs électromagnétiques dans le radioamateurisme. Il introduit les notions de puissance rayonnée apparente (ERP) et de puissance isotrope rayonnée équivalente (EIRP), explique les valeurs limites légales ainsi que les obligations d'affichage et d'autorisation, et montre comment calculer et évaluer les distances de sécurité et de protection des personnes. L'objectif est d'assurer un fonctionnement radio sécurisé et conforme, notamment pour les installations radioamateurs fixes.",
-      "ident": "nea_personenschutzabstand",
+      "ident": "personenschutzabstand",
       "video_url": null,
       "sections": [
         {
@@ -2640,8 +2620,7 @@
     },
     {
       "title": "Sécurité",
-      "abstract": "Ce chapitre traite des aspects de sécurité centraux dans l’exploitation radioamateur, des questions de droit de la construction et de responsabilité jusqu’à la sécurité électrique et la protection contre la foudre. Il explique des mesures comme la mise à la terre, l’équipotentialité et la manipulation sûre des antennes et des appareils électriques. L’objectif est de minimiser les risques pour les personnes, les bâtiments et les appareils, et de garantir une exploitation radio sûre.",
-      "ident": "nea_sicherheit",
+      "ident": "sicherheit",
       "video_url": null,
       "sections": [
         {
@@ -2739,8 +2718,7 @@
     },
     {
       "title": "Lois et règlements",
-      "abstract": "Le radioamateurisme est soumis à des lois nationales et autres règlements, qui reposent en grande partie sur des accords internationaux. Dans ce chapitre, nous apprenons toutes les bases juridiques importantes pour les radioamateurs qui n'ont pas encore été abordées au cours de la formation jusqu'à présent.",
-      "ident": "nea_gesetze_und_vorschriften",
+      "ident": "gesetze_und_vorschriften",
       "video_url": null,
       "sections": [
         {
@@ -2810,8 +2788,7 @@
     },
     {
       "title": "Abréviations",
-      "abstract": "En écoutant des radioamateurs expérimentés, on remarque immédiatement le grand nombre d'abréviations utilisées naturellement lors d'une liaison radio ou d'une conversation personnelle. Certaines abréviations ont déjà été présentées dans les chapitres précédents. Ce chapitre en introduit d'autres importantes.",
-      "ident": "nea_abkuerzungen",
+      "ident": "abkuerzungen",
       "video_url": null,
       "sections": [
         {

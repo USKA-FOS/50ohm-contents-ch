@@ -1,0 +1,1 @@
+Ce chapitre traite des règles fondamentales des montages en série et en parallèle de composants. L’objectif est de comprendre le comportement des réseaux simples et mixtes, et de calculer systématiquement des grandeurs comme les résistances totales, les tensions et les courants.

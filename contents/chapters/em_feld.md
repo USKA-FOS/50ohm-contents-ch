@@ -1,0 +1,1 @@
+Ce chapitre introduit les concepts fondamentaux des champs électriques et magnétiques et montre comment ceux-ci forment ensemble un champ électromagnétique. Il établit ainsi les bases physiques pour comprendre les ondes radio, les antennes et la propagation électromagnétique.

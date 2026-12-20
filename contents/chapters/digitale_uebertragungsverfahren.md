@@ -1,0 +1,1 @@
+Ce chapitre traite des procédés de transmission numériques. Nous apprenons ce qui distingue le numérique de l'analogique, les bases de la télégraphie et du radiotélétype, ainsi que les procédés numériques utilisés pour les transmissions vocales et leurs particularités.
