@@ -12,6 +12,7 @@ Dabei ist $G_\mathrm{d}$ der auf einen Halbwellendipol bezogene Antennengewinn a
 
 <indepth>
 Effektive oder äquivalente Strahlungsleistung?
+
 Die Abkürzung ERP steht für Effective Radiated Power (effektive Strahlungsleistung). In der Fachliteratur findet sich aber auch die Bezeichnung Equivalent Radiated Power (äquivalente Strahlungsleistung).
 
 Interessanterweise verwendet selbst die Internationale Fernmeldeunion (ITU) beide Bezeichnungen: Während in den Radio Regulations (RR, Ziffer 1.162) von Effective Radiated Power die Rede ist, wird in verschiedenen ITU-Empfehlungen (z. B. ITU-T K.70 und K.91) die Bezeichnung Equivalent Radiated Power verwendet.
