@@ -19,7 +19,7 @@ Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin
 
 Der Verein muss beim BAKOM mindestens zwei Wochen vorher schriftlich eine Bewilligung (Sprecherlaubnis oder auch Sprechfreigabe genannt) einholen. Die verantwortlichen Stationsleiter müssen im Gesuch klar bezeichnet werden.
 
-Der Auszubildende benutzt dann das Rufzeichen des Vereins und hängt den Zusatz "operator" und seinen Vornamen an. Ein Auszubildender vom Verein HB9FZ sagt beispielsweise als Rufzeichen "HB9FZ operator Hans". Damit ist für andere erkennbar, dass ein Auszubildender funkt.
+Der Auszubildende benutzt dann das Rufzeichen des Vereins und hängt den Zusatz "operator" und seinen Vornamen an. Ein Auszubildender vom Verein HB9FZ sagt beispielsweise als Rufzeichen "HB9FZ operator Eva". Damit ist für andere erkennbar, dass ein Auszubildender funkt.
 
 Nimmt der Verein unter seinem Rufzeichen an einem Wettbewerb teil, muss der Name des Operators nicht übermittelt werden.
 [question:BD210] 
