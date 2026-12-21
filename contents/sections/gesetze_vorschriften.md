@@ -15,6 +15,7 @@ En Suisse, le radioamateurisme n’est pas régi par une loi unique. Les conditi
 ---
 <law>
 [loi sur les télécommunications LTC](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/fr)
+  C’est le cas, par exemple, de l’*ordonnance sur la protection contre les rayonnements non ionisants (ORNI)*.
 
 [ordonnance sur l'utilisation du spectre des fréquences de radiocommunication OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/fr)
 
