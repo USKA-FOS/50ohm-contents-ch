@@ -37,10 +37,7 @@ $$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_\mathrm{d} + 2{,}15 - a}{10}}
 Daraus folgt (+2,15 dB):
 
 $$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1{,}64$$
-
 </attention>
-
-```
 
 [question:AK106]
 [question:AK108]
