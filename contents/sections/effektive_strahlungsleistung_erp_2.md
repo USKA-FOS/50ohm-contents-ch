@@ -24,6 +24,7 @@ Beide Begriffe bezeichnen dieselbe physikalische Grösse, nämlich die auf einen
 Der Einheitlichkeit halber verwenden wir in den Lehrtexten von 50ohm durchgehend die Bezeichnung
 
 - «effektive Strahlungsleistung» für ERP und
+
 - «äquivalente isotrope Strahlungsleistung» für EIRP.
   
 </indepth>
