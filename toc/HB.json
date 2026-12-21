@@ -2,8 +2,7 @@
     "chapters": [
         {
             "title": "Erste Schritte",
-            "abstract": "Im ersten Kapitel legen wir die Grundlage für das Wissen des zukünftigen Funkamateurs. Wir konzentrieren uns dabei auf die Kenntnisse, die erforderlich sind, um eine erste Verbindung im Ausbildungsfunkbetrieb unter Anleitung und Aufsicht eines Funkamateurs durchzuführen.",
-            "ident": "nea_erste_schritte",
+            "ident": "erste_schritte",
             "video_url": null,
             "sections": [
                 {
@@ -73,8 +72,7 @@
         },
         {
             "title": "Elektrische Schwingungen und Funkwellen",
-            "abstract": "Dieses Kapitel vermittelt die physikalischen Grundlagen elektrischer Schwingungen und elektromagnetischer Wellen als Basis der Funktechnik. Es behandelt den Zusammenhang zwischen Spannung, Frequenz, Wellenlänge und Spektrum sowie deren Darstellung und mathematische Beschreibung. Abschließend werden die praktische Einordnung von Funkwellen im Frequenzspektrum, die Frequenzzuteilung und die Amateurfunkbänder erläutert.",
-            "ident": "nea_elektrische_schwingungen_funkwellen",
+            "ident": "elektrische_schwingungen_funkwellen",
             "video_url": null,
             "sections": [
                 {
@@ -200,8 +198,7 @@
         },
         {
             "title": "Wellenausbreitung",
-            "abstract": "Dieses Kapitel beschreibt, wie sich Funkwellen unter realen atmosphärischen und ionosphärischen Bedingungen ausbreiten. Es behandelt die verschiedenen Ausbreitungsmechanismen wie Bodenwelle, Raumwelle und Brechung sowie deren Abhängigkeit von Tageszeit, Jahreszeit und Sonnenaktivität. Zudem werden typische Effekte wie Fading, tote Zonen, Sprungdistanz sowie MUF und LUF erläutert, die für die praktische Funkverbindung entscheidend sind.",
-            "ident": "nea_wellenausbreitung",
+            "ident": "wellenausbreitung",
             "video_url": null,
             "sections": [
                 {
@@ -397,8 +394,7 @@
         },
         {
             "title": "Amateurfunkstationen",
-            "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen in Satelliten.",
-            "ident": "nea_amateurfunkstationen",
+            "ident": "amateurfunkstationen",
             "video_url": null,
             "sections": [
                 {
@@ -510,8 +506,7 @@
         },
         {
             "title": "Internationaler Funkbetrieb",
-            "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Ferienreise.",
-            "ident": "nea_internationaler_funkbetrieb",
+            "ident": "internationaler_funkbetrieb",
             "video_url": null,
             "sections": [
                 {
@@ -546,8 +541,7 @@
         },
         {
             "title": "Strom, Spannung, Widerstand, Leistung, Energie",
-            "abstract": "Dieses Kapitel vermittelt die grundlegenden elektrischen Größen Strom, Spannung, Widerstand, Leistung und Energie und zeigt, wie sie physikalisch zusammenhängen. Es behandelt den sicheren Umgang mit elektrischen Schaltungen, das Messen elektrischer Größen, das Ohmsche Gesetz sowie Bauelemente und deren Eigenschaften. Darüber hinaus werden praktische Konzepte wie Wechselstrom, Dezibel und Schaltzeichen eingeführt, die für das Verständnis moderner Funk- und Elektronikschaltungen unerlässlich sind.",
-            "ident": "nea_strom_spannung_widerstand_leistung_energie",
+            "ident": "strom_spannung_widerstand_leistung_energie",
             "video_url": null,
             "sections": [
                 {
@@ -764,8 +758,7 @@
         },
         {
             "title": "Elektromagnetisches Feld",
-            "abstract": "Dieses Kapitel führt in die grundlegenden Konzepte elektrischer und magnetischer Felder ein und zeigt, wie beide zusammen ein elektromagnetisches Feld bilden. Es schafft damit die physikalische Grundlage für das Verständnis von Funkwellen, Antennen und elektromagnetischer Ausbreitung.",
-            "ident": "nea_em_feld",
+            "ident": "em_feld",
             "video_url": null,
             "sections": [
                 {
@@ -793,8 +786,7 @@
         },
         {
             "title": "Bauelemente",
-            "abstract": "Dieses Kapitel vermittelt die grundlegenden Eigenschaften und das Zusammenspiel wichtiger elektronischer Bauelemente wie Kondensatoren, Spulen, Dioden, Transistoren und integrierte Schaltungen. Es bildet die Basis zum Verständnis elektronischer Schaltungen und ihrer Funktion in Sendern, Empfängern und anderen Funkgeräten.",
-            "ident": "nea_bauelemente",
+            "ident": "bauelemente",
             "video_url": null,
             "sections": [
                 {
@@ -892,8 +884,7 @@
         },
         {
             "title": "Reihen- und Parallelschaltung von Bauelementen",
-            "abstract": "In diesem Kapitel werden die grundlegenden Regeln für Reihen- und Parallelschaltungen von Bauelementen behandelt. Ziel ist es, das Verhalten einfacher und gemischter Netzwerke zu verstehen und z. B. Gesamtwiderstände, Spannungen und Ströme systematisch zu berechnen.",
-            "ident": "nea_reihen_parallelschaltung",
+            "ident": "reihen_parallelschaltung",
             "video_url": null,
             "sections": [
                 {
@@ -963,8 +954,7 @@
         },
         {
             "title": "Strom- und Spannungsversorgung",
-            "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus kennen. Auch die Gefahren des elektrischen Stroms werden behandelt.",
-            "ident": "nea_strom_spannungsversorgung",
+            "ident": "strom_spannungsversorgung",
             "video_url": null,
             "sections": [
                 {
@@ -1090,8 +1080,7 @@
         },
         {
             "title": "Grundlegende Schaltungen",
-            "abstract": "In diesem Kapitel werden grundlegende Schaltungsblöcke der Funktechnik vorgestellt, die für die Erzeugung, Verarbeitung und Umsetzung von Hochfrequenzsignalen notwendig sind. Dazu zählen Filter und Schwingkreise, Oszillatoren, Mischer, Frequenzvervielfacher sowie Verstärker und Frequenzumsetzer. Diese Baugruppen bilden die Basis moderner Sender- und Empfängerschaltungen.",
-            "ident": "nea_grundlegende_schaltungen",
+            "ident": "grundlegende_schaltungen",
             "video_url": null,
             "sections": [
                 {
@@ -1259,8 +1248,7 @@
         },
         {
             "title": "Modulation",
-            "abstract": "In diesem Kapitel beschäftigen wir uns damit, wie Informationen – beispielsweise die menschliche Sprache – durch die sogenannte Modulation auf eine Funkwelle aufgeprägt werden können. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
-            "ident": "nea_modulation",
+            "ident": "modulation",
             "video_url": null,
             "sections": [
                 {
@@ -1400,8 +1388,7 @@
         },
         {
             "title": "Empfänger",
-            "abstract": "In diesem Kapitel wird der grundsätzliche Aufbau von Funkempfängern sowie deren wichtigste Baugruppen und Funktionen behandelt. Es werden verschiedene Empfängerkonzepte vorgestellt und zentrale Eigenschaften wie Trennschärfe, Verstärkungsregelung, Rauschverhalten und Frequenzaufbereitung erklärt. Ziel ist es, das Zusammenwirken der einzelnen Stufen eines Empfängers und deren Einfluss auf den Empfang zu verstehen.",
-            "ident": "nea_empfaenger",
+            "ident": "empfaenger",
             "video_url": null,
             "sections": [
                 {
@@ -1625,8 +1612,7 @@
         },
         {
             "title": "Sender",
-            "abstract": "In diesem Kapitel wird der grundlegende Aufbau eines Funksenders sowie das Zusammenspiel seiner einzelnen Baugruppen behandelt. Thematisiert werden unter anderem Ausgangsleistung, Leistungsbegrenzung, Messmittel und Lasten sowie die Entstehung und Vermeidung unerwünschter Aussendungen. Ein weiterer Schwerpunkt liegt auf elektromagnetischer Verträglichkeit und dem verantwortungsvollen Umgang mit Störungen im Sendebetrieb.",
-            "ident": "nea_sender",
+            "ident": "sender",
             "video_url": null,
             "sections": [
                 {
@@ -1773,8 +1759,7 @@
         },
         {
             "title": "Logbuch und QSL-Karten",
-            "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSL-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch vom BAKOM angeordnet, um Störungen nachzugehen.",
-            "ident": "nea_logbuch_und_qsl_karten",
+            "ident": "logbuch_und_qsl_karten",
             "video_url": null,
             "sections": [
                 {
@@ -1795,8 +1780,7 @@
         },
         {
             "title": "Digitale Übertragungsverfahren",
-            "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen die Unterschiede zwischen analog und digital sowie die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
-            "ident": "nea_digitale_uebertragungsverfahren",
+            "ident": "digitale_uebertragungsverfahren",
             "video_url": null,
             "sections": [
                 {
@@ -2013,8 +1997,7 @@
         },
         {
             "title": "Digitale Signalverarbeitung",
-            "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist. Wir lernen, wie analoge Signale abgetastet und digitalisiert werden, was das Abtasttheorem besagt und wie digitale Filter, die Fourier-Transformation und die I/Q-Verarbeitung in modernen Funkgeräten eingesetzt werden.",
-            "ident": "nea_digitale_signalverarbeitung",
+            "ident": "digitale_signalverarbeitung",
             "video_url": null,
             "sections": [
                 {
@@ -2084,8 +2067,7 @@
         },
         {
             "title": "Betriebsabwicklung",
-            "abstract": "In diesem Kapitel beschäftigen wir uns mit der Betriebsabwicklung unter besonderen Umständen. Konkret geht es um das spezielle Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, sowie um Amateurfunkwettbewerbe, Bildübertragungen und den Funkbetrieb in Not- und Katastrophenfällen.",
-            "ident": "nea_betriebsabwicklung",
+            "ident": "betriebsabwicklung",
             "video_url": null,
             "sections": [
                 {
@@ -2134,8 +2116,7 @@
         },
         {
             "title": "Antennen und Übertragungsleitungen",
-            "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wir neben den wichtigsten Antennenbauformen auch Themen wie Übertragungsleitungen, Steckverbinder, das Stehwellenverhältnis (SWR), Messgeräte und den Einbau von Antennenanlagen in Motorfahrzeuge.",
-            "ident": "nea_antennen_uebertragungsleitungen",
+            "ident": "antennen_uebertragungsleitungen",
             "video_url": null,
             "sections": [
                 {
@@ -2527,8 +2508,7 @@
         },
         {
             "title": "Personenschutzabstand",
-            "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert die Grenzwerte der NISV sowie die Pflicht, deren Einhaltung zu dokumentieren, und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
-            "ident": "nea_personenschutzabstand",
+            "ident": "personenschutzabstand",
             "video_url": null,
             "sections": [
                 {
@@ -2640,8 +2620,7 @@
         },
         {
             "title": "Sicherheit",
-            "abstract": "Dieses Kapitel behandelt zentrale Sicherheitsaspekte im Amateurfunkbetrieb, von baurechtlichen und haftungsrechtlichen Fragen bis hin zu elektrischer Sicherheit und Blitzschutz. Es erläutert Maßnahmen wie Erdung, Potentialausgleich und den sicheren Umgang mit Antennen und elektrischen Geräten. Ziel ist es, Risiken für Personen, Gebäude und Geräte zu minimieren und einen sicheren Funkbetrieb zu gewährleisten.",
-            "ident": "nea_sicherheit",
+            "ident": "sicherheit",
             "video_url": null,
             "sections": [
                 {
@@ -2739,8 +2718,7 @@
         },
         {
             "title": "Gesetze und Vorschriften",
-            "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen kennen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
-            "ident": "nea_gesetze_und_vorschriften",
+            "ident": "gesetze_und_vorschriften",
             "video_url": null,
             "sections": [
                 {
@@ -2810,8 +2788,7 @@
         },
         {
             "title": "Abkürzungen",
-            "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen und der Maidenhead-Locator zur Angabe des Standorts werden in diesem Kapitel vorgestellt.",
-            "ident": "nea_abkuerzungen",
+            "ident": "abkuerzungen",
             "video_url": null,
             "sections": [
                 {

@@ -1,0 +1,1 @@
+In diesem Kapitel beschäftigen wir uns damit, wie Informationen – beispielsweise die menschliche Sprache – durch die sogenannte Modulation auf eine Funkwelle aufgeprägt werden können. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.
