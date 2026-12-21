@@ -884,8 +884,6 @@ def stage_toc_files(connection: sqlite3.Connection, target_root: Path, language:
 
 def overlay_toc_texts(connection: sqlite3.Connection, target_root: Path, language: str) -> dict[str, Any]:
     staged = stage_toc_files(connection, target_root, language)
-    if language == "de":
-        return staged
     node_texts = localized_node_texts(connection, language)
     written = staged["written_files"]
     usage: list[dict[str, Any]] = list(staged["usage"])
@@ -897,13 +895,31 @@ def overlay_toc_texts(connection: sqlite3.Connection, target_root: Path, languag
             continue
         root = roots[0]
         payload = load_json(toc_path)
+        original_payload = deepcopy(payload)
         apply_node_text(payload, node_texts.get(root["id"]))
 
         def walk(container: dict[str, Any], parent_id: str) -> None:
             node_children = children.get(parent_id, [])
             json_children = container.get("chapters", container.get("sections", []))
             for node, child_payload in zip(node_children, json_children):
-                apply_node_text(child_payload, node_texts.get(node["id"]))
+                text = node_texts.get(node["id"])
+                apply_node_text(child_payload, text)
+                if node["node_type"] == "curriculum_chapter" and "abstract" not in child_payload:
+                    # Keep one canonical abstract; materialize the generator's Markdown interface.
+                    if not text or text.get("abstract") is None:
+                        raise RuntimeError(f"Missing canonical chapter introduction: {node['id']}.{language}")
+                    ident = str(child_payload["ident"])
+                    if Path(ident).name != ident or ident in {".", ".."}:
+                        raise RuntimeError(f"Unsafe chapter identifier: {ident!r}")
+                    relative = f"contents/chapters/{ident}.md"
+                    chapter_path = target_root / relative
+                    chapter_path.parent.mkdir(parents=True, exist_ok=True)
+                    chapter_path.write_text(text["abstract"] + "\n", encoding="utf-8")
+                    append_usage(
+                        usage, path=relative, action="overwritten_from_canonical",
+                        origin="curriculum_node", object_id=str(node["id"]),
+                        object_type="curriculum_chapter", slot_keys=["abstract"],
+                    )
                 walk(child_payload, node["id"])
 
         walk(payload, root["id"])
@@ -916,7 +932,8 @@ def overlay_toc_texts(connection: sqlite3.Connection, target_root: Path, languag
             object_type=str(root["node_type"]),
             slot_keys=["title", "abstract"],
         )
-        write_json(toc_path, payload)
+        if language != "de" or payload != original_payload:
+            write_json(toc_path, payload)
         written += 1
     return {"written_files": written, "usage": usage}
 

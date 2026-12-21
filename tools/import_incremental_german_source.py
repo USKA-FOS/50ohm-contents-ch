@@ -625,18 +625,42 @@ def plan_structures(
         existing_meta = read_json(meta_path) if meta_path.exists() else None
         old_de = read_json(de_path) if de_path.exists() else None
         old_de_index = node_index(old_de) if old_de else {}
+        # The chapter Markdown migration removes only the old publication prefix.
+        # Reuse canonical identities and translations, not newly derived node IDs.
+        chapter_aliases: dict[str, str] = {}
+        for chapter in source_payload.get("chapters", []):
+            ident = str(chapter.get("ident", ""))
+            previous = f"nea_{ident}"
+            if (
+                (source_root / "contents" / "chapters" / f"{ident}.md").is_file()
+                and ("curriculum_chapter", ident) not in old_de_index
+                and ("curriculum_chapter", previous) in old_de_index
+            ):
+                chapter_aliases[ident] = previous
+                old_de_index[("curriculum_chapter", ident)] = old_de_index[("curriculum_chapter", previous)]
 
         def build_node(raw: dict[str, Any], node_type: str, ident: str, sort_order: int) -> dict[str, Any]:
             old = old_de_index.get((node_type, ident))
             prefix = {"curriculum_root": "ed", "curriculum_chapter": "ch", "curriculum_section": "se"}[node_type]
             node_id = str(old["id"]) if old else stable_node_id(prefix, edition, node_type, ident)
+            abstract = raw.get("abstract")
+            if node_type == "curriculum_chapter":
+                if Path(ident).name != ident or ident in {".", ".."}:
+                    raise RuntimeError(f"Unsafe chapter identifier: {ident!r}")
+                chapter_file = source_root / "contents" / "chapters" / f"{ident}.md"
+                if chapter_file.is_file():
+                    abstract = chapter_file.read_text(encoding="utf-8").removesuffix("\n")
+                elif "abstract" not in raw:
+                    previous = old or old_de_index.get((node_type, f"nea_{ident}"), {})
+                    if chapter_file.parent.is_dir() or previous.get("abstract") is not None:
+                        raise RuntimeError(f"Missing chapter Markdown: contents/chapters/{ident}.md")
             structural = {"title", "abstract", "ident", "chapters", "sections"}
             node = {
                 "id": node_id,
                 "node_type": node_type,
                 "sort_order": sort_order,
                 "title": raw.get("title"),
-                "abstract": raw.get("abstract"),
+                "abstract": abstract,
                 "identifiers": [{"id_system": "edition" if node_type == "curriculum_root" else "toc_ident", "id_value": ident, "preferred": True}],
                 "metadata": {key: value for key, value in raw.items() if key not in structural},
                 "placements": [],
@@ -666,8 +690,11 @@ def plan_structures(
         if action != "unchanged":
             for language in TARGET_LANGUAGES:
                 target_path = edition_dir / f"edition.{language}.json"
-                old_source_index = node_index(old_de) if old_de else {}
+                old_source_index = dict(old_de_index)
                 old_target_index = node_index(read_json(target_path)) if target_path.exists() else {}
+                for ident, previous in chapter_aliases.items():
+                    if ("curriculum_chapter", previous) in old_target_index:
+                        old_target_index[("curriculum_chapter", ident)] = old_target_index[("curriculum_chapter", previous)]
                 target, pending = localized_structure(new_de, old_source_index, old_target_index)
                 target_payloads[language] = target
                 pending_for_edition.update(pending)
