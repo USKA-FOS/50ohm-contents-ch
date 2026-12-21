@@ -23,7 +23,8 @@ Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender
 
 - Daraus folgt
 
-  $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$ (+2,15 dB)
+  $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
+  (+2,15 dB)
 </attention>
 
 [question:AK106]
