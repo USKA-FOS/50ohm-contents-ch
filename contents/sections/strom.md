@@ -1,4 +1,4 @@
-Nous avons déjà appris que : dès qu’un consommateur électrique comme une lampe est branché aux deux pôles d’une source de tension, les charges électriques séparées se mettent en mouvement. On parle alors d’un *circuit électrique fermé* dans lequel circule un courant électrique. Selon la valeur de la tension et le type de consommateur, le courant est plus ou moins intense. On parle alors d’*intensité du courant*, exprimée exprimée en ampères avec l’abréviation $\unit{\ampere}$.
+Nous avons déjà appris que : dès qu’un consommateur électrique comme une lampe est branché aux deux pôles d’une source de tension, les charges électriques séparées se mettent en mouvement. On parle alors d’un *circuit électrique fermé* dans lequel circule un courant électrique. Selon la valeur de la tension et le type de consommateur, le courant est plus ou moins intense. On parle alors d’*intensité du courant*, exprimée en ampères avec l’abréviation $\unit{\ampere}$.
 
 <person>
 L’unité ampère porte le nom du physicien et mathématicien français *André-Marie Ampère*, qui a expliqué scientifiquement la tension et le courant électrique dans les années 1820.
