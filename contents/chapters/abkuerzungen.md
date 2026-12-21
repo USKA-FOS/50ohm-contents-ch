@@ -1,0 +1,1 @@
+Ascoltando radioamatori esperti, si notano subito le numerose abbreviazioni utilizzate spontaneamente durante un collegamento radio o una conversazione personale. Alcune abbreviazioni sono già state presentate nei capitoli precedenti. In questo capitolo verranno introdotte ulteriori abbreviazioni importanti.

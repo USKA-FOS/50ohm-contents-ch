@@ -1,0 +1,1 @@
+Questo capitolo tratta tutto ciò che riguarda le antenne e i cavi d’antenna. Oltre alle principali tipologie di antenne, vengono affrontati temi come l’installazione di impianti d’antenna su autoveicoli, la protezione delle persone dalle radiazioni elettromagnetiche e la sicurezza nella struttura e nel funzionamento di un impianto d’antenna.

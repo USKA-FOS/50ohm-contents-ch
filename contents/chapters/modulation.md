@@ -1,0 +1,1 @@
+In questo capitolo viene spiegato come, attraverso la modulazione, sia possibile trasmettere informazioni come la voce umana su un'onda radio. Vengono presentate le principali tecniche di modulazione: AM, FM e SSB.

@@ -1,0 +1,1 @@
+In questo capitolo verranno trattate le regole fondamentali per i collegamenti in serie e in parallelo di componenti. L'obiettivo è comprendere il comportamento di reti semplici e miste, ad esempio per calcolare sistematicamente resistenze totali, tensioni e correnti.

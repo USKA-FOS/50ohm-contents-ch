@@ -1,0 +1,1 @@
+Nel primo capitolo gettiamo le basi per la conoscenza del futuro radioamatore. Ci concentriamo sulle competenze necessarie per effettuare una prima connessione nell'attività radio di addestramento, sotto la guida e la supervisione di un radioamatore.
