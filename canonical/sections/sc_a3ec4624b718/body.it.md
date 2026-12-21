@@ -1,13 +1,13 @@
-Nella classe E abbiamo già imparato a conoscere il *vettoriale analizzatore di rete* (VNA) (cfr. figura [ref:a_vna_swr]). Nella classe A vogliamo esaminarne il funzionamento in modo più approfondito.
+Nella sezione [sec:vna_1] abbiamo già conosciuto l'*analizzatore vettoriale di rete* (VNA) (cfr. figura [ref:a_vna_swr]). Nel corso per HB9 vogliamo esaminare più da vicino il suo funzionamento.
 
-Per una misurazione, il VNA genera inizialmente un segnale RF con una frequenza di partenza prestabilita e lo invia all'oggetto da misurare, ad esempio un'antenna o un circuito oscillante. Successivamente, misura il segnale di ritorno o riflesso dall'oggetto in esame. In questa fase vengono rilevate sia l'ampiezza che la fase del segnale. Per ridurre l'influenza di disturbi, è possibile eseguire più misurazioni per ogni punto di frequenza e calcolarne la media.
+Per una misurazione, il VNA genera innanzitutto un segnale RF con una frequenza di partenza definita e lo invia al dispositivo in prova, ad esempio un'antenna o un circuito oscillante. Successivamente misura il segnale che ritorna dal dispositivo in prova, ovvero il segnale riflesso. Vengono acquisite sia la sua ampiezza che la sua fase. Per ridurre l'influenza dei disturbi, per un punto di frequenza possono essere effettuate e mediate più misurazioni.
 
-Dopo la misurazione, la frequenza viene incrementata di un passo prestabilito e il processo viene ripetuto. In questo modo, il VNA attraversa gradualmente l'intero intervallo dalla frequenza di partenza a quella di arresto. Questo procedimento è noto anche come *sweep di frequenza*, o in passato occasionalmente come *wobbulazione*.
+Dopo la misurazione, la frequenza viene aumentata di un passo definito e la procedura viene ripetuta. In questo modo il VNA percorre passo dopo passo l'intero intervallo dalla frequenza di partenza a quella di arresto. Questo processo è anche chiamato *sweep di frequenza*, o in passato talvolta anche *wobbeln*.
 
-Dai valori misurati per i singoli punti di frequenza, il VNA può determinare e rappresentare graficamente diverse grandezze in funzione della frequenza. Tra queste figurano, ad esempio, l'impedenza dell'oggetto in esame e il rapporto d'onda stazionaria (ROS). In questo modo è possibile riconoscere immediatamente a quali frequenze un'antenna è ben adattata o presenta una risonanza.
+Dai valori misurati per i singoli punti di frequenza, il VNA può determinare e rappresentare in funzione della frequenza diverse grandezze. Queste includono, ad esempio, l'impedenza del dispositivo in prova e il rapporto d’onda stazionaria (ROS). In questo modo è possibile riconoscere immediatamente a quali frequenze un'antenna è ben adattata o presenta una risonanza.
 
 <margin>
-[photo:323:a_vna_swr:Misurazione del ROS di un'antenna filare a estremità alimentata. Il ROS è quasi $1$ a $\qty{14}{\mega\hertz}$]
+[photo:323:a_vna_swr:Misurazione del ROS di un'antenna filare alimentata all'estremità. Il ROS è quasi $1$ a $\qty{14}{\mega\hertz}$]
 [picture:526:a_vna_swr_2:Possibile andamento del ROS di un'antenna.]
 </margin>
 
@@ -17,10 +17,10 @@ Dai valori misurati per i singoli punti di frequenza, il VNA può determinare e 
 
 ---
 
-Una possibile modalità di visualizzazione del VNA consiste nella suddivisione dell'impedenza nelle sue componenti attiva e reattiva (resistenza attiva $R$ e reattanza $X$). La resistenza attiva viene spesso espressa in $\unit{\ohm}$, mentre la reattanza viene talvolta indicata come $j\unit{\ohm}$. Le visualizzazioni dei diversi apparecchi non sono uniformi. Il simbolo $j$ deriva da una notazione dell'elettrotecnica in cui rappresenta l'unità immaginaria ($i$) della matematica. Una reattanza positiva indica un comportamento induttivo, mentre una reattanza negativa indica un comportamento capacitivo.
+Una possibile forma di visualizzazione del VNA è la suddivisione dell'impedenza in componente attiva e reattiva (resistenza attiva $R$ e reattanza $X$). La resistenza attiva è spesso indicata in $\unit{\ohm}$ e la reattanza talvolta anche come $j\unit{\ohm}$. Le visualizzazioni di diversi dispositivi non sono uniformi. La $j$ proviene da una notazione dell'elettrotecnica in cui questa rappresenta la cosiddetta unità immaginaria ($i$) della matematica. Reattanze positive indicano un comportamento induttivo e reattanze negative un comportamento capacitivo.
 
 <indepth>
-*I numeri immaginari* sono uno strumento molto utilizzato nell'elettrotecnica e nella matematica. Per risolvere equazioni come $x^2 = -1$, si è introdotto un numero immaginario ($i$) che, moltiplicato per se stesso, dà un numero negativo: $i^2 = -1$. Nessun numero reale soddisfa questa equazione, poiché un numero negativo moltiplicato per un altro numero negativo dà un numero positivo. Per questo motivo $i$ viene definito «immaginario». Questo numero «fittizio», moltiplicato per se stesso, dà un numero negativo, ovvero $-1$. Se si sommano numeri reali (ad esempio $54$) con un numero immaginario (ad esempio $-12i$), si ottiene un numero complesso: $54 - 12i$. Un numero complesso può essere utilizzato, ad esempio, per descrivere la componente attiva e reattiva di una resistenza. Inoltre, è possibile convertire un numero complesso in un'ampiezza e una fase. Nell'elettrotecnica, invece della lettera $i$, si utilizza la lettera $j$ per evitare confusione con il simbolo di corrente $i$.
+I *numeri immaginari* sono uno strumento popolare in elettrotecnica e matematica. Per poter risolvere equazioni come $x^2 = -1$, è stata inventata una cosiddetta unità immaginaria ($i$), che moltiplicata per se stessa dà un numero negativo: $i^2 = -1$. Nessun numero reale soddisfa una tale equazione, poiché un numero negativo per un numero negativo dà un numero positivo. Per questo motivo $i$ viene definita «immaginaria». Questo numero «inventato» moltiplicato per se stesso dà un numero negativo, cioè $-1$. Sommando numeri reali (ad es. $54$) con un numero immaginario (ad es. $-12i$), si ottiene un numero complesso: $54 - 12i$. Un numero complesso può essere utilizzato, ad esempio, per descrivere la componente attiva e reattiva di una resistenza. È anche possibile convertire i numeri complessi in un'ampiezza e una fase. Invece della lettera $i$, in elettrotecnica si usa la lettera $j$, per evitare confusione con il simbolo $i$ (per le correnti).
 </indepth>
 
 [question:AI204]
@@ -29,7 +29,7 @@ Una possibile modalità di visualizzazione del VNA consiste nella suddivisione d
 
 ---
 
-Molti VNA offrono la possibilità di visualizzare graficamente l'andamento del ROS in funzione della frequenza. Se la frequenza di risonanza di un'antenna è troppo bassa, si sa che l'antenna deve essere accorciata. Se è troppo alta, l'antenna deve essere allungata.
+Molti VNA hanno la possibilità di rappresentare graficamente l'andamento del ROS in funzione della frequenza. Se la frequenza di risonanza di un'antenna è troppo bassa, si sa che questa dovrebbe essere accorciata. Se è troppo alta, allora l'antenna dovrebbe essere allungata.
 
 [question:AI207]
 [question:AI208]

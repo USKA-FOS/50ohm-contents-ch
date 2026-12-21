@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/funkwellen.md": "ba8e5fe9f20d4921fcddf73a1c54bd205936ca7a301ea57298d839f4bef476a4"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

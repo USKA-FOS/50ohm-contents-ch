@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/polarisation_2.md": "59f6db4e87b5bd62ac9a3cc2fde95f314d46cacd0a1c7b4477b95688d9a830c1"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

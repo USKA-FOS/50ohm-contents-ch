@@ -1,17 +1,19 @@
-Se si applica un'oscillazione elettrica a un'antenna, questa irradia un'onda radio. Le onde radio, come la luce, appartengono alle onde elettromagnetiche [index:Onda elettromagnetica] e si propagano quindi alla velocità della luce [index:velocità della luce], che ammonta a circa $\num{300000}$ chilometri al secondo nello spazio libero, dove non ci sono ostacoli.
+Se si applica un'oscillazione elettrica a un'antenna, questa irradia un'onda radio. Le onde radio appartengono, come la luce, alle onde elettromagnetiche [index:Elektromagnetische Welle] e quindi si propagano alla velocità della luce [index:Lichtgeschwindigkeit]. Questa è - nel cosiddetto spazio libero, dove non ci sono ostacoli - approssimativamente $\num{300000}$ chilometri al secondo.
 
 [question:NB301]
 
 ---
 
-Le onde radio sono composte da creste e avvallamenti. Più alte sono le creste e più profondi gli avvallamenti, più forte è il segnale radio. In questo contesto si parla di intensità di campo [index:intensità di campo]. L'altezza di una cresta o la profondità di un avvallamento viene chiamata, come per l'oscillazione elettrica, ampiezza.
+Le onde radio sono costituite da creste e ventri. Più alte sono le creste e più profondi i ventri, più forte è il segnale radio. In questo contesto si parla di intensità di campo [index:Feldstärke]. L'altezza di una cresta o la profondità di un ventre si chiama, come per l'oscillazione elettrica, anche qui ampiezza.
 
 <attention>
-Le onde elettromagnetiche vengono spesso rappresentate come *istantanee*. Le istantanee sembrano inizialmente identiche agli oscillogrammi che abbiamo già trattato. Tuttavia, rappresentano concetti diversi! Mentre in un oscillogramma si osserva la variazione della tensione nel tempo, le istantanee mostrano un singolo istante, appunto un momento. Si può leggere la variazione dell'intensità di campo in funzione della distanza. È fondamentale prestare attenzione all'etichettatura dell'asse orizzontale X. Nell'oscillogramma, la X indica il tempo (in latino tempus), mentre nell'istantanea indica la «posizione».
+Le onde elettromagnetiche vengono spesso rappresentate come *istantanea*. Le istantanee sembrano a prima vista esattamente come gli oscillogrammi che abbiamo già discusso. Ma rappresentano qualcosa di diverso! Mentre in un oscillogramma si vede la variazione della tensione nel corso del tempo, le istantanee mostrano solo un singolo istante, appunto un momento. Si può leggere la variazione dell'intensità di campo in funzione della distanza. Bisogna prestare attenzione alla denominazione dell'asse orizzontale X. Nell'oscillogramma c'è $t$ per il tempo (latino tempus), nell'istantanea invece c'è «posizione».
 </attention>
 
 <attention>
-Non bisogna lasciarsi ingannare dalla rappresentazione dell'*istantanea* e pensare che l'onda elettromagnetica si muova su e giù nello spazio. Sull'asse verticale Y non è rappresentata una deflessione spaziale verso l'alto o il basso, ma l'intensità di campo. Più la curva si allontana dalla linea zero, maggiore è l'intensità di campo.
+Non bisogna lasciarsi indurre dalla rappresentazione dell'*istantanea* a credere che l'onda elettromagnetica balli su e giù nello spazio. Sull'asse verticale Y non è rappresentata una deflessione spaziale verso l'alto o il basso, ma l'intensità di campo. Se la curva è più lontana dalla linea zero, l'intensità di campo è maggiore.
 </attention>
 
 [question:NB402]
+
+%YPA: Qui si parla di intensità di campo. Ma in qualche modo non c'è alcun collegamento e non viene spiegato nulla. Né se e dove l'intensità di campo viene poi ulteriormente spiegata.

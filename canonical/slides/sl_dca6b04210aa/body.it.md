@@ -1,46 +1,41 @@
-* I radioamatori di classe E e A sono automaticamente istruttori
-* Sotto supervisione
-* Nell'ambito delle competenze dell'istruttore
-* Nominativo personale + «/T» o «/Trainee»
-* Stazione di club + «/T» o «/Trainee»
+%ARK: Eseguita l'elvetizzazione di base
+
+* Le radioamatrici HB3 e HB9 possono insegnare corsi per la rispettiva concessione
+* Con una valida autorizzazione all’emissione dell'UFCOM, i partecipanti al corso possono trasmettere sotto supervisione
+* Nell'ambito di competenza del formatore
+* Nominativo personale + Operatore Silvia
+* Nominativo di stazione club + Operatore Silvia
 
 <note>
-* Fino a fine 2028: nominativi di addestramento con DN1-DN8
+* Non esistono nominativi speciali per la formazione
 </note>
 
----
-[question:VD302]
----
-[question:BD211]
----
-[question:VD304]
 ---
 [question:BD210]
 ---
-
-## L'attività radio di addestramento è …
-
-* per persone senza un certificato radioamatoriale corrispondente
-* non per trasmissioni dell'istruttore stesso
-* la preparazione pratica all'esame tecnico
-
+[question:BD209]
 ---
-[question:VD301]
+[question:BD211]
 ---
 
-## L'istruttore …
+## L'attività radio di addestramento è un'attività radio …
+
+* per persone che non possiedono o non possiedono ancora un certificato di competenza corrispondente
+* per la preparazione pratica al superamento dell'esame di radioamatore
+* per eventi speciali, specialmente nell'ambito di eventi STEM
+
+---
+
+## Il formatore …
 
 * deve essere nelle immediate vicinanze dell'allievo
-* deve guidare nell'uso e nella gestione delle operazioni
-* interviene regolamentando l'attività radio di addestramento
+* deve guidare nell'uso e nella procedura operativa
+* interviene regolando l'attività radio di addestramento
 * in caso estremo, spegne il trasmettitore
-* deve fornire, su richiesta dell'UFCOM, informazioni sul «tipo e l'entità» dell'attività di addestramento
-
+* deve essere in possesso di una valida autorizzazione all’emissione dell'UFCOM
 
 <note>
-* Assistenza non a distanza
-* né tramite radio
-* la supervisione immediata e diretta deve essere garantita
+* La supervisione non può avvenire a grande distanza
+* nemmeno via radio
+* deve essere garantita una guida e una supervisione immediata
 </note>
----
-[question:VD305]

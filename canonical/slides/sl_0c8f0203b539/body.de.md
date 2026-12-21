@@ -1,4 +1,6 @@
-* Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und "Tote Zone" sind in Klasse N
+%ARK: Grundhelvetisierung durchgeführt
+
+* Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und "Tote Zone" sind Stoff für HB3
 * Vertiefung im Bereich Wellenausbreitung
 * Strahlung der Sonne schlägt Elektronen aus Sauerstoff- und Stickstoff-Atomen und -Molekülen in der Hochatmosphäre $\rightarrow$ Ionisation
 * Freie Elektronen werden von Funkwellen zum Schwingen angeregt $\rightarrow$ Refraktion der Funkwellen
@@ -52,9 +54,9 @@
 4. $F_2$-Schicht
 
 ---
-* Für die Prüfungsfragen der Klasse E ist ein grundlegendes, qualitatives Verständnis der Regionen erforderlich
+* Für die Prüfungsfragen der HB3-Konzession ist ein grundlegendes, qualitatives Verständnis der Regionen erforderlich
 * Die für die Kurzwellen-Fernausbreitung (DX) wichtigen F-Regionen der Ionosphäre befinden sich in einer Höhe von etwa $\num{130}$ bis $\qty{450}{\kilo\meter}$
-* In der Klasse A müssen die genauen Höhenlagen der einzelnen Regionen für Tag und Nacht benannt werden können
+* In den Prüfungsfragen der HB9-Konzession müssen die genauen Höhenlagen der einzelnen Regionen für Tag und Nacht benannt werden können
 
 ---
 [question:EH102]

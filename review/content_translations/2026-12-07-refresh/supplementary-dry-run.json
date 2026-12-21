@@ -1,0 +1,47 @@
+{
+  "mode": "dry_run",
+  "human_reviewer": "ISQ",
+  "human_validation_date": "2026-12-08",
+  "approved_plan_sha256": "4956f83676b6224d0fa600966a93833f7c5a55913c0a97cf7ffa82814e3c274e",
+  "source_revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "changes": [
+    {
+      "id": "S1",
+      "target": "canonical/sections/sc_0d4fae529847/body.fr.md",
+      "before_sha256": "d4f6300b4a581f3c7d8cc82e5ff12053b77b8553855600d07a137d3587abf5ea",
+      "after_sha256": "fc280dd1f941486c0f85e2824894b7a60aff4cfde7e76deace559a9c5e4653f2"
+    },
+    {
+      "id": "S2",
+      "target": "canonical/slides/sl_b3d77f2d9e31/body.fr.md",
+      "before_sha256": "a93d7d9461a52fe8310ca8859f0e2e0f59bc1ab3bea5e168e53590bbc92fcbf0",
+      "after_sha256": "69ed6c3f4100d5810388ba5e3bf2d4f5bec1740b8a9bf75c2257009fae5a44ee"
+    },
+    {
+      "id": "S3",
+      "target": "canonical/sections/sc_45030c1f2c56/body.fr.md",
+      "before_sha256": "1b262496ce1cd7917f92ee1958c41d87d521ff6c654e1c2d0b4fb85093a2417b",
+      "after_sha256": "4c75ab979dadb6877eaddb74d7c0fc957c9cae288037fd107ebefbea970f66bc"
+    },
+    {
+      "id": "S4",
+      "target": "canonical/sections/sc_45030c1f2c56/body.it.md",
+      "before_sha256": "c13847edc097b41e90dfdd0c37e4d6aa83fc5b0a2bb647b3e5145b6e201657f8",
+      "after_sha256": "913ff0bfe098f6d2ea26dfc037bc90295a5e71adab4d641346e8690a0e40b8bf"
+    },
+    {
+      "id": "S5",
+      "target": "canonical/slides/sl_b293fb5e01bc/body.fr.md",
+      "before_sha256": "d3dbfa2fb80066e4ed864e8a862a30cf3e6224381513015cce8b32c2fc7cb983",
+      "after_sha256": "c5dadccf89ba98acb2ab40b5e52cb3cfe6c257ad15d0a65ac5f7d02dcbdd1dc7"
+    },
+    {
+      "id": "S6",
+      "target": "canonical/slides/sl_b293fb5e01bc/body.it.md",
+      "before_sha256": "f2bfd3ef30132d114b93c99cab4109d63f25457dc99eae012e3ea7aa938fee26",
+      "after_sha256": "bd4b948be3acd35bb467c3efc6c1f061945ac6959d366aaf5268af11c5296fe7"
+    }
+  ],
+  "german_modified": false,
+  "glossary_modified": false
+}

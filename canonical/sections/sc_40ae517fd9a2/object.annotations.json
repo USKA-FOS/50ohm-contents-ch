@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "annotation_key": "Oberwellen",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Oberwellen]",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Harmonische",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Harmonische]",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Nebenaussendungen",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Nebenaussendungen]",
+    "sort_order": 3,
+    "source_slot_key": "body_markdown"
+  }
+]

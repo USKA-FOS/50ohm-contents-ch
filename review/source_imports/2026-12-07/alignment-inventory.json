@@ -1,0 +1,961 @@
+{
+  "schema_version": 1,
+  "baseline_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "source_revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "canonical_recovery_commit": "970d9a795",
+  "recovery_tag": "before-german-source-refresh-2026-12-07",
+  "changed_source_files": 104,
+  "import_object_count": 64,
+  "already_identical_source_files": 40,
+  "family_file_counts": {
+    "contents/drawings": 38,
+    "contents/html": 1,
+    "contents/sections": 35,
+    "contents/slides": 29,
+    "contents/solutions": 1
+  },
+  "local_correction_resolution": {
+    "2": "netzgeraet_1: source now uses [ref:n_schutzkontakt]; import authoritative corrected source.",
+    "4": "sprachsignale: source repaired duplicate/truncated tail and contains additional corrections; import authoritative corrected source."
+  },
+  "drawing_changes": "19 TeX/SVG pairs already byte-identical in canonical; incoming changes are the accepted semicolon cleanups from PR76. No new text to translate.",
+  "decision_basis": "Complete current German source import requested by ISQ; every one of the 64 candidates corresponds to a changed source file. No local source-unchanged candidate, deletion or ambiguity.",
+  "files": [
+    {
+      "source_path": "contents/drawings/36.svg",
+      "object_id": "dr_058ac7499a64",
+      "object_type": "drawing",
+      "source_key": "36",
+      "source_sha256": "a2a07472b751c2ca6fd9e7049ea5b982b6ad9b45d80ae5ff7d6640fe6a4fbc98",
+      "canonical_before_sha256": "a2a07472b751c2ca6fd9e7049ea5b982b6ad9b45d80ae5ff7d6640fe6a4fbc98",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/36.tex",
+      "object_id": "dr_058ac7499a64",
+      "object_type": "drawing",
+      "source_key": "36",
+      "source_sha256": "f08571d69b6524b7d3b0b0cacd81be48473194d66cadb5854b9df9ae287dd33f",
+      "canonical_before_sha256": "f08571d69b6524b7d3b0b0cacd81be48473194d66cadb5854b9df9ae287dd33f",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/38.svg",
+      "object_id": "dr_9e96ab1c4f2e",
+      "object_type": "drawing",
+      "source_key": "38",
+      "source_sha256": "9711ff330f9e63d5d7a468754241c52eaf9be80d1400347a151c458577736c07",
+      "canonical_before_sha256": "9711ff330f9e63d5d7a468754241c52eaf9be80d1400347a151c458577736c07",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/38.tex",
+      "object_id": "dr_9e96ab1c4f2e",
+      "object_type": "drawing",
+      "source_key": "38",
+      "source_sha256": "a4f6b96f95322396dee6aa48fc3d50a7aa6293b98c30c13f0238baa7cedc4b8f",
+      "canonical_before_sha256": "a4f6b96f95322396dee6aa48fc3d50a7aa6293b98c30c13f0238baa7cedc4b8f",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/490.svg",
+      "object_id": "dr_fbb9743f9445",
+      "object_type": "drawing",
+      "source_key": "490",
+      "source_sha256": "f2386b44e045b77260b6311a343c515bc97cd9f336a7bf5238d778e5ca2c5e50",
+      "canonical_before_sha256": "f2386b44e045b77260b6311a343c515bc97cd9f336a7bf5238d778e5ca2c5e50",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/490.tex",
+      "object_id": "dr_fbb9743f9445",
+      "object_type": "drawing",
+      "source_key": "490",
+      "source_sha256": "eb7bb84eeeac1a30a92549d15929995f0bffbd95529be614e00df4eea09c4647",
+      "canonical_before_sha256": "eb7bb84eeeac1a30a92549d15929995f0bffbd95529be614e00df4eea09c4647",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/52.svg",
+      "object_id": "dr_0e455aa883b2",
+      "object_type": "drawing",
+      "source_key": "52",
+      "source_sha256": "36e974b89d595a06c547254538a946c525fffd8d357a75599745004c9ca9cbac",
+      "canonical_before_sha256": "36e974b89d595a06c547254538a946c525fffd8d357a75599745004c9ca9cbac",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/52.tex",
+      "object_id": "dr_0e455aa883b2",
+      "object_type": "drawing",
+      "source_key": "52",
+      "source_sha256": "d4d342eefc9db88a4a155a8335f28e5d6129b509d0bdf2728870e4319faf280d",
+      "canonical_before_sha256": "d4d342eefc9db88a4a155a8335f28e5d6129b509d0bdf2728870e4319faf280d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/526.svg",
+      "object_id": "dr_031732aa0426",
+      "object_type": "drawing",
+      "source_key": "526",
+      "source_sha256": "acf21c77860f9aa642bcebf3eda1181d30b259fe7e0e2fbbc91db2ac4c99c7fc",
+      "canonical_before_sha256": "acf21c77860f9aa642bcebf3eda1181d30b259fe7e0e2fbbc91db2ac4c99c7fc",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/526.tex",
+      "object_id": "dr_031732aa0426",
+      "object_type": "drawing",
+      "source_key": "526",
+      "source_sha256": "b5bf4664208a8695d427bea0920601e86bcbb5e7e8c6ca845245d7a13b56e133",
+      "canonical_before_sha256": "b5bf4664208a8695d427bea0920601e86bcbb5e7e8c6ca845245d7a13b56e133",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/527.svg",
+      "object_id": "dr_5dfc13e95c43",
+      "object_type": "drawing",
+      "source_key": "527",
+      "source_sha256": "5d0f388fe75e71a2e2c1112eef1deaf013ed9d77ed5733c90815a81b70072cd9",
+      "canonical_before_sha256": "5d0f388fe75e71a2e2c1112eef1deaf013ed9d77ed5733c90815a81b70072cd9",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/527.tex",
+      "object_id": "dr_5dfc13e95c43",
+      "object_type": "drawing",
+      "source_key": "527",
+      "source_sha256": "72e0753cd2cd9600f2bdad6243ddb8627177537521b7609daa84c891f3b7942c",
+      "canonical_before_sha256": "72e0753cd2cd9600f2bdad6243ddb8627177537521b7609daa84c891f3b7942c",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/53.svg",
+      "object_id": "dr_146a01eb3de2",
+      "object_type": "drawing",
+      "source_key": "53",
+      "source_sha256": "b792ea9df7941af115e556aeb49acfe038f19e6bfdf53b9246bcb7a26c03e3c7",
+      "canonical_before_sha256": "b792ea9df7941af115e556aeb49acfe038f19e6bfdf53b9246bcb7a26c03e3c7",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/53.tex",
+      "object_id": "dr_146a01eb3de2",
+      "object_type": "drawing",
+      "source_key": "53",
+      "source_sha256": "021567a7445ed8651113ddab4a73a04061e974963760cf6c905e6bddcb6aced5",
+      "canonical_before_sha256": "021567a7445ed8651113ddab4a73a04061e974963760cf6c905e6bddcb6aced5",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/55.svg",
+      "object_id": "dr_f59f1597f9d9",
+      "object_type": "drawing",
+      "source_key": "55",
+      "source_sha256": "e773986af5b4c26b4d5d0672a0de6a1a50c9665b08d93851526299683fd3db09",
+      "canonical_before_sha256": "e773986af5b4c26b4d5d0672a0de6a1a50c9665b08d93851526299683fd3db09",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/55.tex",
+      "object_id": "dr_f59f1597f9d9",
+      "object_type": "drawing",
+      "source_key": "55",
+      "source_sha256": "17b3b4731176f2e9076237211896522607d18a5ff9d39ecc5601f4a85681c77d",
+      "canonical_before_sha256": "17b3b4731176f2e9076237211896522607d18a5ff9d39ecc5601f4a85681c77d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/56.svg",
+      "object_id": "dr_9db7520bd29c",
+      "object_type": "drawing",
+      "source_key": "56",
+      "source_sha256": "36e974b89d595a06c547254538a946c525fffd8d357a75599745004c9ca9cbac",
+      "canonical_before_sha256": "36e974b89d595a06c547254538a946c525fffd8d357a75599745004c9ca9cbac",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/56.tex",
+      "object_id": "dr_9db7520bd29c",
+      "object_type": "drawing",
+      "source_key": "56",
+      "source_sha256": "d4d342eefc9db88a4a155a8335f28e5d6129b509d0bdf2728870e4319faf280d",
+      "canonical_before_sha256": "d4d342eefc9db88a4a155a8335f28e5d6129b509d0bdf2728870e4319faf280d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/57.svg",
+      "object_id": "dr_9c4ab0a8c1e2",
+      "object_type": "drawing",
+      "source_key": "57",
+      "source_sha256": "563d4be3f608e3838fe30a52485ca9d4fe14c4f7778fa24c3fa6b2c89a02bca6",
+      "canonical_before_sha256": "563d4be3f608e3838fe30a52485ca9d4fe14c4f7778fa24c3fa6b2c89a02bca6",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/57.tex",
+      "object_id": "dr_9c4ab0a8c1e2",
+      "object_type": "drawing",
+      "source_key": "57",
+      "source_sha256": "46de365fa7133d7f9778442bbe874442e88536230f89eef204d6180d51adb156",
+      "canonical_before_sha256": "46de365fa7133d7f9778442bbe874442e88536230f89eef204d6180d51adb156",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/578.svg",
+      "object_id": "dr_891459c1602b",
+      "object_type": "drawing",
+      "source_key": "578",
+      "source_sha256": "13803758187324f76a878dc1db6ba314e2f354a5073318ace2f3e97f2fc61828",
+      "canonical_before_sha256": "13803758187324f76a878dc1db6ba314e2f354a5073318ace2f3e97f2fc61828",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/578.tex",
+      "object_id": "dr_891459c1602b",
+      "object_type": "drawing",
+      "source_key": "578",
+      "source_sha256": "9b3fe1516c31ff81585c19da07815c9491fe9d87ef52465a3ef1c8437b2591d0",
+      "canonical_before_sha256": "9b3fe1516c31ff81585c19da07815c9491fe9d87ef52465a3ef1c8437b2591d0",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/580.svg",
+      "object_id": "dr_492efcf7212d",
+      "object_type": "drawing",
+      "source_key": "580",
+      "source_sha256": "685c87739368cf74a0eddfd60c64b7c2976062be8a607c7fc42380f45b6df217",
+      "canonical_before_sha256": "685c87739368cf74a0eddfd60c64b7c2976062be8a607c7fc42380f45b6df217",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/580.tex",
+      "object_id": "dr_492efcf7212d",
+      "object_type": "drawing",
+      "source_key": "580",
+      "source_sha256": "1c10c144af705ac670d0c686a65904cce9140cbb8f36cea764b6c1642bcd2304",
+      "canonical_before_sha256": "1c10c144af705ac670d0c686a65904cce9140cbb8f36cea764b6c1642bcd2304",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/586.svg",
+      "object_id": "dr_06b1dc0b86f0",
+      "object_type": "drawing",
+      "source_key": "586",
+      "source_sha256": "f587aaf18c1693b082e9e8c0c622adcbaba6db35a0275daf7122d2f8b8cb8e22",
+      "canonical_before_sha256": "f587aaf18c1693b082e9e8c0c622adcbaba6db35a0275daf7122d2f8b8cb8e22",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/586.tex",
+      "object_id": "dr_06b1dc0b86f0",
+      "object_type": "drawing",
+      "source_key": "586",
+      "source_sha256": "d604029d17b5943afbfc026ea7cbc9d53648231697a389b6a45668b46454d6c7",
+      "canonical_before_sha256": "d604029d17b5943afbfc026ea7cbc9d53648231697a389b6a45668b46454d6c7",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/587.svg",
+      "object_id": "dr_027c89feddc8",
+      "object_type": "drawing",
+      "source_key": "587",
+      "source_sha256": "3c00d3ffe9ae74de6688e3364a992142795339509533a9b674b7c56b46790d4f",
+      "canonical_before_sha256": "3c00d3ffe9ae74de6688e3364a992142795339509533a9b674b7c56b46790d4f",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/587.tex",
+      "object_id": "dr_027c89feddc8",
+      "object_type": "drawing",
+      "source_key": "587",
+      "source_sha256": "e824b145287778aa2b54ed6d7f949051a98a80479bdc631e107f611d68cf829d",
+      "canonical_before_sha256": "e824b145287778aa2b54ed6d7f949051a98a80479bdc631e107f611d68cf829d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/588.svg",
+      "object_id": "dr_377d9355b400",
+      "object_type": "drawing",
+      "source_key": "588",
+      "source_sha256": "69e1310db0bfd60629fc275edfdb4004201bcfc61f8aee03b93b6c83c7728741",
+      "canonical_before_sha256": "69e1310db0bfd60629fc275edfdb4004201bcfc61f8aee03b93b6c83c7728741",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/588.tex",
+      "object_id": "dr_377d9355b400",
+      "object_type": "drawing",
+      "source_key": "588",
+      "source_sha256": "7be96416acc9850c64ba96e07c90a37ee3258490ede88da03cbc2b963f36549f",
+      "canonical_before_sha256": "7be96416acc9850c64ba96e07c90a37ee3258490ede88da03cbc2b963f36549f",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/627.svg",
+      "object_id": "dr_c498a610c6c4",
+      "object_type": "drawing",
+      "source_key": "627",
+      "source_sha256": "c7316b8ddfb1802babfc75ab734bc25ef76092c7dfeb3ad2036c9a0e4606285d",
+      "canonical_before_sha256": "c7316b8ddfb1802babfc75ab734bc25ef76092c7dfeb3ad2036c9a0e4606285d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/627.tex",
+      "object_id": "dr_c498a610c6c4",
+      "object_type": "drawing",
+      "source_key": "627",
+      "source_sha256": "e8cc944c5aaec2bc849281a66293dfac7c71eab298f2bd13aa5db12b2131e41d",
+      "canonical_before_sha256": "e8cc944c5aaec2bc849281a66293dfac7c71eab298f2bd13aa5db12b2131e41d",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/75.svg",
+      "object_id": "dr_f6c0f34633f6",
+      "object_type": "drawing",
+      "source_key": "75",
+      "source_sha256": "3bccee107d8e0219d0d8f4c016a5a481b43066bff30f0c08710cc93e349dab80",
+      "canonical_before_sha256": "3bccee107d8e0219d0d8f4c016a5a481b43066bff30f0c08710cc93e349dab80",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/75.tex",
+      "object_id": "dr_f6c0f34633f6",
+      "object_type": "drawing",
+      "source_key": "75",
+      "source_sha256": "74a0a6d8480224b5e8b54cee89193246b3906b42428d9c969a5a5c06bb56e432",
+      "canonical_before_sha256": "74a0a6d8480224b5e8b54cee89193246b3906b42428d9c969a5a5c06bb56e432",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/880.svg",
+      "object_id": "dr_06d4aa56068c",
+      "object_type": "drawing",
+      "source_key": "880",
+      "source_sha256": "48a482cfc2ce746e95cae2c469fb08f2475d62ebf51dab84f5800d775b37769b",
+      "canonical_before_sha256": "48a482cfc2ce746e95cae2c469fb08f2475d62ebf51dab84f5800d775b37769b",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/880.tex",
+      "object_id": "dr_06d4aa56068c",
+      "object_type": "drawing",
+      "source_key": "880",
+      "source_sha256": "acc462dabdad1d1b55ad8709cb32766c65bb4b5b48149b5b0d2d7c8a54bc533e",
+      "canonical_before_sha256": "acc462dabdad1d1b55ad8709cb32766c65bb4b5b48149b5b0d2d7c8a54bc533e",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/952.svg",
+      "object_id": "dr_4c2d757adb3f",
+      "object_type": "drawing",
+      "source_key": "952",
+      "source_sha256": "8f3d74aa5476af20475b42194435151c43ad868e4852e4186b66e052d213160f",
+      "canonical_before_sha256": "8f3d74aa5476af20475b42194435151c43ad868e4852e4186b66e052d213160f",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/drawings/952.tex",
+      "object_id": "dr_4c2d757adb3f",
+      "object_type": "drawing",
+      "source_key": "952",
+      "source_sha256": "602748b5926e49025f0d685d2a7d3b1082ae46feff3cdc227de389499a4c0faa",
+      "canonical_before_sha256": "602748b5926e49025f0d685d2a7d3b1082ae46feff3cdc227de389499a4c0faa",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/html/spektrum_sprachsignale.html",
+      "object_id": "in_93b2a1ea372b",
+      "object_type": "html_include",
+      "source_key": "spektrum_sprachsignale",
+      "source_sha256": "18d9736590be4054a99b96ba612f7572fdf894961fcc2275d351bd7da4b5e976",
+      "canonical_before_sha256": "06b738405bf88ea10aeb8adefa419a7404ca46fa8f72df375a66c728e838a0d8",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/N_Ende.md",
+      "object_id": "sc_0a9323bdb8e4",
+      "object_type": "section_article",
+      "source_key": "N_Ende",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "canonical_before_sha256": "2533b2364c437aed897ee612e248340ef9a307cd38c8a6d43f7dd1eceaf0a4b0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/bandbreite.md",
+      "object_id": "sc_1e9a2f2b3df0",
+      "object_type": "section_article",
+      "source_key": "bandbreite",
+      "source_sha256": "8380ff1ce4286939cef3a2e4adfbeb9f13e4b85c74b9a48859c46d0d894dc3a2",
+      "canonical_before_sha256": "52efefd52cd24dd1c42cc765d05155036ab61bf73cd87961fc02d22748e35e9d",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/batterien_und_akkus.md",
+      "object_id": "sc_8162bd5007c7",
+      "object_type": "section_article",
+      "source_key": "batterien_und_akkus",
+      "source_sha256": "90334151d032c092afb42bafcba812087499156c07941210574e75c66c2188fc",
+      "canonical_before_sha256": "09c3375ec7fc6681eec330bbc2010bd6bc841d9d487f63f1f31f05f428f60e3c",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/binaer.md",
+      "object_id": "sc_243eceea1279",
+      "object_type": "section_article",
+      "source_key": "binaer",
+      "source_sha256": "99cccdc41e681148c1751e2760e960e242e803d8f4987b6d3ecb18b5f91bdcf0",
+      "canonical_before_sha256": "d7ab73a8e9a12e6a0b7f30123a61e0b176dddc15575aa95c6a362e312fa12560",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/dezibel_1.md",
+      "object_id": "sc_84a2347577ea",
+      "object_type": "section_article",
+      "source_key": "dezibel_1",
+      "source_sha256": "206847f8c33771d9b28fa3364669928a6df820e6b7a48754c765ca5eae71cd3d",
+      "canonical_before_sha256": "53c7c6d68e31e574980e24a34bdbf2af0453c2b7dba5bd6827f9d1c3e638e50b",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/dezibel_2.md",
+      "object_id": "sc_cd63d7dcbb77",
+      "object_type": "section_article",
+      "source_key": "dezibel_2",
+      "source_sha256": "b41766a82540e4e758d750167a5b7e5424447034c41eab038de9a765189871d0",
+      "canonical_before_sha256": "bf83e6db02ef5c4396bc42d0479d661039d1a084a26972d92feabbedf1155ca3",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/digital_voice.md",
+      "object_id": "sc_2aa461dfc249",
+      "object_type": "section_article",
+      "source_key": "digital_voice",
+      "source_sha256": "4548e1bd2f0f5dc57d94ffed7f02ad1f46e7f7c42a269678fb7b5f0003162fe7",
+      "canonical_before_sha256": "ca6f6c91f2335ef998dbf3356eb37a6f08d41ab89359eb891fca1fbafb54b459",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/diode_1.md",
+      "object_id": "sc_93764ac00dae",
+      "object_type": "section_article",
+      "source_key": "diode_1",
+      "source_sha256": "c53d84d97d45f156988fe73aee153754434a6c40ceb26208ed50ccb8777f041a",
+      "canonical_before_sha256": "bf028e7accad93521f09f407fb9a8b9414fdd0a1f70c86c1baeb3a2dbe3ddd9d",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/dummy_load_2.md",
+      "object_id": "sc_f7e270bef721",
+      "object_type": "section_article",
+      "source_key": "dummy_load_2",
+      "source_sha256": "b9559b92626f19a8ff5ca684ba2f085994b95f7e143a6b4dd2cd0e0aa6d3499f",
+      "canonical_before_sha256": "79874670d6dfa039bb41ce425761e23135c04115609af4fb8fe71fe120fb48f5",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/elektromagnetische_vertraeglichkeit.md",
+      "object_id": "sc_f997d7f8d84f",
+      "object_type": "section_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "source_sha256": "3c9f7a1965ee09652f60d55a0be6b0c3dd2b23cf4540ac4fe9edd8c7539be7cb",
+      "canonical_before_sha256": "1de52893d2ee5561b9567170726ea4169903e655509666f8db39f7115d967976",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/experimentelle_studien.md",
+      "object_id": "sc_18fadf1cf0a1",
+      "object_type": "section_article",
+      "source_key": "experimentelle_studien",
+      "source_sha256": "060eb543400c942f1acd08919ea167a5ccd136047b4755f27dc3deaf73036a38",
+      "canonical_before_sha256": "5cc7bdab1d8a770d61af24db5e2f7d786c21ec7abafd789ba1a6c07b31895a72",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/exterritoriale_stationen.md",
+      "object_id": "sc_9444daa32c26",
+      "object_type": "section_article",
+      "source_key": "exterritoriale_stationen",
+      "source_sha256": "73922b9a638f3919dd765d895e6b42e36f9633610eaf5d842668d5362c758374",
+      "canonical_before_sha256": "cd9be3f148011854c19cd516d6c939875b62a5edef69f299e39ac45c5bb9f4c5",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/fm_3.md",
+      "object_id": "sc_ea2b72bf205f",
+      "object_type": "section_article",
+      "source_key": "fm_3",
+      "source_sha256": "addd6098a792350b2f49b31102bf34a5345412bea6c6acc189529db5302f659a",
+      "canonical_before_sha256": "0be9d16a8d6bc26836fa9a8b9ec91eec6096e47d8c22571e82ad5847cffe324c",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/funken_im_ausland.md",
+      "object_id": "sc_105e8d8fb742",
+      "object_type": "section_article",
+      "source_key": "funken_im_ausland",
+      "source_sha256": "81fe1bea31c952071fac0b1af84d7d58a028867f13545349cbd266ae73009f8c",
+      "canonical_before_sha256": "f614d9f7267f257819bfa420f758d77cacd87fff88aa9e7a52c1784358aba305",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/internationale_landeskenner.md",
+      "object_id": "sc_0c91d4f63a9d",
+      "object_type": "section_article",
+      "source_key": "internationale_landeskenner",
+      "source_sha256": "f97c0bc423e8a7dfe2346702165fffe1e18ec9a726befb8ecabaceb21939e962",
+      "canonical_before_sha256": "376d6eda5283bd6f36f46d9df3c8761ca6621ea2739e7f7eae873b765b7f73c9",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/linkstrecken.md",
+      "object_id": "sc_cab080e35968",
+      "object_type": "section_article",
+      "source_key": "linkstrecken",
+      "source_sha256": "338cd16dcffe512277b50047103cee9ead4ad192faf2b99dad3faf4485425320",
+      "canonical_before_sha256": "084b974a0baf4489ff6116ad30f3539a8e31d59d2b9afbb02ce00a7f7cb8fc2b",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/morsetelegrafie.md",
+      "object_id": "sc_b8fdbf4429bc",
+      "object_type": "section_article",
+      "source_key": "morsetelegrafie",
+      "source_sha256": "e539f9741ae919bea4c23eb9edea1cde43e24fd30458bc3a85f9f87a9a2f4daa",
+      "canonical_before_sha256": "d2affaa9554d032799b568d9b41670c5e7058793b6904c98269c0206a3624ea7",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/netzgeraet_1.md",
+      "object_id": "sc_e2401fb6ada2",
+      "object_type": "section_article",
+      "source_key": "netzgeraet_1",
+      "source_sha256": "3474f29f3e269694b516ed0c8ec7eaa19ac6636fa05c09de60e2178fb32de326",
+      "canonical_before_sha256": "c03fcc2f076e8c7ec87b8f1a7d43f79205e863da2092fbe55dab2eee2fc301f0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/paketvermittelte_netzwerke.md",
+      "object_id": "sc_9fc65469be92",
+      "object_type": "section_article",
+      "source_key": "paketvermittelte_netzwerke",
+      "source_sha256": "208247befa8c023f0bb5e0b8e6b6b598b8392fdd1a53a85a3fc6372ed29f5542",
+      "canonical_before_sha256": "16d68c0a32f160ad6c5e32d47763b9db0cf7a10388d697121e6dd17e55236493",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/primaerer_sekundaerer_funkdienst.md",
+      "object_id": "sc_c4ed2daa817d",
+      "object_type": "section_article",
+      "source_key": "primaerer_sekundaerer_funkdienst",
+      "source_sha256": "5f95229d7628d8d6c7af8483d87b32611bdf7ee242181bb24a16d7cf0c0e02cd",
+      "canonical_before_sha256": "bded28cb6e5f8e193add518b4ad58f183c9e69fb73fd1dd47a82b35f9fd83981",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/qsl_karten.md",
+      "object_id": "sc_50a407d84c1d",
+      "object_type": "section_article",
+      "source_key": "qsl_karten",
+      "source_sha256": "2137bba432fbf0cfd0a40991243fdb4b85017b8528701a2c2d1ccba552b27252",
+      "canonical_before_sha256": "5900a4c4a0d625af6f824ad1bc0e21afe52566e42e9841b856b5e39c7702733d",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/recht_zum_selbstbau.md",
+      "object_id": "sc_1188e80863d0",
+      "object_type": "section_article",
+      "source_key": "recht_zum_selbstbau",
+      "source_sha256": "dbd14fa5c45f45abc90da44a80e236f9db7e36fb5209c8612f38b52ee877776d",
+      "canonical_before_sha256": "6504e45bdb87ac8e150b56b1b071fe995371599a62189e39df9cf460c8a38db5",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/reihe_parallel_kondensator.md",
+      "object_id": "sc_e0d436170f7a",
+      "object_type": "section_article",
+      "source_key": "reihe_parallel_kondensator",
+      "source_sha256": "6410937496c8a1803ca78241dbb2cff827e4e368c13a377a5cf423e0f96eae60",
+      "canonical_before_sha256": "6410937496c8a1803ca78241dbb2cff827e4e368c13a377a5cf423e0f96eae60",
+      "action": "already_identical_to_source"
+    },
+    {
+      "source_path": "contents/sections/satelliten.md",
+      "object_id": "sc_0d4fae529847",
+      "object_type": "section_article",
+      "source_key": "satelliten",
+      "source_sha256": "096bb4f0f410b21b4e15bb6733c0740d8dfda25ded3d7cde089d6553717ca608",
+      "canonical_before_sha256": "0efa9ebe0554c27c024208d44d8c6866abf6dbc298bfd4b90492c847049f4515",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/satelliten_2.md",
+      "object_id": "sc_0c04e7b7b366",
+      "object_type": "section_article",
+      "source_key": "satelliten_2",
+      "source_sha256": "33c15ddf486f7cd60dbb07a8e844c16251af1a53028b1b4e370a1355f5bb4f2a",
+      "canonical_before_sha256": "7a4b58e61afde7cdd45e11a7cea2e8cd4b55bdb4dfbb8420ef506172016b481e",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/schwingkreis_1.md",
+      "object_id": "sc_45030c1f2c56",
+      "object_type": "section_article",
+      "source_key": "schwingkreis_1",
+      "source_sha256": "cc1fcb6ebb3407a110e6834df752d4460ea47fa2d958cbc56fe3f88f8c7f86a1",
+      "canonical_before_sha256": "f0886f396639e3de05e7c5d75f44f17c50e9f075fc939ddc940d385cb9d45c8f",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/sicherungen.md",
+      "object_id": "sc_1503fd364f40",
+      "object_type": "section_article",
+      "source_key": "sicherungen",
+      "source_sha256": "0aa5ea1c6c326a6c79e6b8d6d4e807a871b7a7058b78131e53f6b0785cb778b2",
+      "canonical_before_sha256": "d52690465a9f5433a307886219b077810ffb892a8d94cb1d39c9b886539f12fc",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/spitze_effektiv_wert.md",
+      "object_id": "sc_c73fdf0c8268",
+      "object_type": "section_article",
+      "source_key": "spitze_effektiv_wert",
+      "source_sha256": "c7821cc7cd41c16cb5e9a7d22d24a1679c053fea6cdca42bb3a4112dfb7fcfb6",
+      "canonical_before_sha256": "142d4fe6aa16430647f7cbbdcdd0313022b3fb64e4be6314b19254c77e236639",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/sprachsignale.md",
+      "object_id": "sc_7eab3bcc63c6",
+      "object_type": "section_article",
+      "source_key": "sprachsignale",
+      "source_sha256": "021f73d5dead624170c6086ece2679612cc356fbc5dc92c1b4869943639215e4",
+      "canonical_before_sha256": "9a21caa8fe91d46fac3aa1132f31d4e2bf0781d1db17ab73bbf83683c4edfe2f",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/stoerungen_elektronischer_geraete_1.md",
+      "object_id": "sc_061dabd90ec9",
+      "object_type": "section_article",
+      "source_key": "stoerungen_elektronischer_geraete_1",
+      "source_sha256": "68b0972bb5202cac6af63b71c768554f0623b1be584b32e9c26c8e35f740e0e6",
+      "canonical_before_sha256": "bb11ca664cc3a397a0abdf410de9d6a9bffb1df8daebe8783fadc8f18675b25b",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/transistor_1.md",
+      "object_id": "sc_c7ea04be7c1c",
+      "object_type": "section_article",
+      "source_key": "transistor_1",
+      "source_sha256": "834365353e882a1d3d0cbf6f13d5cc5089b9bd2dfdba3b015ac6621fe317ccae",
+      "canonical_before_sha256": "cf0c08e5a9cf29651ecab878ed00ec5848629ec6a1d7a19209706a26b870d119",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/transverter_2.md",
+      "object_id": "sc_fee62951ffce",
+      "object_type": "section_article",
+      "source_key": "transverter_2",
+      "source_sha256": "3c1c693d6adff9e010b46d5406521e537ec2cb77b57f8975a7a63a8241995820",
+      "canonical_before_sha256": "865d640d783ff2bd9c71467d2cc39dc810d4c949bb61d5f5c4739007b1f292eb",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/ueberlagerungsempfaenger_einfachsuper_1.md",
+      "object_id": "sc_797351326ad0",
+      "object_type": "section_article",
+      "source_key": "ueberlagerungsempfaenger_einfachsuper_1",
+      "source_sha256": "3a596c1c11c6765291203dd02e23f875234fa744fa79bbfe3f172bc610ba88cd",
+      "canonical_before_sha256": "f2896fe8a1469e353153bbb50249487a11486613b059ef8870aa890d48e981eb",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/unerwuenschte_aussendungen_1.md",
+      "object_id": "sc_09e3efe1f021",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "source_sha256": "d1377030397440296f5e0a4249225fbf219cfda8b8a4bcdb69326b9fd2951d2c",
+      "canonical_before_sha256": "fad7ce68207dda0753dcfcadb502c4c461c5cf0dd1554265908303a547def195",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/sections/unerwuenschte_aussendungen_3.md",
+      "object_id": "sc_40ae517fd9a2",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_3",
+      "source_sha256": "f1a0db561d434289686fb8a66bd206e8153c8bb71823e10df7dae3a6cc08eefb",
+      "canonical_before_sha256": "9d260e7c6b64619bb4f8d42049207c9f3a9d6db56cc0e7064f16083f06d70e76",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/bandbreite.md",
+      "object_id": "sl_a2ba6f1e7d4d",
+      "object_type": "slide_article",
+      "source_key": "bandbreite",
+      "source_sha256": "e5c76c113347aae042127688229a21625bb4bc6ef459881c9cb4cfeedfe382d1",
+      "canonical_before_sha256": "8950e830011f4c5098e67b9d71f4bbb6e0cb370d95c8f5eefd9b2a4706823d4a",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/batterien_und_akkus.md",
+      "object_id": "sl_bb865457964e",
+      "object_type": "slide_article",
+      "source_key": "batterien_und_akkus",
+      "source_sha256": "a16c97f4d1b6ae48c58d5f2c31e7d2be852d74d2d3a9ff30675a1c8c76e53346",
+      "canonical_before_sha256": "2360690a2822c9c53af957ebfb75fec8a7396680eea90e5ead38c5a90746e1c1",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/binaer.md",
+      "object_id": "sl_3fc1e94e6b83",
+      "object_type": "slide_article",
+      "source_key": "binaer",
+      "source_sha256": "5160dae090d55825aec6e04f5af8ebdf465151824f963d7cedf292c43f47325e",
+      "canonical_before_sha256": "d7584411c9be55d0e28507a87ceb500c668067933b22bf7f8d1ea2214cb943cc",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/digital_voice.md",
+      "object_id": "sl_22f0aee888b5",
+      "object_type": "slide_article",
+      "source_key": "digital_voice",
+      "source_sha256": "6a1eda0eee01590f0d792374d872586488b20629b2add4544289e39704aa8f01",
+      "canonical_before_sha256": "e9c9f528dc00a0f23326928740dc597901fe6b61c2fa9a882a7f75f15ad0ea31",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/diode_1.md",
+      "object_id": "sl_cd811d3f78a1",
+      "object_type": "slide_article",
+      "source_key": "diode_1",
+      "source_sha256": "b75d811605568ed573d94b6d6df083d67c4dfe1ee79bfa28b41579f36514d5b1",
+      "canonical_before_sha256": "7eaa8bbafcaa908160fb846374d8f36d150511e253654211f54407f6449acf1d",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/dummy_load_2.md",
+      "object_id": "sl_fe3d7ff9a429",
+      "object_type": "slide_article",
+      "source_key": "dummy_load_2",
+      "source_sha256": "c6a5ecfdff0098edb3ad03a67b2b5bf521014382bffa64dec8cd7041ff893fed",
+      "canonical_before_sha256": "33097978146aeed41908a71cfa19e59a4b8591e2731073d6cb67b60794efe5e0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/elektromagnetische_vertraeglichkeit.md",
+      "object_id": "sl_d3801b9b3f97",
+      "object_type": "slide_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "source_sha256": "49390a611851507a41755c8eb40b88ab2b54d13ac78d42ea11951c9dfecff6e9",
+      "canonical_before_sha256": "f03e14eac30d1f4394fed3888b4338bdd11b125bfe3e0b92f7d2c644900717b3",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/experimentelle_studien.md",
+      "object_id": "sl_0cf718c00e2a",
+      "object_type": "slide_article",
+      "source_key": "experimentelle_studien",
+      "source_sha256": "df3c06152b5e8bd710a86d7c7bde8382e68add8f188b2fc73ba8df5bff18a2d1",
+      "canonical_before_sha256": "ced5a0a9169c0dda88a14da1c6ff490e1689c06d62dab4414af5656c621cb522",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/exterritoriale_stationen.md",
+      "object_id": "sl_936662286287",
+      "object_type": "slide_article",
+      "source_key": "exterritoriale_stationen",
+      "source_sha256": "5775d08d0a86bb3aab18dd7bb668e0198a122fb1c9e6545678bd5bc5a3848739",
+      "canonical_before_sha256": "ab9ec51809b5f5e611dcbc4e908cd047e01c953223bea9f5af5010263dca12df",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/fm_3.md",
+      "object_id": "sl_06514b6b77bb",
+      "object_type": "slide_article",
+      "source_key": "fm_3",
+      "source_sha256": "f9a17435ef39e9d4d19643a1223c7e86feae1e40f1f1c1e3630adb02343dd98a",
+      "canonical_before_sha256": "c03f0eaaea5b60f10799ab50d9c763b9f809ee6363511ad4b8270055e5b84248",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/funken_im_ausland.md",
+      "object_id": "sl_04458f3f405d",
+      "object_type": "slide_article",
+      "source_key": "funken_im_ausland",
+      "source_sha256": "1917ef5f49fa726ab71affcb5d03073684a1779d8ad26ca46b89a5f41941ca2e",
+      "canonical_before_sha256": "66edcfdce0f107941060ea2be4b753935ed6085515b650d452416f7c3c05b06f",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/internationale_landeskenner.md",
+      "object_id": "sl_a514bfc28558",
+      "object_type": "slide_article",
+      "source_key": "internationale_landeskenner",
+      "source_sha256": "aa783bcf7b1e994cc190a5550a025b5bd79ce27ad202c5679a5216df70d6ffd1",
+      "canonical_before_sha256": "16a58662f383f8535c2a0a5aae9a7f342076ab7f84f8b3f9ad72e9400000c077",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/linkstrecken.md",
+      "object_id": "sl_4af7ceb4b342",
+      "object_type": "slide_article",
+      "source_key": "linkstrecken",
+      "source_sha256": "dd9410be6c093041829135dc25d615867b7b957c179da8c2ffd1788f2283d3bb",
+      "canonical_before_sha256": "6b9e4958328b1104562d8eb9997a41803d677095289f5dfe7f129fc8daa79f3b",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/morsetelegrafie.md",
+      "object_id": "sl_751533fb1c27",
+      "object_type": "slide_article",
+      "source_key": "morsetelegrafie",
+      "source_sha256": "3e116e8fcc24467831f961031758fc2e93b98f56bfd03a09e2cc8cdfe1f35a9b",
+      "canonical_before_sha256": "179f8a3a84bc5dd48d91a0b46c6f906feca1ed56e2604989e53be2f9f96fd4e8",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/paketvermittelte_netzwerke.md",
+      "object_id": "sl_4784837f3a1b",
+      "object_type": "slide_article",
+      "source_key": "paketvermittelte_netzwerke",
+      "source_sha256": "1b1d1d71cce4cf921257404013a0aea2aea84d1e8a0301dbcefca0d1b8ab04ac",
+      "canonical_before_sha256": "f96b152407b9e3e126b1e45e4c9ad7e06cc0d0bebbab9d8b3863be53d0bc41d0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/recht_zum_selbstbau.md",
+      "object_id": "sl_b33d68600d42",
+      "object_type": "slide_article",
+      "source_key": "recht_zum_selbstbau",
+      "source_sha256": "1d5b31cbebfdc9cc5e06323e2c86b4237523b127e34965dd790970743fae44fe",
+      "canonical_before_sha256": "a839d396c55d649add51751c47447ccbd7f845a4514d9b425978cc96196ee44e",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/satelliten.md",
+      "object_id": "sl_263668453346",
+      "object_type": "slide_article",
+      "source_key": "satelliten",
+      "source_sha256": "2caa64b4b60837a99ccddd62314fc45d6fd9f111f9f2ca691790a72b5c3c8905",
+      "canonical_before_sha256": "fa976f7947cc5cc6f5983c363b06daaa89659686f826b6bf7dfb3fa0b15eaa0a",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/satelliten_2.md",
+      "object_id": "sl_b3d77f2d9e31",
+      "object_type": "slide_article",
+      "source_key": "satelliten_2",
+      "source_sha256": "a0129b22975dc5df873df618777e9b55505c0c662d285d3dbb1302b624a7ca81",
+      "canonical_before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/schwingkreis_1.md",
+      "object_id": "sl_b293fb5e01bc",
+      "object_type": "slide_article",
+      "source_key": "schwingkreis_1",
+      "source_sha256": "3c16a1b3ba4746e7c61b6befb3c455f4c03af893b38513b8633659cb56870dac",
+      "canonical_before_sha256": "b7a39581c093626cb0a87062d14dfa50fa4c82b4fed85aee6831008797237e1a",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/sicherungen.md",
+      "object_id": "sl_cba72a5f3a46",
+      "object_type": "slide_article",
+      "source_key": "sicherungen",
+      "source_sha256": "000982332bb0a5b4273a9a9ee0d5c33ec8841e93121c59c9b2c4165c39d72e29",
+      "canonical_before_sha256": "4a5d98bc5087e6ee645404c189d37057024b7a29540d5871f8e0b24e9a7466b1",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/spitze_effektiv_wert.md",
+      "object_id": "sl_b65d815d0e80",
+      "object_type": "slide_article",
+      "source_key": "spitze_effektiv_wert",
+      "source_sha256": "4a98059603e608cc657c6e0c8e6ad3bfc2366c3fe4b4267e746dccaca7620abe",
+      "canonical_before_sha256": "af157c2f97402c34e6a4af6a8983e4e3294d8f160cad7bafc5d64a7fb20c16f0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/sprachsignale.md",
+      "object_id": "sl_7beb5fc56e17",
+      "object_type": "slide_article",
+      "source_key": "sprachsignale",
+      "source_sha256": "f519c62ec489062c17e1f251e1b24fd2a9d55b2e2262b6352ef0a5e52ca4c32c",
+      "canonical_before_sha256": "902e28677c0668adc3fdd206baf5bd9c9f3d3dfa0f8129acb23023653f1548ad",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/stoerungen_elektronischer_geraete_1.md",
+      "object_id": "sl_a2a62e447c6b",
+      "object_type": "slide_article",
+      "source_key": "stoerungen_elektronischer_geraete_1",
+      "source_sha256": "12a34c8884ab8ebc5e9a0e14074f6fd8fc75adbe2f17999adc7bdc6e88474f6a",
+      "canonical_before_sha256": "3dcc79d63c07bd4c633eec470fb9a3d1b9b7cc3d5da7e4f1f7c15a22d610c937",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/stoerungen_vermeiden.md",
+      "object_id": "sl_a9f42ab1d02a",
+      "object_type": "slide_article",
+      "source_key": "stoerungen_vermeiden",
+      "source_sha256": "235ddbd518d518ee3b101831996f74536303d211a0e8b33936b95497678cc8fc",
+      "canonical_before_sha256": "2d5f8146c2ee63ef535fb793878a7edfbd5de885f7ff07c81d87da3a990557b7",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/transistor_1.md",
+      "object_id": "sl_b306da233088",
+      "object_type": "slide_article",
+      "source_key": "transistor_1",
+      "source_sha256": "fdeb10a75b4f395a8c64eeef4b1170c7f2468800e207654417d2a9ba12b86833",
+      "canonical_before_sha256": "bbf885787881b79036d11564a8e3dbe8cc558a2e61baab137b698a12bb7e514f",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/transverter_2.md",
+      "object_id": "sl_e4c1a5812476",
+      "object_type": "slide_article",
+      "source_key": "transverter_2",
+      "source_sha256": "1f752c9b6144ee99121502befedc85e5325a5a02affd409ff916cfb28b602fdd",
+      "canonical_before_sha256": "19a04798407c305ad558ed858b95618950d5645e26c419276965652ec0e462e3",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/ueberlagerungsempfaenger_einfachsuper_1.md",
+      "object_id": "sl_08aacf0082a0",
+      "object_type": "slide_article",
+      "source_key": "ueberlagerungsempfaenger_einfachsuper_1",
+      "source_sha256": "c97368598bbf88442527700ce98d3b9d1a1c98efb7371c7b77c9155f76f17664",
+      "canonical_before_sha256": "320b84d251d59582f7178caf15308795e542d063e1bf8f0355b3db4edd6a6204",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/unerwuenschte_aussendungen_1.md",
+      "object_id": "sl_1f8d7c8aec73",
+      "object_type": "slide_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "source_sha256": "ba42d0c1ed3d22cb95532f2f7167e9cf83027faa8650e4475bf6800a5d05c35f",
+      "canonical_before_sha256": "01b37bae672f851cf3bcb5bec62ff1db796f0ce10dacb49c0418d323b7148ad0",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/slides/unerwuenschte_aussendungen_3.md",
+      "object_id": "sl_94ffdf22d6e6",
+      "object_type": "slide_article",
+      "source_key": "unerwuenschte_aussendungen_3",
+      "source_sha256": "420909c6b2116c7278d97adcd5ba57a2bf764bc972ae0de8bd8ffeeacf5456bb",
+      "canonical_before_sha256": "8bfc6fad7fb069112be603dd4dc78f1a4900b502695a56a43e38f41e96cc6bf2",
+      "action": "import_current_source"
+    },
+    {
+      "source_path": "contents/solutions/AF428.md",
+      "object_id": "s_63d4bd39b4f5",
+      "object_type": "solution_article",
+      "source_key": "AF428",
+      "source_sha256": "3527927b56b02d89cc893a7f4fb37186021469210e818ac9eb7cc41313770751",
+      "canonical_before_sha256": "3527927b56b02d89cc893a7f4fb37186021469210e818ac9eb7cc41313770751",
+      "action": "already_identical_to_source"
+    }
+  ]
+}

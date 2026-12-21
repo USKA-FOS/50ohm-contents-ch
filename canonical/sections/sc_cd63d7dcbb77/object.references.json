@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "a_dezibel_leistungsfaktoren",
-    "inline_label": "Wichtige Leistungsfaktoren in $\\unit{\\dB}$",
-    "raw_marker": "[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\\unit{\\dB}$]",
+    "inline_label": "Wichtige Leistungsverhältnisse in $\\unit{\\dB}$",
+    "raw_marker": "[table:a_dezibel_leistungsfaktoren:Wichtige Leistungsverhältnisse in $\\unit{\\dB}$]",
     "relation_type": "embeds_table",
     "sort_order": 2,
     "source_slot_key": "body_markdown",

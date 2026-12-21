@@ -234,17 +234,9 @@
   {
     "annotation_key": null,
     "annotation_type": "morse_marker",
-    "annotation_value": "ß",
-    "raw_marker": "[morse:ß]",
-    "sort_order": 30,
-    "source_slot_key": "body_markdown"
-  },
-  {
-    "annotation_key": null,
-    "annotation_type": "morse_marker",
     "annotation_value": "0",
     "raw_marker": "[morse:0]",
-    "sort_order": 32,
+    "sort_order": 31,
     "source_slot_key": "body_markdown"
   },
   {
@@ -252,7 +244,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "5",
     "raw_marker": "[morse:5]",
-    "sort_order": 33,
+    "sort_order": 32,
     "source_slot_key": "body_markdown"
   },
   {
@@ -260,7 +252,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "/",
     "raw_marker": "[morse:/]",
-    "sort_order": 34,
+    "sort_order": 33,
     "source_slot_key": "body_markdown"
   },
   {
@@ -268,7 +260,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "1",
     "raw_marker": "[morse:1]",
-    "sort_order": 35,
+    "sort_order": 34,
     "source_slot_key": "body_markdown"
   },
   {
@@ -276,7 +268,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "6",
     "raw_marker": "[morse:6]",
-    "sort_order": 36,
+    "sort_order": 35,
     "source_slot_key": "body_markdown"
   },
   {
@@ -284,7 +276,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": ".",
     "raw_marker": "[morse:.]",
-    "sort_order": 37,
+    "sort_order": 36,
     "source_slot_key": "body_markdown"
   },
   {
@@ -292,7 +284,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "2",
     "raw_marker": "[morse:2]",
-    "sort_order": 38,
+    "sort_order": 37,
     "source_slot_key": "body_markdown"
   },
   {
@@ -300,7 +292,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "7",
     "raw_marker": "[morse:7]",
-    "sort_order": 39,
+    "sort_order": 38,
     "source_slot_key": "body_markdown"
   },
   {
@@ -308,7 +300,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": ",",
     "raw_marker": "[morse:,]",
-    "sort_order": 40,
+    "sort_order": 39,
     "source_slot_key": "body_markdown"
   },
   {
@@ -316,7 +308,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "3",
     "raw_marker": "[morse:3]",
-    "sort_order": 41,
+    "sort_order": 40,
     "source_slot_key": "body_markdown"
   },
   {
@@ -324,7 +316,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "8",
     "raw_marker": "[morse:8]",
-    "sort_order": 42,
+    "sort_order": 41,
     "source_slot_key": "body_markdown"
   },
   {
@@ -332,7 +324,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "?",
     "raw_marker": "[morse:?]",
-    "sort_order": 43,
+    "sort_order": 42,
     "source_slot_key": "body_markdown"
   },
   {
@@ -340,7 +332,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "4",
     "raw_marker": "[morse:4]",
-    "sort_order": 44,
+    "sort_order": 43,
     "source_slot_key": "body_markdown"
   },
   {
@@ -348,7 +340,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "9",
     "raw_marker": "[morse:9]",
-    "sort_order": 45,
+    "sort_order": 44,
     "source_slot_key": "body_markdown"
   },
   {
@@ -356,7 +348,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "-",
     "raw_marker": "[morse:-]",
-    "sort_order": 46,
+    "sort_order": 45,
     "source_slot_key": "body_markdown"
   },
   {
@@ -364,7 +356,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "@",
     "raw_marker": "[morse:@]",
-    "sort_order": 47,
+    "sort_order": 46,
     "source_slot_key": "body_markdown"
   },
   {
@@ -372,7 +364,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "BK",
     "raw_marker": "[morse:BK]",
-    "sort_order": 49,
+    "sort_order": 48,
     "source_slot_key": "body_markdown"
   },
   {
@@ -380,7 +372,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "=",
     "raw_marker": "[morse:=]",
-    "sort_order": 50,
+    "sort_order": 49,
     "source_slot_key": "body_markdown"
   },
   {
@@ -388,7 +380,7 @@
     "annotation_type": "morse_marker",
     "annotation_value": "AR",
     "raw_marker": "[morse:AR]",
-    "sort_order": 51,
+    "sort_order": 50,
     "source_slot_key": "body_markdown"
   },
   {
@@ -396,15 +388,15 @@
     "annotation_type": "morse_marker",
     "annotation_value": "SK",
     "raw_marker": "[morse:SK]",
-    "sort_order": 52,
+    "sort_order": 51,
     "source_slot_key": "body_markdown"
   },
   {
     "annotation_key": null,
     "annotation_type": "morse_marker",
-    "annotation_value": "HH",
-    "raw_marker": "[morse:HH]",
-    "sort_order": 53,
+    "annotation_value": "correction",
+    "raw_marker": "[morse:correction]",
+    "sort_order": 52,
     "source_slot_key": "body_markdown"
   }
 ]

@@ -1,54 +1,54 @@
-Cosa può fare un radioamatore che gli altri non possono? Chiunque può acquistare e possedere un ricevitore per il servizio radioamatoriale (receiver) senza alcuna autorizzazione. Anche installare un impianto d'antenna e collegarlo al ricevitore non è un problema, purché si rispettino le norme costruttive. Allo stesso modo, ricevere trasmissioni radioamatoriali è consentito a tutti, senza bisogno di un'autorizzazione per il servizio radioamatoriale!
+Cosa può fare un radioamatore che tutti gli altri non possono fare? Chiunque può acquistare e possedere ricevitori (receiver) per il radioamatoriale senza alcuna autorizzazione. Anche installare un sistema di antenne e collegarlo al ricevitore non è un problema, purché si rispettino le norme edilizie. Allo stesso modo, ascoltare le trasmissioni radioamatoriali è permesso a tutti, senza bisogno di una licenza per il radioamatoriale!
 
-Tuttavia, solo un radioamatore può *possedere* un trasmettitore per il servizio radioamatoriale (transmitter) e *trasmettere* sulle frequenze radioamatoriali.
+Ma solo un radioamatore può *possedere* un trasmettitore (transmitter) per il radioamatoriale e *trasmettere* sulle frequenze radioamatoriali.
 
 <tip>
-Il termine *trasmettitore-ricevitore* [index:trasmettitore-ricevitore] deriva dalle due parole inglesi per trasmettitore (transmitter) e ricevitore (receiver).
+Il termine *trasmettitore-ricevitore* [index:Transceiver] è formato dalle due parole inglesi per trasmettitore (transmitter) e ricevitore (receiver).
 </tip>
 
 ---
 
-Per acquistare un apparecchio radio trasmittente in Svizzera, è necessario essere in possesso di un nominativo. Questo viene rilasciato solo a chi ha superato con successo l'esame per radioamatori. Il certificato di idoneità, ottenuto dopo aver superato l'esame, da solo *non* è sufficiente per acquistare un apparecchio radio. Secondo la legge, non basta nemmeno il nominativo. È necessario dimostrare con la <ricevuta del pagamento della tassa amministrativa per l'anno in corso> di possedere ancora il nominativo. Inoltre, in caso di vendita, deve essere emessa una ricevuta che riporti sia i dati dell'apparecchio che il nome e il nominativo dell'acquirente. Queste regole valgono sia per le vendite commerciali che per quelle private.
+Per acquistare in Svizzera un apparecchio radioamatoriale in grado di trasmettere, bisogna essere in possesso di un nominativo. Questo viene rilasciato solo a chi ha superato con successo l'esame per il radioamatoriale. Il certificato di abilità, che si ottiene dopo aver superato l'esame, da solo *non* è sufficiente per l'acquisto di un apparecchio radio. Per legge, non basta nemmeno il solo nominativo. Bisogna dimostrare, con la <fattura per la tassa di gestione dell'anno in corso>, di essere ancora in possesso di questo nominativo. Inoltre, alla vendita deve sempre essere rilasciata una ricevuta, sulla quale sono registrati sia gli apparecchi, sia il nome e il nominativo dell'acquirente. Queste regole valgono sia nei negozi che nelle vendite private.
 
 <indepth>
-Qui è possibile trovare il testo integrale della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/it#art_7)
+Qui si trova il testo completo della legge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/de#art_7)
 </indepth>
 
 %YPA La domanda dovrebbe essere precisata (apparecchio trasmittente)
 [question:VR001]
-[question:VD102]
+%[question:VD102]
 
 <margin>
-[photo:117:n_erste_schritte_transceiver:Un trasmettitore-ricevitore per il servizio radioamatoriale]
+[photo:117:n_erste_schritte_transceiver:Un trasmettitore-ricevitore (apparecchio radio) per il radioamatoriale]
 </margin>
 
 ---
 
-Andare in trasmissione significa, in pratica, premere il tasto PTT. PTT [index:PTT] è l'abbreviazione di «push to talk», cioè «premi per parlare». Questa funzione consente di commutare un trasmettitore-ricevitore in modalità trasmissione. Normalmente, un trasmettitore-ricevitore si trova in modalità ricezione. Solo premendo e tenendo premuto il tasto PTT si trasmette. Rilasciando il tasto, il trasmettitore-ricevitore torna automaticamente in modalità ricezione. Il tasto PTT è solitamente posizionato sul microfono.
+Trasmettere significa, in pratica, premere il tasto PTT. PTT [index:PTT] è l'abbreviazione di «push to talk», cioè «premere per parlare». Così viene indicata la funzione che mette un trasmettitore-ricevitore in trasmissione. Normalmente, un trasmettitore-ricevitore è inizialmente in modalità ricezione. Solo quando si preme e si tiene premuto il tasto PTT, si trasmette. Dopo aver rilasciato il tasto, il trasmettitore-ricevitore torna in modalità ricezione. Il tasto PTT è solitamente posizionato sul microfono.
 [question:NF108]
 
 <margin>
-[photo:118:n_erste_schritte_ptt:Microfono con tasto PTT (in alto a sinistra)]
+[photo:118:n_erste_schritte_ptt:Microfono palmare con tasto PTT (in alto a sinistra)]
 </margin>
 
 
 ---
 
----
+---  
 
 **Conoscenze matematiche necessarie**
 
-%YPA: In Germania non è necessario riorganizzare le formule (vedi DLFS). La parte sulle conoscenze matematiche di base, o cosa è necessario sapere in matematica, dovrebbe avere una sezione propria. In quella sezione si potrebbe trattare anche la riorganizzazione delle formule (non so se questo viene fatto anche dove il contenuto è trattato). La sezione è stata riscritta per adattarla alle tre domande esistenti.
+%YPA: In DL le formule non devono essere trasformate (vedi DLFS). La parte sulle conoscenze matematiche di base, cioè cosa bisogna sapere in matematica, dovrebbe avere una sezione propria. Lì si potrebbe anche trattare la trasformazione delle formule (non so se questo viene fatto anche dove è rilevante dal punto di vista dei contenuti). La sezione è stata ora riscritta per le 3 domande esistenti.
 
-Questo corso fornisce tutte le conoscenze necessarie per superare l'esame. Tuttavia, presupponiamo alcune nozioni di matematica scolastica.
-Le quattro operazioni fondamentali e le proporzioni devono essere padroneggiate. Con queste competenze è possibile rispondere correttamente alle seguenti domande d'esame.
+Questo corso fornisce tutte le conoscenze necessarie per superare con successo l'esame. Tuttavia, presupponiamo una certa conoscenza della matematica scolastica.
+Bisogna padroneggiare le quattro operazioni fondamentali e la regola del tre. Con queste si possono rispondere correttamente alle seguenti domande d'esame.
 
 [question:NA101]
 [question:NA103]
 [question:NA102]
 
-Successivamente, nel corso, sarà necessario riorganizzare semplici formule. In quel caso, sarà necessario saper manipolare frazioni, radici ed esponenti. Questo verrà spiegato in seguito.
+Più avanti nel corso bisognerà anche trasformare semplici formule. Lì bisognerà saper trasformare frazioni, radici ed esponenti. Ma questo verrà spiegato in quel momento.
 
 <margin>
-*Difficoltà con la matematica?* Su Internet si trovano materiali didattici, ad esempio [qui](https://50ohm.de/tr). Forse persone disponibili nel proprio entourage, nella famiglia, a scuola o durante la formazione possono aiutare.
+*Difficoltà con la matematica?* Su internet si trova materiale di apprendimento, ad esempio [qui](https://50ohm.de/tr). Forse possono aiutare anche persone disponibili tra amici, familiari, a scuola o nel luogo di formazione.
 </margin>

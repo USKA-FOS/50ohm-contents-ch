@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/dummy_load_2.md": "c6a5ecfdff0098edb3ad03a67b2b5bf521014382bffa64dec8cd7041ff893fed"
+      },
+      "revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

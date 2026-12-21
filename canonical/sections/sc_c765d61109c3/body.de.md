@@ -41,6 +41,51 @@ Der IP3 beschreibt somit den extrapolierten Punkt, an dem die Intermodulationspr
 Je höher der IP3 eines Empfängers ist, desto besser ist seine Großsignalfestigkeit. Ein hoher IP3 bedeutet, dass auch starke Nachbarsignale verarbeitet werden können, ohne dass störende Intermodulationsprodukte im gewünschten Empfangsbereich entstehen.
 </indepth>
 
+<indepth>
+
+**Berechnungsbeispiel**
+
+Wenn die Signale $f_1$ und $f_2$ durch eine Nichtlinearität gemischt werden, entstehen durch mathematische Kombinationen (Summen und Differenzen der Vielfachen der Ursprungsfrequenzen nach der obigen Formel $n \cdot f_1 \pm m \cdot f_2$) neue Frequenzprodukte:
+
+*Interpretation der allgemeinen Formel*
+
+- **2. Ordnung:** Produkte wie $f_1 + f_2$, $f_2 - f_1$, $2f_1$ oder $2f_2$ (diese liegen meist weit entfernt von den Grundsignalen und lassen sich leicht herausfiltern).
+
+- **3. Ordnung (IM3):** Produkte wie $2f_1 - f_2$ und $2f_2 - f_1$. Sie liegen sehr nah an den Originalfrequenzen, können kaum herausgefiltert werden und sind die Hauptursache für Störungen in Funk- und Kommunikationssystemen.
+
+- **Höhere Ordnungen:** 5. Ordnung usw. (verlieren typischerweise schnell an Leistung).
+
+**Zahlenbeispiel zu IM3**
+  
+Welche Sendefrequenzen würden ein Intermodulationsproduktsignal in einem auf 146,7 MHz abgestimmten Empfänger verursachen, wenn eine nahegelegene Station ("Störsender") auf 146,52 MHz sendet?
+
+**Lösungsweg:**
+Gesucht sind die beiden Frequenzen, die zusammen mit der Störsenderfrequenz ein Mischprodukt 3. Ordnung ergeben, welches auf die Empfangsfrequenz trifft.
+
+1. Kombination
+$f_{\mathrm{IM3}} = 2f_1 - f_2$
+
+$146{,}700=2\cdot146{,}520-f_2$
+$f_2=146{,}340\mathrm{MHz}$
+
+2. Kombination
+$f_{\mathrm{IM3}} = 2f_2 - f_1$
+
+$146{,}700=2f_2-146{,}520$
+$f_2=146{,}610\mathrm{MHz}$
+
+Das entstandene, unerwünschte Intermodulationsprodukt muss auf die Empfangsfrequenz fallen,
+sonst würde es ja nicht stören. Oder anders gesagt: Welche (zwei) Frequenzen ergeben zusammen mit dem Störsendersignal ein Intermodulationsprodukt 3. Ordnung, welches genau auf die Empfangsfrequenz zu liegen kommt.
+</indepth>
+
+<unit>
+Abkürzungen
+  
+- IM3 bezeichnet Intermodulationsprodukte 3. Ordnung
+
+- IP3 bezeichnet den Interceptpunkt, wenn man die Kurve in der Abbildung [ref:a_zweitontest] extrapoliert. Der IP3 ist ein Maß für die Großsignalfestigkeit eine Empfängers.
+</unit>
+
 [question:AF221]
 
 Um das Entstehen von unerwünschten Mischprodukten im Empfängereingang durch starke Signale zu verringern kann ein schaltbares Dämpfungsglied (Attenuator) am Empfängereingang vorgeschaltet werden. Hierdurch werden Intermodulationsprodukte sowie Kreuzmodulation im Empfänger verringert. Das Nutzsignal wird hierbei nur um den Faktor des Dämpfungsgliedes reduziert - störende Mischprodukte werden jedoch aufgrund der mathematischen Gegebenheiten beim Mischprozess um den Faktor $\num{3}$ (3. Ordnung) in $\unit{\dB}$ abgeschwächt. Beispielsweise reduziert ein $\qty{10}{\dB}$ Dämpfungsglied das Nutzsignal nur um $\qty{10}{\dB}$ während unerwünschte Mischprodukte bereits um $\qty{30}{\dB}$ gedämpft werden.

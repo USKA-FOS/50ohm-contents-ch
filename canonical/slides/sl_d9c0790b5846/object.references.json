@@ -9,5 +9,16 @@
     "target_id_system": "photo_id",
     "target_id_value": "329",
     "target_object_type": "photo"
+  },
+  {
+    "inline_alias": "hb_team",
+    "inline_label": "Symbolbild 50ohm.ch-Team",
+    "raw_marker": "[photo:1009:hb_team:Symbolbild 50ohm.ch-Team]",
+    "relation_type": "embeds_photo",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "photo_id",
+    "target_id_value": "1009",
+    "target_object_type": "photo"
   }
 ]

@@ -2,12 +2,56 @@
   {
     "inline_alias": null,
     "inline_label": null,
+    "raw_marker": "[question:NA206]",
+    "relation_type": "references_question",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "NA206",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
     "raw_marker": "[question:NA207]",
     "relation_type": "references_question",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "NA207",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": "n_frequenz_einheitenvorzeichen",
+    "inline_label": "Kurzschreibweise für große Frequenzen",
+    "raw_marker": "[table:n_frequenz_einheitenvorzeichen:Kurzschreibweise für große Frequenzen]",
+    "relation_type": "embeds_table",
+    "sort_order": 3,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "table_id",
+    "target_id_value": "n_frequenz_einheitenvorzeichen",
+    "target_object_type": "table_object"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:NA212]",
+    "relation_type": "references_question",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "NA212",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VD723]",
+    "relation_type": "references_question",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VD723",
     "target_object_type": "question"
   },
   {
@@ -35,17 +79,6 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:NA212]",
-    "relation_type": "references_question",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "NA212",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
     "raw_marker": "[question:NI301]",
     "relation_type": "references_question",
     "sort_order": 8,
@@ -53,38 +86,5 @@
     "target_id_system": "question_code",
     "target_id_value": "NI301",
     "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:VD723]",
-    "relation_type": "references_question",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "VD723",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:NA206]",
-    "relation_type": "references_question",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "NA206",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": "n_frequenz_einheitenvorzeichen",
-    "inline_label": "Kurzschreibweise für große Frequenzen",
-    "raw_marker": "[table:n_frequenz_einheitenvorzeichen:Kurzschreibweise für große Frequenzen]",
-    "relation_type": "embeds_table",
-    "sort_order": 3,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "table_id",
-    "target_id_value": "n_frequenz_einheitenvorzeichen",
-    "target_object_type": "table_object"
   }
 ]

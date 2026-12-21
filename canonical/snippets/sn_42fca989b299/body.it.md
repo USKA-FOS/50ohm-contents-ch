@@ -1,7 +1,8 @@
-50ohm.de ha lasciato la fase BETA! Vi auguriamo buon apprendimento per le classi N, E e A da parte di tutto il team di 50ohm.de.
+**50ohm.uska.ch è ancora in fase di sviluppo.**
 
-Segnalate errori e feedback relativi alle domande d’esame a [fragenkatalog@darc.de](mailto:fragenkatalog@darc.de), mentre per errori e feedback sulla piattaforma scrivete a [50ohm@darc.de](mailto:50ohm@darc.de).
+La versione in lingua tedesca è attualmente in lavorazione.
+Successivamente seguiranno le versioni francese e italiana.
 
-Vuoi collaborare? Il progetto è disponibile su [GitHub](https://github.com/DARC-e-V/50ohm); anche la nostra app è su [GitHub](https://github.com/DARC-e-V/50ohm-pocket).
+Hai voglia di collaborare? Contattaci pure su [50ohm@uska.ch](mailto:50ohm@uska.ch)
 
-Informazioni per istruttori e dettagli su ulteriori funzionalità pianificate sono disponibili sul sito del [referato AJW](https://www.darc.de/der-club/referate/ajw/ausbildungsunterlagen-n-e-a).
+Segnala errori e feedback a [50ohm@uska.ch](mailto:50ohm@uska.ch).

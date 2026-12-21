@@ -185,6 +185,13 @@ the import manifest. Every later campaign must use the previously accepted
 source revision as its baseline; a dry-run must never silently redefine that
 baseline.
 
+For an applied import, translation and media flags and `translation_object_ids`
+cover only imported changes. Explicitly rejected workbook rows remain in the
+audit with `imported: false`; their initial flags are retained as
+`candidate_translation_required` and `candidate_media_review_required`.
+Pending structure-node IDs likewise cover only approved editions. This prevents
+a preserved local correction from entering the next translation/render scope.
+
 For a deliberately partial import, pass the same repeatable
 `--only-object-id <canonical-object-id>` option to the workbook exporter, the
 dry run, and the apply command. The importer still reads the specified full

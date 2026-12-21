@@ -1,14 +1,14 @@
-La frequenza sull'apparecchio radio viene impostata tramite una manopola o dei tasti. Dal ricevitore si sentono solo le stazioni che trasmettono sulla frequenza impostata. Le stazioni che trasmettono su frequenze più alte o più basse non sono udibili. Se si vuole scoprire se una stazione sta trasmettendo, occorre «scorrere lentamente la banda» e ascoltare con attenzione.
+La frequenza sull'apparecchio radio si imposta tramite una manopola o dei tasti. Dal ricevitore si sentono solo le stazioni che trasmettono sulla frequenza impostata. Le stazioni che trasmettono su frequenze più alte o più basse non sono udibili. Per scoprire se da qualche parte una stazione sta trasmettendo, bisogna «scorrere la banda» lentamente e ascoltare attentamente.
 
-I moderni apparecchi radio, oltre alla visualizzazione della frequenza, offrono anche la rappresentazione dello «spettro di ampiezza» [index:Amplitudenspektrum] e del «waterfall diagram» [index:Wasserfalldiagramm]. In questo modo è possibile riconoscere a colpo d'occhio se sopra o sotto la frequenza impostata ci sono altre stazioni che trasmettono e quanto sono forti. Entrambe le visualizzazioni rappresentano su un asse orizzontale una banda di frequenza. Nelle immagini si tratta di una parte della banda dei $\qty{2}{\meter}$. Al centro di questo asse si trova la frequenza impostata, su cui in questo momento è visibile un forte segnale ricevuto.
+Gli apparecchi radio moderni, oltre alla visualizzazione della frequenza, offrono anche la visualizzazione dello «spettro di ampiezza» [index:Amplitudenspektrum] e del «diagramma a cascata» [index:Wasserfalldiagramm]. Con questi si può vedere a colpo d'occhio se sopra o sotto la frequenza impostata ci sono altre stazioni che trasmettono e quanto sono forti. Entrambe le visualizzazioni rappresentano una banda di frequenza sull'asse orizzontale. Nelle figure si tratta di una porzione della banda dei $\qty{2}{\meter}$. Al centro di questo asse si trova la frequenza impostata, sulla quale qui si vede un forte segnale ricevuto.
 
 <margin>
-[photo:95:n_wasserfall_starke_station:Display di un ICOM IC-9700 con visualizzazione della frequenza, spettro di ampiezza e waterfall diagram. Una stazione forte viene ricevuta.]
+[photo:95:n_wasserfall_starke_station:Display di un ICOM IC-9700 con visualizzazione della frequenza, spettro di ampiezza e diagramma a cascata. Viene ricevuta una stazione forte.]
 </margin>
 
 ---
 
-Nello spettro di ampiezza (Figura [ref:n_wasserfall_amplitudenspektrum]) l'ampiezza mostrata sopra l'asse è tanto più alta quanto più forte è il segnale. Se ci sono stazioni attive, possono essere immediatamente riconosciute nello spettro di ampiezza.
+Nello *spettro di ampiezza* (figura [ref:n_wasserfall_amplitudenspektrum]) l'ampiezza visualizzata sopra l'asse è tanto più alta quanto più forte è un segnale. Se ci sono stazioni attive, si possono riconoscere immediatamente nello spettro di ampiezza.
 
 <margin>
 [photo:135:n_wasserfall_amplitudenspektrum:Display di un ICOM IC-9700. Evidenziato lo spettro di ampiezza]
@@ -16,16 +16,17 @@ Nello spettro di ampiezza (Figura [ref:n_wasserfall_amplitudenspektrum]) l'ampie
 
 ---
 
-Il waterfall diagram (Figura [ref:n_wasserfall_wasserfall]) mostra invece sull'asse verticale l'andamento temporale delle ampiezze del segnale come tono di colore e/o luminosità. Poiché questa visualizzazione – come una cascata – scorre lentamente dall'alto verso il basso, è possibile riconoscere bene quando una Aussendung inizia e quando termina. Più intenso e luminoso è il waterfall, più forte è il segnale.
+Il *diagramma a cascata* (figura [ref:n_wasserfall_wasserfall]), invece, mostra sull'asse verticale l'andamento temporale delle ampiezze del segnale come tonalità di colore e/o luminosità. Poiché questa rappresentazione – come una cascata – scorre lentamente dall'alto verso il basso, si può vedere bene quando inizia un'emissione e quando finisce. Più intenso e luminoso è il diagramma a cascata, più forte è il segnale.
 
 <margin>
-[photo:136:n_wasserfall_wasserfall:Display di un ICOM IC-9700. Evidenziato il waterfall]
+[photo:136:n_wasserfall_wasserfall:Display di un ICOM IC-9700. Evidenziato il diagramma a cascata]
 </margin>
 
 [question:NF104]
 [question:NF105]
 [question:NF106]
 
-Non si deve confondere lo spettro di ampiezza con l'oscillogramma, che abbiamo già conosciuto. Lo spettro di ampiezza mostra sull'asse orizzontale, quindi da sinistra a destra, le ampiezze per diverse frequenze. In questo modo è possibile riconoscere quali componenti hanno le diverse frequenze nel segnale complessivo. Nell'oscillogramma, invece, le ampiezze vengono mostrate in diversi momenti temporali. Da sinistra a destra è visibile l'andamento temporale.
+% Dove abbiamo imparato a conoscere l'oscillogramma? In 2.4 Ampiezza e periodo compare l'oscillogramma. Però non viene spiegato nulla al riguardo.
+Non bisogna confondere lo spettro di ampiezza con l'oscillogramma, che abbiamo già imparato a conoscere. Lo spettro di ampiezza mostra sull'asse orizzontale, cioè da sinistra a destra, le ampiezze per diverse frequenze. Si può quindi vedere quale contributo abbiano le diverse frequenze al segnale complessivo. Nell'oscillogramma, invece, vengono mostrate le ampiezze in diversi istanti di tempo. Da sinistra a destra si vede l'andamento temporale.
 
 [question:NI401]

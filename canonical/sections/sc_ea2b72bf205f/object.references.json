@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "fm_modulation_schaltung",
-    "inline_label": "Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode",
-    "raw_marker": "[picture:155:fm_modulation_schaltung:Einfache Schlatung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]",
+    "inline_label": "Einfache Schaltung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode",
+    "raw_marker": "[picture:155:fm_modulation_schaltung:Einfache Schaltung zur Frequenzmodulation eines Oszillators mit Kapazitätsdiode]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

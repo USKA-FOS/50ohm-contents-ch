@@ -1,0 +1,168 @@
+{
+  "verified_at": "2026-12-08T08:41:49.960015+00:00",
+  "model": {
+    "objects": 2368,
+    "errors": 0,
+    "warnings": 0
+  },
+  "german_payload_changes": [],
+  "source_format_global_summary": {
+    "pairs": 2306,
+    "findings": 82,
+    "errors": 29,
+    "review_signals": 53
+  },
+  "source_format_scope_findings": [
+    {
+      "id": "e6dfe936c5ee95d3",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3484cfa75b1948963243a9efd53de8738536dc712bbfe110a5f3ac3cef2fbc75",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 15,
+      "target_count": 13,
+      "reason": "Counts from intentionally malformed formula examples are not a reliable source-format defect; source commands and prose are preserved.",
+      "disposition": "sandbox_inventory_signal"
+    },
+    {
+      "id": "1a2b584d47e654ca",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3484cfa75b1948963243a9efd53de8738536dc712bbfe110a5f3ac3cef2fbc75",
+      "category": "added_formatting",
+      "severity": "error",
+      "kind": "markdown_list",
+      "source_count": 0,
+      "target_count": 1,
+      "target_spans": [
+        {
+          "kind": "markdown_list",
+          "start": 7583,
+          "end": 7586
+        }
+      ],
+      "reason": "German sandbox contains deliberately unbalanced dollar examples. The numbered paragraph2exists in source and target; the masking scanner hides it only in source.",
+      "disposition": "known_sandbox_math_mask_false_positive"
+    },
+    {
+      "id": "c8c928ac6222a0d0",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.fr.md",
+      "language": "fr",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3484cfa75b1948963243a9efd53de8738536dc712bbfe110a5f3ac3cef2fbc75",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_strong",
+      "source_count": 9,
+      "target_count": 8,
+      "reason": "Counts from intentionally malformed formula examples are not a reliable source-format defect; source commands and prose are preserved.",
+      "disposition": "sandbox_inventory_signal"
+    },
+    {
+      "id": "cb41f959a335f393",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 15,
+      "target_count": 13,
+      "reason": "Counts from intentionally malformed formula examples are not a reliable source-format defect; source commands and prose are preserved.",
+      "disposition": "sandbox_inventory_signal"
+    },
+    {
+      "id": "9e5bf9bf364502aa",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4",
+      "category": "added_formatting",
+      "severity": "error",
+      "kind": "markdown_list",
+      "source_count": 0,
+      "target_count": 1,
+      "target_spans": [
+        {
+          "kind": "markdown_list",
+          "start": 7264,
+          "end": 7267
+        }
+      ],
+      "reason": "German sandbox contains deliberately unbalanced dollar examples. The numbered paragraph2exists in source and target; the masking scanner hides it only in source.",
+      "disposition": "known_sandbox_math_mask_false_positive"
+    },
+    {
+      "id": "0a8b63cb354c010c",
+      "source_file": "sections/sc_0a9323bdb8e4/body.de.md",
+      "target_file": "sections/sc_0a9323bdb8e4/body.it.md",
+      "language": "it",
+      "source_sha256": "094c303370c9498277858c8087d041d143f57851e8f62d2939dc92aff52651ea",
+      "target_sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_strong",
+      "source_count": 9,
+      "target_count": 8,
+      "reason": "Counts from intentionally malformed formula examples are not a reliable source-format defect; source commands and prose are preserved.",
+      "disposition": "sandbox_inventory_signal"
+    },
+    {
+      "id": "4332ee9ba7f2402d",
+      "source_file": "sections/sc_45030c1f2c56/body.de.md",
+      "target_file": "sections/sc_45030c1f2c56/body.fr.md",
+      "language": "fr",
+      "source_sha256": "cc1fcb6ebb3407a110e6834df752d4460ea47fa2d958cbc56fe3f88f8c7f86a1",
+      "target_sha256": "4c75ab979dadb6877eaddb74d7c0fc957c9cae288037fd107ebefbea970f66bc",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 21,
+      "target_count": 20,
+      "reason": "German Serienschwingkreis/Reihenschwingkreis share one translated emphasized term; no extra formatting is introduced.",
+      "disposition": "reviewed_equivalent_synonyms_merged"
+    },
+    {
+      "id": "1406c5883a835b3a",
+      "source_file": "sections/sc_45030c1f2c56/body.de.md",
+      "target_file": "sections/sc_45030c1f2c56/body.it.md",
+      "language": "it",
+      "source_sha256": "cc1fcb6ebb3407a110e6834df752d4460ea47fa2d958cbc56fe3f88f8c7f86a1",
+      "target_sha256": "913ff0bfe098f6d2ea26dfc037bc90295a5e71adab4d641346e8690a0e40b8bf",
+      "category": "format_inventory_changed",
+      "severity": "review",
+      "kind": "markdown_emphasis",
+      "source_count": 21,
+      "target_count": 20,
+      "reason": "German Serienschwingkreis/Reihenschwingkreis share one translated emphasized term; no extra formatting is introduced.",
+      "disposition": "reviewed_equivalent_synonyms_merged"
+    },
+    {
+      "id": "62b226a1e7e06320",
+      "source_file": "sections/sc_50a407d84c1d/body.de.md",
+      "target_file": "sections/sc_50a407d84c1d/body.it.md",
+      "language": "it",
+      "source_sha256": "2137bba432fbf0cfd0a40991243fdb4b85017b8528701a2c2d1ccba552b27252",
+      "target_sha256": "dd8fd7749746514111fbba50a53164896f8be74c8aa4db87c019189306e03f79",
+      "category": "missing_quotation_marks",
+      "severity": "review",
+      "source_count": 9,
+      "target_count": 8,
+      "reason": "Rufzeichenliste is quoted as a German label; its Italian descriptive equivalent need not retain source-specific word quotation. Real cited messages and UTC rules retain quotations.",
+      "disposition": "localized_German_lexical_label"
+    }
+  ],
+  "unexplained_hard_errors_in_scope": 0,
+  "outside_scope_hard_errors": 27,
+  "canonical_field_verification": "applied-field-verification.json",
+  "glossary_modified": false,
+  "glossary_general_revision_deferred": true
+}

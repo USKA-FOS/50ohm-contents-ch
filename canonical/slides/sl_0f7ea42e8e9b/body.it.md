@@ -1,3 +1,6 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, Frage EB514 eingefügt
+%ARK: Alle Fragen der Webseite sind jetzt enthalten, aber immer noch in unterschiedlicher Reihenfolge
+
 ## Calcolo della potenza
 
 Conosciamo già
@@ -38,13 +41,19 @@ $I = \dfrac{P}{U} = \sqrt{\dfrac{P}{R}}$
 ---
 ## Potenza in tensione alternata
 
-* Con la tensione alternata si deve calcolare con il valore efficace
+* Per le tensioni alternate bisogna calcolare con il valore efficace
 
 ---
 [question:EB503]
 ---
 [question:EB513]
 <note>
-* Nessun calcolo della potenza, ma solo la legge di Ohm
-* Tuttavia, la domanda non trovava posto altrove nella classe E
+* Non è un calcolo di potenza, ma solo la legge di Ohm
+* La domanda però non trovava posto altrove nel corso HB3
 </note>
+
+---
+[question:EB514]
+
+
+

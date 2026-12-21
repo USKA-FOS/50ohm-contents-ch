@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "annotation_key": "Nahfeld",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Nahfeld]",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Fernfeld",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Fernfeld]",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown"
+  }
+]

@@ -30,7 +30,7 @@ Für einzelne Präfixe gibt es Eselsbrücken zum leichteren Merken
 | ES | | Estland |
 | EU | | Belarus |
 | F | Frankreich | Frankreich |
-| G | Großbritannien | Vereintes Königreich |
+| G | Großbritannien | Vereinigtes Königreich |
 [table:n_europaeische_landeskenner_eselsbruecken_1:Europäische Landeskenner und Eselsbrücken]
 
 --- style="font-size: 0.7em;"
@@ -90,36 +90,50 @@ Für einzelne Präfixe gibt es Eselsbrücken zum leichteren Merken
 ---
 [question:BD301]
 ---
-[question:BD314]
+[question:BD319]
 ---
-[question:BD311]
----
-[question:BD304]
----
-[question:BD307]
----
-[question:BD303]
----
-[question:BD305]
----
-[question:BD306]
----
-[question:BD308]
----
-[question:BD310]
+[question:BD320]
 ---
 [question:BD302]
 ---
-[question:BD312]
+[question:BD321]
 ---
-[question:BD313]
+[question:BD322]
 ---
-[question:BD316]
+[question:BD112]
 ---
-[question:BD318]
+[question:BD113]
 ---
-[question:BD317]
+[question:BD314]
 ---
-[question:BD309]
----
-[question:BD315]
+[question:BD307]
+
+% Auswahl und Reihenfolge wie auf der Webseite (HB3YPA). Die folgenden Fragen sind auf der Webseite zum Löschen markiert und hier deaktiviert:
+% ---
+% [question:BD311]
+% ---
+% [question:BD304]
+% ---
+% [question:BD303]
+% ---
+% [question:BD305]
+% ---
+% [question:BD306]
+% ---
+% [question:BD308]
+% ---
+% [question:BD310]
+% ---
+% [question:BD312]
+% ---
+% [question:BD313]
+% ---
+% [question:BD316]
+% ---
+% [question:BD318]
+% ---
+% [question:BD317]
+% ---
+% [question:BD309]
+% ---
+% [question:BD315]

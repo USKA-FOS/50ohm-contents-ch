@@ -67,8 +67,8 @@
   },
   {
     "inline_alias": "n_Bat_Sicherung",
-    "inline_label": "Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus",
-    "raw_marker": "[photo:90:n_Bat_Sicherung:Anschlussbox mit Kfz-Sicherungen und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]",
+    "inline_label": "Anschlussbox mit Autosicherungen (Flachsicherungen) und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus",
+    "raw_marker": "[photo:90:n_Bat_Sicherung:Anschlussbox mit Autosicherungen (Flachsicherungen) und verpolungsgeschützten Ausgängen zum Schutz von leistungsstarken Akkus]",
     "relation_type": "embeds_photo",
     "sort_order": 7,
     "source_slot_key": "body_markdown",

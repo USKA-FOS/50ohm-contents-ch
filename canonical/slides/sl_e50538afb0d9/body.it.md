@@ -1,20 +1,23 @@
+%ARK: Grundhelvetisierung durchgeführt
+%ARK: Alle Fragen der Webseite sind vorhanden, aber nicht in derselben Reihenfolge.
+
 * Materiali che conducono solo in determinate condizioni
-* Presentano proprietà sia dei conduttori che degli isolanti
+* Presentano proprietà sia dei conduttori che dei non conduttori
 * Elementi semiconduttori comuni: silicio o germanio
 
 <note>
-Molto altro su questo argomento nella classe E e A
+Molto di più nel corso HB9
 </note>
 
 ---
 ## Diodo
 
 <left>
-* Componente semiconduttore più semplice: il diodo
-* La corrente può fluire solo in una direzione
+* Componente semiconduttore più semplice: diodo
+* La corrente può fluire attraverso di esso solo in una direzione
 </left>
 <right>
-[photo:204:n_halbleiter_dioden:Simbolo di circuito e forme costruttive dei diodi]
+[photo:204:n_halbleiter_dioden:simbolo di circuito e forme costruttive dei diodi]
 </right>
 
 ---
@@ -26,11 +29,11 @@ Molto altro su questo argomento nella classe E e A
 
 <left>
 * Anodo e catodo
-* Polo positivo sull'anodo e polo negativo sul catodo: *il diodo conduce*
-* Polo positivo sul catodo e polo negativo sull'anodo: *il diodo blocca*
+* Polo positivo all'anodo e polo negativo al catodo: *il diodo conduce*
+* Polo positivo al catodo e polo negativo all'anodo: *il diodo è bloccato*
 </left>
 <right>
-[picture:666:n_halbleiter_diode_merkhilfe:Aiuto mnemonico per il diodo]
+[picture:666:n_halbleiter_diode_merkhilfe:aiuto mnemonico diodo]
 </right>
 
 ---
@@ -52,7 +55,7 @@ Molto altro su questo argomento nella classe E e A
 * Si comporta come un diodo, ma si illumina
 </left>
 <right>
-[photo:205:n_halbleiter_led:Simbolo di circuito e forme costruttive dei LED]
+[photo:205:n_halbleiter_led:simbolo di circuito e forme costruttive dei LED]
 </right>
 
 ---

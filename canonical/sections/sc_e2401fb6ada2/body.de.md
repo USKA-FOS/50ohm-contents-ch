@@ -1,11 +1,11 @@
-Ein Netzgerät wandelt die Wechselspannung von $\qty{230}{\volt}$ aus der Steckdose in eine kleinere Gleichspannung um. Im Amateurfunk verwenden wir häufig Netzgeräte, die an ihrem Ausgang eine Gleichspannung von $\qty{13,8}{\volt}$ bereitstellen, um damit beispielsweise einen Transceiver zu betreiben.
+Ein Netzgerät wandelt die Wechselspannung von $\qty{230}{\volt}$ aus der Steckdose in eine kleinere Gleichspannung um (Abbildung [ref:n_netzgeraet]). Im Amateurfunk verwenden wir häufig Netzgeräte, die an ihrem Ausgang eine Gleichspannung von $\qty{13,8}{\volt}$ bereitstellen, um damit beispielsweise einen Transceiver zu betreiben.
 
 <margin>
 [picture:740:n_netzgeraet:Netzgerät]
 </margin>
 
 <indepth>
-Zur *Kontrolle des Betriebszustands* eines Netzgeräts gibt es beleuchtete Schalter, Kontroll-Leuchtdioden oder beleuchtete Anzeigeinstrumente. Die Anzeigeinstrumente können getrennt die Betriebsspannung in Volt und die aktuell fließenden Stromstärke in Ampere anzeigen. Es gibt auch umschaltbare Digitalanzeigen für diesen Zweck.
+Zur *Kontrolle des Betriebszustands* eines Netzgeräts gibt es beleuchtete Schalter, Kontroll-Leuchtdioden oder beleuchtete Anzeigeinstrumente. Die Anzeigeinstrumente können getrennt die Betriebsspannung in Volt und die aktuell fließende Stromstärke in Ampere anzeigen. Es gibt auch umschaltbare Digitalanzeigen für diesen Zweck.
 </indepth>
 
 [question:ND101]
@@ -17,7 +17,7 @@ Zweipolige Stecker dürfen nur für doppelt schutzisolierte Geräte verwendet we
 
 ---
 Ein Netzgerät wird häufig mit einem **Stecker mit Schutzkontakt** an die Netzsteckdose angeschlossen. In der Schweiz werden dafür Stecksysteme nach
-*SN 441011* verwendet. Bei einer dreipoligen Steckdose sind die drei Anschlüsse für den *Aussenleiter (L)*, den *Neutralleiter (N)* und den *Schutzleiter (PE)* vorgesehen, wie in Abbildung [NE-10.3.2](/50ohm_review_de/NE_netzgeraet_1.html#ref_n_schutzkontakt) zu erkennen ist. Zwischen dem Aussenleiter L und dem Neutralleiter N liegt die Netzspannung von 230 V Wechselspannung an.
+*SN 441011* verwendet. Bei einer dreipoligen Steckdose sind die drei Anschlüsse für den *Aussenleiter (L)*, den *Neutralleiter (N)* und den *Schutzleiter (PE)* vorgesehen, wie in Abbildung [ref:n_schutzkontakt] zu erkennen ist. Zwischen dem Aussenleiter L und dem Neutralleiter N liegt die Netzspannung von 230 V Wechselspannung an.
 
 Der Schutzkontakt des Steckers stellt beim Einstecken die Verbindung zum Schutzleiter PE der Steckdose her. „PE“ ist die Abkürzung für den englischen Begriff „protective earth“, also Schutzleiter bzw. Schutzerdung.
 
@@ -33,13 +33,13 @@ Ist das Netzgerät mit einem leitfähigen Gehäuse und einem Schutzleiteranschlu
 
 ---
 
-Der Ausgang des Netzteils und die Verbindungsleitung zum Transceiver sind zweipolig ausgelegt, damit sich ein geschlossener Stromkreis ergeben kann. Das ist die Voraussetzung dafür, dass der Strom vom Netzgerät zum Transceiver, durch diesen hindurch und wieder zurück zum Netzgerät fließen kann. 
+Der Ausgang des Netzteils und die Verbindungsleitung zum Transceiver sind zweipolig ausgelegt, damit sich ein geschlossener Stromkreis ergeben kann. Das ist die Voraussetzung dafür, dass der Strom vom Netzgerät zum Transceiver, durch diesen hindurch und wieder zurück zum Netzgerät fließen kann (Abbildung [ref:n_Netzgeraet_TRX]). 
 
 <webmargin>
 [picture:680:n_Netzgeraet_TRX:Anschluss von Netzgerät und TRX]
 </webmargin>
 
-Die Ausgangsklemmen für die Gleichspannung sind farbig ausgeführt: Rot steht für Plus und schwarz für Minus. Beim Anschluss der Verbindungsleitung zum Transceiver ist diese Polung unbedingt zu beachten. Ansonsten kann es zum Kurzschluss oder im Extremfall sogar zur Zerstörung des Transceivers kommen. Erst wenn alle Leitungen angeschlossen sind und die Polung kontrolliert wurde, sollte das Netzgerät eingeschaltet werden. 
+Die Ausgangsklemmen für die Gleichspannung sind farbig ausgeführt: Rot steht für Plus und schwarz für Minus. Beim Anschluss der Verbindungsleitung zum Transceiver ist diese Polung unbedingt zu beachten. Ansonsten kann es zum Kurzschluss oder im Extremfall sogar zur Zerstörung des Transceivers kommen. Das Netzgerät soll erst eingeschaltet werden, wenn alle Leitungen angeschlossen sind und die Polung kontrolliert wurde.
 
 [question:ND104]
 [question:ND103]
@@ -49,7 +49,7 @@ Die Ausgangsklemmen für die Gleichspannung sind farbig ausgeführt: Rot steht f
 
 ---
 
-Im Netzgerät und in der Verbindungsleitung zum Transceiver gibt es sogenannte Feinsicherungen. Diese können einen Fehlerfall (Kurzschluss oder Überlastung) erkennen und den Stromfluss unterbrechen. Häufig handelt es sich dabei um Schmelzsicherungen, in denen ein dünner Draht schmilzt, wenn zuviel Strom fließt. Dann ist der Stromkreis nicht mehr geschlossen und es kann kein Strom mehr fließen. Man spricht dann von einer *durchgebrannten Sicherung* oder in der Fachsprache auch von einer *thermischen Abschaltung*.
+Im Netzgerät und in der Verbindungsleitung zum Transceiver gibt es sogenannte Feinsicherungen (Abbildung [ref:n_feinsicherungen]). Diese können einen Fehlerfall (Kurzschluss oder Überlastung) erkennen und den Stromfluss unterbrechen. Häufig handelt es sich dabei um Schmelzsicherungen, in denen ein dünner Draht schmilzt, wenn zu viel Strom fließt. Dann ist der Stromkreis nicht mehr geschlossen und es kann kein Strom mehr fließen. Man spricht dann von einer *durchgebrannten Sicherung* oder in der Fachsprache auch von einer *thermischen Abschaltung*.
 
 <margin>
 [photo:88:n_feinsicherungen:Feinsicherungen]
@@ -59,7 +59,7 @@ Im Netzgerät und in der Verbindungsleitung zum Transceiver gibt es sogenannte F
 *Vertiefung:* Feinsicherungen sind $\qty{5}{\milli\meter} \times \qty{20}{\milli\meter}$ groß und in unterschiedlichen Ausführungen erhältlich. Sie unterscheiden sich nach Stromstärken und Auslösecharakteristiken. Träge Sicherungen werden immer dann eingesetzt, wenn der Einschaltstrom deutlich höher als der Nennstrom ist, z. B. in Netzgeräten. Die Auslösezeit der Sicherung hängt von der Stromstärke und der Dauer des Stromflusses ab. In Tabelle [ref:n_feinsicherung] sind übliche Werte für die Auslösezeit zusammengestellt. Genauere Angaben geben die Hersteller über Kennlinien in ihren Datenblättern an.
 </indepth>
 
-Nachdem eine Schmelzsicherung ausgelöst hat und man die Ursache erkannt und behoben hat, muss man sie austauschen. Defekte Sicherungen dürfen aber nur durch gleichartige ersetzt werden! Dabei ist sowohl auf Stromstärke als auch die sogenannte Auslösecharakteristik zu achten, die angibt, wie schnell eine Sicherung auslöst (flink, mittelträge, träge).
+Nachdem eine Schmelzsicherung ausgelöst hat und man die Ursache erkannt und behoben hat, muss man sie austauschen. Defekte Sicherungen dürfen aber nur durch gleichartige ersetzt werden! Dabei ist sowohl auf Stromstärke als auch auf die sogenannte Auslösecharakteristik zu achten, die angibt, wie schnell eine Sicherung auslöst (flink, mittelträge, träge; siehe Tabelle [ref:n_feinsicherung]).
 
 <webmargin>
 | l: Auslösecharakteristik | l: Kennzeichen | X: Abschaltzeit |

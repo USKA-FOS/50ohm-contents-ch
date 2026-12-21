@@ -1,0 +1,141 @@
+{
+  "kind": "offline_recovery_after_source_format_rejection",
+  "recorded_at": "2026-12-07T20:44:07.348437+00:00",
+  "task_id": "content-it-1e9aae9ec-20261207-deepseek-v3.2-v1",
+  "unit_id": "uytl2LHKtyLUr9h7QRDUp",
+  "object_id": "sc_243eceea1279",
+  "source_key": "binaer",
+  "reviewer": "Codex",
+  "raw_response_file": "ai_responses/response-59-1796675669619491108-attempt-2.json",
+  "raw_response_sha256": "073415dbbd2f30ef501cb3c4d2266360f7aca53a89138e1e2648d187356aa02a",
+  "source_field_sha256": "99cccdc41e681148c1751e2760e960e242e803d8f4987b6d3ecb18b5f91bdcf0",
+  "target_before_sha256": "150151ae44fead282a48c3ed7255b3c8e5f9104fef7c4b398ea31279f9d3ffb4",
+  "target_after_sha256": "cd2aa9e9069581f3b387bee180abff91bb7570a428b802ad22d644d1ac0fb7a2",
+  "changes": [
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        123,
+        133
+      ],
+      "before": "*computer*",
+      "after": "computer"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        279,
+        291
+      ],
+      "before": "*transistor*",
+      "after": "transistor"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        307,
+        319
+      ],
+      "before": "*transistor*",
+      "after": "transistor"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        2534,
+        2539
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        3409,
+        3414
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        3600,
+        3610
+      ],
+      "before": "*computer*",
+      "after": "computer"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        3896,
+        3918
+      ],
+      "before": "*intervallo di valori*",
+      "after": "intervallo di valori"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        3927,
+        3932
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        3992,
+        3997
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        4071,
+        4076
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        4091,
+        4099
+      ],
+      "before": "*doppio*",
+      "after": "doppio"
+    },
+    {
+      "kind": "remove_added_italic_delimiters",
+      "original_span": [
+        4109,
+        4114
+      ],
+      "before": "*bit*",
+      "after": "bit"
+    },
+    {
+      "kind": "restore_source_exact_math_fragment",
+      "before": "$\\qty{64}{\\text{bit}}$",
+      "after": "$\\qty{64}{\\text{Bits}}$",
+      "reason": "German source formula is protected; no localization of its unit text in this recovery."
+    }
+  ],
+  "quotation_normalizations": [],
+  "validation": {
+    "source_format_contract": "passed",
+    "math_spans_in_original_order": "identical_to_German",
+    "numbers_in_original_order": "identical_to_German",
+    "html_tags": "identical_to_German",
+    "darc_reference_identifiers": "identical_to_German"
+  },
+  "scope": "Candidate checkpoint only; canonical unchanged; independent Luna review still required.",
+  "checkpointed_units_before": 209,
+  "provider_calls": 0
+}

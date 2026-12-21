@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/ueberlagerungsempfaenger_einfachsuper_1.md": "3a596c1c11c6765291203dd02e23f875234fa744fa79bbfe3f172bc610ba88cd"
+      },
+      "revision": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

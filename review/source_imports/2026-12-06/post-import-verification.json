@@ -1,0 +1,69 @@
+{
+  "added_files": 59,
+  "canonical_baseline": "bb61575896861a77c5733e31015f4d5a5ec8ff7d",
+  "changed_existing_files": 576,
+  "existing_target_payload_files_changed": [
+    "static_pages/sp_7e18d4441432/body.fr.html",
+    "static_pages/sp_7e18d4441432/body.it.html",
+    "structure/editions/HB/edition.it.json",
+    "structure/editions/HB/edition.fr.json"
+  ],
+  "imported_by_type": {
+    "curriculum_structure": 1,
+    "drawing": 11,
+    "photo": 4,
+    "section_article": 112,
+    "slide_article": 96,
+    "snippet": 1,
+    "solution_article": 5,
+    "static_page": 1
+  },
+  "imported_entries": 231,
+  "new_target_payload_files": [],
+  "preserved_objects": [
+    "dr_027c89feddc8",
+    "dr_031732aa0426",
+    "dr_058ac7499a64",
+    "dr_06b1dc0b86f0",
+    "dr_06d4aa56068c",
+    "dr_0e455aa883b2",
+    "dr_146a01eb3de2",
+    "dr_377d9355b400",
+    "dr_492efcf7212d",
+    "dr_4c2d757adb3f",
+    "dr_5dfc13e95c43",
+    "dr_891459c1602b",
+    "dr_9c4ab0a8c1e2",
+    "dr_9db7520bd29c",
+    "dr_9e96ab1c4f2e",
+    "dr_c498a610c6c4",
+    "dr_f59f1597f9d9",
+    "dr_f6c0f34633f6",
+    "dr_fbb9743f9445",
+    "s_63d4bd39b4f5",
+    "sc_7eab3bcc63c6",
+    "sc_e0d436170f7a",
+    "sc_e2401fb6ada2"
+  ],
+  "remaining_different_objects": 23,
+  "remaining_unapproved_incoming_changes": 0,
+  "removed_files": [],
+  "source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "structure_matches_source": true,
+  "translation_node_ids": [
+    "se_88fde3a6f5c4"
+  ],
+  "translation_object_count": 230,
+  "unmodeled_source_files": [
+    "contents/AJ203.md"
+  ],
+  "validation": {
+    "canonical_root": "/home/jjcarron/proj/50-Ohms/ham-translator/50ohm-contents-ch/canonical",
+    "error_count": 0,
+    "errors": [],
+    "object_count": 2368,
+    "valid": true,
+    "warning_count": 0,
+    "warnings": []
+  }
+}

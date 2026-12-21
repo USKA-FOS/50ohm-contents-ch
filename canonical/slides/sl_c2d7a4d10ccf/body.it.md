@@ -1,19 +1,21 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
 ### Assistenza da parte dei radioamatori
 
-* I radioamatori possono supportare la gestione di una situazione di emergenza trasmettendo messaggi per conto terzi in caso di emergenze e disastri
-* Esiste addirittura un *obbligo di prestare soccorso*: l’omissione di soccorso è punibile ai sensi dell’art. 323c del Codice penale tedesco (StGB)
+* In caso di emergenza o catastrofe, i radioamatori possono supportare la gestione della situazione trasmettendo messaggi per e a terzi.
+* Esiste addirittura un *obbligo di prestare soccorso*: l'omissione di soccorso è punibile secondo l'art. 128 CP – Omissione di soccorso.
 
 ---
 
-### Comportamento in caso di segnalazione di emergenza
+### Comportamento in caso di chiamata di soccorso
 
-* In caso di segnalazione di emergenza, è opportuno ascoltare attentamente e annotare tutte le informazioni importanti
-* A tal fine, sono utili le *5 domande W*:
-  * *Dove* si è verificato l’evento?
-  * *Chi* segnala?
+* In caso di chiamata di soccorso, si dovrebbe prima ascoltare attentamente e annotare tutte le informazioni importanti.
+* In questo sono utili le *5 domande W*:
+  * *Dove* si verifica l'evento?
+  * *Chi* lo segnala?
   * *Cosa* è successo?
   * *Quante* persone sono coinvolte?
-  * *Aspettare* eventuali richieste di chiarimento!
+  * *Attendere* eventuali richieste di chiarimento!
 
 ---
 
@@ -21,10 +23,10 @@
 
 ---
 
-### Presa in carico da parte di un’organizzazione di soccorso
+### Presa in carico da parte di un'organizzazione di soccorso
 
-* Se la segnalazione di emergenza viene risposta da un’organizzazione di soccorso, ci si astiene dall’intervenire per non disturbare il traffico radio
-* Seguire le istruzioni della stazione che ha effettuato la chiamata o di una stazione di coordinamento
+* Se la chiamata di soccorso viene presa in carico da un'organizzazione di soccorso, ci si tiene in disparte per non disturbare il traffico radio.
+* Seguire le istruzioni della stazione che ha lanciato l'allarme o di una centrale operativa.
 
 ---
 
@@ -32,10 +34,10 @@
 
 ---
 
-### Se inizialmente non risponde nessuno
+### Se inizialmente nessuno risponde
 
-* Se nessuna stazione risponde, si risponde alla chiamata e si informa la polizia o la centrale operativa di soccorso
-* Trasmettendo la segnalazione in modo completo e letterale
+* Se nessun'altra stazione radio risponde, si risponde alla chiamata e si informa la polizia o la centrale operativa di soccorso.
+* Trasmettere il messaggio in modo completo e parola per parola.
 
 ---
 
@@ -45,22 +47,21 @@
 
 ### Dopo la segnalazione alle autorità competenti
 
-* Idealmente, si rimane raggiungibili e si forniscono informazioni fino all’arrivo dei soccorsi
+* Idealmente, si rimane raggiungibili e si trasmettono informazioni finché non arriva il soccorso.
 
 ---
-
 [question:BF107]
 
 ---
 
 ### Partecipazione internazionale
 
-* In caso di partecipazione internazionale, si utilizza l’UTC invece dell’ora locale
-  * Ora solare: UTC = CET $-$ 1 ora, quindi CET = UTC + 1 ora
-  * Ora legale: UTC = CEST $-$ 2 ore, quindi CEST = UTC + 2 ore
+* In caso di partecipazione internazionale, si utilizza l'UTC invece dell'ora locale.
+  * Ora solare: UTC = CET $-$ 1 ora, quindi CET = UTC + 1 ora.
+  * Ora legale: UTC = CEST $-$ 2 ore, quindi CEST = UTC + 2 ore.
 
 <note>
-Il Referato per la radioemergenza del DARC fornisce raccomandazioni per l’organizzazione delle comunicazioni di emergenza.
+Il dipartimento per le comunicazioni di emergenza del DARC fornisce raccomandazioni per l'organizzazione delle comunicazioni di emergenza.
 </note>
 
 ---
@@ -69,13 +70,13 @@ Il Referato per la radioemergenza del DARC fornisce raccomandazioni per l’orga
 
 ---
 
-### Segnali di emergenza
+### Segnali di soccorso
 
-* I segnali di emergenza al di fuori del servizio di radioamatore sono SOS e MAYDAY
-  * In radiotelefonia si usa «Mayday», in telegrafia «SOS»
-* Segnali di urgenza e sicurezza: PAN PAN e SÉCURITÉ
-* Questi segnali sono riservati al traffico marittimo e aereo e non possono essere utilizzati nel servizio di radioamatore
-* È comunque possibile trasmettere chiamate di emergenza, ad esempio utilizzando i termini «Notfall» o «Emergency»
+* I segnali di soccorso al di fuori dell'attività radioamatoriale sono SOS e MAYDAY.
+  * In radiotelefonia «Mayday», in telegrafia «SOS».
+* Segnali di urgenza e sicurezza: PAN PAN e SÉCURITÉ.
+* Questi segnali sono riservati alla radio marittima e aeronautica e non possono essere utilizzati nell'attività radioamatoriale.
+* È comunque possibile lanciare chiamate di soccorso, ad esempio con i termini «Notfall» o «Emergency».
 
 ---
 
@@ -87,28 +88,27 @@ Il Referato per la radioemergenza del DARC fornisce raccomandazioni per l’orga
 
 ---
 
-[question:VD105]
+%[question:VD105]
 
----
+%---
 
 [question:BF103]
 
 ---
 
-### Frequenze di emergenza radioamatoriale
+### Frequenze per le comunicazioni di emergenza
 
-L’IARU ha definito le seguenti frequenze di emergenza radioamatoriale nei piani di banda per la regione ITU 1, che devono essere tenute libere per l’uso in caso di emergenza:
+L'IARU ha stabilito per la Regione ITU 1 le seguenti frequenze per le comunicazioni di emergenza nei piani di banda, che devono essere mantenute libere per il traffico di emergenza:
 % TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
-* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
-* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
-* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
-* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
-
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$.
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$.
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$.
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$.
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$.
 
 <note>
-Inoltre, in caso di terremoti, organizzazioni locali comunicano ulteriori frequenze nei «mezzi di comunicazione radioamatoriali».
-</note>
+Inoltre, ad esempio in caso di terremoti, le organizzazioni locali comunicano ulteriori frequenze sui «media radioamatoriali».
+  </note>
 
 ---
 

@@ -12,7 +12,7 @@
 ---
 ## Einstrahlung
 
-* Hochfrequenz gelangt wegen ungenügend geschirmten Gehäuse in die Elektronik
+* Hochfrequenz gelangt wegen eines ungenügend geschirmten Gehäuses in die Elektronik
 * Führt dort zu Störungen
 
 ---
@@ -20,7 +20,7 @@
 ---
 ## Störende Beeinflussung
 
-* Kann trotz gesetzeskonformen Betrieb eines Senders beim Empfänger in Nähe auftreten
+* Kann trotz gesetzeskonformem Betrieb eines Senders beim Empfänger in Nähe auftreten
 * Garagentorsteuerungen oder Funk-Autoschlüssel funktionieren nicht mehr wie gewohnt
 * Störung von LED-Leuchten
 
@@ -35,7 +35,7 @@
 
 * Beim Auftreten von mehreren starken Empfangssignalen
 * Z.B. TV-Sender und starke Amateurfunkstation in der Nachbarschaft
-* Führt zu unerwünschten Oberwellen und deren Mischprodukten
+* Führt zu unerwünschten Harmonischen und deren Mischprodukten
 * Durch Intermodulation werden Phantomsignale hervorgerufen
 
 ---
@@ -45,7 +45,7 @@
 
 * Korrodierte Kontakte (Metall-Oxide) zwischen Metallen bilden Nichtlinearitäten durch Gleichricht-Effekte
 * Unerwünschte Mischprodukte auf der Sende- und Empfangsseite
-* Kann zu Störungen im Fernseh- und Rundfunkempfang führen
+* Kann zu Störungen im Fernseh- und Radioempfang führen
 
 ---
 [question:EJ121]
@@ -57,8 +57,6 @@
 
 ---
 [question:EJ104]
----
-[question:EJ105]
 ---
 ## Übersteuerung
 
@@ -86,17 +84,19 @@
 ## Nachbarschaftshilfe
 
 * Hilfe dem Nachbarn anbieten
-* Nur als letztes Mittel die Behörde einschalten
+* Nur als letztes Mittel das BAKOM einschalten
 
 ---
 [question:EJ124]
+---
+[question:VN004]
 ---
 ## Filter
 
 * Sowohl auf Seite des störenden Geräts als auch auf Seiten des gestörten Geräts einbauen
 * Oberwellenaussendungen unterdrücken
 * Hochpass oder Bandpass auf Empfängerseite 
-* Übersteuerrung wird minimiert
+* Übersteuerung wird minimiert
 
 ---
 [question:EJ116]
@@ -129,11 +129,3 @@
 
 ---
 [question:EJ122]
----
-## Schlechte Empfangsverhältnisse
-
-* Z.B. TV-Zimmerantenne für Empfang
-* Verwendung einer Außenantenne mit entsprechenden Vorfiltern
-
----
-[question:EJ123]

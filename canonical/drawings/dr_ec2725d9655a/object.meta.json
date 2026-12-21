@@ -24,15 +24,15 @@
     },
     "fr": {
       "asset_files": {
-        "tex": "648.fr.tex",
-        "svg": "648.fr.svg"
+        "svg": "648.fr.svg",
+        "tex": "648.fr.tex"
       },
       "review_state": "to_be_reviewed"
     },
     "it": {
       "asset_files": {
-        "tex": "648.it.tex",
-        "svg": "648.it.svg"
+        "svg": "648.it.svg",
+        "tex": "648.it.tex"
       },
       "review_state": "to_be_reviewed"
     }
@@ -57,21 +57,21 @@
         "canonical_file": "648.de.tex",
         "source_path": "contents/drawings/648.tex"
       },
-      "fr.tex": {
-        "canonical_file": "648.fr.tex",
-        "source_path": "contents/drawings/648.tex"
-      },
-      "it.tex": {
-        "canonical_file": "648.it.tex",
-        "source_path": "contents/drawings/648.tex"
-      },
       "fr.svg": {
         "canonical_file": "648.fr.svg",
         "source_path": "contents/drawings/648.svg"
       },
+      "fr.tex": {
+        "canonical_file": "648.fr.tex",
+        "source_path": "contents/drawings/648.tex"
+      },
       "it.svg": {
         "canonical_file": "648.it.svg",
         "source_path": "contents/drawings/648.svg"
+      },
+      "it.tex": {
+        "canonical_file": "648.it.tex",
+        "source_path": "contents/drawings/648.tex"
       }
     },
     "lifecycle": {
@@ -87,11 +87,11 @@
     },
     "source_tracking": {
       "files": {
-        "contents/drawings/648.svg": "72233d7bff5f0a5981c6537bbf0215ed0274ad4fed82455d87ffdf1c54b34103",
-        "contents/drawings/648.tex": "19bf28557b433f917eede16163e4ace7c51446996470409be1587684fe8b08b1",
+        "contents/drawings/648.svg": "a46cca0c3d5b42a1e03bc40cf035710209f97dd5c7408527a30396ecc2fb77b5",
+        "contents/drawings/648.tex": "54b56f25414d258e741851a8a9b91de25eddf122b95f838347b41b6a3c26ccdd",
         "contents/drawings/648.txt": "44a048f75c7ec3df2995972aa7bfd2c715ab26cebf6264f9b824a55f4d99ccc2"
       },
-      "revision": "1b1bc3d6adcdb0bc3ae49ce997414d66cfc1c564",
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
       "status": "active"
     }
   },

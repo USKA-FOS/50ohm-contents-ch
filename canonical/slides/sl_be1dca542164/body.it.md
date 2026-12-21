@@ -1,42 +1,44 @@
+%ARK: Grundhelvetisierung durchgeführt
+
 <left>
-[picture:589:n_dipol:Rappresentazione di un’antenna a dipolo]
+[picture:589:n_dipol:Rappresentazione di un'antenna dipolo]
 </left>
 <right>
-* Forma base dell’antenna
-* Costituita da due parti, solitamente fili o barre metalliche
-* Un conduttore del cavo dell’antenna viene collegato a ciascuna parte
+* Forma base dell'antenna
+* Composta da due parti, solitamente fili o aste metalliche
+* Ogni conduttore del cavo dell'antenna viene collegato a una parte
 </right>
 <note>
-Dipolo (dal greco): bipolo
+Dipolo (greco): bipolo
 </note>
 
 ---
 
 <left>
-* In pratica si utilizza spesso il dipolo a semionda
-* Ha una lunghezza pari a metà della lunghezza d’onda
+* Nella pratica si usa spesso il dipolo a semionda
+* È lungo mezza lunghezza d’onda
 </left>
 <right>
 <fragment>
 Esempio:
 * Lunghezza d’onda di $\qty{10}{\meter}$
-* semionda $\qty{5}{\meter}$
-* Ogni parte del dipolo circa $\qty{2,5}{\meter}$
+* Mezza lunghezza d’onda $\qty{5}{\meter}$
+* Ogni segmento del dipolo circa $\qty{2,5}{\meter}$
 </fragment>
 </right>
 <note>
 * Altre varianti: dipolo a onda intera, dipolo accorciato, dipolo alimentato asimmetricamente (cavo non collegato al centro)
-* Il fattore di velocità viene trattato solo nel corso di classe E
+* Il fattore di velocità verrà trattato più avanti
 </note>
 
 ---
 
 ## Irradiazione
-* Dipolo della lunghezza corretta $\rightarrow$ buona irradiazione/ricezione dell’onda radio
-* A frequenze più alte o più basse funziona sempre peggio
+* Dipolo di lunghezza corretta $\rightarrow$ buona irradiazione/ricezione dell'onda radio
+* Su frequenze più alte o più basse funziona progressivamente peggio
 
 <note>
-Come per gli strumenti musicali: il contrabbasso (corde lunghe) per i toni bassi, il violino (corde corte) per i toni alti. Con le antenne vale lo stesso principio: dipoli lunghi per frequenze basse, dipoli corti per frequenze alte.
+Come negli strumenti: contrabbasso (corde lunghe) per le note basse, violino (corde corte) per le note alte. Con le antenne è lo stesso: dipoli lunghi per le basse frequenze, dipoli corti per le alte frequenze.
 </note>
 
 ---
@@ -45,10 +47,10 @@ Come per gli strumenti musicali: il contrabbasso (corde lunghe) per i toni bassi
 ---
 ## Adattamento
 
-Adattare l’antenna a dipolo alla frequenza desiderata allungando o accorciando entrambe le parti in modo uniforme
+Portare l'antenna dipolo alla frequenza desiderata accorciando o allungando uniformemente
 
-* Frequenza di risonanza troppo alta: allungare entrambe le parti in modo uniforme
-* Frequenza di risonanza troppo bassa: accorciare entrambe le parti in modo uniforme
+* Frequenza di risonanza troppo alta: allungare uniformemente entrambi i lati
+* Frequenza di risonanza troppo bassa: accorciare uniformemente entrambi i lati
 
 ---
 [question:NG304]

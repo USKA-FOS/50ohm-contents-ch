@@ -11,7 +11,7 @@
 
 * Nachdem eine Feinsicherung ausgelöst hat und man die Ursache behoben hat, muss man sie austauschen.
 * Defekte Sicherungen dürfen *nur durch gleichartige ersetzt werden*!
-* Dabei ist sowohl auf *Stromstärke* als auch die *Auslösecharakteristik* zu achten, die angibt, wie schnell eine Sicherung auslöst (flink, mittelträge, träge).
+* Dabei ist sowohl auf *Stromstärke* als auch auf die *Auslösecharakteristik* zu achten, die angibt, wie schnell eine Sicherung auslöst (flink, mittelträge, träge).
 
 ---
 

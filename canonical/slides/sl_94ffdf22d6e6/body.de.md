@@ -44,7 +44,7 @@
 #### Lösungsweg
 * gegeben: $f = \qty{29,5}{\mega\hertz}$
 * gegeben: $n = 3$
-* gegeben: Radiobereich: $\qtyrange{88,5}{108,0}{\mega\hertz}$
+* gegeben: Radiobereich: $\qtyrange{87,5}{108,0}{\mega\hertz}$
 
 <fragment>
 $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
@@ -129,33 +129,27 @@ Oberwellen und Harmonische entstehen immer, wenn sich Abweichungen von der ideal
 
 ---
 
-## Gesetzliche Grenzwerte für Oberwellen und Nebenaussendungen
+## Grenzwerte für Oberwellen und Nebenaussendungen
 
-* Funkamateure müssen Grenzwerte einhalten  
-* Zwei Frequenzbereiche mit unterschiedlichen Anforderungen  
-
-<note>
-Weitere Informationen in der [Verfügung 33](http://50ohm.de/vfg33) von 2007.
-</note>
+* Funkamateure müssen Grenzwerte einhalten
+* Das BAKOM verweist auf die RIR1101, angelehnt an ETSI EN 301 783
+* Zwei Frequenzbereiche mit unterschiedlichen Anforderungen
 
 ---
 
-### HF-Bereich ($\qtyrange{1,7}{35}{\mega\hertz}$)
+### Unter $\qty{30}{\mega\hertz}$
 
-* Dämpfung mindestens $\qty{40}{\dB}$
-* Signalleistung über $\qty{0,25}{\micro\watt}$ relevant
+* Dämpfung mindestens $\qty{50}{\dB}$ gegenüber PEP
+* Sobald die unerwünschte Aussendung $\qty{50}{\micro\watt}$ überschreitet
 
 ---
-
 [question:AJ224]
-
 ---
 
-### VHF/UHF/SHF-Bereich ($\qtyrange{50}{1000}{\mega\hertz}$)
+### $\qtyrange{30}{1000}{\mega\hertz}$
 
-* Dämpfung mindestens $\qty{60}{\dB}$
-* Signalleistung über $\qty{0,25}{\micro\watt}$ relevant
+* Dämpfung mindestens $\qty{70}{\dB}$ gegenüber PEP
+* Sobald die unerwünschte Aussendung $\qty{50}{\micro\watt}$ überschreitet
 
 ---
-
 [question:AJ225]

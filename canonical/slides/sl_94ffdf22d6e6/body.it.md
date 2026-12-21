@@ -1,237 +1,155 @@
-## Emissioni indesiderate causate da prodotti di mescolamento
-
+## Emissioni indesiderate da prodotti di miscelazione
 
 <left>
 [picture:243:a_unerwuenschte_aussendungen_bandpassfilter:Risposta in frequenza di un filtro passa-banda]
 </left>
 <right>
-* Si formano nella preparazione della frequenza dei trasmettitori  
-* I prodotti di mescolamento si generano nei mixer  
+* Si formano nella preparazione di frequenza dei trasmettitori  
+* I prodotti di miscelazione si formano nei miscelatori  
 * I filtri passa-banda sopprimono i segnali indesiderati  
 </right>
-
-
 
 ---
 
 [question:AJ208]
 
-
-
-
 ---
 
 [question:AJ211]
-
-
-
 
 ---
 
 [question:AJ209]
 
-
-
-
-
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ### Armoniche e armoniche superiori
 
-
 <left>
-[picture:868:a_harmonische: Armoniche superiori (OW), armoniche (Harm.) e emissioni parassite (NA)]
+[picture:868:a_harmonische: Armoniche superiori (OW), Armoniche (Harm.) ed emissioni spurie (NA)]
 </left>
 <right>
 * Multipli della frequenza fondamentale di un segnale  
-* Differenza nella definizione e nel conteggio  
+* Differenza nella definizione e nella numerazione  
 * 1ª armonica = frequenza fondamentale  
 * 2ª armonica = 1ª armonica superiore  
 * 3ª armonica = 2ª armonica superiore  
 </right>
-
-
-
+  
 ---
 
 [question:AJ204]
 
-
-
-
 ---
-
-#### Percorso di soluzione
+#### Procedimento di soluzione
 * dato: $f = \qty{29,5}{\mega\hertz}$
 * dato: $n = 3$
-* dato: banda radio: $\qtyrange{88,5}{108,0}{\mega\hertz}$
-
+* dato: Intervallo radio: $\qtyrange{87,5}{108,0}{\mega\hertz}$
 
 <fragment>
 $f \cdot n = \qty{29,5}{\mega\hertz} \cdot 3 = \qty{88,5}{\mega\hertz}$
 </fragment>
 
-
-
-
 ---
 
 [question:AJ203]
 
-
-
 ---
-
-#### Percorso di soluzione
+#### Procedimento di soluzione
 * dato: $f = \qty{7,20}{\mega\hertz}$
 * dato: $n = 4$
-* cercato: 3ª armonica superiore
-
+* richiesto: 3ª armonica superiore
 
 <fragment>
 $f \cdot n = \qty{7,20}{\mega\hertz} \cdot 4 = \qty{28,80}{\mega\hertz}$
 </fragment>
 
-
-
-
 ---
 
 ### Formazione delle armoniche superiori
-
 
 <left>
 [picture:106:a_unerwuenschte_aussendungen_uebersteuerung:Segnale sovraeccitato]
 </left>
 <right>
-* Causa: sovraeccitazione degli stadi amplificatori  
+* Causa: Sovraeccitazione degli stadi amplificatori  
 * La limitazione dei picchi di ampiezza porta a distorsioni  
-* Le armoniche superiori compaiono quando la forma d'onda sinusoidale non è ideale  
+* Le armoniche superiori compaiono quando la forma sinusoidale non è ideale  
 </right>
 
 <note>
-Le armoniche superiori e le armoniche si formano sempre quando si verificano deviazioni dalla curva sinusoidale ideale.
+Le armoniche superiori e le armoniche si formano sempre quando si creano deviazioni dalla curva sinusoidale ideale.
 </note>
-
-
 
 ---
 
 [question:AJ207]
 
-
-
-
 ---
 
 ## Circuiti trappola per la soppressione
 
-
 * Soppressione di singole armoniche superiori o armoniche  
-* Circuito trappola: attenua al massimo una frequenza specifica  
-* Le altre frequenze vengono lasciate passare quasi senza attenuazione  
-
-
-
+* Circuito trappola: Attenua al massimo esattamente una frequenza  
+* Le altre frequenze passano quasi indisturbate  
 
 ---
 
 [question:AJ210]
 
-
-
-
 ---
 
-## Emissioni parassite
+## Emissioni spurie
 
-
-* Si verificano in prossimità del segnale trasmesso  
-* Difficili da sopprimere con i filtri  
-* Causa: sovraeccitazione dell'amplificatore del microfono  
-* Allargano involontariamente il segnale trasmesso (emissione parassita, prodotti secondari, «splatter»)
-
-
-
+* Si verifica in prossimità immediata del segnale di trasmissione  
+* Difficile da sopprimere con filtri  
+* Formazione dovuta a un'amplificazione eccessiva del microfono  
+* Allarga involontariamente il segnale di trasmissione (emissione spuria, prodotti secondari, «splatter»)  
 
 ---
 
 [question:AJ219]
 
-
-
-
 ---
 
-## Disturbi causati da tensione di alimentazione instabile
-
+## Disturbi dovuti a tensione di alimentazione instabile
 
 * Alimentatori scadenti generano tensione di ronzio  
-* Può portare a emissioni in AM  
-* Interferenze in BF influenzano il trasmettitore  
+* Può portare a emissioni AM  
+* Le infiltrazioni BF influenzano il trasmettitore  
 * Particolarmente problematico nei trasmettitori più vecchi  
-
-
-
 
 ---
 
 [question:AJ222]
 
-
-
-
 ---
 
 [question:AJ223]
 
+---
 
+## Valori limite per armoniche superiori ed emissioni spurie
 
+* I radioamatori devono rispettare i valori limite
+* L'UFCOM fa riferimento alla RIR1101, basata sulla ETSI EN 301 783
+* Due intervalli di frequenza con requisiti diversi
 
 ---
 
-## Limiti di legge per armoniche superiori ed emissioni parassite
+### Sotto $\qty{30}{\mega\hertz}$
 
-
-* I radioamatori devono rispettare i limiti di legge  
-* Due bande di frequenza con requisiti diversi  
-
-
-<note>
-Ulteriori informazioni nella [Disposizione 33](http://50ohm.de/vfg33) del 2007.
-</note>
-
-
+* Attenuazione di almeno $\qty{50}{\dB}$ rispetto alla PEP
+* Non appena l'emissione indesiderata supera $\qty{50}{\micro\watt}$
 
 ---
-
-### Banda HF ($\qtyrange{1,7}{35}{\mega\hertz}$)
-
-
-* Attenuazione minima di $\qty{40}{\dB}$
-* Rilevante la potenza del segnale superiore a $\qty{0,25}{\micro\watt}$
-
-
-
-
----
-
 [question:AJ224]
-
-
-
-
 ---
 
-### Banda VHF/UHF/SHF ($\qtyrange{50}{1000}{\mega\hertz}$)
+### $\qtyrange{30}{1000}{\mega\hertz}$
 
-
-* Attenuazione minima di $\qty{60}{\dB}$
-* Rilevante la potenza del segnale superiore a $\qty{0,25}{\micro\watt}$
-
-
-
+* Attenuazione di almeno $\qty{70}{\dB}$ rispetto alla PEP
+* Non appena l'emissione indesiderata supera $\qty{50}{\micro\watt}$
 
 ---
-
 [question:AJ225]

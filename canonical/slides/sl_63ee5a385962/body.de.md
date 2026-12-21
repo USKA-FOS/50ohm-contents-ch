@@ -1,3 +1,4 @@
+% ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
 * Bei der Berechnung nur die Energie berücksichtigen, die an der Antenne ankommt
 * Verluste $a$ durch Kabel, Stecker oder andere Bauteile abziehen
@@ -7,7 +8,7 @@
 ---
 ### ERP
 
-Aus Klasse N bekannt:
+Aus dem HB3-Kurs ist bekannt:
 
 $P_{\mathrm{ERP}} = (P_{\mathrm{Sender}} - P_{\mathrm{Verluste}}) \cdot G_{\mathrm{Antenne}}$
 
@@ -44,12 +45,10 @@ $P_{\mathrm{EIRP}} = P_{\mathrm{Sender}} \cdot 10^{\frac{g_i - a}{\qty{10}{\dB}}
 
 ---
 [question:EG501]
+
 ---
 [question:EG502]
----
-## Ortsfeste Amateurfunkanlage
 
-Eine ortsfeste Amateurfunkanlage ist nach § 9 BEMFV bei der BNetzA anzuzeigen, wenn eine Strahlungsleistung von $\qty{10}{\watt}$ EIRP überschritten wird.
 ---
 [question:EG503]
 --- style="font-size: smaller;"
@@ -94,7 +93,6 @@ Es führen mehrere Wege zum Ziel.  So kann auch mit Logarithmen direkt gerechnet
 Gewinn: $\qty{10}{\dB}$, also auch Faktor $\num{10}$
 </note>
 ---
-[question:EG507]
 
 <note>
 * $\qty{10}{\dB}$ Verlust ist Faktor $\num{10}$, also kommen an der Antenne $\qty{10}{\watt}$ ERP an
@@ -111,7 +109,11 @@ Gewinn: $\qty{10}{\dB}$, also auch Faktor $\num{10}$
 * Ist der Antennengewinn bezogen auf den Dipol angegeben, müssen wir den Gewinn des Dipols noch zusätzlich berücksichtigen, wenn nach der EIRP gefragt ist.
 
 ---
+[question:EG507]
+
+---
 [question:EG508]
+
 ---
 ### Lösungsweg
 

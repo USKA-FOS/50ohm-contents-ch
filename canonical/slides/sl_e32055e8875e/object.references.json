@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "n_Wasserfall0",
-    "inline_label": "Signal eines AM-Rundfunksenders (Sprache / Musik)",
-    "raw_marker": "[picture:716:n_Wasserfall0:Signal eines AM-Rundfunksenders (Sprache / Musik)]",
+    "inline_label": "Signal eines AM-Radiosenders (Sprache / Musik)",
+    "raw_marker": "[picture:716:n_Wasserfall0:Signal eines AM-Radiosenders (Sprache / Musik)]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

@@ -1,24 +1,24 @@
 [
   {
-    "inline_alias": "e_dezibel_leistungsfaktoren",
-    "inline_label": "Wichtige Leistungsfaktoren in $\\unit{\\dB}$",
-    "raw_marker": "[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\\unit{\\dB}$]",
+    "inline_alias": "e_dezibel_leistungsverhältnisse",
+    "inline_label": "Wichtige Leistungsverhältnisse in $\\unit{\\dB}$",
+    "raw_marker": "[table:e_dezibel_leistungsverhältnisse:Wichtige Leistungsverhältnisse in $\\unit{\\dB}$]",
     "relation_type": "embeds_table",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "table_id",
-    "target_id_value": "e_dezibel_leistungsfaktoren",
+    "target_id_value": "e_dezibel_leistungsverhältnisse",
     "target_object_type": "table_object"
   },
   {
-    "inline_alias": "e_dezibel_leistungsfaktoren",
+    "inline_alias": "e_dezibel_leistungsverhältnisse",
     "inline_label": null,
-    "raw_marker": "[ref:e_dezibel_leistungsfaktoren]",
+    "raw_marker": "[ref:e_dezibel_leistungsverhältnisse]",
     "relation_type": "references_embedded_alias",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "inline_alias",
-    "target_id_value": "e_dezibel_leistungsfaktoren",
+    "target_id_value": "e_dezibel_leistungsverhältnisse",
     "target_object_type": null
   },
   {

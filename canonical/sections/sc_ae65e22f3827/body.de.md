@@ -1,15 +1,17 @@
+ [index:Nahfeld] [index:Fernfeld]
+
 Das elektromagnetische Feld einer Antenne lässt sich, wie in Abbildung [ref:a_nahfernfeld] dargestellt, in das *Nahfeld* in unmittelbarer Umgebung der Antenne und das weiter entfernte *Fernfeld* unterteilen. Das Nahfeld wird zusätzlich in das *reaktive Nahfeld* und das *strahlende Nahfeld* gegliedert.
 
-<tip>
-In den [Erläuterungen der Bewertungsverfahren nach BEMFV](https://50ohm.de/bemfv) hat die BNetzA die Begriffe und Verfahren für die Ermittlung der Sicherheitsabstände erläutert.
-[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
-</tip>
+%<tip>
+%In den [Erläuterungen der Bewertungsverfahren nach BEMFV](https://50ohm.de/bemfv) hat die BNetzA die Begriffe und Verfahren für die Ermittlung der %Sicherheitsabstände erläutert.
+%[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
+%</tip>
 
 [picture:1113:a_nahfernfeld:Abstandsdefinitionen für Nahfeld und Fernfeld nach der Bundesnetzagentur (BNetzA).]
 
 ---
 
-Nach der in der Abbildung verwendeten Definition der Bundesnetzagentur (BNetzA) erstreckt sich das reaktive Nahfeld bis zu einem Abstand von
+Nach der Formelsammlung erstreckt sich das reaktive Nahfeld bis zum Beginn des Fernfelds, also in einem Abstand von
 
 $d \le \dfrac{\lambda}{2 \cdot \pi}$
 
@@ -42,7 +44,7 @@ Die unterstrichenen Größen sind komplex und beschreiben neben der Stärke auch
 
 Da die einzelnen Anteile unterschiedlich schnell mit dem Abstand $r$ abnehmen, verändert sich ihr Verhältnis zueinander. Dadurch hängt auch die Phasendifferenz zwischen elektrischer und magnetischer Feldstärke im Nahfeld vom Abstand, von der Richtung und von der Antennenform ab.
 
-Für ein vollständiges Verständnis sind die einzelnen Vektorkomponenten der Feldgleichungen zu betrachten. Diese Zusammenhänge gehen deutlich über die Lerninhalte der Klasse A hinaus und sind für die Prüfung nicht relevant.
+Für ein vollständiges Verständnis sind die einzelnen Vektorkomponenten der Feldgleichungen zu betrachten. Diese Zusammenhänge gehen deutlich über die Lerninhalte für die HB9-Konzession hinaus und sind für die Prüfung nicht relevant.
 </indepth>
 
 Insbesondere im reaktiven Nahfeld können aufgrund der starken, mit zunehmendem Abstand rasch abfallenden elektrischen oder magnetischen Feldanteile, hohe lokale Feldstärken auftreten. Dieser Bereich wird als *reaktiv* bezeichnet, weil ein großer Teil der Feldenergie nicht abgestrahlt wird, sondern zwischen Antenne und Feld hin- und herpendelt. Genau wie bei einem Kondensator (elektrisches Feld) oder einer Spule (magnetisches Feld) wird die im reaktiven Nahfeld gespeicherte Energie nicht verbraucht, sondern phasenverschoben zur Antenne zurückgegeben – dieses Pendeln zwischen Feld und Antenne entspricht dem Blindanteil der Antennenimpedanz, während nur der Wirkanteil (Strahlungswiderstand) tatsächlich abgestrahlte Leistung beschreibt.
@@ -75,13 +77,32 @@ Der Feldwellenwiderstand des freien Raums verknüpft die elektrischen und magnet
 
 [question:AK102]
 
-Diesen Wert müssen wir uns merken, da wir ihn zur Herleitung der Näherungsformel benötigen. 
+Den Wert des Feldwellenwiderstands des freien Raums - näherungsweise $\qty{377}{\ohm}$ - müssen wir uns merken, da wir ihn zur Herleitung einer Näherungsformel benötigen, die im Fernfeld die elektrische und die magnetische Feldstärke miteinander in Beziehung setzt. Daraus leiten wir die Näherungsformel zur Berechnung der elektrischen Feldstärke her. Die elektrische Feldstärke ermöglicht es uns dann, den erforderlichen Sicherheitsabstand abzuschätzen.
+
+---
+
+Die abgestrahlte Leistung verteilt sich im Fernfeld über die Oberfläche einer Kugel mit dem Radius $d$. Da diese $A=4\pi d^2$ beträgt, ergibt sich die Leistungsflussdichte zu
+
+$S = \frac{P_\text{EIRP}}{4\pi d^2}$
+
+Im Fernfeld gilt für die Effektivwerte der elektrischen Feldstärke $E$ und der magnetischen Feldstärke $H$:
+
+$S=E\cdot H=\frac{E^2}{Z_0}$
+
+Dabei ist $Z_0\approx\qty{377}{\ohm}$ der Feldwellenwiderstand des freien Raums. Durch Gleichsetzen und Umstellen erhalten wir:
+
+$E=\frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_\text{EIRP}}}{d}\approx\frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{d}$
 
 Wir fassen zusammen: 
 
-* Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) sowie die Ausbreitungsrichtung senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. Zusätzlich muss der Feldwellenwiderstand dem des freien Raums entsprechen. 
+* Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke (E), der magnetischen Feldstärke (H) sowie die Ausbreitungsrichtung senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. Zusätzlich muss der Feldwellenwiderstand dem des freien Raums entsprechen.
 * Die Grenze zwischen Fernfeld und Nahfeld ist in erster Linie abhängig von der Wellenlänge. Jedoch spielt die Art der verwendeten Antenne und deren Umgebung durchaus eine Rolle. Bei den im Amateurfunk überwiegend verwendeten Drahtantennen (z.B. Dipole) bildet sich das Fernfeld in einem Abstand von etwa $4\cdot\lambda$ aus. 
 
 <margin>
 [picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]
 </margin>
+
+<tip>
+Der Faktor $4\pi$ entsteht durch die Kugeloberfläche, über die sich die abgestrahlte Leistung im Fernfeld verteilt. Die Oberfläche einer Kugel mit dem Radius $d$ beträgt $A=4\pi d^2$.
+</tip>
+

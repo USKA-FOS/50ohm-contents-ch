@@ -2,10 +2,10 @@
 * Einführung eines *Morsealphabets* 1838 durch Samuel Morse, optimiert durch Friedrich Clemens Gerke
 * Morseprüfung lange Zeit Vorschrift für Funkamateure auf Kurzwelle
 * Seit Mitte der 1990er legen Länder fest, ob *Morseprüfung* notwendig ist
-* Erst seit 2003 ist die Morseprüfung in Deutschland freiwillig
+* In der Schweiz ist keine Morseprüfung erforderlich
 
 <note>
-Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese Betriebsart dort benutzt werden möchte.
+Es gibt Länder, in denen weiterhin eine Morseprüfung notwendig ist, wenn man diese Betriebsart dort nutzen möchte.
 </note>
 
 --- style="font-size: 0.7em;"
@@ -19,7 +19,7 @@ Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese 
 | G | [morse:g] | Q | [morse:q] | Ä | [morse:ä] |
 | H | [morse:h] | R | [morse:r] | Ö | [morse:ö] |
 | I | [morse:i] | S | [morse:s] | Ü | [morse:ü] |
-| J | [morse:j] | T | [morse:t] | ẞ | [morse:ß] |
+| J | [morse:j] | T | [morse:t] |  |  |
 [table:n_morsetelegrafie_morsecode_buchstaben:Morsecode (Buchstaben)]
 
 --- style="font-size: 0.7em;"
@@ -38,7 +38,7 @@ Es gibt Länder in denen weiterhin eine Morseprüfung notwendig ist, wenn diese 
 | Trennung innerhalb eines Durchgangs (BT, =) | [morse:=] |
 | Ende des Durchgangs (AR)  | [morse:AR] |
 | Ende der Sendung (SK) | [morse:SK] |
-| Korrektur | [morse:HH] |
+| Fehler, Irrung | [morse:correction] |
 [table:n_morsetelegrafie_morsecode_spezial:Morsecode (besondere Zeichen, Auswahl)]
 
 ---

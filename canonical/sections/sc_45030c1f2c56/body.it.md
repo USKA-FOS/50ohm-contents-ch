@@ -1,181 +1,198 @@
 <margin>
-[picture:1019:e_frequenzabhängiger_widerstand:Dipendenza dalla frequenza di condensatori e bobine rispetto a una resistenza classica]
+[picture:1019:e_frequenzabhängiger_widerstand:Dipendenza dalla frequenza di condensatore e bobina a confronto con una resistenza classica]
 [picture:1020:e_herleitung_tiefpass:Derivazione del circuito passa-basso partendo da un partitore di tensione]
 </margin>
 
-Nei capitoli sui condensatori e sulle bobine abbiamo già appreso che entrambi i componenti hanno una resistenza dipendente dalla frequenza. La figura [ref:e_frequenzabhängiger_widerstand] mostra qualitativamente che la resistenza di una resistenza ohmica è indipendente dalla frequenza, mentre la resistenza di un condensatore diminuisce iperbolicamente all’aumentare della frequenza e la resistenza di una bobina aumenta linearmente all’aumentare della frequenza.Da questi componenti si possono costruire i cosiddetti filtri di frequenza passivi, che ora esamineremo più da vicino. Nella prima parte di questo capitolo ci occupiamo di filtri semplici, ovvero di filtri passa-alto e passa-basso. Con questi filtri è possibile sopprimere le bande di frequenza indesiderate al di sopra o al di sotto di una frequenza di taglio. Nella seconda parte ci dedichiamo poi a filtri più complessi, come ad esempio i filtri passa-banda.
+Nei capitoli sui condensatori e sulle bobine abbiamo già imparato che entrambi i componenti possiedono una resistenza dipendente dalla frequenza. La figura [ref:e_frequenzabhängiger_widerstand] mostra qualitativamente che la resistenza di un resistore ohmico è indipendente dalla frequenza, mentre la resistenza di un condensatore diminuisce iperbolicamente all'aumentare della frequenza e la resistenza di una bobina aumenta linearmente con la frequenza.
 
-Iniziamo con la derivazione di un filtro passa-basso come *circuito RC*. Il punto di partenza, al passo (1), è il circuito di un partitore di tensione, come rappresentato nella figura [ref:e_herleitung_tiefpass], che abbiamo già imparato a conoscere. Ricordiamo che per un partitore di tensione vale la seguente relazione:
+Da questi componenti si possono costruire i cosiddetti filtri di frequenza passivi, che ora esamineremo più da vicino. Nella prima parte di questo capitolo ci occupiamo di filtri semplici, cioè i passa-alto e i passa-basso. Con questi filtri è possibile sopprimere intervalli di frequenza indesiderati al di sopra o al di sotto di una frequenza di taglio. Nella seconda parte ci dedicheremo poi a filtri più complessi, come ad esempio i passa-banda.
+
+Iniziamo con la derivazione di un passa-basso come cosiddetto *circuito RC*. Il punto di partenza è nel passo (1) il circuito di un partitore di tensione, come mostrato nella figura [ref:e_herleitung_tiefpass] e che abbiamo già conosciuto. Ricordiamo che per un partitore di tensione vale quanto segue: 
 
 $\frac{U_1}{U_2} = \frac{R_1}{R_2}$
 
-Questo significa, ad esempio: se la resistenza $R_2$ è doppia rispetto alla resistenza $R_1$, allora anche la tensione $U_2$ sarà doppia rispetto alla tensione $U_1$.
+Ciò significa ad esempio: se la resistenza $R_2$ è doppia rispetto alla resistenza $R_1$, allora anche la tensione $U_2$ è doppia rispetto alla tensione $U_1$.
 
-Al passo (2) sostituiamo la resistenza $R_2$ con il condensatore $C_1$. Successivamente, al passo (3), ridisegniamo il circuito in modo da ottenere la rappresentazione usuale di un filtro passa-basso.
+Nel passo (2) sostituiamo la resistenza $R_2$ con il condensatore $C_1$. Successivamente ridisegniamo il circuito nel passo (3) in modo da ottenere la rappresentazione usuale di un filtro passa-basso.
 
 ---
 
-Riassumendo: un filtro passa-basso non è altro che un partitore di tensione. Pertanto, possiamo analizzarlo allo stesso modo. Nella figura [ref:e_wiederstaende_tiefpass] sono mostrati gli andamenti delle resistenze in funzione della frequenza. Consideriamo inizialmente le basse frequenze: in questo caso la resistenza del condensatore è elevata, quindi all’uscita si ha una tensione elevata. All’aumentare della frequenza, la resistenza del condensatore diminuisce progressivamente e, secondo il principio del partitore di tensione, anche la tensione d’uscita si riduce.
+Concludiamo: un filtro passa-basso inizialmente non è altro che un partitore di tensione. Perciò possiamo considerarlo esattamente in questo modo anche nel seguito. Nella figura [ref:e_wiederstaende_tiefpass] sono rappresentati nuovamente gli andamenti delle resistenze in funzione della frequenza. Consideriamo dapprima le basse frequenze: in questo caso la resistenza del condensatore è grande, cosicché all'uscita è presente un'alta tensione. Se la frequenza aumenta, la resistenza del condensatore diventa progressivamente più piccola e, secondo il principio del partitore di tensione, diminuisce anche la tensione d’uscita.
 
-In questo modo si ottiene l’andamento della tensione mostrato nella figura [ref:e_tiefpass_frequenzgang]. Questo spiega anche l’idea fondamentale del filtro passa-basso: le alte frequenze vengono fortemente attenuate, mentre le basse frequenze attraversano il filtro quasi senza attenuazione. Un esempio di applicazione di un filtro passa-basso è l’utilizzo dopo gli amplificatori di trasmissione per filtrare le armoniche che si generano a causa delle distorsioni.
+In questo modo si ottiene l'andamento della tensione, come mostrato nella figura [ref:e_tiefpass_frequenzgang]. Con ciò è spiegata anche l'idea centrale del filtro passa-basso: le alte frequenze vengono fortemente attenuate, mentre le basse frequenze attraversano il filtro in gran parte indisturbate. Un esempio di applicazione di un filtro passa-basso è l'uso dietro gli amplificatori di trasmissione, per filtrare le armoniche che si presentano a causa delle distorsioni.
 
 <margin>
-[picture:1021:e_wiederstaende_tiefpass:Comportamento qualitativo delle resistenze nel partitore di tensione del filtro passa-basso]
-[picture:1024:e_tiefpass_frequenzgang:Andamento qualitativo della tensione d’uscita $U_\text{A}$ nel filtro passa-basso]
+[picture:1021:e_wiederstaende_tiefpass:Comportamento qualitativo delle resistenze nel partitore di tensione passa-basso]
+[picture:1024:e_tiefpass_frequenzgang:Andamento qualitativo della tensione $U_\text{A}$ al filtro passa-basso]
 </margin>
 
 [question:ED208]
 [question:ED201]
 
 <indepth>
-La *frequenza di taglio* ($f_\text{g}$) di un filtro passa-basso è la frequenza alla quale il segnale di uscita inizia a essere attenuato in modo significativo. Essa segna quindi il confine tra la banda di frequenza che il filtro lascia passare quasi senza attenuazione e quella in cui l’attenuazione aumenta in modo marcato. Formalmente, la frequenza di taglio è definita come il punto in cui la potenza d’uscita scende alla metà della potenza d’ingresso ($\qty{-3}{\dB}$). Poiché la potenza è proporzionale al quadrato della tensione, ciò corrisponde a una diminuzione della tensione d’uscita a circa $\qty{70}{\percent}$ del suo valore originale ($\frac{1}{\sqrt{2}}$). In pratica, la frequenza di taglio viene spesso identificata nel punto in cui la tensione d’uscita diminuisce sensibilmente e la risposta in frequenza inizia a «piegarsi». Al di sotto della frequenza di taglio, le frequenze basse vengono trasmesse quasi invariati, mentre al di sopra di essa le frequenze più alte vengono attenuate progressivamente.
+La *frequenza di taglio* ($f_\text{g}$) di un filtro passa-basso è la frequenza alla quale il segnale di uscita inizia a essere attenuato in modo significativo. Essa segna quindi la transizione tra la banda di frequenza che il filtro lascia passare quasi senza ostacoli e la banda in cui l'attenuazione aumenta notevolmente. Formalmente, la frequenza di taglio è definita come il punto in cui la potenza d’uscita scende alla metà della potenza d’ingresso ($\qty{-3}{\dB}$). Poiché la potenza è proporzionale al quadrato della tensione, ciò corrisponde a una riduzione della tensione d’uscita a circa $\qty{70}{\percent}$ del suo valore originale ($\frac{1}{\sqrt{2}}$). In pratica, la frequenza di taglio viene quindi spesso riconosciuta come il punto in cui la tensione d’uscita diventa significativamente più piccola e la risposta in frequenza inizia a «piegarsi». Al di sotto della frequenza di taglio, le basse frequenze vengono trasmesse quasi inalterate; al di sopra della frequenza di taglio, le alte frequenze vengono progressivamente attenuate.
 </indepth>
 
 ---
 
-In un filtro passa-alto, invece, le frequenze basse vengono fortemente attenuate, mentre quelle alte passano attraverso il filtro quasi senza attenuazione. Questo si ottiene scambiando il condensatore e la resistenza come mostrato nella figura [ref:e_wiederstaende_hochpass]. La risposta in frequenza di un filtro passa-alto è rappresentata qualitativamente in [ref:e_hochpass_frequenzgang]. Un esempio pratico di applicazione di un filtro passa-alto è l’utilizzo in un ricevitore per separare le bande HF da quelle VHF, ad esempio per evitare interferenze causate dall’uso della banda HF su un ricevitore VHF.
+In un filtro passa-alto, invece, le basse frequenze sono fortemente attenuate, mentre le alte frequenze attraversano questo filtro con poca attenuazione. Ciò si ottiene scambiando condensatore e resistenza come mostrato nella figura [ref:e_wiederstaende_hochpass]. La risposta in frequenza di un filtro passa-alto è mostrata qualitativamente nella figura [ref:e_hochpass_frequenzgang]. Un esempio di applicazione di un filtro passa-alto è il suo utilizzo in un diplexer d'antenna, ad esempio per filtrare la gamma delle onde corte prima di un ricevitore VHF/UHF, al fine di evitare interferenze dovute a trasmissioni in onde corte.
+
 <margin>
-[picture:1025:e_wiederstaende_hochpass:Comportamento qualitativo delle resistenze nel partitore di tensione del filtro passa-alto]
-[picture:1022:e_hochpass_frequenzgang:Andamento qualitativo della tensione d’uscita $U_\text{A}$ nel filtro passa-alto]
+[picture:1025:e_wiederstaende_hochpass:Comportamento qualitativo della resistenza nel partitore di tensione passa-alto]
+[picture:1022:e_hochpass_frequenzgang:Andamento qualitativo della tensione $U_\text{A}$ nel filtro passa-alto]
 </margin>
+
 [question:ED211]
 [question:ED202]
 
 ---
 
-I semplici circuiti RC presentano lo svantaggio che i loro fianchi nella zona di transizione sono piuttosto piatti. In un filtro passa-basso RC, la minima impedenza è determinata dalla resistenza $R$. Tuttavia, la resistenza $R$ può essere sostituita da una bobina, che si comporta in modo opposto a un condensatore in termini di risposta in frequenza. È quindi logico combinare bobine e condensatori per realizzare filtri passa-alto e filtri passa-basso.
-Alle *frequenze alte, la impedenza della bobina è elevata*, mentre quella del condensatore è bassa.
-Alle *frequenze basse, la impedenza della bobina è bassa*, mentre quella del condensatore è elevata.
-A seconda del componente su cui viene misurata la tensione d’uscita, si ottiene un filtro passa-alto o un filtro passa-basso. Se si ricorda che la impedenza della bobina $X_\text{L}$ è elevata alle alte frequenze, è possibile identificare rapidamente un circuito come filtro passa-alto o filtro passa-basso osservando su quale componente viene misurata la tensione d’uscita.
+I semplici circuiti RC hanno lo svantaggio che le loro transizioni nella regione limite sono piuttosto piatte. Inoltre, l'impedenza minima di un filtro passa-basso RC è determinata dalla resistenza $R$. Tuttavia, la resistenza $R$ può essere sostituita da una bobina, che si comporta in modo opposto a un condensatore rispetto alla frequenza. Pertanto, è naturale combinare bobine e condensatori per creare filtri passa-alto e passa-basso.
+Alle *alte frequenze la reattanza della bobina è alta*, mentre quella del condensatore è bassa.
+Alle *basse frequenze la reattanza della bobina è bassa*, mentre quella del condensatore è alta.
+A seconda del componente su cui viene misurata la tensione d’uscita, si ottiene un filtro passa-alto o passa-basso. Ricordando che la reattanza della bobina $X_\text{L}$ è alta anche alle alte frequenze, si può identificare rapidamente un circuito come passa-alto o passa-basso osservando su quale componente viene misurata la tensione d’uscita.
+
 <tip>
-Anche nei circuiti con condensatore e bobina vale la seguente regola semplice: se nel ramo superiore del partitore di tensione si trova una *H* dritta – come in *H*ochpass (filtro passa-alto) – allora si tratta di un filtro passa-alto. Se invece nel ramo superiore si trova una resistenza o una bobina, si tratta di un filtro passa-basso.
-[picture:1023:e_hochpass_tipp:Suggerimento per ricordare]
+Anche per i circuiti con condensatore e bobina vale la seguente semplice regola: se nel ramo superiore del partitore di tensione si trova una *H* verticale – come in *H*ochpass (passa-alto), allora si tratta di un filtro passa-alto. Se invece nel ramo superiore si trova una resistenza o una bobina, si tratta di un filtro passa-basso.
+[picture:1023:e_hochpass_tipp:Suggerimento mnemonico]
 </tip>
+
 [question:ED209]
 [question:ED212]
 
 ---
 
-Nelle domande seguenti si tratta di un'applicazione pratica dei nostri filtri. Naturalmente, in un circuito possono essere utilizzati anche più componenti dipendenti dalla frequenza, in modo che la transizione nell'area della frequenza di taglio diventi più ripida. Con il suggerimento fornito, dovresti ora riconoscere facilmente quale circuito viene utilizzato nelle prossime due domande.
+Le seguenti domande riguardano un'applicazione pratica dei nostri filtri. Naturalmente, in un circuito possono essere utilizzati anche più componenti dipendenti dalla frequenza, in modo che la transizione nella regione della frequenza di taglio diventi più ripida. Quali circuiti vengono utilizzati nelle due domande seguenti, con il suggerimento dato, dovresti ora essere in grado di riconoscerli facilmente.
 
 [question:ED210]
-[question:ED213]
+[question:ED213] 
 
-Un altro esempio pratico di concatenazione di induttanze e condensatori come filtro è il diplexer spiegato a margine.
+Un ulteriore esempio pratico di concatenazione di induttori e condensatori come filtro è il diplexer spiegato a margine.
 
 <indepth>
-*Esempio pratico di diplexer:* I filtri passa-basso e passa-alto passivi vengono utilizzati anche nei separatori di frequenza. Nell'esempio sottostante è visibile un circuito per un cosiddetto diplexer per $\qty{2}{\meter}$ e $\qty{70}{\centi\meter}$. Questo può essere utilizzato, ad esempio, per collegare un apparecchio radio $\qty{2}{\meter}$ e uno $\qty{70}{\centi\meter}$ a un'antenna Duoband comune. Viceversa, si potrebbero utilizzare antenne separate per $\qty{2}{\meter}$ e $\qty{70}{\centi\meter}$ con un apparecchio radio VHF Duoband, ad esempio per utilizzare un'antenna omnidirezionale per il traffico diretto in $\qty{2}{\meter}$ e un'antenna direzionale per il traffico di ripetizione in $\qty{70}{\centi\meter}$. 
-Prima dell'uscita $\qty{2}{\meter}$ è visibile un filtro passa-basso, mentre prima dell'uscita $\qty{70}{\centi\meter}$ è presente un filtro passa-alto, ciascuno composto da 5 componenti dipendenti dalla frequenza.
-[picture:939:e_circuit_diplexer:Schema del diplexer $\qty{2}{\meter}$/$\qty{70}{\centi\meter}$]
-[photo:171:e_example_diplexer:Esempio di montaggio]
+*Esempio pratico Diplexer:* I filtri passa-alto e passa-basso passivi sono utilizzati anche nei divisori di frequenza. Nell'esempio sottostante si vede uno schema per un cosiddetto diplexer per $\qty{2}{\meter}$ e $\qty{70}{\centi\meter}$. Questo può essere utilizzato, ad esempio, per collegare un apparecchio radio per $\qty{2}{\meter}$ e uno per $\qty{70}{\centi\meter}$ a un'antenna comune per due bande. Viceversa, si potrebbero anche utilizzare antenne separate per $\qty{2}{\meter}$ e $\qty{70}{\centi\meter}$ su un apparecchio VHF per due bande, per esempio per utilizzare un'antenna omnidirezionale per la comunicazione diretta in $\qty{2}{\meter}$ e un'antenna direzionale per la comunicazione via ripetitore in $\qty{70}{\centi\meter}$.
+Prima dell'uscita per $\qty{2}{\meter}$ si vede un filtro passa-basso, prima dell'uscita per $\qty{70}{\centi\meter}$ un filtro passa-alto - ciascuno combinato da 5 componenti dipendenti dalla frequenza.
+[picture:939:e_circuit_diplexer:Schema circuitale diplexer $\qty{2}{\meter}$/$\qty{70}{\centi\meter}$]
+[photo:171:e_example_diplexer:Esempio di realizzazione]
 </indepth>
 
 <indepth>
 *Due termini simili, ma che significano cose diverse:*
+  
+Un *diplexer* separa o combina diverse gamme di frequenza, come descritto sopra.
 
-Un *diplexer* separa o combina diverse bande di frequenza, come descritto sopra.
-
-Un *duplexer* consente di trasmettere e ricevere contemporaneamente sulla stessa antenna, anche se trasmettitore e ricevitore operano su frequenze vicine tra loro, come ad esempio nei ripetitori FM. In Svizzera, il gruppo UHF HB9UF ([https://www.hb9uf.ch/](https://www.hb9uf.ch/)) gestisce, insieme ad altri operatori, tali stazioni di ripetizione o «repeater», come vengono chiamate nel linguaggio inglese.
+Un *duplexer* consente la trasmissione e la ricezione simultanee sulla stessa antenna, anche se il trasmettitore e il ricevitore operano su frequenze vicine, come nei relè FM. In Svizzera, il [gruppo UHF HB9UF](https://www.hb9uf.ch/), tra gli altri operatori, gestisce tali relè (in inglese *repeater*).
 
 </indepth>
 
 <indepth>
 [photo:320:e_tiefpass_selbstbau:Filtro passa-basso autocostruito]
-I filtri sopra menzionati possono naturalmente essere calcolati e costruiti in modo eccellente per tutte le bande di frequenza. Nella raccolta di formule sono disponibili le formule necessarie, ma esistono anche numerose proposte di costruzione e programmi di calcolo. Le induttanze necessarie possono essere facilmente autoprodotte. A tale scopo, per valori di induttanza piccoli è sufficiente un piccolo stock di filo di rame smaltato da $\qty{0,8}{\milli\meter}$ per bobine aeree stabili. Per valori di induttanza più grandi, ad esempio per le bande delle onde corte, si può utilizzare filo di rame smaltato da $\qty{0,2}{\milli\meter}$ e materiale del nucleo con valori $A_\text{L}$ appropriati, per poter produrre autonomamente i valori corretti in qualsiasi momento. Le dimensioni, il numero di spire e altri parametri necessari possono essere facilmente ottenuti tramite la raccolta di formule, le proposte di costruzione o i programmi di calcolo.
-</indepth>
+I filtri sopra menzionati possono naturalmente essere calcolati e costruiti autonomamente per tutte le gamme di frequenza. Nella raccolta di formule si trovano le formule necessarie, e ovviamente esistono anche molti progetti di costruzione e programmi di calcolo. Le bobine necessarie possono spesso essere facilmente realizzate da soli. Per piccoli valori di induttanza, basta una piccola scorta di filo di rame smaltato da $\qty{0,8}{\milli\meter}$ per bobine ad aria stabili. Per grandi valori di induttanza, ad esempio per le bande delle onde corte, si può utilizzare filo di rame smaltato da $\qty{0,2}{\milli\meter}$ e materiale del nucleo con corrispondenti valori $A_\text{L}$, per poter realizzare in qualsiasi momento i valori corretti. Le dimensioni necessarie, gli avvolgimenti, ecc. si possono generalmente ricavare facilmente anche tramite raccolte di formule, progetti di costruzione o programmi di calcolo.
+</indepth>  
 
 ---
 
-Ora abbiamo imparato a conoscere semplici componenti RC e LC come filtri passa-alto e passa-basso. Tuttavia, con condensatori e bobine è possibile realizzare ulteriori tipi di filtri che vanno oltre i semplici filtri passa-alto e passa-basso. Ora li esamineremo più da vicino nel secondo capitolo, ovvero i cosiddetti *circuiti oscillanti*.
+Ora abbiamo conosciuto semplici reti RC e LC come filtri passa-alto e passa-basso. Tuttavia, da condensatori e bobine si possono realizzare ulteriori tipi di filtri che vanno oltre i semplici passa-alto e passa-basso. Questi li esamineremo più in dettaglio nella seconda parte, ovvero i cosiddetti *circuiti oscillanti*.
+
 <margin>
-[picture:1026:e_rp_schwingkreis:(a) Circuito oscillante in serie (b) Circuito oscillante in parallelo]
+[picture:1026:e_rp_schwingkreis:(a) circuito oscillante serie (b) circuito oscillante parallelo]
 </margin>
-Nei circuiti oscillanti, la bobina e il condensatore vengono disposti in modo tale – a seconda dell’effetto filtrante desiderato – che a una determinata frequenza si verifichi una resistenza particolarmente elevata o particolarmente bassa. In questo modo, le frequenze al di sopra o al di sotto di questa frequenza vengono attenuate o lasciate passare selettivamente.
-La disposizione di bobina e condensatore può avvenire in serie o in parallelo. Si distinguono quindi circuiti oscillanti in serie (a) e circuiti oscillanti in parallelo (b), come illustrato nella figura [ref:e_rp_schwingkreis].
+
+Nei circuiti oscillanti, la bobina e il condensatore – a seconda dell'effetto filtrante desiderato – sono disposti in modo tale che a una determinata frequenza si presenti una resistenza particolarmente alta o particolarmente bassa. Di conseguenza, le frequenze al di sopra o al di sotto di questa frequenza vengono attenuate o lasciate passare in modo mirato.
+
+La disposizione della bobina e del condensatore può avvenire sia in serie che in parallelo. Si distinguono quindi circuiti oscillanti serie (a) e circuiti oscillanti parallelo (b), come mostrato nella figura [ref:e_rp_schwingkreis].
 
 ---
 
-Se si collegano in parallelo una bobina e un condensatore e si applica, ad esempio, un impulso rettangolare a questa disposizione, il circuito entra in oscillazione. Il condensatore carico immagazzina ora energia nel campo elettrico, che si dissipa attraverso la bobina. Il flusso di corrente attraverso la bobina genera un campo magnetico al suo interno, che inizialmente oppone resistenza al flusso di corrente. Non appena il campo magnetico è completamente formato, il condensatore si scarica completamente. L’energia è ora immagazzinata nel campo magnetico della bobina. Tuttavia, poiché il condensatore non può più scaricarsi e mantenere il flusso di corrente, il campo magnetico non può essere mantenuto. Il campo magnetico della bobina si scarica e genera una tensione in direzione opposta. Questa tensione ricarica il condensatore in direzione opposta finché il campo magnetico nella bobina non si è esaurito e non oppone più resistenza al campo elettrico nel condensatore. Il processo ricomincia poi da capo.
+Se si collegano una bobina e un condensatore in parallelo e si applica, ad esempio, un impulso rettangolare a questo circuito, esso inizia a oscillare. Il condensatore carico ha ora immagazzinato energia nel campo elettrico, che tuttavia si scarica attraverso la bobina. A causa del flusso di corrente attraverso la bobina, si forma in essa un campo magnetico, che inizialmente oppone una resistenza al flusso di corrente. Non appena il campo magnetico è formato, il condensatore si scarica completamente. L'energia è ora immagazzinata nel campo magnetico della bobina. Poiché il condensatore non può scaricarsi ulteriormente e non può mantenere il flusso di corrente, il campo magnetico non può essere mantenuto. Il campo magnetico della bobina si scarica e genera una tensione nella direzione opposta. Questa tensione ora carica il condensatore nella direzione opposta, finché il campo magnetico nella bobina non si è dissipato e non può più opporre resistenza al campo elettrico nel condensatore. Il processo ricomincia quindi da capo.
+
 <margin>
 [include:applet_schwingkreis]
 </margin>
 
 ---
 
-Per questo motivo si parla di circuito oscillante. La frequenza alla quale questo circuito oscilla viene chiamata frequenza di risonanza ($f_0$). Essa è paragonabile alla frequenza di risonanza di un diapason, che entra in oscillazione quando viene colpito. In condizioni di risonanza, le resistenze della bobina $X_\text{L}$ e del condensatore $X_\text{C}$ sono uguali. Tali circuiti oscillanti possono essere utilizzati sia per la generazione di oscillazioni – come approfondiremo nel capitolo sugli oscillatori – sia come filtri, ed è proprio questo l’argomento di questo capitolo.
+Per questo motivo si parla di un circuito oscillante. La frequenza con cui questo circuito oscillante oscilla è chiamata frequenza di risonanza ($f_0$). È paragonabile alla frequenza di risonanza di un diapason che viene messo in oscillazione da un colpo. In condizioni di risonanza, le reattanze della bobina $X_\text{L}$ e del condensatore $X_\text{C}$ sono uguali. Tali circuiti oscillanti possono essere utilizzati, da un lato, per la generazione di oscillazioni, cosa che esamineremo più in dettaglio nel capitolo sugli oscillatori. Dall'altro lato, possono anche essere impiegati come filtri – e questo è esattamente l'argomento di questo capitolo.
+
 <margin>
-[picture:1037:e_rsk_frequenzgang:Risposta in frequenza qualitativa di un circuito oscillante in serie]
+[picture:1037:e_rsk_frequenzgang:Risposta in frequenza qualitativa di un circuito risonante serie]
 </margin>
 
 ---
 
-
-In un *circuito risonante serie* come quello mostrato in figura [ref:e_rp_schwingkreis]a, la resistenza totale è minima alla frequenza di risonanza. La figura [ref:e_rsk_frequenzgang] illustra la risposta in frequenza. A frequenze superiori alla frequenza di risonanza, la resistenza della bobina aumenta, causando un aumento della resistenza totale del circuito risonante serie. Lo stesso accade anche a frequenze inferiori alla frequenza di risonanza, ma in questo caso è la resistenza del condensatore a essere elevata. Nei circuiti risonanti serie, quindi, la resistenza è minima alla frequenza di risonanza. A causa della connessione in serie, a frequenze diverse dalla frequenza di risonanza, il componente con la resistenza più elevata determina l'impedenza del circuito risonante.
+In un *circuito risonante serie* come nella figura [ref:e_rp_schwingkreis]a, in condizioni di risonanza, la resistenza totale è minima. La figura [ref:e_rsk_frequenzgang] mostra la risposta in frequenza. A frequenze superiori alla frequenza di risonanza, la reattanza della bobina aumenta, facendo salire anche la resistenza totale del circuito risonante serie. Lo stesso accade a frequenze inferiori alla frequenza di risonanza, ma qui è la reattanza del condensatore ad essere elevata. Nei circuiti risonanti serie, quindi, la resistenza è minima alla frequenza di risonanza. A causa del collegamento in serie, per frequenze lontane dalla frequenza di risonanza, è il componente con la reattanza maggiore a determinare l'impedenza del circuito risonante.
 
 <indepth>
-La risposta in frequenza del modulo di un circuito risonante serie composto da una resistenza, una bobina e un condensatore si calcola con la seguente formula:
+La risposta in frequenza in ampiezza di un circuito risonante serie composto da una resistenza, una bobina e un condensatore si calcola con la seguente formula:
   
 $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
   
-In condizioni di risonanza, quando $X_\text{C}$ = $X_\text{L}$, rimane solo la resistenza $R$. In condizioni ideali, se la resistenza $R=\qty{0}{\ohm}$, la resistenza è addirittura nulla. Sostituendo i valori di $X_\text{L}$ e $X_\text{C}$, otteniamo:
+In condizione di risonanza, quando $X_\text{C}$ = $X_\text{L}$, rimane solo la resistenza $R$. Nel caso ideale, se $R=\qty{0}{\ohm}$, la resistenza totale è addirittura zero. Sostituendo i valori per $X_\text{L}$ e $X_\text{C}$, otteniamo:
   
 $Z = \sqrt{R^2+\left(2\pi f \cdot L~-~\frac{1}{2\pi f \cdot C} \right)^2}$
   
-Nella formula si può osservare chiaramente la risposta in frequenza mostrata in figura [ref:e_rsk_frequenzgang]: se si porta la frequenza verso $\qty{0}{\hertz}$, il contributo della bobina scompare e rimane solo il condensatore. Se invece si porta la frequenza verso infinito, agisce solo la bobina e il contributo del condensatore scompare.
+Nella formula si può vedere molto bene la risposta in frequenza della figura [ref:e_rsk_frequenzgang]: se si fa tendere la frequenza a $\qty{0}{\hertz}$, allora la parte della bobina scompare e agisce solo il condensatore. Se invece si fa tendere la frequenza all'infinito, allora agisce solo la bobina e la parte del condensatore svanisce.
   
-È possibile calcolare anche la frequenza di risonanza. Se $X_\text{L} = X_\text{C}$, si può risolvere la formula per $f$:
+Si può addirittura calcolare la frequenza di risonanza. Quando $X_\text{L} = X_\text{C}$, si può risolvere la formula per $f$:
   
 $2\pi f \cdot L = \frac{1}{2\pi f \cdot C}$
   
-Da cui si ottiene la formula:
+Si ottiene quindi la formula: 
   
 $f_0 = \frac{1}{2\pi \sqrt{L\cdot C}}$
   
-La derivazione dettagliata delle formule può essere consultata, ad esempio, su [Wikipedia](https://50ohm.de/schwk). A questo punto va sottolineato che tutti i grafici della risposta in frequenza sono rappresentati in modo qualitativo e, nella realtà, possono presentare differenze.
+La derivazione esatta delle formule può essere letta, ad esempio, su [Wikipedia](https://de.wikipedia.org/wiki/Schwingkreis). Va menzionato che tutte le risposte in frequenza sono registrate qualitativamente e nella realtà potrebbero apparire leggermente diverse.
 </indepth>
 
 [question:ED205]
 
 ---
 
-Se si collegano il condensatore e la bobina in un *circuito risonante parallelo*, come mostrato nella figura [ref:e_rp_schwingkreis]b, il comportamento è esattamente opposto: l'impedenza *$Z$* è molto elevata alla frequenza di risonanza, cfr. figura [ref:e_psk_frequenzgang]. Tuttavia, a frequenze superiori alla frequenza di risonanza, il condensatore presenta un'impedenza bassa, per cui l'impedenza di questo circuito risonante diminuisce. A frequenze inferiori alla frequenza di risonanza, invece, la bobina presenta un'impedenza bassa, motivo per cui anche a frequenze più basse l'impedenza del circuito risonante diminuisce.
-Nei circuiti risonanti paralleli, quindi, l'impedenza è massima alla frequenza di risonanza. A frequenze diverse dalla frequenza di risonanza, è il componente con l'impedenza minore a determinare l'impedenza del circuito risonante parallelo.
+Se invece si collegano un condensatore e una bobina per formare un *circuito risonante parallelo*, come nella figura [ref:e_rp_schwingkreis]b, il comportamento è esattamente l'opposto: l'impedenza *$Z$* è molto alta alla frequenza di risonanza, cfr. figura [ref:e_psk_frequenzgang]. Tuttavia, a frequenze superiori alla frequenza di risonanza, il condensatore presenta una bassa impedenza, per cui l'impedenza di questo circuito risonante diminuisce. A frequenze inferiori alla frequenza di risonanza, invece, è la bobina ad avere una bassa impedenza, per cui anche a frequenze più basse l'impedenza del circuito risonante diminuisce.
+Nei circuiti risonanti paralleli, quindi, l'impedenza è massima alla frequenza di risonanza. Per frequenze lontane dalla frequenza di risonanza, è il componente con l'impedenza più bassa a determinare l'impedenza del circuito risonante parallelo.
 
 <margin>
-[picture:1036:e_psk_frequenzgang:Andamento qualitativo della risposta in frequenza di un circuito risonante parallelo]
+[picture:1036:e_psk_frequenzgang:Risposta in frequenza qualitativa di un circuito risonante parallelo]
 </margin>
 
-[question:ED206] 
+[question:ED206]
 [question:ED207]
 
 % TODO ////
 
-A seconda di come i circuiti risonanti paralleli e serie vengono impiegati nel percorso del segnale, è possibile attenuare o filtrare determinate bande di frequenza. Per questo scopo, utilizzeremo nuovamente l'approccio del partitore di tensione.
+A seconda di come i circuiti risonanti paralleli e in serie vengono inseriti nel percorso del segnale, è ora possibile attenuare o filtrare determinate bande di frequenza. A questo scopo vogliamo utilizzare nuovamente il nostro approccio del partitore di tensione.
 
 ---
 
-Iniziamo con le configurazioni per i *circuiti trappola*. Esistono due modi principali per realizzarli come partitori di tensione: in primo luogo il *circuito trappola* (cfr. figura [ref:e_saugkreis]) e in secondo luogo il *circuito trappola* (cfr. figura [ref:e_sperrkreis]). Nelle figure sono rappresentati rispettivamente la resistenza dipendente dalla frequenza e la tensione d’uscita. Utilizzando le regole note per il partitore di tensione, queste relazioni possono essere derivate e comprese in modo del tutto analogo ai precedenti circuiti RC. Poiché i circuiti oscillanti paralleli presentano un’elevata resistenza in risonanza, possono essere utilizzati efficacemente come circuito trappola in serie al percorso del segnale. Oppure si può utilizzare la bassa resistenza di risonanza di un circuito oscillante serie in parallelo al percorso del segnale come circuito trappola. Spesso, tuttavia, in questo caso si ricorre anche a una combinazione di entrambi. Un’applicazione dei circuiti trappola è ad esempio la soppressione di singole gamme di frequenza, ad esempio quando una stazione radio FM vicina interferisce con la ricezione.
+Iniziamo con i circuiti per le *filtri elimina-banda*. Esistono due modi per costruirle come partitore di tensione: primo, il *circuito trappola serie* (vedi figura [ref:e_saugkreis]) e secondo, il *circuito trappola parallelo* (vedi figura [ref:e_sperrkreis]). Nelle figure sono mostrate la resistenza dipendente dalla frequenza e la tensione d’uscita. Utilizzando le nostre regole note per il partitore di tensione, queste relazioni possono essere derivate e comprese in modo del tutto analogo ai circuiti RC trattati in precedenza. Poiché i circuiti risonanti paralleli hanno un’alta resistenza in risonanza, possono essere utilizzati bene come circuito trappola parallelo in serie nel percorso del segnale. Oppure si utilizza la bassa resistenza di risonanza di un circuito risonante serie in parallelo al percorso del segnale come circuito trappola serie. Spesso, però, anche qui vengono utilizzati entrambi in combinazione. Un'applicazione per le filtri elimina-banda è, ad esempio, la soppressione di singole gamme di frequenza, per esempio quando una stazione radio FM vicina disturba la ricezione.
 
 [question:ED204]
-[question:ED214]
+[question:ED214] 
 [question:ED215]
+
 <margin>
-[picture:1038:e_saugkreis:Andamenti qualitativi della frequenza di un circuito trappola]
-[picture:1040:e_sperrkreis:Andamenti qualitativi della frequenza di un circuito trappola]
+[picture:1038:e_saugkreis:Andamenti di frequenza qualitativi di un circuito trappola serie]
+[picture:1040:e_sperrkreis:Andamenti di frequenza qualitativi di un circuito trappola parallelo]
 </margin>
 
 ---
 
-La seconda categoria di configurazioni che si possono sviluppare con i circuiti oscillanti sono i *filtri passa-banda*. Anche in questo caso esistono due modi principali per realizzarli come partitori di tensione: in primo luogo il *circuito trappola* (cfr. figura [ref:e_leitkreis]) e in secondo luogo il *filtro passa-banda* (cfr. figura [ref:e_bandpass]). Anche in questo caso la derivazione avviene come di consueto attraverso il comportamento di un partitore di tensione. Per un filtro passa-banda si collegano i circuiti oscillanti paralleli in parallelo al percorso del segnale, poiché questi presentano una bassa resistenza alle frequenze lontane dalla risonanza e quindi «cortocircuitano» tali frequenze. Un circuito oscillante serie in serie al percorso del segnale provoca un’ulteriore attenuazione lontano dalla risonanza, mentre presenta una bassa resistenza alla frequenza desiderata.
+La seconda categoria di circuiti che si possono sviluppare dai circuiti oscillanti sono i *filtri passa-banda*. Anche qui ci sono due possibilità per costruirli come partitore di tensione: primo il *circuito passa-banda serie* (cfr. figura [ref:e_leitkreis]) e secondo il *filtro passa-banda* (cfr. figura [ref:e_bandpass]). Anche qui la derivazione avviene come al solito attraverso il comportamento di un partitore di tensione. Per un filtro passa-banda si mettono circuiti oscillanti in parallelo in parallelo al percorso del segnale, poiché questi per frequenze lontane dalla risonanza hanno una bassa resistenza e quindi le «cortocircuitano» per così dire. Un circuito oscillante serie in serie nel percorso del segnale provoca un'attenuazione aggiuntiva lontano dalla risonanza, mentre alla frequenza desiderata ha una bassa resistenza.
 
 [question:ED203]
+
 <margin>
-[picture:1039:e_leitkreis:Andamenti qualitativi della frequenza di un circuito trappola]
-[picture:1041:e_bandpass:Andamenti qualitativi della frequenza di un filtro passa-banda]
+[picture:1039:e_leitkreis:Risposte in frequenza qualitative di un circuito passa-banda serie]
+[picture:1041:e_bandpass:Risposte in frequenza qualitative di un filtro passa-banda]
 </margin>
-Un esempio di applicazione evidente dei filtri passa-banda è il loro utilizzo nei ricevitore, dove è necessaria una pre-filtrazione di determinate gamme di frequenza. In questo caso si utilizza un filtro che lascia passare solo una gamma di frequenza desiderata, attenuando tutte le altre. Tali filtri passa-banda si trovano quindi in quasi tutti i ricevitore, spesso anche separatamente per ogni singola banda delle onde corte. Progettati per potenze elevate, i filtri passa-banda vengono utilizzati anche nel funzionamento in trasmissione, ad esempio durante contest o Fielddays comuni, per minimizzare le interferenze reciproche tra stazioni vicine.Per costruire filtri passa-banda e circuiti trappola, quindi, si possono utilizzare sia circuiti oscillanti serie che paralleli. È fondamentale tenere conto del comportamento dei rispettivi circuiti oscillanti in condizioni di risonanza. A seconda del loro comportamento, questi possono essere posizionati in serie o in parallelo al percorso del segnale, eventualmente anche combinati tra loro più volte.Nei filtri, come condensatori possono essere utilizzati solo determinati tipi idonei.
-I condensatori elettrolitici, ad esempio, non sono adatti per circuiti ad alta frequenza, poiché la loro capacità dipende fortemente dalla frequenza e, inoltre, presentano un’elevata resistenza interna alle alte frequenze. I condensatori a film non sono invece adatti perché, a causa dei loro avvolgimenti (induttanza propria), sono fortemente dipendenti dalla frequenza soprattutto a partire dalle onde corte e hanno un basso fattore di qualità. 
-I condensatori ceramici, invece, presentano solo piccole perdite e la capacità dipende poco da frequenza e temperatura. Inoltre, sono facilmente reperibili anche per tensioni elevate.
-Anche i condensatori a piastre con isolamento in aria, che si trovano più comunemente nei condensatori variabili, sono adatti. Per tensioni elevate, i condensatori variabili vengono utilizzati anche nei sintonizzatori d’antenna.
+
+Un esempio applicativo ovvio per i filtri passa-banda è il loro impiego nei ricevitori, dove è necessaria una prefiltrazione di determinate bande di frequenza. In questo caso si utilizza un filtro che lascia passare solo una banda di frequenza desiderata, mentre tutte le altre frequenze vengono attenuate. Tali filtri passa-banda si trovano quindi in quasi ogni ricevitore, spesso anche separatamente per ogni singola banda delle onde corte. Progettati per potenze corrispondentemente elevate, i filtri passa-banda sono utilizzati anche in funzionamento in trasmissione, ad esempio durante contest comuni o fieldday, per minimizzare le interferenze reciproche tra stazioni vicine.
+
+Per costruire filtri passa-banda e soppressori di banda si possono quindi utilizzare sia circuiti oscillanti serie che parallelo. È cruciale notare come si comportano i rispettivi circuiti oscillanti in condizioni di risonanza. In base al loro comportamento, questi possono essere posti in serie nel o in parallelo al percorso del segnale - eventualmente anche combinati più volte tra loro.
+
+Nei filtri si possono utilizzare solo determinati tipi di condensatori adatti.
+I condensatori elettrolitici non sono adatti per i circuiti RF, ad esempio, perché la loro capacità è fortemente dipendente dalla frequenza e, inoltre, perché alle alte frequenze hanno un'alta resistenza interna. I condensatori a film, invece, non sono adatti perché, a causa dei loro avvolgimenti (autoinduttanza), sono particolarmente dipendenti dalla frequenza a partire dalle onde corte e hanno un fattore di qualità scarso.
+I condensatori ceramici, invece, hanno solo piccole perdite e la capacità dipende poco dalla frequenza e dalla temperatura. Inoltre, sono facilmente reperibili anche per alte tensioni.
+Sono adatti anche i condensatori costituiti da piastre e aria come isolante, che si incontrano più comunemente come condensatori variabili. I condensatori variabili sono utilizzati anche negli accordatori d'antenna per alte tensioni.
 
 [question:ED216]

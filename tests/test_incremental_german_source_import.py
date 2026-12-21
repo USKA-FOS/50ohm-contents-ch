@@ -4,7 +4,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-from openpyxl import Workbook
+from openpyxl import Workbook, load_workbook
 
 from tools.extract_drawing_tex_translation_candidates import load_source_import_drawing_refs
 from tools.import_incremental_german_source import FAMILIES, run_import, stable_id
@@ -255,6 +255,40 @@ def test_exact_content_rename_preserves_object_id_and_translation(tmp_path: Path
     meta = json.loads((object_dir / "object.meta.json").read_text(encoding="utf-8"))
     assert meta["source"]["key"] == "new_name"
     assert (object_dir / "body.fr.md").read_text(encoding="utf-8") == "Même contenu"
+
+
+def test_rejected_drawing_is_preserved_and_excluded_from_translation_scope(tmp_path: Path) -> None:
+    canonical = tmp_path / "canonical"
+    source = tmp_path / "source"
+    initialize_families(canonical)
+    make_source(source)
+    drawing = make_drawing(canonical)
+    before = {path.name: path.read_bytes() for path in drawing.iterdir()}
+    write_text(source / "contents/drawings/100.tex", "Upstream without local cleanup")
+    write_text(source / "contents/drawings/100.svg", "<svg>upstream</svg>")
+    write_text(source / "contents/sections/added.md", "Neue Seite")
+    dry = run_import(source, canonical_root=canonical, report_path=tmp_path / "dry.json")
+    workbook_path = approve_candidates(dry, tmp_path / "review.xlsx")
+    workbook = load_workbook(workbook_path)
+    for row in workbook.active.iter_rows(min_row=2):
+        if row[1].value == "drawing":
+            row[4].value = "preserve_canonical"
+    workbook.save(workbook_path)
+    workbook.close()
+    report = run_import(
+        source, canonical_root=canonical, apply=True, report_path=tmp_path / "audit.json",
+        review_workbook=workbook_path,
+    )
+    assert {path.name: path.read_bytes() for path in drawing.iterdir()} == before
+    assert report["imported_change_count"] == 1
+    assert report["skipped_change_count"] == 1
+    assert report["translation_object_ids"] == [stable_id("sc", "section_article", "added")]
+    skipped = next(change for change in report["changes"] if change["object_type"] == "drawing")
+    assert skipped["candidate_translation_required"] is True
+    assert skipped["candidate_media_review_required"] is True
+    assert skipped["translation_required"] is False
+    assert skipped["media_review_required"] is False
+    assert load_source_import_drawing_refs(tmp_path / "audit.json") == set()
 
 
 def test_scoped_import_changes_only_selected_object(tmp_path: Path) -> None:

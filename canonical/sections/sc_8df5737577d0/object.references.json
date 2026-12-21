@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "e_unerwuenschte_aussendungen_oberwelle",
-    "inline_label": "Störung des DVB-T2-Empfang eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung",
-    "raw_marker": "[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]",
+    "inline_label": "Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung",
+    "raw_marker": "[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",
@@ -133,8 +133,8 @@
   },
   {
     "inline_alias": "e_ua_tiefpass_selbstbau",
-    "inline_label": "Selbgebautes Tiefpassfilters",
-    "raw_marker": "[photo:320:e_ua_tiefpass_selbstbau:Selbgebautes Tiefpassfilters]",
+    "inline_label": "Selbstgebautes Tiefpassfilter",
+    "raw_marker": "[photo:320:e_ua_tiefpass_selbstbau:Selbstgebautes Tiefpassfilter]",
     "relation_type": "embeds_photo",
     "sort_order": 13,
     "source_slot_key": "body_markdown",

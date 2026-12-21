@@ -38,7 +38,7 @@ Im Folgenden sind die einzelnen Größen der Formel aufgeschlüsselt:
 - $A$ ist die gegenüberstehende Fläche der leitenden Platten
 - $d$ ist der Abstand zwischen den Flächen
 - $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$ ist die elektrische Feldkonstante, eine Naturkonstante
-- $\varepsilon_r$  (sprich: "Epsilon R") ist eine spezielle Eigenschaft des Isolators (Dielektrikum) ist die sogenannte relative Dielektrizitätszahl welche vom Verwendeten Material abhängt. Die Tabelle [ref:e_Dielektrizitätszahl] mit Materialwerten findet man auch in der Formelsammlung.
+- $\varepsilon_r$  (sprich: "Epsilon R") ist eine spezielle Eigenschaft des Isolators (Dielektrikum) ist die sogenannte relative Dielektrizitätszahl welche vom verwendeten Material abhängt. Die Tabelle [ref:e_Dielektrizitätszahl] mit Materialwerten findet man auch in der Formelsammlung.
 
 <margin>
 | Material | $\varepsilon_r$  |
@@ -92,7 +92,7 @@ $|X_C| = \frac{1}{\omega\cdot C} = \frac{1}{2\pi\cdot f \cdot C}$
 
 beschreiben und wird als kapazitiver Blindwiderstand $X_C$ bezeichnet (vgl. Formelsammlung).
 
-Die genauen physikalischen Hintergründe dazu lernen wir erst in der Klasse A kennen. Für die Klasse E ist es jedoch bereits wichtig zu wissen, dass der Widerstand eines Kondensators umgekehrt proportional von der Frequenz abhängt: Verringert man die Frequenz, so wird der kapazitive Blindwiderstand $X_C$ größer. Erhöht man hingegen die Frequenz, nimmt der Widerstand entsprechend ab.
+Die genauen physikalischen Hintergründe dazu lernen wir erst im Abschnitt [sec:kondensator_2] kennen. Es ist es jedoch bereits jetzt wichtig zu wissen, dass der Widerstand eines Kondensators umgekehrt proportional von der Frequenz abhängt: Verringert man die Frequenz, so wird der kapazitive Blindwiderstand $X_C$ größer. Erhöht man hingegen die Frequenz, nimmt der Widerstand entsprechend ab.
 
 [question:EC202]
 
@@ -106,7 +106,7 @@ Nun haben wir bereits einige grundlegende elektrische Eigenschaften eines Konden
 
 Als Dielektrikum, also Isolatorschicht, können unterschiedliche Materialien verwendet werden:
 
-1.  Luft beim Luftdrehkondensator oder Lufttrimmer
+1. Luft beim Luftdrehkondensator oder Lufttrimmer
 2. Kunststofffolie beim Folienwickelkondensator
 3. Keramik für HF-Kondensatoren mit hoher Güte und bei SMD-Kondensatoren
 4. Metalloxid beim Elektrolytkondensator.
@@ -125,13 +125,13 @@ Je nach Aufbau unterscheidet man außerdem:
 [picture:923:e_aufbau_keramik_c: Keramikkondensator]
 </margin>
 
-*Elektrolytkondensatoren* (kurz ELKO) enthalten eine dünne, aufgerauhte ALU-Folie, die in einen Elektrolyten (z.B. Borax) eingetaucht ist. Dabei verursacht der Elektrolyt eine chemische Oxidation der Aluminiumoberfläche. Die entstehende Oxidschicht ist sehr dünn und deshalb steigt die Kapazität bei geringer Baugröße sehr stark an. Allerdings hat die dünne Schicht nur eine begrenzte Spannungsfestigkeit, die auf dem ELKO anggeben wird.
+*Elektrolytkondensatoren* (kurz ELKO), wie in Abbildung [ref:e_spannungsfestigkeit_elkos] gezeigt, enthalten eine dünne, aufgerauhte ALU-Folie, die in einen Elektrolyten (z.B. Borax) eingetaucht ist. Dabei verursacht der Elektrolyt eine chemische Oxidation der Aluminiumoberfläche. Die entstehende Oxidschicht ist sehr dünn und deshalb steigt die Kapazität bei geringer Baugröße sehr stark an. Allerdings hat die dünne Schicht nur eine begrenzte Spannungsfestigkeit, die auf dem ELKO anggeben wird.
 Elektrolytkondensatoren dürfen nur an Gleichspannung betrieben werden. Die Polung ist deshalb zu beachten, da sich sonst die Oxidschicht abbaut und somit die Spannungsfestigkeit sinkt. Der Kondensator wird zerstört. Alle anderen Kondensatoren können auch an Wechselspannung angeschlossen werden.
 [question:EC207]
 
-%<margin>
-%TODO: Bild Elko
-%</margin>
+<margin>
+[photo:198:e_spannungsfestigkeit_elkos:Elektrolytkondensatoren mit den Spannungsfestigkeiten 16 Volt und 25 Volt]
+</margin>
 
 Für Folien-Wickelkondensatoren werden Kunststoffe in speziellen Verfahren zu extrem dünnen Folien verarbeitet, mit Elektroden versehen und anschließend entweder zu einem Wickel aufgewickelt oder aus einzelnen Lagen geschichtet und zu einem Kondensator zusammengefügt, wie in Abbildung [ref:e_aufbau_wickel_c] dargestellt. Neben Keramikkondensatoren und Elektrolytkondensatoren zählen sie zu den am häufigsten eingesetzten Kondensatorbauarten.
 

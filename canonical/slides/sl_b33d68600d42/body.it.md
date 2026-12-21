@@ -1,53 +1,79 @@
-* I trasmettitori e gli impianti trasmittenti necessitano generalmente di una concessione ufficiale
-* I radioamatori ne sono esenti
-* Essi sono autorizzati a utilizzare *impianti trasmittenti acquistabili in commercio, autoprodotti o modificati per le frequenze radioamatoriali*
-* Questo privilegio viene concesso ai radioamatori grazie all'esame tecnicamente impegnativo
+%ARK: Eseguita l'elvetizzazione di base, rimosse le vecchie domande, inserite nuove domande
+
+* Gli impianti trasmittenti devono normalmente soddisfare l'OIT
+* HB9 può utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati*
+* Privilegio grazie all'esame tecnicamente impegnativo
+* HB3: solo impianti disponibili in commercio, modifiche non alla sezione trasmittente
+
+<note>
+OIT: Ordinanza sugli impianti di telecomunicazione
+</note>
 
 ---
 
-[question:VC109]
+[question:VN018]
+
+---
+
+[question:VN019]
+
+---
+
+[question:VN020]
 
 ---
 
 ## Componenti
 
 * Per l'autocostruzione sono necessari vari componenti elettronici
-* Questi presentano proprietà diverse
-* Nella classe N ci sono solo pochi circuiti semplici $\rightarrow$ approfondimento nelle classi E e A
-* È sufficiente conoscere i simboli e le denominazioni
+* Con proprietà diverse
+* Corso HB3: pochi circuiti semplici, di più nel corso HB9
+* Esame HB3: conoscere simboli e denominazioni
+* Esame HB9: calcoli più estesi
 
 <note>
-Maggiori dettagli nei prossimi paragrafi
+Maggiori dettagli nelle sezioni successive
 </note>
 
 ---
 
-## Requisiti per i ricetrasmettitori
+## Requisiti per gli apparecchi radio
 
-* Tutti gli *impianti radio acquistabili in commercio e prodotti in serie* devono rispettare i *requisiti e le normative fondamentali della legge sulle apparecchiature radio (FuAG)*
-* Dichiarazione di conformità UE (*marchio CE*) deve essere redatta prima dell'immissione sul mercato
-* Solo allora gli impianti forniti dal mercato possono essere messi in funzione
+* Tutti gli *impianti radio prodotti in serie e disponibili in commercio* devono rispettare i *requisiti fondamentali dell'OIT*
+* Redigere una dichiarazione di conformità prima dell'immissione sul mercato
+* Solo allora gli impianti messi a disposizione sul mercato possono essere messi in servizio
 
 <note>
-* Ricetrasmettitori radioamatoriali prodotti commercialmente
+* Vale anche per gli apparecchi radioamatoriali prodotti commercialmente
+* Marcatura CE: il produttore dichiara la conformità ai requisiti dell'UE
 </note>
 
 ---
-[question:VE401]
----
-[question:VE402]
----
-[question:VE403]
----
-[question:VE404]
+
+[question:VQ008]
+
 ---
 
 ## Autocostruzione
 
-* Eccezione: impianti radio *autocostruiti o modificati* dai radioamatori
-* Non devono rispettare i requisiti della legge sulle apparecchiature radio
-* Non devono riportare il marchio CE
+* Eccezione: impianti radio *autocostruiti e modificati* da radioamatori
+* Non devono soddisfare i requisiti dell'OIT
+* Non rientrano nell'OEMC
+* Il radioamatore è responsabile dell'assenza di disturbi
+* Cessione solo a HB9
+
+<note>
+OEMC: Ordinanza sulla compatibilità elettromagnetica
+</note>
 
 ---
 
-[question:VE405]
+[question:VS001]
+
+---
+
+[question:VS002]
+
+---
+
+[question:VN025]

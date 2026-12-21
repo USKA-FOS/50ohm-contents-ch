@@ -1,20 +1,35 @@
-* Sender und Sendeanlagen benötigen normalerweise eine behördliche Zulassung
-* Funkamateure sind davon ausgenommen
-* Sie sind berechtigt, *im Handel erhältliche, selbstgefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen* zu betreiben
-* Dieses Privileg erhalten Funkamateure durch die technisch anspruchsvolle Prüfung
+%ARK: Grundhelvetisierung durchgeführt, alte Fragen entfernt, neue Fragen eingefügt
+
+* Sendeanlagen müssen normalerweise die FAV erfüllen
+* HB9 darf *im Handel erhältliche, selbstgefertigte oder umgebaute Sendeanlagen* betreiben
+* Privileg dank technisch anspruchsvoller Prüfung
+* HB3: nur im Handel erhältliche Anlagen, Anpassungen nicht am Senderteil
+
+<note>
+FAV: Verordnung über Fernmeldeanlagen
+</note>
 
 ---
 
-[question:VC109]
+[question:VN018]
+
+---
+
+[question:VN019]
+
+---
+
+[question:VN020]
 
 ---
 
 ## Bauteile
 
-* Zum Selbstbau werden verschiede elektronische Bauteile benötigt
-* Diese weisen unterschiedliche Eigenschaften auf
-* In Klasse N gibt es nur wenige, einfache Schaltungen $\rightarrow$ mehr in Klasse E und A
-* Kenntnisse der Symbole und Bezeichnungen reichen
+* Zum Selbstbau braucht es verschiedene elektronische Bauteile
+* Mit unterschiedlichen Eigenschaften
+* HB3-Kurs: wenige, einfache Schaltungen, mehr im HB9-Kurs
+* HB3-Prüfung: Symbole und Bezeichnungen kennen
+* HB9-Prüfung: umfangreichere Berechnungen
 
 <note>
 Mehr dazu in den kommenden Abschnitten
@@ -24,30 +39,41 @@ Mehr dazu in den kommenden Abschnitten
 
 ## Anforderungen an Funkgeräte
 
-* Alle *im Handel erhältlichen, seriengefertigten Funkanlagen* müssen die *grundlegenden Anforderungen und Bestimmungen des Funkanlagengesetzes (FuAG)* einhalten
-* EU-Konformitätserklärung (*CE-Kennzeichnung*) vor in Verkehr bringen erstellen
+* Alle *im Handel erhältlichen, seriengefertigten Funkanlagen* müssen die *grundlegenden Anforderungen der FAV* einhalten
+* Konformitätserklärung vor dem Inverkehrbringen erstellen
 * Nur dann dürfen vom Markt bereitgestellte Anlagen in Betrieb genommen werden
 
 <note>
-* Kommerziell gefertigte Amateurfunkgeräte
+* Gilt auch für kommerziell gefertigte Amateurfunkgeräte
+* CE-Kennzeichnung: Hersteller erklärt die Konformität mit den Anforderungen der EU
 </note>
 
 ---
-[question:VE401]
----
-[question:VE402]
----
-[question:VE403]
----
-[question:VE404]
+
+[question:VQ008]
+
 ---
 
 ## Selbstbau
 
 * Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen
-* Müssen nicht die Anforderungen des Funkanlagengesetzes erfüllen
-* Müssen keine CE-Kennzeichnung tragen
+* Müssen die Anforderungen der FAV nicht erfüllen
+* Fallen nicht unter die VEMV
+* Funkamateur verantwortlich für Störungsfreiheit
+* Weitergabe nur an HB9
+
+<note>
+VEMV: Verordnung über die elektromagnetische Verträglichkeit
+</note>
 
 ---
 
-[question:VE405]
+[question:VS001]
+
+---
+
+[question:VS002]
+
+---
+
+[question:VN025]

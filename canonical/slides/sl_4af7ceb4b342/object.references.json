@@ -1,13 +1,13 @@
 [
   {
-    "inline_alias": "n_linkstrecken_db0fc",
-    "inline_label": "Wartungsarbeiten am HAMNET-Knoten DB0FC, im Vordergrund die Richtantenne für die Linkstrecke zu DB0BWL",
-    "raw_marker": "[photo:127:n_linkstrecken_db0fc:Wartungsarbeiten am HAMNET-Knoten DB0FC, im Vordergrund die Richtantenne für die Linkstrecke zu DB0BWL]",
+    "inline_alias": "n_linkstrecken_HB9",
+    "inline_label": "Standort Titlis Anlage der SWISS-ARTG, Dieter HB9CJD am Einrichten des HAMNET-Links nach HB9BA (Weissenstein), ein 85 cm Spiegel für 5 GHz",
+    "raw_marker": "[photo:1003:n_linkstrecken_HB9:Standort Titlis Anlage der SWISS-ARTG, Dieter HB9CJD am Einrichten des HAMNET-Links nach HB9BA (Weissenstein), ein 85 cm Spiegel für 5 GHz]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "photo_id",
-    "target_id_value": "127",
+    "target_id_value": "1003",
     "target_object_type": "photo"
   },
   {

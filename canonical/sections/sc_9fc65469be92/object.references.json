@@ -45,8 +45,8 @@
   },
   {
     "inline_alias": "netzmaske",
-    "inline_label": "IPv4-Adresse und Netzmaske in Dezimal- und Dualschreibweise",
-    "raw_marker": "[picture:699:netzmaske:IPv4-Adresse und Netzmaske in Dezimal- und Dualschreibweise]",
+    "inline_label": "IPv4-Adresse und Netzmaske in Dezimal- und Binärschreibweise",
+    "raw_marker": "[picture:699:netzmaske:IPv4-Adresse und Netzmaske in Dezimal- und Binärschreibweise]",
     "relation_type": "embeds_drawing",
     "sort_order": 5,
     "source_slot_key": "body_markdown",

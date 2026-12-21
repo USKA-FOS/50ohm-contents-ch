@@ -1,0 +1,125 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "dr_a5aed784bd78",
+  "identifiers": [
+    {
+      "id_system": "drawing_id",
+      "id_value": "1139",
+      "preferred": true
+    },
+    {
+      "id_system": "file_stem",
+      "id_value": "1139",
+      "preferred": false
+    }
+  ],
+  "language_variants": {
+    "de": {
+      "asset_files": {
+        "svg": "1139.de.svg",
+        "tex": "1139.de.tex"
+      },
+      "review_state": "imported_approved"
+    },
+    "fr": {
+      "asset_files": {
+        "tex": "1139.fr.tex",
+        "svg": "1139.fr.svg"
+      },
+      "review_state": "to_be_reviewed"
+    },
+    "it": {
+      "asset_files": {
+        "tex": "1139.it.tex",
+        "svg": "1139.it.svg"
+      },
+      "review_state": "to_be_reviewed"
+    }
+  },
+  "languages": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "metadata": {
+    "asset": {
+      "svg_path": "contents/drawings/1139.svg",
+      "tex_path": "contents/drawings/1139.tex"
+    },
+    "language_asset": {
+      "de.svg": {
+        "canonical_file": "1139.de.svg",
+        "source_path": "contents/drawings/1139.svg"
+      },
+      "de.tex": {
+        "canonical_file": "1139.de.tex",
+        "source_path": "contents/drawings/1139.tex"
+      },
+      "fr.tex": {
+        "canonical_file": "1139.fr.tex",
+        "source_path": "contents/drawings/1139.tex"
+      },
+      "it.tex": {
+        "canonical_file": "1139.it.tex",
+        "source_path": "contents/drawings/1139.tex"
+      },
+      "fr.svg": {
+        "canonical_file": "1139.fr.svg",
+        "source_path": "contents/drawings/1139.svg"
+      },
+      "it.svg": {
+        "canonical_file": "1139.it.svg",
+        "source_path": "contents/drawings/1139.svg"
+      }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {},
+    "source_tracking": {
+      "files": {
+        "contents/drawings/1139.svg": "9ef6727170927922a41b9ffafd5e8fe5e7b5c836609c1256cc64f6290f087808",
+        "contents/drawings/1139.tex": "de18d263ef1f91444e5a916bed26a4788584704a14eb00aeac7fca1ea8994fc6"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
+  "object_type": "drawing",
+  "reconstruction": {
+    "strategy": "render_drawing_assets_and_description",
+    "targets": [
+      {
+        "asset_key": "svg_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/1139.svg"
+      },
+      {
+        "asset_key": "tex_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/1139.tex"
+      }
+    ]
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_reviewed"
+    },
+    {
+      "language": "it",
+      "state": "to_be_reviewed"
+    }
+  ],
+  "source": {
+    "format": "grouped_asset",
+    "key": "1139",
+    "path": "contents/drawings/1139"
+  },
+  "text_slots": []
+}

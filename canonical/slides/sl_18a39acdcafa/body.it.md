@@ -1,16 +1,18 @@
+%ARK: Grundhelvetisierung durchgeführt
+
 <left>
-[picture:615:n_antennenformen_schaltbild_endfed:Schema di un’antenna alimentata all’estremità]
+[picture:615:n_antennenformen_schaltbild_endfed:Schema di un'antenna alimentata all'estremità]
 </left>
 <right>
-* Invece di collegare il cavo dell’antenna al centro del dipolo, lo si collega a un’estremità
-* Forma costruttiva comune: dipolo a semionda alimentato all’estremità (lunghezza $\lambda / 2$)
-* Richiede un adattatore speciale, poiché non presenta l’impedenza di alimentazione corretta
+* Invece di collegare il cavo dell'antenna al centro, collegarlo a un'estremità del dipolo
+* Forma costruttiva comune: Dipolo a semionda alimentato all'estremità (lungo $\lambda / 2$)
+* Richiede un dispositivo di adattamento speciale, poiché non ha la giusta impedenza di alimentazione
 </right>
 <note>
-* Vantaggio: collegamento della linea di alimentazione non al centro, ma a un’estremità
-* Una parte della linea di alimentazione viene spesso utilizzata come controantennina $\rightarrow$ può causare interferenze
-* Evitabile, ad esempio, con un radiale $\lambda / 4$ come controantennina, un buon collegamento a terra o un’induttanza di modo comune
-* L’adattatore fa parte della classe E
+* Vantaggio: Collegamento della linea di alimentazione non al punto centrale, ma a un'estremità
+* Una parte della linea di alimentazione viene spesso utilizzata come contrappeso $\rightarrow$ può causare disturbi
+* Evitabile ad esempio con un radiale di $\lambda / 4$ come contrappeso, una buona connessione a terra o un'induttanza di modo comune
+* I dispositivi di adattamento fanno già parte del materiale di HB3 e saranno approfonditi nel corso HB9
 </note>
 
 ---
@@ -18,11 +20,11 @@
 
 ---
 
-* Nelle onde corte spesso particolarmente lunga, nel campo VHF/UHF non comune
-* Antenna alimentata all’estremità con filo più lungo di $\lambda$: *antenna a filo lungo*
+* Nella gamma delle onde corte spesso particolarmente lunga, nella gamma VHF/UHF insolita
+* Antenna alimentata all'estremità con filo più lungo di $\lambda$: *antenna a filo lungo*
 
 <note>
-Il termine viene talvolta utilizzato in modo errato anche per il dipolo a semionda alimentato all’estremità, nonostante questo sia più corto di $\lambda$
+Il termine viene talvolta usato erroneamente anche per il dipolo a semionda alimentato all'estremità, sebbene questo sia più corto di $\lambda$
 </note>
 
 ---

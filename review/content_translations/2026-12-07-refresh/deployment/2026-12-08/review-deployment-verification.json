@@ -1,0 +1,56 @@
+{
+  "languages": {
+    "fr": {
+      "commits": {
+        "review": "d9a42d3f1aa971674f17adb4920e7697d44071ec",
+        "original": "2af79d35878af61eac0f6d30dd3f9bc161da462e"
+      },
+      "verified_export_files": 4310,
+      "original_matches_review_payloads": true,
+      "question_search_entries": 1766,
+      "generator_status": {
+        "status": "completed",
+        "timestamp": 1796721092
+      },
+      "sections": 380,
+      "status_counts": {
+        "Freigegeben": 340,
+        "Gesperrt": 40
+      },
+      "reserved_or_reviewed": 0,
+      "audit_count": 37,
+      "widgets_and_diff_language_correct": true,
+      "german_source_navigation": true
+    },
+    "it": {
+      "commits": {
+        "review": "7bdf01c670cc8a7bdfc9cf326fdd8b77fd9c807d",
+        "original": "5022cf45f033e75792ff91a42a15e7b0b04d0550"
+      },
+      "verified_export_files": 4310,
+      "original_matches_review_payloads": true,
+      "question_search_entries": 1767,
+      "generator_status": {
+        "status": "completed",
+        "timestamp": 1796721299
+      },
+      "sections": 380,
+      "status_counts": {
+        "Freigegeben": 340,
+        "Gesperrt": 40
+      },
+      "reserved_or_reviewed": 0,
+      "audit_count": 9,
+      "widgets_and_diff_language_correct": true,
+      "german_source_navigation": true
+    }
+  },
+  "http_checks": {
+    "https://50ohm.uska.ch/50ohm_review/fr/index.html": 401,
+    "https://50ohm.uska.ch/review_workflow/fr/api/widget/spannung": 200,
+    "http://127.0.0.1:8083/api/widget/spannung": 200,
+    "https://50ohm.uska.ch/50ohm_review/it/index.html": 401,
+    "https://50ohm.uska.ch/review_workflow/it/api/widget/spannung": 200,
+    "http://127.0.0.1:8082/api/widget/spannung": 200
+  }
+}

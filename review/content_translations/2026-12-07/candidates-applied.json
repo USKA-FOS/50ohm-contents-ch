@@ -1,0 +1,25 @@
+{
+  "fr": {
+    "unit_count": 464,
+    "source_inventory_exact_match": true,
+    "cached_payload_count": 464,
+    "format_contract": "PASS",
+    "apply_report": {
+      "updated_payloads": 226,
+      "missing_targets": []
+    }
+  },
+  "it": {
+    "unit_count": 463,
+    "source_inventory_exact_match": true,
+    "cached_payload_count": 463,
+    "format_contract": "PASS",
+    "apply_report": {
+      "updated_payloads": 226,
+      "missing_targets": []
+    }
+  },
+  "provider_calls": 0,
+  "input_source_revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+  "raw_provider_responses_preserved": true
+}

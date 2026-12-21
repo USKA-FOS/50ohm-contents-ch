@@ -1,12 +1,12 @@
-Nel prosieguo ci concentreremo soprattutto sulla modulazione del segnale vocale. Per farlo, dobbiamo prima capire cosa caratterizza effettivamente la voce. Quando parliamo, si generano molteplici suoni bassi e alti, silenziosi e forti, sotto forma di onde sonore. Questo lo chiamiamo un *segnale vocale*.
+Nel prosieguo ci occuperemo principalmente della modulazione della voce. Per questo dobbiamo prima capire cosa costituisce effettivamente la voce. Quando parliamo, si producono molti toni diversi, bassi e alti, deboli e forti, sotto forma di onde sonore. Chiamiamo questo un *segnale vocale*.
 
-Se parliamo in un microfono, questo lo converte in un segnale elettrico. Dai suoni bassi e alti, silenziosi e forti, si ottengono oscillazioni elettriche lente e veloci con ampiezza piccola o grande. Il segnale vocale non è più presente come onda sonora, ma come oscillazione elettrica e può essere elaborato nell'apparecchio radio.
+Se parliamo in un microfono, esso converte il segnale vocale. Dai toni bassi e alti, deboli e forti, si ottengono oscillazioni elettriche lente e veloci con ampiezze piccole e grandi. Il segnale vocale non è più presente come onda sonora, ma come oscillazione elettrica e può essere elaborato nell'apparecchio radio.
 
 <webmargin>
-[picture:742:n_sprachspektrum:Voce umana nello spettro di ampiezza, a sinistra i toni bassi e a destra quelli alti]
+[picture:742:n_sprachspektrum:Linguaggio umano nello spettro di ampiezza, a sinistra i toni bassi e a destra quelli alti]
 </webmargin>
 
-Nell’illustrazione [ref:n_sprachspektrum] vediamo un tipico segnale vocale rappresentato come spettro di ampiezza. Viene mostrata la banda di frequenza da $\qtyrange{0}{20}{\kilo\hertz}$. La curva rappresenta l’ampiezza per ogni frequenza. Si può notare chiaramente che la voce non contiene frequenze arbitrariamente alte. Per le trasmissioni radio viene spesso utilizzato un intervallo di frequenza ancora più ristretto.
+Nella figura [ref:n_sprachspektrum] vediamo un tipico segnale vocale come spettro di ampiezza. Viene mostrata la banda di frequenza da $\qtyrange{0}{20}{\kilo\hertz}$. La curva rappresenta l'ampiezza per la rispettiva frequenza. Si può chiaramente vedere che la voce non contiene frequenze arbitrariamente alte. Per le trasmissioni radio viene spesso utilizzata una banda di frequenza ancora più limitata.
 
 [include:spektrum_sprachsignale]
 
@@ -17,8 +17,8 @@ Nell’illustrazione [ref:n_sprachspektrum] vediamo un tipico segnale vocale rap
 [picture:475:n_sprachspektrum_beispiel:Esempio di uno spettro audio]
 </margin>
 
-Nell’illustrazione [ref:n_sprachspektrum_symbolisch] vediamo una rappresentazione simbolica di uno spettro vocale. Sull’asse X, da sinistra a destra, sono rappresentate diverse frequenze. I toni bassi con frequenze minori si trovano più a sinistra rispetto ai toni alti con frequenze maggiori, che si trovano più a destra. Sull’asse Y, dal basso verso l’alto, è rappresentata la sonorità di ogni frequenza, tecnicamente chiamata ampiezza. Più in alto si trova il punto, più forte è il tono.
+Nella figura [ref:n_sprachspektrum_symbolisch] vediamo la rappresentazione simbolica di uno spettro vocale. Sull'asse X da sinistra a destra vengono rappresentate diverse frequenze. I toni bassi con frequenze più piccole si trovano più a sinistra rispetto ai toni alti con frequenze più alte, che si trovano più a destra. Sull'asse Y dal basso verso l'alto è rappresentato il volume della rispettiva frequenza, in linguaggio tecnico chiamiamo questa grandezza ampiezza. Più si sale, più forte è il tono.
 
-Nell’illustrazione [ref:n_sprachspektrum_beispiel] troviamo un esempio concreto. Si può leggere una banda di frequenza utilizzata da $\qtyrange{300}{2700}{\hertz}$. La «larghezza» del segnale viene chiamata larghezza di banda ed è espressa in hertz ($\unit{\hertz}$). In questo caso, la larghezza di banda è $\qty{2700}{\hertz}$ - $\qty{300}{\hertz}$ = $\qty{2400}{\hertz}$.
+Nella figura [ref:n_sprachspektrum_beispiel] si trova un esempio concreto. Si può leggere che viene utilizzata una banda di frequenza di $\qtyrange{300}{2700}{\hertz}$. La «larghezza» del segnale viene chiamata larghezza di banda ed è indicata in hertz ($\unit{\hertz}$). In questo caso la larghezza di banda è $\qty{2700}{\hertz} - \qty{300}{\hertz} = \qty{2400}{\hertz}$.
 
-Questo segnale vocale esemplificativo verrà utilizzato per modulare una portante. Un segnale con cui si modula una portante viene chiamato *segnale di modulazione*.
+Utilizzeremo questo segnale vocale di esempio per modulare una portante. Un segnale con cui viene modulata una portante viene chiamato *segnale di modulazione*.

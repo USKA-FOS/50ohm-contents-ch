@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "n_persoenliche_rufzeichen_praefixe",
-    "inline_label": "Präfixe und Ziffern für personengebunde Rufzeichen",
-    "raw_marker": "[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebunde Rufzeichen]",
+    "inline_label": "Präfixe und Ziffern für personengebundene Rufzeichen",
+    "raw_marker": "[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]",
     "relation_type": "embeds_table",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

@@ -1,95 +1,79 @@
-* Am häufigsten vergeben
-* In Deutschland gibt es drei Zulassungsklassen
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt
 
-1. Klasse N (Entry Level License)
-2. Klasse E (Novice)
-3. Klasse A (Advanced)
+* In der Schweiz gibt es zwei Zulassungsklassen
 
-* Die Klasse ist am Präfix und der Ziffer erkennbar
-* Siehe [Rufzeichenplan](https://50ohm.de/rzp)
+* HB3 (Novice)
+
+* HB9 (CEPT)
+
+* Die Klasse ist an der Ziffer erkennbar
+
+* Siehe [Merkblatt Amateurfunk](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf)
 
 <note>
 * In anderen Ländern - aber nicht allen - gibt es ähnliche Systeme
 </note>
 ---
 
-<left>
 | l: Klasse | X: Präfix und Ziffer |
-| Klasse N | DN9 |
-| Klasse E | DO1 - DO9 |
-| | DA6 |
-| Klasse A | DB1 - DD9 |
-| | DF1 - DH9 |
-| | DJ1 - DM9 |
-[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebunde Rufzeichen]
-</left>
-<right>
+| Klasse Novice | HB3 |
+| Klasse CEPT | HB9 |
+[table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
+
+---
+
 | l: Klasse | X: Rufzeichen |
-| Klasse N | DN9AAA, DN9BB |
-| Klasse E | DO2AAA, DO2BB |
-| Klasse A | DL3AAA, DL3BB |
-[table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebunde Rufzeichen]
-</right>
+| Stationen mit Militärbezug | HB4 |
+| Kontestrufzeichen | HB1 / HB2 / HB5 / HB6 / HB7 / HB8 |
+| Sonderrufzeichen für Events| HB100EVENT|
+| Sonderrufzeichen für Vereine| HB9HSLU|
+[table:n_sonder_rufzeichen_beispiele:Beispiele für Sonderrufzeichen]
 
 ---
 [question:BD105]
+
 ---
 [question:BD106]
----
-[question:BD104]
 ---
 
 ## Zulassung
 
-* Nach bestandener Prüfung Antrag bei BNetzA stellen auf *Zulassung zur Teilnahme am Amateurfunkdienst*
-* Darauf kommt die Zulassungsurkunde mit persönlichem Rufzeichen
+* Nach bestandener Prüfung beim BAKOM im eGovernment Portal [Rufzeichen Amateurfunk beantragen (Privatpersonen)](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 * Erst danach darf Funkbetrieb aufgenommen werden
-* Die Zulassung ist nicht übertragbar
-
-<note>
-* Inzwischen ist die Zulassungsurkunde ein PDF und wird ggf. via E-Mail zugesandt
-* Maßgeblich ist die Eintragung in der Rufzeichenliste/-datenbank
-</note>
----
-
-[question:VC107]
----
-
-## Wunschrufzeichen
-
-* Auf dem Antrag können Wunschrufzeichen angegeben werden
-* In der [Rufzeichenliste der BNetzA](https://50ohm.de/rzl) oder in der [Webabfrage der BNetzA](https://50ohm.de/rza) nach freien Rufzeichen schauen
-* Es gibt keinen Anspruch auf die Zuteilung eines bestimmten Rufzeichens
-* Ohne Wunschrufzeichen wählt die BNetzA ein Rufzeichen aus
-
-<note>
-* Eventuell mehrere Rufzeichen angeben
-* Rufzeichen können zwischenzeitlich zugeteilt worden sein
-</note>
+* Das Rufzeichen ist persönlich und ist nicht übertragbar
 
 ---
-### Auswahl von Rufzeichen
 
-* Kurzschreibweise des Namens
-* Initialen
-* Gute Verständlichkeit beim Sprechen
-* Einfache Morsetelegrafie
-* Wortwitz
+## Rufzeichen
 
----
-[question:VD208]
+* Das Rufzeichen wird vom BAKOM zugeteilt
+%* Auf dem Antrag können Wunschrufzeichen angegeben werden
+%* In der [Rufzeichenliste der BNetzA](https://50ohm.de/rzl) oder in der [Webabfrage der BNetzA](https://50ohm.de/rza) nach freien Rufzeichen schauen
+%* Es gibt keinen Anspruch auf die Zuteilung eines bestimmten Rufzeichens
+%* Ohne Wunschrufzeichen wählt die BNetzA ein Rufzeichen aus
+
+%---
+%### Auswahl von Rufzeichen
+%
+%* Kurzschreibweise des Namens
+%* Initialen
+%* Gute Verständlichkeit beim Sprechen
+%* Einfache Morsetelegrafie
+%* Wortwitz
+
 ---
 
 ## Änderung oder Einzug von Rufzeichen
 
-* In der Regel ändert die BNetzA ein Rufzeichen nicht
-* Bei Änderungen von Regularien oder Zulassungsklassen kann es notwendig werden
-* Bei Stellung eines neuen Antrags auf Zulassung zum Amateurfunkdienst wird ein neues Rufzeichen vergeben
-
-<note>
-* Beispiel: DDR-Rufzeichen-Wechsel
-* Ausbildungsrufzeichen DN1-8 werden in Zukunft eingezogen
-</note>
+* In der Regel ändert das BAKOM ein Rufzeichen nicht
+%* Bei Änderungen von Regularien oder Zulassungsklassen kann es notwendig werden
+%* Bei Stellung eines neuen Antrags auf Zulassung zum Amateurfunkdienst wird ein neues Rufzeichen vergeben
 
 ---
-[question:VC117]
+[question:VU002]
+
+---
+[question:VU006]
+
+---
+[question:VP001]

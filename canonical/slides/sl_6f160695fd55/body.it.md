@@ -2,13 +2,13 @@
 [picture:612:a_bandbreite:Larghezza di banda di un'emissione]
 </left>
 <right>
-* Larghezza di banda secondo l'AfuV: potenza media di trasmissione nella banda emessa
+* Larghezza di banda: potenza media di trasmissione nella banda emessa
 * Il $\qty{99}{\percent}$ della potenza di trasmissione deve trovarsi all'interno della larghezza di banda richiesta
-* Al massimo lo $\qty{0,5}{\percent}$ può essere distribuito al di sotto e al di sopra nelle bande adiacenti
+* Al massimo $\qty{0,5}{\percent}$ può cadere su aree adiacenti al di sotto e al di sopra
 </right>
 <note>
 Particolarmente importante per le emissioni FM (deviazione!).<br/>
-Misurazione con un analizzatore di spettro
+Misura con un analizzatore di spettro
 </note>
 
 ---

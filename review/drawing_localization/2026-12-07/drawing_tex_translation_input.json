@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "id": "dtx_580d838213c6",
+      "source_text": "Datenbits für Baudot „Y“",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10103",
+        "canonical_references": "canonical/drawings/dr_0d40d58699a3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_a307514e92fb",
+      "source_text": "Ruhezustand",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10103",
+        "canonical_references": "canonical/drawings/dr_0d40d58699a3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_106ed687014d",
+      "source_text": "Zeichen „Y“ im Baudot Code",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10103",
+        "canonical_references": "canonical/drawings/dr_0d40d58699a3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_ae9d5398df7b",
+      "source_text": "Startbit",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10103",
+        "canonical_references": "canonical/drawings/dr_0d40d58699a3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_7c0523c40cfa",
+      "source_text": "Stopbit",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10103",
+        "canonical_references": "canonical/drawings/dr_0d40d58699a3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_8bbac620b415",
+      "source_text": "in MHz",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104 | 10105",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3 | canonical/drawings/dr_38b902e5f181",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_4a8156c9b60f",
+      "source_text": "Alle Betriebsarten",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104 | 10105",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3 | canonical/drawings/dr_38b902e5f181",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_ea54aafd57ef",
+      "source_text": "vorwiegend SSB",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104 | 10105",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3 | canonical/drawings/dr_38b902e5f181",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_42be1f53d688",
+      "source_text": "Digital",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104 | 10105",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3 | canonical/drawings/dr_38b902e5f181",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_1e54c5563291",
+      "source_text": "Digital und andere",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104 | 10105",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3 | canonical/drawings/dr_38b902e5f181",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_6ac20af2ca62",
+      "source_text": "Baken",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "10104",
+        "canonical_references": "canonical/drawings/dr_993d3f7a35c3",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_7e945bef4581",
+      "source_text": "Frequenz in",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "1139",
+        "canonical_references": "canonical/drawings/dr_a5aed784bd78",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    },
+    {
+      "id": "dtx_1863a82ea8b6",
+      "source_text": "Grenzwert in dBc",
+      "origin": {
+        "workflow": "drawing_tex_localization_2026-12-07",
+        "figure_numbers": "1139",
+        "canonical_references": "canonical/drawings/dr_a5aed784bd78",
+        "context": "Visible labels in the indicated drawing. Translate words only; retain Baudot character Y, SSB, MHz and dBc. Drawing coordinates, formulas, frequencies and bit sequences are outside these translation units."
+      }
+    }
+  ]
+}

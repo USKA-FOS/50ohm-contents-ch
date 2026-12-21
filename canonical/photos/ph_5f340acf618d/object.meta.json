@@ -1,0 +1,67 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "ph_5f340acf618d",
+  "identifiers": [
+    {
+      "id_system": "photo_id",
+      "id_value": "1009",
+      "preferred": true
+    },
+    {
+      "id_system": "file_stem",
+      "id_value": "1009",
+      "preferred": false
+    }
+  ],
+  "language_variants": {
+    "de": {
+      "asset_files": {
+        "image": "1009.de.png"
+      },
+      "review_state": "imported_approved"
+    }
+  },
+  "languages": [
+    "de"
+  ],
+  "metadata": {
+    "asset": {
+      "image_path": "contents/photos/1009.png"
+    },
+    "language_asset": {
+      "de.image": {
+        "canonical_file": "1009.de.png",
+        "source_path": "contents/photos/1009.png"
+      }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {},
+    "source_tracking": {
+      "files": {
+        "contents/photos/1009.png": "de9ea059a634ab2bfea9c407ac003ba5a7d53c351e3e42095045411fae75ad6a"
+      },
+      "revision": "f125dc9286b70649ca5be0f3a1a6494d85d2f3be",
+      "status": "active"
+    }
+  },
+  "object_type": "photo",
+  "reconstruction": {
+    "strategy": "render_photo_description_file",
+    "targets": []
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    }
+  ],
+  "source": {
+    "format": "grouped_asset",
+    "key": "1009",
+    "path": "contents/photos/1009"
+  },
+  "text_slots": []
+}

@@ -1,22 +1,22 @@
-## Attività radio di addestramento
+%ARK: Elvetizzazione di base eseguita
 
-Esiste un’eccezione che consente anche ai non radioamatori di trasmettere sulle frequenze radioamatoriali, a scopo di formazione.
+## Attività radio di addestramento con autorizzazione all’emissione dell'UFCOM
 
-Tuttavia, ciò avviene sotto la diretta guida e supervisione di un radioamatore autorizzato di classe E o A.
+I club di radioamatori possono, nell'ambito di corsi di formazione ed eventi speciali, ottenere dall'UFCOM, su richiesta, un'autorizzazione all’emissione temporanea.
+Con questa (e solo con questa) anche i non radioamatori, cioè persone senza una propria concessione radioamatoriale, possono trasmettere sulle frequenze radioamatoriali sotto la guida e la supervisione di un radioamatore in possesso di concessione.
 
 ---
 [question:VD303]
 
 ---
 
-### Svolgimento dell’attività radio di addestramento
+### Svolgimento dell'attività radio di addestramento
 
-* L’allievo utilizza il nominativo del formatore aggiungendo il suffisso «/T»: DG2RON/T
-* La T viene pronunciata come Trainee
-* Completamente: «DG2RON Trainee»
+* L'allievo utilizza il nominativo dell'istruttore e aggiunge il suffisso Operator <Nome>
+* Completo: «HB9HSLU Operator Kevin»
 
 <note>
-* Pronuncia: DG2RON Trainee
+* Pronunciato: HB9HSLU Operator Kevin
 </note>
 
 ---

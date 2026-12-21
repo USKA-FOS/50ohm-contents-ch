@@ -1,28 +1,28 @@
-* Trasmettitori potenti causano diversi tipi di disturbi e interferenze su apparecchi e impianti elettronici
-* Obiettivo: evitare disturbi o eliminarne le cause con contromisure
+* I trasmettitori potenti causano vari disturbi e interferenze su apparecchi e impianti elettronici
+* Obiettivo: evitare i disturbi o eliminarne le cause tramite contromisure
 
 ---
-## Afflusso di segnale
+## Afflusso
 
-* L’alta frequenza penetra in un apparecchio tramite linee o cavi
-* Ad esempio attraverso la linea di alimentazione, la linea dell’antenna, i cavi degli altoparlanti
+* L'alta frequenza penetra in un apparecchio attraverso conduttori o cavi
+* Ad esempio tramite il cavo di rete, il cavo dell'antenna, i cavi degli altoparlanti
 
 ---
 [question:EJ101]
 ---
-## Irradiazione
+## Irraggiamento
 
-* L’alta frequenza penetra nell’elettronica a causa di un involucro non sufficientemente schermato
-* Può causare disturbi
+* L'alta frequenza penetra nell'elettronica a causa di un contenitore schermato in modo insufficiente
+* Ciò provoca disturbi
 
 ---
 [question:EJ102]
 ---
 ## Interferenza disturbante
 
-* Può verificarsi anche con un funzionamento conforme alla legge di un trasmettitore, in prossimità di un ricevitore
-* Ad esempio, telecomandi per porte di garage o chiavi auto via radio non funzionano più come previsto
-* Interferenze su lampade a LED
+* Può verificarsi presso un ricevitore nelle vicinanze nonostante il funzionamento conforme alla legge di un trasmettitore
+* I comandi per cancelli automatici o le chiavi auto radio non funzionano più come al solito
+* Disturbo delle luci a LED
 
 ---
 [question:EJ103]
@@ -33,17 +33,17 @@
 ---
 ## Intermodulazione
 
-* In presenza di più segnali di ricezione forti
-* Ad esempio, trasmettitori TV e una stazione radioamatoriale potente nelle vicinanze
-* Porta alla formazione di armoniche indesiderate e dei loro prodotti di miscelazione
-* L’intermodulazione genera segnali fantasma
+* Quando sono presenti più segnali di ricezione forti
+* Ad esempio un trasmettitore TV e una potente stazione radioamatoriale nelle vicinanze
+* Genera armoniche indesiderate e i loro prodotti di miscelazione
+* L'intermodulazione provoca segnali fantasma
 
 ---
 [question:EJ120]
 ---
 ## Ossidazione
 
-* Contatti corrosi (ossidi metallici) tra metalli formano non linearità a causa di effetti di rettificazione
+* I contatti corrosi (ossidi metallici) tra metalli creano non linearità a causa dell'effetto raddrizzatore
 * Prodotti di miscelazione indesiderati sul lato trasmissione e ricezione
 * Può causare disturbi nella ricezione televisiva e radiofonica
 
@@ -53,17 +53,15 @@
 ## Potenza di trasmissione necessaria
 
 * Utilizzare sempre solo la potenza di trasmissione necessaria per una comunicazione soddisfacente
-* Per evitare disturbi su altri apparecchi
+* Per evitare disturbi agli apparecchi
 
 ---
 [question:EJ104]
 ---
-[question:EJ105]
----
 ## Sovraeccitazione
 
-* Livelli di campo elevati dovuti a elevate potenze di trasmissione o all’interno della zona di irradiazione di un’antenna
-* Ricevitori e stadi di ricezione possono essere sovraeccitati
+* Elevate intensità di campo dovute ad alte potenze di trasmissione o nella zona di irradiazione di un'antenna
+* I ricevitori e gli stadi di ricezione possono essere sovramodulati
 * Riduce la sensibilità del ricevitore fino al blocco
 
 ---
@@ -73,8 +71,8 @@
 ---
 ## Ulteriori misure
 
-* La riduzione della potenza di trasmissione non sempre risolve il problema
-* L’apparecchio disturbato o il suo cavo di alimentazione potrebbero non essere sufficientemente schermati
+* La riduzione della potenza di trasmissione non sempre porta al successo
+* L'apparecchio disturbato o il cavo di alimentazione potrebbero non essere sufficientemente schermati
 
 ---
 [question:EJ108]
@@ -83,17 +81,19 @@
 ---
 [question:EJ111]
 ---
-## Aiuto ai vicini
+## Aiuto tra vicini
 
 * Offrire aiuto al vicino
-* Coinvolgere le autorità solo come ultima risorsa
+* Coinvolgere l'UFCOM solo come ultima risorsa
 
 ---
 [question:EJ124]
 ---
+[question:VN004]
+---
 ## Filtri
 
-* Installare filtri sia sul dispositivo disturbante che su quello disturbato
+* Installare sia sul lato dell'apparecchio disturbante che su quello dell'apparecchio disturbato
 * Sopprimere le emissioni di armoniche
 * Filtro passa-alto o passa-banda sul lato ricevitore
 * La sovraeccitazione viene minimizzata
@@ -104,13 +104,13 @@
 [question:EJ117]
 ---
 
-## Filtri per onde di mantello
+## Induttanze di modo comune
 
-* Il segnale di trasmissione della stazione radioamatoriale viene accoppiato tramite lo schermo dei cavi coassiali o delle linee di alimentazione in ricevitori o apparecchi nelle vicinanze
-* Installare *filtri per onde di mantello* nelle linee di alimentazione degli apparecchi
-* Detto anche *bobina d’arresto*
-* Nuclei toroidali o ferriti a pinza
-* Un’altra possibilità: utilizzare cavi di controllo schermati
+* Il segnale di trasmissione della stazione radioamatoriale viene accoppiato nel ricevitore o negli apparecchi nelle vicinanze tramite la schermatura di cavi coassiali o di alimentazione
+* Installare *induttanze di modo comune* nei cavi di alimentazione degli apparecchi
+* Chiamate anche *bobine d'arresto*
+* Nuclei toroidali o ferriti a clip
+* Altra possibilità: utilizzare cavi di controllo schermati
 
 ---
 [question:EJ118]
@@ -121,19 +121,11 @@
 ---
 [question:EJ114]
 ---
-## Registro di stazione
+## Logbook
 
-* Se si sospetta che l’impianto radioamatoriale sia fonte di disturbo
-* Tenere volontariamente una documentazione
-* Escludere l’impianto radioamatoriale come fonte del disturbo
+* Se si sospetta che l'impianto radioamatoriale sia la fonte del disturbo
+* Fornire volontariamente una prova
+* Escludere l'impianto radioamatoriale come fonte di disturbo
 
 ---
 [question:EJ122]
----
-## Cattive condizioni di ricezione
-
-* Ad esempio, antenna TV interna per la ricezione
-* Utilizzare un’antenna esterna con pre-filtri appropriati
-
----
-[question:EJ123]

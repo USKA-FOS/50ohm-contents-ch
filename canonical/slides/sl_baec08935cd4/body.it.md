@@ -1,23 +1,25 @@
+%ARK: Grundhelvetisierung durchgeführt 
+
 ### Raddrizzatore
 
 <left>
-* Per convertire una tensione alternata in una tensione continua, è necessario un raddrizzatore.
-* La soluzione più semplice è l’uso di un diodo, poiché un diodo conduce la corrente solo in una direzione.
+* Per convertire la tensione alternata in una tensione continua, abbiamo bisogno di un raddrizzatore.
+* La possibilità più semplice è il raddrizzamento con un diodo, poiché un diodo conduce la corrente solo in una direzione.
 </left>
 
 <right>
-[picture:797:e_einweggleichrichter:Raddrizzatore a singola semionda]
+[picture:797:e_einweggleichrichter:Raddrizzatore a semionda]
 </right>
 
 ---
 
 <left>
-* In questo modo «tagliamo» la semionda negativa della tensione alternata.
-* Altri componenti sono necessari per ottenere una tensione continua stabile dalle semionde positive; questi verranno trattati nel corso di classe A.
+* In questo modo «tagliamo» la mezza onda negativa della tensione alternata.
+* Sono necessari ulteriori componenti per ottenere una tensione continua stabile dalle mezze onde positive, li conosceremo nel corso HB9.
 </left>
 <right>
-[picture:798:e_einweggleichrichter_ue:Tensione d’ingresso del raddrizzatore a singola semionda]
-[picture:796:e_einweggleichrichter_ul:Tensione di carico del raddrizzatore a singola semionda]
+[picture:798:e_einweggleichrichter_ue:Tensione d’ingresso raddrizzatore a semionda]
+[picture:796:e_einweggleichrichter_ul:Tensione di carico raddrizzatore a semionda]
 </right>
 
 ---

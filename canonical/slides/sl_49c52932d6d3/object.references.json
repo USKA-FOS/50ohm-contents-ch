@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "n_besondere_anlaesse",
-    "inline_label": "Beispiele für Sonderstationen",
-    "raw_marker": "[table:n_besondere_anlaesse:Beispiele für Sonderstationen]",
+    "inline_label": "Beispiele für Sonderstationen in Deutschland",
+    "raw_marker": "[table:n_besondere_anlaesse:Beispiele für Sonderstationen in Deutschland]",
     "relation_type": "embeds_table",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
@@ -24,12 +24,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:VD204]",
+    "raw_marker": "[question:BD114]",
     "relation_type": "references_question",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "VD204",
+    "target_id_value": "BD114",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VP002]",
+    "relation_type": "references_question",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VP002",
     "target_object_type": "question"
   }
 ]

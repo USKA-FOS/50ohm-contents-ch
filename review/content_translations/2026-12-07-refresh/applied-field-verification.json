@@ -1,0 +1,830 @@
+{
+  "mode": "read_only",
+  "verified_language_fields": 136,
+  "verified_objects": 64,
+  "verified_fields": [
+    {
+      "review_id": "c86253871c0946b3f0fc",
+      "field": "text",
+      "language": "fr",
+      "sha256": "4fd9eb838c087658fb86f102b46e0dba74f09d81f954cd5cf3a988590d9a7f1f"
+    },
+    {
+      "review_id": "c86253871c0946b3f0fc",
+      "field": "text",
+      "language": "it",
+      "sha256": "03679c71a8569d5f7896260a773d4729ad05a451648f9b09a08146076e98327e"
+    },
+    {
+      "review_id": "a1f4208182164f6eba32",
+      "field": "text",
+      "language": "fr",
+      "sha256": "895b36d0e551d3a45be8075eb9d4a812977b3d66c13d9b7a1f43c4497a395d92"
+    },
+    {
+      "review_id": "a1f4208182164f6eba32",
+      "field": "text",
+      "language": "it",
+      "sha256": "895b36d0e551d3a45be8075eb9d4a812977b3d66c13d9b7a1f43c4497a395d92"
+    },
+    {
+      "review_id": "61734900cabdab269a50",
+      "field": "text",
+      "language": "fr",
+      "sha256": "0f278961f84362de0b6b9a832c9794a549465e999a42fb0ff29cf3149c5313cd"
+    },
+    {
+      "review_id": "61734900cabdab269a50",
+      "field": "text",
+      "language": "it",
+      "sha256": "8642fc139ac0510386c430d1083a6005e35b47b5de738541256cda5a4daf25b4"
+    },
+    {
+      "review_id": "ff3b2d08a65620fe9367",
+      "field": "text",
+      "language": "fr",
+      "sha256": "93d90c3e8778b6e47caf94791f040df2fca444d871d4fc7d7f19a680ad102983"
+    },
+    {
+      "review_id": "ff3b2d08a65620fe9367",
+      "field": "text",
+      "language": "it",
+      "sha256": "abdeb9d3a2141f6ffe3e846608218e0891a8e4bf2604c2b11de37ee604d31c25"
+    },
+    {
+      "review_id": "e1644e3073195149d1c8",
+      "field": "text",
+      "language": "fr",
+      "sha256": "125ea255a8847711d1518662acef12838b1c0572e6873c2b31ec7f1809e9b6e2"
+    },
+    {
+      "review_id": "e1644e3073195149d1c8",
+      "field": "text",
+      "language": "it",
+      "sha256": "2587dd83bddc744f969fd876f8e58b99f97db566991af02f8efcba3aff15ea7c"
+    },
+    {
+      "review_id": "cc0c74371faba834af8f",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "eaa162c52a3e613295a2959802c92a1760beb6e3b963a7c15bbb83dada6a48f2"
+    },
+    {
+      "review_id": "cc0c74371faba834af8f",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "4abf502b4179e72c676b03dbf9141658438227db866cf8eac299567ba67741e2"
+    },
+    {
+      "review_id": "c9cfc9c807212c73b574",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "10a22725a6575982de555db2ebfc72f530335f594c26cba8bf6823753934dea2"
+    },
+    {
+      "review_id": "c9cfc9c807212c73b574",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "c08039edc1eb1134fad4103b1481656d440839ce3a479673e34a30ca4af2130f"
+    },
+    {
+      "review_id": "9e4bd169e6d6454af35c",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "d3f3f44eb3c11453dafefd193926fd456792354c2c556fd3dfbf3756966a50c9"
+    },
+    {
+      "review_id": "9e4bd169e6d6454af35c",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "7d52c21b575e4a32447079f364b555beabd5bda9a83799d2cce9492155d009b6"
+    },
+    {
+      "review_id": "fd1aba8a9270b0c2e0da",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "663d1a7e4a0a178e1e841177c942f1133b8cdf55d7bf8a877beede213db69dfe"
+    },
+    {
+      "review_id": "fd1aba8a9270b0c2e0da",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "3d7654b91c8cbbab28a4bbedd06d130e9bfa3006ddfc2053f143fdd7fb6b25f2"
+    },
+    {
+      "review_id": "5c78f67f136baa3f99e5",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "eb42f8d39010b9d505786078f5895005775c749d67815c1db1ce96344a237699"
+    },
+    {
+      "review_id": "5c78f67f136baa3f99e5",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "17ae70d20d3d3df3efd415ba96c44832f8b04234bec9c7c70e438f3cfc2be2b1"
+    },
+    {
+      "review_id": "391f9f064f72ca307f9e",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "0898ff23d4e9fd76a0f81d7fb00c043e458112a4d44e0679f906ed864ed27830"
+    },
+    {
+      "review_id": "391f9f064f72ca307f9e",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "bebacfe5b1002b0fa636942908756e2b52b26cfa6938c9cf6617da8409ced0d5"
+    },
+    {
+      "review_id": "2474bcb35f1cf1bb75ff",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "a60b05dabfb329c5bbfdad964f36ba67ebbe0e162f18429a1ce8bf356188243d"
+    },
+    {
+      "review_id": "2474bcb35f1cf1bb75ff",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "4ec623c40a1d12f5ce79a5382a446f7b0811d519c77a267912923e7ff85747d5"
+    },
+    {
+      "review_id": "eef26c5baef00a014c73",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "eb0b2181d298cb32836e9bbaafc4127fff42eabaf3d6edede923d25d699d3da8"
+    },
+    {
+      "review_id": "eef26c5baef00a014c73",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "2595e2c52c145b66300019ab125989f96d0009c41412a5fb1c25ad2c92aa3330"
+    },
+    {
+      "review_id": "e2e9b59db96520a423e1",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "9c34d57705604d8809939efba8047b30a79eab9025676e60bd5299e41a0dc661"
+    },
+    {
+      "review_id": "e2e9b59db96520a423e1",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "a189fee84e2ae6909620cd28487af301f96c3d3f138acc69ea6182cd668d85bc"
+    },
+    {
+      "review_id": "8172e90a5d0009f2130f",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "c5dadccf89ba98acb2ab40b5e52cb3cfe6c257ad15d0a65ac5f7d02dcbdd1dc7"
+    },
+    {
+      "review_id": "8172e90a5d0009f2130f",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "bd4b948be3acd35bb467c3efc6c1f061945ac6959d366aaf5268af11c5296fe7"
+    },
+    {
+      "review_id": "639039d318a47a8f36fc",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "8a91f191920f94b22f16b45cedbaec5cb4a8ca6f56f9e3d868419f236cb5befc"
+    },
+    {
+      "review_id": "639039d318a47a8f36fc",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "832f86827e7dfd421ce3e27f590604ebf62c0fd2f6d5bf53e51f1b6867479671"
+    },
+    {
+      "review_id": "92153de1b0b31dbdc4af",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "639a3b713b09a2d19c019e932dcafd2aee3aa50be5f28210bf3bae92a63562fa"
+    },
+    {
+      "review_id": "92153de1b0b31dbdc4af",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "72897fd6a207ed6486cb855de053df86c4141a6baa3243258ba0515ffa4690b0"
+    },
+    {
+      "review_id": "70dba29efbb79bdd5627",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "6b59dcff2db5e76d82f5cee39fe7e63fafd6e6669731fe221bb440328cbdc799"
+    },
+    {
+      "review_id": "70dba29efbb79bdd5627",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "cb4543fc0d9ac807c0b6f421e4f9c41521db0b04f7496d57b0d737340e95e689"
+    },
+    {
+      "review_id": "caacd6f24acc71cea60d",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "e43965c6f4621241d7283f257abaa78e270edd70c677128da43f73b0102c4c08"
+    },
+    {
+      "review_id": "caacd6f24acc71cea60d",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "0ec597a8b8e7d197aec73ccd7f917f17cc58625f3e7a4414f7484531cb04090f"
+    },
+    {
+      "review_id": "817143a05d6281f321fd",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "049d8cf27fb6d74fb4fab49363da38f19fa639a488fa68340660fa11353e2be0"
+    },
+    {
+      "review_id": "817143a05d6281f321fd",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "da2a53a620b1ac76628a7af92563fadb740b5fbc18d800e2a08eaa4cf86786a8"
+    },
+    {
+      "review_id": "0e8e6affb3b773d63b98",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "fc280dd1f941486c0f85e2824894b7a60aff4cfde7e76deace559a9c5e4653f2"
+    },
+    {
+      "review_id": "0e8e6affb3b773d63b98",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "86a960ddbd0b367e1a319b1334c54f9e098ceb1cbc858d187f99777674ee5990"
+    },
+    {
+      "review_id": "48ba0aa2e3bfec4c872f",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "237ff1b5c76b3759e22978acbb17a1d86a6569b3305ac64b1796484458c5ea8b"
+    },
+    {
+      "review_id": "48ba0aa2e3bfec4c872f",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "c3ae31be4382850c52027588f34caac37a4efd7f19ce3670de70b6ebed3ad22f"
+    },
+    {
+      "review_id": "1af1d5b1d0b4c435470f",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "3484cfa75b1948963243a9efd53de8738536dc712bbfe110a5f3ac3cef2fbc75"
+    },
+    {
+      "review_id": "1af1d5b1d0b4c435470f",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "3b7a307aba8e720a6e86dee47db7991eaf0caf396ab94bf53bf4be7c2c117cc4"
+    },
+    {
+      "review_id": "d69e4959c6a002d7d196",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "2b808393c76fd3ad7ef8c9b4997bc5e4efa104afc6b29428ecb5833ad7d41c25"
+    },
+    {
+      "review_id": "d69e4959c6a002d7d196",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "ed87ded5f2625dcf8d54b057f7307b569cc1551b8d624cc06ef6f761709e9ec2"
+    },
+    {
+      "review_id": "9409f74c6502700bca56",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "e511fc08f0a509ac1f880c68db945562563a9dd6ab71407fb1a1226f3941832a"
+    },
+    {
+      "review_id": "9409f74c6502700bca56",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "eb90a0ab89d1509e717846fcb91e0103f7ec80e398e369c48ebc4007e76f25a4"
+    },
+    {
+      "review_id": "25586e01287712c2b141",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "a290d0493e191f593465d2c67cc4027482dc7d61583463a0f6efa811a288e663"
+    },
+    {
+      "review_id": "25586e01287712c2b141",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "fd6ebb1cadb7f258d3fca81d3df048c45f85c32d465c05218ef165590fb9e077"
+    },
+    {
+      "review_id": "9c6befadc5763bc4b3dc",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "872b801ea8e86934390add17c9b814290550a83c6ed0b1bcb8f3c77632126d1b"
+    },
+    {
+      "review_id": "9c6befadc5763bc4b3dc",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "e4cf3887d23cb47f88d75044a2f25ee8628ebf7d9aa82f699febe48b4502fcef"
+    },
+    {
+      "review_id": "0a10777b3b53016304f2",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "51aa54e3e6ee6fdcaa5938a1993566c6444b28e1e9cc044906b627f8d5e44977"
+    },
+    {
+      "review_id": "0a10777b3b53016304f2",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "6d7aab49f2af3371052b6894fd67131bfe154e8ccd9a45b1308d4262d0aa43b4"
+    },
+    {
+      "review_id": "298acecedf3b625a62cd",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "69ed6c3f4100d5810388ba5e3bf2d4f5bec1740b8a9bf75c2257009fae5a44ee"
+    },
+    {
+      "review_id": "298acecedf3b625a62cd",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "c05296cfea3839f40a22c85e2a240c9dc106e7397dc3522b68bb42566be459a2"
+    },
+    {
+      "review_id": "ada7cd26ad5e95719a39",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "7199627b03456ddc1b519a9727666be56863b456180d550cf0aaeb86da9dd512"
+    },
+    {
+      "review_id": "ada7cd26ad5e95719a39",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "110bd4c22c4b697755bc74b90ad0b82a88ff9fe8cfa0c0450cee0a3e2610fc85"
+    },
+    {
+      "review_id": "211a6ffe03548a9c39d0",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "7f0f756d018e80862dcbfeae39833430e6bc9d3a50baefd8df54183d886440ed"
+    },
+    {
+      "review_id": "211a6ffe03548a9c39d0",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "6a1fcf14c3132f2b8b7ca23d4947975879b7c4c515bb45c306241e59549dfe03"
+    },
+    {
+      "review_id": "d320721ce9b149cb81cd",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "21c130b4a357ec8428d97905423cbcbe51b95753e0d3e512c7a07d5e86abb796"
+    },
+    {
+      "review_id": "d320721ce9b149cb81cd",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "ad7d41c9a52e0a4f1f302ff2c77be99775390150ee486cb47f0faaacbbcabd5b"
+    },
+    {
+      "review_id": "344c4492f8a18222f444",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "72243693430cd3747df2f8513410a6671ca854d825bc531f9e2ef0c2a64cdd5c"
+    },
+    {
+      "review_id": "344c4492f8a18222f444",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "5e76a128e11b73a6881c0b8af64d8e5f96daeff6e80af1e041de92cdf73c9868"
+    },
+    {
+      "review_id": "e0c60f7f474ce2f3135d",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "c4859529bc1b6f1832bf0faaa6d297ca3230db9bc7c7c70d145bc58efb930eb3"
+    },
+    {
+      "review_id": "e0c60f7f474ce2f3135d",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "7edf9d746e7c3d68aad97446cc253b825b8d3606233be3cf7417e95f88b2b8e0"
+    },
+    {
+      "review_id": "699174264549f77d01ae",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "223d2f50b8f81cf605e2f82fc47e7819a7cee5b438ef5b7b7d1841c8240637c0"
+    },
+    {
+      "review_id": "699174264549f77d01ae",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "3898e4d498357b485c43df85d0b0778b1d5e31bc61b185ed9a4571846704c1e1"
+    },
+    {
+      "review_id": "224734c7363eb3700d21",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "6e3e243c3b5311207ec8cb38d8f3d53886590c3c1e1bb0c37517ad378c0160d5"
+    },
+    {
+      "review_id": "224734c7363eb3700d21",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "720ce704bbebc622eb01cb520065092fded3b85e842535c116bc796ab726d4ac"
+    },
+    {
+      "review_id": "492f556fcacc043b5bc3",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "cbfab69cadf8b2c68b8a983f4e215d603b06a265ef0840eab6674207d68d451c"
+    },
+    {
+      "review_id": "492f556fcacc043b5bc3",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "890c191fe75811e1664861d49d1395df9b0dead4ef0a6e289c8f31f8f146c8a3"
+    },
+    {
+      "review_id": "8cc316ea840e806e4eb7",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "dbc8a14d88f378ee438d5e451f116909e5b80f0317f16904ca9c0c1fb1bb81a1"
+    },
+    {
+      "review_id": "8cc316ea840e806e4eb7",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "2a2bee102d1b44339a53524f4c436b3dc41eb0003dc327a4963d87c772e9f718"
+    },
+    {
+      "review_id": "8fa03d654e51f7551ad5",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "749eea78b67ffb4cf1c91f1fc692357b75d33f7438ee0163c01b2debf04e6df1"
+    },
+    {
+      "review_id": "8fa03d654e51f7551ad5",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "b7ef2f23a0835e3eafecaa4978c67076fac13733277f1a671b515905c7524668"
+    },
+    {
+      "review_id": "00749af4380e58b1adad",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "8d6900080554a29bce6bddb75564c1b2cbed4b447207440b55f5ea359febe76a"
+    },
+    {
+      "review_id": "00749af4380e58b1adad",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "e2e4b1e28ad1545b5f046d74f0ceff6ed030816b3fac485a8c60bbbc12693f62"
+    },
+    {
+      "review_id": "3e70f947f91b038cc806",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "ce0b88ce87e21b63f0fd6f61bb0be4de9e5fcf6de59a8a891b7b078935b0300b"
+    },
+    {
+      "review_id": "3e70f947f91b038cc806",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "defb2f6a4aaa4077b4a1a2c837f685dbc4a9918b787ef1694f7d11fd007f1dfd"
+    },
+    {
+      "review_id": "ae63234afe3bc3756540",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "a35295c9b274caf920361e42012a9ac2b6420f74ff0c0d38903a1027329835c9"
+    },
+    {
+      "review_id": "ae63234afe3bc3756540",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "a8a8ab5607f6e68904acff35a86ec62e15a08c104ba6c3e8a728d795e4ecf6ba"
+    },
+    {
+      "review_id": "89a6bee5b3681c9e1fef",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "4c75ab979dadb6877eaddb74d7c0fc957c9cae288037fd107ebefbea970f66bc"
+    },
+    {
+      "review_id": "89a6bee5b3681c9e1fef",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "913ff0bfe098f6d2ea26dfc037bc90295a5e71adab4d641346e8690a0e40b8bf"
+    },
+    {
+      "review_id": "ef5937c1a48a89b3e95d",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "fb97ba02dca4413f0d4d1d3fe3e1d9ec56a7536385b27bca4cfc233cb5acf9e1"
+    },
+    {
+      "review_id": "ef5937c1a48a89b3e95d",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "871feff02af7382fd2b1d1b37e1633a010b077e6fdc604f1d74f2b91059d75a6"
+    },
+    {
+      "review_id": "d9b60c404ad0a626764c",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "cf03ad76bd7ec3507a2900a58d4f5ee7949db64811f01bfec99a45734709b872"
+    },
+    {
+      "review_id": "d9b60c404ad0a626764c",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "d91526628551d5d2cd05be25044d91df006a8cc4f5d375a139e3dfe01c3567bf"
+    },
+    {
+      "review_id": "7ab86bcb323359fd16e6",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "db687447f175dfe9ccc46396dbb416286935deeed1e75310da3f82ec9f8197e8"
+    },
+    {
+      "review_id": "7ab86bcb323359fd16e6",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "f1112b87ca31e1f90195a17aab0ba0103d8379262f61665192ce50e39e865104"
+    },
+    {
+      "review_id": "aff92d710fcc35c4d8d4",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "fe107c9fdd79018c8da32fadbccdd203047374e11ed6687126a966fb7f70d7db"
+    },
+    {
+      "review_id": "aff92d710fcc35c4d8d4",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "285df5f1c986a1172d7db49d07f710a9cb16f60ee9e15555336bb5d4d1890568"
+    },
+    {
+      "review_id": "99db3f807c5bff284ab2",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "55badbf27e7ea92bb7113bdc48529c7cc2bb75ed9464e87398770a90f39cd0c7"
+    },
+    {
+      "review_id": "99db3f807c5bff284ab2",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "b62f412b7dad1d7b3affe8a77cd03cf15376852b8088110f8d87c02e0b07fac7"
+    },
+    {
+      "review_id": "e6a3cd672e82b090df97",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "451dae331ea0a826c7f782c879c07e0d4b3776eb4d68aacb3beddf4645500a27"
+    },
+    {
+      "review_id": "e6a3cd672e82b090df97",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "9948066bdacac072897f7dc9e4f019a16615f202dc50dc86ef4da1179b7e3617"
+    },
+    {
+      "review_id": "66ba6f862c9fe2f58869",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "4f1a562399599e1a070fbd36508cdaabdddda73ad4eeae4260c40d20e89f5251"
+    },
+    {
+      "review_id": "66ba6f862c9fe2f58869",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "65003591c190d23db7021ff02abedb12dc508c3b7f7618a4c67c0ba04ebbdf5e"
+    },
+    {
+      "review_id": "e3f21777d35de6f78b28",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "b31cd6a25af8fb6ce666752facc87dbdecca4f1d4f3140bf56a995475c50d5b5"
+    },
+    {
+      "review_id": "e3f21777d35de6f78b28",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "dd8fd7749746514111fbba50a53164896f8be74c8aa4db87c019189306e03f79"
+    },
+    {
+      "review_id": "ebe7fea0bd00e9e9ad11",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "a7da4dca25e884570aea508a00e72b1a5f132b40a89025005ba2a17aab772fa7"
+    },
+    {
+      "review_id": "ebe7fea0bd00e9e9ad11",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "857aa58f5f706ab97d5e95e64f978e8d3a7fe2c25a039d020d95b92fa5d2197a"
+    },
+    {
+      "review_id": "0f22b80c68d5e44c6d0c",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "7ea902b9d7072f236cb09c4010c2a339123a4b214145410ffd26c5122b827843"
+    },
+    {
+      "review_id": "0f22b80c68d5e44c6d0c",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "1522613663c9bf4dae62240e71638821e27b2ce7fbe0412e3302a63cd2184d58"
+    },
+    {
+      "review_id": "db42d6e1de1db23fb3bd",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "eaf23c2c8a7a102c49ed190445a6d01c3f47ad63be7cad53487d64660c83c40c"
+    },
+    {
+      "review_id": "db42d6e1de1db23fb3bd",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "b086bb20fe92d19982d04e3c8793cfa0ba284e5571cfcf99bbec8f4356adeda8"
+    },
+    {
+      "review_id": "3efed2fad9c4d73ab529",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "4e6b55cfec618080cebac719d5cc9eccd35d684676909466c4eeb2827ee42fb7"
+    },
+    {
+      "review_id": "3efed2fad9c4d73ab529",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "16efa85e2c65c2cda92d7428b084f2c0d299f089527cf65c152dd48424369149"
+    },
+    {
+      "review_id": "296347b016f7fab17e15",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "ba5aecbe8bba672ccdbf46e09ff7d92ae07e82d08739e0261b9df203dff7aace"
+    },
+    {
+      "review_id": "296347b016f7fab17e15",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "ceee1e98bd72fffb7a7ebfa7497a0c8d4a0363e74d16e5b8311f4f7435989b5b"
+    },
+    {
+      "review_id": "23b0931de3d79e28d4e8",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "980f155eb569c71f678e36d8a4bfbf17c347247c4abe88af7bc8f99e920156fa"
+    },
+    {
+      "review_id": "23b0931de3d79e28d4e8",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "50ab9c3fe28543610aef371bb0dcf72b57994d9d56fdedeb2010fa09d6097888"
+    },
+    {
+      "review_id": "f71c7c15593ddfe191b2",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "4bb1c4448b8a91275705844f4fcc6a40ae7baf91e930cd8ebadf8a42e746bb17"
+    },
+    {
+      "review_id": "f71c7c15593ddfe191b2",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "816d6facde05982f60a4e5e66a9799c5c19f6f0a65d766a3fab43fa923baa9dd"
+    },
+    {
+      "review_id": "08244a90f3f4a5a246a3",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "3f5489ce13fdf86859c46b28bb168d6a9c5da6f1f371b28c3db3b3bf32bedae1"
+    },
+    {
+      "review_id": "08244a90f3f4a5a246a3",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "b3642c764a1e8f9ea2e53c2da2211d398776670119e9d4e46bcf5b5f43ab1ddd"
+    },
+    {
+      "review_id": "137cc9937a663aec992c",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "2bec95303791c63d680e4394460434eb6282c0135dd4a35cf79155c0b639a3af"
+    },
+    {
+      "review_id": "137cc9937a663aec992c",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "aeb561c54dac29fd7b1575592913522ebed756736876debef04b0d3e751ffd7d"
+    },
+    {
+      "review_id": "d3bffc214e2c1486ffb5",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "1026047ee52c45cc5b4c99517d0b49abd0e2c4a41d3127fd042152681383562d"
+    },
+    {
+      "review_id": "d3bffc214e2c1486ffb5",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "631e64709f735369d799124458abed0365b8874d0f80375ffbc725df7655b369"
+    },
+    {
+      "review_id": "af80a36a61fa9c15dcb9",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "5c01d4c970638f1b9990ce2a43e4587b78f05c0154bb345c2bc85a1a40154c96"
+    },
+    {
+      "review_id": "af80a36a61fa9c15dcb9",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "ae5abd236d394739929fb4279e1c1add9094f4cb68ba1bd9d1e5e036e51595f9"
+    },
+    {
+      "review_id": "2ee0f8a887d3ce4ae2da",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "85ddbb199ea3b071e03a98e2e51611adeb8801318d4c296e052707ae8e1ac620"
+    },
+    {
+      "review_id": "2ee0f8a887d3ce4ae2da",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "c35513881cacfa1d66a727bb577ef961774722396d7c4d2d8ec0e4922e84bfbb"
+    },
+    {
+      "review_id": "b6db2adb1e0fcf0731fa",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "61cc6aaabe44291866e15f0fc3e0e8e02c8cf927193809bc39abf16ad82661f1"
+    },
+    {
+      "review_id": "b6db2adb1e0fcf0731fa",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "c4e626c674f01beb3bfa51bb7c0c1d34a9e150deb93d60a7483257b1f70132ef"
+    },
+    {
+      "review_id": "4bad0b87f6fd1b1cdd7c",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "213ed9bc4fd195425ec12e86eda39465a26140c92e83414d0d17440deab6aa59"
+    },
+    {
+      "review_id": "4bad0b87f6fd1b1cdd7c",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "85d8c2b56a7de94984e3b8d752574e93a27b439870da7a318085881667ea13b1"
+    },
+    {
+      "review_id": "768303a49900dd8ad532",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "5fc4d7ddf52dd8c8dbfb414a0addcd3feab0f455900a0980e35fcb53eeb1d276"
+    },
+    {
+      "review_id": "768303a49900dd8ad532",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "cf2157d4e65170e99e200698004b9dac712d75e46ad15e78551e6c59ffb8e846"
+    },
+    {
+      "review_id": "e7ee36d104024a7cd070",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "62128994bd1fb96735145769a1bcf6ba0bdfa87d10e538bfc86d393026a9b2f8"
+    },
+    {
+      "review_id": "e7ee36d104024a7cd070",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "b8b6517a4ec043ad988fb1a0aca1a69079a0362f78352709664b10aceb9136dd"
+    },
+    {
+      "review_id": "be0bbfc3490fe8fce108",
+      "field": "body_markdown",
+      "language": "fr",
+      "sha256": "6911d9bd1475ad34aec49cbc8fe215795648a69ea48a7acb4dd759c8426dabac"
+    },
+    {
+      "review_id": "be0bbfc3490fe8fce108",
+      "field": "body_markdown",
+      "language": "it",
+      "sha256": "fd7da23fb91a715a84c0b06289cfeff16d34190f7479275562f6507058cdaba1"
+    }
+  ],
+  "german_payload_files_unchanged_at_candidate_apply": 4292,
+  "french_Frequenzgang_labels": "réponse(s) en fréquence",
+  "Leitkreis": {
+    "fr": "circuit passe-bande série",
+    "it": "circuito passa-banda serie"
+  },
+  "glossary_modified": false
+}
