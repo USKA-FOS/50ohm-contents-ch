@@ -6,7 +6,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | c: Buchstabe | l: Wort | X: Aussprache |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -16,7 +16,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MAIK |
+| M | Mike | MÄIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
