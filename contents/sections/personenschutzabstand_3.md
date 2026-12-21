@@ -22,6 +22,7 @@ Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender
   mit dem Gewinn in dBi, also bezogen auf den Kugelstrahler.
 
 - Daraus folgt
+
   $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$ (+2,15 dB)
 </attention>
 
