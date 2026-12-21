@@ -7,7 +7,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_erste_schritte",
+          "id_value": "erste_schritte",
           "preferred": true
         }
       ],
@@ -324,7 +324,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_elektrische_schwingungen_funkwellen",
+          "id_value": "elektrische_schwingungen_funkwellen",
           "preferred": true
         }
       ],
@@ -905,7 +905,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_wellenausbreitung",
+          "id_value": "wellenausbreitung",
           "preferred": true
         }
       ],
@@ -1816,7 +1816,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_amateurfunkstationen",
+          "id_value": "amateurfunkstationen",
           "preferred": true
         }
       ],
@@ -2331,7 +2331,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_internationaler_funkbetrieb",
+          "id_value": "internationaler_funkbetrieb",
           "preferred": true
         }
       ],
@@ -2483,7 +2483,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_strom_spannung_widerstand_leistung_energie",
+          "id_value": "strom_spannung_widerstand_leistung_energie",
           "preferred": true
         }
       ],
@@ -3493,7 +3493,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_em_feld",
+          "id_value": "em_feld",
           "preferred": true
         }
       ],
@@ -3612,7 +3612,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_bauelemente",
+          "id_value": "bauelemente",
           "preferred": true
         }
       ],
@@ -4061,7 +4061,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_reihen_parallelschaltung",
+          "id_value": "reihen_parallelschaltung",
           "preferred": true
         }
       ],
@@ -4378,7 +4378,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_strom_spannungsversorgung",
+          "id_value": "strom_spannungsversorgung",
           "preferred": true
         }
       ],
@@ -4959,7 +4959,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_grundlegende_schaltungen",
+          "id_value": "grundlegende_schaltungen",
           "preferred": true
         }
       ],
@@ -5738,7 +5738,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_modulation",
+          "id_value": "modulation",
           "preferred": true
         }
       ],
@@ -6385,7 +6385,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_empfaenger",
+          "id_value": "empfaenger",
           "preferred": true
         }
       ],
@@ -7428,7 +7428,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_sender",
+          "id_value": "sender",
           "preferred": true
         }
       ],
@@ -8108,7 +8108,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_logbuch_und_qsl_karten",
+          "id_value": "logbuch_und_qsl_karten",
           "preferred": true
         }
       ],
@@ -8194,7 +8194,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_digitale_uebertragungsverfahren",
+          "id_value": "digitale_uebertragungsverfahren",
           "preferred": true
         }
       ],
@@ -9204,7 +9204,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_digitale_signalverarbeitung",
+          "id_value": "digitale_signalverarbeitung",
           "preferred": true
         }
       ],
@@ -9521,7 +9521,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_betriebsabwicklung",
+          "id_value": "betriebsabwicklung",
           "preferred": true
         }
       ],
@@ -9739,7 +9739,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_antennen_uebertragungsleitungen",
+          "id_value": "antennen_uebertragungsleitungen",
           "preferred": true
         }
       ],
@@ -11574,7 +11574,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_personenschutzabstand",
+          "id_value": "personenschutzabstand",
           "preferred": true
         }
       ],
@@ -12089,7 +12089,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_sicherheit",
+          "id_value": "sicherheit",
           "preferred": true
         }
       ],
@@ -12538,7 +12538,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_gesetze_und_vorschriften",
+          "id_value": "gesetze_und_vorschriften",
           "preferred": true
         }
       ],
@@ -12855,7 +12855,7 @@
       "identifiers": [
         {
           "id_system": "toc_ident",
-          "id_value": "nea_abkuerzungen",
+          "id_value": "abkuerzungen",
           "preferred": true
         }
       ],

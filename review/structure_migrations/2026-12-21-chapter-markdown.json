@@ -1,0 +1,311 @@
+{
+  "application_scope": "proposal_branch_only",
+  "applied": true,
+  "canonical_base_commit": "3078f4fc4f8bed956f596f337a06083764a90cbd",
+  "canonical_ids_preserved": true,
+  "chapter_count": 23,
+  "chapters": [
+    {
+      "canonical_id": "ch_99d0ecad025b",
+      "ident": "erste_schritte",
+      "previous_ident": "nea_erste_schritte",
+      "text_sha256": {
+        "de": "a631264ffaff3ade2f3ff173e5a53841f8ee505fb2320f397a00be8ebc20f970",
+        "fr": "726b3befae6cb11eb8fdceb14335db36562f2fb90f14716707ea39be5f2543a5",
+        "it": "eaa8a6fa5cf101cffd27b62d0e6f8782d2ac2bee429a06a49fa6c4a64abfd3ec"
+      }
+    },
+    {
+      "canonical_id": "ch_05a5083cab9e",
+      "ident": "elektrische_schwingungen_funkwellen",
+      "previous_ident": "nea_elektrische_schwingungen_funkwellen",
+      "text_sha256": {
+        "de": "84a4c8077d255bd138c75b7240a1c23144b9c82c4025d459ea6aeeb3ef09995e",
+        "fr": "480679f9be71003f8c756373edcf3115806ccb1f241806732c84c644ea6f3a25",
+        "it": "3d8113f08e7c40b4e3ca3ff7e7399016fc724a989c79e4af957d28673ff19213"
+      }
+    },
+    {
+      "canonical_id": "ch_3df96f902e3a",
+      "ident": "wellenausbreitung",
+      "previous_ident": "nea_wellenausbreitung",
+      "text_sha256": {
+        "de": "38e752bbe102383a9f140db68409cb69ed9d7fde856da9da7a16a81d411ac872",
+        "fr": "8c95028378303b950f6187d2116c51f3a32f133e72fbf962c67cd239ee473e0e",
+        "it": "81976adf674dc9e75c0b00af515ad0f3c0ab330e417a27f0545f7fb5a03c266c"
+      }
+    },
+    {
+      "canonical_id": "ch_9aa01532f5ed",
+      "ident": "amateurfunkstationen",
+      "previous_ident": "nea_amateurfunkstationen",
+      "text_sha256": {
+        "de": "1184aa4bdd49e9fa569f07d2889d671ec28346d7b1ff2a6d22d567453b2ff41c",
+        "fr": "cde6625b8941fb13e9bf9c6d03e1fffb5d0e4730b274e12b9fa8ce81983ba4c7",
+        "it": "78a3d5fd49ee419eba0d8411216ad64b26911a8588c6360d11dc8e1bdaae2c1d"
+      }
+    },
+    {
+      "canonical_id": "ch_32f6d79f9855",
+      "ident": "internationaler_funkbetrieb",
+      "previous_ident": "nea_internationaler_funkbetrieb",
+      "text_sha256": {
+        "de": "6dba7088f3c086c45dea6d180ce1f4919a9f1abf2cc12fbdf630c99662bdd94e",
+        "fr": "4132c38253564bf62768eb44f91eb8269c420b6d5aabf022a7878825848f9f58",
+        "it": "8cecddd285ae2d4612fa93c7efd2353a3bf87704bb47b914367de9b76df1d188"
+      }
+    },
+    {
+      "canonical_id": "ch_7bb1564c64e6",
+      "ident": "strom_spannung_widerstand_leistung_energie",
+      "previous_ident": "nea_strom_spannung_widerstand_leistung_energie",
+      "text_sha256": {
+        "de": "d943144e7838fcadd82c1f8ad1e400da00c2e2cf44d4f3520f0ed61237b83b88",
+        "fr": "7dbc7bf30176df4d86316137a5ab2bc02da3625f930ec9816fc51a437a116312",
+        "it": "eb6f5afd9bd245deda0b9b86b7e2a2c72f46e43b47e5de743b43a7ff5de32b26"
+      }
+    },
+    {
+      "canonical_id": "ch_69f5e433a08d",
+      "ident": "em_feld",
+      "previous_ident": "nea_em_feld",
+      "text_sha256": {
+        "de": "2c8b88f3151c2b1415efbc988a1481c641e270cc6c28f46e6e3fa57c04c8c5b6",
+        "fr": "0c4747272692927f0a5a751252d0800c417abc1eb41e3586f49b2414173c0f4d",
+        "it": "fa01ff58051b127720664133b8d1353178a38d3189c63b7c5cb1dba3d36f50b6"
+      }
+    },
+    {
+      "canonical_id": "ch_47e4fe6ff6c0",
+      "ident": "bauelemente",
+      "previous_ident": "nea_bauelemente",
+      "text_sha256": {
+        "de": "f22323590b10b2b3512742abf062d5a23fd2250a421874b893f006ab8acd9e79",
+        "fr": "3c4adb1203d21a393cfba2d55d1a668fa98f933902c27f94efaef448947a0e51",
+        "it": "af2ef9b48304194ba0e56330df71866f66b623b6522c99cbc2da470a619b4f39"
+      }
+    },
+    {
+      "canonical_id": "ch_718b94b02e73",
+      "ident": "reihen_parallelschaltung",
+      "previous_ident": "nea_reihen_parallelschaltung",
+      "text_sha256": {
+        "de": "10ae15c092c251ce2b7486c143a925633f37a5e9611f4b656e8719bf63935cee",
+        "fr": "927b59daa0a4b5db198cf517671edd3ee529d1027952e17ac3be7f7e70132d1e",
+        "it": "91041ed083a60d1535eca189d46388023b518e676be7a76ca624ebed070ca62b"
+      }
+    },
+    {
+      "canonical_id": "ch_d80818a8366e",
+      "ident": "strom_spannungsversorgung",
+      "previous_ident": "nea_strom_spannungsversorgung",
+      "text_sha256": {
+        "de": "9638dace0dcee8e4fa3eb4595d353796954ae075d04bf440057ec6072dfca745",
+        "fr": "4ce93a83b3a531bffca63d669d7cbaed68c0f1cf08572701c799f1664582a901",
+        "it": "3f58790ecf0414caafc468bf2bf5e323ba57e6f5ea076103faf88e133d9750e7"
+      }
+    },
+    {
+      "canonical_id": "ch_068ff64a3c6c",
+      "ident": "grundlegende_schaltungen",
+      "previous_ident": "nea_grundlegende_schaltungen",
+      "text_sha256": {
+        "de": "8aff886ecd6c24ebcbdf543db4e4563ae7d676bb659d5083487cb9574ba5071c",
+        "fr": "a20fed07854fd19645173c3e3a3899e26138b5c167cd2d10a3e196c12f4f90bb",
+        "it": "c96a913ab3da380593cc221d3ea7b6961a08a6ab603cba4366c2d102da69f9c1"
+      }
+    },
+    {
+      "canonical_id": "ch_552bf1f4fd93",
+      "ident": "modulation",
+      "previous_ident": "nea_modulation",
+      "text_sha256": {
+        "de": "d48b48eda76002ed40272511efa790f6603991d2655ea35153219386cf860368",
+        "fr": "4727236d00dfd567207280e4182518fcf887c3b37f470249031c34d80c5a7e8b",
+        "it": "77a864602452991f433afcffa0527e79239768646f06a8995f3264e28710a1d8"
+      }
+    },
+    {
+      "canonical_id": "ch_ffa441b51562",
+      "ident": "empfaenger",
+      "previous_ident": "nea_empfaenger",
+      "text_sha256": {
+        "de": "490185a55f1a0eb26f525f3a2ab31fc523e12bae87cb54cbd9dfd988331f05be",
+        "fr": "7982815a61e263790409ae38760934188e540a84aec76e1e31c7ecb2557bc500",
+        "it": "a3236fcf349af6d4de3872b3ff28c1e4d1748715f65268fb77e26838de866438"
+      }
+    },
+    {
+      "canonical_id": "ch_59a130cf2f5b",
+      "ident": "sender",
+      "previous_ident": "nea_sender",
+      "text_sha256": {
+        "de": "a70ab032311591950b5a959e9f2b8bf8b522858246723a27fcec11f97f320d52",
+        "fr": "5b3fbdfc834fbdb46cc79986db9ca56fe0b829afb3ae3eda73a24a810d617261",
+        "it": "4f45238e5728bdb09efc21ca67844c3962488666a5b3344b92b8dd3ef3948e95"
+      }
+    },
+    {
+      "canonical_id": "ch_fb1c79891b5c",
+      "ident": "logbuch_und_qsl_karten",
+      "previous_ident": "nea_logbuch_und_qsl_karten",
+      "text_sha256": {
+        "de": "6d74af1b9e47f9a6b4d2f03da43930b5feb628407c39b7ffdddbb011efc5fa98",
+        "fr": "7121e20eb59359141e387aac8b7d567bda923d679c9884260a4311e7db94e2ba",
+        "it": "3e70eaaeaff99a1fb9e98d92d3f6851febbc132282ff82aad14ce48bea9c27bd"
+      }
+    },
+    {
+      "canonical_id": "ch_103f2e7d945e",
+      "ident": "digitale_uebertragungsverfahren",
+      "previous_ident": "nea_digitale_uebertragungsverfahren",
+      "text_sha256": {
+        "de": "5135855304e22c438cddb579ca2191cd3f458022472eff2c1f74abe67e014761",
+        "fr": "aa4a320cd3671bb95438f47ed403b585c47b19c359b0162617b74dfa7aec023d",
+        "it": "de045b5560e4582a13ca4e83ac141d85a52aae4be68d2ce2c15e7f48125fb84e"
+      }
+    },
+    {
+      "canonical_id": "ch_2f1f362725a3",
+      "ident": "digitale_signalverarbeitung",
+      "previous_ident": "nea_digitale_signalverarbeitung",
+      "text_sha256": {
+        "de": "600c08d004e3770b6696bb7ecac4b201442b6383ec50371907a094e2bf17616f",
+        "fr": "a87984840492c4aff59e11914c3fff89640bf3d37c8bd07ed0a635c653384f28",
+        "it": "f8fa3224d4812d6b5a601eb11dea3d5817301010c49c857786d53bafa1c2a6fa"
+      }
+    },
+    {
+      "canonical_id": "ch_80fdd2a6c43a",
+      "ident": "betriebsabwicklung",
+      "previous_ident": "nea_betriebsabwicklung",
+      "text_sha256": {
+        "de": "e63c33b6f5c38f68b559bd2e8e4d2a442022ac76f43aaea08b3f3608848daaa2",
+        "fr": "cf6bd5dbaebc3e6d7c537e0685fdb1d190b6cbf712a612e2578c6b2e082aee05",
+        "it": "3fa892855f98eea1cb76d30d9af0a00c9be155414bca7bc10ef470dffe588220"
+      }
+    },
+    {
+      "canonical_id": "ch_a85ca89572ea",
+      "ident": "antennen_uebertragungsleitungen",
+      "previous_ident": "nea_antennen_uebertragungsleitungen",
+      "text_sha256": {
+        "de": "5f0977e138a81587aacdc493e779d4f7824c2556415f9b2d355487b81dfe08dc",
+        "fr": "c3cde2c3e7545831f64c43ef94bc7438341852b36d7881020a04e69180fb97c5",
+        "it": "0a550ad5080df8f7d2f51c46c9b895d905e4f224896566fb888b359951519d44"
+      }
+    },
+    {
+      "canonical_id": "ch_adc972da0a6a",
+      "ident": "personenschutzabstand",
+      "previous_ident": "nea_personenschutzabstand",
+      "text_sha256": {
+        "de": "fa17e718e559cfb9bc0c9255ff21950e42e6fdc53bcaca71723834983bbc5231",
+        "fr": "f2b86aee1505812ca4cc19127a7ebb13b48acb70f109035ca95090cb335a5b55",
+        "it": "0601a41bcaebc8e2e6f515636ba3bb23ee9eb392dddb53d9a16c566956d91488"
+      }
+    },
+    {
+      "canonical_id": "ch_068bf7d751a2",
+      "ident": "sicherheit",
+      "previous_ident": "nea_sicherheit",
+      "text_sha256": {
+        "de": "3248f833887e9c72350ca9937bb028292f4ac62d2d30f2de8c42bafbaed91b08",
+        "fr": "5924aa592342bf6f883ec1deb93f00f752d5750b4af9101a644379b9e23b8398",
+        "it": "9e19f3df5f4b883be33bb99da4d76b6d380d5f6807ef9e678ee72533c63a4003"
+      }
+    },
+    {
+      "canonical_id": "ch_68f96f6a5351",
+      "ident": "gesetze_und_vorschriften",
+      "previous_ident": "nea_gesetze_und_vorschriften",
+      "text_sha256": {
+        "de": "687d7e4a84bec9769931f74575c7f113aebc5f8eea64b8b0943e7a01b8558b1c",
+        "fr": "2c67d2be534b60324f7b5626a12f2dae861367ce3606e2e0fd8c36dbd1478991",
+        "it": "20fff919a67fdd93477c3057bb76ef2e12b85f9be4353d83b41a5c15523974fc"
+      }
+    },
+    {
+      "canonical_id": "ch_b22d2f458301",
+      "ident": "abkuerzungen",
+      "previous_ident": "nea_abkuerzungen",
+      "text_sha256": {
+        "de": "8bfa7e6cc7324009a254fc7fc68e6e1b74f1775a678dd88de5264dd34fb6fd89",
+        "fr": "6dbd3a95faa3bcecbd4c44f0f0d7c9c7bce29fa71e9030c6c156ac711deee471",
+        "it": "cdb800821e48ded652643e46195ed2f1d248cc7e843dece91189a736d62f4565"
+      }
+    }
+  ],
+  "date": "2026-12-21",
+  "edition": "HB",
+  "files": [
+    "structure/editions/HB/edition.de.json",
+    "structure/editions/HB/edition.fr.json",
+    "structure/editions/HB/edition.it.json",
+    "support_assets/sa_24fd54ea2b05/body.de.txt"
+  ],
+  "generator_test_commit": "01c4dde5b35781e747106fdbf3f060885b105ead",
+  "languages": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "operation": "canonical_chapter_markdown_migration",
+  "parent_pr": 78,
+  "schema_version": 1,
+  "source_content_snapshot": "2026-12-07",
+  "texts_preserved": true,
+  "validation": {
+    "canonical": {
+      "errors": 0,
+      "valid": true,
+      "warnings": 0
+    },
+    "exported_chapter_markdown_per_language": {
+      "de": 23,
+      "fr": 23,
+      "it": 23
+    },
+    "focused_tests": {
+      "failed": 0,
+      "passed": 16
+    },
+    "full_suite": {
+      "failed": 6,
+      "failures_verified_preexisting": [
+        "test_header_language_controls[False-de]",
+        "test_header_language_controls[False-fr]",
+        "test_header_language_controls[False-it]",
+        "test_header_language_controls[True-de]",
+        "test_header_language_controls[True-fr]",
+        "test_header_language_controls[True-it]"
+      ],
+      "passed": 102
+    },
+    "german_export_reimport_idempotent": true,
+    "site_checks": {
+      "de": {
+        "chapter_pages_checked": 69,
+        "edit_links_correct": true,
+        "exact_render_match": true,
+        "introductions": 23,
+        "missing_chapter_files": 0
+      },
+      "fr": {
+        "chapter_pages_checked": 69,
+        "edit_links_correct": true,
+        "exact_render_match": true,
+        "introductions": 23,
+        "missing_chapter_files": 0
+      },
+      "it": {
+        "chapter_pages_checked": 69,
+        "edit_links_correct": true,
+        "exact_render_match": true,
+        "introductions": 23,
+        "missing_chapter_files": 0
+      }
+    },
+    "unchanged_canonical_texts_and_ids": true
+  }
+}

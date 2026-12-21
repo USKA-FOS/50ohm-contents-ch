@@ -778,3 +778,12 @@ the wrapper rejects that destination when shuffling is enabled. Deploy the train
 separately under `/isq/training/{de,fr,it}/`. Server route configuration and
 publication are separate steps; this command does not change the live server.
 Omitting `--tag` consumes the current local canonical question pool.
+
+## Chapter introduction publication migration
+
+`migrate_chapter_abstracts.py` plans or applies the move to the generator's
+chapter Markdown interface while preserving existing canonical chapter IDs and
+translations. The multilingual exporter emits localized chapter Markdown, and
+the German source importer reads it back. See
+[Chapter introductions and review baselines](../docs/CHAPTER_INTRODUCTION_MARKDOWN.md)
+for commands, validation and the separate end-of-testing reset procedure.
