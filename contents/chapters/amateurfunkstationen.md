@@ -1,0 +1,1 @@
+Dans ce chapitre, nous abordons les différents types de stations radioamateurs et leurs indicatifs d’appel. Nous découvrons ce que sont les stations de club, les stations à distance, les relais, les balises et les liaisons, ainsi que les stations radioamateurs situées dans des lieux particuliers comme les satellites ou l’Antarctique.

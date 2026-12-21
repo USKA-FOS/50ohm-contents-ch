@@ -1,0 +1,1 @@
+Ce chapitre présente les propriétés fondamentales et le fonctionnement des principaux composants électroniques tels que les condensateurs, les bobines, les diodes, les transistors et les circuits intégrés. Il constitue la base pour comprendre les circuits électroniques et leur rôle dans les émetteurs, récepteurs et autres appareils radio.

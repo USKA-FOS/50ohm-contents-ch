@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "operation": "chapter_abstract_markdown_migration",
+  "date": "2026-12-20",
+  "language": "fr",
+  "base_branch": "review/fr/main",
+  "base_commit": "eee00959d80b605374c008898435b6f3538b4817",
+  "generator_commit": "66b7a82db9e99aed7e7c1c9a863d14a640ed4c00",
+  "german_reference_commit": "9d0586cd7b8fdc2859c151ce9be68471cd0b3b85",
+  "changes": {
+    "chapter_abstracts_extracted": 23,
+    "source": "toc/HB.json",
+    "destination_pattern": "contents/chapters/<ident>.md",
+    "identifier_change": "Remove leading nea_ from chapter ident, matching the German migration",
+    "text_modified": false,
+    "other_toc_fields_modified": false,
+    "canonical_modified": false,
+    "review_database_modified": false
+  },
+  "chapters": [
+    {
+      "old_ident": "nea_erste_schritte",
+      "ident": "erste_schritte",
+      "file": "contents/chapters/erste_schritte.md",
+      "source_text_sha256": "726b3befae6cb11eb8fdceb14335db36562f2fb90f14716707ea39be5f2543a5"
+    },
+    {
+      "old_ident": "nea_elektrische_schwingungen_funkwellen",
+      "ident": "elektrische_schwingungen_funkwellen",
+      "file": "contents/chapters/elektrische_schwingungen_funkwellen.md",
+      "source_text_sha256": "480679f9be71003f8c756373edcf3115806ccb1f241806732c84c644ea6f3a25"
+    },
+    {
+      "old_ident": "nea_wellenausbreitung",
+      "ident": "wellenausbreitung",
+      "file": "contents/chapters/wellenausbreitung.md",
+      "source_text_sha256": "8c95028378303b950f6187d2116c51f3a32f133e72fbf962c67cd239ee473e0e"
+    },
+    {
+      "old_ident": "nea_amateurfunkstationen",
+      "ident": "amateurfunkstationen",
+      "file": "contents/chapters/amateurfunkstationen.md",
+      "source_text_sha256": "cde6625b8941fb13e9bf9c6d03e1fffb5d0e4730b274e12b9fa8ce81983ba4c7"
+    },
+    {
+      "old_ident": "nea_internationaler_funkbetrieb",
+      "ident": "internationaler_funkbetrieb",
+      "file": "contents/chapters/internationaler_funkbetrieb.md",
+      "source_text_sha256": "4132c38253564bf62768eb44f91eb8269c420b6d5aabf022a7878825848f9f58"
+    },
+    {
+      "old_ident": "nea_strom_spannung_widerstand_leistung_energie",
+      "ident": "strom_spannung_widerstand_leistung_energie",
+      "file": "contents/chapters/strom_spannung_widerstand_leistung_energie.md",
+      "source_text_sha256": "7dbc7bf30176df4d86316137a5ab2bc02da3625f930ec9816fc51a437a116312"
+    },
+    {
+      "old_ident": "nea_em_feld",
+      "ident": "em_feld",
+      "file": "contents/chapters/em_feld.md",
+      "source_text_sha256": "0c4747272692927f0a5a751252d0800c417abc1eb41e3586f49b2414173c0f4d"
+    },
+    {
+      "old_ident": "nea_bauelemente",
+      "ident": "bauelemente",
+      "file": "contents/chapters/bauelemente.md",
+      "source_text_sha256": "3c4adb1203d21a393cfba2d55d1a668fa98f933902c27f94efaef448947a0e51"
+    },
+    {
+      "old_ident": "nea_reihen_parallelschaltung",
+      "ident": "reihen_parallelschaltung",
+      "file": "contents/chapters/reihen_parallelschaltung.md",
+      "source_text_sha256": "927b59daa0a4b5db198cf517671edd3ee529d1027952e17ac3be7f7e70132d1e"
+    },
+    {
+      "old_ident": "nea_strom_spannungsversorgung",
+      "ident": "strom_spannungsversorgung",
+      "file": "contents/chapters/strom_spannungsversorgung.md",
+      "source_text_sha256": "4ce93a83b3a531bffca63d669d7cbaed68c0f1cf08572701c799f1664582a901"
+    },
+    {
+      "old_ident": "nea_grundlegende_schaltungen",
+      "ident": "grundlegende_schaltungen",
+      "file": "contents/chapters/grundlegende_schaltungen.md",
+      "source_text_sha256": "a20fed07854fd19645173c3e3a3899e26138b5c167cd2d10a3e196c12f4f90bb"
+    },
+    {
+      "old_ident": "nea_modulation",
+      "ident": "modulation",
+      "file": "contents/chapters/modulation.md",
+      "source_text_sha256": "4727236d00dfd567207280e4182518fcf887c3b37f470249031c34d80c5a7e8b"
+    },
+    {
+      "old_ident": "nea_empfaenger",
+      "ident": "empfaenger",
+      "file": "contents/chapters/empfaenger.md",
+      "source_text_sha256": "7982815a61e263790409ae38760934188e540a84aec76e1e31c7ecb2557bc500"
+    },
+    {
+      "old_ident": "nea_sender",
+      "ident": "sender",
+      "file": "contents/chapters/sender.md",
+      "source_text_sha256": "5b3fbdfc834fbdb46cc79986db9ca56fe0b829afb3ae3eda73a24a810d617261"
+    },
+    {
+      "old_ident": "nea_logbuch_und_qsl_karten",
+      "ident": "logbuch_und_qsl_karten",
+      "file": "contents/chapters/logbuch_und_qsl_karten.md",
+      "source_text_sha256": "7121e20eb59359141e387aac8b7d567bda923d679c9884260a4311e7db94e2ba"
+    },
+    {
+      "old_ident": "nea_digitale_uebertragungsverfahren",
+      "ident": "digitale_uebertragungsverfahren",
+      "file": "contents/chapters/digitale_uebertragungsverfahren.md",
+      "source_text_sha256": "aa4a320cd3671bb95438f47ed403b585c47b19c359b0162617b74dfa7aec023d"
+    },
+    {
+      "old_ident": "nea_digitale_signalverarbeitung",
+      "ident": "digitale_signalverarbeitung",
+      "file": "contents/chapters/digitale_signalverarbeitung.md",
+      "source_text_sha256": "a87984840492c4aff59e11914c3fff89640bf3d37c8bd07ed0a635c653384f28"
+    },
+    {
+      "old_ident": "nea_betriebsabwicklung",
+      "ident": "betriebsabwicklung",
+      "file": "contents/chapters/betriebsabwicklung.md",
+      "source_text_sha256": "cf6bd5dbaebc3e6d7c537e0685fdb1d190b6cbf712a612e2578c6b2e082aee05"
+    },
+    {
+      "old_ident": "nea_antennen_uebertragungsleitungen",
+      "ident": "antennen_uebertragungsleitungen",
+      "file": "contents/chapters/antennen_uebertragungsleitungen.md",
+      "source_text_sha256": "c3cde2c3e7545831f64c43ef94bc7438341852b36d7881020a04e69180fb97c5"
+    },
+    {
+      "old_ident": "nea_personenschutzabstand",
+      "ident": "personenschutzabstand",
+      "file": "contents/chapters/personenschutzabstand.md",
+      "source_text_sha256": "f2b86aee1505812ca4cc19127a7ebb13b48acb70f109035ca95090cb335a5b55"
+    },
+    {
+      "old_ident": "nea_sicherheit",
+      "ident": "sicherheit",
+      "file": "contents/chapters/sicherheit.md",
+      "source_text_sha256": "5924aa592342bf6f883ec1deb93f00f752d5750b4af9101a644379b9e23b8398"
+    },
+    {
+      "old_ident": "nea_gesetze_und_vorschriften",
+      "ident": "gesetze_und_vorschriften",
+      "file": "contents/chapters/gesetze_und_vorschriften.md",
+      "source_text_sha256": "2c67d2be534b60324f7b5626a12f2dae861367ce3606e2e0fd8c36dbd1478991"
+    },
+    {
+      "old_ident": "nea_abkuerzungen",
+      "ident": "abkuerzungen",
+      "file": "contents/chapters/abkuerzungen.md",
+      "source_text_sha256": "6dbd3a95faa3bcecbd4c44f0f0d7c9c7bce29fa71e9030c6c156ac711deee471"
+    }
+  ],
+  "validation": {
+    "chapter_pages_verified": 69,
+    "edit_links_verified": 69,
+    "chapter_navigation_links_verified": 2604,
+    "fallback_used": false,
+    "exact_rendered_intro_match": true,
+    "search_check": "passed",
+    "html_files": 1184,
+    "existing_diagnostics": {
+      "missing_question": 856,
+      "unresolved_section_reference": 8
+    },
+    "diagnostics_match_baseline": true,
+    "generator_tests": {
+      "passed": 107,
+      "skipped": 3,
+      "failed": 0
+    }
+  },
+  "deployment": {
+    "merge_generator_first": true,
+    "merged": false,
+    "site_published": false,
+    "chapter_diff_button_requested": false
+  }
+}

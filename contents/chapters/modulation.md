@@ -1,0 +1,1 @@
+Ce chapitre explique comment la modulation permet de transmettre des informations, comme la voix humaine, sur une onde radio. Les principales techniques de modulation, AM, FM et BLU, y sont présentées.

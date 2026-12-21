@@ -1,0 +1,1 @@
+De nombreux radioamateurs consignent chaque liaison radio dans un journal de trafic et envoient à leurs correspondants des cartes QSL pour confirmer les contacts établis. Parfois, la tenue du journal de trafic est même exigée par l'Agence fédérale des réseaux pour enquêter sur d'éventuelles perturbations.
