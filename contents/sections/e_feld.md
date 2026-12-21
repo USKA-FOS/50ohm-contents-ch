@@ -1,6 +1,6 @@
 [index:Elektrisches Feld]
 
-Le phénomène physique qui rend possible les signaux radio est le champ électromagnétique. Le fait que ce champ puisse se propager dans le vide, sans support matériel, a été l'une des découvertes les plus importantes du XVIIIe siècle. 
+Le phénomène physique qui rend possible les signaux radio est le champ électromagnétique. Le fait que ce champ puisse se propager dans le vide, sans support matériel, a été l'une des découvertes les plus importantes du XIXe siècle. 
 
 <margin>
 Pendant longtemps, la physique a cru à l'existence d'un « éther », présent partout, dans lequel les ondes électromagnétiques se propagent comme le son dans l'air. Cette conception était fausse, mais le terme est resté dans le langage courant, par exemple, nous sommes au *récepteur* et nous *écoutons dans l'éther*.
