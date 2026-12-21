@@ -17,7 +17,28 @@ Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender
 * Daraus folgt $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$ (+2,15 dB).
 </attention>
 
----
+<attention>
+**Senderleistung, ERP und EIRP nicht verwechseln**
+
+**Senderleistung** $P_\mathrm{S}$: die Leistung am Ausgang des Transceivers. Davon gehen alle Rechnungen aus.
+
+**ERP**, mit dem Gewinn $g_\mathrm{d}$ in dBd, also bezogen auf den Halbwellendipol:
+
+$$P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\frac{g_\mathrm{d} - a}{10}}$$
+
+**EIRP**, mit dem Gewinn $g_\mathrm{i}$ in dBi, also bezogen auf den Kugelstrahler:
+
+$$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_\mathrm{i} - a}{10}}$$
+
+Ist der Gewinn in dBd angegeben, gilt $g_\mathrm{i} = g_\mathrm{d} + 2{,}15$ und damit:
+
+$$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_\mathrm{d} + 2{,}15 - a}{10}}$$
+
+Daraus folgt (+2,15 dB):
+
+$$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1{,}64$$
+</attention>
+```
 
 [question:AK106]
 [question:AK108]
