@@ -118,14 +118,14 @@
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=514s"
                 },
                 {
-                    "title": "Wellenlänge",
+                    "title": "Wellenlänge I",
                     "ident": "wellenlaenge",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=588s"
                 },
                 {
-                    "title": "Formeln umstellen I",
+                    "title": "Formeln umstellen",
                     "ident": "formeln_umstellen",
                     "status": "prod",
                     "class": "E",
@@ -216,7 +216,7 @@
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1848s"
                 },
                 {
-                    "title": "Troposphärische Inversionsbildung",
+                    "title": "Troposphäre I",
                     "ident": "troposphaere",
                     "status": "prod",
                     "class": "N",
@@ -258,7 +258,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Sporadic-E",
+                    "title": "Sporadic-E I",
                     "ident": "sporadic_e_1",
                     "status": "prod",
                     "class": "N",
@@ -279,7 +279,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Ionosphäre",
+                    "title": "Ionosphäre I",
                     "ident": "ionosphaere",
                     "status": "prod",
                     "class": "N",
@@ -335,7 +335,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "MUF und LUF",
+                    "title": "MUF und LUF I",
                     "ident": "muf_luf_1",
                     "status": "prod",
                     "class": "E",
@@ -699,14 +699,14 @@
                     "video_url": null
                 },
                 {
-                    "title": "Halbleiter",
+                    "title": "Halbleiter I",
                     "ident": "halbleiter",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=2058s"
                 },
                 {
-                    "title": "Leistung",
+                    "title": "Leistung I",
                     "ident": "leistung",
                     "status": "prod",
                     "class": "N",
@@ -979,14 +979,14 @@
                     "video_url": "https://www.youtube.com/watch?v=H9wytHFZ2Z0&t=679s"
                 },
                 {
-                    "title": "Batterien und Akkus",
+                    "title": "Batterien und Akkus I",
                     "ident": "batterien_und_akkus",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=H9wytHFZ2Z0&t=959s"
                 },
                 {
-                    "title": "Akkus",
+                    "title": "Akkus II",
                     "ident": "akku",
                     "status": "alpha",
                     "class": "A",
@@ -1168,14 +1168,14 @@
                     "video_url": null
                 },
                 {
-                    "title": "Mischer",
+                    "title": "Mischer I",
                     "ident": "mischer",
                     "status": "prod",
                     "class": "E",
                     "video_url": null
                 },
                 {
-                    "title": "Konverter und Transverter",
+                    "title": "Konverter und Transverter I",
                     "ident": "transverter_1",
                     "status": "prod",
                     "class": "E",
@@ -1280,7 +1280,7 @@
                     "video_url": "https://www.youtube.com/watch?v=AeeffN4SOaE&t=344s"
                 },
                 {
-                    "title": "Amplitudenmodulation (AM)",
+                    "title": "Amplitudenmodulation (AM) I",
                     "ident": "am",
                     "status": "prod",
                     "class": "N",
@@ -1294,7 +1294,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Einseitenbandmodulation (SSB)",
+                    "title": "Einseitenbandmodulation (SSB) I",
                     "ident": "ssb",
                     "status": "prod",
                     "class": "N",
@@ -1315,7 +1315,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Frequenzmodulation (FM)",
+                    "title": "Frequenzmodulation (FM) I",
                     "ident": "fm",
                     "status": "prod",
                     "class": "N",
@@ -1343,7 +1343,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Bandbreite",
+                    "title": "Bandbreite I",
                     "ident": "bandbreite",
                     "status": "prod",
                     "class": "N",
@@ -1553,7 +1553,7 @@
                     "video_url": "https://www.youtube.com/watch?v=0bn_wZe4a2I&t=449s"
                 },
                 {
-                    "title": "Squelch",
+                    "title": "Squelch I",
                     "ident": "squelch",
                     "status": "prod",
                     "class": "N",
@@ -1679,7 +1679,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Dummy-Load",
+                    "title": "Dummy-Load I",
                     "ident": "dummy_load_1",
                     "status": "prod",
                     "class": "N",
@@ -1693,7 +1693,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Unerwünschte Aussendungen",
+                    "title": "Unerwünschte Aussendungen I",
                     "ident": "unerwuenschte_aussendungen_1",
                     "status": "prod",
                     "class": "N",
@@ -2134,7 +2134,7 @@
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=89s"
                 },
                 {
-                    "title": "Yagi-Uda-Antenne",
+                    "title": "Yagi-Uda-Antenne I",
                     "ident": "yagi_uda_1",
                     "status": "prod",
                     "class": "N",
@@ -2155,7 +2155,7 @@
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=527s"
                 },
                 {
-                    "title": "Polarisation",
+                    "title": "Polarisation I",
                     "ident": "polarisation",
                     "status": "prod",
                     "class": "N",
@@ -2239,7 +2239,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Yagi-Uda Antenne II",
+                    "title": "Yagi-Uda-Antenne II",
                     "ident": "yagi_uda_2",
                     "status": "prod",
                     "class": "E",
@@ -2330,7 +2330,7 @@
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=652s"
                 },
                 {
-                    "title": "Übertragungsleitungen",
+                    "title": "Übertragungsleitungen I",
                     "ident": "uebertragungsleitungen",
                     "status": "prod",
                     "class": "N",
@@ -2414,7 +2414,7 @@
                     "video_url": null
                 },
                 {
-                    "title": "Stehwellenverhältnis (SWR)",
+                    "title": "Stehwellenverhältnis (SWR) I",
                     "ident": "swr",
                     "status": "prod",
                     "class": "N",
@@ -2512,21 +2512,21 @@
             "video_url": null,
             "sections": [
                 {
-                    "title": "Personenschutz",
+                    "title": "Personenschutzabstand I",
                     "ident": "personenschutzabstand",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=1965s"
                 },
                 {
-                    "title": "Effektive Strahlungsleistung (ERP)",
+                    "title": "Effektive Strahlungsleistung (ERP) I",
                     "ident": "effektive_strahlungsleistung_erp_1",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2053s"
                 },
                 {
-                    "title": "Äquivalente isotrope Strahlungsleistung (EIRP)",
+                    "title": "Äquivalente isotrope Strahlungsleistung (EIRP) I",
                     "ident": "aequivalente_isotrope_strahlungsleistung_eirp_1",
                     "status": "prod",
                     "class": "N",
