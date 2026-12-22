@@ -30,7 +30,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * $\rightarrow$ Kapazität ist größer bei größerer Fläche, kleinem Abstand oder anderem Dielektrikum
 </left>
 <right>
-* $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$: elektrische Feldkonstante
+* $\varepsilon_0 = \qty{0,885e-11}{\ampere\second\per\volt\meter}$: elektrische Feldkonstante
 * $\varepsilon_r$: relative Dielektrizitätszahl, abhängig vom Dielektrikum (ohne Einheit)
 * $A$: Fläche der Kondensatorplatten
 * $d$: Abstand der Platten
