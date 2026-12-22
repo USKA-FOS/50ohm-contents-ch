@@ -176,22 +176,6 @@ Neuer Test wo auf der Zeile etwas ausgegeben wird ($ \...) vs ($\...) eine Forme
 
 $ \qty{1}{\hertz} = \frac{1}{\unit{\second}}$
 
----
-
-Vergleichstest: Identische Formeln in linker und rechter Spalte. Die Formeln an sich unterscheiden sich durch "textstyle" im frac
-
-$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
-
-$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
-
-
-<margin>
-
-$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
-
-$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
-
-</margin>
 
 ---
 
@@ -256,6 +240,25 @@ $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
 $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
 
 </margin>
+
+
+---
+
+Vergleichstest: Identische Formeln in linker und rechter Spalte. Die Formeln an sich unterscheiden sich durch "textstyle" im frac
+
+$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+
+<margin>
+
+$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+</margin>
+
 
 ---
 .
