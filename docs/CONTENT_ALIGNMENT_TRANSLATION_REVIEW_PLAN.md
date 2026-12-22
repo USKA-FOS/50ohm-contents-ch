@@ -1,19 +1,20 @@
 # Content alignment, translation and human-review integration plan
 
-**Status: accepted German import and validated FR/IT translations consolidated on
-`integrate/content-translations-20261207`.** The canonical model has zero errors
-and zero warnings. Separate FR/IT review update PRs preserve initial manifests,
-deployment configuration and review history. Review PRs #79 (FR) and #80 (IT)
-were merged at ISQ’s explicit request, triggering their build/deploy workflows.
-Canonical PR #78 remains unmerged; the agent has not modified workflow databases.
+**Status: the validated German content snapshot of 7 December and its FR/IT
+translations are integrated into `design/object-centric-canonical`.** The frozen
+German source is `1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b`. Drawing localization,
+SVG validation and the December release were completed. The chapter Markdown
+publication migration is also integrated; no later German content import is
+implied by that structural change.
 
-The frozen German source is `f125dc928`; newer upstream commits are not included.
-Drawing TeX-label translation/SVG refresh and release publication remain separate
-pending steps. ISQ released all test reservations and confirmed no editorial
-review work. A read-only check confirms zero FR/IT assignments and blank stages;
-the French PR no longer needs the reservation-related draft hold. Preserve audit
-history and coordinate the comparison-baseline and eligibility update at rollout.
-Execution guidance remains staged, using `pushd`/`popd` from the orchestrator.
+The next synchronization and translations are planned for the end of December.
+After validation, establish new dated FR/IT review baselines and update the reset
+procedure proposed by PR #88. Do not reuse or move the historical baseline tags.
+See [chapter introductions and review baselines](CHAPTER_INTRODUCTION_MARKDOWN.md).
+
+Complete every synchronization with the
+[primary-checkout reconciliation checklist](CONTENT_SYNCHRONIZATION_CLOSURE.md).
+An integration tested only in a temporary worktree is not a finished local update.
 
 ## 1. Objective and scope
 

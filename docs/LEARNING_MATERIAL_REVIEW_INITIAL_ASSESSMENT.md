@@ -239,3 +239,7 @@ Workflow widgets use `/review_workflow/<language>/api/widget/<section>` and
 requests. Deployment must preserve the language prefix in that URL and isolate
 language states and sessions. Generator URL changes do not implement this
 service deployment or migrate its database.
+
+FR/IT test exports, frozen section eligibility, synchronization manifests and
+local validation are described in [Content review branches](CONTENT_REVIEW_BRANCHES.md).
+Live server activation and the future canonical importer remain separate steps.

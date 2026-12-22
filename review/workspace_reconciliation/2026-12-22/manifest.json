@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "operation": "reconcile_primary_canonical_checkout",
+  "date": "2026-12-22",
+  "branch": "design/object-centric-canonical",
+  "previous_head": "dfd95c9667c82bb31ae59d5a8641e969eda1a448",
+  "integrated_target": "5aa9e140225217a2010780cf6d28502949d782cf",
+  "recovery_tag": "before-contents-local-reconciliation-20261222",
+  "recovery_commit": "d833d039eed0fbf06e760f8cf9d64a097673dba6",
+  "backup_file_count": 656,
+  "recovery_content_verified": true,
+  "tracked_modified_files": 584,
+  "tracked_already_identical_to_integrated": 504,
+  "untracked_files": 72,
+  "untracked_already_identical_to_integrated": 57,
+  "historical_intermediate_differences": 90,
+  "local_only_or_unique_differences": 5,
+  "canonical_payload_reapplied_from_stash": false,
+  "ignored_runtime_directories_preserved": true,
+  "decisions": [
+    {
+      "path": ".gitignore",
+      "local_blob": "206b892dea4cbab78a294b2e3d790f9236511b99",
+      "classification": "local_document_or_ignore_delta",
+      "decision": "Do not reapply obsolete language-specific draft ignore rules; original preserved by recovery tag."
+    },
+    {
+      "path": "canonical/drawings/dr_0d40d58699a3/object.meta.json",
+      "local_blob": "daa8a85b71bd19be674db6409b63e76e23079320",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "8a14fc48543f8310bdbde580c58316e6102994e0",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/drawings/dr_322b5b7803a1/object.meta.json",
+      "local_blob": "647720acb560c1049c7664cc30b9365e04994b4e",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/drawings/dr_38b902e5f181/object.meta.json",
+      "local_blob": "43fd2b60a553426d7d4d72d343fc2ed58c4df9bd",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/drawings/dr_993d3f7a35c3/object.meta.json",
+      "local_blob": "bffbf3299cd5f47975074200d9626a5adee46fd1",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/drawings/dr_a5aed784bd78/object.meta.json",
+      "local_blob": "fcf99c8e29e3d188e86fb4831bc54be124b45941",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "8a14fc48543f8310bdbde580c58316e6102994e0",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/photos/ph_266ab4bef2f5/object.meta.json",
+      "local_blob": "e985362fc313b2d748e47ac9af39dc678d097f36",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/photos/ph_79bafcfd5256/object.meta.json",
+      "local_blob": "ece072f87e9d17917b844555bf6b18dab0e3968a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/photos/ph_920d7d8dbf46/object.meta.json",
+      "local_blob": "9eaa96500adcb90d19e99d1844e731a000b59d1a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_061dabd90ec9/body.de.md",
+      "local_blob": "8a90fca0384a44ba440937b3ba774844c0455073",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_061dabd90ec9/object.meta.json",
+      "local_blob": "0f450ce863224637854c826cae20fd2cac9dc428",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_09e3efe1f021/body.de.md",
+      "local_blob": "d9127e663cd943b9f8e0c3793c9a6003e2037427",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_09e3efe1f021/object.meta.json",
+      "local_blob": "27e1864fc9b7247a15a8fab252c56bac4811a030",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_0a9323bdb8e4/body.de.md",
+      "local_blob": "1acd34dd35d88bc87c2b9d08db98bf2f151e0c87",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_0a9323bdb8e4/object.meta.json",
+      "local_blob": "4d520ba44a9d06383e2755dde6059c5843e2f959",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_18fadf1cf0a1/body.de.md",
+      "local_blob": "41a77d6c53805ced7ba8265bafafe81ed9d5f5f5",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_18fadf1cf0a1/object.meta.json",
+      "local_blob": "24f07786d2747d5a8a7e90ade5910eea0a71f454",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_1e9a2f2b3df0/body.de.md",
+      "local_blob": "6af541d94a380952fd2eaf9a81652e17384ae7ea",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_1e9a2f2b3df0/object.meta.json",
+      "local_blob": "c492ee6acaf7307fbd7dc9f90a913bec3fa444ab",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_1e9a2f2b3df0/object.references.json",
+      "local_blob": "0c507c3d137b527c22f30c4308a9072e12b020ab",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_2aa461dfc249/body.de.md",
+      "local_blob": "f0d669f55654ee33ba18f04d7a26f970388aca2a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_2aa461dfc249/object.meta.json",
+      "local_blob": "f611609132c27835905071d45d8cda671f5784df",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_40ae517fd9a2/body.de.md",
+      "local_blob": "4674f5a0b838a5bc3fb4d83285b1e84e7533e228",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_40ae517fd9a2/object.meta.json",
+      "local_blob": "1ede12747b058b6ec19a59b624a8a460fac0bffa",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_50a407d84c1d/body.de.md",
+      "local_blob": "ee882a3c7ac870c57d2a9c4c4f4b0c4ff5a36947",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_50a407d84c1d/object.meta.json",
+      "local_blob": "e699e23f6c65269fa4a3bcc50c5ec0034722c854",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_797351326ad0/body.de.md",
+      "local_blob": "2e98a831af61c68ceff6524e29afa4ca3fcadac1",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_797351326ad0/object.meta.json",
+      "local_blob": "463fc8848de9c4efa7ed7013967a24595494abe1",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_84a2347577ea/body.de.md",
+      "local_blob": "4ac1ecf7bd57952ea6facc134eb2176d843eda6c",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_84a2347577ea/object.meta.json",
+      "local_blob": "63d6879fff7bb39fb187f438da964c01611500ec",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_93764ac00dae/body.de.md",
+      "local_blob": "0c56c707dabbb01d6b36425fc70651ed59f3e263",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_93764ac00dae/object.meta.json",
+      "local_blob": "5ea7f7dccfdee9a37485d0c7551bcf5e9bfcdabb",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_9444daa32c26/body.de.md",
+      "local_blob": "228739026b4c5755ae325bd2bec8f4d573d660cb",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_9444daa32c26/object.meta.json",
+      "local_blob": "40ff440cef133429477745d5ac60ffc3053caf4a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_b8fdbf4429bc/body.de.md",
+      "local_blob": "7aa7e07946120f67f42dd0ac237f9cf574d4db87",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_b8fdbf4429bc/object.meta.json",
+      "local_blob": "0c4bac79bd9ef7927b2e73de7a1c3fd017d3c629",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_c73fdf0c8268/body.de.md",
+      "local_blob": "bcb1cf005633723842e7c359ca9818f3b6d47634",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_c73fdf0c8268/object.meta.json",
+      "local_blob": "77630759277edd20a3ba40aec0a5ac77a8d858ba",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_c7ea04be7c1c/body.de.md",
+      "local_blob": "b6b403f9e2499fb2e534d955aa9db0b8667c4e7c",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_c7ea04be7c1c/object.meta.json",
+      "local_blob": "333d64504a9d2dddb2b2686be383229e5312b03f",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_cd63d7dcbb77/body.de.md",
+      "local_blob": "cc251e29edbda24f04f62ff14e47ff8dd8c305ac",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_cd63d7dcbb77/object.meta.json",
+      "local_blob": "dddff3db21053a020c7479a77ba9b88a37cb5f38",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_f997d7f8d84f/body.de.md",
+      "local_blob": "b6ef037c8dbe34a75406670253867b2cc94651db",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_f997d7f8d84f/object.meta.json",
+      "local_blob": "8a5edc49ec92da5755c53f1b039907efb9be034a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_fee62951ffce/body.de.md",
+      "local_blob": "94b319d07f1fb1295cf35b6648002c2d81c347a6",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/sections/sc_fee62951ffce/object.meta.json",
+      "local_blob": "316310d887fb193273796cd275a8a42ebad41d83",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_04458f3f405d/body.de.md",
+      "local_blob": "5f0380c7db76fe97a0725d2bba2ae30124ef476d",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_04458f3f405d/object.meta.json",
+      "local_blob": "fd71e2b5758b756cbfb32bb3f4e85e9d4c122911",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_08aacf0082a0/body.de.md",
+      "local_blob": "f74fea11b962356a474240f17e7efed71815505e",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_08aacf0082a0/object.meta.json",
+      "local_blob": "e574d03184fb407b4fb22345d2db4f49fb431f90",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_0cf718c00e2a/body.de.md",
+      "local_blob": "77880e6f25daf54414c3463aa0e858dc339cd24d",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_0cf718c00e2a/object.meta.json",
+      "local_blob": "94eddd44ebcf76fa5fe5c0265fd8027062350783",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_1f8d7c8aec73/body.de.md",
+      "local_blob": "113356f681c61b55d02aac109acf4a87c4ff2bf5",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_1f8d7c8aec73/object.meta.json",
+      "local_blob": "358a02116bb314669693a97556ba4e76528959b1",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_22f0aee888b5/body.de.md",
+      "local_blob": "5de0c6ac3e463313718fda31e3a2f469d6d96e61",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_22f0aee888b5/object.meta.json",
+      "local_blob": "0997872f65054261368b044c2586f9384cda13a7",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_263668453346/body.de.md",
+      "local_blob": "bddac3af1697b631aba5c1d7c3996055ce071851",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_263668453346/object.meta.json",
+      "local_blob": "d7ca42a77db433606e9feba715d08a4648d01253",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_3fc1e94e6b83/body.de.md",
+      "local_blob": "acd27e40aba175f6f61daa5062938f6204c001a0",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_3fc1e94e6b83/object.meta.json",
+      "local_blob": "334b76ea546dd5381d0d171a0265884a4b832356",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_3fc1e94e6b83/object.references.json",
+      "local_blob": "34deddceb2c1424e497328c6f598c24d6dd6793e",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_936662286287/body.de.md",
+      "local_blob": "27b18c322252bafc0c343290d2f38549cc46065b",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_936662286287/object.meta.json",
+      "local_blob": "e0875f582d5f3d2009ad4cc9d81796e7708f5d72",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a2a62e447c6b/body.de.md",
+      "local_blob": "f0a86e068d43fa4aec94c0f9b10441c7406e0b0e",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a2a62e447c6b/object.meta.json",
+      "local_blob": "ae105d056e9426f862908fb895d8406ee3144138",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a2a62e447c6b/object.references.json",
+      "local_blob": "fb1786d5bb21e73ce1d3aaae5115e6d3fef78200",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a2ba6f1e7d4d/body.de.md",
+      "local_blob": "b61cc7b111c7b6b50d8252e59e4e6668baa511f2",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a2ba6f1e7d4d/object.meta.json",
+      "local_blob": "f77a23f6420fb5d0ed1e72ce2b406bd417311279",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a9f42ab1d02a/body.de.md",
+      "local_blob": "99b9969c27675a56c19b29254206f5210f4cc49a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a9f42ab1d02a/object.meta.json",
+      "local_blob": "bad762a1b1d18910112cff854160312d6114205a",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_a9f42ab1d02a/object.references.json",
+      "local_blob": "c19094611b8407e6d6ea1afc5cba8703d4c77c90",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_b306da233088/body.de.md",
+      "local_blob": "41ba9cd5c2857e34f45270aa04a4e86cd4fe5954",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_b306da233088/object.meta.json",
+      "local_blob": "7132b804a33605178aa375c3de1afbfe42f27333",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_b33d68600d42/body.de.md",
+      "local_blob": "2c30c5573f0a122024e4c2e404a44c6ca0a04b77",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_b33d68600d42/object.meta.json",
+      "local_blob": "f55acfb352c23fc4abddb3ec706268611bb7b209",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_b33d68600d42/object.references.json",
+      "local_blob": "651263510bb9e473305ac4d42656fd3bc5f20555",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_d3801b9b3f97/body.de.md",
+      "local_blob": "ba1ad6009cdfeb1bf296c8cf1c3888975642e43d",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_d3801b9b3f97/object.meta.json",
+      "local_blob": "fb9ec44abeab975ce758e8764fd5c0d934a0e3f3",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/slides/sl_d3801b9b3f97/object.references.json",
+      "local_blob": "083dbadf93aeb313ce8e5f0f34fcb0fb42f3374e",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "970d9a79591ce865e89ed48e27833a7dff93747b",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/solutions/s_18e5cbf0ad0d/object.meta.json",
+      "local_blob": "c8f55233c9e865297ba86478acd86128d738145f",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/solutions/s_5ade5851d289/object.meta.json",
+      "local_blob": "e2adeb13d25ead6ef370783772721f0521c57b64",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/solutions/s_f861f8dbdb5d/object.meta.json",
+      "local_blob": "13d05bbc30fb432c74cc8b4cc79689e41f9510ec",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/static_pages/sp_7e18d4441432/body.fr.html",
+      "local_blob": "4720dd924859e5f850148bfb5141499b94b4cca1",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/static_pages/sp_7e18d4441432/body.it.html",
+      "local_blob": "7e96ac64364d1fc2c3be33d513361b21a66c0a1b",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "2c9dbcc5db683ea151e5242ffdefc2d4e5710779",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/structure/editions/HB/edition.de.json",
+      "local_blob": "912a468265f995c44d01e72c870495e8686a3ee0",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/structure/editions/HB/edition.fr.json",
+      "local_blob": "af0bfbe40d128a1ec497fa2c0711324741589f02",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/structure/editions/HB/edition.it.json",
+      "local_blob": "5608d1ae349e3e497ae63978e7e7adff5ac67554",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "canonical/support_assets/sa_24fd54ea2b05/body.de.txt",
+      "local_blob": "dbe610bb77d359725e83424c3e230c78ffab8a73",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "docs/CONTENT_ALIGNMENT_INVENTORY_2026-12-06.md",
+      "local_blob": "464a4ee8c8cae3b5dcb77cda498ffab7ef94bff7",
+      "classification": "local_document_or_ignore_delta",
+      "decision": "Archive dated inventory with accepted import evidence; adjust its relative handover link.",
+      "retained_as": "review/source_imports/2026-12-06/alignment-inventory.md"
+    },
+    {
+      "path": "docs/CONTENT_ALIGNMENT_TRANSLATION_REVIEW_PLAN.md",
+      "local_blob": "a1a5f98d29c3f5b3df9addb357b536ea5e127825",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "8065cb7b5a0717360047e99986b7582972fcd75e",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "docs/CONTENT_REVIEW_BRANCHES.md",
+      "local_blob": "7b8c7f3503802085bbe14c50bbfbd550ca48aa14",
+      "classification": "local_document_or_ignore_delta",
+      "decision": "Keep integrated newer document rather than restoring obsolete preparation status; old copy preserved by recovery tag."
+    },
+    {
+      "path": "docs/LEARNING_MATERIAL_REVIEW_INITIAL_ASSESSMENT.md",
+      "local_blob": "b4a9b411d2255000007a759b66c7da55b2ade4da",
+      "classification": "local_document_or_ignore_delta",
+      "decision": "Retain useful review-branch documentation link; omit table-padding-only changes."
+    },
+    {
+      "path": "review/content_translations/2026-12-07/README.md",
+      "local_blob": "db660ad27e779eaa6745eb87a851b3f0943d9487",
+      "classification": "local_document_or_ignore_delta",
+      "decision": "Retain unique operator TeX translation commands with drawing-localization evidence.",
+      "retained_as": "review/drawing_localization/2026-12-07/operator-translation-commands.md"
+    },
+    {
+      "path": "tools/README.md",
+      "local_blob": "87dd7f8b693477b47565b79f653d09055f723df7",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    },
+    {
+      "path": "tools/import_incremental_german_source.py",
+      "local_blob": "2b63519c7e9292dba61a028a29d8d9ed801f07ae",
+      "classification": "historical_intermediate_state",
+      "matching_commit": "efa43a1446a5398a3ce420c21eca9b8b0ab44504",
+      "decision": "Use integrated canonical version; original retained by recovery tag."
+    }
+  ]
+}

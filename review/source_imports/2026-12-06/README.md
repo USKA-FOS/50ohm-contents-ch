@@ -36,3 +36,9 @@ German handover for source reviewers:
 The upstream orphan is retained to account for every changed source path under
 `contents/` and `toc/`, rather than silently losing an unmodeled file. Git source
 identity and the recovery tag preserve the complete before/source snapshots.
+
+## Archived preflight inventory
+
+The [detailed alignment inventory](alignment-inventory.md) records the original
+6 December comparison and applied scope. It was retained during primary-checkout
+reconciliation; its statuses describe that dated operation, not current work.
