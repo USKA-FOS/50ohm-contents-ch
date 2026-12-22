@@ -17,7 +17,7 @@ Normalerweise betreibt ein Funkamateur seine Station selbst und vor Ort: Er sitz
 * Eine *unbediente Station* arbeitet dagegen selbsttätig, ohne dass ein Funkamateur jede einzelne Aussendung auslöst. Typische Beispiele sind Relais und Baken:
   * Ein [sec:relaisfunkstellen] ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können. Dazu sendet sie alles, was sie auf einer Frequenz empfängt, auf einer anderen Frequenz wieder aus.
   * Eine [sec:baken] sendet in regelmässigen Abständen immer wieder das Gleiche aus, oft nur ihr Rufzeichen. Sie dient vor allem der Beobachtung der Ausbreitungsbedingungen.
-
+%für die fehlerhafte Darstellung wurde Issue #93 eröffnet
 In der Schweiz unterliegen beide Arten der Meldepflicht an das BAKOM. Die Meldung erfolgt vor der Inbetriebnahme über das eGov-Portal. Bei einer fernbedienten Station muss sie den genauen Standort der Anlage sowie Name und Rufzeichen des verantwortlichen technischen Leiters enthalten.
 
 Es gibt aber einen wichtigen Unterschied: Eine *fernbediente* Station darf auch eine *Einzelperson* mit entsprechender Berechtigung betreiben. *Unbediente* Stationen wie Relais und Baken dürfen in der Schweiz dagegen nur *Amateurfunkvereine* betreiben.
