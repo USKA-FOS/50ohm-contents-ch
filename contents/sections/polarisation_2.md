@@ -46,10 +46,4 @@ Hier ist die magnetische Feldkomponente parallel zur Erdoberfläche. Die elektri
 
 In den bisherigen Beispielen waren die elektrischen und magnetischen Feldkomponenten *zeitlich* in Phase (ihre Sinusschwingungen haben ihre Nulldurchgänge zur selben Zeit). Dennoch stehen sie *räumlich* senkrecht aufeinander. 
 
-Wir können aber die elektrische Feldkomponente auch so erzeugen, dass sich ihre Ausrichtung im Raum zeitlich ändert, zum Beispiel, indem man zwei senkrecht aufeinander stehende Dipole verwendet. Wenn diese Dipole in Ausbreitungsrichtung eine Viertelwellenlänge voneinander entfernt sind und in gleicher Phase gespeist werden, dreht sich die abgestrahlte elektrische Feldkomponente zeitlich kreisförmig im Raum. Wir können auch zwei senkrecht aufeinander stehende Dipole verwenden, die sich in derselben Ebene befinden. Speisen wir diese Dipole mit zwei sinusförmigen Signalen, die zeitlich um 90° gegeneinander verschoben sind, ergibt sich dasselbe Bild. Die magnetische Feldkomponente steht weiterhin zu jeder Zeit senkrecht auf der elektrischen Feldkomponente und dreht sich somit ebenfalls im Raum. Diese Wellen nennt man *zirkular polarisiert*.
-
-<margin>
-[picture:935:e_funkhorizont:Zirkulare Polarisation]
-</margin>
-
-[question:EB308]
+% Issue #99- Klassenwechsel! 
