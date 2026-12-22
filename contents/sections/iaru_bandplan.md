@@ -13,6 +13,6 @@ Eines ist auf fast allen Bändern übrigens gleich geregelt. Bis auf wenige Ausn
 
 [question:BC204]
 
-Die nächsten Abschnitte gehen auf die Bandpläne des $\qty{2}{\meter}$- und des $\qty{70}{\centi\meter}$-Bandes ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
+Der Abschnitte [sec:iaru_bandplan_2m] geht auf die Besonderheiten dieser zwei Bänder ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
 
 In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne geprüft, welches auf [sec:iaru_bandplan_70cm] beschrieben wird.
