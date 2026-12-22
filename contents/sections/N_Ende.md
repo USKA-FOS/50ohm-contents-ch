@@ -40,17 +40,17 @@ Das ist ein Mustertext mit dem Kommando (unit). Das generiert den grünen Kasten
 
 <law>
 Das ist ein Mustertext mit dem Kommando (law). Das generiert den blauen Kasten «Gesetzliche Grundlage».
-Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, Merkblatt BAKOM, etc.
+Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, BAKOM-Merkblatt, etc.
 [angezeigter Text](Direktlink zur Zielseite)
 
-[Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[BAKOM Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
 <margin>
 So sollen Law-Boxen aufgebaut sein. 
 - Gesetze werden mit vollen Namen (Abkürzung) Art., Abs., Bst. als Direktlink auf den Artikel aus FedLex verlinkt. 
 - Links ins eGov - letzte Seite vor dem Login verlinken. Den Titel verlinken. Nicht "eGov" verlinken
-- Kapiteltitel verlinken auf https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk  (es gibt noch andere Fundstellen für das Merkblatt auf der BAKOM-Webseite. Es soll aber diese hier verwendet werden)
+- BAKOM-Merkblatt Kapiteltitel verlinken auf https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk  (es gibt noch andere Fundstellen für das Merkblatt auf der BAKOM-Webseite. Es soll aber diese hier verwendet werden)
 - bei Boxen mit mehr als einem Gesetz, Leerzeile dazwischen
 </margin>
 
@@ -63,7 +63,7 @@ Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateur
 </law>
 
 <law>
-BAKOM-Merkblatt; Kapitel 1.2: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.2: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 
   
 Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
