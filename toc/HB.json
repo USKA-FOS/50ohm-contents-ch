@@ -713,17 +713,17 @@
                     "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=2243s"
                 },
                 {
-                    "title": "Leistung beim Wechselstrom",
-                    "ident": "wechselstrom_leistung",
-                    "status": "alpha",
-                    "class": "A",
-                    "video_url": null
-                },
-                {
                     "title": "Leistung II",
                     "ident": "leistung_2",
                     "status": "prod",
                     "class": "E",
+                    "video_url": null
+                },
+                {
+                    "title": "Leistung beim Wechselstrom",
+                    "ident": "wechselstrom_leistung",
+                    "status": "alpha",
+                    "class": "A",
                     "video_url": null
                 },
                 {
