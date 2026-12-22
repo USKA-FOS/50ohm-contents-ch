@@ -22,6 +22,12 @@ $P_\mathrm{ERP} = \qty{6}{\watt} \cdot 10 \cdot 2 = \qty{120}{\watt}$
   
 In der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) der USKA ist beschrieben, wie der Sicherheitsabstand ermittelt wird. Die Immissionsgrenzwerte müssen überall eingehalten sein, wo sich Menschen aufhalten können (NISV Art. 13).
 
+<margin>
+Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation.
+
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+</margin>
+
 % Entfernte deutsche Quelle: [Anleitung zur Durchführung der Anzeige ortsfester Amateurfunkanlagen nach §9 der BEMFV](https://50ohm.de/abemfv)
 
 Wichtig ist dabei: Der Sicherheitsabstand bezieht sich nicht auf einen einzelnen Punkt der Antenne, sondern auf die gesamte Antennenstruktur. Mit anderen Worten, für jeden Punkt der Antenne muss sichergestellt sein, dass außerhalb des berechneten Sicherheitsabstands die Grenzwerte eingehalten werden.
