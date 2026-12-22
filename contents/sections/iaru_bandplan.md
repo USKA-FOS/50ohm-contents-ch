@@ -5,7 +5,7 @@ Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amate
 
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
 
-[Grosse Auswahl an Bandplänen auf der USKA Webseite](https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/bandplaene/bandplan/9
+[Grosse Auswahl an Bandplänen auf der USKA Webseite](https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/bandplaene/bandplan/)
 
 </margin>
 
