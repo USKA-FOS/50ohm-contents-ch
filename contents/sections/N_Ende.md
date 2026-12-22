@@ -46,6 +46,29 @@ Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnunge
 [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
+<margin>
+So sollen Law-Boxen aufgebaut sein. Gesetze werden 
+- mit vollen Namen, Abkürzung, Art.ff als Direktlink auf den Artikel aus FedLex verlinkt. 
+- Links ins eGov - letzte Seite vor dem Login verlinken. Den Titel verliinken. Nicht "eGov" verlinken
+- Kapiteltitel verlinken auf https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk  (es gibt noch andere Fundstellen für das Merkblatt auf der BAKOM-Webseite. Es soll aber diese hier verwendet werden)
+- bei Boxen mit mehr als einem Gesetz, Leerzeile dazwischen
+</margin>
+
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+</law>
+
+<law>
+Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+</law>
+
+<law>
+BAKOM-Merkblatt; Kapitel 1.2: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+
+  
+Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
+</law>
+
 
 <margin>
 Externer Link
