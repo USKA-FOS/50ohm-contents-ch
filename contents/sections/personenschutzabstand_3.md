@@ -13,15 +13,17 @@ Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender
 
 Senderleistung $P_\mathrm{S}$: die Leistung am Ausgang des Transceivers. Davon gehen alle Rechnungen aus.
 
+Kabelverluste $a$: die Dämpfung zwischen Sender und Antenne in dB (BAKOM-Formelsammlung).
+
 ERP:
 
-$P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\frac{g_d - a}{10}}$
+$P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a}{\qty{10}{\dB}}}$
 
 mit dem Gewinn in dBd, also bezogen auf den Halbwellendipol.
 
 EIRP:
 
-$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_d + 2,15 - a}{10}} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_i - a}{\qty{10}{\dB}}}$
 
 mit dem Gewinn in dBi, also bezogen auf den Kugelstrahler.
 
