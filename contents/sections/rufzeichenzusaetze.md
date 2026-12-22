@@ -1,9 +1,10 @@
-%EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"?
+%EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"? Habs gewechselt. Kann aber auch wieder zurück.
 
-Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden können. Andere Zusätze dürfen nicht verwendet werden. 
+Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze dürfen *nicht* verwendet werden. 
+
 
 | l: Zusatz | l: Gesprochen | X: Bedeutung |
-| am | aeronautisch mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
+| am | aeronautical mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
 | mm | maritim mobil | An Bord eines Schiffs auf See |
 | m | mobil | Von einem Landfahrzeug oder einem Schiff auf Binnengewässern aus |
 | p | portabel | Zu Fuß unterwegs oder vorübergehend ortsfest |
@@ -18,10 +19,10 @@ Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann d
 
 
 | l: Schreibweise | X: Aussprache |
-| HB9AOI/p | Hotel Bravo Neun Alpha Oscar India (Stroke) Portabel |
+| HB9ARK/p | Hotel Bravo Neun Alpha Romeo Oscar (Stroke) Portabel |
 | HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
-| HB9PBK/mm | Hotel Bravo Zwei Papa Bravo Kilo (Stroke) Maritim Mobil |
-| HB9PBK/am | Hotel Bravo Zwei Papa Bravo Kilo (Stroke) Aeronautisch Mobil |
+| HB9FRV/mm | Hotel Bravo Foxtrott Romeo Victor Kilo (Stroke) Maritim Mobil |
+| HB9ISQ/am | Hotel Bravo Zwei India Sierra Quebec (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
 
 Baut man seine Station irgendwo vorübergehend auf, beispielsweise bei einer Amateurfunkaktivität in der Natur, so kann dem Rufzeichen ein "/p" (Stroke Portabel) angefügt werden. Das Gleiche gilt auch, wenn man sich mit einem tragbaren Funkgerät bewegt. 
@@ -48,7 +49,7 @@ Wenn man sich mit einem Motorboot, einer Segelyacht oder einem anderen Wasserfah
 [question:VO032]
 
 
-Wenn man sich an Bord eines Luftfahrzeugs, also einem Flugzeug, Heißluftballon, Zeppelin o. ä., befindet und Funkbetrieb machen möchte, kann man an das eigene Rufzeichen den Zusatz /am (aeronautisch mobil) anhängen. Das Luftfahrzeug muss sich dabei komplett in der Luft befinden und darf keine Verbindung zum Boden haben, z. B. durch Halteleinen. Der Funkbetrieb muss vor Betriebsaufnahme vom Luftfahrzeugkommandanten erlaubt, jedoch nicht vom BAKOM genehmigt werden.
+Wenn man sich an Bord eines Luftfahrzeugs, also einem Flugzeug, Heißluftballon, Zeppelin o. ä., befindet und Funkbetrieb machen möchte, kann man an das eigene Rufzeichen den Zusatz /am (aeronautical mobil) anhängen. Das Luftfahrzeug muss sich dabei komplett in der Luft befinden und darf keine Verbindung zum Boden haben, z. B. durch Halteleinen. Der Funkbetrieb muss vor Betriebsaufnahme vom Luftfahrzeugkommandanten (Piloten) erlaubt, jedoch nicht vom BAKOM genehmigt werden.
 
 [question:VO022]
 [question:BD201]
