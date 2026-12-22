@@ -16,7 +16,7 @@ Normalerweise betreibt ein Funkamateur seine Station selbst und vor Ort: Er sitz
 * Eine *fernbediente Station* ([sec:remote_stationen]) steht an einem anderen Ort als der Funkamateur, der sie bedient. Die Bedienung erfolgt aus der Ferne, z. B. über das Internet. Der Funkamateur bestimmt dabei weiterhin selbst, auf welcher Frequenz und wann gesendet wird.
 * Eine *unbediente Station* arbeitet dagegen selbsttätig, ohne dass ein Funkamateur jede einzelne Aussendung auslöst. Typische Beispiele sind Relais und Baken:
   * Ein [sec:relaisfunkstellen] ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können. Dazu sendet sie alles, was sie auf einer Frequenz empfängt, auf einer anderen Frequenz wieder aus.
-  * Eine [sec:baken] sendet in regelmässigen Abständen immer wieder das Gleiche aus, oft nur ihr Rufzeichen. Sie dient vor allem der Beobachtung der Ausbreitungsbedingungen.
+  * [sec:baken] senden in regelmässigen Abständen immer wieder das Gleiche aus, oft nur ihr Rufzeichen. Sie dient vor allem der Beobachtung der Ausbreitungsbedingungen.
 
 %für die fehlerhafte Darstellung wurde Issue #93 eröffnet
 
