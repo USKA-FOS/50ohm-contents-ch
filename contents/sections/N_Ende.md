@@ -47,9 +47,9 @@ Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnunge
 </law>
 
 <margin>
-So sollen Law-Boxen aufgebaut sein. Gesetze werden 
-- mit vollen Namen, Abkürzung, Art.ff als Direktlink auf den Artikel aus FedLex verlinkt. 
-- Links ins eGov - letzte Seite vor dem Login verlinken. Den Titel verliinken. Nicht "eGov" verlinken
+So sollen Law-Boxen aufgebaut sein. 
+- Gesetze werden mit vollen Namen (Abkürzung) Art., Abs., Bst. als Direktlink auf den Artikel aus FedLex verlinkt. 
+- Links ins eGov - letzte Seite vor dem Login verlinken. Den Titel verlinken. Nicht "eGov" verlinken
 - Kapiteltitel verlinken auf https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk  (es gibt noch andere Fundstellen für das Merkblatt auf der BAKOM-Webseite. Es soll aber diese hier verwendet werden)
 - bei Boxen mit mehr als einem Gesetz, Leerzeile dazwischen
 </margin>
