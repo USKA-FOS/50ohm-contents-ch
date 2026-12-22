@@ -55,7 +55,7 @@ Schwellspannungen sind Stoff des HB3-Kurses
 
 * Licht wird in der Raumladungszone absorbiert
 * Es entstehen Elektron-Loch-Paare
-* Elektronen bewegen sich zum p-Gebiet, Löcher zum n-Gebiet
+* Elektronen bewegen sich zum n-Gebiet, Löcher zum p-Gebiet
 * Wird ein Verbraucher (mit negativer Spannung am p-Anschluss) angeschlossen, wirkt die Fotodiode als Stromquelle
 * Der Strom ist proportional zur Lichtintensität
 
