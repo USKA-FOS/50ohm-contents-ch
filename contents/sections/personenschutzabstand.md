@@ -20,4 +20,8 @@ Der Betreiber einer Sendeanlage ist aber nicht nur verpflichtet, diese Grenzwert
 %[question:VE504]
 %[question:VE511]
 
-Da es bei diesem Verfahren um den Schutz von Menschen geht, wird es in der Amateurfunkprüfung ausführlich behandelt. Im Folgenden werden wir uns daher näher mit den Details zum Nachweisverfahren beschäftigen. Da diese Regelungen allerdings nur dann gelten, wenn die von der Antenne abgestrahlte Leistung, die sogenannte *Strahlungsleistung*, einen gewissen Wert (6 W ERP) überschreitet, müssen wir uns zunächst damit beschäftigen.
+Da es bei diesem Verfahren um den Schutz von Menschen geht, wird der Personenschutzabstand in der Amateurfunkprüfung ausführlich behandelt. Im Folgenden werden wir uns daher näher mit den Details zum Nachweisverfahren beschäftigen. Da diese Regelungen allerdings nur dann gelten, wenn die von der Antenne abgestrahlte Leistung, die sogenannte *Strahlungsleistung*, einen gewissen Wert (6 W ERP) überschreitet, müssen wir uns zunächst damit beschäftigen.
+
+<margin>
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+</margin>
