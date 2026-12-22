@@ -12,6 +12,7 @@ Ein Rufzeichen besteht aus drei Teilen: Präfix, Ziffer und Suffix. Das Präfix 
 Das Präfix ist länderspezifisch zugeordnet und kann zur Lokalisierung der Amateurfunkstation dienen. Die Präfixe werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) in den Radio Regulations (RR) festgelegt. Alle Mitgliedstaaten der ITU sind angehalten, diese in nationales Recht umzusetzen.
 
 
+
 Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen. HE wird für die Höramateure verwendet.
 % TODO Einzigartigkeit der Schweiz beschreiben, betreffs 1-9 für CH und 0 für FL.
 
@@ -21,7 +22,7 @@ Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen
 
 ---
 % TODO Erklärung der Rufzeichenbildung
-
+% TODO Law-Box zu RR Art. 19
 [question:VA410]
 [question:VA411]
 [question:VA412]
