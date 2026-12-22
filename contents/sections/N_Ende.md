@@ -224,6 +224,7 @@ $g &= 10 \cdot 2 \cdot \log_{10}\left(\frac{U_1}{U_2}\right) \\$
 
 $g &= 20 \cdot \log_{10}\left(\frac{U_1}{U_2}\right)$
 
+(müsste funktioniern, funktioniert aber nicht) Zudem läuft Formel in rechte Spalte über
 
 
 <margin>
@@ -244,7 +245,7 @@ $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 + = R_1 + R_
 
 ---
 
-Vergleichstest: Identische Formeln in linker und rechter Spalte. Die Formeln an sich unterscheiden sich durch "textstyle" im frac
+**Vergleichstest:** Identische Formeln in linker und rechter Spalte. Die Formeln an sich unterscheiden sich durch "textstyle" im frac
 
 $P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
 
