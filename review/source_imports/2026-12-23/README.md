@@ -1,6 +1,6 @@
 # German content synchronization preparation — 23 December 2026
 
-Status: **dry-run completed; no canonical payload has been changed**.
+Status: **inventory and both Git resolutions approved; execution through step 4 authorized**.
 Preparation branch: `sync/german-content-20261223`. The existing canonical branch
 and live review branches have not been merged or replaced. This preparation is
 for the complete end-of-December synchronization, not a partial source import.
@@ -68,7 +68,8 @@ A `git merge-tree` preview detects two add/add conflicts, outside canonical:
 - `generator_extra_content/de/templates/html/header-language-controls.html`:
   the source hard-codes DE/FR/IT while the canonical branch uses configured
   `languages`. Preserve the configurable implementation. This is a runtime
-  template difference, not an untranslated German text.
+  template difference, not an untranslated German text. ISQ explicitly approved
+  both proposed resolutions on 23 December.
 
 Resolve these explicitly during the source merge; never use a repository-wide
 ours/theirs policy. Commit source integration separately from canonical import.

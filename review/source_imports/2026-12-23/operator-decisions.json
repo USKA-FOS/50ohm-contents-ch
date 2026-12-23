@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "approved_at_utc": "2026-12-23T11:14:42+00:00",
+  "source_commit": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "canonical_baseline_commit": "ea59acd983b88c979501c3e45b636f7d44f1f9c7",
+  "approval_method": "explicit operator message accepting the complete inventory, both proposed Git conflict resolutions, and execution through step 4",
+  "operator_document_annotation": "confirme et valide la solution pour les deux git.",
+  "candidate_workbook_sha256": "4be31f4523b6d4f7908ec2af538f14f3e03279464907908278f88c00441ddf15",
+  "approved_workbook": {
+    "base": "repository",
+    "path": "review/source_imports/2026-12-23/german-source-import.review.xlsx",
+    "sha256": "f76108ba861229d1d43c908c2e1ce32cd4d1121ef4d69f35f7d0ca1fc092f723"
+  },
+  "decision_counts": {
+    "to_be_imported": 445
+  },
+  "conflict_resolutions": {
+    "generator_extra_content/de/labels.json": "retain current formatting and identical parsed values",
+    "generator_extra_content/de/templates/html/header-language-controls.html": "retain configurable languages"
+  },
+  "execution_limit": "canonical import, validation and local commits; no translations, question pool integration, site build or publication"
+}
