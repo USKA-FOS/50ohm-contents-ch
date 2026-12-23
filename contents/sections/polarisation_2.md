@@ -32,7 +32,9 @@ Eine elektromagnetische Welle transportiert Energie. Der *Poynting-Vektor* $\vec
 - Seine Richtung gibt an, wohin die Energie fließt. Im freien Raum ist das die Ausbreitungsrichtung der Welle.
 - Seine Länge gibt an, wie viel Leistung durch eine Fläche von einem Quadratmeter tritt. Die Einheit ist daher Watt pro Quadratmeter ($\unit{\watt\per\meter\squared}$).
 
-Die Richtung findet man mit der rechten Hand: Daumen, Zeigefinger und Mittelfinger werden so gespreizt, dass sie senkrecht aufeinander stehen. Zeigt der Daumen in Richtung des elektrischen Feldes $\vec{E}$ und der Zeigefinger in Richtung des magnetischen Feldes $\vec{H}$, dann zeigt der Mittelfinger in Richtung von $\vec{S}$.
+Die Richtung findet man mit der rechten Hand: Daumen, Zeigefinger und Mittelfinger werden so gespreizt, dass sie senkrecht aufeinander stehen. Zeigt der Daumen in Richtung des elektrischen Feldes $\vec{E}$ und der Zeigefinger in Richtung des magnetischen Feldes $\vec{H}$, dann zeigt der Mittelfinger in Richtung von $\vec{S}$ ([ref:e_dreifingerregel]).
+
+[picture:10106:e_dreifingerregel:Dreifingerregel der rechten Hand]
 
 Nach einer halben Periode haben sich sowohl $\vec{E}$ als auch $\vec{H}$ umgekehrt. Der Poynting-Vektor zeigt trotzdem weiterhin in dieselbe Richtung: Die Welle läuft also immer vorwärts.
 </indepth>
