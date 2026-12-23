@@ -12,7 +12,7 @@ Die spezifische Nutzung von Frequenzen für die folgenden Anwendungen muss dem B
 
 - Unbediente Anlagen z.B. Relais
 
-- Fernbediente Anlagen (Remotestationen)
+- Fernbediente Anlagen (Remote-Stationen)
 
 - Satellitenlinks (z.B. QO-100 mit mehr als 20 W Senderleistung)
 

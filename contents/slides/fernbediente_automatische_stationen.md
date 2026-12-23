@@ -9,12 +9,12 @@ Daneben: Fernbediente und unbediente Stationen
 ---
 
 ## Fernbediente Station
-* Remotestation an einem anderen Ort
+* Remote-Station an einem anderen Ort
 * Bedienung aus der Ferne, z. B. über das Internet
 * Funkamateur bestimmt weiterhin selbst, wann gesendet wird
 
 <note>
-Mehr dazu im Abschnitt Remotestationen
+Mehr dazu im Abschnitt Remote-Stationen
 </note>
 
 ---

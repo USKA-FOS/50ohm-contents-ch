@@ -4,7 +4,7 @@
 ## Meldung spezielle Frequenznutzung
 * Meldung an das BAKOM (eGov) nötig für:
   * Unbediente Anlagen, z.B. Relais
-  * Fernbediente Anlagen (Remotestationen)
+  * Fernbediente Anlagen (Remote-Stationen)
   * Satellitenlinks (z.B. QO-100 mit mehr als $\qty{20}{\watt}$)
   * Conteststationen
 * Vorgängig Frequenzkoordination empfohlen
