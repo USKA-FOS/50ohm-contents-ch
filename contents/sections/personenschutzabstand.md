@@ -1,10 +1,15 @@
-Die von Antennen abgegebenen Funkwellen gehören – wie wir gelernt haben – zu den elektromagnetischen Wellen. Jede elektromagnetische Welle besteht aus sogenannten elektrischen und magnetischen Feldern, die sich ausbreiten. Man spricht zusammenfassend von *elektromagnetischen Feldern*. Diese können auch eine Auswirkung auf Menschen haben, die sich darin aufhalten.
+Die von Antennen abgegebenen Funkwellen gehören zu den elektromagnetischen Wellen. Jede elektromagnetische Welle besteht aus sogenannten elektrischen und magnetischen Feldern, die sich ausbreiten. Man spricht zusammenfassend von *elektromagnetischen Feldern*. Diese können auch eine Auswirkung auf Menschen haben, die sich darin aufhalten.
 
 Insbesondere die bei höheren Sendeleistungen entstehenden Felder können den menschlichen Körper schädigen oder sich störend auf aktive Körperhilfen auswirken, beispielsweise auf Herzschrittmacher oder automatische Insulinpumpen. Damit es durch Amateurfunkanlagen zu keiner Gefährdung von Menschen kommen kann, muss sich jeder Funkamateur mit dem Personenschutz in elektromagnetischen Feldern auskennen.
 
 [question:NK201]
 
-Der Gesetzgeber hat Grenzwerte für die Strahlung von Sendeanlagen festgelegt, die vor allem dem Schutz von Personen dienen. Sie finden sich in der [Verordnung über den Schutz vor nichtionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de) (NISV), die Immissionsgrenzwerte in deren Anhang 2. Für die Einhaltung ist der Betreiber einer Sendeanlage verantwortlich. Das gilt für Mobilfunknetz-Betreiber genauso wie für jeden Funkamateur, der eine Amateurfunkanlage betreibt. Für den Vollzug der NISV sind die Kantone zuständig.
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung
+über den Schutz vor nichtionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13) Wichtig für uns sind insbesondere Kapitel 3 und Anhang 2.
+</law>
+
+Der Gesetzgeber hat Grenzwerte für die Strahlung von Sendeanlagen festgelegt, die vor allem dem Schutz von Personen dienen. Sie finden sich in der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV), die Immissionsgrenzwerte in deren Anhang 2. Für die Einhaltung ist der Betreiber einer Sendeanlage verantwortlich. Das gilt für Mobilfunknetz-Betreiber genauso wie für jeden Funkamateur, der eine Amateurfunkanlage betreibt. Für den Vollzug der NISV sind die Kantone zuständig.
 
 [question:VT006]
 [question:VT003]
@@ -14,7 +19,7 @@ Der Gesetzgeber hat Grenzwerte für die Strahlung von Sendeanlagen festgelegt, d
 
 ---
 
-Der Betreiber einer Sendeanlage ist aber nicht nur verpflichtet, diese Grenzwerte einzuhalten. Er muss auch vor der Inbetriebnahme sicherstellen und dokumentieren, dass die Grenzwerte zum Schutz von Personen tatsächlich eingehalten werden. Funkamateure können dies selbst tun. Die USKA stellt ihren Mitgliedern dafür die [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) mit NIS-Standortdatenblatt zur Verfügung.
+Der Betreiber einer Sendeanlage ist aber nicht nur verpflichtet, diese Grenzwerte einzuhalten. Er muss auch vor der Inbetriebnahme sicherstellen und dokumentieren, dass die Grenzwerte zum Schutz von Personen tatsächlich eingehalten werden. Funkamateure können dies selbst tun. Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation.
 
 %[question:VE503]
 %[question:VE504]
@@ -24,6 +29,6 @@ Da es bei diesem Verfahren um den Schutz von Menschen geht, wird der Personensch
 
 <margin>
 Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation.
-
+Die USKA stellt ihren Mitgliedern für die [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) ein NIS-Standortdatenblatt zur Verfügung.
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
 </margin>
