@@ -4,6 +4,7 @@ Insbesondere die bei höheren Sendeleistungen entstehenden Felder können den me
 
 [question:NK201]
 
+---
 <law>
 Den vollständigen Gesetzestext findet man in der [Verordnung
 über den Schutz vor nichtionisierender Strahlung](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13) Wichtig für uns sind insbesondere Kapitel 3 und Anhang 2.
@@ -13,9 +14,11 @@ Der Gesetzgeber hat Grenzwerte für die Strahlung von Sendeanlagen festgelegt, d
 
 [question:VT006]
 [question:VT003]
-%[question:VE501]
-%[question:VE502]
-%[question:VE505]
+[question:VS003]
+[question:VS004]
+%[question:VE501] - VS003 ist Ersatz
+%[question:VE502] - VS004 ist Ersatz
+%[question:VE505] - Gestrichen, geht zutief, zu ungenau definiert in den Gesetzen
 
 ---
 
