@@ -55,7 +55,8 @@ So sollen Law-Boxen aufgebaut sein.
 </margin>
 
 <law>
-Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
+über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
 </law>
 
 <law>
