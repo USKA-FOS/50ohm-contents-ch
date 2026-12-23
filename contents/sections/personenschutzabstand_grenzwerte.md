@@ -15,6 +15,12 @@ Wichtig für die Beantwortung der Frage ist hier Punkt 2, die *Energieabsorption
 
 % Zeitabhängigkeit des Personenschutzabstand:
 
+---
+
+<tip>
+Die Grenzwerte müssen für die Prüfung nicht auswendig gelernt werden und werden in der Prüfung immer in der Frage genannt.
+</tip>
+
 In der [Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)](https://www.fedlex.admin.ch/eli/cc/2000/38/de) sind im Anhang 2 die Immissionsgrenzwerte festgelegt. Dabei gilt:
 
 * Massgebend ist der Effektivwert der Feldstärke, gemittelt über 6 Minuten (in $\unit{\volt\per\meter}$ über $\unit{\mega\hertz}$, vgl. Abbildung [ref:e_grenzwerte_avg]).
@@ -26,13 +32,10 @@ In der [Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)](htt
 [picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über 6 Minuten)]
 </margin>
 
----
 
 Da nicht ständig gesendet wird, verwenden wir in der Regel den quadratischen Mittelwert der Feldstärke ($\unit{\volt\per\meter}$), gemittelt über einen Zeitraum von 6 Minuten. Ein wichtiger Wert hierbei ist $\qty{28}{\volt\per\meter}$, der für den Bereich von $\qtyrange{10}{400}{\mega\hertz}$, also eine Vielzahl von Amateurfunkbändern gültig ist und in einigen folgenden Prüfungsfragen zum Personenschutz vorkommt.
 
-<tip>
-Die Grenzwerte müssen für die Prüfung nicht auswendig gelernt werden und werden in der Prüfung immer in der Frage genannt.
-</tip>
+
 
 [question:EK109]
 
