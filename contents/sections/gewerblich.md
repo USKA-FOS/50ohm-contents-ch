@@ -1,13 +1,19 @@
-%YPA: Wo ist das definiert? in RR 1.56? 
 %YPA: gehört "rechtsgeschäftlich" hier hin?
 %YPA: in D verboten ist "gewerbliche Nutzung" in HB ist "rechtsgeschäftliche mitteilung". Stimmt die Aussage im ersten Absatz für die Schweiz? Ich würde die ganze Seite nur auf das "Rechtsgeschäftlich" reduzieren. Mit dem ersten Absatz machen wir ein Fass auf, dass nirgends gefragt wird und wohl nicht abschliessend geklärt werden kann.
-% Die zwei Beispiele zum Rechtsgeschäftlich sind von mir.
+%YPA Die zwei Beispiele zum Rechtsgeschäftlich sind von mir.
 %YPA: der Seitentitel muss geändert werden. Neu tbd. Deshalb noch kein Issue eröffnet.
 
 
 Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
 
-Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt. Zwei Beispiele: 
+Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt.
+
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+</law>
+
+Zwei Beispiele: 
+
 
 Der Austausch von Preis-Informationen ist erlaubt ("Ich nutze ein Yaesu FT-991A. Kostet auf dem Gebrauchtmarkt aktuell ca. 700 Franken."). Das konkrete Anbieten, Verhandeln oder Abschliessen eines Verkaufs hingegen ist ein Rechtsgeschäft und damit verboten („Ich habe ein Yaesu FT-991A. Wer zuerst 700 Franken bietet, bekommt es. Deal?").
 
