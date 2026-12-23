@@ -64,3 +64,10 @@ In den bisherigen Beispielen schwingt das elektrische Feld immer in derselben Eb
 </margin>
 
 Wie man zirkular polarisierte Wellen erzeugt, wird im Abschnitt [sec:polarisation_3] behandelt.
+
+
+**Variante YPA**
+
+In den bisherigen Beispielen schwingt das elektrische Feld immer in derselben Ebene, entweder horizontal oder vertikal. Das nennt man *lineare Polarisation*. Die *zirkularen Polarisation* wird im Abschnitt [sec:polarisation_3] behandelt.
+
+
