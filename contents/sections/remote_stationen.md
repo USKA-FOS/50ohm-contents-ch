@@ -4,10 +4,10 @@
 %Merkblatt 1.7 Fernbediente Stationen: Abgesetzte Stationen, die über das Internet fernbedient werden, unterliegen der Meldepflicht an das BAKOM. Diese muss vor der Inbetriebnahme beim BAKOM gemeldet werden. Aus dem Gesuch muss der genaue Standort der Anlage, der Name und das Rufzeichen des verantwortlichen technischen Leiters hervorgehen. Die Bewilligung für fernbediente Stationen wird auch an Einzelpersonen, die Inhaber einer entsprechenden Berechtigung sind, erteilt.
 
 <margin>
-[picture:668:n_remotestation:Remotestation]
+[picture:668:n_remotestation:Remote-Station]
 </margin>
 
-Die Nutzung von Remotestationen ermöglicht es Funkamateuren, eine Station an einem anderen Standort zu betreiben, beispielsweise wenn am Wohnort keine eigene Station realisiert werden kann. Die gesamte Bedienung, Ein- und Ausschalten des Senders, Einstellen der Frequenz, Übertragen der Sende- und Empfangssignale, erfolgt hierbei ferngesteuert z. B. über das Internet. 
+Die Nutzung von Remote-Stationen ermöglicht es Funkamateuren, eine Station an einem anderen Standort zu betreiben, beispielsweise wenn am Wohnort keine eigene Station realisiert werden kann. Die gesamte Bedienung, Ein- und Ausschalten des Senders, Einstellen der Frequenz, Übertragen der Sende- und Empfangssignale, erfolgt hierbei ferngesteuert z. B. über das Internet. 
 
 Der Betrieb einer Remote-Station bedarf einer vorherigen Meldung ans BAKOM. 
 
@@ -19,7 +19,7 @@ Der Betrieb einer Remote-Station bedarf einer vorherigen Meldung ans BAKOM.
 
 ---
 <law>
-Direktlink ins eGov zur [Meldung einer Remotestation](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+Direktlink ins eGov zur [Meldung einer Remote-Station](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 BAKOM-Merkblatt Amateurfunk; Kapitel 1.7 [Fernbediente Stationen](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>

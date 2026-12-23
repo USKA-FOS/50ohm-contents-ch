@@ -26,7 +26,7 @@
     \draw (\xHaus-0.2, \yHaus+\hoeheHaus-0.1) to (\xHaus+\breiteHaus/2, \hoeheHaus+\yHaus+0.5);
     \draw (\xHaus+\breiteHaus++0.2, \yHaus+\hoeheHaus-0.1) to (\xHaus+\breiteHaus/2, \hoeheHaus+\yHaus+0.5);
     
-    % DL1FLO mit Bildschirm und Transceiver
+    % HB9ARK mit Bildschirm und Transceiver
     \draw(\xHaus+1.1,\yHaus+0.45) node[trxshape, scale=0.5*\getDarcImageFactor](trx){};
     \path(trx.north west) -- ++(-0.1,+0.10) coordinate(nw); 
     \path(trx.south east) -- ++(+0.1,-0.10) coordinate(se); 
@@ -34,14 +34,14 @@
     \path(trx.south west) -- ++(-0.1,-0.225) coordinate(k2); 
     \draw[rounded corners=1pt*\getDarcImageFactor, double](nw) rectangle (se);
     \draw[rounded corners=1pt*\getDarcImageFactor](k1) rectangle (k2);
-    \node [text height=0.2cm] at (\xHaus+1.1, \yMast-0.2) {\tiny DL1FLO};
+    \node [text height=0.2cm] at (\xHaus+1.1, \yMast-0.2) {\tiny HB9ARK};
     
 	% Internet
 	\def\xInternet{3}
 	\def\yInternet{2.4}
 	\node[cloud, draw=gray, minimum width=27, minimum height=13, cloud puffs = 11, cloud puff arc = 105] (internet) at (\xInternet, \yInternet) {};
 	\node[] at (\xInternet, \yInternet) {\tiny Internet};
-	\draw [thick, draw=gray] (internet.east) to (\xHaus+1.1, \yHaus);    % Linie zu DL1FLO
+	\draw [thick, draw=gray] (internet.east) to (\xHaus+1.1, \yHaus);    % Linie zu HB9ARK
 	\draw [thick, draw=gray] (internet.west) to (2+\breiteMast, \yHaus-0.12);  			% Linie zum linken Mast
 	
 \end{tikzpicture}
