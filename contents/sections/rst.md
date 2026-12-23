@@ -51,6 +51,7 @@ Einige Beispiele für mögliche Rapporte finden sich in Tabelle [ref:n_rst_beisp
 <indepth>
 Morsetelegrafie wird im Amateurfunk als CW für "Continuous Wave" bezeichnet. Mehr dazu gibt es in einem späteren Kapitel.
 </indepth>
+%Verweis zu dem Kapitel erstellen und Text positionsneutral formulieren
 
 [question:BE211]
 [question:BE212]
