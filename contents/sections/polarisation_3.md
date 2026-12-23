@@ -10,12 +10,11 @@ Zirkulare Polarisation wird vor allem im Bereich der *Satelliten- bzw. Weltraumk
 
 [question:AG201]
 
-% Issue#99-Klassenwechsel! Von Polarisation_2 nach Polarisation_3 verschoben. Für HB3 fast etwas hoch (genaues funktioniern von zirkular). Ohne diesen Abschnitt, inkl. piv 935 und Frage EB308 hat Polarisation_3 keinen Mehrwert der HB9 rechtfertig.
+Im Abschnitt [sec:polarisation_2] haben wir gesehen, dass sich bei der zirkularen Polarisation die elektrische Feldkomponente dreht. Erzeugen lässt sich das zum Beispiel mit zwei gleich stark gespeisten Dipolen, die senkrecht aufeinander und quer zur Ausbreitungsrichtung stehen. Ihre Signale müssen um 90° phasenverschoben sein. Dafür gibt es zwei Möglichkeiten:
 
-Wir können aber die elektrische Feldkomponente auch so erzeugen, dass sich ihre Ausrichtung im Raum zeitlich ändert, zum Beispiel, indem man zwei senkrecht aufeinander stehende Dipole verwendet. Wenn diese Dipole in Ausbreitungsrichtung eine Viertelwellenlänge voneinander entfernt sind und in gleicher Phase gespeist werden, dreht sich die abgestrahlte elektrische Feldkomponente zeitlich kreisförmig im Raum. Wir können auch zwei senkrecht aufeinander stehende Dipole verwenden, die sich in derselben Ebene befinden. Speisen wir diese Dipole mit zwei sinusförmigen Signalen, die zeitlich um 90° gegeneinander verschoben sind, ergibt sich dasselbe Bild. Die magnetische Feldkomponente steht weiterhin zu jeder Zeit senkrecht auf der elektrischen Feldkomponente und dreht sich somit ebenfalls im Raum. Diese Wellen nennt man *zirkular polarisiert*.
+- Die Dipole sind in Ausbreitungsrichtung eine Viertelwellenlänge voneinander entfernt und werden in gleicher Phase gespeist. Die Phasenverschiebung entsteht durch den Wegunterschied.
+- Die Dipole liegen in derselben Ebene und werden mit zwei Signalen gespeist, die um 90° gegeneinander phasenverschoben sind.
 
-<margin>
-[picture:935:e_funkhorizont:Zirkulare Polarisation]
-</margin>
+In beiden Fällen dreht sich die abgestrahlte elektrische Feldkomponente. Die magnetische Feldkomponente steht jederzeit senkrecht darauf und dreht sich mit. Rein zirkular ist die Polarisation nur in der Richtung senkrecht zu beiden Dipolen, schräg dazu wird sie elliptisch.
 
 [question:EB308]

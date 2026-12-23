@@ -57,6 +57,10 @@ Hier ist die magnetische Feldkomponente parallel zur Erdoberfläche. Die elektri
 
 ---
 
-In den bisherigen Beispielen waren die elektrischen und magnetischen Feldkomponenten *zeitlich* in Phase (ihre Sinusschwingungen haben ihre Nulldurchgänge zur selben Zeit). Dennoch stehen sie *räumlich* senkrecht aufeinander. 
+In den bisherigen Beispielen schwingt das elektrische Feld immer in derselben Ebene, entweder horizontal oder vertikal. Das nennt man *lineare Polarisation*. Bei der *zirkularen Polarisation* dreht sich das elektrische Feld dagegen um die Ausbreitungsrichtung. Im Bild sieht das aus wie eine Schraubenlinie. Das magnetische Feld steht auch hier senkrecht auf dem elektrischen Feld und dreht sich mit.
 
-% Issue #99- Klassenwechsel! 
+<margin>
+[picture:935:e_zirkular:Zirkulare Polarisation]
+</margin>
+
+Wie man zirkular polarisierte Wellen erzeugt, wird im Abschnitt [sec:polarisation_3] behandelt.

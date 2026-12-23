@@ -57,6 +57,4 @@
 <right>
 [picture:204:e_zirkulare_polarisation:Zirkulare Polarisation in einem Feld]
 </right>
----
-[question:EB308]
 
