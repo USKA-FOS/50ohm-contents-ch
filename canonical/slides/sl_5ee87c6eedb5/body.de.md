@@ -179,12 +179,12 @@ Ein Verlängerungsfaktor bedeutet <u>nicht</u>, dass sich die Welle mit *Überli
 
 <left>
 <fragment>
-$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \qty{42,23}{\meter}\end{split}$
+$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \qty{42,25}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,23}{\meter}\\ &\approx \qty{43,10}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,25}{\meter}\\ &\approx \qty{43,10}{\meter}\end{split}$
 </fragment>
 </right>
 

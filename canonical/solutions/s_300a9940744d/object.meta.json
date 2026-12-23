@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/solutions/AK109.md": "34a769c7c8c605b6ca2f3d55c820b444fecb2a97c685be4640f03d5bffcce7e8"
+        "contents/solutions/AK109.md": "8312635d429cf649d5e5f7b460c61c1610c6d5349dfd247b183dbc8403921d7b"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.md",
-          "it": "body.it.md",
-          "fr": "body.fr.md"
+          "fr": "body.fr.md",
+          "it": "body.it.md"
         },
         "kind": "text_file"
       },

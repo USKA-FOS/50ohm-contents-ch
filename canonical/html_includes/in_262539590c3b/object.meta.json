@@ -14,7 +14,18 @@
     "fr",
     "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/html/maidenhead.html": "16124ae0225c2d1b4cfb4b19d28b0bcf668c5b75a314abd0e89242fecd0b03eb"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "html_include",
   "reconstruction": {
     "strategy": "replace_source_file",

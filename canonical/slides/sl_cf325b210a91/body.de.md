@@ -1,3 +1,4 @@
+--- style="font-size: 0.8em;"
 ## Impedanztransformation im Speisekabel
 
 * Wellenwiderstand ungleich Lastwiderstand führt neben Stehwellen zu Impedanztransformation
@@ -6,13 +7,19 @@
 * $\lambda/2$-Leitungen bewirken keine Impedanztransformation
 
 ---
+[question:AG410]
+
+---
+[question:AG409]
+
+---
 [question:AG412]
 
 ---
 [question:AG416]
 ---
 
-### Speisung bei Halb- und Ganzwellendipolen
+## Speisung bei Halb- und Ganzwellendipolen
 
 <left>
 [picture:312:a_impedanztransformation_speiseleitung:Halbwellendipol mit Impedanztransformation über Speiseleitung]
@@ -32,35 +39,35 @@
 [question:AG415]
 ---
 
-### Berechnung des Wellenwiderstands
+## Berechnung des Wellenwiderstands
 * Für eine gezielte Impedanztransformation gilt: $Z = \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}$
 * Der Wellenwiderstand ergibt sich als geometrisches Mittel aus Speise- und Lastwiderstand
 
 ---
 [question:AG417]
 ---
-#### Lösungsweg
-* gegeben: $Z_A = \qty{60}{\ohm}$
-* gegeben: $Z_E = \qty{240}{\ohm}$
+## Lösungsweg
+* gegeben: $Z_\mathrm{A} = \qty{60}{\ohm}$
+* gegeben: $Z_\mathrm{E} = \qty{240}{\ohm}$
 * gesucht: $Z$
 
 <fragment>
-$\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{240}{\ohm} \cdot \qty{60}{\ohm}}\\ &= \qty{120}{\ohm}\end{split}$ 
+$\begin{split}Z &= \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}\\ &= \sqrt{\qty{240}{\ohm} \cdot \qty{60}{\ohm}}\\ &= \qty{120}{\ohm}\end{split}$ 
 </fragment>
 ---
 [question:AG418]
 ---
-#### Lösungsweg
-* gegeben: $Z_A = \qty{240}{\ohm}$
-* gegeben: $Z_E = \qty{600}{\ohm}$
+## Lösungsweg
+* gegeben: $Z_\mathrm{A} = \qty{240}{\ohm}$
+* gegeben: $Z_\mathrm{E} = \qty{600}{\ohm}$
 * gesucht: $Z$
 
 <fragment>
-$\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{600}{\ohm} \cdot \qty{240}{\ohm}}\\ &= \qty{380}{\ohm}\end{split}$ 
+$\begin{split}Z &= \sqrt{Z_\mathrm{E} \cdot Z_\mathrm{A}}\\ &= \sqrt{\qty{600}{\ohm} \cdot \qty{240}{\ohm}}\\ &\approx \qty{380}{\ohm}\end{split}$ 
 </fragment>
----
+--- style="font-size: 0.8em;"
 
-### Impedanzanpassung mit Pi-Filtern
+## Impedanzanpassung mit Pi-Filtern
 
 <left>
 [picture:425:a_impedanztransformation_pi_filter:Pi-Filter zur Impedanztransformation]
@@ -72,7 +79,7 @@ $\begin{split}Z &= \sqrt{Z_E \cdot Z_A}\\ &= \sqrt{\qty{600}{\ohm} \cdot \qty{24
 </right>
 
 <note>
-Der Name "Pi-Filter" stammt von der Anordnung der Bauteile, die an den griechischen Buchstaben $\pi$ erinnern und nichts mit der Kreiszahl zu tun haben.
+Der Name "Pi-Filter" stammt von der Anordnung der Bauteile, die an den griechischen Buchstaben $\pi$ erinnert. Der Name hat nichts mit der Kreiszahl zu tun.
 </note>
 
 ---

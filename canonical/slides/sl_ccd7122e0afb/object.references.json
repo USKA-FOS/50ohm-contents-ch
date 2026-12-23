@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "StepUpDownWandler",
-    "inline_label": "Abwärts- (Buck) Aufwärts- (Boost) Wandler",
-    "raw_marker": "[photo:299:StepUpDownWandler: Abwärts- (Buck) Aufwärts- (Boost) Wandler]",
+    "inline_label": "Abwärts- und Aufwärtswandler (Buck-Boost)",
+    "raw_marker": "[photo:299:StepUpDownWandler: Abwärts- und Aufwärtswandler (Buck-Boost)]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/solutions/AI105.md": "46a20dacfb9b30f5105b0e2e8868dca69132a54b78958d5f3777766d5ef52542"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "solution_article",
   "reconstruction": {
     "strategy": "replace_source_file",

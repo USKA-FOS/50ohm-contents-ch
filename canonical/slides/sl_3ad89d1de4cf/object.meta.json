@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/oszillator_schaltungen.md": "93ddb249ecf57ea6e62fb3dbae8f60f19354c68563b5928d2ebd0a1e25c06aa5"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

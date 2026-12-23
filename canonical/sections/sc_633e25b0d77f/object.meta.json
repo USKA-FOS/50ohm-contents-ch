@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/blitzerdung.md": "280762f054978bc34dc93932266c924a5634777952eca9ba9ecb68697513642b"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

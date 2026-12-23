@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/ionosphaere.md": "a4cdbbb64502de149776a20b58798b1fa7ea34fe92dfff0d50df906b158d2a1d"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

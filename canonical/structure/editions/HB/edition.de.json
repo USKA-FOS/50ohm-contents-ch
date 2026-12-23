@@ -563,7 +563,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Wellenlänge"
+          "title": "Wellenlänge I"
         },
         {
           "abstract": null,
@@ -596,7 +596,7 @@
             }
           ],
           "sort_order": 8,
-          "title": "Formeln umstellen I"
+          "title": "Formeln umstellen"
         },
         {
           "abstract": null,
@@ -1012,7 +1012,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Troposphärische Inversionsbildung"
+          "title": "Troposphäre I"
         },
         {
           "abstract": null,
@@ -1210,7 +1210,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Sporadic-E"
+          "title": "Sporadic-E I"
         },
         {
           "abstract": null,
@@ -1309,7 +1309,7 @@
             }
           ],
           "sort_order": 12,
-          "title": "Ionosphäre"
+          "title": "Ionosphäre I"
         },
         {
           "abstract": null,
@@ -1573,7 +1573,7 @@
             }
           ],
           "sort_order": 20,
-          "title": "MUF und LUF"
+          "title": "MUF und LUF I"
         },
         {
           "abstract": null,
@@ -1811,7 +1811,7 @@
       "title": "Wellenausbreitung"
     },
     {
-      "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relaisfunkstellen, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen an besonderen Orten wie Satelliten oder der Antarktis.",
+      "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen in Satelliten.",
       "id": "ch_9aa01532f5ed",
       "identifiers": [
         {
@@ -2326,7 +2326,7 @@
       "title": "Amateurfunkstationen"
     },
     {
-      "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Urlaubsreise.",
+      "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Ferienreise.",
       "id": "ch_32f6d79f9855",
       "identifiers": [
         {
@@ -3250,7 +3250,7 @@
             }
           ],
           "sort_order": 23,
-          "title": "Halbleiter"
+          "title": "Halbleiter I"
         },
         {
           "abstract": null,
@@ -3283,40 +3283,7 @@
             }
           ],
           "sort_order": 24,
-          "title": "Leistung"
-        },
-        {
-          "abstract": null,
-          "id": "se_3a82fd5cfb5c",
-          "identifiers": [
-            {
-              "id_system": "toc_ident",
-              "id_value": "wechselstrom_leistung",
-              "preferred": true
-            }
-          ],
-          "metadata": {
-            "class": "A",
-            "status": "alpha",
-            "video_url": null
-          },
-          "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_dff3949b54ac",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "wechselstrom_leistung"
-            },
-            {
-              "object_id": "sl_c9f4d29c16e4",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "wechselstrom_leistung"
-            }
-          ],
-          "sort_order": 25,
-          "title": "Leistung beim Wechselstrom"
+          "title": "Leistung I"
         },
         {
           "abstract": null,
@@ -3348,8 +3315,41 @@
               "visible_label": "leistung_2"
             }
           ],
-          "sort_order": 26,
+          "sort_order": 25,
           "title": "Leistung II"
+        },
+        {
+          "abstract": null,
+          "id": "se_3a82fd5cfb5c",
+          "identifiers": [
+            {
+              "id_system": "toc_ident",
+              "id_value": "wechselstrom_leistung",
+              "preferred": true
+            }
+          ],
+          "metadata": {
+            "class": "A",
+            "status": "alpha",
+            "video_url": null
+          },
+          "node_type": "curriculum_section",
+          "placements": [
+            {
+              "object_id": "sc_dff3949b54ac",
+              "placement_role": "section_article",
+              "sort_order": 1,
+              "visible_label": "wechselstrom_leistung"
+            },
+            {
+              "object_id": "sl_c9f4d29c16e4",
+              "placement_role": "slide_article",
+              "sort_order": 2,
+              "visible_label": "wechselstrom_leistung"
+            }
+          ],
+          "sort_order": 26,
+          "title": "Leistung beim Wechselstrom"
         },
         {
           "abstract": null,
@@ -4373,7 +4373,7 @@
       "title": "Reihen- und Parallelschaltung von Bauelementen"
     },
     {
-      "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus. Auch die Gefahren vom elektrischen Strom werden behandelt.",
+      "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus kennen. Auch die Gefahren des elektrischen Stroms werden behandelt.",
       "id": "ch_d80818a8366e",
       "identifiers": [
         {
@@ -4518,7 +4518,7 @@
             }
           ],
           "sort_order": 4,
-          "title": "Batterien und Akkus"
+          "title": "Batterien und Akkus I"
         },
         {
           "abstract": null,
@@ -4551,7 +4551,7 @@
             }
           ],
           "sort_order": 5,
-          "title": "Akkus"
+          "title": "Akkus II"
         },
         {
           "abstract": null,
@@ -5396,7 +5396,7 @@
             }
           ],
           "sort_order": 13,
-          "title": "Mischer"
+          "title": "Mischer I"
         },
         {
           "abstract": null,
@@ -5429,7 +5429,7 @@
             }
           ],
           "sort_order": 14,
-          "title": "Konverter und Transverter"
+          "title": "Konverter und Transverter I"
         },
         {
           "abstract": null,
@@ -5733,7 +5733,7 @@
       "title": "Grundlegende Schaltungen"
     },
     {
-      "abstract": "In diesem Kapitel beschäftigen wir uns damit, dass es durch die sogenannte Modulation möglich ist, Informationen wie die menschliche Sprache, auf eine Funkwelle aufzuprägen. Dabei lernen die grundlegenden Modulationsarten AM, FM und SSB kennen.",
+      "abstract": "In diesem Kapitel beschäftigen wir uns damit, wie Informationen – beispielsweise die menschliche Sprache – durch die sogenannte Modulation auf eine Funkwelle aufgeprägt werden können. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
       "id": "ch_552bf1f4fd93",
       "identifiers": [
         {
@@ -5911,7 +5911,7 @@
             }
           ],
           "sort_order": 5,
-          "title": "Amplitudenmodulation (AM)"
+          "title": "Amplitudenmodulation (AM) I"
         },
         {
           "abstract": null,
@@ -5977,7 +5977,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Einseitenbandmodulation (SSB)"
+          "title": "Einseitenbandmodulation (SSB) I"
         },
         {
           "abstract": null,
@@ -6076,7 +6076,7 @@
             }
           ],
           "sort_order": 10,
-          "title": "Frequenzmodulation (FM)"
+          "title": "Frequenzmodulation (FM) I"
         },
         {
           "abstract": null,
@@ -6208,7 +6208,7 @@
             }
           ],
           "sort_order": 14,
-          "title": "Bandbreite"
+          "title": "Bandbreite I"
         },
         {
           "abstract": null,
@@ -7185,7 +7185,7 @@
             }
           ],
           "sort_order": 24,
-          "title": "Squelch"
+          "title": "Squelch I"
         },
         {
           "abstract": null,
@@ -7766,7 +7766,7 @@
             }
           ],
           "sort_order": 10,
-          "title": "Dummy-Load"
+          "title": "Dummy-Load I"
         },
         {
           "abstract": null,
@@ -7832,7 +7832,7 @@
             }
           ],
           "sort_order": 12,
-          "title": "Unerwünschte Aussendungen"
+          "title": "Unerwünschte Aussendungen I"
         },
         {
           "abstract": null,
@@ -8103,7 +8103,7 @@
       "title": "Sender"
     },
     {
-      "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSO-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch von der Bundesnetzagentur angeordnet, um Störungen nachzugehen.",
+      "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSL-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch vom BAKOM angeordnet, um Störungen nachzugehen.",
       "id": "ch_fb1c79891b5c",
       "identifiers": [
         {
@@ -8189,7 +8189,7 @@
       "title": "Logbuch und QSL-Karten"
     },
     {
-      "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen, was digital von analog unterscheidet, die Grundlagen von Telegrafie und Funkfernschreiben und welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben.",
+      "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen die Unterschiede zwischen analog und digital sowie die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
       "id": "ch_103f2e7d945e",
       "identifiers": [
         {
@@ -9199,7 +9199,7 @@
       "title": "Digitale Übertragungsverfahren"
     },
     {
-      "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist.",
+      "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist. Wir lernen, wie analoge Signale abgetastet und digitalisiert werden, was das Abtasttheorem besagt und wie digitale Filter, die Fourier-Transformation und die I/Q-Verarbeitung in modernen Funkgeräten eingesetzt werden.",
       "id": "ch_2f1f362725a3",
       "identifiers": [
         {
@@ -9516,7 +9516,7 @@
       "title": "Digitale Signalverarbeitung"
     },
     {
-      "abstract": "Nachdem schon am Anfang des Kurses die Grundlagen der Betriebsabwicklung behandelt wurden, geht es in diesem Kapitel um die Betriebsabwicklung unter besonderen Umständen. Konkret beschäftigen wir uns mit dem speziellen Prozedere wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, mit Amateurfunkwettbewerben, dem Amateurfunk-Peilsport, Bildübertragungen und dem Funkbetrieb in Not- und Katastrophenfällen.",
+      "abstract": "In diesem Kapitel beschäftigen wir uns mit der Betriebsabwicklung unter besonderen Umständen. Konkret geht es um das spezielle Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, sowie um Amateurfunkwettbewerbe, Bildübertragungen und den Funkbetrieb in Not- und Katastrophenfällen.",
       "id": "ch_80fdd2a6c43a",
       "identifiers": [
         {
@@ -9734,7 +9734,7 @@
       "title": "Betriebsabwicklung"
     },
     {
-      "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wird neben den wichtigsten Antennenbauformen auch Themen wie den Einbau von Antennenanlagen in Kraftfahrzeuge, den Schutz von Personen vor elektromagnetischer Strahlung und die Sicherheit beim Aufbau und Betrieb einer Antennenanlage.",
+      "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wir neben den wichtigsten Antennenbauformen auch Themen wie Übertragungsleitungen, Steckverbinder, das Stehwellenverhältnis (SWR), Messgeräte und den Einbau von Antennenanlagen in Motorfahrzeuge.",
       "id": "ch_a85ca89572ea",
       "identifiers": [
         {
@@ -9846,7 +9846,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Yagi-Uda-Antenne"
+          "title": "Yagi-Uda-Antenne I"
         },
         {
           "abstract": null,
@@ -9945,7 +9945,7 @@
             }
           ],
           "sort_order": 6,
-          "title": "Polarisation"
+          "title": "Polarisation I"
         },
         {
           "abstract": null,
@@ -10341,7 +10341,7 @@
             }
           ],
           "sort_order": 18,
-          "title": "Yagi-Uda Antenne II"
+          "title": "Yagi-Uda-Antenne II"
         },
         {
           "abstract": null,
@@ -10770,7 +10770,7 @@
             }
           ],
           "sort_order": 31,
-          "title": "Übertragungsleitungen"
+          "title": "Übertragungsleitungen I"
         },
         {
           "abstract": null,
@@ -11166,7 +11166,7 @@
             }
           ],
           "sort_order": 43,
-          "title": "Stehwellenverhältnis (SWR)"
+          "title": "Stehwellenverhältnis (SWR) I"
         },
         {
           "abstract": null,
@@ -11569,7 +11569,7 @@
       "title": "Antennen und Übertragungsleitungen"
     },
     {
-      "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert gesetzliche Grenzwerte sowie Anzeige- und Genehmigungspflichten und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
+      "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert die Grenzwerte der NISV sowie die Pflicht, deren Einhaltung zu dokumentieren, und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
       "id": "ch_adc972da0a6a",
       "identifiers": [
         {
@@ -11615,7 +11615,7 @@
             }
           ],
           "sort_order": 1,
-          "title": "Personenschutz"
+          "title": "Personenschutzabstand I"
         },
         {
           "abstract": null,
@@ -11648,7 +11648,7 @@
             }
           ],
           "sort_order": 2,
-          "title": "Effektive Strahlungsleistung (ERP)"
+          "title": "Effektive Strahlungsleistung (ERP) I"
         },
         {
           "abstract": null,
@@ -11681,7 +11681,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Äquivalente isotrope Strahlungsleistung (EIRP)"
+          "title": "Äquivalente isotrope Strahlungsleistung (EIRP) I"
         },
         {
           "abstract": null,
@@ -12533,7 +12533,7 @@
       "title": "Sicherheit"
     },
     {
-      "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtige rechtlichen Grundlagen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
+      "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen kennen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
       "id": "ch_68f96f6a5351",
       "identifiers": [
         {
@@ -12645,7 +12645,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Amateurfunkstelle"
+          "title": "Amateurfunkstation"
         },
         {
           "abstract": null,
@@ -12744,7 +12744,7 @@
             }
           ],
           "sort_order": 6,
-          "title": "Anschrift und Änderung"
+          "title": "Adresse und Adressänderung"
         },
         {
           "abstract": null,
@@ -12777,7 +12777,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Gebühren und Beiträge"
+          "title": "Gebühren"
         },
         {
           "abstract": null,
@@ -12850,7 +12850,7 @@
       "title": "Gesetze und Vorschriften"
     },
     {
-      "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen werden in diesem Kapitel vorgestellt.",
+      "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen und der Maidenhead-Locator zur Angabe des Standorts werden in diesem Kapitel vorgestellt.",
       "id": "ch_b22d2f458301",
       "identifiers": [
         {

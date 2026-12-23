@@ -100,8 +100,8 @@
   },
   {
     "inline_alias": "n_trx_kabel_swr_antenne",
-    "inline_label": "Prinzipbild SWR-Meter zwischen Transceiver  und Antenne",
-    "raw_marker": "[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver  und Antenne]",
+    "inline_label": "Prinzipbild SWR-Meter zwischen Transceiver und Antenne",
+    "raw_marker": "[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver und Antenne]",
     "relation_type": "embeds_drawing",
     "sort_order": 10,
     "source_slot_key": "body_markdown",

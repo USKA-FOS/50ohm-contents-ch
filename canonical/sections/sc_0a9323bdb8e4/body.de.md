@@ -5,6 +5,15 @@ Der Originalinhalt ist noch immer hier drin, weil bisher unklar ist ob der noch 
 
 
 **Vorlagen**
+
+<margin>
+Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
+
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+
+</margin>
+
+
 <margin>
 hier sind alle die verschiedenen Boxen als Vorlage
 </margin>
@@ -31,10 +40,33 @@ Das ist ein Mustertext mit dem Kommando (unit). Das generiert den grünen Kasten
 
 <law>
 Das ist ein Mustertext mit dem Kommando (law). Das generiert den blauen Kasten «Gesetzliche Grundlage».
-Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, Merkblatt BAKOM, etc.
+Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, BAKOM-Merkblatt, etc.
 [angezeigter Text](Direktlink zur Zielseite)
 
-[Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[BAKOM Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+</law>
+
+<margin>
+So sollen Law-Boxen aufgebaut sein. 
+- Gesetze werden mit vollen Namen (Abkürzung) Art., Abs., Bst. als Direktlink auf den Artikel aus FedLex verlinkt. 
+- Links ins eGov - letzte Seite vor dem Login verlinken. Den Titel verlinken. Nicht "eGov" verlinken
+- BAKOM-Merkblatt Kapiteltitel verlinken auf https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk  (es gibt noch andere Fundstellen für das Merkblatt auf der BAKOM-Webseite. Es soll aber diese hier verwendet werden)
+- bei Boxen mit mehr als einem Gesetz, Leerzeile dazwischen
+</margin>
+
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+</law>
+
+<law>
+Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+</law>
+
+<law>
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.2: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+
+  
+Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
 </law>
 
 
@@ -224,6 +256,7 @@ $g &= 10 \cdot 2 \cdot \log_{10}\left(\frac{U_1}{U_2}\right) \\$
 
 $g &= 20 \cdot \log_{10}\left(\frac{U_1}{U_2}\right)$
 
+(müsste funktioniern, funktioniert aber nicht) Zudem läuft Formel in rechte Spalte über
 
 
 <margin>
@@ -240,6 +273,25 @@ $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
 $R_{\mathrm{ges}} = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 + = R_1 + R_2 + R_3 + R_4 +\dots$
 
 </margin>
+
+
+---
+
+**Vergleichstest:** Identische Formeln in linker und rechter Spalte. Die Formeln an sich unterscheiden sich durch "textstyle" im frac
+
+$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+
+<margin>
+
+$P_\text{EIRP} = P_\text{Sender} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$
+
+</margin>
+
 
 ---
 .

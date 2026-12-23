@@ -10,7 +10,7 @@ Damit ist $R = \frac{660}{13} \approx \qty{50}{\ohm}$
 
 Führt man nun $\qty{1}{\watt}$ in diese Parallelschaltung ein, erhält man: 
 
-$U = \sqrt{P \cdot R} = \sqrt{1 \cdot 50} \approx \sqrt{49} \approx \qty{7}{\volt}$
+$U = \sqrt{P \cdot R} = \sqrt{\qty{1}{\watt} \cdot \qty{50}{\ohm}} \approx \qty{7,07}{\volt}$
 
 Für die Diode zählt nur die obere Halbwelle, also die Spitzenspannung:
 

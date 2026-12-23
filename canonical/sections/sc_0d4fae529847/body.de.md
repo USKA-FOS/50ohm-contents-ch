@@ -1,5 +1,5 @@
 <attention>
-Der Satellitenfunk wird im HB3-Kurs bereits unter den grundlegenden Vorschriften und der Betriebstechnik behandelt. Die weiterführenden technischen Aspekte werden im HB9-Kurs im Kapitel [sec:satelliten_2] vertieft.
+In diesem Kapitel lernen wir "Was ist ein Amateurfunksatellit?" und "Wie bewegt er sich?". Im Kapitel [sec:satelliten_2] erfahren wir dann "Wie mache ich tatsächlich eine Satellitenfunkverbindung?" und die weiterführenden technischen Aspekte werden vertieft.
 </attention>
 
 <margin>
@@ -13,7 +13,6 @@ Seit 1961 gehören dazu auch Amateurfunksatelliten. Diese werden als OSCAR bezei
 % Mit dem letzten Satz ist auch das Erfordernis einer Quellenangabe erfüllt.
 [question:BE415]
 
-In diesem Kapitel lernen wir "Was ist ein Amateurfunksatellit?" und "Wie bewegt er sich?". Im Kapitel [sec:satelliten_2] erfahren wir dann "Wie mache ich tatsächlich eine Satellitenfunkverbindung?"
 
 Die mitgeführten Relais werden als "Transponder" bezeichnet. Die Eingabefrequenz, also die Funkstrecke von der Erde zum Satelliten, wird im Satellitenfunk als "Uplink" bezeichnet. Die Ausgabefrequenz, also die Funkstrecke vom Satelliten zur Erde, wird hingegen "Downlink" genannt. Für Uplink und Downlink werden oftmals unterschiedliche Frequenzbänder benutzt, weil dies eine einfachere Entkopplung von Sende- und Empfangssignal ermöglicht.
 

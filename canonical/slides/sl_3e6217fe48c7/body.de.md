@@ -17,10 +17,10 @@
 [question:AI402]
 
 ---  
-### Stehwellen- und Impedanzverhältnis  
+## Stehwellen- und Impedanzverhältnis  
 
 * Stehwellenverhältnis entspricht dem Impedanzverhältnis  
-* Gilt bei Last mit rein wirkwiderstandlicher Komponente  
+* Gilt bei rein ohmscher Last (nur Wirkwiderstand)  
 * Wichtiger Merksatz für die folgende Frage  
 
 ---  

@@ -14,17 +14,17 @@ Werte einsetzen:
 
 $ \qty{2,8}{\volt} = \qty{44}{\volt} \cdot \frac{R_2}{\qty{10\,000}{\ohm} + R_2} $
 
-Beide Seiten mit $\qty{10\,000}{\ohm} + R_2$ multiplizieren:
+Beide Seiten mit $\qty{10000}{\ohm} + R_2$ multiplizieren:
 
 $ \qty{2,8}{\volt} \cdot \left( \qty{10\,000}{\ohm} + R_2 \right) = \qty{44}{\volt} \cdot R_2 $
 
 Ausmultiplizieren:
 
-$ \qty{28\,000}{} + 2,8 \cdot R_2 = 44 \cdot R_2 $
+$ 28\,000 + 2,8 \cdot R_2 = 44 \cdot R_2 $
 
 Nach $R_2$ umstellen:
 
-$ \qty{28\,000}{} = 41,2 \cdot R_2 $
+$ 28\,000 = 41,2 \cdot R_2 $
 
 $ R_2 = \frac{28\,000}{41,2} $
 

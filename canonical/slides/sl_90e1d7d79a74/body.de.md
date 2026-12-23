@@ -1,11 +1,12 @@
+--- style="font-size: 0.8em;"
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-### Slow-Scan-Television (SSTV)
+## Slow-Scan-Television (SSTV)
 
 <left>
 * Übertragung stehender Bilder mit geringer Auflösung
 * Erstmals 1958 von amerikanischen Funkamateuren praktiziert
 * Meist Fotos vom eigenen Shack, der Antenne oder der Landschaft
+* Nur mit Fähigkeitszeugnis (HB9), nicht mit Einsteigerausweis (HB3)
 </left>
 
 <right>
@@ -13,12 +14,11 @@
 * Rufzeichen und Rapport werden direkt ins Bild geschrieben
 </right>
 
----
-
+--- style="font-size: 0.8em;"
 ## Rapportsystem RSV
 
 * R und S wie bei Telefonie und Telegrafie: Lesbarkeit und Signalstärke
-* V für die Video- bzw. Bild-Qualität (1 bis 5)
+* V für die Video- bzw. Bildqualität (1 bis 5)
 
 | l: Wert | X: Bedeutung |
 | 1 | Nur Synchronisation zu sehen |

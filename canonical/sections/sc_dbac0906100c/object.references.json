@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "a_fuchskreis",
-    "inline_label": "Fuchskreis zur Anpassung einer endgespeisten Halbwellantenne",
-    "raw_marker": "[picture:310:a_fuchskreis:Fuchskreis zur Anpassung einer endgespeisten Halbwellantenne]",
+    "inline_label": "Fuchskreis zur Anpassung einer endgespeisten Halbwellenantenne",
+    "raw_marker": "[picture:310:a_fuchskreis:Fuchskreis zur Anpassung einer endgespeisten Halbwellenantenne]",
     "relation_type": "embeds_drawing",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
@@ -45,8 +45,8 @@
   },
   {
     "inline_alias": "a_unun_1_49",
-    "inline_label": "1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellantenne",
-    "raw_marker": "[photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellantenne]",
+    "inline_label": "1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellenantenne",
+    "raw_marker": "[photo:332:a_unun_1_49:1 zu 49 Un-Un zur Anpassung einer endgespeisten Halbwellenantenne]",
     "relation_type": "embeds_photo",
     "sort_order": 5,
     "source_slot_key": "body_markdown",

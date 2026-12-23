@@ -16,17 +16,17 @@ und damit:
 
 $ \frac{R_1}{R_2} = \frac{R_3}{R_4} $
 
-Die Wheatstone-Brücke eignet sich deshalb besonders gut zur Bestimmung unbekannter Widerstände oder kleiner Widerstandsänderungen. Wie genau das funktioniert, wird in der nebenstehenden Vertiefung beschrieben.
+Die Wheatstone-Brücke eignet sich deshalb besonders gut zur Bestimmung unbekannter Widerstände oder kleiner Widerstandsänderungen. Wie genau das funktioniert, wird in der folgenden Vertiefung beschrieben.
 
 <indepth>
-Der Sonderfall, dass die Spannungsteilerverhältnisse in der Brückenschaltung links und rechts gleich groß sind, wird zur Messung unbekannter Widerstände angewendet. Charles Wheatstone (britischer Physiker) erkannte bereits 1833 die Bedeutung der Brückenschaltung für die Messung unbekannter Widerstände. 
+Der Sonderfall, dass die Spannungsteilerverhältnisse in der Brückenschaltung links und rechts gleich groß sind, wird zur Messung unbekannter Widerstände angewendet. Charles Wheatstone (britischer Physiker) machte die Brückenschaltung 1843 für die Messung unbekannter Widerstände bekannt. 
 
 Bei der Messung wird ein einstellbarer Präzisionswiderstand so lange verändert, bis das empfindliche Messwerk im Brückenzweig keinen Stromfluss mehr anzeigt. Dann ist die Brücke abgeglichen, und man kann den Wert des unbekannten Widerstandes mithilfe der Skala und des Messbereichsmultiplikators ermitteln.
 
-Ein Beispiel sieht man in der Abbildung [ref:a_pontavi]. Hier gibt es einen Multiplikator der Werte von 0,1/1/10/100 annehmen kann. Für die Feineinstellung gibt es den Großen Drehknopf. 
+Ein Beispiel sieht man in der Abbildung [ref:a_pontavi]. Hier gibt es einen Multiplikator, der Werte von 0,1/1/10/100 annehmen kann. Für die Feineinstellung gibt es den großen Drehknopf. 
 [photo:286:a_pontavi:Widerstandsmessbrücke nach Wheatstone (Pontavi)]
 
-Die Abbildung [ref:a_pontavi_schaltung] zeigt den verinfachten Schaltplan dieses Messgeräts. An der Stelle $X$ wird der unbekannte Widerstand angeschlossen. Zunächst stellt man mit dem Multiplikator die geschätzte Größenordnung des unbekannten Widerstandes ein. Dann wird mit dem Großen Drehknopf der Präzisionswiderstand so lange verändert, bis die Brücke abgeglichen ist. Das Messwerk zeigt dann an, dass kein Strom mehr durch den Brückenzweig fließt.
+Die Abbildung [ref:a_pontavi_schaltung] zeigt den vereinfachten Schaltplan dieses Messgeräts. An der Stelle $X$ wird der unbekannte Widerstand angeschlossen. Zunächst stellt man mit dem Multiplikator die geschätzte Größenordnung des unbekannten Widerstandes ein. Dann wird mit dem großen Drehknopf der Präzisionswiderstand so lange verändert, bis die Brücke abgeglichen ist. Das Messwerk zeigt dann an, dass kein Strom mehr durch den Brückenzweig fließt.
 
 [picture:1076:a_pontavi_schaltung:Schaltplan Widerstandsmessbrücke (Pontavi)]
 </indepth>

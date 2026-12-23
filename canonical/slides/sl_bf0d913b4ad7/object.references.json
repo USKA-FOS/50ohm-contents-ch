@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "swr_meter_kreuzzeiger",
-    "inline_label": "SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt",
-    "raw_marker": "[photo:143:swr_meter_kreuzzeiger:SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt]",
+    "inline_label": "SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen, wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt",
+    "raw_marker": "[photo:143:swr_meter_kreuzzeiger:SWR-Meter mit Kreuzzeiger, linker Zeiger für die vorlaufende und rechter Zeiger für die rücklaufende Leistung; um das SWR abzulesen, wird der grünen Linie am Schnittpunkt beider Zeiger nach unten gefolgt]",
     "relation_type": "embeds_photo",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "n_trx_kabel_swr_antenne",
-    "inline_label": "Prinzipbild SWR-Meter zwischen Transceiver  und Antenne",
-    "raw_marker": "[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver  und Antenne]",
+    "inline_label": "Prinzipbild SWR-Meter zwischen Transceiver und Antenne",
+    "raw_marker": "[picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver und Antenne]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

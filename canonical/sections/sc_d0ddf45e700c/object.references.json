@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "polar_modulator",
-    "inline_label": "Polar Modulator",
-    "raw_marker": "[picture:1117:polar_modulator:Polar Modulator]",
+    "inline_label": "Blockschaltbild eines Polarmodulators",
+    "raw_marker": "[picture:1117:polar_modulator:Blockschaltbild eines Polarmodulators]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

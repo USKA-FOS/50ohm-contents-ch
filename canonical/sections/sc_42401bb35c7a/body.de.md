@@ -28,6 +28,6 @@ Für ein weiteres Übertragungsverfahren, die analoge SSB-Telefonie, ist es ein 
 Für eine Vielzahl besonderer Anwendungen sind eigene Frequenzbereiche reserviert. Diese Frequenzbereiche sollten bevorzugt für die jeweils vorgesehenen Anwendungen genutzt werden. Es sollte beispielsweise vermieden werden, diese für eine Telefonie-Direktverbindung mit einem Funkamateur aus der Nähe zu verwenden. Häufige Anwendungen sind:
 * Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
 * Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
+* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
 * Weltraumkommunikation ("space communication")
 * Morsetelegrafie ("CW")

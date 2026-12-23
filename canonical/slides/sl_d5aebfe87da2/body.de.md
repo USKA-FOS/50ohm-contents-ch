@@ -1,5 +1,7 @@
+## Funktion
+
 <left>
-* Beat-Frequency-Oszillator (BFO)
+* Beat Frequency Oscillator (BFO), auch Hilfsträgeroszillator
 * ZF-Signal wird mittels Überlagerungsmischung durch den BFO als Hilfsträger demoduliert
 * Angewandt bei Signalen ohne Hilfsträger (SSB, CW)
 </left>

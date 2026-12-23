@@ -1,24 +1,24 @@
 ## Benötigte Formeln
 
-Zu nutzende Formeln aus den Hilfsmitteln der Bundesnetzagentur zur Berechnung des Sicherheitsabstands im Fernfeld:
+Zu nutzende Formeln aus der Formelsammlung des BAKOM zur Berechnung des Sicherheitsabstands im Fernfeld:
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$
 
-und zum Leistungszusammenhang EIRP und ERP:
+und zum Zusammenhang zwischen Senderleistung $P_\mathrm{S}$ und EIRP:
 
-$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 10^{\frac{g_i - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$
 
 
 ## Angaben aus der Aufgabenstellung
 
 1. Da es sich um einen Halbwellendipol handelt, gilt: $g_i = \qty{2,15}{\dBi}$ 
 2. Die Kabeldämpfung ist zu vernachlässigen: $a = \qty{0,0}{\dB}$
-3. Die Sendeleistung beträgt 100 Watt: $P_\mathrm{ERP} = \qty{100}{\watt}$
+3. Die Senderleistung beträgt 100 Watt: $P_\mathrm{S} = \qty{100}{\watt}$
 4. Der Grenzwert für den Personenschutzabstand ist: $E = \qty{28}{\volt\per\meter}$
 5. Das $\qty{10}{\meter}$-Band wird betrachtet: $\lambda = \qty{10}{\meter}$
 
 
-## Lösungschritte
+## Lösungsschritte
 
 1. Berechnung von $P_\mathrm{EIRP}$:
 

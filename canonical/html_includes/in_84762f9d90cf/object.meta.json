@@ -14,7 +14,18 @@
     "fr",
     "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/html/applet_gleichrichter_1.html": "206968760df3e2e91fcbb13f84bcba212fa5fdd2aa77965e87bc125c9dd60eed"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "html_include",
   "reconstruction": {
     "strategy": "replace_source_file",

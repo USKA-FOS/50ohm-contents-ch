@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "e_wspr_reichweite",
-    "inline_label": "Testaussendung von DL0JMU mit einem selbstgebauten FPGA-basierten WSPR Sender im $\\qty{40}{\\meter}$-Band, bei $\\qty{10}{\\milli\\watt}$",
-    "raw_marker": "[photo:322:e_wspr_reichweite:Testaussendung von DL0JMU mit einem selbstgebauten FPGA-basierten WSPR Sender im $\\qty{40}{\\meter}$-Band, bei $\\qty{10}{\\milli\\watt}$]",
+    "inline_label": "Testaussendung von DL0JMU mit einem selbstgebauten FPGA-basierten WSPR-Sender im $\\qty{40}{\\meter}$-Band, bei $\\qty{10}{\\milli\\watt}$",
+    "raw_marker": "[photo:322:e_wspr_reichweite:Testaussendung von DL0JMU mit einem selbstgebauten FPGA-basierten WSPR-Sender im $\\qty{40}{\\meter}$-Band, bei $\\qty{10}{\\milli\\watt}$]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

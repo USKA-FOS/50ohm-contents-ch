@@ -11,14 +11,14 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": "n_klubstation_rufzeichen",
+    "inline_alias": "klubstation_rufzeichen",
     "inline_label": "Rufzeichen für Klubstationen",
-    "raw_marker": "[table:n_klubstation_rufzeichen:Rufzeichen für Klubstationen]",
+    "raw_marker": "[table:klubstation_rufzeichen:Rufzeichen für Klubstationen]",
     "relation_type": "embeds_table",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "table_id",
-    "target_id_value": "n_klubstation_rufzeichen",
+    "target_id_value": "klubstation_rufzeichen",
     "target_object_type": "table_object"
   },
   {

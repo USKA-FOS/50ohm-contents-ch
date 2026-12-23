@@ -43,7 +43,7 @@ Um schnell Funkpartner zu finden
 
 * Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
 * Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
+* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
 * Weltraumkommunikation ("space communication")
 * Morsetelegrafie ("CW")
 

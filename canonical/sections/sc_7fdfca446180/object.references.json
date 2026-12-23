@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "a_sdr_sender",
-    "inline_label": "SDR Sender für Sprachkommunikation",
-    "raw_marker": "[picture:1062:a_sdr_sender:SDR Sender für Sprachkommunikation]",
+    "inline_label": "SDR-Sender für Sprachkommunikation",
+    "raw_marker": "[picture:1062:a_sdr_sender:SDR-Sender für Sprachkommunikation]",
     "relation_type": "embeds_drawing",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
@@ -56,8 +56,8 @@
   },
   {
     "inline_alias": "a_sdr_empfänger",
-    "inline_label": "SDR Empfänger für Sprachkommunikation",
-    "raw_marker": "[picture:1063:a_sdr_empfänger:SDR Empfänger für Sprachkommunikation]",
+    "inline_label": "SDR-Empfänger für Sprachkommunikation",
+    "raw_marker": "[picture:1063:a_sdr_empfänger:SDR-Empfänger für Sprachkommunikation]",
     "relation_type": "embeds_drawing",
     "sort_order": 6,
     "source_slot_key": "body_markdown",

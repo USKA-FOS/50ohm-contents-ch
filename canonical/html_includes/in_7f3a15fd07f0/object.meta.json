@@ -12,7 +12,18 @@
   "languages": [
     "de"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/html/applet_schwingkreis_antenne.html": "aaee9fe6e88d782109eb121005e69ce30a46b143232c9a209e25797d1ff4f7b5"
+      },
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+      "status": "active"
+    }
+  },
   "object_type": "html_include",
   "reconstruction": {
     "strategy": "replace_source_file",
@@ -27,6 +38,14 @@
     {
       "language": "de",
       "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_translated"
+    },
+    {
+      "language": "it",
+      "state": "to_be_translated"
     }
   ],
   "source": {

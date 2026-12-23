@@ -1,7 +1,7 @@
-Eine besondere Technik, die von begehrten Stationen oft angewendet wird, ist der Split-Verkehr. Bei diesem empfängt die begehrte Station auf einer anderen Frequenz als sie sendet. Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt. Die Angaben erfolgen immer in $\unit{\kilo\hertz}$.
+Eine besondere Technik, die von begehrten Stationen oft angewendet wird, ist der Split-Verkehr. Bei diesem empfängt die begehrte Station auf einer anderen Frequenz, als sie sendet. Die CQ-rufende Station kündigt den Split-Verkehr mit Hinweis auf die Frequenz oder den Frequenzbereich an, in dem sie empfängt. Die Angaben erfolgen immer in $\unit{\kilo\hertz}$.
 
 <indepth>
-Ein *Vorteil am Split-Verkehr* ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
+Ein *Vorteil des Split-Verkehrs* ist, dass die besondere Station klar zu empfangen bleibt und nicht selber im Pile-Up "untergeht".
 </indepth>
 
 ---

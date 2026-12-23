@@ -45,8 +45,8 @@
   },
   {
     "inline_alias": "am_detektor_kopfhoerer",
-    "inline_label": "Hörbares NF Signal",
-    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
+    "inline_label": "Hörbares NF-Signal",
+    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF-Signal]",
     "relation_type": "embeds_drawing",
     "sort_order": 5,
     "source_slot_key": "body_markdown",
@@ -89,8 +89,8 @@
   },
   {
     "inline_alias": "am_detektor_kopfhoerer",
-    "inline_label": "Hörbares NF Signal",
-    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
+    "inline_label": "Hörbares NF-Signal",
+    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF-Signal]",
     "relation_type": "embeds_drawing",
     "sort_order": 9,
     "source_slot_key": "body_markdown",
@@ -133,8 +133,8 @@
   },
   {
     "inline_alias": "am_detektor_kopfhoerer",
-    "inline_label": "Hörbares NF Signal",
-    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
+    "inline_label": "Hörbares NF-Signal",
+    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF-Signal]",
     "relation_type": "embeds_drawing",
     "sort_order": 13,
     "source_slot_key": "body_markdown",
@@ -177,8 +177,8 @@
   },
   {
     "inline_alias": "am_detektor_kopfhoerer",
-    "inline_label": "Hörbares NF Signal",
-    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF Signal]",
+    "inline_label": "Hörbares NF-Signal",
+    "raw_marker": "[picture:802:am_detektor_kopfhoerer:Hörbares NF-Signal]",
     "relation_type": "embeds_drawing",
     "sort_order": 17,
     "source_slot_key": "body_markdown",

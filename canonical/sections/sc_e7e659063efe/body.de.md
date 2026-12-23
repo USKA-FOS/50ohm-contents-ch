@@ -36,7 +36,7 @@ Es gibt aber auch Einheitenvorzeichen für sehr kleine Werte. Wir kennen das bei
 | Mikrofon | $\qty{200}{\milli\volt}$ | = | $\qty{0,2}{\volt}$ |
 | Batterie | $\qty{1,5}{\volt}$ | = | $\qty{1,5}{\volt}$ |
 | Steckdose | $\qty{230}{\volt}$ | = | $\qty{230}{\volt}$ |
-| elektrostatisch aufgeladenen Antenne | $\qty{1,5}{\kilo\volt}$ | = | $\qty{1500}{\volt}$ |
+| elektrostatisch aufgeladene Antenne | $\qty{1,5}{\kilo\volt}$ | = | $\qty{1500}{\volt}$ |
 | Höchstspannungsleitung | $\qty{380}{\kilo\volt}$ | = | $\qty{380000}{\volt}$ |
 [table:spannung_beispiele:Beispiele für Spannungen]
 </webmargin>

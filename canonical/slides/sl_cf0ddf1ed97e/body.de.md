@@ -53,12 +53,12 @@ Definition: Die Pulsbreite liegt bei 50% des Spitzenwerts
 [question:AI305]
 ---
 ### Lösungsweg
-* gegeben: $R=50\Omega$
-* gegeben: (aus Darstellung) $\hat{U} = 100V$
+* gegeben: $R = \qty{50}{\ohm}$
+* gegeben: (aus Darstellung) $\hat{U} = \qty{100}{\volt}$
 * gesucht: $P_{\textrm{PEP}}$
 
 <fragment>
-$\begin{split} P_{\textrm{PEP}} &= \frac{U_{\textrm{eff}}^2}{R} = \frac{\left(\frac{\qty{100}{\volt}}{\sqrt{2}}\right)^2}{\qty{50}{\ohm}}\\ &=\frac{\frac{(\qty{100}{\volt})^2}{2}}{\qty{50}{\ohm}} = \frac{\qty{5000}{\volt}^2}{\qty{50}{\ohm}} = \qty{100}{\watt} \end{split}$
+$\begin{split} P_{\textrm{PEP}} &= \frac{U_{\textrm{eff}}^2}{R} = \frac{\left(\frac{\qty{100}{\volt}}{\sqrt{2}}\right)^2}{\qty{50}{\ohm}}\\ &=\frac{\frac{(\qty{100}{\volt})^2}{2}}{\qty{50}{\ohm}} = \frac{\qty{5000}{\volt\squared}}{\qty{50}{\ohm}} = \qty{100}{\watt} \end{split}$
 </fragment>
 ---
 [question:AI306]

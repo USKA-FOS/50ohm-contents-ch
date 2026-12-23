@@ -1,5 +1,7 @@
+### Modulation des Trägers
+
 <left>
-[picture:905:a_amplitudenmodulation:Amplitudenmoduliertes Signal mit zwei Tönen]
+[picture:905:a_amplitudenmodulation:Amplitudenmoduliertes Signal]
 </left>
 <right>
 * Ohne Modulation wird bei AM nur das Trägersignal mit konstanter Amplitude übertragen
@@ -18,8 +20,8 @@ $m = \frac{\hat{U}_{mod}}{\hat{U}_{T}}$
 </left>
 <right>
 * Verhältnis zwischen aufmodulierter NF-Hüllkurve und dem HF-Träger
-* Maximal möglich ist $m=1$ oder $\qty{100}{\percent}$
-* Signal steuert zwischen Träger und maximal möglichem Wert aus
+* Maximal zulässig ist $m=1$ oder $\qty{100}{\percent}$
+* Hüllkurve schwankt zwischen null und doppelter Trägeramplitude
 </right>
 
 ---
@@ -46,7 +48,7 @@ $m = \frac{\hat{U}_{mod}}{\hat{U}_{T}} = \frac{\qty{3}{\volt}}{\qty{6}{\volt}} =
 </left>
 <right>
 * Bei $m > 1$
-* Bewirkt zeitweise oder vollständige Unterdrückung des Trägersignals
+* Träger wird zeitweise vollständig unterdrückt
 * Führt zu Verzerrungen und Seitenband-Splatter
 </right>
 

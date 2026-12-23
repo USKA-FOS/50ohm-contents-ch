@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "a_emitter_collector",
-    "inline_label": "Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)",
-    "raw_marker": "[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)]",
+    "inline_label": "Emitter- und Kollektorschaltung mit Bezeichnungen Basis (B), Kollektor (C) und Emitter (E)",
+    "raw_marker": "[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnungen Basis (B), Kollektor (C) und Emitter (E)]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

@@ -1,9 +1,10 @@
 # German content synchronization preparation — 23 December 2026
 
-Status: **inventory and both Git resolutions approved; execution through step 4 authorized**.
-Preparation branch: `sync/german-content-20261223`. The existing canonical branch
-and live review branches have not been merged or replaced. This preparation is
-for the complete end-of-December synchronization, not a partial source import.
+Status: **German canonical import completed and validated through step 4**.
+Working branch: `sync/german-content-20261223`. The complete frozen German
+source has been merged into this branch and imported into its canonical. The
+main canonical branch and live review branches remain unchanged. This is the
+23 December stage of the end-of-December synchronization.
 
 ## Protected and frozen inputs
 
@@ -59,9 +60,9 @@ The new inventory is therefore not replaying a forgotten old object import.
   description is new translation input. Check the actual image for embedded
   text before deciding whether image localization is necessary.
 
-## Git integration prerequisites
+## Git integration completed
 
-A `git merge-tree` preview detects two add/add conflicts, outside canonical:
+The merge presented the two expected add/add conflicts outside canonical:
 
 - `generator_extra_content/de/labels.json`: parsed JSON values are already
   identical; preserve the current formatting and values.
@@ -71,37 +72,64 @@ A `git merge-tree` preview detects two add/add conflicts, outside canonical:
   template difference, not an untranslated German text. ISQ explicitly approved
   both proposed resolutions on 23 December.
 
-Resolve these explicitly during the source merge; never use a repository-wide
-ours/theirs policy. Commit source integration separately from canonical import.
-No merge has yet been executed.
+Both resolutions were applied only to the named files and verified. Source
+integration is the separate merge commit `1e5d4c822`; it did not itself modify
+canonical payloads. No repository-wide ours/theirs policy was used.
 
-## Approval and next steps
+## Approved import and verification
 
-The established importer requires an explicitly reviewed candidate workbook
-before `--apply`. The existing exporter produced all 445 candidates in the
-orchestrator's ignored `tmp/content-sync-20261223/german-source-import.review.xlsx`.
-Its checksum is recorded in `preparation.json`. No import approval is implied
-by a default decision prefilled by the exporter.
+ISQ approved the full inventory, the two conflict resolutions and execution
+through step 4. The original document annotation is retained in
+`operator-decisions.json`; the complete approved workbook is archived here as
+`german-source-import.review.xlsx`. Its 445 decisions were reopened and checked
+before applying. The post-merge dry-run exactly matched the approved plan.
 
-1. Validate the full inventory and workbook decisions, including drawing 1113,
-   the photo addition and HB structure. Archive the approved workbook with the
-   accepted import, not merely under `tmp/`.
-2. Merge the frozen German source into this branch with the two explicit
-   resource resolutions; recheck that the candidate plan has not changed.
-3. Apply the approved workbook using the existing importer; preserve stable IDs
-   and target translations according to the documented import policy. HTML
-   skeleton alignment may carry forward exact unchanged translated segments.
-4. Validate canonical and verify every incoming source path is accounted for.
-   Commit canonical changes and the accepted source audit together.
-5. Prepare FR/IT text and drawing translation from that accepted audit, using the
-   normal independent translation/review/arbitration/human-validation pipeline.
-   Provider calls remain operator-launched. Do not infer a new model or settings.
-6. On 31 December, fetch a new frozen German SHA, import only the additional
-   changes since the latest **accepted** source, and handle affected translations
-   again with new task identities. Finish with the documented primary-checkout
-   reconciliation and separately authorized review/release operations.
+- All **445** accepted object/structure changes imported; none skipped or removed.
+- All **471** incoming source paths accounted for, including all 23 chapter
+  introductions, the ToC and the external German label resource.
+- Post-import plan: **2279 unchanged source objects**, zero remaining candidates.
+- Canonical validation: **2369 objects, zero errors and zero warnings**.
+- All existing object IDs retained; only photo `ph_e82e83123664` is new.
+- **16 tests passed**: incremental German import and chapter Markdown handling.
+- Source bytes were preserved, including source whitespace. No German wording,
+  formulas, labels or formatting were corrected locally.
 
-Do not export into FR/IT human-review branches automatically: their changes,
-including today's French solution test edit, must remain recoverable. No question
-pool changes, provider requests, reset, deployment, release or PDF build has
-been performed as part of this preparation.
+Existing FR/IT Markdown texts and media payloads were retained byte-for-byte.
+The existing importer aligned 16 translated HTML payloads (eight includes) to
+the German skeleton. HB's FR/IT structure files were updated according to the
+existing policy: changed titles/introductions use German fallback text and
+42 structure node IDs are reported as pending. These fallback values are **not
+translations or approvals**. All actual target payload changes and hashes are
+listed in `post-import-verification.json`; earlier language text remains in Git.
+No translation requirement has yet been manually arbitrated.
+
+Accepted evidence:
+
+- `operator-decisions.json`: explicit authorization and workbook hashes;
+- `german-source-import.review.xlsx`: complete approved candidate list;
+- `german-source-import.json`: applied import and review-state transitions;
+- `post-import-verification.json`: complete incoming-path coverage, data hashes,
+  target effects and verification results.
+
+The original recovery tag remains local. An additional local recovery tag,
+`before-german-canonical-apply-2026-12-23`, identifies the clean source merge
+immediately before canonical apply.
+
+## Agreed continuation
+
+Stop here at step 4. Next, integrate the separately supplied question-pool
+changes. Only afterwards generate the German site and the image-review output
+for ISQ's examination. After that examination, determine which changed content
+and drawing labels actually require translation. Do not launch translation or
+review providers merely because the import audit lists candidates.
+
+On 31 December, fetch and freeze a new German SHA and account for changes since
+this newly accepted source. Keep this run's audit and provider inputs separate
+from that later delta. Use new task identities for changed translation inputs.
+Finish the overall synchronization with the documented primary-checkout
+reconciliation and separately authorized review/release operations.
+
+No question-pool changes, new rendered SVGs, site build, review-branch export,
+workflow reset, release, publication or PDF build has been performed in this
+stage. Preserve FR/IT human-review changes, including the French solution test
+edit, when their later integration is addressed.

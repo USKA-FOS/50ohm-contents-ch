@@ -12,8 +12,6 @@
 </right>
 
 ---
-[question:VD119]
----
 
 ## Nutzung von Baken
 * Empfangbarkeit abhängig von wechselnden Ausbreitungsbedingungen
@@ -52,6 +50,3 @@ Keinen Funkbetrieb dort durchführen!
 <note>
 * Sinnvoll, um sich schnell einen Überblick über die Ausbreitungsbedingungen zu verschaffen
 </note>
-
----
-[question:BE410]

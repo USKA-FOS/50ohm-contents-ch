@@ -1,4 +1,4 @@
-Während in Städten die elektrische Energiezufuhr in Wohngebäuden und in Häusern unsichtbar im Boden verlegt ist, findet man in ländlichen Gebieten manchmal noch offene Zuleitungen, sogenannte Freileitungen. Diese enden am Hausgiebel oder einem Dachständer (Abbildung [ref:n_Dachstaender]) auf dem Hausdach und führen so die elektrische Energie vom Stromnetz zu. Manchmal gibt es auch Freileitungen in Hausnähe, die noch wesentlich höhere Spannungen tragen können, wie z. B. Hochspannungsleitungen.
+Während in Städten die elektrische Energiezufuhr zu Wohngebäuden meist unsichtbar im Boden verlegt ist, findet man in ländlichen Gebieten manchmal noch offene Zuleitungen, sogenannte Freileitungen. Diese enden am Hausgiebel oder einem Dachständer (Abbildung [ref:n_Dachstaender]) auf dem Hausdach und führen so dem Haus die elektrische Energie vom Stromnetz zu. Manchmal gibt es auch Freileitungen in Hausnähe, die noch wesentlich höhere Spannungen tragen können, wie z. B. Hochspannungsleitungen.
 
 ---
 Antennen müssen immer genügend Abstand zu elektrischen Freileitungen haben. Sie dürfen solche elektrischen Leitungen unter keinen Umständen berühren. 
@@ -14,5 +14,5 @@ Nicht nur beim Aufbau von Antennen muss ausreichend Abstand von Freileitungen ei
 [question:NK311]
 
 <margin>
-[photo:82:n_Dachstaender:Dachständer]
+[photo:82:n_Dachstaender:Dachständer mit Freileitung]
 </margin>

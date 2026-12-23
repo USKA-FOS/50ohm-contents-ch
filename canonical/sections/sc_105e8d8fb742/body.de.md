@@ -6,8 +6,8 @@ Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_ce
 <margin>
 | l: CEPT-Empfehlung | X: Erläuterung |
 | ERC-Report 32 | Grundlage für ECC Report (05) 06 |
-| ECC-Empfehlung (05) 06 | HB3 |
-| T/R 61-01 | HB9 |
+| ECC-Empfehlung (05) 06 | HB3 (CEPT-NOVICE)|
+| T/R 61-01 | HB9 (CEPT-Full Licence)|
 | T/R 61-02 | HAREC |
 [table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
 </margin>
@@ -28,7 +28,7 @@ In der [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferat kann f
 [question:VB107]
 [question:VB109]
 
-Man muss wissen, dass es Staaten gibt, die dieser Konferenz nicht angehören, aber trotzdem die Regelungen der CEPT teilweise oder ganz anwenden, z. B. die USA und Australien. 
+Es gibt auch Staaten, die dieser Konferenz nicht angehören, aber trotzdem die Regelungen der CEPT teilweise oder ganz anwenden, z. B. die USA und Australien. 
 
 [question:VB108]
 
@@ -38,14 +38,16 @@ Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix ge
 
 
 <attention>
-Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen soll durch das Wort „stroke“ erfolgen!
+Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen muss durch das Zeichen “/” (Telegrafie) oder das Wort “stroke” (Telefonie) getrennt werden!
+
+"Stroke" ist die im britischen Englisch gebräuchliche Bezeichnung für den Schrägstrich (/), der insbesondere in der IT auch hierzulande als "Slash" bekannt ist.
 </attention>
 
 [question:BD213]
 [question:BD214]
 
 
-Ausländischen Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Schweiz Funkbetrieb aufnehmen. Je nachdem welcher Klasse die Amateurfunkzulassung aus dem Heimatland in der Schweiz zugeordnet ist, muss er das Prefix *HB3/* oder *HB9/* seinem persönlichen Rufzeichen voranstellen.
+Ausländischen Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Schweiz Funkbetrieb aufnehmen. Je nachdem welcher Klasse die Amateurfunkzulassung aus dem Heimatland in der Schweiz zugeordnet ist, muss er das Präfix *HB3/* oder *HB9/* seinem persönlichen Rufzeichen voranstellen.
 
 [question:VB110]
 [question:BD212]
@@ -65,7 +67,7 @@ Wie in der Schweiz gibt es in den einzelnen CEPT-Ländern unterschiedliche natio
 
 % Bietet die USKA etwas ähnliches?
 <tip>
-Durchquert man bei einer Reise ein Land, in dem die Amateurfunkzulassung nicht anerkannt wird, sollte man sich vorher informieren, ob Funkgeräte transportiert werden dürfen, und sich gegebenenfalls eine entsprechende Erlaubnis einholen. Das [DARC-Auslandsreferat](https://50ohm.de/ra) kann Mitgliedern bei der Klärung dieser Fragen helfen.
+Durchquert man bei einer Reise ein Land, in dem die Amateurfunkzulassung nicht anerkannt wird, sollte man sich vorher informieren, ob Funkgeräte transportiert werden dürfen, und sich gegebenenfalls eine entsprechende Erlaubnis einholen. Das [DARC-Auslandsreferat](https://50ohm.de/ra) kann Mitgliedern bei der Klärung dieser Fragen helfen. 
 </tip>
 
 Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kann man auf Grundlage der CEPT-Novice-Amateurfunk-Prüfungsbescheinigung oder der Harmonized Amateur Radio Examination Certificate (HAREC) dort vereinfacht eine Amateurfunkzulassung beantragen, ohne erneut eine Prüfung ablegen zu müssen. Der Schweizer "Einsteigerausweis für Funkamateurinnen und Funkamateure" (HB3) ist zugleich eine CEPT-Novice-Amateurfunk-Prüfungsbescheinigung und das Schweizer "Fähigkeitszeugnis für den Amateurfunk" ist gleichzeitig eine HAREC-Bescheinigung. 

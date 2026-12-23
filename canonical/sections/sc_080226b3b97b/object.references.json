@@ -1,19 +1,19 @@
 [
   {
-    "inline_alias": "a_richtkoppler_rechts_links",
+    "inline_alias": "a_richtkoppler_links_rechts",
     "inline_label": null,
-    "raw_marker": "[ref:a_richtkoppler_rechts_links]",
+    "raw_marker": "[ref:a_richtkoppler_links_rechts]",
     "relation_type": "references_embedded_alias",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "inline_alias",
-    "target_id_value": "a_richtkoppler_rechts_links",
+    "target_id_value": "a_richtkoppler_links_rechts",
     "target_object_type": null
   },
   {
-    "inline_alias": "a_richtkoppler_rechts_links",
+    "inline_alias": "a_richtkoppler_links_rechts",
     "inline_label": "Richtkoppler, die Welle läuft von links nach rechts",
-    "raw_marker": "[picture:1109:a_richtkoppler_rechts_links:Richtkoppler, die Welle läuft von links nach rechts]",
+    "raw_marker": "[picture:1109:a_richtkoppler_links_rechts:Richtkoppler, die Welle läuft von links nach rechts]",
     "relation_type": "embeds_drawing",
     "sort_order": 2,
     "source_slot_key": "body_markdown",

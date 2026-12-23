@@ -24,12 +24,12 @@
   {
     "inline_alias": "e_antenne_laenge_resonanz",
     "inline_label": "Ein Faltdipol",
-    "raw_marker": "[picture:933:e_antenne_laenge_resonanz:Ein Faltdipol]",
+    "raw_marker": "[picture:562:e_antenne_laenge_resonanz:Ein Faltdipol]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "drawing_id",
-    "target_id_value": "933",
+    "target_id_value": "562",
     "target_object_type": "drawing"
   },
   {

@@ -1,16 +1,5 @@
 [
   {
-    "inline_alias": "a_akku_4S1P",
-    "inline_label": "Reihenschaltung",
-    "raw_marker": "[photo:176:a_akku_4S1P:Reihenschaltung]",
-    "relation_type": "embeds_photo",
-    "sort_order": 2,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "photo_id",
-    "target_id_value": "176",
-    "target_object_type": "photo"
-  },
-  {
     "inline_alias": "a_akku_lifepo4",
     "inline_label": "LiFePO4",
     "raw_marker": "[photo:175:a_akku_lifepo4:LiFePO4]",
@@ -19,6 +8,17 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "photo_id",
     "target_id_value": "175",
+    "target_object_type": "photo"
+  },
+  {
+    "inline_alias": "a_akku_4S1P",
+    "inline_label": "Reihenschaltung",
+    "raw_marker": "[photo:176:a_akku_4S1P:Reihenschaltung]",
+    "relation_type": "embeds_photo",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "photo_id",
+    "target_id_value": "176",
     "target_object_type": "photo"
   },
   {
@@ -42,6 +42,17 @@
     "target_id_system": "photo_id",
     "target_id_value": "178",
     "target_object_type": "photo"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AB210]",
+    "relation_type": "references_question",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AB210",
+    "target_object_type": "question"
   },
   {
     "inline_alias": null,
@@ -74,17 +85,6 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "AB501",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AB210]",
-    "relation_type": "references_question",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AB210",
     "target_object_type": "question"
   }
 ]

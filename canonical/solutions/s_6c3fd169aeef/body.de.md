@@ -6,7 +6,7 @@ Ein hochohmiger Entladewiderstand dient der kontrollierten Entladung von Netztei
 
 Bei der Entladung eines Kondensators fließt der Strom über den Entladewiderstand $R$. Dieser wird so dimensioniert, dass:
 
-* dass der Anfangsstrom begrenzt bleibt:
+* der Anfangsstrom begrenzt bleibt:
 
     $I_0 = \frac{U_0}{R}$
 

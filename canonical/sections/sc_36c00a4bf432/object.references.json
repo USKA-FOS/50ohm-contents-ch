@@ -67,8 +67,8 @@
   },
   {
     "inline_alias": "demodulator_huellkurvendemodulator_am_2",
-    "inline_label": "Hüllkurvendemodulator zur Demodulation von AM-Signalen mit Darstellung des ZF-Eingangssignals welches am Eingang des Demodulators anliegt",
-    "raw_marker": "[picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator zur Demodulation von AM-Signalen mit Darstellung des ZF-Eingangssignals welches am Eingang des Demodulators anliegt]",
+    "inline_label": "Hüllkurvendemodulator zur Demodulation von AM-Signalen mit Darstellung des ZF-Eingangssignals, welches am Eingang des Demodulators anliegt",
+    "raw_marker": "[picture:607:demodulator_huellkurvendemodulator_am_2:Hüllkurvendemodulator zur Demodulation von AM-Signalen mit Darstellung des ZF-Eingangssignals, welches am Eingang des Demodulators anliegt]",
     "relation_type": "embeds_drawing",
     "sort_order": 7,
     "source_slot_key": "body_markdown",
@@ -111,8 +111,8 @@
   },
   {
     "inline_alias": "demodulator_flankendiskriminator",
-    "inline_label": "Schwingkreis der als Flankendiskriminator verwendet wird",
-    "raw_marker": "[picture:841:demodulator_flankendiskriminator:Schwingkreis der als Flankendiskriminator verwendet wird]",
+    "inline_label": "Schwingkreis, der als Flankendiskriminator verwendet wird",
+    "raw_marker": "[picture:841:demodulator_flankendiskriminator:Schwingkreis, der als Flankendiskriminator verwendet wird]",
     "relation_type": "embeds_drawing",
     "sort_order": 11,
     "source_slot_key": "body_markdown",

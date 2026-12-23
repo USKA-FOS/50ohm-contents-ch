@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "e_aurora",
-    "inline_label": "Aurora am Notfunk Ausbildungswochenende im Mai 2024",
-    "raw_marker": "[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]",
+    "inline_label": "Aurora am Notfunk-Ausbildungswochenende im Mai 2024",
+    "raw_marker": "[photo:217:e_aurora:Aurora am Notfunk-Ausbildungswochenende im Mai 2024]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

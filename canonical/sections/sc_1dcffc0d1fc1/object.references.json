@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "a_5_8_lambda",
-    "inline_label": "$\\qty{5}{8}\\lambda$-Vertikalantenne",
-    "raw_marker": "[picture:650:a_5_8_lambda:$\\qty{5}{8}\\lambda$-Vertikalantenne]",
+    "inline_label": "$\\frac{5}{8}\\lambda$-Vertikalantenne",
+    "raw_marker": "[picture:650:a_5_8_lambda:$\\frac{5}{8}\\lambda$-Vertikalantenne]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

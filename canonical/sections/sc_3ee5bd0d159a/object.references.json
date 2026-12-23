@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "n_mobilfunkgeraet",
-    "inline_label": "Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW",
-    "raw_marker": "[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW]",
+    "inline_label": "Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines Personenwagens",
+    "raw_marker": "[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines Personenwagens]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

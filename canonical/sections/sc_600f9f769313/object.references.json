@@ -1,25 +1,25 @@
 [
   {
     "inline_alias": "a_strom_spannung_messung",
-    "inline_label": null,
-    "raw_marker": "[ref:a_strom_spannung_messung]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "a_strom_spannung_messung",
-    "target_object_type": null
-  },
-  {
-    "inline_alias": "a_strom_spannung_messung",
     "inline_label": "Messen der Leistung eines Verstärkers (PA)",
     "raw_marker": "[picture:1003:a_strom_spannung_messung:Messen der Leistung eines Verstärkers (PA)]",
     "relation_type": "embeds_drawing",
-    "sort_order": 2,
+    "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "drawing_id",
     "target_id_value": "1003",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "a_strom_spannung_messung",
+    "inline_label": null,
+    "raw_marker": "[ref:a_strom_spannung_messung]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "a_strom_spannung_messung",
+    "target_object_type": null
   },
   {
     "inline_alias": null,

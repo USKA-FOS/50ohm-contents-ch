@@ -3,7 +3,7 @@
 </left>
 <right>
 * Antenne freihalten von Energieleitungen
-* Bei Beschädigung der Antenne dürfen keine Teile und Leitungen die Energieversorgungsleitungen berühren
+* Bei Beschädigung der Antenne dürfen keine Teile und Leitungen die Energie&shy;versorgungs&shy;leitungen berühren
 </right>
 <note>
 * Das gilt auch für Hochspannungsleitungen
@@ -12,8 +12,10 @@
 
 ---
 ## Achtung
+#### Antenne berührt Energieversorgungsleitung
 
-Wenn eine Antenne eine Energieversorgungsleitung berührt,  besteht akute Gefahr von lebensgefährlichen Stromschlägen!
+* Akute Gefahr von lebensgefährlichen Stromschlägen!
+* Gefährlich hohe Spannungen können in die Funkanlage gelangen.
 
 ---
 [question:NK311]

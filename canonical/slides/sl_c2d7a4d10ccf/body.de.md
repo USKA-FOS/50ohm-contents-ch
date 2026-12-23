@@ -1,13 +1,13 @@
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
 
-### Hilfeleistung durch Funkamateure
+## Hilfeleistung durch Funkamateure
 
 * Funkamateure dürfen in Not- und Katastrophenfällen durch Übermittlung von Nachrichten für und an Dritte bei der Bewältigung einer Notlage unterstützen
-* Es besteht sogar eine *Pflicht zur Hilfeleistung*: Unterlassene Hilfeleistung ist nach Art. 128 StGB – Unterlassung der Nothilfe strafbar.
+* Wer einem Menschen in unmittelbarer Lebensgefahr nicht hilft, obwohl es zumutbar wäre, macht sich strafbar (Art. 128 StGB – Unterlassung der Nothilfe)
 
 ---
 
-### Verhalten bei einer Notmeldung
+## Verhalten bei einer Notmeldung
 
 * Bei einer Notmeldung sollte man zunächst aufmerksam zuhören und alle wichtigen Informationen notieren
 * Hilfreich sind dabei die *5 W-Fragen*:
@@ -23,9 +23,9 @@
 
 ---
 
-### Übernahme durch eine Rettungsorganisation
+## Übernahme durch eine Rettungsorganisation
 
-* Wird die Notmeldung von einer Rettungsorganisation beantwortet, hält man sich zurück um den Funkbetrieb nicht zu stören
+* Wird die Notmeldung von einer Rettungsorganisation beantwortet, hält man sich zurück, um den Funkbetrieb nicht zu stören
 * Anweisungen der notrufenden Station oder einer Leitstation befolgen
 
 ---
@@ -34,7 +34,7 @@
 
 ---
 
-### Falls zunächst niemand antwortet
+## Falls zunächst niemand antwortet
 
 * Reagiert keine andere Funkstelle, beantwortet man den Ruf und informiert die Polizei oder Rettungsleitstelle
 * Meldung dabei vollständig und wörtlich weitergeben
@@ -45,7 +45,7 @@
 
 ---
 
-### Nach der Meldung an die zuständigen Stellen
+## Nach der Meldung an die zuständigen Stellen
 
 * Idealerweise bleibt man erreichbar und gibt Informationen weiter, bis Hilfe eingetroffen ist
 
@@ -54,14 +54,14 @@
 
 ---
 
-### Internationale Beteiligung
+## Internationale Beteiligung
 
 * Bei internationaler Beteiligung nutzt man UTC anstelle von lokaler Zeit
   * Winterzeit: UTC = MEZ $-$ 1 Stunde, also MEZ = UTC + 1 Stunde
   * Sommerzeit: UTC = MESZ $-$ 2 Stunden, also MESZ = UTC + 2 Stunden
 
 <note>
-Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfallkommunikation bereit
+USKA EmComm (Notfunk) stellt Empfehlungen für die Organisation von Notfallkommunikation bereit
 </note>
 
 ---
@@ -70,13 +70,13 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-### Notzeichen
+## Notzeichen
 
 * Die Notzeichen außerhalb des Amateurfunks sind SOS und MAYDAY
   * Im Sprechfunk "Mayday", in der Telegrafie "SOS"
 * Dringlichkeits- und Sicherheitszeichen: PAN PAN und SÉCURITÉ
 * Diese Zeichen sind dem See- und Flugfunk vorbehalten und dürfen im Amateurfunk nicht verwendet werden
-* Es dürfen trotzdem Notrufe abgesetzt werden, z.B. mit den Begriffen "Notfall" oder "Emergency"
+* Es dürfen trotzdem Notrufe abgesetzt werden, z. B. mit den Begriffen "Notfall" oder "Emergency"
 
 ---
 
@@ -96,7 +96,7 @@ Das Notfunkreferat des DARC stellt Empfehlungen für die Organisation von Notfal
 
 ---
 
-###  Notfunkfrequenzen
+## Notfunkfrequenzen
 
 Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die für den Notfunkbetrieb frei zu halten sind:
 % TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig

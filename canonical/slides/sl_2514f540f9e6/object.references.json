@@ -1,5 +1,16 @@
 [
   {
+    "inline_alias": "a_brueckenlgeichrichter",
+    "inline_label": "Brückengleichrichter",
+    "raw_marker": "[picture:965:a_brueckenlgeichrichter:Brückengleichrichter]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "965",
+    "target_object_type": "drawing"
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
     "raw_marker": "[include:applet_gleichrichter_2]",
@@ -13,12 +24,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AD306]",
+    "raw_marker": "[question:AD305]",
     "relation_type": "references_question",
-    "sort_order": 5,
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AD306",
+    "target_id_value": "AD305",
     "target_object_type": "question"
   },
   {
@@ -33,25 +44,14 @@
     "target_object_type": "drawing"
   },
   {
-    "inline_alias": "a_brueckenlgeichrichter",
-    "inline_label": "Brückengleichrichter",
-    "raw_marker": "[picture:965:a_brueckenlgeichrichter:Brückengleichrichter]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "965",
-    "target_object_type": "drawing"
-  },
-  {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AD305]",
+    "raw_marker": "[question:AD306]",
     "relation_type": "references_question",
-    "sort_order": 3,
+    "sort_order": 5,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AD305",
+    "target_id_value": "AD306",
     "target_object_type": "question"
   }
 ]

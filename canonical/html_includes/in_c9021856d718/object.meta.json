@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/html/applet_ringmodulator.html": "f7e89b8e107211626e6701e3cf1424de063456428e7defdfc43a8f51b6399e66"
+        "contents/html/applet_ringmodulator.html": "ae52067c7ab945fcf68f7719bfef969232675e4a7172ab7235785c20210aab8b"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.html",
-          "it": "body.it.html",
-          "fr": "body.fr.html"
+          "fr": "body.fr.html",
+          "it": "body.it.html"
         },
         "kind": "text_file"
       },

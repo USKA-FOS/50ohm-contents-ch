@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "e_fusspunktimpedanz_dipol",
-    "inline_label": "Fußpolimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)",
-    "raw_marker": "[picture:788:e_fusspunktimpedanz_dipol:Fußpolimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)]",
+    "inline_label": "Fußpunktimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)",
+    "raw_marker": "[picture:788:e_fusspunktimpedanz_dipol:Fußpunktimpedanz eines Dipols in Abhängigkeit von der Aufbauhöhe (Simuliert mit NECPP)]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

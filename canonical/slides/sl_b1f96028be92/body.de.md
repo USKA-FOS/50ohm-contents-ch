@@ -39,7 +39,7 @@ Der Name T-Konfiguration stammt vom Aufbau der Widerstände als T
 #### Lösungsweg
 * gegeben: $P_1 = \qty{100}{\watt}$
 * gegeben: $a = \qty{20}{\dB}$
-* gesucht: $\Delta P = P_2 - P_1$
+* gesucht: $\Delta P = P_1 - P_2$
 
 <fragment>
 $\begin{split} a &= \qty{10 \cdot \log_{10}{\left(\frac{P_1}{P_2}\right)}}{\dB}\\ \Rightarrow \frac{a}{\qty{10}{\dB}} &= \log_{10}{\left(\frac{P_1}{P_2}\right)}\\ \Rightarrow 10^{\frac{a}{\qty{10}{\dB}}} &= \frac{P_1}{P_2}\\ \Rightarrow P_2 &= \frac{P_1}{10^{\frac{a}{\qty{10}{\dB}}}}\end{split}$
@@ -49,7 +49,7 @@ $\begin{split} a &= \qty{10 \cdot \log_{10}{\left(\frac{P_1}{P_2}\right)}}{\dB}\
 $P_2 = \frac{P_1}{10^{\frac{a}{10}}} = \frac{\qty{100}{\watt}}{10^{\frac{20}{10}}} = \qty{1}{\watt}$
 </fragment>
 <fragment>
-$\Delta P = P_2 - P_1 = \qty{100}{\watt} - \qty{1}{\watt} = \qty{99}{\watt}$
+$\Delta P = P_1 - P_2 = \qty{100}{\watt} - \qty{1}{\watt} = \qty{99}{\watt}$
 </fragment>
 ---
 [question:AD803]

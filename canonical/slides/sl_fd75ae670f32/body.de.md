@@ -23,7 +23,7 @@ Transformator mit Mittelanzapfung und zwei Dioden
 ---
 ### Grundfrequenz
 
-Nach der Gleichrichtung existiert eine pulsierende Gleichspannung mit doppelter Frequenz zur Eingangsspannung.
+Nach der Gleichrichtung entsteht eine pulsierende Gleichspannung mit der doppelten Frequenz der Eingangsspannung.
 
 ---
 [question:AD310]

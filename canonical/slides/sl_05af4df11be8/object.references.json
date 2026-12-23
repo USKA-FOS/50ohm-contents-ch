@@ -11,14 +11,14 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": "n_locator_jo",
-    "inline_label": "Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)",
-    "raw_marker": "[photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]",
+    "inline_alias": "n_locator_jn",
+    "inline_label": "Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende",
+    "raw_marker": "[photo:1010:n_locator_jn:Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende]",
     "relation_type": "embeds_photo",
     "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "photo_id",
-    "target_id_value": "2",
+    "target_id_value": "1010",
     "target_object_type": "photo"
   },
   {

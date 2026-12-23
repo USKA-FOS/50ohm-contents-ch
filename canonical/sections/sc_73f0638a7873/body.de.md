@@ -1,4 +1,4 @@
-Ein Verstärker entnimmt seiner Spannungsversorgung eine Gleichstromleistung und wandelt einen Teil davon in hochfrequente Ausgangsleistung um (vgl. Abbildung [ref:a_wirkungsgrad_verstaerker]). Ein weiterer Teil wird hauptsächlich als Wärme im Transistor und in anderen Bauteilen umgesetzt. Dazu trägt insbesondere der Ruhestrom bei, der auch ohne Eingangssignal fließt, welchen wir im folgenden Kapitel genauer betrachten. 
+Ein Verstärker entnimmt seiner Spannungsversorgung eine Gleichstromleistung und wandelt einen Teil davon in hochfrequente Ausgangsleistung um (vgl. Abbildung [ref:a_wirkungsgrad_verstaerker]). Ein weiterer Teil wird hauptsächlich als Wärme im Transistor und in anderen Bauteilen umgesetzt. Dazu trägt insbesondere der Ruhestrom bei, der auch ohne Eingangssignal fließt und den wir im folgenden Abschnitt genauer betrachten. 
 
 <margin>
 [picture:1120:a_wirkungsgrad_verstaerker:Leistungsfluss eines Verstärkers mit zugeführter Gleichstromleistung, HF-Ausgangsleistung und Verlustleistung]
@@ -16,7 +16,7 @@ Der Wirkungsgrad ist ein Verhältnis ohne Einheit und kann höchstens den Wert $
 
 $\eta_\mathrm{\%} = \eta \cdot \qty{100}{\percent}$
 
-Der Wirkungsgrad eine HF-Leistungsverstärkers wird also  durch das Verhältnis der vom Leistungsverstärker abgegebenen HF-Ausgangsleistung und der dem Verstärker zugeführten Gleichstrom-Versorgungsleistung definiert.
+Der Wirkungsgrad eines HF-Leistungsverstärkers wird also durch das Verhältnis der vom Leistungsverstärker abgegebenen HF-Ausgangsleistung zu der dem Verstärker zugeführten Gleichstrom-Versorgungsleistung definiert.
 
 [question:AF401]
 

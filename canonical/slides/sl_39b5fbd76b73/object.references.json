@@ -2,45 +2,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG312]",
-    "relation_type": "references_question",
-    "sort_order": 6,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EG312",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EG315]",
-    "relation_type": "references_question",
-    "sort_order": 10,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EG315",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
     "raw_marker": "[question:EG309]",
     "relation_type": "references_question",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "EG309",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EG311]",
-    "relation_type": "references_question",
-    "sort_order": 7,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EG311",
     "target_object_type": "question"
   },
   {
@@ -57,12 +24,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG316]",
+    "raw_marker": "[question:EG308]",
     "relation_type": "references_question",
-    "sort_order": 11,
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG316",
+    "target_id_value": "EG308",
     "target_object_type": "question"
   },
   {
@@ -77,17 +44,6 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EG308]",
-    "relation_type": "references_question",
-    "sort_order": 3,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EG308",
-    "target_object_type": "question"
-  },
-  {
     "inline_alias": "e_kabeldaempfung_diagramm",
     "inline_label": "Kabeldämpfungsdiagramm im Anhang der Formelsammlung",
     "raw_marker": "[picture:202:e_kabeldaempfung_diagramm:Kabeldämpfungsdiagramm im Anhang der Formelsammlung]",
@@ -97,6 +53,28 @@
     "target_id_system": "drawing_id",
     "target_id_value": "202",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EG312]",
+    "relation_type": "references_question",
+    "sort_order": 6,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EG312",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EG311]",
+    "relation_type": "references_question",
+    "sort_order": 7,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EG311",
+    "target_object_type": "question"
   },
   {
     "inline_alias": null,
@@ -118,6 +96,28 @@
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "EG314",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EG315]",
+    "relation_type": "references_question",
+    "sort_order": 10,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EG315",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EG316]",
+    "relation_type": "references_question",
+    "sort_order": 11,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EG316",
     "target_object_type": "question"
   }
 ]

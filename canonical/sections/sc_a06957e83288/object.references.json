@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "a_8qam",
-    "inline_label": "Signalverlauf eines 8QAM-Signals, je Symbol mit Amplitude ($\\num{0,5}$ bzw. $\\num{1}$), Phasenlage und 3-stelliger Bitfolge",
-    "raw_marker": "[picture:702:a_8qam:Signalverlauf eines 8QAM-Signals, je Symbol mit Amplitude ($\\num{0,5}$ bzw. $\\num{1}$), Phasenlage und 3-stelliger Bitfolge]",
+    "inline_label": "Signalverlauf eines 8-QAM-Signals, je Symbol mit Amplitude ($\\num{0,5}$ bzw. $\\num{1}$), Phasenlage und 3-stelliger Bitfolge",
+    "raw_marker": "[picture:702:a_8qam:Signalverlauf eines 8-QAM-Signals, je Symbol mit Amplitude ($\\num{0,5}$ bzw. $\\num{1}$), Phasenlage und 3-stelliger Bitfolge]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "a_16qam",
-    "inline_label": "I-Q-Diagramm für ein 16-QAM-Mapping",
-    "raw_marker": "[picture:1061:a_16qam:I-Q-Diagramm für ein 16-QAM-Mapping]",
+    "inline_label": "I/Q-Diagramm für ein 16-QAM-Mapping",
+    "raw_marker": "[picture:1061:a_16qam:I/Q-Diagramm für ein 16-QAM-Mapping]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

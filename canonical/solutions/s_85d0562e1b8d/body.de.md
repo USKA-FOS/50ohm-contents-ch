@@ -1,4 +1,4 @@
-Bei der Berechnungen von $X_C$ müssen immer die Zehnerpotenzen beachtet werden. Die Berechnungsformel lautet:
+Bei der Berechnung von $X_C$ müssen immer die Zehnerpotenzen beachtet werden. Die Berechnungsformel lautet:
 
 $X_C = \frac{1}{\omega \cdot C} = \frac{1}{{2\pi \cdot f \cdot C}}$
 

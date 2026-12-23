@@ -1,4 +1,6 @@
-Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohne Verluste von der Antenne abstrahlen
+## Übertragungsleitungen
+
+Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohne Verluste von der Antenne abstrahlen.
 
 ---
 ## Koaxialkabel
@@ -11,6 +13,7 @@ Die im Sender erzeugte Sendeleistung möchte man möglichst vollständig und ohn
 * Umgeben von Schutzmantel
 * Unterschiedliche Ausführungen möglich
 </right>
+
 <note>
 Umgangssprachlich: "Koaxkabel"
 </note>
@@ -23,7 +26,7 @@ Umgangssprachlich: "Koaxkabel"
 ## Kabeldämpfung
 * Im Koaxialkabel entsteht Verlust durch Umsetzung von Sendeleistung in Wärme
 * Der Verlust wird *Kabeldämpfung* genannt
-* Messung in Dezibel ($\unit{\dB}$) je $\qty{100}{\meter}$
+* Angabe in Dezibel ($\unit{\dB}$) je $\qty{100}{\meter}$
 * Verluste steigen mit zunehmender Länge und Frequenz
 
 ---
@@ -34,7 +37,7 @@ Umgangssprachlich: "Koaxkabel"
 
 <left>
 * Wird in Ohm ($\unit{\ohm}$) angegeben
-* Eigenschaft der Leitung, wie den Aufbau (z.B. Abstand zwischen Innen- und Außenleiter)
+* Hängt vom Aufbau der Leitung ab (z. B. Abstand zwischen Innen- und Außenleiter)
 * Länge hat keine Auswirkung
 </left>
 <right>
@@ -42,9 +45,10 @@ Umgangssprachlich: "Koaxkabel"
 * Antennenanschluss von Amateurfunkgeräten: $\qty{50}{\ohm}$
 * Koaxialkabel im Amateurfunk: $\qty{50}{\ohm}$
 * Fernsehtechnik: $\qty{75}{\ohm}$
-* Selten sind $\qty{60}{\ohm}$ anzufinden
+* Selten: $\qty{60}{\ohm}$
 </fragment>
 </right>
+
 <note>
 * Es gibt Ausnahmen zu den $\qty{50}{\ohm}$
 </note>

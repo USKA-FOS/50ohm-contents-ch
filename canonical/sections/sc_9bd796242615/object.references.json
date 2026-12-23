@@ -1,24 +1,35 @@
 [
   {
-    "inline_alias": null,
+    "inline_alias": "e_dezibel_leistungsfaktoren",
     "inline_label": null,
-    "raw_marker": "[question:EG307]",
-    "relation_type": "references_question",
-    "sort_order": 6,
+    "raw_marker": "[ref:e_dezibel_leistungsfaktoren]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 1,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EG307",
-    "target_object_type": "question"
+    "target_id_system": "inline_alias",
+    "target_id_value": "e_dezibel_leistungsfaktoren",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "e_dezibel_leistungsfaktoren",
+    "inline_label": "Wichtige Leistungsfaktoren in $\\unit{\\dB}$",
+    "raw_marker": "[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\\unit{\\dB}$]",
+    "relation_type": "embeds_table",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "table_id",
+    "target_id_value": "e_dezibel_leistungsfaktoren",
+    "target_object_type": "table_object"
   },
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG311]",
+    "raw_marker": "[question:EG309]",
     "relation_type": "references_question",
-    "sort_order": 9,
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG311",
+    "target_id_value": "EG309",
     "target_object_type": "question"
   },
   {
@@ -35,34 +46,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG314]",
+    "raw_marker": "[question:EG308]",
     "relation_type": "references_question",
-    "sort_order": 11,
+    "sort_order": 5,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG314",
+    "target_id_value": "EG308",
     "target_object_type": "question"
-  },
-  {
-    "inline_alias": "e_dezibel_leistungsfaktoren",
-    "inline_label": null,
-    "raw_marker": "[ref:e_dezibel_leistungsfaktoren]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "e_dezibel_leistungsfaktoren",
-    "target_object_type": null
   },
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG309]",
+    "raw_marker": "[question:EG307]",
     "relation_type": "references_question",
-    "sort_order": 3,
+    "sort_order": 6,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG309",
+    "target_id_value": "EG307",
     "target_object_type": "question"
   },
   {
@@ -90,12 +90,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG316]",
+    "raw_marker": "[question:EG311]",
     "relation_type": "references_question",
-    "sort_order": 13,
+    "sort_order": 9,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG316",
+    "target_id_value": "EG311",
     "target_object_type": "question"
   },
   {
@@ -110,15 +110,15 @@
     "target_object_type": "question"
   },
   {
-    "inline_alias": "e_dezibel_leistungsfaktoren",
-    "inline_label": "Wichtige Leistungsfaktoren in $\\unit{\\dB}$",
-    "raw_marker": "[table:e_dezibel_leistungsfaktoren:Wichtige Leistungsfaktoren in $\\unit{\\dB}$]",
-    "relation_type": "embeds_table",
-    "sort_order": 2,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EG314]",
+    "relation_type": "references_question",
+    "sort_order": 11,
     "source_slot_key": "body_markdown",
-    "target_id_system": "table_id",
-    "target_id_value": "e_dezibel_leistungsfaktoren",
-    "target_object_type": "table_object"
+    "target_id_system": "question_code",
+    "target_id_value": "EG314",
+    "target_object_type": "question"
   },
   {
     "inline_alias": null,
@@ -134,12 +134,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EG308]",
+    "raw_marker": "[question:EG316]",
     "relation_type": "references_question",
-    "sort_order": 5,
+    "sort_order": 13,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EG308",
+    "target_id_value": "EG316",
     "target_object_type": "question"
   }
 ]

@@ -31,7 +31,7 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 [question:BD106]
 
 
-Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt. Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
+Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt (Post oder eGov). Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
 % *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
 
 [question:VU002]

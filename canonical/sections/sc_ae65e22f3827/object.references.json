@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "a_nahfernfeld",
-    "inline_label": "Abstandsdefinitionen für Nahfeld und Fernfeld nach der Bundesnetzagentur (BNetzA).",
-    "raw_marker": "[picture:1113:a_nahfernfeld:Abstandsdefinitionen für Nahfeld und Fernfeld nach der Bundesnetzagentur (BNetzA).]",
+    "inline_label": "Abstandsdefinitionen für Nahfeld und Fernfeld.",
+    "raw_marker": "[picture:1113:a_nahfernfeld:Abstandsdefinitionen für Nahfeld und Fernfeld.]",
     "relation_type": "embeds_drawing",
     "sort_order": 5,
     "source_slot_key": "body_markdown",
@@ -67,8 +67,8 @@
   },
   {
     "inline_alias": "a_dipol_feld_e_h",
-    "inline_label": "Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).",
-    "raw_marker": "[picture:1114:a_dipol_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]",
+    "inline_label": "Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).",
+    "raw_marker": "[picture:1114:a_dipol_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).]",
     "relation_type": "embeds_drawing",
     "sort_order": 9,
     "source_slot_key": "body_markdown",
@@ -78,8 +78,8 @@
   },
   {
     "inline_alias": "a_loop_feld_e_h",
-    "inline_label": "Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).",
-    "raw_marker": "[picture:1115:a_loop_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]",
+    "inline_label": "Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).",
+    "raw_marker": "[picture:1115:a_loop_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).]",
     "relation_type": "embeds_drawing",
     "sort_order": 10,
     "source_slot_key": "body_markdown",
@@ -99,25 +99,25 @@
     "target_object_type": null
   },
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AK102]",
-    "relation_type": "references_question",
-    "sort_order": 12,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AK102",
-    "target_object_type": "question"
-  },
-  {
     "inline_alias": "a_feldwellenwiderstand",
-    "inline_label": "Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (Logarithmisch).",
-    "raw_marker": "[picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (Logarithmisch).]",
+    "inline_label": "Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (logarithmisch).",
+    "raw_marker": "[picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (logarithmisch).]",
     "relation_type": "embeds_drawing",
-    "sort_order": 13,
+    "sort_order": 12,
     "source_slot_key": "body_markdown",
     "target_id_system": "drawing_id",
     "target_id_value": "1116",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AK102]",
+    "relation_type": "references_question",
+    "sort_order": 13,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AK102",
+    "target_object_type": "question"
   }
 ]

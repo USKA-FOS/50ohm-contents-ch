@@ -86,7 +86,7 @@ Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
 ### Lösungsweg
 <left>
 * gegeben: $\alpha = \qty{45}{\degree}$
-* gegeben: $f_c = 3MHz$
+* gegeben: $f_k = \qty{3}{\mega\hertz}$
 </left>
 <right>
 * gesucht: $\mathrm{MUF}$
@@ -95,7 +95,7 @@ Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
 
 <left>
 <fragment>
-$\begin{split} \text{MUF} & \approx \frac{f_c}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
+$\begin{split} \text{MUF} & \approx \frac{f_k}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
 </fragment>
 </left>
 <right>

@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "a_dds_phaseninkrement_k1",
-    "inline_label": "Vergleichssignal",
-    "raw_marker": "[picture:1083:a_dds_phaseninkrement_k1:Vergleichssignal]",
+    "inline_label": "Ausgangssignal bei Phaseninkrement $K=1$",
+    "raw_marker": "[picture:1083:a_dds_phaseninkrement_k1:Ausgangssignal bei Phaseninkrement $K=1$]",
     "relation_type": "embeds_drawing",
     "sort_order": 7,
     "source_slot_key": "body_markdown",

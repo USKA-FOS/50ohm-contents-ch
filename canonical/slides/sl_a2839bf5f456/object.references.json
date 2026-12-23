@@ -1,19 +1,8 @@
 [
   {
-    "inline_alias": "e_frequenzzaehler_weniger_stellen",
-    "inline_label": "Manche Anzeigen eines Frequenzzählers haben weniger Nachkommastellen",
-    "raw_marker": "[picture:104:e_frequenzzaehler_weniger_stellen:Manche Anzeigen eines Frequenzzählers haben weniger Nachkommastellen]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "104",
-    "target_object_type": "drawing"
-  },
-  {
     "inline_alias": "e_frequenzzaehler2",
-    "inline_label": "Multimeter, das im Frequenzmessbereich $\\qty{455}{\\kilo\\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.",
-    "raw_marker": "[photo:189:e_frequenzzaehler2:Multimeter, das im Frequenzmessbereich $\\qty{455}{\\kilo\\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.]",
+    "inline_label": "Multimeter im Frequenzmessbereich",
+    "raw_marker": "[photo:189:e_frequenzzaehler2:Multimeter im Frequenzmessbereich]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
@@ -24,12 +13,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI504]",
+    "raw_marker": "[question:EI501]",
     "relation_type": "references_question",
-    "sort_order": 8,
+    "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI504",
+    "target_id_value": "EI501",
     "target_object_type": "question"
   },
   {
@@ -44,15 +33,26 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:EI503]",
-    "relation_type": "references_question",
-    "sort_order": 7,
+    "inline_alias": "e_frequenzzaehler_stellen",
+    "inline_label": "Diese Anzeige stellt eine Frequenz in $\\unit{\\mega\\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.",
+    "raw_marker": "[picture:793:e_frequenzzaehler_stellen:Diese Anzeige stellt eine Frequenz in $\\unit{\\mega\\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 4,
     "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "EI503",
-    "target_object_type": "question"
+    "target_id_system": "drawing_id",
+    "target_id_value": "793",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "e_frequenzzaehler_weniger_stellen",
+    "inline_label": "Manche Anzeigen eines Frequenzzählers haben weniger Nachkommastellen",
+    "raw_marker": "[picture:104:e_frequenzzaehler_weniger_stellen:Manche Anzeigen eines Frequenzzählers haben weniger Nachkommastellen]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 5,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "104",
+    "target_object_type": "drawing"
   },
   {
     "inline_alias": null,
@@ -68,23 +68,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI501]",
+    "raw_marker": "[question:EI503]",
     "relation_type": "references_question",
-    "sort_order": 2,
+    "sort_order": 7,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI501",
+    "target_id_value": "EI503",
     "target_object_type": "question"
   },
   {
-    "inline_alias": "e_frequenzzaehler_stellen",
-    "inline_label": "Diese Anzeige stellt eine Frequenz in $\\unit{\\mega\\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.",
-    "raw_marker": "[picture:793:e_frequenzzaehler_stellen:Diese Anzeige stellt eine Frequenz in $\\unit{\\mega\\hertz}$ dar. Das ist zugleich der Stellenwert der Ziffer vor dem Komma.]",
-    "relation_type": "embeds_drawing",
-    "sort_order": 4,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EI504]",
+    "relation_type": "references_question",
+    "sort_order": 8,
     "source_slot_key": "body_markdown",
-    "target_id_system": "drawing_id",
-    "target_id_value": "793",
-    "target_object_type": "drawing"
+    "target_id_system": "question_code",
+    "target_id_value": "EI504",
+    "target_object_type": "question"
   }
 ]

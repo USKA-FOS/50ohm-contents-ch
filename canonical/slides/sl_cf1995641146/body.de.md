@@ -3,20 +3,8 @@
 * Bei ortsfesten Amateurfunkanlagen wird der Sicherheitsabstand mittels Fernfeldformel ermittelt
 
 <fragment>
-$d=\dfrac{\sqrt{30\,\Omega\cdot P_A\cdot G_i}}{E}$
+$d=\dfrac{\sqrt{\qty{30}{\ohm}\cdot P_A\cdot G_i}}{E}$
 </fragment>
-
---- style="font-size: 0.7em;"
-#### Zusatzinformation zu Modulationsverfahren in der Sicherheitsabstandberechnung
-
-* Bei der Anzeige einer ortsfesten Amateurfunkanlage (nach § 9, BEMFV) muss der Umrechnungsfaktor $\textrm{Faktor}_\textrm{FmodPers}$ eingetragen werden
-* Dieser Faktor wandelt die angegebene Spitzenleistung (PEP) in die mittlere Leistung um, welche in der Fernfeldformel zur Berechnung des Sicherheitsabstands verwendet wird
-* Die meisten Modulationsverfahren haben hierbei den Faktor $\num{1}$
-* ATV: Faktor $\num{0,38}$
-
-<note>
-DIN EN 50413, für Amateurfunk relevant nur ATV mit $\num{0,38}$ und SATV mit $\num{0,54}$
-</note>
 
 ---
 
@@ -34,12 +22,19 @@ DIN EN 50413, für Amateurfunk relevant nur ATV mit $\num{0,38}$ und SATV mit $\
 </right>
 
 <fragment>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ \Rightarrow d &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{100}{\watt} \cdot 1,64}}{\qty{28}{\volt\per\meter}}\\ &\approx \qty{2,5}{\meter}\end{split}$
+<left>
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ \Rightarrow d &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\end{split}$
+</left>
+</fragment>
+<fragment>
+<right>
+$\begin{split}d &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{100}{\watt} \cdot 1,64}}{\qty{28}{\volt\per\meter}}\\ &\approx \qty{2,5}{\meter}\end{split}$
+</right>
 </fragment>
 
 ---
 ## Sicherheitsabstand: Berücksichtigung der Kabeldämpfung
-* Zuerst wird die effektive isotrope Strahlungsleistung (EIRP) berechnet  
+* Zuerst wird die äquivalente isotrope Strahlungsleistung (EIRP) berechnet  
 
 <fragment>
 $P_\text{EIRP} = P_S\cdot10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$

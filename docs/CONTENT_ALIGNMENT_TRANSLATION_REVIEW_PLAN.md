@@ -1,7 +1,18 @@
 # Content alignment, translation and human-review integration plan
 
-**Status: the validated German content snapshot of 7 December and its FR/IT
-translations are integrated into `design/object-centric-canonical`.** The frozen
+**Current staged synchronization: German source through 23 December is imported
+and validated on `sync/german-content-20261223`, from frozen source
+`e51a39799229b089861d88ab49173d47dbcd2b47`.** Steps 1–4 are complete; this branch
+has not been merged into the canonical working branch or published. FR/IT
+translations have not been refreshed. See the
+[accepted import and verification](../review/source_imports/2026-12-23/README.md).
+ISQ's next stages are separate question-pool corrections, a German site and
+image-review output for inspection, then assessment of actual translation needs.
+No translation provider calls or builds are authorized by completion of this stage.
+
+**Previously integrated baseline: the validated German content snapshot of
+7 December and its FR/IT translations are integrated into
+`design/object-centric-canonical`.** The frozen
 German source is `1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b`. Drawing localization,
 SVG validation and the December release were completed. The chapter Markdown
 publication migration is also integrated; no later German content import is

@@ -1,27 +1,5 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:BE111]",
-    "relation_type": "references_question",
-    "sort_order": 7,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "BE111",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[include:maidenhead]",
-    "relation_type": "includes_object",
-    "sort_order": 6,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "include_key",
-    "target_id_value": "maidenhead",
-    "target_object_type": "html_include"
-  },
-  {
     "inline_alias": "n_locator_welt",
     "inline_label": "Maidenhead-Locator weltweit. Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)",
     "raw_marker": "[photo:4:n_locator_welt:Maidenhead-Locator weltweit. Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]",
@@ -33,14 +11,36 @@
     "target_object_type": "photo"
   },
   {
-    "inline_alias": "n_locator_jo",
+    "inline_alias": "n_locator_welt",
     "inline_label": null,
-    "raw_marker": "[ref:n_locator_jo]",
+    "raw_marker": "[ref:n_locator_welt]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "n_locator_welt",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "n_locator_jn",
+    "inline_label": "Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende",
+    "raw_marker": "[photo:1010:n_locator_jn:Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende]",
+    "relation_type": "embeds_photo",
+    "sort_order": 3,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "photo_id",
+    "target_id_value": "1010",
+    "target_object_type": "photo"
+  },
+  {
+    "inline_alias": "n_locator_jn",
+    "inline_label": null,
+    "raw_marker": "[ref:n_locator_jn]",
     "relation_type": "references_embedded_alias",
     "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "inline_alias",
-    "target_id_value": "n_locator_jo",
+    "target_id_value": "n_locator_jn",
     "target_object_type": null
   },
   {
@@ -55,25 +55,25 @@
     "target_object_type": "table_object"
   },
   {
-    "inline_alias": "n_locator_jo",
-    "inline_label": "Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)",
-    "raw_marker": "[photo:2:n_locator_jo:Das Feld JO des Maidenhead-Locator-Systems, Kartendaten © OpenStreetMap-Mitwirkende, SRTM. Kartendarstellung © OpenTopoMap (CC-BY-SA)]",
-    "relation_type": "embeds_photo",
-    "sort_order": 3,
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[include:maidenhead]",
+    "relation_type": "includes_object",
+    "sort_order": 6,
     "source_slot_key": "body_markdown",
-    "target_id_system": "photo_id",
-    "target_id_value": "2",
-    "target_object_type": "photo"
+    "target_id_system": "include_key",
+    "target_id_value": "maidenhead",
+    "target_object_type": "html_include"
   },
   {
-    "inline_alias": "n_locator_welt",
+    "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[ref:n_locator_welt]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 2,
+    "raw_marker": "[question:BE111]",
+    "relation_type": "references_question",
+    "sort_order": 7,
     "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "n_locator_welt",
-    "target_object_type": null
+    "target_id_system": "question_code",
+    "target_id_value": "BE111",
+    "target_object_type": "question"
   }
 ]

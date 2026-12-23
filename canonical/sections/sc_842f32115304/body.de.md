@@ -3,7 +3,7 @@
 Das physikalische Phänomen, das Funksignale überhaupt erst möglich macht, ist das elektromagnetische Feld. Dass sich dieses Feld im leeren Raum, ohne ein tragendes Medium, ausbreiten kann, war eine der bedeutendsten Entdeckungen des 19. Jahrhunderts. 
 
 <margin>
-Lange glaubte die Physik an die Existenz eines "Äthers", der überall existiert und in dem sich die elektromagnetischen Wellen ausbreiten wie Schall in Luft. Diese Vorstellung war falsch, aber umgangssprachlich hat sich der Begriff gehalten, z.B. sitzen wir am Empfänger und *lauschen  in den Äther*.
+Lange glaubte die Physik an die Existenz eines "Äthers", der überall existiert und in dem sich die elektromagnetischen Wellen ausbreiten wie Schall in Luft. Diese Vorstellung war falsch, aber umgangssprachlich hat sich der Begriff gehalten, z.B. sitzen wir am Empfänger und *lauschen in den Äther*.
 </margin>
 
 ---
@@ -45,7 +45,7 @@ Hier kann man wieder einfach mit der Formel von oben rechnen:
 
 $E = \frac{\qty{9}{\volt}}{\qty{0,6}{\centi\meter}} = \frac{\qty{9}{\volt}}{\qty{0,006}{\meter}} = \qty{1500}{\volt\per\meter}$
 
-Einen *Wickelkondensator* können wir uns so vorstellen wie einen Plattenkondensator mit sehr breiten Platten, die aufgewickelt wurden. Zwischen den Platten befindet sich allerdings ein isolierende Schicht, das *Dielektrikum*. Es erhöht die *Kapazität* des Kondensators -- die Fähigkeit, Ladungen zu speichern. Auf die Berechnung der Feldstärke im Innern hat das Dielektrikum aber keinen Einfluss.
+Einen *Wickelkondensator* können wir uns so vorstellen wie einen Plattenkondensator mit sehr breiten Platten, die aufgewickelt wurden. Zwischen den Platten befindet sich allerdings eine isolierende Schicht, das *Dielektrikum*. Es erhöht die *Kapazität* des Kondensators -- die Fähigkeit, Ladungen zu speichern. Auf die Berechnung der Feldstärke im Innern hat das Dielektrikum aber keinen Einfluss.
 
 [question:EB103]
 
@@ -55,13 +55,13 @@ $E = \frac{\qty{300}{\volt}}{\qty{0,15}{\milli\meter}} = \frac{\qty{300}{\volt}}
 
 Dielektrika können nur eine begrenzte elektrische Feldstärke aushalten, bevor sie ihre Isolationsfähigkeit verlieren. Die Grenzfeldstärke, bei der das geschieht, wird auch als *Durchschlagsfeldstärke* bezeichnet. Wenn wir die Durchschlagsfeldstärke und die Dicke des Dielektrikums kennen, können wir die Spannung berechnen, die der Kondensator maximal aushalten kann.
 
-Wenn die Durchschlagsfeldstärke $E_d$ und die Dicke des Dielektrikums *d* ist, dann ist die Durchbruchspannung:
+Wenn die Durchschlagsfeldstärke $E_d$ und die Dicke des Dielektrikums $d$ ist, dann ist die Durchschlagsspannung:
 
 $U_d =E_d \cdot d$
 
 [question:EB104]
 
-Hier rechnen wir mit der Formel von oben (Achtung auf die Einheiten aufpassen!):
+Hier rechnen wir mit der Formel von oben (Achtung, auf die Einheiten aufpassen!):
 
 $\begin{split} U_d &= \qty{400}{\kilo\volt\per\centi\meter} \cdot \qty{0,15}{\milli\meter} \\ &= \qty{40000000}{\volt\per\meter} \cdot \qty{0,00015}{m} \\ &= \qty{6000}{\volt} \\ &= \qty{6}{\kilo\volt} \end{split}$
 
@@ -69,7 +69,7 @@ $\begin{split} U_d &= \qty{400}{\kilo\volt\per\centi\meter} \cdot \qty{0,15}{\mi
 
 Eine weitere wichtige Fähigkeit ist es, in Skizzen die elektrischen Feldlinien von den später behandelten magnetischen Feldlinien zu unterscheiden. 
 
-Mit einer einfachen Faustregel ist das recht einfach: elektrische Feldlinien haben einen Anfang und ein Ende, magnetische Feldlinien nicht! Die Richtung des elektrischen Feldes geht immer vom positiveren Potenzial zum negativeren. 
+Mit einer Faustregel geht das recht einfach: Elektrische Feldlinien haben einen Anfang und ein Ende, magnetische Feldlinien nicht! Die Richtung des elektrischen Feldes geht immer vom positiveren Potenzial zum negativeren. 
 
 [question:EB105]
 

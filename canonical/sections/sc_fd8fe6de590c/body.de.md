@@ -10,6 +10,25 @@ Dabei ist $G_\mathrm{d}$ der auf einen Halbwellendipol bezogene Antennengewinn a
 
 [question:AG501]
 
+<indepth>
+Effektive oder äquivalente Strahlungsleistung?
+
+Die Abkürzung ERP steht für Effective Radiated Power (effektive Strahlungsleistung). In der Fachliteratur findet sich aber auch die Bezeichnung Equivalent Radiated Power (äquivalente Strahlungsleistung).
+
+Interessanterweise verwendet selbst die Internationale Fernmeldeunion (ITU) beide Bezeichnungen: Während in den Radio Regulations (RR, Ziffer 1.162) von Effective Radiated Power die Rede ist, wird in verschiedenen ITU-Empfehlungen (z. B. ITU-T K.70 und K.91) die Bezeichnung Equivalent Radiated Power verwendet.
+
+Auch nationale Fernmeldebehörden, beispielsweise in Deutschland, Kanada und Australien, verwenden die Bezeichnung Equivalent Radiated Power.
+
+Beide Begriffe bezeichnen dieselbe physikalische Grösse, nämlich die auf einen Halbwellendipol bezogene Strahlungsleistung. Sie sind somit synonym zu verstehen.
+
+Der Einheitlichkeit halber verwenden wir in den Lehrtexten von 50ohm durchgehend die Bezeichnung
+
+- «effektive Strahlungsleistung» für ERP und
+
+- «äquivalente isotrope Strahlungsleistung» für EIRP.
+  
+</indepth>
+
 Die Leistung am Speisepunkt der Antenne lässt sich aus der Senderausgangsleistung und der Dämpfung der Speiseleitung bestimmen. Dazu wird die Dämpfung in einen linearen Dämpfungsfaktor $D$ umgerechnet. Bei einer Dämpfung von beispielsweise $\qty{10}{\dB}$ beträgt dieser Faktor $\num{0,1}$, sodass nur noch ein Zehntel der Senderleistung an der Antenne ankommt:
 
 $P_\mathrm{Ant}=D\cdot P_\mathrm{Sender}$

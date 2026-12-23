@@ -1,8 +1,10 @@
+### Prinzip
+
 * Stabilisierung eines variablen, potenziell instabilen Oszillators (z.B. VCO) mittels eines stabilen Referenzoszillators
 * Phasenvergleich zwischen den beiden Signalen
 * Ausgangsfrequenz entspricht der Referenzfrequenz oder einem Vielfachen und bleibt stabil
 
---- style="font-size: smaller;"
+--- style="font-size: 0.7em;"
 [picture:45:a_oszillator_pll_pll:Darstellung einer Phasenregelschleife (PLL)]
 
 * *Phasenvergleicher* vergleicht Phasen von VCO und Referenzoszillator
@@ -31,7 +33,7 @@ Phasenvergleicher gibt bei Phasenabweichungen Impulse aus, die vom Tiefpassfilte
 
 * Frequenzteiler erlaubt die Einstellung der PLL auf verschiedene Frequenzen
 * Ausgangsfrequenz ist ganzzahliges Vielfaches der Referenzfrequenz
-* Kleinste wählbare Frequenz entspricht dem Referenzoszillator
+* Kleinster wählbarer Frequenzschritt entspricht der Referenzfrequenz
 
 ---
 [question:AD703]
@@ -45,7 +47,7 @@ Phasenvergleicher gibt bei Phasenabweichungen Impulse aus, die vom Tiefpassfilte
 * gesucht: $n$
 
 <fragment>
-Bei $f_{Out,low} = \qty{12,000}{\mega\hertz}$:
+Bei $f_\text{Out,low} = \qty{12,000}{\mega\hertz}$:
 $n = \frac{f_\text{Out,low}}{f_\text{Osc}} = \frac{\qty{12,000}{\mega\hertz}}{\qty{12,5}{\kilo\hertz}} = 960$
 </fragment>
 <fragment>

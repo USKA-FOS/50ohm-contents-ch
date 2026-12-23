@@ -4,7 +4,7 @@
 Der Grundstoff unserer modernen Welt sind Halbleitermaterialien. Grund genug, sich damit ein wenig eingehender zu beschäftigen. Halbleiter haben eine Kristallgitterstruktur, das heißt, ihre Atome sind periodisch angeordnet. 
 
 <margin>
-[picture:854:a_silizium_halbleiter:Silizium Halbleiterkristall]
+[picture:854:a_silizium_halbleiter:Silizium-Halbleiterkristall]
 </margin>
 
 Alle Halbleitermaterialien haben zwei Eigenschaften gemeinsam:
@@ -47,9 +47,9 @@ Zusammenfassend können wir feststellen:
 
 ---
 
-Kombiniert man in einem Kristall, aber räumlich getrennt, p-dotierte und n-dotierte Zonnen, so findet in der Kontaktebene ein Ladungsträger-Austausch statt: Elektronen bewegen sich aus dem n-dotierten Gebiet in Richtung p-dotiertes Gebiet, Löcher bewegen sind aus dem p-dotierten Gebiet in Richtung n-dotiertes Gebiet. Diese Ladungsträgerbewegung, die durch die Dichteunterschiede von Elektronen und Löchern hervorgerufen wird, nennen wir Diffusionsstrom.
+Kombiniert man in einem Kristall, aber räumlich getrennt, p-dotierte und n-dotierte Zonen, so findet in der Kontaktebene ein Ladungsträger-Austausch statt: Elektronen bewegen sich aus dem n-dotierten Gebiet in Richtung p-dotiertes Gebiet, Löcher bewegen sich aus dem p-dotierten Gebiet in Richtung n-dotiertes Gebiet. Diese Ladungsträgerbewegung, die durch die Dichteunterschiede von Elektronen und Löchern hervorgerufen wird, nennen wir Diffusionsstrom.
 
-Diese Ladungstrennung erzeugt andererseits ein elektrisches Feld mit entgegengesetzter Wirkung, das zu einem Feldstrom führt. Im Gleichgewicht (ohne von außen angelegte Spannung) halten sich die Wirkungen von Diffusion und elektrischem Feld gerade die Waage. Zwischen den p- und n-Zonen entsteht ein Gebiet ohne freie Ladungsträger, die man als *Verarmungszone* oder *Sperrschicht* bezeichnet. Eine solche Struktur stellt eine *pn-Diode* dar.
+Diese Ladungstrennung erzeugt andererseits ein elektrisches Feld mit entgegengesetzter Wirkung, das zu einem Feldstrom führt. Im Gleichgewicht (ohne von außen angelegte Spannung) halten sich die Wirkungen von Diffusion und elektrischem Feld gerade die Waage. Zwischen den p- und n-Zonen entsteht ein Gebiet ohne freie Ladungsträger, das man als *Verarmungszone* oder *Sperrschicht* bezeichnet. Eine solche Struktur stellt eine *pn-Diode* dar.
 
 [question:AB108]
 

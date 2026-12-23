@@ -100,8 +100,8 @@
   },
   {
     "inline_alias": "e_stromkreis_kondensator",
-    "inline_label": "Stromkreis zum Aufladen eines Kondesators",
-    "raw_marker": "[picture:1015:e_stromkreis_kondensator:Stromkreis zum Aufladen eines Kondesators]",
+    "inline_label": "Stromkreis zum Aufladen eines Kondensators",
+    "raw_marker": "[picture:1015:e_stromkreis_kondensator:Stromkreis zum Aufladen eines Kondensators]",
     "relation_type": "embeds_drawing",
     "sort_order": 10,
     "source_slot_key": "body_markdown",
@@ -133,8 +133,8 @@
   },
   {
     "inline_alias": "e_ladekurve_c",
-    "inline_label": "Ladespannung eines Kondesators",
-    "raw_marker": "[picture:185:e_ladekurve_c:Ladespannung eines Kondesators]",
+    "inline_label": "Ladespannung eines Kondensators",
+    "raw_marker": "[picture:185:e_ladekurve_c:Ladespannung eines Kondensators]",
     "relation_type": "embeds_drawing",
     "sort_order": 13,
     "source_slot_key": "body_markdown",

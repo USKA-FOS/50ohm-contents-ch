@@ -1,13 +1,24 @@
 [
   {
+    "inline_alias": "e_vna_tiefpassmessung",
+    "inline_label": "Messung eines Tiefpassfilters mit Grenzfrequenz bei $\\qty{30}{\\mega\\hertz}$",
+    "raw_marker": "[photo:201:e_vna_tiefpassmessung:Messung eines Tiefpassfilters mit Grenzfrequenz bei $\\qty{30}{\\mega\\hertz}$]",
+    "relation_type": "embeds_photo",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "photo_id",
+    "target_id_value": "201",
+    "target_object_type": "photo"
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI204]",
+    "raw_marker": "[question:EI201]",
     "relation_type": "references_question",
-    "sort_order": 5,
+    "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI204",
+    "target_id_value": "EI201",
     "target_object_type": "question"
   },
   {
@@ -24,34 +35,23 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI201]",
+    "raw_marker": "[question:EI203]",
     "relation_type": "references_question",
-    "sort_order": 2,
+    "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI201",
+    "target_id_value": "EI203",
     "target_object_type": "question"
-  },
-  {
-    "inline_alias": "e_vna_tiefpassmessung",
-    "inline_label": "Messung eines Tiefpassfilters mit Grenzfrequenz bei $\\qty{30}{\\mega\\hertz}$",
-    "raw_marker": "[photo:201:e_vna_tiefpassmessung:Messung eines Tiefpassfilters mit Grenzfrequenz bei $\\qty{30}{\\mega\\hertz}$]",
-    "relation_type": "embeds_photo",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "photo_id",
-    "target_id_value": "201",
-    "target_object_type": "photo"
   },
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI206]",
+    "raw_marker": "[question:EI204]",
     "relation_type": "references_question",
-    "sort_order": 7,
+    "sort_order": 5,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI206",
+    "target_id_value": "EI204",
     "target_object_type": "question"
   },
   {
@@ -68,12 +68,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:EI203]",
+    "raw_marker": "[question:EI206]",
     "relation_type": "references_question",
-    "sort_order": 4,
+    "sort_order": 7,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "EI203",
+    "target_id_value": "EI206",
     "target_object_type": "question"
   }
 ]

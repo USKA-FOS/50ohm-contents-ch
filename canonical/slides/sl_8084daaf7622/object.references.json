@@ -1,16 +1,5 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:AF231]",
-    "relation_type": "references_question",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "AF231",
-    "target_object_type": "question"
-  },
-  {
     "inline_alias": "a_lnb",
     "inline_label": "Blockschaltbild eines Empfangszweigs mit LNB",
     "raw_marker": "[picture:470:a_lnb:Blockschaltbild eines Empfangszweigs mit LNB]",
@@ -20,6 +9,17 @@
     "target_id_system": "drawing_id",
     "target_id_value": "470",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:AF230]",
+    "relation_type": "references_question",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "AF230",
+    "target_object_type": "question"
   },
   {
     "inline_alias": "a_lnb",
@@ -35,12 +35,12 @@
   {
     "inline_alias": null,
     "inline_label": null,
-    "raw_marker": "[question:AF230]",
+    "raw_marker": "[question:AF231]",
     "relation_type": "references_question",
-    "sort_order": 2,
+    "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
-    "target_id_value": "AF230",
+    "target_id_value": "AF231",
     "target_object_type": "question"
   }
 ]

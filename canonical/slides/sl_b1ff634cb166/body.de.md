@@ -13,7 +13,7 @@
 [question:AG419]
 
 ---
-### Transformator zur Impedanzanpassung
+## Transformator zur Impedanzanpassung
 
 * Ein Transformator mit einem Übersetzungsverhältnis von 1:7 bewirkt eine 1:49-Impedanztransformation, da das Windungsverhältnis im Quadrat eingeht
 * Dabei werden Spannung und Strom um den Faktor $\num{7}$ multipliziert bzw. dividiert
@@ -23,7 +23,7 @@
 [question:AG123]
 
 ---
-### Gegengewicht bei der Impedanzanpassung
+## Gegengewicht bei der Impedanzanpassung
 
 <left>
 [picture:260:a_antennenformen_endfed_multiband:Endgespeiste, resonante Multibandantenne]
@@ -105,7 +105,7 @@
 * Resonanz allein garantiert nicht zwangsläufig eine gute Abstrahlcharakteristik
 * Bei gegenüber Erde erregten Vertikalantennen ist eine Länge von ca. 5/8 λ optimal
 * Da ein einzelner Draht mit Erde als Gegenpol bei 5/8 λ nicht resonant ist, wird meist eine Spule eingesetzt, die die elektrische Länge auf 6/8 λ (also 3/4 λ) verlängert
-* Bei mittengespeisten Dipolen liegt das optimale Verhältnis häufig bei 5/4 λ
+* Bei mittengespeisten Dipolen (im Freiraum oder vertikal knapp über dem Boden) liegt die optimale Länge bei 5/4 λ
 
 ---
 [question:AG223]

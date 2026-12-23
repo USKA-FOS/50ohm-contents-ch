@@ -38,7 +38,7 @@ Im Rapport beschreibt die empfangende Station die Qualität der Verbindung
 
 #### Readability
 
-Subjektive Bewertung des Lesbarkeit (Verständlichkeit)
+Subjektive Bewertung der Lesbarkeit (Verständlichkeit)
 
 | l: R | l: Beurteilung |
 | 1 | nicht lesbar |
@@ -66,7 +66,7 @@ Vom Funkgerät ablesen
 
 #### Tone
 
-* Wird nur in der Morsetelegraphie und bei digitalen Übertragungsverfahren verwendet
+* Wird nur in der Morsetelegrafie und bei digitalen Übertragungsverfahren verwendet
 * Subjektive Beurteilung des Tons
 * Wird im Sprechfunk weggelassen
 
@@ -88,6 +88,10 @@ im Sprechfunk
 [question:BE202]
 ---
 [question:BE203]
+---
+[question:BE211]
+---
+[question:BE212]
 ---
 [question:NF103]
 ---

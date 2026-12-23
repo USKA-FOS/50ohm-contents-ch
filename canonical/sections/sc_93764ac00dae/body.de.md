@@ -21,7 +21,7 @@ $I_d = I_S \left(e^{\frac{U_d}{U_T}}-1\right)$
 
 $e$ ist die sogenannte Euler'sche Zahl ($e\approx 2,718$), $U_T$ eine Konstante, die bei Raumtemperatur etwa $\qty{26}{\milli\volt}$ beträgt.
 
-$I_S$ ist hier der *Sperrsättigungsstrom*, das ist der sehr kleine Strom, der bei negativen Spannungen durch die Diode fließt. Der Wert von $I_S$ hängt neben ein paar Parametern der Diode, wie der Diodenfläche, vor allem auch vom verwendeten Halbleitermaterial ab. Bei Materialien wie Germanium (Ge) mit einer geringen *Energiebandlücke* (darauf gehen wir im Abschnitt [sec:diode_2] näher ein) ist $I_S$ größer, bei Materialien mit größerer Energiebandlücke ist $I_S$ kleiner. 
+$I_S$ ist hier der *Sperrsättigungsstrom*, das ist der sehr kleine Strom, der bei negativen Spannungen durch die Diode fließt. Der Wert von $I_S$ hängt neben ein paar Parametern der Diode, wie der Diodenfläche, vor allem auch vom verwendeten Halbleitermaterial ab. Bei Materialien wie Germanium (Ge) mit einer geringen *Energiebandlücke* (darauf gehen wir im Abschnitt [sec:halbleiter_2] näher ein) ist $I_S$ größer, bei Materialien mit größerer Energiebandlücke ist $I_S$ kleiner. 
 </indepth>
 
 [question:EC501]
@@ -95,7 +95,7 @@ Das Schaltsymbol einer Zenerdiode (Abbildung [ref:e_zener_symbol]) ist das einer
 [question:EC521]
 [question:EC522]
 
-Die bisher behandelten Dioden waren Dioden, deren Diodeneigenschaft durch einen Halbleiterübergang entsteht, der erst in [sec:diode_2] behandelt wird. Bei der *Schottky-Diode* handelt es sich um eine Diode, deren Eigenschaften durch einen Metall-Halbleiter-Übergang entstehen. Die Schwellenspannung ist etwa halb so gross wie die einer herkömmlichen Halbleiterdiode aus demselben Material, oder kleiner, abhängig von der genauen Gestaltung des Metall-Halbleiter-Übergangs. Schottky-Dioden werden eingesetzt, wenn die Schwellenspannung gering sein soll, oder aber als sehr schnelle Schaltdioden.
+Die bisher behandelten Dioden waren Dioden, deren Diodeneigenschaft durch einen Halbleiterübergang entsteht, der erst in [sec:halbleiter_2] behandelt wird. Bei der *Schottky-Diode* handelt es sich um eine Diode, deren Eigenschaften durch einen Metall-Halbleiter-Übergang entstehen. Die Schwellenspannung ist etwa halb so gross wie die einer herkömmlichen Halbleiterdiode aus demselben Material, oder kleiner, abhängig von der genauen Gestaltung des Metall-Halbleiter-Übergangs. Schottky-Dioden werden eingesetzt, wenn die Schwellenspannung gering sein soll, oder aber als sehr schnelle Schaltdioden.
 
 [question:EC504]
 [question:EC505]

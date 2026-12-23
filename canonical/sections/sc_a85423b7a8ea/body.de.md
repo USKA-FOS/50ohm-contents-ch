@@ -6,7 +6,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | c: Buchstabe | l: Wort | X: Aussprache |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -16,7 +16,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MAIK |
+| M | Mike | MÄIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
@@ -29,11 +29,21 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
-| Z | Zulu | SUH-LUH |
+| 1 | one | UAN |
+| 2 | two | TUU |
+| 3 | three | THRII |
+| 4 | four | FOR |
+| 5 | five | FEIV |
+| 6 | six | SIKS |
+| 7 | seven | SÄ-WEN |
+| 8 | eight | E-IT |
+| 9 | nine | NEIN |
+| 0 | zero | SIR-ROU |
+| / | stroke | STROUK |
 [table:n_buchstabiertafel:Die ITU-Buchstabiertafel]
 </margin>
 
-Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im nationalen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
+Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
 
 Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu buchstabieren, z. B. einen Namen oder eine Ortsangabe. Die internationale Buchstabiertafel enthält jedoch keine deutschen Umlaute[index:Buchstabiertafel:Umlaute]. Daher wird das Ä als "Alfa Echo", das Ö als "Oscar Echo", das Ü als "Uniform Echo" buchstabiert.
 
@@ -41,6 +51,7 @@ Die internationale Buchstabiertafel muss man auswendig lernen. Am Anfang kann da
 
 <tip>
 In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten variiert, z. B. Nancy, Sugar, Ocean und Queen. Das ist zulässig und wird vor allem gemacht, um die Verständlichkeit zu erhöhen. Zum Beispiel wenn mehrfach zurückgefragt wird und man offensichtlich nicht richtig verstanden wird.
+Auch mehrstellige Zahlen kann man als ganze Zahl nennen, zum Beispiel "zwanzig" statt "zwei null" bzw. "twenty" statt "two zero".
 </tip>
 
 

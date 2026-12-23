@@ -14,12 +14,12 @@ Dabei gilt:
 
 Bei hohen oder lokal stark variierenden Impedanzen, insbesondere durch Fehlanpassung und stehende Wellen, können bereits bei wenigen Watt Sendeleistung hohe HF-Spannungen auftreten.
 
-Zusätzlich ist hochfrequente Spannung aus folgenden Gründen potenziell gefährlich:
+Zusätzlich ist hochfrequente Spannung potenziell gefährlich, weil
 
-* sie Hautverbrennungen verursachen können,
+* sie Hautverbrennungen verursachen kann,
 * der Strom durch den Körper lokal starke Erwärmung erzeugt,
-* die Wahrnehmung eines klassischen Stromschlags bleibt oft aus,
-* es kann zu ungewollten HF-Funkenüberschlägen kommen.
+* die Wahrnehmung eines klassischen Stromschlags oft ausbleibt,
+* es zu ungewollten HF-Funkenüberschlägen kommen kann.
 
 Beispiel: An einer schlecht angepassten Antenne mit stehenden Wellen können bei nur 5 bis 10 Watt Sendeleistung bereits HF-Spannungen im Bereich mehrerer hundert Volt auftreten.
 

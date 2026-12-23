@@ -12,9 +12,9 @@
 [question:AB212]
 --- style="font-size: 0.7em;"
 ### Kenngrößen von Solarzellen
-| l: Bezeichnung       | c: Abkürzung  | X: Erklärung   |
+| l: Bezeichnung       | c: Abkürzung  | X: Erklärung   |
 | Leerlaufspannung | ${U}_{OC}$ |Ist die Spannung, die ohne Last bei voller Sonneneinstrahlung anliegt. |
-| Kurzschlussstrom | ${I}_{SC}$  |Ist der Strom, welcher bei einem Kurzschluss am Ausgang, bei voller Sonneneinstrahlung, fließen wird.| 
+| Kurzschlussstrom | ${I}_{SC}$  |Ist der Strom, welcher bei einem Kurzschluss am Ausgang, bei voller Sonneneinstrahlung, fließen wird.| 
 [table:a_solarzelle:Kenngrößen von Solarzellen]
 ---
 ### Zusammenschaltung von Solarzellen
@@ -35,12 +35,12 @@ Analog zur Reihen- und Parallelschaltung von Akkus bzw. Spannungsquellen
 #### Lösungsweg
 * gegeben: $U_0 = \qty{0,6}{\volt}$
 * gegeben: $I_k = \qty{1}{\ampere}$
-* gegeben: $N_R = 30, N_P = 4$
-* gesucht: $U_{0,\mathrm{ges}}, I_{k,\mathrm{ges}}$
+* gegeben: $N_R = 30$, $N_P = 4$
+* gesucht: $U_{0,\mathrm{ges}}$, $I_{k,\mathrm{ges}}$
 
 <fragment>
 $U_{0,\mathrm{ges}} = N_R \cdot U_0 = 30 \cdot \qty{0,6}{\volt} = \qty{18}{\volt}$
 </fragment>
 <fragment>
-$I_{0,\mathrm{ges}} = N_P \cdot I_k = 4 \cdot \qty{1}{\ampere} = \qty{4}{\ampere}$
+$I_{k,\mathrm{ges}} = N_P \cdot I_k = 4 \cdot \qty{1}{\ampere} = \qty{4}{\ampere}$
 </fragment>

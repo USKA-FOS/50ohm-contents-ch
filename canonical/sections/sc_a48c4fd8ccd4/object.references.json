@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "e_dnr",
-    "inline_label": "DNR Taste am Kurzwellenfunkgerät FT-710",
-    "raw_marker": "[photo:326:e_dnr:DNR Taste am Kurzwellenfunkgerät FT-710]",
+    "inline_label": "DNR-Taste am Kurzwellenfunkgerät FT-710",
+    "raw_marker": "[photo:326:e_dnr:DNR-Taste am Kurzwellenfunkgerät FT-710]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

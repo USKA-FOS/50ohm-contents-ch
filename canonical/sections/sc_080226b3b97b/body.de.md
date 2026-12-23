@@ -1,16 +1,16 @@
-Im Abschnitt [sec:swr_meter_1] haben wir das SWR-Meter und seine Anwendung bereits kennengelernt. Im HB9-Kurs wollen wir jetzt verstehen, wie ein Stehwellenmessgerät intern funktioniert. Ein SWR-Meter besteht in der Regel aus zwei Richtkopplern. Zu nächst wollen wir uns mit deren Funktionsweise vertraut machen. 
+Im Abschnitt [sec:swr_meter_1] haben wir das SWR-Meter und seine Anwendung bereits kennengelernt. Im HB9-Kurs wollen wir jetzt verstehen, wie ein Stehwellenmessgerät intern funktioniert. Ein SWR-Meter besteht in der Regel aus zwei Richtkopplern. Zunächst wollen wir uns mit deren Funktionsweise vertraut machen. 
 
 Ein *Richtkoppler* dient dazu, einen kleinen Teil eines HF-Signals aus einer Speiseleitung auszukoppeln. Seine Besonderheit besteht darin, dass er dabei unterscheiden kann, in welche Richtung sich die Welle auf der Leitung ausbreitet. Dazu wird das Signal auf zwei unterschiedliche Arten erfasst. Über eine kapazitive Kopplung wird eine Spannung $U_C$ gewonnen, die von der Spannung auf der Speiseleitung abhängt. Gleichzeitig erzeugt die induktive Kopplung eine Spannung $U_I$, die vom Strom auf der Speiseleitung abhängt. Der Richtkoppler wird so dimensioniert, dass die kapazitiv und induktiv gewonnenen Signalanteile an seinen Ausgängen gleich groß sind. An den beiden Ausgängen werden diese Anteile jedoch mit unterschiedlichem Vorzeichen miteinander kombiniert.
 
-Bei einer Welle, die sich in einer bestimmten Richtung auf der Leitung ausbreitet, z. B. von links nach rechts wie in Abbildung [ref:a_richtkoppler_rechts_links] dargestellt, addieren sich die kapazitiv und induktiv gewonnenen Spannungen an einem Ausgang. Am anderen Ausgang sind sie gegensinnig und heben sich im Idealfall gegenseitig auf. Das Signal erscheint daher hauptsächlich an nur einem der beiden Ausgänge.
+Bei einer Welle, die sich in einer bestimmten Richtung auf der Leitung ausbreitet, z. B. von links nach rechts wie in Abbildung [ref:a_richtkoppler_links_rechts] dargestellt, addieren sich die kapazitiv und induktiv gewonnenen Spannungen an einem Ausgang. Am anderen Ausgang sind sie gegensinnig und heben sich im Idealfall gegenseitig auf. Das Signal erscheint daher hauptsächlich an nur einem der beiden Ausgänge.
 
 <margin>
-[picture:1109:a_richtkoppler_rechts_links:Richtkoppler, die Welle läuft von links nach rechts]
+[picture:1109:a_richtkoppler_links_rechts:Richtkoppler, die Welle läuft von links nach rechts]
 </margin>
 
 ---
 
-Kehrt sich die Ausbreitungsrichtung der Welle um, wie z. B. von rechts nach links wie in Abbildung [ref:a_richtkoppler_rechts_links] dargestellt, kehrt sich auch die Richtung des Stroms relativ zur Spannung um. Dadurch ändert die induktiv gekoppelte Spannung $U_I$ ihr Vorzeichen, während sich die kapazitiv gekoppelte Spannung $U_C$ entsprechend der Leitungsspannung ergibt.
+Kehrt sich die Ausbreitungsrichtung der Welle um, wie z. B. von rechts nach links, siehe Abbildung [ref:a_richtkoppler_rechts_links], kehrt sich auch die Richtung des Stroms relativ zur Spannung um. Dadurch ändert die induktiv gekoppelte Spannung $U_I$ ihr Vorzeichen, während sich die kapazitiv gekoppelte Spannung $U_C$ entsprechend der Leitungsspannung ergibt.
 
 <margin>
 [picture:1110:a_richtkoppler_rechts_links:Richtkoppler, die Welle läuft von rechts nach links]
@@ -22,7 +22,7 @@ Auf diese Weise kann ein Richtkoppler zwischen einer *vorlaufenden Welle* in Ric
 
 ---
 
-Diese Eigenschaft der Richtkoppler wird in einem *Stehwellenmessgerät* beziehungsweise *SWR-Meter* genutzt: Man misst hierzu die  die Ausgangsspannungen zweier in die Leitung eingeschleifter Richtkoppler, die in gegensätzlicher Richtung betrieben werden. Die HF-Spannungen an den Ausgängen der Richtkoppler werden mit Dioden gleichgerichtet und geglättet. Dadurch entstehen Gleichspannungen, die mit einem Messinstrument angezeigt werden können.
+Diese Eigenschaft der Richtkoppler wird in einem *Stehwellenmessgerät* beziehungsweise *SWR-Meter* genutzt: Man misst hierzu die Ausgangsspannungen zweier in die Leitung eingeschleifter Richtkoppler, die in gegensätzlicher Richtung betrieben werden. Die HF-Spannungen an den Ausgängen der Richtkoppler werden mit Dioden gleichgerichtet und geglättet. Dadurch entstehen Gleichspannungen, die mit einem Messinstrument angezeigt werden können.
 
 [question:AI401]
 
@@ -41,7 +41,7 @@ Die beiden nahezu spiegelbildlich aufgebauten Schaltungsteile können dadurch un
 * Der eine Richtkoppler liefert ein Signal proportional zur *vorlaufenden Welle* vom Sender zur Antenne.
 * Der andere Richtkoppler liefert ein Signal proportional zur *rücklaufenden Welle* von der Antenne zum Sender.
 
-Die ausgekoppelten Signale sind zunächst HF-Wechselspannungen. Die Dioden richten diese Spannungen gleich, und die Kondensatoren glätten sie. Dadurch entstehen Gleichspannungen, die mit den beiden Messwerken eines Kreuzzeigerinstruments angezeigt werden können, oder durch einen Mikrocontroller mit A/D-Umsetzer gemessern werden können. Die einstellbaren Widerstände dienen dabei zum Abgleich beziehungsweise zur Kalibrierung der Anzeige. Sie sind von den Abschlusswiderständen der Koppelleitungen zu unterscheiden, die für einen reflexionsarmen Abschluss mit $Z_0$ sorgen.
+Die ausgekoppelten Signale sind zunächst HF-Wechselspannungen. Die Dioden richten diese Spannungen gleich, und die Kondensatoren glätten sie. Dadurch entstehen Gleichspannungen, die mit den beiden Messwerken eines Kreuzzeigerinstruments angezeigt oder von einem Mikrocontroller mit A/D-Wandler gemessen werden können. Die einstellbaren Widerstände dienen dabei zum Abgleich beziehungsweise zur Kalibrierung der Anzeige. Sie sind von den Abschlusswiderständen der Koppelleitungen zu unterscheiden, die für einen reflexionsarmen Abschluss mit $Z_0$ sorgen.
 
 <margin>
 [picture:499:a_rswr_meter:SWR-Meter mit zwei Richtkopplern]

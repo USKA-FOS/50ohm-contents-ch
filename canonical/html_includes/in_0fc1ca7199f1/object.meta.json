@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/html/applet_qpsk.html": "3edf3f59e67e1b54f9462a8ac1335463ea7c053ff38ef28b1fea91910ceeebdd"
+        "contents/html/applet_qpsk.html": "2c94f5c52f30f28d78983290cf6587f89c32f3a95e8aeed6bfcaac683d785e65"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.html",
-          "it": "body.it.html",
-          "fr": "body.fr.html"
+          "fr": "body.fr.html",
+          "it": "body.it.html"
         },
         "kind": "text_file"
       },

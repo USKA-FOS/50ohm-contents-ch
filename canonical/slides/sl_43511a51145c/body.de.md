@@ -49,7 +49,7 @@ $ \begin{cases}f_\text{OSZ}\,+\,f_\text{ZF} = f_\text{E}\,+\,2 \cdot f_\text{ZF}
 </right>
 ---
 Maßnahme für eine möglichst hohe Unterdrückung:
-* Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz durch eine hohe ZF möglichst groß wählen
+* Abstand zwischen gewünschter Empfangsfrequenz und Spiegelfrequenz durch eine hohe ZF möglichst groß wählen
 * Bei einem großen Abstand kann ein hochwertiges Bandpassfilter leichter realisiert werden
 
 ---

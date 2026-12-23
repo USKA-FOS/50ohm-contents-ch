@@ -10,4 +10,4 @@ Mit $p_\text{Ausgang}$ aus der Aufgabenstellung ergibt sich die Ausgangsleistung
 $P = \qty{1}{\watt}\cdot 10^{\frac{p_\text{Ausgang}}{\qty{10}{\dBW}}}= \qty{1}{\watt}\cdot 10^{\frac{\qty{20}{\dBW}}{\qty{10}{\dBW}}}= \qty{1}{\watt}\cdot 10^{2} = \qty{10^2}{\watt}$
 
 # Abkürzung
-Wer ein wenig mit Logarithmen und der Tabelle aus den Hilfsmittel gearbeitet hat, weiß, dass $\qty{20}{\dB} \rightarrow 100$ entspricht und somit $\qty{20}{\dBW} \rightarrow \qty{100}{\watt} = \qty{10^2}{\watt} $ entsprechen.
+Wer ein wenig mit Logarithmen und der Tabelle aus den Hilfsmitteln gearbeitet hat, weiß, dass $\qty{20}{\dB} \rightarrow 100$ entspricht und somit $\qty{20}{\dBW} \rightarrow \qty{100}{\watt} = \qty{10^2}{\watt} $ entsprechen.

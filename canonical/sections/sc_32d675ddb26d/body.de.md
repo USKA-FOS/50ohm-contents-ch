@@ -1,4 +1,4 @@
-Eine Richtantenne sendet und empfängt zu einem gewissen Grade auch in der Rückwärtsrichtung, was in der Regel unerwünscht ist. Während der Antennengewinn nur den Gewinn in Hauptstrahlrichtung im Verhältnis zum Dipol oder einem isotropen Kugelstrahler angibt, bestimmt das *Vor-/Rück-Verhältnis* wieviel besser die Antenne in Hauptstrahlrichtung im Vergleich zur Rückwärtsrichtung sendet und empfängt (vgl. Abbildung [ref:a_vor_rueck]).
+Eine Richtantenne sendet und empfängt zu einem gewissen Grade auch in der Rückwärtsrichtung, was in der Regel unerwünscht ist. Während der Antennengewinn nur den Gewinn in Hauptstrahlrichtung im Verhältnis zum Dipol oder einem isotropen Kugelstrahler angibt, bestimmt das *Vor-/Rück-Verhältnis*, wie viel besser die Antenne in Hauptstrahlrichtung im Vergleich zur Rückwärtsrichtung sendet und empfängt (vgl. Abbildung [ref:a_vor_rueck]).
 
 <margin>
 [picture:1106:a_vor_rueck:Vor-/Rück-Verhältnis einer Richtantenne]

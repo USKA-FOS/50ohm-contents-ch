@@ -39,7 +39,7 @@ Im UKW-Bereich werden Groundplane-Antennen gerne für Ortsverbindungen und Relai
 * Auch "gegen Erde erregte $\lambda / 4$-Vertikalantenne" genannt
 </right>
 <note>
-Praktisch z.B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen Drähten wie Radials einer Groundplane
+Praktisch z. B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen Drähten wie Radials einer Groundplane
 </note>
 
 ---
@@ -53,7 +53,7 @@ Praktisch z.B. mit einem Erdnagel (Metallstab im Boden) oder vielen vergrabenen 
 ## Rundstrahler
 * Groundplane- und Marconi-Antenne strahlen gleichmäßig in alle Himmelsrichtungen
 * Im Gegensatz zu Richtantennen zum Erreichen von Stationen in unterschiedlichen Richtungen geeignet, ohne neu ausgerichtet werden zu müssen
-* Sollte möglichst hoch und rundherum frei positioniert werden, z.B. auf einem Mast oder dem Hausdach
+* Sollte möglichst hoch und rundherum frei positioniert werden, z. B. auf einem Mast oder dem Hausdach
 
 ---
 [question:NG110]

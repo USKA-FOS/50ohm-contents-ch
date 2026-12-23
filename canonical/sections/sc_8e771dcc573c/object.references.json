@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "n_besondere_anlaesse",
-    "inline_label": "Beispiele für Sonderstationen",
-    "raw_marker": "[table:n_besondere_anlaesse:Beispiele für Sonderstationen]",
+    "inline_label": "Beispiele für Sonderrufzeichen",
+    "raw_marker": "[table:n_besondere_anlaesse:Beispiele für Sonderrufzeichen]",
     "relation_type": "embeds_table",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

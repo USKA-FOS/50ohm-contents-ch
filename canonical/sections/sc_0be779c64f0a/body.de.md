@@ -14,7 +14,7 @@ Die magnetischen Feldlinien um einen stromdurchflossenen Leiter sind stets in si
 
 ---
 
-Die sogenannte *magnetische Feldstärke* hängt sowohl vom erzeugenden Strom $I$ als auch dem Abstand zum Leiter $r$ ab. Für einen sehr langen geraden Leiter im Vakuum gilt:
+Die sogenannte *magnetische Feldstärke* hängt sowohl vom erzeugenden Strom $I$ als auch vom Abstand zum Leiter $r$ ab. Für einen sehr langen geraden Leiter im Vakuum gilt:
 
 $H(r) = \frac{I}{2\cdot\pi\cdot r}$
 
@@ -26,7 +26,7 @@ Aus dieser Gleichung können wir direkt die Einheit der magnetischen Feldstärke
 
 ---
 
-Im Inneren einer Zylinderspule ergibt sich im Gegensatz zu einem geraden Leiter ein anderes Bild, weil ja jetzt der stromdurchflossene Leiter nicht gerade, sondern schraubenförmig aufgewickelt ist. Ist die Zylinderspule im Vergleich zu ihrem Durchmesser sehr lang, ergibt sich im Inneren eine lineare Form der Feldlinien, deren Feldstärke überall annähernd gleich ist (also eine konstante magnetische Feldstärke über den Querschnitt der Spule). Ein solches Feld bezeichnen wir als *homogenes magnetisches Feld*. Den Begriff hatten wir schon beim homogenen elektrischen Feld im Innern eines Plattenkondensators kennengelernt.
+Im Inneren einer Zylinderspule ergibt sich im Gegensatz zu einem geraden Leiter ein anderes Bild, weil ja jetzt der stromdurchflossene Leiter nicht gerade, sondern schraubenförmig aufgewickelt ist. Ist die Zylinderspule im Vergleich zu ihrem Durchmesser sehr lang, ergibt sich im Inneren ein Feld mit parallel verlaufenden Feldlinien, deren Feldstärke überall annähernd gleich ist (also eine konstante magnetische Feldstärke über den Querschnitt der Spule). Ein solches Feld bezeichnen wir als *homogenes magnetisches Feld*. Den Begriff hatten wir schon beim homogenen elektrischen Feld im Innern eines Plattenkondensators kennengelernt.
 
 <margin>
 [picture:882:e_h_feld_spule:Magnetische Feldlinien in einer Zylinderspule]
@@ -46,11 +46,11 @@ Für diese Prüfungsfrage berechnen wir zunächst den mittleren Umfang eines Rin
 
 Der mittlere Umfang ($l_m$) ergibt sich aus folgender Beziehung:
 
-$l_m = \pi \cdot d = \pi\cdot \qty{0,026}{\meter} = \qty{0,082}{\meter}$
+$l_m = \pi \cdot d = \pi\cdot \qty{0,026}{\meter} \approx \qty{0,0817}{\meter}$
 
-Das Magnetfeld wird bei $N$ Windungen durch einen Strom erzeugt, der $N$-mal so groß ist, wie der im Leiter fließende Strom $I$. Daher gilt für die magnetische Feldstärke $H$ gemäss der Formelsammlung:
+Das Magnetfeld wird bei $N$ Windungen durch einen Strom erzeugt, der $N$-mal so groß ist wie der im Leiter fließende Strom $I$. Daher gilt für die magnetische Feldstärke $H$ gemäss der Formelsammlung:
 
-$H = \frac{N\cdot I}{l_m} = \frac{6 \cdot \qty{2,5}{\ampere}}{\qty{0,082}{\meter}} = \qty{183}{\ampere\per\meter}$
+$H = \frac{N\cdot I}{l_m} = \frac{6 \cdot \qty{2,5}{\ampere}}{\qty{0,0817}{\meter}} \approx \qty{183,6}{\ampere\per\meter}$
   
 ---
 

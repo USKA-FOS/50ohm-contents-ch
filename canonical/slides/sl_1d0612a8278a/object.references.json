@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "n_relaisfunkstellen_aufbau",
-    "inline_label": "Schematische Darstellung einer Relaisfunkstelle mit Nutzern",
-    "raw_marker": "[picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung einer Relaisfunkstelle mit Nutzern]",
+    "inline_label": "Schematische Darstellung eines Relais mit Nutzern",
+    "raw_marker": "[picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung eines Relais mit Nutzern]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

@@ -1,5 +1,16 @@
 [
   {
+    "inline_alias": "e_9600_port",
+    "inline_label": null,
+    "raw_marker": "[ref:e_9600_port]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "e_9600_port",
+    "target_object_type": null
+  },
+  {
     "inline_alias": "m17_tnc",
     "inline_label": null,
     "raw_marker": "[ref:m17_tnc]",
@@ -23,25 +34,14 @@
   },
   {
     "inline_alias": "m17_tnc",
-    "inline_label": "Module M17 ein TNC für das M17 Übertragungsverfahren",
-    "raw_marker": "[photo:185:m17_tnc:Module M17 ein TNC für das M17 Übertragungsverfahren]",
+    "inline_label": "Module17, ein TNC für das M17-Übertragungsverfahren",
+    "raw_marker": "[photo:185:m17_tnc:Module17, ein TNC für das M17-Übertragungsverfahren]",
     "relation_type": "embeds_photo",
     "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "photo_id",
     "target_id_value": "185",
     "target_object_type": "photo"
-  },
-  {
-    "inline_alias": "e_9600_port",
-    "inline_label": null,
-    "raw_marker": "[ref:e_9600_port]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 1,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "e_9600_port",
-    "target_object_type": null
   },
   {
     "inline_alias": null,

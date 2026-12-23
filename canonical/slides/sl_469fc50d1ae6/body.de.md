@@ -39,7 +39,7 @@ Die Zeit ($t$) vom Beginn einer positiven Halbwelle bis zum Ende der darauf folg
 
 <note>
 * Einstellungen im Speaker View sind nur dort sichtbar und werden nicht gespiegelt
-* Zur demonstration das große Präsentationsfenster verwenden
+* Zur Demonstration das große Präsentationsfenster verwenden
 </note>
 
 ---

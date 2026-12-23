@@ -19,9 +19,10 @@ Eine Linkstrecke ist eine fest eingerichtete Funkverbindung, die der Vernetzung 
 <law>
 - Ausführliche "Erläuternde Angaben zum Amateurfunkdienst" findet man im [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) des BAKOM.
 
-- Direktlink zur Meldung sogenannter "Spezieller Frequenznutzungen" ans BAKOM im [eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+- Direktlink ins eGov zur Meldung sogenannter ["Spezieller Frequenznutzungen"](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 </law>
+%EXR: im Merkblatt sind Linkstrecken nicht speziell erwähnt. Nur die Echolinks (diese wurden zu "Relais" verschoben).
 
 Linkstrecken können digitale Daten übertragen oder als analoge Brücke zwischen Relais dienen. Linkstrecken arbeiten häufig im $\unit{\giga\hertz}$-Bereich des Amateurfunkspektrums. Mehrere miteinander verbundene Linkstrecken können beispielsweise das HAMNET (Highspeed Amateurradio Multimedia NETwork) aufbauen, ein von Funkamateuren betriebenes IP-Datennetz.
 
@@ -35,7 +36,7 @@ Mit einem [Linkberechnungstool](http://ham.remote-area.net/linktool/index.php) l
 Für eine zuverlässige Richtfunkverbindung ist neben der direkten Sichtverbindung auch eine möglichst freie Fresnelzone wichtig. Die Fresnelzone bezeichnet einen räumlichen Bereich um die direkte Verbindungslinie, in dem Hindernisse die Funkübertragung durch Beugung und zusätzliche Dämpfung beeinträchtigen können.
 </indepth>
 
-% Änderungen 
+% Änderungen ARK
 % Echolink entfernt, es gehört zu Relais.
 % Beschreibungen zu den Links erstellt bzw. ergänzt 
 % Linkberechnungstool beschrieben, wozu es dient.
