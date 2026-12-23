@@ -24,6 +24,17 @@ Die Bezugsebene der Polarisation ist bei terrestrischen Funkstellen stets die Er
 
 Der hier vorkommende Poynting-Vektor ist ein Vektor, der sowohl auf der elektrischen als auch der magnetischen Feldkomponente senkrecht steht, also in Ausbreitungsrichtung zeigt. Für die Feststellung der Polarisation ist aber die Ausrichtung der *elektrischen Feldkomponente* maßgeblich.
 
+<indepth>
+Eine elektromagnetische Welle transportiert Energie. Der *Poynting-Vektor* $\vec{S}$, benannt nach dem englischen Physiker John Henry Poynting, beschreibt diesen Energiefluss:
+
+- Seine Richtung gibt an, wohin die Energie fließt. Im freien Raum ist das die Ausbreitungsrichtung der Welle.
+- Seine Länge gibt an, wie viel Leistung durch eine Fläche von einem Quadratmeter tritt. Die Einheit ist daher Watt pro Quadratmeter ($\unit{\watt\per\meter\squared}$).
+
+Die Richtung findet man mit der rechten Hand: Daumen, Zeigefinger und Mittelfinger werden so gespreizt, dass sie senkrecht aufeinander stehen. Zeigt der Daumen in Richtung des elektrischen Feldes $\vec{E}$ und der Zeigefinger in Richtung des magnetischen Feldes $\vec{H}$, dann zeigt der Mittelfinger in Richtung von $\vec{S}$.
+
+Nach einer halben Periode haben sich sowohl $\vec{E}$ als auch $\vec{H}$ umgekehrt. Der Poynting-Vektor zeigt trotzdem weiterhin in dieselbe Richtung: Die Welle läuft also immer vorwärts.
+</indepth>
+
 ---
 Die elektrische Feldkomponente ist parallel zum Erdboden, also handelt es sich um eine horizontale Polarisation.
 [question:EB306]
