@@ -1,5 +1,11 @@
 %EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"? Habs gewechselt. Kann aber auch wieder zurück.
 
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
+über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+</law>
+
+
 Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze dürfen *nicht* verwendet werden. 
 
 
