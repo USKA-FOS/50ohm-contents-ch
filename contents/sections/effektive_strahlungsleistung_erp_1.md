@@ -33,7 +33,7 @@ Wie stark eine Antenne in ihre Hauptstrahlrichtung abstrahlt, wird durch den *Ge
 
 <indepth>
 % TODO: Editionsspezifisch machen
-Anstelle des Gewinnfaktors von Antennen wird häufig der "Gewinn in Dezibel ($\unit{\dB}$)" angegeben. Mit der Einheit Dezibel beschäftigt sich der Kurs im Abschnitt [sec:dezibel_1].
+Anstelle des Gewinnfaktors von Antennen wird häufig der "Gewinn in Dezibel ($\unit{\dB}$)" angegeben. Mit der Einheit Dezibel beschäftigt sich der Abschnitt [sec:dezibel_1].
 </indepth>
 
 ---
