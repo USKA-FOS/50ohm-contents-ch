@@ -9,6 +9,8 @@
 
 Die Nutzung von Remotestationen ermöglicht es Funkamateuren, eine Station an einem anderen Standort zu betreiben, beispielsweise wenn am Wohnort keine eigene Station realisiert werden kann. Die gesamte Bedienung, Ein- und Ausschalten des Senders, Einstellen der Frequenz, Übertragen der Sende- und Empfangssignale, erfolgt hierbei ferngesteuert z. B. über das Internet. 
 
+Der Betrieb einer Remote-Station bedarf einer vorherigen Meldung ans BAKOM. 
+
 <margin>
 %Auch wenn es keine Frage gibt dazu wäre die Info hilfreich und sinnvoll, falls wir eine Rechtsgrundlage haben dafür (und sei es nur ein BAKOM-Memo) %Die Mitbenutzung einer Remotestation ist unter bestimmten Umständen möglich, auf die wir hier eingehen.
 </margin>
