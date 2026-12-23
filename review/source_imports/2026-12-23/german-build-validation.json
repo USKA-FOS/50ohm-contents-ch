@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "operation": "german-source-canonical-build-comparison-20261223",
+  "checked_at_utc": "2026-12-23T21:21:39+00:00",
+  "frozen_german_source": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "sources": {
+    "content": {
+      "repository": "USKA-FOS/50ohm-contents-ch",
+      "commit": "4e3f6ad4ca384f2724d6d95436a76fe50a46eb32",
+      "tags": [],
+      "dirty": true,
+      "worktree_sha256": "907b06bf92d18ac72af4af7caa53804adecaf85e51e94c6e16c4c992f23b8ee4"
+    },
+    "questions": {
+      "repository": "USKA-FOS/50ohm-question-pool",
+      "commit": "58f22b21e4e8ecca0f77c5f49f64ea88effd59d4",
+      "tags": [],
+      "dirty": false,
+      "worktree_sha256": "1dfdfb04dd69425d5f8f321a122d35abb0016dfc1c7c51846cea3d08f6484fb6"
+    },
+    "generator": {
+      "repository": "USKA-FOS/50ohm-generator",
+      "commit": "764cfb4ffde88d88bcef6f32ecd81dd7d4b47cec",
+      "tags": [],
+      "dirty": false,
+      "worktree_sha256": "2485124bf6c1af948f08819f2f770de3c02b0e4ead2e673a6aec0573eec25308"
+    }
+  },
+  "canonical_tree": "357652e1881c233c7f2794306640e8870e4c1197",
+  "canonical_and_question_payloads_unchanged": true,
+  "legacy_runtime_support_used": false,
+  "configuration": {
+    "language": "de",
+    "review_workflow": false,
+    "shuffle_answers_in_browser": false,
+    "release": false,
+    "published": false
+  },
+  "independent_builds": {
+    "source_exit_code": 0,
+    "canonical_exit_code": 0,
+    "files_each": 4344,
+    "html_each": 1212,
+    "questions": 1665
+  },
+  "question_input_policy": "Both builds use the identical checked current question-pool publication, independently owned from the content repository.",
+  "external_resource_policy": "Both builds use the approved current generator_extra_content layer; the two German source differences were the already approved resource resolutions.",
+  "input_scope": "contents, toc, latex, src and generator_extra_content; question catalogues checked independently; root README/LICENSE are not generator content inputs.",
+  "raw_input_comparison": {
+    "source_file_count": 4316,
+    "reconstructed_file_count": 4331,
+    "only_in_source": [
+      "contents/AJ203.md",
+      "contents/photos/1002.jpg"
+    ],
+    "only_in_reconstructed": [
+      "generator_extra_content/README.md",
+      "generator_extra_content/fr/labels.json",
+      "generator_extra_content/fr/templates/html/index.html",
+      "generator_extra_content/fr/templates/html/kurse-karte.html",
+      "generator_extra_content/fr/templates/html/kurse-liste.html",
+      "generator_extra_content/fr/templates/html/patenkarte.html",
+      "generator_extra_content/fr/templates/html/todo.html",
+      "generator_extra_content/fr/templates/slide/help.html",
+      "generator_extra_content/fr/templates/slide/next.html",
+      "generator_extra_content/it/labels.json",
+      "generator_extra_content/it/templates/html/index.html",
+      "generator_extra_content/it/templates/html/kurse-karte.html",
+      "generator_extra_content/it/templates/html/kurse-liste.html",
+      "generator_extra_content/it/templates/html/patenkarte.html",
+      "generator_extra_content/it/templates/html/todo.html",
+      "generator_extra_content/it/templates/slide/help.html",
+      "generator_extra_content/it/templates/slide/next.html"
+    ],
+    "changed_files": [
+      {
+        "path": "contents/drawings/648.txt",
+        "source_sha256": "44a048f75c7ec3df2995972aa7bfd2c715ab26cebf6264f9b824a55f4d99ccc2",
+        "reconstructed_sha256": "ade6c5733928d5de651a3eaab49743775100eb60103c7e8fbf35675229f4dc58",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "contents/photos/86.txt",
+        "source_sha256": "ac23eece1c0433f93189342c9898be41fe2ea47c68d134f44e367a64371d2834",
+        "reconstructed_sha256": "d60f66b3a35a682dde57bac3d18b38e254920c95fd1b4bca9e0dff8557deeffc",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "contents/sections/satelliten_2.md",
+        "source_sha256": "33c15ddf486f7cd60dbb07a8e844c16251af1a53028b1b4e370a1355f5bb4f2a",
+        "reconstructed_sha256": "5abffac58d94c3f96b1ede2b9a4590f1a7f2ed58e45f84a44c2b8d093d3a7ca8",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "generator_extra_content/de/labels.json",
+        "source_sha256": "300645bfb95e28e19403b08802e3c4590c6616261ce8fca0cb7c4a246375ef49",
+        "reconstructed_sha256": "33ad05231138cf2fffa0327c5446b4237ecd01049ab193633d266844fc770b13",
+        "json_values_equal": true,
+        "equal_after_newline_normalization": false
+      },
+      {
+        "path": "generator_extra_content/de/templates/html/header-language-controls.html",
+        "source_sha256": "a05729c4ecca532828ed2eed1428fd6b9887dd549c2e9421640a62c85ce8c095",
+        "reconstructed_sha256": "365422bbc70b25bdb3874c07b20f06365d761d6f1152a27608f17adf391faf99",
+        "equal_after_newline_normalization": false
+      }
+    ],
+    "excluded_non_generator_documents": [
+      "LICENSE",
+      "README.md"
+    ]
+  },
+  "controlled_input_comparison": {
+    "source_file_count": 4333,
+    "reconstructed_file_count": 4331,
+    "only_in_source": [
+      "contents/AJ203.md",
+      "contents/photos/1002.jpg"
+    ],
+    "only_in_reconstructed": [],
+    "changed_files": [
+      {
+        "path": "contents/drawings/648.txt",
+        "source_sha256": "44a048f75c7ec3df2995972aa7bfd2c715ab26cebf6264f9b824a55f4d99ccc2",
+        "reconstructed_sha256": "ade6c5733928d5de651a3eaab49743775100eb60103c7e8fbf35675229f4dc58",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "contents/photos/86.txt",
+        "source_sha256": "ac23eece1c0433f93189342c9898be41fe2ea47c68d134f44e367a64371d2834",
+        "reconstructed_sha256": "d60f66b3a35a682dde57bac3d18b38e254920c95fd1b4bca9e0dff8557deeffc",
+        "equal_after_newline_normalization": true
+      },
+      {
+        "path": "contents/sections/satelliten_2.md",
+        "source_sha256": "33c15ddf486f7cd60dbb07a8e844c16251af1a53028b1b4e370a1355f5bb4f2a",
+        "reconstructed_sha256": "5abffac58d94c3f96b1ede2b9a4590f1a7f2ed58e45f84a44c2b8d093d3a7ca8",
+        "equal_after_newline_normalization": true
+      }
+    ],
+    "excluded_non_generator_documents": [
+      "LICENSE",
+      "README.md"
+    ]
+  },
+  "output_comparison": {
+    "source_files": 4344,
+    "canonical_files": 4344,
+    "missing_or_added_output_files": 0,
+    "byte_identical_files": 4284,
+    "slide_files_with_random_answer_order": 60,
+    "unexplained_output_differences": [],
+    "diagnostics_identical": true,
+    "preexisting_unmodeled_source_files": [
+      {
+        "path": "contents/AJ203.md",
+        "present_and_identical_in_accepted_december_7_source": true,
+        "used_by_output_build": false
+      },
+      {
+        "path": "contents/photos/1002.jpg",
+        "present_and_identical_in_accepted_december_7_source": true,
+        "used_by_output_build": false
+      }
+    ],
+    "question_catalogues_semantically_identical_to_current_question_pool": true,
+    "slide_checks": [
+      {
+        "file": "A_slide_antennen_uebertragungsleitungen.html",
+        "question_blocks_checked": 114,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_bauelemente.html",
+        "question_blocks_checked": 77,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_digitale_signalverarbeitung.html",
+        "question_blocks_checked": 35,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_digitale_uebertragungsverfahren.html",
+        "question_blocks_checked": 32,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_empfaenger.html",
+        "question_blocks_checked": 78,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_grundlegende_schaltungen.html",
+        "question_blocks_checked": 97,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_modulation.html",
+        "question_blocks_checked": 27,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_personenschutzabstand.html",
+        "question_blocks_checked": 18,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_reihen_parallelschaltung.html",
+        "question_blocks_checked": 15,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_sender.html",
+        "question_blocks_checked": 104,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_sicherheit.html",
+        "question_blocks_checked": 4,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_strom_spannung_widerstand_leistung_energie.html",
+        "question_blocks_checked": 32,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_strom_spannungsversorgung.html",
+        "question_blocks_checked": 41,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "A_slide_wellenausbreitung.html",
+        "question_blocks_checked": 42,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_abkuerzungen.html",
+        "question_blocks_checked": 12,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_amateurfunkstationen.html",
+        "question_blocks_checked": 70,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_antennen_uebertragungsleitungen.html",
+        "question_blocks_checked": 226,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_bauelemente.html",
+        "question_blocks_checked": 136,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_betriebsabwicklung.html",
+        "question_blocks_checked": 23,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_digitale_signalverarbeitung.html",
+        "question_blocks_checked": 38,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_digitale_uebertragungsverfahren.html",
+        "question_blocks_checked": 79,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_elektrische_schwingungen_funkwellen.html",
+        "question_blocks_checked": 73,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_em_feld.html",
+        "question_blocks_checked": 15,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_empfaenger.html",
+        "question_blocks_checked": 102,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_erste_schritte.html",
+        "question_blocks_checked": 44,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_gesetze_und_vorschriften.html",
+        "question_blocks_checked": 25,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_grundlegende_schaltungen.html",
+        "question_blocks_checked": 143,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_internationaler_funkbetrieb.html",
+        "question_blocks_checked": 51,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_logbuch_und_qsl_karten.html",
+        "question_blocks_checked": 13,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_modulation.html",
+        "question_blocks_checked": 70,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_personenschutzabstand.html",
+        "question_blocks_checked": 64,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_reihen_parallelschaltung.html",
+        "question_blocks_checked": 38,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_sender.html",
+        "question_blocks_checked": 169,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_sicherheit.html",
+        "question_blocks_checked": 23,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_strom_spannung_widerstand_leistung_energie.html",
+        "question_blocks_checked": 139,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_strom_spannungsversorgung.html",
+        "question_blocks_checked": 62,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NEA_slide_wellenausbreitung.html",
+        "question_blocks_checked": 85,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_abkuerzungen.html",
+        "question_blocks_checked": 12,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_amateurfunkstationen.html",
+        "question_blocks_checked": 70,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_antennen_uebertragungsleitungen.html",
+        "question_blocks_checked": 112,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_bauelemente.html",
+        "question_blocks_checked": 59,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_betriebsabwicklung.html",
+        "question_blocks_checked": 23,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_digitale_signalverarbeitung.html",
+        "question_blocks_checked": 3,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_digitale_uebertragungsverfahren.html",
+        "question_blocks_checked": 47,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_elektrische_schwingungen_funkwellen.html",
+        "question_blocks_checked": 73,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_em_feld.html",
+        "question_blocks_checked": 15,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_empfaenger.html",
+        "question_blocks_checked": 24,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_erste_schritte.html",
+        "question_blocks_checked": 44,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_gesetze_und_vorschriften.html",
+        "question_blocks_checked": 25,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_grundlegende_schaltungen.html",
+        "question_blocks_checked": 46,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_internationaler_funkbetrieb.html",
+        "question_blocks_checked": 51,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_logbuch_und_qsl_karten.html",
+        "question_blocks_checked": 13,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_modulation.html",
+        "question_blocks_checked": 43,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_personenschutzabstand.html",
+        "question_blocks_checked": 46,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_reihen_parallelschaltung.html",
+        "question_blocks_checked": 23,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_sender.html",
+        "question_blocks_checked": 65,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_sicherheit.html",
+        "question_blocks_checked": 19,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_strom_spannung_widerstand_leistung_energie.html",
+        "question_blocks_checked": 107,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_strom_spannungsversorgung.html",
+        "question_blocks_checked": 21,
+        "only_answer_order_and_position_labels_differ": true
+      },
+      {
+        "file": "NE_slide_wellenausbreitung.html",
+        "question_blocks_checked": 43,
+        "only_answer_order_and_position_labels_differ": true
+      }
+    ]
+  },
+  "diagnostics": {
+    "identical": true,
+    "occurrences_each": 752,
+    "unique_messages_each": 212,
+    "missing_question_codes": 68,
+    "missing_layout_metadata_codes": 139,
+    "unresolved_section_references": [
+      "NE_rufzeichen",
+      "Rufzeichen",
+      "XY",
+      "rufzeichen.html",
+      "rufzeichen.md"
+    ]
+  },
+  "search_validation": {
+    "passed": true,
+    "question_index_entries": 1745,
+    "term_index_entries": 93
+  },
+  "browser_checks": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "title": "50Ω Lernplattform für Amateurfunk",
+      "heading": "Werde Funkamateur!",
+      "mathErrors": [],
+      "brokenImages": [],
+      "pageErrors": []
+    },
+    {
+      "file": "NEA_chapter_bauelemente.html",
+      "status": 200,
+      "title": "50Ω Lernplattform für Amateurfunk",
+      "heading": "8. Bauelemente",
+      "mathErrors": [],
+      "brokenImages": [],
+      "pageErrors": []
+    },
+    {
+      "file": "NE_spitze_effektiv_wert.html",
+      "status": 200,
+      "title": "50Ω Lernplattform für Amateurfunk",
+      "heading": "6.13 Spitzen- und Effektivwert HB3",
+      "mathErrors": [],
+      "brokenImages": [],
+      "pageErrors": []
+    },
+    {
+      "file": "AA101.html",
+      "status": 200,
+      "title": "50Ω Lernplattform für Amateurfunk",
+      "mathErrors": [],
+      "brokenImages": [],
+      "pageErrors": []
+    },
+    {
+      "file": "suche.html",
+      "status": 200,
+      "title": "50Ω Lernplattform für Amateurfunk",
+      "heading": "Suche",
+      "mathErrors": [],
+      "brokenImages": [],
+      "pageErrors": []
+    }
+  ],
+  "changed_media_checks": [
+    {
+      "source_path": "contents/drawings/1113.svg",
+      "output_path": "pictures/1113.svg",
+      "sha256": "af38cfa03abb540edc7f3865d2aea2c3c2308b0071f675b57182b7b1180935ce",
+      "identical": true
+    },
+    {
+      "source_path": "contents/photos/1010.png",
+      "output_path": "photos/1010.png",
+      "sha256": "0c1a84419b6de10382c4151dacb128df94d6c7177c96e52bd9ed993313810b5d",
+      "identical": true
+    }
+  ],
+  "limitations": [
+    "Not a byte-identical reconstruction of every tracked source file: two unchanged, unmodeled source files remain absent from staged inputs.",
+    "Not a clean-content certification: both direct-source and canonical builds emit the same 752 diagnostic occurrences.",
+    "Slide answers are randomized by the existing generator; all 60 changed slide files were compared after sorting only answer blocks while preserving correctness classes.",
+    "This is a German-only preview; FR/IT language-switch targets are not served here."
+  ]
+}

@@ -133,3 +133,15 @@ No question-pool changes, new rendered SVGs, site build, review-branch export,
 workflow reset, release, publication or PDF build has been performed in this
 stage. Preserve FR/IT human-review changes, including the French solution test
 edit, when their later integration is addressed.
+
+## Checkpoint before translations
+
+The German build comparison is recorded in `german-build-validation.md`,
+`german-build-validation.json` and `german-build-diagnostics.json`. It used the
+frozen 1,665-question snapshot recorded in that report; the later 23 December
+question update is a separate checkpoint and does not invalidate that comparison.
+
+The operator-provided French video-management source is retained as
+`video-content-management-source.fr.md` (SHA-256 `54cea3437cfe64ba3a9f1b48ff681e5e16b546bef7892d4ddd8e0c44b58e4378`).
+The published English document remains `docs/VIDEO_CONTENT_MANAGEMENT.en.md`.
+The source-import recovery reference names the verified existing local tag.
