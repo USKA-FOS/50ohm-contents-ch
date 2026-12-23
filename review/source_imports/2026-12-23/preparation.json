@@ -1,0 +1,2872 @@
+{
+  "schema_version": 1,
+  "operation": "prepare_german_content_sync",
+  "status": "prepared_not_applied",
+  "source_repository": "USKA-FOS/50ohm-contents-ch",
+  "source_branch": "review/de/main",
+  "baseline_source_commit": "1e9aae9ecc2a90c046c1b212e5f35e5cdb3c793b",
+  "frozen_source_commit": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "snapshot_recorded_at_utc": "2026-12-23T10:47:20+00:00",
+  "remote_ref_last_updated_at": "2026-12-23T09:42:03+01:00",
+  "source_commit_date": "2026-12-22T21:44:00+01:00",
+  "canonical_base_commit": "ea59acd983b88c979501c3e45b636f7d44f1f9c7",
+  "preparation_branch": "sync/german-content-20261223",
+  "local_recovery_tag": "before-german-source-sync-2026-12-23",
+  "source_commit_count": 336,
+  "source_file_count": 471,
+  "groups": {
+    "contents/chapters": 23,
+    "contents/drawings": 2,
+    "contents/html": 10,
+    "contents/photos": 2,
+    "contents/sections": 190,
+    "contents/slides": 187,
+    "contents/solutions": 55,
+    "generator_extra_content/de": 1,
+    "toc/HB.json": 1
+  },
+  "canonical_candidates": {
+    "added": 1,
+    "changed": 444,
+    "unchanged": 1835
+  },
+  "pending_structure_nodes": 42,
+  "workbook_sha256": "4be31f4523b6d4f7908ec2af538f14f3e03279464907908278f88c00441ddf15",
+  "human_validation": "pending",
+  "merge_preview": {
+    "conflicts": [
+      "generator_extra_content/de/labels.json",
+      "generator_extra_content/de/templates/html/header-language-controls.html"
+    ],
+    "labels_json_values_identical": true,
+    "proposed_header_resolution": "preserve canonical configurable languages; no hard-coded language list"
+  },
+  "files": [
+    {
+      "status": "A",
+      "path": "contents/chapters/abkuerzungen.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/amateurfunkstationen.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/antennen_uebertragungsleitungen.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/bauelemente.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/betriebsabwicklung.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/digitale_signalverarbeitung.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/digitale_uebertragungsverfahren.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/elektrische_schwingungen_funkwellen.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/em_feld.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/empfaenger.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/erste_schritte.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/gesetze_und_vorschriften.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/grundlegende_schaltungen.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/internationaler_funkbetrieb.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/logbuch_und_qsl_karten.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/modulation.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/personenschutzabstand.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/reihen_parallelschaltung.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/sender.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/sicherheit.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/strom_spannung_widerstand_leistung_energie.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/strom_spannungsversorgung.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "A",
+      "path": "contents/chapters/wellenausbreitung.md",
+      "previous_path": null,
+      "group": "contents/chapters"
+    },
+    {
+      "status": "M",
+      "path": "contents/drawings/1113.svg",
+      "previous_path": null,
+      "group": "contents/drawings"
+    },
+    {
+      "status": "M",
+      "path": "contents/drawings/1113.tex",
+      "previous_path": null,
+      "group": "contents/drawings"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_am_modulator.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_gleichrichter_1.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_gleichrichter_2.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_iq_zeiger.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_qpsk.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_ringmodulator.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/applet_schwingkreis_antenne.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/greyline.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/maidenhead.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "M",
+      "path": "contents/html/sprungdistanz_applet.html",
+      "previous_path": null,
+      "group": "contents/html"
+    },
+    {
+      "status": "A",
+      "path": "contents/photos/1010.png",
+      "previous_path": null,
+      "group": "contents/photos"
+    },
+    {
+      "status": "A",
+      "path": "contents/photos/1010.txt",
+      "previous_path": null,
+      "group": "contents/photos"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/9600_port.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/N_Ende.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/aequivalente_isotrope_strahlungsleistung_eirp_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/afsk.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/agc_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/akku.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/am_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/amateurfunkstelle.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/amplitude_periode.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/analog_vs_digital.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/anschrift.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antenne_laenge_resonanz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennen_baurecht_haftung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennen_beruehrung_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennen_beruehrung_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennen_energieleitungen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/antennenformen_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/anti_alias_rekonstruktionsfilter.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ardf.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ask_fsk_afsk.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/aufbau_empfaenger.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/aurora_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ausbildungsrufzeichen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/automatische_empfangsberichte.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/begrenzerverstaerker.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/besondere_anlaesse.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/bfo_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/blitzerdung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/blitzschutz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/bodenwelle.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/brueckengleichrichter.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/brueckenschaltung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/buchstabiertafel.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/computersteuerung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/contest.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/demodulator.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/detektorempfänger.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/dezibel_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/digital_iq.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/digitale_signalverarbeitung_einleitung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/diode_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/dx.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/dynamik_kompressor_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/e_feld.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/effektive_strahlungsleistung_erp_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/effektive_strahlungsleistung_erp_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/einbau_kfz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/elektrische_geaete_oeffnen_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/elektrische_geaete_oeffnen_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/elektrische_verlaengerung_verkuerzung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/em_feld.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/emitterschaltung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/fehlererkennung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/fehlerkorrektur.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/fernbediente_automatische_stationen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/frequenzgenauigkeit.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/frequenzmessung_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/frequenzmessung_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/frequenzvervielfacher_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/funkamateur.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/funken_im_ausland.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/fusspunktimpedanz_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/gebuehren_beitraege.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/gefahren.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/h_feld.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/halbleiter_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/halbwertsbreite.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/iaru_bandplan.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/iaru_bandplan_2m.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/iaru_bandplan_70cm.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/impedanztransformation.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/integrierte_schaltkreise.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/internationale_landeskenner.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ionosphaere.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/itu_regionen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/kabeldaempfung_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/klubstationen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/koaxsteckverbinder.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/kondensator_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ladung_energie.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/latenz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/leistung_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/leiter_nichtleiter.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/leitung_phasenverschiebung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/linkstrecken.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/locator.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/logbuch.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/low_noise_block.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/mantelwellen_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/mischer_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/modulationsarten.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/n_blitzschutz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/naeherungsformel_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/naeherungsformel_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/nahfeld.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/nicht_sinus_signale.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/noise_reduction.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/notchfilter.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/notfunk.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/nur_mit_afu_stellen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/offene_sprache.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/offsetspiegel.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ohmsches_gesetz.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_dds.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_pll.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_schaltungen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_spannungsstabilitaet.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_tcxo_ocxo.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/oszillator_vco.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/parabolspiegel_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/parasitaere_schwingungen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/parbolspiegel_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/persoenliche_rufzeichen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/personenschutzabstand.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/personenschutzabstand_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/personenschutzabstand_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/personenschutzabstand_grenzwerte.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/personenschutzabstand_richtantennen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/phase.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/pileup.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/pm.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/polarisation_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/polarisation_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/polarmodulation.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/psk.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/qam.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/quellencodierung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rauch_und_morsezeichen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rauschen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/reihe_parallel_kondensator.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/reihenschaltung_spule.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/relaisfunkstellen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/remote_stationen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/restwelligkeit.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rit.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rst.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rufzeichen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rufzeichenaufbau.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rufzeichenzusaetze.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/rundstrahler.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/sampling_quantisierung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/satelliten.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/schutzerdung_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/schutzerdung_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/schwingkreis_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/schwingkreis_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/sende_empfangsketten.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/shannon_hartley_gesetzt.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/spannung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/spannungsmessung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/spannungsstabilisierung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/spannungswandler.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/split_betrieb.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/squelch.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/ssb_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/sstv.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/standortwahl.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/statische_aufladung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/steckverbinder_bnc.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/steckverbinder_sma.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/stoerungen_vermeiden.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/strahlengang_aufenthalt.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/strom.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/strom_spannung_messung_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/stromkreis.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/strommessung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/swl_antennensicherheit.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/swr.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/swr_meter_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/swr_meter_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/symbolumschaltung_bandbreite.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/trennschaerfe_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/trennschaerfe_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/uebertrager_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/uebertragungsleitungen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/uebertragungsleitungen_2.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/unerwuenschte_aussendungen_3.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/unmodulierter_traeger.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/verkuerzungsfaktor_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/verstaerker_wirkungsgrad.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/vna_1.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/vollweggleichrichter.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/vor_rueck_verhaeltnis.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/wechselstrom_leistung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/wellenausbreitung.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/wellenwiderstand.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/widerstand_smd.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/zehnerpotenzen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/sections/zeigerinstrumente_ablesen.md",
+      "previous_path": null,
+      "group": "contents/sections"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/9600_port.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/aequivalente_isotrope_strahlungsleistung_eirp_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/aequivalente_isotrope_strahlungsleistung_eirp_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/afsk.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/agc_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/akku.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/am_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/amateurfunkstelle.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/amplitude_periode.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/analog_vs_digital.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/anschrift.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antenne_laenge_resonanz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennen_baurecht_haftung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennen_beruehrung_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennen_beruehrung_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennen_energieleitungen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/antennenformen_3.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/anti_alias_rekonstruktionsfilter.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ardf.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ask_fsk_afsk.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/aufbau_empfaenger.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/aurora_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/automatische_empfangsberichte.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/baken.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/begrenzerverstaerker.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/bfo_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/blitzerdung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/blitzschutz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/bodenwelle.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/brueckengleichrichter.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/brueckenschaltung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/contest.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/daempfungsglieder.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/demodulator.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/detektorempfänger.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/dezibel_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/digital_iq.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/digitale_signalverarbeitung_einleitung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/diode_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/doppelueberlagerungsempfaenger_doppelsuper.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/dx.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/dynamik_kompressor_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/e_feld.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/effektive_strahlungsleistung_erp_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/einbau_kfz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/elektrische_geaete_oeffnen_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/elektrische_geaete_oeffnen_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/elektrische_verlaengerung_verkuerzung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/em_feld.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/fehlererkennung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/fehlerkorrektur.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/fourier_transformation.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/frequenzgenauigkeit.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/frequenzmessung_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/frequenzmessung_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/frequenzvervielfacher_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/funkamateur.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/fusspunktimpedanz_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/gebuehren_beitraege.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/gefahren.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/gleichrichter_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/h_feld.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/halbleiter_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/halbwertsbreite.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/iaru_bandplan.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/iaru_bandplan_2m.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/impedanztransformation.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/integrierte_schaltkreise.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ionosphaere.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/itu_regionen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/kabeldaempfung_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/koaxsteckverbinder.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/kondensator_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ladung_energie.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/latenz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/leistungsvertaerker.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/leiter_nichtleiter.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/leiterwiderstand.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/leitung_phasenverschiebung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/locator.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/logbuch.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/low_noise_block.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/mantelwellen_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/mischer_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/modulationsarten.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/muf_luf_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/n_blitzschutz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/naeherungsformel_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/naeherungsformel_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/nahfeld.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/nicht_sinus_signale.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/noise_reduction.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/notchfilter.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/notfunk.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/offsetspiegel.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ohmsches_gesetz.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_dds.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_pll.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_schaltungen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_spannungsstabilitaet.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_tcxo_ocxo.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszillator_vco.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/oszilloskop_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/parabolspiegel_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/parasitaere_schwingungen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/parbolspiegel_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/personenschutzabstand.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/personenschutzabstand_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/personenschutzabstand_3.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/personenschutzabstand_grenzwerte.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/personenschutzabstand_richtantennen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/phase.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/photovoltaik.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/pileup.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/pm.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/polarmodulation.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/psk.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/qam.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/quellencodierung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rauch_und_morsezeichen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rauschen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/reihe_parallel_gemischt.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/reihe_parallel_kondensator.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/reihe_parallel_widerstandsnetz_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/reihenschaltung_spule.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/relaisfunkstellen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rit.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rst.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rufzeichen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/rundstrahler.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/sampling_quantisierung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/schutzerdung_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/schutzerdung_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/schwingkreis_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/sender_messungen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/shannon_hartley_gesetzt.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/spannungsmessung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/spannungsstabilisierung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/spannungsteiler_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/spannungswandler.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/spiegelfrequenzen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/split_betrieb.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/sporadic_e_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/sprungdistanz_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/squelch.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/ssb_3.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/sstv.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/standortwahl.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/statische_aufladung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/steckverbinder_bnc.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/steckverbinder_n.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/steckverbinder_pl.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/steckverbinder_sma.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/strahlengang_aufenthalt.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/strom.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/stromkreis.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/strommessung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/swr.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/swr_3.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/swr_meter_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/swr_meter_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/symbolumschaltung_bandbreite.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/transistor_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/trennschaerfe_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/trennschaerfe_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/uebertrager_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/uebertragungsleitungen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/uebertragungsleitungen_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/unmodulierter_traeger.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verkuerzungsfaktor_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verkuerzungsfaktor_2.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verstaerker.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verstaerker_begrenzung_bandbreite.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verstaerker_eigenschwingung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verstaerker_linearverstaerker.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/verstaerker_wirkungsgrad.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/vna_1.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/vollweggleichrichter.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/vor_rueck_verhaeltnis.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/vox.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/wellenausbreitung.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/wellenwiderstand.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/widerstand_ntc_ptc.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/yagi_uda_3.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/zehnerpotenzen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/slides/zeigerinstrumente_ablesen.md",
+      "previous_path": null,
+      "group": "contents/slides"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA105.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA106.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA107.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA108.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA109.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA110.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA111.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AA116.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AB101.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AB102.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AB409.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC102.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC104.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC111.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC207.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC306.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC307.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC504.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AC522.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD111.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD114.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD224.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD306.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD309.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD402.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD403.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD405.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AD412.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AF206.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AF414.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AF417.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AF622.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AG108.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AG503.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AI104.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AI105.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AI610.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AI611.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AJ203.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AJ204.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK103.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK105.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK106.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK107.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK108.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK109.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK110.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK111.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK112.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK113.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK114.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK115.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK201.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/AK204.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "contents/solutions/EG307.md",
+      "previous_path": null,
+      "group": "contents/solutions"
+    },
+    {
+      "status": "M",
+      "path": "generator_extra_content/de/labels.json",
+      "previous_path": null,
+      "group": "generator_extra_content/de"
+    },
+    {
+      "status": "M",
+      "path": "toc/HB.json",
+      "previous_path": null,
+      "group": "toc/HB.json"
+    }
+  ]
+}

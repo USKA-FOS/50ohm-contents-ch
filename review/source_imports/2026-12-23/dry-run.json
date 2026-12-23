@@ -1,0 +1,6068 @@
+{
+  "ambiguous_rename_candidates": [],
+  "applied": false,
+  "blocking_errors": [],
+  "canonical_head_before": "ea59acd983b88c979501c3e45b636f7d44f1f9c7",
+  "changes": [
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".svg",
+        ".tex"
+      ],
+      "media_review_required": true,
+      "object_id": "dr_69da6883c65d",
+      "object_type": "drawing",
+      "previous_source_key": null,
+      "source_key": "1113",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {},
+      "media_review_required": false,
+      "object_id": "in_39666539de2a",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_am_modulator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_84762f9d90cf",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_gleichrichter_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_c6daaa34a7cb",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_gleichrichter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 21,
+          "old_segments": 21,
+          "pending_segments": 0,
+          "preserved_translations": 21,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 21,
+          "old_segments": 21,
+          "pending_segments": 0,
+          "preserved_translations": 21,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_bdcf15c10815",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_iq_zeiger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_0fc1ca7199f1",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_qpsk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 10,
+          "old_segments": 10,
+          "pending_segments": 2,
+          "preserved_translations": 8,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 10,
+          "old_segments": 10,
+          "pending_segments": 2,
+          "preserved_translations": 8,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_c9021856d718",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_ringmodulator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {},
+      "media_review_required": false,
+      "object_id": "in_7f3a15fd07f0",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "applet_schwingkreis_antenne",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 4,
+          "old_segments": 4,
+          "pending_segments": 0,
+          "preserved_translations": 4,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_e8e26bd768a6",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "greyline",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 1,
+          "old_segments": 1,
+          "pending_segments": 1,
+          "preserved_translations": 0,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 1,
+          "old_segments": 1,
+          "pending_segments": 1,
+          "preserved_translations": 0,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_262539590c3b",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "maidenhead",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".html"
+      ],
+      "html_alignment": {
+        "fr": {
+          "new_segments": 5,
+          "old_segments": 5,
+          "pending_segments": 2,
+          "preserved_translations": 3,
+          "safe": true
+        },
+        "it": {
+          "new_segments": 5,
+          "old_segments": 5,
+          "pending_segments": 2,
+          "preserved_translations": 3,
+          "safe": true
+        }
+      },
+      "media_review_required": false,
+      "object_id": "in_5426fc51a149",
+      "object_type": "html_include",
+      "previous_source_key": null,
+      "source_key": "sprungdistanz_applet",
+      "translation_required": true
+    },
+    {
+      "action": "added",
+      "changed_suffixes": [
+        ".png",
+        ".txt"
+      ],
+      "media_review_required": true,
+      "object_id": "ph_e82e83123664",
+      "object_type": "photo",
+      "previous_source_key": null,
+      "source_key": "1010",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_fb60cb689c25",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "9600_port",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0a9323bdb8e4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "N_Ende",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e873cbf8bfd2",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_154756db2aac",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "afsk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3124beaaea9a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "agc_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_02b7fb48ec12",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "akku",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_79646c5f24b4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "am_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_be88700c91d5",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "amateurfunkstelle",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_41ede7d40276",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "amplitude_periode",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_8c28259066a3",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "analog_vs_digital",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9ab4cb67c02d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "anschrift",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_4a65150ff3b6",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antenne_laenge_resonanz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_6865dcdb7f90",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5ef4e508857b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennen_baurecht_haftung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b359cde7416f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennen_beruehrung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_11f914627581",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennen_beruehrung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_20badb7be6d1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennen_energieleitungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_dbac0906100c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "antennenformen_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_4e781323c82d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "anti_alias_rekonstruktionsfilter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a4bc6b3b3f07",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ardf",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7ff8430da76e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ask_fsk_afsk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b44b92f3f541",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "aufbau_empfaenger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_27c56d7c6629",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "aurora_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_d6b009c1441f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ausbildungsrufzeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_c59f9803825a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "automatische_empfangsberichte",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1334757a4e5a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "begrenzerverstaerker",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_8e771dcc573c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "besondere_anlaesse",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_825c2b5f5d06",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "bfo_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_633e25b0d77f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "blitzerdung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0d61cdc64159",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "blitzschutz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5cdc130f060e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "bodenwelle",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_160e36195ba3",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "brueckengleichrichter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_315f0145eb6a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "brueckenschaltung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a85423b7a8ea",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "buchstabiertafel",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_2c17d4e546bd",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "computersteuerung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5a3f4cbd16a7",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "contest",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_36c00a4bf432",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "demodulator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_690a8c028b0a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "detektorempfänger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_cd63d7dcbb77",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "dezibel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_768f4d172129",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "digital_iq",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3879ffdd9abf",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "digitale_signalverarbeitung_einleitung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_93764ac00dae",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "diode_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_461ceb665ce1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "dx",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_15068188db4c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "dynamik_kompressor_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_842f32115304",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "e_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7215bf452d26",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "effektive_strahlungsleistung_erp_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_fd8fe6de590c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "effektive_strahlungsleistung_erp_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3ee5bd0d159a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "einbau_kfz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b566946b43c8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_geaete_oeffnen_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f24b626f345e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_geaete_oeffnen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1dcffc0d1fc1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_verlaengerung_verkuerzung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_657c60b7933e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "em_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_fcb469105a7c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "emitterschaltung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_60cde1d78cc1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "fehlererkennung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_14e198ae00df",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "fehlerkorrektur",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_97114b61d7ae",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "fernbediente_automatische_stationen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ddc1d5b442ee",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "frequenzgenauigkeit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1dd8297838d1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "frequenzmessung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f0499d13cb22",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "frequenzmessung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5bebc04a4a50",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "frequenzvervielfacher_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9b03c3afbf46",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "funkamateur",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_105e8d8fb742",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "funken_im_ausland",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1bdfe187c589",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "fusspunktimpedanz_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ffc96b64c0b2",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "gebuehren_beitraege",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_924dbf22b2a2",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "gefahren",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0be779c64f0a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "h_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1a324cd25606",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "halbleiter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7247bf407bba",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "halbwertsbreite",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_134d420146a5",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "iaru_bandplan",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_42401bb35c7a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "iaru_bandplan_2m",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_d0b0493e41f0",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "iaru_bandplan_70cm",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9fa0ad5b97a0",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "impedanztransformation",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_2833bac51291",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "integrierte_schaltkreise",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0c91d4f63a9d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "internationale_landeskenner",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_72d1eb235543",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ionosphaere",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_2aa66de9f83d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "itu_regionen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9bd796242615",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "kabeldaempfung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7309510867ff",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "klubstationen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_08e213b178d4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "koaxsteckverbinder",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_12f25a3da45e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "kondensator_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ff1a9da66617",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ladung_energie",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9beaaac9d91e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "latenz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7c9e3baad6b0",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "leistung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_26d75254d054",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "leiter_nichtleiter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9b1b926916dc",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "leitung_phasenverschiebung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_cab080e35968",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "linkstrecken",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_d8db0a0957a4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "locator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f1e4da904aca",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "logbuch",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_417cd79f0099",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "low_noise_block",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e1d99ff10a53",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "mantelwellen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_42703994c6b3",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "mischer_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_632766e3fb9c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "modulationsarten",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e6bc4cdedd90",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "n_blitzschutz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f6570bda2a4f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "naeherungsformel_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_48a1c1d57ea8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "naeherungsformel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ae65e22f3827",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "nahfeld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_6e0832842e71",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "nicht_sinus_signale",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a48c4fd8ccd4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "noise_reduction",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_58499f7816e4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "notchfilter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_cf766dcdfbd8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "notfunk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b84ecc098bc3",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "nur_mit_afu_stellen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_dbb299ef439f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "offene_sprache",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_54ac90b01c0c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "offsetspiegel",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_019ec361f326",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ohmsches_gesetz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_6ff04eb6f875",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_dds",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ca07e6ca4416",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_pll",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3f9cf431cd93",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_schaltungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_d612b3f0d53e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_spannungsstabilitaet",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_81a7762996e9",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_tcxo_ocxo",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_36c613940c2e",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_vco",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_70d24aad4f70",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "parabolspiegel_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_bb24849b7457",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "parasitaere_schwingungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_1db665620331",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "parbolspiegel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a48e1a811159",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "persoenliche_rufzeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7311cce10666",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_542cff858ace",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f1fefe4e5472",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_adbd27a33e38",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_grenzwerte",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_523185221e10",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_richtantennen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_6a55e83533a5",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "phase",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ec6240d50cb7",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "pileup",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_64013afc4341",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "pm",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_61b7530beea6",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "polarisation_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_4ba7191a2734",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "polarisation_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_d0ddf45e700c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "polarmodulation",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_eafec4af57b8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "psk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a06957e83288",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "qam",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3d0e06e712a1",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "quellencodierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_bea35837dfe9",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rauch_und_morsezeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_6a343b115aa8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rauschen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e0d436170f7a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "reihe_parallel_kondensator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_663b48ff8b54",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "reihenschaltung_spule",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b64d33f83668",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "relaisfunkstellen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_a72602ef1e87",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "remote_stationen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_44f11935bb46",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "restwelligkeit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0301c379a64d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_2f0d9b4fe1fb",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rst",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e69cb00eda68",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rufzeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_65925bece85b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rufzeichenaufbau",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_12b4c59924c4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rufzeichenzusaetze",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_640803e3ab54",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "rundstrahler",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_23e58832a7b6",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "sampling_quantisierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0d4fae529847",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "satelliten",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_01af15f20536",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "schutzerdung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_4ece26ae5fcc",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "schutzerdung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_45030c1f2c56",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "schwingkreis_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_8025a74a0370",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "schwingkreis_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7fdfca446180",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "sende_empfangsketten",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_757dacb1cd44",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "shannon_hartley_gesetzt",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_e7e659063efe",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "spannung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3fc6f3c69d0c",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "spannungsmessung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f90f74481355",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "spannungsstabilisierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5b5725cdc1a8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "spannungswandler",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5a961fe0475b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "split_betrieb",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f83ea2db4728",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "squelch",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_63382483c592",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "ssb_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f6de3314ac14",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "sstv",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_7cbd5eba542b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "standortwahl",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_2b643589d84b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "statische_aufladung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3bf7fa58ad85",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_bnc",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_40bb32ebb3d8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_sma",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0886426afebe",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "stoerungen_vermeiden",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_f1381c74e469",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "strahlengang_aufenthalt",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9429ad46642d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "strom",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_600f9f769313",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "strom_spannung_messung_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5693bea618c8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "stromkreis",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_fed06a79cdd8",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "strommessung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_18ff52be908a",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "swl_antennensicherheit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_5d8e7599c58f",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "swr",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_cc8660b358d5",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "swr_meter_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_080226b3b97b",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "swr_meter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_512ed5083f19",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "symbolumschaltung_bandbreite",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_3bf01ab53341",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "trennschaerfe_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_db9f8dfb9812",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "trennschaerfe_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b9aed90e4931",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "uebertrager_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_95320532c469",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "uebertragungsleitungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_918a4ffb5533",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "uebertragungsleitungen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_40ae517fd9a2",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "unerwuenschte_aussendungen_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_fe111b6f3c85",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "unmodulierter_traeger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_9e4d4308bd59",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "verkuerzungsfaktor_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_73f0638a7873",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker_wirkungsgrad",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_b9f3895cd1f4",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "vna_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_c3e7a7148953",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "vollweggleichrichter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_32d675ddb26d",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "vor_rueck_verhaeltnis",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_dff3949b54ac",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "wechselstrom_leistung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_ab07ca09b714",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "wellenausbreitung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_bdf572685516",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "wellenwiderstand",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_df334f5002dd",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "widerstand_smd",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_0c54fab2d893",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "zehnerpotenzen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sc_251066eb90fc",
+      "object_type": "section_article",
+      "previous_source_key": null,
+      "source_key": "zeigerinstrumente_ablesen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8e89980b07af",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "9600_port",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_394074255489",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_63ee5a385962",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_70220fb3c4df",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "afsk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2ae3667c1c5b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "agc_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_6601d3651d07",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "akku",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_6e65296ee2fd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "am_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5d98d5aac83e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "amateurfunkstelle",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_469fc50d1ae6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "amplitude_periode",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_58a82cd0d5ad",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "analog_vs_digital",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3065151a2d8c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "anschrift",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5f817562f0f0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antenne_laenge_resonanz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_049422622dec",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3b117e713a71",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennen_baurecht_haftung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_bd59e4fcb771",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennen_beruehrung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5354d79bea24",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennen_beruehrung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_90974118cabd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennen_energieleitungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b1ff634cb166",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "antennenformen_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_c4caa85f5a9f",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "anti_alias_rekonstruktionsfilter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_59dc94f4c765",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ardf",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_9b51f180c672",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ask_fsk_afsk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_6bd90235645a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "aufbau_empfaenger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_63a979958437",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "aurora_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cf497bc5bca6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "automatische_empfangsberichte",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_71549c268f81",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "baken",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cbd5a61a6005",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "begrenzerverstaerker",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_d5aebfe87da2",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "bfo_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_37da56b35c90",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "blitzerdung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_624944948e0a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "blitzschutz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_86d535da7608",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "bodenwelle",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2514f540f9e6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "brueckengleichrichter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1b3b1e8ff4f2",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "brueckenschaltung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8c13c1f3c9c8",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "contest",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b1f96028be92",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "daempfungsglieder",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_f1e826808ac8",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "demodulator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b9c927b05c41",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "detektorempfänger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_38cb113d09bb",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "dezibel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_9580168f4530",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "digital_iq",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a03a49110222",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "digitale_signalverarbeitung_einleitung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_81f2037b4fe4",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "diode_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_ef8d820f4bb6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "doppelueberlagerungsempfaenger_doppelsuper",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_491922253859",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "dx",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b8a90cd55095",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "dynamik_kompressor_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_76f550b3c493",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "e_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a4d32f6a3a1b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "effektive_strahlungsleistung_erp_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cb5d6862cccc",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "einbau_kfz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a83e7c7a2f4c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_geaete_oeffnen_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_10aaf14b6f6b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_geaete_oeffnen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1187fce46e9b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "elektrische_verlaengerung_verkuerzung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_ebc84bc81bf0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "em_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_d909267b3a2c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "fehlererkennung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b42245d6127b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "fehlerkorrektur",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_fb6057aaf5d0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "fourier_transformation",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1ec3c5948fb0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "frequenzgenauigkeit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a2839bf5f456",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "frequenzmessung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_db9259b6f48e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "frequenzmessung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_34d57278b1c7",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "frequenzvervielfacher_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1146686dcbf3",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "funkamateur",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b759a86b19e9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "fusspunktimpedanz_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_35c427acdaed",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "gebuehren_beitraege",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_115ec9d3fcef",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "gefahren",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_9763aaf80bb8",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "gleichrichter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cda6f77f57f9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "h_feld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2cbc5d4b7f7c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "halbleiter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_6a0d12f80218",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "halbwertsbreite",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8e448570882e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "iaru_bandplan",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_539acd57970b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "iaru_bandplan_2m",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cf325b210a91",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "impedanztransformation",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5844d866d13b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "integrierte_schaltkreise",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_9302d6ed04fc",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ionosphaere",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7df21d0db22a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "itu_regionen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_39b5fbd76b73",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "kabeldaempfung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_355f51ccd63a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "koaxsteckverbinder",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_dab51bc50a98",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "kondensator_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_36c0a7ea4be7",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ladung_energie",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_0a6f0aa1510a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "latenz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7f58dd3d7ffa",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "leistungsvertaerker",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_e844be938dc9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "leiter_nichtleiter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2e1090fe89e3",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "leiterwiderstand",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_c636250d831f",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "leitung_phasenverschiebung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_05af4df11be8",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "locator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8a3f17689e07",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "logbuch",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8084daaf7622",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "low_noise_block",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a60d0ea91971",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "mantelwellen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_36d817e4e3db",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "mischer_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_652d9ee124c4",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "modulationsarten",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7180856265e9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "muf_luf_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_4b7ff6a204e6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "n_blitzschutz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cd7a95e8a1bd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "naeherungsformel_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cf1995641146",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "naeherungsformel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7c71d2096a5b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "nahfeld",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_e814ef9e077f",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "nicht_sinus_signale",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7f796e77764b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "noise_reduction",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_d4a0e43d51e0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "notchfilter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_c2d7a4d10ccf",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "notfunk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_d5f8d69c165b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "offsetspiegel",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_765b5962b85c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ohmsches_gesetz",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_ce3f866dbcbd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_dds",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_ea7c62e0be5c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_pll",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3ad89d1de4cf",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_schaltungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1e9b6e0a7510",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_spannungsstabilitaet",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_4cd3ad93b145",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_tcxo_ocxo",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_4dded9276acd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszillator_vco",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cf0ddf1ed97e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "oszilloskop_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_82118b781c5f",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "parabolspiegel_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_eee38dbb77df",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "parasitaere_schwingungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2cca45ed4355",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "parbolspiegel_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_98bcd1638ae9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_75856fc5be8e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_e07253175ddf",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2dafa83ab445",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_grenzwerte",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_0af965d0780b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "personenschutzabstand_richtantennen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_6fbb798372a4",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "phase",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8a6276aa2ed1",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "photovoltaik",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7b0715b2c636",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "pileup",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_77c4c5be95be",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "pm",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3b8c36238781",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "polarmodulation",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_eaf906f2f430",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "psk",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_10111de17690",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "qam",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7be1ede7ee61",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "quellencodierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_bfd0cc406fb6",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rauch_und_morsezeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_92b8608e17da",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rauschen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_393280ae50fd",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "reihe_parallel_gemischt",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_4ec52476e688",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "reihe_parallel_kondensator",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2b23ed308d59",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "reihe_parallel_widerstandsnetz_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7ebacd3bc73d",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "reihenschaltung_spule",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_1d0612a8278a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "relaisfunkstellen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_cbdfb50e1e41",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rit",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_793f06854729",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rst",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_aa2c167d1e3d",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rufzeichen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_edb2bebf5cb1",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "rundstrahler",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b1a8c69d92d2",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "sampling_quantisierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_541495a04d7a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "schutzerdung_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a18c12d9b9e9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "schutzerdung_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_357138d7a536",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "schwingkreis_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_f173ec81e4c7",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "sender_messungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_a83005717399",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "shannon_hartley_gesetzt",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_e20a556e6d37",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "spannungsmessung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_7481443b5f7b",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "spannungsstabilisierung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_224dda9b4387",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "spannungsteiler_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_ccd7122e0afb",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "spannungswandler",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_43511a51145c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "spiegelfrequenzen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8da9674b8f04",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "split_betrieb",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b5c01eeeca90",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "sporadic_e_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3cd3ccf3e233",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "sprungdistanz_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_145171cd74e3",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "squelch",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_fe6fad508afe",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "ssb_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_90e1d7d79a74",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "sstv",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_f9b851d104c9",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "standortwahl",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_49337db62827",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "statische_aufladung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_361af1b3fd5f",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_bnc",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_76be68bbb77a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_n",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2f19134360f4",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_pl",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_27aa9648c1f1",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "steckverbinder_sma",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_306c6ed874cf",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "strahlengang_aufenthalt",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_41f58c78c157",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "strom",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8ff7d93379c0",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "stromkreis",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_c0f9e6b0f497",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "strommessung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_bf0d913b4ad7",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "swr",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_580c0412f0ec",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "swr_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_705e2bbf7015",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "swr_meter_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_3e6217fe48c7",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "swr_meter_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_0fdedf089490",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "symbolumschaltung_bandbreite",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_eb1c2a39bfc1",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "transistor_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_b40b760847f5",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "trennschaerfe_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_085983a57c74",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "trennschaerfe_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_12349df9dd08",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "uebertrager_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2143564319cc",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "uebertragungsleitungen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_44e365f145e2",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "uebertragungsleitungen_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_34fda7f11742",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "unmodulierter_traeger",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_52ee87d4ef1c",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verkuerzungsfaktor_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5ee87c6eedb5",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verkuerzungsfaktor_2",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_d788ee4286af",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_93c8defb9fdc",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker_begrenzung_bandbreite",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_5225634db274",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker_eigenschwingung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_aafefbb0563a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker_linearverstaerker",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_20c1648ec97a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "verstaerker_wirkungsgrad",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_4cd21fa3611a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "vna_1",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_fd75ae670f32",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "vollweggleichrichter",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_eac3a950a61a",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "vor_rueck_verhaeltnis",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_f42d92c6d600",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "vox",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_8760fa79e93d",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "wellenausbreitung",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_503ee15723be",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "wellenwiderstand",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_dac25dcae75e",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "widerstand_ntc_ptc",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_fff36ce6cb7d",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "yagi_uda_3",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_83ea8ea53a34",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "zehnerpotenzen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "sl_2ad4f46047a1",
+      "object_type": "slide_article",
+      "previous_source_key": null,
+      "source_key": "zeigerinstrumente_ablesen",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_c3ccca02f4ff",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA105",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_7a23a376008e",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA106",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_728ef2bfd854",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA107",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_b0e8424a4b7d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA108",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_f2a3483866ef",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA109",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_7baebf0430c3",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA110",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_30e68085d802",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA111",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_a41acb6f6e28",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AA116",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_1783eaf6eac9",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AB101",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_f46a3ae4c8d0",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AB102",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_4ef73a36fc9d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AB409",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_68e2ba25d648",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC102",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_85d0562e1b8d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC104",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_0176babcab2c",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC111",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_2b9bf8f9facd",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC207",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_85de8da8abc0",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC306",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_548432b41506",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC307",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_1039fd7f02bd",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC504",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_c56def0acc1c",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AC522",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_5536370b8d8a",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD111",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_35ccf92bf212",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD114",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_4b2f99a4805f",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD224",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_9d395c292de5",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD306",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_472e3ebe6008",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD309",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_c62b55960edf",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD402",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_384e60c45f35",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD403",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_8aa382bf78db",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD405",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_662e52194925",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AD412",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_3258d5c3a188",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AF206",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_7b2571a024a5",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AF414",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_6a87474fa410",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AF417",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_c53dc9e1de67",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AF622",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_82c607b7da68",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AG108",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_8b9755f42bb0",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AG503",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_01c6ca115828",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AI104",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_fa64ef3c5026",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AI105",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_8609409a268b",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AI610",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_e4ffb2000ddf",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AI611",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_f861f8dbdb5d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AJ203",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_18e5cbf0ad0d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AJ204",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_2eae70931308",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK103",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_0b5d13f15769",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK105",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_86107f7ad4c6",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK106",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_d7c44bd366db",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK107",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_0b06476d777c",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK108",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_300a9940744d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK109",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_fc69c0ae752d",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK110",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_6b54f04773be",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK111",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_6fbc9235106b",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK112",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_1670c4b99ce6",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK113",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_70405a068a9a",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK114",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_f69e4f05c6aa",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK115",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_6c3fd169aeef",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK201",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_829165711908",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "AK204",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".md"
+      ],
+      "media_review_required": false,
+      "object_id": "s_9fb4a88a222e",
+      "object_type": "solution_article",
+      "previous_source_key": null,
+      "source_key": "EG307",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".json"
+      ],
+      "media_review_required": false,
+      "object_id": "ed_46880388a260",
+      "object_type": "curriculum_structure",
+      "previous_source_key": null,
+      "source_key": "HB",
+      "translation_required": true
+    }
+  ],
+  "generated_at": "2026-12-23T10:44:38+00:00",
+  "schema_version": 1,
+  "source_revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "structures": [
+    {
+      "action": "unchanged",
+      "edition": "A",
+      "pending_node_ids": []
+    },
+    {
+      "action": "unchanged",
+      "edition": "E",
+      "pending_node_ids": []
+    },
+    {
+      "action": "unchanged",
+      "edition": "EA",
+      "pending_node_ids": []
+    },
+    {
+      "action": "changed",
+      "edition": "HB",
+      "pending_node_ids": [
+        "ch_103f2e7d945e",
+        "ch_2f1f362725a3",
+        "ch_32f6d79f9855",
+        "ch_552bf1f4fd93",
+        "ch_68f96f6a5351",
+        "ch_80fdd2a6c43a",
+        "ch_9aa01532f5ed",
+        "ch_a85ca89572ea",
+        "ch_adc972da0a6a",
+        "ch_b22d2f458301",
+        "ch_d80818a8366e",
+        "ch_fb1c79891b5c",
+        "se_017bb816f806",
+        "se_1cec7400aa89",
+        "se_231a8403d832",
+        "se_24e143816096",
+        "se_28e165cb598c",
+        "se_36731ef227d0",
+        "se_51442514fc8d",
+        "se_5a07fce9cb64",
+        "se_6d58846cb104",
+        "se_6fc8e78e5e20",
+        "se_7d7a89aa3b82",
+        "se_8736b05ac070",
+        "se_89b5b425afa0",
+        "se_94cd9c1e4928",
+        "se_a05f5aa3bc68",
+        "se_a8af1d783abc",
+        "se_ada19b1243d4",
+        "se_ae7d1d408433",
+        "se_af095d2ad37b",
+        "se_b2c2307adf6d",
+        "se_bd2f0f301b35",
+        "se_bda435bb8fa4",
+        "se_bf3b140e97f5",
+        "se_c4049763b40a",
+        "se_d01005198273",
+        "se_da16a9c67fbf",
+        "se_daca32923d37",
+        "se_dbb1671ab64a",
+        "se_dbdb65ca6561",
+        "se_ef1f41a83198"
+      ]
+    },
+    {
+      "action": "unchanged",
+      "edition": "N",
+      "pending_node_ids": []
+    },
+    {
+      "action": "unchanged",
+      "edition": "NE",
+      "pending_node_ids": []
+    },
+    {
+      "action": "unchanged",
+      "edition": "NEA",
+      "pending_node_ids": []
+    },
+    {
+      "action": "unchanged",
+      "edition": "swl",
+      "pending_node_ids": []
+    }
+  ],
+  "summary": {
+    "added": 1,
+    "changed": 444,
+    "unchanged": 1835
+  },
+  "translation_node_ids": [
+    "ch_103f2e7d945e",
+    "ch_2f1f362725a3",
+    "ch_32f6d79f9855",
+    "ch_552bf1f4fd93",
+    "ch_68f96f6a5351",
+    "ch_80fdd2a6c43a",
+    "ch_9aa01532f5ed",
+    "ch_a85ca89572ea",
+    "ch_adc972da0a6a",
+    "ch_b22d2f458301",
+    "ch_d80818a8366e",
+    "ch_fb1c79891b5c",
+    "se_017bb816f806",
+    "se_1cec7400aa89",
+    "se_231a8403d832",
+    "se_24e143816096",
+    "se_28e165cb598c",
+    "se_36731ef227d0",
+    "se_51442514fc8d",
+    "se_5a07fce9cb64",
+    "se_6d58846cb104",
+    "se_6fc8e78e5e20",
+    "se_7d7a89aa3b82",
+    "se_8736b05ac070",
+    "se_89b5b425afa0",
+    "se_94cd9c1e4928",
+    "se_a05f5aa3bc68",
+    "se_a8af1d783abc",
+    "se_ada19b1243d4",
+    "se_ae7d1d408433",
+    "se_af095d2ad37b",
+    "se_b2c2307adf6d",
+    "se_bd2f0f301b35",
+    "se_bda435bb8fa4",
+    "se_bf3b140e97f5",
+    "se_c4049763b40a",
+    "se_d01005198273",
+    "se_da16a9c67fbf",
+    "se_daca32923d37",
+    "se_dbb1671ab64a",
+    "se_dbdb65ca6561",
+    "se_ef1f41a83198"
+  ],
+  "translation_object_ids": [
+    "dr_69da6883c65d",
+    "ed_46880388a260",
+    "in_0fc1ca7199f1",
+    "in_262539590c3b",
+    "in_39666539de2a",
+    "in_5426fc51a149",
+    "in_7f3a15fd07f0",
+    "in_84762f9d90cf",
+    "in_bdcf15c10815",
+    "in_c6daaa34a7cb",
+    "in_c9021856d718",
+    "in_e8e26bd768a6",
+    "ph_e82e83123664",
+    "s_0176babcab2c",
+    "s_01c6ca115828",
+    "s_0b06476d777c",
+    "s_0b5d13f15769",
+    "s_1039fd7f02bd",
+    "s_1670c4b99ce6",
+    "s_1783eaf6eac9",
+    "s_18e5cbf0ad0d",
+    "s_2b9bf8f9facd",
+    "s_2eae70931308",
+    "s_300a9940744d",
+    "s_30e68085d802",
+    "s_3258d5c3a188",
+    "s_35ccf92bf212",
+    "s_384e60c45f35",
+    "s_472e3ebe6008",
+    "s_4b2f99a4805f",
+    "s_4ef73a36fc9d",
+    "s_548432b41506",
+    "s_5536370b8d8a",
+    "s_662e52194925",
+    "s_68e2ba25d648",
+    "s_6a87474fa410",
+    "s_6b54f04773be",
+    "s_6c3fd169aeef",
+    "s_6fbc9235106b",
+    "s_70405a068a9a",
+    "s_728ef2bfd854",
+    "s_7a23a376008e",
+    "s_7b2571a024a5",
+    "s_7baebf0430c3",
+    "s_829165711908",
+    "s_82c607b7da68",
+    "s_85d0562e1b8d",
+    "s_85de8da8abc0",
+    "s_8609409a268b",
+    "s_86107f7ad4c6",
+    "s_8aa382bf78db",
+    "s_8b9755f42bb0",
+    "s_9d395c292de5",
+    "s_9fb4a88a222e",
+    "s_a41acb6f6e28",
+    "s_b0e8424a4b7d",
+    "s_c3ccca02f4ff",
+    "s_c53dc9e1de67",
+    "s_c56def0acc1c",
+    "s_c62b55960edf",
+    "s_d7c44bd366db",
+    "s_e4ffb2000ddf",
+    "s_f2a3483866ef",
+    "s_f46a3ae4c8d0",
+    "s_f69e4f05c6aa",
+    "s_f861f8dbdb5d",
+    "s_fa64ef3c5026",
+    "s_fc69c0ae752d",
+    "sc_019ec361f326",
+    "sc_01af15f20536",
+    "sc_02b7fb48ec12",
+    "sc_0301c379a64d",
+    "sc_080226b3b97b",
+    "sc_0886426afebe",
+    "sc_08e213b178d4",
+    "sc_0a9323bdb8e4",
+    "sc_0be779c64f0a",
+    "sc_0c54fab2d893",
+    "sc_0c91d4f63a9d",
+    "sc_0d4fae529847",
+    "sc_0d61cdc64159",
+    "sc_105e8d8fb742",
+    "sc_11f914627581",
+    "sc_12b4c59924c4",
+    "sc_12f25a3da45e",
+    "sc_1334757a4e5a",
+    "sc_134d420146a5",
+    "sc_14e198ae00df",
+    "sc_15068188db4c",
+    "sc_154756db2aac",
+    "sc_160e36195ba3",
+    "sc_18ff52be908a",
+    "sc_1a324cd25606",
+    "sc_1bdfe187c589",
+    "sc_1db665620331",
+    "sc_1dcffc0d1fc1",
+    "sc_1dd8297838d1",
+    "sc_20badb7be6d1",
+    "sc_23e58832a7b6",
+    "sc_251066eb90fc",
+    "sc_26d75254d054",
+    "sc_27c56d7c6629",
+    "sc_2833bac51291",
+    "sc_2aa66de9f83d",
+    "sc_2b643589d84b",
+    "sc_2c17d4e546bd",
+    "sc_2f0d9b4fe1fb",
+    "sc_3124beaaea9a",
+    "sc_315f0145eb6a",
+    "sc_32d675ddb26d",
+    "sc_36c00a4bf432",
+    "sc_36c613940c2e",
+    "sc_3879ffdd9abf",
+    "sc_3bf01ab53341",
+    "sc_3bf7fa58ad85",
+    "sc_3d0e06e712a1",
+    "sc_3ee5bd0d159a",
+    "sc_3f9cf431cd93",
+    "sc_3fc6f3c69d0c",
+    "sc_40ae517fd9a2",
+    "sc_40bb32ebb3d8",
+    "sc_417cd79f0099",
+    "sc_41ede7d40276",
+    "sc_42401bb35c7a",
+    "sc_42703994c6b3",
+    "sc_44f11935bb46",
+    "sc_45030c1f2c56",
+    "sc_461ceb665ce1",
+    "sc_48a1c1d57ea8",
+    "sc_4a65150ff3b6",
+    "sc_4ba7191a2734",
+    "sc_4e781323c82d",
+    "sc_4ece26ae5fcc",
+    "sc_512ed5083f19",
+    "sc_523185221e10",
+    "sc_542cff858ace",
+    "sc_54ac90b01c0c",
+    "sc_5693bea618c8",
+    "sc_58499f7816e4",
+    "sc_5a3f4cbd16a7",
+    "sc_5a961fe0475b",
+    "sc_5b5725cdc1a8",
+    "sc_5bebc04a4a50",
+    "sc_5cdc130f060e",
+    "sc_5d8e7599c58f",
+    "sc_5ef4e508857b",
+    "sc_600f9f769313",
+    "sc_60cde1d78cc1",
+    "sc_61b7530beea6",
+    "sc_632766e3fb9c",
+    "sc_63382483c592",
+    "sc_633e25b0d77f",
+    "sc_64013afc4341",
+    "sc_640803e3ab54",
+    "sc_657c60b7933e",
+    "sc_65925bece85b",
+    "sc_663b48ff8b54",
+    "sc_6865dcdb7f90",
+    "sc_690a8c028b0a",
+    "sc_6a343b115aa8",
+    "sc_6a55e83533a5",
+    "sc_6e0832842e71",
+    "sc_6ff04eb6f875",
+    "sc_70d24aad4f70",
+    "sc_7215bf452d26",
+    "sc_7247bf407bba",
+    "sc_72d1eb235543",
+    "sc_7309510867ff",
+    "sc_7311cce10666",
+    "sc_73f0638a7873",
+    "sc_757dacb1cd44",
+    "sc_768f4d172129",
+    "sc_79646c5f24b4",
+    "sc_7c9e3baad6b0",
+    "sc_7cbd5eba542b",
+    "sc_7fdfca446180",
+    "sc_7ff8430da76e",
+    "sc_8025a74a0370",
+    "sc_81a7762996e9",
+    "sc_825c2b5f5d06",
+    "sc_842f32115304",
+    "sc_8c28259066a3",
+    "sc_8e771dcc573c",
+    "sc_918a4ffb5533",
+    "sc_924dbf22b2a2",
+    "sc_93764ac00dae",
+    "sc_9429ad46642d",
+    "sc_95320532c469",
+    "sc_97114b61d7ae",
+    "sc_9ab4cb67c02d",
+    "sc_9b03c3afbf46",
+    "sc_9b1b926916dc",
+    "sc_9bd796242615",
+    "sc_9beaaac9d91e",
+    "sc_9e4d4308bd59",
+    "sc_9fa0ad5b97a0",
+    "sc_a06957e83288",
+    "sc_a48c4fd8ccd4",
+    "sc_a48e1a811159",
+    "sc_a4bc6b3b3f07",
+    "sc_a72602ef1e87",
+    "sc_a85423b7a8ea",
+    "sc_ab07ca09b714",
+    "sc_adbd27a33e38",
+    "sc_ae65e22f3827",
+    "sc_b359cde7416f",
+    "sc_b44b92f3f541",
+    "sc_b566946b43c8",
+    "sc_b64d33f83668",
+    "sc_b84ecc098bc3",
+    "sc_b9aed90e4931",
+    "sc_b9f3895cd1f4",
+    "sc_bb24849b7457",
+    "sc_bdf572685516",
+    "sc_be88700c91d5",
+    "sc_bea35837dfe9",
+    "sc_c3e7a7148953",
+    "sc_c59f9803825a",
+    "sc_ca07e6ca4416",
+    "sc_cab080e35968",
+    "sc_cc8660b358d5",
+    "sc_cd63d7dcbb77",
+    "sc_cf766dcdfbd8",
+    "sc_d0b0493e41f0",
+    "sc_d0ddf45e700c",
+    "sc_d612b3f0d53e",
+    "sc_d6b009c1441f",
+    "sc_d8db0a0957a4",
+    "sc_db9f8dfb9812",
+    "sc_dbac0906100c",
+    "sc_dbb299ef439f",
+    "sc_ddc1d5b442ee",
+    "sc_df334f5002dd",
+    "sc_dff3949b54ac",
+    "sc_e0d436170f7a",
+    "sc_e1d99ff10a53",
+    "sc_e69cb00eda68",
+    "sc_e6bc4cdedd90",
+    "sc_e7e659063efe",
+    "sc_e873cbf8bfd2",
+    "sc_eafec4af57b8",
+    "sc_ec6240d50cb7",
+    "sc_f0499d13cb22",
+    "sc_f1381c74e469",
+    "sc_f1e4da904aca",
+    "sc_f1fefe4e5472",
+    "sc_f24b626f345e",
+    "sc_f6570bda2a4f",
+    "sc_f6de3314ac14",
+    "sc_f83ea2db4728",
+    "sc_f90f74481355",
+    "sc_fb60cb689c25",
+    "sc_fcb469105a7c",
+    "sc_fd8fe6de590c",
+    "sc_fe111b6f3c85",
+    "sc_fed06a79cdd8",
+    "sc_ff1a9da66617",
+    "sc_ffc96b64c0b2",
+    "sl_049422622dec",
+    "sl_05af4df11be8",
+    "sl_085983a57c74",
+    "sl_0a6f0aa1510a",
+    "sl_0af965d0780b",
+    "sl_0fdedf089490",
+    "sl_10111de17690",
+    "sl_10aaf14b6f6b",
+    "sl_1146686dcbf3",
+    "sl_115ec9d3fcef",
+    "sl_1187fce46e9b",
+    "sl_12349df9dd08",
+    "sl_145171cd74e3",
+    "sl_1b3b1e8ff4f2",
+    "sl_1d0612a8278a",
+    "sl_1e9b6e0a7510",
+    "sl_1ec3c5948fb0",
+    "sl_20c1648ec97a",
+    "sl_2143564319cc",
+    "sl_224dda9b4387",
+    "sl_2514f540f9e6",
+    "sl_27aa9648c1f1",
+    "sl_2ad4f46047a1",
+    "sl_2ae3667c1c5b",
+    "sl_2b23ed308d59",
+    "sl_2cbc5d4b7f7c",
+    "sl_2cca45ed4355",
+    "sl_2dafa83ab445",
+    "sl_2e1090fe89e3",
+    "sl_2f19134360f4",
+    "sl_3065151a2d8c",
+    "sl_306c6ed874cf",
+    "sl_34d57278b1c7",
+    "sl_34fda7f11742",
+    "sl_355f51ccd63a",
+    "sl_357138d7a536",
+    "sl_35c427acdaed",
+    "sl_361af1b3fd5f",
+    "sl_36c0a7ea4be7",
+    "sl_36d817e4e3db",
+    "sl_37da56b35c90",
+    "sl_38cb113d09bb",
+    "sl_393280ae50fd",
+    "sl_394074255489",
+    "sl_39b5fbd76b73",
+    "sl_3ad89d1de4cf",
+    "sl_3b117e713a71",
+    "sl_3b8c36238781",
+    "sl_3cd3ccf3e233",
+    "sl_3e6217fe48c7",
+    "sl_41f58c78c157",
+    "sl_43511a51145c",
+    "sl_44e365f145e2",
+    "sl_469fc50d1ae6",
+    "sl_491922253859",
+    "sl_49337db62827",
+    "sl_4b7ff6a204e6",
+    "sl_4cd21fa3611a",
+    "sl_4cd3ad93b145",
+    "sl_4dded9276acd",
+    "sl_4ec52476e688",
+    "sl_503ee15723be",
+    "sl_5225634db274",
+    "sl_52ee87d4ef1c",
+    "sl_5354d79bea24",
+    "sl_539acd57970b",
+    "sl_541495a04d7a",
+    "sl_580c0412f0ec",
+    "sl_5844d866d13b",
+    "sl_58a82cd0d5ad",
+    "sl_59dc94f4c765",
+    "sl_5d98d5aac83e",
+    "sl_5ee87c6eedb5",
+    "sl_5f817562f0f0",
+    "sl_624944948e0a",
+    "sl_63a979958437",
+    "sl_63ee5a385962",
+    "sl_652d9ee124c4",
+    "sl_6601d3651d07",
+    "sl_6a0d12f80218",
+    "sl_6bd90235645a",
+    "sl_6e65296ee2fd",
+    "sl_6fbb798372a4",
+    "sl_70220fb3c4df",
+    "sl_705e2bbf7015",
+    "sl_71549c268f81",
+    "sl_7180856265e9",
+    "sl_7481443b5f7b",
+    "sl_75856fc5be8e",
+    "sl_765b5962b85c",
+    "sl_76be68bbb77a",
+    "sl_76f550b3c493",
+    "sl_77c4c5be95be",
+    "sl_793f06854729",
+    "sl_7b0715b2c636",
+    "sl_7be1ede7ee61",
+    "sl_7c71d2096a5b",
+    "sl_7df21d0db22a",
+    "sl_7ebacd3bc73d",
+    "sl_7f58dd3d7ffa",
+    "sl_7f796e77764b",
+    "sl_8084daaf7622",
+    "sl_81f2037b4fe4",
+    "sl_82118b781c5f",
+    "sl_83ea8ea53a34",
+    "sl_86d535da7608",
+    "sl_8760fa79e93d",
+    "sl_8a3f17689e07",
+    "sl_8a6276aa2ed1",
+    "sl_8c13c1f3c9c8",
+    "sl_8da9674b8f04",
+    "sl_8e448570882e",
+    "sl_8e89980b07af",
+    "sl_8ff7d93379c0",
+    "sl_90974118cabd",
+    "sl_90e1d7d79a74",
+    "sl_92b8608e17da",
+    "sl_9302d6ed04fc",
+    "sl_93c8defb9fdc",
+    "sl_9580168f4530",
+    "sl_9763aaf80bb8",
+    "sl_98bcd1638ae9",
+    "sl_9b51f180c672",
+    "sl_a03a49110222",
+    "sl_a18c12d9b9e9",
+    "sl_a2839bf5f456",
+    "sl_a4d32f6a3a1b",
+    "sl_a60d0ea91971",
+    "sl_a83005717399",
+    "sl_a83e7c7a2f4c",
+    "sl_aa2c167d1e3d",
+    "sl_aafefbb0563a",
+    "sl_b1a8c69d92d2",
+    "sl_b1f96028be92",
+    "sl_b1ff634cb166",
+    "sl_b40b760847f5",
+    "sl_b42245d6127b",
+    "sl_b5c01eeeca90",
+    "sl_b759a86b19e9",
+    "sl_b8a90cd55095",
+    "sl_b9c927b05c41",
+    "sl_bd59e4fcb771",
+    "sl_bf0d913b4ad7",
+    "sl_bfd0cc406fb6",
+    "sl_c0f9e6b0f497",
+    "sl_c2d7a4d10ccf",
+    "sl_c4caa85f5a9f",
+    "sl_c636250d831f",
+    "sl_cb5d6862cccc",
+    "sl_cbd5a61a6005",
+    "sl_cbdfb50e1e41",
+    "sl_ccd7122e0afb",
+    "sl_cd7a95e8a1bd",
+    "sl_cda6f77f57f9",
+    "sl_ce3f866dbcbd",
+    "sl_cf0ddf1ed97e",
+    "sl_cf1995641146",
+    "sl_cf325b210a91",
+    "sl_cf497bc5bca6",
+    "sl_d4a0e43d51e0",
+    "sl_d5aebfe87da2",
+    "sl_d5f8d69c165b",
+    "sl_d788ee4286af",
+    "sl_d909267b3a2c",
+    "sl_dab51bc50a98",
+    "sl_dac25dcae75e",
+    "sl_db9259b6f48e",
+    "sl_e07253175ddf",
+    "sl_e20a556e6d37",
+    "sl_e814ef9e077f",
+    "sl_e844be938dc9",
+    "sl_ea7c62e0be5c",
+    "sl_eac3a950a61a",
+    "sl_eaf906f2f430",
+    "sl_eb1c2a39bfc1",
+    "sl_ebc84bc81bf0",
+    "sl_edb2bebf5cb1",
+    "sl_eee38dbb77df",
+    "sl_ef8d820f4bb6",
+    "sl_f173ec81e4c7",
+    "sl_f1e826808ac8",
+    "sl_f42d92c6d600",
+    "sl_f9b851d104c9",
+    "sl_fb6057aaf5d0",
+    "sl_fd75ae670f32",
+    "sl_fe6fad508afe",
+    "sl_fff36ce6cb7d"
+  ],
+  "workflow": "incremental_german_source_import",
+  "source_repository": "USKA-FOS/50ohm-contents-ch",
+  "source_ref": "review/de/main",
+  "unchanged_entries_omitted": true
+}
