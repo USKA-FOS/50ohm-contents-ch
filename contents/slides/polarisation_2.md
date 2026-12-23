@@ -6,7 +6,7 @@
 * Die Polarisationsrichtung kann nicht immer an der Bauform der Antenne erkannt werden
 
 <note>
-* Beispielsweise Magloop oder Delta-Loop
+* Beispielsweise Delta-Loop
 </note>
 
 ---
