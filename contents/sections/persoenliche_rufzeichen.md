@@ -41,6 +41,10 @@ Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateur
 </law>
 
 ---
+<law>
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.1.1: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+</law>
+
 
 Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
 Inhaber eines NOVICE-Rufzeichens (HB3) müssen zuerst auf dieses verzichten, bevor sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
