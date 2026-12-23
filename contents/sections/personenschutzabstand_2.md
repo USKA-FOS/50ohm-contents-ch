@@ -19,6 +19,11 @@ $P_\mathrm{ERP} = \qty{6}{\watt} \cdot 10 \cdot 2 = \qty{120}{\watt}$
 </indepth>
 
 [question:EK104]
+
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung
+über den Schutz vor nichtionisierender Strahlung, Art. 13](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13) 
+</law>
   
 In der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) der USKA ist beschrieben, wie der Sicherheitsabstand ermittelt wird. Die Immissionsgrenzwerte müssen überall eingehalten sein, wo sich Menschen aufhalten können (NISV Art. 13).
 
