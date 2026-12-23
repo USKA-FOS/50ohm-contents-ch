@@ -59,4 +59,4 @@ Hier ist die magnetische Feldkomponente parallel zur Erdoberfläche. Die elektri
 
 ---
 
-In den bisherigen Beispielen schwingt das elektrische Feld immer in derselben Ebene, entweder horizontal oder vertikal. Das nennt man *lineare Polarisation*.
+In den bisherigen Beispielen schwingt das elektrische Feld immer in derselben Ebene, entweder horizontal oder vertikal. Das nennt man *lineare Polarisation*. Die *zirkulare Polarisation* wird im Abschnitt [sec:polarisation_3] behandelt.
