@@ -6,7 +6,7 @@
 % Wir haben leider kein gesichertes Einverständnis der Personen... TODO neues bild.
 % Kommi zu Photo 57 ist von DARC. YPA könnte evtl ein passendes Foto liefern, wenn gewünscht. Mit 3 Generationen.
 
-Wie in [sec:ausbildungsfunk] erklärt, kann das Rufzeichen von Klubstationen zu Ausbildung benutzt werden, wenn eine *Sprecherlaubnis* vorliegt. Der Auszubildende darf damit Funkbetrieb unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) durchführen.
+Wie in [sec:ausbildungsfunk] erklärt, kann das Rufzeichen von Klubstationen zur Ausbildung benutzt werden, wenn eine *Sprecherlaubnis* vorliegt. Der Auszubildende darf damit Funkbetrieb unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) durchführen.
 % Leider aktuell nicht korrekt: "unter Aufsicht und im Berechtigungsumfang des Ausbilders durchführen"
 
 ---
