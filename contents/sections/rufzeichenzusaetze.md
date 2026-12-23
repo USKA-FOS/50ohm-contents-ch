@@ -6,7 +6,7 @@ Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
 </law>
 
 
-Wenn man von einem anderen Standort als dem normalen, dass heisst von zuhause aus funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze dürfen *nicht* verwendet werden. 
+Wenn man nicht von zuhause aus, sondern von einem anderen Standort funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze dürfen *nicht* verwendet werden. 
 
 
 | l: Zusatz | l: Gesprochen | X: Bedeutung |
@@ -25,10 +25,10 @@ Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann d
 
 
 | l: Schreibweise | X: Aussprache |
-| HB9ARK/p | Hotel Bravo Neun Alpha Romeo Oscar (Stroke) Portabel |
+| HB9ARK/p | Hotel Bravo Neun Alpha Romeo Kilo (Stroke) Portabel |
 | HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
-| HB9FRV/mm | Hotel Bravo Foxtrott Romeo Victor Kilo (Stroke) Maritim Mobil |
-| HB9ISQ/am | Hotel Bravo Zwei India Sierra Quebec (Stroke) Aeronautical Mobil |
+| HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritim Mobil |
+| HB9ISQ/am | Hotel Bravo Neun India Sierra Quebec (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
 
 Baut man seine Station irgendwo vorübergehend auf, beispielsweise bei einer Amateurfunkaktivität in der Natur, so kann dem Rufzeichen ein "/p" (Stroke Portabel) angefügt werden. Das Gleiche gilt auch, wenn man sich mit einem tragbaren Funkgerät bewegt. 
@@ -37,7 +37,7 @@ Baut man seine Station irgendwo vorübergehend auf, beispielsweise bei einer Ama
 [question:BD206]
 [question:BD207]
 
-Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m" für mobil verwendet werden. Das Gleiche gilt aber auch auch an Bord eines Schiffs, das auf einem Binnengewässer fährt.
+Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m" für mobil verwendet werden. Das Gleiche gilt aber auch an Bord eines Schiffs, das auf einem Binnengewässer fährt.
 
 [question:BD203]
 [question:BD204]
