@@ -25,7 +25,12 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 [table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
 </margin>
 
-
+<law>
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.1.1: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+Art 47f AEFV; 
+Art. 19 RR; Appendix 42 RR
+</law>
+%unverlinktes noch verlinken
 
 [question:BD105]
 [question:BD106]
@@ -41,9 +46,6 @@ Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateur
 </law>
 
 ---
-<law>
-BAKOM-Merkblatt Amateurfunk; Kapitel 1.1.1: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
-</law>
 
 
 Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
