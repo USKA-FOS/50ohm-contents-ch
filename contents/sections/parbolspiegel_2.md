@@ -1,5 +1,7 @@
 Im Brennpunkt vor dem Parabolspiegel, in dem die Wellen gebündelt werden, wird die sogenannte *Erregerantenne* (Feed) platziert. Da Parabolspiegel wie bereits erläutert vor allem für Mikrowellen eingesetzt werden, kommen als Erregerantennen vor allem Antennen zum Einsatz, die im Mikrowellenbereich geeignet sind. Neben Dipolen sind dies *Helixantennen*, die eine zirkulare Polarisation erzeugen, und auch *Hornstrahler*, die z. B. mit einem Hohlleiter gespeist werden können.
 
+Bei zirkularer Polarisation ist zu beachten, dass sich die Drehrichtung bei der Reflexion am Parabolspiegel umkehrt: Aus einer linkszirkular polarisierten Welle wird eine rechtszirkular polarisierte und umgekehrt. Soll die Antenne rechtszirkular abstrahlen, muss die Erregerantenne daher linkszirkular polarisiert sein. Dasselbe gilt beim Empfang.
+
 <margin>
 [picture:850:a_parabol:Parabolspiegel mit Erregerantenne]
 [picture:1105:a_hornstrahler:Hornstrahler]
