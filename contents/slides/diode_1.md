@@ -21,10 +21,12 @@
 ## Schwellenspannung
 
 <left>
-* Damit eine Diode in Durchlassrichtung leitet, muss eine bestimmte Spannung – die Schwellenspannung oder Durchlassspannung – überschritten werden
-* Je nach Basis des chemischen Elements ist die Schwellenspannung unterschiedlich hoch
+* Diode leitet erst ab einer bestimmten Spannung: Schwellenspannung (Durchlassspannung)
+* Höhe hängt vom Halbleitermaterial ab
 </left>
 <right>
+Typische Werte:
+
 * Germanium: $\qtyrange{0,2}{0,4}{\volt}$
 * Silizium: $\qtyrange{0,6}{0,8}{\volt}$
 * LED (Rot): $\qtyrange{1,6}{2,2}{\volt}$
@@ -136,7 +138,7 @@
 * Z-Dioden werden mit Vorwiderstand in Sperrrichtung betrieben
 </left>
 <right>
-[picture:549:e_z_diode_polung:Z-Diode korrekt in Sperrichtung eingesetzt]
+[picture:549:e_z_diode_polung:Z-Diode korrekt in Sperrrichtung eingesetzt]
 </right>
 
 ---
@@ -166,5 +168,5 @@
 
 <note>
 * Ströme am Vorwiderstand addieren sich
-* Kirchhoff'sche Regeln war noch nicht Thema
+* Kirchhoff'sche Regeln waren noch nicht Thema
 </note>

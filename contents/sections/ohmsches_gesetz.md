@@ -25,7 +25,7 @@ $\dfrac{U}{I} = \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{
 
 ---
 
-In der Fachsprache nennt man dies Proportionalität: $I$ ist proportional zu $U$. Die Einheiten mal außen vor gelassen, beträgt der sogenannte *Proportionalitätsfaktor* in unserem Beispiel 10000: Nimmt man den einen Wert mal 10000, dann erhält man den anderen Wert.
+In der Fachsprache nennt man dies Proportionalität: $U$ ist proportional zu $I$. Die Einheiten mal außen vor gelassen, beträgt der sogenannte *Proportionalitätsfaktor* in unserem Beispiel 10000: Nimmt man den einen Wert mal 10000, dann erhält man den anderen Wert.
 %Dieses Verhalten kann man sich auch wieder am Wasserkreislauf vorstellen: Wenn die Pumpe mit mehr Druck pumpt, wird auch mehr Wasser durch den Kreislauf fließen.
 
 <indepth>

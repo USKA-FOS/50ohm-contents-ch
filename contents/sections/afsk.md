@@ -6,6 +6,6 @@ Ein so erzeugtes AFSK-Signal kann genauso wie menschliche Sprache übertragen we
 *APRS* (Automatic Packet Reporting System) ist ein digitales Verfahren im Amateurfunk, mit dem Positions-, Status- und Kurznachrichten von Funkamateuren automatisch per Funk übertragen, weitergeleitet und häufig auch über das Internet dargestellt werden, vgl. [APRS.fi](https://50ohm.de/aprs). Auf $\qty{144,800}{\mega\hertz}$ nutzen Funkamateure AFSK mit FM-Funkgeräten für APRS-Aussendungen, die von Digipeatern weitergeleitet werden. 
 </indepth>
 
-AFSK erreicht meist nur geringe Datenübertragungsraten. Es können also nur wenige Daten pro Zeit übertragen werden. Dafür funktioniert es mit fast jedem Funkgerät. Mikrofon- und Lautsprecheranschluss genügen. Bei APRS auf $\qty{144,800}{\mega\hertz}$ verwendet man beispielsweise eine Datenübertragungsrate von $\qty{1200}{\bit\per\second}$.
+AFSK erreicht meist nur geringe Datenübertragungsraten. Es können also nur wenige Daten pro Zeiteinheit übertragen werden. Dafür funktioniert es mit fast jedem Funkgerät. Mikrofon- und Lautsprecheranschluss genügen. Bei APRS auf $\qty{144,800}{\mega\hertz}$ verwendet man beispielsweise eine Datenübertragungsrate von $\qty{1200}{\bit\per\second}$.
 
 [question:EE408]

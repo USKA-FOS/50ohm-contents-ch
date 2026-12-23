@@ -1,6 +1,6 @@
 ## Personenschutzgrenzwerte
 
-* Müssen ab einer EIRP von $\qty{10}{\watt}$ nachgewiesen werden
+* Müssen ab einer Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP nachgewiesen werden
 * Trotz kleiner Leistung kann es einen hohen Antennengewinn geben
 * Dann besteht eine Pflicht zur Nachweisführung
 
@@ -9,12 +9,10 @@
 ---
 ## Sicherheitsabstand
 
-* Bewertungsverfahren nach BEMFV (Verordnung über das Nachweisverfahren zur Begrenzung elektromagnetischer Felder)
-* Fernfeldberechnung ist für das Fernfeld möglich
-* Fernfeld bildet sich bei Dipolen in einem Abstand von etwa bei 4λ aus
+* Nachweis nach NISV (Verordnung über den Schutz vor nichtionisierender Strahlung)
+* Nachweis mit der Fernfeldberechnung (Näherungsformel) möglich
+* Näherungsformel gilt ab $d > \frac{\lambda}{2\pi}$ (strahlendes Nahfeld und Fernfeld)
 * Bei Berechnung mit der Fernfeldnäherung gilt der Sicherheitsabstand von jedem Punkt der Antenne
-
-% TODO: Erklärung für die folgende Frage ist nicht schlüssig
 
 ---
 [question:EK107]

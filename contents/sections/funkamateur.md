@@ -2,10 +2,6 @@ Nicht jeder darf sich Funkamateur nennen. Nach den Radio Regulations (RR) dürfe
 
 [question:VA104]
 
-Im § 2 Absatz 1 des Amateurfunkgesetzes ist genau beschrieben, wer sich in Deutschland als Funkamateur bezeichnen darf. Danach ist nur der Inhaber eines *Amateurfunkzeugnisses* oder einer *harmonisierten Amateurfunk-Prüfungsbescheinigung* ein Funkamateur. Der Weg führt in beiden Fällen nur über das Bestehen einer Prüfung.
+Wer in der Schweiz am Amateurfunkdienst teilnehmen darf, regelt Art. 44 der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Vorausgesetzt werden ein *Fähigkeitszeugnis für den Amateurfunk* (HB9) oder ein *Einsteigerausweis für Funkamateurinnen und Funkamateure* (HB3) sowie ein vom BAKOM zugeteiltes Rufzeichen. Der Weg führt in beiden Fällen nur über das Bestehen einer Prüfung.
 
-Das ist aber nicht alles. Ein Funkamateur darf sich mit dem Amateurfunkdienst nur aus persönlicher Neigung und nicht aus gewerblich-wirtschaftlichem Interesse befassen. Dazu ein Beispiel: Funkamateure, die gemeinsam bei einem Handwerksbetrieb arbeiten, dürfen Ihre Arbeit nicht über das örtliche Amateurfunkrelais koordinieren.
-
-[question:VC105]
-
-[question:VC113]
+Das ist aber nicht alles. Ein Funkamateur befasst sich mit dem Amateurfunk nur aus persönlichem Interesse und nicht aus geschäftlichen Gründen. Rechtsgeschäftliche Mitteilungen sind nach Art. 47 VNF nicht zulässig (siehe [sec:gewerblich]). Dazu ein Beispiel: Funkamateure, die gemeinsam bei einem Handwerksbetrieb arbeiten, dürfen ihre Arbeit nicht über das örtliche Amateurfunkrelais koordinieren.

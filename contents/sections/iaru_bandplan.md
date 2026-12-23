@@ -3,7 +3,10 @@ Die nationalen Amateurfunkverbände haben sich in der "International Amateur Rad
 <margin>
 Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
 
-[Jetzt Mitglied bei der USKA werden!](https://uska.ch/die-uska/administration/uska-mitglied-werden/)
+[Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+
+[Grosse Auswahl an Bandplänen auf der USKA Webseite](https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/bandplaene/bandplan/)
+
 </margin>
 
 [question:BC201]
@@ -12,6 +15,6 @@ Eines ist auf fast allen Bändern übrigens gleich geregelt. Bis auf wenige Ausn
 
 [question:BC204]
 
-Der nächste Abschnitt gehen auf die Bandpläne vom $\qty{2}{\meter}$- und $\qty{70}{\centi\meter}$-Bänder ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
+Der Abschnitt [sec:iaru_bandplan_2m] geht auf die Besonderheiten dieser zwei Bänder ein. Das ist allerdings nicht Prüfungsstoff, aber für den Funkbetrieb wichtiges Wissen.
 
 In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne geprüft, welches auf [sec:iaru_bandplan_70cm] beschrieben wird.

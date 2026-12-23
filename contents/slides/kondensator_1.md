@@ -1,3 +1,7 @@
+%ARK: Grundhelvetisierung durchgeführt
+%ARK: Reihenfolge der Fragen teilweise anders als auf der Webseite. Kann ja auch erwünscht sein.
+%ARK: Die Frage ED216 kommt nur auf der Webseite vor. 
+
 ## Kapazität
 
 * Wichtigste Eigenschaft des Kondensators: Ladung speichern
@@ -26,13 +30,13 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * $\rightarrow$ Kapazität ist größer bei größerer Fläche, kleinem Abstand oder anderem Dielektrikum
 </left>
 <right>
-* $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$: elektrische Feldkonstante
+* $\varepsilon_0 = \qty{0,885e-11}{\ampere\second\per\volt\meter}$: elektrische Feldkonstante
 * $\varepsilon_r$: relative Dielektrizitätszahl, abhängig vom Dielektrikum (ohne Einheit)
 * $A$: Fläche der Kondensatorplatten
 * $d$: Abstand der Platten
 </right>
 <note>
-* Nur das Verständnis ist wichtig, Berechnung ist Klasse A Stoff
+* Nur das Verständnis ist wichtig, Berechnung ist HB9 Stoff
 </note>
 
 ---

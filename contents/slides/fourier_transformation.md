@@ -6,23 +6,23 @@
 
 ---
 
-### Zerlegung von Signalen
+## Zerlegung von Signalen
 
-* Jedes Signal lässt sich als Überlagerung von Sinusschwingungen darstellen  
-* Jede Sinusschwingung hat eine bestimmte Amplitude und Phase  
+* Jedes periodische Signal lässt sich als Überlagerung von Sinusschwingungen darstellen  
+* Jede Sinusschwingung hat eine bestimmte Frequenz, Amplitude und Phase  
 * Dieses Prinzip ermöglicht es, komplexe Signale in ihre Bestandteile zu zerlegen
 
 ---
 
-### Fourier-Transformation
+## Fourier-Transformation
 
 * Mathematisch komplexes Verfahren, das ein zeitliches Signal analysiert  
-* Zeigt an, welche Sinus-Schwingungen (Frequenzen) im Signal enthalten sind  
+* Zeigt an, welche Sinusschwingungen (Frequenzen) im Signal enthalten sind  
 * Das Ergebnis wird als Frequenzspektrum dargestellt (X-Achse: Frequenz, Y-Achse: Amplitude/Leistung)
 
 ---
 
-### Fast Fourier Transformation (FFT)
+## Fast-Fourier-Transformation (FFT)
 
 * Effiziente Berechnung der diskreten Fourier-Transformation (DFT)  
 * Reduziert den Rechenaufwand erheblich  

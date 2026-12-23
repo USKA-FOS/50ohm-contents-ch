@@ -1,6 +1,9 @@
-* Einsatz: Kurzwelle bis zum 2 m-Band
+--- style="font-size: 0.7em;"
+## PL-Steckverbinder
+
+* Einsatz: Kurzwelle bis zum $\qty{2}{\meter}$-Band
 * Schraubverbindung
-* Wird verwirrenderweise auch als *UHF-Steckverbinder* bezeichnet, obwohl er für UHF und darüber eigentlich gar nicht geeignet ist!
+* Auch *UHF-Steckverbinder* genannt – für UHF und darüber aber eigentlich nicht geeignet
 
 <left>
 [photo:69:n_koaxsteckverbinder_pl_stecker:PL-Stecker]
@@ -8,6 +11,7 @@
 <right>
 [photo:70:n_koaxsteckverbinder_pl_einbaubuchse:PL-Einbaubuchse]
 </right>
+
 <note>
 "Geschirmter Bananenstecker"
 </note>

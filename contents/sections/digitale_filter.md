@@ -19,3 +19,8 @@ Das Filter glättet somit schnelle Änderungen, also hohe Frequenzanteile des Ei
 
 Das Filter führt eine sogenannte Faltungsoperation aus, diese ist übrigens auch die Grundlage vieler neuronaler Netze welche die Künstliche Intelligenz antreiben.
 </indepth>
+
+<indepth>
+Definition des *FPGA*: Siehe Vertiefung im
+Abschnitt [sec:sende_empfangsketten].
+</indepth>

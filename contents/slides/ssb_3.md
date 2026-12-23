@@ -34,7 +34,7 @@
 
 * Zur Beurteilung der Qualität und Linearität eines SSB-Senders
 * NF-Signal aus zwei Sinus-Frequenzen
-* Dürfen in keinem ganzzahligen Verhältnis zueinander stehen
+* Keine ganzzahligen Vielfachen voneinander
 * Meistens $\qty{700}{\hertz}$ und $\qty{1200}{\hertz}$
 * Ergibt eine sogenannte "HF-Schwebung" bei $\qty{500}{\hertz}$
 * Messung der Hüllkurvenleistung (PEP) möglich

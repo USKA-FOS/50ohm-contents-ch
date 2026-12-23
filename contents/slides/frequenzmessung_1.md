@@ -1,15 +1,20 @@
+--- style="font-size: 0.8em;"
+## Abgleich
+
 <left>
 * Abgleich von Funkgeräten
-* Nach Reparatur oder durch Veränderungen durch Alterung
+* Nach Reparatur oder bei Veränderungen durch Alterung
 * *Frequenzzähler* zur Messung von Oszillatorfrequenzen
 </left>
 <right>
-[photo:189:e_frequenzzaehler2:Multimeter, das im Frequenzmessbereich $\qty{455}{\kilo\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.]
+[photo:189:e_frequenzzaehler2:Multimeter im Frequenzmessbereich]
 </right>
 
 ---
 [question:EI501]
 ---
+## Anzeige
+
 <left>
 * Anzeige der Frequenz
 * Bei älteren Geräten steht hinten ein $10^x$-Multiplikator
@@ -19,10 +24,11 @@
 </right>
 <note>
 * $\qty{455}{\kilo\hertz}$ ist häufig eine Zwischenfrequenz von Überlagerungsempfängern
-* Die wird gemessen, wenn der Empfänger auf ein starkes Signal abgestimmt ist
+* Sie wird gemessen, wenn der Empfänger auf ein starkes Signal abgestimmt ist
 </note>
 
 ---
+## Stellenwert der Ziffern
 
 <left>
 * Abgleichanleitung verlangt oft Einstellung bis auf eine bestimmte Abweichung

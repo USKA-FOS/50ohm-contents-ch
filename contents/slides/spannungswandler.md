@@ -1,5 +1,5 @@
 <left>
-[photo:299:StepUpDownWandler: Abwärts- (Buck) Aufwärts- (Boost) Wandler]
+[photo:299:StepUpDownWandler: Abwärts- und Aufwärtswandler (Buck-Boost)]
 </left>
 <right>
 * Wandelt Gleichspannungen um $\rightarrow$ DC/DC-Wandler
@@ -7,7 +7,7 @@
 * z.B. von $\qty{12}{\volt}$ auf $\qty{19}{\volt}\rightarrow$ Step-UP (Hochsetzsteller)
 </right>
 <note>
-Der Buck-Boost Converter im Bild kann von 0,5V bis 25V am Ausgang eingestellt werden. Die maximale Leistung beträgt 25W.
+Der Buck-Boost-Converter im Bild kann von 0,5 V bis 25 V am Ausgang eingestellt werden. Die maximale Leistung beträgt 25 W.
 </note>
 ---
 ### Wirkungsgrad
@@ -35,6 +35,7 @@ $\begin{split} \eta &= \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\math
 ---
 [question:AB214]
 ---
+#### Lösungsweg
 * gegeben: $U_{\mathrm{in}} = \qty{5}{\volt}$
 * gegeben: $U_{\mathrm{out}} = \qty{12}{\volt}$
 * gegeben: $I_{\mathrm{in}} = \qty{3}{\ampere}$

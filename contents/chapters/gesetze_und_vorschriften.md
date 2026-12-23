@@ -1,0 +1,1 @@
+Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen kennen, die im bisherigen Kursverlauf noch nicht behandelt wurden.

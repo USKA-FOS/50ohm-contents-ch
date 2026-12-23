@@ -1,6 +1,8 @@
+## Funktion
+
 * Automatischer Sendebetrieb durch Sprechen statt PTT
 * *voice-operated exchange* (*VOX*)
-* Beim Sprechen schaltet Transceiver auf Sendung
+* Beim Sprechen schaltet der Transceiver auf Sendung
 * Bei Stille endet der Sendebetrieb nach kurzer Verzögerung
 
 <note>

@@ -1,6 +1,6 @@
 ## Stromkreis
 
-* Beim Anschluss eines elektrischen Verbrauchers an die Pole einer Spannungsquelle, fangen die Ladungen an sich zu bewegen
+* Beim Anschluss eines elektrischen Verbrauchers an die Pole einer Spannungsquelle fangen die Ladungen an sich zu bewegen
 * Das ist ein *geschlossener Stromkreis*
 * Je nach Spannung und Verbraucher fließt mehr oder weniger Strom
 * Die *elektrische Stromstärke* wird in Ampere ($\unit{\ampere}$) gemessen

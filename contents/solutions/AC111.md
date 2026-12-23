@@ -2,4 +2,4 @@ Gegeben ist ein Kondensator, an dem ein sinusförmiges Wechselstromsignal anlieg
 
 Die Energie wird nur periodisch im elektrischen Feld des Kondensators gespeichert und anschließend wieder an die Quelle zurückgegeben. Der Mittelwert der Leistung über eine ganze Periode ist daher null.
 
-Da ein realer Kondensator immer parasitäre Verluste (z.B. in form von Widerständen) aufweist, wird eine kleine Wirkleistung aufgenommen. Die aufgenommene Wirkleistung beträgt also näherungsweise $P = \qty{0}{\watt}$
+Da ein realer Kondensator immer parasitäre Verluste (z.B. in Form von Widerständen) aufweist, wird eine kleine Wirkleistung aufgenommen. Die aufgenommene Wirkleistung beträgt also näherungsweise $P = \qty{0}{\watt}$

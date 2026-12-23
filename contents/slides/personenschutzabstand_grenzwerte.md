@@ -1,4 +1,4 @@
-* Der menschliche Körper kann [hochfrequente Strahlung absorbieren](https://50ohm.de/bfs)
+* Der menschliche Körper kann [hochfrequente Strahlung absorbieren](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte)
 * Die Strahlung wird dabei in Wärme umgewandelt
 * Thermoregulation des Körpers schafft begrenzt einen Ausgleich
 
@@ -24,39 +24,45 @@ Eindringtiefe der Strahlung:
 
 ## Zeitbezug
 
-* In der "26. Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes" wird ein zeitlicher Bezug zur Einhaltung der Feldstärke-Grenzwerte hinzugefügt
-* Es muss nach drei Fällen für Grenzwerte unterschieden werden
-
----
-### Momentaner Spitzenwert
-* Maximaler momentaner Spitzenwert
-* Elektrische Feldstärke in $\unit{\kilo\volt\per\meter}$
-* Grenzwerte sind bis $\qty{10}{\mega\hertz}$ frequenzabhängig
-* z.B. $\qty{0,083}{\kilo\volt\per\meter}$ bei $\qty{3,5}{\mega\hertz}$
+* Die NISV (Anhang 2) legt fest, mit welchem zeitlichen Bezug die Immissionsgrenzwerte eingehalten werden müssen
+* Es wird zwischen zwei Fällen unterschieden: 6-Minuten-Mittelwert und gepulste Felder
 
 ---
 ### 6-Minuten-Intervalle
 * Da nicht ständig gesendet wird, Verwendung des quadratischen Mittels der Feldstärke ($\unit{\volt\per\meter}$) über 6 Minuten
 * Grenzwerte sind frequenzabhängig
 * z.B. $\qty{28}{\volt\per\meter}$ bei $\qty{14}{\mega\hertz}$
-* Berechnung erfolgt mit Näherungsformel (im nächsten Abschnitt)
+* Berechnung erfolgt mit Näherungsformel (in einem der folgenden Abschnitte)
 
 ---
 ### Gepulste Felder
 * Schnelles Ein- und Ausschalten
-* Als Faktor für den momentanen Spitzenwert oder das 6-Minuten-Intervall
+* Zusätzlicher Grenzwert für den Effektivwert während der Pulsdauer
 * Grenzwerte sind frequenzabhängig
-* z.B. 32-fache des 6-Minuten-Intervalls bei $\qty{14}{\mega\hertz}$
+* z.B. $\qty{900}{\volt\per\meter}$ bei $\qty{14}{\mega\hertz}$ (etwa das 32-Fache von $\qty{28}{\volt\per\meter}$)
 
 ---
 
-[question:EK102]
+[question:EK109]
 
 ---
-## Körperhilfen
-* Aktive Körperhilfen (z.B. Herzschrittmacher) dürfen nicht in elektrische Felder gebracht werden, deren Stärke die Grenzwerte der aktiven Körperhilfe überschreiten
-* Der Grenzwert ist hier immer der maximale Momentanwert
+## NIS-Immissionsberechnung
+* Nötig ab einer Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP
+* Gilt auch für vorübergehend aufgebaute Antennen
+* Anlagegrenzwert zusätzlich erst bei mehr als 800 Stunden Sendezeit pro Jahr
 
 ---
 
-[question:EK103]
+[question:VT001]
+
+---
+
+[question:VT002]
+
+---
+
+[question:VT004]
+
+---
+
+[question:VT005]

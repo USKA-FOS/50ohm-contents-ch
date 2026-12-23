@@ -1,18 +1,18 @@
-Im vorherigen Kapitel haben wir die Kollektorschaltung eines bipolaren Transistors kennengelernt. In diesem Kapitel betrachten wir die *Emitterschaltung*.
+Im vorherigen Abschnitt haben wir die  [sec:kollektorschaltung] eines bipolaren Transistors kennengelernt. In diesem Abschnitt betrachten wir die *Emitterschaltung*.
 
 <margin>
-[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)]
+[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnungen Basis (B), Kollektor (C) und Emitter (E)]
 
-Fassen wir kurz die Eigenschaften der Kollektor und Emitterschaltung in folgender Tabelle zuammen: 
+Fassen wir kurz die Eigenschaften der Kollektor- und Emitterschaltung in folgender Tabelle zusammen: 
 
 | l: Eigenschaft | X: Emitterschaltung | X: Kollektorschaltung |
 | Phasenverschiebung | $\qty{180}{\degree}$ | $\qty{0}{\degree}$ |
 | Spannungsverstärkung | $\num{100}\dots\num{300}$ | $\num{0,9}\dots\num{0,98}$ |
-| Eingangsimpedanz | hoch | hoch |
-| Ausgangsimpedanz | hoch | niedrig |
+| Eingangsimpedanz | mittel | hoch |
+| Ausgangsimpedanz | mittel bis hoch | niedrig |
 </margin>
 
-Wie wir im vorherigen Kapitel gelernt haben richtet sich die Bezeichnung der Grundschaltungen eines bipolaren Transistors nach dem Anschluss, der weder als Eingang noch als Ausgang der Schaltung dient und damit den gemeinsamen Bezugspunkt für den Eingangs- und den Ausgangskreis bildet. Bei der Emitterschaltung ist dies der Emitter. 
+Wie wir im vorherigen Abschnitt gelernt haben, richtet sich die Bezeichnung der Grundschaltungen eines bipolaren Transistors nach dem Anschluss, der weder als Eingang noch als Ausgang der Schaltung dient und damit den gemeinsamen Bezugspunkt für den Eingangs- und den Ausgangskreis bildet. Bei der Emitterschaltung ist dies der Emitter. 
 
 ---
 

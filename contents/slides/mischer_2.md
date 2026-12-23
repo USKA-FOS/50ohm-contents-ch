@@ -2,7 +2,7 @@
 
 <left>
 [picture:804:mischer_linear_vs_nichtlinear:Linearer Widerstand und nichtlineare Diode]
-Steuerkennlinien können linear oder nicht-linear sein
+Steuerkennlinien können linear oder nichtlinear sein
 </left>
 <right>
 * Im linearen Bereich finden keine Verzerrungen statt
@@ -10,8 +10,10 @@ Steuerkennlinien können linear oder nicht-linear sein
 </right>
 
 ---
-* Im nichtlinearen Bereich bewirkt die Steuerkennlinie die Verzerrung von einem Eingangssignal zu unterschiedlichen Änderungen am Ausgangssignal
-* Mathematischen Verhalten wie bei einer Multiplikation
+### Nichtlinearer Bereich
+
+* Im nichtlinearen Bereich wird das Eingangssignal durch die Steuerkennlinie verzerrt
+* Mathematisches Verhalten wie bei einer Multiplikation
 * Deshalb findet im nichtlinearen Bereich immer ein Mischprozess statt
 * Mischprodukte erzeugen immer zusätzliche Frequenzen im Ausgangssignal
 
@@ -27,8 +29,8 @@ Steuerkennlinien können linear oder nicht-linear sein
 * Am Ausgang eines Mischers soll nur das Mischprodukt erscheinen
 * Unerwünschte Mischprodukte und die Eingangssignale sollen maximal unterdrückt werden
 * 4 Dioden in Ringschaltung
-* Oszillator an $U_2$ schaltet immer zwei Dioden aktiv
-* In dieser Zeit kann eine gleichförmige Welle von $U_1$ zum Ausgang gelangen
+* Oszillator an $U_2$ schaltet immer zwei Dioden leitend
+* $U_1$ gelangt abwechselnd direkt und umgepolt zum Ausgang (Polwender)
 </right>
 <note>
 Nicht mit der Brückenschaltung verwechseln! 

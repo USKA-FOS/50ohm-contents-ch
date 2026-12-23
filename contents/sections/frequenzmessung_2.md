@@ -28,13 +28,13 @@ Eine Frequenz kann auch mit einem Oszilloskop bestimmt werden. Für genaue Frequ
 
 ---
 
-Einfache Frequenzzähler arbeiten häufig mit einer sogenannten *Torzeit*. Während dieser Zeit zählt das Gerät die Perioden beziehungsweise Flanken oder Nulldurchgänge des Eingangssignals. Aus der Anzahl der gezählten Schwingungen und der bekannten Torzeit wird anschließend die Frequenz berechnet. Beispiel: Bei einer Torzeit von einer Sekunde ist die Frequenzbestimmung besonders einfach: Werden beispielsweise $\num{1000}$ Perioden gezählt, beträgt die gemessene Frequenz $\qty{1000}{\hertz}$.
+Einfache Frequenzzähler arbeiten häufig mit einer sogenannten *Torzeit*. Während dieser Zeit zählt das Gerät die Perioden beziehungsweise Flanken oder Nulldurchgänge des Eingangssignals. Aus der Anzahl der gezählten Schwingungen und der bekannten Torzeit wird anschließend die Frequenz berechnet. Bei einer Torzeit von einer Sekunde ist die Frequenzbestimmung besonders einfach: Werden beispielsweise $\num{1000}$ Perioden gezählt, beträgt die gemessene Frequenz $\qty{1000}{\hertz}$.
 
 <margin>
 [picture:1126:a_frequenzmessung_torzeit:Zählung eines Signals mit einer Frequenz von $\qty{1,1}{\kilo\hertz}$ bei sehr kleinen Torzeiten]
 </margin>
 
-Die *Frequenzauflösung* $\Delta f$ gibt an, wie klein der Frequenzunterschied zwischen zwei Messwerten sein kann, den der Frequenzzähler noch unterscheiden beziehungsweise anzeigen kann. Bei einem einfachen direkt zählenden Frequenzzähler wird die Frequenzauflösung durch die Torzeit $T_\mathrm{G}$ bestimmt:
+Die *Frequenzauflösung* $\Delta f$ gibt an, wie klein der Frequenzunterschied zwischen zwei Messwerten sein kann, den der Frequenzzähler noch unterscheiden beziehungsweise anzeigen kann. Bei einem einfachen, direkt zählenden Frequenzzähler wird die Frequenzauflösung durch die Torzeit $T_\mathrm{G}$ bestimmt:
 
 $\Delta f = \frac{1}{T_\mathrm{G}}$
 

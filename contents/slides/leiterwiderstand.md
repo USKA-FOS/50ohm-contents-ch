@@ -39,14 +39,14 @@ Damit lässt sich der ohmsche Widerstand eines Drahtes bei bekanntem Material, L
 ### Lösungsweg
 * gegeben: $l = \qty{1,8}{\meter}$
 * gegeben: $d = \qty{0,2}{\milli\meter}$
-* gegeben: $\rho = \qty{0,018}{\ohm\cdot\milli\meter\squared\per\meter}$
+* gegeben: $\rho = \qty{0,0178}{\ohm\cdot\milli\meter\squared\per\meter}$ (Tabellenwert Kupfer)
 * gesucht: $R$
 
 <fragment>
-$$A_{\textrm{Dr}} = \frac{d^2\cdot \pi}{4} = \frac{(\qty{0,2}{\milli\meter})^2 \cdot \pi}{4} = \frac{\pi}{100}\unit{\milli\meter\squared} = \qty{0,0314}{\milli\meter\squared}$$
+$$\small A_{\textrm{Dr}} = \frac{d^2\cdot \pi}{4} = \frac{(\qty{0,2}{\milli\meter})^2 \cdot \pi}{4} = \frac{\pi}{100}\unit{\milli\meter\squared} = \qty{0,0314}{\milli\meter\squared}$$
 </fragment>
 <fragment>
-$$R = \frac{\rho\cdot l}{A_{\textrm{Dr}}} = \frac{\qty{0,018}{\ohm\cdot\milli\meter\squared\per\meter} \cdot \qty{1,8}{\meter}}{\qty{0,0314}{\milli\meter\squared}} \approx \qty{1,02}{\ohm}$$
+$$R = \frac{\rho\cdot l}{A_{\textrm{Dr}}} = \frac{\qty{0,0178}{\ohm\cdot\milli\meter\squared\per\meter} \cdot \qty{1,8}{\meter}}{\qty{0,0314}{\milli\meter\squared}} \approx \qty{1,02}{\ohm}$$
 </fragment>
 ---
 [question:AB102]

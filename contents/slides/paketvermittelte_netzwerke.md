@@ -1,5 +1,5 @@
-* Das Hamnet, das Netzwerk nur für Funkamateure, basiert auf dem Internet-Protokoll (IP).
-* Deswegen kann man das Hamnet mit der gleichen Software, die auch für das Internet verwendet wird, nutzen.
+* Das HAMNET, das Netzwerk nur für Funkamateure, basiert auf dem Internet-Protokoll (IP).
+* Deswegen kann man das HAMNET mit der gleichen Software, die auch für das Internet verwendet wird, nutzen.
 * Im einfachsten Fall ist das ein Webbrowser.
 
 ---
@@ -26,17 +26,16 @@ Beispiele:
      
      *192.168.1*.252 (großer Netzanteil, kleiner Hostanteil)
      
-Dieses Prinzip kennt man vom Telefonnetz. Die großen Städte haben kürzere Vorwahlen als kleine Städte.
 
 ---
 
-[picture:699:netzmaske:IPv4-Adresse und Netzmaske in Dezimal- und Dualschreibweise]
+[picture:699:netzmaske:IPv4-Adresse und Netzmaske in Dezimal- und Binärschreibweise]
 
 * Eine Subnetzmaske gibt die Aufteilung einer IP-Adresse in Netz- und Hostanteil an, indem sie alle Bits des Netzanteils als 1 darstellt.
 
 ---
 
-* Es zwei Möglichkeiten dieses niederzuschreiben, Beispiel für einen Netzanteil von 24:
+* Es gibt zwei Möglichkeiten, dies zu schreiben, Beispiel für einen Netzanteil von 24:
 * 255.255.255.0, was binär 11111111.11111111.11111111.00000000 ist.
 * Die Schreibweise mit dem Schrägstrich, zum Beispiel 192.168.111.90/24
 
@@ -54,7 +53,7 @@ Die Zahl hinter dem Schrägstrich gibt die Anzahl der Einsen in der Subnetzmaske
 
 [picture:706:netzwerk:Ausschnitt aus einer Netzwerk-Infrastruktur]
 
-* Man erkennt sie daran, dass sich aus ihrer eigenen IP-Adresse und Subnetzmaske derselbe Netzanteil ergibt wie beim Partner.
+* Das erkennen sie daran, dass sich aus ihrer eigenen IP-Adresse und Subnetzmaske derselbe Netzanteil ergibt wie beim Partner.
 
 --- data-transition="none"
 

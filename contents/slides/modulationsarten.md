@@ -1,3 +1,5 @@
+### Elektrische Schwingung
+
 <left>
 [picture:790:n_schwingung:Schwingung]
 </left>

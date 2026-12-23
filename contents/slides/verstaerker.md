@@ -69,8 +69,9 @@
 
 * Die Stromzufuhr eines Senders sollte neben Stabilität auch einen guten Schutz gegen HF-Einstrahlung haben
 * Damit verhindert man das Einströmen von Hochfrequenz in das Stromnetz
+
 <note>
-* Mehr dazu im Abschnitt Unerwünschte Ausstrahlungen im Kapitel Sender
+* Mehr dazu im Abschnitt Unerwünschte Aussendungen im Kapitel Sender
 </note>
 
 ---

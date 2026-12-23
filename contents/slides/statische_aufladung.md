@@ -1,13 +1,14 @@
+## Statische Aufladung
+
 <left>
-* Unerwünschte Spannungen an Antennen durch statische Aufladungen
-* Bei ungeerdeten Drahtantennen
-* Z.B. durch Regen und Hagel
-* Führt zu Prasselstörungen beim Empfang
+* Unerwünschte Spannungen durch statische Aufladung
+* Vor allem bei ungeerdeten Drahtantennen
+* Z. B. durch Regen oder Hagel
+* Folge: Prasselstörungen beim Empfang
 </left>
 <right>
-* Abhilfe: Einbringen von Ableitwiderständen zwischen Leitern der Antennenzuführung und der Erdung der Amateurfunkstation
-* Hochohmig, z.B. $\qty{100}{\kilo\ohm}$
-* Dadurch wird die Funktion der Funkanlage nicht beeinträchtigt
+* Abhilfe: Ableitwiderstände zwischen Antennenleitern und Erdung der Amateurfunkstation
+* Hochohmig (z. B. $\qty{100}{\kilo\ohm}$), damit die Funktion der Antenne nicht beeinträchtigt wird
 </right>
 <note>
 * Die $\qty{100}{\kilo\ohm}$ stammen aus dem Rothammel
@@ -16,3 +17,13 @@
 [question:EK206]
 ---
 [question:EK207]
+---
+## Leitungen ins Haus
+
+* An der Hauseinführung Antennen- und Steuerleitungen mit Überspannungsschutz ausrüsten
+* Antennenleitungen nie durch feuer- oder explosionsgefährdete Räume führen
+
+---
+[question:EK213]
+---
+[question:EK215]

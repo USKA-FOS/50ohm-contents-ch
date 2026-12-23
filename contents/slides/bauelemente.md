@@ -1,5 +1,7 @@
+%ARK: Grundhelvetisierung durchgeführt
+
 * Drei weitere grundlegende Bauteile
-* Funktionsweise ist Stoff für Klasse E und A
+* Funktionsweise ist Stoff für HB3 und HB9
 * Für die Prüfung: Schaltzeichen erkennen
 
 ---
@@ -46,8 +48,6 @@
 [photo:208:n_bauelemente_transistor:Schaltzeichen und Bauformen von Transistoren]
 </right>
 <note>
-In Klasse N gibt es kein anderes Bauteil mit drei Anschlüssen
-</note>
 
 ---
 

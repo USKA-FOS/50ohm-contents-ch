@@ -1,14 +1,15 @@
 ## Potentialausgleich und Erdung
 
 * Durch *Potentialausgleich* wird eine gefährliche Berührungsspannung zwischen den Geräten vermieden
-* Mittels *Erdung* werden unerwünschte elektrische Ströme (z.B. bei Defekt) vom Gehäuse in die Erde abgeleitet
+* Mittels *Erdung* werden unerwünschte elektrische Ströme (z. B. bei Defekt) vom Gehäuse in die Erde abgeleitet
 
 ---
+## Anschluss der Geräte
 
 <left>
 * Metallgehäuse der Geräte mittels kurzer Leitungen zusammenführen
 * Mit Haupterdungsschiene des Gebäudes verbinden
-* VDE 0855-300 für Erdung von Funkanlagen
+* Ausführung nach den anerkannten Regeln der Technik
 </left>
 <right>
 [photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
@@ -17,7 +18,4 @@
 ---
 ## Achtung
 
-Der Anschluss von Potentialausgleich und Erdung sollte nur vorgenommen werden, wenn man genau weiß, was man tut. Im Zweifel sollte man sich von einem erfahreneren Funkamateur oder einer Elektrofachkraft helfen lassen.
-
----
-[question:VE604]
+Den Anschluss von Potentialausgleich und Erdung am besten einer Elektrofachperson überlassen. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!

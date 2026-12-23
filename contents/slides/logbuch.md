@@ -1,12 +1,17 @@
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
+
+## Logbuch
+
 * Mit einem Logbuch (auch *Stationstagebuch* genannt) hat man die Möglichkeit, seine Funkaktivitäten zu dokumentieren
 * Kann elektronisch oder handschriftlich geführt werden
-* Die Führung eines Logbuchs ist freiwillig
+* Die Führung eines Logbuchs ist grundsätzlich freiwillig, das BAKOM kann sie aber anordnen
 
 <note>
 * Für Conteste müssen oft Logbücher eingereicht werden
 </note>
 
----
+--- style="font-size: 0.8em;"
+## Inhalt eines Logbuchs
 
 Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung festgehalten:
 * Rufzeichen der Gegenstation
@@ -23,24 +28,22 @@ Folgende Daten werden üblicherweise in einem Logbuch für jede Funkverbindung f
 ---
 ## Verpflichtende Logbuchführung
 
-Es kann aber auch dazu kommen, dass man eine Aufforderung der Bundesnetzagentur erhält, die einen verpflichtet, ein Logbuch zu führen.
+Es kann aber auch dazu kommen, dass man eine Aufforderung vom BAKOM erhält, die einen verpflichtet, ein Logbuch zu führen.
 
 * Zur Untersuchung von Störungsursachen
 * Zur Klärung frequenztechnischer Fragen
 
 ---
-[question:VD109]
+[question:VN022]
 
 ---
-[question:VD108]
+[question:VN023]
 
 ---
 
-Jedes DARC-Mitglied kann ein elektronisches, webbasiertes Logbuch auf [log.darc.de](https://50ohm.de/log) nutzen (basierend auf Wavelog), inkl. Synchronisierung mit eQSL, LoTW, QRZ und DCL
+## Elektronische Logbücher
 
-<note>
-Hier DARC-Mitgliedschaft bewerben
-</note>
+Es gibt verschiedene elektronische, teils webbasierte Logbücher, z. B. Wavelog, mit Synchronisierung auf eQSL, LoTW und QRZ.
 
 ---
 ## Aufbewahrung des Logbuchs
@@ -63,6 +66,14 @@ Hier DARC-Mitgliedschaft bewerben
 * Zeiten in UTC (Universal Time Coordinated) führen
 * Uhrzeiten über unterschiedliche Zeitzonen müssen nicht umgerechnet werden
 * Keine Probleme mit Sommer-/Winterzeit
-* Berlin zu Mitteleuropäischer Zeit (MEZ): UTC+1
-* Berlin zu Mitteleuropäischer Sommerzeit (MESZ): UTC+2
+* Schweiz im Winter, Mitteleuropäische Zeit (MEZ): UTC+1
+* Schweiz im Sommer, Mitteleuropäische Sommerzeit (MESZ): UTC+2
 
+---
+[question:BG106]
+
+---
+[question:BG107]
+
+---
+[question:BG108]

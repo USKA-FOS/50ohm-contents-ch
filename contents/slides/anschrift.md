@@ -1,22 +1,13 @@
-### Anschrift und Änderung
+## Adresse und Adressänderung
 
-* Änderung beim Namen oder bei der Anschrift sind der BNetzA unverzüglich *nach* der Änderung mitzuteilen
-* So kann die BNetzA einen jederzeit per Post erreichen
-
----
-[question:VD113]
+* Änderungen beim Namen oder bei der Adresse dem BAKOM mitteilen (eGovernment Portal UVEK)
+* So kann das BAKOM einen jederzeit per Post erreichen
 
 ---
 
-* Ist man sich beim Namen eines deutschen Funkpartners unsicher, kann man auf der Internetseite der BNetzA nach dem Rufzeichen suchen
-* Dort werden Rufzeichen, Name und, sofern nicht widersprochen, die Anschrift angezeigt
-* Dieselben Informationen finden sich auch in der als PDF-Dokument herunterladbaren Rufzeichenliste
-
---- data-background-iframe="https://ans.bundesnetzagentur.de/Amateurfunk/Rufzeichen.aspx" data-background-interactive
+* Ist man sich beim Namen eines Funkpartners unsicher, kann man auf der Internetseite QRZ.COM nach dem Rufzeichen suchen
+* Dort tragen viele Funkamateure Name und Standort selbst ein
 
 <note>
 Einbettung der Webseite zur Rufzeichensuche
 </note>
-
----
-[question:VD114]

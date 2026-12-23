@@ -1,4 +1,4 @@
-Mit den Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und der sogenannten „Toten Zone“ haben wir uns bereits in den Prüfungsfragen im Kapitel [sec:ionosphaere] und [sec:tote_zone_1] beschäftigt. Hier werden diese Themen nun weiter vertieft und um zusätzliche Aspekte der Wellenausbreitung ergänzt.
+Mit den Grundlagen zur Ionosphäre, Sonnenfleckenaktivität und der sogenannten „Toten Zone“ haben wir uns bereits in den Prüfungsfragen in den Abschnitten [sec:ionosphaere] und [sec:tote_zone_1] beschäftigt. Hier werden diese Themen nun weiter vertieft und um zusätzliche Aspekte der Wellenausbreitung ergänzt.
 
 Die von der Sonne kommende Strahlung schlägt Elektronen aus den Sauerstoff- und Stickstoff-Atomen und -Molekülen der Hochatmosphäre (*Ionisation*). Diese freien Elektronen werden von Funkwellen geeigneter Frequenz zum Schwingen angeregt; das führt letztlich dazu, dass diese Wellen in Richtung Erdoberfläche gebrochen werden. Wie in Abbildung [ref:e_wellenausbreitung_refraktion] zu erkennen ist, erweckt die durch Refraktion – also Brechung – verursachte Richtungsänderung der Funkwellen den Eindruck, sie würden reflektiert.
 
@@ -37,7 +37,7 @@ Wenn nach Sonnenuntergang keine Strahlung von der Sonne mehr kommt, rekombiniere
 
 **E-Region**
 
-In $\num{90}$ bis $\qty{130}{\kilo\meter}$ Höhe schließt sich die *E-Region* an, welche wir schon in den Prüfungsfragen zur Klasse N kennen gelernt haben. Sie bricht unter normalen Umständen schräg einfallende Funkwellen bis etwa $\qty{10}{\mega\hertz}$, mit einem Sprung können dabei etwas mehr als $\qty{2000}{\kilo\meter}$ überbrückt werde. Auch die E-Region löst sich nach Sonnenuntergang binnen weniger Minuten auf.
+In $\num{90}$ bis $\qty{130}{\kilo\meter}$ Höhe schließt sich die *E-Region* an, welche wir schon in den Prüfungsfragen im Abschnitt [sec:ionosphaere] kennen gelernt haben. Sie bricht unter normalen Umständen schräg einfallende Funkwellen bis etwa $\qty{10}{\mega\hertz}$, mit einem Sprung können dabei etwas mehr als $\qty{2000}{\kilo\meter}$ überbrückt werde. Auch die E-Region löst sich nach Sonnenuntergang binnen weniger Minuten auf.
 
 In dieser Region findet sich in den gemäßigten Breiten vor allem in den Sommermonaten ein besonderes Phänomen, die *sporadische E-Schicht* (kurz *Es*). Sie besteht aus meist kleinräumigen, sehr stark ionosierten Bereichen und ist in der Lage, Funkwellen viel höherer Frequenz zu brechen, bis hinauf in das $\qty{2}{\meter}$-Band.
 
@@ -61,7 +61,7 @@ Nachdem die E-Region nachts nicht mehr vorhanden ist, verläuft dann der gesamte
 
 ---
 
-Zur Ionisation wird Strahlung im extremen Ultraviolett- sowie im Röntgenbereich benötigt. Die Intensität dieser Strahlung, die von der Sonne erzeugt wird, unterliegt mehreren Zyklen. Der bedeutendste davon — wie wir bereits in den Prüfungsfragen zur Klasse N gelernt haben — ist der etwa elfjährige Sonnenzyklus (vgl. Abbildung [ref:e_ionosphaere_sonnenflecken]). 
+Zur Ionisation wird Strahlung im extremen Ultraviolett- sowie im Röntgenbereich benötigt. Die Intensität dieser Strahlung, die von der Sonne erzeugt wird, unterliegt mehreren Zyklen. Der bedeutendste davon — wie wir bereits in den Prüfungsfragen im Abschnitt [sec:ionosphaere] gelernt haben — ist der etwa elfjährige Sonnenzyklus (vgl. Abbildung [ref:e_ionosphaere_sonnenflecken]). 
 
 <webmargin>
 [picture:729:e_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährigen Sonnenzyklus schwankt]
@@ -72,6 +72,5 @@ Zur Ionisation wird Strahlung im extremen Ultraviolett- sowie im Röntgenbereich
 Während des Aktivitätsmaximums erreicht die Sonnenaktivität ein besonders hohes Niveau und führt zu einer ausgeprägten Ionisation der F-Region. Deshalb können dann alle oberen Kurzwellenbänder und teilweise sogar das $\qty{6}{\meter}$-Band für DX-Verbindungen genutzt werden, währenddessen im Aktivitätsminimum die Frequenzbänder oberhalb des $\qty{20}{\meter}$-Bandes (z.B. $\qty{10}{\meter}$) meist nicht nutzbar sind.
 
 [question:EH205]
-Im Kapitel [sec:ionosphaere_3] werden wir noch mehr über die für unsere Kurzwellenausbreitung so wichtige Ionosphäre lernen.
+Im Abschnitt [sec:ionosphaere_3] werden wir noch mehr über die für unsere Kurzwellenausbreitung so wichtige Ionosphäre lernen.
 
-% Review abgeschlossen, passt so für mich. Vy 73 de Marc

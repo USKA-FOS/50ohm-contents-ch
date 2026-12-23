@@ -9,7 +9,7 @@ In der Abbildung [ref:a_brueckenlgeichrichter] ist ein solcher Brückengleichric
 </latexonly>
 
 <webonly>
-In dem nebenstehenden Applet ist ein solcher Brückengleichrichter dargestellt. Man kann bei dargestellter Polarität der Trafospannung $U_a$ bzw. $U_s$ den Laststrom in seinem Stromverlauf verfolgen und erkennen, dass der dieser stets in gleicher Richtung durch den Lastwiderstand $R$ fließt.
+In dem nebenstehenden Applet ist ein solcher Brückengleichrichter dargestellt. Man kann bei dargestellter Polarität der Trafospannung $U_e$ bzw. $U_s$ den Laststrom in seinem Stromverlauf verfolgen und erkennen, dass dieser stets in gleicher Richtung durch den Lastwiderstand $R$ fließt.
 
 <margin>
 [include:applet_gleichrichter_2]
@@ -18,14 +18,14 @@ In dem nebenstehenden Applet ist ein solcher Brückengleichrichter dargestellt. 
 
 <tip>
 [picture:67:a_brueckenlgeichrichter_2:Anordnung der Dioden im Brückengleichrichter]
-Beim Brückengleichrichter zeigen die Dioden mit ihren Kathoden zum Pluspol hin und die Anoden zum Minuspol. Man kann sich also merken: Die "Striche" der Dioden treffen sich am Plusausgang. Diese Anordnung darf nicht mit einem Diodenringmischer verwechselt werden, welchen wir noch später kennenlernen werden. 
+Beim Brückengleichrichter zeigen die Dioden mit ihren Kathoden zum Pluspol hin und die Anoden zum Minuspol. Man kann sich also merken: Die "Striche" der Dioden treffen sich am Plusausgang. Diese Anordnung darf nicht mit einem Diodenringmischer verwechselt werden, den wir später noch kennenlernen werden. 
 </tip>
 
 [question:AD305]
 
 ---
 
-Wenn man nach dem Brückengleichrichter einen Ladekondensator $C_L$ und ein LC-Siebglied (vgl. Abbildung [ref:a_netzteil_Ucs] verbaut, erreicht man damit eine kleinere Amplitude in der pulsierenden Ausgangsgleichspannung. Somit haben wir ein konventionelles Netzteil. 
+Wenn man nach dem Brückengleichrichter einen Ladekondensator $C_L$ und ein LC-Siebglied (vgl. Abbildung [ref:a_netzteil_Ucs]) verbaut, erreicht man damit eine kleinere Amplitude in der pulsierenden Ausgangsgleichspannung. Somit haben wir ein konventionelles Netzteil. 
 
 <margin>
 [picture:66:a_netzteil_Ucs:Gleichrichterschaltung mit Siebung]

@@ -1,4 +1,4 @@
-Zunächst betrachten wir den Eingangswiderstand der Schaltung. Dieser sollte im Amateurfunk genau $\qty{50}{\ohm}$ betragen. Den Teil der Rechnung kann man also eigentlich überspringen. Der Vollständigkeit halber zeigen wir trotzdem, dass sich hier ingesamt $\qty{50}{\ohm}$ ergeben 
+Zunächst betrachten wir den Eingangswiderstand der Schaltung. Dieser sollte im Amateurfunk genau $\qty{50}{\ohm}$ betragen. Den Teil der Rechnung kann man also eigentlich überspringen. Der Vollständigkeit halber zeigen wir trotzdem, dass sich hier insgesamt $\qty{50}{\ohm}$ ergeben.
 
 Der Spannungsteiler aus den beiden Widerständen mit jeweils $\qty{330}{\ohm}$ hat insgesamt:
 

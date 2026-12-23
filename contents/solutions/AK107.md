@@ -1,12 +1,12 @@
 ## Benötigte Formeln
 
-Zu nutzende Formeln aus den Hilfsmitteln der Bundesnetzagentur zur Berechnung des Sicherheitsabstands im Fernfeld:
+Zu nutzende Formeln aus der Formelsammlung des BAKOM zur Berechnung des Sicherheitsabstands im Fernfeld:
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$ 
 
-und zum Leistungszusammenhang EIRP und ERP:
+und zum Zusammenhang zwischen Senderleistung $P_\mathrm{S}$ und EIRP:
 
-$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 10^{\frac{g_d + 2{,}15 - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_d + 2{,}15 - a}{10}}$
 
 ## Umstellung der Formel
 
@@ -24,15 +24,15 @@ $P_\mathrm{EIRP} = \frac{(d \cdot E)^2}{\qty{30}{\ohm}}$
 4. Der Grenzwert für den Personenschutzabstand ist: $E = \qty{28}{\volt\per\meter}$
 
 
-## Lösungschritte
+## Lösungsschritte
 
 1. Berechnung von $P_\mathrm{EIRP}$:
 
 $P_\mathrm{EIRP} = \frac{(\qty{5}{\meter} \cdot \qty{28}{\volt\per\meter})^2}{\qty{30}{\ohm}} = \qty{653,33}{\watt}$
 
-2. Berechnung von $P_\mathrm{ERP}$:
+2. Berechnung der Senderleistung $P_\mathrm{S}$:
 
-$P_\mathrm{ERP} = \frac{P_\mathrm{EIRP}}{10^{\frac{g_d + 2{,}15 -a}{10}}} = \frac{\qty{653,33}{\watt}}{10^{\frac{6 + 2{,}15 -0}{10}}} = \frac{\qty{653,33}{\watt}}{6,531} \approx \qty{100}{\watt}$
+$P_\mathrm{S} = \frac{P_\mathrm{EIRP}}{10^{\frac{g_d + 2{,}15 -a}{10}}} = \frac{\qty{653,33}{\watt}}{10^{\frac{6 + 2{,}15 -0}{10}}} = \frac{\qty{653,33}{\watt}}{6,531} \approx \qty{100}{\watt}$
 
 ## Interpretation
 

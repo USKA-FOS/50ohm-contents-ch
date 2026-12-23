@@ -48,7 +48,7 @@
 
 <note>
 * Symbol ist das Schaltzeichen einer Diode als wichtigster Bestandteil vieler Demodulatoren
-* Wird später im Kurs behandelt
+* Wurde im Abschnitt *Diode I* behandelt
 </note>
 
 --- data-transition="none"

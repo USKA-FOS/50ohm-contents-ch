@@ -3,7 +3,7 @@ Die Wechselspannung in unserem Stromnetz *schwingt* 50 mal in der Sekunde hin un
 <unit>
 In der *Einheit Hertz* wird die Frequenz gemessen. Ein Hertz ist gleich einer Schwingung pro Sekunde. Die Einheit wurde nach dem deutschen Physiker Heinrich Rudolf Hertz benannt, der im Jahr 1886 als erster Mensch elektromagnetische Wellen erzeugen und nachweisen konnte.
   
-$$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$$
+$\qty{1}{\hertz} = \frac{1}{\unit{\second}}$
   
 </unit>
 
@@ -37,6 +37,8 @@ Der Begriff *Oszillator* [index:Oszillator] leitet sich vom lateinischen Wort os
 ---
 
 Beim Funkbetrieb müssen wir genau wissen, auf welcher Frequenz wir senden. Für die Messung der Sendefrequenz benutzt man deshalb einen Frequenzzähler [index:Frequenz:Frequenzzähler], wie er beispielsweise in Abbildung [ref:frequenz_frequenzzaehler] zu sehen ist. Beim Bauen und Abgleichen von Funkgeräten benutzt man Frequenzzähler, um zu messen, ob die Sendefrequenz mit der Anzeige am Gerät übereinstimmt.
+
+%Beim Bauen ... Stehen lassen trotz Bauverbot HB3?
 
 <margin>
 [photo:150:frequenz_frequenzzaehler:Frequenzzähler, der gerade $\qty{29,6}{\mega\hertz}$ misst und anzeigt]

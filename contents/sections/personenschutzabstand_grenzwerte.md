@@ -1,11 +1,13 @@
 % Frequenzabhängigkeit des Personenschutzabstands:
 
-Das [Bundesamt für Strahlenschutz](https://50ohm.de/bfs) informiert auf seiner Seite über die biologische Wirkungen von hochfrequenten Felder auf menschliche Körper.
+Das [Bundesamt für Umwelt (BAFU)](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte) informiert auf seiner Seite über die Grenzwerte zum Schutz vor nichtionisierender Strahlung. Zur biologischen Wirkung von hochfrequenten Feldern auf den menschlichen Körper gilt:
   
 * Hochfrequente elektromagnetische Felder werden vom Körper aufgenommen.
 * Die Stärke der Energieabsorption hängt von der Stärke und der Frequenz der elektromagnetischen Felder ab.
 * Eindeutig nachgewiesen sind Kraftwirkungen und eine Wärmewirkung der hochfrequenten Felder.
 * Die Wärmewirkung ist ausschlaggebend für mögliche gesundheitliche Wirkungen beim Menschen.
+
+% Entfernte deutsche Quelle: [Bundesamt für Strahlenschutz](https://50ohm.de/bfs)
 
 Wichtig für die Beantwortung der Frage ist hier Punkt 2, die Energieabsorption des menschlichen Körpers ist frequenzabhängig.
 
@@ -13,17 +15,15 @@ Wichtig für die Beantwortung der Frage ist hier Punkt 2, die Energieabsorption 
 
 % Zeitabhängigkeit des Personenschutzabstand:
 
-In der [Verordnung über elektromagnetische Felder (26. BImSchV)](https://50ohm.de/BImSchV) werden im Anhang 1 (Tabellen 1a und 1b) sowie im Anhang 3 die Grenzwerte beschrieben. Dabei wird zwischen drei Fällen unterschieden:
+In der [Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)](https://www.fedlex.admin.ch/eli/cc/2000/38/de) sind im Anhang 2 die Immissionsgrenzwerte festgelegt. Dabei gilt:
 
-* Momentaner Spitzenwert (in $\unit{\kilo\volt\per\meter}$ über $\unit{\hertz}$, vgl. Abbildung [ref:e_grenzwerte_max])
-* 6-Minuten-Intervalle (in $\unit{\volt\per\meter}$ über $\unit{\mega\hertz}$, vgl. Abbildung [ref:e_grenzwerte_avg])
-* Gepulste Felder (Wird aus den ersten beiden und frequenzabhängigen Faktoren berechnet, vgl. Abbildung [ref:e_grenzwerte_pulse])
+* Massgebend ist der Effektivwert der Feldstärke, gemittelt über 6 Minuten (in $\unit{\volt\per\meter}$ über $\unit{\mega\hertz}$, vgl. Abbildung [ref:e_grenzwerte_avg]).
+* Bei gepulsten Signalen gilt zusätzlich ein Grenzwert für den während der Pulsdauer gemittelten Effektivwert, z. B. $\qty{900}{\volt\per\meter}$ im Bereich $\qtyrange{10}{400}{\mega\hertz}$.
 
+% Entfernte deutsche Quelle: [Verordnung über elektromagnetische Felder (26. BImSchV)](https://50ohm.de/BImSchV) mit den Abbildungen 980 (Momentaner Spitzenwert) und 981 (Gepulste Felder)
 
 <margin>
-[picture:980:e_grenzwerte_max:Visualisierung der Grenzwerte der 26. BImSchV, Tabelle 1a, Momentaner Spitzenwert]
-[picture:979:e_grenzwerte_avg:Visualisierung der Grenzwerte der 26. BImSchV, Tabelle 1b, 6-Minuten-Intervalle]
-[picture:981:e_grenzwerte_pulse:Visualisierung der Grenzwerte der 26. BImSchV, Anhang 3, Gepulste Felder]
+[picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über 6 Minuten)]
 </margin>
 
 ---
@@ -34,19 +34,15 @@ Da nicht ständig gesendet wird, verwenden wir in der Regel den quadratischen Mi
 Die Grenzwerte müssen für die Prüfung nicht auswendig gelernt werden und werden in der Prüfung immer in der Frage genannt.
 </tip>
 
-[question:EK102]
 [question:EK109]
 
-Eine Ausnahme sind hierbei aktive Körperhilfen (z. B. Herzschrittmacher, Insulinpumpen, Cochlea-Implantate), da hier in bestimmten Fällen die maximalen Momentanwerte angenommen werden müssen.
-
-[question:EK103]
-
-
-
 ---
-Ab hier NISV Fragen die man sinnvoll platzieren und beschreiben muss.
+
+Wann muss ein Funkamateur die Einhaltung der NISV rechnerisch nachweisen? Massgebend ist die effektive Strahlungsleistung: Sendet eine Antenne mit mehr als $\qty{6}{\watt}$ ERP, ist eine NIS-Immissionsberechnung nötig. Das gilt auch für eine Antenne, die nur vorübergehend aufgebaut wird. Schon eine Station mit $\qty{100}{\watt}$ an einem Dipol liegt deutlich über dieser Grenze.
+
+Zusätzlich zu den Immissionsgrenzwerten muss an Orten mit empfindlicher Nutzung ein Anlagegrenzwert eingehalten werden, wenn eine Anlage mit mehr als $\qty{6}{\watt}$ ERP mehr als 800 Stunden pro Jahr sendet. Das ist im Amateurfunk nur selten der Fall (siehe Abschnitt [sec:effektive_strahlungsleistung_erp_1]).
+
 [question:VT001]
 [question:VT002]
 [question:VT004]
 [question:VT005]
-

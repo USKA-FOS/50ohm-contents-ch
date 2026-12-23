@@ -1,7 +1,9 @@
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, aber in anderer Reihenfolge.
+
 ## Höchste brauchbare Frequenz (MUF)
 
 <left>
-* Klasse E: Höchste Frequenz mit der eine Verbindung über die Raumwelle hergestellt werden kann
+* HB3: Höchste Frequenz mit der eine Verbindung über die Raumwelle hergestellt werden kann
 </left>
 <right>
 [picture:997:e_muf_luf2:Simulation der Sprungdistanzen für verschiedene Frequenzen und einer MUF bei ca. $\qty{7,5}{\mega\hertz}$ in einer Augustnacht 2024 bei einem Abstrahlwinkel von $\qty{45}{\degree}$]
@@ -12,7 +14,7 @@
 ## Höchste brauchbare Frequenz (MUF)
 
 <left>
-* Klasse A: Abhängig vom Abstrahlwinkel $\alpha$
+* HB9: Abhängig vom Abstrahlwinkel $\alpha$
 </left>
 <right>
 [picture:870:e_muf_winkel:Die Winkel zur Berechnung der MUF]
@@ -84,7 +86,7 @@ Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
 ### Lösungsweg
 <left>
 * gegeben: $\alpha = \qty{45}{\degree}$
-* gegeben: $f_c = 3MHz$
+* gegeben: $f_k = \qty{3}{\mega\hertz}$
 </left>
 <right>
 * gesucht: $\mathrm{MUF}$
@@ -93,7 +95,7 @@ Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
 
 <left>
 <fragment>
-$\begin{split} \text{MUF} & \approx \frac{f_c}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
+$\begin{split} \text{MUF} & \approx \frac{f_k}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
 </fragment>
 </left>
 <right>

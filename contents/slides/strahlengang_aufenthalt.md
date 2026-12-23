@@ -1,13 +1,17 @@
+## Mikrowellenantennen
+
 * Insbesondere im Mikrowellenbereich werden Parabol- oder Helixantennen verwendet
 * Hoher Antennengewinn
 * Aus wenig Eingangsleistung wird eine hohe Strahlungsleistung
 * $\qty{20}{\dB}$ sind üblich $\rightarrow\qty{1}{\watt}$ Sendeleistung werden $\qty{100}{\watt}$ Strahlungsleistung
 
 <note>
-* 20dB = Faktor 100
+* 20 dB = Faktor 100
 </note>
 
 ---
+## Gefahr im Strahlengang
+
 * Hohe elektromagnetische Felder in der Strahlungskeule
 * Gefahr für Körper, insbesondere Augen, Gehirn und Hoden
 * Kann zu Erkrankungen dieser Organe führen

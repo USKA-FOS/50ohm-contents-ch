@@ -1,4 +1,4 @@
-[photo:217:e_aurora:Aurora am Notfunk Ausbildungswochenende im Mai 2024]
+[photo:217:e_aurora:Aurora am Notfunk-Ausbildungswochenende im Mai 2024]
 
 ---
 * Aurora- oder Polarlichterscheinung in ca. $\qtyrange{90}{200}{\kilo\meter}$ Höhe
@@ -17,7 +17,7 @@
 
 ---
 
-Das Ende eines Aurora-CW-QSO zwischen GM4YXI und OK/DF7TR/P:
+Das Ende eines Aurora-CW-QSOs zwischen GM4YXI und OK/DF7TR/P:
 
 [include:applet_aurora]
 

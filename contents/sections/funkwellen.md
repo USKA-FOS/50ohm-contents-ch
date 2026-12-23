@@ -15,3 +15,5 @@ Man darf sich von der Darstellung der *Momentaufnahme* nicht verleiten lassen zu
 </attention>
 
 [question:NB402]
+
+%YPA: Hier wird von Feldstärke gesprochen. Aber irgendwie hat es null Zusammenhang und es wird nichts erklärt. Auch nicht ob und wo die Feldstärke dan noch weizter erklärt wird.

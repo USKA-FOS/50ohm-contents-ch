@@ -2,4 +2,4 @@ Ein PNP-Transistor besteht aus zwei p-dotierten Bereichen und einem n-dotierten 
 
 Dieser n-dotierte Bereich ist mit dem Basisanschluss verbunden.
 
-Es empfiehl sich z. B. den NPN-Transistor zu merken. Bei PNP ist dann alles umgekehrt.
+Es empfiehlt sich, z. B. den NPN-Transistor zu merken. Bei PNP ist dann alles umgekehrt.

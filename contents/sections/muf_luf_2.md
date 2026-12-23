@@ -1,4 +1,4 @@
-Die *MUF* (*maximum usable frequency*), also die höchste Frequenz, die die Ionosphäre für die Distanz zwischen Sender und Empfänger noch zurückbrechen kann, haben wir bereits in der Klasse E kennengelernt. Dort wurde deutlich, dass die MUF von der Dichte der freien Elektronen in der brechenden Region abhängt. In der Klasse A werden wir dieses Thema nun insbesondere mit Blick auf den Abstrahlwinkel noch genauer betrachten.
+Die *MUF* (*maximum usable frequency*), also die höchste Frequenz, die die Ionosphäre für die Distanz zwischen Sender und Empfänger noch zurückbrechen kann, haben wir bereits im HB3-Kurs im Abschnitt [sec:muf_luf_1] kennengelernt. Dort wurde deutlich, dass die MUF von der Dichte der freien Elektronen in der brechenden Region abhängt. Jetzt im HB9-Kurs werden wir dieses Thema insbesondere mit Blick auf den Abstrahlwinkel noch genauer betrachten.
 
 [question:AH206]
 [question:AH207]
@@ -8,6 +8,12 @@ Wie wir auch schon wissen, ist die Reichweite der Raumwellen vom Abstrahlwinkel 
 <margin>
 [picture:998:e_muf_winkel2:Sprungdistanz bei 7 MHz im Sommer 2024]
 </margin>
+
+%<wordorigin>
+%Die Abkürzung *FOT* kann man sich leicht so merken: *F*réquence *O*ptimale de *T*rafic oder "Frequency %Optimum Traffic".
+%Die FOT liegt standardmässig bei 85 % der MUF (Maximum Usable Frequency).
+%</wordorigin>
+% Wieder entfernt, weil redundant.
 
 ---
 
@@ -58,7 +64,7 @@ Mit diesen Informationen können wir nun die folgende Aufgabe lösen; ein Tasche
 Für DX Verbindungen im Amateurfunk spielt die $f_\text{opt}$ keine Rolle, denn dort wählt man in der Regel das höchste Frequenzband, das noch eine Verbindung erlaubt (also am nächsten an der MUF), da dort der geringste Rauschflur und damit das beste Signal zu erwarten ist (höchster Signal-/Rauschabstand SNR).
 </indepth>
 
-In der Klasse E haben wir bereits die LUF (Lowest Usable Frequency) kennengelernt. Sie wird von der D-Region bestimmt und bezeichnet die niedrigste nutzbare Frequenz, unterhalb derer die Dämpfung zu stark ist. Die D-Region *dämpft* ja unser Funksignal und pro Sprung muss dieses Signal auch noch *zwei* Mal durch diese D-Region hindurch. Gleichzeitig ist diese Dämpfung umso höher, je niedriger die Frequenz ist (der Zusammenhang ist quadratisch: halbiert man die Frequenz, vervierfacht sich die Dämpfung). Daher wird man, wenn man die Frequenz fortwährend verringert, ebenfalls irgendwann an den Punkt gelangen, wo das zurückgebrochene Signal nicht mehr nutzbar ist; das ist die LUF.
+Im Abschnitt [sec:muf_luf_1] haben wir bereits die LUF (Lowest Usable Frequency) kennengelernt. Sie wird von der D-Region bestimmt und bezeichnet die niedrigste nutzbare Frequenz, unterhalb derer die Dämpfung zu stark ist. Die D-Region *dämpft* ja unser Funksignal und pro Sprung muss dieses Signal auch noch *zwei* Mal durch diese D-Region hindurch. Gleichzeitig ist diese Dämpfung umso höher, je niedriger die Frequenz ist (der Zusammenhang ist quadratisch: halbiert man die Frequenz, vervierfacht sich die Dämpfung). Daher wird man, wenn man die Frequenz fortwährend verringert, ebenfalls irgendwann an den Punkt gelangen, wo das zurückgebrochene Signal nicht mehr nutzbar ist; das ist die LUF.
 
 [question:AH210]
 [question:AH211]

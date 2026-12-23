@@ -35,7 +35,7 @@ $\begin{split} \tfrac{1}{C_{\mathrm{ges}}} &= \tfrac{1}{C_1} + \tfrac{1}{C_2} + 
 $\begin{split} C_{\mathrm{ges}} &= C_1 + C_2 + C_3 + C_L\\ &= \qty{0,1}{\nano\farad} + \qty{1,5}{\nano\farad} + \qty{220}{\pico\farad} + \qty{1}{\pico\farad}\\ &= \qty{1821}{\pico\farad} \end{split}$
 </fragment>
 <note>
-Einheitenpräfixe beachten und mit Kehrwerten rechnen
+Einheitenpräfixe beachten (alle Werte in pF umrechnen); bei der Parallelschaltung werden die Kapazitäten direkt addiert
 </note>
 
 ---
@@ -61,12 +61,12 @@ $Z = \sqrt{R^2 + X^2} = \sqrt{(\qty{100}{\ohm})^2 + (\qty{628}{\ohm})^2} \approx
 #### Lösungsweg
 
 * gegeben: $R = \qty{100}{\ohm}$
-* gegeben: $C = \qty{100}{\nano\farad}$
+* gegeben: $C = \qty{1}{\nano\farad}$
 * gegeben: $f = \qty{1}{\mega\hertz}$
 * gesucht: $Z$
 
 <fragment>
-$\begin{split} X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{1}{\mega\hertz} \cdot \qty{100}{\nano\farad}} = \qty{159}{\ohm}\end{split}$
+$\begin{split} X_C &= \frac{1}{\omega \cdot C} = \frac{1}{2\pi \cdot f \cdot C}\\ &= \frac{1}{2\pi \cdot \qty{1}{\mega\hertz} \cdot \qty{1}{\nano\farad}} \approx \qty{159}{\ohm}\end{split}$
 </fragment>
 <fragment>
 $Z = \sqrt{R^2 + X^2} = \sqrt{(\qty{100}{\ohm})^2 + (\qty{159}{\ohm})^2} \approx \qty{188}{\ohm}$

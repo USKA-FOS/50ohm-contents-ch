@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung ausgeführt 
+
 ## Homogenes elektrisches Feld
 
 <left>
@@ -8,7 +10,9 @@
 [picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
 </right>
 
----
+--- style="font-size: 0.8em;"
+## Elektrische Feldstärke
+
 <left>
 * An zwei elektrisch leitenden Platten wird jeweils der Plus- und Minus-Pol angeschlossen
 * Zwischen den Platten baut sich ein homogenes elektrisches Feld (*E-Feld*) auf
@@ -19,8 +23,8 @@
 [picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
 </right>
 <note>
-* homogen Feld: gleichgerichtetes Feld, da alle Feldlinien in gleicher Richtung verlaufen
-* Die Kapazität wird erst in Klasse A berechnet
+* Homogenes Feld: überall gleich stark und gleich gerichtet – die Feldlinien verlaufen parallel und in gleichem Abstand
+* Die Kapazität wird erst im Kurs für HB9 berechnet
 </note>
 
 ---
@@ -33,7 +37,7 @@
 ## Wickelkondensator
 
 <left>
-* Bei einem Wickelkondensator wird zwischen den beiden Platten als Metallbeläge ein Isolator als *Dielektrikum* eingebracht
+* Zwei Metallfolien (Beläge) mit einem Isolator als *Dielektrikum* dazwischen werden aufgewickelt
 * Vorteile: platzsparend und größere Plattenfläche möglich
 </left>
 <right>
@@ -44,7 +48,7 @@
 ---
 [question:EB104]
 --- style="font-size: 0.7em;"
-### Lösungsweg
+## Lösungsweg
 
 Der Trick ist hier, dass die Durchschlagsfestigkeit die elektrische Feldstärke $E$ ist.
 
@@ -67,7 +71,7 @@ $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 [picture:884:e_feldlinien_vertikalantenne:Feldlinien an einer Vertikalantenne]
 </right>
 <note>
-* Für die Klasse E reicht die Erkennung aus
+* Für die HB3-Prüfung reicht die Erkennung aus
 </note>
 ---
 [question:EB105]

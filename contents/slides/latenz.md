@@ -1,7 +1,7 @@
 ## Verzögerungen in der Signalübertragung
 
 * Bei der Signalübertragung und -verarbeitung entstehen Verzögerungen  
-* Lichtgeschwindigkeit: Zeit, die elektromagnetische Wellen vom Sender zum Empfänger benötigen  
+* Ausbreitung mit Lichtgeschwindigkeit: Zeit, die elektromagnetische Wellen vom Sender zum Empfänger benötigen  
 * Weitere Verzögerungen durch Zwischenspeicherung (Buffer) und Filter
 
 ---

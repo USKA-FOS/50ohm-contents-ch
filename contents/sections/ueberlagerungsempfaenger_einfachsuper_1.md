@@ -1,4 +1,4 @@
-Als einfachsten Empfänger haben wir den Detektor-Empfänger im vorherigen Kapitel kennengelernt. Beim Detektor-Empfänger handelt es sich um einen sog. Geradeaus-Empfänger, den wir auch schon in der Klasse N kennen gelernt haben. Beim Geradeausempfänger wie in Abbildung [ref:e_geradeausempfänger] gezeigt, wird das Signal nach Empfang und ggf. Verstärkung nur noch demoduliert. Dieses Empfängerkonzept hat jedoch den Nachteil einer schlechten Selektivität (Trennschärfe). Um das zu verbessern könnte man den Eingangsfilterblock (2) aus mehreren Filtern kombinieren um die Trennschärfe zu erhöhen. Dann müssten aber beim Wechsel der Empfangsfrequenz alle diese Filter angepasst werden und das ist sehr aufwändig. Aus diesem Grund wurde der *Überlagerungsempfänger* (vgl. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper]) entwickelt, welcher in der Fachsprache auch *Superheterodyn* oder *Superhet* genannt wird.
+Im Abschnitt [sec:detektorempfänger] haben wir den einfachsten Empfänger kennengelernt. Dabei handelt es sich um einen sog. Geradeausempfänger. Beim Geradeausempfänger, wie in Abbildung [ref:e_geradeausempfänger] gezeigt, wird das Signal nach Empfang und ggf. Verstärkung nur noch demoduliert. Dieses Empfängerkonzept hat jedoch den Nachteil einer schlechten Selektivität (Trennschärfe). Um das zu verbessern, könnte man den Eingangsfilterblock (2) aus mehreren Filtern kombinieren, um die Trennschärfe zu erhöhen. Dann müssten aber beim Wechsel der Empfangsfrequenz alle diese Filter angepasst werden und das ist sehr aufwändig. Aus diesem Grund wurde der *Überlagerungsempfänger* (vgl. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper]) entwickelt, welcher in der Fachsprache auch *Superheterodyn* oder *Superhet* genannt wird.
 
 <margin>
 [picture:736:e_geradeausempfänger:Geradeausempfänger]
@@ -10,7 +10,7 @@ Als einfachsten Empfänger haben wir den Detektor-Empfänger im vorherigen Kapit
 
 ---
 
-Die Idee des Überlagerungsempfängers ist ebenso einfach wie genial. Anstelle abstimmbarer Filter wird ein variabler Oszillator (VFO) eingesetzt, mit dessen Hilfe das empfangene Signal zunächst auf eine feste Frequenz, die sogenannte Zwischenfrequenz $f_z$ (oft auch ZF genannt), umgesetzt wird. Für diese feste Zwischenfrequenz lassen sich sehr trennscharfe und hochwertige Filter realisieren. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper_filter] veranschaulicht dieses Prinzip.
+Die Idee des Überlagerungsempfängers ist ebenso einfach wie genial. Anstelle abstimmbarer Filter wird ein variabler Oszillator (VFO, engl. Variable Frequency Oscillator) eingesetzt, mit dessen Hilfe das empfangene Signal zunächst auf eine feste Frequenz, die sogenannte Zwischenfrequenz $f_z$ (oft auch ZF genannt), umgesetzt wird. Für diese feste Zwischenfrequenz lassen sich sehr trennscharfe und hochwertige Filter realisieren. Abbildung [ref:ueberlagerungsempfaenger_einfachsuper_filter] veranschaulicht dieses Prinzip.
 
 <margin>
 [picture:913:ueberlagerungsempfaenger_einfachsuper_filter:Überlagerungsempfänger mit Filtern]
@@ -30,7 +30,7 @@ Durch dieses Konzept erreicht der Überlagerungsempfänger eine deutlich höhere
 
 [question:EF208]
 
-Ein Überlagerungsempfänger hat jedoch auch einige Nachteile, insbesondere das Auftreten sogenannter Spiegelfrequenzen. Diese Problematik sowie fortgeschrittene Empfängerkonzepte wie der Mehrfachsuper mit mehreren Zwischenfrequenzen werden wir erst in der Klasse A genauer behandeln.
+Ein Überlagerungsempfänger hat jedoch auch einige Nachteile, insbesondere das Auftreten sogenannter Spiegelfrequenzen. Diese Problematik sowie fortgeschrittene Empfängerkonzepte wie der Mehrfachsuper mit mehreren Zwischenfrequenzen werden wir erst im Abschnitt [sec:doppelueberlagerungsempfaenger_doppelsuper] genauer behandeln.
 
 <indepth>
 Der Erfinder des Überlagerungsempfängers lässt sich nicht eindeutig benennen. Dies liegt unter anderem daran, dass seine Entwicklung in die Zeit des Ersten Weltkriegs fällt, in der alle beteiligten Kriegsparteien intensiv an der Verbesserung der Funk- und Radiotechnik arbeiteten. Unabhängig voneinander beschäftigten sich um das Jahr 1918 mehrere Forscher mit diesem Funktionsprinzip, darunter Edwin Armstrong in den USA, Lucien Lévy in Frankreich sowie Walter Schottky in Deutschland.

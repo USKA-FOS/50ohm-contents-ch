@@ -3,15 +3,15 @@
 <left>
 * Der Spitzenwert einer Sinusschwingung entspricht der Amplitude
 * Von Nulllinie bis höchstem Wert
-* Spitzen-Spitzen-Wert von niedrigstem bis höchstem Wert
+* Spitze-Spitze-Wert von niedrigstem bis höchstem Wert
 </left>
 <right>
-[picture:834:e_spitze_effektiv_wert_bezeichnungen_sinus:Peridoendauer, Spitzenspannung, Effektivspannung und Spitzen-Spitzen-Spannung]
+[picture:834:e_spitze_effektiv_wert_bezeichnungen_sinus:Periodendauer, Spitzenspannung, Effektivspannung und Spitze-Spitze-Spannung]
 </right>
 
 ---
 
-Spitzen-Spitzen-Wert bei sinusförmigen Spannungen
+Spitze-Spitze-Wert bei sinusförmigen Spannungen
 
 $U_{SS} = 2\cdot \hat{U}$
 
@@ -23,7 +23,7 @@ $U_{SS} = 2\cdot \hat{U}$
 ---
 ## Effektivwert
 
-Bei einer Wechselspannung der Wert, der in einem Widerstand zu einer vergleichsweisen Gleichspannung in Leistung umgesetzt wird
+Wert einer Gleichspannung, die in einem ohmschen Widerstand dieselbe Leistung umsetzt wie die Wechselspannung
 
 [picture:725:e_effektivwert_230v:Effektivwert und Spitzenwert der Spannung im Haushalt]
 

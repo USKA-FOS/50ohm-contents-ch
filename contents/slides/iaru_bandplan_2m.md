@@ -13,17 +13,14 @@ Um schnell Funkpartner zu finden
 
 * FM-Sprechfunk ("FM calling")
 * Digitale Telefonie ("digital voice calling")
+* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
 
 <note>
 * FM-Sprechfunk ist analog
-* Digitale Übertragungsverfahren kann alles Digitales sein
+* Digitale Telefonie fasst alle digitalen Sprechfunk-Verfahren zusammen
 * Mehr dazu später im Kurs
 </note>
 
----
-[question:BC205]
----
-[question:BC207]
 ---
 
 ## Frequenzwechsel
@@ -34,8 +31,6 @@ Um schnell Funkpartner zu finden
 * Frequenz wechseln
 
 ---
-[question:BC209]
----
 ## Analoge SSB-Telefonie
 
 * Es gibt keine Anruffrequenz
@@ -44,28 +39,14 @@ Um schnell Funkpartner zu finden
 * Es kann aber der ganze "SSB"-Bereich genutzt werden
 
 ---
-[question:BC211]
----
-[question:BC210]
----
 ## Reservierte Frequenzbereiche
 
 * Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
 * Baken ("beacons")
-* Relaisfunkstellen, Eingabe und Ausgabe ("repeater input", "repeater output")
+* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
 * Weltraumkommunikation ("space communication")
 * Morsetelegrafie ("CW")
 
 <note>
 * Andersartige Verbindungen darauf sollten vermieden werden
 </note>
----
-[question:BC214]
----
-[question:BC215]
----
-[question:BC218]
----
-[question:BC217]
----
-[question:BC213]

@@ -4,6 +4,8 @@ Die elektrische Ladung (auch *Elektrizitätsmenge* genannt) ist eine grundlegend
 Die elektrische Ladung hat das Formelzeichen $Q$ und die Einheit Coulomb ($\unit{\coulomb}$).
 Ein Coulomb ist definiert als die Ladungsmenge, die bei einem Strom von $\qty{1}{\ampere}$ innerhalb von $\qty{1}{\second}$ transportiert wird:
 $\qty{1}{\coulomb} = \qty{1}{\ampere} \cdot \qty{1}{\second}$
+
+Meistens wird anstatt Coulomb (C) einfach As verwendet, dies vereinfacht auch die Einheitenkontrolle bei Berechnungen.
 </unit>
 
 Elektrische Ladung allein beschreibt jedoch noch keine Energie. Erst in Verbindung mit einer elektrischen Spannung wird deutlich, wie viel Energie mit einer bestimmten Ladungsmenge übertragen oder gespeichert werden kann. Genau dieser Zusammenhang wird zum Beispiel bei Batterien und Akkumulatoren genutzt: Sie speichern elektrische Energie, indem sie elektrische Ladung auf unterschiedlichen elektrischen Potenzialen trennen.
@@ -28,7 +30,7 @@ $\qty{1}{\joule} = \qty{1}{\watt\second} = \qty{1}{\volt\ampere\second} = \qty{1
 
 [question:AA103]
 
-In der Praxis werden für kleine Energiemengen meist Joule verwendet, während für größere Energiemengen – etwa bei Akkus, Netzteilen oder im Stromverbrauch – häufig Wattstunden ($\unit{\watt\hour}$) oder Kilowattstunden ($\unit{\kilo\watt\hour}$) angegeben werden. Greifen wir das Beispiel unseres $\qty{3000}{\milli\ampere\hour}$-Akkus wieder auf. Hat dieser eine Spannung von $\qty{3,6}{\volt}$ so ergibt sich ein Energiegehalt von $\qty{3000}{\milli\ampere\hour} \cdot \qty{3,6}{\volt} = \qty{10.8}{\watt\hour}$
+In der Praxis werden für kleine Energiemengen meist Joule verwendet, während für größere Energiemengen – etwa bei Akkus, Netzteilen oder im Stromverbrauch – häufig Wattstunden ($\unit{\watt\hour}$) oder Kilowattstunden ($\unit{\kilo\watt\hour}$) angegeben werden. Greifen wir das Beispiel unseres $\qty{3000}{\milli\ampere\hour}$-Akkus wieder auf. Hat dieser eine Spannung von $\qty{3,6}{\volt}$, so ergibt sich ein Energiegehalt von $\qty{3000}{\milli\ampere\hour} \cdot \qty{3,6}{\volt} = \qty{10,8}{\watt\hour}$.
 
 Energie kann nicht nur gespeichert, sondern auch von einer Form in eine andere umgewandelt werden. Ein typisches Beispiel ist die Umwandlung elektrischer Energie in thermische Energie an einem Widerstand, an dem über einen bestimmten Zeitraum eine Spannung anliegt. Die folgenden beiden Prüfungsfragen betrachten genau dieses Szenario.
 

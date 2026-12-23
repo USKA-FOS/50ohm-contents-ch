@@ -1,12 +1,14 @@
+## Potentialausgleich
+
 <left>
-Problem:
+#### Problem
 * Leitfähige Gegenstände können unerwünschte Potentiale (Spannungen) aufweisen
-* Z.B. elektrische Aufladung, Blitz oder Fehler im Gerät
+* Z. B. elektrostatische Aufladung, Blitz oder Fehler in einer elektrischen Anlage
 </left>
 <right>
-Maßnahmen:
+#### Maßnahmen
 * Elektrisch leitende Teile miteinander verbinden
-* Bei Koaxialkabeln die Schirme miteinander verbinden und an der Haupterdungsschiene anschließen
+* Bei Koaxialkabeln die Schirme miteinander verbinden und an die Haupterdungsschiene anschließen
 </right>
 
 ---

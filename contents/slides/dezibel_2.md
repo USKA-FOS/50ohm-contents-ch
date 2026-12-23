@@ -33,14 +33,14 @@ $\rightarrow\qty{0}{\dBW}$ liegt bei $P = \qty{1}{\watt}$ vor
 
 ---
 [question:AD428]
----
+--- style="font-size: 0.8em;"
 #### Lösungsweg
-* gegeben: $P_1 = \qty{38}{\watt}$
-* gegeben: $P_2 = \qty{2,5}{\watt}$
+* gegeben: $P_1 = \qty{2,5}{\watt}$ (Eingangsleistung)
+* gegeben: $P_2 = \qty{38}{\watt}$ (Ausgangsleistung)
 * gesucht: $g$
 
 <fragment>
-$\begin{split} g &= \qty{10\cdot \log_{10}{\left(\frac{P_2}{P_1}\right)}}{\dB}\\ &= \qty{10\cdot \log_{10}{\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)}}{\dB} = \qty{11,8}{\dB} \end{split}$
+$\begin{split} g &= 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}(15{,}2)\,\unit{\dB} \approx \qty{11,8}{\dB} \end{split}$
 </fragment>
 
 ---
@@ -148,12 +148,12 @@ $P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
 [question:AA112]
 ---
 ### Lösungsweg
-* gegeben: $u = \qty{120}{\dBuV\per\meter}$
-* gesucht: $U$
+* gegeben: $e = \qty{120}{\dBuV\per\meter}$
+* gesucht: $E$
 
 <fragment>
-$\begin{split} u &= 20\cdot \log_{10}\left(\frac{U}{\qty{1}{\micro\volt}}\right)\unit{\dBuV}\\ \Rightarrow U &= 10^{\frac{u}{20}} \cdot \qty{1}{\micro\volt} = 10^{\frac{\qty{120}{\dBuV\per\meter}}{20}} \cdot \qty{1}{\micro\volt} = \qty{1}{\volt\per\meter} \end{split}$
+$\begin{split} e &= 20\cdot \log_{10}\left(\frac{E}{\qty{1}{\micro\volt\per\meter}}\right)\unit{\dBuV\per\meter}\\ \Rightarrow E &= 10^{\frac{e}{20}} \cdot \qty{1}{\micro\volt\per\meter}\\ &= 10^{\frac{120}{20}} \cdot \qty{1}{\micro\volt\per\meter} = \qty{1}{\volt\per\meter} \end{split}$
 </fragment>
 <fragment>
-In der Literatur ist oft zu finden: $\qty{120}{\dBuV} = \qty{1}{\volt}$
+In der Literatur ist oft zu finden: $\qty{120}{\dBuV\per\meter} = \qty{1}{\volt\per\meter}$
 </fragment>

@@ -8,7 +8,7 @@
 [picture:125:e_ntc:Schaltzeichen eines NTC-Widerstands]
 </right>
 <note>
-* Merkhilfe: Der erste Pfeil die Temperatur an, der zweite Pfeil die Leitfähigkeit
+* Merkhilfe: Der erste Pfeil gibt die Temperatur an, der zweite den Widerstand
 * Hier: Hohe Temperatur, hohe Leitfähigkeit
 </note>
 
@@ -28,7 +28,7 @@
 [picture:126:e_ptc:Schaltzeichen eines PTC-Widerstands]
 </right>
 <note>
-* Merkhilfe: Der erste Pfeil die Temperatur an, der zweite Pfeil die Leitfähigkeit
+* Merkhilfe: Der erste Pfeil gibt die Temperatur an, der zweite den Widerstand
 * Hier: Tiefe Temperatur, hohe Leitfähigkeit
 </note>
 ---

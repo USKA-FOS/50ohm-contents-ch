@@ -1,5 +1,5 @@
 <left>
-[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines PKW]
+[photo:75:n_mobilfunkgeraet:Einbau des Bedienteils eines VHF/UHF-Funkgerätes in die Mittelkonsole eines Personenwagens]
 </left>
 <right>
 * Während der Fahrt mit anderen Funkamateuren unterhalten
@@ -48,8 +48,8 @@ Die Verkehrsinformationen kommen natürlich von anderen Funkamateuren, die ggf. 
 * Sicherung des richtigen Werts für das Funkgerät verbauen
 </right>
 <note>
-* In einem späteren Kapitel mehr dazu
-* Sicherung am besten in Plus- und Minus-Leitung
+* Unterschied zwischen Spannung und Strom: siehe Kapitel 6
+* Sicherung am besten in Plus- und Minusleitung
 </note>
 
 ---

@@ -1,3 +1,5 @@
+## Funktion
+
 <left>
 * *Notch-Filter* oder Kerbfilter
 * Schmalbandiges Filter
@@ -15,5 +17,7 @@
 * Auch als Auto-Notch-Filter möglich
 </note>
 
+---
+[question:EF215]
 ---
 [question:EF216]

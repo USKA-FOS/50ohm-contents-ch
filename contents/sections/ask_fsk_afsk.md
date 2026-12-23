@@ -5,7 +5,7 @@ Bei der Amplitudenumtastung (Amplitude Shift Keying, ASK) wird im einfachsten Fa
 [question:EE406]
 
 <margin>
-[picture:700:e_ask:Amplitudenumtastung (Amplitude-shift Keying)]
+[picture:700:e_ask:Amplitudenumtastung (Amplitude Shift Keying)]
 </margin>
 
 ---
@@ -13,9 +13,9 @@ Bei der Amplitudenumtastung (Amplitude Shift Keying, ASK) wird im einfachsten Fa
 Bei der Frequenzumtastung (Frequency Shift Keying, FSK) wechselt der Sender anstelle der Amplituden zwischen bestimmten Frequenzen, wie in Abbildung [ref:e_fsk] dargestellt.
 
 <margin>
-[picture:703:e_fsk:Frequenzumtastung (Frequency-shift Keying)]
+[picture:703:e_fsk:Frequenzumtastung (Frequency Shift Keying)]
 </margin>
   
-Die festgelegten Amplituden und Frequenzen zwischen denen umgeschaltet wird, werden als "Symbole" bezeichnet.
+Die festgelegten Amplituden und Frequenzen, zwischen denen umgeschaltet wird, werden als "Symbole" bezeichnet.
 
 [question:EE407]

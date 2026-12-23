@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung durchgeführt
+
 ## Durchlassrichtung
 
 * Elektronenfluss von N nach P
@@ -41,7 +43,7 @@ Je negativer die Diodenspannung, umso mehr dehnt sich die Raumladungszone aus un
 * $\rightarrow$ *Clipping*
 
 <note>
-Schwellspannungen sind Klasse E Stoff
+Schwellspannungen sind Stoff des HB3-Kurses
 </note>
 
 --- style="font-size: smaller;"
@@ -53,8 +55,8 @@ Schwellspannungen sind Klasse E Stoff
 
 * Licht wird in der Raumladungszone absorbiert
 * Es entstehen Elektron-Loch-Paare
-* Elektronen bewegen sich zum p-Gebiet, Löcher zum n-Gebiet
-* Wird ein Verbraucher (mit negativer Spannung am p-Anschluss) angeschlossen, wirkt die Fotodiode als Stromquelle
+* Elektronen bewegen sich zum n-Gebiet, Löcher zum p-Gebiet
+* Wird ein Verbraucher angeschlossen, wirkt die Fotodiode als Stromquelle (Pluspol am p-Anschluss)
 * Der Strom ist proportional zur Lichtintensität
 
 <note>

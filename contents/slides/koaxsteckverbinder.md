@@ -1,3 +1,6 @@
+--- style="font-size: 0.8em;"
+## Koaxialsteckverbinder
+
 <left>
 * Bestehen aus Innen- und Außenleiter
 * Außengehäuse mit Außenleiter verbunden
@@ -13,7 +16,7 @@
 
 ---
 
-### Häufige Koaxialsteckverbinder im Amateurfunk
+## Häufige Steckverbinder
 
 <left>
 * PL
@@ -22,14 +25,14 @@
 * SMA
 </left>
 <right>
-Abhängig vom Einsatzzweck
+Auswahl abhängig von:
 * Frequenzbereich
 * Sendeleistung
 * Kabeltyp
 </right>
 
 <note>
-* werden in den folgenden Abschnitten tiefer erklärt
+* Werden in den folgenden Abschnitten tiefer erklärt
 * Diese 4 Koaxialsteckverbinder reichen für die Prüfung aus – in der Praxis kommen noch mehr zum Einsatz
 </note>
 

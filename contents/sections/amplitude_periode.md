@@ -1,4 +1,4 @@
-Den maximalen Abstand von der Nulllinie bis zum höchsten oder tiefsten Punkt der Wechselspannung nennt man wie in Abbildung [ref:amplitude_periode_amplitudee] dargestellt *Amplitude* [index:Schwingung:Amplitude].
+Den maximalen Abstand von der Nulllinie bis zum höchsten oder tiefsten Punkt der Wechselspannung nennt man, wie in Abbildung [ref:amplitude_periode_amplitudee] dargestellt, *Amplitude* [index:Schwingung:Amplitude].
 
 <margin>
 [picture:726:amplitude_periode_amplitudee: Amplitude einer Sinusschwingung]

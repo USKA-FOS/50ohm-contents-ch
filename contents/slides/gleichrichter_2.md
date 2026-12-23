@@ -52,7 +52,7 @@ $\hat{U} + \qty{50}{\percent} \approx \qty{25}{\volt}$
 #### Lösungsweg
 * gegeben: $U_P = \qty{230}{\volt}$
 * gegeben: $ü = 5:1$
-* gesucht: $U_{SS} + \qty{20}{\percent}$
+* gesucht: $1{,}2 \cdot U_{SS}$ (mit $\qty{20}{\percent}$ Sicherheitsaufschlag)
 
 <fragment>
 $ü = \frac{U_P}{U_S} \Rightarrow U_S = \frac{U_P}{ü} = \frac{\qty{230}{\volt}}{5} = \qty{46}{\volt}$
@@ -61,5 +61,5 @@ $ü = \frac{U_P}{U_S} \Rightarrow U_S = \frac{U_P}{ü} = \frac{\qty{230}{\volt}}
 $\hat{U} = U_S \cdot \sqrt{2} = \qty{46}{\volt} \cdot 1,41 \approx \qty{65,05}{\volt}$
 </fragment>
 <fragment>
-$U_{SS} + \qty{20}{\percent} = 2 \cdot \hat{U} + \qty{20}{\percent} \approx \qty{156}{\volt}$
+$1{,}2 \cdot U_{SS} = 1{,}2 \cdot 2 \cdot \hat{U} \approx \qty{156}{\volt}$
 </fragment>

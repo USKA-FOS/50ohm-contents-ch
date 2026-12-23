@@ -1,3 +1,5 @@
+%ARK: Grundhelvetisierung kontrolliert. Der Begriff Klasse E passt hier.
+
 ## Polarmodulation: Grundidee
 
 - $I(t)$ und $Q(t)$ werden in Amplitude $A(t)$ und Phase $\varphi(t)$ umgerechnet.
@@ -19,5 +21,5 @@
 ## Vorteil im Funkgerät
 
 - Weniger Verlustleistung bedeutet weniger Wärme und weniger Stromverbrauch.
-- Kühlung und Kühlkörper können kleiner ausfallen das spart Gewicht.
+- Kühlung und Kühlkörper können kleiner ausfallen, das spart Gewicht.
 - Besonders attraktiv für QRP-Geräte, aber zunehmend auch für kommerzielle Transceiver.
