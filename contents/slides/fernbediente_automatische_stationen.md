@@ -25,7 +25,7 @@ Mehr dazu im Abschnitt Remotestationen
 * Sendet alles, was sie auf einer Frequenz empfängt, auf einer anderen wieder aus
 
 <note>
-Mehr dazu im nächsten Abschnitt
+Mehr dazu im Abschnitt Relais
 </note>
 
 ---
