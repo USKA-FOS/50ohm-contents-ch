@@ -9,7 +9,7 @@ Das [Bundesamt für Umwelt (BAFU)](https://www.bafu.admin.ch/de/elektrosmog-gren
 
 % Entfernte deutsche Quelle: [Bundesamt für Strahlenschutz](https://50ohm.de/bfs)
 
-Wichtig für die Beantwortung der Frage ist hier Punkt 2, die Energieabsorption des menschlichen Körpers ist frequenzabhängig.
+Wichtig für die Beantwortung der Frage ist hier Punkt 2, die *Energieabsorption des menschlichen Körpers ist frequenzabhängig*.
 
 [question:EK101]
 
