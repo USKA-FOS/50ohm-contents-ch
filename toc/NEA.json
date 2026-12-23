@@ -425,7 +425,7 @@
                     "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=363s"
                 },
                 {
-                    "title": "Ausbildungsrufzeichen",
+                    "title": "Rufzeichennutzung bei Ausbildung",
                     "ident": "ausbildungsrufzeichen",
                     "status": "prod",
                     "class": "N",
@@ -446,7 +446,7 @@
                     "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=890s"
                 },
                 {
-                    "title": "Besondere Anlässe",
+                    "title": "Sonderrufzeichen",
                     "ident": "besondere_anlaesse",
                     "status": "prod",
                     "class": "N",
