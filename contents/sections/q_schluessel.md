@@ -69,3 +69,8 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | QTH | Mein Standort | *H*ome, *H*eimat |
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
 </webmargin>
+
+
+<attention>
+Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch rechthaberisch zurechtweisend kundtun.
+</attention>
