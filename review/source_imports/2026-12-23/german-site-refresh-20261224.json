@@ -1,0 +1,53 @@
+{
+  "kind": "german-site-refresh",
+  "date": "2026-12-24",
+  "sources": {
+    "contents": {
+      "repository": "contents",
+      "commit": "8b3522cb4cb66a49ac2d50ea446b33a166e6ef6b",
+      "tags": [],
+      "dirty": false,
+      "worktree_sha256": "cee167d9a447cd1ea39ef64d52917d3f9ca36df75a06d84374e3eac8a11f76e7"
+    },
+    "questions": {
+      "repository": "questions",
+      "commit": "16b9b84a865a6ca478ba8aa260cb338f41f2afe6",
+      "tags": [],
+      "dirty": false,
+      "worktree_sha256": "3775c63432d1c7ee71547e6d0acb0f595c9094e280a7ae67e4095cc22a635e39"
+    },
+    "generator": {
+      "repository": "generator",
+      "commit": "764cfb4ffde88d88bcef6f32ecd81dd7d4b47cec",
+      "tags": [],
+      "dirty": false,
+      "worktree_sha256": "2485124bf6c1af948f08819f2f770de3c02b0e4ead2e673a6aec0573eec25308"
+    }
+  },
+  "question_catalog": {
+    "question_count": 1672,
+    "sha256": "5a10de27eda30a83212b1e54796c999da323c9f196c051ba2630d26954606a5b",
+    "both_staged_catalogs_byte_identical": true,
+    "canonical_publication_synchronized": true
+  },
+  "site_files": 4344,
+  "generator_exit_code": 0,
+  "search_check": {
+    "passed": true,
+    "question_index_entries": 1745,
+    "term_index_entries": 93
+  },
+  "review_controls_enabled": false,
+  "browser_answer_shuffle_enabled": false,
+  "legacy_support_used": false,
+  "staging_tests_passed": 6,
+  "publication_state": "German validation build complete; destination awaiting operator clarification",
+  "learning_source_reference_gap": [
+    "VA305",
+    "AD621",
+    "VP003",
+    "VP004",
+    "VM003",
+    "VU023"
+  ]
+}
