@@ -1,5 +1,5 @@
 <law>
-[Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VNF) Art. 47, Abs.3 + 4]([https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VNF) Art. 47, Abs.3 + 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
 </law>
 
 Sender und Sendeanlagen müssen normalerweise die Anforderungen der Verordnung über Fernmeldeanlagen (FAV) erfüllen. Für Funkamateure gelten jedoch Ausnahmen: Inhaberinnen und Inhaber eines Fähigkeitszeugnisses für den Amateurfunk (HB9) sind berechtigt, *im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen* zu betreiben. Dieses Privileg ist auch der Grund dafür, dass Funkamateure ihr Fachwissen in einer technisch anspruchsvollen Prüfung nachweisen müssen.
@@ -20,6 +20,7 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 
 [question:VQ008]
 
+% Artikel angeben
 <law>
 [Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de)
 
