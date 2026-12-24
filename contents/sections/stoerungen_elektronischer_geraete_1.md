@@ -39,8 +39,7 @@ Der Funkamateur sollte in der Nachbarschaft hierbei in kooperativer Weise und l�
 ---
 
 <law>
-Die Ermittlung von Störungen ist in 
-[VNF Art. 15 Abs 1](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)
+Die Ermittlung von Störungen ist in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 15 Abs 1](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)
 geregelt.
 </law>
 
