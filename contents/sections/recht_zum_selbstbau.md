@@ -29,6 +29,11 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 
 Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. 
 
+<caution>
+Spannungen über 50 Volt und Ströme über 2 Ampere sind lebensgefährlich! 
+Mehr dazu findet man bei der [Eidgenössischen Koordinationskommission für Arbeitssicherheit EKAS](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
+</caution>
+
 [question:VS001]
 [question:VS002]
 
