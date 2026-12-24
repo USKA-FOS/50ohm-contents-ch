@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-24",
+  "workflow": "scoped-canonical-content-translation-preparation",
+  "canonical_commit": "5a96da8395a38a625afdf706b29322099afff8d0",
+  "source_import_audit": "review/source_imports/2026-12-23/german-source-import.json",
+  "source_import_sha256": "079c8cdff498a55a5eebf65d48c2ab594e4aa7357793d921f78c408f6dc5353a",
+  "frozen_german_source": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "latest_known_review_source": "99693ffb8d433acdb5966347433224e93fc47dac",
+  "latest_review_delta_included": false,
+  "scoped_objects": 445,
+  "scoped_nodes": 42,
+  "settings": {
+    "model": "deepseek/deepseek-v3.2",
+    "max_batch_items": 5,
+    "max_batch_chars": 7000,
+    "max_unit_source_chars": 12000,
+    "temperature": 0.1,
+    "include_questions": false,
+    "include_nodes": true,
+    "apply": false
+  },
+  "languages": {
+    "fr": {
+      "task_id": "content-fr-e51a39799-20261224-deepseek-v3.2-v1",
+      "base_unit_count": 504,
+      "derived_unit_count": 703,
+      "planned_batches": 216,
+      "source_character_count": 985288,
+      "units_by_object_type": {
+        "photo": 1,
+        "slide_article": 187,
+        "section_article": 377,
+        "solution_article": 55,
+        "html_include": 29,
+        "split_text_unit": 24,
+        "structure_node": 30
+      }
+    },
+    "it": {
+      "task_id": "content-it-e51a39799-20261224-deepseek-v3.2-v1",
+      "base_unit_count": 503,
+      "derived_unit_count": 702,
+      "planned_batches": 216,
+      "source_character_count": 985281,
+      "units_by_object_type": {
+        "photo": 1,
+        "slide_article": 187,
+        "section_article": 377,
+        "solution_article": 55,
+        "html_include": 28,
+        "split_text_unit": 24,
+        "structure_node": 30
+      }
+    }
+  },
+  "translation_tool_commit": "226930129d14d24fff8d1a027dffe428371e19f6",
+  "glossary_commit": "0fc7c53814100b5084a48c2c7b951b4d7043da25",
+  "glossary_sha256": "257635c9b577522b1b5e2db392b5e6f82e0e458d63049c38bc0121b773dcd89a",
+  "provider_calls": 0,
+  "canonical_modified": false,
+  "structure_scope_regression_tests_passed": 23,
+  "drawing_tex_workflow_separate": [
+    "1113"
+  ],
+  "setting_provenance": "Last 7 December content campaign: DeepSeek v3.2, items5, batchchars7000, unitchars12000; temperature0.1 from actual previous invocation. No provider pinning added."
+}
