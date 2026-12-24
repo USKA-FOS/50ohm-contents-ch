@@ -28,6 +28,7 @@
   "breadcrumb_home": "Home",
   "figure_label": "Abbildung",
   "table_label": "Tabelle",
+  "morse_play_label": "Morsezeichen abspielen",
   "missing_description": "Bildbeschreibung noch nicht verfügbar",
   "solution_button_text": "Lösungsweg anzeigen",
   "solution_aria_label_prefix": "Lösungshinweis zu Frage ",
