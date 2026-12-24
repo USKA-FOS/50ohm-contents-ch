@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 
 import pytest
 
@@ -36,3 +37,33 @@ def test_stale_publications_abort_site_build(tmp_path, monkeypatch):
     with pytest.raises(RuntimeError, match="HB.rationale"):
         with build.question_pool_catalogs(None):
             pytest.fail("Catalogs must not be consumed after a failed check")
+
+
+@pytest.mark.parametrize("language", ["de", "fr", "it"])
+def test_staged_current_catalogs_preserve_exact_publication_bytes(tmp_path, language):
+    source = tmp_path / "publication.json"
+    payload = {"sections": [{"sections": [{"questions": [
+        {"number": "AA103", "question": "Grössen", "HB.rationale": ["Geändert"]}
+    ]}]}], "pruned": {"AA999": ["Gelöscht"]}}
+    content = json.dumps(payload, ensure_ascii=True, indent=4).encode() + b"\n"
+    source.write_bytes(content)
+    target = tmp_path / "staged"
+    report = build.stage_questions(target, language, {language: source})
+    assert report["questions"] == 1
+    for name in ("fragenkatalog_4.json", "fragenkatalog_4pre.json"):
+        assert (target / "contents/questions" / name).read_bytes() == content
+    assert source.read_bytes() == content
+
+
+def test_staging_retains_legacy_rationale_normalization(tmp_path):
+    source = tmp_path / "legacy.json"
+    payload = {"sections": [{"sections": [{"questions": [
+        {"number": "AA103", "HB.rationale": "First; Second"}
+    ]}]}]}
+    source.write_text(json.dumps(payload))
+    target = tmp_path / "staged"
+    build.stage_questions(target, "de", {"de": source})
+    for name in ("fragenkatalog_4.json", "fragenkatalog_4pre.json"):
+        staged = json.loads((target / "contents/questions" / name).read_text())
+        assert staged["sections"][0]["sections"][0]["questions"][0]["HB.rationale"] == ["First", "Second"]
+    assert json.loads(source.read_text()) == payload

@@ -1063,12 +1063,20 @@ def stage_questions(target_root: Path, language: str, question_catalogs: dict[st
     questions_dir = target_root / "contents" / "questions"
     questions_dir.mkdir(parents=True, exist_ok=True)
     source_build = question_catalogs[language]
-    payload = load_json(source_build)
+    source_bytes = source_build.read_bytes()
+    payload = json.loads(source_bytes)
+    normalized = False
     for question in iter_questions(payload):
-        question["HB.rationale"] = normalize_rationale(question.get("HB.rationale"))
+        rationale = normalize_rationale(question.get("HB.rationale"))
+        if "HB.rationale" not in question or rationale != question["HB.rationale"]:
+            normalized = True
+        question["HB.rationale"] = rationale
     question_count = sum(1 for _ in iter_questions(payload))
-    write_json(questions_dir / "fragenkatalog_4.json", payload)
-    write_json(questions_dir / "fragenkatalog_4pre.json", payload)
+    for filename in ("fragenkatalog_4.json", "fragenkatalog_4pre.json"):
+        if normalized:
+            write_json(questions_dir / filename, payload)
+        else:
+            (questions_dir / filename).write_bytes(source_bytes)
     return {
         "question_catalog": str(source_build),
         "questions": question_count,
