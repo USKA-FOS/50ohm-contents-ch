@@ -73,9 +73,9 @@ Die Suche nach der Ursache von elektromagnetischen Störungen kann sich komplizi
 
 %<attention>
 %Das BAKOM ist unter den folgenden Umständen - trotz vorschriftsmäßigem Betrieb einer Amateurfunkanlage - befugt, Maßnahmen auch ohne Zusammenarbeit mit allen Beteiligten anzuordnen:
-* zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
-* zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
-* zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
+%* zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
+%* zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
+%* zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
 </attention>
 
 %[question:VE303]
