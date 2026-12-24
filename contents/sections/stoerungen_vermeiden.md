@@ -22,7 +22,7 @@ Wenn wir von einem solchen Problem in unserer Umgebung erfahren, sollten wir imm
 [question:NJ102]
 
 <indepth>
-Bei störenden Beeinflussungen kommt es hingegen - obwohl die Grenzwerte für unerwünschte Aussendungen durch den Funkamateur eingehalten werden -  zu einer negativen Beeinflussung, z. B. des Rundfunkempfangs. Störende Beeinflussungen können auf drei unterschiedlichen Wegen in das betroffene Gerät gelangen, wobei die Wege sowohl einzeln als auch zusammen auftreten können:
+Bei störenden Beeinflussungen kommt es hingegen - obwohl die Grenzwerte für unerwünschte Aussendungen durch den Funkamateur eingehalten werden -  zu einer negativen Beeinflussung, z. B. des Radioempfangs. Störende Beeinflussungen können auf drei unterschiedlichen Wegen in das betroffene Gerät gelangen, wobei die Wege sowohl einzeln als auch zusammen auftreten können:
 * Einstrahlung über eine Empfangsantenne
 * Direkteinstrahlung in elektrische Geräte
 * Einströmungen über Anschlussleitungen
@@ -38,13 +38,12 @@ Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und d
 ---
 
 Man sollte nun nach der Ursache suchen und prüfen, ob man das Problem mit eigenen Mitteln beheben kann. Möglicherweise kann die Ursache allerdings nicht ermittelt bzw. das Problem nicht beseitigt werden. Dann ist es ratsam, den Nachbarn zu empfehlen, beim BAKOM eine Störungsmeldung zu machen. Dies muss der Betroffene selber machen.
+Die Ermittlung der Ursache kann einige Zeit in Anspruch nehmen. Zur Wahrung des nachbarschaftlichen Friedens kann es daher sinnvoll sein, die eigene Sendeleistung so weit zu reduzieren, dass es zu keinen Problemen kommt.
 
 <law>
-Das ist ein Mustertext mit dem Kommando (law). Das generiert den blauen Kasten «Gesetzliche Grundlage».
-Dieser wird verwendet für Ausführungen von oder Links zu Gesetzen, Verordnungen, RR, CEPT, Merkblatt BAKOM, etc.
-[angezeigter Text](Direktlink zur Zielseite)
+Die Störungsmeldung muss vom Betroffenen eingereicht werden.
 
-Direkter Link zur ([Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung)
+Direkter Link zur [Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) beim BAKOM.
 </law>
 
 <tip>
@@ -53,36 +52,31 @@ Die Suche nach der Ursache von elektromagnetischen Störungen kann sich komplizi
 [Jetzt Mitglied bei der USKA werden!](https://uska.ch/de/entdecken/mitglied-werden/)
 </tip>
 
-[question:VE302]
 [question:VN006]
 
-Die Ermittlung der Ursache kann einige Zeit in Anspruch nehmen. Zur Wahrung des nachbarschaftlichen Friedens kann es daher sinnvoll sein, die eigene Sendeleistung so weit zu reduzieren, dass es zu keinen Problemen kommt.
+%Wenn bei der Überprüfung durch das BAKOM herauskommt, dass die Probleme mit dem betroffenen Gerät durch die Amateurfunkaussendungen verursacht werden, gibt es drei mögliche Fälle zu unterscheiden. 
 
-[question:VE301]
+%Im ersten Fall wird festgestellt, dass die Amateurfunkanlage nicht vorschriftsmäßig betrieben wird, beispielsweise weil zu starke unerwünschte Aussendungen stattfinden. In diesem Fall ist das BAKOM berechtigt, kostenpflichtig eine Betriebseinschränkung anzuordnen. Das kann beispielsweise eine Begrenzung der Sendeleistung sein.
 
-Wenn bei der Überprüfung durch die Bundesnetzagentur herauskommt, dass die Probleme mit dem betroffenen Gerät durch die Amateurfunkaussendungen verursacht werden, gibt es drei mögliche Fälle zu unterscheiden.
+%Der zweite Fall stellt sich wie folgt dar: Die Amateurfunkstelle wird vorschriftsmäßig betrieben. Eine Messung der erzeugten Feldstärke am Ort des betroffenen Gerätes ergibt, dass die Feldstärke kleiner ist als die Feldstärke, die das betroffene Gerät im Rahmen der Störfestigkeit vertragen können muss.
 
-Im ersten Fall wird festgestellt, dass die Amateurfunkanlage nicht vorschriftsmäßig betrieben wird, beispielsweise weil zu starke unerwünschte Aussendungen stattfinden. In diesem Fall ist die Bundesnetzagentur berechtigt, kostenpflichtig eine Betriebseinschränkung anzuordnen. Das kann beispielsweise eine Begrenzung der Sendeleistung sein.
+%Die Störung wird also dadurch verursacht, dass das betroffene Gerät die vorgeschriebene Störfestigkeit nicht einhält. In diesem Fall liegt die Verantwortung zur Behebung der Störung alleine beim Betreiber des betroffenen Geräts. Der Funkamateur darf seinen Sendebetrieb unverändert fortsetzen.
 
-Der zweite Fall stellt sich wie folgt dar: Die Amateurfunkstelle wird vorschriftsmäßig betrieben. Eine Messung der erzeugten Feldstärke am Ort des betroffenen Gerätes ergibt, dass die Feldstärke kleiner ist als die Feldstärke, die das betroffene Gerät im Rahmen der Störfestigkeit vertragen können muss.
+%[question:VE305]
+%[question:VE306]
 
-Die Störung wird also dadurch verursacht, dass das betroffene Gerät die vorgeschriebene Störfestigkeit nicht einhält. In diesem Fall liegt die Verantwortung zur Behebung der Störung alleine beim Betreiber des betroffenen Geräts. Der Funkamateur darf seinen Sendebetrieb unverändert fortsetzen.
-
-[question:VE305]
-[question:VE306]
-
-Im dritten Fall wird die Amateurfunkstelle ebenfalls vorschriftsmäßig betrieben. Das betroffene Gerät hält jedoch die vorgeschriebene Störfestigkeit ein. Die Störung ergibt sich also daraus, dass die von der Amateurfunkstation am Ort des betroffenen Geräts erzeugte Feldstärke größer ist als der Grenzwert für die Störfestigkeit des betroffenen Geräts.
+%Im dritten Fall wird die Amateurfunkstelle ebenfalls vorschriftsmäßig betrieben. Das betroffene Gerät hält jedoch die vorgeschriebene Störfestigkeit ein. Die Störung ergibt sich also daraus, dass die von der Amateurfunkstation am Ort des betroffenen Geräts erzeugte Feldstärke größer ist als der Grenzwert für die Störfestigkeit des betroffenen Geräts.
 
 ---
 
-Das bedeutet aber nicht automatisch, dass der Funkamateur seine Sendeleistung absenken muss. Es handelt sich vielmehr um einen Konfliktfall, da sowohl die Amateurfunkstation als auch das betroffene Gerät vorschriftsmäßig betrieben werden. In diesen Fällen ist die Bundesnetzagentur befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen.
+%Das bedeutet aber nicht automatisch, dass der Funkamateur seine Sendeleistung absenken muss. Es handelt sich vielmehr um einen Konfliktfall, da sowohl die Amateurfunkstation als auch das betroffene Gerät vorschriftsmäßig betrieben werden. In diesen Fällen ist das BAKOM befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen.
 
-<attention>
-Die Bundesnetzagentur ist unter den folgenden Umständen - trotz vorschriftsmäßigem Betrieb einer Amateurfunkanlage - befugt, Maßnahmen auch ohne Zusammenarbeit mit allen Beteiligten anzuordnen:
+%<attention>
+%Das BAKOM ist unter den folgenden Umständen - trotz vorschriftsmäßigem Betrieb einer Amateurfunkanlage - befugt, Maßnahmen auch ohne Zusammenarbeit mit allen Beteiligten anzuordnen:
 * zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
 * zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
 * zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
 </attention>
 
-[question:VE303]
-[question:VE304]
+%[question:VE303]
+%[question:VE304]
