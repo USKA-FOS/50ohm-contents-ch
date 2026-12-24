@@ -1,7 +1,11 @@
 Der Ursprung vieler Abkürzungen liegt in der Morsetelegrafie. Die Abkürzung CQ ist schneller zu telegrafieren als die Bedeutung "Allgemeiner Anruf". Viele Abkürzungen sind in den Radio Regulations (RR) definiert. Dazu gehören insbesondere die betrieblichen Abkürzungen für Morsetelegrafie und die sogenannten [sec:q_schluessel]. 
 
-Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen und C-Codes sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Phonie verwendet. 
+Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen, insbesondere die C-Codes, sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Phonie verwendet. 
 
+Viele der Abkürzungen aus der Telegrafie kommen in verschiedenen Abschnitten des Kurses vor.
+Die Tabelle [ref:n_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen. 
+
+Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Ankürzungen welche markiert sind können an der Prüfung vorkommen.
 
 <webmargin>
 | c: Abkürzung | X: Bedeutung |
@@ -17,6 +21,7 @@ Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkü
 [table:n_abkuerzungen:Zusammenfassung der Abkürzungen]
 </webmargin>
 
+% die obere Liste braucht es nur noch als Spick für die Markierungen
 
 <webmargin>
 | l: | X: |
@@ -45,7 +50,9 @@ Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkü
 [table:n_funkfernschreiben_abkuerzungen:Betriebliche Abkürzungen vollständige Liste]
 </webmargin>
 
-* Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9AAP/SK".
+<tip>
+Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9AAP/SK".
+</tip>
 % TODO YPA: klären bei Familie ob Erwähnung von AAP okay ist
 
 Der Ursprung des Amateurfunks ist in den USA. Deshalb kommen viele unserer Fachbegriffe aus dem amerikanischen Englisch, beispielsweise Transmitter statt Sender und Receiver statt Empfänger. Der Transmitter wird mit TX, der Receiver mit RX und der Transceiver, also der Sendeempfänger, mit TRX abgekürzt.
@@ -58,5 +65,4 @@ Kennengelernt haben wir auch schon die Abkürzung CW für Continuous Wave, die m
 
 Das "R" (received, bzw. roger) als Empfangsbestätigung am Anfang eines Durchgangs ist eines der wenigen Zeichen, das ausschließlich in der Telegrafie genutzt wird. Das Gleiche gilt für das Zeichen "K". Eine Eselsbrücke ist "Kommen" als Aufforderung zum Senden. Bei "BK" drängt sich "*B*rea*k*" als Merkhilfe geradezu auf. 
 
-Viele der Abkürzungen aus der Telegrafie kommen in verschiedenen Abschnitten des Kurses vor.
-Die Tabelle [ref:n_abkuerzungen] fasst nochmal die wichtigsten Abkürzungen zusammen. Die welche an der Prüfung vorkommen können sind markiert.
+
