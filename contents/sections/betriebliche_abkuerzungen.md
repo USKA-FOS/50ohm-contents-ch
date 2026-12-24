@@ -1,3 +1,8 @@
+% Tabelle Abk., Bedeutung, Merkhilfe durch Markierung 
+% Lerntext: Erklärung der Bedeutung und ANwendungsbeispiel. zu jeder Abk.
+% Sortierung entweder ABC oder thematisch.
+
+
 Der Ursprung vieler Abkürzungen liegt in der Morsetelegrafie. Die Abkürzung CQ ist schneller zu telegrafieren als die Bedeutung "Allgemeiner Anruf". Viele Abkürzungen sind in den Radio Regulations (RR) definiert. Dazu gehören insbesondere die betrieblichen Abkürzungen für Morsetelegrafie und die sogenannten [sec:q_schluessel]. 
 
 Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen, insbesondere die C-Codes, sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Phonie verwendet. 
