@@ -28,6 +28,7 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 </law>
 
 Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. 
+Einschlägige Gesetze, Vorschriften und Normen werden in [sec:elektromagnetische_vertraeglichkeit] behandelt. 
 
 ---
 
