@@ -82,11 +82,23 @@ Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kan
 </latexonly>
 
 ---
+<margin>
+| l: CEPT-Empfehlung | X: Erläuterung |
+| ERC-Report 32 | Grundlage für ECC Report (05) 06 |
+| ECC-Empfehlung (05) 06 | HB3 (CEPT-NOVICE)|
+| T/R 61-01 | HB0 (CEPT-Full Licence)|
+| T/R 61-02 | HAREC |
+[table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
+</margin>
+
+
+
 **Amateurfunkbetrieb als Gast im Fürstentum Liechtenstein**
 
-Funkamateure aus Ländern, welche die CEPT-Empfehlung T/R 61-01 oder die ECC-Empfehlung (05)06 anwenden, müssen beim Amateurfunkbetrieb im Fürstentum Liechtenstein ihrem Heimatrufzeichen je nach Zulassung HB0/ (CEPT-Lizenz) oder HB0Y/ (CEPT-Novice-Lizenz) voranstellen.
+Funkamateure aus Ländern, welche die CEPT-Empfehlung T/R 61-01 oder die ECC-Empfehlung (05)06 anwenden, müssen beim Amateurfunkbetrieb im Fürstentum Liechtenstein ihrem Heimatrufzeichen je nach Zulassung HBØ/ (CEPT-Lizenz) oder HBØY/ (CEPT-Novice-Lizenz) voranstellen.
 
-Beim Gastbetrieb in Liechtenstein muss HB9XYZ demnach als HB0/HB9XYZ auftreten, während HB3ABC das Rufzeichen HB0Y/HB3ABC verwenden muss.
+Beim Gastbetrieb in Liechtenstein muss HB9XYZ demnach als HBØ/HB9XYZ auftreten, während HB3ABC das Rufzeichen HBØ/HB3ABC verwenden muss.
+[question:VB115]
 [question:BD215]
 [question:BD216]
 [question:BD217]
@@ -95,6 +107,6 @@ Beim Gastbetrieb in Liechtenstein muss HB9XYZ demnach als HB0/HB9XYZ auftreten, 
 [question:VO026]
 [question:VO027]
 [question:VO028]
-[question:VB115]
+
 
 
