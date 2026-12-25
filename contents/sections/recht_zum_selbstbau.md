@@ -20,27 +20,28 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 
 [question:VQ008]
 
-% Artikel angeben
+Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
+
 <law>
-[Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de)
+[Verordnung über Fernmeldeanlagen (FAV) Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25): Ausnahmen für Amateurfunkanlagen
 
-[Verordnung über die elektromagnetische Verträglichkeit](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
+[Verordnung über die elektromagnetische Verträglichkeit (VEMV) Art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3): Ausnahmen für Selbstbau, Bausätze und Umbau
 </law>
-
-Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. 
-Einschlägige Gesetze, Vorschriften und Normen werden im Abschnitt [sec:elektromagnetische_vertraeglichkeit] behandelt. 
 
 ---
 
 <attention>
-Spannungen über 50 Volt und Ströme über 2 Ampere sind lebensgefährlich! 
+*Berührung:* Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein. Schon ein Strom von mehr als $\qty{30}{\milli\ampere}$ durch den Körper kann tödlich sein.
 
-Mehr dazu findet man bei der [Eidgenössischen Koordinationskommission für Arbeitssicherheit EKAS](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
+*Lichtbogen und Brand:* Bei Strömen über $\qty{2}{\ampere}$ in einer Leitung können beim Auftrennen oder bei einem Kurzschluss Lichtbögen entstehen. Sie können Verbrennungen und Brände verursachen, auch bei kleinen Spannungen. Deshalb Stromkreise vor dem Auftrennen immer ausschalten.
+
+Mehr dazu im Abschnitt [sec:gefahren] und bei der [Eidgenössischen Koordinationskommission für Arbeitssicherheit EKAS](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
 </attention>
 
 [question:VS001]
 [question:VS002]
 
-Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit einer Amateurfunkzulassung HB9 weitergegeben oder verkauft werden. Weil diese ja nur im Handel erhältliche Anlagen betreiben dürfen.
+Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit einer Amateurfunkzulassung HB9 weitergegeben oder verkauft werden, denn mit HB3 darf man nur im Handel erhältliche Anlagen betreiben.
+
 [question:VN025]
 

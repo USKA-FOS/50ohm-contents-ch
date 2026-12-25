@@ -13,21 +13,18 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 
 <law>
 
-- Die Rechtsgrundlage zur elektromagnetischen Verträglichkeit ist die **Verordnung über die elektromagnetische Verträglichkeit**
-[VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)
+- Die Rechtsgrundlage zur elektromagnetischen Verträglichkeit ist die **Verordnung über die elektromagnetische Verträglichkeit** ([VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)). Ausnahmen für Amateurfunkanlagen regelt [Art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3).
 
-- Ausnahmen von der Konformitätsbewertung für Amateurfunkanlagen regelt Art. 25 der **Verordnung über Fernmeldeanlagen**
-[FAV](https://www.fedlex.admin.ch/eli/cc/2016/24/de)
+- Ausnahmen von der Konformitätsbewertung für Amateurfunkanlagen regelt [Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) der **Verordnung über Fernmeldeanlagen** (FAV).
 
 - Für auf dem Markt bereitgestellte Amateurfunkgeräte gilt der **Harmonisierte Europäische Standard**:
 [ETSI EN 301 489-15](https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf)
 
-- Massnahmen bei Störungen regelt Art. 15 der **Verordnung über die Nutzung des Funkfrequenzspektrums**
-[VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de)
+- Massnahmen bei Störungen regelt [Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15) der **Verordnung über die Nutzung des Funkfrequenzspektrums** (VNF).
 
 </law>
 
-Art. 3 der [VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3) nimmt Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte von der Verordnung VEMV und einer Konformitätserklärung gemäss FAV aus.
+Bausätze und für den Eigenbedarf selbst gebaute Amateurfunkgeräte sind von der VEMV ([Art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3)) und von der Konformitätsbewertung nach FAV ([Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25)) ausgenommen.
 
 *Was bedeutet das konkret?*
 
