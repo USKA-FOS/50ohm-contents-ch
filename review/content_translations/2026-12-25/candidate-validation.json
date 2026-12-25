@@ -1,0 +1,26 @@
+{
+  "fr": {
+    "expected": 508,
+    "accepted": 508,
+    "strict_validation_errors": 0,
+    "report_generated_at": "2026-12-25T18:58:04+01:00",
+    "report_sha256": "1fcafb5fec15418928cfb7be447ac01e7b710c3eabc568f68547aab73572b48b"
+  },
+  "it": {
+    "expected": 507,
+    "accepted": 507,
+    "strict_validation_errors": 0,
+    "report_generated_at": "2026-12-25T18:58:21+01:00",
+    "report_sha256": "9718bf3876d6782ce88a4f223483f63c0b86171b9dca01c8dfe4486f4d2c5724"
+  },
+  "review": {
+    "item_count": 303,
+    "assessed_count": 303,
+    "failure_count": 0,
+    "generated_at": "2026-12-25T19:29:18+01:00",
+    "batch_size": 1,
+    "sha256": "30a872df71b6bac9fd3a2939595f8846b85dbeb66e6fc1fc229c86c63d0269d2",
+    "finding_count": 187
+  },
+  "provider_calls": 0
+}

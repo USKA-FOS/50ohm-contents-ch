@@ -1,0 +1,16 @@
+{
+  "rows": 187,
+  "all_cells_match_arbitration_records": true,
+  "human_rows": 2,
+  "cached_decision_counts": {
+    "Take_Proposal": 165,
+    "Rejected": 20,
+    "To_Be_Reviewed": 2
+  },
+  "font": "Calibri",
+  "frozen_headers": true,
+  "filters": true,
+  "decision_dropdowns": true,
+  "xml_error_cells": 0,
+  "sha256": "e5ff3a51ec9ead6ce3034c2e17faf41641cf813896f15ef897f558f49dda72fb"
+}

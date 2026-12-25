@@ -121,3 +121,23 @@ model/format validation and primary-checkout reconciliation here. Commit the
 accepted targets and audits. Do not bypass the candidate reconstruction layer
 or apply review corrections directly to old target text. Preserve unrelated
 Morse-reset documentation edits. Site/review/PDF publications are separate.
+
+## Current review status
+
+Both translations and Luna review are complete and verified: FR 508/508,
+IT 507/507, Luna 303/303, zero failures. Codex arbitration is in `ARBITRATION.md`
+and `arbitration.xlsx`: 165 retained findings consolidated into 157 full-field
+corrections, 20 rejected, 2 language rows concerning one malformed source-HTML
+fragment left for ISQ. No target import has been performed. Preserve human
+edits to the delivered workbook; do not regenerate it over their decisions.
+
+## Human approval and source-issue deferral
+
+ISQ approved integration and requested commit/push followed by a complete local
+intermediate release. The cosmetic malformed HTML fragment is deliberately
+deferred; ISQ will report it and it must be checked at the next synchronization.
+The two pending rows are consolidated as Rejected in review_validated.xlsx.
+Final decisions: 165 retained findings, 22 rejected, zero unresolved decisions.
+The exact open operator workbook is preserved as human_decisions.xlsx and was
+not modified in place. Authorization and hashes are in human-validation.json;
+the German source follow-up is recorded in deferred-source-issue.json.

@@ -1,0 +1,14 @@
+{
+  "kind": "deferred-german-source-defect",
+  "status": "deferred_by_ISQ",
+  "source_file": "contents/static/infos.html",
+  "canonical_object_id": "sp_7e18d4441432",
+  "source_revision_last_checked": "9417273605083b661f08365cc4dec2141e91771d",
+  "fragment": "target=\"_blank\" rel=\"noopener\">hier</a> direkt starten.</p>",
+  "next_action": "At next source synchronization, check whether the German fragment has been repaired; translate corrected source through normal workflow. Do not invent missing href or repair target languages alone.",
+  "reporting_owner": "ISQ",
+  "affected_languages": [
+    "fr",
+    "it"
+  ]
+}

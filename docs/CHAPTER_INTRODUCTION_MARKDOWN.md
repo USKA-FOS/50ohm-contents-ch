@@ -85,6 +85,7 @@ German synchronization, translations and human validation are complete:
 1. Commit the new canonical state, including the Markdown publication migration.
 2. Export and validate the intended initial FR and IT review trees, using the
    supported generator. Confirm that each has all 23 chapter Markdown files.
+   Include the Morse playback labels described below before freezing these trees.
 3. Establish **new dated baseline references** for these exact trees. Preserve
    the existing `Start_of_Revision_fr` and `Start_of_Revision_it` tags as historical
    records; do not move them to the newer content.
@@ -102,3 +103,40 @@ With the migration included in the new baseline, resets retain it automatically;
 there is no need to reapply it after every reset. Do not merge or execute PR #88
 as part of the present canonical change. Final baseline commits and reset date
 will be recorded after the end-of-December synchronization, not guessed now.
+
+### Morse playback labels — required reset follow-up
+
+Carry out this task as part of the FR/IT review reset, as requested by ISQ on
+24 December 2026. Track completion in
+[content issue #10](https://github.com/USKA-FOS/50ohm-contents-ch/issues/10).
+
+Before freezing the new baseline, add the following key to the maintained
+language-specific export inputs, so future exports preserve it:
+
+| File | Key | Value |
+|---|---|---|
+| `generator_extra_content/fr/labels.json` | `morse_play_label` | `Écouter le code Morse` |
+| `generator_extra_content/it/labels.json` | `morse_play_label` | `Riproduci il codice Morse` |
+
+The German entry is `Morsezeichen abspielen` in
+`generator_extra_content/de/labels.json` on `review/de/main`. Preserve it;
+do not modify German review data or progress for this task.
+
+After the authorized reset:
+
+1. Verify the exact FR/IT entries exist on `review/fr/main` and `review/it/main`.
+   If the reset input omitted them, add them before rebuilding and finalize the
+   new dated baseline references only after the complete input is verified.
+2. Check the current status of
+   [generator PR #35](https://github.com/USKA-FOS/50ohm-generator/pull/35), which
+   was open on 24 December. Functional playback verification requires its
+   implementation to be integrated in the generator used for the build.
+3. Rebuild both review sites and verify the localized playback button/accessible
+   label and Morse playback. Keep issue #10 open until both languages pass.
+4. Record the final content/generator commits and verification results in the
+   reset manifest. If the generator feature is still unavailable, record the
+   pending functional check rather than marking the task complete.
+
+Do not add these entries only to disposable test branches or rely on an old
+reset baseline to preserve them. This checklist does not itself authorize a
+reset, deployment or change to the historical `Start_of_Revision_*` tags.

@@ -1,0 +1,30 @@
+{
+  "kind": "human-content-translation-validation",
+  "recorded_at": "2026-12-25T20:28:22+01:00",
+  "human_reviewer": "ISQ",
+  "authorization": "User acknowledges the cosmetic HTML source defect, will report it, authorizes commit/push and a complete local intermediate release; other arbitration proposals approved for integration.",
+  "operator_workbook_sha256": "e5ff3a51ec9ead6ce3034c2e17faf41641cf813896f15ef897f558f49dda72fb",
+  "validated_workbook_sha256": "ca7638823167828e48749e66fb39d683fdc57b27169e34f3b8d406bb43873ea9",
+  "luna_review_sha256": "30a872df71b6bac9fd3a2939595f8846b85dbeb66e6fc1fc229c86c63d0269d2",
+  "resolved_choices": [
+    {
+      "review_id": "89ef0f09558f64b926c4",
+      "language": "fr",
+      "decision": "Rejected",
+      "reason": "ISQ will report the cosmetic German source defect; recheck during next synchronization."
+    },
+    {
+      "review_id": "89ef0f09558f64b926c4",
+      "language": "it",
+      "decision": "Rejected",
+      "reason": "ISQ will report the cosmetic German source defect; recheck during next synchronization."
+    }
+  ],
+  "decision_counts": {
+    "Take_Proposal": 165,
+    "Rejected": 22
+  },
+  "unresolved_decisions": [],
+  "source_html_issue_deferred": true,
+  "canonical_modified_at_preparation": false
+}

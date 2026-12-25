@@ -1,0 +1,58 @@
+{
+  "kind": "canonical-content-arbitration",
+  "generated_at": "2026-12-25T20:07:47+01:00",
+  "canonical_commit": "2240aa5864cefedbf79c7c938b0a83fab8184443",
+  "source_revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+  "translation_tasks": [
+    "content-fr-715e51029-20261225-deepseek-v3.2-v1",
+    "content-it-715e51029-20261225-deepseek-v3.2-v1"
+  ],
+  "review_task": "content-review-715e51029-20261225-luna-filtered-v1",
+  "review_item_count": 303,
+  "review_failure_count": 0,
+  "finding_count": 187,
+  "decision_counts": {
+    "Take_Proposal": 165,
+    "Rejected": 20,
+    "To_Be_Reviewed": 2
+  },
+  "consolidated_field_corrections": 157,
+  "unresolved_source_issues": 1,
+  "unresolved_language_rows": 2,
+  "reference_base": "repository",
+  "canonical_modified": false,
+  "glossary_modified": false,
+  "provider_calls": 0,
+  "sources": [
+    {
+      "title": "USKA official French legal notice",
+      "url": "https://uska.ch/fr/mentions-legales/",
+      "supports": "Union suisse des radioamateurs sur ondes courtes"
+    },
+    {
+      "title": "Fedlex official legal taxonomy 9188",
+      "url": "https://fedlex.data.admin.ch/metadata?value=https%3A%2F%2Ffedlex.data.admin.ch%2Fvocabulary%2Flegal-taxonomy%2F9188",
+      "supports": "OOUS / OUUS official titles and abbreviations"
+    }
+  ],
+  "validation": "All retained consolidated full fields pass strict source-format validation; mathematical fragments preserved byte-identically to candidates; internal comments retained. Two pending malformed-source HTML segments are excluded from accepted corrections.",
+  "files_sha256": {
+    "arbitration.xlsx": "e5ff3a51ec9ead6ce3034c2e17faf41641cf813896f15ef897f558f49dda72fb",
+    "arbitration-decisions.json": "a39db338fa0bdf913fbfea74af570216fbbd712359ecb53ffe07a4ddd74cfcab",
+    "candidate-validation.json": "1cbd615fcfbbb2c35cd91fb6185eb7da94311cf513b28b7fab0888a32246bd94",
+    "workbook-verification.json": "798378f5756292981b7d7af585423c890bb4fbd2a1b23fa5ae0e4728913f2c39",
+    "translation-scope.json": "d76b0cc8ef0bbf5187dfe08aa6b5cf96b2337348f22593baae0d8c08388aa689"
+  },
+  "tool_files_sha256": {
+    "50ohm-ai-translation-tool/question_pipeline/source_format_contract.py": "a706f8795d3417e2c667cb9c4737746331404ba7d0ea2135ece525a23d733f04",
+    "50ohm-ai-translation-tool/question_pipeline/generic_content_translation.py": "4680687ada16d53bad25be244e2ae4f7b16b675a32a1e163d040ecda9cfb135b",
+    "50ohm-ai-translation-tool/question_pipeline/arbitrate_canonical_content_review.py": "e2d2b0b5e7e61c72bdcae6677c6f3aaaf0fef38e17db8b1f56ae9fa08ba11872"
+  },
+  "tool_reference_base": "orchestrator",
+  "xlsx_verification": {
+    "saved_full_data_style_formula_checks": "passed",
+    "xml_error_cells": 0,
+    "automated_visual_preview": "did not complete; renderer interrupted after export; saved workbook independently reopened and verified",
+    "native_excel_opening": "not tested"
+  }
+}

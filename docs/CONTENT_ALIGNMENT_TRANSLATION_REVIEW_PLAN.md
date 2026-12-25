@@ -22,6 +22,9 @@ The next synchronization and translations are planned for the end of December.
 After validation, establish new dated FR/IT review baselines and update the reset
 procedure proposed by PR #88. Do not reuse or move the historical baseline tags.
 See [chapter introductions and review baselines](CHAPTER_INTRODUCTION_MARKDOWN.md).
+The reset checklist also includes the FR/IT Morse playback labels from content
+issue #10: retain them in the export inputs/new baselines, verify them after
+reset, and test playback once the generator feature is available.
 
 Complete every synchronization with the
 [primary-checkout reconciliation checklist](CONTENT_SYNCHRONIZATION_CLOSURE.md).
