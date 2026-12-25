@@ -22,7 +22,7 @@ Mehr dazu im Abschnitt Remote-Stationen
 ## Unbediente Station: Relais
 * Arbeitet selbsttätig
 * Ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können
-* Sendet alles, was sie auf einer Frequenz empfängt, auf einer anderen wieder aus
+* Sendet alles, was es auf einer Frequenz empfängt, auf einer anderen wieder aus
 
 <note>
 Mehr dazu im Abschnitt Relais
