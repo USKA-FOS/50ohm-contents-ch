@@ -11,7 +11,7 @@ In den meisten Stromkreisen werden die Ladungen durch negativ geladene Elektrone
 </indepth>
 
 <indepth>
-Die Ladung $e$ eines Elektrons beträgt $e = -1.602\,176\,634 \cdot 10^{-19}\ \mathrm{C}$.
+Die Ladung $e$ eines Elektrons beträgt $e = \qty{-1,602176634e-19}{\coulomb}$.
 
 1 Coulomb ist die elektrische Ladung, die innerhalb einer Sekunde durch den Querschnitt eines Leiters transportiert wird, in dem ein elektrischer Strom der Stärke von einem Ampère fliesst:
 
