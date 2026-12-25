@@ -8,7 +8,7 @@ Kommt es bei digitalen Eigenbauempfängern zu Empfangsstörungen so kann eine m�
 
 ---
 
-Im Abschnitt [sec:stoerungen_vermeiden] haben wir uns bereits mit Einkopplungen in Netzleitungen beschäftigt. Es gibt jedoch eine weitere Gegenmaßnahme, die wir uns im Folgenden genauer ansehen wollen. Sollten Störungen über die Netzzuleitung einströmen, so bietet sich der Einbau eines Netzfilters in Form eines Tiefpassfilters (Vgl. Abbildung [ref:a_netzfilter] und Abbildung [ref:a_netzfilter_draw]) an. Diese Filter sind unter Beachtung der VDE-Vorschriften als fertige Geräte erhältlich. 
+Im Abschnitt [sec:stoerungen_elektronischer_geraete_1] haben wir uns bereits mit Einkopplungen in Netzleitungen beschäftigt. Es gibt jedoch eine weitere Gegenmaßnahme, die wir uns im Folgenden genauer ansehen wollen. Sollten Störungen über die Netzzuleitung einströmen, so bietet sich der Einbau eines Netzfilters in Form eines Tiefpassfilters (Vgl. Abbildung [ref:a_netzfilter] und Abbildung [ref:a_netzfilter_draw]) an. Diese Filter sind unter Beachtung der VDE-Vorschriften als fertige Geräte erhältlich. 
 
 [question:AJ116]
 [question:AJ117]
@@ -24,11 +24,10 @@ Unterschiedliche Übertragungsverfahren haben aufgrund ihrer Modulationscharakte
 [question:AJ107]
 [question:AJ106]
 
-Um DVB-T Empfänger vor starken Signalen eines VHF/UHF Amateurfunksenders in unmittelbarer Nähe zu schützen sollte in die Antennenzuleitung des DVB-T-Empfängers ein Hochpassfilter eingebaut werden. Dies ist jedoch nur bei passiven Empfangsantennen wirksam. Insbesondere unselektive TV-Antennenvorverstärker werden durch benachbarte Sendesignale schnell übersteuert, da diese einen breiten Frequenzbereich verstärken.
+Um einen DAB+-Empfänger ($\qtyrange{174}{230}{\mega\hertz}$) vor dem starken Signal eines nahen $\qty{2}{\meter}$-Senders zu schützen, sollte in die Antennenzuleitung ein Hochpassfilter eingebaut werden. Dies ist jedoch nur bei passiven Empfangsantennen wirksam. Insbesondere unselektive Antennenvorverstärker werden durch benachbarte Sendesignale schnell übersteuert, da diese einen breiten Frequenzbereich verstärken.
 Bei aktiven Empfangsantennen muss ein Hochpassfilter vor dem Antennenvorverstärker der Antenne eingebaut werden.
-Beim Einbau von Filtern ist auch die Einfügedämpfung der Filter im Durchlassbereich zu beachten. Diese sollte so gering wie möglich sein und nicht mehr als $\qtyrange{2}{3}{\dB}$ betragen um das gewünschte Empfangssignal möglichst ungehindert passieren zu lassen.
+Beim Einbau von Filtern ist auch die Einfügedämpfung der Filter im Durchlassbereich zu beachten, zum Beispiel bei einem Hochpassfilter für ein Satellitenfernsehkabel. Diese sollte so gering wie möglich sein und nicht mehr als $\qtyrange{2}{3}{\dB}$ betragen um das gewünschte Empfangssignal möglichst ungehindert passieren zu lassen.
 
-[question:AJ113]
 [question:AJ114]
 [question:AJ108]
 
@@ -37,7 +36,7 @@ Grundsätzlich macht es Sinn hinter einem starken Kurzwellensender ein Tiefpassf
 [question:AJ112]
 [question:AJ104]
 
-Starke Sendesignale einer Amateurfunkstation können bei DAB, TV und UKW-Empfängern Empfangsstörungen, Störgeräusche oder Aussetzer/Artefakte/Verstummen  (insbesondere bei digitalen Empfängern wie DAB/DVB-T) hervorrufen. Diese Störungen werden oft durch Übersteuerung des Empfängereingangs durch hohe Signalstärken am Empfangsort hervorgerufen und führen zur Verringerung der Empfindlichkeit des Empfängers oder Übersteuerung der Eingangsstufe des Empfängers.
+Starke Sendesignale einer Amateurfunkstation können bei DAB+-, TV- und UKW-Empfängern Empfangsstörungen, Störgeräusche oder Aussetzer/Artefakte/Verstummen  (insbesondere bei digitalen Empfängern wie DAB+) hervorrufen. Diese Störungen werden oft durch Übersteuerung des Empfängereingangs durch hohe Signalstärken am Empfangsort hervorgerufen und führen zur Verringerung der Empfindlichkeit des Empfängers oder Übersteuerung der Eingangsstufe des Empfängers.
 
 [question:AJ110]
 [question:AJ111]

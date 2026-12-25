@@ -63,17 +63,13 @@
 
 ---
 
-### Schutz von DVB-T Empfängern
+### Schutz von DAB+-Empfängern
 
 * Hochpassfilter schützt vor starken Signalen  
 * Wirksam nur bei passiven Antennen  
 * Unselektive Vorverstärker sind besonders störanfällig  
 * Filter vor Verstärker notwendig bei aktiven Antennen  
 * Einfügedämpfung sollte $\le\qtyrange{2}{3}{\dB}$ sein  
-
----
-
-[question:AJ113]
 
 ---
 
@@ -108,7 +104,7 @@
 
 ### Störungen durch starke Amateurfunksignale
 
-* Empfangsstörungen bei DAB, TV und UKW  
+* Empfangsstörungen bei DAB+, TV und UKW  
 * Ursache: Übersteuerung des Empfängereingangs  
 * Verringerung der Empfindlichkeit oder komplette Ausfälle  
 

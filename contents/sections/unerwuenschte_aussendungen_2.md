@@ -1,4 +1,4 @@
-Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Aussendungen kennengelernt. Solche Aussendungen sollten unbedingt vermieden werden, was durch verschiedene technische Maßnahmen erreicht werden kann – auf diese gehen wir in dieser Lektion näher ein. Unerwünschte Aussendungen entstehen bei Funksendern häufig durch *Oberwellen*, also ganzzahlige Vielfache der Grundfrequenz, sowie durch sogenannte *Nebenaussendungen*, wie in der Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht] gezeigt. Zunächst befassen wir uns mit den Oberwellen, da sie andere Funkdienste beeinträchtigen oder stören können. Von einer *Störung* spricht man, wenn unerwünschte Aussendungen den Empfang eines anderen Funksystems beeinträchtigen, etwa durch eine schlechtere Übertragungsqualität oder den Verlust von Informationen. Ein typisches Beispiel ist die Aussendung einer Oberwelle eines Transceivers im UHF-Fernsehbereich, wie in Abbildung [ref:e_unerwuenschte_aussendungen_oberwelle] dargestellt. Hierbei führt die vierfache Frequenz ($\qty{145,9}{\mega\hertz}\cdot 4 = \qty{583,6}{\mega\hertz}$) der Grundfrequenz zu einer Störung. Die Nebenaussendungen betrachten wir am Ende dieser Lektion.
+Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Aussendungen kennengelernt. Solche Aussendungen sollten unbedingt vermieden werden, was durch verschiedene technische Maßnahmen erreicht werden kann – auf diese gehen wir in dieser Lektion näher ein. Unerwünschte Aussendungen entstehen bei Funksendern häufig durch *Oberwellen*, also ganzzahlige Vielfache der Grundfrequenz, sowie durch sogenannte *Nebenaussendungen*, wie in der Abbildung [ref:e_unerwuenschte_aussendungen_uebersicht] gezeigt. Zunächst befassen wir uns mit den Oberwellen, da sie andere Funkdienste beeinträchtigen oder stören können. Von einer *Störung* spricht man, wenn unerwünschte Aussendungen den Empfang eines anderen Funksystems beeinträchtigen, etwa durch eine schlechtere Übertragungsqualität oder den Verlust von Informationen. Ein typisches Beispiel ist die Aussendung einer Oberwelle eines Transceivers im UKW-Radiobereich, wie in Abbildung [ref:e_unerwuenschte_aussendungen_oberwelle] dargestellt. Hierbei führt die fünffache Frequenz ($\qty{21,2}{\mega\hertz}\cdot 5 = \qty{106}{\mega\hertz}$) der Grundfrequenz zu einer Störung. Die Nebenaussendungen betrachten wir am Ende dieser Lektion.
 
 <law>
 [VNF Art. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_2)
@@ -9,12 +9,8 @@ Im Kapitel [sec:unerwuenschte_aussendungen_1] haben wir bereits unerwünschte Au
 </margin>
 
 <margin>
-[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]
+[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des UKW-Radioempfangs durch die Oberwelle einer Amateurfunkaussendung]
 </margin>
-
-<tip>
-In der Schweiz wird seit 2019 kein terrestrisches Fernsehen mehr ausgestrahlt. In Grenzregionen kann jedoch DVB-T2 aus den Nachbarländern empfangen werden – und genau dieser Empfang kann durch Oberwellen gestört werden.
-</tip>
 
 ---
 

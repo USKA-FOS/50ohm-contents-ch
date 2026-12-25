@@ -1,82 +1,45 @@
-Trotz aller Maßnahmen zur Vermeidung von unerwünschten Aussendungen und zur Sicherstellung der elektromagnetischen Verträglichkeit kann es zu Störungen oder störenden Beeinflussungen von elektronischen Geräten kommen. Diese können aus drei Gründen auftreten:
+Trotz aller Maßnahmen zur Vermeidung von unerwünschten Aussendungen und zur Sicherstellung der elektromagnetischen Verträglichkeit können elektronische Geräte gestört werden. Dafür gibt es drei Gründe:
 
-* durch unerwünschte Frequenzanteile, die nicht ausreichend unterdrückt werden
-* durch unzureichend abgeschirmte oder unzureichend geerdete Geräte 
-* durch die gewünschten Aussendungen selber
+* unerwünschte Frequenzanteile, die nicht ausreichend unterdrückt werden
+* unzureichend abgeschirmte oder unzureichend geerdete Geräte
+* die gewünschten Aussendungen selber
 
-<indepth>
-Es wird zwischen Störungen und störenden Beeinflussungen unterschieden.
+Im ersten Fall spricht man von einer *Störung*: Die Amateurfunkstation überschreitet die Grenzwerte für unerwünschte Aussendungen. Beispiele dazu haben wir im Abschnitt [sec:unerwuenschte_aussendungen_2] kennengelernt. Werden die Grenzwerte eingehalten und ein Gerät reagiert trotzdem, spricht man von einer *störenden Beeinflussung*. Wie sie entsteht und was technisch dagegen hilft, behandelt der Abschnitt [sec:stoerungen_elektronischer_geraete_1].
 
-Eine Störung liegt vor, wenn die Amateurfunkstation unerwünschte Frequenzanteile in einem Maße abstrahlt, dass die Grenzwerte überschritten werden und zu einer Störung führen. Ein Beispiel wäre eine Aussendung einer Oberschwingung von einem Kurzwellentransceiver im UKW-Rundfunkbereich.
+Um Störungen vorzubeugen, sollte ein Funkamateur stets nur die für eine *zufriedenstellende Kommunikation erforderliche Sendeleistung* verwenden.
 
-[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfang eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
-
-</indepth>
+[question:EJ104]
 
 ---
 
-Störungen oder störende Beeinflussungen von Geräten können für die betroffenen Personen natürlich mit Unannehmlichkeiten verbunden sein. Wenn die Probleme nur im eigenen Haushalt auftreten, kann man damit vielleicht noch gut umgehen. Wenn es jedoch zu Störungen bei Geräten von Nachbarn kommt, wird es schon schwieriger.
-
-Wenn wir von einem solchen Problem in unserer Umgebung erfahren, sollten wir immer in Betracht ziehen, dass sie mit unserer Amateurfunkanlage im Zusammenhang stehen könnte. Daher sollte ein Funkamateur in solchen Fällen anbieten, bei der Suche und Beseitingung der Ursache zu helfen.
+Störungen im eigenen Haushalt lassen sich meist einfach klären. Sind Geräte von Nachbarn betroffen, ist Fingerspitzengefühl gefragt. Wir sollten immer in Betracht ziehen, dass unsere Amateurfunkanlage die Ursache sein könnte, und anbieten, bei der Suche und Beseitigung zu helfen. Im direkten Gespräch lassen sich Probleme oft einfacher lösen als mit Behörden.
 
 [question:NJ102]
 
-<indepth>
-Bei störenden Beeinflussungen kommt es hingegen - obwohl die Grenzwerte für unerwünschte Aussendungen durch den Funkamateur eingehalten werden -  zu einer negativen Beeinflussung, z. B. des Radioempfangs. Störende Beeinflussungen können auf drei unterschiedlichen Wegen in das betroffene Gerät gelangen, wobei die Wege sowohl einzeln als auch zusammen auftreten können:
-* Einstrahlung über eine Empfangsantenne
-* Direkteinstrahlung in elektrische Geräte
-* Einströmungen über Anschlussleitungen
+Als Erstes prüft man, ob die Störungen zeitlich mit den eigenen Aussendungen zusammenfallen. Ein Logbuch ist dabei sehr hilfreich. Damit lässt sich gegebenenfalls auch belegen, dass die eigene Station nicht die Ursache ist.
 
-% entsprechende Section einfügen.
-Diese Wege zu kennen, erleichtert die Analyse der störenden Beeinflussung und die nachfolgende Behebung. Mögliche Maßnahmen werden in [sec:XY] behandelt.
+[question:EJ122]
 
-[picture:744:stoerungen_vermeiden_einstrahlung:Einstrahlung über die Empfangsantenne]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
-[picture:747:stoerungen_vermeiden_einstroemung:Einströmung über Anschlussleitungen]
-</indepth>
-
----
-
-Man sollte nun nach der Ursache suchen und prüfen, ob man das Problem mit eigenen Mitteln beheben kann. Möglicherweise kann die Ursache allerdings nicht ermittelt bzw. das Problem nicht beseitigt werden. Dann ist es ratsam, den Nachbarn zu empfehlen, beim BAKOM eine Störungsmeldung zu machen. Dies muss der Betroffene selber machen.
-Die Ermittlung der Ursache kann einige Zeit in Anspruch nehmen. Zur Wahrung des nachbarschaftlichen Friedens kann es daher sinnvoll sein, die eigene Sendeleistung so weit zu reduzieren, dass es zu keinen Problemen kommt.
-
-<law>
-Die Störungsmeldung muss vom Betroffenen eingereicht werden.
-
-Direkter Link zur [Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) beim BAKOM.
-</law>
+Die Suche kann einige Zeit in Anspruch nehmen. Zur Wahrung des nachbarschaftlichen Friedens kann es sinnvoll sein, die eigene Sendeleistung bis zur Klärung so weit zu reduzieren, dass keine Probleme auftreten.
 
 <tip>
-Die Suche nach der Ursache von elektromagnetischen Störungen kann sich kompliziert gestalten. Mitglieder des USKA können sich Unterstützung bei der *[EMC Fachstelle](https://uska.ch/de/mitglieder/emc/emc-fachstelle/)* holen.
+Die Suche nach der Ursache von elektromagnetischen Störungen kann sich kompliziert gestalten. Mitglieder der USKA können sich Unterstützung bei der *[EMC Fachstelle](https://uska.ch/de/mitglieder/emc/emc-fachstelle/)* holen.
 
 [Jetzt Mitglied bei der USKA werden!](https://uska.ch/de/entdecken/mitglied-werden/)
 </tip>
 
-[question:VN006]
-
-%Wenn bei der Überprüfung durch das BAKOM herauskommt, dass die Probleme mit dem betroffenen Gerät durch die Amateurfunkaussendungen verursacht werden, gibt es drei mögliche Fälle zu unterscheiden. 
-
-%Im ersten Fall wird festgestellt, dass die Amateurfunkanlage nicht vorschriftsmäßig betrieben wird, beispielsweise weil zu starke unerwünschte Aussendungen stattfinden. In diesem Fall ist das BAKOM berechtigt, kostenpflichtig eine Betriebseinschränkung anzuordnen. Das kann beispielsweise eine Begrenzung der Sendeleistung sein.
-
-%Der zweite Fall stellt sich wie folgt dar: Die Amateurfunkstelle wird vorschriftsmäßig betrieben. Eine Messung der erzeugten Feldstärke am Ort des betroffenen Gerätes ergibt, dass die Feldstärke kleiner ist als die Feldstärke, die das betroffene Gerät im Rahmen der Störfestigkeit vertragen können muss.
-
-%Die Störung wird also dadurch verursacht, dass das betroffene Gerät die vorgeschriebene Störfestigkeit nicht einhält. In diesem Fall liegt die Verantwortung zur Behebung der Störung alleine beim Betreiber des betroffenen Geräts. Der Funkamateur darf seinen Sendebetrieb unverändert fortsetzen.
-
-%[question:VE305]
-%[question:VE306]
-
-%Im dritten Fall wird die Amateurfunkstelle ebenfalls vorschriftsmäßig betrieben. Das betroffene Gerät hält jedoch die vorgeschriebene Störfestigkeit ein. Die Störung ergibt sich also daraus, dass die von der Amateurfunkstation am Ort des betroffenen Geräts erzeugte Feldstärke größer ist als der Grenzwert für die Störfestigkeit des betroffenen Geräts.
-
 ---
 
-%Das bedeutet aber nicht automatisch, dass der Funkamateur seine Sendeleistung absenken muss. Es handelt sich vielmehr um einen Konfliktfall, da sowohl die Amateurfunkstation als auch das betroffene Gerät vorschriftsmäßig betrieben werden. In diesen Fällen ist das BAKOM befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen.
+Lässt sich die Ursache nicht finden oder nicht beseitigen, empfiehlt man dem Nachbarn höflich, beim BAKOM eine Störungsmeldung zu machen. Das muss der Betroffene selber tun und sollte das letzte Mittel sein.
 
-%<attention>
-%Das BAKOM ist unter den folgenden Umständen - trotz vorschriftsmäßigem Betrieb einer Amateurfunkanlage - befugt, Maßnahmen auch ohne Zusammenarbeit mit allen Beteiligten anzuordnen:
-%* zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
-%* zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
-%* zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
-</attention>
+<law>
+Das BAKOM ermittelt auf Hinweis die Ursache einer Störung und entscheidet über die Maßnahmen und gegebenenfalls über die Verteilung der Kosten ([VNF Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
 
-%[question:VE303]
-%[question:VE304]
+Es kann den Betreiber einer störenden Anlage verpflichten, sie auf eigene Kosten zu ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften entspricht ([FMG Art. 34 Abs. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
+
+Direkter Link zur [Störungsmeldung](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) beim BAKOM
+</law>
+
+[question:VN006]
+[question:EJ124]
+[question:VN004]

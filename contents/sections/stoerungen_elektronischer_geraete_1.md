@@ -1,7 +1,9 @@
-Beim Betrieb von Sendern – insbesondere von leistungsstarken Sendern – kann es zu verschiedenen Beeinflussungen elektronischer Geräte und Anlagen kommen. Solche *störenden Beeinflussungen* und einige grundlegende Handlungshinweise haben wir bereits im Kapitel [sec:stoerungen_vermeiden] kennengelernt. Ziel ist es, diese Beeinflussungen möglichst zu vermeiden oder ihre Ursachen durch geeignete Gegenmaßnahmen zu beseitigen. In dieser Lektion wollen wir uns Ursachen und Gegenmaßnahmen genauer ansehen. Grundsätzlich können elektronische Geräte auf zwei Arten beeinflusst werden:
+Beim Betrieb von Sendern – insbesondere von leistungsstarken Sendern – kann es zu verschiedenen Beeinflussungen elektronischer Geräte und Anlagen kommen. Wie man sich bei solchen *störenden Beeinflussungen* verhält, haben wir im Abschnitt [sec:stoerungen_vermeiden] kennengelernt. Hier sehen wir uns die technischen Ursachen und Gegenmaßnahmen an. Grundsätzlich können elektronische Geräte auf zwei Arten beeinflusst werden:
 
 - *Einstrahlung* liegt vor, wenn Hochfrequenz über die Empfangsantenne (Abbildung [ref:e_antenne_einstrahlung]) oder wegen eines ungenügend geschirmten Gehäuses (Abbildung [ref:e_direkteinstrahlung]) direkt in die Elektronik eines Gerätes gelangt und dort zu Beeinflussungen führt.
 - *Einströmungen* liegen vor, wenn Hochfrequenz über Leitungen oder Kabel in ein Gerät gelangt wie z.B. über die Netzzuleitung, Antennenzuleitung, Lautsprecherkabel etc. (Abbildung [ref:e_einstroemung])
+
+Diese Wege können einzeln oder zusammen auftreten. Sie zu kennen, erleichtert die Suche nach der Ursache und die Wahl der passenden Maßnahme.
 
 <margin>
 [picture:744:e_antenne_einstrahlung:Einstrahlung über die Empfangsantenne]
@@ -21,33 +23,16 @@ Man unterscheidet:
 [question:EJ102]
 [question:EJ101]
 
-Auch beim gesetzeskonformen Betrieb eines Senders können bei Empfängern in unmittelbarer Nachbarschaft Beeinflussungen beim Empfang anderer Frequenzen auftreten. Durch hohe Sendeleistungen von Amateurfunkstationen sowie den Einsatz von Antennen mit hohem Gewinn können lokal und im Strahlungsbereich der Antennen sehr hohe Feldstärken auftreten. Diese können Empfänger und deren Empfangsstufen übersteuern, was zu einer Verringerung der Empfängerempfindlichkeit bis hin zur vollständigen Blockierung des Empfangs führen kann. Dies kann beispielsweise dazu führen, dass Garagentorsteuerungen nicht mehr wie gewohnt funktionieren. Oft werden auch LED-Leuchten, welche über kapazitive Sensoren gesteuert werden, von Aussendungen beeinflusst. Hierbei spricht man von *Übersteuerung* oder *störender Beeinflussung* von Geräten. 
+Auch beim gesetzeskonformen Betrieb eines Senders können bei Empfängern in unmittelbarer Nachbarschaft Beeinflussungen beim Empfang anderer Frequenzen auftreten. Durch hohe Sendeleistungen von Amateurfunkstationen sowie den Einsatz von Antennen mit hohem Gewinn können lokal und im Strahlungsbereich der Antennen sehr hohe Feldstärken auftreten. Diese können Empfänger und deren Empfangsstufen übersteuern, was zu einer Verringerung der Empfängerempfindlichkeit bis hin zur vollständigen Blockierung des Empfangs führen kann. Dies kann beispielsweise dazu führen, dass Garagentorsteuerungen nicht mehr wie gewohnt funktionieren. Bei einer Internetbox kann der Fernsehempfang unterbrochen werden. Oft werden auch LED-Leuchten, welche über kapazitive Sensoren gesteuert werden, von Aussendungen beeinflusst. Hierbei spricht man von *Übersteuerung* oder *störender Beeinflussung* von Geräten. 
 
 [question:EJ106]
 [question:EJ107]
 [question:EJ103]
 [question:EJ112]
 
-Oft werden störende Beeinflussungen in der Nachbarschaft mit dem Betrieb einer Amateurfunkstation in Verbindung gebracht. Für den Nachweis eines evtl. Zusammenhangs durch Aussendungen der Amateurfunkstation ist die Auswertung und ggf. Führung eines Logbuchs über getätigte Aussendungen und Verbindungen sehr hilfreich. Hierdurch kann auch ggf. ausgeschlossen werden, dass vermutete Beeinflussungen in der Nachbarschaft auf die Amateurfunkstation zurückzuführen sind.
-
-[question:EJ122]
-
-Der Funkamateur sollte in der Nachbarschaft hierbei in kooperativer Weise und lösungsorientiert unterstützen bzw. auch Vorschläge für eine Abhilfe unterbreiten. Oft lassen sich Probleme im direkten Gespräch einfacher lösen als unter Einschaltung von Behörden. Erst wenn alle Bemühungen fehlgeschlagen sind, kann das BAKOM um eine Prüfung der Gegebenheiten gebeten werden. Dies sollte allerdings wirklich das letzte Mittel der Problemlösung sein.
-
-[question:EJ124]
-
 ---
 
-<law>
-Die Ermittlung von Störungen ist in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 15 Abs 1](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)
-geregelt.
-</law>
-
----
-
-[question:VN004]
-
-Zu diesen Bemühungen zählen verschiedene Maßnahmen, wie zum Beispiel:
+Gegen störende Beeinflussungen helfen verschiedene Maßnahmen, wie zum Beispiel:
 
 %- Reduzierung der Sendeleistung der Amateurfunkanlage % Das sollte das letzte Mittel sein!
 - Abschirmung empfindlicher Geräte oder Leitungen
@@ -56,11 +41,6 @@ Zu diesen Bemühungen zählen verschiedene Maßnahmen, wie zum Beispiel:
 - Verwendung von Außenantennen für den Empfang
 
 Diese Maßnahmen wollen wir im Folgenden genauer betrachten.
-
-Damit störende Beeinflussungen von Geräten vermieden werden, sollte ein Funkamateur stets nur die für eine *zufriedenstellende Kommunikation erforderliche Sendeleistung* für seine Aussendungen verwenden.
-
-[question:EJ104]
-%[question:EJ105]
 
 Treten in einer Empfangsanlage mehrere starke Empfangssignale gleichzeitig auf (z.B. durch den Empfang eines lokalen Senders eines anderen Funkdienstes und einer starken Amateurfunkstation in der Nachbarschaft) können im Empfänger unerwünschte Harmonische und deren Mischprodukte durch die Übersteuerung der Empfangsstufen des Empfängers entstehen. Dies nennt man *Intermodulation*. Durch Intermodulation werden *Phantomsignale* hervorgerufen, die nur bei Vorhandensein der beteiligten Signale entstehen.
 
@@ -85,7 +65,7 @@ Befindet sich eine Kurzwellen-Sendeantenne in der Nähe und parallel zu einer $\
 
 Eine weitere Möglichkeit ist der *Einbau von Filtern in Zuleitungen von Geräten* sowie *Mantelwellen-Sperren (Verdrosselung)* von Zuleitungen.
 
-Insbesondere Filter können auf der Seite des beeinflussten Gerätes (TV, DVB-T2-Empfänger, DAB-Empfänger etc.) in den Empfangspfad eingebaut werden. So kann beispielsweise die Feldstärke eines Amateurfunk-Kurzwellensenders (z. B. im Bereich von $\qtyrange{3}{30}{\mega\hertz}$) den TV-Empfang (z. B. $\qtyrange{470}{690}{\mega\hertz}$) beeinflussen. Durch den Einbau eines Hochpassfilters lässt sich der Einfluss des Amateurfunksendesignals deutlich verringern: Frequenzanteile außerhalb des TV-Empfangsbereichs – in diesem Beispiel also die Kurzwelle – werden unterdrückt, sodass die Empfangsstufen des Geräts nicht mehr übersteuert werden können.
+Insbesondere Filter können auf der Seite des beeinflussten Gerätes (z. B. UKW- oder DAB+-Radio) in den Empfangspfad eingebaut werden. So kann beispielsweise ein Kurzwellensender (z. B. $\qty{28}{\mega\hertz}$) den DAB+-Empfang ($\qtyrange{174}{230}{\mega\hertz}$) beeinflussen. Durch den Einbau eines Hochpassfilters lässt sich der Einfluss des Amateurfunksendesignals deutlich verringern: Frequenzanteile unterhalb des Empfangsbereichs – in diesem Beispiel also die Kurzwelle – werden unterdrückt, sodass die Empfangsstufen des Geräts nicht mehr übersteuert werden.
 
 [question:EJ116]
 [question:EJ117]
