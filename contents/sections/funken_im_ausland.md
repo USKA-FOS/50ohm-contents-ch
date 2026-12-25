@@ -83,12 +83,12 @@ Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kan
 
 ---
 <margin>
-| l: CEPT-Empfehlung | X: Erläuterung |
+| l: CEPT-Empfehlung | X: Erläuterung FL|
 | ERC-Report 32 | Grundlage für ECC Report (05) 06 |
-| ECC-Empfehlung (05) 06 | HB3 (CEPT-NOVICE)|
-| T/R 61-01 | HB0 (CEPT-Full Licence)|
+| ECC-Empfehlung (05) 06 | HBØY (CEPT-NOVICE)|
+| T/R 61-01 | HBØ (CEPT-Full Licence)|
 | T/R 61-02 | HAREC |
-[table:n_funken_im_ausland_cept_empfehlungen:CEPT-Empfehlungen]
+[table:n_funken_im_ausland_cept_empfehlungen_FL:CEPT-Empfehlungen Fürstentum Lichenstein]
 </margin>
 
 
