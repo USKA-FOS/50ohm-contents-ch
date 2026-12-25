@@ -1,0 +1,14 @@
+{
+  "updated_drawings": [
+    {
+      "canonical_reference": "canonical/drawings/dr_69da6883c65d",
+      "de_tex": "canonical/drawings/dr_69da6883c65d/1113.de.tex",
+      "fr_tex": "canonical/drawings/dr_69da6883c65d/1113.fr.tex",
+      "it_tex": "canonical/drawings/dr_69da6883c65d/1113.it.tex"
+    }
+  ],
+  "languages": {
+    "fr": 1,
+    "it": 1
+  }
+}

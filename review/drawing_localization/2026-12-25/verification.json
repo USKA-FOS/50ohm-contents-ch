@@ -1,0 +1,36 @@
+{
+  "canonical_changed_paths": [
+    "canonical/drawings/dr_69da6883c65d/1113.fr.svg",
+    "canonical/drawings/dr_69da6883c65d/1113.fr.tex",
+    "canonical/drawings/dr_69da6883c65d/1113.it.svg",
+    "canonical/drawings/dr_69da6883c65d/1113.it.tex"
+  ],
+  "german_assets_unchanged": true,
+  "metadata_unchanged": true,
+  "localized_tex_exactly_matches_validated_output": true,
+  "rendered_count": 2,
+  "failed_count": 0,
+  "skipped_existing": 0,
+  "agent_visual_check": "DE/FR/IT readable; no overlap observed; human approval pending",
+  "photo_1010": "Shared multilingual geographical map retained unchanged",
+  "local_review_export": {
+    "drawings": 917,
+    "explicit_de": 917,
+    "explicit_fr": 275,
+    "explicit_it": 275,
+    "review_id": "drawing-1113-20261225",
+    "canonical_has_uncommitted_changes": true
+  },
+  "files": {
+    "canonical/drawings/dr_69da6883c65d/1113.it.svg": "272fb4849855c438e8af4da927b0c1d0b2e9f2c59ef25cc4d19a587bebd7f470",
+    "canonical/drawings/dr_69da6883c65d/1113.it.tex": "93d3b4988970280e9cd2bbb9733dea21b2050ab7e9ca3cf88bd5cf53553f8c82",
+    "canonical/drawings/dr_69da6883c65d/object.annotations.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "canonical/drawings/dr_69da6883c65d/object.references.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "canonical/drawings/dr_69da6883c65d/1113.fr.svg": "8b791121e29c7b32e12aa55f2abfe58122da11dce5e8279d22762430ac70207c",
+    "canonical/drawings/dr_69da6883c65d/1113.de.tex": "75107693e1c53bd8fdaa5494ada496f1d143ef05cd3e842b5c3e9aa13a8c6f3f",
+    "canonical/drawings/dr_69da6883c65d/1113.fr.tex": "276f3fe384bd4d3ecbac802ae0ccbedc374a2e2b4504c184990150a451726310",
+    "canonical/drawings/dr_69da6883c65d/1113.de.svg": "af38cfa03abb540edc7f3865d2aea2c3c2308b0071f675b57182b7b1180935ce",
+    "canonical/drawings/dr_69da6883c65d/1113.de.txt": "337e547a950fc8a98592f10d964c1e79a304961790a8da0ce449a1f000cefabb",
+    "canonical/drawings/dr_69da6883c65d/object.meta.json": "6455a408d5189f9487b8f2aa5dc43ea53401929172a1f882fe1152b0ea146308"
+  }
+}

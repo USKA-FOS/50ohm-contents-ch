@@ -1,0 +1,26 @@
+{
+  "rendered_count": 2,
+  "failed_count": 0,
+  "skipped_existing": 0,
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "scoped_drawings": 1,
+  "rendered": [
+    {
+      "tex": "canonical/drawings/dr_69da6883c65d/1113.fr.tex",
+      "svg": "canonical/drawings/dr_69da6883c65d/1113.fr.svg",
+      "language": "fr",
+      "width_cm": 17.932709284627094
+    },
+    {
+      "tex": "canonical/drawings/dr_69da6883c65d/1113.it.tex",
+      "svg": "canonical/drawings/dr_69da6883c65d/1113.it.svg",
+      "language": "it",
+      "width_cm": 17.932709284627094
+    }
+  ],
+  "failed": [],
+  "log_file": "work/drawing_text_audit/render-20261225.log"
+}

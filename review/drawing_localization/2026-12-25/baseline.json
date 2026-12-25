@@ -1,0 +1,15 @@
+{
+  "commit": "898061eb04ddf21a5454e2ad32624324f0861d07",
+  "files": {
+    "canonical/drawings/dr_69da6883c65d/1113.it.svg": "a98001057db95786d9ea27773c1b9b583aa0e3c938a8b732675c99ca181746e5",
+    "canonical/drawings/dr_69da6883c65d/1113.it.tex": "cfbb8ffe447bfc8ff23c30d1146a2cdcad1d40457f5d71b02ec4e58635f9d5e9",
+    "canonical/drawings/dr_69da6883c65d/object.annotations.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "canonical/drawings/dr_69da6883c65d/object.references.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "canonical/drawings/dr_69da6883c65d/1113.fr.svg": "906e2762ff9c86eace05a2e78a8371dcabc4a7a08684ec3d1a33e19bcae6c68d",
+    "canonical/drawings/dr_69da6883c65d/1113.de.tex": "75107693e1c53bd8fdaa5494ada496f1d143ef05cd3e842b5c3e9aa13a8c6f3f",
+    "canonical/drawings/dr_69da6883c65d/1113.fr.tex": "2d08be0b565ba47688c585b9be9ed2f7c2aa3104a9334d457f422b72a2f9a681",
+    "canonical/drawings/dr_69da6883c65d/1113.de.svg": "af38cfa03abb540edc7f3865d2aea2c3c2308b0071f675b57182b7b1180935ce",
+    "canonical/drawings/dr_69da6883c65d/1113.de.txt": "337e547a950fc8a98592f10d964c1e79a304961790a8da0ce449a1f000cefabb",
+    "canonical/drawings/dr_69da6883c65d/object.meta.json": "6455a408d5189f9487b8f2aa5dc43ea53401929172a1f882fe1152b0ea146308"
+  }
+}

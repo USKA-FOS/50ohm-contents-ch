@@ -11,7 +11,7 @@ pipeline derives 703 FR units and 702 IT units, 216 planned batches each.
 These are derived text units, not new documents. All 42 selected title/abstract
 nodes are now covered even though FR/IT edition files already exist. The tool's
 scoped-node extraction fix passed 23 regression tests and is recorded in
-`preparation.json`. Drawing `1113` still needs the separate TeX-label workflow.
+`preparation.json`. Drawing `1113` is handled separately in `review/drawing_localization/2026-12-25/`.
 
 ## 1. Independent translations
 
@@ -171,5 +171,6 @@ question pool and glossary are unchanged. Structure changes are limited to the
 selected title/abstract fields (44 FR / 46 IT leaf values). Modulation is retained
 in both languages. See verification.json and metadata-verification.json.
 
-Drawing 1113 still requires its separate TeX workflow. No site build, review
+Drawing 1113 is now handled by the separate TeX workflow documented in
+`review/drawing_localization/2026-12-25/`. No site build, review
 reset, deployment, release tag or remote publication is included in this import.
