@@ -60,7 +60,7 @@ Den Abstand nennt man *Frequenzablage* oder kurz *Ablage*
 ---
 Beispiel eines $\qty{70}{\centi\meter}$-Relais:
 * Eingabefrequenz: $\qty{431,275}{\mega\hertz}$
-* Ablage: $\qty{+7,600}{\mega\hertz}$
+* Ablage: $\qty{-7,600}{\mega\hertz}$
 * Ausgabefrequenz: $\qty{438,875}{\mega\hertz}$
 
 ---
