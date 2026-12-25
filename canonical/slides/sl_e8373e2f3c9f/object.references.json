@@ -1,10 +1,21 @@
 [
   {
+    "inline_alias": "e_zirkulare_polarisation",
+    "inline_label": "Zirkulare Polarisation in einem Feld",
+    "raw_marker": "[picture:204:e_zirkulare_polarisation:Zirkulare Polarisation in einem Feld]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "204",
+    "target_object_type": "drawing"
+  },
+  {
     "inline_alias": "a_polarisation_rechts_zirkular",
     "inline_label": "Rechtshändige zirkulare Polarisation",
     "raw_marker": "[picture:935:a_polarisation_rechts_zirkular:Rechtshändige zirkulare Polarisation]",
     "relation_type": "embeds_drawing",
-    "sort_order": 1,
+    "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "drawing_id",
     "target_id_value": "935",
@@ -15,10 +26,21 @@
     "inline_label": null,
     "raw_marker": "[question:AG201]",
     "relation_type": "references_question",
-    "sort_order": 2,
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "AG201",
+    "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:EB308]",
+    "relation_type": "references_question",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "EB308",
     "target_object_type": "question"
   }
 ]

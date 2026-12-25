@@ -9,7 +9,7 @@ Dafür braucht es eine Sprecherlaubnis des BAKOM. Diese erhalten nur Amateurfunk
 Darauf wird später in [sec:ausbildungsrufzeichen] genauer eingegangen.
 
 <law>
-[BAKOM-Merkblatt 1.2](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.2: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
 Der Ausbildungsfunkbetrieb ist für Personen vorgesehen, die *nicht* Inhaber eines entsprechenden Amateurfunkzeugnisses sind. Der Ausbildungsfunkbetrieb dient der praktischen Vorbereitung auf das Ablegen der Prüfung zum Erwerb eines Amateurfunkzeugnisses, indem man das theoretisch Erlernte in der Praxis anwenden kann. 

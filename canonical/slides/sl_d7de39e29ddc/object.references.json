@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "n_remotestation",
-    "inline_label": "Remotestation",
-    "raw_marker": "[picture:668:n_remotestation:Remotestation]",
+    "inline_label": "Remote-Station",
+    "raw_marker": "[picture:668:n_remotestation:Remote-Station]",
     "relation_type": "embeds_drawing",
     "sort_order": 1,
     "source_slot_key": "body_markdown",

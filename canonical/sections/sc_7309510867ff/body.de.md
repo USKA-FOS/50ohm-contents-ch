@@ -26,12 +26,6 @@ Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch
 </attention>
 
 
-% Muster für externe Verlinkung. Welchen Begriff soll der Link sein?
-%tbd welche Schreibweise besser ist. Oder noch eine andere. 
-%Todo. Alle Law-Boxen mit Link ins eGov entsprechned anpassen. 
-%Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
-%[Direktlink ins eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
-
 ---
 <law>
 Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie für Contest- und Sonderrufzeichen für Amateurfunkvereine.
@@ -61,7 +55,7 @@ Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (HB3) darf an einer Klubstati
 
 ---
 <law>
-Direktlink zum [Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk). Kapitel 1.1.2 + 1.1.3
+[BAKOM-Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) Kapitel 1.1.2 Vereinsrufzeichen + 1.1.3 Contestrufzeichen
 </law>
 
 Vereine können zusätzlich zum normalen Vereinsrufzeichen spezielle Contestrufzeichen beantragen.

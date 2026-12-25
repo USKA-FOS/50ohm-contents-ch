@@ -9,5 +9,16 @@
     "target_id_system": "question_code",
     "target_id_value": "VD103",
     "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[question:VA305]",
+    "relation_type": "references_question",
+    "sort_order": 3,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "question_code",
+    "target_id_value": "VA305",
+    "target_object_type": "question"
   }
 ]

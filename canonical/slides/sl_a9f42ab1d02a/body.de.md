@@ -11,7 +11,7 @@
 ### Störung
 
 <left>
-[picture:745:stoerungen_vermeiden_oberschwingung:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberschwingung einer Amateurfunkaussendung]
+[picture:745:stoerungen_vermeiden_oberschwingung:Störung des UKW-Radioempfangs durch die Oberschwingung einer Amateurfunkaussendung]
 </left>
 <right>
 * Grenzwerte durch Amateurfunkanlage überschritten
@@ -22,15 +22,20 @@
 
 ### Störende Beeinflussung
 
-<left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Einstrahlung über die Empfangsantenne]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
-</left>
-<right>
-[picture:747:stoerungen_vermeiden_einstroemung:Einströmung über Anschlussleitungen]
 * Grenzwerte werden eingehalten
-* Wege können einzeln oder zusammen auftreten
-</right>
+* Gerät reagiert trotzdem auf die Aussendung
+* Ursachen und Abhilfe folgen im nächsten Abschnitt
+
+---
+
+## Erforderliche Sendeleistung
+
+* Stets nur die für eine zufriedenstellende Kommunikation erforderliche Sendeleistung verwenden
+* Beugt Störungen vor
+
+---
+
+[question:EJ104]
 
 ---
 
@@ -45,6 +50,18 @@
 
 ---
 
+## Logbuch
+
+* Zeitlichen Zusammenhang der Störungen mit den eigenen Aussendungen prüfen
+* Logbuch hilft beim Nachweis
+* Eigene Station kann so als Ursache ausgeschlossen werden
+
+---
+
+[question:EJ122]
+
+---
+
 ## Ursachenforschung
 
 * Prüfen auf Behebung mit eigenen Mitteln
@@ -54,61 +71,35 @@
 * Bei eigener Suche als USKA-Mitglied Hilfe bei den USKA-Spezialisten für elektromagnetische Verträglichkeit anfragen
 * Hier Werbung für USKA-Mitgliedschaft machen
 </note>
+
 ---
+
+## Während der Suche
+
+* Kann einige Zeit in Anspruch nehmen
+* Zur Wahrung des Nachbarschaftsfriedens Sendeleistung vorübergehend reduzieren
+
+---
+
 [question:VN006]
 
 ---
 
-## Ermittlung
-
-* Kann einige Zeit in Anspruch nehmen
-* Zur Wahrung des Nachbarschaftsfriedens Sendeleistung reduzieren
-
----
-## Überprüfung
-
-Falls Amateurfunkaussendungen die Ursache der Probleme sind, werden drei Fälle unterschieden
+[question:EJ124]
 
 ---
 
-### 1. Fall
+## Rolle des BAKOM
 
-* Amateurfunkanlage wird *nicht vorschriftsmäßig* betrieben
-* Beispielsweise durch zu starke unerwünschte Aussendungen
-* Ggf. Anordnung einer Betriebseinschränkung durch das BAKOM
-* Möglich ist eine Begrenzung der Sendeleistung
+* Ermittelt auf Hinweis die Ursache einer Störung
+* Entscheidet über Maßnahmen und Kostenverteilung (VNF Art. 15)
+* Kann Änderung oder Einstellung des Betriebs verlangen, *auch wenn die Anlage den Vorschriften entspricht* (FMG Art. 34)
 
 <note>
-* Z.B. durch zu starke unerwünschte Aussendungen
+* Die Störungsmeldung muss der Betroffene selber einreichen
+* Gebühr für die Ermittlung, wenn die Anlage nicht dem Stand der Technik entspricht, nicht fachgerecht in Betrieb genommen oder vorschriftswidrig genutzt wurde (VNF Art. 15 Abs. 3)
 </note>
 
 ---
 
-### 2. Fall
-
-* Amateurfunkanlage wird *vorschriftsmäßig* betrieben
-* Feldstärke am betroffenen Gerät ist kleiner als Verträglichkeit durch die Störfestigkeit
-* Betroffenes Gerät *hält Störfestigkeit nicht ein*
-* Verantwortung zur Behebung liegt beim Betreiber des betroffenen Geräts
-* Funkamateur darf Sendebetrieb unverändert fortsetzen
-* Eine einvernehmliche Lösung suchen
-
----
-
-### 3. Fall
-
-* Amateurfunkanlage wird *vorschriftsmäßig* betrieben
-* Betroffenes Gerät *hält Störfestigkeit ein*
-* Konfliktfall: Das BAKOM ist befugt, eine Lösung *in Zusammenarbeit mit allen Beteiligten* herzustellen
----
-
-## Anordnungen des BAKOM ohne Zusammenarbeit
-
-* Zum Schutz von Empfangs- und Sendegeräten, die Sicherheitszwecken dienen
-* Zum Schutz öffentlicher Telekommunikationsnetze, also beispielsweise dem Telefonnetz
-* Zum Schutz von Leib und Leben einer Person oder Sachen von bedeutendem Wert
-
-<note>
-* Beispiel: Amateurfunkstation neben einem Krankenhaus
-* Leistungseinschränkungen in eine bestimmte Richtung
-</note>
+[question:VN004]

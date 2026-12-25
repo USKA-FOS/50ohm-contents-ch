@@ -22,7 +22,10 @@ Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen
 
 ---
 % TODO Erklärung der Rufzeichenbildung
-% TODO Law-Box zu RR Art. 19
+% TODO Law-Box zu RR Art. 19 richtig verlinken- geht jetzt noch nach irgendwo ins eGov
+%<law>
+%RR Art. 19 [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+%</law>
 [question:VA410]
 [question:VA411]
 [question:VA412]

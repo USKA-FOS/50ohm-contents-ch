@@ -6,7 +6,7 @@
 * Die Polarisationsrichtung kann nicht immer an der Bauform der Antenne erkannt werden
 
 <note>
-* Beispielsweise Magloop oder Delta-Loop
+* Beispielsweise Delta-Loop
 </note>
 
 ---
@@ -45,18 +45,3 @@
 [question:EB307]
 ---
 [question:EB310]
----
-## Zirkulare Polarisation
-
-<left>
-* Die Lage des E-Feldes gibt die Polarisation an
-* Breitet sich das E-Feld zirkular aus, wird von zirkularer Polarisation gesprochen
-* Es ist rechts- und linksdrehend möglich
-* Ist von Bauform der Antenne abhängig
-</left>
-<right>
-[picture:204:e_zirkulare_polarisation:Zirkulare Polarisation in einem Feld]
-</right>
----
-[question:EB308]
-

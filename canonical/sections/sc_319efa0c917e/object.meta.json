@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/sections/q_schluessel.md": "8cf57c1348d63563a42d9123f8be79c36b4ecec12f1bf2a203554735b7efe0eb"
+      },
+      "revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+      "status": "active"
+    }
+  },
   "object_type": "section_article",
   "reconstruction": {
     "strategy": "replace_source_file",

@@ -1,18 +1,14 @@
-%ARK: helvetisiert (FAV/VEMV statt FuAG, HB3/HB9 statt Klassen N/E/A), Fragen gemäss CH-Katalog eingeordnet
+<law>
+Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VNF) Art. 47, Abs.3 + 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+</law>
 
 Sender und Sendeanlagen müssen normalerweise die Anforderungen der Verordnung über Fernmeldeanlagen (FAV) erfüllen. Für Funkamateure gelten jedoch Ausnahmen: Inhaberinnen und Inhaber eines Fähigkeitszeugnisses für den Amateurfunk (HB9) sind berechtigt, *im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen* zu betreiben. Dieses Privileg ist auch der Grund dafür, dass Funkamateure ihr Fachwissen in einer technisch anspruchsvollen Prüfung nachweisen müssen.
 
-Inhaberinnen und Inhaber eines Einsteigerausweises (HB3) dürfen dagegen nur *im Handel erhältliche Funkanlagen* betreiben. Anpassungen an ihren Geräten sind erlaubt, jedoch nicht am Senderteil.
+Inhaberinnen und Inhaber eines Einsteigerausweises (HB3) dürfen dagegen nur *im Handel erhältliche Funkanlagen* betreiben. Anpassungen an ihren Geräten sind erlaubt, jedoch *nicht am Senderteil*.
 
 [question:VN018]
 [question:VN019]
 [question:VN020]
-
-%[class:N]
-Wenn man selber ein Funkgerät bauen möchte, braucht man verschiedene elektronische Bauteile, die unterschiedliche Eigenschaften aufweisen. Einige davon haben wir bereits kennengelernt, zum Beispiel die Batterie. In den folgenden Abschnitten werden wir näher auf weitere Bauteile eingehen sowie erste einfache Schaltungen damit entwickeln. Viele dieser Bauteile werden erst im HB9-Kurs genauer besprochen. Für HB3 reicht es aus, dass man die Symbole wiedererkennt.
-
-Aber jetzt geht es erstmal um einige Fragen zu den Anforderungen, die der Gesetzgeber an Funkgeräte stellt, und den Ausnahmen, die für den Selbstbau von Geräten durch Funkamateure gelten.
-%[/class]
 
 ---
 
@@ -24,16 +20,28 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 
 [question:VQ008]
 
-Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit einer Amateurfunkzulassung HB9 weitergegeben oder verkauft werden.
+Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
+
+<law>
+[Verordnung über Fernmeldeanlagen (FAV) Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25): Ausnahmen für Amateurfunkanlagen
+
+[Verordnung über die elektromagnetische Verträglichkeit (VEMV) Art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3): Ausnahmen für Selbstbau, Bausätze und Umbau
+</law>
+
+---
+
+<attention>
+*Berührung:* Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein. Schon ein Strom von mehr als $\qty{30}{\milli\ampere}$ durch den Körper kann tödlich sein.
+
+*Lichtbogen und Brand:* Bei Strömen über $\qty{2}{\ampere}$ in einer Leitung können beim Auftrennen oder bei einem Kurzschluss Lichtbögen entstehen. Sie können Verbrennungen und Brände verursachen, auch bei kleinen Spannungen. Deshalb Stromkreise vor dem Auftrennen immer ausschalten.
+
+Mehr dazu im Abschnitt [sec:gefahren] und bei der [Eidgenössischen Koordinationskommission für Arbeitssicherheit EKAS](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
+</attention>
 
 [question:VS001]
 [question:VS002]
+
+Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit einer Amateurfunkzulassung HB9 weitergegeben oder verkauft werden, denn mit HB3 darf man nur im Handel erhältliche Anlagen betreiben.
+
 [question:VN025]
 
-% DE-Fragen (FuAG, EU-Konformität) deaktiviert, ersetzt durch die CH-Fragen oben:
-% [question:VC109]
-% [question:VE401]
-% [question:VE402]
-% [question:VE403]
-% [question:VE404]
-% [question:VE405]

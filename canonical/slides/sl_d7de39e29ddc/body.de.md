@@ -1,8 +1,8 @@
 <right>
-[picture:668:n_remotestation:Remotestation]
+[picture:668:n_remotestation:Remote-Station]
 </right>
 <left>
-* Remotestationen ermöglichen einen Betrieb an einem anderen Standort
+* Remote-Stationen ermöglichen einen Betrieb an einem anderen Standort
 * z.B. wenn am Wohnort keine eigene Station realisiert werden kann
 * Die gesamte Bedienung erfolgt ferngesteuert
 * Mitbenutzung möglich
@@ -43,4 +43,4 @@
 
 ## Berechtigte Funkamateure
 * Erlaubnis des Betreibers für Nutzung notwendig
-* Betreiber darf nur berechtigte Funkamateure die Remotestation nutzen lassen
+* Betreiber darf nur berechtigte Funkamateure die Remote-Station nutzen lassen

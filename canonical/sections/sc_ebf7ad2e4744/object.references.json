@@ -1,10 +1,21 @@
 [
   {
     "inline_alias": "n_abkuerzungen",
+    "inline_label": null,
+    "raw_marker": "[ref:n_abkuerzungen]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 1,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "n_abkuerzungen",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "n_abkuerzungen",
     "inline_label": "Zusammenfassung der Abkürzungen",
     "raw_marker": "[table:n_abkuerzungen:Zusammenfassung der Abkürzungen]",
     "relation_type": "embeds_table",
-    "sort_order": 1,
+    "sort_order": 2,
     "source_slot_key": "body_markdown",
     "target_id_system": "table_id",
     "target_id_value": "n_abkuerzungen",
@@ -15,7 +26,7 @@
     "inline_label": "Betriebliche Abkürzungen vollständige Liste",
     "raw_marker": "[table:n_funkfernschreiben_abkuerzungen:Betriebliche Abkürzungen vollständige Liste]",
     "relation_type": "embeds_table",
-    "sort_order": 2,
+    "sort_order": 3,
     "source_slot_key": "body_markdown",
     "target_id_system": "table_id",
     "target_id_value": "n_funkfernschreiben_abkuerzungen",
@@ -26,7 +37,7 @@
     "inline_label": null,
     "raw_marker": "[question:BB106]",
     "relation_type": "references_question",
-    "sort_order": 3,
+    "sort_order": 4,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "BB106",
@@ -37,21 +48,10 @@
     "inline_label": null,
     "raw_marker": "[question:BB107]",
     "relation_type": "references_question",
-    "sort_order": 4,
+    "sort_order": 5,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "BB107",
     "target_object_type": "question"
-  },
-  {
-    "inline_alias": "n_abkuerzungen",
-    "inline_label": null,
-    "raw_marker": "[ref:n_abkuerzungen]",
-    "relation_type": "references_embedded_alias",
-    "sort_order": 5,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "inline_alias",
-    "target_id_value": "n_abkuerzungen",
-    "target_object_type": null
   }
 ]

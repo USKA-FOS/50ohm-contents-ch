@@ -1927,69 +1927,36 @@
         },
         {
           "abstract": null,
-          "id": "se_e55c3b276c6f",
+          "id": "se_cafb3534bddf",
           "identifiers": [
             {
               "id_system": "toc_ident",
-              "id_value": "ausbildungsrufzeichen",
+              "id_value": "besondere_anlaesse",
               "preferred": true
             }
           ],
           "metadata": {
             "class": "N",
             "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
+            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
           },
           "node_type": "curriculum_section",
           "placements": [
             {
-              "object_id": "sc_d6b009c1441f",
+              "object_id": "sc_8e771dcc573c",
               "placement_role": "section_article",
               "sort_order": 1,
-              "visible_label": "ausbildungsrufzeichen"
+              "visible_label": "besondere_anlaesse"
             },
             {
-              "object_id": "sl_dca6b04210aa",
+              "object_id": "sl_49c52932d6d3",
               "placement_role": "slide_article",
               "sort_order": 2,
-              "visible_label": "ausbildungsrufzeichen"
+              "visible_label": "besondere_anlaesse"
             }
           ],
           "sort_order": 4,
-          "title": "Ausbildungsrufzeichen"
-        },
-        {
-          "abstract": null,
-          "id": "se_3b2ad6ccdd7f",
-          "identifiers": [
-            {
-              "id_system": "toc_ident",
-              "id_value": "remote_stationen",
-              "preferred": true
-            }
-          ],
-          "metadata": {
-            "class": "N",
-            "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
-          },
-          "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_a72602ef1e87",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "remote_stationen"
-            },
-            {
-              "object_id": "sl_d7de39e29ddc",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "remote_stationen"
-            }
-          ],
-          "sort_order": 5,
-          "title": "Remote-Stationen"
+          "title": "Sonderrufzeichen"
         },
         {
           "abstract": null,
@@ -2021,41 +1988,41 @@
               "visible_label": "rufzeichenzusaetze"
             }
           ],
-          "sort_order": 6,
+          "sort_order": 5,
           "title": "Rufzeichenzusätze"
         },
         {
           "abstract": null,
-          "id": "se_cafb3534bddf",
+          "id": "se_e55c3b276c6f",
           "identifiers": [
             {
               "id_system": "toc_ident",
-              "id_value": "besondere_anlaesse",
+              "id_value": "ausbildungsrufzeichen",
               "preferred": true
             }
           ],
           "metadata": {
             "class": "N",
             "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
+            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
           },
           "node_type": "curriculum_section",
           "placements": [
             {
-              "object_id": "sc_8e771dcc573c",
+              "object_id": "sc_d6b009c1441f",
               "placement_role": "section_article",
               "sort_order": 1,
-              "visible_label": "besondere_anlaesse"
+              "visible_label": "ausbildungsrufzeichen"
             },
             {
-              "object_id": "sl_49c52932d6d3",
+              "object_id": "sl_dca6b04210aa",
               "placement_role": "slide_article",
               "sort_order": 2,
-              "visible_label": "besondere_anlaesse"
+              "visible_label": "ausbildungsrufzeichen"
             }
           ],
-          "sort_order": 7,
-          "title": "Besondere Anlässe"
+          "sort_order": 6,
+          "title": "Rufzeichennutzung bei Ausbildung"
         },
         {
           "abstract": null,
@@ -2087,8 +2054,41 @@
               "visible_label": "fernbediente_automatische_stationen"
             }
           ],
-          "sort_order": 8,
+          "sort_order": 7,
           "title": "Fernbediente und automatische Stationen"
+        },
+        {
+          "abstract": null,
+          "id": "se_3b2ad6ccdd7f",
+          "identifiers": [
+            {
+              "id_system": "toc_ident",
+              "id_value": "remote_stationen",
+              "preferred": true
+            }
+          ],
+          "metadata": {
+            "class": "N",
+            "status": "prod",
+            "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
+          },
+          "node_type": "curriculum_section",
+          "placements": [
+            {
+              "object_id": "sc_a72602ef1e87",
+              "placement_role": "section_article",
+              "sort_order": 1,
+              "visible_label": "remote_stationen"
+            },
+            {
+              "object_id": "sl_d7de39e29ddc",
+              "placement_role": "slide_article",
+              "sort_order": 2,
+              "visible_label": "remote_stationen"
+            }
+          ],
+          "sort_order": 8,
+          "title": "Remote-Stationen"
         },
         {
           "abstract": null,

@@ -66,7 +66,7 @@ Ein Relais empfängt auf seiner Eingabefrequenz das Signal einer Amateurfunkstat
 
 Beispielsweise wird die Frequenz eines $\qty{70}{\centi\meter}$ Relais so angegeben:
 * Eingabefrequenz: $\qty{431,275}{\mega\hertz}$
-* Ablage: $\qty{+7,600}{\mega\hertz}$
+* Ablage: $\qty{-7,600}{\mega\hertz}$
 * Ausgabefrequenz: $\qty{438,875}{\mega\hertz}$
 
 [question:BE401]

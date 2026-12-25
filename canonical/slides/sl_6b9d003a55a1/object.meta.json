@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/stoerungen_elektronischer_geraete_2.md": "6b07c20c11b1e8a7ec3a1a5399a3b9480019325b70fb37b329e02d1b118bc525"
+      },
+      "revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

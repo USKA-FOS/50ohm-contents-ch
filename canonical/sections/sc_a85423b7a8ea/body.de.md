@@ -43,6 +43,8 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 [table:n_buchstabiertafel:Die ITU-Buchstabiertafel]
 </margin>
 
+% TODO später: Phonetisch bessere Tabelle
+
 Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
 
 Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu buchstabieren, z. B. einen Namen oder eine Ortsangabe. Die internationale Buchstabiertafel enthält jedoch keine deutschen Umlaute[index:Buchstabiertafel:Umlaute]. Daher wird das Ä als "Alfa Echo", das Ö als "Oscar Echo", das Ü als "Uniform Echo" buchstabiert.
@@ -50,8 +52,9 @@ Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu
 Die internationale Buchstabiertafel muss man auswendig lernen. Am Anfang kann das etwas schwerfallen, je mehr man die Buchstabiertafel anwendet, umso flüssiger wird es.
 
 <tip>
-In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten variiert, z. B. Nancy, Sugar, Ocean und Queen. Das ist zulässig und wird vor allem gemacht, um die Verständlichkeit zu erhöhen. Zum Beispiel wenn mehrfach zurückgefragt wird und man offensichtlich nicht richtig verstanden wird.
-Auch mehrstellige Zahlen kann man als ganze Zahl nennen, zum Beispiel "zwanzig" statt "zwei null" bzw. "twenty" statt "two zero".
+In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten variiert, z. B. Nancy, Sugar, Ocean und Queen.  Mehrstellige Zahlen kann man auch als ganze Zahl nennen, zum Beispiel "zwanzig" statt "zwei null" bzw. "twenty" statt "two zero".
+
+Das ist zulässig und wird vor allem gemacht, um die Verständlichkeit zu erhöhen. Zum Beispiel wenn mehrfach zurückgefragt wird und man offensichtlich nicht richtig verstanden wird.
 </tip>
 
 

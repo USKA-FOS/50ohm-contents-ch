@@ -1,3 +1,8 @@
+% YPA beantragt QTC zu streichen aus der Liste. Dafür darf QRZ bleiben (was jetzt nicht auf der Liste ist)
+% Tabelle Codes, Stichwort(e), Merkhilfe(n)
+% Lerntext: Original Frage/Antwort (in deutsch) und heutige Verwendung.
+% Sortierung entweder ABC oder thematisch.
+
 Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
 
 Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst.
@@ -6,11 +11,12 @@ Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie 
 
 Oft ist es möglich, ein Fragezeichen anzuhängen und damit aus einer Aussage eine Frage zu machen. Während beispielsweise "QRV" bedeutet, dass man empfangsbereit ist, stellt "QRV?" der Gegenstation die Frage, ob diese empfangsbereit ist.
 
-Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise muss nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin".
+Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin".
+% QTH nicht das beste Beispiel. QRX mit Zeitangabe wäre besser. 
 
 [question:VA407]
 
-Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
+Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen können, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
 
 * QRV: Ich bin bereit (ich bin *v*orbereitet)
 * QRM: Störung, bzw. als Frage: Werden Sie gestört? Werden Sie durch "*M*enschengemachte" Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. eine Photovoltaikanlage oder eine Sendung durch einen Funkamateur auf einer benachbarten Frequenz.
@@ -54,18 +60,28 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 
 <webmargin>
 | l: | l: Bedeutung | X: Merkhilfe |
-| QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRM | Ich werde gestört | *M*enschengemachte Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
-| QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
-| QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
-| QRV | Ich bin bereit | *v*orbereitet |
-| QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
+| *QRG | Die exakte Frequenz angeben | Frequenz *G*eben |
+| *QRL | Beschäftigt sein | *L*ästig |
+| *QRM | Ich werde gestört | *M*enschengemachte Störung |
+| *QRN | Atmosphärische Störungen | *N*atürliche Störung |
+| *QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
+| *QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
+| *QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
+| *QRU | Haben sie etwas für mich? | ??? |
+| *QRV | Ich bin bereit | *v*orbereitet |
+| *QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
 | QRZ? | Wer hat mich gerufen? | Bitte nenne das Rufzeichen ein *z*weites Mal! |
-| QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
-| QSO? | Erreichen Sie Station ... ? |  |
-| QSY | Frequenzwechsel | Change Frequenc*y* |
-| QTH | Mein Standort | *H*ome, *H*eimat |
+| *QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
+| *QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
+| *QSO? | Erreichen Sie Station ... ? |  |
+| *QSY | Frequenzwechsel | Change Frequenc*y* |
+| *QTH | Mein Standort | *H*ome, *H*eimat |
+| QTC | How many telegrams have you to send?| Calls | 
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
 </webmargin>
+
+An der Prüfung können alle Q-Codes aus der Liste erscheinen. Die obigen Fragen sind nur Beispiele wie die Fragen gestellt sen könnten.
+
+<attention>
+Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch rechthaberisch und zurechtweisend kundtun.
+</attention>

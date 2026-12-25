@@ -11,7 +11,7 @@ Die gesetzlichen Vorgaben der Verordnung über den Schutz vor nichtionisierender
 <attention>
 **Senderleistung, ERP und EIRP nicht verwechseln**
 
-Senderleistung $P_\mathrm{S}$: die Leistung am Ausgang des Transceivers. Davon gehen alle Rechnungen aus.
+Senderleistung $P_\mathrm{S}$: die Leistung am Ausgang des Senders. Wird eine Endstufe verwendet, zählt deren Ausgangsleistung.
 
 Kabelverluste $a$: die Dämpfung zwischen Sender und Antenne in dB (BAKOM-Formelsammlung).
 
@@ -34,6 +34,12 @@ $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
 (+2,15 dB)
 </attention>
 
+<indepth>
+**Einfluss des Modulationsverfahrens**
+
+Für die Frequenzen in den folgenden Aufgaben ist die über 6 Minuten gemittelte Leistung massgebend (siehe Abschnitt [sec:personenschutzabstand_grenzwerte]). Bei RTTY und FM ist die Leistung während des Sendens konstant, deshalb rechnen wir in den folgenden Aufgaben mit der vollen Sendeleistung. Bei SSB und CW ist die mittlere Leistung kleiner als die Spitzenleistung (PEP).
+</indepth>
+
 [question:AK106]
 [question:AK108]
 [question:AK109]
@@ -41,19 +47,9 @@ $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
 [question:AK111]
 [question:AK112]
 
-<indepth>
-**Einfluss des Modulationsverfahrens**
-
-Bei der Berechnung des Personenschutzabstands muss die für das jeweilige Modulationsverfahren massgebende Sendeleistung berücksichtigt werden. Die Spitzenleistung bei der Modulation (PEP) entspricht nicht bei jedem Modulationsverfahren der mittleren Sendeleistung.
-
-Bei RTTY und FM kann für die Berechnung mit der vollen angegebenen Sendeleistung gerechnet werden. Bei anderen Betriebsarten kann eine Umrechnung erforderlich sein.
-
-Für die Schweiz sind die geltenden Anforderungen der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) massgebend. Die Berechnung muss sicherstellen, dass die entsprechenden Immissionsgrenzwerte eingehalten werden.
-</indepth>
-
 [question:AK107]
 
-Bei den drei nächsten Fragen ist die Vorgehensweise mehr oder weniger gleich. Für die Berechnung der elektrischen Feldstärke werden die Leistung am Speisepunkt der Antenne, der Gewinnfaktor und die Entfernung gebraucht.
+Bei den nächsten drei Fragen ist die elektrische Feldstärke gesucht. Bestimme zuerst die Strahlungsleistung EIRP und setze sie mit der Entfernung in die Näherungsformel ein. Bei AK113 und AK114 berechnest du die EIRP aus Sendeleistung und Antennengewinn, bei AK115 aus der gegebenen ERP.
 
 [question:AK113]
 [question:AK114]

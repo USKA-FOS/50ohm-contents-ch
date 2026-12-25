@@ -2,6 +2,18 @@
 * Ziel: Störungen vermeiden oder Ursachen durch Gegenmaßnahmen beseitigen
 
 ---
+## Wege der Beeinflussung
+
+<left>
+[picture:744:e_stoerungen_einstrahlung:Einstrahlung über die Empfangsantenne]
+[picture:746:e_stoerungen_direkteinstrahlung:Direkteinstrahlung in ein Gerät]
+</left>
+<right>
+[picture:747:e_stoerungen_einstroemung:Einströmung über Anschlussleitungen]
+* Wege können einzeln oder zusammen auftreten
+</right>
+
+---
 ## Einströmung
 
 * Hochfrequenz gelangt durch Leitungen oder Kabel in ein Gerät
@@ -34,7 +46,7 @@
 ## Intermodulation
 
 * Beim Auftreten von mehreren starken Empfangssignalen
-* Z.B. TV-Sender und starke Amateurfunkstation in der Nachbarschaft
+* Z.B. UKW-Sender und starke Amateurfunkstation in der Nachbarschaft
 * Führt zu unerwünschten Harmonischen und deren Mischprodukten
 * Durch Intermodulation werden Phantomsignale hervorgerufen
 
@@ -49,14 +61,6 @@
 
 ---
 [question:EJ121]
----
-## Erforderliche Sendeleistung
-
-* Stets nur die für eine zufriedenstellende Kommunikation erforderliche Sendeleistung verwenden
-* Zur Vermeidung von Störungen von Geräten
-
----
-[question:EJ104]
 ---
 ## Übersteuerung
 
@@ -80,16 +84,6 @@
 [question:EJ109]
 ---
 [question:EJ111]
----
-## Nachbarschaftshilfe
-
-* Hilfe dem Nachbarn anbieten
-* Nur als letztes Mittel das BAKOM einschalten
-
----
-[question:EJ124]
----
-[question:VN004]
 ---
 ## Filter
 
@@ -120,12 +114,3 @@
 [question:EJ115]
 ---
 [question:EJ114]
----
-## Logbuch
-
-* Wenn die Funkanlage als Störquelle vermutet wird
-* Freiwilligen Nachweis führen
-* Ausschluss der Amateurfunkanlage als Störquelle
-
----
-[question:EJ122]

@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "e_grenzwerte_avg",
-    "inline_label": "Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über 6 Minuten)",
-    "raw_marker": "[picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über 6 Minuten)]",
+    "inline_label": "Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über die Mittelungsdauer)",
+    "raw_marker": "[picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über die Mittelungsdauer)]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",

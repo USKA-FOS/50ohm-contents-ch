@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "e_unerwuenschte_aussendungen_oberwelle",
-    "inline_label": "Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung",
-    "raw_marker": "[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des DVB-T2-Empfangs eines Fernsehers durch die Oberwelle einer Amateurfunkaussendung]",
+    "inline_label": "Störung des UKW-Radioempfangs durch die Oberwelle einer Amateurfunkaussendung",
+    "raw_marker": "[picture:745:e_unerwuenschte_aussendungen_oberwelle:Störung des UKW-Radioempfangs durch die Oberwelle einer Amateurfunkaussendung]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

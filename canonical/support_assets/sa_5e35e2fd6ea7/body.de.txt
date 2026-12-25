@@ -425,18 +425,11 @@
                     "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=363s"
                 },
                 {
-                    "title": "Ausbildungsrufzeichen",
-                    "ident": "ausbildungsrufzeichen",
+                    "title": "Sonderrufzeichen",
+                    "ident": "besondere_anlaesse",
                     "status": "prod",
                     "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
-                },
-                {
-                    "title": "Remote-Stationen",
-                    "ident": "remote_stationen",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
+                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
                 },
                 {
                     "title": "Rufzeichenzusätze",
@@ -446,11 +439,11 @@
                     "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=890s"
                 },
                 {
-                    "title": "Besondere Anlässe",
-                    "ident": "besondere_anlaesse",
+                    "title": "Rufzeichennutzung bei Ausbildung",
+                    "ident": "ausbildungsrufzeichen",
                     "status": "prod",
                     "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
+                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
                 },
                 {
                     "title": "Fernbediente und automatische Stationen",
@@ -458,6 +451,13 @@
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1405s"
+                },
+                {
+                    "title": "Remote-Stationen",
+                    "ident": "remote_stationen",
+                    "status": "prod",
+                    "class": "N",
+                    "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
                 },
                 {
                     "title": "Relaisfunkstellen",

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-25",
+  "workflow": "scoped-canonical-content-translation-preparation",
+  "source_revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+  "translation_scope": "review/content_translations/2026-12-25/translation-scope.json",
+  "scope_sha256": "d76b0cc8ef0bbf5187dfe08aa6b5cf96b2337348f22593baae0d8c08388aa689",
+  "settings": {
+    "model": "deepseek/deepseek-v3.2",
+    "max_batch_items": 5,
+    "max_batch_chars": 7000,
+    "max_unit_source_chars": 12000,
+    "temperature": 0.1,
+    "include_questions": false,
+    "include_nodes": true,
+    "apply": false
+  },
+  "languages": {
+    "fr": {
+      "task_id": "content-fr-715e51029-20261225-deepseek-v3.2-v1",
+      "base_unit_count": 303,
+      "derived_unit_count": 508,
+      "planned_batches": 120,
+      "source_character_count": 211632,
+      "units_by_object_type": {
+        "drawing": 4,
+        "section_article": 243,
+        "slide_article": 13,
+        "static_page": 240,
+        "structure_node": 8
+      },
+      "unit_inventory_sha256": "9b0aae8f703470b05300e2fe8aa479f7eced4bb0323fddc881b46787b7f0e1aa"
+    },
+    "it": {
+      "task_id": "content-it-715e51029-20261225-deepseek-v3.2-v1",
+      "base_unit_count": 302,
+      "derived_unit_count": 507,
+      "planned_batches": 120,
+      "source_character_count": 211604,
+      "units_by_object_type": {
+        "drawing": 4,
+        "section_article": 243,
+        "slide_article": 13,
+        "static_page": 239,
+        "structure_node": 8
+      },
+      "unit_inventory_sha256": "b319889783b94cf9ac9b26ded9e63bd29c262b5aefc073a568c2cbc9f0aff974"
+    }
+  },
+  "tool_commit": "226930129d14d24fff8d1a027dffe428371e19f6",
+  "tool_worktree_files_sha256": {
+    "50ohm-ai-translation-tool/question_pipeline/generic_content_translation.py": "4680687ada16d53bad25be244e2ae4f7b16b675a32a1e163d040ecda9cfb135b",
+    "50ohm-ai-translation-tool/question_pipeline/source_format_contract.py": "1e24b11668dfb25768b5de6cb2685ca381204b938b2e8fc35536602fb890ea01"
+  },
+  "glossary_commit": "0fc7c53814100b5084a48c2c7b951b4d7043da25",
+  "tool_worktree_reference_base": "orchestrator"
+}

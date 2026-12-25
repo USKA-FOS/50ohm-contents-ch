@@ -9,12 +9,12 @@ Daneben: Fernbediente und unbediente Stationen
 ---
 
 ## Fernbediente Station
-* Remotestation an einem anderen Ort
+* Remote-Station an einem anderen Ort
 * Bedienung aus der Ferne, z. B. über das Internet
 * Funkamateur bestimmt weiterhin selbst, wann gesendet wird
 
 <note>
-Mehr dazu im Abschnitt Remotestationen
+Mehr dazu im Abschnitt Remote-Stationen
 </note>
 
 ---
@@ -22,10 +22,10 @@ Mehr dazu im Abschnitt Remotestationen
 ## Unbediente Station: Relais
 * Arbeitet selbsttätig
 * Ermöglicht Funkverbindungen zwischen Funkamateuren, die sich nicht direkt erreichen können
-* Sendet alles, was sie auf einer Frequenz empfängt, auf einer anderen wieder aus
+* Sendet alles, was es auf einer Frequenz empfängt, auf einer anderen wieder aus
 
 <note>
-Mehr dazu im nächsten Abschnitt
+Mehr dazu im Abschnitt Relais
 </note>
 
 ---
