@@ -23,17 +23,17 @@ Die Grenzwerte müssen für die Prüfung nicht auswendig gelernt werden und werd
 
 In der [Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)](https://www.fedlex.admin.ch/eli/cc/2000/38/de) sind im Anhang 2 die Immissionsgrenzwerte festgelegt. Dabei gilt:
 
-* Massgebend ist der Effektivwert der Feldstärke, gemittelt über 6 Minuten (in $\unit{\volt\per\meter}$ über $\unit{\mega\hertz}$, vgl. Abbildung [ref:e_grenzwerte_avg]).
+* Massgebend ist der Effektivwert der Feldstärke, quadratisch gemittelt über die festgelegte *Mittelungsdauer* (vgl. Abbildung [ref:e_grenzwerte_avg]). Sie beträgt von $\qty{100}{\kilo\hertz}$ bis $\qty{10}{\giga\hertz}$ *6 Minuten*, bei höheren Frequenzen ist sie kürzer.
 * Bei gepulsten Signalen gilt zusätzlich ein Grenzwert für den während der Pulsdauer gemittelten Effektivwert, z. B. $\qty{900}{\volt\per\meter}$ im Bereich $\qtyrange{10}{400}{\mega\hertz}$.
 
 % Entfernte deutsche Quelle: [Verordnung über elektromagnetische Felder (26. BImSchV)](https://50ohm.de/BImSchV) mit den Abbildungen 980 (Momentaner Spitzenwert) und 981 (Gepulste Felder)
 
 <margin>
-[picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über 6 Minuten)]
+[picture:979:e_grenzwerte_avg:Immissionsgrenzwerte der elektrischen Feldstärke nach NISV, Anhang 2 (Effektivwert, gemittelt über die Mittelungsdauer)]
 </margin>
 
 
-Da nicht ständig gesendet wird, verwenden wir in der Regel den quadratischen Mittelwert der Feldstärke ($\unit{\volt\per\meter}$), gemittelt über einen Zeitraum von 6 Minuten. Ein wichtiger Wert hierbei ist $\qty{28}{\volt\per\meter}$, der für den Bereich von $\qtyrange{10}{400}{\mega\hertz}$, also eine Vielzahl von Amateurfunkbändern gültig ist und in einigen folgenden Prüfungsfragen zum Personenschutz vorkommt.
+Im Amateurfunk wird meist nicht ständig gesendet. Durch die Mittelung werden Sendepausen berücksichtigt. Ein wichtiger Grenzwert ist $\qty{28}{\volt\per\meter}$, der für den Bereich von $\qtyrange{10}{400}{\mega\hertz}$, also eine Vielzahl von Amateurfunkbändern gültig ist und in einigen folgenden Prüfungsfragen zum Personenschutz vorkommt.
 
 
 

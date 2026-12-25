@@ -25,11 +25,12 @@ Eindringtiefe der Strahlung:
 ## Zeitbezug
 
 * Die NISV (Anhang 2) legt fest, mit welchem zeitlichen Bezug die Immissionsgrenzwerte eingehalten werden müssen
-* Es wird zwischen zwei Fällen unterschieden: 6-Minuten-Mittelwert und gepulste Felder
+* Es gilt der Mittelwert über die Mittelungsdauer, bei gepulsten Feldern zusätzlich der Wert während der Pulsdauer
 
 ---
-### 6-Minuten-Intervalle
-* Da nicht ständig gesendet wird, Verwendung des quadratischen Mittels der Feldstärke ($\unit{\volt\per\meter}$) über 6 Minuten
+### Mittelungsdauer
+* Feldstärke ($\unit{\volt\per\meter}$) wird quadratisch gemittelt
+* 6 Minuten von $\qty{100}{\kilo\hertz}$ bis $\qty{10}{\giga\hertz}$, darüber kürzer
 * Grenzwerte sind frequenzabhängig
 * z.B. $\qty{28}{\volt\per\meter}$ bei $\qty{14}{\mega\hertz}$
 * Berechnung erfolgt mit Näherungsformel (in einem der folgenden Abschnitte)
