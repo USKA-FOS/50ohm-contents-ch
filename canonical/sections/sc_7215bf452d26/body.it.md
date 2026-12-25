@@ -29,7 +29,7 @@ I valori limite dell'ORNI devono essere rispettati da un impianto trasmittente i
 
 ---
 
-Quanto fortemente un'antenna irradia nella sua direzione del lobo principale è espresso dal *fattore di guadagno* riferito al dipolo a semionda. Questo indica quanto meglio un'antenna irradia nella rispettiva direzione del lobo principale rispetto a un dipolo a semionda. Un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda significa, ad esempio, che un'antenna nella direzione del lobo principale irradia il doppio più fortemente di un dipolo a semionda nella sua direzione del lobo principale.
+Quanto fortemente un'antenna irradia nella sua direzione del lobo principale è espresso dal *fattore di guadagno* riferito al dipolo a semionda. Questo indica quanto meglio un'antenna irradia nella rispettiva direzione del lobo principale rispetto a un dipolo a semionda. Un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda significa, ad esempio, che un'antenna nella direzione del lobo principale irradia con un’intensità doppia di un dipolo a semionda nella sua direzione del lobo principale.
 
 <indepth>
 % TODO: Rendere specifico per l'edizione

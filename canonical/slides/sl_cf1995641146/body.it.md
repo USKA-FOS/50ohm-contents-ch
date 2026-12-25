@@ -1,6 +1,6 @@
 ## Distanza di sicurezza: calcolo del campo lontano (senza attenuazione del cavo)
 
-* Per le stazioni radioamatoriali fisse, la distanza di sicurezza è determinata utilizzando la formula del campo lontano
+* Per gli impianti radioamatoriali fissi, la distanza di sicurezza è determinata utilizzando la formula del campo lontano
 
 <fragment>
 $d=\dfrac{\sqrt{\qty{30}{\ohm}\cdot P_A\cdot G_i}}{E}$
@@ -34,7 +34,7 @@ $\begin{split}d &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{100}{\watt} \cdot 1,64}
 
 ---
 ## Distanza di sicurezza: considerazione dell'attenuazione del cavo
-* Prima si calcola la potenza isotropica equivalente irradiata (EIRP)  
+* Prima si calcola la potenza isotropica irradiata equivalente (EIRP)  
 
 <fragment>
 $P_\text{EIRP} = P_S\cdot10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}$

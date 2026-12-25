@@ -12,7 +12,7 @@ L’utilisation spécifique de fréquences pour les applications suivantes doit 
 
 - Installations non surveillées, par exemple des relais
 
-- Stations télécommandées (stations distantes)
+- Stations télécommandées (stations à distance)
 
 - Liaisons par satellite (par exemple QO-100 avec plus de 20 W de puissance d’émission)
 

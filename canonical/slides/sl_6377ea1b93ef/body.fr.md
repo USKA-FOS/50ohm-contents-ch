@@ -8,7 +8,7 @@ Cette indication est facultative. Elle peut toutefois intéresser la station cor
 --- style="font-size: 0.7em;"
 | l: Suffixe | l: Prononcé | l: Signification |
 | am | aeronautical mobil | À bord d’un aéronef en vol |
-| mm | maritim mobil | À bord d’un navire en mer |
+| mm | maritime mobile | À bord d’un navire en mer |
 | m | mobil | Depuis un véhicule terrestre ou un navire sur les eaux intérieures |
 | p | portabel | En déplacement à pied ou temporairement fixe |
 [table:n_rufzeichenzusaetze:Suffixes d’indicatif d’appel possibles]
@@ -25,7 +25,7 @@ D’autres suffixes ne sont autorisés que s’ils sont nécessaires pour l’ex
 | l: Écriture | X: Prononciation |
 | HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobil |
 | HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portabel |
-| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritim Mobil |
+| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) maritime mobile |
 | HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif d’appel, « Stroke » est facultatif et peut être omis]
 
@@ -57,7 +57,7 @@ D’autres suffixes ne sont autorisés que s’ils sont nécessaires pour l’ex
 [question:VO031]
 ---
 
-## Maritim Mobil
+## Maritime mobile
 * À bord d’un véhicule nautique (bateau à moteur, voilier, etc.)
 * En dehors de la zone des 12 milles
 * Sur les rivières, lacs ou autres eaux intérieures, on peut utiliser « /m » (mobil)

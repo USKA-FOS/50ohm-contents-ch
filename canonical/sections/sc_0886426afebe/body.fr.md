@@ -33,11 +33,11 @@ La recherche de la cause des perturbations électromagnétiques peut s’avérer
 Si la cause ne peut être trouvée ou éliminée, on conseille poliment au voisin de faire un signalement de dérangement auprès de l’OFCOM. C’est la personne concernée qui doit le faire elle-même et cela devrait être le dernier recours.
 
 <law>
-L’OFCOM détermine la cause d’une perturbation sur indication et décide des mesures et, le cas échéant, de la répartition des coûts ([ONF art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
+L’OFCOM détermine la cause d’une perturbation sur indication et décide des mesures et, le cas échéant, de la répartition des coûts ([OUS art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
 
-Il peut obliger l’exploitant d’une installation perturbatrice à la modifier à ses frais ou à cesser l’exploitation, même si elle est conforme aux prescriptions ([LF art. 34 al. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
+Il peut obliger l’exploitant d’une installation perturbatrice à la modifier à ses frais ou à cesser l’exploitation, même si elle est conforme aux prescriptions ([LTC art. 34 al. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
 
-Lien direct vers le [signalement de dérangement](https://www.egov.swiss/de/funk/stoerungsmeldung-beschcription) auprès de l’OFCOM
+Lien direct vers le [signalement de dérangement](https://www.egov.swiss/de/funk/stoermungsmeldung-beschreibung) auprès de l’OFCOM
 </law>
 
 [question:VN006]

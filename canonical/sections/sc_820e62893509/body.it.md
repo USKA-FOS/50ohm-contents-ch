@@ -1,6 +1,6 @@
 %TODO eventualmente spostare il capitolo altrove
 
-[index:Isotropstrahler] [index:Isotroper Strahler]
+[index:radiatore isotropico] [index:radiatore isotropico]
 
 Nella [sec:dezibel_1] si accenna che i suffissi $\unit{\dBd}$ e $\unit{\dBi}$, utilizzati per indicare il guadagno d'antenna, designano il riferimento sottostante. In questo caso, il valore in decibel non si riferisce a una potenza o tensione, ma a un particolare radiatore di riferimento. Sono comuni $\unit{\dBi}$, riferito al radiatore sferico isotropico, e $\unit{\dBd}$, riferito al dipolo a semionda.
 

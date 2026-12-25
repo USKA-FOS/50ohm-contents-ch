@@ -9,7 +9,7 @@ Per la polarizzazione circolare, occorre notare che il senso di rotazione si inv
 </margin>
 
 <indepth>
-Le *guide d'onda* sono tubi metallici in cui vengono guidate le microonde. In parole semplici, l'onda viene riflessa sulle pareti esterne metalliche e arriva così, ad esempio, in un tromba, da cui l'onda viene irradiata o da cui le onde incidenti vengono ricevute e guidate nella guida d'onda.
+Le *guide d'onda* sono tubi metallici in cui vengono guidate le microonde. In parole semplici, l'onda viene riflessa sulle pareti esterne metalliche e arriva così, ad esempio, in una tromba, da cui l'onda viene irradiata o da cui le onde incidenti vengono ricevute e guidate nella guida d'onda.
 </indepth>
 
 [question:AG225]

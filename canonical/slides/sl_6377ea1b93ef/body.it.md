@@ -8,7 +8,7 @@ L'indicazione è facoltativa. Può però essere interessante per la stazione cor
 --- style="font-size: 0.7em;"
 | l: Suffisso | l: Pronuncia | l: Significato |
 | am | aeronautical mobil | A bordo di un aeromobile in volo |
-| mm | maritim mobil | A bordo di una nave in mare |
+| mm | mobile marittimo | A bordo di una nave in mare |
 | m | mobil | Da un veicolo terrestre o da una nave in acque interne |
 | p | portabel | In movimento a piedi o temporaneamente in una posizione fissa |
 [table:n_rufzeichenzusaetze:Suffissi possibili per il nominativo]
@@ -25,7 +25,7 @@ Altri suffissi sono consentiti solo se necessari per il funzionamento. Sono sepa
 | l: Scrittura | X: Pronuncia |
 | HB9FRV/m | Hotel Bravo Nove Foxtrot Romeo Victor (Stroke) Mobil |
 | HB9EVT/p | Hotel Bravo Nove Echo Victor Tango (Stroke) Portabel |
-| HB9HQ/mm | Hotel Bravo Nove Hotel Quebec (Stroke) Maritim Mobil |
+| HB9HQ/mm | Hotel Bravo Nove Hotel Quebec (Stroke) mobile marittimo |
 | HB9XYZ/am| Hotel Bravo Nove X-Ray Yankee Zulu (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Pronuncia dei suffissi del nominativo, «Stroke» è opzionale e può essere omesso]
 
@@ -57,7 +57,7 @@ Altri suffissi sono consentiti solo se necessari per il funzionamento. Sono sepa
 [question:VO031]
 ---
 
-## Maritim Mobil
+## Mobile marittimo
 * A bordo di un mezzo navale (motoscafo, barca a vela, ecc.)
 * Al di fuori della zona delle 12 miglia
 * Su fiumi, laghi o simili acque interne si può usare «/m» (mobil)

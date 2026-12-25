@@ -5,13 +5,13 @@ Le stazioni radio utilizzano i nominativi [index:Rufzeichen] per identificarsi. 
 [photo:1006:rufzeichen_flugzeug:Aereo con il nominativo HB-PBW]
 </margin>
 
-Anche ogni radioamatore riceve un nominativo personale [index:Rufzeichen:Persönliches] assegnato, che è unico a livello mondiale. In Svizzera, i radioamatori devono dichiarare il proprio nominativo all'inizio di ogni collegamento radio e ripeterlo *almeno* ogni 10 minuti durante la comunicazione.
+Anche a ogni radioamatore viene assegnato un nominativo personale [index:Rufzeichen:Persönliches], che è unico a livello mondiale. In Svizzera, i radioamatori devono dichiarare il proprio nominativo all'inizio di ogni collegamento radio e ripeterlo *almeno* ogni 10 minuti durante il collegamento.
 [question:VO003]
 [question:VO002]
 %Integrazione nelle domande "almeno" è in commissione. Sarà sostituito alla prossima sincronizzazione. (Stato 261223)
 
 <tip>
-I 10 minuti non devono essere misurati con un cronometro, ma deve avvenire *almeno* ogni 10 minuti. Nella pratica radioamatoriale, spesso i nominativi dei due interlocutori vengono dichiarati quando si passa il microfono. Tuttavia, ciò non deve necessariamente avvenire ad ogni passaggio di microfono.
+I 10 minuti non devono essere misurati con un cronometro, ma la ripetizione deve avvenire *almeno* ogni 10 minuti. Nella pratica radioamatoriale, spesso i nominativi dei due interlocutori vengono dichiarati quando si passa il microfono. Tuttavia, ciò non deve necessariamente avvenire ad ogni passaggio di microfono.
 </tip>
 
 <law>

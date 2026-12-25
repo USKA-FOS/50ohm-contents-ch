@@ -19,7 +19,7 @@ Normalement, un radioamateur exploite sa station lui-même et sur place : il est
 
 * Une *station télécommandée* ([sec:remote_stationen]) se trouve à un endroit différent du radioamateur qui l'exploite. L'exploitation se fait à distance, par exemple via Internet. Le radioamateur continue de décider lui-même sur quelle fréquence et quand émettre.
 * Une *station non surveillée*, aussi appelée *station automatique*, fonctionne quant à elle de manière autonome, sans qu'un radioamateur ne l'exploite en continu. Des exemples typiques sont les relais et les balises :
-  * Une [sec:relaisfunkstellen] permet des liaisons radio entre radioamateurs qui ne peuvent pas se joindre directement. Pour cela, elle retransmet tout ce qu'elle reçoit sur une fréquence, sur une autre fréquence.
+  * Un [sec:relaisfunkstellen] permet des liaisons radio entre radioamateurs qui ne peuvent pas se joindre directement. Pour cela, elle retransmet tout ce qu'elle reçoit sur une fréquence, sur une autre fréquence.
   * Les [sec:baken] émettent à intervalles réguliers toujours la même chose, souvent seulement leur indicatif d’appel. Elles servent principalement à observer les conditions de propagation.
 
 % Un ticket #93 a été ouvert pour l'affichage erroné.

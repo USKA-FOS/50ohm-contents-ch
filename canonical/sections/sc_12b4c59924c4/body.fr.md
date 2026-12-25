@@ -1,7 +1,7 @@
 %EXR: laissons-nous « aéronautique » ou passons-nous à « aeronautical » ? J’ai changé. Mais on peut aussi revenir en arrière.
 
 <law>
-Le texte complet de la loi se trouve dans l’[Ordonnance de l’OFCOM sur l’utilisation du spectre des fréquences radio (OUFR) art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+Le texte complet de la loi se trouve dans l’[ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication (OOUS) art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
 </law>
 
 
@@ -26,7 +26,7 @@ Le suffixe est ajouté à un indicatif d’appel avec un « / ». En radiotél
 | l: Écriture | X: Prononciation |
 | HB9ARK/p | Hotel Bravo Neun Alpha Romeo Kilo (Stroke) Portabel |
 | HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
-| HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritim Mobil |
+| HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritime Mobile |
 | HB9ISQ/am | Hotel Bravo Neun India Sierra Quebec (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif d’appel, « Stroke » est facultatif et peut être omis]
 
@@ -46,7 +46,7 @@ Si on se trouve dans un véhicule terrestre comme une voiture ou un train, on pe
 [question:VO033]
 
 Pour les véhicules nautiques, il faut tenir compte de l’emplacement. Si on se trouve *à l’intérieur* de la zone des 12 milles ou sur des rivières, lacs ou autres eaux intérieures, on peut utiliser « /m » (mobil).
-Si on se trouve avec un bateau à moteur, un voilier ou un autre véhicule nautique sur l’eau *en dehors* de la zone des 12 milles dans les eaux internationales, on peut ajouter le suffixe « /mm » (maritim mobil).
+Si on se trouve avec un bateau à moteur, un voilier ou un autre véhicule nautique sur l’eau *en dehors* de la zone des 12 milles dans les eaux internationales, on peut ajouter le suffixe « /mm » (maritime mobile).
 % à EXR: Cela vaut-il aussi en HB ? « Avant le fonctionnement en émission, le capitaine du navire doit donner son accord. »
 
 [question:VO021]

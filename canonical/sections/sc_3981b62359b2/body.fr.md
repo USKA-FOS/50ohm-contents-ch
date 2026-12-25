@@ -9,7 +9,7 @@ Pour cela, une autorisation d’émettre de l'OFCOM est nécessaire. Seules les 
 Cela sera abordé plus en détail plus tard dans [sec:ausbildungsrufzeichen].
 
 <law>
-Fiche d'information OFCOM sur le radioamateurisme ; chapitre 1.2 : [Autorisation de parler pour les personnes sans certificat de compétence](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+Fiche d'information OFCOM sur le radioamateurisme ; chapitre 1.2 : [Autorisation d’émettre pour les personnes sans certificat de compétence](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
 Le trafic radio de formation est destiné aux personnes qui *ne sont pas* titulaires d'un certificat de radioamateur correspondant. Le trafic radio de formation sert à la préparation pratique à la réussite de l'examen pour l'obtention d'un certificat de radioamateur, en permettant d'appliquer en pratique ce qui a été appris théoriquement.

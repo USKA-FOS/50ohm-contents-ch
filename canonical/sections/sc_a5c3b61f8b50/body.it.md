@@ -3,9 +3,9 @@
 
 I collegamenti radio [index:Funkverbindung] avvengono solitamente in modo reciproco su una frequenza. Ciò significa che una stazione trasmette mentre l'altra ascolta. Se entrambe trasmettono contemporaneamente, nessuna delle due sente. Pertanto è importante che ci sia un certo ordine nello svolgimento di un collegamento radio, la cosiddetta procedura operativa [index:Betriebsabwicklung].
 
-In molti servizi radio la procedura operativa è prescritta in modo molto preciso, ad esempio nelle comunicazioni aeree, nella polizia, nei vigili del fuoco o nei servizi di soccorso. Nel radioamatorismo non ci sono prescrizioni vincolanti per la procedura operativa. È sufficiente annunciare correttamente il nominativo. Ma anche nel radioamatorismo ha senso orientarsi alla consueta procedura operativa e conoscere le abbreviazioni comuni. Per questo esiste anche una sezione d'esame specifica «Conoscenze operative».
+In molti servizi di radiocomunicazione la procedura operativa è prescritta in modo molto preciso, ad esempio nelle comunicazioni aeree, nella polizia, nei vigili del fuoco o nei servizi di soccorso. Nel radioamatorismo non ci sono prescrizioni vincolanti per la procedura operativa. È sufficiente annunciare correttamente il nominativo. Ma anche nel radioamatorismo ha senso orientarsi alla consueta procedura operativa e conoscere le abbreviazioni comuni. Per questo esiste anche una sezione d'esame specifica «Conoscenze operative».
 
-Tutti i radioamatori utilizzano insieme le frequenze disponibili. Vale qui il principio: chi prima arriva, prima macina. Pertanto, prima di iniziare un collegamento radio, si dovrebbe ascoltare per un po' di tempo se la frequenza non è già utilizzata da un'altra stazione. Per essere assolutamente sicuri, si dovrebbe poi chiedere brevemente due o tre volte se la frequenza è libera.
+Tutti i radioamatori utilizzano insieme le frequenze disponibili. Vale qui il principio: chi prima arriva, meglio alloggia. Pertanto, prima di iniziare un collegamento radio, si dovrebbe ascoltare per un po' di tempo se la frequenza non è già utilizzata da un'altra stazione. Per essere assolutamente sicuri, si dovrebbe poi chiedere brevemente due o tre volte se la frequenza è libera.
 
 <qso>
 Questa frequenza è libera? HB9RW
@@ -18,7 +18,7 @@ CQ CQ qui è HB9RW con una chiamata generale, qui è HB9RW e ascolto.
 
 Se non si riceve risposta, si può presumere che la frequenza non sia occupata. Ora si può iniziare un collegamento radio da soli. Come al telefono, questo si chiama chiamata [index:Anruf]. In linea di principio ci sono due possibilità, la chiamata generale e la chiamata mirata:
 
-* Con una chiamata *generale* [index:Anruf:Allgemein] si invita *tutte* le stazioni che possono ascoltare a rispondere. L'abbreviazione operativa internazionale per la chiamata generale è CQ. Se CQ viene pronunciato in inglese (circa «si-kju»), suona come «seek you» (circa «sik-ju»), cioè «ti cerco». Nel traffico radio di lingua tedesca, al posto di CQ si usa anche la formula «Chiamata generale».
+* Con una chiamata *generale* [index:Anruf:Allgemein] si invitano *tutte* le stazioni che possono ascoltare a rispondere. L'abbreviazione operativa internazionale per la chiamata generale è CQ. Se CQ viene pronunciato in inglese (circa «si-kju»), suona come «seek you» (circa «sik-ju»), cioè «ti cerco». Nel traffico radio di lingua tedesca, al posto di CQ si usa anche la formula «Chiamata generale».
 * Con una chiamata *mirata* [index:Anruf:Gezielt], invece, si desidera la risposta di *una specifica* stazione.
 
 % il secondo CQ fonetico "sik-ju" non è un errore di battitura. Serve a spiegare l'origine.
@@ -59,5 +59,5 @@ Dopo un collegamento radio (spesso indicato come QSO), la frequenza viene sempre
 ---
 [question:BE108]
 <indepth>
-È possibile che durante il QSO un'altra stazione abbia chiamato, desiderando parlare con voi. Anche in questo caso la frequenza dovrebbe essere liberata per la stazione che ha chiamato originariamente. Tuttavia, prima si può concordare brevemente con il «chiamante» su un'altra frequenza.
+È possibile che durante il QSO un'altra stazione abbia chiamato, desiderando parlare con qualcuno. Anche in questo caso la frequenza dovrebbe essere liberata per la stazione che ha chiamato originariamente. Tuttavia, prima si può concordare brevemente con il «chiamante» su un'altra frequenza.
 </indepth>

@@ -33,11 +33,11 @@ La ricerca della causa di disturbi elettromagnetici può rivelarsi complicata. I
 Se la causa non può essere trovata o eliminata, si consiglia cortesemente al vicino di presentare una segnalazione di guasto all'UFCOM. Deve farlo la persona interessata e dovrebbe essere l'ultima risorsa.
 
 <law>
-L'UFCOM, su segnalazione, accerta la causa di un disturbo e decide sulle misure e, se del caso, sulla ripartizione dei costi ([VNF Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
+L'UFCOM, su segnalazione, accerta la causa di un disturbo e decide sulle misure e, se del caso, sulla ripartizione dei costi ([OUS Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
 
-Può obbligare il gestore di un impianto disturbante a modificarlo a proprie spese o a cessarne l'esercizio, anche se conforme alle prescrizioni ([LF Art. 34 cpv. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
+Può obbligare il gestore di un impianto disturbante a modificarlo a proprie spese o a cessarne l'esercizio, anche se conforme alle prescrizioni ([LTC Art. 34 cpv. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
 
-Link diretto per la [segnalazione di guasto](https://www.egov.swiss/de/funk/stoerungsmeldung-beschrizione) all'UFCOM
+Link diretto per la [segnalazione di guasto](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung) all'UFCOM
 </law>
 
 [question:VN006]

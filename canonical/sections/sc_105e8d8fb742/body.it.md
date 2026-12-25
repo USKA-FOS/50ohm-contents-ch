@@ -16,7 +16,7 @@ L'accordo della CEPT consiste nelle raccomandazioni elencate nella tabella [ref:
 
 ---
 
-Non tutti gli Stati membri della CEPT attuano le disposizioni relative alla radioamatoriale. Pertanto, l'attività radioamatoriale può essere svolta solo negli Stati che applicano le disposizioni della CEPT. Non si deve avere una residenza fissa lì e si può soggiornare solo temporaneamente per un massimo di 3 mesi.
+Non tutti gli Stati membri della CEPT attuano le disposizioni relative al radioamatorismo. Pertanto, l'attività radioamatoriale può essere svolta solo negli Stati che applicano le disposizioni della CEPT. Non si deve avere una residenza fissa lì e si può soggiornare solo temporaneamente per un massimo di 3 mesi.
 
 
 <tip>
@@ -60,7 +60,7 @@ I radioamatori stranieri possono operare in Svizzera sulla base delle disposizio
 [question:VB114]
 [question:VB113]
 
-Come in Svizzera, nei singoli paesi CEPT esistono diverse normative nazionali per la radioamatoriale. Solo perché in Svizzera, ad esempio, la banda dei $\qty{6}{\meter}$ è rilasciata per HB9, ciò non significa automaticamente che all'estero sia consentito utilizzare la banda dei $\qty{6}{\meter}$. È necessario adattarsi alle disposizioni e alle condizioni del paese ospitante.
+Come in Svizzera, nei singoli paesi CEPT esistono diverse normative nazionali per il radioamatorismo. Solo perché in Svizzera, ad esempio, la banda dei $\qty{6}{\meter}$ è rilasciata per HB9, ciò non significa automaticamente che all'estero sia consentito utilizzare la banda dei $\qty{6}{\meter}$. È necessario adattarsi alle disposizioni e alle condizioni del paese ospitante.
 
 [question:VB111]
 [question:VB112]

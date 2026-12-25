@@ -2,9 +2,9 @@
 Le texte complet de la loi se trouve dans l’[ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication (OOUS) art. 47, al. 3 + 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
 </law>
 
-Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (OIT). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de compétence pour le radioamateurisme (HB9) sont autorisés à exploiter des *installations d’émission disponibles dans le commerce, fabriquées par soi-même ou modifiées pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
+Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (OIT). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de capacité pour le service radioamateur (HB9) sont autorisés à exploiter des *installations d’émission disponibles dans le commerce, fabriquées par soi-même ou modifiées pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
 
-Les titulaires d’un permis débutant (HB3), en revanche, ne peuvent exploiter que des *installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais *pas à la partie émettrice*.
+Les titulaires d’une licence d’initiation (HB3), en revanche, ne peuvent exploiter que des *installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais *pas à la partie émettrice*.
 
 [question:VN018]
 [question:VN019]
@@ -23,7 +23,7 @@ Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare q
 Il existe cependant une exception pour les installations radio *construites et modifiées par les radioamateurs eux-mêmes*. Celles-ci ne doivent pas satisfaire aux exigences de l’OIT et ne relèvent pas non plus de l’ordonnance sur la compatibilité électromagnétique (OCEM). Le radioamateur est toutefois lui-même responsable de ce que son appareil ne cause pas de perturbations. Plus d’informations sur la compatibilité électromagnétique et les règles en cas de perturbations suivent dans la section [sec:elektromagnetische_vertraeglichkeit].
 
 <law>
-[Ordonnance sur les installations de télécommunication (OIT) art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) : Exceptions pour les installations radioamateurs
+[Ordonnance sur les installations de télécommunication (OIT) art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) : Exceptions pour les installations de radioamateur
 
 [Ordonnance sur la compatibilité électromagnétique (OCEM) art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3) : Exceptions pour la construction personnelle, les kits et les modifications
 </law>

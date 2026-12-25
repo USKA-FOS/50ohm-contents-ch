@@ -2,7 +2,7 @@
 Il testo completo della legge si trova nell’[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS) art. 47, cpv. 3 + 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
 </law>
 
-I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell’ordinanza sugli impianti di telecomunicazione (OIT). Per i radioamatori valgono però delle eccezioni: i titolari di un certificato di capacità per la radioamatoriale (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o riconvertiti per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
+I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell’ordinanza sugli impianti di telecomunicazione (OIT). Per i radioamatori valgono però delle eccezioni: i titolari di un certificato di capacità di radioamatore (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o riconvertiti per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
 
 I titolari di un permesso per principianti (HB3) possono invece utilizzare solo *apparecchi radio disponibili in commercio*. Sono ammesse modifiche ai loro apparecchi, ma *non alla sezione trasmittente*.
 
@@ -12,7 +12,7 @@ I titolari di un permesso per principianti (HB3) possono invece utilizzare solo 
 
 ---
 
-In linea di principio, tutti *gli apparecchi radio prodotti in serie e disponibili in commercio* – quindi anche tutti i dispositivi radioamatoriali prodotti commercialmente – devono rispettare i *requisiti fondamentali dell’ordinanza sugli impianti di telecomunicazione (OIT)*. Ciò significa in pratica che i produttori o gli importatori di apparecchi radioamatoriali devono redigere una cosiddetta dichiarazione di conformità prima di immettere i dispositivi sul mercato. Noi radioamatori possiamo mettere in funzione e utilizzare solo gli impianti forniti dal mercato se soddisfano questi requisiti.
+In linea di principio, tutti *gli apparecchi radio prodotti in serie e disponibili in commercio* – quindi anche tutti i dispositivi radioamatoriali prodotti commercialmente – devono rispettare i *requisiti fondamentali dell’ordinanza sugli impianti di telecomunicazione (OIT)*. Ciò significa in pratica che i produttori o gli importatori di apparecchi radioamatoriali devono redigere una cosiddetta dichiarazione di conformità prima di immettere i dispositivi sul mercato. Noi radioamatori possiamo mettere in funzione e utilizzare solo gli impianti disponibili in commercio se soddisfano questi requisiti.
 
 <indepth>
 Con la *marcatura CE*, il produttore o l’importatore di un prodotto dichiara che esso soddisfa i requisiti vigenti richiesti nell’Unione Europea per tali dispositivi.

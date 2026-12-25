@@ -8,7 +8,7 @@
 
 * In un mezzo (es. aria) vale:
 * $Z_{F} = \sqrt{\dfrac{\mu}{\varepsilon}}$
-* L’intensità di campo elettrica e magnetica dipende dall’impedenza caratteristica del mezzo
+* Le intensità dei campi elettrico e magnetico dipendono dall’impedenza caratteristica del mezzo
 
 ---
 [question:AK102]

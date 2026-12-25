@@ -41,7 +41,7 @@ Il nominativo di un relè inizia generalmente con DB0, DM0 o DO0 secondo il [pia
 
 %TODO: Elvetizzare il piano dei nominativi
 
-La definizione ufficiale dei ripetitori è un po' più arida: *«Stazione relè»: una stazione radioamatoriale telecomandata (anche su satelliti) che trasmette telecomandata emissioni radioamatoriali ricevute, loro parti o altri segnali immessi o memorizzati e serve ad aumentare la raggiungibilità delle stazioni radioamatoriali.*
+La definizione ufficiale dei ripetitori è un po' più arida: *«Stazione relè»: una stazione radioamatoriale telecomandata (anche su satelliti) che trasmette a distanza emissioni radioamatoriali ricevute, loro parti o altri segnali immessi o memorizzati e serve ad aumentare la raggiungibilità delle stazioni radioamatoriali.*
 La seguente domanda su questa definizione può comunque essere risolta bene per esclusione, sapendo che:
 * I relè non sono gestiti con nominativi personali.
 * I relè di solito non sono costantemente presidiati.

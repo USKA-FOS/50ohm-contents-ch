@@ -1,6 +1,6 @@
 %TODO ggf. das Kapitel wo anders hinschieben 
 
-[index:Isotropstrahler] [index:Isotroper Strahler]
+[index:radiateur isotrope] [index:radiateur isotrope]
 
 Dans [sec:dezibel_1], il est indiqué que les suffixes $\unit{\dBd}$ et $\unit{\dBi}$, utilisés pour indiquer les gains d’antenne, désignent la référence sous-jacente. Dans ce cas, la valeur en décibels ne se rapporte pas à une puissance ou à une tension, mais à un radiateur de référence spécifique. Les références courantes sont $\unit{\dBi}$, par rapport au radiateur sphérique isotrope, et $\unit{\dBd}$, par rapport au dipôle demi-onde.
 

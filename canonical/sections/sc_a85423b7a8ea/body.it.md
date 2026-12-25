@@ -1,6 +1,6 @@
-Ascoltando i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, si possono creare rapidamente malintesi. Per questo motivo, nel radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Three Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Three Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
+Ascoltando i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, si possono creare rapidamente malintesi. Per questo motivo, nel servizio radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Three Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Three Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
 
-Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è stabilito nell'Appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Questo viene utilizzato non solo nel radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
+Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è stabilito nell'Appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Questa viene utilizzata non solo nel servizio radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
 
 <margin>
 | c: Lettera | l: Parola | X: Pronuncia |
@@ -40,7 +40,7 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | 9 | nine | NEIN |
 | 0 | zero | SIR-ROU |
 | / | stroke | STROUK |
-[table:n_buchstabiertafel:Die ITU-Buchstabiertafel]
+[table:n_buchstabiertafel:La tabella fonetica dell’ITU]
 </margin>
 
 % TODO später: Phonetisch bessere Tabelle

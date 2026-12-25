@@ -19,7 +19,7 @@
 [picture:935:a_polarisation_rechts_zirkular:Polarisation circulaire droite]
 
 * Elle est utilisée principalement dans la gamme VHF et aux fréquences supérieures  
-* Les antennes ondes courtes en polarisation circulaire sont peu pratiques aux basses fréquences
+* Les antennes à ondes courtes en polarisation circulaire sont peu pratiques aux basses fréquences
 * En communication satellitaire et spatiale :
 * La rotation mécanique de l'antenne ne joue aucun rôle
 * Transmission sans perte malgré l'orientation changeante

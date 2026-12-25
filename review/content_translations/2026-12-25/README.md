@@ -141,3 +141,5 @@ Final decisions: 165 retained findings, 22 rejected, zero unresolved decisions.
 The exact open operator workbook is preserved as human_decisions.xlsx and was
 not modified in place. Authorization and hashes are in human-validation.json;
 the German source follow-up is recorded in deferred-source-issue.json.
+
+The approved canonical integration is complete; see IMPORT.md and final-import-verification.json. The four deferred drawing descriptions are translated. A no-op comment-only finding was omitted without changing approved output. The original workbook remains preserved.

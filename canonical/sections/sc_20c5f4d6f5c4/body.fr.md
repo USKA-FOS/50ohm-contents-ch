@@ -6,7 +6,7 @@
 
 Le *radioamateurisme* ne peut pas être utilisé à des fins économiques. Il est donc par exemple interdit d'offrir l'utilisation du *radioamateurisme* contre de l'argent ou d'utiliser le *radioamateurisme* pour des accords dans une entreprise, par exemple comme radio-taxi.
 
-Les *communications à caractère juridique* sont également explicitement interdites.
+Les *communications relatives à des actes juridiques* sont également explicitement interdites.
 
 <law>
 Le texte complet de la loi se trouve dans l'[ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS) art. 47, al. 2, let. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)

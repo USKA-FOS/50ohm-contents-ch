@@ -15,3 +15,6 @@
 /node_modules/
 /work/drawing_svg_review/screenshots/
 __pycache__/
+
+# LibreOffice temporary document locks
+.~lock.*#

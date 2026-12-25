@@ -2,9 +2,9 @@
 
 ## Motivi dei disturbi
 
-* Componenti di frequenza indesiderate che non sono sufficientemente soppresse
+* Componenti di frequenza indesiderate che non sono sufficientemente soppressi
 * Apparecchi schermati o messi a terra in modo insufficiente
-* Le emissioni stesse desiderate
+* Le emissioni desiderate stesse
 
 ---
 
@@ -92,12 +92,12 @@
 ## Ruolo dell'UFCOM
 
 * Determina, su segnalazione, la causa di un disturbo
-* Decide sulle misure e sulla ripartizione dei costi (VNF Art. 15)
-* Può richiedere la modifica o la cessazione del funzionamento, *anche se l'impianto è conforme alle prescrizioni* (FMG Art. 34)
+* Decide sulle misure e sulla ripartizione dei costi (OUS Art. 15)
+* Può richiedere la modifica o la cessazione del funzionamento, *anche se l'impianto è conforme alle prescrizioni* (LTC Art. 34)
 
 <note>
 * La segnalazione di guasto deve essere presentata personalmente dalla persona interessata
-* Tassa per l'accertamento, se l'impianto non è conforme allo stato della tecnica, non è stato messo in funzione correttamente o è stato utilizzato in modo non conforme alle prescrizioni (VNF Art. 15 cpv. 3)
+* Tassa per l'accertamento, se l'impianto non è conforme allo stato della tecnica, non è stato messo in funzione in modo professionale o è stato utilizzato in modo non conforme alle prescrizioni (OUS Art. 15 cpv. 3)
 </note>
 
 ---

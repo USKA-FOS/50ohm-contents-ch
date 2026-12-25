@@ -1,7 +1,7 @@
 ## Investigation des perturbations sur les appareils
 
 * Débranchement systématique des connexions  
-* Vérification de la présence de la perturbation  
+* Vérification de la persistance de la perturbation  
 * Cause : courants entrants ou rayonnement direct  
 
 ---
@@ -81,15 +81,15 @@
 
 ---
 
-### Filtre passe-bas pour émetteurs ondes courtes
+### Filtre passe-bas pour émetteurs à ondes courtes
 
 <left>
 [photo:201:a_stoerungen_elektrischer_geraete_tiefpassfilter:Filtre passe-bas pour ondes courtes avec réponse en fréquence]
 </left>
 <right>
 * Fréquence de coupure $\qtyrange{30}{40}{\mega\hertz}$
-* Antenne tuner en configuration passe-bas comme alternative  
-* Réduction des émissions d'harmoniques  
+* Tuner d’antenne en configuration passe-bas comme alternative  
+* Réduction des émissions d’harmoniques  
 </right>
 
 ---
@@ -151,7 +151,7 @@
 
 ---
 
-### Selfs HF dans les alimentations électriques
+### Bobines d’arrêt HF dans les alimentations électriques
 
 * Bloquent les courants entrants haute fréquence  
 * Empêchent les retours HF dans l’alimentation électrique  
@@ -162,4 +162,3 @@
 ---
 
 [question:AJ214]
-

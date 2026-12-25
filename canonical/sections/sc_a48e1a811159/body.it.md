@@ -26,9 +26,9 @@ I nominativi personali sono i nominativi assegnati più frequentemente. In Svizz
 </margin>
 
 <law>
-Opuscolo UFCOM sul radioamatoriale; Capitolo 1.1.1: [Autorizzazione alla trasmissione per persone senza certificato di competenza](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
-Art 47f AEFV; 
-Art. 19 RR; Appendix 42 RR
+Opuscolo UFCOM sul servizio radioamatoriale; Capitolo 1.1.1: [Autorizzazione alla trasmissione per persone senza certificato di competenza](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+Art 47f ORAT; 
+Art. 19 RR; Appendice 42 RR
 </law>
 %collegare ciò che non è ancora collegato
 
@@ -36,7 +36,7 @@ Art. 19 RR; Appendix 42 RR
 [question:BD106]
 
 
-Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale per il radioamatoriale. *Una volta completata l'elaborazione, si riceve il certificato di autorizzazione con il nominativo personale (posta o eGov). Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è valida solo personalmente per il radioamatore indicato sul certificato. Non è trasferibile.
+Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale di radioamatore. *Una volta completata l'elaborazione, si riceve il certificato di autorizzazione con il nominativo personale (per posta o tramite eGov). Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è strettamente personale e vale solo per il radioamatore indicato sul certificato. Non è trasferibile.
 % *Testo* da chiarire esattamente. Attualmente non si sa se YPA arriva ancora per posta o solo tramite eGov. Il documento per la carta di credito arriva sicuramente per posta.
 
 [question:VU002]
@@ -49,6 +49,6 @@ Link diretto a eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de
 
 
 L'UFCOM assegna i nominativi ai titolari di un certificato di competenza in sequenza dalla serie di nominativi corrente. Non è possibile tenere conto di preferenze per i nominativi. I nominativi una volta assegnati non possono essere modificati.
-I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi prima di poter richiedere un nuovo nominativo CEPT (HB9).
+I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi per poter richiedere un nuovo nominativo CEPT (HB9).
 [question:VU006]
 [question:VP001]

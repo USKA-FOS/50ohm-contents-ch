@@ -92,12 +92,12 @@
 ## Rôle de l'OFCOM
 
 * Détermine, sur indication, la cause d'une perturbation
-* Décide des mesures et de la répartition des coûts (OFR Art. 15)
-* Peut exiger la modification ou l'arrêt de l'exploitation, *même si l'installation est conforme aux prescriptions* (LFMG Art. 34)
+* Décide des mesures et de la répartition des coûts (OUS Art. 15)
+* Peut exiger la modification ou l'arrêt de l'exploitation, *même si l'installation est conforme aux prescriptions* (LTC Art. 34)
 
 <note>
 * Le signalement de dérangement doit être soumis par la personne concernée elle-même
-* Frais pour l'enquête, si l'installation n'est pas conforme à l'état de la technique, n'a pas été mise en service de manière professionnelle ou a été utilisée de manière non conforme aux prescriptions (OFR Art. 15 al. 3)
+* Frais pour l'enquête, si l'installation n'est pas conforme à l'état de la technique, n'a pas été mise en service de manière professionnelle ou a été utilisée de manière non conforme aux prescriptions (OUS Art. 15 al. 3)
 </note>
 
 ---

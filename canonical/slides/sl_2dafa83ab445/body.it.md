@@ -48,7 +48,7 @@ Profondità di penetrazione della radiazione:
 
 ---
 ## Calcolo delle immissioni di radiazioni non ionizzanti
-* Necessario a partire da una potenza irradiata superiore a $\qty{6}{\watt}$ ERP
+* Necessario a partire da una potenza irradiata effettiva superiore a $\qty{6}{\watt}$ ERP
 * Vale anche per antenne installate temporaneamente
 * Valore limite dell'impianto aggiuntivo solo a partire da più di 800 ore di trasmissione all'anno
 

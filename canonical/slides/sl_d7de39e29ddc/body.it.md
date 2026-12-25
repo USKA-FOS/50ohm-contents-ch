@@ -33,7 +33,7 @@
 ## Sicurezza operativa
 * Controllo continuo, indiretto e completo della stazione
 * Può avvenire tramite ausili o assistenti
-* In caso di interferenze, la stazione deve essere portata in uno stato sicuro
+* In caso di disturbi, la stazione deve essere portata in uno stato sicuro
 
 <note>
 * ad esempio, in caso di perdita di connessione dovuta a un'interruzione di rete

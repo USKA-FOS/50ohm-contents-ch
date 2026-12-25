@@ -98,11 +98,11 @@
 [question:EJ117]
 ---
 
-## Soppressori di correnti di mantello
+## Induttanze di modo comune
 
 * Il segnale di trasmissione della stazione radioamatoriale viene accoppiato nel ricevitore o nei dispositivi nelle vicinanze tramite la calza dei cavi coassiali o dei cavi di alimentazione
-* Installare *soppressori di correnti di mantello* nei cavi di alimentazione dei dispositivi
-* Chiamati anche *bobina d’arresto*
+* Installare *induttanze di modo comune* nei cavi di alimentazione dei dispositivi
+* Chiamate anche *bobine d’arresto*
 * Nuclei toroidali o ferriti a clip
 * Altra possibilità: utilizzare cavi di controllo schermati
 

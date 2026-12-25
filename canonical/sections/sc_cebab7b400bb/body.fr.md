@@ -2,7 +2,7 @@ Dans la section [sec:stoerungen_elektronischer_geraete_1], nous avons déjà abo
 
 [question:AJ105]
 
-Si des interférences de réception surviennent sur des récepteurs numériques auto-construits, une cause possible peut être un blindage insuffisant du *récepteur*. Il est alors judicieux de monter la carte de circuit imprimé du récepteur dans un boîtier métallique mis à la terre. Une bonne protection contre les rayonnements est particulièrement indispensable pour éviter les *courants entrants*, notamment avec les récepteurs SDR ou les solutions auto-construites en technologie SDR. Inversement, cela réduit également les rayonnements indésirables émis par ces appareils.
+Si des interférences de réception surviennent sur des récepteurs numériques auto-construits, une cause possible peut être un blindage insuffisant du *récepteur*. Il est alors judicieux de monter la carte de circuit imprimé du récepteur dans un boîtier métallique mis à la terre. Une bonne protection contre les rayonnements est particulièrement indispensable pour éviter les *rayonnements*, notamment avec les récepteurs SDR ou les solutions auto-construites en technologie SDR. Inversement, cela réduit également les rayonnements indésirables émis par ces appareils.
 
 [question:AJ103]
 

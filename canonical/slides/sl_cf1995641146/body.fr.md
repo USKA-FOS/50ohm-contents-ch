@@ -1,6 +1,6 @@
 ## Distance de sécurité : calcul en champ lointain (sans atténuation du câble)
 
-* Pour les installations de radioamateurisme fixes, la distance de sécurité est déterminée à l'aide de la formule du champ lointain
+* Pour les installations de radioamateur fixes, la distance de sécurité est déterminée à l'aide de la formule du champ lointain
 
 <fragment>
 $d=\dfrac{\sqrt{\qty{30}{\ohm}\cdot P_A\cdot G_i}}{E}$

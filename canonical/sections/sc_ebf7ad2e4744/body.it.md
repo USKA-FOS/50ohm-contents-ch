@@ -56,11 +56,11 @@ Le domande sono domande modello per come potrebbero essere formulate le domande 
 </webmargin>
 
 <tip>
-Silent Key viene utilizzato in radioamatoriale anche per colleghi radioamatori deceduti. Si dice ad esempio «è Silent Key» invece di è deceduto o anche nelle menzioni scritte con il nominativo «HB9AAP/SK».
+Silent Key viene utilizzato anche nell’attività radioamatoriale per colleghi radioamatori deceduti. Si dice ad esempio «è Silent Key» invece di è deceduto o anche nelle menzioni scritte con il nominativo «HB9AAP/SK».
 </tip>
 % TODO YPA: klären bei Familie ob Erwähnung von AAP okay ist
 
-L’origine del radioamatoriale è negli USA. Perciò molti dei nostri termini tecnici provengono dall’inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il Transmitter viene abbreviato con TX, il Receiver con RX e il Transceiver, cioè il ricetrasmettitore, con TRX.
+L’origine dell’attività radioamatoriale è negli USA. Perciò molti dei nostri termini tecnici provengono dall’inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il Transmitter viene abbreviato con TX, il Receiver con RX e il Transceiver, cioè il ricetrasmettitore, con TRX.
 
 [question:BB106]
 

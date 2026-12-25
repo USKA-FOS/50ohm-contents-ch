@@ -1,0 +1,44 @@
+{
+  "kind": "deferred-description-translation-completion",
+  "pending_queue": "review/source_imports/2026-12-25-drawings/pending-descriptions.json",
+  "completed_by": "human-approved DeepSeek candidates and Luna/Codex arbitration",
+  "items": [
+    {
+      "object_id": "dr_01726e1e1728",
+      "drawing": "10106",
+      "german_sha256": "560811f36ba0f871b083b8940e76329b152b5c8186396f31513fa0a40f1c1b72",
+      "translated_descriptions_sha256": {
+        "fr": "79d54cb0e9f452f456307a14d924e363d99640a1250352f9b6ce5ac36e2eac21",
+        "it": "d6827816a7052f96c59a613c3f2092b6559b17d13c577e56dec6fe6a7ffa0e10"
+      }
+    },
+    {
+      "object_id": "dr_4c48a1d86f3a",
+      "drawing": "668",
+      "german_sha256": "0c4076082abec8169a76bcec5819cd38e56daf27994387f53e56a84cbc950239",
+      "translated_descriptions_sha256": {
+        "fr": "76a136aa8e66d793335d1127bf0fef812ea708f04c24ff9419795aba80996fb9",
+        "it": "2c14a8c0b798e0f78da57b23838be23473206012974d7c42bc598bf8dbfe5737"
+      }
+    },
+    {
+      "object_id": "dr_dc6007178dd4",
+      "drawing": "744",
+      "german_sha256": "f707105fe3ce5e8aefd7fda2debf7d090803fa13e98b96a8a9c107ef9b115936",
+      "translated_descriptions_sha256": {
+        "fr": "65a0554c6f7ecc20b0b9ad68f35f3db3b7a3405f67f864935279cafd42b9582e",
+        "it": "32f5871d793049e38e4773914aafa09e3422c65211dcd94500f5ac785bd02d90"
+      }
+    },
+    {
+      "object_id": "dr_8106c9026b2f",
+      "drawing": "745",
+      "german_sha256": "5b168555e728771e2b874db191c17135bf08670ab0a971f0894ca3438f848537",
+      "translated_descriptions_sha256": {
+        "fr": "d4b0154afb3871c458c46c9e45b34e6cf04c2f66348d2c04240716b096ad528c",
+        "it": "58e7f6b4d014ecd1602ac7814f27640ae80e5d6ba1a2d92d688ff2444ebb68ef"
+      }
+    }
+  ],
+  "note": "The original pending queue is retained as import-time evidence; this record closes its four description translation requirements."
+}

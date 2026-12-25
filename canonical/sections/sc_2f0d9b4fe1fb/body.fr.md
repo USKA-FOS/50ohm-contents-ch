@@ -3,7 +3,7 @@ La qualité des liaisons radio dépend de plusieurs facteurs : la puissance d'�
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Affichage d'un transceiver IC9700, le S-mètre est mis en évidence, indiquant le niveau de réception actuel][index:S-Mètre]
+[photo:123:n_rst_s-meter:Affichage d'un émetteur-récepteur IC9700, le S-mètre est mis en évidence, indiquant le niveau de réception actuel][index:S-Mètre]
 </margin>
 
 ---

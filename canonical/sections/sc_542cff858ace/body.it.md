@@ -24,7 +24,7 @@ $P_\mathrm{ERP} = \qty{6}{\watt} \cdot 10 \cdot 2 = \qty{120}{\watt}$
 Il testo completo della legge si trova nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti, Art. 13](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13)
 </law>
   
-Nella [Guida alla dichiarazione di emissione per impianti radioamatoriali](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) dell'USKA è descritto come determinare la distanza di sicurezza. I valori limite di immissione devono essere rispettati ovunque le persone possano sostare (ORNI Art. 13).
+Nella [Guida alla dichiarazione di emissione per impianti radioamatoriali](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) dell'USKA è descritto come determinare la distanza di sicurezza. I valori limite di immissione devono essere rispettati ovunque le persone possano trovarsi (ORNI Art. 13).
 
 <margin>
 L'*USKA* supporta i propri membri nella dichiarazione di emissione per la propria stazione radioamatoriale.

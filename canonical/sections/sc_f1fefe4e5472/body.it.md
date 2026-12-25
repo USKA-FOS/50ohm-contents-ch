@@ -37,7 +37,7 @@ $P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
 <indepth>
 **Influenza del metodo di modulazione**
 
-Per le frequenze nei seguenti esercizi è determinante la potenza mediata su 6 minuti (vedi sezione [sec:personenschutzabstand_grenzwerte]). In RTTY e FM la potenza è costante durante la trasmissione, quindi nei seguenti esercizi calcoliamo con la piena potenza di trasmissione. In SSB e CW la potenza media è inferiore alla potenza di picco (PEP).
+Per le frequenze nei seguenti esercizi è determinante la potenza media su 6 minuti (vedi sezione [sec:personenschutzabstand_grenzwerte]). In RTTY e FM la potenza è costante durante la trasmissione, quindi nei seguenti esercizi calcoliamo con la piena potenza di trasmissione. In SSB e CW la potenza media è inferiore alla potenza di picco (PEP).
 </indepth>
 
 [question:AK106]

@@ -102,7 +102,7 @@
 
 ---
 
-### Disturbi da forti segnali di radioamatore
+### Disturbi da forti segnali radioamatoriali
 
 * Disturbi di ricezione su DAB+, TV e FM  
 * Causa: sovraeccitazione dell’ingresso del ricevitore  
@@ -133,7 +133,7 @@
 
 ---
 
-### Condensatori di blocco contro disturbi in alta frequenza
+### Condensatori di disaccoppiamento contro disturbi in alta frequenza
 
 * Derivazione dell’alta frequenza verso massa  
 * I condensatori ceramici sono i più adatti  
@@ -151,7 +151,7 @@
 
 ---
 
-### Induttanze di blocco in alta frequenza nelle alimentazioni elettriche
+### Bobine d’arresto ad alta frequenza nelle alimentazioni elettriche
 
 * Bloccano le correnti entranti ad alta frequenza  
 * Impediscono riflussi in alta frequenza nell’alimentazione elettrica  
@@ -162,4 +162,3 @@
 ---
 
 [question:AJ214]
-

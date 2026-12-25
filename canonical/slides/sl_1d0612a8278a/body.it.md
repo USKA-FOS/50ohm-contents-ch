@@ -18,7 +18,7 @@
 ---
 
 ## Definizione di relè
-una stazione radioamatoriale telecomandata (anche in satelliti) che trasmette telecomandata emissioni radioamatoriali ricevute, loro parti o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
+una stazione radioamatoriale telecomandata (anche in satelliti) che trasmette a distanza emissioni radioamatoriali ricevute, loro parti o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
 
 ---
 <left>

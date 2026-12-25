@@ -1,0 +1,15 @@
+{
+  "changed_metadata_files_checked": 4,
+  "german_and_unrelated_metadata_unchanged": true,
+  "structure_field_differences": {
+    "canonical/structure/editions/NE/edition.fr.json": 2,
+    "canonical/structure/editions/NEA/edition.fr.json": 2,
+    "canonical/structure/editions/N/edition.fr.json": 2,
+    "canonical/structure/editions/HB/edition.fr.json": 2,
+    "canonical/structure/editions/NE/edition.it.json": 2,
+    "canonical/structure/editions/NEA/edition.it.json": 2,
+    "canonical/structure/editions/N/edition.it.json": 2,
+    "canonical/structure/editions/HB/edition.it.json": 2
+  },
+  "only_selected_structure_text_fields_changed": true
+}

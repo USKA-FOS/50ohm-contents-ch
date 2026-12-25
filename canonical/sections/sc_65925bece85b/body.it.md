@@ -1,4 +1,4 @@
-Nel radioamatoriale esistono diversi tipi di nominativi. In Svizzera, un tale nominativo viene assegnato a ogni radioamatore con l'autorizzazione per il servizio di radioamatore dall'UFCOM. È univoco a livello mondiale e può essere utilizzato solo personalmente dal radioamatore a cui è stato assegnato.
+Nell’ambito radioamatoriale esistono diversi tipi di nominativi. In Svizzera, un tale nominativo viene assegnato a ogni radioamatore con l'autorizzazione per il servizio di radioamatore dall'UFCOM. È univoco a livello mondiale e può essere utilizzato solo personalmente dal radioamatore a cui è stato assegnato.
 
 ---
 
@@ -13,7 +13,7 @@ Il prefisso è assegnato in modo specifico per paese e può servire per localizz
 
 
 
-Per la Svizzera, nel regolamento delle radiocomunicazioni sono previsti i prefissi HB e HE. HE è utilizzato per i radioamatori udenti.
+Per la Svizzera, nel regolamento delle radiocomunicazioni sono previsti i prefissi HB e HE. HE è utilizzato per gli ascoltatori radioamatoriali.
 % TODO Descrivere l'unicità della Svizzera, riguardo a 1-9 per CH e 0 per FL.
 
 [question:VA406]

@@ -98,10 +98,10 @@
 [question:EJ117]
 ---
 
-## Étrangleurs de courant de gaine
+## Selfs de mode commun
 
 * Le signal d’émission de la station radioamateur est couplé dans le récepteur ou les appareils à proximité via la tresse des câbles coaxiaux ou des câbles d’alimentation
-* Installer des *étrangleurs de courant de gaine* dans les câbles d’alimentation des appareils
+* Installer des *selfs de mode commun* dans les câbles d’alimentation des appareils
 * Aussi appelés *bobines d’arrêt*
 * Noyaux toroïdaux ou ferrites clipables
 * Autre possibilité : utiliser des câbles de commande blindés

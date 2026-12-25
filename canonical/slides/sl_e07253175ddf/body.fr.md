@@ -8,7 +8,7 @@
 
 * Dans un milieu (par ex. l’air), on a :
 * $Z_{F} = \sqrt{\dfrac{\mu}{\varepsilon}}$
-* L’intensité de champ électrique et magnétique dépend de l’impédance caractéristique du milieu
+* Les intensités des champs électrique et magnétique dépendent de l’impédance caractéristique du milieu
 
 ---
 [question:AK102]

@@ -3,7 +3,7 @@ La qualità delle connessioni radio dipende da diversi fattori: la potenza di tr
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
+[photo:123:n_rst_s-meter:Display di un trasmettitore-ricevitore IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
 </margin>
 
 ---

@@ -29,10 +29,10 @@ Nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI)](https:/
 % Fonte tedesca remota: [Ordinanza sui campi elettromagnetici (26. BImSchV)](https://50ohm.de/BImSchV) con le figure 980 (Valore di picco istantaneo) e 981 (Campi impulsati)
 
 <margin>
-[picture:979:e_grenzwerte_avg:Valori limite di immissione dell'intensità di campo elettrico secondo ORNI, allegato 2 (Valore efficace, mediato sul periodo di media)]
+[picture:979:e_grenzwerte_avg:Valori limite di immissione dell'intensità di campo elettrico secondo l'ORNI, allegato 2 (Valore efficace, mediato sul periodo di media)]
 </margin>
 
-Nel radioamatoriale non si trasmette solitamente in modo continuo. La media tiene conto delle pause di trasmissione. Un valore limite importante è $\qty{28}{\volt\per\meter}$, valido per l'intervallo da $\qtyrange{10}{400}{\mega\hertz}$, quindi per una moltitudine di bande radioamatoriali, e che compare in alcune successive domande d'esame sulla protezione delle persone.
+Nel radioamatorismo non si trasmette solitamente in modo continuo. La media tiene conto delle pause di trasmissione. Un valore limite importante è $\qty{28}{\volt\per\meter}$, valido per l'intervallo da $\qtyrange{10}{400}{\mega\hertz}$, quindi per una moltitudine di bande radioamatoriali, e che compare in alcune successive domande d'esame sulla protezione delle persone.
 
 [question:EK109]
 
@@ -40,7 +40,7 @@ Nel radioamatoriale non si trasmette solitamente in modo continuo. La media tien
 
 Quando un radioamatore deve dimostrare il rispetto dell'ORNI con un calcolo? È determinante la potenza irradiata effettiva: se un'antenna trasmette con più di $\qty{6}{\watt}$ ERP, è necessario un calcolo delle immissioni di radiazioni non ionizzanti. Questo vale anche per un'antenna installata solo temporaneamente. Già una stazione con $\qty{100}{\watt}$ su un dipolo si trova nettamente al di sopra di questo limite.
 
-Oltre ai valori limite di immissione, in luoghi con utilizzo sensibile deve essere rispettato un valore limite di impianto se un impianto con più di $\qty{6}{\watt}$ ERP trasmette per più di 800 ore all'anno. Questo nel radioamatoriale è raramente il caso (vedi sezione [sec:effektive_strahlungsleistung_erp_1]).
+Oltre ai valori limite di immissione, in luoghi con utilizzo sensibile deve essere rispettato un valore limite di impianto se un impianto con più di $\qty{6}{\watt}$ ERP trasmette per più di 800 ore all'anno. Nel radioamatorismo questo si verifica raramente (vedi sezione [sec:effektive_strahlungsleistung_erp_1]).
 
 [question:VT001]
 [question:VT002]

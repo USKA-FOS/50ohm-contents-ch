@@ -22,7 +22,7 @@ Di norma, una stazione radioamatoriale è gestita da una sola persona. Esistono 
 </margin>
 
 <attention>
-Esistono ancora alcuni nominativi *personali a due cifre*. Risalgono a un'epoca in cui non c'erano così tanti radioamatori e tutti ricevevano un nominativo a due cifre. Ci sono però anche eccezioni come l'astronauta svizzero Claude Nicollier, che ha ricevuto un nominativo speciale personale HB9CN.
+Esistono ancora alcuni nominativi *personali a due cifre*. Risalgono a un'epoca in cui non c'erano così tanti radioamatori e tutti ricevevano un nominativo a due caratteri. Ci sono però anche eccezioni come l'astronauta svizzero Claude Nicollier, che ha ricevuto un nominativo speciale personale HB9CN.
 </attention>
 
 
@@ -32,13 +32,13 @@ Link diretto a eGov per la [richiesta di un nominativo di associazione](https://
 </law>
 
 
-I nominativi di associazione sono nominativi con un suffisso a due cifre e sono assegnati solo alle associazioni radioamatoriali. Le preferenze per il nominativo possono essere prese in considerazione, a condizione che il nominativo desiderato sia libero da almeno 5 anni.
+I nominativi di associazione sono nominativi con un suffisso a due caratteri e sono assegnati solo alle associazioni radioamatoriali. Le preferenze per il nominativo possono essere prese in considerazione, a condizione che il nominativo desiderato sia libero da almeno 5 anni.
 
 Per ordinare un nominativo di associazione, devono essere inviati all'UFCOM i seguenti documenti:
 * Copia dello statuto dell'associazione;
 * Composizione attuale del comitato dell'associazione;
 * Il nome e il nominativo del responsabile tecnico. Questi deve essere titolare di un certificato di competenza CEPT (HB9);
-* La domanda avviene tramite il portale eGov. - Link nella casella blu nella colonna di destra
+* La richiesta viene presentata tramite il portale eGov. - Link nella casella blu nella colonna di destra
 
 [question:BD103]
 

@@ -4,9 +4,9 @@
 %YPA: der Seitentitel muss geändert werden. Neu tbd. Deshalb noch kein Issue eröffnet.
 
 
-Il servizio radioamatoriale non può essere utilizzato a fini economici. È quindi vietato, ad esempio, offrire l'uso della radioamatoriale dietro compenso o utilizzare la radioamatoriale per accordi all'interno di un'azienda, ad esempio come radio taxi.
+Il servizio radioamatoriale non può essere utilizzato a fini economici. È quindi vietato, ad esempio, offrire l'uso del servizio radioamatoriale dietro compenso o utilizzare il servizio radioamatoriale per accordi all'interno di un'azienda, ad esempio come radio taxi.
 
-Sono inoltre esplicitamente vietate le *comunicazioni con rilevanza giuridica*.
+Sono inoltre esplicitamente vietate le *comunicazioni relative a negozi giuridici*.
 
 <law>
 Il testo completo della legge si trova nell'[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS) art. 47, cpv. 2, lett. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
