@@ -29,7 +29,7 @@ Im reaktiven Nahfeld einer Antenne weisen die elektrische Feldstärke und die ma
 Für mathematisch Interessierte, die bereits mit komplexen Zahlen vertraut sind, soll hier vereinfacht erklärt werden, warum elektrische und magnetische Feldstärke im reaktiven Nahfeld keine ortsunabhängige Phasenbeziehung zueinander besitzen.
 Bei einem elektrisch kurzen Dipol setzen sich die Felder vereinfacht aus mehreren Anteilen zusammen:
 
-$ \underline{E}(r)~=~\left( \underbrace{\frac{A}{r^3}}_{\text{quasistatisch}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induktiv}} + \underbrace{\frac{C}{r}}_{\text{Strahlung}} \right) e^{-jkr}$
+$\begin{split} \underline{E}(r)~=~&\left( \underbrace{\frac{A}{r^3}}_{\text{quasistatisch}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induktiv}} \right.\\ &\left. {}+ \underbrace{\frac{C}{r}}_{\text{Strahlung}} \right) e^{-jkr} \end{split}$
 
 $ \underline{H}(r)~=~\left( \underbrace{j\,\frac{D}{r^2}}_{\text{induktiv}} + \underbrace{\frac{F}{r}}_{\text{Strahlung}} \right) e^{-jkr}. $
 

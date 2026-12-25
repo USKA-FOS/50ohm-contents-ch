@@ -25,7 +25,7 @@ Dieses Verhalten ist auch für die Funkpraxis interessant, weil sich dadurch die
 
 Für Satelliten, die dasselbe Zentralobjekt umkreisen, gilt:
 
-$$\frac{T^2}{a^3} = \text{konstant}$$
+$\frac{T^2}{a^3} = \text{konstant}$
 
 Dabei ist $T$ die Umlaufzeit und $a$ die grosse Halbachse der Bahnellipse. Je grösser die grosse Halbachse der Bahn ist, desto länger dauert ein Umlauf.
 Für die Satellitenpraxis bedeutet dies: Satelliten in niedrigen Umlaufbahnen umkreisen die Erde wesentlich schneller als Satelliten in höheren Umlaufbahnen.
@@ -64,7 +64,7 @@ Nähert sich der Satellit der Funkstation, wird die empfangene Frequenz gegenüb
 
 Für kleine Geschwindigkeiten gegenüber der Lichtgeschwindigkeit kann die Frequenzverschiebung näherungsweise mit
 
-$$\Delta f \approx f_0 \frac{v_r}{c}$$
+$\Delta f \approx f_0 \frac{v_r}{c}$
 
 beschrieben werden. Dabei ist $f_0$ die Sendefrequenz, $v_r$ die Relativgeschwindigkeit in Richtung der Funkstrecke und $c$ die Lichtgeschwindigkeit. Entscheidend ist also die radiale Geschwindigkeit und nicht die gesamte Bahngeschwindigkeit des Satelliten. Dabei sei $v_r > 0$, wenn sich Sender und Empfänger einander nähern.
 
@@ -87,7 +87,7 @@ Das Funksignal eines Satelliten muss eine grosse Entfernung zwischen Bodenstatio
 
 Für eine ideale Freiraumverbindung gilt die Friis'sche Freiraumformel, welche die Basis für jedes Linkbudget bildet:
 
-$$L_{FS}=20\log_{10}\left(\frac{4\pi d}{\lambda}\right)$$
+$L_{FS}=20\log_{10}\left(\frac{4\pi d}{\lambda}\right)$
 
 Dabei ist $d$ die Entfernung zwischen Sender und Empfänger und $\lambda$ die Wellenlänge.
 
