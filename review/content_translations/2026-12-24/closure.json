@@ -1,0 +1,17 @@
+{
+  "kind": "canonical-primary-checkout-reconciliation",
+  "checked_at": "2026-12-25T15:41:48+01:00",
+  "primary_branch": "sync/german-content-20261223",
+  "before_commit": "661da76a7d301c4a487be68b6e9ecd4970e49d9a",
+  "integration_branch": "integrate/content-translations-20261225",
+  "fast_forward_only": true,
+  "canonical_and_review_audit_clean": true,
+  "unrelated_documentation_preserved": {
+    "docs/CHAPTER_INTRODUCTION_MARKDOWN.md": "7ac3430d13a7a220b513e059dc61977faf7ecd75cb73d4df5338ebf1130c3668",
+    "docs/CONTENT_ALIGNMENT_TRANSLATION_REVIEW_PLAN.md": "20218d11bb2c115111a92097547d276ea6a87e51f6d366afac665c2c3fa190d2"
+  },
+  "operator_workbook_preserved": true,
+  "remote_push_performed": false,
+  "canonical_data_commit": "969c952c667cc1574912be0076128def6dcb2658",
+  "follow_up": "This closure record is committed after the verified canonical-data commit; local primary is then fast-forwarded to the closure commit."
+}
