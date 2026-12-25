@@ -25,7 +25,7 @@ Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja geler
 Im Kurzwellenbereich werden oft besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*.  Im VHF/UHF-Bereich werden üblicherweise keine Langdrahtantennen benutzt.
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
+Der Begriff *Langdraht-Antenne* wird manchmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
 </indepth>
 
 [question:NG109]

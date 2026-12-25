@@ -47,7 +47,7 @@ Ein realer Mischer erzeugt neben den erwünschten Mischprodukten auch Mischprodu
 
 [question:EF201]
 
-Bei dieser Frage müssen wir einfach nur die Oszilatorfrequenz einmal addieren und einmal subtrahieren und dabei den Betrag beachten.
+Bei dieser Frage müssen wir einfach nur die Oszillatorfrequenz einmal addieren und einmal subtrahieren und dabei den Betrag beachten.
 
 $f_\text{z1} = f_\text{e}+f_\text{o} = \qty{21}{\mega\hertz} + \qty{31,7}{\mega\hertz} = \qty{52,7}{\mega\hertz}$
 

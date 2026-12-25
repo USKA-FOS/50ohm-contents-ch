@@ -4,7 +4,7 @@ Im Abschnitt [sec:bfo_1] haben wir bereits den BFO kennen gelernt. Im Demodulato
 [picture:838:e_bfo:BFO im Überlagerungsempfänger]
 </margin>
 
-Ein BFO-Oszillator sollte eine möglichst hohe Frequenzstabilität aufweisen, damit empfangene Signale stabil und unverfälscht widergegeben werden können und der Empfänger nicht permanent in der Frequenz nachgeregelt werden muss. Am besten geeignet sind daher quarzgesteuerte Oszillatoren.
+Ein BFO-Oszillator sollte eine möglichst hohe Frequenzstabilität aufweisen, damit empfangene Signale stabil und unverfälscht wiedergegeben werden können und der Empfänger nicht permanent in der Frequenz nachgeregelt werden muss. Am besten geeignet sind daher quarzgesteuerte Oszillatoren.
 
 [question:AF211]
 [question:AF216]

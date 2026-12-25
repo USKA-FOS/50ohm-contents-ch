@@ -1,6 +1,6 @@
 Bei der Amplitudenmodulation (AM) wird ein Modulationssignal, z. B. ein Sprachsignal, durch Änderung der Amplitude auf den Träger aufmoduliert. Die Frequenz des Trägers wird bei AM nicht beeinflusst, sondern bleibt unverändert.
 
-Den einfachsten und zugleich extremsten Fall haben wir mit der Übertagung von Morsezeichen mittels Continuous Wave (CW) schon kennengelernt. Das Ein- und Ausschalten des Trägers im Rhythmus der Bedienung der Morsetaste kann man auch als Wechsel zwischen  minimaler und maximaler Amplitude beschreiben.
+Den einfachsten und zugleich extremsten Fall haben wir mit der Übertragung von Morsezeichen mittels Continuous Wave (CW) schon kennengelernt. Das Ein- und Ausschalten des Trägers im Rhythmus der Bedienung der Morsetaste kann man auch als Wechsel zwischen  minimaler und maximaler Amplitude beschreiben.
 
 Um ein Sprachsignal mittels AM zu modulieren, wird auch der Bereich zwischen minimaler und maximaler Amplitude genutzt. Im Wasserfalldiagramm in Abbildung [ref:n_Wasserfall0] sehen wir ein amplitudenmoduliertes Sprachsignal. Man kann in der Mitte deutlich den Träger als schmale Linie mit konstanter Frequenz erkennen. Links und rechts vom Träger sieht man allerdings auch etwas, obwohl die Frequenz des Trägers gar nicht beeinflusst wurde!
 

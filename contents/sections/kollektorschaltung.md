@@ -1,7 +1,7 @@
 In diesem und im nächsten Abschnitt beschäftigen wir uns mit zwei wichtigen Grundschaltungen eines bipolaren Transistors. Zunächst betrachten wir in diesem Abschnitt die *Kollektorschaltung*, im darauffolgenden Abschnitt die *Emitterschaltung*. Beide Schaltungen sind in Abbildung [ref:a_emitter_collector] dargestellt. Sie besitzen unterschiedliche Eigenschaften und werden daher für verschiedene Anwendungen eingesetzt.
 
 <margin>
-[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnugnen Basis (B), Kollektor (C) und Emitter (E)]
+[picture:1118:a_emitter_collector:Emitter- und Kollektorschaltung mit Bezeichnungen Basis (B), Kollektor (C) und Emitter (E)]
 </margin>
 
 Die Bezeichnung der Grundschaltungen eines bipolaren Transistors richtet sich nach dem Anschluss, der weder als Eingang noch als Ausgang der Schaltung dient und damit den gemeinsamen Bezugspunkt für den Eingangs- und den Ausgangskreis bildet. Bei der Kollektorschaltung ist dies der Kollektor. 

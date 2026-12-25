@@ -24,7 +24,7 @@ $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kollektorstroms
+Höherer Faktor benötigt kleineren Basisstrom zur Steuerung eines größeren Kollektorstroms
 </note>
 ---
 [question:AC501]
@@ -301,7 +301,7 @@ MOSFET verhält sich wie ein ohmscher Widerstand
 * Transistor schaltet ein $\rightarrow$ Strom fließt durch die Relaisspule
 * Transistor schaltet ab $\rightarrow$ Strom in der Spule induziert negative Spannung am Transistor
 * Kann zur Zerstörung des Transistors führen
-* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrichtung verbauen
+* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrrichtung verbauen
 * Induktionsspannung wird auf Diodenspannung begrenzt
 
 ---

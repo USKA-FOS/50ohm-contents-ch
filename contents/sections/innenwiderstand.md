@@ -22,7 +22,7 @@ Eine ideale Konstantstromquelle liefert unabhängig von der angeschlossenen Last
 
 ---
 
-Die Abbildung [ref:a_vsource_schematic] zeigt ein Ersatzschaltbild einer Spannungsquelle. Der Innenwiderstand $R_i$ liegt in Reihe zur idealen Spannungsquelle und sollte im Ideallfall $\qty{0}{\ohm}$ betragen. In der Praxis haben Spannungsquellen einen kleinen Innenwiderstand.
+Die Abbildung [ref:a_vsource_schematic] zeigt ein Ersatzschaltbild einer Spannungsquelle. Der Innenwiderstand $R_i$ liegt in Reihe zur idealen Spannungsquelle und sollte im Idealfall $\qty{0}{\ohm}$ betragen. In der Praxis haben Spannungsquellen einen kleinen Innenwiderstand.
 
 [question:AB201]
 

@@ -2,7 +2,7 @@ Im Abschnitt [sec:spule_1] haben wir uns auch schon mit der Spule beschäftigt. 
 
 $|X_{L}| = \omega \cdot L = 2\cdot\pi\cdot f \cdot L$
 
-Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt. Im gegensatz zum Kondensator ist der Wechelstromwiderstand einer Spule positiv. 
+Aus der Formel lässt sich erkennen, dass der Wechselstromwiderstand mit zunehmender Frequenz ansteigt und mit abnehmender Frequenz sinkt. Im gegensatz zum Kondensator ist der Wechselstromwiderstand einer Spule positiv. 
 
 <indepth>
 Warum ist der induktive Blindwiderstand positiv? Der Hintergrund liegt wieder in der komplexen Wechselstromrechnung, die für die Amateurfunkprüfung nicht zwingend erforderlich ist.

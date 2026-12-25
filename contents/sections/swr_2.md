@@ -6,7 +6,7 @@ Das Stehwellenverhältnis (SWR), als Formelsymbol $s$, lässt sich aus der vorla
 
 $s = \frac{\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$
 
-Gibt zum Beispiel der Sender eine Leisung von $P_\text{V}=\qty{100}{\watt}$ ab, und es werden $P_\text{R}=\qty{25}{\watt}$ von der Antenne in Richtung Sender zurück reflektiert, so ergibt sich:
+Gibt zum Beispiel der Sender eine Leistung von $P_\text{V}=\qty{100}{\watt}$ ab, und es werden $P_\text{R}=\qty{25}{\watt}$ von der Antenne in Richtung Sender zurück reflektiert, so ergibt sich:
 
 $s = \frac{\sqrt{100}+\sqrt{25}}{\sqrt{100}-\sqrt{25}} = \frac{10+5}{10-5} = \frac{15}{5} = 3$
 

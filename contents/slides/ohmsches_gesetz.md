@@ -1,5 +1,5 @@
 Kurze Wiederholung:
-* Elektrische Ladungen werden in Spannungesquellen getrennt, wodurch elektrische Spannung entsteht. Buchstabe $U$, Einheit Volt ($\unit{\volt}$).
+* Elektrische Ladungen werden in Spannungsquellen getrennt, wodurch elektrische Spannung entsteht. Buchstabe $U$, Einheit Volt ($\unit{\volt}$).
 * Elektrische Spannung sorgt für elektrischen Stromfluss in geschlossenem Stromkreis. Buchstabe $I$, Einheit Ampere ($\unit{\ampere}$).
 * Verbraucher üben in einem Stromkreis einen Widerstand aus und bremsen den Stromfluß. Buchstabe $R$, Einheit Ohm ($\unit{\ohm}$).
 

@@ -106,7 +106,7 @@ Beispiel USB:
 ---
 ## Mikrofonverstärkung
 * Mit der NF-Leistung wird die Leistung der HF gesteuert
-* Zu leises Mikrofon bewirkt weniger Ausgangleistung am Sender
+* Zu leises Mikrofon bewirkt weniger Ausgangsleistung am Sender
 * Eine zu starke Mikrofonverstärkung kann Störungen bei Stationen auf dicht benachbarten Frequenzen verursachen
 
 ---

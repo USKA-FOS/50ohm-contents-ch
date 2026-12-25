@@ -20,7 +20,7 @@ Die Buchstabenbezeichnungen gehen auf eine frühe systematische Klassifizierung 
 * Transistorkennlinie zeigt den Zusammenhang zwischen Eingangssignal und Ausgangssignal
 * Basis-Emitter- oder Gate-Source-Spannung und Kollektor- oder Drainstrom
 * In linearen Bereichen ist die Änderung proportional
-* Andere Bereiche sind nichtliniear
+* Andere Bereiche sind nichtlinear
 </right>
 ---
 ### Arbeitspunkt

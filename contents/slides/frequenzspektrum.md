@@ -28,7 +28,7 @@
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
 | | | | (Dezimeterwelle) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
-| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extemely High Frequency | EHF |
+| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
 [table:n_frequenzspektrum_bereiche:Die Frequenzbereiche von $\qty{30}{\kilo\hertz}$ bis $\qty{300}{\giga\hertz}$ und ihre üblichen Bezeichnungen.]
 ---
 [question:BC104]
