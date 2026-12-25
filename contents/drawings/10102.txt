@@ -1,3 +1,1 @@
-Das Bild zeigt ein mechanisches Analogon einer Diode, das der Veranschaulichung dienen kann. 
-In der einen Richtung fliesst nie Wasser.
-In der anderen Richtung kann Wasser nach der Überwindung eines Schwellwerts fliesse
+Drei Wasserkanäle mit einem federbelasteten Kugelventil als Analogie zur Diode. Oben Sperrrichtung: Das Wasser drückt die Kugel gegen die Öffnung, kein Durchfluss. Mitte Durchlassrichtung unterhalb der Schwelle: Die Feder hält die Kugel auf der Öffnung, kein Durchfluss. Unten Durchlassrichtung oberhalb der Schwelle: Die Kugel ist abgehoben, das Wasser fließt an ihr vorbei.
