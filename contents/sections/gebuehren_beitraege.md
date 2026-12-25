@@ -1,3 +1,5 @@
+% Reaktivierte Gebührenfragen einfügen
+
 Ohne Gebühren geht es auch im Amateurfunk nicht. Sie sind in der [Fernmeldegebührenverordnung (GebV-FMG)](https://www.fedlex.admin.ch/eli/cc/2020/1028/de) festgelegt und werden vom BAKOM erhoben.
 
 Für die Amateurfunkprüfung (Einsteigerausweis HB3 oder Fähigkeitszeugnis HB9) bezahlt man eine Grundgebühr von 75 Franken sowie 40 Franken für das Fach «Technik» und 10 Franken für das Fach «rechtliche Vorschriften». Die Prüfungsgebühren sind im Voraus zu bezahlen. Für die Zuteilung des Rufzeichens verlangt das BAKOM einmalig 110 Franken, ab dem folgenden Jahr für die Verwaltung des Rufzeichens jährlich 50 Franken.
