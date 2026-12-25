@@ -21,12 +21,26 @@
         "tex": "668.de.tex"
       },
       "review_state": "imported_approved"
+    },
+    "fr": {
+      "asset_files": {
+        "tex": "668.fr.tex",
+        "svg": "668.fr.svg"
+      },
+      "review_state": "to_be_reviewed"
+    },
+    "it": {
+      "asset_files": {
+        "tex": "668.it.tex",
+        "svg": "668.it.svg"
+      },
+      "review_state": "to_be_reviewed"
     }
   },
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "asset": {
@@ -42,7 +56,26 @@
       "de.tex": {
         "canonical_file": "668.de.tex",
         "source_path": "contents/drawings/668.tex"
+      },
+      "fr.tex": {
+        "canonical_file": "668.fr.tex",
+        "source_path": "contents/drawings/668.tex"
+      },
+      "it.tex": {
+        "canonical_file": "668.it.tex",
+        "source_path": "contents/drawings/668.tex"
+      },
+      "fr.svg": {
+        "canonical_file": "668.fr.svg",
+        "source_path": "contents/drawings/668.svg"
+      },
+      "it.svg": {
+        "canonical_file": "668.it.svg",
+        "source_path": "contents/drawings/668.svg"
       }
+    },
+    "lifecycle": {
+      "status": "active"
     },
     "reconstruction": {
       "description_canonical_files": {
@@ -51,6 +84,15 @@
         "it": "668.it.txt"
       },
       "description_source_format": "split_descriptions"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/drawings/668.svg": "086456d7ed58f9c6625482c591ae0acd3fec34ba6eb58dd70db65f8b2ac1ff48",
+        "contents/drawings/668.tex": "b353d5eb5af295cc55663361874e7d69e4b215a3007bf6b224deb68efbf874c9",
+        "contents/drawings/668.txt": "0c4076082abec8169a76bcec5819cd38e56daf27994387f53e56a84cbc950239"
+      },
+      "revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+      "status": "active"
     }
   },
   "object_type": "drawing",

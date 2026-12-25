@@ -1,0 +1,11 @@
+canonical_reference,figure_number,index,raw_tex_fragment,format_commands,protected_tokens,translatable_text,category,to_be_translated
+canonical/drawings/dr_01726e1e1728,10106,1,{Daumen},[],[],Daumen,node_command_text,true
+canonical/drawings/dr_01726e1e1728,10106,2,{Zeigefinger},[],[],Zeigefinger,node_command_text,true
+canonical/drawings/dr_01726e1e1728,10106,3,{Mittelfinger\\(zeigt zum Betrachter)},[],[],Mittelfinger (zeigt zum Betrachter),node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,1,{\tiny Remote},"[""\\tiny""]",[],Remote,node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,2,{\tiny HB9ARK},"[""\\tiny""]",[],HB9ARK,node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,3,{\tiny Internet},"[""\\tiny""]",[],Internet,node_command_text,true
+canonical/drawings/dr_8106c9026b2f,745,1,{Radio},[],[],Radio,node_text,true
+canonical/drawings/dr_8106c9026b2f,745,2,{UKW},[],[],UKW,node_text,true
+canonical/drawings/dr_dc6007178dd4,744,1,{Radio},[],[],Radio,node_text,true
+canonical/drawings/dr_dc6007178dd4,744,2,{DAB+},[],[],DAB+,node_text,true

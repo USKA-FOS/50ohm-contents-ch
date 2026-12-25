@@ -1,0 +1,15 @@
+{
+  "validated_before_write": true,
+  "results": [
+    {
+      "language": "fr",
+      "only_approved_frequency_swap": true,
+      "sha256": "0b861b9a1859f4d461ead9301818c587e4b5dc7ee2d77e230d950bb71545abbf"
+    },
+    {
+      "language": "it",
+      "only_approved_frequency_swap": true,
+      "sha256": "0779c1eaf1b43f3825b94fb7c3a918c97b5a2fb5609cb48f4f1fd9b12aea3d69"
+    }
+  ]
+}

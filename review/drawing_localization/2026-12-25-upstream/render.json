@@ -1,0 +1,74 @@
+{
+  "rendered_count": 10,
+  "failed_count": 0,
+  "skipped_existing": 0,
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "scoped_drawings": 5,
+  "rendered": [
+    {
+      "tex": "canonical/drawings/dr_01726e1e1728/10106.fr.tex",
+      "svg": "canonical/drawings/dr_01726e1e1728/10106.fr.svg",
+      "language": "fr",
+      "width_cm": 8.979130206171304
+    },
+    {
+      "tex": "canonical/drawings/dr_01726e1e1728/10106.it.tex",
+      "svg": "canonical/drawings/dr_01726e1e1728/10106.it.svg",
+      "language": "it",
+      "width_cm": 8.979130206171304
+    },
+    {
+      "tex": "canonical/drawings/dr_4c48a1d86f3a/668.fr.tex",
+      "svg": "canonical/drawings/dr_4c48a1d86f3a/668.fr.svg",
+      "language": "fr",
+      "width_cm": 8.966372215303723
+    },
+    {
+      "tex": "canonical/drawings/dr_4c48a1d86f3a/668.it.tex",
+      "svg": "canonical/drawings/dr_4c48a1d86f3a/668.it.svg",
+      "language": "it",
+      "width_cm": 8.966372215303723
+    },
+    {
+      "tex": "canonical/drawings/dr_8106c9026b2f/745.fr.tex",
+      "svg": "canonical/drawings/dr_8106c9026b2f/745.fr.svg",
+      "language": "fr",
+      "width_cm": 9.057927494119276
+    },
+    {
+      "tex": "canonical/drawings/dr_8106c9026b2f/745.it.tex",
+      "svg": "canonical/drawings/dr_8106c9026b2f/745.it.svg",
+      "language": "it",
+      "width_cm": 9.057927494119276
+    },
+    {
+      "tex": "canonical/drawings/dr_dc6007178dd4/744.fr.tex",
+      "svg": "canonical/drawings/dr_dc6007178dd4/744.fr.svg",
+      "language": "fr",
+      "width_cm": 8.966337069323371
+    },
+    {
+      "tex": "canonical/drawings/dr_dc6007178dd4/744.it.tex",
+      "svg": "canonical/drawings/dr_dc6007178dd4/744.it.svg",
+      "language": "it",
+      "width_cm": 8.966337069323371
+    },
+    {
+      "tex": "canonical/drawings/dr_ec2725d9655a/648.fr.tex",
+      "svg": "canonical/drawings/dr_ec2725d9655a/648.fr.svg",
+      "language": "fr",
+      "width_cm": 8.995332503113326
+    },
+    {
+      "tex": "canonical/drawings/dr_ec2725d9655a/648.it.tex",
+      "svg": "canonical/drawings/dr_ec2725d9655a/648.it.svg",
+      "language": "it",
+      "width_cm": 8.995332503113326
+    }
+  ],
+  "failed": [],
+  "log_file": "work/drawing_text_audit/render-upstream-20261225.log"
+}

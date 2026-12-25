@@ -1,0 +1,32 @@
+{
+  "updated_drawings": [
+    {
+      "canonical_reference": "canonical/drawings/dr_01726e1e1728",
+      "de_tex": "canonical/drawings/dr_01726e1e1728/10106.de.tex",
+      "fr_tex": "canonical/drawings/dr_01726e1e1728/10106.fr.tex",
+      "it_tex": "canonical/drawings/dr_01726e1e1728/10106.it.tex"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_4c48a1d86f3a",
+      "de_tex": "canonical/drawings/dr_4c48a1d86f3a/668.de.tex",
+      "fr_tex": "canonical/drawings/dr_4c48a1d86f3a/668.fr.tex",
+      "it_tex": "canonical/drawings/dr_4c48a1d86f3a/668.it.tex"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_8106c9026b2f",
+      "de_tex": "canonical/drawings/dr_8106c9026b2f/745.de.tex",
+      "fr_tex": "canonical/drawings/dr_8106c9026b2f/745.fr.tex",
+      "it_tex": "canonical/drawings/dr_8106c9026b2f/745.it.tex"
+    },
+    {
+      "canonical_reference": "canonical/drawings/dr_dc6007178dd4",
+      "de_tex": "canonical/drawings/dr_dc6007178dd4/744.de.tex",
+      "fr_tex": "canonical/drawings/dr_dc6007178dd4/744.fr.tex",
+      "it_tex": "canonical/drawings/dr_dc6007178dd4/744.it.tex"
+    }
+  ],
+  "languages": {
+    "fr": 4,
+    "it": 4
+  }
+}

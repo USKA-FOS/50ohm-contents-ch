@@ -1,0 +1,23 @@
+% Author: Prof. Dr. Matthias Jung, DL9MJ
+% Year: 2023
+\begin{circuitikz}[european]
+    \draw(0,0) node [dinantenna](ant1){};
+    \draw[thick](ant1.south) -- ++(0,-1) node [anchor=south west](){$f=\qty{21,2}{\mega\hertz}$};
+    %
+    \draw(3.5,0) node [dinantenna](ant2){};
+    % Radio: Gehäuse, Lautsprecher, Anzeige, zwei Drehknöpfe
+    \draw[thick, fill=DARCgray, rounded corners=1.5pt] (3.75,-0.82) rectangle (4.95,-0.18);
+    \coordinate (tv) at (3.75,-0.5);
+    \draw[fill=white] (4.08,-0.5) circle (0.2);
+    \draw[fill=white] (4.42,-0.47) rectangle (4.84,-0.28);
+    \draw[fill=white] (4.52,-0.65) circle (0.07);
+    \draw[fill=white] (4.74,-0.65) circle (0.07);
+    \draw[thick] (ant2) |- (tv);
+    \draw(4.35,-0.18) node[above](){Radio};
+    %
+    \draw[DARCgray](ant1.right) node[harmonics, xscale=2*\getDarcImageFactor, yscale=1*\getDarcImageFactor, anchor=left](){};
+    \draw[thick](ant1.right) node[waves, xscale=2*\getDarcImageFactor, yscale=1*\getDarcImageFactor, anchor=left](){};
+    %
+    \draw(4.35,-0.82) ++(0,-0.1) node[below](foo){$f=\qty{106}{\mega\hertz}$};
+    \draw(foo.south) node[below](){FM};
+\end{circuitikz}

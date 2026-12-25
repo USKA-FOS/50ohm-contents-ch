@@ -1,0 +1,153 @@
+{
+  "ambiguous_rename_candidates": [],
+  "applied": true,
+  "blocking_errors": [],
+  "canonical_head_before": "522152b66b2e0a264ee22cce87b7bc422fa882fb",
+  "changes": [
+    {
+      "action": "added",
+      "changed_suffixes": [
+        ".svg",
+        ".tex",
+        ".txt"
+      ],
+      "html_alignment": {},
+      "import_decision": "to_be_imported",
+      "imported": true,
+      "media_review_required": true,
+      "object_id": "dr_01726e1e1728",
+      "object_type": "drawing",
+      "old_source_key": "10106",
+      "previous_source_key": null,
+      "review_state_transitions": [
+        {
+          "from": "absent",
+          "language": "fr",
+          "to": "to_be_translated"
+        },
+        {
+          "from": "absent",
+          "language": "it",
+          "to": "to_be_translated"
+        }
+      ],
+      "source_key": "10106",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".svg",
+        ".tex"
+      ],
+      "html_alignment": {},
+      "import_decision": "to_be_imported",
+      "imported": true,
+      "media_review_required": true,
+      "object_id": "dr_ec2725d9655a",
+      "object_type": "drawing",
+      "old_source_key": "648",
+      "previous_source_key": null,
+      "review_state_transitions": [],
+      "source_key": "648",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".svg",
+        ".tex",
+        ".txt"
+      ],
+      "html_alignment": {},
+      "import_decision": "to_be_imported",
+      "imported": true,
+      "media_review_required": true,
+      "object_id": "dr_4c48a1d86f3a",
+      "object_type": "drawing",
+      "old_source_key": "668",
+      "previous_source_key": null,
+      "review_state_transitions": [],
+      "source_key": "668",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".svg",
+        ".tex",
+        ".txt"
+      ],
+      "html_alignment": {},
+      "import_decision": "to_be_imported",
+      "imported": true,
+      "media_review_required": true,
+      "object_id": "dr_dc6007178dd4",
+      "object_type": "drawing",
+      "old_source_key": "744",
+      "previous_source_key": null,
+      "review_state_transitions": [],
+      "source_key": "744",
+      "translation_required": true
+    },
+    {
+      "action": "changed",
+      "changed_suffixes": [
+        ".svg",
+        ".tex",
+        ".txt"
+      ],
+      "html_alignment": {},
+      "import_decision": "to_be_imported",
+      "imported": true,
+      "media_review_required": true,
+      "object_id": "dr_8106c9026b2f",
+      "object_type": "drawing",
+      "old_source_key": "745",
+      "previous_source_key": null,
+      "review_state_transitions": [],
+      "source_key": "745",
+      "translation_required": true
+    }
+  ],
+  "generated_at": "2026-12-25T16:29:19+00:00",
+  "imported_change_count": 5,
+  "post_validation": {
+    "error_count": 0,
+    "object_count": 2370
+  },
+  "reference_base": "repository",
+  "removed_file_count": 0,
+  "removed_object_count": 0,
+  "review_workbook": "review/source_imports/2026-12-25-drawings/source-review.xlsx",
+  "schema_version": 1,
+  "scope": {
+    "excluded_candidate_count": 58,
+    "object_ids": [
+      "dr_01726e1e1728",
+      "dr_4c48a1d86f3a",
+      "dr_8106c9026b2f",
+      "dr_dc6007178dd4",
+      "dr_ec2725d9655a"
+    ]
+  },
+  "skipped_change_count": 0,
+  "source_ref": "review/de/main",
+  "source_repository": "USKA-FOS/50ohm-contents-ch",
+  "source_revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+  "source_root": "/home/jjcarron/proj/50-Ohms/ham-translator/tmp/drawing-update-20261225/compile/50ohm-main-source-p8hwhcno",
+  "structures": [],
+  "summary": {
+    "added": 1,
+    "changed": 4
+  },
+  "translation_node_ids": [],
+  "translation_object_ids": [
+    "dr_01726e1e1728",
+    "dr_4c48a1d86f3a",
+    "dr_8106c9026b2f",
+    "dr_dc6007178dd4",
+    "dr_ec2725d9655a"
+  ],
+  "workflow": "incremental_german_source_import"
+}

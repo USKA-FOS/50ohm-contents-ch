@@ -1,0 +1,39 @@
+{
+  "validated_before_write": true,
+  "results": [
+    {
+      "figure": "10106",
+      "issues": [],
+      "languages": [
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "figure": "668",
+      "issues": [],
+      "languages": [
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "figure": "745",
+      "issues": [],
+      "languages": [
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "figure": "744",
+      "issues": [],
+      "languages": [
+        "fr",
+        "it"
+      ]
+    }
+  ],
+  "drawing_648_uses_existing_reviewed_exact_fragment_helper": true,
+  "provider_calls": 0
+}

@@ -1,0 +1,165 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "dr_01726e1e1728",
+  "identifiers": [
+    {
+      "id_system": "drawing_id",
+      "id_value": "10106",
+      "preferred": true
+    },
+    {
+      "id_system": "file_stem",
+      "id_value": "10106",
+      "preferred": false
+    }
+  ],
+  "language_variants": {
+    "de": {
+      "asset_files": {
+        "svg": "10106.de.svg",
+        "tex": "10106.de.tex"
+      },
+      "review_state": "imported_approved"
+    },
+    "fr": {
+      "asset_files": {
+        "tex": "10106.fr.tex",
+        "svg": "10106.fr.svg"
+      },
+      "review_state": "to_be_reviewed"
+    },
+    "it": {
+      "asset_files": {
+        "tex": "10106.it.tex",
+        "svg": "10106.it.svg"
+      },
+      "review_state": "to_be_reviewed"
+    }
+  },
+  "languages": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "metadata": {
+    "asset": {
+      "description_source_path": "contents/drawings/10106.txt",
+      "svg_path": "contents/drawings/10106.svg",
+      "tex_path": "contents/drawings/10106.tex"
+    },
+    "language_asset": {
+      "de.svg": {
+        "canonical_file": "10106.de.svg",
+        "source_path": "contents/drawings/10106.svg"
+      },
+      "de.tex": {
+        "canonical_file": "10106.de.tex",
+        "source_path": "contents/drawings/10106.tex"
+      },
+      "fr.tex": {
+        "canonical_file": "10106.fr.tex",
+        "source_path": "contents/drawings/10106.tex"
+      },
+      "it.tex": {
+        "canonical_file": "10106.it.tex",
+        "source_path": "contents/drawings/10106.tex"
+      },
+      "fr.svg": {
+        "canonical_file": "10106.fr.svg",
+        "source_path": "contents/drawings/10106.svg"
+      },
+      "it.svg": {
+        "canonical_file": "10106.it.svg",
+        "source_path": "contents/drawings/10106.svg"
+      }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {
+      "description_canonical_files": {
+        "de": "10106.de.txt"
+      },
+      "description_source_format": "single_description"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/drawings/10106.svg": "2e998bbe90a3cabefed3fd58e83f8cce01e07ad6bb8767425a141bfe7bd87a61",
+        "contents/drawings/10106.tex": "4fbefe914143298e866a761bf852c298010399395ecde9a8c71914642ffb9bda",
+        "contents/drawings/10106.txt": "560811f36ba0f871b083b8940e76329b152b5c8186396f31513fa0a40f1c1b72"
+      },
+      "revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+      "status": "active"
+    }
+  },
+  "object_type": "drawing",
+  "reconstruction": {
+    "strategy": "render_drawing_assets_and_description",
+    "targets": [
+      {
+        "asset_key": "svg_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/10106.svg"
+      },
+      {
+        "asset_key": "tex_path",
+        "kind": "asset_file",
+        "path": "contents/drawings/10106.tex"
+      },
+      {
+        "kind": "rendered_description_file",
+        "path": "contents/drawings/10106.txt",
+        "slot_keys": [
+          "short_description",
+          "long_description"
+        ]
+      }
+    ]
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_translated"
+    },
+    {
+      "language": "it",
+      "state": "to_be_translated"
+    }
+  ],
+  "source": {
+    "format": "grouped_asset",
+    "key": "10106",
+    "path": "contents/drawings/10106"
+  },
+  "text_slots": [
+    {
+      "slot_key": "short_description",
+      "slot_type": "plain_text",
+      "sort_order": 1,
+      "storage": {
+        "files": {
+          "de": "10106.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "drawing:dr_01726e1e1728"
+    },
+    {
+      "slot_key": "long_description",
+      "slot_type": "plain_text",
+      "sort_order": 2,
+      "storage": {
+        "files": {
+          "de": "10106.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "drawing:dr_01726e1e1728"
+    }
+  ]
+}

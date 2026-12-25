@@ -1,0 +1,18 @@
+canonical_reference,figure_number,index,raw_tex_fragment,format_commands,protected_tokens,translatable_text,category,to_be_translated
+canonical/drawings/dr_01726e1e1728,10106,1,{Daumen},[],[],Daumen,node_command_text,true
+canonical/drawings/dr_01726e1e1728,10106,2,{Zeigefinger},[],[],Zeigefinger,node_command_text,true
+canonical/drawings/dr_01726e1e1728,10106,3,{Mittelfinger\\(zeigt zum Betrachter)},[],[],Mittelfinger (zeigt zum Betrachter),node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,1,{\tiny Remote},"[""\\tiny""]",[],Remote,node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,2,{\tiny HB9ARK},"[""\\tiny""]",[],HB9ARK,node_command_text,true
+canonical/drawings/dr_4c48a1d86f3a,668,3,{\tiny Internet},"[""\\tiny""]",[],Internet,node_command_text,true
+canonical/drawings/dr_8106c9026b2f,745,1,{Radio},[],[],Radio,node_text,true
+canonical/drawings/dr_8106c9026b2f,745,2,{UKW},[],[],UKW,node_text,true
+canonical/drawings/dr_dc6007178dd4,744,1,{Radio},[],[],Radio,node_text,true
+canonical/drawings/dr_dc6007178dd4,744,2,{DAB+},[],[],DAB+,node_text,true
+canonical/drawings/dr_ec2725d9655a,648,1,"{Relais Uetliberg\\HB9UF\\[1pt]Shift: $-7{,}6\,$MHz}",[],"[""$-7{,}6\\,$""]",Relais Uetliberg HB9UF [1pt]Shift: MHz,node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,2,{TX},[],[],TX,node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,3,{RX},[],[],RX,node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,4,"{$f_1$ = 431,050 MHz\\(Eingabe) TSQ 71,9\,Hz}",[],"[""$f_1$""]","= 431,050 MHz (Eingabe) TSQ 71,9 Hz",node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,5,"{$f_2$ = 438,650 MHz\\(Ausgabe)}",[],"[""$f_2$""]","= 438,650 MHz (Ausgabe)",node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,6,"{Eingabe = Relais empf\""angt (Nutzer sendet) $\cdot$ Ausgabe = Relais sendet (Nutzer empf\""angt)}",[],"[""$\\cdot$""]","Eingabe = Relais empf\""angt (Nutzer sendet) Ausgabe = Relais sendet (Nutzer empf\""angt)",node_command_text,true
+canonical/drawings/dr_ec2725d9655a,648,7,"{Handfunkger\""at: Halbduplex -- sendet \textbf{oder} empf\""angt, gesteuert per Push-to-Talk (PTT)-Taste}",[],[],"Handfunkger\""at: Halbduplex -- sendet oder empf\""angt, gesteuert per Push-to-Talk (PTT)-Taste",node_command_text,true

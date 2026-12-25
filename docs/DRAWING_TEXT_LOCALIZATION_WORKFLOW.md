@@ -36,6 +36,22 @@ line breaks, or nested commands, inspect the importer's generated TeX before
 applying it. The reviewed 2026-10-05 import of drawings 648 and 10102 records
 its exact substitutions under `review/drawing_localization/2026-10-05/`.
 
+### Separate label and description updates
+
+A scoped drawing import may be localized before the next content translation
+run. Preserve the applied source-import audit and record any deferred `.txt`
+description translations in a versioned `pending-descriptions.json`, including
+object IDs and German source hashes. Localized TeX/SVG completion does not
+approve or complete description translations. The next content translation
+preparation must carry this pending scope forward explicitly: a later source
+diff can already consider the imported drawings unchanged.
+
+For the reviewed 25 December update, see
+`review/source_imports/2026-12-25-drawings/` and
+`review/drawing_localization/2026-12-25-upstream/`. Complex drawing 648 uses the
+existing reviewed exact-fragment helper rather than the generic text reinserter,
+which does not preserve its nested formatting and protected-token positions.
+
 ## 2. Current Candidate CSV
 
 The current extraction tool writes:

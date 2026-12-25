@@ -1,0 +1,89 @@
+{
+  "kind": "deferred-drawing-description-translations",
+  "source_revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+  "import_audit": "review/source_imports/2026-12-25-drawings/german-source-import.json",
+  "must_carry_forward_to_next_content_translation_preparation": true,
+  "reason": "Only TeX labels directly translated by ISQ authorization; descriptions remain in standard content pipeline. A later source diff may already consider these drawings unchanged.",
+  "items": [
+    {
+      "object_id": "dr_01726e1e1728",
+      "drawing": "10106",
+      "slots": [
+        "short_description",
+        "long_description"
+      ],
+      "german_file": "canonical/drawings/dr_01726e1e1728/10106.de.txt",
+      "german_sha256": "560811f36ba0f871b083b8940e76329b152b5c8186396f31513fa0a40f1c1b72",
+      "targets": {
+        "fr": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": null
+        },
+        "it": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": null
+        }
+      }
+    },
+    {
+      "object_id": "dr_4c48a1d86f3a",
+      "drawing": "668",
+      "slots": [
+        "short_description",
+        "long_description"
+      ],
+      "german_file": "canonical/drawings/dr_4c48a1d86f3a/668.de.txt",
+      "german_sha256": "0c4076082abec8169a76bcec5819cd38e56daf27994387f53e56a84cbc950239",
+      "targets": {
+        "fr": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "54dce01921a92a1f1ada1d667a444e286e04eadb845077acc0ca38381e3e84f9"
+        },
+        "it": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "97f47ca0c8b11e7c2213fb7f3502dd94f34ad0c389d9c17304de299d297edf4e"
+        }
+      }
+    },
+    {
+      "object_id": "dr_dc6007178dd4",
+      "drawing": "744",
+      "slots": [
+        "short_description",
+        "long_description"
+      ],
+      "german_file": "canonical/drawings/dr_dc6007178dd4/744.de.txt",
+      "german_sha256": "f707105fe3ce5e8aefd7fda2debf7d090803fa13e98b96a8a9c107ef9b115936",
+      "targets": {
+        "fr": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "5c7f907eebfa09023faa707c2e7b4229cebf685d5bb76878778341877bb4250a"
+        },
+        "it": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "81a37bc78abcb98c813eb7fd1f6bb14559d1eadfc906427d176082dc87c2d5ff"
+        }
+      }
+    },
+    {
+      "object_id": "dr_8106c9026b2f",
+      "drawing": "745",
+      "slots": [
+        "short_description",
+        "long_description"
+      ],
+      "german_file": "canonical/drawings/dr_8106c9026b2f/745.de.txt",
+      "german_sha256": "5b168555e728771e2b874db191c17135bf08670ab0a971f0894ca3438f848537",
+      "targets": {
+        "fr": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "fe30602cb71fc5b677c026430963b140ddb2a7fca81c19cd5b602f2449bc5789"
+        },
+        "it": {
+          "status": "pending_pipeline",
+          "existing_file_sha256": "c63e1dc83cbeffd66c0130782b0a6a354fdaad650c91b434dea72159fb35c8a4"
+        }
+      }
+    }
+  ]
+}
