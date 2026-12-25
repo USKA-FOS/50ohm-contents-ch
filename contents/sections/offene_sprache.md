@@ -5,8 +5,9 @@ Eine Besonderheit im Amateurfunk ist die Verpflichtung zu offener Sprache [index
 [question:VD103]
 [question:VA305]
 
-%Lawbox Link noch erstellen und evtl etwas schreiben dazu
 <law>
-RR Art.25.2 A [Sprecherlaubnis bestellen](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
+Gemäss Radioreglement (RR) der ITU, Ziffer 25.2A, darf der Funkverkehr zwischen Amateurfunkstationen verschiedener Länder nicht codiert werden, um seinen Inhalt zu verschleiern. Ausgenommen sind Steuersignale für Amateurfunksatelliten. Das Radioreglement findet man bei der [ITU](https://www.itu.int/pub/R-REG-RR).
+
+In der Schweiz sind digitale Betriebsarten erlaubt, wenn das Übertragungsverfahren öffentlich zugänglich ist: [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 45, Abs. 3](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45)
 </law>
 
