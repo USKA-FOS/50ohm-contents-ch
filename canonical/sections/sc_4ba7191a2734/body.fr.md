@@ -1,21 +1,22 @@
-La polarisation circulaire (cf. figure [ref:a_zirkular]) est généralement utilisée uniquement à partir des fréquences dans la gamme VHF ou sur des fréquences encore plus élevées, car la structure d’antennes à ondes courtes à polarisation circulaire est plutôt peu pratique. Pour cette raison, on utilise généralement une polarisation horizontale ou verticale en ondes courtes.
+Dans la *polarisation linéaire*, le champ électrique oscille toujours dans le même plan, par exemple horizontal ou vertical. Dans la *polarisation circulaire*, en revanche, le champ électrique tourne autour de la direction de propagation. Dans la figure [ref:a_zirkular], cela ressemble à une hélice. Le champ magnétique est également perpendiculaire au champ électrique et tourne avec lui.
 
 <margin>
 [picture:935:a_zirkular:Polarisation circulaire]
 </margin>
 
+La polarisation circulaire est généralement utilisée uniquement sur des fréquences dans la gamme VHF ou sur des fréquences encore plus élevées, car la structure des antennes à ondes courtes à polarisation circulaire est plutôt peu pratique. C’est pourquoi, en ondes courtes, on utilise généralement une polarisation horizontale ou verticale.
+
 <indepth>
-La polarisation circulaire est principalement utilisée dans le domaine de la *communication par satellite ou spatiale*, car dans ce cas, une rotation mécanique de l’antenne autour de l’axe dans la direction de propagation n’a pas d’importance. Ainsi, un satellite peut fonctionner indépendamment de sa rotation actuelle dans l’espace sans pertes de polarisation.
+La polarisation circulaire est principalement utilisée dans le domaine de la *communication par satellite ou spatiale*, car une rotation mécanique de l’antenne autour de l’axe dans la direction de propagation n’y joue aucun rôle. Ainsi, un satellite peut fonctionner sans perte de polarisation indépendamment de sa rotation actuelle dans l’espace.
 </indepth>
 
 [question:AG201]
 
-% Issue#99-Klassenwechsel! Déplacé de Polarisation_2 à Polarisation_3. Pour HB3 presque un peu élevé (fonctionnement précis de la polarisation circulaire). Sans ce paragraphe, incl. piv 935 et question EB308, Polarisation_3 n’a pas de valeur ajoutée justifiant HB9.
+La polarisation circulaire peut être générée, par exemple, avec deux dipôles alimentés avec la même puissance, qui sont perpendiculaires l’un à l’autre et transversaux à la direction de propagation. Leurs signaux doivent être déphasés de 90°. Il y a deux possibilités pour cela :
 
-Mais nous pouvons aussi générer la composante du champ électrique de manière à ce que son orientation dans l’espace change dans le temps, par exemple en utilisant deux dipoles perpendiculaires l’un à l’autre. Si ces dipoles sont éloignés d’un quart de longueur d’onde l’un de l’autre dans la direction de propagation et alimentés en phase, la composante du champ électrique rayonné tourne dans l’espace de manière circulaire dans le temps. Nous pouvons aussi utiliser deux dipoles perpendiculaires l’un à l’autre qui se trouvent dans le même plan. Si nous alimentons ces dipoles avec deux signaux sinusoïdaux décalés de 90° dans le temps l’un par rapport à l’autre, on obtient la même image. La composante du champ magnétique reste à tout moment perpendiculaire à la composante du champ électrique et tourne donc également dans l’espace. Ces ondes sont dites *à polarisation circulaire*.
+- Les dipôles sont éloignés d’un quart de longueur d’onde l’un de l’autre dans la direction de propagation et sont alimentés en phase. Le déphasage est dû à la différence de chemin.
+- Les dipôles se trouvent dans le même plan et sont alimentés par deux signaux déphasés de 90° l’un par rapport à l’autre.
 
-<margin>
-[picture:935:e_funkhorizont:Polarisation circulaire]
-</margin>
+Dans les deux cas, la composante du champ électrique rayonné tourne. La composante du champ magnétique est à tout moment perpendiculaire à celle-ci et tourne avec elle. La polarisation est purement circulaire uniquement dans la direction perpendiculaire aux deux dipôles ; obliquement, elle devient elliptique.
 
 [question:EB308]

@@ -1,20 +1,20 @@
-%ARK: Grundhelvetisierung durchgeführt 
-%Inhalt an die Webseite angepasst: Meldung spezielle Frequenznutzung (CH) statt experimentelle Studien (DE)
+%ARK : Helvétisation de base effectuée
+%Contenu adapté au site web : Notification d'utilisation de fréquence spéciale (CH) au lieu d'études expérimentales (DE)
 
-## Déclaration d’utilisation spéciale de fréquences
-* Déclaration à l’OFCOM (eGov) nécessaire pour :
-  * Installations non surveillées, p. ex. relais
+## Notification d'utilisation de fréquence spéciale
+* Notification à l'OFCOM (eGov) nécessaire pour :
+  * Installations non surveillées, par ex. relais
   * Installations télécommandées (stations distantes)
-  * Liaisons par satellite (p. ex. QO-100 avec plus de $\qty{20}{\watt}$)
+  * Liaisons par satellite (par ex. QO-100 avec plus de $\qty{20}{\watt}$)
   * Stations de concours
 * Coordination des fréquences recommandée au préalable
 
 <note>
 * Coordination des fréquences : USKA, [qrg@uska.ch](mailto:qrg@uska.ch), sur une base volontaire
-* Ensuite déclaration via le [portail eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
+* Ensuite, notification via le [portail eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 </note>
 
-% BD102/VD116 (DE-Recht: DA5-Rufzeichen, § 16 AFuV) deaktiviert, auf der Webseite bereits gelöscht.
+% BD102/VD116 (droit allemand : indicatif DA5, § 16 AFuV) désactivé, déjà supprimé sur le site web.
 % ---
 % [question:BD102]
 % ---

@@ -1,18 +1,18 @@
-La qualità delle comunicazioni radio dipende da diversi fattori: potenza di trasmissione, antenna utilizzata, distanza e, non da ultimo, le condizioni di propagazione attuali. Pertanto, è spesso interessante sapere quanto bene il proprio segnale arriva alla stazione ricevente. Per valutare la qualità di ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapporto [index:Rapport]. Nel radioamatoriale, per questo si utilizza quasi sempre il sistema RST [index:RST-System].
+La qualità delle connessioni radio dipende da diversi fattori: la potenza di trasmissione, l'antenna utilizzata, la distanza e non da ultimo le condizioni di propagazione attuali. Pertanto, è spesso interessante sapere quanto bene il proprio segnale arriva alla stazione ricevente. Per valutare la qualità di ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapporto [index:Rapport]. Nel radioamatoriale, per questo si utilizza generalmente il sistema RST [index:RST-System].
 
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Visualizzazione di un trasmettitore-ricevitore IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
+[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
 </margin>
 
 ---
 
 Un rapporto secondo il sistema RST consiste nei seguenti tre valori:
 
-* R (Readability)[index:RST-System:Legibilità]: Questo numero indica la *leggibilità* del segnale e va da 1 a 5. Per leggibilità si intende la comprensibilità. Un numero più alto significa una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Indicazioni per la valutazione si trovano nella tabella [ref:n_rst_r].
-* S (Signal Strength)[index:RST-System:Intensità del segnale]: Questo numero indica la *intensità del segnale* e va da 1 a 9. Un numero più alto significa una maggiore intensità del segnale. L'intensità del segnale viene normalmente letta dall'indicatore del livello di ricezione (S-metro) dell'apparecchio radio. Molti S-metri possono visualizzare anche valori superiori a 9. La visualizzazione di tali valori avviene però in modo diverso in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato ad esempio così: 9+20dB. Da questa particolarità si riconosce bene anche l'S-metro sull'apparecchio radio. Come si vede nell'immagine [ref:n_rst_s-meter], l'S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
-* T (Tone)[index:RST-System:Qualità del tono]: Questo numero viene utilizzato solo nella telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
+* R (Readability)[index:RST-System:Lesbarkeit]: Questo numero indica la *leggibilità* del segnale e va da 1 a 5. Per leggibilità si intende la comprensibilità. Un numero più alto significa una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Indicazioni per la valutazione si trovano nella tabella [ref:n_rst_r].
+* S (Signal Strength)[index:RST-System:Signalstärke]: Questo numero indica la *forza del segnale* e va da 1 a 9. Un numero più alto significa una maggiore intensità del segnale. L'intensità del segnale viene normalmente letta dall'indicatore del livello di ricezione (S-metro) dell'apparecchio radio. Molti S-metri possono mostrare anche valori superiori a 9. La visualizzazione di tali valori avviene però in modo diverso in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato ad esempio così: 9+20dB. Da questa particolarità si riconosce bene anche l'S-metro sull'apparecchio radio. Come si può vedere nell'immagine [ref:n_rst_s-meter], l'S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
+* T (Tone)[index:RST-System:Tonqualität]: Questo numero viene utilizzato solo nella telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
 
 Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiele].
 
@@ -21,13 +21,13 @@ Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiel
 | R | 1 - 5 | Leggibilità | Readability |
 | S | 1 - 9 | Intensità del segnale | Signal Strength |
 | T | 1 - 9 | Qualità del tono | Tone |
-[table:n_rst:I componenti del rapporto RST]
+[table:n_rst:Le componenti del rapporto RST]
 </webmargin>
 
 <webmargin>
 | l: R | X: Valutazione | 
-| 1 | non leggibile |
-| 2 | leggibile occasionalmente |
+| 1 | illeggibile |
+| 2 | leggibile a tratti |
 | 3| leggibile con difficoltà |
 | 4 | leggibile senza difficoltà |
 | 5 | leggibile perfettamente |
@@ -36,8 +36,8 @@ Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiel
 
 <webmargin>
 | X: Comprensibilità | l: S-metro | l: Rapporto RST |
-| perfettamente | +20 dB | 59+20dB |
-| perfettamente| 9 | 59 |
+| perfetta | +20 dB | 59+20dB |
+| perfetta| 9 | 59 |
 | senza difficoltà | 5 | 45 |
 | con difficoltà | 3 | 33 |
 | incomprensibile | 3 | 13 |
@@ -49,8 +49,9 @@ Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiel
 
 ---
 <indepth>
-La telegrafia Morse nel radioamatoriale è indicata come CW per «Continuous Wave». Maggiori informazioni saranno fornite in un capitolo successivo.
+La telegrafia Morse nel radioamatoriale è indicata come CW per «Continuous Wave». Maggiori informazioni si trovano in un capitolo successivo.
 </indepth>
+%Creare un riferimento a quel capitolo e formulare il testo in modo neutrale rispetto alla posizione
 
 [question:BE211]
 [question:BE212]
@@ -61,7 +62,7 @@ Nelle domande seguenti è importante *leggere correttamente* l'S-metro. In tutte
 
 ---
 <indepth>
-Come telefonia SSB si intende un metodo di trasmissione per la radiotelefonia. Altri metodi sono ad esempio la telefonia FM o AM.
+Per telefonia SSB si intende un metodo di trasmissione per la radiotelefonia. Altri metodi sono ad esempio la telefonia FM o AM.
 </indepth>
 
 

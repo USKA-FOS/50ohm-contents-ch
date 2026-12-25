@@ -1,4 +1,4 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, gelöschte Fragen entfernt
+%ARK: Helvétisation de base effectuée, questions vérifiées, questions supprimées retirées
 
 ## Raisons des perturbations
 
@@ -11,26 +11,31 @@
 ### Perturbation
 
 <left>
-[picture:745:stoerungen_vermeiden_oberschwingung:Perturbation de la réception DVB-T2 d'un téléviseur par l'harmonique d'une émission de radioamateur]
+[picture:745:stoerungen_vermeiden_oberschwingung:Perturbation de la réception radio VHF par l'harmonique d'une émission de radioamateur]
 </left>
 <right>
-* Valeurs limites dépassées par l'installation de radioamateur
-* Par exemple, une harmonique
+* Limites dépassées par l'installation de radioamateur
+* Par exemple, harmonique
 </right>
 
 ---
 
 ### Influence perturbatrice
 
-<left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Rayonnement via l'antenne de réception]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Rayonnement direct dans un appareil]
-</left>
-<right>
-[picture:747:stoerungen_vermeiden_einstroemung:Afflux via les câbles de connexion]
-* Les valeurs limites sont respectées
-* Les voies peuvent se produire individuellement ou ensemble
-</right>
+* Les limites sont respectées
+* L'appareil réagit néanmoins à l'émission
+* Les causes et les remèdes suivent dans la section suivante
+
+---
+
+## Puissance d'émission requise
+
+* Utiliser uniquement la puissance d'émission nécessaire à une communication satisfaisante
+* Prévient les perturbations
+
+---
+
+[question:EJ104]
 
 ---
 
@@ -45,70 +50,56 @@
 
 ---
 
+## Journal de trafic
+
+* Vérifier la corrélation temporelle des perturbations avec ses propres émissions
+* Le journal de trafic aide à la preuve
+* Sa propre station peut ainsi être exclue comme cause
+
+---
+
+[question:EJ122]
+
+---
+
 ## Recherche des causes
 
 * Vérifier si une résolution est possible avec ses propres moyens
-* Si la cause ne peut être déterminée ou la perturbation ne peut être éliminée $\rightarrow$ indiquer à son voisin de contacter l'*OFCOM*
+* Si la cause ne peut être déterminée ou la perturbation ne peut être éliminée $\rightarrow$ Orienter les voisins vers l'*OFCOM*
 
 <note>
 * Lors de sa propre recherche, en tant que membre de l'USKA, demander de l'aide aux spécialistes USKA pour la compatibilité électromagnétique
 * Faire ici de la publicité pour l'adhésion à l'USKA
 </note>
+
 ---
+
+## Pendant la recherche
+
+* Peut prendre un certain temps
+* Pour préserver la paix du voisinage, réduire temporairement la puissance d'émission
+
+---
+
 [question:VN006]
 
 ---
 
-## Détermination
-
-* Peut prendre un certain temps
-* Pour préserver la paix du voisinage, réduire la puissance d'émission
-
----
-## Vérification
-
-Si les émissions de radioamateur sont la cause des problèmes, trois cas sont distingués
+[question:EJ124]
 
 ---
 
-### 1er cas
+## Rôle de l'OFCOM
 
-* L'installation de radioamateur est exploitée *de manière non conforme aux prescriptions*
-* Par exemple, par des émissions indésirables trop fortes
-* Éventuellement, ordonnance d'une restriction d'exploitation par l'OFCOM
-* Une limitation de la puissance d'émission est possible
+* Détermine, sur indication, la cause d'une perturbation
+* Décide des mesures et de la répartition des coûts (OFR Art. 15)
+* Peut exiger la modification ou l'arrêt de l'exploitation, *même si l'installation est conforme aux prescriptions* (LFMG Art. 34)
 
 <note>
-* Par exemple, par des émissions indésirables trop fortes
+* Le signalement de dérangement doit être soumis par la personne concernée elle-même
+* Frais pour l'enquête, si l'installation n'est pas conforme à l'état de la technique, n'a pas été mise en service de manière professionnelle ou a été utilisée de manière non conforme aux prescriptions (OFR Art. 15 al. 3)
 </note>
 
 ---
 
-### 2e cas
-
-* L'installation de radioamateur est exploitée *de manière conforme aux prescriptions*
-* L'intensité de champ au niveau de l'appareil concerné est inférieure à la compatibilité garantie par l'immunité aux perturbations
-* L'appareil concerné *ne respecte pas l'immunité aux perturbations*
-* La responsabilité de la résolution incombe à l'exploitant de l'appareil concerné
-* Le radioamateur peut poursuivre le fonctionnement en émission sans modification
-* Chercher une solution à l'amiable
-
----
-
-### 3e cas
-
-* L'installation de radioamateur est exploitée *de manière conforme aux prescriptions*
-* L'appareil concerné *respecte l'immunité aux perturbations*
-* Cas de conflit : l'OFCOM est habilité à établir une solution *en collaboration avec toutes les parties concernées*
----
-
-## Ordonnances de l'OFCOM sans collaboration
-
-* Pour protéger les appareils de réception et d'émission servant à des fins de sécurité
-* Pour protéger les réseaux publics de télécommunication, c'est-à-dire par exemple le réseau téléphonique
-* Pour protéger la vie et l'intégrité physique d'une personne ou des biens d'une valeur importante
-
-<note>
-* Exemple : station de radioamateur à côté d'un hôpital
-* Limitations de puissance dans une certaine direction
-</note>
+[question:VN004]

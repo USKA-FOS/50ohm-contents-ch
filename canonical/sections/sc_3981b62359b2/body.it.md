@@ -1,17 +1,21 @@
-Come abbiamo imparato nella [sec:erste_schritte], solo i radioamatori possono trasmettere sulle frequenze radioamatoriali. Esiste un’eccezione: l’attività radio di addestramento [index:Ausbildungsfunkbetrieb]. Questa consente a persone che non sono titolari di un certificato di operatore radio di utilizzare, in occasioni speciali e sotto la costante supervisione di un radioamatore CEPT (HB9), l’impianto radio di un’associazione radioamatoriale.
+% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
+% 1.6 nur Information, ohne Fragen.
 
-% <indepth>Le associazioni radioamatoriali dispongono sempre di un’autorizzazione HB9. Tuttavia, anche i radioamatori HB3 possono svolgere attività di formazione presso la stazione associativa con persone non radioamatori, ma solo sulle frequenze e con la potenza consentita per HB3.</indepth>
+Come abbiamo appreso nella [sec:erste_schritte], solo i radioamatori possono trasmettere sulle frequenze radioamatoriali. C'è un'eccezione a ciò: l'[index:Ausbildungsfunkbetrieb]attività radio di addestramento. Questo consente a persone che non sono titolari di un certificato di competenza, in occasione di eventi speciali e sotto la costante supervisione di un radioamatore CEPT (HB9), di utilizzare l'impianto radio di un'associazione radioamatoriale.
 
-Per questo è necessaria un’autorizzazione all’emissione dell’UFCOM. Questa autorizzazione viene concessa solo alle associazioni radioamatoriali.
-Su questo argomento si tornerà più dettagliatamente nella [sec:ausbildungsrufzeichen].
+% dopo l'attuale foglio informativo ciò non è consentito, quindi box inattiva<indepth>Le associazioni radioamatoriali hanno sempre un'autorizzazione HB9. Ma anche i radioamatori HB3 possono fare addestramento con non radioamatori alla stazione dell'associazione. In tal caso, però, solo sulle frequenze e con la potenza consentita per HB3.</indepth>
+
+Per questo è necessaria un'autorizzazione all’emissione dell'UFCOM. Questa viene concessa solo alle associazioni radioamatoriali.
+Questo verrà trattato più in dettaglio più avanti in [sec:ausbildungsrufzeichen].
 
 <law>
-[Foglio informativo UFCOM 1.2](https://www.bakom.admin.ch/it/amateurfunk#Merkblatt-Amateurfunk)
+Foglio informativo UFCOM sul radioamatoriale; Capitolo 1.2: [Autorizzazione all'emissione per persone senza certificato di competenza](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
-L’attività radio di addestramento è rivolta a persone che *non* sono titolari di un certificato di operatore radio. Essa serve a preparare praticamente l’esame per ottenere il certificato, permettendo di applicare in pratica ciò che si è appreso teoricamente. Inoltre, rappresenta anche un’opportunità per «mantenersi in esercizio» dopo aver superato l’esame: senza la pratica, anche le conoscenze teoriche non bastano per operare correttamente.
+L'attività radio di addestramento è destinata a persone che *non* sono titolari di un corrispondente certificato radioamatoriale. L'attività radio di addestramento serve a preparare praticamente al superamento dell'esame per l'acquisizione di un certificato radioamatoriale, consentendo di applicare nella pratica quanto appreso teoricamente.
+Inoltre, serve anche alla «vita dopo l'esame»: perché solo con quanto appreso teoricamente non si può ancora fare radio.
 
-L’istruttore deve sempre trovarsi nelle immediate vicinanze dell’allievo e guidarlo nell’uso del trasmettitore e nella gestione delle comunicazioni. Solo la presenza fisica consente all’istruttore di intervenire tempestivamente, se necessario anche spegnendo il trasmettitore. Non è consentito supervisionare un allievo a distanza o tramite radio da un altro luogo, poiché in questo caso non è garantita un’adeguata assistenza e supervisione diretta.
-% Non esiste una base giuridica esplicita per questa descrizione. Nel foglio informativo 1.2 si legge solo "sotto costante supervisione". Tuttavia, questa sezione mi sembra comunque utile, poiché dovrebbe essere così.
+L'istruttore deve trovarsi costantemente nelle immediate vicinanze dell'allievo e guidarlo nell'uso dell'apparato radio e nella conduzione del traffico. Solo la presenza nelle immediate vicinanze consente infatti all'istruttore di intervenire in modo regolatorio nell'attività radio di addestramento. In casi estremi, ciò può significare anche lo spegnimento del trasmettitore. L'assistenza di un allievo a distanza maggiore o via radio, da un'altra postazione, non è consentita. In tal caso, infatti, non è garantita l'immediata guida e supervisione.
+% nessuna base giuridica per questa descrizione esplicita. nel foglio informativo 1.2 c'è solo "sotto costante supervisione". Trovo comunque buona la sezione. Perché dovrebbe essere così.
 
-% Non esiste una base giuridica esplicita per questa descrizione. Il foglio informativo recita: "I responsabili delle stazioni durante un evento devono essere chiaramente indicati nella domanda." Non so come l’UFCOM gestisca questa situazione o come agirebbe in caso di violazioni. Il DARC: se richiesto dall’Autorità di regolamentazione delle telecomunicazioni, l’istruttore deve fornire all’autorità informazioni sulla "natura e l’entità" dell’attività di formazione.[question:VD305] 
+% nessuna base giuridica per questa descrizione esplicita. Foglio informativo: "I responsabili della stazione durante un evento devono essere chiaramente indicati nella domanda." Non so come l'UFCOM gestisca questo, o come gestirebbe le violazioni. DARC: Se la BNetzA lo richiede, l'istruttore deve fornire all'autorità informazioni su "tipo e portata" dell'attività di addestramento.[question:VD305]

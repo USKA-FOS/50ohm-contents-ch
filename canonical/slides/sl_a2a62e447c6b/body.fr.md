@@ -2,27 +2,39 @@
 * Objectif : éviter les perturbations ou éliminer leurs causes par des contre-mesures
 
 ---
+## Voies d’interférence
+
+<left>
+[picture:744:e_stoerungen_einstrahlung:Rayonnement via l’antenne de réception]
+[picture:746:e_stoerungen_direkteinstrahlung:Rayonnement direct dans un appareil]
+</left>
+<right>
+[picture:747:e_stoerungen_einstroemung:Afflux via les câbles de connexion]
+* Les voies peuvent apparaître seules ou combinées
+</right>
+
+---
 ## Afflux
 
-* La haute fréquence pénètre dans un appareil par des conducteurs ou câbles
-* Par exemple via le câble d'alimentation, le câble d'antenne, les câbles de haut-parleur
+* La haute fréquence pénètre dans un appareil via des conducteurs ou des câbles
+* Par exemple via le câble secteur, le câble d’antenne, les câbles de haut-parleur
 
 ---
 [question:EJ101]
 ---
-## Irradiation
+## Rayonnement
 
-* La haute fréquence pénètre dans l'électronique en raison d'un boîtier insuffisamment blindé
-* Y provoque des perturbations
+* La haute fréquence pénètre dans l’électronique en raison d’un boîtier insuffisamment blindé
+* Provoque des perturbations à cet endroit
 
 ---
 [question:EJ102]
 ---
-## Perturbation gênante
+## Interférence perturbatrice
 
-* Peut survenir chez un récepteur proche malgré un fonctionnement conforme à la loi de l'émetteur
+* Peut survenir chez un récepteur à proximité malgré un fonctionnement conforme à la loi de l’émetteur
 * Les commandes de portail de garage ou les clés de voiture sans fil ne fonctionnent plus normalement
-* Perturbation des éclairages à LED
+* Perturbation des éclairages LED
 
 ---
 [question:EJ103]
@@ -33,10 +45,10 @@
 ---
 ## Intermodulation
 
-* Lorsque plusieurs signaux de réception forts sont présents
-* Par exemple un émetteur TV et une station de radioamateur puissante dans le voisinage
+* Lorsque plusieurs signaux de réception puissants sont présents
+* Par ex. émetteurs FM et station radioamateur puissante dans le voisinage
 * Génère des harmoniques indésirables et leurs produits de mélange
-* L'intermodulation produit des signaux fantômes
+* L’intermodulation provoque des signaux fantômes
 
 ---
 [question:EJ120]
@@ -45,24 +57,16 @@
 
 * Les contacts corrodés (oxydes métalliques) entre métaux créent des non-linéarités par effet de redressement
 * Produits de mélange indésirables côté émission et réception
-* Peut entraîner des perturbations dans la réception TV et radio
+* Peut entraîner des perturbations dans la réception télévisuelle et radiophonique
 
 ---
 [question:EJ121]
 ---
-## Puissance d'émission requise
-
-* Utiliser toujours uniquement la puissance d'émission nécessaire à une communication satisfaisante
-* Pour éviter les perturbations des appareils
-
----
-[question:EJ104]
----
 ## Surmodulation
 
-* Intensités de champ élevées dues à de fortes puissances d'émission ou dans la zone de rayonnement d'une antenne
-* Les récepteurs et étages de réception peuvent être surmodulés
-* Réduit la sensibilité du récepteur jusqu'au blocage
+* Fortes intensités de champ dues à de fortes puissances d’émission ou dans la zone de rayonnement d’une antenne
+* Le récepteur et ses étages de réception peuvent être surmodulés
+* Réduit la sensibilité du récepteur jusqu’à son blocage
 
 ---
 [question:EJ106]
@@ -71,8 +75,8 @@
 ---
 ## Autres mesures
 
-* La réduction de la puissance d'émission ne réussit pas toujours
-* L'appareil perturbé ou son câble d'alimentation pourrait être insuffisamment blindé
+* La réduction de la puissance d’émission ne donne pas toujours de résultat
+* L’appareil perturbé ou son câble d’alimentation pourrait être insuffisamment blindé
 
 ---
 [question:EJ108]
@@ -81,20 +85,10 @@
 ---
 [question:EJ111]
 ---
-## Entraide de voisinage
-
-* Proposer son aide au voisin
-* Ne contacter l'OFCOM qu'en dernier recours
-
----
-[question:EJ124]
----
-[question:VN004]
----
 ## Filtres
 
-* À installer à la fois côté appareil perturbateur et côté appareil perturbé
-* Suppriment les émissions d'harmoniques
+* À installer à la fois côté de l’appareil perturbateur et côté de l’appareil perturbé
+* Supprimer les émissions d'harmoniques
 * Passe-haut ou passe-bande côté récepteur
 * La surmodulation est minimisée
 
@@ -104,12 +98,12 @@
 [question:EJ117]
 ---
 
-## Selfs de mode commun
+## Étrangleurs de courant de gaine
 
-* Le signal d'émission de la station de radioamateur est injecté dans les récepteurs ou appareils proches via la tresse des câbles coaxiaux ou des câbles d'alimentation
-* Installer des *selfs de mode commun* sur les câbles d'alimentation des appareils
-* Aussi appelés *bobines d'arrêt*
-* Noyaux toroïdaux ou ferrites à pince
+* Le signal d’émission de la station radioamateur est couplé dans le récepteur ou les appareils à proximité via la tresse des câbles coaxiaux ou des câbles d’alimentation
+* Installer des *étrangleurs de courant de gaine* dans les câbles d’alimentation des appareils
+* Aussi appelés *bobines d’arrêt*
+* Noyaux toroïdaux ou ferrites clipables
 * Autre possibilité : utiliser des câbles de commande blindés
 
 ---
@@ -120,12 +114,3 @@
 [question:EJ115]
 ---
 [question:EJ114]
----
-## Journal de trafic
-
-* Si l'installation de radioamateur est suspectée d'être la source de perturbation
-* Fournir volontairement une preuve
-* Exclure l'installation de radioamateur comme source de perturbation
-
----
-[question:EJ122]

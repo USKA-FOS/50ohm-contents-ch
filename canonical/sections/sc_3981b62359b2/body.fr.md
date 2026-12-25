@@ -1,23 +1,21 @@
-% Les paragraphes 1.6 et 4.4 peuvent être fusionnés (en enlevant l’un des deux) ou mieux séparés. Une séparation claire a été discutée avec EXR et YPA.
+% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
+% 1.6 nur Information, ohne Fragen.
 
-% Le paragraphe 1.6 ne contient que des informations, sans questions.
+Comme nous l'avons appris dans la [sec:erste_schritte], seuls les radioamateurs sont autorisés à émettre sur les fréquences de radioamateurisme. Il existe une exception à cela : le trafic radio de formation [index:Ausbildungsfunkbetrieb]. Celui-ci permet à des personnes qui ne sont pas titulaires d'un certificat de compétence, lors d'occasions spéciales et sous la surveillance constante d'un radioamateur CEPT (HB9), d'utiliser l'installation radio d'une association de radioamateurs.
 
-Comme nous l’avons appris dans la section [sec:erste_schritte], seuls les radioamateurs sont autorisés à émettre sur les fréquences radioamateur. Il existe une exception : le trafic radio de formation [index:trafic radio de formation]. Celui-ci permet à des personnes ne détenant pas de certificat de capacité d’utiliser, lors d’événements spécifiques et sous la surveillance constante d’un radioamateur CEPT (HB9), l’installation radio d’un club radioamateur.
+% après la fiche d'information actuelle, ce n'est pas autorisé, donc boîte inactive<indepth>Les associations de radioamateurs ont toujours une autorisation HB9. Mais les radioamateurs HB3 peuvent également former des non-radioamateurs à la station de l'association. Dans ce cas, uniquement sur les fréquences et avec la puissance autorisées pour HB3.</indepth>
 
-% <indepth>Les clubs radioamateurs disposent toujours d’une autorisation HB9. Mais même les radioamateurs HB3 peuvent dispenser une formation à la station du club avec des non-radioamateurs. Ils doivent alors se limiter aux fréquences et à la puissance d'émission autorisées pour les HB3.</indepth>
-
-
-Pour cela, une autorisation d’émettre de l’OFCOM est nécessaire. Seuls les clubs radioamateurs peuvent l’obtenir.
-Cela sera abordé plus en détail dans la section [sec:ausbildungsrufzeichen].
-
+Pour cela, une autorisation d’émettre de l'OFCOM est nécessaire. Seules les associations de radioamateurs peuvent l'obtenir.
+Cela sera abordé plus en détail plus tard dans [sec:ausbildungsrufzeichen].
 
 <law>
-[Feuille d’information 1.2 de l’OFCOM](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk)
+Fiche d'information OFCOM sur le radioamateurisme ; chapitre 1.2 : [Autorisation de parler pour les personnes sans certificat de compétence](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
-Le trafic radio de formation s’adresse aux personnes *ne détenant pas* de certificat de capacité radioamateur. Il sert à la préparation pratique à l’examen en permettant d’appliquer les connaissances théoriques acquises. Il favorise également la « vie après l’examen » : car sans pratique, les connaissances théoriques seules ne suffisent pas pour opérer sur les ondes.
+Le trafic radio de formation est destiné aux personnes qui *ne sont pas* titulaires d'un certificat de radioamateur correspondant. Le trafic radio de formation sert à la préparation pratique à la réussite de l'examen pour l'obtention d'un certificat de radioamateur, en permettant d'appliquer en pratique ce qui a été appris théoriquement.
+Il sert également à la « vie après l'examen » : car avec seulement les connaissances théoriques, on ne peut pas encore faire de radio.
 
-L’instructeur doit toujours se trouver à proximité immédiate de l’apprenant et le guider dans l’utilisation de l’émetteur-récepteur et la gestion des communications. En effet, seule une présence immédiate permet à l’instructeur d’intervenir en cas de besoin, y compris en coupant l’émetteur si nécessaire. Il n’est pas autorisé de superviser un apprenant à distance ou par radio depuis un autre lieu, car cela ne garantit pas une guidance et une surveillance immédiates.
-% Aucune base légale explicite pour cette description précise. La feuille d’information 1.2 de l’OFCOM mentionne uniquement « sous surveillance constante ». Cependant, cette section est jugée pertinente.
+Le formateur doit toujours se trouver à proximité immédiate de l'apprenant et le guider dans l'utilisation de l'appareil radio et la conduite du trafic. Car seule la présence à proximité immédiate permet au formateur d'intervenir de manière régulatrice dans le trafic radio de formation. Dans les cas extrêmes, cela peut signifier l'arrêt de l'émetteur. L'encadrement d'un apprenant à plus grande distance ou par radio, depuis un autre emplacement, n'est pas autorisé. Car dans ce cas, l'encadrement et la surveillance immédiats ne sont pas garantis.
+% aucune base juridique pour cette description explicite. dans la fiche d'information 1.2, il est seulement écrit "sous surveillance constante". Je trouve cependant que ce paragraphe est fondamentalement bon. Car c'est bien comme cela que cela doit être.
 
-% Aucune base légale explicite pour cette description précise. La feuille d’information de l’OFCOM indique : « Les responsables de station désignés lors d’un événement doivent être clairement identifiés dans la demande. » Je ne sais pas comment l’OFCOM gère cela en cas de manquement. Le DARC précise que si l’Agence fédérale des réseaux l’exige, l’instructeur doit fournir à l’autorité des informations sur « la nature et l’étendue » de l’activité de formation.[question:VD305]
+% aucune base juridique pour cette description explicite. Fiche d'information : "Les responsables de station responsables lors d'un événement doivent être clairement désignés dans la demande." Je ne sais pas comment l'OFCOM gère cela, ou comment il gérerait les infractions. DARC : Si l'Agence fédérale des réseaux l'exige, le formateur doit informer l'autorité sur la "nature et l'étendue" du trafic de formation.[question:VD305]

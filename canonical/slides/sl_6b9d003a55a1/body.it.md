@@ -1,8 +1,8 @@
-## Individuazione di disturbi nei dispositivi
+## Analisi dei disturbi sui dispositivi
 
-* Verifica sistematica dei collegamenti
-* Controllo della persistenza del disturbo
-* Cause: correnti entranti o irradiazione diretta
+* Scollegamento sistematico dei collegamenti  
+* Verifica se il disturbo è ancora presente  
+* Causa: correnti entranti o irradiazione diretta  
 
 ---
 
@@ -12,9 +12,9 @@
 [picture:164:a_stoerungen_elektronischer_geraete_tiefpassfilter:Filtro passa-basso]
 </left>
 <right>
-* Filtro di rete come filtro passa-basso
-* Riduce i disturbi sulla linea di alimentazione
-* Disponibile secondo le norme VDE
+* Filtro di rete come filtro passa-basso  
+* Riduce i disturbi tramite il cavo di alimentazione  
+* Disponibile secondo le norme VDE  
 </right>
 
 ---
@@ -33,9 +33,9 @@
 
 ### Schermatura di ricevitori autocostruiti
 
-* Disturbi di ricezione dovuti a schermatura insufficiente
-* Installare il ricevitore in un contenitore metallico collegato a massa
-* Particolarmente importante per la tecnologia SDR
+* Disturbi di ricezione dovuti a schermatura insufficiente  
+* Montare il ricevitore in un contenitore metallico messo a terra  
+* Particolarmente importante con la tecnologia SDR  
 
 ---
 
@@ -47,11 +47,11 @@
 
 ---
 
-### Potenziale di disturbo delle diverse modalità operative
+### Potenziale di disturbo di diverse modalità operative
 
-* CW e SSB generano disturbi a causa di rapide variazioni di ampiezza
-* L’alta frequenza viene raddrizzata ai giunti base-emettitore
-* La BF demodulata è udibile negli altoparlanti
+* CW e SSB generano disturbi tramite rapide variazioni di ampiezza  
+* L’alta frequenza viene raddrizzata alle giunzioni base-emettitore  
+* La BF demodulata è udibile negli altoparlanti  
 
 ---
 
@@ -63,17 +63,13 @@
 
 ---
 
-### Protezione dei ricevitori DVB-T
+### Protezione dei ricevitori DAB+
 
-* Il filtro passa-alto protegge da segnali forti
-* Efficace solo con antenne passive
-* I preamplificatori non selettivi sono particolarmente soggetti a disturbi
-* Necessario un filtro prima dell’amplificatore in caso di antenne attive
-* L’attenuazione di inserzione dovrebbe essere $\le\qtyrange{2}{3}{\dB}$
-
----
-
-[question:AJ113]
+* Filtro passa-alto protegge da segnali forti  
+* Efficace solo con antenne passive  
+* I preamplificatori non selettivi sono particolarmente sensibili ai disturbi  
+* Filtro necessario prima dell’amplificatore con antenne attive  
+* L’attenuazione d’inserzione dovrebbe essere $\le\qtyrange{2}{3}{\dB}$  
 
 ---
 
@@ -85,15 +81,15 @@
 
 ---
 
-### Filtro passa-basso per trasmettitori in onde corte
+### Filtro passa-basso per trasmettitori a onde corte
 
 <left>
 [photo:201:a_stoerungen_elektrischer_geraete_tiefpassfilter:Filtro passa-basso per onde corte con risposta in frequenza]
 </left>
 <right>
 * Frequenza di taglio $\qtyrange{30}{40}{\mega\hertz}$
-* Il tuner dell’antenna in configurazione passa-basso come alternativa
-* Riduzione delle emissioni di armoniche
+* Antenna tuner in configurazione passa-basso come alternativa  
+* Riduzione delle emissioni di armoniche  
 </right>
 
 ---
@@ -106,11 +102,11 @@
 
 ---
 
-### Disturbi causati da forti segnali radioamatoriali
+### Disturbi da forti segnali di radioamatore
 
-* Disturbi di ricezione su DAB, TV e FM
-* Causa: sovraeccitazione dell’ingresso del ricevitore
-* Riduzione della sensibilità o interruzioni complete
+* Disturbi di ricezione su DAB+, TV e FM  
+* Causa: sovraeccitazione dell’ingresso del ricevitore  
+* Riduzione della sensibilità o guasti completi  
 
 ---
 
@@ -126,10 +122,10 @@
 
 ---
 
-### Minimizzazione dei disturbi mediante la potenza di trasmissione
+### Minimizzazione dei disturbi tramite la potenza di trasmissione
 
-* Utilizzo della potenza minima necessaria
-* Evitare disturbi non necessari
+* Operare con la potenza minima necessaria  
+* Evitare disturbi non necessari  
 
 ---
 
@@ -137,13 +133,13 @@
 
 ---
 
-### Condensatori di blocco contro i disturbi ad alta frequenza
+### Condensatori di blocco contro disturbi in alta frequenza
 
-* Smaltimento dell’alta frequenza verso massa
-* I condensatori in ceramica sono i più adatti
-* Condensatori elettrolitici e in plastica non sono idonei
-* Possibile combinazione con condensatori al tantalio
-* Necessaria una messa a terra con bassa impedenza
+* Derivazione dell’alta frequenza verso massa  
+* I condensatori ceramici sono i più adatti  
+* Condensatori elettrolitici e in plastica non adatti  
+* Possibile combinazione con condensatori al tantalio  
+* Necessaria messa a terra con bassa impedenza  
 
 ---
 
@@ -155,14 +151,15 @@
 
 ---
 
-### Induttanze ad alta frequenza nell’alimentazione elettrica
+### Induttanze di blocco in alta frequenza nelle alimentazioni elettriche
 
-* Bloccano le correnti entranti ad alta frequenza
-* Impediscono il ritorno dell’alta frequenza nell’alimentazione
-* Le capacità parassite possono generare risonanze secondarie
-* Le risonanze secondarie influenzano negativamente gli stadi ad alta frequenza
-* Gli amplificatori possono subire reazioni indesiderate
+* Bloccano le correnti entranti ad alta frequenza  
+* Impediscono riflussi in alta frequenza nell’alimentazione elettrica  
+* Le capacità parassite possono creare risonanze spurie  
+* Le risonanze spurie influenzano negativamente gli stadi in alta frequenza  
+* Gli amplificatori possono ricevere retroazioni indesiderate  
 
 ---
 
 [question:AJ214]
+

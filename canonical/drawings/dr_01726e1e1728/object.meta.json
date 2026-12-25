@@ -24,15 +24,15 @@
     },
     "fr": {
       "asset_files": {
-        "tex": "10106.fr.tex",
-        "svg": "10106.fr.svg"
+        "svg": "10106.fr.svg",
+        "tex": "10106.fr.tex"
       },
       "review_state": "to_be_reviewed"
     },
     "it": {
       "asset_files": {
-        "tex": "10106.it.tex",
-        "svg": "10106.it.svg"
+        "svg": "10106.it.svg",
+        "tex": "10106.it.tex"
       },
       "review_state": "to_be_reviewed"
     }
@@ -57,21 +57,21 @@
         "canonical_file": "10106.de.tex",
         "source_path": "contents/drawings/10106.tex"
       },
-      "fr.tex": {
-        "canonical_file": "10106.fr.tex",
-        "source_path": "contents/drawings/10106.tex"
-      },
-      "it.tex": {
-        "canonical_file": "10106.it.tex",
-        "source_path": "contents/drawings/10106.tex"
-      },
       "fr.svg": {
         "canonical_file": "10106.fr.svg",
         "source_path": "contents/drawings/10106.svg"
       },
+      "fr.tex": {
+        "canonical_file": "10106.fr.tex",
+        "source_path": "contents/drawings/10106.tex"
+      },
       "it.svg": {
         "canonical_file": "10106.it.svg",
         "source_path": "contents/drawings/10106.svg"
+      },
+      "it.tex": {
+        "canonical_file": "10106.it.tex",
+        "source_path": "contents/drawings/10106.tex"
       }
     },
     "lifecycle": {
@@ -79,7 +79,9 @@
     },
     "reconstruction": {
       "description_canonical_files": {
-        "de": "10106.de.txt"
+        "de": "10106.de.txt",
+        "fr": "10106.fr.txt",
+        "it": "10106.it.txt"
       },
       "description_source_format": "single_description"
     },
@@ -124,11 +126,11 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     }
   ],
   "source": {
@@ -143,7 +145,9 @@
       "sort_order": 1,
       "storage": {
         "files": {
-          "de": "10106.de.txt"
+          "de": "10106.de.txt",
+          "fr": "10106.fr.txt",
+          "it": "10106.it.txt"
         },
         "kind": "description_file_bundle"
       },
@@ -155,7 +159,9 @@
       "sort_order": 2,
       "storage": {
         "files": {
-          "de": "10106.de.txt"
+          "de": "10106.de.txt",
+          "fr": "10106.fr.txt",
+          "it": "10106.it.txt"
         },
         "kind": "description_file_bundle"
       },

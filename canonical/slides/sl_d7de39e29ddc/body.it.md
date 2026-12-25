@@ -1,15 +1,15 @@
 <right>
-[picture:668:n_remotestation:Remotestation]
+[picture:668:n_remotestation:stazione remota]
 </right>
 <left>
 * Le stazioni remote permettono di operare da una località diversa
-* Ad esempio, quando non è possibile realizzare una propria stazione presso il proprio domicilio
+* ad esempio, quando non è possibile realizzare una propria stazione presso la propria abitazione
 * Tutto il controllo avviene in remoto
 * È possibile la condivisione
 </left>
 
 <note>
-* tutto il controllo: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
+* controllo completo: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
 * ad esempio, tramite Internet
 </note>
 
@@ -31,9 +31,9 @@
 ---
 
 ## Sicurezza operativa
-* Controllo ininterrotto, indiretto e completo della stazione
-* Può avvenire tramite mezzi ausiliari o assistenti
-* In caso di guasti, la stazione deve essere portata in uno stato sicuro
+* Controllo continuo, indiretto e completo della stazione
+* Può avvenire tramite ausili o assistenti
+* In caso di interferenze, la stazione deve essere portata in uno stato sicuro
 
 <note>
 * ad esempio, in caso di perdita di connessione dovuta a un'interruzione di rete

@@ -1,8 +1,8 @@
-## Analyse des perturbations sur les appareils
+## Investigation des perturbations sur les appareils
 
-* Vérification systématique des connexions  
-* Contrôle de la persistance de la perturbation  
-* Cause : courants entrants ou rayonnement direct  
+* Débranchement systématique des connexions  
+* Vérification de la présence de la perturbation  
+* Cause : courants entrants ou rayonnement direct  
 
 ---
 
@@ -12,8 +12,8 @@
 [picture:164:a_stoerungen_elektronischer_geraete_tiefpassfilter:Filtre passe-bas]
 </left>
 <right>
-* Filtre secteur conçu comme un filtre passe-bas  
-* Réduit les perturbations via l'alimentation secteur  
+* Filtre secteur comme filtre passe-bas  
+* Réduit les perturbations via le câble d’alimentation  
 * Disponible selon les normes VDE  
 </right>
 
@@ -31,11 +31,11 @@
 
 ---
 
-### Blindage des récepteurs de construction amateur
+### Blindage des récepteurs faits maison
 
 * Perturbations de réception dues à un blindage insuffisant  
-* Installer le récepteur dans un boîtier métallique mis à la masse  
-* Particulièrement important avec la technologie SDR  
+* Monter le récepteur dans un boîtier métallique mis à la masse  
+* Particulièrement important pour la technique SDR  
 
 ---
 
@@ -47,10 +47,10 @@
 
 ---
 
-### Potentiel de perturbation des différents modes de fonctionnement
+### Potentiel perturbateur des différents modes de fonctionnement
 
-* Le CW et le BLU génèrent des perturbations en raison de variations rapides d'amplitude  
-* La HF est redressée au niveau des jonctions base-émetteur  
+* CW et SSB génèrent des perturbations par des variations rapides d’amplitude  
+* La HF est redressée aux jonctions base-émetteur  
 * La BF démodulée est audible dans les haut-parleurs  
 
 ---
@@ -63,17 +63,13 @@
 
 ---
 
-### Protection des récepteurs DVB-T
+### Protection des récepteurs DAB+
 
 * Un filtre passe-haut protège contre les signaux forts  
 * Efficace uniquement avec des antennes passives  
 * Les préamplificateurs non sélectifs sont particulièrement sensibles aux perturbations  
-* Un filtre est nécessaire avant l'amplificateur en cas d'antennes actives  
-* L'affaiblissement d'insertion doit être $\le\qtyrange{2}{3}{\dB}$  
-
----
-
-[question:AJ113]
+* Un filtre avant l’amplificateur est nécessaire avec des antennes actives  
+* L’affaiblissement d’insertion doit être $\le\qtyrange{2}{3}{\dB}$  
 
 ---
 
@@ -92,7 +88,7 @@
 </left>
 <right>
 * Fréquence de coupure $\qtyrange{30}{40}{\mega\hertz}$
-* Un tuner d'antenne en configuration passe-bas peut servir d'alternative  
+* Antenne tuner en configuration passe-bas comme alternative  
 * Réduction des émissions d'harmoniques  
 </right>
 
@@ -106,10 +102,10 @@
 
 ---
 
-### Perturbations causées par des signaux radioamateurs puissants
+### Perturbations par des signaux radioamateurs forts
 
-* Perturbations de réception sur DAB, TV et FM  
-* Cause : surmodulation de l'entrée du récepteur  
+* Perturbations de réception sur DAB+, TV et FM  
+* Cause : surmodulation de l’entrée du récepteur  
 * Réduction de la sensibilité ou pannes complètes  
 
 ---
@@ -126,9 +122,9 @@
 
 ---
 
-### Minimisation des perturbations par la puissance d'émission
+### Minimisation des perturbations par la puissance d’émission
 
-* Utilisation de la puissance minimale nécessaire  
+* Fonctionnement avec la puissance minimale requise  
 * Éviter les perturbations inutiles  
 
 ---
@@ -140,10 +136,10 @@
 ### Condensateurs de découplage contre les perturbations HF
 
 * Dérivation de la HF vers la masse  
-* Les condensateurs en céramique sont les plus adaptés  
+* Les condensateurs céramiques sont les mieux adaptés  
 * Les condensateurs électrolytiques et plastiques sont inadaptés  
-* Combinaison possible avec des condensateurs au tantale  
-* Mise à la masse avec une impédance faible nécessaire  
+* Combinaison avec des condensateurs au tantale possible  
+* Une mise à la masse à faible impédance est nécessaire  
 
 ---
 
@@ -155,14 +151,15 @@
 
 ---
 
-### Selfs HF dans l'alimentation électrique
+### Selfs HF dans les alimentations électriques
 
-* Blocage des courants entrants haute fréquence  
-* Empêche les retours HF dans l'alimentation électrique  
-* Les capacités parasites peuvent générer des résonances parasites  
-* Les résonances parasites influencent négativement les étages HF  
-* Les amplificateurs peuvent subir des couplages indésirables  
+* Bloquent les courants entrants haute fréquence  
+* Empêchent les retours HF dans l’alimentation électrique  
+* Les capacités parasites peuvent créer des résonances secondaires  
+* Les résonances secondaires influencent négativement les étages HF  
+* Les amplificateurs peuvent recevoir des rétroactions indésirables  
 
 ---
 
 [question:AJ214]
+

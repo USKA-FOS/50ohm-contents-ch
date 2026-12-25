@@ -5,32 +5,32 @@
 </left>
 <right>
 * Consente una portata maggiore rispetto a una connessione diretta
-* Di solito in posizioni esposte, ad esempio cime di montagne, grattacieli, torri (di chiese)
-* O su satelliti
+* Di solito situati in posizioni esposte, ad esempio vette di montagne, grattacieli, campanili
+* O in satelliti
 </right>
 
 <note>
-* Non si può trasmettere attraverso la montagna
-* Con il relè entrambi i radioamatori possono stabilire una connessione
+* Non è possibile trasmettere attraverso la montagna
+* Con il relè, entrambi i radioamatori possono stabilire una connessione
 * Maggiori informazioni sui satelliti più avanti
 </note>
 
 ---
 
 ## Definizione di relè
-una stazione radioamatoriale telecomandata (anche su satelliti) che, attivata a distanza, trasmette emissioni radioamatoriali ricevute, parti di esse o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
+una stazione radioamatoriale telecomandata (anche in satelliti) che trasmette telecomandata emissioni radioamatoriali ricevute, loro parti o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
 
 ---
 <left>
-* Anche chiamato brevemente: relè o ripetitore
+* Chiamati anche brevemente: relè o ripetitori
 * Trasmettono regolarmente il loro nominativo
 </left>
 <fragment>
 <right>
 * I relè non sono gestiti con nominativi personali.
 * I relè di solito non sono occupati costantemente.
-* I relè non devono necessariamente essere situati in posizioni geograficamente esposte.
-* Posizioni geograficamente esposte aumentano notevolmente la portata
+* I relè non devono necessariamente essere gestiti in posizioni geograficamente esposte.
+* Le posizioni geograficamente esposte aumentano notevolmente la portata
 </right>
 </fragment>
 
@@ -40,28 +40,28 @@ una stazione radioamatoriale telecomandata (anche su satelliti) che, attivata a 
 
 ## Funzionamento
 <left>
-* Riceve sulla frequenza d’ingresso il segnale di una stazione radioamatoriale
-* Lo irradia contemporaneamente sulla frequenza d’uscita
+* Riceve sulla frequenza di ingresso il segnale di una stazione radioamatoriale
+* Lo irradia contemporaneamente sulla frequenza di uscita
 * Affinché il trasmettitore non disturbi, le frequenze sono diverse
 </left>
 <right>
 <fragment>
-La differenza si chiama *offset di frequenza* o semplicemente *offset*
+La distanza è chiamata *scarto di frequenza* o semplicemente *scarto*
 
-| r: Banda | r: Offset |
+| r: Banda | r: Scarto |
 | $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
 | $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
 | $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
 | $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ |
-[table:n_relaisfunkstellen_ablage:Offset di frequenza]
+[table:n_relaisfunkstellen_ablage:Scarto di frequenza]
 </fragment>
 </right>
 
 ---
-Esempio di un relè a $\qty{70}{\centi\meter}$:
-* Frequenza d’ingresso: $\qty{431,275}{\mega\hertz}$
-* Offset: $\qty{+7,600}{\mega\hertz}$
-* Frequenza d’uscita: $\qty{438,875}{\mega\hertz}$
+Esempio di un relè da $\qty{70}{\centi\meter}$:
+* Frequenza di ingresso: $\qty{431,275}{\mega\hertz}$
+* Scarto: $\qty{-7,600}{\mega\hertz}$
+* Frequenza di uscita: $\qty{438,875}{\mega\hertz}$
 
 ---
 [question:BE401]
@@ -79,15 +79,15 @@ Esempio di un relè a $\qty{70}{\centi\meter}$:
 ---
 
 ## Digipeater
-* Trasmette dati invece della voce
-* Riceve e invia pacchetti di dati
-* L’emissione può avvenire solo in parte o in modo ritardato
+* Instrada dati invece della voce
+* Riceve e trasmette pacchetti di dati
+* L'emissione può avvenire solo in parte o in modo ritardato
 * I pacchetti di dati possono essere ripetuti
 * Singoli campi di dati possono essere modificati
 
 <note>
-* Per Packet Radio, popolare negli anni ’90 prima di Internet
-* Verrà trattato più in dettaglio più avanti
+* Per Packet Radio, popolare negli anni '90 prima di Internet
+* Sarà trattato più in dettaglio più avanti
 </note>
 
 ---
@@ -95,9 +95,9 @@ Esempio di un relè a $\qty{70}{\centi\meter}$:
 ---
 
 ## Impostazioni speciali
-* Se necessario, per la connessione al relè sono richieste ulteriori impostazioni (ad esempio sottotono con CTCSS)
-* Queste informazioni sono disponibili negli elenchi dei relè, sui siti web o dal responsabile del relè
-* Oltre ai relè FM esistono quelli per la voce digitale come DMR o D-Star
+* Potrebbero essere necessarie ulteriori impostazioni (ad esempio sottotono con CTCSS) per la connessione al relè
+* Queste informazioni sono disponibili nei repertori dei relè, sui siti web o presso il responsabile del relè
+* Oltre ai relè FM, esistono quelli per la voce digitale come DMR o D-Star
 
 <note>
 Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
@@ -110,17 +110,17 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 ---
 
 ## Larghezza di banda del canale
-* Lo spazio necessario nello spettro di frequenza
+* Lo spazio necessario nello spettro delle frequenze
 * Wide-FM: $\qty{25}{\kilo\hertz}$
 * Narrow-FM: $\qty{12,5}{\kilo\hertz}$
-* I relè preferiscono Narrow-FM, altrimenti i segnali sono distorti e le frequenze adiacenti disturbate
+* I relè preferiscono Narrow-FM, altrimenti i segnali vengono distorti e le frequenze adiacenti disturbate
 
 ---
 [question:BE407]
 ---
 
 ## Funzionamento senza disturbi
-* In linea di principio, tutti i radioamatori possono utilizzare i relè con il proprio nominativo assegnato
+* In linea di principio, tutti i radioamatori possono utilizzare i relè con il loro nominativo assegnato
 %* Betreiber kann zur Sicherstellung des störungsfreien Betriebs Funkamateure ausschließen
 %* Das BAKOM ist hiervon zu unterrichten
 
@@ -128,10 +128,10 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 [question:BE417]
 ---
 
-## Trasmissione via relè
-* Brevi passaggi
-* niente chiamate CQ, solo il proprio nominativo
-* quando si preme il tasto per testare, sempre dire il proprio nominativo
+## Funzionamento radio tramite relè
+* Passaggi brevi
+* nessuna chiamata CQ, solo indicare il proprio nominativo
+* quando si preme il tasto per testare, indicare sempre il proprio nominativo
 * Le stazioni mobili e portatili sono spesso in portata di ricezione solo per breve tempo
 * Pausa tra i passaggi per permettere ad altre stazioni di inserirsi
 
@@ -142,9 +142,9 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 ---
 
 ## Sovrapposizione
-* Con ingresso vocale simultaneo, l’emissione viene disturbata fino a diventare illeggibile
+* Con un ingresso vocale simultaneo, l'emissione viene disturbata fino a diventare illeggibile
 * Evitare la «sovrapposizione» con un passaggio ordinato
-* Iniziare l’emissione solo quando la stazione precedente ha terminato
+* Iniziare l'emissione solo quando la stazione precedente ha terminato
 
 ---
 [question:NE310]
@@ -152,7 +152,7 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 [question:BE405]
 
 %## Potenza di trasmissione
-%* Secondo l’allegato 1 dell’AFuV
+%* Secondo l'allegato 1 dell'AFuV
 %* Per stazione automatica al di sopra di $\qty{30}{\mega\hertz}$ con $\qty{50}{\watt}$ ERP
 
 ---
@@ -160,7 +160,7 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 ---
 
 ## Rapporto
-* L’intensità del segnale ricevuto (S) è quella del relè
-* Si rinuncia a indicarla
+* L'intensità del segnale ricevuta (S) è quella del relè
+* Viene omessa
 * Solo la leggibilità (R) viene valutata nel rapporto
-* Non è consuetudine confermare i QSO via relè con una QSL
+* Non è consuetudine confermare i QSO tramite relè con una QSL

@@ -1,88 +1,45 @@
-Malgré toutes les mesures prises pour éviter les émissions indésirables et assurer la compatibilité électromagnétique, des perturbations ou des influences perturbatrices sur des appareils électroniques peuvent survenir. Celles-ci peuvent apparaître pour trois raisons :
+Malgré toutes les mesures pour éviter les émissions indésirables et assurer la compatibilité électromagnétique, les appareils électroniques peuvent être perturbés. Il y a trois raisons à cela :
 
-* par des composantes de fréquence indésirables qui ne sont pas suffisamment supprimées
-* par des appareils insuffisamment blindés ou insuffisamment mis à la terre
-* par les émissions souhaitées elles-mêmes
+* des composantes de fréquence indésirables qui ne sont pas suffisamment supprimées
+* des appareils insuffisamment blindés ou insuffisamment mis à la terre
+* les émissions souhaitées elles-mêmes
 
-<indepth>
-On distingue les perturbations et les influences perturbatrices.
+Dans le premier cas, on parle de *perturbation* : la station de radioamateur dépasse les valeurs limites pour les émissions indésirables. Nous en avons vu des exemples dans la section [sec:unerwuenschte_aussendungen_2]. Si les valeurs limites sont respectées et qu’un appareil réagit malgré tout, on parle d’une *influence perturbatrice*. Comment elle survient et ce qui aide techniquement contre elle est traité dans la section [sec:stoerungen_elektronischer_geraete_1].
 
-Une perturbation se produit lorsque la station de radioamateur rayonne des composantes de fréquence indésirables à un degré tel que les valeurs limites sont dépassées et entraînent une perturbation. Un exemple serait l'émission d'une harmonique d'un émetteur-récepteur ondes courtes dans la bande de radiodiffusion FM.
+Pour prévenir les perturbations, un radioamateur doit toujours utiliser uniquement la *puissance d'émission nécessaire à une communication satisfaisante*.
 
-[picture:745:stoerungen_vermeiden_oberschwingung:Perturbation de la réception DVB-T2 d'un téléviseur par l'harmonique d'une émission de radioamateur]
-
-</indepth>
+[question:EJ104]
 
 ---
 
-Les perturbations ou influences perturbatrices d'appareils peuvent bien sûr être source de désagréments pour les personnes concernées. Si les problèmes ne surviennent qu'au sein de son propre ménage, on peut peut-être encore bien s'en accommoder. En revanche, si des perturbations surviennent sur les appareils des voisins, cela devient plus difficile.
-
-Lorsque nous apprenons l'existence d'un tel problème dans notre environnement, nous devons toujours envisager qu'il pourrait être lié à notre installation de radioamateur. Par conséquent, un radioamateur devrait dans de tels cas proposer son aide pour rechercher et éliminer la cause.
+Les perturbations dans son propre ménage peuvent généralement être résolues simplement. Si des appareils de voisins sont concernés, du tact est requis. Nous devons toujours envisager que notre installation de radioamateur pourrait en être la cause, et proposer d’aider à la recherche et à l’élimination. Dans une discussion directe, les problèmes sont souvent plus faciles à résoudre qu’avec les autorités.
 
 [question:NJ102]
 
-<indepth>
-En revanche, dans le cas d'influences perturbatrices, bien que les valeurs limites pour les émissions indésirables par le radioamateur soient respectées, une influence négative se produit, par exemple sur la réception de radiodiffusion. Les influences perturbatrices peuvent atteindre l'appareil concerné par trois voies différentes, ces voies pouvant apparaître seules ou ensemble :
-* Irradiation via une antenne de réception
-* Irradiation directe dans des appareils électriques
-* Courants entrants via les câbles de connexion
+En premier lieu, on vérifie si les perturbations coïncident dans le temps avec ses propres émissions. Un journal de trafic est alors très utile. Il peut éventuellement aussi prouver que sa propre station n’est pas la cause.
 
-% insérer la section correspondante.
-Connaître ces voies facilite l'analyse de l'influence perturbatrice et la résolution ultérieure. Les mesures possibles sont traitées dans [sec:XY].
+[question:EJ122]
 
-[picture:744:stoerungen_vermeiden_einstrahlung:Irradiation via l'antenne de réception]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiation directe dans un appareil]
-[picture:747:stoerungen_vermeiden_einstroemung:Courants entrants via les câbles de connexion]
-</indepth>
-
----
-
-Il faut alors rechercher la cause et vérifier si l'on peut résoudre le problème avec ses propres moyens. Il se peut toutefois que la cause ne puisse être identifiée ou que le problème ne puisse être résolu. Il est alors conseillé de recommander au voisin de faire un signalement de dérangement auprès de l'OFCOM. Cela doit être fait par la personne concernée elle-même.
-
-<law>
-Ceci est un texte modèle avec la commande (law). Il génère le cadre bleu « Base légale ».
-Celui-ci est utilisé pour des explications ou des liens vers des lois, ordonnances, RR, CEPT, notice OFCOM, etc.
-[texte affiché](Lien direct vers la page cible)
-
-Lien direct vers le ([signalement de dérangement](https://www.egov.swiss/de/funk/stoerungsmeldung-beschreibung)
-</law>
+La recherche peut prendre un certain temps. Pour préserver la paix du voisinage, il peut être judicieux de réduire sa propre puissance d'émission jusqu’à ce que le problème soit clarifié, de manière à ce qu’aucun problème ne survienne.
 
 <tip>
-La recherche de la cause de perturbations électromagnétiques peut s'avérer compliquée. Les membres de l'USKA peuvent obtenir de l'aide auprès du *[Service spécialisé CEM](https://uska.ch/de/mitglieder/emc/emc-fachstelle/)*.
+La recherche de la cause des perturbations électromagnétiques peut s’avérer compliquée. Les membres de l’USKA peuvent obtenir de l’aide auprès du *[Service spécialisé CEM](https://uska.ch/de/mitglieder/emc/emc-fachstelle/)*.
 
-[Devenir membre de l'USKA maintenant !](https://uska.ch/de/entdecken/mitglied-werden/)
+[Devenir membre de l’USKA maintenant !](https://uska.ch/de/entdecken/mitglied-werden/)
 </tip>
-
-[question:VE302]
-[question:VN006]
-
-L'identification de la cause peut prendre un certain temps. Pour préserver la paix du voisinage, il peut donc être judicieux de réduire sa propre puissance d'émission suffisamment pour qu'il n'y ait plus de problèmes.
-
-[question:VE301]
-
-Si le contrôle par l'Agence fédérale des réseaux révèle que les problèmes avec l'appareil concerné sont causés par les émissions de radioamateur, trois cas possibles doivent être distingués.
-
-Dans le premier cas, il est constaté que l'installation de radioamateur n'est pas exploitée conformément aux prescriptions, par exemple parce que des émissions indésirables trop fortes se produisent. Dans ce cas, l'Agence fédérale des réseaux est autorisée à ordonner, moyennant paiement, une restriction de fonctionnement. Il peut s'agir par exemple d'une limitation de la puissance d'émission.
-
-Le deuxième cas se présente comme suit : La station de radioamateur est exploitée conformément aux prescriptions. Une mesure de l'intensité de champ générée à l'emplacement de l'appareil concerné montre que l'intensité de champ est inférieure à l'intensité de champ que l'appareil concerné doit pouvoir tolérer dans le cadre de l'immunité aux perturbations.
-
-La perturbation est donc causée par le fait que l'appareil concerné ne respecte pas l'immunité aux perturbations prescrite. Dans ce cas, la responsabilité de l'élimination de la perturbation incombe uniquement à l'exploitant de l'appareil concerné. Le radioamateur peut poursuivre son fonctionnement en émission sans modification.
-
-[question:VE305]
-[question:VE306]
-
-Dans le troisième cas, la station de radioamateur est également exploitée conformément aux prescriptions. L'appareil concerné respecte cependant l'immunité aux perturbations prescrite. La perturbation résulte donc du fait que l'intensité de champ générée par la station de radioamateur à l'emplacement de l'appareil concerné est supérieure à la valeur limite d'immunité aux perturbations de l'appareil concerné.
 
 ---
 
-Cela ne signifie toutefois pas automatiquement que le radioamateur doit réduire sa puissance d'émission. Il s'agit plutôt d'un cas de conflit, puisque la station de radioamateur et l'appareil concerné sont tous deux exploités conformément aux prescriptions. Dans ces cas, l'Agence fédérale des réseaux est habilitée à trouver une solution *en collaboration avec toutes les parties concernées*.
+Si la cause ne peut être trouvée ou éliminée, on conseille poliment au voisin de faire un signalement de dérangement auprès de l’OFCOM. C’est la personne concernée qui doit le faire elle-même et cela devrait être le dernier recours.
 
-<attention>
-L'Agence fédérale des réseaux est habilitée, dans les circonstances suivantes - malgré l'exploitation conforme aux prescriptions d'une installation de radioamateur - à ordonner des mesures même sans collaboration avec toutes les parties concernées :
-* pour protéger les appareils de réception et d'émission servant à des fins de sécurité
-* pour protéger les réseaux publics de télécommunication, par exemple le réseau téléphonique
-* pour protéger la vie ou l'intégrité corporelle d'une personne ou des biens d'une valeur importante
-</attention>
+<law>
+L’OFCOM détermine la cause d’une perturbation sur indication et décide des mesures et, le cas échéant, de la répartition des coûts ([ONF art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15)).
 
-[question:VE303]
-[question:VE304]
+Il peut obliger l’exploitant d’une installation perturbatrice à la modifier à ses frais ou à cesser l’exploitation, même si elle est conforme aux prescriptions ([LF art. 34 al. 1](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_34)).
+
+Lien direct vers le [signalement de dérangement](https://www.egov.swiss/de/funk/stoerungsmeldung-beschcription) auprès de l’OFCOM
+</law>
+
+[question:VN006]
+[question:EJ124]
+[question:VN004]

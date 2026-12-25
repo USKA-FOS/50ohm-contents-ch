@@ -1,39 +1,46 @@
-%ARK: helvetisé (FAV/VEMV au lieu de FuAG, HB3/HB9 au lieu des classes N/E/A), questions classées selon le catalogue suisse
+<law>
+Le texte complet de la loi se trouve dans l’[ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication (OOUS) art. 47, al. 3 + 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+</law>
 
-Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (FAV). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de capacité pour le service radioamateur (HB9) sont autorisés à exploiter *des installations d’émission disponibles dans le commerce, fabriquées par eux-mêmes ou converties pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
+Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (OIT). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de compétence pour le radioamateurisme (HB9) sont autorisés à exploiter des *installations d’émission disponibles dans le commerce, fabriquées par soi-même ou modifiées pour les fréquences radioamateurs*. Ce privilège est également la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
 
-Les titulaires d’une licence d’initiation (HB3), en revanche, ne peuvent exploiter que *des installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais pas à la partie émettrice.
+Les titulaires d’un permis débutant (HB3), en revanche, ne peuvent exploiter que des *installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais *pas à la partie émettrice*.
 
 [question:VN018]
 [question:VN019]
 [question:VN020]
 
-%[class:N]
-Si l’on souhaite construire soi-même un appareil radio, il faut différents composants électroniques qui présentent des propriétés variées. Nous en avons déjà rencontré certains, par exemple la batterie. Dans les sections suivantes, nous examinerons de plus près d’autres composants et développerons avec eux des premiers circuits simples. Beaucoup de ces composants ne seront abordés en détail que dans le cours HB9. Pour HB3, il suffit de reconnaître les symboles.
-
-Mais pour l’instant, il s’agit de quelques questions sur les exigences que le législateur impose aux appareils radio et sur les exceptions qui s’appliquent à la construction personnelle d’appareils par les radioamateurs.
-%[/class]
-
 ---
 
-En principe, toutes *les installations radio disponibles dans le commerce, fabriquées en série* – y compris tous les appareils radioamateurs produits commercialement – doivent respecter *les exigences fondamentales de l’ordonnance sur les installations de télécommunication (FAV)*. Cela signifie concrètement que les fabricants ou importateurs d’appareils radioamateurs doivent établir une déclaration de conformité avant de mettre les appareils sur le marché. Nous, radioamateurs, ne pouvons mettre en service et utiliser les installations fournies par le marché que si elles répondent à ces exigences.
+En principe, toutes les *installations radio disponibles dans le commerce, fabriquées en série* – y compris tous les équipements radioamateurs produits commercialement – doivent respecter les *exigences fondamentales de l’ordonnance sur les installations de télécommunication (OIT)*. Cela signifie concrètement que les fabricants ou importateurs d’équipements radioamateurs doivent établir une déclaration de conformité avant de mettre les appareils sur le marché. Nous, radioamateurs, ne pouvons mettre en service et utiliser que les installations disponibles sur le marché si elles répondent à ces exigences.
 
 <indepth>
-Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare qu’il satisfait aux exigences en vigueur dans l’Union européenne pour de tels appareils.
+Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare qu’il satisfait aux exigences applicables imposées dans l’Union européenne pour de tels appareils.
 </indepth>
 
 [question:VQ008]
 
-Il existe cependant une exception pour les installations radio *construites ou modifiées par les radioamateurs eux-mêmes*. Celles-ci n’ont pas à satisfaire aux exigences de la FAV et ne relèvent pas non plus de l’ordonnance sur la compatibilité électromagnétique (VEMV). Le radioamateur est toutefois lui-même responsable de ce que son appareil ne cause pas de perturbations. Les installations d’émission modifiées et construites soi-même ne peuvent être cédées ou vendues qu’à des radioamateurs titulaires d’une autorisation radioamateur HB9.
+Il existe cependant une exception pour les installations radio *construites et modifiées par les radioamateurs eux-mêmes*. Celles-ci ne doivent pas satisfaire aux exigences de l’OIT et ne relèvent pas non plus de l’ordonnance sur la compatibilité électromagnétique (OCEM). Le radioamateur est toutefois lui-même responsable de ce que son appareil ne cause pas de perturbations. Plus d’informations sur la compatibilité électromagnétique et les règles en cas de perturbations suivent dans la section [sec:elektromagnetische_vertraeglichkeit].
+
+<law>
+[Ordonnance sur les installations de télécommunication (OIT) art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) : Exceptions pour les installations radioamateurs
+
+[Ordonnance sur la compatibilité électromagnétique (OCEM) art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3) : Exceptions pour la construction personnelle, les kits et les modifications
+</law>
+
+---
+
+<attention>
+*Contact :* Les tensions alternatives supérieures à $\qty{50}{\volt}$ et les tensions continues supérieures à $\qty{120}{\volt}$ peuvent être mortelles. Un courant de plus de $\qty{30}{\milli\ampere}$ traversant le corps peut déjà être fatal.
+
+*Arc électrique et incendie :* Avec des courants supérieurs à $\qty{2}{\ampere}$ dans un conducteur, des arcs électriques peuvent se produire lors de l’ouverture du circuit ou d’un court-circuit. Ils peuvent causer des brûlures et des incendies, même à basse tension. C’est pourquoi il faut toujours couper le courant avant d’intervenir sur un circuit.
+
+Plus d’informations dans la section [sec:gefahren] et auprès de la [Commission fédérale de coordination pour la sécurité au travail CFST](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
+</attention>
 
 [question:VS001]
 [question:VS002]
-[question:VN025]
 
-% Questions allemandes (FuAG, conformité UE) désactivées, remplacées par les questions suisses ci-dessus :
-% [question:VC109]
-% [question:VE401]
-% [question:VE402]
-% [question:VE403]
-% [question:VE404]
-% [question:VE405]
+Les installations d’émission modifiées et construites par soi-même ne peuvent être cédées ou vendues qu’à des radioamateurs disposant d’une autorisation radioamateur HB9, car avec HB3, on ne peut exploiter que des installations disponibles dans le commerce.
+
+[question:VN025]

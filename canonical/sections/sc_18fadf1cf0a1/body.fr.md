@@ -1,14 +1,14 @@
-% Existe-t-il cela en Suisse ? Veut-on laisser la page et citer DL comme exemple (texte légèrement adapté) ou supprimer la page sans remplacement, si HB %%a de telles stations.
-%Référence au panneau d’indicatifs et aux questions supprimée, car de toute façon non applicable en HB.
+% Gibt es das in der Schweiz? Will man die Seite stehen lassen und DL als Beispiel nennen (Text leicht anpassen) oder die Seite ersatzlos streichen, wenn HB %%eine solche Stationen hat.
+%Hinweis auf Rufzeichenpan und Fragen gelöscht, weil eh nicht anwendbar in HB.
 
-%Pour des études expérimentales et technico-scientifiques particulières, la BNetzA peut, si nécessaire, attribuer des indicatifs d’appel de radioamateur spéciaux. v
-%Cependant, ceux-ci sont limités dans le temps et dans l’étendue des droits. Ils sont exploités conformément à l’article 16, paragraphe 2, phrase 2 de l’AFuV. Selon le plan d’indicatifs, pour la %classe A, les indicatifs de la plage DA5AA à DA5ZZZ peuvent être attribués. Pour la classe E, les indicatifs DA4AA à DA4ZZZ sont mis à disposition par la BNetzA.
+%Für besondere experimentelle und technisch-wissenschaftliche Studien können von der BNetzA im Bedarfsfall besondere Amateurfunkrufzeichen zugeteilt werden. v
+%Diese sind jedoch zeitlich und im Berechtigungsumfang eingeschränkt. Sie werden gemäß § 16 Absatz 2 Satz 2 AFuV betrieben. Laut Rufzeichenplan können für die %Klasse A Rufzeichen aus dem Bereich DA5AA bis DA5ZZZ zugewiesen werden. Für die Klasse E stehen die Rufzeichen DA4AA bis DA4ZZZ von der BNetzA zur Verfügung.
 
-%ARK : Adapté pour la Suisse selon les informations sur le site web de l’OFCOM.
+%ARK: Gemäss Angaben auf der BAKOM Webseite für die Schweiz angepasst.
 
-**Déclaration d’utilisation spéciale de fréquences**
+**Déclaration d’utilisation spécifique de fréquences**
 
-L’utilisation spécifique de fréquences pour les applications suivantes doit être déclarée à l’OFCOM :
+L’utilisation spécifique de fréquences pour les applications suivantes doit être déclarée à l’OFCOM :
 
 - Installations non surveillées, par exemple des relais
 
@@ -21,7 +21,7 @@ L’utilisation spécifique de fréquences pour les applications suivantes doit 
 
 **Applications spéciales**
 
-Pour garantir une utilisation sans interférence de la fréquence sur l’installation non surveillée, il est recommandé d’effectuer au préalable une coordination de fréquence. Pour cela, vous pouvez vous adresser à l’USKA (contact : [qrg@uska.ch](mailto:qrg@uska.ch)), qui vous soutiendra sur une base volontaire. Ensuite, vous pouvez effectuer la déclaration auprès de l’OFCOM via le [portail eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail).
+Pour garantir une utilisation sans interférence des fréquences sur l’installation non surveillée, il est recommandé de procéder préalablement à une coordination de fréquences. Pour cela, vous pouvez vous adresser à l’USKA (contact : [qrg@uska.ch](mailto:qrg@uska.ch)), qui vous apportera son soutien sur une base volontaire. Ensuite, vous pouvez effectuer la déclaration auprès de l’OFCOM via le [portail eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail).
 
 <latexonly>
 \newpage

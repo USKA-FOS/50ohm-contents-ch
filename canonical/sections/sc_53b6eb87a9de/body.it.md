@@ -1,18 +1,18 @@
-Un’antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzontalmente ([ref:n_hpol_antenne]). Nella maggior parte delle tipologie costruttive di antenna, questo si riconosce dal fatto che gli elementi dell’antenna sono orientati verticalmente (polarizzazione verticale) o orizzontalmente (polarizzazione orizzontale).
+Un'antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzontalmente ([ref:n_hpol_antenne]). Nella maggior parte dei tipi di antenna, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati perpendicolarmente (verticale) o orizzontalmente (orizzontale).
 
-% TODO Big Picture: Inserire nell’immagine n_vpol_antenne una freccia orizzontale e verticale con didascalia
+% TODO Big Picture: In Bild n_vpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
 <margin>
-[picture:51:n_vpol_antenne:antenna a polarizzazione verticale]
+[picture:51:n_vpol_antenne:antenna polarizzata verticalmente]
 </margin>
 
-% TODO Big Picture: Inserire nell’immagine n_hpol_antenne una freccia orizzontale e verticale con didascalia
+% TODO Big Picture: In Bild n_hpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
 <margin>
-[picture:326:n_hpol_antenne:antenna a polarizzazione orizzontale]
+[picture:326:n_hpol_antenne:antenna polarizzata orizzontalmente]
 </margin>
 
-Nelle comunicazioni radio in VHF, UHF e frequenze più elevate, due stazioni radio dovrebbero sempre utilizzare antenne con la stessa polarizzazione. Se si utilizzano polarizzazioni diverse, ad esempio una stazione con polarizzazione orizzontale e l’altra con polarizzazione verticale, il collegamento risulta notevolmente peggiore.
+Durante le comunicazioni radio su VHF, UHF e frequenze più elevate, due stazioni radio dovrebbero sempre utilizzare le proprie antenne con la stessa polarizzazione. Se vengono utilizzate polarizzazioni diverse, ad esempio una stazione orizzontale e l'altra verticale, si ottiene una connessione significativamente peggiore.
 
-Con particolari tipologie costruttive di antenna è possibile generare onde radio rotanti. Queste vengono definite «polarizzate circolarmente». A seconda del senso di rotazione si distinguono onde radio polarizzate circolarmente «a sinistra» e «a destra». Da notare che uno specchio parabolico inverte la polarizzazione circolare. Maggiori dettagli su questo argomento sono trattati nel capitolo [sec:polarisation_3].
+Con particolari tipi di antenna è possibile generare onde radio rotanti. Queste sono chiamate «polarizzate circolarmente». A seconda del senso di rotazione, si distinguono onde radio polarizzate «circolare sinistra» e «circolare destra». Maggiori dettagli su questo argomento sono trattati nella sezione [sec:polarisation_3]. È importante notare che un riflettore parabolico inverte il senso di rotazione della polarizzazione circolare (vedi sezione [sec:parbolspiegel_2]).
 
 [question:NB304]
 

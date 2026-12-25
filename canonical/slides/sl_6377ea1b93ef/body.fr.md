@@ -1,33 +1,33 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen und sinnvoll gruppiert
+%ARK: Helvétisation de base effectuée, questions vérifiées et regroupées de manière pertinente
 
-Lors d'une émission radio depuis un site autre que le site d'attache indiqué sur le certificat d'autorisation, un suffixe d'indicatif peut être utilisé.
+Lors d’un fonctionnement en émission depuis un lieu autre que le lieu d’origine indiqué sur le certificat d’autorisation, un suffixe d’indicatif d’appel peut être utilisé.
 <note>
-Cette indication est facultative. Elle peut toutefois intéresser la station correspondante en cas d'interruption de la liaison.
+Cette indication est facultative. Elle peut toutefois intéresser la station correspondante en cas d’interruption de la liaison.
 </note>
 
 --- style="font-size: 0.7em;"
-| l: Suffixe | l: Prononciation | l: Signification |
-| am | aéronautique mobile | À bord d'un aéronef en vol |
-| mm | maritime mobile | À bord d'un navire en mer |
-| m | mobile | Depuis un véhicule terrestre ou un navire sur les eaux intérieures |
-| p | portable | En déplacement à pied ou temporairement fixe |
-[table:n_rufzeichenzusaetze:Suffixes d'indicatif possibles]
+| l: Suffixe | l: Prononcé | l: Signification |
+| am | aeronautical mobil | À bord d’un aéronef en vol |
+| mm | maritim mobil | À bord d’un navire en mer |
+| m | mobil | Depuis un véhicule terrestre ou un navire sur les eaux intérieures |
+| p | portabel | En déplacement à pied ou temporairement fixe |
+[table:n_rufzeichenzusaetze:Suffixes d’indicatif d’appel possibles]
 
 <note>
-Seuls ces suffixes sont autorisés. Aucun autre.
+D’autres suffixes ne sont autorisés que s’ils sont nécessaires pour l’exploitation. Ils sont séparés de l’indicatif d’appel par un trait d’union ou une barre oblique.
 </note>
 
 --- style="font-size: 0.7em;"
 * Écrit avec « / »
-* Prononcé directement après l'indicatif ou avec « Stroke »
+* Prononcé directement après l’indicatif d’appel ou avec « Stroke »
 
 <fragment>
 | l: Écriture | X: Prononciation |
-| HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobile |
-| HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portable |
-| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritime Mobile |
-| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aéronautique Mobile |
-[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d'indicatif, « Stroke » est facultatif et peut être omis]
+| HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobil |
+| HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portabel |
+| HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritim Mobil |
+| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aeronautical Mobil |
+[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif d’appel, « Stroke » est facultatif et peut être omis]
 
 </fragment>
 
@@ -35,11 +35,11 @@ Seuls ces suffixes sont autorisés. Aucun autre.
 [question:VO020]
 
 ---
-## Aéronautique Mobile
-* À bord d'un aéronef (avion, montgolfière, zeppelin, etc.)
-* Doit être entièrement en vol
+## Aeronautical Mobil
+* À bord d’un aéronef (avion, montgolfière, zeppelin, etc.)
+* Doit être entièrement en l’air
 * Aucune connexion au sol
-* L'exploitation doit être autorisée par le commandant de bord, mais ne nécessite pas d'approbation de l'OFCOM
+* Le fonctionnement doit être autorisé par le commandant de bord, mais ne nécessite pas d’approbation de l’OFCOM
 
 ---
 [question:VO022]
@@ -57,11 +57,11 @@ Seuls ces suffixes sont autorisés. Aucun autre.
 [question:VO031]
 ---
 
-## Maritime Mobile
-* À bord d'un navire (bateau à moteur, voilier, etc.)
+## Maritim Mobil
+* À bord d’un véhicule nautique (bateau à moteur, voilier, etc.)
 * En dehors de la zone des 12 milles
-* Sur les rivières, lacs ou autres eaux intérieures, « /m » (mobile) peut être utilisé
-* L'exploitation doit être autorisée par le capitaine du navire, mais ne nécessite pas d'approbation de l'OFCOM
+* Sur les rivières, lacs ou autres eaux intérieures, on peut utiliser « /m » (mobil)
+* Le fonctionnement doit être autorisé par le capitaine du navire, mais ne nécessite pas d’approbation de l’OFCOM
 
 ---
 [question:VO021]
@@ -71,9 +71,9 @@ Seuls ces suffixes sont autorisés. Aucun autre.
 [question:VO032]
 ---
 
-## Mobile
+## Mobil
 * Dans un véhicule terrestre comme une voiture ou un train
-* Ou à bord d'un navire sur les eaux intérieures
+* Ou à bord d’un navire sur les eaux intérieures
 
 ---
 [question:BD203]
@@ -89,9 +89,9 @@ Seuls ces suffixes sont autorisés. Aucun autre.
 [question:VO033]
 ---
 
-## Portable
-* Station temporairement installée sur un site non inscrit sur le certificat d'attribution
-* Par exemple, en pleine nature
+## Portabel
+* Station temporairement à un emplacement non inscrit sur le certificat d’attribution
+* Par exemple, dans la nature
 * Également en mouvement (à pied) avec un appareil radio portable
 
 ---

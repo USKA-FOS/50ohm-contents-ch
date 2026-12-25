@@ -2,19 +2,19 @@
 
 ## Motivi dei disturbi
 
-* Componenti di frequenza indesiderate, non sufficientemente soppresse
+* Componenti di frequenza indesiderate che non sono sufficientemente soppresse
 * Apparecchi schermati o messi a terra in modo insufficiente
-* Le emissioni desiderate stesse
+* Le emissioni stesse desiderate
 
 ---
 
 ### Disturbo
 
 <left>
-[picture:745:stoerungen_vermeiden_oberschwingung:Disturbo della ricezione DVB-T2 di un televisore causato dall'armonica di un'emissione radioamatoriale]
+[picture:745:stoerungen_vermeiden_oberschwingung:Disturbo della ricezione radio FM da parte dell'armonica di un'emissione radioamatoriale]
 </left>
 <right>
-* Valori limite superati dall'impianto radioamatoriale
+* Limiti superati dall'impianto radioamatoriale
 * Ad esempio, armonica
 </right>
 
@@ -22,22 +22,27 @@
 
 ### Influenza disturbante
 
-<left>
-[picture:744:stoerungen_vermeiden_einstrahlung:Irradiazione tramite l'antenna ricevente]
-[picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiazione diretta in un apparecchio]
-</left>
-<right>
-[picture:747:stoerungen_vermeiden_einstroemung:Afflusso tramite linee di collegamento]
-* I valori limite sono rispettati
-* Le vie possono presentarsi singolarmente o insieme
-</right>
+* I limiti sono rispettati
+* L'apparecchio reagisce comunque all'emissione
+* Cause e rimedi seguono nella prossima sezione
+
+---
+
+## Potenza di trasmissione necessaria
+
+* Utilizzare sempre solo la potenza di trasmissione necessaria per una comunicazione soddisfacente
+* Previene i disturbi
+
+---
+
+[question:EJ104]
 
 ---
 
 ## Gestione dei disturbi
 
-* Evitare conflitti di vicinato
-* Offrire cortesemente aiuto per l'eliminazione del disturbo
+* Evitare conflitti con i vicini
+* Offrire educatamente aiuto per l'eliminazione del disturbo
 
 ---
 
@@ -45,70 +50,56 @@
 
 ---
 
+## Logbook
+
+* Verificare la correlazione temporale dei disturbi con le proprie emissioni
+* Il logbook aiuta nella dimostrazione
+* La propria stazione può così essere esclusa come causa
+
+---
+
+[question:EJ122]
+
+---
+
 ## Ricerca delle cause
 
-* Verificare se è possibile risolvere con i propri mezzi
+* Verificare la possibilità di risoluzione con i propri mezzi
 * Se la causa non può essere determinata o il disturbo non può essere eliminato $\rightarrow$ indirizzare il vicino all'*UFCOM*
 
 <note>
-* Nella propria ricerca, come membro USKA, richiedere aiuto agli specialisti USKA per la compatibilità elettromagnetica
+* Nella propria ricerca, come membro USKA, chiedere aiuto agli specialisti USKA per la compatibilità elettromagnetica
 * Qui fare pubblicità per l'adesione all'USKA
 </note>
+
 ---
+
+## Durante la ricerca
+
+* Può richiedere del tempo
+* Per preservare la pace con i vicini, ridurre temporaneamente la potenza di trasmissione
+
+---
+
 [question:VN006]
 
 ---
 
-## Determinazione
-
-* Può richiedere un certo tempo
-* Per preservare la pace del vicinato, ridurre la potenza di trasmissione
-
----
-## Verifica
-
-Se le emissioni radioamatoriali sono la causa dei problemi, si distinguono tre casi
+[question:EJ124]
 
 ---
 
-### 1° caso
+## Ruolo dell'UFCOM
 
-* L'impianto radioamatoriale viene gestito *in modo non conforme alle norme*
-* Ad esempio, a causa di emissioni indesiderate troppo forti
-* Eventuale imposizione di una limitazione operativa da parte dell'UFCOM
-* È possibile una limitazione della potenza di trasmissione
+* Determina, su segnalazione, la causa di un disturbo
+* Decide sulle misure e sulla ripartizione dei costi (VNF Art. 15)
+* Può richiedere la modifica o la cessazione del funzionamento, *anche se l'impianto è conforme alle prescrizioni* (FMG Art. 34)
 
 <note>
-* Ad esempio, a causa di emissioni indesiderate troppo forti
+* La segnalazione di guasto deve essere presentata personalmente dalla persona interessata
+* Tassa per l'accertamento, se l'impianto non è conforme allo stato della tecnica, non è stato messo in funzione correttamente o è stato utilizzato in modo non conforme alle prescrizioni (VNF Art. 15 cpv. 3)
 </note>
 
 ---
 
-### 2° caso
-
-* L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* L'intensità di campo sull'apparecchio interessato è inferiore alla compatibilità data dall'immunità ai disturbi
-* L'apparecchio interessato *non rispetta l'immunità ai disturbi*
-* La responsabilità della risoluzione spetta al gestore dell'apparecchio interessato
-* Il radioamatore può continuare il funzionamento in trasmissione senza modifiche
-* Cercare una soluzione consensuale
-
----
-
-### 3° caso
-
-* L'impianto radioamatoriale viene gestito *in modo conforme alle norme*
-* L'apparecchio interessato *rispetta l'immunità ai disturbi*
-* Caso di conflitto: l'UFCOM è autorizzato a trovare una soluzione *in collaborazione con tutte le parti coinvolte*
----
-
-## Ordinanze dell'UFCOM senza collaborazione
-
-* Per proteggere apparecchi di ricezione e trasmissione che servono a scopi di sicurezza
-* Per proteggere le reti pubbliche di telecomunicazione, ad esempio la rete telefonica
-* Per proteggere l'incolumità fisica di una persona o beni di valore significativo
-
-<note>
-* Esempio: stazione radioamatoriale accanto a un ospedale
-* Limitazioni di potenza in una determinata direzione
-</note>
+[question:VN004]
