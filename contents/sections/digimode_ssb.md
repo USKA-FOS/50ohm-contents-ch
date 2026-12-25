@@ -15,12 +15,12 @@ Rein rechnerisch lassen sich in einer $\qty{2,4}{\kilo\hertz}$-SSB-Bandbreite bi
 
 ---
 
-Slow-Scan Television (SSTV) bezeichnet die Übertragung von Standbildern mithilfe digitalisierte Bilddaten. Dabei werden Bilder zeilenweise übertragen, was eine vergleichsweise geringe Übertragungsgeschwindigkeit erlaubt. Es existieren verschiedene SSTV-Verfahren, die sich unter anderem in Auflösung, Farbtiefe und Übertragungsdauer unterscheiden. Ein wesentlicher Vorteil von SSTV ist die geringe benötigte Bandbreite: Sie liegt typischerweise unter $\qty{3}{\kilo\hertz}$ und entspricht damit in etwa der Bandbreite eines SSB-Sprachsignals. Dadurch kann SSTV auch in den Kurzwellenbändern eingesetzt werden und ist besonders für weltweite Bildübertragungen im Amateurfunk geeignet. Abbildung [ref:e_digimode_ssb_sstv] zeigt ein Typisches SSTV-Bild.
+Slow-Scan Television (SSTV) bezeichnet die Übertragung von Standbildern mithilfe digitalisierter Bilddaten. Dabei werden Bilder zeilenweise übertragen, was eine vergleichsweise geringe Übertragungsgeschwindigkeit erlaubt. Es existieren verschiedene SSTV-Verfahren, die sich unter anderem in Auflösung, Farbtiefe und Übertragungsdauer unterscheiden. Ein wesentlicher Vorteil von SSTV ist die geringe benötigte Bandbreite: Sie liegt typischerweise unter $\qty{3}{\kilo\hertz}$ und entspricht damit in etwa der Bandbreite eines SSB-Sprachsignals. Dadurch kann SSTV auch in den Kurzwellenbändern eingesetzt werden und ist besonders für weltweite Bildübertragungen im Amateurfunk geeignet. Abbildung [ref:e_digimode_ssb_sstv] zeigt ein typisches SSTV-Bild.
 
 Im Gegensatz dazu steht Amateur Television (ATV), bei dem Bewegtbilder – also echtes Fernsehen – übertragen werden. Aufgrund der deutlich höheren Informationsmenge erfordert ATV eine wesentlich größere Bandbreite, typischerweise mehrere Megahertz, oft $\qty{6}{\mega\hertz}$ oder mehr. Aus diesem Grund ist ATV auf den Kurzwellenbändern nicht realisierbar und wird erst in höheren Frequenzbereichen eingesetzt, meist ab dem $\qty{70}{\centi\meter}$-Band aufwärts oder z.B. im $\unit{\giga\hertz}$-Bereich über QO-100. Dort stehen ausreichend breite Frequenzbereiche zur Verfügung, um die für Bewegtbildübertragungen notwendige Bandbreite bereitzustellen.
 
 <law>
-Fernsehen (ATV/SSTV) ist gemäss [VNV Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) nur für HB9-er zulässig ist.
+Fernsehen (ATV/SSTV) ist gemäss [VNF Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45) nur mit HB9-Lizenz zulässig.
 </law>
 
 [question:EE415]
