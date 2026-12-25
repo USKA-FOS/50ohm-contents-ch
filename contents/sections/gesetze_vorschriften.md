@@ -9,6 +9,12 @@ Funkamateure können stolz darauf sein, dass der Amateurfunk ein Bestandteil des
 
 Während die ITU mit den RR die grundsätzlichen Fragen zum Amateurfunk weltweit behandelt, koordiniert die CEPT die Standards in Europa. Sie hat Empfehlungen zum Inhalt der Amateurfunkprüfung und zur gegenseitigen Anerkennung der Amateurfunkzeugnisse ausgearbeitet. Darüber hinaus gibt es Regeln für Amateurfunkbetriebsrechte während eines kurzfristigen Aufenthaltes in anderen Mitgliedsländern. Dieses Thema haben wir schon ausführlich im Zusammenhang mit dem internationalen Funkbetrieb (Kapitel 5) behandelt.
 
+---
+<law>
+RR verlinken
+[Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+</law>
+
 Dass die Regeln in den RR oder die Empfehlungen der CEPT kein unmittelbar geltendes Recht in der Schweiz ist, haben wir bereits gelernt. Die Regelungen dieser internationalen Vereinbarungen wurden aber bei den betroffenen Gesetzen berücksichtigt. 
 
 Der Amateurfunk in der Schweiz ist nicht in einem Gesetz geregelt. Die Rechtsgrundlage die Voraussetzungen und Bedingungen für die Teilnahme am Amateurfunkdienst in der Schweiz regelt, setzt sich aus verschiedenen Gesetzen und Verordnungen zusammen. Die wichtigste Grundlage bilden das *Fernmeldegesetz (FMG)*, die *Verordnung über die Nutzung des Funkfrequenzspektrums(VNF)* und die *Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VVNF)*.
@@ -21,17 +27,14 @@ Der Amateurfunk in der Schweiz ist nicht in einem Gesetz geregelt. Die Rechtsgru
 
 [Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
 </law>
+
 [question:VU001]
-[question:VC101]
 Details und Erläuterungen sind zudem in Mitteilungen und Merkblättern, sowie auf der Website des BAKOM zu finden. 
 Es gibt noch weitere Regeln in anderen Gesetzen, von denen einige auch den Amateurfunk betreffen. Dies ist beispielsweise bei der *Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)* der Fall. 
-
-
-
 
 %YPA an EXR: Warum haben wir VC104 nicht adaptiert?
 
 [question:VC104]
-Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die Bundesnetzagentur (BNetzA) wahr. 
+%Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die Bundesnetzagentur (BNetzA) wahr. 
 Das Bundesamt für Kommunikation (BAKOM) ist für die Belange des Amateurfunks zuständig.  
 % extra den Originaltext stehen lassen als Vergleich. Der Satz gefällt mir noch nicht. Auch ohne VC104 find ich ihn nichtunwichtig. Habe extra nicht "alle Belange" geschrieben weil ja NISV nicht BAKOM ist.
