@@ -2,7 +2,7 @@
 * Feldwellenwiderstand im Vakuum:
 * $Z_{F0} = \sqrt{\dfrac{\mu_0}{\varepsilon_0}}$
 * $\mu_0$ ist die magnetische Feldkonstante, $\varepsilon_0$ die elektrische Feldkonstante  
-* Magnetische Feldstärke wird über $\mu_0$, magnetische Flussdichte und Magnetisierung berechnet  
+* Im Fernfeld gilt: $E = Z_{F0} \cdot H$ mit $Z_{F0} \approx \qty{377}{\ohm}$  
 
 ---
 
@@ -26,7 +26,7 @@
 ---
 ## Gültigkeit der Näherungsformel
 
-* Sicherheitsabstand muss ausserhalb des reaktiven Nahfelds liegen:  
+* Die Näherungsformel gilt nur ausserhalb des reaktiven Nahfelds:  
 
 <fragment>
 $d > \dfrac{\lambda}{2\pi}$  
@@ -49,12 +49,12 @@ $d > \dfrac{\lambda}{2\pi}$
 
 <fragment>
 <left>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow P_{EIRP} &= \frac{(E \cdot d)^2}{\qty{30}{\ohm}}\\ &= \frac{(\qty{28}{\volt\per\meter} \cdot \qty{5}{\meter})^2}{\qty{30}{\ohm}}\\ &\approx \qty{653}{\watt}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ \Rightarrow P_\text{EIRP} &= \frac{(E \cdot d)^2}{\qty{30}{\ohm}}\\ &= \frac{(\qty{28}{\volt\per\meter} \cdot \qty{5}{\meter})^2}{\qty{30}{\ohm}}\\ &\approx \qty{653}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}P_{EIRP} &= P_S \cdot 10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}\\ \Rightarrow P_S &= \frac{P_{EIRP}}{10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &= \frac{\qty{653}{\watt}}{10^{\frac{\qty{6}{\dBd} - \qty{0}{\dB} + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &\approx \frac{\qty{653}{\watt}}{6,53}\\ &= \qty{100}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_S \cdot 10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}\\ \Rightarrow P_S &= \frac{P_\text{EIRP}}{10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &= \frac{\qty{653}{\watt}}{10^{\frac{\qty{6}{\dBd} - \qty{0}{\dB} + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &\approx \frac{\qty{653}{\watt}}{6,53}\\ &= \qty{100}{\watt}\end{split}$
 </right>
 </fragment>
 
@@ -96,12 +96,12 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \fra
 
 <fragment>
 <left>
-$\begin{split}P_{EIRP} &= P_A \cdot 1,64\\ &= \qty{10}{\watt} \cdot 1,64\\ &= \qty{16,4}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_A \cdot 1,64\\ &= \qty{10}{\watt} \cdot 1,64\\ &= \qty{16,4}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{16,4}{\watt}}}{\qty{10}{\meter}}\\ &\approx \frac{\qty{22,2}{\volt}}{\qty{10}{\meter}}\\ &\approx \qty{2,2}{\volt\per\meter}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{16,4}{\watt}}}{\qty{10}{\meter}}\\ &\approx \frac{\qty{22,2}{\volt}}{\qty{10}{\meter}}\\ &\approx \qty{2,2}{\volt\per\meter}\end{split}$
 </right>
 </fragment>
 
@@ -111,17 +111,17 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sq
 
 --- style="font-size: smaller;"
 #### Lösungsweg
-* gegeben: $P_{ERP} = \qty{100}{\watt}$
+* gegeben: $P_\text{ERP} = \qty{100}{\watt}$
 * gegeben: $d = \qty{100}{\meter}$
 * gesucht: $E$
 
 <fragment>
 <left>
-$\begin{split}P_{EIRP} &= P_{ERP} \cdot 1,64\\ &= \qty{100}{\watt} \cdot 1,64\\ &= \qty{164}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_\text{ERP} \cdot 1,64\\ &= \qty{100}{\watt} \cdot 1,64\\ &= \qty{164}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{164}{\watt}}}{\qty{100}{\meter}}\\ &\approx \qty{0,7}{\volt\per\meter}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{164}{\watt}}}{\qty{100}{\meter}}\\ &\approx \qty{0,7}{\volt\per\meter}\end{split}$
 </right>
 </fragment>
