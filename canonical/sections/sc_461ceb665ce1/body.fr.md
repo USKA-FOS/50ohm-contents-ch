@@ -1,4 +1,4 @@
-Sous l'abréviation DX, les radioamateurs entendent une liaison radio sur une grande distance. DX signifie « long distance » et provient à l'origine de la télégraphie Morse. Pour le DX, il faut distinguer entre les ondes courtes et les VHF/UHF.
+Sous l'abréviation DX, les radioamateurs entendent une liaison radio sur une grande distance. DX signifie « long distance » et provient à l'origine de la télégraphie Morse. Pour le DX, il faut distinguer entre les ondes courtes et la VHF.
 
 Si une station appelle « CQ DX » sur les bandes des ondes courtes, elle souhaite établir un contact avec des radioamateurs d'un autre continent. Les radioamateurs du même continent ne devraient pas répondre à cet appel général ou y réagir.
 
@@ -6,7 +6,7 @@ Si une station appelle « CQ DX » sur les bandes des ondes courtes, elle souh
 [question:BE114]
 [question:BB105]
 
-Sur les fréquences plus élevées, il est extrêmement rare d'atteindre d'autres continents depuis la Suisse. C'est pourquoi les liaisons DX y sont définies différemment que sur les ondes courtes. En VHF et UHF, un appel DX vise à contacter d'autres stations situées de manière reconnaissable à plusieurs centaines de kilomètres.
+Sur les fréquences plus élevées, il est extrêmement rare d'atteindre d'autres continents depuis la Suisse. C'est pourquoi les liaisons DX y sont définies différemment de celles sur les ondes courtes. En VHF et UHF, un appel DX vise à contacter d'autres stations situées manifestement à plusieurs centaines de kilomètres.
 
 [question:BB104]
 [question:BE109]
@@ -21,8 +21,8 @@ Ceux qui recherchent des contacts internationaux appellent généralement en ang
 
 Si l'on constate que son propre appel « CQ DX » reste longtemps sans réponse, il serait une bonne option de simplement passer à un appel CQ normal et d'établir un contact avec des stations des environs.
 
-Il existe aussi des radioamateurs ambitieux qui souhaitent, par des activités DX, activer des endroits particuliers de la terre. Un groupe de radioamateurs se fixe pour objectif d'activer des îles rares, des régions inexploitées ou des pays avec une faible activité radio. Cette aventure ou cette expédition est appelée *DX-pédition* parmi les radioamateurs. Ces stations rares se trouvent le plus souvent dans les endroits les plus reculés du monde.
+Il existe aussi des radioamateurs ambitieux qui souhaitent, par des activités DX, activer des endroits particuliers de la Terre. Un groupe de radioamateurs se fixe pour objectif d'activer des îles rares, des régions inexploitées ou des pays à faible activité radio. Cette aventure ou cette expédition est appelée *DX-pédition* parmi les radioamateurs. Ces stations rares se trouvent le plus souvent dans les endroits les plus reculés du monde.
 
 [question:BE312]
 
-Pourquoi active-t-on de tels endroits particuliers ? Il existe des programmes de diplômes pour lesquels il faut travailler les différents pays, et il y a le *DX Century Club* (DXCC). Pour être admis dans ce club, il faut prouver des liaisons radio confirmées avec au moins 100 pays différents. Grâce à ces activations, les radioamateurs peuvent compléter les pays manquants dans leur liste.
+Pourquoi active-t-on de tels endroits particuliers ? Il existe des programmes de diplômes dans lesquels il faut contacter les différents pays, et il y a le *DX Century Club* (DXCC). Pour être admis dans ce club, il faut prouver des liaisons radio confirmées avec au moins 100 pays différents. Grâce à ces activations, les radioamateurs peuvent compléter les pays manquants dans leur liste.

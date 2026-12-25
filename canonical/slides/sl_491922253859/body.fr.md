@@ -4,7 +4,7 @@
 
 ---
 
-## DX ondes courtes
+## DX en ondes courtes
 <left>
 * Contact avec des radioamateurs d'un autre continent
 * Les radioamateurs du même continent ne devraient pas répondre
@@ -33,7 +33,7 @@ La bande des 80 m est ouverte la nuit pour les liaisons DX (onde spatiale au lie
 
 ## DX en VHF/UHF
 * Atteindre d'autres continents est très rare sur ces bandes
-* C'est pourquoi les contacts radio se font sur des distances reconnaissables de plusieurs centaines de kilomètres
+* C'est pourquoi les contacts radio se font sur des distances de plusieurs centaines de kilomètres
 
 <note>
 La reconnaissance est possible via le préfixe national, le locator ou les bases de données d'indicatifs avec QTH

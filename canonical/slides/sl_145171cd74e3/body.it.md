@@ -3,7 +3,7 @@
 * Su una frequenza «vuota» si sente rumore
 * In FM il rumore è particolarmente forte
 * Con lo *squelch* il rumore può essere mascherato
-* Inglese *Squelch* (SQL)
+* In inglese: *Squelch* (SQL)
 
 ---
 ## Regolazione

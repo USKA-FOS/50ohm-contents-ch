@@ -1,4 +1,4 @@
-## Transformée de Fourier et décomposition de signal
+## Transformée de Fourier et décomposition des signaux
 
 * Les signaux peuvent être représentés à la fois dans le domaine temporel et dans le domaine fréquentiel  
 * Dans le domaine temporel : axe X $\rightarrow$ temps, axe Y $\rightarrow$ tension ou puissance  
@@ -30,12 +30,12 @@
 
 --- style="font-size: smaller;"
 
-## Spectres de formes de signal typiques
+## Spectres de formes de signaux typiques
 
 * *Sinus* : une seule fréquence : $f$
 * *Carré* : uniquement des multiples impairs : $f$, $3f$, $5f$, $7f$, ...
 * *Dent de scie* : tous les multiples entiers : $f$, $2f$, $3f$, $4f$, ...
-* *Triangulaire* : uniquement des multiples impairs : $f$, $3f$, $5f$, $7f$, ... (les harmoniques élevées décroissent plus vite que pour le signal carré)
+* *Triangulaire* : uniquement des multiples impairs : $f$, $3f$, $5f$, $7f$, ... (les harmoniques supérieures décroissent plus vite que pour le signal carré)
 
 À l’examen, il faut seulement savoir distinguer le sinus du signal carré. 
 

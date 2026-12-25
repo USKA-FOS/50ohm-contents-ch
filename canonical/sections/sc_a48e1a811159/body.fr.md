@@ -31,7 +31,7 @@ Les indicatifs d’appel personnels sont les indicatifs les plus fréquemment at
 [question:BD106]
 
 
-Après avoir réussi l’examen, on peut demander un indicatif d’appel personnel de radioamateurisme à l’OFCOM. *Une fois le traitement terminé, on reçoit le certificat d’autorisation avec l’indicatif d’appel personnel (par courrier ou eGov). Ce n’est qu’avec cette autorisation que l’on peut commencer l’activité radio.* L’autorisation est strictement personnelle au radioamateur inscrit sur le certificat. Elle n’est pas transférable.
+Après avoir réussi l’examen, on peut demander un indicatif d’appel personnel de radioamateurisme à l’OFCOM. *Une fois le traitement terminé, on reçoit le certificat d’autorisation avec l’indicatif d’appel personnel (par courrier ou eGov). Ce n’est qu’avec cette autorisation que l’on peut commencer l’activité radio.* L’autorisation est personnelle et vaut uniquement pour le radioamateur inscrit sur le certificat. Elle n’est pas transférable.
 % *Texte* à préciser exactement. YPA ne sait actuellement pas si cela arrive encore par courrier ou uniquement via eGov. La carte de crédit d’autorisation arrive certainement par courrier.
 
 [question:VU002]

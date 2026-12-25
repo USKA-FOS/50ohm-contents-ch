@@ -44,7 +44,7 @@ Choix dépendant de :
 * Manipulation soigneuse
 * Serrage ferme
 * Le conducteur intérieur peut se casser
-* La tresse peut glisser
+* Le blindage peut glisser
 * Vérifier éventuellement les courts-circuits
 </left>
 <right>

@@ -8,12 +8,12 @@
 </left>
 <right>
 *Avec compresseur*
-* Un *compresseur dynamique* amplifie les signaux silencieux par rapport aux forts
+* Un *compresseur dynamique* amplifie les signaux silencieux par rapport aux signaux forts
 * Le signal est compressé en ce qui concerne ses variations d’amplitude
-* Améliore l’intelligibilité au récepteur
+* Améliore l’intelligibilité à la réception
 </right>
 <note>
-* De nombreux émetteurs-récepteurs intègrent aujourd’hui un compresseur
+* De nombreux appareils radio intègrent aujourd’hui un compresseur
 </note>
 
 ---

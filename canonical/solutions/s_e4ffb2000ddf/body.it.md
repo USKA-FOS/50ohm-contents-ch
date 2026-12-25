@@ -1,6 +1,6 @@
-Innanzitutto consideriamo la resistenza d'ingresso del circuito. Nel radioamatoriale, questa dovrebbe essere esattamente $\qty{50}{\ohm}$. Quindi questa parte del calcolo si potrebbe praticamente saltare. Per completezza, mostriamo comunque che qui si ottiene un totale di $\qty{50}{\ohm}$.
+Innanzitutto consideriamo la resistenza d'ingresso del circuito. Nel settore radioamatoriale, questa dovrebbe essere esattamente $\qty{50}{\ohm}$. Quindi questa parte del calcolo si potrebbe praticamente saltare. Per completezza, mostriamo comunque che qui si ottiene un totale di $\qty{50}{\ohm}$.
 
-Il partitore di tensione composto dai due resistori da $\qty{330}{\ohm}$ ciascuno ha in totale:
+Il partitore di tensione composto dalle due resistenze da $\qty{330}{\ohm}$ ciascuna ha in totale:
 
 $R_\mathrm{T}=\qty{330}{\ohm}+\qty{330}{\ohm}=\qty{660}{\ohm}$
 
@@ -16,7 +16,7 @@ All'uscita si misurano $\qty{14,9}{\volt}$ di tensione continua. A causa della t
 
 $\hat U_\mathrm{D}=\qty{14,9}{\volt}+\qty{0,7}{\volt}=\qty{15,6}{\volt}$
 
-Il diodo si trova al punto centrale del partitore di tensione composto dai due resistori identici da $\qty{330}{\ohm}$. Qui è quindi presente solo metà della tensione d'ingresso RF. Il valore di picco all'ingresso è quindi:
+Il diodo si trova al punto centrale del partitore di tensione composto dalle due resistenze identiche da $\qty{330}{\ohm}$. Qui è quindi presente solo metà della tensione d'ingresso RF. Il valore di picco all'ingresso è quindi:
 
 $\hat U_\mathrm{in}=2\cdot\qty{15,6}{\volt}=\qty{31,2}{\volt}$
 

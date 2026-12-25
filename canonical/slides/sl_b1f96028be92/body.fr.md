@@ -27,7 +27,7 @@ Le nom configuration PI vient de la structure des résistances en forme de &Pi;
 <right>
 * L'atténuation est indiquée en $\unit{\dB}$
 * Par ex. $\qty{20}{\dB}$ = facteur $\num{100}$
-* $\qty{100}{\watt}$ puissance d'entrée $\rightarrow\qty{1}{\watt}$ puissance de sortie
+* $\qty{100}{\watt}$ de puissance d'entrée $\rightarrow\qty{1}{\watt}$ de puissance de sortie
 </right>
 <note>
 Le nom configuration T vient de la structure des résistances en forme de T

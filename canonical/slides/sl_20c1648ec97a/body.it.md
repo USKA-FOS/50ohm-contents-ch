@@ -1,6 +1,6 @@
 ### Definizione
 
-* Rapporto tra la potenza RF in uscita e la potenza in corrente continua fornita
+* Rapporto tra la potenza HF in uscita e la potenza in corrente continua fornita
 * Massimo $1$ o $\qty{100}{\percent}$
 
 ---

@@ -18,9 +18,9 @@ Inoltre, la tensione ad alta frequenza è potenzialmente pericolosa perché
 
 * può causare ustioni cutanee,
 * la corrente attraverso il corpo genera un forte riscaldamento locale,
-* la percezione di una classica scossa elettrica spesso manca,
+* spesso non si percepisce una classica scossa elettrica,
 * possono verificarsi scariche RF indesiderate.
 
 Esempio: su un'antenna mal adattata con onde stazionarie, con solo 5-10 watt di potenza di trasmissione possono già verificarsi tensioni RF nell'ordine di diverse centinaia di volt.
 
-Pertanto, anche con piccole potenze di trasmissione, esiste un rischio rilevante dovuto a tensioni ad alta frequenza su antenne e linee di alimentazione.
+Pertanto, anche con piccole potenze di trasmissione, sussiste un pericolo rilevante dovuto a tensioni ad alta frequenza su antenne e linee di alimentazione.

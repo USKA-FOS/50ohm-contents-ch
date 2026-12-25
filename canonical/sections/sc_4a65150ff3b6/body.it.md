@@ -12,7 +12,7 @@ Il dipolo ripiegato rappresenta in linea di principio un anello a onda intera sc
 
 [question:EG110]
 
-La domanda seguente può essere facilmente risposta con la raccolta di formule, convertendo la frequenza in lunghezza d’onda e moltiplicando per il fattore $\frac{5}{8}$.
+Alla domanda seguente si può facilmente rispondere con la raccolta di formule, convertendo la frequenza in lunghezza d’onda e moltiplicando per il fattore $\frac{5}{8}$.
 
 [question:EG109]
 

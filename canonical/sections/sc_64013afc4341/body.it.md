@@ -4,7 +4,7 @@ La modulazione di fase può essere immaginata visivamente come lo spostamento de
 
 La modulazione di fase e la modulazione di frequenza appartengono entrambe al gruppo delle tecniche di modulazione angolare, poiché entrambe influenzano l'angolo dell'onda portante. La differenza sta nel fatto che nella modulazione di frequenza viene influenzata direttamente la frequenza, mentre nella modulazione di fase viene influenzata direttamente la fase.
 
-Ciò è particolarmente evidente con un segnale rettangolare come segnale utile: nella modulazione di fase, ogni flanco del rettangolo provoca un salto di fase immediato del segnale portante, mentre nella modulazione di frequenza il flanco del segnale innesca solo un cambio di frequenza – la conseguente variazione di fase si genera indirettamente, accumulandosi in modo continuo nel tempo.
+Ciò è particolarmente evidente con un segnale rettangolare come segnale utile: nella modulazione di fase, ogni fronte del rettangolo provoca un salto di fase immediato del segnale portante, mentre nella modulazione di frequenza il fronte del segnale innesca solo un cambio di frequenza – la conseguente variazione di fase si genera indirettamente, accumulandosi in modo continuo nel tempo.
 
 <margin>
 [picture:907:a_phasenmodulation:Modulazione di fase con inversione della fase]

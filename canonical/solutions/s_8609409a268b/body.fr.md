@@ -1,6 +1,6 @@
 Parcourons de gauche à droite ce que le circuit fait avec la puissance introduite.
 
-On voit d'abord un montage en parallèle de résistances de $\qty{110}{\ohm}$, $\qty{110}{\ohm}$ et deux de $\qty{330}{\ohm}$. Nous savons que dans un système à $\qty{50}{\ohm}$, l'impédance d'entrée doit également être de $\qty{50}{\ohm}$. Si on le souhaite, on peut le vérifier à nouveau et calculer le réseau de résistances.
+On voit d'abord un montage en parallèle de résistances de $\qty{110}{\ohm}$, $\qty{110}{\ohm}$ et deux de $\qty{330}{\ohm}$. Nous savons que dans un système à $\qty{50}{\ohm}$, la résistance d'entrée doit également être de $\qty{50}{\ohm}$. Si on le souhaite, on peut le vérifier à nouveau et calculer le réseau de résistances.
 
 Selon le recueil de formules :
 

@@ -1,4 +1,4 @@
-Un *anello ad aggancio di fase* (PLL) può, ad esempio, sincronizzare un VCO variabile e potenzialmente instabile con un oscillatore di riferimento stabile (G). A tal fine, confronta le fasi dei due segnali e regola il VCO in modo da ottenere una frequenza di uscita stabile. Nella radioamatoriale, i PLL sono utilizzati principalmente per la generazione stabile e precisa della frequenza nei trasmettitori e nei ricevitori, ad esempio per la selezione del canale, la generazione di frequenze di miscelazione e la sincronizzazione degli oscillatori.
+Un anello ad aggancio di fase (PLL) può, ad esempio, sincronizzare un VCO variabile e potenzialmente instabile con un oscillatore di riferimento stabile (G). A tal fine, confronta le fasi dei due segnali e regola il VCO in modo da ottenere una frequenza di uscita stabile. Nella radioamatorialità, i PLL sono utilizzati principalmente per la generazione stabile e precisa della frequenza nei trasmettitori e nei ricevitori, ad esempio per la selezione del canale, la generazione di frequenze di miscelazione e la sincronizzazione degli oscillatori.
 
 Un PLL è costituito essenzialmente dai seguenti componenti:
 
@@ -16,7 +16,7 @@ Facoltativamente, il PLL può essere integrato con un *divisore di frequenza* pe
 
 ---
 
-Il comparatore di fase misura la differenza di fase tra i segnali del VCO ($f_\mathrm{out}$) e dell'oscillatore di riferimento ($f_\mathrm{ref}$). In caso di deviazione di fase, emette impulsi corrispondenti all'errore. Questi impulsi vengono livellati dal filtro passa-basso e convertiti in una tensione continua proporzionale. La tensione continua generata funge da segnale di comando per il VCO, che regola di conseguenza la sua frequenza, riducendo gradualmente la differenza di fase a zero. Quando si raggiunge questo stato, si dice che il PLL è «agganciato» (locked), cioè in uno *stato stabile*. Nello stato stabile, la frequenza e la fase dei due segnali al comparatore di fase sono identiche. Vale la relazione:
+Il comparatore di fase misura la differenza di fase tra i segnali del VCO ($f_\mathrm{out}$) e dell'oscillatore di riferimento ($f_\mathrm{ref}$). In caso di deviazione di fase, emette impulsi corrispondenti all'errore. Questi impulsi vengono filtrati dal filtro passa-basso e convertiti in una tensione continua proporzionale. La tensione continua generata funge da segnale di comando per il VCO, che regola di conseguenza la sua frequenza, riducendo gradualmente la differenza di fase a zero. Quando si raggiunge questo stato, si dice che il PLL è «agganciato» (locked), cioè in uno *stato stabile*. Nello stato stabile, la frequenza e la fase dei due segnali al comparatore di fase sono identiche. Vale la relazione:
 
 $f_\mathrm{ref}=\frac{f_\mathrm{out}}{n}$
 
@@ -42,6 +42,6 @@ Un PLL può essere sintonizzato su diverse frequenze tramite il divisore di freq
 
 [question:AD703]
 
-Per raggiungere una determinata frequenza di uscita con una data frequenza di riferimento, il rapporto di divisione $n$ viene scelto in modo che ai ingressi del comparatore di fase sia presente la stessa frequenza. Ciò permette di calcolare il rapporto di divisione necessario per la frequenza di uscita desiderata.
+Per raggiungere una determinata frequenza di uscita con una data frequenza di riferimento, il rapporto di divisione $n$ viene scelto in modo che agli ingressi del comparatore di fase sia presente la stessa frequenza. Ciò permette di calcolare il rapporto di divisione necessario per la frequenza di uscita desiderata.
 
 [question:AD704]

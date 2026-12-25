@@ -7,6 +7,6 @@ La larghezza di banda del filtro deve sempre adattarsi al tipo di modulazione da
 [question:AF206]
 [question:AF207]
 
-Filtri di diversa larghezza di banda e pendenza del fronte possono essere realizzati con diverse tipologie costruttive. I filtri più stretti e con le pendenze più ripide sono i filtri a quarzo, seguiti dai filtri ceramici. I filtri LC hanno larghezze di banda maggiori e pendenze meno ripide. I filtri RC normalmente non vengono utilizzati nella sezione RF dei ricevitori.
+Filtri di diversa larghezza di banda e pendenza del fronte possono essere realizzati con diverse tipologie costruttive. I filtri più stretti e con le pendenze più ripide sono i filtri a quarzo, seguiti dai filtri ceramici. I filtri LC hanno larghezze di banda maggiori e pendenze meno ripide. I filtri RC normalmente non vengono utilizzati nella sezione HF dei ricevitori.
 
 [question:AF208]

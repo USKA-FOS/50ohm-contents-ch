@@ -1,6 +1,6 @@
 ## Formule necessarie
 
-Formula da utilizzare dalla raccolta di formule dell'UFCOM per il calcolo dell'intensità di campo nella zona lontana:
+Formula da utilizzare dalla raccolta di formule dell'UFCOM per il calcolo dell'intensità di campo nel campo lontano:
 
 $E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}$ 
 

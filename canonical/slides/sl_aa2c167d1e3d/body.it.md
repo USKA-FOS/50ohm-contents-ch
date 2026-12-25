@@ -6,7 +6,7 @@
 <right>
 * Le stazioni radio utilizzano nominativi per identificarsi
 * Sequenza di lettere e cifre
-* Ogni aereo e nave dotato di radio ha un nominativo
+* Ogni aereo e ogni nave dotati di radio hanno un nominativo
 </right>
 <note>
 Mostrare il nominativo HB-PBW nell'immagine
@@ -22,7 +22,7 @@ Mostrare il nominativo HB-PBW nell'immagine
 * Ripetere ogni 10 minuti
 
 <note>
-VVNF Art. 2, cpv. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
+OUUS Art. 2, cpv. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
 </note>
 
 ---

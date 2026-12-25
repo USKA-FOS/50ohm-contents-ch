@@ -1,11 +1,11 @@
 <left>
- [picture:732:n_ionosphaere:Brechung an der Ionosphäre]
+ [picture:732:n_ionosphaere:Réfraction dans l’ionosphère]
 </left>
 <right>
 * Dans la partie supérieure de l’atmosphère terrestre
 * A une grande influence dans le domaine des ondes courtes
 * Le rayonnement solaire produit des particules électriquement chargées
-* Les ondes radio y sont réfractées (réfractées) $\rightarrow$ onde spatiale
+* Les ondes radio y sont déviées (réfractées) $\rightarrow$ onde spatiale
 * Des liaisons radio mondiales sont possibles
 </right>
 
@@ -18,7 +18,7 @@
 ## Cycle solaire
 
 <left>
-[picture:729:n_ionosphaere_sonnenflecken:Die Anzahl der Sonnenflecken, die über den elfjährigen Sonnenzyklus schwankt]
+[picture:729:n_ionosphaere_sonnenflecken:Le nombre de taches solaires, qui fluctue au cours du cycle solaire de onze ans]
 </left>
 <right>
 * Les conditions de propagation changent quotidiennement et selon la saison
@@ -34,7 +34,7 @@
 ## Zone morte
 
 <left>
-[picture:741:n_ionosphaere_tote_zone:Die Tote Zone, die für die Bodenwelle zu weit weg und für die Raumwelle zu nah ist.]
+[picture:741:n_ionosphaere_tote_zone:La zone morte, trop éloignée pour l’onde de sol et trop proche pour l’onde spatiale.]
 </left>
 <right>
 * Sur les ondes courtes, une *zone morte* peut se produire

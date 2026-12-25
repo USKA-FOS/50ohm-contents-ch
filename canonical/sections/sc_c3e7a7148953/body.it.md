@@ -1,10 +1,10 @@
-Invece di un raddrizzatore a ponte, si può ottenere una raddrizzatura a doppia semionda anche con due diodi e un trasformatore con presa centrale.
+Invece di un raddrizzatore a ponte, si può ottenere un raddrizzamento a doppia semionda anche con due diodi e un trasformatore con presa centrale.
 
 <latexonly>
 La figura [ref:a_vollweggleichrichter] mostra un tale cosiddetto raddrizzatore a doppia semionda.
 
 <margin>
-[picture:946:a_vollweggleichrichter:Raddrizzatura a doppia semionda con due diodi]
+[picture:946:a_vollweggleichrichter:Raddrizzamento a doppia semionda con due diodi]
 </margin>
 </latexonly>
 

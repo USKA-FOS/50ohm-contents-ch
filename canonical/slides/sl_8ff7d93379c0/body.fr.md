@@ -15,7 +15,7 @@ Si l’on ferme la vanne, le cycle de l’eau est interrompu et la roue à aubes
 ---
 
 <left>
-* Composé d’une source de tension et d’un consommateur
+* Composé d’une source de tension et d’un récepteur
 * La tension fait circuler le courant
 * Comme la pompe, qui au lieu d’une pression génère une tension
 </left>
@@ -69,7 +69,7 @@ Si l’on ferme la vanne, le cycle de l’eau est interrompu et la roue à aubes
 De la borne positive à la borne négative : *sens conventionnel du courant*
 
 <note>
-Dans la direction de la flèche
+Dans le sens de la flèche
 </note>
 
 ---

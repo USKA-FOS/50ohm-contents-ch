@@ -7,8 +7,8 @@ Ici, $L_{\mathrm{ges}}$ est l’inductance totale, et $L_1, L_2, L_3, \dots$ son
 On peut l’illustrer en imaginant simplement plusieurs bobines identiques placées les unes après les autres. Les spires des bobines s’additionnent alors. Électriquement, la combinaison de deux bobines identiques se comporte comme une bobine correspondant à une longueur supérieure.
 
 <indepth>
-[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises dans un dispositif d’adaptation d’antenne autoconstruit]
-Les sections entre les prises peuvent être considérées comme des bobines individuelles, dont l’inductance peut être augmentée par étapes en commutant les prises. Le montage en série de toutes les sections donne alors l’inductance de la bobine totale.
+[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises intermédiaires dans un coupleur d’antenne autoconstruit]
+Les sections entre les prises intermédiaires peuvent être considérées comme des bobines individuelles, dont l’inductance peut être augmentée par étapes en commutant les prises intermédiaires. Le montage en série de toutes les sections donne alors l’inductance de la bobine totale.
 </indepth>
 
 Attention, pour la question suivante, à convertir toutes les valeurs du calcul dans la même unité !

@@ -1,7 +1,7 @@
 ## Indicatif d’appel
 
 <left>
-[photo:1006:rufzeichen_flugzeug:Flugzeug mit dem Rufzeichen HB-PBW]
+[photo:1006:rufzeichen_flugzeug:Avion portant l’indicatif d’appel HB-PBW]
 </left>
 <right>
 * Les stations radio utilisent des indicatifs d’appel pour s’identifier
@@ -22,7 +22,7 @@ Montrer l’indicatif d’appel HB-PBW sur l’image
 * Répéter ensuite toutes les 10 minutes
 
 <note>
-OVF art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.
+OOUS art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.
 </note>
 
 ---

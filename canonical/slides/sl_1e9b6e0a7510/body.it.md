@@ -17,7 +17,7 @@
 
 * Cattiva stabilizzazione della tensione $\rightarrow$ Salti di frequenza impulsivi
 * In particolare durante la manipolazione di un trasmettitore
-* Nei segnali CW, questo suona come un rumore cinguettante all'inizio dei caratteri $\rightarrow$ *Chirp*
+* Nei segnali CW, questo si percepisce come un rumore simile a un cinguettio all'inizio dei caratteri $\rightarrow$ *Chirp*
 
 ---
 [question:AD609]

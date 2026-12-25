@@ -45,7 +45,7 @@ $ \begin{cases}f_\text{OSZ}\,+\,f_\text{FI} = f_\text{E}\,+\,2 \cdot f_\text{FI}
 <right>
 * Sans suppression, la fréquence image peut entraîner des perturbations de réception
 * Éviter : La fréquence souhaitée est sélectionnée par un filtre passe-bande
-* La fréquence image est supprimée autant que possible au maximum
+* La fréquence image est supprimée autant que possible
 </right>
 ---
 Mesure pour une suppression aussi élevée que possible :

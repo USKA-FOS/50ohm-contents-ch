@@ -1,5 +1,5 @@
 <left>
-[photo:82:n_Dachstaender:Dachständer con linea aerea]
+[photo:82:n_Dachstaender:Supporto da tetto con linea aerea]
 </left>
 <right>
 * Mantenere l'antenna libera dalle linee elettriche
@@ -14,7 +14,7 @@
 ## Attenzione
 #### L'antenna tocca una linea di alimentazione
 
-* Pericolo acuto di scosse elettriche mortali!
+* Pericolo imminente di scosse elettriche mortali!
 * Tensioni pericolosamente elevate possono entrare nell'impianto radio.
 
 ---

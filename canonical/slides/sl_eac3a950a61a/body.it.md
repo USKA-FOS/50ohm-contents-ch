@@ -4,7 +4,7 @@
 
 <left>
 [picture:264:a_strahlungscharakteristik_dipol_richt:Caratteristica di radiazione di un'antenna direzionale rispetto a un dipolo]
-* Il *rapporto anteriore/posteriore* descrive quanto meglio si trasmette e si riceve nella direzione del lobo principale rispetto alla direzione posteriore.
+* Il *rapporto avanti-indietro* descrive quanto meglio si trasmette e si riceve nella direzione del lobo principale rispetto alla direzione posteriore.
 </left>
 <right>
 * Le antenne direzionali trasmettono e ricevono anche nella direzione posteriore – un effetto indesiderato.  
@@ -21,13 +21,13 @@
 
 --- style="font-size: 0.8em;"
 
-## Rapporto anteriore/posteriore in decibel
+## Rapporto avanti-indietro in decibel
 
 <left>
 [picture:263:a_strahlungscharakteristik_richt:Caratteristica di radiazione di un'antenna direzionale]
 </left>
 <right>
-* Il rapporto anteriore/posteriore è spesso indicato in decibel.
+* Il rapporto avanti-indietro è spesso indicato in decibel.
 * Potenze: $10 \log_{10}(P_V/P_R) \unit{\dB}$
 * Intensità di campo: $20 \log_{10}(U_V/U_R) \unit{\dB}$
 </right>

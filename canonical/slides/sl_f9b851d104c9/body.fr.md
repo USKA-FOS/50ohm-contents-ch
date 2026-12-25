@@ -10,7 +10,7 @@
 ---
 [question:EG223]
 ---
-## Installation d'une antenne ondes courtes
+## Installation d'une antenne à ondes courtes
 
 * Mieux vaut la diriger perpendiculairement à la maison
 * La direction du lobe principal ne doit pas viser son propre bâtiment ni celui des voisins

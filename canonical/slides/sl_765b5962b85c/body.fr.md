@@ -12,7 +12,7 @@ Bref rappel :
 ## Relation
 
 <left>
-[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Stromkreis mit Batterie]
+[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Circuit électrique avec batterie]
 </left>
 <right>
 * Tension $\qty{10}{\volt}$

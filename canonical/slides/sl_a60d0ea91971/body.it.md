@@ -57,23 +57,23 @@ Tra le spire e tra gli avvolgimenti si formano capacità che non permettono di s
 * Antenne groundplane mal messe a terra possono essere suscettibili alle correnti sulla calza
 
 ---
-## Accoppiamento induttivo nello schermo coassiale
+## Accoppiamento senza contatto nello schermo coassiale
 
-* Le correnti sulla calza possono formarsi per accoppiamento induttivo
+* Le correnti sulla calza possono formarsi per accoppiamento senza contatto
 * Se un cavo di alimentazione viene fatto passare parallelamente a un braccio del dipolo, il campo vicino dell'antenna si accoppia nello schermo coassiale
 
 ---
 [question:AG427]
 
 --- style="font-size: 0.7em;"
-## Balun di tensione / trasformatore autofilo
+## Balun di tensione / autotrasformatore
 
 <left>
 [picture:447:a_mantelwellen_spannungsbalun:Struttura di un balun di tensione]
 </left>
 <right>
 * Con antenne completamente simmetriche, un balun di tensione può simmetrizzare le correnti nel cavo coassiale
-* Trasformatore autofilo tipico: cavo coassiale collegato al centro e a un'estremità di una bobina, antenna collegata a entrambe le estremità della bobina
+* Autotrasformatore tipico: cavo coassiale collegato al centro e a un'estremità di una bobina, antenna collegata a entrambe le estremità della bobina
 </right>
 
 ---
@@ -99,7 +99,7 @@ Tra le spire e tra gli avvolgimenti si formano capacità che non permettono di s
 
 * Il balun di tensione funziona solo se l'antenna collegata è effettivamente simmetrica
 * Un carico asimmetrico può favorire le correnti sulla calza
-* L'accoppiamento induttivo attraverso i campi elettromagnetici vicini rimane possibile
+* L'accoppiamento senza contatto attraverso i campi elettromagnetici vicini rimane possibile
 * Un'ulteriore induttanza di modo comune con distanza spaziale può essere d'aiuto
 
 ---

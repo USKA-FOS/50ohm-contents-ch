@@ -13,7 +13,7 @@
 * A temperatura più alta ci sono più elettroni liberi
 * La corrente di saturazione aumenta con l'aumentare della temperatura
 * Ma la mobilità cambia
-* Per questo la tensione diretta diminuisce (con circa $\qty{-2}{\milli\volt\per\kelvin}$)
+* Per questo la tensione diretta diminuisce (di circa $\qty{-2}{\milli\volt\per\kelvin}$)
 
 ---
 [question:AC403]
@@ -38,8 +38,8 @@ Più negativa è la tensione del diodo, più si espande la zona di carica spazia
 
 * Diodi antiparalleli
 * Limitazione dell'ampiezza di una tensione alternata
-* Silicio: circa $\qty{0,6}{\volt}$ tensione di soglia
-* Germanio: circa $\qty{0,3}{\volt}$ tensione di soglia
+* Silicio: tensione di soglia di circa $\qty{0,6}{\volt}$
+* Germanio: tensione di soglia di circa $\qty{0,3}{\volt}$
 * $\rightarrow$ *Clipping*
 
 <note>

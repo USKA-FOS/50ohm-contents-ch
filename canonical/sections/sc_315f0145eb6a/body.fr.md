@@ -42,7 +42,7 @@ Dans la question suivante, le cas particulier ne s’applique pas, car les rappo
 [question:AD113]
 
 Du côté gauche, on trouve le rapport $\qty{1}{\kilo\ohm}$ sur $\qty{10}{\kilo\ohm} = 1/10$.
-En supposant que l’instrument de mesure est très haute impédance ou déconnecté, on mesure avec une tension de service de $\qty{11}{\volt}$ du côté gauche sur la résistance supérieure ($R_1$) exactement $\qty{1}{\volt}$ et sur la résistance inférieure ($R_2$) $\qty{10}{\volt}$. Le potentiel au point de mesure A est donc de $\qty{10}{\volt}$ mesuré par rapport à la masse.
+En supposant que l’instrument de mesure est à très haute impédance ou déconnecté, on mesure avec une tension de service de $\qty{11}{\volt}$ du côté gauche sur la résistance supérieure ($R_1$) exactement $\qty{1}{\volt}$ et sur la résistance inférieure ($R_2$) $\qty{10}{\volt}$. Le potentiel au point de mesure A est donc de $\qty{10}{\volt}$ mesuré par rapport à la masse.
 
 Du côté droit, on trouve le rapport $\qty{10}{\kilo\ohm}$ sur $\qty{1}{\kilo\ohm} = 10/1$ et on mesure donc $\qty{10}{\volt}$ sur la résistance supérieure ($R_3$) et $\qty{1}{\volt}$ sur la résistance inférieure ($R_4$). Le potentiel au point de mesure B est donc de $\qty{1}{\volt}$ mesuré par rapport à la masse.
 

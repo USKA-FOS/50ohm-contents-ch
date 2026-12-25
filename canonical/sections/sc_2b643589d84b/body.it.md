@@ -1,8 +1,8 @@
-Anche senza fulmini e tuoni, sulle antenne possono verificarsi tensioni indesiderate. La causa sono spesso cariche statiche, che possono essere causate ad esempio da pioggia o grandine. Ciò può rappresentare un pericolo per dispositivi e persone. Nel caso meno grave porta solo a disturbi di crepitio in ricezione.
+Anche senza fulmini e tuoni, sulle antenne possono verificarsi tensioni indesiderate. La causa è spesso costituita da cariche statiche, che possono essere causate ad esempio da pioggia o grandine. Ciò può rappresentare un pericolo per apparecchi e persone. Nel caso meno grave porta solo a disturbi di crepitio in ricezione.
 
 [question:EK206]
 
-Le cariche statiche possono essere efficacemente prevenute mediante resistenze di scarico tra i conduttori del cavo d'antenna e la messa a terra della stazione radioamatoriale. Le resistenze devono essere di alto valore (ad esempio $\qty{100}{\kilo\ohm}$), per non compromettere la funzione dell'antenna.
+Le cariche statiche possono essere efficacemente prevenute mediante resistenze di scarico tra i conduttori della linea di alimentazione dell'antenna e la messa a terra della stazione radioamatoriale. Le resistenze devono avere un elevato valore ohmico (ad esempio $\qty{100}{\kilo\ohm}$), per non compromettere la funzione dell'antenna.
 
 % *** Nota: 100 kΩ secondo Rothammel, 1984, pagina 318 ***
 

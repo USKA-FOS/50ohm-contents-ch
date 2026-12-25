@@ -1,4 +1,4 @@
-Più forte è modulata una portante AM, più forte cambia la sua ampiezza nel tempo. Senza modulazione viene trasmessa solo la portante RF con ampiezza costante (cfr. figura [ref:modulationsgrad_0]). Con l'aumentare della modulazione, l'ampiezza della portante RF segue sempre più il segnale BF modulante, dando luogo alla tipica inviluppo (cfr. figura [ref:modulationsgrad_10]).
+Più forte è modulata una portante AM, più forte cambia la sua ampiezza nel tempo. Senza modulazione viene trasmessa solo la portante RF con ampiezza costante (cfr. figura [ref:modulationsgrad_0]). Con l'aumentare della modulazione, l'ampiezza della portante RF segue sempre più il segnale BF modulante, dando luogo al tipico inviluppo (cfr. figura [ref:modulationsgrad_10]).
 
 Il rapporto tra l'ampiezza del segnale BF modulante e l'ampiezza della portante non modulata determina il *grado di modulazione* $m$. Con un grado di modulazione di $m=1$ ovvero $\qty{100}{\percent}$, la portante è completamente modulata. L'inviluppo oscilla allora tra zero e il doppio del valore dell'ampiezza della portante non modulata (cfr. figura [ref:modulationsgrad_100]).
 

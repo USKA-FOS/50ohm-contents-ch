@@ -13,7 +13,7 @@ Il coordinamento mondiale delle frequenze radio da parte dell'ITU avviene separa
 </margin>
 
 <indepth>
-L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, ITU) è stata fondata nel 1865 ed è oggi un'agenzia specializzata delle Nazioni Unite con sede a Ginevra. Coordina l'uso mondiale delle frequenze radio e delle posizioni orbitali dei satelliti e sviluppa standard internazionali per le telecomunicazioni. Con il regolamento delle radiocomunicazioni (Radio Regulations) crea le basi per una convivenza il più possibile priva di interferenze tra i vari servizi di radiocomunicazione.
+L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, ITU) è stata fondata nel 1865 ed è oggi un'agenzia specializzata delle Nazioni Unite con sede a Ginevra. Coordina l'uso mondiale delle frequenze radio e delle posizioni orbitali dei satelliti e sviluppa standard internazionali per le telecomunicazioni. Con il regolamento delle radiocomunicazioni (Radio Regulations) crea le basi per una convivenza il più possibile priva di disturbi tra i vari servizi di radiocomunicazione.
 
 [Link diretto all'ITU](https://www.itu.int/en/about/Pages/default.aspx)
 </indepth>

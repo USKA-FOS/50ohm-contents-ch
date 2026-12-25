@@ -3,7 +3,7 @@ In questa domanda, la vera sfida risiede meno nel calcolo e più nel comprendere
 Le informazioni rilevanti alla fine sono semplicemente:
 * Resistenza interna: $R = \qty{10}{\mega\ohm}$
 * Tensione: $U = \qty{0,5}{\volt}$
-* richiesto: corrente $I$
+* corrente richiesta: $I$
 
 Secondo la raccolta di formule:
 

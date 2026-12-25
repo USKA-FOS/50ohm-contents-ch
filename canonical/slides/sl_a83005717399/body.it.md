@@ -21,7 +21,7 @@ $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per
 
 ## Stimare invece di calcolare
 
-* Rapporti segnale / rumore peggiori consentono velocità di trasmissione dati corrispondentemente inferiori, rapporti segnale / rumore migliori velocità di trasmissione dati maggiori.
+* Rapporti segnale / rumore peggiori consentono velocità di trasmissione dati corrispondentemente inferiori, rapporti segnale / rumore migliori consentono velocità di trasmissione dati maggiori.
 * Poiché i calcoli per questo sono piuttosto complessi, le domande d'esame sono state formulate in modo che il risultato possa essere facilmente stimato.
 
 ---

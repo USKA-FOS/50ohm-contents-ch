@@ -109,7 +109,7 @@
 
 * Adatta le impedenze di ingresso e uscita mediante il rapporto delle capacità
 * La bobina definisce, insieme alle capacità, la frequenza di progetto
-* Carattere di filtro passa-basso sopprime le armoniche
+* Il carattere di filtro passa-basso sopprime le armoniche
 
 ---
 [question:AF405]
@@ -161,8 +161,7 @@
 ---
 [question:AF421]
 
----
- style=font-size: smaller;
+--- style="font-size: smaller;"
 #### Procedimento di soluzione
 <left>
 * dato: $U_Z = \qty{6,2}{\volt}$

@@ -15,7 +15,7 @@
 * Mode numérique QRP, développé uniquement pour tester ses propres conditions de propagation
 * Un QSO bidirectionnel n'est pas possible
 * Transmission très lente avec une correction d'erreurs élevée
-* Émission d'environ 2 minutes, réception de plusieurs minutes
+* Émission pendant un peu moins de 2 minutes, réception pendant plusieurs minutes
 * Les résultats sont envoyés à un serveur et peuvent être affichés sur [WSPRnet](https://www.wsprnet.org/drupal/wsprnet/map)
 
 ---

@@ -2,7 +2,7 @@
 Livello d’uscita: $p_\text{Ausgang} = \qty{20}{\dBW}$  
 
 # Procedimento di soluzione
-Utilizziamo la formula dei $\unit{\dBW}$ dalla raccolta di formule (livello, livello di potenza e livello di tensione):  
+Utilizziamo la formula in $\unit{\dBW}$ dalla raccolta di formule (livello, livello di potenza e livello di tensione):  
 $ p = 10 \cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}$ 
 e risolviamo per $P$:
 $P = \qty{1}{\watt}\cdot 10^{\frac{p}{\qty{10}{\dBW}}}$

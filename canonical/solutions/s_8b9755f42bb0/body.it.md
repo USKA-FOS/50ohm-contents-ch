@@ -2,7 +2,7 @@
 
 Un dipolo a semionda per questa frequenza avrebbe una lunghezza di circa $\qty{315}{\meter}$ e quindi per la maggior parte dei radioamatori è difficilmente realizzabile. Nella pratica si utilizzano quindi solitamente antenne fortemente accorciate, il cui rendimento è significativamente inferiore a quello di un dipolo a semionda non accorciato. Un guadagno d'antenna di $\qty{-20}{\dBd}$ è quindi del tutto plausibile. Poiché il cavo coassiale utilizzato ha solo una lunghezza ridotta, la sua attenuazione in questa banda di frequenza può essere trascurata.
 
-Un suggerimento per questa domanda è fornito dalla [tabella ausiliaria UFCOM delle bande di frequenza](https://www.bakom.admin.ch/dam/de/sd-web/NMOiPhk4y4w5/hilfstabellen_frequenzbaender.pdf). Lì è indicata come potenza massima per la banda dei $\qty{630}{\meter}$ un valore di $\qty{5}{\watt}$ EIRP. Pertanto, $\qty{5}{\watt}$ e $\qty{50}{\watt}$ ERP sono escluse ($\qty{5}{\watt}$ ERP corrispondono a circa $\qty{8,2}{\watt}$ EIRP). Quale delle due risposte rimanenti sia corretta, lo mostra solo il calcolo nella Soluzione 2. 
+Un suggerimento per questa domanda è fornito dalla [tabella ausiliaria UFCOM delle bande di frequenza](https://www.bakom.admin.ch/dam/de/sd-web/NMOiPhk4y4w5/hilfstabellen_frequenzbaender.pdf). Lì è indicata una potenza massima di $\qty{5}{\watt}$ per la banda dei $\qty{630}{\meter}$. Pertanto, $\qty{5}{\watt}$ e $\qty{50}{\watt}$ ERP sono escluse ($\qty{5}{\watt}$ ERP corrispondono a circa $\qty{8,2}{\watt}$ EIRP). Quale delle due risposte rimanenti sia corretta, lo mostra solo il calcolo nella Soluzione 2. 
 
 # Soluzione 2:
 

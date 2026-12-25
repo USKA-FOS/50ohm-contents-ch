@@ -42,7 +42,7 @@ Langage courant : « câble coaxial »
 </left>
 <right>
 <fragment>
-* Connexion d’antenne des équipements radioamateurs : $\qty{50}{\ohm}$
+* Connexion d’antenne des appareils radioamateurs : $\qty{50}{\ohm}$
 * Câble coaxial en radioamateurisme : $\qty{50}{\ohm}$
 * Technique de télévision : $\qty{75}{\ohm}$
 * Rare : $\qty{60}{\ohm}$

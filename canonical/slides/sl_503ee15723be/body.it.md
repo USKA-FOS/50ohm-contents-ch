@@ -1,7 +1,7 @@
 --- style="font-size: 0.8em;"
 ## Linea bifilare
 
-* L'impedenza caratteristica $Z_0$ dipende dal rapporto tra il doppio della distanza centrale dei conduttori ($a$) e il diametro del conduttore ($d$) nonché dal materiale dielettrico/isolante
+* L'impedenza caratteristica $Z_0$ dipende dal rapporto tra il doppio della distanza tra i centri dei conduttori ($a$) e il diametro del conduttore ($d$) nonché dal materiale dielettrico/isolante
 * Formula dalla raccolta di formule con $\epsilon_\mathrm{r}$ come costante dielettrica relativa:
 
 <fragment>
@@ -52,7 +52,7 @@ $\begin{split}Z_0 &= \dfrac{\qty{60}{\ohm}}{\sqrt{\epsilon_\mathrm{r}}} \cdot \l
 ## Adattamento
 
 * Quando si collega un componente o un'antenna che presenta esattamente l'impedenza caratteristica della linea, si parla di adattamento
-* In caso di adattamento, le onde non vengono riflesse al termine
+* In caso di adattamento, le onde non vengono riflesse alla terminazione
 
 ---
 [question:AG304]

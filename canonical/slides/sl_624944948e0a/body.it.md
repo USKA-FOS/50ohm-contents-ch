@@ -1,13 +1,13 @@
 ## Equipotenzializzazione e messa a terra
 
-* Tramite l'*equipotenzializzazione* si evita una tensione di contatto pericolosa tra i dispositivi
+* Tramite l'*equipotenzializzazione* si evita una tensione di contatto pericolosa tra gli apparecchi
 * Mediante la *messa a terra* le correnti elettriche indesiderate (ad es. in caso di guasto) vengono deviate dal telaio verso terra
 
 ---
-## Collegamento dei dispositivi
+## Collegamento degli apparecchi
 
 <left>
-* Collegare i telai metallici dei dispositivi tramite conduttori corti
+* Collegare i telai metallici degli apparecchi tramite conduttori corti
 * Collegarli alla barra principale di terra dell'edificio
 * Esecuzione secondo le regole tecniche riconosciute
 </left>

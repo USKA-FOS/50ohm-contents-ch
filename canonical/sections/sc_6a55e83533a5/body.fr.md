@@ -17,6 +17,6 @@ Voir dans la figure [ref:a_phasenwinkel_zeit] les deuxième et troisième axes h
 
 [question:AB302]
 
-Deux signaux différents peuvent présenter un déphasage l’un par rapport à l’autre. Celui-ci apparaît par exemple dans des circuits avec des condensateurs, des bobines et des résistances et sera traité plus en détail dans la section suivante. Dans la question suivante, il faut déterminer l’amplitude de ce déphasage entre deux signaux – c’est-à-dire quel angle de phase se trouve entre les graduations de l’axe temporel horizontal.
+Deux signaux différents peuvent présenter un déphasage l’un par rapport à l’autre. Celui-ci apparaît par exemple dans des circuits avec des condensateurs, des bobines et des résistances et sera traité plus en détail dans la section suivante. Dans la question suivante, il faut déterminer la valeur de ce déphasage entre deux signaux – c’est-à-dire quel angle de phase se trouve entre les graduations de l’axe temporel horizontal.
 
 [question:AB303]

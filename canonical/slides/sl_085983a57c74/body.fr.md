@@ -10,9 +10,9 @@
 ## Types de construction de filtres
 
 * La bande passante et la pente du front dépendent du type de construction du filtre
-* Filtre à quartz $\rightarrow$ à front très raide et très étroite bande
-* Filtre céramique $\rightarrow$ à front raide et étroite bande
-* Filtre LC $\rightarrow$ pas aussi raide en front et bande passante plus grande
+* Filtre à quartz $\rightarrow$ à pente du front très raide et à bande très étroite
+* Filtre céramique $\rightarrow$ à pente du front raide et à bande étroite
+* Filtre LC $\rightarrow$ à pente du front moins raide et à bande passante plus grande
 * Les filtres RC ne sont généralement pas utilisés dans le domaine HF
 
 ---

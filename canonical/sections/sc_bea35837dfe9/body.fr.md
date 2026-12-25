@@ -8,18 +8,18 @@ Le foyer est ensuite recouvert d’une couverture, et la fumée s’accumule en 
 
 ---
 
-En radio, on fait quelque chose de similaire. Au lieu de signaux de fumée, il y a les signaux morse. Dans un *appareil radio*, un *oscillateur* génère une *oscillation* électrique, par exemple à $\qty{144,1}{\mega\hertz}$. Avec une *touche* comme sur la figure [ref:n_cwtast], on peut alors faire en sorte que cette oscillation électrique soit envoyée par intermittence et brièvement à la prise d’*antenne* de l’appareil radio et rayonnée sous forme d’onde radio par l’antenne. On dit alors que l’on *donne* des signaux morse. Au niveau du *récepteur*, cette onde radio est rendue audible : un son retentit dans le rythme où la touche est enfoncée. Cette méthode de transmission est également appelée Continuous Wave (CW).
+En radio, on fait quelque chose de similaire. Au lieu de signaux de fumée, il y a les signaux Morse. Dans un *appareil radio*, un *oscillateur* génère une *oscillation* électrique, par exemple à $\qty{144,1}{\mega\hertz}$. Avec une *touche* comme sur la figure [ref:n_cwtast], on peut alors faire en sorte que cette oscillation électrique soit envoyée par intermittence et brièvement à la prise d’*antenne* de l’appareil radio et rayonnée sous forme d’onde radio par l’antenne. On dit alors que l’on *donne* des signaux Morse. Au niveau du *récepteur*, cette onde radio est rendue audible : un son retentit dans le rythme où la touche est enfoncée. Cette méthode de transmission est également appelée Continuous Wave (CW).
   
 <margin>
-[photo:109:n_cwtast:Touches morse]
+[photo:109:n_cwtast:Touches Morse]
 </margin>
 
-Si l’on s’est préalablement mis d’accord – comme pour les signaux de fumée – sur la signification de certaines séquences d’intervalles de temps différents, alors des messages peuvent être transmis. Au milieu du XIXe siècle, on s’est accordé sur le code morse encore utilisé aujourd’hui.
+Si l’on s’est préalablement mis d’accord – comme pour les signaux de fumée – sur la signification de certaines séquences d’intervalles de temps différents, alors des messages peuvent être transmis. Au milieu du XIXe siècle, on s’est accordé sur le code Morse encore utilisé aujourd’hui.
 
-Par exemple, si l’on donne la séquence *long, court, long, court*, cela représente le « C » et *long, long, court, long* signifie « Q ». La figure [ref:n_cqcq_horiz] montre l’*émission* d’une séquence de caractères « CQ » en télégraphie morse. Nous apprendrons l’intégralité du code morse dans un chapitre ultérieur.
+Par exemple, si l’on donne la séquence *long, court, long, court*, cela représente le « C » et *long, long, court, long* signifie « Q ». La figure [ref:n_cqcq_horiz] montre l’*émission* d’une séquence de caractères « CQ » en télégraphie Morse. Nous apprendrons l’intégralité du code Morse dans un chapitre ultérieur.
 
 <margin>
-[photo:216:n_cqcq_horiz:« CQ CQ » en télégraphie morse]
+[photo:216:n_cqcq_horiz:« CQ CQ » en télégraphie Morse]
 </margin>
 
 ---

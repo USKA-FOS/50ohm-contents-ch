@@ -34,7 +34,7 @@
 ---
 [question:EB102]
 ---
-## Condensateur enroulé
+## Condensateur à enroulement
 
 <left>
 * Deux feuilles métalliques (armatures) avec un isolant comme *diélectrique / matériau isolant* entre elles sont enroulées

@@ -4,7 +4,7 @@
 
 ---
 
-## DX onde corte
+## DX in onde corte
 <left>
 * Contatto con radioamatori da un altro continente
 * I radioamatori dello stesso continente non dovrebbero rispondere
@@ -20,7 +20,7 @@ CQ DX
 ---
 [question:BE114]
 <note>
-HB9AOI è una stazione dalla Svizzera
+HB9AOI è una stazione in Svizzera
 </note>
 
 ---
@@ -32,8 +32,8 @@ La banda degli 80 m è aperta di notte per collegamenti DX (onda spaziale invece
 ---
 
 ## DX su VHF/UHF
-* Raggiungere altri continenti è molto raro
-* Pertanto, contatti radio a distanze riconoscibilmente di alcune centinaia di chilometri
+* Raggiungere altri continenti su queste bande è molto raro
+* Pertanto, i contatti radio avvengono a distanze chiaramente pari ad alcune centinaia di chilometri
 
 <note>
 Riconoscibilità possibile tramite prefisso nazionale, locatore o database di nominativi con QTH
@@ -55,14 +55,14 @@ Riconoscibilità possibile tramite prefisso nazionale, locatore o database di no
 CQ VK/ZL
 </qso>
 <fragment>
-Chiamo stazioni in Australia o Nuova Zelanda
+Chiama stazioni in Australia o Nuova Zelanda
 </fragment>
 </right>
 
 ---
 [question:BE110]
 <note>
-4U1ITU è una stazione speciale dell'ITU di Ginevra
+4U1ITU è una stazione speciale dell'ITU a Ginevra
 </note>
 
 ---

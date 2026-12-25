@@ -26,6 +26,6 @@ Une oscillation sinusoïdale est constituée d’une demi-onde positive et d’u
 
 [question:NB405]
 
-Comme nous venons de l’apprendre, une période correspond exactement à une oscillation. Et nous nous souvenons : une oscillation par seconde correspond exactement à $\qty{1}{\hertz}$. En combinant ces connaissances, la question suivante devrait pouvoir être répondue.
+Comme nous venons de l’apprendre, une période correspond exactement à une oscillation. Et nous nous souvenons : une oscillation par seconde correspond exactement à $\qty{1}{\hertz}$. En combinant ces connaissances, on devrait pouvoir répondre à la question suivante.
 
 [question:NA213]

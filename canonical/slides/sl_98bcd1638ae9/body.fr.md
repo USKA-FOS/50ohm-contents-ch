@@ -54,4 +54,4 @@ et des outils pour leur mise en œuvre se trouvent dans les documents de l'USKA 
 * Il s'agit de la protection des personnes !
 * C'est pourquoi : la procédure de vérification est une partie importante de l'examen de radioamateur
 * La procédure de vérification sera traitée plus en détail dans les sections suivantes
-* Mais elle n'est nécessaire que lorsque la puissance rayonnée (6 W PIRE) de l'antenne dépasse une certaine valeur
+* Mais elle n'est nécessaire que lorsque la puissance rayonnée (6 W ERP) de l'antenne dépasse une certaine valeur

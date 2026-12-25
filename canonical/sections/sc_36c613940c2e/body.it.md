@@ -10,7 +10,7 @@ Gli oscillatori controllabili in frequenza possono essere realizzati in vari mod
 
 Per rendere variabile la frequenza dell'oscillatore, si può inserire nel suo circuito oscillante un diodo a capacità variabile, la cui capacità può essere influenzata da una tensione continua (cfr. figura [ref:a_vco_schaltung]). Una variazione di questa tensione continua porta quindi a una corrispondente variazione della frequenza dell’oscillatore. In questo modo l'oscillatore diventa sintonizzabile mediante una tensione di controllo.
 
-Il diodo a capacità variabile viene polarizzato in polarizzazione inversa. Più alta è la tensione inversa del diodo, minore è la sua capacità, determinata dalla dimensione della giunzione (transizione PN). La giunzione si allarga all'aumentare della tensione inversa applicata, riducendo così la capacità e aumentando di conseguenza la frequenza del circuito oscillante secondo la formula di Thomson.
+Il diodo a capacità variabile opera in polarizzazione inversa. Più alta è la tensione inversa del diodo, minore è la sua capacità, determinata dalla dimensione della giunzione (giunzione PN). La giunzione si allarga all'aumentare della tensione inversa applicata, riducendo così la capacità e aumentando di conseguenza la frequenza del circuito oscillante secondo la formula di Thomson.
 
 Viceversa, la giunzione del diodo a capacità variabile si riduce al diminuire della tensione inversa applicata, aumentando così la capacità e riducendo quindi la frequenza del circuito oscillante. La tensione inversa può essere generata, ad esempio, da un potenziometro o da un circuito di controllo.
 

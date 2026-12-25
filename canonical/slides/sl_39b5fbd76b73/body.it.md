@@ -1,6 +1,6 @@
 ## Attenuazione del cavo
 
-* L'intensità del segnale di un segnale ad alta frequenza diminuisce con l'aumentare della lunghezza del cavo
+* L'intensità di un segnale ad alta frequenza diminuisce con l'aumentare della lunghezza del cavo
 * Viene chiamata *attenuazione del cavo*
 * Anche i connettori possono attenuare il segnale
 * È indesiderata
@@ -18,7 +18,7 @@
 </right>
 
 <note>
-* È un po' irritante, ma altrimenti le risposte d'esame sono sbagliate
+* È un po' confuso, ma altrimenti le risposte d'esame sono sbagliate
 * In una considerazione complessiva di guadagni e perdite, tuttavia, l'attenuazione conta negativamente
 </note>
 
@@ -60,7 +60,7 @@
 
 * richiesto: attenuazione per $\qty{100}{\meter}$ di cavo RG58 a $\qty{145}{\mega\hertz}$
 * soluzione: lettura dal diagramma
-* Punto di intersezione della linea RG58 con $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* punto di intersezione della linea RG58 con $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
 
 ---
 [question:EG311]
@@ -80,7 +80,7 @@ $x = \dfrac{\qty{20}{\dB}\cdot \qty{20}{\meter}}{\qty{100}{\meter}} = \qty{4}{\d
 
 * richiesto: attenuazione per $\qty{15}{\meter}$ di cavo RG58 a $\qty{145}{\mega\hertz}$
 * soluzione: lettura dal diagramma e proporzione
-* Punto di intersezione della linea RG58 con $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
+* punto di intersezione della linea RG58 con $\qty{145}{\mega\hertz}\rightarrow \qty{20}{\dB}$
 * Conversione su $\qty{15}{\meter}$ con proporzione:
 
 $\dfrac{\qty{20}{\dB}}{\qty{100}{\meter}} = \dfrac{x}{\qty{15}{\meter}}$

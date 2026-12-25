@@ -7,7 +7,7 @@ Nel fuoco davanti allo specchio parabolico, dove le onde vengono focalizzate, vi
 </margin>
 
 <indepth>
-Le *guide d'onda* sono tubi metallici in cui vengono guidate le microonde. In parole semplici, l'onda viene riflessa dalle pareti metalliche esterne e arriva, ad esempio, in un tromba, da cui l'onda viene irradiata o da cui le onde incidenti vengono ricevute e guidate nella guida d'onda.
+Le *guide d'onda* sono tubi metallici in cui vengono guidate le microonde. In parole semplici, l'onda viene riflessa dalle pareti metalliche esterne e arriva, ad esempio, in una tromba, da cui l'onda viene irradiata o da cui le onde incidenti vengono ricevute e guidate nella guida d'onda.
 </indepth>
 
 [question:AG225]

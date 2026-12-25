@@ -1,11 +1,11 @@
 ### Circuito risonante parallelo
 
 * Le bobine e i condensatori vengono combinati
-* Da considerare è anche la *capacità parassita dell'avvolgimento*
+* Da considerare è anche la *capacità dell'avvolgimento*
 * Ciò introduce capacità «invisibili» nel circuito
 
 <note>
-Capacità parassita di una bobina
+Capacità propria di una bobina
 </note>
 ---
 [question:AD101]

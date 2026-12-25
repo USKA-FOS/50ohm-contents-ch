@@ -13,7 +13,7 @@
 * Il *divisore di frequenza* (opzionale) sincronizza la frequenza del VCO su un multiplo della frequenza di riferimento
 
 <note>
-Il comparatore di fase emette impulsi in caso di deviazioni di fase, che vengono livellati dal filtro passa-basso in una tensione continua. La variazione di frequenza sul VCO riduce gradualmente la differenza di fase.
+Il comparatore di fase emette impulsi in caso di deviazioni di fase, che vengono livellati dal filtro passa-basso fino a ottenere una tensione continua. La variazione della frequenza del VCO riduce gradualmente la differenza di fase.
 </note>
 
 ---

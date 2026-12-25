@@ -1,5 +1,5 @@
 <left>
-[photo:291:a_Spule mit Anzapfungen:Bobina con 14 prese in un adattatore d'antenna autocostruito]
+[photo:291:a_Spule mit Anzapfungen:Bobina con 14 prese intermedie in un accordatore d’antenna autocostruito]
 
 $L_{\mathrm{ges}} = L_1 + L_2 + L_3 + \dots$
 </left>

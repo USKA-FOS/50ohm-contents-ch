@@ -17,7 +17,7 @@ Documento informativo UFCOM; capitolo 1.2: [Autorizzazione a parlare per persone
 Link diretto al sito web UFCOM [Ordinare l'autorizzazione all’emissione](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
 </law>
 
-L'associazione deve richiedere per iscritto all'UFCOM un'autorizzazione (autorizzazione all’emissione o anche detta autorizzazione a parlare) almeno due settimane prima. I responsabili della stazione devono essere chiaramente indicati nella domanda.
+L'associazione deve richiedere per iscritto all'UFCOM un'autorizzazione (autorizzazione all’emissione o anche detta autorizzazione a parlare) almeno due settimane prima. I responsabili delle stazioni devono essere chiaramente indicati nella domanda.
 
 L'apprendista utilizza quindi il nominativo dell'associazione e aggiunge il suffisso «operator» e il proprio nome di battesimo. Un apprendista dell'associazione HB9FZ dice ad esempio come nominativo «HB9FZ operator Eva». In questo modo è riconoscibile per gli altri che sta operando un apprendista.
 

@@ -1,4 +1,4 @@
-Ripensiamoci. Abbiamo imparato due importanti proprietà di un'oscillazione elettrica:
+Ricordiamo. Abbiamo imparato due importanti proprietà di un'oscillazione elettrica:
 * *Ampiezza:* La massima distanza dalla linea zero al punto più alto o più basso dell'oscillazione
 * *Frequenza:* Il numero di oscillazioni per unità di tempo, che deriva dalla durata del periodo
 
@@ -7,7 +7,7 @@ Ripensiamoci. Abbiamo imparato due importanti proprietà di un'oscillazione elet
 </margin>
 
 ---
-Entrambe le proprietà possono essere influenzate per modulare una portante e trasmettere così informazioni. Entrambi i tipi di modulazione sono utilizzati in radioamatoriale per trasmettere voce, immagini o testo:
+Entrambe le proprietà possono essere influenzate per modulare una portante e trasmettere così informazioni. Entrambi i tipi di modulazione sono utilizzati nell'ambito radioamatoriale per trasmettere voce, immagini o testo:
 * Modulazione di ampiezza (AM), in cui viene modificata l'ampiezza
 * Modulazione di frequenza (FM), in cui viene modificata la frequenza
 

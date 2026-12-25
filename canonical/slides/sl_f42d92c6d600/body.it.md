@@ -1,8 +1,8 @@
 ## Funzione
 
-* Funzionamento in trasmissione automatico tramite parlato invece di PTT
+* Funzionamento automatico in trasmissione tramite la voce invece del PTT
 * *voice-operated exchange* (*VOX*)
-* Durante la conversazione, il trasmettitore-ricevitore commuta in trasmissione
+* Quando si parla, il trasmettitore-ricevitore commuta in trasmissione
 * In caso di silenzio, il funzionamento in trasmissione termina dopo un breve ritardo
 
 <note>

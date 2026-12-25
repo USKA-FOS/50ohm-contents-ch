@@ -2,7 +2,7 @@
 
 * Les oscillateurs ont une dépendance à la température
 * En particulier les transistors et les diodes
-* Mais aussi les condensateurs, les résistances et les quartz oscillants
+* Mais aussi les condensateurs, les résistances et les quartz
 
 ---
 ### Isolation thermique

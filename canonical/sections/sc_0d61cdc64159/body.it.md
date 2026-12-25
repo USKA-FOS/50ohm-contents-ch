@@ -1,9 +1,9 @@
-Per evitare pericoli di scossa elettrica, le scatole metalliche di tutti gli apparecchi di una stazione radioamatoriale, ad esempio trasmettitore-ricevitore, alimentatore e adattatore, dovrebbero essere collegate tra loro tramite conduttori corti e connesse alla barra di terra principale dell'edificio. Su molti apparecchi si trova per questo scopo una speciale morsettiera sul retro. Questa misura serve per l'*equipotenzializzazione* e la *messa a terra* e dovrebbe essere eseguita anch'essa secondo le regole tecniche riconosciute.
+Per evitare pericoli di scossa elettrica, le scatole metalliche di tutti gli apparecchi di una stazione radioamatoriale, ad esempio trasmettitore-ricevitore, alimentatore e adattatore, dovrebbero essere collegate tra loro tramite conduttori corti e connesse alla barra di terra principale dell'edificio. Su molti apparecchi si trova per questo scopo uno speciale morsetto a vite sul retro. Questa misura serve per l'*equipotenzializzazione* e la *messa a terra* e dovrebbe essere eseguita anch'essa secondo le regole tecniche riconosciute.
 
 Per *equipotenzializzazione* si intende che non può sorgere una tensione di contatto pericolosa tra i singoli apparecchi. Per *messa a terra* si intende che, ad esempio, correnti elettriche indesiderate che si verificano a causa di un guasto possono essere scaricate dalla scatola verso terra.
 
 <margin>
-[photo:81:n_Schraubanschluss_GND:Morsettiera di terra (GND) sul TRX]
+[photo:81:n_Schraubanschluss_GND:Morsetto a vite Ground (GND) sul TRX]
 </margin>
 
 

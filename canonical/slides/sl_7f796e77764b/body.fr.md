@@ -8,7 +8,7 @@
 <right>
 * Noise Reduction (*NR*)
 * $\rightarrow$ Différenciation active entre signal utile et bruit
-* Noise Blanker (*NB*)
+* réducteur de bruit impulsionnel (*NB*)
 * $\rightarrow$ Élimine les perturbations impulsionnelles
 </right>
 

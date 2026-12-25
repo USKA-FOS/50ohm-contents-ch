@@ -22,7 +22,7 @@ Di norma, una stazione radioamatoriale è gestita da una sola persona. Esistono 
 </margin>
 
 <attention>
-Esistono ancora alcuni *nominativi personali a due cifre*. Risalgono a un'epoca in cui non c'erano ancora così tanti radioamatori e tutti ricevevano un nominativo a due cifre. Ci sono però anche eccezioni come l'astronauta svizzero Claude Nicollier, che ha ricevuto un nominativo speciale personale HB9CN.
+Esistono ancora alcuni *nominativi personali a due lettere*. Risalgono a un'epoca in cui non c'erano ancora così tanti radioamatori e tutti ricevevano un nominativo a due lettere. Ci sono però anche eccezioni come l'astronauta svizzero Claude Nicollier, che ha ricevuto un nominativo speciale personale HB9CN.
 </attention>
 
 
@@ -38,13 +38,13 @@ Link diretto a eGov per la [richiesta di un nominativo di associazione](https://
 </law>
 
 
-I nominativi di associazione sono nominativi con suffisso a due cifre e vengono assegnati solo ad associazioni radioamatoriali. Le preferenze per i nominativi possono essere prese in considerazione, a condizione che il nominativo desiderato sia libero da almeno 5 anni.
+I nominativi di associazione sono nominativi con suffisso a due lettere e vengono assegnati solo ad associazioni radioamatoriali. Le preferenze per i nominativi possono essere prese in considerazione, a condizione che il nominativo desiderato sia libero da almeno 5 anni.
 
 Per ordinare un nominativo di associazione, devono essere inviati all'UFCOM i seguenti documenti:
 * copia dello statuto dell'associazione;
 * composizione attuale del comitato dell'associazione;
-* il nome e il nominativo del responsabile tecnico. Questi deve essere titolare di un certificato di competenza CEPT (HB9);
-* la domanda avviene tramite il portale eGov. - Link nella casella blu nella colonna di destra
+* il nome e il nominativo del responsabile tecnico. Questo deve essere titolare di un certificato di competenza CEPT (HB9);
+* la domanda deve essere presentata tramite il portale eGov. - Link nella casella blu nella colonna di destra
 
 [question:BD103]
 
@@ -61,7 +61,7 @@ Anche un radioamatore con certificato di competenza NOVICE (HB3) può effettuare
 
 ---
 <law>
-Link diretto al [opuscolo sul radioamatoriale](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk). Capitolo 1.1.2 + 1.1.3
+Link diretto all'[opuscolo sul radioamatoriale](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk). Capitolo 1.1.2 + 1.1.3
 </law>
 
 Le associazioni possono richiedere, oltre al normale nominativo di associazione, speciali nominativi per contest.

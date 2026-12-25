@@ -24,7 +24,7 @@ Le processus par lequel un signal à temps continu est échantillonné à des in
 
 [question:AF606]
 
-La vitesse à laquelle l'échantillonnage d'un signal analogique est effectué est appelée *fréquence d'échantillonnage* ou *taux d'échantillonnage*. Elle indique combien d'échantillons sont prélevés par unité de temps, par exemple par seconde.
+La vitesse à laquelle l'échantillonnage d'un signal analogique est effectué est appelée *fréquence d'échantillonnage*. Elle indique combien d'échantillons sont prélevés par unité de temps, par exemple par seconde.
 
 Les signaux audio analogiques sur des supports numériques comme les CD sont par exemple échantillonnés à une fréquence d'échantillonnage de $\num{44100}$ échantillons par seconde (unité $\unit{\sps}$), ou en abrégé $\qty{44,1}{\kilo\sps}$.
 

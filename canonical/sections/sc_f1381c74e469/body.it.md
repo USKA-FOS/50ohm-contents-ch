@@ -1,6 +1,6 @@
 % Fonte: % https://www.bfs.de/DE/themen/emf/hff/wirkung/hff-nachgewiesen/hff-nachgewiesen.html
 
-Nelle microonde, in radioamatoriale si usano spesso antenne paraboliche o antenne elicoidali. Entrambe le antenne hanno in comune la possibilità di ottenere un guadagno d'antenna molto elevato. Da pochi watt, persino da pochi milliwatt, si ottengono potenze irradiate considerevoli. Con le antenne paraboliche è relativamente facile raggiungere un guadagno di $\qty{20}{\dB}$. Così, da una potenza di trasmissione di $\qty{1}{\watt}$ si ottiene una potenza irradiata di $\qty{100}{\watt}$. Se lo specchio ha un guadagno di $\qty{30}{\dB}$, si arriva addirittura a $\qty{1000}{\watt}$. Di conseguenza, i campi elettromagnetici nel lobo di radiazione sono molto intensi.
+Nelle microonde, in ambito radioamatoriale si usano spesso antenne paraboliche o antenne elicoidali. Entrambe le antenne hanno in comune la possibilità di ottenere un guadagno d'antenna molto elevato. Da pochi watt, persino da pochi milliwatt, si ottengono potenze irradiate considerevoli. Con le antenne paraboliche è relativamente facile raggiungere un guadagno di $\qty{20}{\dB}$. Così, da una potenza di trasmissione di $\qty{1}{\watt}$ si ottiene una potenza irradiata di $\qty{100}{\watt}$. Se lo specchio ha un guadagno di $\qty{30}{\dB}$, si arriva addirittura a $\qty{1000}{\watt}$. Di conseguenza, i campi elettromagnetici nel lobo di radiazione sono molto intensi.
 
 I campi elettromagnetici ad alta frequenza agiscono sul corpo umano principalmente per via termica, cioè riscaldando i tessuti. Particolarmente sensibili sono le parti del corpo con ridotta dissipazione del calore, come gli occhi, il cervello o i testicoli. Per questo motivo, sono necessarie misure di protezione adeguate per tutte le persone.
 
@@ -13,7 +13,7 @@ $g_\text{i} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right) ^
   
 La lunghezza d’onda entra nel calcolo. È al denominatore, cioè più piccola è la lunghezza d’onda, maggiore è il guadagno.
   
-Nel Hamnet, i collegamenti operano nella banda di frequenza $\qtyrange{5650}{5850}{\mega\hertz}$ ($\lambda = \qty{5,2}{\centi\meter}$ al centro della banda). Già con uno specchio di diametro $\qty{0,80}{\meter}$ si ottiene un guadagno di circa $\qty{33}{\dB}$ (con $\eta=1$). Per un guadagno comparabile nella banda dei $\qty{70}{\centi\meter}$ servirebbe un diametro di $\qty{10}{\meter}$. Antenne paraboliche così grandi non si potrebbero installare ovunque. Per questo si pone particolare attenzione all'uso delle microonde, dove il pericolo, a causa delle antenne relativamente piccole, può essere facilmente sottovalutato.
+Nell'Hamnet, i collegamenti operano nella banda di frequenza $\qtyrange{5650}{5850}{\mega\hertz}$ ($\lambda = \qty{5,2}{\centi\meter}$ al centro della banda). Già con uno specchio di diametro $\qty{0,80}{\meter}$ si ottiene un guadagno di circa $\qty{33}{\dB}$ (con $\eta=1$). Per un guadagno comparabile nella banda dei $\qty{70}{\centi\meter}$ servirebbe un diametro di $\qty{10}{\meter}$. Antenne paraboliche così grandi non si potrebbero installare ovunque. Per questo si pone particolare attenzione all'uso delle microonde, dove il pericolo, a causa delle antenne relativamente piccole, può essere facilmente sottovalutato.
 </indepth>
 
 ---

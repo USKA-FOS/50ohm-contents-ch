@@ -23,7 +23,7 @@
 
 * Con una lunghezza del conduttore di $ \lambda/4 $ o un suo multiplo dispari si verifica risonanza
 * Poiché l'estremità del conduttore è a terra, lì non può formarsi un ventre di tensione – invece, all'attacco del conduttore di messa a terra al trasmettitore si forma un'alta tensione
-* L'involucro del trasmettitore diventa «caldo»: al contatto si rischia scossa elettrica o ustioni
+* L'involucro del trasmettitore diventa «caldo»: al contatto si rischia una scossa elettrica o ustioni
 
 ---
 [question:AK203]

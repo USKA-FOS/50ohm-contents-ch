@@ -43,12 +43,12 @@
 ### Demodulazione FM
 
 <left>
-[picture:841:demodulator_flankendiskriminator:Circuito oscillante come discriminatore di flanco]
+[picture:841:demodulator_flankendiskriminator:Circuito oscillante come discriminatore di fianco]
 
-[picture:149:demodulator_flankendiskriminator_schaltung:Discriminatore di flanco per FM]
+[picture:149:demodulator_flankendiskriminator_schaltung:Discriminatore di fianco per FM]
 </left>
 <right>
-* Demodulazione FM tramite discriminatore di flanco  
+* Demodulazione FM tramite discriminatore di fianco  
 * Il segnale dalla frequenza intermedia entra in un circuito oscillante  
 * Circuito oscillante: frequenza di risonanza $f_\text{res}$ leggermente spostata rispetto a $f_\text{IF}$
 * Le variazioni di frequenza vengono convertite in variazioni di ampiezza  

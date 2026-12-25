@@ -1,6 +1,6 @@
 ## Distanza di sicurezza: calcolo del campo lontano (senza attenuazione del cavo)
 
-* Per le stazioni radioamatoriali fisse, la distanza di sicurezza è determinata utilizzando la formula del campo lontano
+* Per gli impianti radioamatoriali fissi, la distanza di sicurezza è determinata utilizzando la formula del campo lontano
 
 <fragment>
 $d=\dfrac{\sqrt{\qty{30}{\ohm}\cdot P_A\cdot G_i}}{E}$

@@ -28,7 +28,7 @@
 </note>
 
 ---
-## Valeur des chiffres
+## Valeur de position des chiffres
 
 <left>
 * Le mode d’emploi de réglage exige souvent un réglage jusqu’à un certain écart

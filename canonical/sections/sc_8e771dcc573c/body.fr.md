@@ -9,7 +9,7 @@ Ces indicatifs spéciaux sont attribués par l’OFCOM pour une durée maximale 
 
 Les radioamateurs ont la possibilité, nationalement et internationalement, d’exploiter des stations spéciales. À l’étranger, ces prescriptions peuvent toutefois différer ; par exemple, dans d’autres pays, des indicatifs encore plus longs sont possibles.
 
-% EXR/EVT : y a-t-il des restrictions ? proviennent-elles des prescriptions fondamentales de construction des indicatifs ?
+% EXR/EVT : y a-t-il des restrictions ? proviennent-elles des prescriptions fondamentales de structure des indicatifs ?
 
 <law>
 Lien direct vers eGov pour la [demande d’un indicatif spécial](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung)

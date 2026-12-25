@@ -8,8 +8,8 @@
 <right>
 * Noise Reduction (*NR*)
 * $\rightarrow$ Differenziazione attiva tra segnale utile e rumore
-* Noise Blanker (*NB*)
-* $\rightarrow$ Sfalsa disturbi di tipo impulsivo
+* soppressore del rumore impulsivo (*NB*)
+* $\rightarrow$ Sopprime i disturbi di tipo impulsivo
 </right>
 
 ---

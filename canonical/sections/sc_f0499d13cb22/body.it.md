@@ -1,11 +1,11 @@
 Anche la visualizzazione della frequenza di un ricevitore può essere verificata. Tuttavia, a differenza di un trasmettitore, la frequenza di ricezione impostata normalmente non può essere semplicemente misurata con un frequenzimetro a un'uscita dell'apparecchio radio. Il segnale RF ricevuto viene elaborato nel ricevitore già in una fase precoce e, ad esempio, convertito in una frequenza intermedia.
 
-Per verificare la visualizzazione della frequenza si utilizza quindi un segnale di riferimento il più preciso possibile. A tal fine, un generatore di frequenze o un oscillatore di riferimento preciso con frequenza nota viene collegato all'ingresso dell'antenna del ricevitore. Successivamente, il ricevitore viene sintonizzato su questo segnale e la sua visualizzazione della frequenza viene confrontata con la frequenza nota del segnale di riferimento.
+Per verificare la visualizzazione della frequenza si utilizza quindi un segnale di riferimento il più preciso possibile. A tal fine, un generatore di frequenza o un oscillatore di riferimento preciso con frequenza nota viene collegato all'ingresso dell'antenna del ricevitore. Successivamente, il ricevitore viene sintonizzato su questo segnale e la sua visualizzazione della frequenza viene confrontata con la frequenza nota del segnale di riferimento.
 
-Più precisa è la referenza utilizzata, più accuratamente può essere verificata o calibrata la visualizzazione della frequenza del ricevitore. Oscillatori sincronizzati GPS o oscillatori al quarzo di alta qualità stabilizzati termicamente (OCXO) sono particolarmente adatti, ad esempio.
+Più preciso è il riferimento utilizzato, più accuratamente può essere verificata o calibrata la visualizzazione della frequenza del ricevitore. Oscillatori sincronizzati GPS o oscillatori al quarzo di alta qualità stabilizzati termicamente (OCXO) sono particolarmente adatti, ad esempio.
 
 <attention>
-Un generatore di frequenze collegato direttamente può facilmente danneggiare l'ingresso di un ricevitore. In caso di dubbio, la misurazione dovrebbe essere iniziata con la tensione più bassa del generatore e un attenuatore.
+Un generatore di frequenza collegato direttamente può facilmente danneggiare l'ingresso di un ricevitore. In caso di dubbio, la misurazione dovrebbe essere iniziata con la tensione più bassa del generatore e un attenuatore.
 </attention>
 
 [question:AI511]
@@ -13,10 +13,10 @@ Un generatore di frequenze collegato direttamente può facilmente danneggiare l'
 
 ---
 
-Per i trasmettitori, la misurazione della frequenza è più semplice. Un frequenzimetro viene collegato tramite un attenuatore alla presa dell'antenna. Naturalmente, questa misurazione ha senso solo con una portante non modulata, cioè un'onda sinusoidale il più pura possibile.
+Per i trasmettitori, la misurazione della frequenza è più semplice. Un frequenzimetro viene collegato tramite un attenuatore alla presa dell'antenna. Naturalmente, questa misurazione ha senso solo con una portante non modulata, cioè un'onda sinusoidale quanto più pura possibile.
 
 <indepth>
-I trasmettitori SSB senza modulazione non generano alcun segnale. Per misurare la loro frequenza di trasmissione, è possibile immettere un segnale audio di frequenza nota nella presa del microfono. Dal valore misurato del frequenzimetro all'uscita del trasmettitore, nel caso di USB viene sottratta la frequenza audio per ottenere la frequenza della portante non emessa. Nel caso di LSB viene aggiunta.
+I trasmettitori SSB senza modulazione non generano alcun segnale. Per misurare la loro frequenza di trasmissione, è possibile immettere un segnale audio di frequenza nota nella presa del microfono. Dal valore misurato del frequenzimetro all'uscita del trasmettitore, nel caso di USB si sottrae la frequenza audio per ottenere la frequenza della portante non emessa. Nel caso di LSB viene aggiunta.
 </indepth>
 
 [question:AI502]
@@ -34,7 +34,7 @@ Semplici frequenzimetri spesso funzionano con un cosiddetto *tempo di porta*. Du
 [picture:1126:a_frequenzmessung_torzeit:Conteggio di un segnale con una frequenza di $\qty{1,1}{\kilo\hertz}$ con tempi di porta molto brevi]
 </margin>
 
-La *risoluzione di frequenza* $\Delta f$ indica quanto piccolo può essere la differenza di frequenza tra due valori misurati che il frequenzimetro può ancora distinguere o visualizzare. In un semplice frequenzimetro che conta direttamente, la risoluzione di frequenza è determinata dal tempo di porta $T_\mathrm{G}$:
+La *risoluzione di frequenza* $\Delta f$ indica quanto piccola può essere la differenza di frequenza tra due valori misurati che il frequenzimetro può ancora distinguere o visualizzare. In un semplice frequenzimetro che conta direttamente, la risoluzione di frequenza è determinata dal tempo di porta $T_\mathrm{G}$:
 
 $\Delta f = \frac{1}{T_\mathrm{G}}$
 

@@ -26,6 +26,6 @@ Un'oscillazione sinusoidale è composta da una semionda positiva e una negativa 
 
 [question:NB405]
 
-Come abbiamo appena imparato, un periodo corrisponde esattamente a un'oscillazione. E ricordiamo: un'oscillazione al secondo corrisponde esattamente a $\qty{1}{\hertz}$. Combinando questa conoscenza, la seguente domanda dovrebbe essere rispondibile.
+Come abbiamo appena imparato, un periodo corrisponde esattamente a un'oscillazione. E ricordiamo: un'oscillazione al secondo corrisponde esattamente a $\qty{1}{\hertz}$. Combinando questa conoscenza, si dovrebbe poter rispondere alla seguente domanda.
 
 [question:NA213]

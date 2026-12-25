@@ -1,7 +1,7 @@
 Avec un *journal de trafic*, on a la possibilité de documenter ses activités radio. On peut tenir un journal de trafic soit électroniquement, soit manuellement. De manière similaire à un journal de bord sur un navire ou dans un avion, on peut ainsi consigner toutes les informations importantes concernant les *liaisons radio* que l'on a établies. Plus rarement, le journal de trafic est aussi appelé journal de station.
 
 <law>
-Selon [l'OFCOM Art. 49 Enregistrements du trafic radio](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49), l'*OFCOM* peut obliger les personnes participant au *service d'amateur* à enregistrer leur trafic radio, c'est-à-dire à tenir un journal de trafic.
+Selon [OUS Art. 49 Enregistrements du trafic radio](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49), l'*OFCOM* peut obliger les personnes participant au *service d'amateur* à enregistrer leur trafic radio, c'est-à-dire à tenir un journal de trafic.
 </law>
 
 <indepth>
@@ -45,7 +45,7 @@ Si l'on passe, par exemple, d'un journal tenu manuellement sur papier à un jour
 Les heures doivent toujours être inscrites dans le journal en temps universel coordonné, généralement appelé *UTC* (de Universal Time Coordinated). Cela permet d'éviter d'avoir à convertir l'heure pour les *liaisons radio* traversant différents fuseaux horaires. Par exemple, lorsqu'il est 8h00 heure locale à Zurich, il n'est que 2h00 heure locale à New York. Mais pour les deux, il est 07h00 UTC. Avec l'UTC, il est toujours la même heure partout dans le monde.
 
 <indepth>
-L'UTC a été introduite en 1960, sa forme actuelle avec secondes intercalaires date de 1972.
+L'UTC a été introduit en 1960, sa forme actuelle avec secondes intercalaires date de 1972.
 </indepth>
 
 La conversion de notre heure locale en UTC dépend du fait que nous soyons ou non en heure d'été. Pendant l'heure d'hiver, nous utilisons l'*heure d'Europe centrale (CET)*. Pour la convertir en UTC, il faut soustraire une heure. Lorsqu'en été l'*heure d'été d'Europe centrale (CEST)* est utilisée, il faut cependant soustraire 2 heures.

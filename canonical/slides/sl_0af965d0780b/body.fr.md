@@ -17,6 +17,6 @@
 #### Méthode de résolution
 
 * Pour les distances de sécurité, l'intensité du champ électrique $E$ présente en $\unit{\volt\per\meter}$ est déterminante.
-* À $\qty{40}{\degree}$, la puissance rayonnée est inférieure de $\qty{6}{\dB}$ (facteur $\frac{1}{4}$), l'intensité de champ n'est donc que la moitié
+* À $\qty{40}{\degree}$, la puissance rayonnée est inférieure de $\qty{6}{\dB}$ (facteur $\frac{1}{4}$), l'intensité du champ électrique n'est donc que la moitié
 * Ainsi, la distance de sécurité peut être réduite de moitié, de $\qty{20}{\meter}$ à $\qty{10}{\meter}$
 

@@ -7,7 +7,7 @@
 * **Attention :** Ne jamais confondre avec les connecteurs PL – une fiche PL peut détruire une prise N !
 
 ---
-## Forme
+## Construction
 
 <left>
 [photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Prise N encastrable et fiche N]

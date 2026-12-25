@@ -6,4 +6,4 @@ Avec $f_0 = \qty{29,5}{\mega\hertz}$, on obtient :
 
 $f_3 = 3 \cdot \qty{29,5}{\mega\hertz} = \qty{88,5}{\mega\hertz}$
 
-La fréquence se situe donc dans la bande FM radio.
+La fréquence se situe donc dans la bande de radiodiffusion FM.

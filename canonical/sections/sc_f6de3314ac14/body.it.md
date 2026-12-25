@@ -1,16 +1,16 @@
-% Base legale ONF Art. 45
+% Base giuridica OUS Art. 45
 
 <law>
-La base legale si trova in [ONF Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
+La base giuridica si trova in [OUS Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
 </law>
 
 <margin>
 [photo:84:n_sstv:Un'immagine trasmessa via SSTV]
 </margin>
 
-Oltre alla trasmissione di voce, suoni e testi, nel radioamatoriale è molto apprezzata anche la trasmissione di immagini fisse o in movimento. Nella *Slow-Scan-Television* (SSTV) vengono trasmesse immagini fisse a bassa risoluzione. Un esempio è visibile nella figura [ref:n_sstv]. I nominativi e i rapporti nell'SSTV vengono semplicemente scritti come testo all'interno delle immagini.
+Oltre alla trasmissione di voce, suoni e testi, nell'ambito radioamatoriale è molto apprezzata anche la trasmissione di immagini fisse o in movimento. Nella *Slow-Scan-Television* (SSTV) vengono trasmesse immagini fisse a bassa risoluzione. Un esempio è visibile nella figura [ref:n_sstv]. I nominativi e i rapporti nell'SSTV vengono semplicemente scritti come testo all'interno delle immagini.
 
-L'SSTV, come sviluppo autonomo del radioamatoriale, fu praticato per la prima volta nel 1958 da radioamatori americani. Per le immagini si utilizzano principalmente foto dello shack, dell'impianto d'antenna o del paesaggio del proprio ambiente.
+L'SSTV, come sviluppo autonomo dell'attività radioamatoriale, fu praticato per la prima volta nel 1958 da radioamatori americani. Per le immagini si utilizzano principalmente foto dello shack, dell'impianto d'antenna o del paesaggio del proprio ambiente.
 
 <margin>
 Nelle trasmissioni di immagini e video viene utilizzato il particolare *sistema di rapporti RSV*. R e S, come nella telefonia e nella telegrafia, indicano la leggibilità e l'intensità del segnale. La V indica la qualità del video o dell'immagine ed è espressa con un valore da 1 a 5:

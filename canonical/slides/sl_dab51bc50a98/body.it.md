@@ -14,7 +14,7 @@ $C = \dfrac{Q}{U}$
 * La capacità è la carica elettrica per volt
 
 <note>
-* Farad da Michael Faraday (1791 - 1867)
+* Farad, dal nome di Michael Faraday (1791 - 1867)
 </note>
 
 --- style="font-size: 0.7em;"

@@ -1,4 +1,4 @@
-Un semplice multimetro non è adatto per misurare resistenze dipendenti dalla frequenza. Invece, si può utilizzare un analizzatore di rete vettoriale (VNA). Si tratta di uno strumento di misura attivo che, per una gamma di frequenze (una banda di frequenza regolabile), determina come si comportano corrente e tensione l'una rispetto all'altra (rapporto delle ampiezze e lo sfasamento tra tensione e corrente).
+Un semplice multimetro non è adatto per misurare resistenze dipendenti dalla frequenza. Invece, si può utilizzare un analizzatore di rete vettoriale (VNA). Si tratta di uno strumento di misura attivo che, per una gamma di frequenze (una banda di frequenza regolabile), determina come si comportano corrente e tensione l'una rispetto all'altra (il rapporto delle ampiezze e lo sfasamento tra tensione e corrente).
 
 <margin>
 [photo:201:e_vna_tiefpassmessung:Misura di un filtro passa-basso da $\qty{0}{\mega\hertz}$ a $\qty{100}{\mega\hertz}$ con frequenza di taglio a $\qty{30}{\mega\hertz}$]
@@ -6,7 +6,7 @@ Un semplice multimetro non è adatto per misurare resistenze dipendenti dalla fr
 
 ---
 
-Ad esempio, si può determinare a quale frequenza un circuito oscillante o un filtro presenta una resistenza (o impedenza) particolarmente alta o bassa (cfr. figura [ref:e_vna_tiefpassmessung]). Allo stesso modo, si può determinare a quale frequenza un'antenna è in risonanza, osservando l'SWR su una banda di frequenza, come mostrato in figura [ref:e_vna_swr].
+Ad esempio, si può determinare a quale frequenza un circuito oscillante o un filtro presenta una resistenza (o un'impedenza) particolarmente alta o bassa (cfr. figura [ref:e_vna_tiefpassmessung]). Allo stesso modo, si può determinare a quale frequenza un'antenna è in risonanza, osservando l'SWR su una banda di frequenza, come mostrato in figura [ref:e_vna_swr].
 
 <margin>
 [photo:323:e_vna_swr:Misura dell'SWR di un'antenna filare alimentata all'estremità. L'SWR è quasi $\num{1}$ a $\qty{14}{\mega\hertz}$]

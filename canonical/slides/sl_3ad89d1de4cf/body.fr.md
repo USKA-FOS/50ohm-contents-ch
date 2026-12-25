@@ -2,7 +2,7 @@
 
 * Un des circuits les plus importants en radioamateurisme
 * Génération d'oscillations haute fréquence dans les émetteurs et récepteurs
-* Cœur de tout équipement radio
+* Cœur de tout appareil radio
 
 ---
 ### Gain de boucle
@@ -37,7 +37,7 @@ Les circuits à transistors sont abordés un peu plus loin dans le chapitre
 </left>
 <right>
 * Le circuit oscillant est remplacé par un quartz
-* Le quartz peut osciller à la fréquence fondamentale ou sur des harmoniques (surnageurs) $\rightarrow$ L'amplificateur doit être conçu pour être sélectif en fréquence, par exemple avec un circuit oscillant
+* Le quartz peut osciller à la fréquence fondamentale ou sur des harmoniques (harmoniques supérieures) $\rightarrow$ L'amplificateur doit être conçu pour être sélectif en fréquence, par exemple avec un circuit oscillant
 </right>
 <note>
 Il n'y a pas d'autre circuit oscillant ici, donc le quartz fonctionne à la fréquence fondamentale
@@ -46,9 +46,9 @@ Il n'y a pas d'autre circuit oscillant ici, donc le quartz fonctionne à la fré
 ---
 [question:AD617]
 ---
-### Découplage du signal
+### Extraction du signal
 
-* Toujours au point le plus basse impédance d'un oscillateur
+* Toujours au point de plus faible impédance d'un oscillateur
 * Ainsi, l'oscillateur est peu chargé
 * En montage à collecteur commun, à l'émetteur du transistor
 

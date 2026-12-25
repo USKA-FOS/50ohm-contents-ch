@@ -1,6 +1,6 @@
 [index:ORNI]
 
-Nella dichiarazione di emissione per un impianto radioamatoriale, le distanze di sicurezza per le persone necessarie possono essere determinate con diversi metodi. Oltre al calcolo del campo lontano descritto nella sezione precedente, sono ammesse anche misurazioni e simulazioni. I valori limite solitamente utilizzati per questo li abbiamo già conosciuto nelle sezioni [sec:personenschutzabstand_2] e [sec:personenschutzabstand_grenzwerte].
+Nella dichiarazione di emissione per un impianto radioamatoriale, le distanze di sicurezza per le persone necessarie possono essere determinate con diversi metodi. Oltre al calcolo del campo lontano descritto nella sezione precedente, sono ammesse anche misurazioni e simulazioni. I valori limite solitamente utilizzati per questo li abbiamo già conosciuti nelle sezioni [sec:personenschutzabstand_2] e [sec:personenschutzabstand_grenzwerte].
 
 Poiché misurazioni e simulazioni sono difficili da interrogare in modo significativo in un esame scritto, le seguenti domande d'esame si limitano ai calcoli con la formula approssimata. In tutti gli esercizi, la condizione necessaria $d > \frac{\lambda}{2\pi}$ è soddisfatta. La verifica di questa condizione è già stata trattata nelle domande delle sezioni [sec:naeherungsformel_1] e [sec:naeherungsformel_2]. Prova ora a risolvere i seguenti esercizi utilizzando la formula approssimata della sezione precedente.
 
@@ -11,7 +11,7 @@ Le prescrizioni legali dell'Ordinanza sulla protezione dalle radiazioni non ioni
 <attention>
 **Non confondere potenza del trasmettitore, ERP ed EIRP**
 
-Potenza del trasmettitore $P_\mathrm{S}$: la potenza all'uscita del transceiver. Da qui partono tutti i calcoli.
+Potenza del trasmettitore $P_\mathrm{S}$: la potenza all'uscita del trasmettitore-ricevitore. Da qui partono tutti i calcoli.
 
 Perdite del cavo $a$: l'attenuazione tra trasmettitore e antenna in dB (raccolta di formule UFCOM).
 

@@ -15,7 +15,7 @@ Sulla resistenza di carico $R_L$ si stabilisce una tensione continua pulsante $U
 <right>
 * Maggiore è la capacità, più levigata è la tensione continua
 * Le tensioni del trasformatore sono tensioni efficaci
-* Per la scelta del condensatore deve essere determinata la tensione di picco
+* Per la dimensionamento del condensatore deve essere determinata la tensione di picco
 * Per il diodo è rilevante la tensione picco-picco
 </right>
 

@@ -8,7 +8,7 @@ Il focolare viene quindi coperto con una coperta, e il fumo si accumula sotto di
 
 ---
 
-Nella radio si fa qualcosa di simile. Invece dei segnali di fumo ci sono i segnali Morse. In un apparecchio radio, un oscillatore genera un'oscillazione elettrica, ad esempio a $\qty{144,1}{\mega\hertz}$. Con un tasto come nella figura [ref:n_cwtast] si può quindi fare in modo che questa oscillazione elettrica venga inviata ripetutamente e per brevi periodi al connettore dell'antenna dell'apparecchio radio e venga irradiata dall'antenna come onda radio. Si dice che si sta *dando* i segnali Morse. Nel ricevitore, questa onda radio viene resa udibile: si sente un tono nel ritmo in cui viene premuto il tasto. Questo metodo di trasmissione è anche chiamato Continuous Wave (CW).
+Nella radio si fa qualcosa di simile. Invece dei segnali di fumo ci sono i segnali Morse. In un apparecchio radio, un oscillatore genera un'oscillazione elettrica, ad esempio a $\qty{144,1}{\mega\hertz}$. Con un tasto come nella figura [ref:n_cwtast] si può quindi fare in modo che questa oscillazione elettrica venga inviata ripetutamente e per brevi periodi al connettore dell'antenna dell'apparecchio radio e venga irradiata dall'antenna come onda radio. Si dice che si stanno *dando* i segnali Morse. Nel ricevitore, questa onda radio viene resa udibile: si sente un tono nel ritmo in cui viene premuto il tasto. Questo metodo di trasmissione è anche chiamato Continuous Wave (CW).
   
 <margin>
 [photo:109:n_cwtast:Tasti Morse]

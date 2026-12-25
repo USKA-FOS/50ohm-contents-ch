@@ -3,7 +3,7 @@
 Rappel rapide sur les antennes :
 
 * L'antenne Groundplane rayonne de manière presque uniforme dans toutes les directions horizontales, mais pas vers le haut ou le bas
-* L'antenne Yagi-Uda concentre les ondes radio vers l'avant et les réduit dans toutes les autres directions
+* L'antenne Yagi-Uda concentre les ondes radio vers l'avant et réduit le rayonnement dans toutes les autres directions
 
 ---
 
@@ -15,7 +15,7 @@ Rappel rapide sur les antennes :
 ## Facteur de gain
 
 * Combien une antenne rayonne mieux dans la direction du lobe principal par rapport à un dipôle demi-onde
-* Facteur de gain $\num{2}$ : l'antenne rayonne dans la direction du lobe principal deux fois plus fort qu'un dipôle demi-onde dans sa direction du lobe principal
+* Facteur de gain $\num{2}$ : l'antenne rayonne dans la direction du lobe principal deux fois plus intensément qu'un dipôle demi-onde dans sa direction du lobe principal
 
 <note>
 * Au lieu de facteur de gain, on indique souvent le « gain en décibels ($\unit{\dB}$) »

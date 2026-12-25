@@ -6,7 +6,7 @@
 <right>
 * Permet une portée plus grande qu'avec une liaison directe
 * Souvent situés dans des endroits exposés, par exemple sommets de montagnes, gratte-ciels, tours (d'église)
-* Ou dans des satellites
+* Ou sur des satellites
 </right>
 
 <note>
@@ -18,7 +18,7 @@
 ---
 
 ## Définition du relais
-une station de radioamateur télécommandée (également dans des satellites), qui émet à distance des émissions de radioamateur reçues, des parties de celles-ci ou d'autres signaux injectés ou stockés, et sert ainsi à augmenter l'accessibilité des stations de radioamateur
+une station de radioamateur télécommandée (également sur des satellites), qui émet à distance des émissions de radioamateur reçues, des parties de celles-ci ou d'autres signaux injectés ou stockés, et sert ainsi à augmenter l'accessibilité des stations de radioamateur
 
 ---
 <left>
@@ -41,7 +41,7 @@ une station de radioamateur télécommandée (également dans des satellites), q
 ## Fonctionnement
 <left>
 * Reçoit sur la fréquence d'entrée le signal d'une station de radioamateur
-* Le rayonne simultanément sur la fréquence de sortie
+* Le retransmet simultanément sur la fréquence de sortie
 * Pour que l'émetteur ne gêne pas, les fréquences sont différentes
 </left>
 <right>
@@ -109,7 +109,7 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 [question:NE308]
 ---
 
-## Largeur de canal
+## Bande passante du canal
 * L'espace requis dans le spectre des fréquences
 * Wide-FM : $\qty{25}{\kilo\hertz}$
 * Narrow-FM : $\qty{12,5}{\kilo\hertz}$
@@ -160,7 +160,7 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 ---
 
 ## Rapport
-* L'intensité du signal (S) reçue est celle du relais
+* L'intensité du signal reçu (S) est celle du relais
 * On y renonce
 * Seule la lisibilité (R) est évaluée dans le rapport
 * Il n'est pas habituel de confirmer les QSO via un relais par une QSL

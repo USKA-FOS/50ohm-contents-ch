@@ -1,4 +1,4 @@
-## Compensazione di potenziale
+## Collegamento equipotenziale
 
 <left>
 #### Problema

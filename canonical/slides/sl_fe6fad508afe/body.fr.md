@@ -34,7 +34,7 @@
 
 * Pour évaluer la qualité et la linéarité d'un émetteur BLU
 * Signal BF composé de deux fréquences sinusoïdales
-* Pas de multiples entiers l'une de l'autre
+* Elles ne sont pas des multiples entiers l'une de l'autre
 * Généralement $\qty{700}{\hertz}$ et $\qty{1200}{\hertz}$
 * Produit une « battement HF » à $\qty{500}{\hertz}$
 * Mesure de la puissance d’enveloppe (PEP) possible

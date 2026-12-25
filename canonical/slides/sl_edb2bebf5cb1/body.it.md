@@ -16,7 +16,7 @@ Non solo il radiatore irradia, ma l'intera struttura composta da radiatore e con
 Moltiplicando il radiale, si ottiene un'*antenna Groundplane*
 
 <note>
-Nella gamma VHF/UHF, le antenne Groundplane sono spesso utilizzate per collegamenti locali e funzionamento ripetitore.
+Nella gamma VHF/UHF, le antenne Groundplane sono spesso utilizzate per collegamenti locali e comunicazioni via ripetitore.
 </note>
 
 ---
@@ -52,7 +52,7 @@ Praticamente, ad esempio con un picchetto di terra (asta metallica nel terreno) 
 
 ## Antenna omnidirezionale
 * Le antenne Groundplane e Marconi irradiano uniformemente in tutte le direzioni
-* A differenza delle antenne direttive, sono adatte per raggiungere stazioni in direzioni diverse senza dover essere riorientate
+* A differenza delle antenne direzionali, sono adatte per raggiungere stazioni in direzioni diverse senza dover essere riorientate
 * Dovrebbero essere posizionate il più in alto possibile e libere tutt'intorno, ad esempio su un palo o sul tetto di casa
 
 ---

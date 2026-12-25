@@ -25,7 +25,7 @@
 
 ## Presa in carico da parte di un'organizzazione di soccorso
 
-* Se il messaggio di emergenza viene risposto da un'organizzazione di soccorso, ci si tiene in disparte per non disturbare il traffico radio
+* Se un'organizzazione di soccorso risponde al messaggio di emergenza, ci si tiene in disparte per non disturbare il traffico radio
 * Seguire le istruzioni della stazione che chiama l'emergenza o di una stazione di controllo
 
 ---
@@ -100,11 +100,11 @@ USKA EmComm (radio di emergenza) fornisce raccomandazioni per l'organizzazione d
 
 L'IARU ha stabilito per la regione ITU 1 le seguenti frequenze per le comunicazioni di emergenza nei piani di banda, che devono essere mantenute libere per il traffico di emergenza:
 % TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\metro}$
-* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\metro}$
-* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\metro}$
-* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\metro}$
-* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\metro}$
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
 
 <note>
 Inoltre, ad esempio in caso di terremoti, ulteriori frequenze vengono comunicate dalle organizzazioni locali nei «media radioamatoriali».

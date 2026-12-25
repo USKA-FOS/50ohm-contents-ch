@@ -4,7 +4,7 @@
 <right>
 * Coordination mondiale des fréquences radio séparées en 3 régions
 * Réglementée par l’UIT
-* Nécessaire pour attribuer différentes plages de fréquences aux services de radiocommunication
+* Nécessaire pour attribuer différentes bandes de fréquences aux services de radiocommunication
 </right>
 <note>
 * L’Antarctique a un statut particulier : elle est répartie sur les trois régions

@@ -18,7 +18,7 @@ Nell'applet a lato è mostrato un tale raddrizzatore a ponte. Con la polarità m
 
 <tip>
 [picture:67:a_brueckenlgeichrichter_2:Disposizione dei diodi nel raddrizzatore a ponte]
-Nel raddrizzatore a ponte, i diodi sono orientati con i catodi verso il polo positivo e gli anodi verso il polo negativo. Si può quindi ricordare: le «linee» dei diodi si incontrano all'uscita positiva. Questa disposizione non deve essere confusa con un miscelatore ad anello di diodi, che incontreremo più avanti.
+Nel raddrizzatore a ponte, i diodi sono orientati con i catodi verso il polo positivo e gli anodi verso il polo negativo. Si può quindi ricordare: le «linee» dei diodi si incontrano all'uscita positiva. Questa disposizione non deve essere confusa con un mixer ad anello, che incontreremo più avanti.
 </tip>
 
 [question:AD305]

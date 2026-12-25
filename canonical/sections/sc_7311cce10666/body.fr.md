@@ -4,7 +4,7 @@ En particulier, les champs générés à des puissances d’émission plus élev
 
 [question:NK201]
 
-Le législateur a fixé des valeurs limites pour le rayonnement des installations d’émission, qui servent principalement à la protection des personnes. Elles se trouvent dans l’[Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de) (ORNI), les valeurs limites d’immission dans son annexe 2. Le respect en incombe à l’exploitant d’une installation d’émission. Cela vaut pour les opérateurs de réseaux mobiles tout comme pour chaque radioamateur qui exploite une installation de radioamateur. Les cantons sont responsables de l’exécution de l’ORNI.
+Le législateur a fixé des valeurs limites pour le rayonnement des installations d’émission, qui servent principalement à la protection des personnes. Elles se trouvent dans l’[Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de) (ORNI), et les valeurs limites d’immission figurent dans son annexe 2. Le respect en incombe à l’exploitant d’une installation d’émission. Cela vaut pour les opérateurs de réseaux mobiles tout comme pour chaque radioamateur qui exploite une installation de radioamateur. Les cantons sont responsables de l’exécution de l’ORNI.
 
 [question:VT006]
 [question:VT003]
@@ -20,7 +20,7 @@ L’exploitant d’une installation d’émission n’est pas seulement tenu de 
 %[question:VE504]
 %[question:VE511]
 
-Comme cette procédure concerne la protection des personnes, la distance de sécurité pour les personnes est traitée en détail dans l’examen de radioamateur. Nous allons donc nous pencher plus en détail sur les détails de la procédure de vérification. Cependant, comme ces règlements ne s’appliquent que lorsque la puissance rayonnée par l’antenne, appelée *puissance rayonnée*, dépasse une certaine valeur (6 W ERP), nous devons d’abord nous intéresser à cela.
+Comme cette procédure concerne la protection des personnes, la distance de sécurité pour les personnes est traitée en détail dans l’examen de radioamateur. Nous allons donc examiner plus en détail la procédure de vérification. Cependant, comme ces règlements ne s’appliquent que lorsque la puissance rayonnée par l’antenne, appelée *puissance rayonnée*, dépasse une certaine valeur (6 W ERP), nous devons d’abord nous intéresser à cela.
 
 <margin>
 L’*USKA* soutient ses membres dans la déclaration d’émission pour leur propre station de radioamateur.

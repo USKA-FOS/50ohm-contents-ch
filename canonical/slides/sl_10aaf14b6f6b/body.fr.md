@@ -23,7 +23,7 @@
 ## Décharge des condensateurs
 
 * Sans intervention, la charge se dissipe lentement – mais pas assez vite pour la sécurité
-* Court-circuiter directement les condensateurs est dangereux et peut provoquer des électrocutions mortelles ou des incendies
+* Court-circuiter directement les condensateurs est dangereux et peut provoquer des chocs électriques mortels ou des incendies
 
 ---
 ## Décharge sûre avec une résistance

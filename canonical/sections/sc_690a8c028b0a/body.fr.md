@@ -17,6 +17,6 @@ Dans le récepteur à détecteur, un circuit oscillant parallèle, constitué d�
 
 Un récepteur à détecteur ne dispose pas de batterie, mais tire son énergie directement du signal reçu. Par conséquent, les récepteurs à détecteur sont normalement utilisables pour la réception de stations radio puissantes en zone locale et seulement de manière limitée pour la réception à distance.
 
-Le casque doit être haute impédance dans le récepteur à détecteur, afin qu’il n’amortisse pas trop le circuit oscillant et n’affecte pas trop la sélectivité et la performance de réception du récepteur.
+Le casque doit être à haute impédance dans le récepteur à détecteur, afin qu’il n’amortisse pas trop le circuit oscillant et n’affecte pas trop la sélectivité et la performance de réception du récepteur.
 
 [question:EF101]

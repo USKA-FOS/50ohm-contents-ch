@@ -5,7 +5,7 @@
 * Nella parte superiore dell'atmosfera terrestre
 * Ha una grande influenza nella gamma delle onde corte
 * La radiazione solare genera particelle cariche elettricamente
-* Le onde radio vengono rifratte (rifratte) $\rightarrow$ onda spaziale
+* Le onde radio vengono deviate (rifratte) $\rightarrow$ onda spaziale
 * Collegamenti radio mondiali possibili
 </right>
 
@@ -23,7 +23,7 @@
 <right>
 * Le condizioni di propagazione cambiano giornalmente e con le stagioni
 * Le macchie solari hanno una grande influenza
-* Circa ogni 11 anni si verificano particolarmente molte macchie solari
+* Circa ogni 11 anni si verifica un numero particolarmente elevato di macchie solari
 * Più radiazione elettromagnetica e materia nella ionosfera
 </right>
 
@@ -38,7 +38,7 @@
 </left>
 <right>
 * Sulle onde corte può verificarsi una *zona morta*
-* Troppo lontano per l'onda di terra – troppo vicino per l'onda spaziale
+* Troppo lontana per l'onda di terra – troppo vicino per l'onda spaziale
 * Solo un lato di un collegamento radio è udibile
 </right>
 

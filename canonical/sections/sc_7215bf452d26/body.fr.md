@@ -6,9 +6,9 @@ Dans la section [sec:dipol], nous avons étudié le dipôle comme forme de base 
 
 <law>
 Les valeurs limites qu'une installation d'émission doit respecter sont fixées dans l'ordonnance sur la protection contre le rayonnement non ionisant
-([ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/de)). L'*ORNI* est assez volumineuse et concerne également les services de radiocommunication commerciaux. C'est pourquoi voici un résumé de ce qui est pertinent pour les installations de radioamateurisme :
+([ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/de)). L'*ORNI* est assez volumineuse et concerne également les services de radiocommunication commerciaux. C'est pourquoi voici un résumé de ce qui est pertinent pour les installations de radioamateur :
 
-*Valeurs limites pour les installations de radioamateurisme* 
+*Valeurs limites pour les installations de radioamateur* 
 
 Les installations de radioamateurisme doivent respecter les *valeurs limites d’immission* de l'ORNI. Selon la fréquence, celles-ci se situent entre $\qty{28}{\volt\per\meter}$ et $\qty{87}{\volt\per\meter}$.
 Pour le calcul des distances à respecter, il existe dans l'espace membres de l'USKA des programmes appropriés ou des tableaux Excel :

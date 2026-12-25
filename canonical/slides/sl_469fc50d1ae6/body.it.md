@@ -4,7 +4,7 @@
 [picture:726:amplitude_periode_amplitudee: Ampiezza di un'oscillazione sinusoidale]
 </left>
 <right>
-La massima distanza dalla linea zero al punto più alto o più basso si chiama *ampiezza*
+La massima distanza tra la linea dello zero e il punto più alto o più basso si chiama *ampiezza*
 </right>
 <note>
 * Rappresentazione delle oscillazioni su un *oscilloscopio* possibile

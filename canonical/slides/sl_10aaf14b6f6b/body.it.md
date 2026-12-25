@@ -1,7 +1,7 @@
 ## Sicurezza durante le riparazioni
 
 * Riparare i propri apparecchi è per molti radioamatori una questione d'onore
-* Non dimenticare la sicurezza – i danni non devono essere ampliati
+* Non dimenticare la sicurezza – i danni non devono essere aggravati
 * Indossare guanti isolanti di una classe di protezione sufficiente
 * Utilizzare attrezzi isolati
 
@@ -23,7 +23,7 @@
 ## Scarica dei condensatori
 
 * Senza interventi, la carica si dissipa lentamente – ma non abbastanza velocemente per la sicurezza
-* Il cortocircuito diretto dei condensatori è pericoloso e può portare a scosse mortali o incendi
+* Il cortocircuito diretto dei condensatori è pericoloso e può portare a scosse elettriche mortali o incendi
 
 ---
 ## Scarica sicura con resistenza

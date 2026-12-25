@@ -19,8 +19,8 @@
 </right>
 <note>
 * Les ampèremètres ont une résistance très faible
-* Connectés directement aux pôles d'une batterie, l'appareil de mesure provoque un court-circuit
-* Peut détruire le fusible de protection dans l'appareil de mesure
+* Connecté directement aux pôles d'une batterie, l'appareil de mesure provoque un court-circuit
+* Peut détruire le fusible miniature dans l'appareil de mesure
 </note>
 
 ---

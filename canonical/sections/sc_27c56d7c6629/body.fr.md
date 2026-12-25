@@ -2,7 +2,7 @@
 [photo:217:e_aurora:Aurore boréale lors du week-end de formation aux communications d'urgence en mai 2024]
 </margin>
 
-Lorsque des particules chargées du vent solaire pénètrent dans le champ magnétique terrestre, elles sont déviées vers les pôles. Là, elles rencontrent une atmosphère de plus en plus dense et ionisent principalement l'oxygène et l'azote de la haute atmosphère jusqu'à une altitude d'environ $\qty{90}{\kilo\meter}$, c'est-à-dire la zone de la couche E. Les atomes et molécules ainsi excités produisent d'une part les phénomènes lumineux des aurores polaires, d'autre part ils réfléchissent les ondes radio. Ce phénomène est principalement utilisé dans la bande VHF (bandes des $\qty{6}{\meter}$ et $\qty{2}{\meter}$) pour les liaisons DX.
+Lorsque des particules chargées du vent solaire pénètrent dans le champ magnétique terrestre, elles sont déviées vers les pôles. Là, elles rencontrent une atmosphère de plus en plus dense et ionisent principalement l'oxygène et l'azote de la haute atmosphère jusqu'à une altitude d'environ $\qty{90}{\kilo\meter}$, c'est-à-dire la zone de la couche E. Les atomes et molécules ainsi excités produisent d'une part les phénomènes lumineux des aurores polaires, d'autre part ils réfractent les ondes radio. Ce phénomène est principalement utilisé dans la bande VHF (bandes des $\qty{6}{\meter}$ et $\qty{2}{\meter}$) pour les liaisons DX.
 
 ---
 

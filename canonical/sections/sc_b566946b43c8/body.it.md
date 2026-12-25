@@ -1,4 +1,4 @@
-I radioamatori possono aprire e modificare gli apparecchi. Per la propria protezione, ci sono alcune cose da considerare. Inizia con lo scollegare l'apparecchio dalla rete elettrica. Tuttavia, il pericolo di una scossa elettrica non è ancora scongiurato!
+I radioamatori possono aprire e modificare gli apparecchi. Per la propria protezione, ci sono alcune cose da considerare. Si comincia scollegando l'apparecchio dalla rete elettrica. Tuttavia, il pericolo di una scossa elettrica non è ancora scongiurato!
 
 <danger>
 I lavori sul lato a $\qty{230}{\volt}$ della rete di un apparecchio possono essere eseguiti in linea di principio solo da una persona qualificata in elettrotecnica!

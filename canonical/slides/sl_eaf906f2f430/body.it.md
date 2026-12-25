@@ -147,7 +147,7 @@ Nel passaggio da 11 a 01, ad esempio, cambia solo il primo bit. Lo stesso vale p
 <note>
 L'applet mostra non solo i simboli QPSK ideali, ma anche la situazione al ricevitore.
 
-Le croci indicano i quattro punti del segnale ideali. I piccoli punti colorati rappresentano valori ricevuti rumorosi. A causa del rumore e di altre interferenze, cambiano sia l'ampiezza che la fase del segnale ricevuto.
+Le croci indicano i quattro punti del segnale ideali. I piccoli punti colorati rappresentano valori ricevuti rumorosi. A causa del rumore e di altri disturbi, cambiano sia l'ampiezza che la fase del segnale ricevuto.
 
 Le aree colorate di sfondo sono le regioni decisionali del ricevitore. Il ricevitore assegna un valore ricevuto al simbolo ideale più vicino.
 

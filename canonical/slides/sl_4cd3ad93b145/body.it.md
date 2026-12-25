@@ -2,7 +2,7 @@
 
 * Gli oscillatori hanno una dipendenza dalla temperatura
 * In particolare transistor e diodi
-* Ma anche condensatori, resistenze e quarzi oscillanti
+* Ma anche condensatori, resistenze e quarzi
 
 ---
 ### Isolamento termico
@@ -14,7 +14,7 @@
 ---
 ### Oscillatore a quarzo (XO)
 
-* Invece di oscillatori RC, LC o VCO
+* Invece di un oscillatore RC, LC o VCO
 * Molto più stabile in frequenza grazie all'alto fattore di qualità (Q)
 * *XO*: Crystal Oscillator
 

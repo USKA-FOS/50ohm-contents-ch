@@ -12,13 +12,13 @@
 
 * La portata dipende dalla frequenza e dalla natura del terreno
 * Onde lunghe ($\qtyrange{30}{300}{\kilo\hertz}$) fino a $\qty{1000}{\kilo\meter}$, onde medie ($\qty{300}{\kilo\hertz}$ – $\qty{3}{\mega\hertz}$) fino a $\qty{250}{\kilo\meter}$
-* Ben utilizzabile nella banda dei $\qty{160}{\metro}$
-* Nella banda dei $\qty{10}{\metro}$ utilizzabile per comunicazioni in ambito urbano
+* Ben utilizzabile nella banda dei $\qty{160}{\meter}$
+* Nella banda dei $\qty{10}{\meter}$ utilizzabile per comunicazioni in ambito urbano
 * VHF e frequenze superiori trascurabili
 
 <note>
 * La radio in passato utilizzava fortemente l'onda di terra
-* Il radioamatoriale ricevette le alte frequenze «poco utilizzabili»
+* Il servizio radioamatoriale ricevette le alte frequenze «poco utilizzabili»
 * Fino a quando non fu scoperta la propagazione tramite onda spaziale
 </note>
 
@@ -28,5 +28,5 @@
 [question:EH212]
 
 <note>
-* L'attenuazione dello strato D l'avevamo già all'inizio
+* Avevamo già trattato l'attenuazione dello strato D all'inizio
 </note>

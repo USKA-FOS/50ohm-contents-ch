@@ -1,7 +1,7 @@
 % Semiconduttori II
 % DF2DR 2024-08-19
 
-Il materiale di base del nostro mondo moderno sono i *materiali* semiconduttori. Motivo sufficiente per occuparsene un po' più approfonditamente. I semiconduttori hanno una struttura reticolare cristallina, cioè i loro atomi sono disposti periodicamente.
+I materiali semiconduttori sono la materia prima del nostro mondo moderno. Motivo sufficiente per occuparsene un po' più approfonditamente. I semiconduttori hanno una struttura reticolare cristallina, cioè i loro atomi sono disposti periodicamente.
 
 <margin>
 [picture:854:a_silizium_halbleiter:Cristallo semiconduttore di *silicio*]

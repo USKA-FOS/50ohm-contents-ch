@@ -1,4 +1,4 @@
-## Toccando le antenne
+## Toccare le antenne
 
 *Non si tocca un'antenna trasmittente in funzione!*
 

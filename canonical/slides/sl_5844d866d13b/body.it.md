@@ -8,7 +8,7 @@
 ## Monolithic Microwave Integrated Circuit (MMIC)
 
 * Amplificatore a larga banda con pochi componenti
-* Tipicamente impedenza di ingresso e di uscita di $\qty{50}{\ohm}$
+* Tipicamente, le impedenze di ingresso e di uscita sono di $\qty{50}{\ohm}$
 * Combina elementi attivi e passivi
 
 ---

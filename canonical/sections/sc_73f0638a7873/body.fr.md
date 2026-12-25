@@ -20,7 +20,7 @@ Le rendement d'un amplificateur de puissance HF est donc défini par le rapport 
 
 [question:AF401]
 
-Un rendement élevé signifie qu'une petite partie seulement de la puissance absorbée est perdue sous forme de chaleur. En revanche, un rendement faible nécessite d'évacuer une puissance dissipée correspondamment plus importante par des radiateurs ou d'autres mesures.
+Un rendement élevé signifie qu'une petite partie seulement de la puissance absorbée est perdue sous forme de chaleur. En revanche, un rendement faible nécessite d'évacuer une puissance dissipée d'autant plus importante par des radiateurs ou d'autres mesures.
 
 <tip>
 Dans les questions d'examen suivantes, le rendement est considéré comme le rapport entre la puissance de sortie HF et la puissance en courant continu absorbée. Une éventuelle puissance d'entrée HF supplémentaire indiquée n'est pas prise en compte dans ce calcul simplifié.

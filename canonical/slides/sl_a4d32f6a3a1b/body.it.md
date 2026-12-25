@@ -3,7 +3,7 @@
 Breve ripasso sulle antenne:
 
 * L'antenna groundplane irradia in tutte le direzioni orizzontali quasi uniformemente, ma non verso l'alto o il basso
-* L'antenna Yagi-Uda concentra i raggi radio in avanti e li riduce in tutte le altre direzioni
+* L'antenna Yagi-Uda concentra i raggi radio in avanti e riduce l'irradiazione in tutte le altre direzioni
 
 ---
 
@@ -15,7 +15,7 @@ Breve ripasso sulle antenne:
 ## Fattore di guadagno
 
 * Quanto meglio un'antenna irradia nella direzione del lobo principale rispetto a un dipolo a semionda
-* Fattore di guadagno $\num{2}$: l'antenna irradia nella direzione del lobo principale il doppio più forte di un dipolo a semionda nella sua direzione del lobo principale
+* Fattore di guadagno $\num{2}$: l'antenna irradia nella direzione del lobo principale due volte più intensamente di un dipolo a semionda nella sua direzione del lobo principale
 
 <note>
 * Invece di fattore di guadagno viene spesso indicato «guadagno in decibel ($\unit{\dB}$)»

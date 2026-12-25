@@ -1,10 +1,10 @@
 ## Principio
 
 <left>
-[picture:470:a_lnb:Schema a blocchi di un ramo ricevente con LNB]
+[picture:470:a_lnb:Schema a blocchi di un ramo di ricezione con LNB]
 </left>
 <right>
-* Il *Low Noise Block Converter* (LNB) amplifica con basso rumore e converte direttamente dietro l'antenna a una frequenza più bassa
+* Il *Low Noise Block Converter* (LNB) amplifica a basso rumore e converte direttamente dietro l'antenna a una frequenza più bassa
 * Frequentemente utilizzato nelle comunicazioni satellitari
 * Minori perdite del cavo grazie alla bassa frequenza
 </right>
@@ -15,7 +15,7 @@
 ## Alimentazione elettrica
 
 <left>
-[picture:470:a_lnb:Schema a blocchi di un ramo ricevente con LNB]
+[picture:470:a_lnb:Schema a blocchi di un ramo di ricezione con LNB]
 </left>
 <right>
 * Richiede alimentazione elettrica

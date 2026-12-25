@@ -195,7 +195,7 @@ In termini semplificati, il software deve quindi solo calcolare quale punto del 
 
 * In un *Software Defined Radio (SDR)* una grande parte dell'elaborazione del *segnale* viene eseguita in software
 * Il software calcola i *segnali* I e Q necessari
-* L'hardware a radiofrequenza può rimanere la stessa per molti diversi *metodi di modulazione*
+* L'hardware a radiofrequenza può rimanere lo stesso per molti diversi *metodi di modulazione*
 
 <fragment>
 Il *metodo di modulazione* è quindi determinato in gran parte dal *software*.
@@ -236,7 +236,7 @@ Con *segnali* I e Q appropriati è inoltre possibile generare un *segnale* a ban
 
 * Lo stesso modulatore I/Q può generare molti diversi *metodi di modulazione*
 * Solo gli andamenti di *I* e *Q* devono essere calcolati diversamente
-* L'hardware RF può rimanere in gran parte invariata
+* L'hardware RF può rimanere in gran parte invariato
 
 <fragment>
 Il modulatore I/Q è quindi, per così dire, il  
@@ -246,7 +246,7 @@ Il modulatore I/Q è quindi, per così dire, il
 <note>
 Proprio questa caratteristica rende la moderna tecnologia SDR così flessibile.
 
-Inve di aver bisogno di un *circuito* modulatore separato per AM, FM, SSB, PSK o QAM, può essere utilizzata la stessa hardware I/Q di base.
+Invece di aver bisogno di un *circuito* modulatore separato per AM, FM, SSB, PSK o QAM, può essere utilizzato lo stesso hardware I/Q di base.
 
 Il *metodo di modulazione* desiderato nasce dal fatto che il software calcola *segnali* I e Q diversi.
 </note>

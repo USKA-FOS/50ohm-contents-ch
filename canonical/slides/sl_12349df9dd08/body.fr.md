@@ -2,7 +2,7 @@
 * Deux bobines couplées magnétiquement sur un noyau commun
 * L'énergie est transmise par ce biais
 * La modification des tensions et des courants est possible
-* *Transformateur* ou *transformateur*, abrégé en trafo
+* *Transformateur* ou *transformateur*, abrégé en transfo
 </left>
 <right>
 [picture:197:e_uebertrager:Schéma d'un transformateur]

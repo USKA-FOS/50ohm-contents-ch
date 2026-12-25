@@ -1,5 +1,5 @@
 ## Partie 1 de la solution
-Le recueil de formules de l'OFCOM indique dans le tableau « Niveau » qu'une atténuation de $\qty{-6}{\dB}$ correspond au facteur 0,25 en rapport de puissance.
+Le recueil de formules de l'OFCOM indique dans le tableau « Niveau » qu'une atténuation de $\qty{-6}{\dB}$ correspond au facteur 0,25 dans le rapport de puissance.
 
 Exprimé en formules :
 
@@ -20,5 +20,5 @@ $\begin{split}d_{\qty{40}{\degree}} &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{\qty{
 
 ## Interprétation de la formule
 
-La distance de sécurité à $\qty{40}{\degree}$ est réduite de moitié par rapport à la distance de sécurité dans la direction du lobe principal. 
+La distance de sécurité à $\qty{40}{\degree}$ est réduite de moitié par rapport à la distance de sécurité dans la direction du faisceau principal. 
 Elle diminue ainsi de la valeur donnée de $\qty{20}{\meter}$ à la valeur recherchée de $\qty{10}{\meter}$.

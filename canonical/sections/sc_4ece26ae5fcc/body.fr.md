@@ -4,11 +4,11 @@ Un remède est possible en reliant entre eux toutes les parties conductrices d�
 
 [question:AK202]
 
-Nous metons à la terre les appareils de notre station pour évacuer en toute sécurité les potentiels étrangers. Malgré cela, des surprises désagréables sont possibles. La haute fréquence cherche toujours de nouveaux chemins si la possibilité existe.
+Nous mettons à la terre les appareils de notre station pour évacuer en toute sécurité les potentiels étrangers. Malgré cela, des surprises désagréables sont possibles. La haute fréquence cherche toujours ses propres chemins si la possibilité existe.
 
 Si le boîtier de l’émetteur est relié par un conducteur séparé à la barre d’équipotentialité dans la cave, la longueur du conducteur peut être λ/4 de la longueur d’onde émise ou un multiple impair de celle-ci sur certaines bandes de radioamateur. Le conducteur de mise à la terre est ainsi en résonance avec la fréquence d’émission.
 
-Puisque l’extrémité du conducteur est mise à la terre, un ventre de tension ne peut s’y former. Il se forme donc au début, c’est-à-dire là où le conducteur de mise à la terre est connecté à l’émetteur. C’est pourquoi une tension élevée est présente sur le boîtier, en fonction de la puissance d’émission. Au contact, on subit une électrocution ou des brûlures.
+Puisque l’extrémité du conducteur est mise à la terre, un ventre de tension ne peut s’y former. Il se forme donc au début, c’est-à-dire là où le conducteur de mise à la terre est connecté à l’émetteur. C’est pourquoi une tension élevée est présente sur le boîtier, en fonction de la puissance d’émission. Au contact, on subit un choc électrique ou des brûlures.
 
 Les radioamateurs disent que le boîtier est « chaud ». On sursaute, comme on sursaute en touchant une plaque de cuisson chaude.
 

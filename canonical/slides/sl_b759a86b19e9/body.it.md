@@ -1,7 +1,7 @@
 ## Dipolo alimentato al centro
 
 * Impedenza di alimentazione $\qty{73,1}{\ohm}$
-* Nello spazio libero o a un'altezza di costruzione di circa una lunghezza d’onda
+* Nello spazio libero o a un'altezza di installazione di circa una lunghezza d’onda
 * Abbastanza vicino a $\qty{50}{\ohm}$
 
 ---
@@ -19,7 +19,7 @@
 --- style="font-size: 0.8em;"
 ## Dipolo ripiegato
 
-* I segmenti dell'antenna sono parzialmente condotti in parallelo
+* I segmenti dell'antenna sono parzialmente disposti in parallelo
 * Raddoppia la tensione
 * Dimezza la corrente
 * Resistenza: $R = \dfrac{2 \cdot U}{I/2} = 4 \cdot \dfrac{U}{I}$
@@ -34,7 +34,7 @@
 --- style="font-size: 0.8em;"
 ## Antenna Groundplane
 
-* Un braccio del dipolo viene omesso e sostituito da una terra con la minor resistenza possibile
+* Un braccio del dipolo viene omesso e sostituito da una terra con la minore resistenza possibile
 * Metà di un dipolo nello spazio libero
 * $\rightarrow$ Resistenza di alimentazione: $\dfrac{\qty{73,1}{\ohm}}{2} \approx \qty{37}{\ohm}$
 * I radiali inclinati verso il basso di $\qty{45}{\degree}$ producono un'ulteriore irradiazione

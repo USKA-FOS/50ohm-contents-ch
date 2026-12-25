@@ -4,7 +4,7 @@ In particolare, i campi generati a potenze di trasmissione più elevate possono 
 
 [question:NK201]
 
-Il legislatore ha stabilito valori limite per le radiazioni degli impianti trasmittenti, che servono principalmente a proteggere le persone. Si trovano nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti](https://www.fedlex.admin.ch/eli/cc/2000/38/de) (ORNI), i valori limite di immissione nel suo allegato 2. Il gestore di un impianto trasmittente è responsabile del rispetto di questi limiti. Ciò vale sia per gli operatori di reti mobili quanto per ogni radioamatore che gestisce un impianto radioamatoriale. I Cantoni sono responsabili dell'applicazione dell'ORNI.
+Il legislatore ha stabilito valori limite per le radiazioni degli impianti trasmittenti, che servono principalmente a proteggere le persone. Si trovano nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti](https://www.fedlex.admin.ch/eli/cc/2000/38/de) (ORNI), e i valori limite di immissione sono riportati nel suo allegato 2. Il gestore di un impianto trasmittente è responsabile del rispetto di questi limiti. Ciò vale sia per gli operatori di reti mobili sia per ogni radioamatore che gestisce un impianto radioamatoriale. I Cantoni sono responsabili dell'applicazione dell'ORNI.
 
 [question:VT006]
 [question:VT003]
@@ -20,7 +20,7 @@ Il gestore di un impianto trasmittente non è solo obbligato a rispettare questi
 %[question:VE504]
 %[question:VE511]
 
-Poiché questa procedura riguarda la protezione delle persone, la distanza di sicurezza per le persone viene trattata in dettaglio nell'esame di radioamatore. Di seguito ci occuperemo quindi più da vicino dei dettagli della procedura di verifica. Poiché queste regolamentazioni si applicano solo quando la potenza irradiata dall'antenna, la cosiddetta *potenza irradiata*, supera un certo valore (6 W ERP), dobbiamo prima occuparcene.
+Poiché questa procedura riguarda la protezione delle persone, la distanza di sicurezza per le persone viene trattata in dettaglio nell'esame di radioamatore. Di seguito esamineremo quindi più da vicino la procedura di verifica. Poiché queste regolamentazioni si applicano solo quando la potenza irradiata dall'antenna, la cosiddetta *potenza irradiata*, supera un certo valore (6 W ERP), dobbiamo prima occuparcene.
 
 <margin>
 L'*USKA* supporta i suoi membri nella dichiarazione delle emissioni per la propria stazione radioamatoriale.

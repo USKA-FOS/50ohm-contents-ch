@@ -6,11 +6,11 @@ Un segnale analogico ideale è sia *a tempo continuo* che *a valori continui*. �
 
 ---
 
-I segnali analogici non possiedono una risoluzione temporale minima e sono continui nel tempo. Per questo sono definiti *a tempo continuo*. Nel campionamento, invece, un tale segnale viene misurato solo in determinati istanti di tempo, cioè viene campionato. I singoli valori campionati sono chiamati *sample*.
+I segnali analogici non possiedono una risoluzione temporale minima e sono continui nel tempo. Per questo sono definiti *a tempo continuo*. Nel campionamento, invece, un tale segnale viene misurato solo in determinati istanti di tempo, cioè viene campionato. I singoli valori campionati sono chiamati *campioni*.
 
-I sample rappresentano ciascuno solo lo stato istantaneo del segnale al momento del campionamento. Tra due istanti di campionamento, il segnale analogico può continuare a cambiare. Poiché dopo il campionamento sono presenti solo singoli valori, temporalmente separati tra loro, il segnale campionato è definito *a tempo discreto*.
+I campioni rappresentano ciascuno solo lo stato istantaneo del segnale al momento del campionamento. Tra due istanti di campionamento, il segnale analogico può continuare a cambiare. Poiché dopo il campionamento sono presenti solo singoli valori, temporalmente separati tra loro, il segnale campionato è definito *a tempo discreto*.
 
-La figura [ref:a_wertkont_zeitdisk] mostra un tale segnale idealmente campionato. È *a tempo discreto*, poiché i valori sono presenti solo in determinati istanti di campionamento. I singoli sample, tuttavia, possono inizialmente assumere ancora valori arbitrari e sono quindi *a valori continui*.
+La figura [ref:a_wertkont_zeitdisk] mostra un tale segnale idealmente campionato. È *a tempo discreto*, poiché i valori sono presenti solo in determinati istanti di campionamento. I singoli campioni, tuttavia, possono inizialmente assumere ancora valori arbitrari e sono quindi *a valori continui*.
 
 <margin>
 [picture:408:a_wertkont_zeitkont:Segnale a valori continui e a tempo continuo]
@@ -24,9 +24,9 @@ Il processo in cui un segnale a tempo continuo viene campionato in determinati i
 
 [question:AF606]
 
-La velocità con cui viene effettuato il campionamento di un segnale analogico è chiamata *frequenza di campionamento* o *sampling rate*. Indica quanti sample per unità di tempo, ad esempio al secondo, vengono acquisiti.
+La velocità con cui viene effettuato il campionamento di un segnale analogico è chiamata *frequenza di campionamento* o *frequenza di campionamento*. Indica quanti campioni per unità di tempo, ad esempio al secondo, vengono acquisiti.
 
-I segnali audio analogici su supporti digitali come i CD, ad esempio, vengono campionati con una frequenza di campionamento di $\num{44100}$ sample al secondo (unità $\unit{\sps}$), o brevemente $\qty{44,1}{\kilo\sps}$.
+I segnali audio analogici su supporti digitali come i CD, ad esempio, vengono campionati con una frequenza di campionamento di $\num{44100}$ campioni al secondo (unità $\unit{\sps}$), o brevemente $\qty{44,1}{\kilo\sps}$.
 
 [question:AF615]
 
@@ -42,7 +42,7 @@ Se un valore di segnale analogico si trova tra due possibili gradini, deve esser
 
 La figura [ref:a_wertdisk_zeitkont] mostra, a titolo esemplificativo, un *segnale a valori discreti, ma a tempo continuo*. Il segnale è ancora definito in ogni istante di tempo, ma può assumere solo determinati valori prefissati. I valori possibili sono quindi già quantizzati, mentre il tempo non è ancora stato discretizzato.
 
-Combinando campionamento e quantizzazione, si ottiene un *segnale a valori e a tempo discreti*, come mostrato nella figura [ref:a_wertdisk_zeitdisk]. Sono presenti sample solo in determinati istanti di tempo, e anche i loro possibili valori sono limitati a gradini fissi. Ciò corrisponde alla rappresentazione digitale di un segnale precedentemente analogico.
+Combinando campionamento e quantizzazione, si ottiene un *segnale a valori e a tempo discreti*, come mostrato nella figura [ref:a_wertdisk_zeitdisk]. Sono presenti campioni solo in determinati istanti di tempo, e anche i loro possibili valori sono limitati a gradini fissi. Ciò corrisponde alla rappresentazione digitale di un segnale precedentemente analogico.
 
 <tip>
 Per illustrare, si può confrontare un dimmer analogico con un interruttore a gradini. Con un dimmer analogico è possibile regolare la luminosità di una lampada in modo arbitrariamente fine. Con un interruttore a gradini con, ad esempio, $\num{5}$ posizioni, sono invece disponibili solo $\num{5}$ diversi valori di luminosità. Valori intermedi non sono possibili.

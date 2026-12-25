@@ -16,7 +16,7 @@ Par exemple, il n'est pas permis d'envoyer des salutations pour les proches d'un
 [question:VN014]
 [question:VN017]
 [question:VN015]
-% Remarque : VN016 (de nature juridique) se trouve dans la section suivante.
+% Remarque : VN016 (relative aux actes juridiques) se trouve dans la section suivante.
 
 [question:VC111]
 [question:VD703]

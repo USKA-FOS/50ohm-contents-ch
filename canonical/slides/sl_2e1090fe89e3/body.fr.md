@@ -2,7 +2,7 @@
 
 <left>
 * Un matériau conducteur est constitué d’atomes dans une structure (réticulaire)
-* Les électrons sont partagés et deviennent ainsi mobiles
+* Les électrons sont partagés et deviennent ainsi librement mobiles
 * Selon le matériau, il y a plus ou moins d’électrons libres qui entrent en collision avec les atomes
 </left>
 <right>

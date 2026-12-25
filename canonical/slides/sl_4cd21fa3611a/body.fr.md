@@ -14,8 +14,8 @@
 ## Applications
 
 <left>
-* Résistances grandes et petites d’un circuit résonant
-* Fréquence de résonance d’un circuit résonant
+* Résistances grandes et petites d’un circuit oscillant
+* Fréquence de résonance d’un circuit oscillant
 * Comportement de filtre
 * Mesure d’impédance
 * Rapports d’ondes stationnaires

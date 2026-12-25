@@ -13,7 +13,7 @@ La coordination mondiale des fréquences radio par l'UIT s'effectue séparément
 </margin>
 
 <indepth>
-L'Union internationale des télécommunications (International Telecommunication Union, UIT) a été fondée en 1865 et est aujourd'hui une institution spécialisée des Nations Unies basée à Genève. Elle coordonne l'utilisation mondiale des fréquences radio et des positions orbitales des satellites et élabore des normes internationales pour les télécommunications. Avec le règlement des radiocommunications (Radio Regulations), elle établit la base d'une coexistence aussi exempte de brouillage que possible des différents services de radiocommunication.
+L'Union internationale des télécommunications (International Telecommunication Union, UIT) a été fondée en 1865 et est aujourd'hui une institution spécialisée des Nations Unies basée à Genève. Elle coordonne l'utilisation mondiale des fréquences radio et des positions orbitales des satellites et élabore des normes internationales pour les télécommunications. Avec le règlement des radiocommunications (Radio Regulations), elle établit la base d'une coexistence aussi exempte de perturbations que possible des différents services de radiocommunication.
 
 [Lien direct vers l'UIT](https://www.itu.int/en/about/Pages/default.aspx)
 </indepth>

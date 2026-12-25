@@ -16,7 +16,7 @@
 <left>
 * Alle due piastre conduttrici vengono collegati rispettivamente il polo positivo e negativo
 * Tra le piastre si forma un campo elettrico omogeneo (*campo E*)
-* Intensità del campo elettrico: $E = \dfrac{U}{d}$ in $\unit{\volt\per\metro}$
+* Intensità del campo elettrico: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
 * Con $d$ come distanza tra le piastre
 </left>
 <right>
@@ -34,7 +34,7 @@
 ---
 [question:EB102]
 ---
-## Condensatore a avvolgimento
+## Condensatore ad avvolgimento
 
 <left>
 * Due fogli metallici (armature) con un isolante come *materiale dielettrico/isolante* in mezzo vengono avvolti
@@ -52,12 +52,12 @@
 
 Il trucco qui è che la rigidità dielettrica è l'intensità del campo elettrico $E$.
 
-* Dati: $d = \qty{0,15}{\milli\metro}$ e $E = \qty{400}{\kilo\volt\per\centi\metro}$
+* Dati: $d = \qty{0,15}{\milli\meter}$ e $E = \qty{400}{\kilo\volt\per\centi\meter}$
 * Richiesto: $U$
 * Soluzione:
 
 $E = \frac{U}{d} \Rightarrow U = E\cdot d$
-$U = 400 \cdot \frac{\qty{10^3}{\volt}}{\qty{10^{-2}}{\metro}}\cdot \qty{0,15e-3}{\metro}$
+$U = 400 \cdot \frac{\qty{10^3}{\volt}}{\qty{10^{-2}}{\meter}}\cdot \qty{0,15e-3}{\meter}$
 $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 
 ---

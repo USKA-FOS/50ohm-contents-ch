@@ -7,7 +7,7 @@
 <right>
 * Riceve una moltitudine di onde radio
 * Le trasmette come oscillazioni elettriche
-* Questo tipo di ricevitore si chiama *ricevitore a conversione diretta*: La frequenza del segnale non viene modificata fino al demodulatore
+* Questo tipo di ricevitore si chiama *ricevitore ad amplificazione diretta*: La frequenza del segnale non viene modificata fino al demodulatore
 </right>
 
 --- data-transition="none"
@@ -25,7 +25,7 @@
 
 --- data-transition="none"
 
-### 3. Amplificatore RF
+### 3. Amplificatore HF
 
 <left>
 [picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
@@ -42,7 +42,7 @@
 [picture:736:aufbau_empfaenger_blockdiagramm:Diagramma a blocchi di un ricevitore semplice]
 </left>
 <right>
-* Recupero del segnale originale dal portante ad alta frequenza modulato, ad esempio segnale vocale
+* Recupero del segnale originale dalla portante ad alta frequenza modulata, ad esempio un segnale vocale
 * Il risultato è il segnale a bassa frequenza (BF)
 </right>
 

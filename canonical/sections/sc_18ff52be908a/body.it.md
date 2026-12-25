@@ -1,13 +1,13 @@
 Un'antenna di ricezione può essere costituita da un corto filo in camera oppure essere installata come struttura più grande all'esterno. Non appena un'antenna viene montata all'aperto, devono essere osservati la sicurezza meccanica, le distanze e le normative locali.
 
-* Le antenne e gli alberi devono resistere al vento e alle intemperie.
+* Le antenne e i pali devono resistere al vento e alle intemperie.
 * Deve essere mantenuta un'ampia distanza di sicurezza rispetto alle linee aeree e ad altre linee di energia.
 * Per la protezione dai fulmini e l'equipotenzializzazione è necessario il parere di un esperto (ad esempio da parte di un professionista della protezione dai fulmini).
 * Non devono essere messi in pericolo percorsi, terreni vicini e aree pubbliche.
 * Devono essere rispettati il diritto locativo, edilizio e di tutela dei monumenti.
 
 <attention>
-Un'antenna che cade o l'avvicinamento a una linea elettrica può essere pericoloso per la vita. Non montare o smontare mai antenne esterne da soli e mai durante un temporale.
+Un'antenna che cade o l'avvicinamento a una linea elettrica può comportare pericolo di morte. Non montare o smontare mai antenne esterne da soli e mai durante un temporale.
 </attention>
 
 ---

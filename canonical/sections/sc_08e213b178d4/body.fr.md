@@ -3,14 +3,14 @@ Pour connecter des câbles coaxiaux, on utilise des *connecteurs coaxiaux* spéc
 * Prise (femelle) avec une ouverture de contact pointant vers l'intérieur
 
 <indepth>
-Une prise intégrée dans un appareil est appelée *jack* et une fiche intégrée est appelée *fiche de panneau*.
+Une prise intégrée dans un appareil est appelée *embase* et une fiche intégrée est appelée *fiche encastrée*.
 </indepth>
 
 <attention>
 Les connecteurs coaxiaux sont sensibles et ne doivent pas être endommagés. Il faut veiller à toujours visser soigneusement et fermement les fiches coaxiales !
 </attention>
 
-Le boîtier extérieur métallique de la fiche coaxiale ou de la prise coaxiale est connecté au conducteur extérieur du câble coaxial (tresse de blindage, feuille). De même, les conducteurs intérieurs du connecteur et du câble coaxial sont connectés entre eux. Les connexions sont réalisées de manière bien conductrice, généralement par soudure ou sertissage.
+Le boîtier extérieur métallique de la fiche coaxiale ou de la prise coaxiale est connecté au conducteur extérieur du câble coaxial (tresse de blindage, feuille de blindage). De même, les conducteurs intérieurs du connecteur et du câble coaxial sont connectés entre eux. Les connexions sont réalisées de manière bien conductrice, généralement par soudure ou sertissage.
 
 ---
 

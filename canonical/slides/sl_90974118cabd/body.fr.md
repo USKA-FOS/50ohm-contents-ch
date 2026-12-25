@@ -1,5 +1,5 @@
 <left>
-[photo:82:n_Dachstaender:Dachständer mit Freileitung]
+[photo:82:n_Dachstaender:Support de toiture avec ligne aérienne]
 </left>
 <right>
 * Tenir l’antenne à l’écart des lignes électriques

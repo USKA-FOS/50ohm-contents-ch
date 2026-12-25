@@ -47,6 +47,6 @@ Pour qu'une antenne omnidirectionnelle fonctionne bien, elle doit être position
 [question:NG111]
 
 <indepth>
-Les *antennes à pied magnétique* mentionnées dans la mauvaise réponse sont d'ailleurs souvent utilisées pour un fonctionnement mobile sur un toit de voiture. Le toit de la voiture forme alors – de manière similaire à la terre pour l'antenne Marconi – le contrepoids. Nous reviendrons plus en détail sur le fonctionnement radio depuis les véhicules à moteur dans la section [sec:einbau_kfz].
+Les *antennes à base magnétique* mentionnées dans la mauvaise réponse sont d'ailleurs souvent utilisées pour un fonctionnement mobile sur un toit de voiture. Le toit de la voiture forme alors – de manière similaire à la terre pour l'antenne Marconi – le contrepoids. Nous reviendrons plus en détail sur le fonctionnement radio depuis les véhicules à moteur dans la section [sec:einbau_kfz].
 </indepth>
 

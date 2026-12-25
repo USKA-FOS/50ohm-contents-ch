@@ -13,7 +13,7 @@ Il prefisso è assegnato in modo specifico per paese e può servire per localizz
 
 
 
-Per la Svizzera, nel regolamento delle radiocomunicazioni sono previsti i prefissi HB e HE. HE viene utilizzato per i radioamatori udenti.
+Per la Svizzera, nel regolamento delle radiocomunicazioni sono previsti i prefissi HB e HE. HE viene utilizzato per i radioascoltatori.
 % TODO Descrivere l'unicità della Svizzera, riguardo a 1-9 per CH e 0 per FL.
 
 [question:VA406]

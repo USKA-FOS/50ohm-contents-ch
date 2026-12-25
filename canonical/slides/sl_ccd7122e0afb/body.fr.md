@@ -1,5 +1,5 @@
 <left>
-[photo:299:StepUpDownWandler: Convertisseurs abaisseur et élévateur (Buck-Boost)]
+[photo:299:StepUpDownWandler: Convertisseurs abaisseurs et élévateurs (Buck-Boost)]
 </left>
 <right>
 * Convertit des tensions continues $\rightarrow$ convertisseur DC/DC

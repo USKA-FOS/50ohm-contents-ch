@@ -1,4 +1,4 @@
-Un Low Noise Block Converter (LNB) est souvent utilisé lors du traitement de fréquences élevées dans la gamme des $\unit{\giga\hertz}$ pour les communications radioamateur par satellite. La figure [ref:a_lnb] montre une implémentation possible d'une station QO-100. Ici, le signal, typiquement reçu avec une antenne parabolique, est directement amplifié avec un faible bruit dans le LNB et converti vers une fréquence nettement plus basse, afin d'éviter les fortes pertes de câble qui se produiraient à haute fréquence.
+Un Low Noise Block Converter (LNB) est souvent utilisé lors du traitement de fréquences élevées dans la gamme des $\unit{\giga\hertz}$ pour les communications radioamateur par satellite. La figure [ref:a_lnb] montre une implémentation possible d'une station QO-100. Ici, le signal, typiquement reçu avec une antenne parabolique, est directement amplifié à faible bruit dans le LNB et converti vers une fréquence nettement plus basse, afin d'éviter les fortes pertes de câble qui se produiraient à haute fréquence.
 
 <margin>
 [picture:1094:a_lnb:LNB (bleu) et Bias-T (rouge) dans un émetteur-récepteur QO-100]

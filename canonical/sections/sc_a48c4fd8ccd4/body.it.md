@@ -1,6 +1,6 @@
 % TODO: Idee Soundbeispiele dafür zeigen.
 
-Il segnale ricevuto di un transceiver può essere disturbato, ad esempio, da rumore o interferenze impulsive. Queste possono avere cause molto diverse. Un segnale ricevuto debole può essere sovrapposto da componenti di rumore oppure possono essere presenti nel segnale, ad esempio, interferenze da scintille d’accensione di veicoli, emissioni da alimentatori a commutazione o macchine di ogni tipo.
+Il segnale ricevuto di un trasmettitore-ricevitore può essere disturbato, ad esempio, da rumore o disturbi impulsivi. Queste possono avere cause molto diverse. Un segnale ricevuto debole può essere sovrapposto da componenti di rumore oppure possono essere presenti nel segnale, ad esempio, disturbi dovuti a scintille d’accensione di veicoli, emissioni da alimentatori a commutazione o macchine di ogni tipo.
 
 I ricevitori moderni dispongono di sistemi appropriati in grado di rilevare e sopprimere le componenti di rumore nel segnale ricevuto. Questa funzione si chiama *Noise Reduction (NR)*. Se eseguita digitalmente, viene chiamata anche Digital Noise Reduction (DNR). La riduzione digitale del rumore ha qui il vantaggio di poter distinguere attivamente tra segnale utile e rumore, purché il segnale utile non sia troppo immerso nel rumore. Ciò rende possibile una soppressione efficace del rumore.
 
@@ -10,6 +10,6 @@ I ricevitori moderni dispongono di sistemi appropriati in grado di rilevare e so
 
 [question:EF213]
 
-Le interferenze impulsive, invece, possono essere eliminate dal segnale ricevuto mediante un cancellatore di disturbi, o *Noise Blanker (NB)*.
+I disturbi impulsivi, invece, possono essere eliminati dal segnale ricevuto mediante un soppressore del rumore impulsivo, o *Noise Blanker (NB)*.
 
 [question:EF214]

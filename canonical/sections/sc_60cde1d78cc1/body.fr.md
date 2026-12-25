@@ -25,6 +25,6 @@ La parité impaire fonctionne en principe de la même manière, avec une seule d
 [question:AE411]
 [question:AE412]
 
-Pour détecter les erreurs multi-bits, on peut ajouter d'autres bits de contrôle. Cela fonctionne très bien pour des messages de longueur fixe. Si la longueur des données est variable, on utilise souvent des méthodes spéciales de somme de contrôle comme la *vérification de redondance cyclique (CRC)*, qui détecte les erreurs jusqu'à une certaine probabilité résiduelle. Des procédures similaires se rencontrent aussi dans la vie quotidienne, par exemple sur les numéros de carte d'identité ou l'IBAN.
+Pour détecter les erreurs multi-bits, on peut ajouter d'autres bits de contrôle. Cela fonctionne très bien pour des messages de longueur fixe. Si la longueur des données est variable, on utilise souvent des méthodes spéciales de somme de contrôle comme le *contrôle de redondance cyclique (CRC)*, qui détecte les erreurs jusqu'à une certaine probabilité résiduelle. Des procédures similaires se rencontrent aussi dans la vie quotidienne, par exemple sur les numéros de carte d'identité ou l'IBAN.
 
 [question:AE410]

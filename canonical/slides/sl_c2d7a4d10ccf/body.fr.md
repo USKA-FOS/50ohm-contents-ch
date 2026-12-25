@@ -25,7 +25,7 @@
 
 ## Prise en charge par une organisation de secours
 
-* Si le message de détresse est répondu par une organisation de secours, on se tient à l'écart pour ne pas perturber le trafic radio
+* Si une organisation de secours répond au message de détresse, on se tient à l'écart pour ne pas perturber le trafic radio
 * Suivre les instructions de la station en détresse ou d'une station de contrôle
 
 ---

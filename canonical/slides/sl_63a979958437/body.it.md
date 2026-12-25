@@ -8,7 +8,7 @@
 * Particolarmente intenso durante le eruzioni solari
 
 ---
-## Aurora e radioamatoriale
+## Aurora e attività radioamatoriale
 * Le onde radio possono rifrangersi sugli atomi ionizzati di ossigeno e azoto
 * Utilizzabile in particolare per collegamenti DX in VHF
 * La voce è scarsamente utilizzabile (ampia larghezza di banda)

@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Le antenne hanno un'impedenza di alimentazione o di piede, dipendente dalla disposizione precisa degli elementi dell'antenna
+* Le antenne hanno una resistenza di alimentazione o al punto di alimentazione, dipendente dalla disposizione precisa degli elementi dell'antenna
 * Se questa non corrisponde all'*impedenza caratteristica* della linea di alimentazione, si verifica una *riflessione*
 * La *potenza di trasmissione* viene riflessa verso l'*apparecchio radio* $\rightarrow$ non può essere irradiata dall'antenna
 * Se l'impedenza di alimentazione dell'antenna e l'*impedenza caratteristica* della *linea di alimentazione* coincidono, si ha *adattamento*
@@ -22,7 +22,7 @@ Calcolo preciso: $\text{ROS} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sq
 
 ## Misuratore di ROS
 
-Misura simultaneamente la *potenza di trasmissione* verso l'antenna e la potenza riflessa, *riflessa*
+Misura simultaneamente la *potenza di trasmissione* verso l'antenna e la potenza riflessa
 
 <left>
 [photo:144:swr_meter:Un semplice misuratore di ROS per determinare il rapporto d’onda stazionaria]
@@ -79,7 +79,7 @@ Misuratore di ROS e S-metro suonano simili, ma sono diversi: il misuratore di RO
 
 * Con ROS $\num{2}$ viene riflesso $\qty{11}{\percent}$ della *potenza di trasmissione*
 * Con ROS $\num{3}$ viene riflesso $\qty{25}{\percent}$ della *potenza di trasmissione*
-* I moderni *trasmettitore-ricevitore* riducono automaticamente la *potenza di trasmissione* per proteggere il trasmettitore
+* I moderni *trasmettitori-ricevitori* riducono automaticamente la *potenza di trasmissione* per proteggere il trasmettitore
 
 ---
 [question:NG302]

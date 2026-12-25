@@ -12,7 +12,7 @@ La qualità dell'adattamento dell'antenna può essere misurata. In termini sempl
 
 % TODO: Rendere specifico per le edizioni
 <indepth>
-Un rosmetro misura simultaneamente la potenza di trasmissione incidente che il trasmettitore invia all'antenna e la potenza riflessa che è stata riflessa. Questo può essere ben visto nel rosmetro nella figura [ref:swr_meter_kreuzzeiger], che mostra separatamente la potenza incidente e quella riflessa. Tuttavia, il ROS non indica direttamente il rapporto tra questi due valori di misura, ma viene calcolato in modo un po' più complicato come $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$, dove $P_\text{V}$ è la potenza incidente e $P_\text{R}$ è la potenza riflessa.
+Un rosmetro misura simultaneamente la potenza di trasmissione incidente che il trasmettitore invia all'antenna e la potenza riflessa. Questo può essere ben visto nel rosmetro nella figura [ref:swr_meter_kreuzzeiger], che mostra separatamente la potenza incidente e quella riflessa. Tuttavia, il ROS non indica direttamente il rapporto tra questi due valori di misura, ma viene calcolato in modo un po' più complicato come $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$, dove $P_\text{V}$ è la potenza incidente e $P_\text{R}$ è la potenza riflessa.
 </indepth>
 
 <margin>
@@ -30,7 +30,7 @@ Un rosmetro misura simultaneamente la potenza di trasmissione incidente che il t
 I moderni trasmettitori-ricevitori hanno già un rosmetro integrato. La visualizzazione si trova solitamente nel display, vedi figura [ref:n_swr_display].
 
 <attention>
-Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rapporto d’onda stazionaria durante la trasmissione e l'S-metro misura l'intensità del segnale durante la ricezione.
+Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rapporto d’onda stazionaria durante la trasmissione e lo S-metro misura l'intensità del segnale durante la ricezione.
 </attention>
 
 % TODO Big Picture: Nel quadro Trx_Display contrassegnare "SWR"

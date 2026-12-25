@@ -66,14 +66,14 @@ Des capacités se forment entre les spires et entre les enroulements, ce qui emp
 [question:AG427]
 
 --- style="font-size: 0.7em;"
-## Balun de tension / transformateur autotransformateur
+## Balun de tension / autotransformateur
 
 <left>
 [picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </left>
 <right>
 * Pour des antennes parfaitement symétriques, un balun de tension peut équilibrer les courants dans le câble coaxial
-* Transformateur autotransformateur typique : câble coaxial connecté au milieu et à une extrémité d’une bobine, antenne connectée aux deux extrémités de la bobine
+* Autotransformateur typique : câble coaxial connecté au milieu et à une extrémité d’une bobine, antenne connectée aux deux extrémités de la bobine
 </right>
 
 ---

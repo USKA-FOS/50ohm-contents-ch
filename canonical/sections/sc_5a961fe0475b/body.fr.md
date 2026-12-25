@@ -1,7 +1,7 @@
 Une technique particulière, souvent utilisée par les stations recherchées, est le trafic en split. Dans ce mode, la station recherchée reçoit sur une fréquence différente de celle sur laquelle elle émet. La station qui appelle CQ annonce le trafic en split en indiquant la fréquence ou la bande de fréquences sur laquelle elle reçoit. Les indications sont toujours données en $\unit{\kilo\hertz}$.
 
 <indepth>
-Un *avantage du trafic en split* est que la station particulière reste clairement audible et ne se retrouve pas elle-même submergée dans le pile-up.
+Un *avantage du trafic en split* est que la station recherchée reste clairement audible et ne se retrouve pas elle-même submergée dans le « pile-up ».
 </indepth>
 
 ---
@@ -24,7 +24,7 @@ Plus fréquemment, une station recherchée n'indiquera pas seulement une fréque
 </margin>
 
 <indepth>
-L'*astuce avec la bande de fréquences* dans le trafic en split est que personne ne sait sur quelle fréquence la station recherchée écoute actuellement. Il faut donc choisir au hasard une fréquence dans cette bande et y répondre. Pour la station qui appelle CQ, l'avantage est qu'elle peut mieux distinguer des indicatifs individuels, car seule une petite partie des radioamateurs intéressés trouve la bonne fréquence.
+L'*astuce avec la bande de fréquences* dans le trafic en split est que personne ne sait sur quelle fréquence la station recherchée écoute actuellement. Il faut donc choisir au hasard une fréquence dans cette bande et y répondre. Pour la station qui appelle CQ, l'avantage est qu'elle peut mieux distinguer des indicatifs d'appel individuels, car seule une petite partie des radioamateurs intéressés trouve la bonne fréquence.
 </indepth>
 
 [question:BE309]

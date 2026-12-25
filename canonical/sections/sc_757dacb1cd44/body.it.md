@@ -11,7 +11,7 @@ $C=B \cdot \log_2 \left(1+{\dfrac{P_\text{S}}{P_\text{N}}}\right) \unit{\bit\per
 Un valore facile da ricordare si ottiene con un rapporto segnale / rumore di $\qty{0}{\dB}$. Qui la larghezza di banda in $\unit{\hertz}$ corrisponde esattamente alla velocità di trasmissione dati massima raggiungibile in $\unit{\bit\per\secondo}$. Rapporti segnale / rumore peggiori consentono velocità di trasmissione dati corrispondentemente inferiori, rapporti segnale / rumore migliori velocità di trasmissione dati maggiori. Con questo aiuto mnemonico è possibile rispondere rapidamente alle corrispondenti domande d'esame anche senza lunghi calcoli.
 
 <margin>
-Se inseriamo per $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, cioè il fattore $\num{1}$, otteniamo:
+Se poniamo $\frac{P_\text{S}}{P_\text{N}} = \qty{0}{\dB}$, cioè il fattore $\num{1}$, otteniamo:
   
 $\begin{split} C&=B \cdot \log_2 \left(1+1\right) \unit{\bit\per\secondo}\\ C&=B \cdot \log_2 \left(2\right) \unit{\bit\per\secondo}\\C &= \qty{B}{\bit\per\secondo}\end{split}$
 </margin>

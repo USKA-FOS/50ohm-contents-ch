@@ -33,7 +33,7 @@ Le caratteristiche di controllo possono essere lineari o non lineari
 * $U_1$ arriva alternativamente diretto e invertito all'uscita (invertitore di polarità)
 </right>
 <note>
-Non confondere con il ponte di diodi!
+Non confondere con il circuito a ponte! 
 </note>
 
 --- style="font-size: smaller;"

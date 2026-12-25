@@ -596,7 +596,7 @@
             }
           ],
           "sort_order": 8,
-          "title": "Risoluzione di formule"
+          "title": "Trasformazione di formule"
         },
         {
           "abstract": null,
@@ -1811,7 +1811,7 @@
       "title": "Propagazione delle onde"
     },
     {
-      "abstract": "In questo capitolo ci occupiamo dei vari tipi di stazioni di radioamatore e dei loro nominativi. Impariamo cosa sono le stazioni di club, le stazioni remote, i relè, i beacon e i collegamenti, e ci occupiamo delle stazioni di radioamatore sui satelliti.",
+      "abstract": "In questo capitolo ci occupiamo dei vari tipi di stazioni radioamatoriali e dei loro nominativi. Impariamo cosa sono le stazioni di club, le stazioni remote, i relè, i beacon e i collegamenti, e ci occupiamo delle stazioni radioamatoriali a bordo dei satelliti.",
       "id": "ch_9aa01532f5ed",
       "identifiers": [
         {
@@ -2323,10 +2323,10 @@
         }
       ],
       "sort_order": 4,
-      "title": "Stazioni di radioamatore"
+      "title": "Stazioni radioamatoriali"
     },
     {
-      "abstract": "Grazie ai numerosi bandi di frequenza di cui disponiamo nel radioamatoriale, i contatti radio non si limitano al vicino di casa. Il mondo intero è nostro vicino! Per le onde radio non ci sono confini; queste possono raggiungere ogni angolo del globo. Questo capitolo tratta delle comunicazioni radio con l'estero e dell'attività radioamatoriale all'estero, ad esempio durante un viaggio di vacanza.",
+      "abstract": "Grazie alle numerose bande di frequenza di cui disponiamo nell'attività radioamatoriale, i contatti radio non si limitano al vicino di casa. Il mondo intero è nostro vicino! Per le onde radio non ci sono confini; queste possono raggiungere ogni angolo del globo. Questo capitolo tratta dei collegamenti radio con l'estero e dell'attività radioamatoriale all'estero, ad esempio durante un viaggio di vacanza.",
       "id": "ch_32f6d79f9855",
       "identifiers": [
         {
@@ -4951,7 +4951,7 @@
         }
       ],
       "sort_order": 10,
-      "title": "Corrente e alimentazione elettrica"
+      "title": "Alimentazione elettrica in corrente e tensione"
     },
     {
       "abstract": "In questo capitolo vengono presentati i principali moduli circuitali della tecnica radio, fondamentali per la generazione, l'elaborazione e la conversione di segnali ad alta frequenza. Tra questi figurano filtri e circuiti oscillanti, oscillatori, mixer, moltiplicatori di frequenza, amplificatori e convertitori di frequenza. Questi moduli costituiscono la base delle moderne strutture di trasmettitori e ricevitori.",
@@ -9199,7 +9199,7 @@
       "title": "Metodi di trasmissione digitale"
     },
     {
-      "abstract": "Questo capitolo illustra i fondamenti e le applicazioni dell'elaborazione digitale del segnale, essenziale per l'elaborazione moderna dell'informazione. Impareremo come i segnali analogici vengono campionati e digitalizzati, cosa afferma il teorema di campionamento e come i filtri digitali, la trasformata di Fourier e l'elaborazione I/Q vengono impiegati nei moderni apparati radio.",
+      "abstract": "Questo capitolo illustra i fondamenti e le applicazioni dell'elaborazione digitale del segnale, essenziale per l'elaborazione moderna dell'informazione. Impareremo come i segnali analogici vengono campionati e digitalizzati, cosa afferma il teorema di campionamento e come i filtri digitali, la trasformata di Fourier e l'elaborazione I/Q vengono impiegati nei moderni apparecchi radio.",
       "id": "ch_2f1f362725a3",
       "identifiers": [
         {
@@ -9516,7 +9516,7 @@
       "title": "Elaborazione digitale del segnale"
     },
     {
-      "abstract": "In questo capitolo ci occupiamo della gestione operativa in circostanze particolari. Nello specifico, si tratta della procedura speciale quando una stazione viene chiamata contemporaneamente da moltissime altre stazioni, nonché dei concorsi di radioamatore, delle trasmissioni di immagini e dell'attività radiofonica in situazioni di emergenza e disastro.",
+      "abstract": "In questo capitolo ci occupiamo della gestione operativa in circostanze particolari. Nello specifico, si tratta della procedura speciale quando una stazione viene chiamata contemporaneamente da moltissime altre stazioni, nonché delle competizioni radioamatoriali, delle trasmissioni di immagini e dell'attività radiofonica in situazioni di emergenza e disastro.",
       "id": "ch_80fdd2a6c43a",
       "identifiers": [
         {
@@ -11569,7 +11569,7 @@
       "title": "Antenne e linee di trasmissione"
     },
     {
-      "abstract": "Questo capitolo tratta della protezione delle persone dai campi elettromagnetici nella radioamatoriale. Introduce i concetti di ERP ed EIRP, spiega i limiti dell'ORNI e l'obbligo di documentarne il rispetto, e mostra come calcolare e valutare le distanze di sicurezza e di protezione delle persone. L'obiettivo è un funzionamento radio sicuro e conforme alle normative, in particolare per le stazioni radioamatoriali fisse.",
+      "abstract": "Questo capitolo tratta della protezione delle persone dai campi elettromagnetici nell'attività radioamatoriale. Introduce i concetti di ERP ed EIRP, spiega i limiti dell'ORNI e l'obbligo di documentarne il rispetto, e mostra come calcolare e valutare le distanze di sicurezza e di protezione delle persone. L'obiettivo è un funzionamento radio sicuro e conforme alle normative, in particolare per gli impianti radioamatoriali fissi.",
       "id": "ch_adc972da0a6a",
       "identifiers": [
         {
@@ -12533,7 +12533,7 @@
       "title": "Sicurezza"
     },
     {
-      "abstract": "La radioamatoriale è soggetta a leggi nazionali e ad altre norme, che in gran parte si basano su accordi internazionali. In questo capitolo conosceremo tutti i fondamenti giuridici importanti per i radioamatori, che non sono ancora stati trattati nel corso del corso finora.",
+      "abstract": "L'attività radioamatoriale è soggetta a leggi nazionali e ad altre norme, che in gran parte si basano su accordi internazionali. In questo capitolo conosceremo tutti i fondamenti giuridici importanti per i radioamatori, che finora non sono stati trattati nel corso.",
       "id": "ch_68f96f6a5351",
       "identifiers": [
         {

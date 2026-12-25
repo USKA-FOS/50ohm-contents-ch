@@ -14,7 +14,7 @@ $d = \frac{\sqrt{\qty{30}{\Ohm} \cdot P_\mathrm{EIRP}}}{E}$
 
 Il paragrafo 1.2.1 afferma che la formula sopra indicata per il calcolo della distanza di sicurezza è valida solo nel campo lontano di una sorgente di radiazione.
 
-Inoltre, viene distinto tra *campo vicino reattivo* e *campo vicino radiativo*.
+Inoltre, si distingue tra *campo vicino reattivo* e *campo vicino radiativo*.
 
 ### Campo vicino reattivo
 

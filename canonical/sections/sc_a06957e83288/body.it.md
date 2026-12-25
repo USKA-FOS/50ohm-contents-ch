@@ -44,9 +44,9 @@ $ \phi = \operatorname{atan2}\left(Q(t),I(t)\right)$
 [question:AF632]
 [question:AE404]
 
-In un sistema digitale, i valori per I e Q possono essere generati molto facilmente in software. Ad esempio, un microcontrollore, processore di segnale o SDR assegna a ogni simbolo da trasmettere due valori numerici per I e Q. Un punto segnale nel diagramma di costellazione corrisponde quindi direttamente a una coppia di valori $(I,Q)$.
+In un sistema digitale, i valori per I e Q possono essere generati molto facilmente in software. Ad esempio, un microcontrollore, processore di segnale o SDR assegna a ogni simbolo da trasmettere due valori numerici per I e Q. Un punto del segnale nel diagramma di costellazione corrisponde quindi direttamente a una coppia di valori $(I,Q)$.
 
-In una 16-QAM, ad esempio, potrebbero essere utilizzati per I e Q rispettivamente quattro valori diversi. Dalla loro combinazione si ottengono i $\num{16}$ diversi punti segnale. Il software deve semplicemente emettere per ogni simbolo i valori I e Q appartenenti al punto segnale desiderato.
+In una 16-QAM, ad esempio, potrebbero essere utilizzati per I e Q rispettivamente quattro valori diversi. Dalla loro combinazione si ottengono i $\num{16}$ diversi punti del segnale. Il software deve semplicemente emettere per ogni simbolo i valori I e Q appartenenti al punto del segnale desiderato.
 
 I valori numerici inizialmente digitali per I e Q possono poi essere convertiti in tensioni analogiche con due convertitori D/A e forniti al modulatore I/Q. In questo modo, praticamente qualsiasi punto desiderato nel diagramma di costellazione può essere generato via software. I moderni *Software Defined Radios* (SDR) utilizzano proprio questo principio: una grande parte della modulazione non è più determinata da circuiti analogici cablati in modo fisso, ma dal calcolo dei segnali I e Q in software.
 

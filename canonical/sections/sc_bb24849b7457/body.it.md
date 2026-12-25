@@ -1,4 +1,4 @@
-Le oscillazioni parassite si generano principalmente negli stadi amplificatori di potenza RF attraverso accoppiamenti indesiderati (accoppiamenti capacitivi o induttivi tra componenti) e normalmente non hanno alcuna relazione con la frequenza operativa del trasmettitore. Si manifestano, tra l'altro, attraverso fluttuazioni della potenza d’uscita del trasmettitore quando questo viene sintonizzato (fluttuazioni della visualizzazione TX).
+Le oscillazioni parassite si generano principalmente negli stadi amplificatori di potenza HF attraverso retroazioni indesiderate (accoppiamenti capacitivi o induttivi tra componenti) e normalmente non hanno alcuna relazione con la frequenza operativa del trasmettitore. Si manifestano, tra l'altro, attraverso fluttuazioni della potenza d’uscita del trasmettitore quando questo viene sintonizzato (fluttuazioni della visualizzazione TX).
 
 [question:AJ212]
 [question:AJ213]

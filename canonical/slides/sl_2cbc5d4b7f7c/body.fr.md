@@ -10,7 +10,7 @@
 [picture:854:a_silizium_halbleiter:Cristal semi-conducteur au silicium]
 </right>
 <note>
-Substrats semi-conducteurs courants : silicium (Si), germanium (Ge), arséniure de gallium (GaAs), phosphure d’indium (InP), oxyde de zinc (ZnO)
+Matériaux semi-conducteurs courants : silicium (Si), germanium (Ge), arséniure de gallium (GaAs), phosphure d’indium (InP), oxyde de zinc (ZnO)
 </note>
 ---
 [question:AB104]
@@ -42,8 +42,8 @@ Les trous ne sont pas réellement mobiles, mais le flux d’électrons donne l�
 
 <left>
 [picture:857:a_pn_uebergang:Jonction PN]
-* Semi-conducteur dopé N accolé à un semi-conducteur dopé P
-* Les électrons de la zone dopée N migrent vers la zone dopée P $\rightarrow$ *diffusion*
+* Semi-conducteur dopé de type N accolé à un semi-conducteur dopé de type P
+* Les électrons de la zone dopée de type N migrent vers la zone dopée de type P $\rightarrow$ *diffusion*
 </left>
 <right>
 * Il se forme une *zone de déplétion* ou *couche de blocage*

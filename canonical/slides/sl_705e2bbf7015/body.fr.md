@@ -3,7 +3,7 @@
 
 <left>
 * Mesure l’adaptation de la ligne
-* Dans quelle mesure l’impédance caractéristique correspond-elle à l’impédance d’alimentation de l’antenne ou à l’impédance du transceiver ?
+* Dans quelle mesure l’impédance caractéristique correspond-elle à l’impédance d’alimentation de l’antenne ou à l’impédance de l’émetteur-récepteur ?
 * Appelé aussi pont de mesure du ROS
 </left>
 <right>

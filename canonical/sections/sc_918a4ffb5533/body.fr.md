@@ -5,7 +5,7 @@ L’impédance caractéristique est non seulement indépendante de la longueur d
 Les lignes HF importantes sont le câble coaxial, cf. figure [ref:e_uebertragungsleitungen_koaxialkabel], et la ligne d’alimentation bifilaire (souvent appelée ligne bifilaire, cf. figure [ref:e_uebertragungsleitungen_huehnerleiter]). Le câble coaxial offre, lorsqu’il est utilisé conformément à sa destination, l’avantage d’éviter les rayonnements indésirables du câble.
 
 <margin>
-[photo:65:e_uebertragungsleitungen_koaxialkabel:Câble coaxial ouvert montrant la gaine, la blindage, le diélectrique et le conducteur intérieur]
+[photo:65:e_uebertragungsleitungen_koaxialkabel:Câble coaxial ouvert montrant la gaine, le blindage, le diélectrique / matériau isolant et le conducteur intérieur]
 </margin>
 
 <margin>
@@ -18,7 +18,7 @@ Les câbles coaxiaux peuvent également rayonner de manière indésirable si des
 
 [question:EG306]
 
-Dans les câbles coaxiaux, les deux conducteurs ont des formes différentes et, en fonctionnement normal, des tensions différentes y sont présentes (la blindage n’a pas de tension par rapport à la terre).
+Dans les câbles coaxiaux, les deux conducteurs ont des formes différentes et, en fonctionnement normal, des tensions différentes y sont présentes (le blindage n’a pas de tension par rapport à la terre).
 
 ---
 

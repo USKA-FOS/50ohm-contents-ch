@@ -1,4 +1,4 @@
-* Mediante transistor, a seconda del tipo di circuito, è possibile amplificare tutti i tipi di segnali (digitale, BF o alta frequenza).
+* Mediante transistor, a seconda del tipo di circuito, è possibile amplificare tutti i tipi di segnali (digitali, BF o alta frequenza).
 * In tal caso, la potenza d’uscita è maggiore rispetto alla potenza d’ingresso.
 * È necessaria una sorgente di tensione.
 * Abbiamo già visto nel capitolo sul transistor come funziona.
@@ -16,7 +16,7 @@
 <left>
 * *Linearità* significa: un raddoppio del segnale di ingresso deve portare a un raddoppio del segnale di uscita.
 * Le deviazioni dalla linearità sono indesiderate, perché generano frequenze non presenti nel segnale originale.
-* Nel campo BF vengono percepite come *distorsioni* e nel campo alta frequenza come *armoniche*.
+* Nel campo BF vengono percepite come *distorsioni* e nel campo dell’alta frequenza come *armoniche*.
 </left>
 <right>
 [picture:828:e_verstaerker_linearitaet:Il segnale di ingresso viene amplificato. In caso di limitazione dovuta a mancanza di linearità, il segnale di uscita risulta deformato.]
@@ -33,7 +33,7 @@
 ---
 
 <left>
-* Gli amplificatori BF trovano applicazione nel radioamatoriale, ad esempio per aumentare il segnale per un'uscita su altoparlante.
+* Gli amplificatori BF trovano applicazione nel settore radioamatoriale, ad esempio per aumentare il segnale per un'uscita su altoparlante.
 </left>
 <right>
 [picture:763:e_nf_verstaerker:Schema circuitale di un amplificatore BF]

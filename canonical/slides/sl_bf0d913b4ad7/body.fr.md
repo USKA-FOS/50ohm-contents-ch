@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* Les antennes ont une impédance d’alimentation ou de point de pied, dépendant de la disposition précise des éléments de l’antenne
+* Les antennes ont une résistance d’alimentation ou au point d’alimentation, dépendant de la disposition précise des éléments de l’antenne
 * Si celle-ci ne correspond pas à l’impédance caractéristique du câble d’alimentation, une *réflexion* se produit
 * La puissance d’émission est réfléchie vers l’appareil radio $\rightarrow$ elle ne peut pas être rayonnée par l’antenne
 * Si l’impédance d’alimentation de l’antenne et l’impédance caractéristique de la ligne d’alimentation coïncident, il y a *adaptation*
@@ -22,7 +22,7 @@ Calcul précis : $\text{ROS} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \s
 
 ## ROS-mètre
 
-Mesure simultanément la puissance d’émission vers l’antenne et la puissance réfléchie, réfléchie
+Mesure simultanément la puissance d’émission vers l’antenne et la puissance réfléchie
 
 <left>
 [photo:144:swr_meter:Un simple ROS-mètre pour déterminer le rapport d’ondes stationnaires]
@@ -77,8 +77,8 @@ Le ROS-mètre et le S-mètre sonnent similaires, mais sont différents : le ROS
 
 ---
 
-* Avec un ROS de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission sont réfléchis
-* Avec un ROS de $\num{3}$, $\qty{25}{\percent}$ de la puissance d’émission sont réfléchis
+* Avec un ROS de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission sont réfléchies
+* Avec un ROS de $\num{3}$, $\qty{25}{\percent}$ de la puissance d’émission sont réfléchies
 * Les émetteurs-récepteurs modernes réduisent automatiquement la puissance d’émission pour protéger l’émetteur
 
 ---

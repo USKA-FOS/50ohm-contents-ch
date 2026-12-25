@@ -12,7 +12,7 @@ Le dipôle replié représente en principe une boucle entière aplatie. La longu
 
 [question:EG110]
 
-La question suivante peut être facilement répondue avec le recueil de formules, en convertissant la fréquence en longueur d’onde et en multipliant par le facteur $\frac{5}{8}$.
+On peut facilement répondre à la question suivante à l’aide du recueil de formules, en convertissant la fréquence en longueur d’onde et en multipliant par le facteur $\frac{5}{8}$.
 
 [question:EG109]
 

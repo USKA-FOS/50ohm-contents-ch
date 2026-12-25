@@ -1,4 +1,4 @@
-Un misuratore di ROS (cfr. figura [ref:swr_meter_kreuzzeiger]) viene utilizzato nei trasmettitori per verificare l’adattamento dell’antenna o della linea di alimentazione all’antenna. Spesso, in base alla sua struttura, un rosmetro viene chiamato ponte di misura del ROS. Con esso si possono rispondere facilmente alle seguenti domande:
+Un misuratore di ROS (cfr. figura [ref:swr_meter_kreuzzeiger]) viene utilizzato nei trasmettitori per verificare l’adattamento dell’antenna o della linea di alimentazione all’antenna. Spesso, in base alla sua struttura, un rosmetro viene chiamato ponte di misura del ROS. Con esso si può rispondere facilmente alle seguenti domande:
 
 <margin>
 [photo:143:swr_meter_kreuzzeiger:Rosmetro con indicatore incrociato, indicatore sinistro per la potenza incidente e indicatore destro per la potenza riflessa; per leggere il ROS, si segue la linea verde verso il basso nel punto di intersezione dei due indicatori]

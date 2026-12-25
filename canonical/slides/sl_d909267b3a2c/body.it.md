@@ -64,7 +64,7 @@
 ## Rilevamento degli errori esteso
 
 * Bit di controllo aggiuntivi possono rilevare errori su più bit  
-* Per messaggi di lunghezza variabile vengono spesso utilizzate procedure di checksum come il *controllo di ridondanza ciclico (CRC)*  
+* Per messaggi di lunghezza variabile vengono spesso utilizzate procedure di checksum come la *verifica di ridondanza ciclica (CRC)*  
 * Il CRC rileva errori fino a una certa probabilità residua
 
 <note>

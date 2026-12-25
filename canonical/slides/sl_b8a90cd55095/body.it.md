@@ -8,12 +8,12 @@
 </left>
 <right>
 *Con compressore*
-* Un *compressore dinamico* solleva i segnali silenziosi rispetto a quelli forti
+* Un *compressore dinamico* amplifica i segnali silenziosi rispetto a quelli forti
 * Il segnale viene compresso per quanto riguarda le sue fluttuazioni di ampiezza
-* Porta a una migliore comprensibilità al ricevitore
+* Porta a una migliore intelligibilità in ricezione
 </right>
 <note>
-* Molte radio hanno oggi un compressore integrato
+* Molti apparecchi radio hanno oggi un compressore integrato
 </note>
 
 ---

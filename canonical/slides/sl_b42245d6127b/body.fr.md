@@ -19,7 +19,7 @@
 
 ## Code de Hamming – Correction d'erreurs en détail
 
-* Le code de Hamming utilise plusieurs bits de parité pour non seulement détecter les erreurs, mais aussi les corriger  
+* Le code de Hamming utilise plusieurs bits de parité pour détecter non seulement les erreurs, mais aussi les corriger  
 * Objectif : localiser et corriger une erreur sur un seul bit
 
 ---

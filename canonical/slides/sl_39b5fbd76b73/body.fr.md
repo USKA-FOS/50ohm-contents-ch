@@ -1,6 +1,6 @@
 ## Atténuation du câble
 
-* L'intensité du signal d'un signal haute fréquence diminue avec l'augmentation de la longueur du câble
+* L'intensité d'un signal haute fréquence diminue avec l'augmentation de la longueur du câble
 * Appelée *atténuation du câble*
 * Les connecteurs peuvent aussi atténuer le signal
 * C'est indésirable

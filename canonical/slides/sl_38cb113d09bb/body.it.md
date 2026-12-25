@@ -2,7 +2,7 @@
 
 * Indicazione logaritmica di rapporti, in particolare per le potenze
 * Rende più semplice lavorare con potenze piccole e grandi
-* Amplificazioni e attenuazioni si calcolano più facilmente
+* Guadagni e attenuazioni si calcolano più facilmente
 
 ---
 

@@ -13,14 +13,14 @@
 
 ---
 
-## Utilizzo delle beacon
+## Utilizzo dei radiofari
 * Ricevibilità dipendente dalle condizioni di propagazione variabili
 * Indicatore della fattibilità di un collegamento radio
-* Testare la riflessione sulle aurore polari nella banda VHF tramite «beacon aurorali»
+* Testare la riflessione sulle aurore polari nella banda VHF tramite «radiofari aurorali»
 * Verificare l'orientamento dell'antenna tramite radiogoniometria
 
 <note>
-* Se si sente una beacon in onde corte dal Sud America, allora è possibile anche un collegamento radio verso quella direzione
+* Se si sente un radiofaro dal Sud America sulle onde corte, allora è possibile anche un collegamento radio verso quella direzione
 </note>
 
 ---
@@ -28,11 +28,11 @@
 
 --- style="font-size: 0.7em;"
 
-## Progetto internazionale delle beacon (IBP)
+## Progetto internazionale dei radiofari (IBP)
 <left>
-* Un numero maggiore di beacon distribuite su tutti i continenti
+* Un numero maggiore di radiofari distribuiti su tutti i continenti
 * Trasmettono in sequenza secondo una sequenza temporale prestabilita
-* Tutte sulla stessa frequenza
+* Tutti sulla stessa frequenza
 </left>
 <right>
 | l: Banda | X: Banda di frequenza |
@@ -41,7 +41,7 @@
 | $\qty{15}{\meter}$ | $\qtyrange{21149}{21151}{\kilo\hertz}$ |
 | $\qty{17}{\meter}$ | $\qtyrange{18109}{18111}{\kilo\hertz}$ |
 | $\qty{20}{\meter}$ | $\qtyrange{14099}{14101}{\kilo\hertz}$ |
-[table:n_baken_frequenzbereiche:Bande di frequenza per le beacon secondo il piano delle bande IARU]
+[table:n_baken_frequenzbereiche:Bande di frequenza per i radiofari secondo il piano delle bande IARU]
   
 <fragment>
 Non effettuare alcuna attività radio lì!

@@ -8,7 +8,7 @@
 * Les indications sont toujours données en kHz
 
 <note>
-Un avantage du trafic split est que la station particulière reste clairement audible et ne se perd pas elle-même dans le pile-up.
+Un avantage du trafic split est que la station convoitée reste clairement audible et ne se perd pas elle-même dans le pile-up.
 </note>
 
 ---
@@ -35,7 +35,7 @@ Un avantage du trafic split est que la station particulière reste clairement au
 [picture:673:n_split_verkehr_anrufbereich:Trafic split, fréquence d'émission de la station convoitée et bande de fréquences pour les réponses, dans laquelle elle reçoit]
 
 <note>
-Avantage pour la station lançant l'appel CQ : seule une petite partie des radioamateurs intéressés touche la bonne fréquence, ce qui lui permet de distinguer plus facilement les indicatifs d'appel individuels.
+Avantage pour la station lançant l'appel CQ : seule une petite partie des radioamateurs intéressés trouve la bonne fréquence, ce qui lui permet de distinguer plus facilement les indicatifs d'appel individuels.
 </note>
 
 ---

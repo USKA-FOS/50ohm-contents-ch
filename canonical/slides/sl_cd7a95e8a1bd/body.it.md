@@ -1,9 +1,9 @@
 ## Formula approssimata per l’intensità di campo
 <left>
 * Calcolo dell’intensità di campo elettrico
-* Alla distanza da un radiatore
+* A una distanza da un radiatore
 * Con potenza e guadagno dati
-* Vale solo per $d > \frac{\lambda}{2\pi}$ <br/> (al di fuori del campo reattivo vicino)
+* Vale solo per $d > \frac{\lambda}{2\pi}$ <br/> (al di fuori del campo vicino reattivo)
 </left>
 <right>
 $\begin{split} E &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{d} \end{split}$
@@ -48,7 +48,7 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}\\ &
 ---
 ### Domanda bonus
 
-I $\qty{5}{\meter}$ calcolati non si trovano nel campo reattivo vicino per la banda dei $\qty{10}{\meter}$ della domanda?
+I $\qty{5}{\meter}$ calcolati non si trovano nel campo vicino reattivo per la banda dei $\qty{10}{\meter}$ della domanda?
 
 <fragment>
 $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &> \qty{1,6}{\meter} \end{split}$
@@ -59,7 +59,7 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 ---
 ### Soluzione
 
-* La distanza di sicurezza per la protezione delle persone vale solo per $d > \frac{\lambda}{2\pi}$ (al di fuori del campo reattivo vicino)
+* La distanza di sicurezza per la protezione delle persone vale solo per $d > \frac{\lambda}{2\pi}$ (al di fuori del campo vicino reattivo)
 * Banda dei $\qty{160}{\meter}$: $\qty{25,5}{\meter}$
 * Banda degli $\qty{80}{\meter}$: $\qty{12,7}{\meter}$
 
@@ -67,5 +67,5 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 [question:EK105]
 
 <note>
-Si trova nel campo reattivo vicino, come abbiamo calcolato prima
+Si trova nel campo vicino reattivo, come abbiamo calcolato prima
 </note>

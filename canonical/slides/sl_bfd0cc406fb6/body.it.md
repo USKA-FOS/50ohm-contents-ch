@@ -4,13 +4,13 @@
 [photo:104:n_modulation_love:Trasmissione di messaggi con segnali di fumo]
 </left>
 <right>
-* Sin dalla preistoria, gli esseri umani cercano di trasmettere messaggi su grandi distanze
+* Da tempo immemorabile, gli esseri umani cercano di trasmettere messaggi su grandi distanze
 * Ad esempio con segnali di fumo
-* È necessario concordare il significato di quanti segnali di fumo in un dato intervallo di tempo
+* È necessario concordare il significato del numero di segnali di fumo in un dato intervallo di tempo
 </right>
 
 <note>
-Esempio: 3 colonne di fumo con un intervallo di 30 secondi ciascuna significano «CQ»
+Esempio: 3 nuvole di fumo con 30 secondi di intervallo tra ciascuna significano «CQ»
 </note>
 
 --- style="font-size: smaller;"
@@ -24,7 +24,7 @@ Esempio: 3 colonne di fumo con un intervallo di 30 secondi ciascuna significano 
 * È possibile distinguere tra una pressione breve o lunga e le pause
 </left>
 <right>
-[photo:109:n_cwtast:Tasti telegrafici]
+[photo:109:n_cwtast:Tasti Morse]
 </right>
 <note>
 * I segnali Morse vengono «dati»
@@ -61,7 +61,7 @@ Telegrafia dal greco antico:
 * γράφειν (graphein) → scrivere o disegnare
 
 Modulazione dal latino:
-* Modulatio → misura del tempo o ritmo
+* Modulatio → misura o ritmo
 </note>
 
 ---

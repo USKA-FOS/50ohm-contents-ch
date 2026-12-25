@@ -1,5 +1,5 @@
 <left>
-[picture:795:a_einweggleichrichtung_c:Redressement monophasé avec condensateur]
+[picture:795:a_einweggleichrichtung_c:Redressement à simple alternance avec condensateur]
 </left>
 <right>
 * Pendant la demi-onde positive, la diode $D$ laisse passer le courant

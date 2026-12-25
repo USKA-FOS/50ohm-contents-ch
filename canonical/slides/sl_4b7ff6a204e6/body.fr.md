@@ -2,7 +2,7 @@
 
 * Les antennes sont exposées aux risques de foudroiement direct
 * Prendre des mesures de protection selon les *règles techniques reconnues*
-* Respecter les normes d’*Electrosuisse*, pour les systèmes de protection contre la foudre la SN 414022
+* Respecter les normes d’*Electrosuisse*, notamment la SN 414022 pour les systèmes de protection contre la foudre
 
 <note>
 * Electrosuisse : Association pour l’électrotechnique, l’énergie et les technologies de l’information

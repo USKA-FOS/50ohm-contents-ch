@@ -30,7 +30,7 @@ Proprio tali tensioni sul conduttore esterno si verificano, ad esempio, quando c
 
 Le antenne ben messe a terra, invece, ad esempio un'antenna Groundplane con molte radiali ben accordate o interrate, presentano al punto di alimentazione delle radiali una tensione quasi zero rispetto alla terra. Le antenne Groundplane mal messe a terra, invece, possono essere suscettibili alle correnti sulla calza.
 
-Un'altra possibilità per la formazione di correnti sulla calza è l'accoppiamento induttivo senza contatto nella calza coassiale. Ad esempio, se si fa passare un cavo di alimentazione parallelo a un braccio del dipolo, si verifica un accoppiamento attraverso il campo elettromagnetico vicino dell'antenna.
+Un'altra possibilità per la formazione di correnti sulla calza è l'accoppiamento senza contatto nella calza coassiale. Ad esempio, se si fa passare un cavo di alimentazione parallelo a un braccio del dipolo, si verifica un accoppiamento attraverso il campo elettromagnetico vicino dell'antenna.
 
 [question:AG427]
 

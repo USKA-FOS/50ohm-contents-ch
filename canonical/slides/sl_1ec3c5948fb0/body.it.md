@@ -1,12 +1,12 @@
 --- style="font-size: 0.8em;"
-## Precisione di frequenze e intervalli di misura
+## Precisione delle frequenze e intervalli di misura
 
 * Le specifiche di precisione sono fornite in $\unit{\percent}$ ($\qty{1}{\percent} = {1 \cdot \num{10^{-2}}}$) o in parti per milione ($\qty{1}{\ppm} = {1 \cdot \num{10^{-6}}}$)
-* Talvolta viene indicato direttamente in notazione esponenziale, ad esempio ${1 \cdot \num{10^{-7}}}$
-* La precisione indicata viene moltiplicata per la frequenza per calcolare la possibile deviazione dei valori misurati o delle indicazioni
+* Talvolta viene indicata direttamente in notazione esponenziale, ad esempio ${1 \cdot \num{10^{-7}}}$
+* La precisione indicata viene moltiplicata per la frequenza per calcolare la possibile deviazione dei valori misurati o delle visualizzazioni
 
 <note>
-Nota sulla conversione e rappresentazione delle potenze di dieci:
+Nota sulla conversione e sulla rappresentazione delle potenze di dieci:
 
 $1 \cdot \num{10^{-2}} = \frac{1}{\num{10^2}}$
 $1 \cdot \num{10^{-6}} = \frac{1}{\num{10^6}}$

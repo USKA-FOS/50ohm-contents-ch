@@ -13,7 +13,7 @@
 * Lignes HF importantes : câble coaxial et ligne d’alimentation bifilaire (« ligne bifilaire »)
 * Le câble coaxial évite, lors d’une utilisation conforme, un rayonnement indésirable
 * Des rayonnements indésirables peuvent apparaître à cause des *courants de gaine*
-* Les courants de gaine peuvent être supprimés par des bloqueurs de courants de gaine
+* Les courants de gaine peuvent être supprimés par des selfs de mode commun
 
 <note>
 * Plus sur les courants de gaine plus tard

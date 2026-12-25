@@ -3,7 +3,7 @@
 
 * Un'impedenza caratteristica diversa dalla resistenza di carico provoca, oltre alle onde stazionarie, una trasformazione d'impedenza
 * La sorgente del segnale «vede» resistenze diverse alle estremità del cavo
-* Le linee di $\lambda/4$ trasformano piccole resistenze in grandi e grandi in piccole
+* Le linee di $\lambda/4$ trasformano piccole resistenze attive in grandi e grandi in piccole
 * Le linee di $\lambda/2$ non causano trasformazione d'impedenza
 
 ---

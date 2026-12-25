@@ -1,7 +1,7 @@
 ## Collegamento in serie
 
 * Poiché la tensione è decisiva per la formazione del campo elettrico (e questa si ripartisce nel collegamento in serie), il calcolo della capacità è esattamente l’opposto rispetto alle resistenze.
-* Caso d’uso: Per alte tensioni, più condensatori vengono collegati in serie per prevenire il rischio di scarica perforante. È utile che la tensione totale si ripartisca tra i condensatori.
+* Caso d’uso: Per alte tensioni, più condensatori vengono collegati in serie per prevenire il rischio di scarica disruptiva. È utile che la tensione totale si ripartisca tra i condensatori.
 
 ---
 

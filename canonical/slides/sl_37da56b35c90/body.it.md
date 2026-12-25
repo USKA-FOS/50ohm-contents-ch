@@ -1,6 +1,6 @@
 * Gli impianti d'antenna non aumentano la probabilità di un fulmine
-* Se però un fulmine colpisce, lo fa sull'antenna esposta
-* Pertanto, *gli impianti d'antenna devono essere messi a terra* o integrati in un esistente *sistema di protezione dai fulmini*
+* Se però un fulmine colpisce, colpisce l'antenna esposta
+* Pertanto, *gli impianti d'antenna devono essere messi a terra* o integrati in un *sistema di protezione dai fulmini* esistente
 
 <note>
 * Buona lettura: [«Guida alla protezione degli impianti radio su edifici contro i fulmini»](https://50ohm.de/vde-blitz) del VDE
@@ -19,7 +19,7 @@
 ---
 ## Protezione dai fulmini
 
-* Adattatore di protezione per cavo coassiale con tubo a scarica di gas
+* Spina intermedia di protezione dai fulmini per cavo coassiale con tubo a scarica di gas
 * Mettere a terra il cavo d'antenna dopo l'operazione radio, ad esempio alla messa a terra dell'edificio (da parte di un professionista della protezione dai fulmini)
 * Per questo è necessario un conduttore di messa a terra: filo massiccio, non filo a trefoli
 * Rame $\qty{16}{\milli\meter\squared}$, alluminio $\qty{25}{\milli\meter\squared}$ o acciaio $\qty{50}{\milli\meter\squared}$
@@ -39,7 +39,7 @@
 ## Concetto di protezione dai fulmini
 
 * Coinvolgere un professionista della protezione dai fulmini per modifiche all'impianto di protezione
-* In particolare per il collegamento di pali d'antenna autonomi all'impianto di protezione
+* In particolare per il collegamento di pali d'antenna all'impianto di protezione
 * Inserimento delle modifiche nel concetto di protezione dai fulmini dell'edificio
 
 ---

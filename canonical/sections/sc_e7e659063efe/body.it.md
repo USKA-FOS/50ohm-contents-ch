@@ -15,7 +15,7 @@ Nella tecnica radio si incontrano sia tensioni molto elevate che molto piccole. 
 | 1 kilovolt | $\qty{1}{\kilo\volt}$ | $\qty{1000}{\volt}$ |
 | 1 megavolt | $\qty{1}{\mega\volt}$ | $\qty{1000000}{\volt}$ |
 | 1 gigavolt | $\qty{1}{\giga\volt}$ | $\qty{1000000000}{\volt}$ |
-[table:n_spannung_einheitenvorzeichen:Kurzschreibweise für große Spannungen]
+[table:n_spannung_einheitenvorzeichen:Abbreviazione per le tensioni elevate]
 </margin>
 
 <margin>
@@ -23,7 +23,7 @@ Nella tecnica radio si incontrano sia tensioni molto elevate che molto piccole. 
 | 1 microvolt | $\qty{1}{\micro\volt}$ | $\qty{0,000001}{\volt}$ |
 | 1 millivolt | $\qty{1}{\milli\volt}$ | $\qty{0,001}{\volt}$ |
 | 1 volt | $\qty{1}{\volt}$ | $\qty{1}{\volt}$ |
-[table:n_spannung_einheitenvorzeichen_2:Kurzschreibweisen für kleine Spannungen]
+[table:n_spannung_einheitenvorzeichen_2:Abbreviazioni per le tensioni piccole]
 </margin>
 
 ---
@@ -38,7 +38,7 @@ Esistono però anche prefissi per valori molto piccoli. Li conosciamo ad esempio
 | presa di corrente | $\qty{230}{\volt}$ | = | $\qty{230}{\volt}$ |
 | antenna caricata elettrostaticamente | $\qty{1,5}{\kilo\volt}$ | = | $\qty{1500}{\volt}$ |
 | linea ad altissima tensione | $\qty{380}{\kilo\volt}$ | = | $\qty{380000}{\volt}$ |
-[table:spannung_beispiele:Beispiele für Spannungen]
+[table:spannung_beispiele:Esempi di tensioni]
 </webmargin>
 
 Consideriamo alcuni esempi di tensioni grandi e piccole. Una tensione particolarmente piccola è presente su un'antenna durante la ricezione. Le onde radio captate sono così deboli che le oscillazioni elettriche presentano solo una tensione di circa $\qty{10}{\micro\volt}$. Quando parliamo in un microfono, si generano tensioni già un po' più elevate, di circa $\qty{200}{\milli\volt}$.

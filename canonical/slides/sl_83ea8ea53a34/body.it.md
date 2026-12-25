@@ -1,7 +1,7 @@
 ## Valori grandi e piccoli
 
-* Nella radioamatoriale abbiamo valori grandi e piccoli
-* Per risparmiare molti zeri, si è già abbreviato con prefissi delle unità, ad esempio con milli ($\unit{\milli}$) o kilo ($\unit{\kilo}$)
+* Nell'attività radioamatoriale abbiamo valori grandi e piccoli
+* Per risparmiare molti zeri, si usano già i prefissi delle unità, ad esempio con milli ($\unit{\milli}$) o kilo ($\unit{\kilo}$)
 
 ---
 

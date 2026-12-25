@@ -1,4 +1,4 @@
-Classifichiamo i *materiale* in tre gruppi: *conduttori*, *isolanti* e *semiconduttori*. I conduttori sono materiali in grado di condurre la *corrente* elettrica. Gli isolanti, invece, sono materiali che non conducono la corrente elettrica, ma agiscono come cosiddetti *isolatori*. I semiconduttori sono a loro volta materiali che conducono la corrente elettrica solo in determinate circostanze.
+Classifichiamo i *materiali* in tre gruppi: *conduttori*, *isolanti* e *semiconduttori*. I conduttori sono materiali in grado di condurre la *corrente* elettrica. Gli isolanti, invece, sono materiali che non conducono la corrente elettrica, ma agiscono come cosiddetti *isolatori*. I semiconduttori sono a loro volta materiali che conducono la corrente elettrica solo in determinate circostanze.
 
 Esaminiamo prima più da vicino i conduttori. Molti conduttori sono metalli. Ad esempio, i parafulmini sono in acciaio e le linee ad alta tensione sono in acciaio o *alluminio*. Ma anche l'acqua salata può condurre corrente. Alcuni conduttori conducono la corrente meglio di altri. Nella tabella [ref:leiter] sono elencati tutti i materiali conduttori che compaiono nelle domande d'esame, ordinati in ordine decrescente di *conduttività*.
 
@@ -11,7 +11,7 @@ La *resistenza* è l'opposto della conduttività. Un materiale che conduce bene 
 </indepth>
 
 <margin>
-| c:Ordnung | X:Material |
+| c:Ordine | X:Materiale |
 | 1 | *argento* |
 | 2 | *rame* |
 | 3 | Oro |
@@ -35,7 +35,7 @@ Nell'elenco abbiamo evidenziato i materiali che dovrebbero essere ricordati per 
 Passiamo ora agli isolatori, cioè ai non conduttori. Nella tabella [ref:nichtleiter] sono elencati tutti gli isolatori che compaiono nelle domande d'esame. Abbiamo nuovamente evidenziato le voci che dovrebbero essere ricordate per l'esame.
 
 <margin>
-| l: Bezeichnung | l: Abkürzung |
+| l: Denominazione | l: Abbreviazione |
 | *Porcellana* | |
 | *Polietilene* | *PE* |
 | *Polistirene* | *PS* |

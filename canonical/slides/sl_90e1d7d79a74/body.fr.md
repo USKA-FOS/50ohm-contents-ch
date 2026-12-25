@@ -22,7 +22,7 @@
 
 | l: Valeur | X: Signification |
 | 1 | Seule la synchronisation est visible |
-| 2 | Gros indicatif lisible |
+| 2 | Grand indicatif d’appel lisible |
 | 3 | Gros détails reconnaissables |
 | 4 | Petits détails reconnaissables |
 | 5 | Image sans bruit |

@@ -12,4 +12,4 @@ $ p_\text{Ausgang} = p_\text{Eingang} + g_\text{Verstärkung} = \qty{30}{\dBm} +
 
 # Abbreviazione
 Chi ha un po’ di pratica con i logaritmi e la tabella degli ausili può calcolare la soluzione a mente.  
-$\qty{1}{\watt}$ corrisponde a $\qty{1000}{\milli\watt}$ corrisponde a $\qty{30}{\dBm}$ più il guadagno di $\qty{10}{\dezibel}$ dà $\qty{40}{\dBm}$.
+$\qty{1}{\watt}$ corrisponde a $\qty{1000}{\milli\watt}$, ossia a $\qty{30}{\dBm}$; aggiungendo il guadagno di $\qty{10}{\dezibel}$ si ottiene $\qty{40}{\dBm}$.

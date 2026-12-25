@@ -1,4 +1,4 @@
-Abbiamo già imparato: non appena si collega un utilizzatore elettrico come una lampada ai due poli di una sorgente di tensione, le cariche elettriche separate iniziano a muoversi. Chiamiamo questo un *circuito chiuso*, in cui scorre una corrente elettrica. A seconda di quanto è grande una tensione e di quale utilizzatore viene collegato, scorre più o meno corrente. Parliamo di *intensità di corrente elettrica*, che si indica nell’unità ampere con l’abbreviazione $\unit{\ampere}$.
+Abbiamo già imparato: non appena si collega un utilizzatore elettrico come una lampada ai due poli di una sorgente di tensione, le cariche elettriche separate iniziano a muoversi. Chiamiamo questo un *circuito chiuso*, in cui scorre una corrente elettrica. A seconda di quanto è grande una tensione e di quale utilizzatore viene collegato, scorre più o meno corrente. Parliamo di *intensità di corrente elettrica*, che si esprime in ampere con l’abbreviazione $\unit{\ampere}$.
 
 <person>
 L’unità ampere prende il nome dal fisico e matematico francese *André-Marie Ampère*, che negli anni 1820 spiegò scientificamente la tensione elettrica e la corrente elettrica.

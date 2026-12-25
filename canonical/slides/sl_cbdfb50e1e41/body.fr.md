@@ -3,9 +3,9 @@
 
 * La station correspondante semble trop aiguë ou trop grave en SSB $\rightarrow$ corriger la *fréquence de réception*
 * Pour cela, utiliser le bouton *RIT* (Receiver Incremental Tuning)
-  * Sur certains émetteurs-récepteurs, appelé « Clarifier » ou « CLAR RX »
+  * Sur certains appareils radio, appelé « Clarifier » ou « CLAR RX »
 * Si l’on réglait plutôt la *fréquence d’émission*, la station correspondante entendrait une fréquence désaccordée
-* La cause provient d’oscillateurs peu précis dans les émetteurs-récepteurs ou d’erreurs d’affichage de fréquence
+* La cause provient d’oscillateurs peu précis dans les appareils radio ou d’erreurs d’affichage de fréquence
 * Si les deux stations modifient chaque fois la fréquence d’émission, elles « dérivent » à travers la bande
 
 ---

@@ -1,4 +1,4 @@
-## Mise à la masse
+## Liaison équipotentielle
 
 <left>
 #### Problème

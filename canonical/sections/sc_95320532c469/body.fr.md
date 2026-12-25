@@ -26,6 +26,6 @@ Une autre caractéristique importante des lignes de transmission est l'*impédan
 
 Lorsque l'on connecte des lignes de transmission ayant des impédances caractéristiques différentes, des réflexions indésirables d'oscillations haute fréquence se produisent au point de connexion. Une partie de la puissance d'émission est ainsi réfléchie vers l'émetteur et ne peut donc pas être rayonnée. Dans le pire des cas, la puissance réfléchie peut même endommager l'émetteur.
 
-La connexion d'antenne des équipements de radioamateurisme est presque toujours conçue pour une impédance caractéristique de $\qty{50}{\ohm}$. En conséquence, les câbles coaxiaux courants en radioamateurisme ont une impédance caractéristique de $\qty{50}{\ohm}$. Dans la technique de télévision, les câbles coaxiaux avec une impédance caractéristique de $\qty{75}{\ohm}$ sont également courants. On trouve plus rarement des câbles coaxiaux de $\qty{60}{\ohm}$.
+La connexion d'antenne des appareils de radioamateurisme est presque toujours conçue pour une impédance caractéristique de $\qty{50}{\ohm}$. En conséquence, les câbles coaxiaux courants en radioamateurisme ont une impédance caractéristique de $\qty{50}{\ohm}$. Dans la technique de télévision, les câbles coaxiaux avec une impédance caractéristique de $\qty{75}{\ohm}$ sont également courants. On trouve plus rarement des câbles coaxiaux de $\qty{60}{\ohm}$.
 
 [question:NG201]

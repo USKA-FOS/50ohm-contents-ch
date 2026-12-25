@@ -47,7 +47,7 @@ La separazione tra il prefisso estero e il proprio nominativo deve essere effett
 [question:BD214]
 
 
-I radioamatori stranieri possono operare in Svizzera sulla base delle regole della CEPT. A seconda della classe a cui viene assegnata la licenza radioamatoriale del paese d'origine in Svizzera, deve anteporre il prefisso *HB3/* o *HB9/* al proprio nominativo personale.
+I radioamatori stranieri possono operare in Svizzera sulla base delle regole della CEPT. A seconda della classe a cui viene assegnata la licenza radioamatoriale del paese d'origine in Svizzera, devono anteporre il prefisso *HB3/* o *HB9/* al proprio nominativo personale.
 
 [question:VB110]
 [question:BD212]

@@ -158,7 +158,7 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 * Conduit à un allongement apparent de l’antenne  
 
 <note>
-Un facteur d’allongement signifie <u>pas</u> que l’onde se propage à une *vitesse supraluminique*. Il s’agit de la vitesse de phase, et non de la vitesse de groupe.
+Un facteur d’allongement ne signifie <u>pas</u> que l’onde se propage à une *vitesse supraluminique*. Il s’agit de la vitesse de phase, et non de la vitesse de groupe.
 </note>
 
 ---

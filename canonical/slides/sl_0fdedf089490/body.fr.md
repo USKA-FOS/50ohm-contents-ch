@@ -18,7 +18,7 @@
 
 ## Clics de manipulation
 
-* De la télégraphie Morse, nous connaissons déjà les clics de manipulation, qui représentent des interférences large bande.
+* De la télégraphie Morse, nous connaissons déjà les clics de manipulation, qui représentent des perturbations à large bande.
 * Ils se produisent lorsque la porteuse est soudainement activée ou désactivée lors de l'appui ou du relâchement de la clé Morse.
 
 ---

@@ -1,7 +1,7 @@
 ## Alimentazione all'estremità del dipolo a mezz'onda
 
 <left>
-[picture:310:a_antennenformen_fuchskreis:Ciruito di Fuchs]
+[picture:310:a_antennenformen_fuchskreis:Circuito di Fuchs]
 </left>
 
 <right>
@@ -59,7 +59,7 @@
 <right>
 * Un'antenna Delta-Loop con bracci di uguale lunghezza ha un'impedenza di alimentazione di circa $\qty{100}{\ohm}$
 * Utilizzando una linea λ/4 con un'impedenza caratteristica di $\qty{75}{\ohm}$ si ottiene un adattamento a circa $\qty{50}{\ohm}$
-* L'ideale è l'impedenza caratteristica come media geometrica $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
+* L'impedenza caratteristica ottimale è la media geometrica $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
 </right>
 ---
 [question:AG117]

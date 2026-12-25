@@ -4,7 +4,7 @@ Un rimedio è possibile collegando tutte le parti conduttive in una stanza o in 
 
 [question:AK202]
 
-Mettiamo a terra i dispositivi della nostra stazione per scaricare in sicurezza potenziali estranei. Tuttavia, sono possibili spiacevoli sorprese. L’alta frequenza cerca sempre nuove strade, se ne ha la possibilità.
+Mettiamo a terra gli apparecchi della nostra stazione per scaricare in sicurezza potenziali estranei. Tuttavia, sono possibili spiacevoli sorprese. L’alta frequenza cerca sempre i propri percorsi, se ne ha la possibilità.
 
 Se l’involucro del trasmettitore viene collegato con un conduttore separato alla barra di equipotenzialità in cantina, la lunghezza del conduttore può essere λ/4 della lunghezza d’onda trasmessa per alcune bande radioamatoriali o un multiplo dispari di essa. Il conduttore di messa a terra è quindi in risonanza con la frequenza di trasmissione.
 

@@ -25,7 +25,7 @@ Affinché il segnale rimanga il meno distorto possibile, il percorso dell'ampiez
 
 Per l'amplificatore d'inviluppo è sufficiente un amplificatore BF relativamente lento. Quale banda di frequenza debba coprire dipende dalla larghezza di banda del segnale da generare. Per mantenere alto il rendimento, qui viene solitamente utilizzata la tecnologia degli alimentatori a commutazione (amplificatore BF di classe D).
 
-Grazie all'alto rendimento, poca potenza elettrica viene convertita in calore. Ciò risparmia energia, riduce la necessità di raffreddamento e consente apparecchi radio più piccoli e leggeri senza grandi dissipatori metallici e con transistor finali più economici. La modulazione polare è particolarmente adatta per apparecchi radio QRP alimentati a batteria, ma è utilizzata anche in transceiver commerciali più potenti.
+Grazie all'alto rendimento, poca potenza elettrica viene convertita in calore. Ciò risparmia energia, riduce la necessità di raffreddamento e consente apparecchi radio più piccoli e leggeri senza grandi dissipatori metallici e con transistor finali più economici. La modulazione polare è particolarmente adatta per apparecchi radio QRP alimentati a batteria, ma è utilizzata anche in trasmettitori-ricevitori commerciali più potenti.
 
 <indepth>
 Nel radioamatoriale, la tecnica fu impiegata per la prima volta negli anni '70 con il nome «HELAPS» sul satellite AO-7. Allora tutto veniva realizzato con mezzi analogici. Oggi l'amplificatore d'inviluppo e lo stadio finale sono ancora classicamente analogici, il resto del lavoro viene svolto da algoritmi SDR. CPU potenti, che svolgono senza problemi i compiti richiesti, oggi costano meno di una pizza.

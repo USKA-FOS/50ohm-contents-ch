@@ -12,7 +12,7 @@ Di seguito viene spiegata la struttura del sistema di locator Maidenhead. Allo s
 
 ---
 
-In un primo passo, il sistema di locator Maidenhead suddivide la superficie terrestre in 18 per 18 aree di uguali dimensioni, denominate *campi* (in inglese *fields*). A ogni campo è assegnata una combinazione di lettere da AA a RR (figura [ref:n_locator_welt]). La prima lettera conta a partire da A dal 180° meridiano da ovest a est fino alla R. La seconda lettera inizia con A al Polo Sud e termina con R al Polo Nord. Sulla mappa si conta quindi partendo da sinistra in basso verso destra in alto. Il Palazzo federale si trova nel campo JN.
+In un primo passo, il sistema di locator Maidenhead suddivide la superficie terrestre in 18 per 18 aree di uguali dimensioni, denominate *campi* (in inglese *fields*). A ogni campo è assegnata una combinazione di lettere da AA a RR (figura [ref:n_locator_welt]). La prima lettera va da A, a partire dal meridiano di 180°, aumentando da ovest verso est fino a R. La seconda lettera inizia con A al Polo Sud e termina con R al Polo Nord. Sulla mappa si conta quindi partendo da sinistra in basso verso destra in alto. Il Palazzo federale si trova nel campo JN.
 
 <margin>
 [photo:1010:n_locator_jn:Il campo JN del sistema di locator Maidenhead. Dati cartografici © contributori OpenStreetMap]

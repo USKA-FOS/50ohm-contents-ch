@@ -13,7 +13,7 @@
 
 * Tensione alternata (AC) superiore a $\qty{50}{\volt}$
 * Tensione continua (DC) superiore a $\qty{120}{\volt}$
-* Al di sotto non si verificano compromissioni pericolose per la vita del corpo umano
+* Al di sotto non si verificano danni al corpo umano pericolosi per la vita
 
 <note>
 * La ragione dei valori diversi è legata ai diversi effetti sul corpo
@@ -52,7 +52,7 @@
 
 ### 5 regole di sicurezza nell'elettrotecnica
 
-1. *Isolare*, ad esempio spegnere l'apparecchio
+1. *Mettere fuori tensione*, ad esempio spegnere l'apparecchio
 2. *Impedire la riattivazione*, ad esempio staccare la spina
 3. *Verificare l'assenza di tensione*, ad esempio misurare con un multimetro
 4. *Mettere a terra e cortocircuitare*, ad esempio mettere a terra il telaio e i conduttori di alimentazione

@@ -10,7 +10,7 @@ Una presa integrata in un apparecchio viene chiamata *presa a pannello* e un con
 I connettori coassiali sono delicati e non devono essere danneggiati. Si dovrebbe prestare attenzione ad avvitare sempre i connettori coassiali con cura e saldamente!
 </attention>
 
-L'involucro metallico esterno del connettore coassiale o della presa coassiale viene collegato al conduttore esterno del cavo coassiale (schermo a treccia, lamina). Allo stesso modo, i conduttori interni del connettore e del cavo coassiale vengono collegati tra loro. Le connessioni vengono realizzate con buona conducibilità, solitamente mediante saldatura o crimpatura.
+L'involucro metallico esterno del connettore coassiale o della presa coassiale viene collegato al conduttore esterno del cavo coassiale (treccia di schermatura, lamina di schermatura). Allo stesso modo, i conduttori interni del connettore e del cavo coassiale vengono collegati tra loro. Le connessioni vengono realizzate con buona conducibilità, solitamente mediante saldatura o crimpatura.
 
 ---
 

@@ -34,9 +34,9 @@
 ---
 [question:AF114]
 ---
-### Roofing Filter
+### Filtro roofing
 
-* Dopo il primo mixer un filtro stretto (*Roofing Filter*)
+* Dopo il primo mixer un filtro stretto (*filtro roofing*)
 * Sintonizzato sulla prima IF
 * Larghezza di banda almeno grande quanto la massima larghezza di banda di ricezione necessaria
 

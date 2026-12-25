@@ -1,4 +1,4 @@
-Un signal idéal purement sinusoïdal ne contient que sa *fréquence fondamentale*, également appelée *1<sup>re</sup> harmonique*. Dès qu’un signal s’écarte ne serait-ce que légèrement de la forme sinusoïdale, il contient des *multiples entiers* de sa fréquence fondamentale, appelés *harmoniques supérieures ou harmoniques*. Il est ici important de distinguer les deux termes harmoniques supérieures et harmoniques.
+Un signal idéal purement sinusoïdal ne contient que son *onde fondamentale*, également appelée *1<sup>re</sup> harmonique*. Dès qu’un signal s’écarte ne serait-ce que légèrement de la forme sinusoïdale, il contient des *multiples entiers* de sa fréquence fondamentale, appelés *harmoniques supérieures ou harmoniques*. Il est ici important de distinguer les deux termes harmoniques supérieures et harmoniques.
 
 La figure [ref:zusammenhang_oberwellen_harmonische] et le tableau [ref:a_harmonische] montrent la relation entre les harmoniques supérieures et les harmoniques, qu’il suffit de mémoriser une fois. La 1<sup>re</sup> harmonique supérieure correspond ici à la 2<sup>e</sup> harmonique de la fréquence fondamentale et se situe à la fréquence double de celle-ci. La 2<sup>e</sup> harmonique supérieure correspond à la 3<sup>e</sup> harmonique de la fréquence fondamentale et se situe à la fréquence triple de celle-ci. Selon ce principe, toutes les harmoniques et harmoniques supérieures sont rapportées à la fréquence fondamentale et numérotées avec un nombre d’ordre $N$.
 
@@ -19,7 +19,7 @@ Selon le type de distorsion d’un signal, son spectre de fréquences contient p
 <webonly>
 [include:applet_rectangle]
 
-Aux points de discontinuité, l’approximation de Fourier montre le phénomène dit de Gibbs : même avec un très grand nombre d’harmoniques, une petite oscillation en sur- et sous-tension y subsiste.
+Aux points de discontinuité, l’approximation de Fourier montre le phénomène dit de Gibbs : même avec un très grand nombre d’harmoniques, de petites oscillations de dépassement et de sous-dépassement y subsistent.
 </webonly>
 
 Les signaux en dents de scie contiennent à la fois des harmoniques paires et impaires.

@@ -14,7 +14,7 @@ Depuis 1961, cela inclut également les satellites radioamateurs. Ceux-ci sont d
 [question:BE415]
 
 
-Les relais embarqués sont appelés « transpondeurs ». La fréquence d'entrée, c'est-à-dire la liaison radio de la terre vers le satellite, est appelée « uplink » en radio par satellite. La fréquence de sortie, c'est-à-dire la liaison radio du satellite vers la terre, est quant à elle appelée « downlink ». Pour l'uplink et le downlink, des bandes de fréquences différentes sont souvent utilisées, car cela permet une découplage plus simple entre le signal émis et le signal reçu.
+Les relais embarqués sont appelés « transpondeurs ». La fréquence d'entrée, c'est-à-dire la liaison radio de la terre vers le satellite, est appelée « uplink » en radio par satellite. La fréquence de sortie, c'est-à-dire la liaison radio du satellite vers la terre, est quant à elle appelée « downlink ». Pour l'uplink et le downlink, des bandes de fréquences différentes sont souvent utilisées, car cela permet un découplage plus simple entre le signal émis et le signal reçu.
 
 <indepth>
 Différentes altitudes de vol et orbites de satellites permettent une large gamme d'applications satellitaires, allant des communications à la navigation en passant par la recherche scientifique et l'observation de la terre. Ci-dessous, nous présentons les principales altitudes de vol ou orbites.

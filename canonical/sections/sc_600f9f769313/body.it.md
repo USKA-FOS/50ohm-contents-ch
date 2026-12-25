@@ -24,7 +24,7 @@ Di seguito, vogliamo esaminare alcune caratteristiche e termini relativi alla mi
 
 ---
 <tip>
-Consideriamo la *risoluzione* usando l'esempio di un orologio. Se l'orologio ha un display di ore e minuti, il tempo può essere indicato con una precisione di un minuto. Ma se sono le 13:03:10 o le 13:03:59 non si può leggere. *Un minuto* è quindi la *risoluzione minima* dell'orologio (di conseguenza, un orologio con una lancetta dei secondi ha una risoluzione minima di un secondo).
+Consideriamo la *risoluzione* usando l'esempio di un orologio. Se l'orologio ha una visualizzazione delle ore e dei minuti, il tempo può essere indicato con una precisione di un minuto. Ma se sono le 13:03:10 o le 13:03:59 non si può leggere. *Un minuto* è quindi la *risoluzione minima* dell'orologio (di conseguenza, un orologio con una lancetta dei secondi ha una risoluzione minima di un secondo).
 </tip>
 
 La *risoluzione* indica la più piccola variazione della grandezza misurata che un apparecchio può ancora visualizzare. Esempio: un multimetro con una risoluzione di $\qty{0,1}{\volt}$ mostra sia per $\qty{10,51}{\volt}$ che per $\qty{10,53}{\volt}$ il valore $\qty{10,5}{\volt}$. La differenza tra i due valori è inferiore alla risoluzione. Un apparecchio con una risoluzione di $\qty{0,01}{\volt}$, invece, può distinguere entrambi i valori. La risoluzione è generalmente indicata dal produttore dello strumento di misura.

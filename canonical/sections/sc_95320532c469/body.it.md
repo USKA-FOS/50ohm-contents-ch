@@ -18,7 +18,7 @@ Il più diffuso è il *cavo coassiale* (figura [ref:n_Koax_Detail]). Nel linguag
 [photo:66:n_Koaxialkabel:Esempi di cavi coassiali comuni]
 </margin>
 
-Ma anche nel miglior cavo coassiale si verifica una perdita, perché una parte della potenza di trasmissione viene convertita in calore. Quanto siano elevate le perdite di una linea di trasmissione è indicato dalla cosiddetta *attenuazione del cavo*, che nei dati tecnici è solitamente espressa in decibel ($\unit{\dB}$) per $\qty{100}{\meter}$. Più lungo è un cavo coassiale, maggiore è la perdita dovuta all'attenuazione. Anche la frequenza dell'oscillazione elettrica gioca un ruolo: all'aumentare della frequenza aumenta l'attenuazione del cavo.
+Ma anche nel miglior cavo coassiale si verifica una perdita, perché una parte della potenza di trasmissione viene convertita in calore. Quanto siano elevate le perdite di una linea di trasmissione è indicato dalla cosiddetta *attenuazione del cavo*, che nelle schede tecniche è solitamente espressa in decibel ($\unit{\dB}$) per $\qty{100}{\meter}$. Più lungo è un cavo coassiale, maggiore è la perdita dovuta all'attenuazione. Anche la frequenza dell'oscillazione elettrica gioca un ruolo: all'aumentare della frequenza aumenta l'attenuazione del cavo.
 
 [question:NG207]
 

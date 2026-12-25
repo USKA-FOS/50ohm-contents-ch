@@ -596,7 +596,7 @@
             }
           ],
           "sort_order": 8,
-          "title": "Manipulation de formules"
+          "title": "Transformation de formules"
         },
         {
           "abstract": null,
@@ -1811,7 +1811,7 @@
       "title": "Propagation des ondes"
     },
     {
-      "abstract": "Dans ce chapitre, nous abordons les différents types de stations de radioamateur et leurs indicatifs d’appel. Nous apprenons ce que sont les stations de club, les stations à distance, les relais, les balises et les liaisons, et nous nous intéressons aux stations de radioamateur dans les satellites.",
+      "abstract": "Dans ce chapitre, nous abordons les différents types de stations de radioamateur et leurs indicatifs d’appel. Nous apprenons ce que sont les stations de club, les stations à distance, les relais, les balises et les liaisons, et nous nous intéressons aux stations de radioamateur à bord de satellites.",
       "id": "ch_9aa01532f5ed",
       "identifiers": [
         {
@@ -4373,7 +4373,7 @@
       "title": "Montages en série et en parallèle de composants"
     },
     {
-      "abstract": "Les équipements radio doivent être alimentés en tension et en courant électriques pour fonctionner. Dans ce chapitre, nous apprenons les bases de l'alimentation électrique avec des alimentations secteur, des batteries et des accumulateurs. Les dangers du courant électrique sont également abordés.",
+      "abstract": "Les appareils radio doivent être alimentés en tension et en courant électriques pour fonctionner. Dans ce chapitre, nous apprenons les bases de l'alimentation électrique avec des blocs d'alimentation, des batteries et des accumulateurs. Les dangers du courant électrique sont également abordés.",
       "id": "ch_d80818a8366e",
       "identifiers": [
         {
@@ -8189,7 +8189,7 @@
       "title": "Journal de trafic et cartes QSL"
     },
     {
-      "abstract": "Ce chapitre traite des procédés de transmission numériques. Nous apprenons les différences entre analogique et digital ainsi que les bases de la télégraphie et du radiotélétype. De plus, nous voyons quels procédés numériques sont utilisés pour les transmissions vocales et quelles sont leurs particularités. S'ajoutent à cela les procédés de modulation numériques comme PSK, QAM et OFDM ainsi que le codage de source et le codage de canal.",
+      "abstract": "Ce chapitre traite des procédés de transmission numériques. Nous apprenons les différences entre analogique et numérique ainsi que les bases de la télégraphie et du radiotélétype. De plus, nous voyons quels procédés numériques sont utilisés pour les transmissions vocales et quelles sont leurs particularités. S'ajoutent à cela les procédés de modulation numériques comme PSK, QAM et OFDM ainsi que le codage de source et le codage de canal.",
       "id": "ch_103f2e7d945e",
       "identifiers": [
         {
@@ -9199,7 +9199,7 @@
       "title": "Procédés de transmission numériques"
     },
     {
-      "abstract": "Ce chapitre éclaire les bases et les applications du traitement numérique du signal, qui est essentiel pour le traitement moderne de l'information. Nous apprenons comment les signaux analogiques sont échantillonnés et numérisés, ce que dit le théorème d'échantillonnage et comment les filtres numériques, la transformée de Fourier et le traitement I/Q sont utilisés dans les équipements radio modernes.",
+      "abstract": "Ce chapitre éclaire les bases et les applications du traitement numérique du signal, qui est essentiel pour le traitement moderne de l'information. Nous apprenons comment les signaux analogiques sont échantillonnés et numérisés, ce que dit le théorème d'échantillonnage et comment les filtres numériques, la transformée de Fourier et le traitement I/Q sont utilisés dans les appareils radio modernes.",
       "id": "ch_2f1f362725a3",
       "identifiers": [
         {
@@ -9516,7 +9516,7 @@
       "title": "Traitement numérique du signal"
     },
     {
-      "abstract": "Dans ce chapitre, nous abordons la procédure opérationnelle dans des circonstances particulières. Plus précisément, il s’agit de la procédure spécifique lorsqu’une station est appelée simultanément par de nombreuses autres stations, ainsi que des concours de radioamateur, des transmissions d’images et des opérations radio en cas d’urgence et de catastrophe.",
+      "abstract": "Dans ce chapitre, nous abordons la procédure opérationnelle dans des circonstances particulières. Plus précisément, il s’agit de la procédure spécifique lorsqu’une station est appelée simultanément par de nombreuses autres stations, ainsi que des concours radioamateurs, des transmissions d’images et des opérations radio en cas d’urgence et de catastrophe.",
       "id": "ch_80fdd2a6c43a",
       "identifiers": [
         {
@@ -11569,7 +11569,7 @@
       "title": "Antennes et lignes de transmission"
     },
     {
-      "abstract": "Ce chapitre traite de la protection des personnes contre les champs électromagnétiques en radioamateurisme. Il introduit les notions de puissance apparente rayonnée (PAR) et de puissance isotrope rayonnée équivalente (PIRE), explique les valeurs limites de l’ORNI ainsi que l’obligation de documenter leur respect, et montre comment calculer et évaluer les distances de sécurité et de protection des personnes. L’objectif est un fonctionnement radio sûr et conforme aux règles, en particulier pour les installations radioamateur fixes.",
+      "abstract": "Ce chapitre traite de la protection des personnes contre les champs électromagnétiques en radioamateurisme. Il introduit les notions de puissance rayonnée effective (ERP) et de puissance isotrope rayonnée équivalente (EIRP), explique les valeurs limites de l’ORNI ainsi que l’obligation de documenter leur respect, et montre comment calculer et évaluer les distances de sécurité et de protection des personnes. L’objectif est un fonctionnement radio sûr et conforme aux règles, en particulier pour les installations de radioamateur fixes.",
       "id": "ch_adc972da0a6a",
       "identifiers": [
         {
@@ -11648,7 +11648,7 @@
             }
           ],
           "sort_order": 2,
-          "title": "Puissance rayonnée efficace (PRE) I"
+          "title": "Puissance rayonnée effective (ERP) I"
         },
         {
           "abstract": null,

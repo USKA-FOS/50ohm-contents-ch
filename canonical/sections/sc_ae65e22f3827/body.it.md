@@ -102,11 +102,10 @@ $E=\frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_\text{EIRP}}}{d}\approx\frac{\sqrt{\qty{
 Riassumiamo:
 
 * Il campo lontano di una sorgente di radiazione è la regione in cui i vettori dell'intensità del campo elettrico (E), dell'intensità del campo magnetico (H) e la direzione di propagazione sono perpendicolari tra loro e non presentano differenze di fase. Inoltre, l'impedenza d’onda deve corrispondere a quella dello spazio libero.
-* Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda. Tuttavia, il tipo di antenna utilizzata e il suo ambiente giocano un ruolo importante. Per le antenne a filo prevalentemente utilizzate nel radioamatoriale (ad esempio dipoli), il campo lontano si forma a una distanza di circa $4\cdot\lambda$.
+* Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda. Tuttavia, il tipo di antenna utilizzata e il suo ambiente giocano un ruolo importante. Per le antenne a filo prevalentemente utilizzate nel servizio radioamatoriale (ad esempio dipoli), il campo lontano si forma a una distanza di circa $4\cdot\lambda$.
 
 <tip>
 Il fattore $4\pi$ deriva dalla superficie sferica su cui si distribuisce la potenza irradiata nel campo lontano. La superficie di una sfera di raggio $d$ è:
 
 $A = 4\pi \cdot d^2$
 </tip>
-

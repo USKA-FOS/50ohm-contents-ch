@@ -1,9 +1,9 @@
 Dans les sections [sec:strommessung], [sec:spannungsmessung] et [sec:strom_spannung_messung_2], il est expliqué comment mesurer correctement le courant et la tension et quelles sont les propriétés des résistances internes des appareils de mesure. Si les appareils de mesure ne sont pas correctement intégrés dans le circuit, on obtient des affichages erronés ou absurdes ou, dans le pire des cas, on peut endommager l'appareil de mesure. Voici deux questions supplémentaires qui vérifient la mesure correcte du courant et de la tension – mais dans un contexte un peu plus complexe.
 
 ---
-<marge>
-[image:1003:a_strom_spannung_messung:Mesure de la puissance d'un amplificateur (PA)]
-</marge>
+<margin>
+[picture:1003:a_strom_spannung_messung:Mesure de la puissance d'un amplificateur (PA)]
+</margin>
 
 L'une des questions concerne la mesure de la puissance d'un amplificateur (Power Amplifier, PA). Nous connaissons déjà la relation $P = U \cdot I$ : la puissance peut être déterminée en mesurant la tension et le courant, puis en multipliant les deux valeurs. Dans la figure [ref:a_strom_spannung_messung], l'alimentation électrique sous forme d'une alimentation secteur est connectée à gauche, l'amplificateur de puissance (PA) se trouve au milieu et un autre consommateur, l'émetteur-récepteur (TRX), est connecté à droite. Si nous voulons maintenant déterminer la puissance de l'amplificateur de puissance, seul le courant qui circule dans l'amplificateur de puissance peut être mesuré.
 
@@ -23,9 +23,9 @@ Dans ce qui suit, nous allons examiner quelques caractéristiques et termes lié
 - Erreur de mesure
 
 ---
-<astuce>
+<tip>
 Considérons la *résolution* à l'aide de l'exemple d'une montre. Si la montre affiche les heures et les minutes, le temps peut être indiqué avec une précision d'une minute. Mais qu'il soit 13 heures 3 minutes et 10 secondes ou 13 heures 3 minutes et 59 secondes, cela ne peut pas être lu. *Une minute* est donc la *plus petite résolution* de la montre (de même, une montre avec une trotteuse a une résolution minimale d'une seconde).
-</astuce>
+</tip>
 
 La *résolution* désigne le plus petit changement de la grandeur mesurée qu'un appareil peut encore afficher. Exemple : un multimètre avec une résolution de $\qty{0,1}{\volt}$ affichera la valeur $\qty{10,5}{\volt}$ aussi bien pour $\qty{10,51}{\volt}$ que pour $\qty{10,53}{\volt}$. La différence entre les deux valeurs est inférieure à la résolution. Un appareil avec une résolution de $\qty{0,01}{\volt}$ peut en revanche distinguer les deux valeurs. La résolution est généralement indiquée par le fabricant de l'appareil de mesure.
 
@@ -38,30 +38,30 @@ Dans la section [sec:strom_spannung_messung_2], il est indiqué : un ampèremèt
 
 Examinons le schéma équivalent d'un voltmètre réel dans la figure [ref:a_reale_spannungsmessung] pour la question d'examen suivante. Outre l'ampèremètre idéal, un voltmètre réel contient une résistance connectée en parallèle, par exemple de $\qty{10}{\mega\ohm}$. Si cette résistance était infiniment grande, elle n'existerait pratiquement pas – et nous aurions un appareil de mesure idéal. Cela signifie cependant que lors d'une mesure de tension réelle, un petit courant circule toujours à travers cette résistance, ce qui influence notre résultat de mesure. Imaginons par exemple que nous voulions mesurer la tension aux bornes d'un diviseur de tension : la résistance interne de l'appareil de mesure charge légèrement le diviseur de tension, de sorte que nous ne mesurons pas exactement la tension qu'un appareil idéal afficherait.
 
-<marge>
-[image:1004:a_reale_spannungsmessung:Schéma équivalent d'un voltmètre réel]
-</marge>
+<margin>
+[picture:1004:a_reale_spannungsmessung:Schéma équivalent d'un voltmètre réel]
+</margin>
 
 ---
 
 Le comportement est similaire pour l'ampèremètre. Un ampèremètre réel se compose de l'ampèremètre proprement dit et d'une petite résistance connectée en série, aux bornes de laquelle une petite tension chute toujours. Si cette résistance était nulle, elle n'existerait pratiquement pas – et nous aurions à nouveau l'appareil de mesure idéal.
 
-<marge>
-[image:1007:a_reale_strommessung:Schéma équivalent d'un ampèremètre réel]
-</marge>
+<margin>
+[picture:1007:a_reale_strommessung:Schéma équivalent d'un ampèremètre réel]
+</margin>
 
 ---
 
 [question:AI104]
 
-<astuce>
+<tip>
 Dans la question AI104, l'indication « Résolution minimale $\qty{100}{\micro\volt}$ » n'est pas importante. Elle peut être résolue uniquement à l'aide de la loi d'Ohm.
   
 Dans la question AI103, les valeurs concrètes du courant et de la tension ne sont pas pertinentes pour la solution.
 
 Ce sont deux beaux exemples du fait que toutes les valeurs données ne sont pas toujours nécessaires pour la solution.
 
-</astuce>
+</tip>
 
 ---
 

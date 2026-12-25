@@ -1,7 +1,7 @@
 ## Grandes et petites valeurs
 
 * En radioamateurisme, nous avons des valeurs grandes et petites
-* Pour éviter de nombreux zéros, on a déjà abrégé avec des préfixes d'unités, par exemple avec milli ($\unit{\milli}$) ou kilo ($\unit{\kilo}$)
+* Pour éviter de nombreux zéros, on utilise déjà des préfixes d'unités, par exemple avec milli ($\unit{\milli}$) ou kilo ($\unit{\kilo}$)
 
 ---
 

@@ -29,7 +29,7 @@ Les signaux AM peuvent être démodulés à l'aide d'un démodulateur d'envelopp
 </margin>
 
 Un *circuit* très similaire au démodulateur d'enveloppe précédent peut être utilisé pour démoduler les signaux FM.
-À partir de la *fréquence intermédiaire* dans le *récepteur* FM, le *signal* entre, comme le montre la figure [ref:demodulator_flankendiskriminator], dans un *circuit oscillant* qui est *accordé* avec sa *fréquence de résonance* $f_\text{res}$ légèrement au-dessus ou en dessous de la fréquence FI $f_\text{FI}$. Ainsi, le *signal* FM à démoduler se trouve sur la flanc du *circuit oscillant* et convertit les variations de *fréquence* de la FM en variations d'amplitude. À l'aide du *démodulateur* AM placé ensuite, le *signal* FM maintenant converti en un *signal* AM est alors démodulé et rendu audible. Ce *circuit*, illustré dans la figure [ref:demodulator_flankendiskriminator_schaltung], est appelé discriminateur de flanc.
+À partir de la *fréquence intermédiaire* dans le *récepteur* FM, le *signal* entre, comme le montre la figure [ref:demodulator_flankendiskriminator], dans un *circuit oscillant* qui est *accordé* avec sa *fréquence de résonance* $f_\text{res}$ légèrement au-dessus ou en dessous de la fréquence FI $f_\text{FI}$. Ainsi, le *signal* FM à démoduler se trouve sur le flanc du *circuit oscillant* et convertit les variations de *fréquence* de la FM en variations d'amplitude. À l'aide du *démodulateur* AM placé ensuite, le *signal* FM maintenant converti en un *signal* AM est alors démodulé et rendu audible. Ce *circuit*, illustré dans la figure [ref:demodulator_flankendiskriminator_schaltung], est appelé discriminateur de flanc.
 
 [question:AD504]
 

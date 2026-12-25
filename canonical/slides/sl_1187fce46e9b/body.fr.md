@@ -2,7 +2,7 @@
 ## Capacitif ou inductif ?
 
 * Un dipôle demi-onde ou une antenne λ/4 excitée par rapport à la terre se comporte de manière capacitive si elle est trop courte, et inductive si elle est trop longue.
-* L’impédance d’alimentation déviée entraîne un désadaptation et un ROS plus élevé.
+* L’impédance d’alimentation déviée entraîne une désadaptation et un ROS plus élevé.
 * En insérant un condensateur (raccourcissement électrique) ou une bobine d’allongement (allongement électrique), on peut réadapter l’impédance.
 
 --- style="font-size: 0.8em;"

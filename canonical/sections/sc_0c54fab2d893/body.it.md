@@ -1,4 +1,4 @@
-Nella radioamatoriale abbiamo spesso a che fare sia con numeri molto grandi che molto piccoli. L'unità della frequenza – l'hertz ($\unit{\hertz}$) – così come i prefissi tipici per i numeri grandi come *Kilo* ($\unit{\kilo}$), *Mega* ($\unit{\mega}$) e *Giga* ($\unit{\giga}$) li abbiamo già incontrati.
+Nell'attività radioamatoriale abbiamo spesso a che fare sia con numeri molto grandi che molto piccoli. L'unità della frequenza – l'hertz ($\unit{\hertz}$) – così come i prefissi tipici per i numeri grandi come *Kilo* ($\unit{\kilo}$), *Mega* ($\unit{\mega}$) e *Giga* ($\unit{\giga}$) li abbiamo già incontrati.
 
 Anche per i numeri piccoli esistono tali prefissi di unità. Noto è ad esempio *Milli*, abbreviato con $\unit{\milli}$. Un millimetro corrisponde a un millesimo di metro, cioè $\qty{0,001}{\meter}$. I prefissi più utilizzati per numeri grandi e piccoli sono riportati nella tabella [ref:e_einheitenvorzeichen].
 

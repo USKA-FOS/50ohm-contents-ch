@@ -18,7 +18,7 @@ L'energia elettrica $W$ così immagazzinata o trasmessa risulta dalla carica tra
 
 $W = U \cdot Q$
 
-In generale, la potenza è definita come energia per tempo. Di conseguenza, l'energia risulta dal prodotto tra potenza e tempo:
+In generale, la potenza è definita come energia per unità di tempo. Di conseguenza, l'energia risulta dal prodotto tra potenza e tempo:
 
 $W = P \cdot t$
 

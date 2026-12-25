@@ -40,7 +40,7 @@ Nella quantizzazione, invece, viene discretizzato l'asse dei valori: un valore m
 
 <fragment>
 * Il segnale viene campionato solo in determinati istanti di tempo
-* I singoli valori campionati si chiamano *sample*
+* I singoli valori campionati si chiamano *campioni*
 * Da un segnale a tempo continuo si ottiene un segnale *a tempo discreto*
 * I valori stessi possono inizialmente continuare ad assumere qualsiasi valore
 </fragment>
@@ -50,7 +50,7 @@ Nel campionamento idealizzato, inizialmente cambia solo l'asse del tempo.
 
 Prima del campionamento il segnale è definito in ogni istante. Dopo, esistono valori solo in determinati istanti di campionamento.
 
-I singoli valori dei sample a questo punto non devono ancora essere quantizzati. Per questo il segnale a destra è a tempo discreto, ma ancora a valori continui.
+I singoli valori dei campioni a questo punto non devono ancora essere quantizzati. Per questo il segnale a destra è a tempo discreto, ma ancora a valori continui.
 </note>
 
 ---
@@ -66,8 +66,8 @@ I singoli valori dei sample a questo punto non devono ancora essere quantizzati.
 ## Campionamento
 
 * L'operazione di campionamento temporale è detta *campionamento*
-* I singoli valori campionati si chiamano *sample*
-* Tra due sample il segnale analogico può continuare a cambiare
+* I singoli valori campionati si chiamano *campioni*
+* Tra due campioni il segnale analogico può continuare a cambiare
 
 <fragment>
 Il campionamento significa quindi:
@@ -83,13 +83,13 @@ Il campionamento significa quindi:
 
 ## Frequenza di campionamento
 
-* La *frequenza di campionamento* o *Abtastrate* indica quanti sample per unità di tempo vengono acquisiti
-* Unità: sample per secondo
+* La *frequenza di campionamento* o *frequenza di campionamento* indica quanti campioni per unità di tempo vengono acquisiti
+* Unità: campioni per secondo
 
 <fragment>
 Esempio CD audio:
 
-$\num{44100}$ sample al secondo
+$\num{44100}$ campioni al secondo
 
 corrispondono a
 
@@ -97,7 +97,7 @@ $\qty{44,1}{\kilo\sps}$
 </fragment>
 
 <note>
-Più alta è la frequenza di campionamento, minore è la distanza temporale tra due sample consecutivi.
+Più alta è la frequenza di campionamento, minore è la distanza temporale tra due campioni consecutivi.
 
 Quale frequenza di campionamento sia almeno necessaria, lo tratteremo in seguito con il teorema di campionamento.
 </note>
@@ -147,7 +147,7 @@ Dalla combinazione di **campionamento e quantizzazione** nasce la rappresentazio
 <note>
 La rappresentazione a sinistra serve principalmente a mostrare che la discretezza temporale e quella dei valori sono due proprietà indipendenti.
 
-Per la digitalizzazione è particolarmente importante la rappresentazione a destra: dopo il campionamento e la quantizzazione esistono solo singoli sample, che inoltre possono assumere solo un numero finito di valori possibili.
+Per la digitalizzazione è particolarmente importante la rappresentazione a destra: dopo il campionamento e la quantizzazione esistono solo singoli campioni, che inoltre possono assumere solo un numero finito di valori possibili.
 </note>
 
 ---
@@ -185,7 +185,7 @@ Per la digitalizzazione è particolarmente importante la rappresentazione a dest
 <note>
 Con l'applet è possibile osservare insieme il campionamento e la quantizzazione.
 
-La frequenza di campionamento influenza la distanza temporale dei sample. La quantizzazione determina invece quali valori possibili i sample possono assumere.
+La frequenza di campionamento influenza la distanza temporale dei campioni. La quantizzazione determina invece quali valori possibili i campioni possono assumere.
 
 In questo modo è possibile ripercorrere insieme i due passaggi inizialmente indipendenti.
 </note>

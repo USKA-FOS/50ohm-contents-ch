@@ -11,7 +11,7 @@ Mentre i voltmetri misurano la tensione, gli amperometri misurano la corrente el
 Mentre per la misurazione della tensione è necessario misurare in parallelo a un componente per determinare la tensione presente su di esso, per la misurazione della corrente bisogna misurare *in serie* con i componenti per determinare l'intensità di corrente che scorre attraverso i componenti. A tal fine, si interrompe il conduttore in un punto adatto e si inserisce lo strumento di misura in mezzo. Nella figura [ref:n_messgeraete_strommessung] viene mostrato un modo possibile per inserire un amperometro in un circuito elettrico.
 
 <danger>
-Gli amperometri hanno una resistenza molto piccola, in modo da non influenzare il circuito durante la misurazione. Se si collegasse un amperometro direttamente ai due poli di una batteria, si creerebbe un pericoloso cortocircuito. Questo deve essere assolutamente evitato, poiché potrebbe anche far scattare il fusibile interno dello strumento, che poi dovrebbe essere sostituito.
+Gli amperometri hanno una resistenza molto piccola, in modo da non influenzare il circuito durante la misurazione. Se si collegasse un amperometro direttamente ai due poli di una batteria, si creerebbe un pericoloso cortocircuito. Questo deve essere assolutamente evitato, poiché potrebbe anche far scattare il fusibile miniatura dello strumento, che poi dovrebbe essere sostituito.
 </danger>
 
 <webtip>

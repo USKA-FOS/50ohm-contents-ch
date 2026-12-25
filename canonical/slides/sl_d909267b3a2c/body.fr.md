@@ -64,8 +64,8 @@
 ## Détection d'erreurs étendue
 
 * Des bits de contrôle supplémentaires peuvent détecter des erreurs multi-bits  
-* Pour les messages de longueur variable, des méthodes de somme de contrôle comme la *vérification de redondance cyclique (CRC)* sont souvent utilisées  
-* La CRC détecte les erreurs jusqu'à une certaine probabilité résiduelle
+* Pour les messages de longueur variable, des méthodes de somme de contrôle comme le *contrôle de redondance cyclique (CRC)* sont souvent utilisées  
+* Le CRC détecte les erreurs jusqu'à une certaine probabilité résiduelle
 
 <note>
 Des procédures similaires de chiffre de contrôle sont utilisées pour l'IBAN ou les numéros de pièces d'identité.

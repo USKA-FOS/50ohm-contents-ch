@@ -1,15 +1,15 @@
 <left>
-[picture:978:a_swr:Stehende Welle]
+[picture:978:a_swr:Onda stazionaria]
 </left>
 <right>
 * Il rapporto d’onda stazionaria (ROS) può spesso essere indicato direttamente in base all'impedenza di alimentazione di un'antenna
-* Con una pura resistenza attiva (senza componenti induttive o capacitive) il ROS si calcola dal rapporto tra la resistenza di carico e l'impedenza caratteristica del cavo (in modo che ROS ≥ $\num{1}$)
+* Con una resistenza puramente attiva (senza componenti induttive o capacitive) il ROS si calcola dal rapporto tra la resistenza di carico e l'impedenza caratteristica del cavo (in modo che ROS ≥ $\num{1}$)
 </right>
 
 ---
 
 * Esempio: Un'antenna con $\qty{100}{\ohm}$ su un cavo da $\qty{50}{\ohm}$ porta a un ROS di $\num{2}$, mentre una con $\qty{10}{\ohm}$ porta a un ROS di $\num{5}$
-* Per ricordo: La resistenza di un dipolo ripiegato è di circa $\qty{300}{\ohm}$
+* Per ricordare: La resistenza di un dipolo ripiegato è di circa $\qty{300}{\ohm}$
 
 ---
 [question:AG405]

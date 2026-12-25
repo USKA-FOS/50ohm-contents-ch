@@ -6,7 +6,7 @@ Il radiatore isotropo è un'antenna che esiste solo in teoria. È infinitamente 
 [picture:751:n_Kugelstrahler:Radiatore isotropo al centro di una sfera, che produce la stessa potenza irradiata in tutti i punti della superficie della sfera]
 </margin>
 
-Quando la potenza irradiata viene indicata riferita al radiatore isotropo, si parla di «potenza isotropa equivalente irradiata». Questo viene abbreviato in EIRP dall'inglese «equivalent isotropic radiated power».
+Quando la potenza irradiata viene indicata riferita al radiatore isotropo, si parla di «potenza isotropica irradiata equivalente». Questo viene abbreviato in EIRP dall'inglese «equivalent isotropic radiated power».
 
 ---
 

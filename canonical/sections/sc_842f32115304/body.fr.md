@@ -33,7 +33,7 @@ De l'équation $E = \frac{U}{d}$ découle également l'unité de l'intensité du
 
 ---
 
-Pour calculer l'intensité du champ électrique dans un condensateur à plaques, nous devons connaître la tension appliquée et la distance entre les plaques. Les condensateurs à plaques sont fréquemment utilisés dans les dispositifs d'adaptation d'antenne.
+Pour calculer l'intensité du champ électrique dans un condensateur à plaques, nous devons connaître la tension appliquée et la distance entre les plaques. Les condensateurs à plaques sont fréquemment utilisés dans les coupleurs d’antenne.
 
 <danger>
 Pour ces questions, il est impératif de faire attention aux bonnes unités !
@@ -45,7 +45,7 @@ Ici, on peut à nouveau simplement calculer avec la formule ci-dessus :
 
 $E = \frac{\qty{9}{\volt}}{\qty{0,6}{\centi\meter}} = \frac{\qty{9}{\volt}}{\qty{0,006}{\meter}} = \qty{1500}{\volt\per\meter}$
 
-Un *condensateur bobiné* peut être imaginé comme un condensateur à plaques avec des plaques très larges, qui ont été enroulées. Cependant, entre les plaques se trouve une couche isolante, le *diélectrique / matériau isolant*. Il augmente la *capacité* du condensateur — sa capacité à stocker des charges. En revanche, le diélectrique n'a aucune influence sur le calcul de l'intensité du champ à l'intérieur.
+Un *condensateur à enroulement* peut être imaginé comme un condensateur à plaques avec des plaques très larges, qui ont été enroulées. Cependant, entre les plaques se trouve une couche isolante, le *diélectrique / matériau isolant*. Il augmente la *capacité* du condensateur — sa capacité à stocker des charges. En revanche, le diélectrique n'a aucune influence sur le calcul de l'intensité du champ à l'intérieur.
 
 [question:EB103]
 

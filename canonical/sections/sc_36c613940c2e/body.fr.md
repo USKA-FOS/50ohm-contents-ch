@@ -10,7 +10,7 @@ Les oscillateurs commandés en fréquence peuvent être réalisés de différent
 
 Pour rendre la fréquence de l’oscillateur variable, on peut insérer dans son circuit oscillant une diode à capacité variable dont la capacité peut être influencée par une tension continue (voir figure [ref:a_vco_schaltung]). Une modification de cette tension continue entraîne alors une modification correspondante de la fréquence de l’oscillateur. Ceci permet d’accorder l’oscillateur au moyen d’une tension de commande.
 
-La diode à capacité variable est polarisée en inverse. Plus la tension inverse de la diode augmente, plus sa capacité diminue, celle-ci étant déterminée par la taille de la jonction (transition PN). La jonction s’agrandit lorsque la tension inverse appliquée augmente, ce qui réduit la capacité et donc augmente la fréquence du circuit oscillant selon la formule de Thomson.
+La diode à capacité variable est polarisée en inverse. Plus la tension inverse de la diode augmente, plus sa capacité diminue, celle-ci étant déterminée par la taille de la jonction (jonction PN). La jonction s’agrandit lorsque la tension inverse appliquée augmente, ce qui réduit la capacité et donc augmente la fréquence du circuit oscillant selon la formule de Thomson.
 
 Inversement, la jonction de la diode à capacité variable se réduit lorsque la tension inverse appliquée diminue, ce qui augmente la capacité et donc diminue la fréquence du circuit oscillant. La tension inverse peut être générée par exemple par un potentiomètre ou un circuit de commande.
 

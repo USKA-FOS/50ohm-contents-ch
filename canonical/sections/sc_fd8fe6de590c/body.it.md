@@ -1,6 +1,6 @@
 [index:Strahlungsleistung]
 
-Nella sezione [sec:effektive_strahlungsleistung_erp_1] abbiamo già conosciuto la *potenza irradiata effettiva* (ERP). A differenza della EIRP, essa non si riferisce a un radiatore isotropo, ma a un dipolo a semionda. Per il calcolo è determinante solo la potenza che effettivamente arriva al punto di alimentazione dell'antenna. Le perdite nella linea di alimentazione, ad esempio dovute all'attenuazione del cavo, devono quindi essere sottratte dalla potenza di uscita del trasmettitore.
+Nella sezione [sec:effektive_strahlungsleistung_erp_1] abbiamo già conosciuto la *potenza irradiata effettiva* (ERP). A differenza dell'EIRP, essa non si riferisce a un radiatore isotropo, ma a un dipolo a semionda. Per il calcolo è determinante solo la potenza che effettivamente arriva al punto di alimentazione dell'antenna. Le perdite nella linea di alimentazione, ad esempio dovute all'attenuazione del cavo, devono quindi essere sottratte dalla potenza di uscita del trasmettitore.
 
 La potenza irradiata effettiva risulta dalla potenza fornita all'antenna e dal guadagno d'antenna nella direzione considerata:
 

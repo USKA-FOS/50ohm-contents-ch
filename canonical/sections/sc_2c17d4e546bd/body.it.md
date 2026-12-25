@@ -16,7 +16,7 @@ Innanzitutto, per questo, un computer adatto deve essere collegato all'apparecch
 [picture:630:n_computersteuerung_verbindungen:Esempi di connessioni tra computer e apparecchio radio]
 </margin>
 
-Tuttavia, a causa della connessione tra computer e trasmettitore-ricevitore, possono verificarsi disturbi ai segnali trasmessi o retroazioni dell'apparecchio radio sul PC. Vari interfacce Digimode come soluzione hardware semplificano il collegamento e contengono misure contro tali problemi. Tali interfacce possono essere utilizzate anche per altri scopi, ad esempio per il funzionamento remoto o per registrare il traffico radio con software appropriato. Per alcuni metodi esistono anche modem hardware, in cui la conversione tra dati e segnali audio avviene in un apparecchio separato.
+Tuttavia, a causa della connessione tra computer e trasmettitore-ricevitore, possono verificarsi disturbi ai segnali trasmessi o retroazioni dell'apparecchio radio sul PC. Varie interfacce Digimode come soluzione hardware semplificano il collegamento e contengono misure contro tali problemi. Tali interfacce possono essere utilizzate anche per altri scopi, ad esempio per il funzionamento remoto o per registrare il traffico radio con software appropriato. Per alcuni metodi esistono anche modem hardware, in cui la conversione tra dati e segnali audio avviene in un apparecchio separato.
 
 [question:NF114]
 [question:NF116]
@@ -27,7 +27,7 @@ Ci sono anche altri effetti non intenzionali. Il computer potrebbe passare in tr
 
 ---
 
-Per alcuni metodi di trasmissione, la presa del microfono dell'apparecchio radio non è adatta, poiché gli stadi successivi di amplificatore e filtro sono ottimizzati per la voce e trattano diversamente toni di altezza diversa. Pertanto, gli apparecchi radio hanno spesso una propria presa dati analogica, etichettata ad esempio con DATA o 9600. Utilizzando questa presa speciale, vengono bypassati determinati stadi di amplificatore e filtro e i segnali vengono trasmessi il più possibile senza distorsioni.
+Per alcuni metodi di trasmissione, la presa del microfono dell'apparecchio radio non è adatta, poiché gli stadi successivi di amplificazione e filtraggio sono ottimizzati per la voce e trattano diversamente toni più alti o più bassi. Pertanto, gli apparecchi radio hanno spesso una propria presa dati analogica, etichettata ad esempio con DATA o 9600. Utilizzando questa presa speciale, vengono bypassati determinati stadi di amplificazione e filtraggio e i segnali vengono trasmessi il più possibile senza distorsioni.
 
 <indepth>
 La denominazione *9600* deriva dal fatto che questa presa è stata introdotta per il Packet-Radio, molto utilizzato in passato, per poter trasmettere dati a $\qty{9600}{\baud}$. Oggi la presa viene utilizzata, ad esempio, per la trasmissione vocale digitale e talvolta gestita anche a velocità più elevate.

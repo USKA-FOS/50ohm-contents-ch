@@ -1,6 +1,6 @@
 ## Charge électrique
 
-Courant sur temps
+Courant au cours du temps
 
 $Q = I\cdot t$
 en ampère-seconde (As)
@@ -9,7 +9,7 @@ en ampère-seconde (As)
 ---
 ## Énergie électrique
 
-Puissance sur temps
+Puissance au cours du temps
 
 $W = P\cdot t$
 en joule ($\unit{\joule} = \unit{\watt\second}$) ou watt-heure ($\unit{\watt\hour}$)

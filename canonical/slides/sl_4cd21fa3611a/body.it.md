@@ -14,11 +14,11 @@
 ## Applicazioni
 
 <left>
-* Resistenze grandi e piccole di un circuito risonante
-* Frequenza di risonanza di un circuito risonante
+* Resistenze grandi e piccole di un circuito oscillante
+* Frequenza di risonanza di un circuito oscillante
 * Comportamento del filtro
 * Misura dell'impedenza
-* Rapporto d'onda stazionaria
+* Rapporti d’onda stazionaria
 </left>
 <right>
 [photo:201:e_vna_tiefpassmessung:Misura di un filtro passa-basso con frequenza di taglio a $\qty{30}{\mega\hertz}$]

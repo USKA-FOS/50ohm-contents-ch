@@ -9,7 +9,7 @@
 </left>
 <right>
 * *Spina*: perno di contatto verso l'esterno
-* *Prese*: foro di contatto verso l'interno
+* *Presa*: foro di contatto verso l'interno
 * Forma speciale *presa pannello*: presa integrata nell'apparecchio
 * Forma speciale *spina pannello*: spina integrata nell'apparecchio
 </right>

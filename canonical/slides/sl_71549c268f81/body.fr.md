@@ -14,7 +14,7 @@
 ---
 
 ## Utilisation des balises
-* La réceptibilité dépend des conditions de propagation changeantes
+* La possibilité de réception dépend des conditions de propagation changeantes
 * Indicateur de la faisabilité d'une liaison radio
 * Tester la réflexion sur les aurores boréales dans la bande VHF via des « balises d’aurore »
 * Vérifier l'orientation de l'antenne par radiogoniométrie

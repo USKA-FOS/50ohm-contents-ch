@@ -34,7 +34,7 @@ L'esistenza del campo elettromagnetico fu dimostrata sperimentalmente solo più 
 </indepth>
 
 <indepth>
-Poiché nella precedente approfondimento vengono mostrate le equazioni di Maxwell, qui si spiega la simbologia speciale:
+Poiché nel precedente approfondimento vengono mostrate le equazioni di Maxwell, qui si spiega la simbologia speciale:
 
 L'*operatore nabla* ∇ è uno strumento matematico che descrive come un campo (ad esempio un campo elettrico o magnetico) cambia da posizione a posizione. A seconda di come viene utilizzato, indica dove le linee di campo nascono o terminano, o se ruotano attorno a un punto.
 

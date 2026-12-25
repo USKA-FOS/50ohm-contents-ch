@@ -12,7 +12,7 @@ Les informations sur la circulation proviennent bien sûr d'autres radioamateurs
 ---
 ## Installation
 <left>
-[photo:64:n_magnetfussantenne:Antenne à pied magnétique sur le toit d'un véhicule]
+[photo:64:n_magnetfussantenne:Antenne à base magnétique sur le toit d'un véhicule]
 * Antenne Groundplane avec le toit du véhicule comme contre-élément
 </left>
 <right>

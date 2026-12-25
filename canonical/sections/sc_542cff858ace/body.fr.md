@@ -1,4 +1,4 @@
-Si une installation de radioamateur fixe émet avec une puissance rayonnée efficace supérieure à $\qty{6}{\watt}$ ERP, le radioamateur doit prouver par calcul que les valeurs limites d’immission de l’ORNI sont respectées (calcul des immissions de rayonnement non ionisant ou *déclaration d’émission*). La valeur déterminante est de $\qty{6}{\watt}$ ERP – et non $\qty{6}{\watt}$ de puissance d’émission !
+Si une installation de radioamateur fixe émet avec une puissance rayonnée effective supérieure à $\qty{6}{\watt}$ ERP, le radioamateur doit prouver par calcul que les valeurs limites d’immission de l’ORNI sont respectées (calcul des immissions de rayonnement non ionisant ou *déclaration d’émission*). La valeur déterminante est de $\qty{6}{\watt}$ ERP – et non $\qty{6}{\watt}$ de puissance d’émission !
 
 % Règle allemande supprimée : Déclaration auprès de la BNetzA selon § 9 BEMFV à partir de 10 W EIRP ("autodéclaration")
 

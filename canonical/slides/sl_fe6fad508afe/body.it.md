@@ -34,7 +34,7 @@
 
 * Per valutare la qualità e la linearità di un trasmettitore SSB
 * Segnale BF composto da due frequenze sinusoidali
-* Non multipli interi l'una dell'altra
+* Non sono multipli interi l'una dell'altra
 * Di solito $\qty{700}{\hertz}$ e $\qty{1200}{\hertz}$
 * Produce una cosiddetta «battitura in RF» a $\qty{500}{\hertz}$
 * Possibile misurazione della potenza d’inviluppo (PEP)

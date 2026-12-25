@@ -1,4 +1,4 @@
-L’affichage de fréquence d’un récepteur peut également être vérifié. Contrairement à un émetteur, la fréquence de réception réglée ne peut généralement pas être mesurée simplement à l’aide d’un fréquencemètre sur une sortie du poste radio. Le signal HF reçu est déjà traité tôt dans le récepteur et converti, par exemple, en une fréquence intermédiaire.
+L’affichage de fréquence d’un récepteur peut également être vérifié. Contrairement à un émetteur, la fréquence de réception réglée ne peut généralement pas être mesurée simplement à l’aide d’un fréquencemètre sur une sortie de l’appareil radio. Le signal HF reçu est déjà traité tôt dans le récepteur et converti, par exemple, en une fréquence intermédiaire.
 
 Pour vérifier l’affichage de fréquence, on utilise donc un signal de référence aussi précis que possible. Pour cela, un générateur de fréquence ou un oscillateur de référence précis de fréquence connue est connecté à l’entrée d’antenne du récepteur. Ensuite, le récepteur est accordé sur ce signal et son affichage de fréquence est comparé à la fréquence connue du signal de référence.
 
@@ -16,7 +16,7 @@ Un générateur de fréquence connecté directement peut facilement endommager u
 Pour les émetteurs, la mesure de fréquence est plus simple. Un fréquencemètre est connecté via un atténuateur à la prise d’antenne. Cette mesure n’a de sens, bien sûr, qu’avec une porteuse non modulée, c’est-à-dire un sinus aussi pur que possible.
 
 <indepth>
-Les émetteurs SSB ne produisent aucun signal sans modulation. Pour mesurer leur fréquence d’émission, on peut injecter un signal audio de fréquence connue dans la prise microphone. Sur la valeur mesurée du fréquencemètre à la sortie de l’émetteur, la fréquence audio est soustraite pour USB afin d’obtenir la fréquence de la porteuse non émise. Pour LSB, elle est ajoutée.
+Les émetteurs SSB ne produisent aucun signal sans modulation. Pour mesurer leur fréquence d’émission, on peut injecter un signal audio de fréquence connue dans la prise microphone. À la valeur mesurée par le fréquencemètre à la sortie de l’émetteur, on soustrait, pour USB, la fréquence audio afin d’obtenir la fréquence de la porteuse non émise. Pour LSB, elle est ajoutée.
 </indepth>
 
 [question:AI502]

@@ -1,4 +1,4 @@
-Le associazioni nazionali di radioamatori si sono unite nell'«International Amateur Radio Union» (IARU) [index:IARU]. Grazie alla collaborazione nell'IARU si ottiene *un ordinato affiancamento a livello mondiale delle diverse modalità operative sulle bande radioamatoriali*. Oltre alla rappresentanza degli interessi di tutti i radioamatori, l'IARU pubblica i piani di banda. Questi contengono importanti raccomandazioni dell'IARU, che ogni radioamatore dovrebbe rispettare.
+Le associazioni nazionali di radioamatori si sono unite nell'«International Amateur Radio Union» (IARU) [index:IARU]. Grazie alla collaborazione nell'IARU si ottiene *un'ordinata coesistenza a livello mondiale delle diverse modalità operative sulle bande radioamatoriali*. Oltre alla rappresentanza degli interessi di tutti i radioamatori, l'IARU pubblica i piani di banda. Questi contengono importanti raccomandazioni dell'IARU, che ogni radioamatore dovrebbe rispettare.
 
 <margin>
 L'*USKA*, in quanto associazione dei radioamatori svizzeri, è organizzata nell'International Amateur Radio Union (IARU) e vi rappresenta gli interessi dei suoi membri nella comunità mondiale dei radioamatori.

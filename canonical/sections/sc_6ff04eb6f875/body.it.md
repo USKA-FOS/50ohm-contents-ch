@@ -20,7 +20,7 @@ Un esempio rende ciò chiaro: con un incremento di fase di $K=1$, il valore di f
 
 ---
 
-Se l'incremento di fase viene raddoppiato a $K=2$, il valore di fase aumenta di due passi ad ogni impulso di clock ($\varphi_{n+1} = \varphi_n + 2$). In questo modo viene chiamato solo ogni secondo valore di fase e la tabella sinusoidale viene percorsa il *doppio* più velocemente. La *durata del periodo* del *segnale di uscita* si dimezza e la sua *frequenza* raddoppia. Questo è illustrato nella figura [ref:a_dds_phaseninkrement_k2].
+Se l'incremento di fase viene raddoppiato a $K=2$, il valore di fase aumenta di due passi ad ogni impulso di clock ($\varphi_{n+1} = \varphi_n + 2$). In questo modo viene chiamato solo ogni secondo valore di fase e la tabella sinusoidale viene percorsa due volte più velocemente. La *durata del periodo* del *segnale di uscita* si dimezza e la sua *frequenza* raddoppia. Questo è illustrato nella figura [ref:a_dds_phaseninkrement_k2].
 
 <margin>
 [picture:1084:a_dds_phaseninkrement_k2:Incremento di fase doppio e frequenza di uscita doppia]

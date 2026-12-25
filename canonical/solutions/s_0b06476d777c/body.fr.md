@@ -1,10 +1,10 @@
 ## Formules nécessaires
 
-Formules à utiliser du recueil de formules de l'OFCOM pour calculer la distance de sécurité en champ lointain :
+Formules du recueil de formules de l'OFCOM à utiliser pour calculer la distance de sécurité en champ lointain :
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$
 
-et pour la relation entre la puissance de l'émetteur $P_\mathrm{S}$ et la PIRE :
+et pour la relation entre la puissance de l'émetteur $P_\mathrm{S}$ et l'EIRP :
 
 $P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$
 

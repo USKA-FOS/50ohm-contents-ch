@@ -1,0 +1,26 @@
+{
+  "kind": "content-import-verification",
+  "checked_at": "2026-12-25T15:39:26+01:00",
+  "base_commit": "661da76a7d301c4a487be68b6e9ecd4970e49d9a",
+  "verified_complete_fields": 1031,
+  "fields_by_language": {
+    "fr": 516,
+    "it": 515
+  },
+  "retained_field_corrections": 509,
+  "unresolved_human_decisions": 0,
+  "modulation_retained_fr_it": true,
+  "german_and_media_unchanged": true,
+  "unchanged_baseline_files": 16010,
+  "changed_baseline_files": 877,
+  "strict_format_findings": [],
+  "canonical_model": {
+    "objects": 2369,
+    "errors": 0,
+    "warnings": 0
+  },
+  "human_workbook_preserved": true,
+  "question_pool_modified": false,
+  "glossary_modified": false,
+  "provider_calls": 0
+}

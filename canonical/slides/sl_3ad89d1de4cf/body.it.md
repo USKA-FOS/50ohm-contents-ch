@@ -1,6 +1,6 @@
 ### Oscillatori
 
-* Uno dei circuiti più importanti nella radioamatoriale
+* Uno dei circuiti più importanti nel radioamatorismo
 * Generazione di oscillazioni ad alta frequenza in trasmettitori e ricevitori
 * Cuore di ogni apparecchio radio
 
@@ -19,7 +19,7 @@
 [picture:760:a_oszillator_schaltungen_oszillator:Circuito di un oscillatore a tre punti con reazione capacitiva]
 </left>
 <right>
-* Il segnale di uscita viene reimmesso dalla base all'emettitore tramite un partitore di tensione capacitivo
+* Il segnale di uscita viene reimmesso dall'emettitore alla base tramite un partitore di tensione capacitivo
 * La frequenza è determinata dal circuito oscillante nella base e dal partitore di tensione capacitivo in parallelo
 * Oscillatore in circuito a collettore comune
 </right>

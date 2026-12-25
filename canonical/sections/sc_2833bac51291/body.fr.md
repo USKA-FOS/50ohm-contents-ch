@@ -16,9 +16,9 @@ Il existe une classe spéciale de circuits intégrés : les Monolithic Microwave
 
 Pour résoudre les exercices de l'examen, il est utile d'examiner d'abord plus en détail le circuit de la figure [ref:a_mmic].
 
-Les condensateurs $C_1$ et $C_3$ servent de condensateurs de couplage. Ils laissent passer les signaux HF, mais bloquent la tension continue. Cela empêche la transmission de tensions continues entre les différents étages du circuit et influence le point de fonctionnement.
+Les condensateurs $C_1$ et $C_3$ servent de condensateurs de couplage. Ils laissent passer les signaux HF, mais bloquent la tension continue. Cela empêche la transmission de tensions continues entre les différents étages du circuit et qu'elles influencent le point de fonctionnement.
 
-La bobine d’arrêt dans la ligne d'alimentation $U_\mathrm{CC}$ empêche les signaux HF de s'échapper via l'alimentation électrique. Pour la haute fréquence, la bobine d’arrêt présente une résistance élevée et agit donc comme un blocage. Le condensateur $C_2$ sert à débloquer la tension d'alimentation en HF. Il dérive les composantes HF résiduelles vers la masse et assure que la tension d'alimentation reste stable du point de vue HF. Avec la bobine d’arrêt, il forme un découplage HF de la tension de service. Nous apprendrons plus tard à connaître ce circuit sous le nom de « Bias-T ».
+La bobine d’arrêt dans la ligne d'alimentation $U_\mathrm{CC}$ empêche les signaux HF de s'échapper via l'alimentation électrique. Pour la haute fréquence, la bobine d’arrêt présente une résistance élevée et agit donc comme un blocage. Le condensateur $C_2$ sert à découpler la tension d'alimentation en HF. Il dérive les composantes HF résiduelles vers la masse et assure que la tension d'alimentation reste stable du point de vue HF. Avec la bobine d’arrêt, il forme un découplage HF de la tension de service. Nous apprendrons plus tard à connaître ce circuit sous le nom de « Bias-T ».
 
 Une particularité de nombreux MMIC est que la tension d'alimentation est fournie via la sortie. La résistance $R_\text{BIAS}$ règle alors le point de fonctionnement du MMIC.
 

@@ -4,8 +4,8 @@ Secondo il regolamento delle radiocomunicazioni (RR), i radioamatori sono person
 
 ---
 
-* Gli interessi finanziari e commerciali non sono compatibili con il radioamatoriale.
-* Le comunicazioni relative a negozi giuridici sono vietate (art. 47 VNF).
+* Gli interessi finanziari e commerciali non sono compatibili con l'attività radioamatoriale.
+* Le comunicazioni relative a negozi giuridici sono vietate (art. 47 OUS).
 * Esempio: i radioamatori che lavorano insieme in un'impresa artigianale non possono coordinare il loro lavoro tramite il ripetitore radioamatoriale locale.
 
 ---
@@ -17,4 +17,4 @@ Secondo il regolamento delle radiocomunicazioni (RR), i radioamatori sono person
 
 * Certificato di capacità di radioamatore (HB9) o licenza per principianti (HB3).
 * Nominativo assegnato dall'UFCOM.
-* Regolato dall'art. 44 VNF.
+* Disciplinato dall'art. 44 OUS.

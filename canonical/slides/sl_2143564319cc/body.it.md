@@ -42,8 +42,8 @@ Nel linguaggio comune: «cavo coassiale».
 </left>
 <right>
 <fragment>
-* Connettore antenna delle apparecchiature radioamatoriali: $\qty{50}{\ohm}$.
-* Cavo coassiale nel radioamatoriale: $\qty{50}{\ohm}$.
+* Connessione d'antenna degli apparecchi radioamatoriali: $\qty{50}{\ohm}$.
+* Cavo coassiale nel settore radioamatoriale: $\qty{50}{\ohm}$.
 * Tecnologia televisiva: $\qty{75}{\ohm}$.
 * Raramente: $\qty{60}{\ohm}$.
 </fragment>

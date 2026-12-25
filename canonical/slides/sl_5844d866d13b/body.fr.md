@@ -8,7 +8,7 @@
 ## Circuit intégré hyperfréquence monolithique (MMIC)
 
 * Amplificateur large bande avec peu de composants
-* Impédance d’entrée et de sortie typique de $\qty{50}{\ohm}$
+* Impédances d’entrée et de sortie typiques de $\qty{50}{\ohm}$
 * Combine des éléments actifs et passifs
 
 ---

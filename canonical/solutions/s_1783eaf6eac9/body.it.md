@@ -1,4 +1,4 @@
-Per questo abbiamo bisogno dalla raccolta di formule:
+Per questo abbiamo bisogno della raccolta di formule:
 
 $R=\frac{\rho\cdot l}{A_{Dr}}$
 

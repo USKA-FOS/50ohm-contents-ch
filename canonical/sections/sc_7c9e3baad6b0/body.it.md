@@ -94,7 +94,7 @@ $P = (\qty{2}{\ampere})^2 \cdot \qty{50}{\ohm} = \qty{200}{\watt}$
 
 [question:EB509]
 
-Per calcolare la potenza che viene convertita in una resistenza da $\qty{100}{\ohm}$, ai cui capi cade una tensione di $\qty{10}{\volt}$, usiamo di nuovo:
+Per calcolare la potenza dissipata in una resistenza da $\qty{100}{\ohm}$, ai cui capi cade una tensione di $\qty{10}{\volt}$, usiamo di nuovo:
 
 $P = \frac{U^2}{R} = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} = \qty{1}{\watt} $
 

@@ -16,7 +16,7 @@
 
 <left>
 * Sia la trasmissione che la ricezione avvengono senza filtro BF e stadio finale BF
-* Viene acceso direttamente il modulatore FM o il demodulatore FM
+* Si accede direttamente al modulatore FM o al demodulatore FM
 * I segnali non vengono distorti
 </left>
 <right>

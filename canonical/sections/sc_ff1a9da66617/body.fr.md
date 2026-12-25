@@ -18,7 +18,7 @@ L'énergie électrique $W$ ainsi stockée ou transmise résulte de la charge tra
 
 $W = U \cdot Q$
 
-De manière générale, la puissance est définie comme l'énergie par temps. Par conséquent, l'énergie résulte du produit de la puissance et du temps :
+De manière générale, la puissance est définie comme l'énergie par unité de temps. Par conséquent, l'énergie résulte du produit de la puissance et du temps :
 
 $W = P \cdot t$
 

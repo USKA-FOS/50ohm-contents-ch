@@ -1,7 +1,7 @@
-## Fonctionnement d’un mesureur d’ondes stationnaires
+## Fonctionnement d’un ROS-mètre
 
 <left>
-[picture:499:a_stehwellenmessgeraet:Schéma d’un mesureur d’ondes stationnaires]
+[picture:499:a_stehwellenmessgeraet:Circuit d’un ROS-mètre]
 </left>
 <right>
 * Couple une partie de la puissance incidente  

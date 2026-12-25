@@ -25,6 +25,6 @@ La Odd Parity funziona in principio allo stesso modo, con una sola differenza: i
 [question:AE411]
 [question:AE412]
 
-Per rilevare errori a più bit, si possono aggiungere ulteriori bit di controllo. Questo funziona molto bene con messaggi di lunghezza fissa. Se la lunghezza dei dati è variabile, si usano spesso procedure speciali di checksum come il *controllo di ridondanza ciclico (CRC)*, che rileva errori fino a una certa probabilità residua. Procedure simili si incontrano anche nella vita quotidiana, ad esempio nei numeri di documento d'identità o nell'IBAN.
+Per rilevare errori a più bit, si possono aggiungere ulteriori bit di controllo. Questo funziona molto bene con messaggi di lunghezza fissa. Se la lunghezza dei dati è variabile, si usano spesso procedure speciali di checksum come la *verifica di ridondanza ciclica (CRC)*, che rileva errori fino a una certa probabilità residua. Procedure simili si incontrano anche nella vita quotidiana, ad esempio nei numeri di documento d'identità o nell'IBAN.
 
 [question:AE410]

@@ -1,6 +1,6 @@
 In questo capitolo vengono trattate le basi dei collegamenti punto-punto e le relative normative per il funzionamento. Un trattamento più approfondito degli aspetti tecnici è fornito nel capitolo [sec:paketvermittelte_netzwerke].
 
-Un collegamento punto-punto è un *collegamento radio* permanentemente installato, che serve per interconnettere stazioni radioamatoriali, ad esempio *relè*, digipeater o nodi HAMNET. I collegamenti punto-punto possono essere parte di un *impianto radioamatoriale* non presidiato. L'esercizio di tali impianti deve essere comunicato all'*UFCOM* secondo le [normative](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) vigenti. Per un impianto radioamatoriale non presidiato è richiesto un *nominativo radioamatoriale* della categoria HB9. Il responsabile tecnico deve essere permanentemente raggiungibile durante il funzionamento. L'immagine [ref:n_linkstrecken_HB9AK-14] mostra un sistema di antenne sul Titlis a 2992 *metri* sul livello del mare. In posizioni come quella nell'immagine [ref:n_linkstrecken_HB9AK] prevalgono condizioni meteorologiche impegnative. Una precisa e stabile puntamento verso la *stazione corrispondente* da raggiungere viene preparato nell'immagine [ref:n_linkstrecken_HB9].
+Un collegamento punto-punto è un *collegamento radio* permanentemente installato, che serve per interconnettere stazioni radioamatoriali, ad esempio *relè*, digipeater o nodi HAMNET. I collegamenti punto-punto possono essere parte di un *impianto radioamatoriale* non presidiato. L'esercizio di tali impianti deve essere comunicato all'*UFCOM* secondo le [normative](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) vigenti. Per un impianto radioamatoriale non presidiato è richiesto un *nominativo radioamatoriale* della categoria HB9. Il responsabile tecnico deve essere permanentemente raggiungibile durante il funzionamento. L'immagine [ref:n_linkstrecken_HB9AK-14] mostra un sistema di antenne sul Titlis a 2992 *metri* sul livello del mare. In posizioni come quella nell'immagine [ref:n_linkstrecken_HB9AK] prevalgono condizioni meteorologiche impegnative. Un preciso e stabile puntamento verso la *stazione corrispondente* da raggiungere viene preparato nell'immagine [ref:n_linkstrecken_HB9].
 
 <margin>
 %[photo:127:n_linkstrecken_db0fc:Manutenzione al nodo HAMNET DB0FC, in primo piano l'*antenna direzionale* %per il collegamento punto-punto verso DB0BWL]
@@ -9,7 +9,7 @@ Un collegamento punto-punto è un *collegamento radio* permanentemente installat
 
 [photo:1002:n_linkstrecken_HB9AK:Gli impianti in alta montagna devono resistere a condizioni ambientali severe]
 
-[photo:1003:n_linkstrecken_HB9:Sede Titlis impianto della SWISS-ARTG, Dieter HB9CJD durante l'allestimento del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio di 85 cm per 5 GHz]
+[photo:1003:n_linkstrecken_HB9: Sede Titlis impianto della SWISS-ARTG, Dieter HB9CJD durante l'allestimento del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio di 85 cm per 5 GHz]
 </margin>
 
 %TODO ARK: nel testo fare riferimento alle immagini!
@@ -24,7 +24,7 @@ Un collegamento punto-punto è un *collegamento radio* permanentemente installat
 </law>
 %EXR: nel Merkblatt i collegamenti punto-punto non sono menzionati specificamente. Solo gli Echolink (questi sono stati spostati sotto "Relè").
 
-I collegamenti punto-punto possono trasmettere dati digitali o fungere da ponte analogico tra *relè*. I collegamenti punto-punto operano spesso nella banda dei $\unit{\giga\hertz}$ dello spettro *radioamatoriale*. Più collegamenti punto-punto interconnessi possono, ad esempio, costituire HAMNET (Highspeed Amateurradio Multimedia NETwork), una rete IP dati gestita da radioamatori.
+I collegamenti punto-punto possono trasmettere dati digitali o fungere da ponte analogico tra *relè*. I collegamenti punto-punto operano spesso nella banda dei $\unit{\giga\hertz}$ dello spettro *radioamatoriale*. Più collegamenti punto-punto interconnessi possono, ad esempio, costituire HAMNET (Highspeed Amateurradio Multimedia NETwork), una rete di dati IP gestita da radioamatori.
 
 [question:NE405]
 

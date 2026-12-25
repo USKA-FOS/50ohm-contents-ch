@@ -1,6 +1,6 @@
 [index:Strahlungsleistung]
 
-Dans la section [sec:effektive_strahlungsleistung_erp_1], nous avons déjà fait connaissance avec la *puissance rayonnée effective* (ERP). Contrairement à la PIRE, elle ne se réfère pas à un radiateur isotrope, mais à un dipôle demi-onde. Pour le calcul, seule la puissance qui arrive effectivement au point d'alimentation de l'antenne est déterminante. Les pertes dans la ligne d’alimentation, par exemple dues à l'atténuation du câble, doivent donc être soustraites de la puissance de sortie de l'émetteur.
+Dans la section [sec:effektive_strahlungsleistung_erp_1], nous avons déjà fait connaissance avec la *puissance rayonnée effective* (ERP). Contrairement à l’EIRP, elle ne se réfère pas à un radiateur isotrope, mais à un dipôle demi-onde. Pour le calcul, seule la puissance qui arrive effectivement au point d’alimentation de l’antenne est déterminante. Les pertes dans la ligne d’alimentation, par exemple dues à l'atténuation du câble, doivent donc être soustraites de la puissance de sortie de l'émetteur.
 
 La puissance rayonnée effective résulte de la puissance fournie à l'antenne et du gain d'antenne dans la direction considérée :
 
@@ -15,7 +15,7 @@ Puissance rayonnée effective ou puissance rayonnée équivalente ?
 
 L'abréviation ERP signifie Effective Radiated Power (puissance rayonnée effective). Dans la littérature spécialisée, on trouve aussi la dénomination Equivalent Radiated Power (puissance rayonnée équivalente).
 
-Il est intéressant de noter que l'Union internationale des télécommunications (UIT) elle-même utilise les deux dénominations : alors que le règlement des radiocommunications (RR, article 1.162) parle de Effective Radiated Power, diverses recommandations de l'UIT (par exemple UIT-T K.70 et K.91) utilisent la dénomination Equivalent Radiated Power.
+Il est intéressant de noter que l'Union internationale des télécommunications (UIT) elle-même utilise les deux dénominations : alors que le règlement des radiocommunications (RR, numéro 1.162) parle de Effective Radiated Power, diverses recommandations de l'UIT (par exemple UIT-T K.70 et K.91) utilisent la dénomination Equivalent Radiated Power.
 
 Les autorités nationales des télécommunications, par exemple en Allemagne, au Canada et en Australie, utilisent également la dénomination Equivalent Radiated Power.
 
@@ -25,7 +25,7 @@ Pour des raisons d'homogénéité, nous utilisons dans les textes pédagogiques 
 
 - « puissance rayonnée effective » pour ERP et
 
-- « puissance isotrope rayonnée équivalente » pour PIRE.
+- « puissance isotrope rayonnée équivalente » pour EIRP.
   
 </indepth>
 
@@ -42,6 +42,6 @@ Comme il s'agit de calculer l'ERP, la référence doit se faire à un dipôle de
 
 [question:AG502]
 
-Un indice pour la solution correcte de la question suivante est déjà donné par la [table d'aide OFCOM des bandes de fréquences](https://www.bakom.admin.ch/dam/de/sd-web/NMOiPhk4y4w5/hilfstabellen_frequenzbaender.pdf) et la section [sec:antennengewinn]. Là, la puissance maximale pour la bande des $\qty{630}{\meter}$ est fixée à $\qty{5}{\watt}$ PIRE. Un dipôle demi-onde pour cette fréquence aurait une longueur d'environ $\qty{315}{\meter}$ et est donc difficilement réalisable pour la plupart des radioamateurs. En pratique, on utilise donc généralement des antennes fortement raccourcies, dont le rendement est nettement inférieur à celui d'un dipôle demi-onde non raccourci. Un gain d'antenne de $\qty{-20}{\dBd}$ est donc tout à fait plausible. Comme le câble coaxial utilisé n'a qu'une faible longueur, son atténuation dans cette bande de fréquences peut être négligée. Essayez maintenant de résoudre la question suivante.
+Un indice pour la solution correcte de la question suivante est déjà donné par la [table d'aide OFCOM des bandes de fréquences](https://www.bakom.admin.ch/dam/de/sd-web/NMOiPhk4y4w5/hilfstabellen_frequenzbaender.pdf) et la section [sec:antennengewinn]. Là, la puissance maximale pour la bande des $\qty{630}{\meter}$ est fixée à $\qty{5}{\watt}$ EIRP. Un dipôle demi-onde pour cette fréquence aurait une longueur d'environ $\qty{315}{\meter}$ et est donc difficilement réalisable pour la plupart des radioamateurs. En pratique, on utilise donc généralement des antennes fortement raccourcies, dont le rendement est nettement inférieur à celui d'un dipôle demi-onde non raccourci. Un gain d'antenne de $\qty{-20}{\dBd}$ est donc tout à fait plausible. Comme le câble coaxial utilisé n'a qu'une faible longueur, son atténuation dans cette bande de fréquences peut être négligée. Essayez maintenant de résoudre la question suivante.
 
 [question:AG503]

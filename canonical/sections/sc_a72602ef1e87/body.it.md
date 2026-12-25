@@ -7,7 +7,7 @@
 [picture:668:n_remotestation:Stazione remota]
 </margin>
 
-L'utilizzo di stazioni remote consente ai radioamatori di operare una stazione in un'altra posizione, ad esempio quando non è possibile realizzare una propria stazione presso la propria abitazione. L'intera operazione, accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione, avviene in remoto, ad esempio via Internet.
+L'utilizzo di stazioni remote consente ai radioamatori di operare una stazione in un'altra posizione, ad esempio quando non è possibile realizzare una propria stazione presso la propria abitazione. L'intera gestione, dall'accensione e dallo spegnimento del trasmettitore alla regolazione della frequenza e alla trasmissione dei segnali di trasmissione e di ricezione, avviene in remoto, ad esempio via Internet.
 
 <margin>
 %Anche se non c'è una domanda al riguardo, l'informazione sarebbe utile e sensata, se abbiamo una base giuridica (anche solo un memo UFCOM) %La condivisione di una stazione remota è possibile in determinate circostanze, che qui trattiamo.

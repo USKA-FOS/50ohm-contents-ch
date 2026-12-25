@@ -42,7 +42,7 @@ Nella domanda seguente il caso speciale non si verifica, poiché i rapporti dei 
 [question:AD113]
 
 Sul lato sinistro troviamo il rapporto $\qty{1}{\kilo\ohm}$ a $\qty{10}{\kilo\ohm} = 1/10$.
-Supponendo che lo strumento di misura sia ad altissima impedenza o scollegato, misuriamo sul lato sinistro sulla resistenza superiore ($R_1$) esattamente $\qty{1}{\volt}$ e su quella inferiore ($R_2$) $\qty{10}{\volt}$. Il potenziale nel punto di misura A è quindi $\qty{10}{\volt}$ misurato rispetto a massa.
+Supponendo che lo strumento di misura sia ad altissima impedenza o scollegato, misuriamo sul lato sinistro, con una tensione di servizio di $\qty{11}{\volt}$, sulla resistenza superiore ($R_1$) esattamente $\qty{1}{\volt}$ e su quella inferiore ($R_2$) $\qty{10}{\volt}$. Il potenziale nel punto di misura A è quindi $\qty{10}{\volt}$ misurato rispetto a massa.
 
 Sul lato destro troviamo il rapporto $\qty{10}{\kilo\ohm}$ a $\qty{1}{\kilo\ohm} = 10/1$ e quindi misuriamo $\qty{10}{\volt}$ sulla resistenza superiore ($R_3$) e $\qty{1}{\volt}$ su quella inferiore ($R_4$). Il potenziale nel punto di misura B è quindi $\qty{1}{\volt}$ misurato rispetto a massa.
 

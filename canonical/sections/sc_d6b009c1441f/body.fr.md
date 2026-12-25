@@ -19,7 +19,7 @@ Lien direct vers le site de l’OFCOM [Commander une autorisation d’émettre](
 
 L’association doit demander par écrit à l’OFCOM une autorisation (appelée autorisation d’émettre ou aussi autorisation de parler) au moins deux semaines à l’avance. Les responsables des stations doivent être clairement désignés dans la demande.
 
-L’apprenti utilise ensuite l’indicatif d’appel de l’association et ajoute le suffixe « operator » et son prénom. Un apprenti de l’association HB9FZ dira par exemple comme indicatif d’appel « HB9FZ operator Eva ». Cela permet aux autres de reconnaître qu’un apprenti est en trafic.
+L’apprenti utilise ensuite l’indicatif d’appel de l’association et ajoute le suffixe « operator » et son prénom. Un apprenti de l’association HB9FZ dira par exemple comme indicatif d’appel « HB9FZ operator Eva ». Cela permet aux autres de reconnaître qu’un apprenti effectue le trafic radio.
 
 Si l’association participe à un concours sous son indicatif d’appel, le nom de l’opérateur n’a pas besoin d’être transmis.
 [question:BD210] 

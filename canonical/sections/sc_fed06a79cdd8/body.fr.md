@@ -11,7 +11,7 @@ Alors que les voltmètres mesurent la tension, les ampèremètres mesurent le co
 Alors que pour la mesure de tension il faut mesurer en parallèle d’un composant pour déterminer la tension qui y est présente, pour la mesure de courant il faut mesurer *en série* avec les composants pour déterminer l’intensité du courant qui traverse les composants. Pour cela, on ouvre le conducteur à un endroit approprié et on insère l’appareil de mesure entre les deux. La figure [ref:n_messgeraete_strommessung] montre une possibilité d’insérer un ampèremètre dans un circuit électrique.
 
 <danger>
-Les ampèremètres ont une résistance très faible, afin de ne pas influencer le circuit pendant la mesure. Si l’on connectait un ampèremètre directement aux deux pôles d’une batterie, un court-circuit dangereux se produirait. Cela doit absolument être évité, car cela peut aussi déclencher le fusible de protection dans l’appareil de mesure, qui doit alors être remplacé.
+Les ampèremètres ont une résistance très faible, afin de ne pas influencer le circuit pendant la mesure. Si l’on connectait un ampèremètre directement aux deux pôles d’une batterie, un court-circuit dangereux se produirait. Cela doit absolument être évité, car cela peut aussi déclencher le fusible miniature dans l’appareil de mesure, qui doit alors être remplacé.
 </danger>
 
 <webtip>

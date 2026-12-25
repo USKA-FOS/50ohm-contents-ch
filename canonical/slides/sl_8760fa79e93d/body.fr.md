@@ -5,7 +5,7 @@ Selon la fréquence, une onde radio se propage différemment autour de notre pla
 <right>
 * Horizon radio : un peu plus loin que l’horizon visible (VHF, UHF et plus haut)
 * Portées exceptionnelles dues aux conditions météorologiques dans la troposphère (VHF, UHF et plus haut)
-* Portées exceptionnelles dues au E sporadique (hautes ondes courtes jusqu’à VHF)
+* Portées exceptionnelles dues à l’E sporadique (dans la bande supérieure des ondes courtes jusqu’à VHF)
 * Onde spatiale par réfraction dans l’ionosphère (ondes courtes)
 </right>
 <note>

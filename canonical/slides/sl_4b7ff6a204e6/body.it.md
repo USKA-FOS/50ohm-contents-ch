@@ -2,7 +2,7 @@
 
 * Le antenne sono a rischio di fulminazione diretta
 * Adottare misure di protezione secondo le *norme tecniche riconosciute*
-* Rispettare le norme di *Electrosuisse*, per i sistemi di protezione dai fulmini la SN 414022
+* Rispettare le norme di *Electrosuisse*, in particolare la SN 414022 per i sistemi di protezione dai fulmini
 
 <note>
 * Electrosuisse: Associazione per la tecnica elettrica, energetica e dell'informazione

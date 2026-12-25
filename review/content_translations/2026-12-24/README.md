@@ -2,7 +2,8 @@
 
 This preparation uses the accepted 23 December German import, frozen source
 `e51a39799229b089861d88ab49173d47dbcd2b47`. Later `review/de/main` changes are
-not included; keep their future import separate. Canonical text is unchanged.
+not included; keep their future import separate. Approved FR/IT translations
+were imported on 25 December; German source text remains unchanged.
 
 The applied source-import audit selects 445 objects and 42 structure nodes.
 Only eligible text is extracted: no questions or drawing TeX. The existing
@@ -86,7 +87,8 @@ Arbitration is prepared on 25 December: see [the arbitration report](ARBITRATION
 and `arbitration.xlsx`. Luna assessed all 505 items without failures after the
 operator resumed with batch size 1. Codex retained 576 findings (509 consolidated
 field/language replacements), rejected 58, and left two FR/IT rows concerning
-compressor terminology for human decision. No canonical import has been made.
+compressor terminology for human decision. ISQ subsequently rejected both
+proposals, keeping modulation; the validated import is complete. See IMPORT.md.
 The decisions and input hashes are recorded in `arbitration-decisions.json` and
 `arbitration-manifest.json`. Do not rerun workbook preparation over human edits.
 
@@ -156,3 +158,18 @@ Import sequence: validate and stage all accepted candidate units, commit that
 baseline, then dry-run and apply the reviewed field corrections with the existing
 guarded importer. German and media remain unchanged; drawing 1113 follows the
 separate TeX workflow. No release or review-branch reset is included.
+
+## Imported and verified — 25 December 2026
+
+The approved candidate layer (703 FR / 702 IT units) and 509 consolidated
+complete-field corrections are integrated. The five hundred and nine field
+corrections correspond to 576 retained findings; 60 findings were rejected.
+All 1,031 complete review fields match the approved final values. Source-format
+hard checks report no errors in this scope. The canonical model has 2,369
+objects, zero errors and zero warnings. German text, drawings, image assets,
+question pool and glossary are unchanged. Structure changes are limited to the
+selected title/abstract fields (44 FR / 46 IT leaf values). Modulation is retained
+in both languages. See verification.json and metadata-verification.json.
+
+Drawing 1113 still requires its separate TeX workflow. No site build, review
+reset, deployment, release tag or remote publication is included in this import.

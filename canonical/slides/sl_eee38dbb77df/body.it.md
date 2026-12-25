@@ -1,4 +1,4 @@
-## Oscillazioni parassite negli amplificatori di potenza RF
+## Oscillazioni parassite negli amplificatori di potenza HF
 
 * Si generano per retroazioni indesiderate
 * Cause: accoppiamenti capacitivi o induttivi tra gli elementi
@@ -19,7 +19,7 @@
 </left>
 <right>
 * Nei trasmettitori VHF: perle di ferrite sul conduttore dell’emettitore del transistor di potenza (vicino al transistor)
-* Negli stadi finali a banda larga per onde corte: resistenza in parallelo al trasformatore per smorzamento
+* Negli stadi finali a banda larga per onde corte: resistenza in parallelo al trasformatore per lo smorzamento
 * Obiettivo: riduzione della tendenza all’oscillazione dell’amplificatore
 </right>
 

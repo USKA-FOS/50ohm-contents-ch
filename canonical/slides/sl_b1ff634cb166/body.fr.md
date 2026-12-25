@@ -1,13 +1,13 @@
 ## Alimentation à l’extrémité du dipôle demi-onde
 
 <left>
-[picture:310:a_antennenformen_fuchskreis:Cercle de Fuchs]
+[picture:310:a_antennenformen_fuchskreis:Circuit de Fuchs]
 </left>
 
 <right>
 * Un dipôle demi-onde peut aussi être alimenté à une extrémité
 * Pour une longueur de fil de λ/2 (ou un multiple), l’impédance d’alimentation est élevée (environ $\qtyrange{2000}{2500}{\ohm}$)
-* Le cercle de Fuchs sert de possibilité d’adaptation
+* Le circuit de Fuchs sert de dispositif d’adaptation
 </right>
 ---
 [question:AG419]
@@ -44,14 +44,14 @@
 </left>
 
 <right>
-* Au lieu d’un cercle de Fuchs ou d’un transformateur, on peut aussi utiliser une ligne bifilaire d’une longueur de λ/4
+* Au lieu d’un circuit de Fuchs ou d’un transformateur, on peut aussi utiliser une ligne bifilaire d’une longueur de λ/4
 * Cette construction est appelée antenne Zeppelin
 </right>
 ---
 [question:AG120]
 
 --- style="font-size: smaller;"
-## Adaptation d’impédance pour les boucles onde entière
+## Adaptation d’impédance pour les boucles d’onde entière
 
 <left>
 [picture:311:a_antennenformen_deltaloop:Boucle Delta]
@@ -65,9 +65,9 @@
 [question:AG117]
 
 ---
-## Antenne en boucle onde entière carrée
+## Antenne en boucle d’onde entière carrée
 
-* Si la boucle onde entière est réalisée en carré, chaque côté doit mesurer exactement 1/4 λ
+* Si la boucle d’onde entière est réalisée en carré, chaque côté doit mesurer exactement 1/4 λ
 
 ---
 [question:AG119]

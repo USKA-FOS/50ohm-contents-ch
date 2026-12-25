@@ -26,7 +26,7 @@ De cette équation, nous pouvons directement déduire l'unité de l'intensité d
 
 ---
 
-À l'intérieur d'une bobine cylindrique, contrairement à un conducteur droit, la situation est différente, car le conducteur parcouru par un courant n'est pas droit mais enroulé en forme de spirale. Si la bobine cylindrique est très longue par rapport à son diamètre, il se crée à l'intérieur un champ dont les lignes de champ sont parallèles et dont l'intensité de champ est à peu près la même partout (c'est-à-dire une intensité de champ magnétique constante sur la section de la bobine). Un tel champ est appelé *champ magnétique homogène*. Nous avions déjà rencontré ce terme avec le champ électrique homogène à l'intérieur d'un condensateur plan.
+À l'intérieur d'une bobine cylindrique, contrairement à un conducteur droit, la situation est différente, car le conducteur parcouru par un courant n'est pas droit mais enroulé en forme de spirale. Si la bobine cylindrique est très longue par rapport à son diamètre, il se crée à l'intérieur un champ dont les lignes de champ sont parallèles et dont l'intensité de champ est à peu près la même partout (c'est-à-dire une intensité de champ magnétique constante sur la section de la bobine). Un tel champ est appelé *champ magnétique homogène*. Nous avions déjà rencontré ce terme avec le champ électrique homogène à l'intérieur d'un condensateur à plaques.
 
 <margin>
 [picture:882:e_h_feld_spule:Lignes de champ magnétique dans une bobine cylindrique]

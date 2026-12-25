@@ -9,7 +9,7 @@
 [photo:69:n_koaxsteckverbinder_pl_stecker:Fiche PL]
 </left>
 <right>
-[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Douille PL à encastrer]
+[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Embase PL]
 </right>
 
 <note>

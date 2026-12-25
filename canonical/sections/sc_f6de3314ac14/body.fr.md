@@ -1,7 +1,7 @@
-% Base légale ONF Art. 45
+% Base légale OUS Art. 45
 
 <law>
-La base légale se trouve dans [ONF Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
+La base légale se trouve dans [OUS Art. 45](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
 </law>
 
 <margin>

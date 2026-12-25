@@ -3,7 +3,7 @@
 
 <left>
 * Misura l'adattamento della linea
-* Quanto bene corrisponde l'impedenza caratteristica con l'impedenza di alimentazione dell'antenna o con l'impedenza del transceiver?
+* Quanto bene l'impedenza caratteristica corrisponde all'impedenza di alimentazione dell'antenna o all'impedenza del trasmettitore-ricevitore?
 * Viene anche chiamato ponte di misura del ROS
 </left>
 <right>

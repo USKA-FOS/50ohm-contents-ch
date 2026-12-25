@@ -10,10 +10,10 @@ L'installation des appareils et des antennes dans la voiture doit être soigneus
 
 ---
 
-Pour qu'une antenne mobile rayonne bien ses signaux radio, elle doit être montée aussi près que possible du centre du toit métallique du véhicule. Le toit du véhicule forme alors la contre-masse, similaire à la terre pour une antenne Marconi. Dans le cas le plus simple, on utilise une *antenne à pied magnétique*. Il existe souvent aussi des prescriptions du constructeur du véhicule concernant les emplacements d'installation de l'antenne.
+Pour qu'une antenne mobile rayonne bien ses signaux radio, elle doit être montée aussi près que possible du centre du toit métallique du véhicule. Le toit du véhicule forme alors la contre-masse, similaire à la terre pour une antenne Marconi. Dans le cas le plus simple, on utilise une *antenne à base magnétique*. Il existe souvent aussi des prescriptions du constructeur du véhicule concernant les emplacements d'installation de l'antenne.
 
 <margin>
-[photo:64:n_magnetfussantenne:Antenne à pied magnétique sur le toit d'un véhicule]
+[photo:64:n_magnetfussantenne:Antenne à base magnétique sur le toit d'un véhicule]
 </margin>
 
 [question:NK310]

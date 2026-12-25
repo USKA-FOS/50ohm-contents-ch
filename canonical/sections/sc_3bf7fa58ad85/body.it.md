@@ -1,7 +1,7 @@
-Per apparecchi radio di piccola potenza fino alla *banda* dei $\qty{70}{\centi\metro}$ o anche per strumenti di misura si utilizzano connettori BNC. Nella figura [ref:n_koaxsteckverbinder_bnc] si vede a sinistra il connettore e a destra la presa. La particolarità del connettore BNC è il blocco a baionetta.
+Per apparecchi radio di piccola potenza fino alla banda dei $\qty{70}{\centi\meter}$ o anche per strumenti di misura si utilizzano connettori BNC. Nella figura [ref:n_koaxsteckverbinder_bnc] si vede a sinistra la spina e a destra la presa. La particolarità del connettore BNC è il blocco a baionetta.
 
 <margin>
-[photo:71:n_koaxsteckverbinder_bnc:Adattatore angolare BNC con connettore a sinistra e presa a destra]
+[photo:71:n_koaxsteckverbinder_bnc:Adattatore angolare BNC con spina a sinistra e presa a destra]
 </margin>
 
 <tip>

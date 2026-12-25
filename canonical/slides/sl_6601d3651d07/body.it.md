@@ -35,7 +35,7 @@ Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3
 Accumulatore di esempio: $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ caricare per 1 ora con $\qty{4,2}{\ampere}$ o 2 ore con $\qty{2,1}{\ampere}$
+$\rightarrow$ sottoporre a un carico di $\qty{4,2}{\ampere}$ per 1 ora o di $\qty{2,1}{\ampere}$ per 2 ore
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$

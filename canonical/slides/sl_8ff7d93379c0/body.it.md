@@ -29,7 +29,7 @@ Se si chiude la valvola, il ciclo dell'acqua viene interrotto e la ruota idrauli
 
 <left>
 * Interrompe o chiude il circuito
-* Con interruttore aperto il flusso di corrente è interrotto
+* Con l'interruttore aperto il flusso di corrente è interrotto
 
 [picture:663:n_stromkreis_offen:Circuito aperto]
 </left>

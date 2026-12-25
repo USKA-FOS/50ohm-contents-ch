@@ -1,4 +1,4 @@
-In ogni apparecchio radio è presente una o più stabilizzazioni di tensione, poiché la tensione d’ingresso, specialmente nei dispositivi alimentati a batteria, può fluttuare e farebbe cambiare frequenza a moduli sensibili, come ad esempio gli oscillatori.
+In ogni apparecchio radio sono presenti una o più stabilizzazioni di tensione, poiché la tensione d’ingresso, specialmente nei dispositivi alimentati a batteria, può fluttuare e farebbe cambiare frequenza a moduli sensibili, come ad esempio gli oscillatori.
 
 Le stabilizzazioni di tensione esistono in 3 varianti:
 1. *Circuito con diodo Zener*
@@ -23,7 +23,7 @@ La soluzione del seguente esercizio è un po' più elaborata. Prima si determina
 I *regolatori di tensione lineari* stabilizzano la tensione d’uscita facendo funzionare un transistor di potenza come resistenza variabile e formando, insieme alla resistenza di carico, un partitore di tensione.
 
 <margin>
-[picture:1079:a_diskrete_pannungsstabilizzazione:stabilizzazione di tensione realizzata in modo discreto]
+[picture:1079:a_diskrete_pannungsstabilisierung:stabilizzazione di tensione realizzata in modo discreto]
 </margin>
 
 Nella domanda seguente è rappresentata una stabilizzazione di tensione discreta con transistor di serie. Attraverso un diodo Zener viene generata una tensione di riferimento di $\qty{5,6}{\volt}$ alla base del transistor. Il potenziale dell'emettitore, in condizioni operative di un transistor al silicio, è di circa $\qty{0,6}{\volt}$ inferiore al potenziale di base. La tensione d’uscita regolata si attesta quindi a circa $\qty{5}{\volt}$.

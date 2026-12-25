@@ -1,7 +1,7 @@
 Con un *registro di stazione* si ha la possibilità di documentare le proprie attività radio. Un registro di stazione può essere tenuto sia elettronicamente che a mano. Similmente a un registro di bordo su una nave o su un aereo, si possono così annotare tutte le informazioni importanti riguardanti i collegamenti radio effettuati. Più raramente, il registro di stazione viene anche chiamato diario di stazione.
 
 <law>
-Secondo [VNF Art. 49 Registrazioni del traffico radio](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49), l'UFCOM può obbligare le persone coinvolte nel servizio di radioamatore a registrare il proprio traffico radio, ovvero a tenere un registro di stazione.
+Secondo [OUS Art. 49 Registrazioni del traffico radio](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_49), l'UFCOM può obbligare le persone coinvolte nel servizio di radioamatore a registrare il proprio traffico radio, ovvero a tenere un registro di stazione.
 </law>
 
 <indepth>

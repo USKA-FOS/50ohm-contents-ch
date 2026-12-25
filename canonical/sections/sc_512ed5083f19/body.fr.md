@@ -5,7 +5,7 @@
 
 [question:AE415]
 
-Ce phénomène est également connu de la télégraphie Morse : des clics de manipulation se produisent lorsque la porteuse haute fréquence est brusquement activée ou désactivée lors de l'appui ou du relâchement de la clé Morse. Ces clics de manipulation constituent des interférences large bande qui peuvent perturber d'autres liaisons radio. Pour éviter les clics de manipulation, on évite une commutation brutale.
+Ce phénomène est également connu de la télégraphie Morse : des clics de manipulation se produisent lorsque la porteuse haute fréquence est brusquement activée ou désactivée lors de l'appui ou du relâchement de la clé Morse. Ces clics de manipulation constituent des perturbations à large bande qui peuvent perturber d'autres liaisons radio. Pour éviter les clics de manipulation, on évite une commutation brutale.
 
 [question:AJ221]
 [question:AJ220]

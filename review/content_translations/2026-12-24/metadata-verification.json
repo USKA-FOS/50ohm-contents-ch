@@ -1,0 +1,9 @@
+{
+  "changed_metadata_files_checked": 1,
+  "german_and_unrelated_metadata_unchanged": true,
+  "structure_field_differences": {
+    "canonical/structure/editions/HB/edition.fr.json": 44,
+    "canonical/structure/editions/HB/edition.it.json": 46
+  },
+  "only_selected_structure_text_fields_changed": true
+}

@@ -47,7 +47,7 @@ Profondeur de pénétration du rayonnement :
 
 ---
 ## Calcul des immissions de rayonnement non ionisant
-* Nécessaire à partir d’une puissance rayonnée de plus de $\qty{6}{\watt}$ PIRE
+* Nécessaire à partir d’une puissance rayonnée de plus de $\qty{6}{\watt}$ ERP
 * S’applique également aux antennes temporairement installées
 * Valeur limite d’installation supplémentaire seulement à partir de plus de 800 heures d’émission par an
 

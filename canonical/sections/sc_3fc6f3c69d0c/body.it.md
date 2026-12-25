@@ -32,7 +32,7 @@ Se si confonde la misurazione della corrente con quella della tensione o si supe
 [question:NI101] 
 [question:NI103]
 
-Come vedremo più in dettaglio nelle sezioni [sec:batterien_und_akkus] e [sec:akku], è possibile collegare più batterie in serie per ottenere una tensione più alta. A tale scopo, il polo positivo di una batteria viene collegato al polo negativo dell'altra batteria. Le due tensioni singole delle batterie si sommano. Se invece si collegano due batterie in serie in modo che poli uguali siano collegati tra loro, le tensioni si sottraggono. Se entrambe le batterie hanno la stessa tensione, si misurerà nessuna tensione, cioè $\qty{0}{\volt}$.
+Come vedremo più in dettaglio nelle sezioni [sec:batterien_und_akkus] e [sec:akku], è possibile collegare più batterie in serie per ottenere una tensione più alta. A tale scopo, il polo positivo di una batteria viene collegato al polo negativo dell'altra batteria. Le due tensioni singole delle batterie si sommano. Se invece si collegano due batterie in serie in modo che poli uguali siano collegati tra loro, le tensioni si sottraggono. Se entrambe le batterie hanno la stessa tensione, non si misurerà alcuna tensione, cioè $\qty{0}{\volt}$.
 
 
 [question:NB205]

@@ -20,7 +20,7 @@ isotropo: dal greco antico ἴσος isos «uguale» e τρόπος tropos «rot
 
 *Equivalent isotropic radiated power*
 
-* Quando la potenza irradiata è riferita al radiatore isotropo, si parla di «potenza isotropa irradiata equivalente»
+* Quando la potenza irradiata è riferita al radiatore isotropo, si parla di «potenza isotropica irradiata equivalente»
 
 --- style="font-size: 0.8em;"
 ## Calcolo

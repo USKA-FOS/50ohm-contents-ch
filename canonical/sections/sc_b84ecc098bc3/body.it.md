@@ -16,7 +16,7 @@ Ad esempio, non è consentito inviare saluti per i familiari di un radioamatore 
 [question:VN014]
 [question:VN017]
 [question:VN015]
-% Nota: VN016 (rechtsgeschäftliche) è nella sezione successiva.
+% Nota: VN016 (di natura negoziale) è nella sezione successiva.
 
 [question:VC111]
 [question:VD703]

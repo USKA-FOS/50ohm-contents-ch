@@ -24,7 +24,7 @@ Un generatore di frequenza collegato direttamente può danneggiare facilmente un
 
 * La misura della frequenza nei trasmettitori è più semplice  
 * Il frequenzimetro viene collegato alla presa dell'antenna tramite un attenuatore  
-* La misurazione è significativa solo con portante non modulata
+* La misurazione è utile solo con portante non modulata
 
 <note>
 I trasmettitori SSB senza modulazione non generano alcun segnale. Per misurare la loro frequenza di trasmissione, si può iniettare un segnale audio di frequenza nota nella presa del microfono. In USB, la frequenza audio viene sottratta dal valore misurato dal frequenzimetro all'uscita del trasmettitore; in LSB viene aggiunta.

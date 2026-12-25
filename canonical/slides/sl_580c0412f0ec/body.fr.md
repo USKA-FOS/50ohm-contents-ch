@@ -2,21 +2,21 @@
 [picture:978:a_swr:Onde stationnaire]
 </left>
 <right>
-* Le rapport d’ondes stationnaires (ROS) peut souvent être indiqué directement à partir de l'impédance d'alimentation d'une antenne
+* Le rapport d’ondes stationnaires (ROS) peut souvent être indiqué directement à partir de la résistance d'alimentation d'une antenne
 * Pour une résistance purement active (sans composantes inductives ou capacitives), le ROS se calcule à partir du rapport entre la résistance de charge et l'impédance caractéristique du câble (de sorte que ROS ≥ $\num{1}$)
 </right>
 
 ---
 
 * Exemple : Une antenne de $\qty{100}{\ohm}$ sur un câble de $\qty{50}{\ohm}$ donne un ROS de $\num{2}$, tandis qu'une antenne de $\qty{10}{\ohm}$ donne un ROS de $\num{5}$
-* Rappel : La résistance d'un doublet replié est d'environ $\qty{300}{\ohm}$
+* Rappel : La résistance d'un dipôle replié est d'environ $\qty{300}{\ohm}$
 
 ---
 [question:AG405]
 ---
 #### Méthode de résolution
 * donné : $Z = \qty{75}{\ohm}$
-* donné : $R_2 \approx \qty{300}{\ohm}$ résistance du doublet replié
+* donné : $R_2 \approx \qty{300}{\ohm}$ résistance du dipôle replié
 * recherché : $s$
 
 <fragment>

@@ -3,7 +3,7 @@
 * Plus mon antenne rayonne verticalement, plus la distance de saut est courte
 </left>
 <right>
-[picture:872:e_sprungdistanz:Sprungdistanz in Abhängigkeit vom Winkel]
+[picture:872:e_sprungdistanz:Distance de saut en fonction de l’angle]
 </right>
 ---
 [include:sprungdistanz_applet]

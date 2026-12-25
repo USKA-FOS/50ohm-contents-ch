@@ -1,7 +1,7 @@
 ## Principe
 
 <left>
-[picture:470:a_lnb:Schéma bloc d’une chaîne de réception avec LNB]
+[picture:470:a_lnb:Schéma bloc d’une voie de réception avec LNB]
 </left>
 <right>
 * Le *Low Noise Block Converter* (LNB) amplifie avec un faible bruit et convertit directement derrière l’antenne vers une fréquence plus basse
@@ -15,7 +15,7 @@
 ## Alimentation électrique
 
 <left>
-[picture:470:a_lnb:Schéma bloc d’une chaîne de réception avec LNB]
+[picture:470:a_lnb:Schéma bloc d’une voie de réception avec LNB]
 </left>
 <right>
 * Nécessite une alimentation électrique

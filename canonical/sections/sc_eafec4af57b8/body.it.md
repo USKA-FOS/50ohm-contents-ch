@@ -21,7 +21,7 @@ Pignoleria: In senso stretto, la BPSK con gli angoli $\qty{0}{\degree}$ e $\qty{
 
 $-\sin(\omega t)=\sin(\omega t+\qty{180}{\degree})$
 
-Questo è un caso speciale. Tra l'altro, sarebbero possibili anche altri angoli di fase, ad esempio $\qty{90}{\degree}$ e $\qty{270}{\degree}$, le cui fasi simbolo sarebbero anch'esse separate di $\qty{180}{\degree}$ l'una dall'altra.
+Questo è un caso speciale. Tra l'altro, sarebbero possibili anche altri angoli di fase, ad esempio $\qty{90}{\degree}$ e $\qty{270}{\degree}$, le cui fasi dei simboli sarebbero anch'esse separate di $\qty{180}{\degree}$ l'una dall'altra.
 </indepth>
 
 [question:AE401]
@@ -32,7 +32,7 @@ Con più di due diverse posizioni di fase si possono rappresentare corrispondent
 
 ---
 
-Nella modulazione a spostamento di fase in quadratura (Quadrature Phase-Shift Keying, QPSK) sono disponibili quattro diverse posizioni di fase e quindi quattro possibili simboli. Poiché ci sono quattro possibili combinazioni di bit da due bit, con ogni simbolo possono essere trasmessi due bit.
+Nella modulazione a spostamento di fase in quadratura (Quadrature Phase-Shift Keying, QPSK) sono disponibili quattro diverse posizioni di fase e quindi quattro possibili simboli. Poiché ci sono quattro possibili combinazioni di bit formate da due bit, con ogni simbolo possono essere trasmessi due bit.
 
 Per confronto:
 
@@ -58,7 +58,7 @@ In questo esempio vengono utilizzate le seguenti posizioni di fase:
 * $10$ corrisponde a $\qty{315}{\degree}$
 
 <margin>
-La seguente applet illustra la modulazione digitale QPSK. In un sistema reale, il segnale è influenzato dal rumore e da altre interferenze. Di conseguenza, i punti del segnale ricevuto non si trovano esattamente sulle posizioni ideali, ma ne deviano sia in ampiezza che in fase. L'applet simula questo aggiungendo rumore. Le croci indicano i quattro simboli QPSK ideali. Ogni punto colorato è un valore ricevuto rumoroso. Il ricevitore lo assegna al simbolo più vicino. Le aree colorate di sfondo sono le regioni di decisione del ricevitore. Finché un valore ricevuto rumoroso si trova nell'area del simbolo originariamente trasmesso, il simbolo viene riconosciuto correttamente. Se un punto, a causa di un forte rumore, supera un confine verso un'area adiacente, il ricevitore decide per il simbolo sbagliato. Tuttavia, molti di questi errori possono essere corretti mediante codifica di canale. Ci occuperemo di questo in una sezione successiva.
+La seguente applet illustra la modulazione digitale QPSK. In un sistema reale, il segnale è influenzato dal rumore e da altri disturbi. Di conseguenza, i punti del segnale ricevuto non si trovano esattamente sulle posizioni ideali, ma ne deviano sia in ampiezza che in fase. L'applet simula questo aggiungendo rumore. Le croci indicano i quattro simboli QPSK ideali. Ogni punto colorato è un valore ricevuto rumoroso. Il ricevitore lo assegna al simbolo più vicino. Le aree colorate di sfondo sono le regioni di decisione del ricevitore. Finché un valore ricevuto rumoroso si trova nell'area del simbolo originariamente trasmesso, il simbolo viene riconosciuto correttamente. Se un punto, a causa di un forte rumore, supera un confine verso un'area adiacente, il ricevitore decide per il simbolo sbagliato. Tuttavia, molti di questi errori possono essere corretti mediante codifica di canale. Ci occuperemo di questo in una sezione successiva.
 
 [include:applet_qpsk]
 </margin>

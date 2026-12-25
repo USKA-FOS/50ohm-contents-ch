@@ -39,7 +39,7 @@ e gli strumenti per l'attuazione si trovano nei documenti dell'USKA per i suoi m
 * [Calcolo delle emissioni (ORNI)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) con scheda dati del sito NIS
 
 --- style="font-size: smaller;"
-## Procedura di dimostrazione secondo l'ORNI
+## Procedura di verifica secondo l'ORNI
 
 * *I radioamatori assicurano e documentano autonomamente prima della messa in servizio del loro impianto che non esiste alcun pericolo per le persone*
 * I radioamatori sono l'unico gruppo a godere del privilegio di poter eseguire questa procedura autonomamente
@@ -52,6 +52,6 @@ e gli strumenti per l'attuazione si trovano nei documenti dell'USKA per i suoi m
 
 ---
 * Si tratta della protezione delle persone!
-* Pertanto: la procedura di dimostrazione è una parte importante dell'esame di radioamatore
-* La procedura di dimostrazione sarà trattata più dettagliatamente nelle prossime sezioni
+* Pertanto: la procedura di verifica è una parte importante dell'esame di radioamatore
+* La procedura di verifica sarà trattata più dettagliatamente nelle prossime sezioni
 * Tuttavia, è necessaria solo quando viene superato un determinato valore della potenza irradiata (6 watt ERP) dell'antenna

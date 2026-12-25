@@ -1,4 +1,4 @@
-Un multimètre simple n’est pas adapté pour mesurer des résistances dépendantes de la fréquence. On peut à la place utiliser un analyseur de réseau vectoriel (VNA). Il s’agit d’un instrument de mesure actif qui, pour une plage de fréquences (une bande de fréquences réglable), détermine comment le courant et la tension se comportent l’un par rapport à l’autre (rapport des amplitudes et le déphasage entre tension et courant).
+Un multimètre simple n’est pas adapté pour mesurer des résistances dépendantes de la fréquence. On peut à la place utiliser un analyseur de réseau vectoriel (VNA). Il s’agit d’un instrument de mesure actif qui, pour une plage de fréquences (une bande de fréquences réglable), détermine comment le courant et la tension se comportent l’un par rapport à l’autre (le rapport des amplitudes et le déphasage entre tension et courant).
 
 <margin>
 [photo:201:e_vna_tiefpassmessung:Mesure d’un filtre passe-bas de $\qty{0}{\mega\hertz}$ à $\qty{100}{\mega\hertz}$ avec une fréquence de coupure à $\qty{30}{\mega\hertz}$]
@@ -6,7 +6,7 @@ Un multimètre simple n’est pas adapté pour mesurer des résistances dépenda
 
 ---
 
-On peut ainsi déterminer, par exemple, à quelle fréquence un circuit oscillant ou un filtre présente une résistance (ou impédance) particulièrement élevée ou particulièrement faible (cf. figure [ref:e_vna_tiefpassmessung]). De même, on peut déterminer à quelle fréquence une antenne est en résonance, en observant le ROS sur une bande de fréquences, comme illustré dans la figure [ref:e_vna_swr].
+On peut ainsi déterminer, par exemple, à quelle fréquence un circuit oscillant ou un filtre présente une résistance (ou une impédance) particulièrement élevée ou particulièrement faible (cf. figure [ref:e_vna_tiefpassmessung]). De même, on peut déterminer à quelle fréquence une antenne est en résonance, en observant le ROS sur une bande de fréquences, comme illustré dans la figure [ref:e_vna_swr].
 
 <margin>
 [photo:323:e_vna_swr:Mesure du ROS d’une antenne filaire alimentée à l’extrémité. Le ROS est proche de $\num{1}$ à $\qty{14}{\mega\hertz}$]

@@ -1,4 +1,4 @@
-Gli impianti d'antenna di solito non aumentano la probabilità che un fulmine colpisca, ma se colpisce, è probabile che un'antenna esistente ed esposta sia il bersaglio. Pertanto, gli impianti d'antenna su o presso edifici devono essere messi a terra o integrati in un sistema di protezione dai fulmini esistente.
+Gli impianti d'antenna di solito non aumentano la probabilità che un fulmine colpisca, ma se colpisce, è probabile che un'antenna esistente ed esposta sia il bersaglio. Pertanto, gli impianti d'antenna sugli edifici o ad essi collegati devono essere messi a terra o integrati in un sistema di protezione dai fulmini esistente.
 
 Un impianto di protezione dai fulmini deve proteggere l'edificio in caso di fulmini. Affinché la protezione sia mantenuta, bisogna sapere cosa si fa. Le modifiche devono quindi essere effettuate da specialisti. Se si deve stabilire una connessione con un impianto di protezione dai fulmini esistente, questo va discusso con una *persona specializzata in protezione dai fulmini* e fatto installare secondo le sue indicazioni.
 
@@ -25,7 +25,7 @@ Spesso un fulmine cade solo nelle vicinanze della nostra stazione. Questo è men
 [photo:191:e_ueberspannung_blitz:Condensatore in un alimentatore completamente distrutto da una sovratensione. La causa è stata un fulmine caduto vicino alla stazione. Qui la sovratensione è arrivata attraverso la rete elettrica.]
 </margin>
 
-Come possiamo proteggere i nostri dispositivi dalle sovratensioni causate dai fulmini? Esistono adattatori di protezione dai fulmini per cavi coassiali, che scaricano le sovratensioni tramite una valvola a scarica di gas, oppure si può mettere direttamente a terra il cavo d'antenna dopo l'operazione radio. In entrambi i casi serve un conduttore di messa a terra (filo massiccio, non a trefoli), la cui sezione corrisponda alle prescrizioni di Electrosuisse. Ogni messa a terra dell'edificio esistente può essere utilizzata, se i lavori sono eseguiti da una persona specializzata in protezione dai fulmini.
+Come possiamo proteggere i nostri dispositivi dalle sovratensioni causate dai fulmini? Esistono adattatori di protezione dai fulmini per cavi coassiali, che scaricano le sovratensioni tramite un tubo a scarica di gas, oppure si può mettere direttamente a terra il cavo d'antenna dopo l'operazione radio. In entrambi i casi serve un conduttore di messa a terra (filo massiccio, non a trefoli), la cui sezione corrisponda alle prescrizioni di Electrosuisse. Ogni messa a terra dell'edificio esistente può essere utilizzata, se i lavori sono eseguiti da una persona specializzata in protezione dai fulmini.
 
 
 [question:EK216]

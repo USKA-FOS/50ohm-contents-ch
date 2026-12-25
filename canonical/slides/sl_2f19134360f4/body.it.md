@@ -9,7 +9,7 @@
 [photo:69:n_koaxsteckverbinder_pl_stecker:Spina PL]
 </left>
 <right>
-[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Presafilo PL]
+[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Presa PL da pannello]
 </right>
 
 <note>

@@ -21,7 +21,7 @@ Le règlement des radiocommunications (RR) stipule :
 ## Contenu des émissions
 
 * RR : limiter les liaisons avec l’étranger à l’objet du service radioamateur et aux remarques de nature personnelle
-* Art. 47 VNF : uniquement des informations techniques sur les essais d’émission et de réception, des messages personnels et des messages en cas d’urgence
+* Art. 47 OUS : uniquement des informations techniques sur les essais d’émission et de réception, des messages personnels et des messages en cas d’urgence
 * D’autres États peuvent avoir leurs propres règlements
 
 ---

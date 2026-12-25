@@ -1,8 +1,8 @@
 ## Explication
 
-Une résistance de décharge de haute impédance sert à décharger de manière contrôlée les condensateurs d'alimentation secteur. Elle limite le courant de décharge et réduit ainsi le risque de formation d'arc électrique, d'endommagement des composants ainsi que de danger électrique.
+Une résistance de décharge de forte valeur ohmique sert à décharger de manière contrôlée les condensateurs d'alimentation secteur. Elle limite le courant de décharge et réduit ainsi le risque de formation d'arc électrique, d'endommagement des composants ainsi que de danger électrique.
 
-### Pourquoi une résistance de haute impédance ?
+### Pourquoi une résistance de forte valeur ohmique ?
 
 Lors de la décharge d'un condensateur, le courant circule via la résistance de décharge $R$. Celle-ci est dimensionnée de sorte que :
 
@@ -15,7 +15,7 @@ Lors de la décharge d'un condensateur, le courant circule via la résistance de
 * les composants et les pistes soient protégés contre la surcharge,
 * la décharge s'effectue néanmoins dans un délai pratique.
 
-Une résistance de faible impédance ou un court-circuit conduirait en revanche à :
+Une résistance de faible valeur ohmique ou un court-circuit conduirait en revanche à :
 
 * des courants initiaux très élevés,
 * des dommages possibles au condensateur et aux pistes,

@@ -2,7 +2,7 @@
 [photo:217:e_aurora:Aurora durante il weekend di formazione per le comunicazioni di emergenza a maggio 2024]
 </margin>
 
-Quando particelle cariche del vento solare si accoppiano con il campo magnetico terrestre, vengono deviate verso i poli. Lì incontrano l'atmosfera sempre più densa e ionizzano principalmente l'ossigeno e l'azoto dell'alta atmosfera fino a un'altezza di circa $\qty{90}{\kilo\meter}$, cioè la regione dello strato E. Gli atomi e le molecole così eccitati generano da un lato le aurore polari, dall'altro rifrangono le onde radio. Questo viene utilizzato principalmente nella gamma VHF (bande dei $\qty{6}{\meter}$ e $\qty{2}{\meter}$) per collegamenti DX.
+Quando particelle cariche del vento solare si accoppiano con il campo magnetico terrestre, vengono deviate verso i poli. Lì incontrano l'atmosfera sempre più densa e ionizzano principalmente l'ossigeno e l'azoto dell'alta atmosfera fino a un'altezza di circa $\qty{90}{\kilo\meter}$, cioè la regione dello strato E. Gli atomi e le molecole così eccitati generano da un lato le aurore polari, dall'altro rifrangono le onde radio. Questo viene utilizzato principalmente nella banda VHF (bande dei $\qty{6}{\meter}$ e $\qty{2}{\meter}$) per collegamenti DX.
 
 ---
 

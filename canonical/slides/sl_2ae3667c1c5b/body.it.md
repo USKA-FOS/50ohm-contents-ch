@@ -1,6 +1,6 @@
 ## Compito
 
-* Il controllo automatico di guadagno (Automatic Gain Control, *AGC*) regola il segnale di uscita BF in base al segnale di ingresso HF fluttuante
+* Il controllo automatico del guadagno (Automatic Gain Control, *AGC*) regola il segnale di uscita BF in base al segnale di ingresso HF fluttuante
 * Impiego ad es. in caso di fading
 * Le fluttuazioni di volume vengono ridotte
 

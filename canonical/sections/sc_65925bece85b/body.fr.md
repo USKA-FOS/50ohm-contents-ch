@@ -13,7 +13,7 @@ Le préfixe est attribué spécifiquement à un pays et peut servir à localiser
 
 
 
-Pour la Suisse, les préfixes HB et HE sont prévus dans le règlement des radiocommunications. HE est utilisé pour les radioamateurs sourds.
+Pour la Suisse, les préfixes HB et HE sont prévus dans le règlement des radiocommunications. HE est utilisé pour les radioamateurs à l’écoute.
 % TODO Décrire l’unicité de la Suisse, concernant 1-9 pour CH et 0 pour FL.
 
 [question:VA406]

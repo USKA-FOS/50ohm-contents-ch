@@ -12,7 +12,7 @@ Le informazioni sul traffico provengono naturalmente da altri radioamatori, che 
 ---
 ## Installazione
 <left>
-[photo:64:n_magnetfussantenne:Antenna a piedino magnetico sul tetto del veicolo]
+[photo:64:n_magnetfussantenne:Antenna a base magnetica sul tetto del veicolo]
 * Antenna groundplane con il tetto del veicolo come elemento di controparte
 </left>
 <right>

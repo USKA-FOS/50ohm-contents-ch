@@ -1,4 +1,4 @@
-* donné : $B_2 = \qty{2,5}{\kilo\hertz}$ (notre largeur de bande de référence)
+* donné : $B_2 = \qty{2,5}{\kilo\hertz}$ (notre bande passante de référence)
 * donné : $B_1 = \qty{0,5}{\kilo\hertz}$
 * recherché : $\Delta P_\text{R}$
 

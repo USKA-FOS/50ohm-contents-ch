@@ -3,7 +3,7 @@ La qualità delle comunicazioni radio dipende da diversi fattori: potenza di tra
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
+[photo:123:n_rst_s-meter:Visualizzazione di un trasmettitore-ricevitore IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
 </margin>
 
 ---
@@ -11,7 +11,7 @@ La qualità delle comunicazioni radio dipende da diversi fattori: potenza di tra
 Un rapporto secondo il sistema RST consiste nei seguenti tre valori:
 
 * R (Readability)[index:RST-System:Legibilità]: Questo numero indica la *leggibilità* del segnale e va da 1 a 5. Per leggibilità si intende la comprensibilità. Un numero più alto significa una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Indicazioni per la valutazione si trovano nella tabella [ref:n_rst_r].
-* S (Signal Strength)[index:RST-System:Intensità del segnale]: Questo numero indica la *forza del segnale* e va da 1 a 9. Un numero più alto significa una maggiore intensità del segnale. L'intensità del segnale viene normalmente letta dall'indicatore del livello di ricezione (S-metro) dell'apparecchio radio. Molti S-metri possono visualizzare anche valori superiori a 9. La visualizzazione di tali valori avviene però in modo diverso in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato ad esempio così: 9+20dB. Da questa particolarità si riconosce bene anche l'S-metro sull'apparecchio radio. Come si vede nell'immagine [ref:n_rst_s-meter], l'S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
+* S (Signal Strength)[index:RST-System:Intensità del segnale]: Questo numero indica la *intensità del segnale* e va da 1 a 9. Un numero più alto significa una maggiore intensità del segnale. L'intensità del segnale viene normalmente letta dall'indicatore del livello di ricezione (S-metro) dell'apparecchio radio. Molti S-metri possono visualizzare anche valori superiori a 9. La visualizzazione di tali valori avviene però in modo diverso in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato ad esempio così: 9+20dB. Da questa particolarità si riconosce bene anche l'S-metro sull'apparecchio radio. Come si vede nell'immagine [ref:n_rst_s-meter], l'S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
 * T (Tone)[index:RST-System:Qualità del tono]: Questo numero viene utilizzato solo nella telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
 
 Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiele].

@@ -1,7 +1,7 @@
-## Funzionamento di un misuratore di onde stazionarie
+## Funzionamento di un misuratore di ROS
 
 <left>
-[picture:499:a_stehwellenmessgeraet:Circuito di un misuratore di onde stazionarie]
+[picture:499:a_stehwellenmessgeraet:Circuito di un misuratore di ROS]
 </left>
 <right>
 * Accoppia una parte della potenza incidente  

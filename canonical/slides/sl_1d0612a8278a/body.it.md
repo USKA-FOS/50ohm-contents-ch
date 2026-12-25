@@ -6,7 +6,7 @@
 <right>
 * Consente una portata maggiore rispetto a una connessione diretta
 * Di solito in posizioni esposte, ad esempio cime di montagne, grattacieli, torri (di chiese)
-* O in satelliti
+* O su satelliti
 </right>
 
 <note>
@@ -18,7 +18,7 @@
 ---
 
 ## Definizione di relè
-una stazione radioamatoriale telecomandata (anche in satelliti) che, attivata a distanza, trasmette emissioni radioamatoriali ricevute, parti di esse o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
+una stazione radioamatoriale telecomandata (anche su satelliti) che, attivata a distanza, trasmette emissioni radioamatoriali ricevute, parti di esse o altri segnali immessi o memorizzati, servendo ad aumentare la raggiungibilità delle stazioni radioamatoriali
 
 ---
 <left>
@@ -160,7 +160,7 @@ Un esempio di impostazioni aggiuntive è un sottotono con CTCSS
 ---
 
 ## Rapporto
-* L’intensità del segnale ricevuta (S) è quella del relè
+* L’intensità del segnale ricevuto (S) è quella del relè
 * Si rinuncia a indicarla
 * Solo la leggibilità (R) viene valutata nel rapporto
 * Non è consuetudine confermare i QSO via relè con una QSL

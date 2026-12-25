@@ -9,7 +9,7 @@ Sa fréquence est de $f=\qty{100}{\hertz}$, car la demi-onde négative est égal
 
 [question:AD310]
 
-Cette tension peut être visualisée avec un oscilloscope en n'oscilloscopant que la composante alternative (voir la figure [ref:a_AC-Kopplung] : couplage AC de l'entrée).
+Cette tension peut être observée à l'oscilloscope en n'affichant que la composante alternative (voir la figure [ref:a_AC-Kopplung] : couplage AC de l'entrée).
 
 <indepth>
 [photo:306:a_AC-Kopplung:Couplage AC/DC de l'entrée de l'oscilloscope]

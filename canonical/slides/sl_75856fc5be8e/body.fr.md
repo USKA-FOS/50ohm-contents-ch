@@ -1,6 +1,6 @@
 ## Valeurs limites de protection des personnes
 
-* Doivent être démontrées à partir d'une puissance rayonnée supérieure à $\qty{6}{\watt}$ PIRE
+* Doivent être démontrées à partir d'une puissance rayonnée supérieure à $\qty{6}{\watt}$ ERP
 * Malgré une faible puissance, il peut y avoir un gain d'antenne élevé
 * Alors, il y a une obligation de fournir la preuve
 

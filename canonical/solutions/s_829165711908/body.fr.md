@@ -12,15 +12,15 @@ Où :
 * $U$ = tension
 * $R$ = impédance (ou résistance active à la position considérée)
 
-Avec des impédances élevées ou localement très variables, notamment en raison d'un désadaptation et d'ondes stationnaires, des tensions HF élevées peuvent déjà apparaître avec seulement quelques watts de puissance d'émission.
+Avec des impédances élevées ou localement très variables, notamment en raison d'une désadaptation et d'ondes stationnaires, des tensions HF élevées peuvent déjà apparaître avec seulement quelques watts de puissance d'émission.
 
 De plus, la tension haute fréquence est potentiellement dangereuse car
 
 * elle peut provoquer des brûlures cutanées,
 * le courant traversant le corps génère un échauffement local important,
-* la perception d'un électrocution classique fait souvent défaut,
+* la perception d'un choc électrique classique fait souvent défaut,
 * des arcs HF involontaires peuvent se produire.
 
 Exemple : Sur une antenne mal adaptée avec des ondes stationnaires, des tensions HF de l'ordre de plusieurs centaines de volts peuvent déjà apparaître avec seulement 5 à 10 watts de puissance d'émission.
 
-Par conséquent, même avec de faibles puissances d'émission, il existe un danger pertinent dû aux tensions haute fréquence sur les antennes et les lignes d'alimentation.
+Par conséquent, même avec de faibles puissances d'émission, il existe un danger significatif dû aux tensions haute fréquence sur les antennes et les lignes d'alimentation.

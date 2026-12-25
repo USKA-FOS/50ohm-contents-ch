@@ -260,7 +260,7 @@ $\begin{split}P_E &= \frac{(U_{E,eff} \cdot 10)^2}{R}\\ &= \frac{(\qty{5,57}{\vo
 </left>
 <right>
 * Mesure de la puissance HF via une antenne
-* Le HF reçu est redressé et mis en mémoire tampon
+* La HF reçue est redressée et mise en mémoire tampon
 * Affichage via un ampèremètre sensible
 * Plus la déviation de l'aiguille est grande, plus l'intensité de champ HF est élevée
 * Des mesures exactes nécessitent un étalonnage

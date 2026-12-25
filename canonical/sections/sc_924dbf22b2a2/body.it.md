@@ -2,7 +2,7 @@ Per evitare che si verifichi il titolo *«Radioamatore subisce una pericolosa sc
 
 Qui si affrontano prima i pericoli generali.
 
-Il pericolo principale deriva dal contatto con una tensione elettrica. In elettrotecnica si parla di una tensione pericolosa quando questa supera i $\qty{50}{\volt}$ per la tensione alternata e i $\qty{120}{\volt}$ per la tensione continua. Questi limiti sono stati fissati in modo che non possa verificarsi un'alterazione pericolosa per la vita del corpo umano. La tensione alternata è anche abbreviata come «AC» (inglese «alternating current») e la tensione continua come «DC» (inglese «direct current»).
+Il pericolo principale deriva dal contatto con una tensione elettrica. In elettrotecnica si parla di una tensione pericolosa quando questa supera i $\qty{50}{\volt}$ per la tensione alternata e i $\qty{120}{\volt}$ per la tensione continua. Questi limiti sono stati fissati in modo da evitare conseguenze potenzialmente letali per il corpo umano. La tensione alternata è anche abbreviata come «AC» (inglese «alternating current») e la tensione continua come «DC» (inglese «direct current»).
 
 <indepth>
 La ragione dei *valori limite diversi per la tensione continua e alternata* è legata ai diversi effetti sul corpo: la tensione alternata può influenzare il ritmo cardiaco, mentre con la tensione continua si verificano piuttosto ustioni.
@@ -21,7 +21,7 @@ Quando la corrente agisce sul corpo, i tessuti possono essere danneggiati. L'ent
 Gli infortuni elettrici possono avere vari effetti sul corpo:
 * *Disturbi del ritmo cardiaco*, fibrillazione ventricolare o arresto cardiaco, specialmente se il percorso della corrente è nell'area del torace
 * *Ustioni*, solitamente nei punti di ingresso e uscita della corrente elettrica (cosiddetti segni della corrente)
-* *Distruzione dei tessuti*, per generazione di calore, la resistenza elettrica del tessuto produce un forte calore, che brucia e distrugge le cellule dall'interno
+* *Distruzione dei tessuti*, dovuta alla generazione di calore: la resistenza elettrica dei tessuti produce un calore intenso che brucia e distrugge le cellule dall'interno
 * *Contrazione muscolare*
 * *Infortuni secondari* come una caduta, causata dallo spavento provocato o da una contrazione muscolare
 

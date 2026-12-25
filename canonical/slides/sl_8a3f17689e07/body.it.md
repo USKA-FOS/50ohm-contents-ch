@@ -2,7 +2,7 @@
 
 ## Registro di stazione
 
-* Con un registro di stazione (chiamato anche *station diary*) si ha la possibilità di documentare le proprie attività radio
+* Con un registro di stazione (chiamato anche *diario di stazione*) si ha la possibilità di documentare le proprie attività radio
 * Può essere tenuto elettronicamente o a mano
 * La tenuta di un registro di stazione è fondamentalmente volontaria, ma l'UFCOM può ordinarla
 
@@ -31,7 +31,7 @@ Per ogni collegamento radio vengono solitamente registrati nel registro di stazi
 Può però anche succedere di ricevere un'ingiunzione dall'UFCOM che obbliga a tenere un registro di stazione.
 
 * Per indagare le cause di disturbi
-* Per chiarire questioni di natura frequenziale
+* Per chiarire questioni tecniche relative alle frequenze
 
 ---
 [question:VN022]
@@ -48,7 +48,7 @@ Esistono vari registri di stazione elettronici, in parte basati sul web, ad es. 
 ---
 ## Conservazione del registro di stazione
 
-* In caso di tenuta ordinata del registro di stazione, questo deve rimanere consultabile per un certo periodo, indipendentemente dal tipo di tenuta
+* In caso di tenuta obbligatoria del registro di stazione, questo deve rimanere consultabile per un certo periodo, indipendentemente dal tipo di tenuta
 * Passaggio carta $\rightarrow$ elettronico: conservare il vecchio registro cartaceo
 * Passaggio elettronico $\rightarrow$ carta: mantenere il vecchio computer con il software o stampare il registro di stazione
 * Cambio del software del registro di stazione: mantenere il vecchio software o trasferire i dati, ad es. con il formato di file ADIF
@@ -61,7 +61,7 @@ Esistono vari registri di stazione elettronici, in parte basati sul web, ad es. 
 [question:BG103]
 
 ---
-## Tempo coordinato universale
+## Tempo universale coordinato
 
 * Indicare gli orari in UTC (Universal Time Coordinated)
 * Gli orari in diversi fusi orari non devono essere convertiti

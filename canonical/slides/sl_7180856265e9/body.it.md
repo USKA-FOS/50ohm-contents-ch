@@ -77,8 +77,8 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 * Frequenza che su un determinato percorso del segnale consente statisticamente un collegamento radio il 90% di tutti i giorni
 * Si trova il 15% al di sotto della media mensile della MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
-* Non ha grande importanza per la radioamatoriale, poiché non viene stabilito un collegamento permanente
-* Nella radioamatoriale si lavora fino a vicino alla MUF
+* Non ha grande importanza per l'attività radioamatoriale, poiché non viene stabilito un collegamento permanente
+* Nell'attività radioamatoriale si lavora fino a quasi raggiungere la MUF
 
 ---
 [question:AH209]

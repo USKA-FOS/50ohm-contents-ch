@@ -31,13 +31,13 @@ I nominativi personali sono i più comunemente assegnati. In Svizzera esistono d
 [question:BD106]
 
 
-Dopo aver superato l'esame, si può richiedere all'UFCOM un nominativo personale per la radioamatoriale. *Al termine dell'elaborazione si riceve il certificato di licenza con il nominativo personale (per posta o eGov). Solo con questa licenza è possibile iniziare l'attività radio.* La licenza è valida solo personalmente per il radioamatore registrato sul certificato. Non è trasferibile.
+Dopo aver superato l'esame, si può richiedere all'UFCOM un nominativo personale di radioamatore. *Al termine dell'elaborazione si riceve il certificato di licenza con il nominativo personale (per posta o eGov). Solo con questa licenza è possibile iniziare l'attività radio.* La licenza è personale e vale solo per il radioamatore indicato nel certificato. Non è trasferibile.
 % *Testo* da chiarire esattamente. Attualmente non si sa se YPA arrivi ancora per posta o solo tramite eGov. Il documento per la carta di credito arriva sicuramente per posta.
 
 [question:VU002]
 
 <law>
-Collegamento diretto a eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschrizione)
+Collegamento diretto a eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 </law>
 
 ---

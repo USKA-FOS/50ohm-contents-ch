@@ -21,7 +21,7 @@ $r = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
 Il rapporto dei numeri di spire corrisponde quindi al rapporto delle tensioni. Riorganizzando questa equazione fondamentale, è possibile calcolare sia le tensioni $U$ che i numeri di spire $N$ sul lato primario o secondario.
 
 <indepth>
-Queste relazioni valgono per il caso ideale di un trasformatore a vuoto, cioè per il cosiddetto funzionamento a vuoto. Vuoto significa che sul lato secondario non è collegato alcun carico.
+Queste relazioni valgono per il caso ideale di un trasformatore a vuoto, cioè per il cosiddetto funzionamento a vuoto. Il funzionamento a vuoto significa che sul lato secondario non è collegato alcun carico.
 </indepth>
 
 [question:EC401]

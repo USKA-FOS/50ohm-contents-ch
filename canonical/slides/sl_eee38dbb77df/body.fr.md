@@ -19,7 +19,7 @@
 </left>
 <right>
 * Dans les émetteurs VHF : perles en ferrite sur le conducteur de l’émetteur du transistor de puissance (près du transistor)
-* Dans les étages finaux large bande ondes courtes : résistance parallèle sur le transformateur pour l’amortissement
+* Dans les étages finaux à large bande pour ondes courtes : résistance parallèle sur le transformateur pour l’amortissement
 * Objectif : réduire la tendance à l’oscillation de l’amplificateur
 </right>
 

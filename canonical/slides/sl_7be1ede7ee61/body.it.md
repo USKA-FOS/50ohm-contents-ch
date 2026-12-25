@@ -7,7 +7,7 @@
 [picture:675:quellencodierer:Codificatore di sorgente]
 
 <note>
-Procedure note: MP3, JPEG o MPEG-4. Nel radioamatoriale: Codec2, ad es. in FreeDV o M17.
+Procedure note: MP3, JPEG o MPEG-4. Nel settore radioamatoriale: Codec2, ad es. in FreeDV o M17.
 </note>
 
 ---

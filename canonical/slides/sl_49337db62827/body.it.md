@@ -2,7 +2,7 @@
 
 <left>
 * Tensioni indesiderate dovute a carica statica
-* Soprattutto con antenne a filo non messe a terra
+* Soprattutto con antenne filari non messe a terra
 * Ad es. a causa di pioggia o grandine
 * Conseguenza: disturbi di crepitio in ricezione
 </left>

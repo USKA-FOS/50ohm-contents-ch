@@ -3,7 +3,7 @@
 * Sur une fréquence « vide », on entend du bruit
 * En FM, le bruit est particulièrement fort
 * Avec le *squelch*, le bruit peut être masqué
-* Anglais *Squelch* (SQL)
+* En anglais : *Squelch* (SQL)
 
 ---
 ## Réglage

@@ -4,7 +4,7 @@
 <right>
 * Attenua il livello del segnale in modo definito
 * Evita la sovraeccitazione o il danneggiamento degli strumenti di misura
-* Riduce il livello d'ingresso per amplificatori e ricevitori a una misura definita
+* Riduce il livello d'ingresso per amplificatori e ricevitori a un livello definito
 </right>
 <note>
 Il nome configurazione PI deriva dalla struttura delle resistenze a forma di &Pi;
@@ -56,14 +56,14 @@ $\Delta P = P_1 - P_2 = \qty{100}{\watt} - \qty{1}{\watt} = \qty{99}{\watt}$
 ---
 #### Procedimento risolutivo
 
-* $\qty{20}{\dB}$ corrispondono a un'attenuazione di potenza con fattore $\num{100}$
+* $\qty{20}{\dB}$ corrispondono a un'attenuazione di potenza con un fattore $\num{100}$
 
 ---
 [question:AD804]
 ---
 #### Procedimento risolutivo
 
-* $\qty{6}{\dB}$ corrispondono a un'attenuazione di potenza con fattore $\num{4}$
+* $\qty{6}{\dB}$ corrispondono a un'attenuazione di potenza con un fattore $\num{4}$
 
 ---
 [question:AD805]

@@ -4,7 +4,7 @@ Si la somme du signal est non nulle, alors un *signal en mode commun* est prése
 
 [question:AG425]
 
-Nous avons déjà appris qu’un câble coaxial enroulé autour d’un noyau en ferrite convient pour supprimer les courants de gaine. C’est une forme de *self de mode commun* dite *stromkompensierte Drossel*.
+Nous avons déjà appris qu’un câble coaxial enroulé autour d’un noyau en ferrite convient pour supprimer les courants de gaine. C’est une forme de *self de mode commun*.
 
 Une bobine d’arrêt est une bobine destinée à bloquer les courants haute fréquence. La self de mode commun est une construction de bobine d’arrêt où deux enroulements séparés sont bobinés sur le même noyau magnétique. Ici, la self de mode commun est câblée de telle sorte que les signaux en mode différentiel, c’est-à-dire les signaux où le courant dans un enroulement est exactement opposé à celui dans l’autre enroulement et par ailleurs de même amplitude, n’induisent pas de champ magnétique dans le noyau. La self de mode commun laisse donc passer les signaux en mode différentiel sans entrave. En revanche, les composantes de mode commun, par exemple les courants qui ne circulent que sur la gaine et donc dans un seul enroulement, sont bloqués par l’inductance.
 
@@ -40,7 +40,7 @@ Pour les antennes parfaitement symétriques, un *balun de tension* peut être ut
 [picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </margin>
 
-Dans cette construction, outre la symétrisation souhaitée, on obtient également un doublement de la tension ($r = 2$) et une division par deux correspondante du courant, ce qui correspond à une transformation d’impédance 1:4, c’est-à-dire qu’un câble coaxial de $\qty{50}{\ohm}$ doit être connecté à une antenne avec une impédance d’alimentation idéalement de $\qty{200}{\ohm}$.
+Dans cette construction, outre la symétrisation souhaitée, on obtient également un doublement de la tension ($r = 2$) et une division par deux correspondante du courant, ce qui correspond à une transformation d’impédance 1:4, c’est-à-dire qu’un câble coaxial de $\qty{50}{\ohm}$ doit être connecté à une antenne avec une résistance d’alimentation idéalement de $\qty{200}{\ohm}$.
 
 [question:AG421]
 [question:AG422]

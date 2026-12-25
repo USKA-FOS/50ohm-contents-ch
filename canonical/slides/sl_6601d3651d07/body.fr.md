@@ -35,7 +35,7 @@ Par cellule environ $\qty{3,2}{\volt}$ à $\qty{3,3}{\volt}$, donc<br/>$\qty{3,3
 Exemple d’accumulateur : $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ charger pendant 1 heure avec $\qty{4,2}{\ampere}$ ou 2 heures avec $\qty{2,1}{\ampere}$
+$\rightarrow$ soumettre à une charge de $\qty{4,2}{\ampere}$ pendant 1 heure ou de $\qty{2,1}{\ampere}$ pendant 2 heures
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$

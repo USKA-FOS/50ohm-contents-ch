@@ -7,7 +7,7 @@ Nonostante tutte le misure adottate per evitare emissioni indesiderate e per gar
 <indepth>
 Si distingue tra disturbi e interferenze fastidiose.
 
-Un disturbo si verifica quando la stazione radioamatoriale irradia componenti di frequenza indesiderate in misura tale da superare i valori limite e causare un'interferenza. Un esempio sarebbe l'emissione di un'armonica superiore da un transceiver in onde corte nella banda della radio FM.
+Un disturbo si verifica quando la stazione radioamatoriale irradia componenti di frequenza indesiderate in misura tale da superare i valori limite e causare un'interferenza. Un esempio sarebbe l'emissione di un'armonica superiore da un trasmettitore-ricevitore in onde corte nella banda della radio FM.
 
 [picture:745:stoerungen_vermeiden_oberschwingung:Disturbo della ricezione DVB-T2 di un televisore causato dall'armonica superiore di un'emissione radioamatoriale]
 
@@ -32,7 +32,7 @@ Conoscere queste vie facilita l'analisi dell'interferenza fastidiosa e la succes
 
 [picture:744:stoerungen_vermeiden_einstrahlung:Irradiazione attraverso l'antenna ricevente]
 [picture:746:stoerungen_vermeiden_direkteinstrahlung:Irradiazione diretta in un apparecchio]
-[picture:747:stoerungen_vermeiden_einstroemung:Afflusso attraverso i cavi di collegamento]
+[picture:747:stoerungen_vermeiden_einstroemung:Correnti entranti attraverso i cavi di collegamento]
 </indepth>
 
 ---

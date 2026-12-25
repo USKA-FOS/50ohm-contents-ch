@@ -22,11 +22,11 @@
 
 | l: Valore | X: Significato |
 | 1 | Solo sincronizzazione visibile |
-| 2 | Call grande leggibile |
+| 2 | Grande nominativo leggibile |
 | 3 | Grandi dettagli riconoscibili |
 | 4 | Piccoli dettagli riconoscibili |
 | 5 | Immagine priva di rumore |
-[table:n_sstv_rsv:Rapportsystem RSV]
+[table:n_sstv_rsv:Sistema di rapporti RSV]
 
 ---
 [question:BE210]

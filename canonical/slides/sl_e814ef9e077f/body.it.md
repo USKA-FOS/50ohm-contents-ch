@@ -18,7 +18,7 @@
 </right>
 <note>
 A seconda della distorsione del segnale, si generano più armoniche pari o armoniche dispari.
-I segnali rettangolari (ad esempio per sovramodulazione dell'amplificatore) contengono principalmente armoniche dispari.
+I segnali rettangolari (ad esempio per sovraeccitazione dell'amplificatore) contengono principalmente armoniche dispari.
 I segnali a dente di sega contengono sia armoniche pari che dispari.
 </note>
 

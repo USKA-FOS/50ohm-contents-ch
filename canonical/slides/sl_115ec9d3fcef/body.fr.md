@@ -32,7 +32,7 @@
 <left>
 * Dépendent de l'intensité du courant et de la durée du passage du courant
 * Chemin à travers le corps
-* À partir de $\qty{30}{\milli\ampere}$, dommages mortels
+* À partir de $\qty{30}{\milli\ampere}$, dommages mettant la vie en danger
 </left>
 <right>
 [picture:681:n_fehlerstrom:Choc électrique / Traversée du corps]

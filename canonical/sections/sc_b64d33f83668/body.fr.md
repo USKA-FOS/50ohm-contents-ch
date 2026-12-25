@@ -130,7 +130,7 @@ Expliquer le rapport sur les relais avec un exemple.
 [question:BE408]
 
 
-Dans l'annexe 1 déjà évoquée de l'AFuV, on trouve également des prescriptions pour les puissances d'émission des stations relais. Au-dessus de 30 MHz, une station fonctionnant automatiquement peut être exploitée avec un maximum de 50 W PIRE.
+Dans l'annexe 1 déjà évoquée de l'AFuV, on trouve également des prescriptions pour les puissances d'émission des stations relais. Au-dessus de 30 MHz, une station fonctionnant automatiquement peut être exploitée avec un maximum de 50 W ERP.
 [question:VD503]
 % Existe-t-il une base juridique HB ?
 

@@ -13,7 +13,7 @@
 * Linee importanti per l'alta frequenza: cavo coassiale e linea di alimentazione bifilare («linea bifilare»)
 * Il cavo coassiale evita, se usato correttamente, l'irradiazione indesiderata
 * Irradiazioni indesiderate possono verificarsi a causa di *correnti sulla calza*
-* Le correnti sulla calza possono essere soppresse con dei blocchi per correnti di calza
+* Le correnti sulla calza possono essere soppresse con un'induttanza di modo comune
 
 <note>
 * Maggiori informazioni sulle correnti sulla calza più avanti

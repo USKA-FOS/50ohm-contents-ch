@@ -21,7 +21,7 @@ $I_d = I_S \left(e^{\frac{U_d}{U_T}}-1\right)$
 
 $e$ è il cosiddetto numero di Eulero ($e\approx 2,718$), $U_T$ è una costante che a temperatura ambiente vale circa $\qty{26}{\milli\volt}$.
 
-$I_S$ qui è la *corrente di saturazione inversa*, cioè la corrente molto piccola che scorre attraverso il diodo a tensioni negative. Il valore di $I_S$ dipende, oltre che da alcuni parametri del diodo come l'area del diodo, soprattutto dal materiale semiconduttore utilizzato. Nei materiali come il germanio (Ge) con un piccolo *bandgap* (ci torneremo nella sezione [sec:halbleiter_2]) $I_S$ è maggiore, nei materiali con bandgap maggiore $I_S$ è minore.
+$I_S$ qui è la *corrente di saturazione inversa*, cioè la corrente molto piccola che scorre attraverso il diodo a tensioni negative. Il valore di $I_S$ dipende, oltre che da alcuni parametri del diodo come l'area del diodo, soprattutto dal materiale semiconduttore utilizzato. Nei materiali come il germanio (Ge) con una piccola *ampiezza della banda proibita* (ci torneremo nella sezione [sec:halbleiter_2]) $I_S$ è maggiore, nei materiali con un'ampiezza della banda proibita maggiore $I_S$ è minore.
 </indepth>
 
 [question:EC501]
@@ -42,7 +42,7 @@ La tensione di soglia $U_{th}$ viene anche chiamata *tensione di conduzione*, pe
 %</margin>
 % commentato perché il testo è distorto.
 
-I *diodi emettitori di luce* (LED) sono diodi speciali, in cui il materiale semiconduttore è tale che quando il diodo è polarizzato in conduzione emette luce. Ciò è possibile solo con determinati materiali - non con Si e Ge. Il colore della luce è determinato dal bandgap. Più grande è il bandgap, più corta è la lunghezza d'onda della luce, minore è la corrente di saturazione inversa e quindi più alta è la tensione di soglia. Pertanto, i LED rossi hanno una tensione di soglia di circa $\qty{1,7}{\volt}$ e i LED verdi di circa $\qty{2,5}{\volt}$. Le diverse caratteristiche sono mostrate nella figura [ref:e_diode_kennlinien].
+I *diodi emettitori di luce* (LED) sono diodi speciali, in cui il materiale semiconduttore è tale che quando il diodo è polarizzato in conduzione emette luce. Ciò è possibile solo con determinati materiali - non con Si e Ge. Il colore della luce è determinato dall'ampiezza della banda proibita. Più grande è l'ampiezza della banda proibita, più corta è la lunghezza d'onda della luce, minore è la corrente di saturazione inversa e quindi più alta è la tensione di soglia. Pertanto, i LED rossi hanno una tensione di soglia di circa $\qty{1,7}{\volt}$ e i LED verdi di circa $\qty{2,5}{\volt}$. Le diverse caratteristiche sono mostrate nella figura [ref:e_diode_kennlinien].
 
 [question:EC513]
 [question:EC510]

@@ -31,7 +31,7 @@ Les données suivantes sont généralement enregistrées dans un journal de traf
 Il peut aussi arriver que l'on reçoive une injonction de l'OFCOM qui oblige à tenir un journal de trafic.
 
 * Pour enquêter sur les causes de perturbations
-* Pour clarifier des questions techniques de fréquences
+* Pour clarifier des questions techniques relatives aux fréquences
 
 ---
 [question:VN022]
@@ -48,7 +48,7 @@ Il existe différents journaux de trafic électroniques, parfois basés sur le w
 ---
 ## Conservation du journal de trafic
 
-* En cas de tenue ordonnée du journal de trafic, celui-ci doit rester consultable pendant une certaine durée, indépendamment du mode de tenue
+* En cas de tenue obligatoire du journal de trafic, celui-ci doit rester consultable pendant une certaine durée, indépendamment du mode de tenue
 * Passage papier $\rightarrow$ électronique : conserver l'ancien journal papier
 * Passage électronique $\rightarrow$ papier : conserver l'ancien ordinateur avec le logiciel ou imprimer le journal
 * Changement de logiciel de journal de trafic : conserver l'ancien logiciel ou transférer les données, p. ex. avec le format de fichier ADIF

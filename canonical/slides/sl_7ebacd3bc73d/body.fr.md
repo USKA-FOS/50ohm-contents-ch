@@ -1,5 +1,5 @@
 <left>
-[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises dans un circuit d'adaptation d'antenne fait maison]
+[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises intermédiaires dans un coupleur d’antenne fait maison]
 
 $L_{\mathrm{ges}} = L_1 + L_2 + L_3 + \dots$
 </left>

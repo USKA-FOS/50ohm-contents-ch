@@ -1,4 +1,4 @@
-Gli oscillatori sono uno degli elementi circuitali più importanti nella radioamatoriale. Sono, per così dire, il cuore di ogni apparecchio radio. Gli oscillatori servono alla generazione di oscillazioni ad alta frequenza nei trasmettitori e nei ricevitori.
+Gli oscillatori sono uno degli elementi circuitali più importanti nell'attività radioamatoriale. Sono, per così dire, il cuore di ogni apparecchio radio. Gli oscillatori servono alla generazione di oscillazioni ad alta frequenza nei trasmettitori e nei ricevitori.
 
 Il cuore di un oscillatore è un elemento amplificatore, il cui *segnale di uscita viene reimmesso in retroazione sul suo ingresso*.
 

@@ -10,9 +10,9 @@
 ## Tipologie costruttive dei filtri
 
 * La larghezza di banda e la pendenza del fronte dipendono dalla tipologia costruttiva del filtro
-* Filtro a quarzo $\rightarrow$ fronte molto ripido e banda molto stretta
-* Filtro ceramico $\rightarrow$ fronte ripido e banda stretta
-* Filtro LC $\rightarrow$ fronte non così ripido e larghezza di banda maggiore
+* Filtro a quarzo $\rightarrow$ con pendenza del fronte molto ripida e banda molto stretta
+* Filtro ceramico $\rightarrow$ con pendenza del fronte ripida e banda stretta
+* Filtro LC $\rightarrow$ con pendenza del fronte non altrettanto ripida e larghezza di banda maggiore
 * I filtri RC di solito non vengono utilizzati nella gamma HF
 
 ---

@@ -27,7 +27,7 @@ Il existe également d'autres effets involontaires. L'ordinateur pourrait passer
 
 ---
 
-Pour certains procédés de transmission, la prise microphone de l'appareil radio est inadaptée, car les étages d'amplification et de filtrage suivants sont optimisés pour la parole et traitent différemment les sons plus aigus ou graves. C'est pourquoi les appareils radio ont souvent une prise de données analogique dédiée, étiquetée par exemple DATA ou 9600. En utilisant cette prise spéciale, certaines étapes d'amplification et de filtrage sont contournées et les signaux sont transmis avec le moins de distorsion possible.
+Pour certains procédés de transmission, la prise microphone de l'appareil radio est inadaptée, car les étages d'amplification et de filtrage suivants sont optimisés pour la parole et traitent différemment les sons plus aigus ou plus graves. C'est pourquoi les appareils radio ont souvent une prise de données analogique dédiée, étiquetée par exemple DATA ou 9600. En utilisant cette prise spéciale, certains étages d'amplification et de filtrage sont contournés et les signaux sont transmis avec le moins de distorsion possible.
 
 <indepth>
 La désignation *9600* vient du fait que cette prise a été introduite pour le Packet-Radio autrefois très utilisé, afin de permettre la transmission de données à $\qty{9600}{\baud}$. Aujourd'hui, cette prise est utilisée par exemple pour la transmission numérique de la parole et est parfois exploitée à des vitesses plus élevées.

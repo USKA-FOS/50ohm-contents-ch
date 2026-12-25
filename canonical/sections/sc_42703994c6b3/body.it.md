@@ -8,7 +8,7 @@ Per un processo di miscelazione, un comportamento puramente lineare non è suffi
 
 Affinché avvenga una miscelazione, i segnali di ingresso devono essere combinati tra loro. Ciò può avvenire, ad esempio, attraverso la caratteristica non lineare di un diodo o di un transistor. Un'altra possibilità frequentemente utilizzata consiste nel commutare rapidamente o invertire la polarità del segnale di ingresso utilizzando il segnale dell'oscillatore locale. Anche un tale processo di commutazione non è un'operazione lineare e fa sì che i due segnali vengano combinati.
 
-È proprio questa proprietà che viene sfruttata intenzionalmente in un mixer. Pertanto, gli stadi di miscelazione funzionano con componenti non lineari o con circuiti in cui transistor o diodi vengono commutati dal segnale dell'oscillatore locale.
+È proprio questa proprietà che viene sfruttata intenzionalmente in un mixer. Pertanto, gli stadi miscelatori funzionano con componenti non lineari o con circuiti in cui transistor o diodi vengono commutati dal segnale dell'oscillatore locale.
 Nella pratica, tuttavia, si formano anche molti prodotti di miscelazione indesiderati di ordine superiore, che devono essere soppressi intenzionalmente attraverso misure tecniche come la filtrazione.
 
 [question:AF212]
@@ -20,7 +20,7 @@ Questo obiettivo si raggiunge meglio con l'aiuto di un cosiddetto miscelatore bi
 <indepth>
 Funzionamento di un mixer ad anello:
 
-L'oscillatore locale ($U_2$ nello schema) commuta sempre due diodi opposte durante una mezza onda in conduzione, mentre le altre due diodi sono interdette. Nella mezza onda successiva dell'oscillatore locale, le condizioni si invertono esattamente. Per questo, l'ampiezza dell'oscillatore locale ($U_2$) deve essere sufficientemente alta, in modo che le diodi possano essere sufficientemente pilotate durante le semionde positive e negative.
+L'oscillatore locale ($U_2$ nello schema) commuta sempre due diodi opposti durante una mezza onda in conduzione, mentre gli altri due diodi sono interdetti. Nella mezza onda successiva dell'oscillatore locale, le condizioni si invertono esattamente. Per questo, l'ampiezza dell'oscillatore locale ($U_2$) deve essere sufficientemente alta, in modo che i diodi possano essere sufficientemente pilotati durante le semionde positive e negative.
 
 In questo modo, l'anello di diodi funziona come un invertitore di polarità per il segnale applicato all'ingresso ($U_1$).
 Per ottenere un buon risultato di miscelazione riguardo ai prodotti di miscelazione indesiderati e alla soppressione del segnale di ingresso, la sua ampiezza deve essere significativamente inferiore all'ampiezza dell'oscillatore locale.
@@ -35,7 +35,7 @@ Valori ottimali vengono raggiunti dai cosiddetti mixer ad anello ad alto livello
 </indepth>
 
 <tip>
-È importante notare che il mixer ad anello può essere distinto dal circuito di un raddrizzatore a diodi, che appare molto simile, dal fatto che nel mixer ad anello le diodi sono collegate in serie a formare un anello (il catodo di ciascuna è collegato all'anodo della successiva). Nel raddrizzatore, invece, sono sempre collegati 2 catodi e 2 anodi.
+È importante notare che il mixer ad anello può essere distinto dal circuito di un raddrizzatore a diodi, che appare molto simile, dal fatto che nel mixer ad anello i diodi sono collegati in serie a formare un anello (il catodo di ciascuno è collegato all'anodo del successivo). Nel raddrizzatore, invece, sono sempre collegati 2 catodi e 2 anodi.
 </tip>
 
 Il miscelatore bilanciato, chiamato anche mixer ad anello o modulatore ad anello, è il più adatto per sopprimere i segnali di uscita indesiderati.

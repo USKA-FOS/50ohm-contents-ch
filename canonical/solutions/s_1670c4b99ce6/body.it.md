@@ -1,6 +1,6 @@
 ## Formule necessarie
 
-Formule da utilizzare dalla raccolta di formule dell'UFCOM per il calcolo della distanza di sicurezza nel campo lontano:
+Formule da utilizzare, tratte dalla raccolta di formule dell'UFCOM, per il calcolo della distanza di sicurezza nel campo lontano:
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$ 
 

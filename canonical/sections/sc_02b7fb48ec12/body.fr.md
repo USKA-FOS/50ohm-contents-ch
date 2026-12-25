@@ -19,7 +19,7 @@ Pour un accumulateur 4S2P, il y a au total 8 cellules installées : 4 cellules e
 
 Pour l'accumulateur exemple, $\qty{4200}{\milli\ampere\hour}$ sont indiqués comme capacité nominale. La capacité nominale de l'accumulateur $Q$ est aussi appelée charge et est indiquée en $\unit{\ampere\hour}$ ou $\unit{\milli\ampere\hour}$.
 
-Pour notre accumulateur exemple, cela correspond à $\qty{4,2}{\ampere\hour}$. Cela signifierait théoriquement que nous pouvons charger notre accumulateur pendant $\qty{1}{\hour}$ avec $\qty{4,2}{\ampere}$ ou pendant $\qty{2}{\hour}$ avec $\qty{2,1}{\ampere}$, etc. Ceci est décrit par la formule :
+Pour notre accumulateur exemple, cela correspond à $\qty{4,2}{\ampere\hour}$. Cela signifierait théoriquement que nous pouvons décharger notre accumulateur pendant $\qty{1}{\hour}$ avec $\qty{4,2}{\ampere}$ ou pendant $\qty{2}{\hour}$ avec $\qty{2,1}{\ampere}$, etc. Ceci est décrit par la formule :
 
 $t=\frac{Q}{I}$
 

@@ -14,7 +14,7 @@
 ---
 [question:BC201]
 ---
-* Les plans de bandes traitent aussi des plages de fréquences pour différents types de transmission
+* Les plans de bandes traitent aussi des bandes de fréquences pour différents types de transmission
 * Pour la télégraphie Morse (CW), la zone recommandée est au début de la bande
 
 ---

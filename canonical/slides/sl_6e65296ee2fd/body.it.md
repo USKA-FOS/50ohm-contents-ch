@@ -6,7 +6,7 @@
 <right>
 * Senza modulazione, in AM viene trasmesso solo il segnale portante con ampiezza costante
 * Attraverso la modulazione il segnale viene influenzato
-* Si creano escursioni più forti nell'area positiva e negativa
+* Si creano escursioni maggiori nelle aree positiva e negativa
 </right>
 
 ---

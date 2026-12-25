@@ -1,4 +1,4 @@
-I circuiti elettrici costituiscono la base dell'intera ingegneria elettrica e svolgono quindi un ruolo importante anche nella radioamatoriale. Fondamentalmente, abbiamo già conosciuto il circuito elettrico. Se si collega un utilizzatore, ad esempio una lampada, a una sorgente di tensione come una batteria, allora abbiamo chiuso il circuito e la corrente scorre.
+I circuiti elettrici costituiscono la base dell'intera ingegneria elettrica e svolgono quindi un ruolo importante anche nell'ambito radioamatoriale. Fondamentalmente, abbiamo già conosciuto il circuito elettrico. Se si collega un utilizzatore, ad esempio una lampada, a una sorgente di tensione come una batteria, allora abbiamo chiuso il circuito e la corrente scorre.
 
 <margin>
 [picture:667:n_stromkreis_wasserkreislauf:Ciclo dell'acqua]
@@ -30,7 +30,7 @@ Il compito della valvola è svolto da un *interruttore*. Con questo si può inte
 </margin>
 
 <margin>
-[photo:202:n_stromkreis_schalter:Simbolo di circuito e forme costruttive degli interruttori]
+[photo:202:n_stromkreis_schalter:Simboli di circuito e forme costruttive degli interruttori]
 </margin>
 
 [question:NB701]
@@ -46,7 +46,7 @@ In un circuito chiuso, la corrente scorre sempre dal polo positivo della batteri
 ---
 
 <danger>
-Per evitare un cortocircuito, un circuito elettrico non deve consistere solo di filo e interruttori chiusi, ma la corrente deve sempre anche attraversare una resistenza, ad esempio un utilizzatore. Un cortocircuito può essere molto pericoloso, perché fa scorrere una grande quantità incontrollata di corrente attraverso i conduttori, il che può causare danni alla sorgente di tensione, ai dispositivi, gravi lesioni, surriscaldamento o addirittura potenzialmente un incendio.
+Per evitare un cortocircuito, un circuito elettrico non deve consistere solo di filo e interruttori chiusi, ma la corrente deve sempre anche attraversare una resistenza, ad esempio un utilizzatore. Un cortocircuito può essere molto pericoloso, perché fa scorrere una grande quantità incontrollata di corrente attraverso i conduttori, il che può causare danni alla sorgente di tensione, agli apparecchi, gravi lesioni, surriscaldamento o addirittura potenzialmente un incendio.
 </danger>
 
 [question:NB702]
@@ -54,7 +54,7 @@ Per evitare un cortocircuito, un circuito elettrico non deve consistere solo di 
 La domanda seguente è un po' complicata. Si potrebbe pensare che la corrente possa scorrere perché un polo positivo è collegato a un polo negativo. Tuttavia, questo non è sufficiente, poiché le cariche separate all'interno di una sorgente di tensione vogliono equilibrarsi. Affinché ciò sia possibile, il circuito elettrico deve condurre dal polo positivo di una sorgente di tensione al polo negativo *della stessa* sorgente di tensione. Ricorda: la corrente può scorrere solo in un circuito chiuso!
 
 <margin>
-[photo:203:n_stromkreis_widerstand:Simbolo di circuito e forme costruttive delle resistenze]
+[photo:203:n_stromkreis_widerstand:Simboli di circuito e forme costruttive delle resistenze]
 </margin>
 
 [question:NB207]

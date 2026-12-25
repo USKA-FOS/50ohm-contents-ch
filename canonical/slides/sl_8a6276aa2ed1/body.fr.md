@@ -1,5 +1,5 @@
 <left>
-[picture:938:a_photoelement:symbole de circuit Photoelement (cellule solaire)]
+[picture:938:a_photoelement:symbole de circuit du photoélément (cellule solaire)]
 [picture:958:monokristalline Silizium Solarzelle:structure d’une cellule solaire en silicium monocristallin]
 </left>
 <right>
