@@ -1,13 +1,13 @@
-<left>
+## Codifica di sorgente
+
+* Utilizzo dello spettro di frequenza il più efficiente possibile
+* $\rightarrow$ Compressione dei dati utili, la cosiddetta codifica di sorgente
+* Rimozione di ridondanze (ad es. ripetizioni) o irrilevanze (parti di informazione meno importanti) dal flusso di dati
+
 [picture:675:quellencodierer:Codificatore di sorgente]
-</left>
-<right>
-* Utilizzo il più efficiente possibile dello spettro di frequenza.
-* $\rightarrow$ Compressione dei dati utili, la cosiddetta codifica di sorgente.
-* Rimozione di ridondanze (ad esempio ripetizioni) o irrilevanze (parti di informazioni meno importanti) dal flusso di dati.
-</right>
+
 <note>
-Procedure note: MP3, JPEG o MPEG-4. Nel radioamatoriale: FreeDV o M17.
+Procedure note: MP3, JPEG o MPEG-4. Nel radioamatoriale: Codec2, ad es. in FreeDV o M17.
 </note>
 
 ---

@@ -1,13 +1,7 @@
-Purtroppo, l’Amateurfunk non può funzionare senza contributi finanziari. Secondo il TKG e l’EMVG, i radioamatori devono pagare contributi annuali, dettagliati nella Verordnung über die Frequenzschutzbeiträge (FSBeitrV). La FSBeitrV limita il pagamento ai radioamatori con autorizzazione. L’avviso di pagamento viene inviato tramite avviso di tassa dall’Agenzia federale delle reti (Bundesnetzagentur).
+Anche nel radioamatoriale non si può fare a meno delle tasse. Sono stabilite nell'[ordinanza sulle tasse di telecomunicazione (OTel-TC)](https://www.fedlex.admin.ch/eli/cc/2020/1028/de) e riscosse dall'UFCOM.
 
-[question:VE701]
+Per l'esame di radioamatore (licenza per principianti HB3 o certificato di competenza HB9) si paga una tassa base di 75 franchi, più 40 franchi per la materia «Tecnica» e 10 franchi per la materia «prescrizioni legali». Le tasse d'esame devono essere pagate in anticipo. Per l'assegnazione del nominativo, l'UFCOM richiede una tantum 110 franchi, dall'anno successivo per la gestione del nominativo 50 franchi all'anno.
 
-[question:VE702]
+Chi non paga le tasse dovute rischia che l'UFCOM revochi il nominativo (art. 11 dell'[ordinanza concernente gli elementi d’indirizzo nel settore delle telecomunicazioni (ORAT)](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_11)).
 
-Oltre ai contributi periodici, sono previste altre tasse regolamentate nella «Besondere Gebührenverordnung BNetzA (BNetzABGebV)». Tra queste figurano, ad esempio, le tasse per gli esami di radioamatore e naturalmente anche la tassa per il rilascio dell’autorizzazione.
-
-Se una tassa non viene pagata, lo Stato può riscuoterla secondo la legge sulla riscossione amministrativa (Verwaltungs-Vollstreckungsgesetz, VwVG). Secondo la legge, la Bundesnetzagentur dispone di diverse opzioni di esecuzione forzata.
-
-[question:VE703]
-
-[question:VE704]
+Gli importi corrispondono allo stato del 2024. Le informazioni aggiornate si trovano nell'OTel-TC e sulla [pagina del radioamatoriale dell'UFCOM](https://www.bakom.admin.ch/de/amateurfunk).

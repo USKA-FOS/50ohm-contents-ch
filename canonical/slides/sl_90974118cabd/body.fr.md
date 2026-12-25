@@ -1,19 +1,21 @@
 <left>
-[photo:82:n_Dachstaender:Support de toit avec ligne aérienne]
+[photo:82:n_Dachstaender:Dachständer mit Freileitung]
 </left>
 <right>
-* Maintenir l’antenne à l’écart des lignes électriques
-* En cas d’endommagement de l’antenne, aucune partie ou ligne ne doit entrer en contact avec les lignes d’alimentation électrique
+* Tenir l’antenne à l’écart des lignes électriques
+* En cas de dommage à l’antenne, aucune pièce ni câble ne doit toucher les lignes d’alimentation électrique
 </right>
 <note>
-* Cela s’applique également aux lignes à haute tension
-* Dommages causés par une tempête
+* Cela vaut également pour les lignes à haute tension
+* Dommage dû à une tempête
 </note>
 
 ---
 ## Attention
+#### L’antenne touche une ligne d’alimentation électrique
 
-Si une antenne entre en contact avec une ligne d’alimentation électrique, il existe un risque immédiat de chocs électriques mortels !
+* Danger immédiat de choc électrique mortel !
+* Des tensions dangereusement élevées peuvent pénétrer dans l’installation radio.
 
 ---
 [question:NK311]

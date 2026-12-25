@@ -2,19 +2,24 @@
 [photo:83:n_antennen_hausdach:Impianto di antenne per OC, VHF e UHF su un tetto di casa]
 </left>
 <right>
-* Normative edilizie del cantone
-* Altezza, distanze dai fondi confinanti, carico del vento, ecc.
-* È responsabile il proprietario o l’operatore dell’impianto di antenna
+* Norme edilizie del comune e del cantone (altezza, distanze dai terreni vicini, carico del vento, ecc.)
+* Procedura di autorizzazione semplificata possibile, ma non obbligatoria (art. 37a FMG)
+* La manutenzione o la sostituzione con un'antenna di dimensioni simili non richiede autorizzazione
+* È responsabile il proprietario o l'operatore dell'impianto di antenne
 </right>
 <note>
-* Informarsi presso l’ufficio edilizio locale
-* Con l’iscrizione al DARC è inclusa un’assicurazione di responsabilità civile per impianti di antenna del socio (purché siano installati a regola d’arte)
+* Informarsi presso l'ufficio edile del comune di ubicazione
+* I membri dell'USKA ricevono supporto dalla commissione antenne dell'USKA
 </note>
 
 ---
 
-[question:VE602]
+[question:VM002]
 
 ---
 
-[question:VE707]
+[question:VM001]
+
+---
+
+[question:VU022]

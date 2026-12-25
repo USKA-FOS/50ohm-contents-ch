@@ -1,7 +1,7 @@
-Grazie al basso sforzo costruttivo, il raddrizzatore a ponte è uno dei circuiti raddrizzatori più utilizzati. Per realizzarlo, sono necessari un trasformatore e 4 diodi.
+Grazie alla sua semplicità costruttiva, il raddrizzatore a ponte è un circuito raddrizzatore molto utilizzato. Per realizzarlo servono un trasformatore e 4 diodi.
 
 <latexonly>
-Nella figura [ref:a_brueckenlgeichrichter] è rappresentato un tale raddrizzatore a ponte.
+Nella figura [ref:a_brueckenlgeichrichter] è mostrato un tale raddrizzatore a ponte.
 
 <margin>
 [picture:965:a_brueckenlgeichrichter:Raddrizzatore a ponte]
@@ -9,7 +9,7 @@ Nella figura [ref:a_brueckenlgeichrichter] è rappresentato un tale raddrizzator
 </latexonly>
 
 <webonly>
-Nel riquadro interattivo accanto è rappresentato un tale raddrizzatore a ponte. È possibile osservare la polarità della tensione del trasformatore $U_a$ o $U_s$ e seguire l'andamento della corrente di carico attraverso la resistenza di carico $R$, riconoscendo che questa scorre sempre nella stessa direzione attraverso la resistenza di carico.
+Nell'applet a lato è mostrato un tale raddrizzatore a ponte. Con la polarità mostrata della tensione del trasformatore $U_e$ o $U_s$, è possibile seguire l'andamento della corrente di carico e notare che essa scorre sempre nella stessa direzione attraverso la resistenza di carico $R$.
 
 <margin>
 [include:applet_gleichrichter_2]
@@ -18,14 +18,14 @@ Nel riquadro interattivo accanto è rappresentato un tale raddrizzatore a ponte.
 
 <tip>
 [picture:67:a_brueckenlgeichrichter_2:Disposizione dei diodi nel raddrizzatore a ponte]
-Nel raddrizzatore a ponte, i diodi sono orientati con i catodi verso il polo positivo e gli anodi verso il polo negativo. Quindi si può ricordare: i «tratti» dei diodi si incontrano all'uscita positiva. Questa disposizione non deve essere confusa con un miscelatore ad anello di diodi, che impareremo a conoscere in seguito.
+Nel raddrizzatore a ponte, i diodi sono orientati con i catodi verso il polo positivo e gli anodi verso il polo negativo. Si può quindi ricordare: le «linee» dei diodi si incontrano all'uscita positiva. Questa disposizione non deve essere confusa con un miscelatore ad anello di diodi, che incontreremo più avanti.
 </tip>
 
 [question:AD305]
 
 ---
 
-Se dopo il raddrizzatore a ponte viene installato un condensatore di carica $C_L$ e un filtro LC (cfr. figura [ref:a_netzteil_Ucs]), si ottiene un'ampiezza minore nella tensione continua di uscita pulsante. In questo modo si ottiene un alimentatore convenzionale.
+Se dopo il raddrizzatore a ponte si collega un condensatore di carica $C_L$ e un filtro LC (cfr. figura [ref:a_netzteil_Ucs]), si ottiene un'ampiezza minore nella tensione continua pulsante in uscita. Abbiamo così un alimentatore convenzionale.
 
 <margin>
 [picture:66:a_netzteil_Ucs:Circuito raddrizzatore con filtro]
@@ -35,19 +35,19 @@ Anche nel raddrizzatore a ponte, il condensatore si carica alla tensione di picc
 
 $\hat{U}=U_{\mathrm{eff}}\cdot\sqrt{2}$
 
-Inoltre, occorre considerare se il trasformatore presenta un rapporto di trasformazione $ü$. Con questa informazione, possiamo risolvere il seguente esercizio.
+Inoltre, dobbiamo considerare se il trasformatore ha un rapporto di trasformazione $r$. Con questa conoscenza possiamo risolvere il seguente esercizio.
 
 [question:AD306]
 
 <indepth>
-[photo:296: Brückengleichrichter Bauformen: Forme costruttive di raddrizzatori a ponte]
-Attenzione alla marcatura dei collegamenti.
+[photo:296: Brückengleichrichter Bauformen:Forme costruttive dei raddrizzatori a ponte]
+È importante prestare attenzione alla marcatura dei terminali.
 
-1. Raddrizzatore a ponte ad alta corrente 26 MB 20 A ($\qty{200}{\volt}$, $\qty{25}{\ampere}$) in contenitore metallico per montaggio diretto su un dissipatore
-2. B80 C 5000/3300 significa: tensione di servizio massima $\qty{80}{\volt}$, carico capacitivo massimo $\qty{2500}{\micro\farad}$ con resistenza di protezione $R = \qty{1}{\ohm}$, corrente di carico continua massima: $\qty{5000}{\milli\ampere}$ con dissipatore, $\qty{3300}{\milli\ampere}$ senza dissipatore
-3. BY 225 Raddrizzatore a ponte - contenitore speciale
-4. Forma costruttiva rotonda di un raddrizzatore a ponte B 80 C 1000
-5. B40 C 1500 - attenzione alla sequenza modificata dei collegamenti
+1. Raddrizzatore a ponte per alta corrente 26 MB 20 A ($\qty{200}{\volt}$, $\qty{25}{\ampere}$) in contenitore metallico per il montaggio diretto su un dissipatore
+2. B80 C 5000/3300 significa: massima tensione di servizio $\qty{80}{\volt}$, carico capacitivo massimo $\qty{2500}{\micro\farad}$ con resistenza di protezione $R = \qty{1}{\ohm}$, corrente di carico continua massima: $\qty{5000}{\milli\ampere}$ con dissipatore, $\qty{3300}{\milli\ampere}$ senza dissipatore
+3. Raddrizzatore a ponte BY 225 - contenitore speciale
+4. Forma rotonda di un raddrizzatore a ponte B 80 C 1000
+5. B40 C 1500 - è importante notare la sequenza modificata dei terminali
 6. FPU 4M ($\qty{1000}{\volt}$, $\qty{4}{\ampere}$)
-7. Sequenza dei collegamenti impressa nella plastica
+7. Sequenza dei terminali stampata nella plastica
 </indepth>

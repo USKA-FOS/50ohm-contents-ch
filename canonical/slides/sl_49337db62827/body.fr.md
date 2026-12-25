@@ -1,13 +1,14 @@
+## Charge statique
+
 <left>
-* Tensions indésirables sur les antennes dues à des charges statiques
-* Pour les antennes filaires non mises à la terre
+* Tensions indésirables dues à la charge statique
+* Surtout sur les antennes filaires non mises à la terre
 * Par exemple, à cause de la pluie ou de la grêle
-* Provoque des perturbations de type crépitement lors de la réception
+* Conséquence : bruit de crépitement à la réception
 </left>
 <right>
-* Solution : intégrer des résistances de décharge entre les conducteurs de l'alimentation d'antenne et la mise à la terre de la station de radioamateur
-* Haute impédance, par exemple $\qty{100}{\kilo\ohm}$
-* Cela n'affecte pas le fonctionnement de l'installation radio
+* Remède : résistances de décharge entre les conducteurs d'antenne et la mise à la terre de la station radioamateur
+* De haute impédance (par exemple $\qty{100}{\kilo\ohm}$), afin de ne pas affecter le fonctionnement de l'antenne
 </right>
 <note>
 * Les $\qty{100}{\kilo\ohm}$ proviennent du Rothammel
@@ -16,3 +17,13 @@
 [question:EK206]
 ---
 [question:EK207]
+---
+## Câbles d'entrée dans la maison
+
+* Équiper les câbles d'antenne et de commande à l'entrée de la maison d'une protection contre les surtensions
+* Ne jamais faire passer les câbles d'antenne par des pièces présentant un risque d'incendie ou d'explosion
+
+---
+[question:EK213]
+---
+[question:EK215]

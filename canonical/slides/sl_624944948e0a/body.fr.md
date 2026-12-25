@@ -1,23 +1,21 @@
-## Équipotentialité et mise à la terre
+## Mise à la masse et mise à la terre
 
-* L’*équipotentialité* permet d’éviter une tension de contact dangereuse entre les appareils
-* La *mise à la terre* permet d’évacuer les courants électriques indésirables (par exemple en cas de défaut) du boîtier vers la terre
+* La *mise à la masse* évite une tension de contact dangereuse entre les appareils
+* La *mise à la terre* conduit les courants électriques indésirables (par ex. en cas de défaut) de la carcasse vers la terre
 
 ---
+## Connexion des appareils
 
 <left>
-* Relier les boîtiers métalliques des appareils à l’aide de conducteurs courts
-* Les connecter à la barre principale de terre du bâtiment
-* VDE 0855-300 pour la mise à la terre des installations radio
+* Relier les carcasses métalliques des appareils avec des conducteurs courts
+* Les connecter à la barrette de terre principale du bâtiment
+* Exécution selon les règles de l’art reconnues
 </left>
 <right>
-[photo:81:n_Schraubanschluss_GND:Borne de connexion à la masse (GND) sur l’émetteur-récepteur]
+[photo:81:n_Schraubanschluss_GND:Connexion vissée Ground (GND) sur le TRX]
 </right>
 
 ---
 ## Attention
 
-Le raccordement de l’équipotentialité et de la mise à la terre ne doit être effectué que si l’on sait exactement ce que l’on fait. En cas de doute, il est conseillé de demander l’aide d’un radioamateur plus expérimenté ou d’un électricien qualifié.
-
----
-[question:VE604]
+Il est préférable de confier la connexion de la mise à la masse et de la mise à la terre à un·e électricien·ne qualifié·e. Celui ou celle qui l’exécute soi-même doit ensuite la faire vérifier par un·e spécialiste en protection contre la foudre !

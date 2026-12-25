@@ -1,40 +1,39 @@
-Pour des occasions spéciales d'importance générale, comme des événements historiques, des fêtes de ville ou des événements sportifs, les associations de radioamateurs en Suisse peuvent demander des indicatifs d’appel spéciaux avec un suffixe de quatre à sept caractères. Ainsi, toute la communauté du radioamateurisme peut participer à un événement.
+Pour des occasions particulières d’importance générale, comme par exemple des événements historiques, des fêtes de ville et des événements sportifs, les *associations de radioamateurisme* en Suisse peuvent demander des indicatifs spéciaux avec un suffixe de quatre à sept caractères. Ainsi, toute la communauté radioamateur peut participer à un événement.
 
-Ces indicatifs spéciaux sont attribués par l'OFCOM pour une durée maximale d'un an. Un prolongement n'est pas possible. Contrairement aux indicatifs mentionnés précédemment, le suffixe peut être composé de chiffres et de lettres. Le dernier caractère doit toujours être une lettre. Par exemple, des combinaisons comme HB100USKA sont possibles.
+Ces indicatifs spéciaux sont attribués par l’OFCOM pour une durée maximale d’un an. Un prolongement n’est pas possible. Le suffixe peut, contrairement aux indicatifs mentionnés jusqu’à présent, être composé de chiffres et de lettres. Le dernier caractère doit toujours être une lettre. Ainsi, des combinaisons comme HB100USKA sont également possibles.
 
-%TODO Bild ändern.
+%TODO Image à modifier.
 <margin>
-[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:Carte QSL de la station de club avec l'indicatif spécial DA200TF à l'occasion du 200e anniversaire de Theodor Fontane]
+[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:Carte QSL de la station de club avec l’indicatif spécial DA200TF à l’occasion du 200e anniversaire de Theodor Fontane]
 </margin>
 
-Les radioamateurs ont la possibilité, au niveau national et international, d'exploiter des stations spéciales. À l'étranger, ces prescriptions peuvent toutefois différer ; par exemple, dans d'autres pays, des indicatifs encore plus longs sont possibles.
+Les radioamateurs ont la possibilité, nationalement et internationalement, d’exploiter des stations spéciales. À l’étranger, ces prescriptions peuvent toutefois différer ; par exemple, dans d’autres pays, des indicatifs encore plus longs sont possibles.
 
-% EXR/EVT: gibt es Beschränkungen? kommen die aus den grundsätzlichen Rufzeichenaufbau-Vorgaben?
+% EXR/EVT : y a-t-il des restrictions ? proviennent-elles des prescriptions fondamentales de construction des indicatifs ?
 
 <law>
-Lien direct vers [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) pour demander un indicatif spécial.
+Lien direct vers eGov pour la [demande d’un indicatif spécial](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung)
   
-Lien direct vers la [Notice sur le radioamateurisme](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) où cela est décrit sous 1.1.4.
+Document explicatif radioamateur ; chapitre 1.1.4 : [Indicatifs spéciaux](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 </law>
 
 ---
 
-Le tableau [ref:n_besondere_anlaesse] montre qu'il existe une multitude de possibilités pour mener des activités radio. L'activation d'une station spéciale peut apporter beaucoup de plaisir tant à l'activateur qu'aux collectionneurs. L'activateur est l'opérateur d'une station spéciale. Le collectionneur essaie d'atteindre le plus grand nombre possible de ces stations spéciales.
+D’après le tableau [ref:n_besondere_anlaesse], on peut voir qu’il existe une multitude de possibilités pour mener des activités radio. L’activation d’une station spéciale peut procurer beaucoup de plaisir tant à l’activant qu’aux collectionneurs. L’activant est l’opérateur d’une station spéciale. Le collectionneur essaie de contacter le plus possible de telles stations spéciales.
 
 
-%TODO: HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26).
+% Rassembler les indicatifs spéciaux HB. Demande par e-mail à sekr@uska pour savoir si une liste existe (17.8.26 ; rappel 14.12.26, indicatifs signalés par JOE, année et occasion déterminées par YPA).
 <webmargin>
 | l: Indicatif | l: Attribution | X: Événement |
-| HB100USKA | 2017 | 1250 ans de la ville de Bretten |
-| HB9ESAF | 2025 | Fête fédérale de lutte suisse et des alpéristes 2025 |
-| DF13DEJU | 2019 | Premier vol du Junkers F 13 |
-| DL73AFUG | 2022 | 73e anniversaire de la loi sur le radioamateurisme |
-| DB50AFZ | 2022 | 50 ans du centre de radioamateurisme |
-| DP44N44T | 2022 | 44 ans de la section locale N44 |
-| DC0YOTA | 2021 | Youngsters On The Air |
-| DL22MAUS | 2022 | Portes ouvertes avec la souris ! |
-| DL0ELEFANT | 2022 | Portes ouvertes avec la souris ! |
-[table:n_besondere_anlaesse:Exemples de stations spéciales]
+| HB600NVF | 2017 | 600e anniversaire de Niklaus von Flüe (Frère Nicolas) |
+| HB60ANT | 2021 | 60 ans de l’entrée en vigueur du traité sur l’Antarctique |
+| HB90JU | 2022 | 90 ans du premier vol du trimoteur Junkers Ju 52 (« Tante Ju ») |
+| HB175RAIL | 2022 | 175 ans des chemins de fer suisses |
+| HB75ZRH | 2023 | 75 ans de l’aéroport de Zurich |
+| HB100IARU | 2025 | 100 ans de l’International Amateur Radio Union (IARU) |
+| HB25ESAF | 2025 | Fête fédérale de lutte suisse et des alpéristes 2025 |
+| HB200LF | 2026 | 200e anniversaire de Louis Favre, constructeur du tunnel ferroviaire du Saint-Gothard |
+[table:n_besondere_anlaesse:Exemples d’indicatifs spéciaux]
 </webmargin>
 
 [question:BD114]

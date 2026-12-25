@@ -563,7 +563,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Wellenlänge I"
+          "title": "Lunghezza d’onda I"
         },
         {
           "abstract": null,
@@ -596,7 +596,7 @@
             }
           ],
           "sort_order": 8,
-          "title": "Formeln umstellen"
+          "title": "Risoluzione di formule"
         },
         {
           "abstract": null,
@@ -1012,7 +1012,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Troposphäre I"
+          "title": "Troposfera I"
         },
         {
           "abstract": null,
@@ -1210,7 +1210,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Sporadic-E I"
+          "title": "E sporadico I"
         },
         {
           "abstract": null,
@@ -1309,7 +1309,7 @@
             }
           ],
           "sort_order": 12,
-          "title": "Ionosphäre I"
+          "title": "Ionosfera I"
         },
         {
           "abstract": null,
@@ -1573,7 +1573,7 @@
             }
           ],
           "sort_order": 20,
-          "title": "MUF und LUF I"
+          "title": "MUF e LUF I"
         },
         {
           "abstract": null,
@@ -1811,7 +1811,7 @@
       "title": "Propagazione delle onde"
     },
     {
-      "abstract": "In diesem Kapitel beschäftigen wir uns mit den unterschiedlichsten Arten von Amateurfunkstationen und deren Rufzeichen. Wir lernen, was Klubstationen, Remote-Stationen, Relais, Baken und Linkstrecken sind, und wir beschäftigen uns mit Amateurfunkstationen in Satelliten.",
+      "abstract": "In questo capitolo ci occupiamo dei vari tipi di stazioni di radioamatore e dei loro nominativi. Impariamo cosa sono le stazioni di club, le stazioni remote, i relè, i beacon e i collegamenti, e ci occupiamo delle stazioni di radioamatore sui satelliti.",
       "id": "ch_9aa01532f5ed",
       "identifiers": [
         {
@@ -2323,10 +2323,10 @@
         }
       ],
       "sort_order": 4,
-      "title": "Stazioni radioamatoriali"
+      "title": "Stazioni di radioamatore"
     },
     {
-      "abstract": "Dank der zahlreichen Frequenzbänder, die wir im Amateurfunk zur Verfügung haben, beschränken sich die Funkkontakte nicht nur auf den Freund von nebenan. Die ganze Welt ist unser Nachbar! Für die Funkwellen gibt es keine Grenzen, diese können rund um die Welt jeden Fleck erreichen. Dieses Kapitel beschäftigt sich mit Funkverbindungen ins Ausland und mit Funkbetrieb im Ausland, beispielsweise auf einer Ferienreise.",
+      "abstract": "Grazie ai numerosi bandi di frequenza di cui disponiamo nel radioamatoriale, i contatti radio non si limitano al vicino di casa. Il mondo intero è nostro vicino! Per le onde radio non ci sono confini; queste possono raggiungere ogni angolo del globo. Questo capitolo tratta delle comunicazioni radio con l'estero e dell'attività radioamatoriale all'estero, ad esempio durante un viaggio di vacanza.",
       "id": "ch_32f6d79f9855",
       "identifiers": [
         {
@@ -3250,7 +3250,7 @@
             }
           ],
           "sort_order": 23,
-          "title": "Halbleiter I"
+          "title": "Semiconduttori I"
         },
         {
           "abstract": null,
@@ -3283,7 +3283,7 @@
             }
           ],
           "sort_order": 24,
-          "title": "Leistung I"
+          "title": "Potenza I"
         },
         {
           "abstract": null,
@@ -4373,7 +4373,7 @@
       "title": "Collegamento in serie e in parallelo di componenti"
     },
     {
-      "abstract": "Funkgeräte müssen mit elektrischer Spannung und Strom versorgt werden, damit sie funktionieren. In diesem Kapitel lernen wir die Grundlagen der Spannungs- und Stromversorgung mit Netzgeräten, Batterien und Akkus kennen. Auch die Gefahren des elektrischen Stroms werden behandelt.",
+      "abstract": "Le apparecchi radio devono essere alimentati con tensione e corrente elettrica per funzionare. In questo capitolo apprendiamo le basi dell'alimentazione elettrica con alimentatori di rete, batterie e accumulatori. Vengono trattati anche i pericoli della corrente elettrica.",
       "id": "ch_d80818a8366e",
       "identifiers": [
         {
@@ -4518,7 +4518,7 @@
             }
           ],
           "sort_order": 4,
-          "title": "Batterien und Akkus I"
+          "title": "Batterie e accumulatori I"
         },
         {
           "abstract": null,
@@ -4551,7 +4551,7 @@
             }
           ],
           "sort_order": 5,
-          "title": "Akkus II"
+          "title": "Accumulatori II"
         },
         {
           "abstract": null,
@@ -4951,7 +4951,7 @@
         }
       ],
       "sort_order": 10,
-      "title": "Alimentazione di corrente e tensione"
+      "title": "Corrente e alimentazione elettrica"
     },
     {
       "abstract": "In questo capitolo vengono presentati i principali moduli circuitali della tecnica radio, fondamentali per la generazione, l'elaborazione e la conversione di segnali ad alta frequenza. Tra questi figurano filtri e circuiti oscillanti, oscillatori, mixer, moltiplicatori di frequenza, amplificatori e convertitori di frequenza. Questi moduli costituiscono la base delle moderne strutture di trasmettitori e ricevitori.",
@@ -5396,7 +5396,7 @@
             }
           ],
           "sort_order": 13,
-          "title": "Mischer I"
+          "title": "Mixer I"
         },
         {
           "abstract": null,
@@ -5429,7 +5429,7 @@
             }
           ],
           "sort_order": 14,
-          "title": "Konverter und Transverter I"
+          "title": "Convertitore e Transverter I"
         },
         {
           "abstract": null,
@@ -5733,7 +5733,7 @@
       "title": "Circuiti di base"
     },
     {
-      "abstract": "In diesem Kapitel beschäftigen wir uns damit, wie Informationen – beispielsweise die menschliche Sprache – durch die sogenannte Modulation auf eine Funkwelle aufgeprägt werden können. Dabei lernen wir die grundlegenden Modulationsarten AM, SSB, FM und PM kennen.",
+      "abstract": "In questo capitolo ci occupiamo di come le informazioni – ad esempio il linguaggio umano – possano essere impresse su un'onda radio tramite la cosiddetta modulazione. Conosceremo i tipi fondamentali di modulazione: AM, SSB, FM e PM.",
       "id": "ch_552bf1f4fd93",
       "identifiers": [
         {
@@ -5911,7 +5911,7 @@
             }
           ],
           "sort_order": 5,
-          "title": "Amplitudenmodulation (AM) I"
+          "title": "Modulazione di ampiezza (AM) I"
         },
         {
           "abstract": null,
@@ -5977,7 +5977,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Einseitenbandmodulation (SSB) I"
+          "title": "Modulazione a banda laterale unica (SSB) I"
         },
         {
           "abstract": null,
@@ -6076,7 +6076,7 @@
             }
           ],
           "sort_order": 10,
-          "title": "Frequenzmodulation (FM) I"
+          "title": "Modulazione di frequenza (FM) I"
         },
         {
           "abstract": null,
@@ -6208,7 +6208,7 @@
             }
           ],
           "sort_order": 14,
-          "title": "Bandbreite I"
+          "title": "Larghezza di banda I"
         },
         {
           "abstract": null,
@@ -7832,7 +7832,7 @@
             }
           ],
           "sort_order": 12,
-          "title": "Unerwünschte Aussendungen I"
+          "title": "Emissioni indesiderate I"
         },
         {
           "abstract": null,
@@ -8103,7 +8103,7 @@
       "title": "Trasmettitore"
     },
     {
-      "abstract": "Viele Funkamateure dokumentieren jede Funkverbindung in einem Logbuch und senden an ihre Funkpartner sogenannte QSL-Karten, um stattgefundene Verbindungen zu bestätigen. Manchmal wird die Logbuchführung auch vom BAKOM angeordnet, um Störungen nachzugehen.",
+      "abstract": "Molti radioamatori documentano ogni collegamento radio in un registro di stazione e inviano ai loro corrispondenti le cosiddette cartoline QSL per confermare i collegamenti avvenuti. Talvolta la tenuta del registro di stazione viene anche disposta dall'UFCOM per indagare su interferenze.",
       "id": "ch_fb1c79891b5c",
       "identifiers": [
         {
@@ -8189,7 +8189,7 @@
       "title": "Registro di stazione e cartoline QSL"
     },
     {
-      "abstract": "Dieses Kapitel beschäftigt sich mit den digitalen Übertragungsverfahren. Wir lernen die Unterschiede zwischen analog und digital sowie die Grundlagen von Telegrafie und Funkfernschreiben kennen. Zudem sehen wir, welche digitalen Verfahren für Sprachübertragungen genutzt werden und welche Besonderheiten diese haben. Dazu kommen digitale Modulationsverfahren wie PSK, QAM und OFDM sowie die Quellen- und Kanalcodierung.",
+      "abstract": "Questo capitolo tratta dei metodi di trasmissione digitale. Impareremo le differenze tra analogico e digitale e le basi della telegrafia e della radiotelescrivente. Inoltre, vedremo quali metodi digitali vengono utilizzati per la trasmissione vocale e le loro caratteristiche peculiari. A ciò si aggiungono i metodi di modulazione digitale come PSK, QAM e OFDM, nonché la codifica di sorgente e di canale.",
       "id": "ch_103f2e7d945e",
       "identifiers": [
         {
@@ -9196,10 +9196,10 @@
         }
       ],
       "sort_order": 16,
-      "title": "Procedure di trasmissione digitale"
+      "title": "Metodi di trasmissione digitale"
     },
     {
-      "abstract": "Dieses Kapitel beleuchtet die Grundlagen und Anwendungen der digitalen Signalverarbeitung, die essenziell für die moderne Informationsverarbeitung ist. Wir lernen, wie analoge Signale abgetastet und digitalisiert werden, was das Abtasttheorem besagt und wie digitale Filter, die Fourier-Transformation und die I/Q-Verarbeitung in modernen Funkgeräten eingesetzt werden.",
+      "abstract": "Questo capitolo illustra i fondamenti e le applicazioni dell'elaborazione digitale del segnale, essenziale per l'elaborazione moderna dell'informazione. Impareremo come i segnali analogici vengono campionati e digitalizzati, cosa afferma il teorema di campionamento e come i filtri digitali, la trasformata di Fourier e l'elaborazione I/Q vengono impiegati nei moderni apparati radio.",
       "id": "ch_2f1f362725a3",
       "identifiers": [
         {
@@ -9516,7 +9516,7 @@
       "title": "Elaborazione digitale del segnale"
     },
     {
-      "abstract": "In diesem Kapitel beschäftigen wir uns mit der Betriebsabwicklung unter besonderen Umständen. Konkret geht es um das spezielle Prozedere, wenn eine Station von sehr vielen anderen Stationen gleichzeitig gerufen wird, sowie um Amateurfunkwettbewerbe, Bildübertragungen und den Funkbetrieb in Not- und Katastrophenfällen.",
+      "abstract": "In questo capitolo ci occupiamo della gestione operativa in circostanze particolari. Nello specifico, si tratta della procedura speciale quando una stazione viene chiamata contemporaneamente da moltissime altre stazioni, nonché dei concorsi di radioamatore, delle trasmissioni di immagini e dell'attività radiofonica in situazioni di emergenza e disastro.",
       "id": "ch_80fdd2a6c43a",
       "identifiers": [
         {
@@ -9731,10 +9731,10 @@
         }
       ],
       "sort_order": 18,
-      "title": "Gestione del traffico radio"
+      "title": "Svolgimento del traffico"
     },
     {
-      "abstract": "Dieses Kapitel beschäftigt sich mit allem rund um Antennen und Antennenkabel. Dabei behandeln wir neben den wichtigsten Antennenbauformen auch Themen wie Übertragungsleitungen, Steckverbinder, das Stehwellenverhältnis (SWR), Messgeräte und den Einbau von Antennenanlagen in Motorfahrzeuge.",
+      "abstract": "Questo capitolo tratta tutto ciò che riguarda le antenne e i cavi per antenne. Oltre alle principali forme costruttive delle antenne, affrontiamo argomenti come le linee di trasmissione, i connettori, il rapporto d’onda stazionaria (ROS), gli strumenti di misura e l'installazione di impianti d'antenna su veicoli a motore.",
       "id": "ch_a85ca89572ea",
       "identifiers": [
         {
@@ -9846,7 +9846,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Yagi-Uda-Antenne I"
+          "title": "Antenna Yagi-Uda I"
         },
         {
           "abstract": null,
@@ -9945,7 +9945,7 @@
             }
           ],
           "sort_order": 6,
-          "title": "Polarisation I"
+          "title": "Polarizzazione I"
         },
         {
           "abstract": null,
@@ -10341,7 +10341,7 @@
             }
           ],
           "sort_order": 18,
-          "title": "Yagi-Uda-Antenne II"
+          "title": "Antenna Yagi-Uda II"
         },
         {
           "abstract": null,
@@ -10770,7 +10770,7 @@
             }
           ],
           "sort_order": 31,
-          "title": "Übertragungsleitungen I"
+          "title": "Linee di trasmissione I"
         },
         {
           "abstract": null,
@@ -11166,7 +11166,7 @@
             }
           ],
           "sort_order": 43,
-          "title": "Stehwellenverhältnis (SWR) I"
+          "title": "Rapporto d’onda stazionaria (ROS) I"
         },
         {
           "abstract": null,
@@ -11566,10 +11566,10 @@
         }
       ],
       "sort_order": 19,
-      "title": "Antenna e linee di trasmissione"
+      "title": "Antenne e linee di trasmissione"
     },
     {
-      "abstract": "Dieses Kapitel behandelt den Schutz von Personen vor elektromagnetischen Feldern im Amateurfunk. Es führt in die Begriffe ERP und EIRP ein, erläutert die Grenzwerte der NISV sowie die Pflicht, deren Einhaltung zu dokumentieren, und zeigt, wie Sicherheits- und Personenschutzabstände berechnet und bewertet werden. Ziel ist ein sicherer und regelkonformer Funkbetrieb, insbesondere bei ortsfesten Amateurfunkanlagen.",
+      "abstract": "Questo capitolo tratta della protezione delle persone dai campi elettromagnetici nella radioamatoriale. Introduce i concetti di ERP ed EIRP, spiega i limiti dell'ORNI e l'obbligo di documentarne il rispetto, e mostra come calcolare e valutare le distanze di sicurezza e di protezione delle persone. L'obiettivo è un funzionamento radio sicuro e conforme alle normative, in particolare per le stazioni radioamatoriali fisse.",
       "id": "ch_adc972da0a6a",
       "identifiers": [
         {
@@ -11615,7 +11615,7 @@
             }
           ],
           "sort_order": 1,
-          "title": "Personenschutzabstand I"
+          "title": "Distanza di sicurezza per le persone I"
         },
         {
           "abstract": null,
@@ -11648,7 +11648,7 @@
             }
           ],
           "sort_order": 2,
-          "title": "Effektive Strahlungsleistung (ERP) I"
+          "title": "Potenza irradiata efficace (ERP) I"
         },
         {
           "abstract": null,
@@ -11681,7 +11681,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Äquivalente isotrope Strahlungsleistung (EIRP) I"
+          "title": "Potenza isotropica equivalente irradiata (EIRP) I"
         },
         {
           "abstract": null,
@@ -12081,7 +12081,7 @@
         }
       ],
       "sort_order": 20,
-      "title": "Distanza di protezione per le persone"
+      "title": "Distanza di sicurezza per le persone"
     },
     {
       "abstract": "Questo capitolo affronta gli aspetti centrali della sicurezza nell’esercizio del radioamatore, dalle questioni legali e di responsabilità fino alla sicurezza elettrica e alla protezione contro i fulmini. Vengono illustrate misure come la messa a terra, l’equipotenzialità e l’uso sicuro di antenne e apparecchiature elettriche. L’obiettivo è minimizzare i rischi per persone, edifici e dispositivi, garantendo un esercizio radio sicuro.",
@@ -12533,7 +12533,7 @@
       "title": "Sicurezza"
     },
     {
-      "abstract": "Der Amateurfunk unterliegt nationalen Gesetzen und anderen Vorschriften, die großteils auf internationalen Vereinbarungen basieren. In diesem Kapitel lernen wir alle für Funkamateure wichtigen rechtlichen Grundlagen kennen, die im bisherigen Kursverlauf noch nicht behandelt wurden.",
+      "abstract": "La radioamatoriale è soggetta a leggi nazionali e ad altre norme, che in gran parte si basano su accordi internazionali. In questo capitolo conosceremo tutti i fondamenti giuridici importanti per i radioamatori, che non sono ancora stati trattati nel corso del corso finora.",
       "id": "ch_68f96f6a5351",
       "identifiers": [
         {
@@ -12645,7 +12645,7 @@
             }
           ],
           "sort_order": 3,
-          "title": "Amateurfunkstation"
+          "title": "Stazione radioamatoriale"
         },
         {
           "abstract": null,
@@ -12744,7 +12744,7 @@
             }
           ],
           "sort_order": 6,
-          "title": "Adresse und Adressänderung"
+          "title": "Indirizzo e modifica dell’indirizzo"
         },
         {
           "abstract": null,
@@ -12777,7 +12777,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Gebühren"
+          "title": "Tasse"
         },
         {
           "abstract": null,
@@ -12847,10 +12847,10 @@
         }
       ],
       "sort_order": 22,
-      "title": "Leggi e normative"
+      "title": "Leggi e regolamenti"
     },
     {
-      "abstract": "Wenn man erfahrenen Funkamateuren zuhört, fallen sofort die vielen Abkürzungen auf, die in einer Funkverbindung oder in einem persönlichen Gespräch ganz selbstverständlich genutzt werden. Eine Reihe von Abkürzungen haben wir schon in den vorherigen Kapiteln kennengelernt. Weitere wichtige Abkürzungen und der Maidenhead-Locator zur Angabe des Standorts werden in diesem Kapitel vorgestellt.",
+      "abstract": "Ascoltando radioamatori esperti, si notano immediatamente le molte abbreviazioni utilizzate con naturalezza in un collegamento radio o in una conversazione personale. Abbiamo già incontrato una serie di abbreviazioni nei capitoli precedenti. In questo capitolo vengono presentate ulteriori abbreviazioni importanti e il locator Maidenhead per indicare la posizione.",
       "id": "ch_b22d2f458301",
       "identifiers": [
         {

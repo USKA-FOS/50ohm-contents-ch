@@ -1,5 +1,5 @@
-Tous les objets conducteurs d'électricité présents dans notre station peuvent présenter des potentiels indésirables provenant de sources propres ou externes. Cela peut avoir de nombreuses causes, par exemple une charge électrostatique, un éclair ou une défaillance de n'importe quelle installation électrique ayant un impact sur notre environnement.
+Tous les objets électriquement conducteurs dans notre station peuvent présenter des potentiels indésirables provenant de sources propres ou étrangères. Cela peut avoir de nombreuses causes, par exemple une charge électrostatique, un éclair ou un défaut dans une installation électrique quelconque qui affecte notre environnement.
 
-En reliant entre eux tous les éléments conducteurs d'électricité, les différences de potentiel possibles sont équilibrées. Pour les câbles coaxiaux, la protection est facile à mettre en œuvre : il suffit de relier entre eux les blindages de tous les câbles coaxiaux et de les connecter en plus à la barre omnibus de mise à la terre principale.
+En reliant toutes les parties électriquement conductrices entre elles, les différences de potentiel possibles sont compensées. Pour les câbles coaxiaux, la protection est assez simple à réaliser. On relie les écrans de tous les câbles coaxiaux entre eux et on les connecte en plus à la barre de terre principale.
 
 [question:EK208]

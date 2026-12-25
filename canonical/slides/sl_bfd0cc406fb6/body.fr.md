@@ -1,39 +1,44 @@
+### Signaux de fumée
+
 <left>
-[photo:104:n_modulation_love:Communication par signaux de fumée]
+[photo:104:n_modulation_love:Transmission de messages par signaux de fumée]
 </left>
 <right>
-* Depuis des temps immémoriaux, les humains tentent de transmettre des messages sur de longues distances
-* Par exemple, au moyen de signaux de fumée
-* Nécessité d’un accord sur la signification du nombre de signaux de fumée espacés dans le temps
+* Depuis la nuit des temps, les humains tentent de transmettre des messages sur de grandes distances
+* Par exemple avec des signaux de fumée
+* Un accord est nécessaire sur la signification du nombre de signaux de fumée dans un intervalle de temps
 </right>
 
 <note>
-Exemple : 3 nuages de fumée espacés de 30 secondes signifient « CQ »
+Exemple : 3 nuages de fumée avec chacun 30 secondes d'intervalle signifient « CQ »
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## Signaux Morse
 <left>
-* Semblables aux signaux de fumée
-* L’appareil radio produit une oscillation à l’aide d’un oscillateur
-* L’appui sur la touche Morse envoie cette oscillation vers l’antenne
-* Le récepteur rend l’émission audible
-* Possibilité de distinguer les appuis courts, longs et les pauses
+* Sont similaires aux signaux de fumée
+* Un appareil radio génère une oscillation avec un oscillateur
+* L'appui sur la clé Morse transmet cette oscillation à l'antenne
+* Le récepteur rend cette émission audible
+* Il est possible de distinguer un appui court ou long et des pauses
 </left>
 <right>
-[photo:109:n_cwtast:Claviers Morse]
+[photo:109:n_cwtast:Clés Morse]
 </right>
 <note>
 * Les signaux Morse sont « donnés »
-* L’ensemble est appelé Continuous Wave (CW)
+* L'ensemble est appelé Continuous Wave (CW)
 </note>
 
 ---
+
+### Code Morse
+
 [photo:216:n_cqcq_horiz:« CQ CQ » en télégraphie Morse]
 
-* Accord sur la signification de certaines séquences de durées variables
-* Au milieu du XIXe siècle, adoption du code Morse encore utilisé aujourd’hui
+* Accord sur la signification de certaines séquences d'intervalles de temps différents
+* Au milieu du XIXe siècle, communication via le code Morse encore utilisé aujourd'hui
 
 <note>
 Exemple :
@@ -44,15 +49,15 @@ Exemple :
 ---
 
 ## Télégraphie
-* Procédé de transmission utilisant un moyen auxiliaire
-* La fumée ou l’oscillation électrique est modifiée pour transmettre un message
-* Le moyen auxiliaire est le *porteur*
-* En radio, en raison des hautes fréquences, on parle aussi de *porteuse haute fréquence* ou *porteuse HF*
-* Le procédé permettant de modifier le porteur s’appelle la *modulation*
+* Procédé de transmission avec un moyen auxiliaire
+* La fumée ou l'oscillation électrique est modifiée intentionnellement pour transmettre un message
+* Le moyen auxiliaire est la *porteuse*
+* En radio, en raison des hautes fréquences, également appelée *porteuse haute fréquence* ou *porteuse HF*
+* La méthode pour modifier la porteuse est la *modulation*
 
 <note>
 Télégraphie du grec ancien :
-* τῆλε (têle) → loin
+* τῆλε (tele) → loin
 * γράφειν (graphein) → écrire ou dessiner
 
 Modulation du latin :
@@ -67,6 +72,7 @@ Modulation du latin :
 
 ## Autres types de modulation
 
-L’oscillation électrique peut être modulée de différentes manières :
-* Par l’intensité (amplitude)
-* Par la durée (fréquence)
+L'oscillation électrique peut être modulée d'autres manières
+* Intensité (amplitude)
+* Période (fréquence)
+

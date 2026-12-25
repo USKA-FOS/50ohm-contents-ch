@@ -1,19 +1,19 @@
 ## Formules nécessaires
 
-Formules à utiliser à partir des outils de l’Agence fédérale des réseaux pour calculer la distance de sécurité en champ lointain :
+Formules à utiliser du recueil de formules de l'OFCOM pour le calcul de la distance de sécurité en champ lointain :
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$ 
 
-et pour la relation de puissance entre EIRP et ERP :
+et pour la relation entre la puissance d'émission $P_\mathrm{S}$ et l'EIRP :
 
-$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 10^{\frac{g_d + 2{,}15 - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_d + 2{,}15 - a}{10}}$
 
-## Données issues de l’énoncé
+## Données de l'énoncé
 
-1. Comme il s’agit d’une antenne Yagi-Uda, on a : $g_d = \qty{10,5}{\dBd}$ 
-2. L’atténuation du câble est de : $a = \qty{1,5}{\dB}$
-3. La puissance est de : $P_\mathrm{ERP} = \qty{100}{\watt}$
-4. La valeur limite pour la distance de protection des personnes est : $E = \qty{28}{\volt\per\meter}$
+1. Puisqu'il s'agit d'une antenne Yagi-Uda : $g_d = \qty{10,5}{\dBd}$ 
+2. L'atténuation du câble est : $a = \qty{1,5}{\dB}$
+3. La puissance d'émission est : $P_\mathrm{S} = \qty{100}{\watt}$
+4. La limite pour la distance de protection des personnes est : $E = \qty{28}{\volt\per\meter}$
 
 ## Étapes de résolution
 

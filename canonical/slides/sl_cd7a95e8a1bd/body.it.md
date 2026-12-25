@@ -1,9 +1,9 @@
-## Formula approssimata per l'intensità di campo
+## Formula approssimata per l’intensità di campo
 <left>
-* Calcolo dell'intensità di campo elettrico
-* A una distanza da un radiatore
+* Calcolo dell’intensità di campo elettrico
+* Alla distanza da un radiatore
 * Con potenza e guadagno dati
-* Valida solo nello spazio libero <br/> ($d > \frac{\lambda}{2\pi}$)
+* Vale solo per $d > \frac{\lambda}{2\pi}$ <br/> (al di fuori del campo reattivo vicino)
 </left>
 <right>
 $\begin{split} E &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{d} \end{split}$
@@ -13,7 +13,7 @@ $\begin{split} E &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \d
 ## Formula approssimata per la distanza
 <left>
 * Con intensità di campo data
-* Risoluzione rispetto a $d$
+* Riorganizzare rispetto a $d$
 </left>
 <right>
 $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E} \end{split}$
@@ -24,14 +24,14 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\\ &= \d
 ---
 ### Procedimento di soluzione
 <left>
-* dati: $E = \qty{28}{\volt\per\meter}$
-* dati: $g_d = \qty{7,5}{\dBd}$
-* dati: $P_S = \qty{100}{\watt}$
+* dato: $E = \qty{28}{\volt\per\meter}$
+* dato: $g_d = \qty{7,5}{\dBd}$
+* dato: $P_S = \qty{100}{\watt}$
 </left>
 <right>
-* dati: $a_{\textrm{cavo}} = \qty{1,5}{\dB}$
-* cercato: $P_{\textrm{EIRP}}$
-* cercato: $d$
+* dato: $a_{\textrm{Kabel}} = \qty{1,5}{\dB}$
+* richiesto: $P_{\textrm{EIRP}}$
+* richiesto: $d$
 </right>
 
 <left>
@@ -48,10 +48,10 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}\\ &
 ---
 ### Domanda bonus
 
-I $\qty{5}{\meter}$ calcolati non si trovano nel campo vicino per la banda dei $\qty{10}{\meter}$ dalla domanda?
+I $\qty{5}{\meter}$ calcolati non si trovano nel campo reattivo vicino per la banda dei $\qty{10}{\meter}$ della domanda?
 
 <fragment>
-$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &\gtrapprox \qty{1,6}{\meter} \end{split}$
+$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &> \qty{1,6}{\meter} \end{split}$
 </fragment>
 
 ---
@@ -59,8 +59,7 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 ---
 ### Soluzione
 
-* La distanza di sicurezza per la protezione delle persone vale solo nello spazio libero
-* $d > \frac{\lambda}{2\pi}$
+* La distanza di sicurezza per la protezione delle persone vale solo per $d > \frac{\lambda}{2\pi}$ (al di fuori del campo reattivo vicino)
 * Banda dei $\qty{160}{\meter}$: $\qty{25,5}{\meter}$
 * Banda degli $\qty{80}{\meter}$: $\qty{12,7}{\meter}$
 
@@ -68,5 +67,5 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 [question:EK105]
 
 <note>
-Si trova nel campo vicino, come abbiamo calcolato in precedenza
+Si trova nel campo reattivo vicino, come abbiamo calcolato prima
 </note>

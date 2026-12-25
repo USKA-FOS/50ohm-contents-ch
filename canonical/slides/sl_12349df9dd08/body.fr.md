@@ -1,26 +1,26 @@
 <left>
 * Deux bobines couplées magnétiquement sur un noyau commun
-* L’énergie est transmise par ce moyen
-* Il est possible de modifier les tensions et les courants
-* *Transformateur*, ou plus brièvement *trafo*
+* L'énergie est transmise par ce biais
+* La modification des tensions et des courants est possible
+* *Transformateur* ou *transformateur*, abrégé en trafo
 </left>
 <right>
-[picture:197:e_uebertrager:Schéma d’un transformateur]
+[picture:197:e_uebertrager:Schéma d'un transformateur]
 </right>
 
 ---
 ## Rapport de transformation
 
 <left>
-* Les tensions aux bornes du transformateur sont proportionnelles au nombre de spires
+* Les tensions aux bornes du transformateur sont proportionnelles aux nombres de spires
 
 $r = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
 </left>
 <right>
-* $N_P$ : nombre de spires du côté primaire
-* $N_S$ : nombre de spires du côté secondaire
-* $U_P$ : tension du côté primaire
-* $U_S$ : tension du côté secondaire
+* $N_P$ : spires au primaire
+* $N_S$ : spires au secondaire
+* $U_P$ : tension au primaire
+* $U_S$ : tension au secondaire
 </right>
 
 ---

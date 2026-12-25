@@ -1,22 +1,22 @@
-[picture:260:a_endgespeiste_antenne:Antenne alimentée en bout avec adaptation d’impédance par un transformateur]
+[picture:260:a_endgespeiste_antenne:Antenne alimentée à l'extrémité avec adaptation d'impédance par un transformateur]
 
-On dispose d’une adaptation d’impédance de 50 Ω à 2500 Ω.
+On donne une adaptation de $\qty{50}{\ohm}$ sur $\qty{2500}{\ohm}$.
 
-Déterminons d’abord le rapport d’impédance nécessaire (du point de vue de l’antenne) :
+On détermine d'abord le rapport d'impédance nécessaire (du point de vue de l'antenne) :
 
-Z_P / Z_S = 2500 / 50 = 50
+$ \frac{Z_S}{Z_P} = \frac{2500}{50} = 50$
 
-Le transformateur doit donc réaliser un rapport d’impédance d’environ 1:50.
+Le transformateur doit donc réaliser un rapport d'impédance d'environ $1:50$.
 
-Pour les transformateurs, on sait que :
-Le rapport d’impédance est le carré du rapport des spires :
+Pour les transformateurs :
+Le rapport d'impédance est le carré du rapport des spires :
 
-(N_2 / N_1)^2 = 50
+$\left(\frac{N_2}{N_1}\right)^2 = 50$
 
-Il en découle pour le rapport des spires :
+On en déduit le rapport des spires :
 
-N_2 / N_1 = √50 ≈ 7
+$\frac{N_2}{N_1} = \sqrt{50} \approx 7$
 
-On cherche donc approximativement un rapport de spires de :
+On cherche donc approximativement un rapport des spires de :
 
-1:7
+$1:7$

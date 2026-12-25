@@ -1,7 +1,7 @@
-* Tramite transistor, a seconda del tipo di circuito, è possibile amplificare tutti i tipi di segnale (digitale, BF o RF).
-* In questo caso, la potenza d’uscita è maggiore rispetto alla potenza d’ingresso.
+* Mediante transistor, a seconda del tipo di circuito, è possibile amplificare tutti i tipi di segnali (digitale, BF o alta frequenza).
+* In tal caso, la potenza d’uscita è maggiore rispetto alla potenza d’ingresso.
 * È necessaria una sorgente di tensione.
-* Nel capitolo dedicato al transistor abbiamo già visto come funziona.
+* Abbiamo già visto nel capitolo sul transistor come funziona.
 
 ---
 
@@ -14,16 +14,16 @@
 ---
 
 <left>
-* *Linearità* significa: un raddoppio del segnale d’ingresso deve comportare un raddoppio del segnale d’uscita.
-* Le deviazioni dalla linearità sono indesiderate, poiché generano frequenze non presenti nel segnale originale.
-* Nel campo BF vengono percepite come *distorsioni*, mentre nel campo RF come *armoniche*.
+* *Linearità* significa: un raddoppio del segnale di ingresso deve portare a un raddoppio del segnale di uscita.
+* Le deviazioni dalla linearità sono indesiderate, perché generano frequenze non presenti nel segnale originale.
+* Nel campo BF vengono percepite come *distorsioni* e nel campo alta frequenza come *armoniche*.
 </left>
 <right>
-[picture:828:e_verstaerker_linearitaet:Il segnale d’ingresso viene amplificato. In caso di limitazione dovuta alla mancanza di linearità, il segnale d’uscita viene deformato.]
+[picture:828:e_verstaerker_linearitaet:Il segnale di ingresso viene amplificato. In caso di limitazione dovuta a mancanza di linearità, il segnale di uscita risulta deformato.]
 </right>
 <note>
-* Maggiori informazioni sulle armoniche nella sezione Irradiazioni indesiderate nel capitolo Trasmettitore.
-* Eccezione sono gli amplificatori per FM, poiché in FM l’informazione viene trasmessa tramite variazione di frequenza e non di ampiezza.
+* Maggiori informazioni sulle armoniche nella sezione Emissioni indesiderate nel capitolo Trasmettitore.
+* Fanno eccezione gli amplificatori per FM, poiché in FM l'informazione viene trasmessa mediante variazione di frequenza e non mediante variazione di ampiezza.
 </note>
 
 ---
@@ -33,10 +33,10 @@
 ---
 
 <left>
-* Gli amplificatori BF trovano applicazione nella radioamatoriale, ad esempio, per elevare il segnale in uscita verso un altoparlante.
+* Gli amplificatori BF trovano applicazione nel radioamatoriale, ad esempio per aumentare il segnale per un'uscita su altoparlante.
 </left>
 <right>
-[picture:763:e_nf_verstaerker:Circuito di un amplificatore BF]
+[picture:763:e_nf_verstaerker:Schema circuitale di un amplificatore BF]
 </right>
 
 ---
@@ -46,12 +46,12 @@
 ---
 
 <left>
-* Anche nell’amplificazione del segnale del microfono si utilizzano amplificatori.
-* Amplificazione nell’intervallo di circa $\qtyrange{300}{3000}{\hertz}$.
+* Anche nell'amplificazione del segnale del microfono si trovano amplificatori.
+* Guadagno nell'intervallo di circa $\qtyrange{300}{3000}{\hertz}$.
 * La larghezza di banda è di $\qty{2,7}{\kilo\hertz}$ o inferiore.
 </left>
 <right>
-[picture:246:e_frequenzgang_mikrofonverstaerker:Tipica risposta in frequenza di un amplificatore per microfono radioamatoriale]
+[picture:246:e_frequenzgang_mikrofonverstaerker:Risposta in frequenza tipica per un amplificatore microfonico radioamatoriale]
 </right>
 
 ---
@@ -62,15 +62,16 @@
 
 [question:EF308]
 <note>
-* Riconoscibile dal microfono utilizzato in precedenza per SSB.
+* Riconoscibile dal microfono precedente, utilizzato per SSB.
 </note>
 
 ---
 
-* L’alimentazione di un trasmettitore deve garantire, oltre alla stabilità, anche una buona protezione contro l’irradiazione RF incidente.
-* In questo modo si evita che l’alta frequenza entri nella rete elettrica.
+* L'alimentazione di un trasmettitore dovrebbe avere, oltre alla stabilità, anche una buona protezione contro l'irradiazione RF incidente.
+* In tal modo si impedisce l'immissione di alta frequenza nella rete elettrica.
+
 <note>
-* Maggiori informazioni nella sezione Irradiazioni indesiderate nel capitolo Trasmettitore.
+* Maggiori informazioni nella sezione Emissioni indesiderate nel capitolo Trasmettitore.
 </note>
 
 ---

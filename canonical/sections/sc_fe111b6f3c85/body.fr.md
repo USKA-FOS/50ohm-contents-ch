@@ -1,4 +1,4 @@
-La forme la plus simple d'un signal HF est une porteuse constante (non modulée), qui possède une amplitude, une fréquence et une phase constantes. Comme aucune modulation n'est appliquée à cette porteuse et qu'elle occupe ainsi une seule fréquence, sa forme d'onde est un signal sinusoïdal constant. Avec une porteuse non modulée, il n'est pas possible de transmettre une information par simple allumage ou extinction, sans modulation supplémentaire.
+La forme la plus simple d'un signal HF est une porteuse constante (non modulée), qui a une amplitude, une fréquence et une phase constantes. Comme aucune modulation n'est appliquée à la porteuse et qu'elle occupe ainsi exactement une fréquence, sa forme d'onde est un signal sinusoïdal d'amplitude constante. Avec une porteuse non modulée seule, aucune information ne peut être transmise. Pour cela, elle doit être modulée, par exemple par mise en marche et arrêt.
 
 [question:EE101]
 

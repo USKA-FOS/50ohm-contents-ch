@@ -1,16 +1,19 @@
+## Squelch
+
 * Su una frequenza «vuota» si sente rumore
 * In FM il rumore è particolarmente forte
-* Con lo *squelch* è possibile silenziare il rumore
-* In inglese *Squelch* (SQL)
+* Con lo *squelch* il rumore può essere mascherato
+* Inglese *Squelch* (SQL)
 
 ---
+## Regolazione
 
 <left>
-* In pausa di trasmissione regolare lo squelch in modo che non si senta più rumore
-* Se la regolazione è troppo forte, vengono esclusi anche i segnali deboli
+* Nelle pause di trasmissione, regolare lo squelch in modo che non ci sia più rumore
+* Con una regolazione troppo forte, i segnali deboli vengono mascherati
 </left>
 <right>
-[picture:737:squelch:Andamento temporale dell’ampiezza su una frequenza, visibili una trasmissione forte e una debole, intorno nessuna trasmissione (rumore); lo squelch esclude sia il rumore che i segnali deboli quando l’ampiezza scende sotto il valore impostato.]
+[picture:737:squelch:Lo squelch maschera il rumore e i segnali deboli]
 </right>
 
 ---

@@ -1,13 +1,17 @@
-* Utilisation : ondes courtes jusqu'à la bande 2 m
-* Connexion par vis
-* Est parfois appelé à tort *connecteur UHF*, bien qu'il ne soit pas adapté aux fréquences UHF et supérieures !
+--- style="font-size: 0.7em;"
+## Connecteurs PL
+
+* Utilisation : ondes courtes jusqu'à la bande des $\qty{2}{\meter}$
+* Connexion par vissage
+* Également appelés *connecteurs UHF* – mais en réalité pas adaptés pour l'UHF et au-delà
 
 <left>
-[photo:69:n_koaxsteckverbinder_pl_stecker:Connecteur PL mâle]
+[photo:69:n_koaxsteckverbinder_pl_stecker:Fiche PL]
 </left>
 <right>
-[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Connecteur PL femelle encastrable]
+[photo:70:n_koaxsteckverbinder_pl_einbaubuchse:Douille PL à encastrer]
 </right>
+
 <note>
 « Fiche banane blindée »
 </note>

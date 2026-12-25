@@ -1,17 +1,15 @@
-Per evitare pericoli dovuti a scosse elettriche, i contenitori metallici di tutti gli apparecchi di una stazione radioamatoriale, ad esempio il trasmettitore-ricevitore, l’alimentatore e il dispositivo di adattamento, devono essere collegati tra loro tramite conduttori corti e collegati alla barra di terra principale dell’edificio. Molti apparecchi sono dotati di un apposito attacco a vite sul retro per questo scopo. Questa misura serve all’*equilibrio di potenziale* e alla *messa a terra* e deve essere eseguita secondo le regole tecniche riconosciute.
+Per evitare pericoli di scossa elettrica, le scatole metalliche di tutti gli apparecchi di una stazione radioamatoriale, ad esempio trasmettitore-ricevitore, alimentatore e adattatore, dovrebbero essere collegate tra loro tramite conduttori corti e connesse alla barra di terra principale dell'edificio. Su molti apparecchi si trova per questo scopo una speciale morsettiera sul retro. Questa misura serve per l'*equipotenzializzazione* e la *messa a terra* e dovrebbe essere eseguita anch'essa secondo le regole tecniche riconosciute.
 
-Con *equilibrio di potenziale* si intende che non possano insorgere tensioni di contatto pericolose tra i singoli apparecchi. Con *messa a terra* si intende che, ad esempio in caso di guasto, le correnti elettriche indesiderate che si generano nei contenitori possano essere deviate verso la terra.
+Per *equipotenzializzazione* si intende che non può sorgere una tensione di contatto pericolosa tra i singoli apparecchi. Per *messa a terra* si intende che, ad esempio, correnti elettriche indesiderate che si verificano a causa di un guasto possono essere scaricate dalla scatola verso terra.
 
 <margin>
-[photo:81:n_Schraubanschluss_GND:Attacco a vite per la messa a terra (GND) sul TRX]
+[photo:81:n_Schraubanschluss_GND:Morsettiera di terra (GND) sul TRX]
 </margin>
 
 
 <danger>
-I lavori su un sistema di protezione contro i fulmini, nonché il collegamento dell’equilibrio di potenziale e della messa a terra, devono essere eseguiti solo se si sa esattamente cosa si sta facendo. Pertanto, tali operazioni possono essere svolte esclusivamente da persone qualificate in elettrotecnica con una formazione specifica!
+I lavori su un sistema di protezione contro i fulmini possono essere eseguiti esclusivamente da personale specializzato in protezione dai fulmini con la relativa formazione. È meglio lasciare la connessione dell'equipotenzializzazione e della messa a terra a una persona competente in materia elettrica. Chi la esegue da sé deve successivamente farla verificare da una persona specializzata in protezione dai fulmini!
 </danger>
-
-[question:VE604]
 
 <latexonly>
 \newpage
@@ -19,5 +17,5 @@ I lavori su un sistema di protezione contro i fulmini, nonché il collegamento d
 
 
 
-% In Svizzera non è applicabile. Tuttavia, il testo viene mantenuto per un eventuale riutilizzo (adattato) - (ex riga 9) Come eseguire correttamente l’equilibrio di potenziale e la messa a terra degli impianti radio è descritto nella norma VDE 0855-300, applicabile anche agli impianti trasmittenti radioamatoriali. Se si desidera installare un’antenna su un edificio dotato di un sistema di protezione contro i fulmini, nella norma VDE 0185-305 è possibile trovare le indicazioni per eseguire l’operazione secondo lo stato dell’arte.
-% Il suggerimento si riferisce alla riga 9 e quindi non ha senso in questo contesto. Tuttavia, è utile indicare le fonti. Le fonti verranno ricercate in seguito. (L’*acquisto di norme VDE* è piuttosto costoso. Può quindi essere utile fare riferimento ad altre fonti in cui vengono spiegate le regolamentazioni delle norme.)
+% In HB non applicabile così. Tuttavia, conservare il testo per un eventuale riutilizzo (adattato) - (ex riga 9) Come l'equipotenzializzazione e la messa a terra degli impianti trasmittenti possano essere eseguite correttamente è descritto nella norma VDE 0855-300, che è applicabile anche agli impianti trasmittenti radioamatoriali. Se si desidera installare un'antenna su un edificio dotato di un sistema di protezione contro i fulmini, si può consultare la norma VDE 0185-305 per sapere come ciò possa essere eseguito secondo lo stato della tecnica.
+% Il suggerimento si riferisce alla riga 9. Quindi qui non ha senso. In linea di principio, però, è utile indicare le fonti. Le fonti sono ancora in fase di ricerca. (L'*acquisizione delle norme VDE* è piuttosto costosa. Può quindi essere utile ricorrere ad altre fonti in cui sono spiegate le disposizioni delle norme.)

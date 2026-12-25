@@ -1,10 +1,14 @@
-* Una forma speciale di modulazione digitale è la modulazione a spostamento di frequenza audio (AFSK).
+--- style="font-size: 0.8em;"
+
+## Modulazione a spostamento di frequenza nella banda BF
+
+* Una forma speciale di modulazione digitale è rappresentata dall'Audio Frequency Shift Keying (AFSK).
 * A differenza di ASK, qui la «A» non sta per ampiezza, ma per audio, cioè per frequenze udibili (bassa frequenza).
-* Viene eseguita una modulazione a spostamento di frequenza (FSK) in un intervallo ben al di sotto dei $\qty{20}{\kilo\hertz}$. Spesso viene utilizzato l’intervallo compreso tra circa $\qtyrange{300}{2700}{\hertz}$.
-* Per un’emissione radio, è necessario un ulteriore processo di modulazione, ad esempio tramite FM, AM o SSB.
+* Viene effettuata una modulazione a spostamento di frequenza (FSK) nella banda ben al di sotto di $\qty{20}{\kilo\hertz}$. Spesso viene utilizzata la banda da circa $\qty{300}{\hertz}$ a $\qty{2700}{\hertz}$.
+* Per un'emissione via radio deve avvenire un'ulteriore modulazione, ad esempio tramite FM, AM o SSB.
 
 <note>
-Se si utilizza SSB, il segnale sulla banda non è più distinguibile da un segnale FSK.
+Se viene utilizzata SSB, il segnale sulla banda non è più distinguibile da un segnale FSK.
 </note>
 
 ---

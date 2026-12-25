@@ -1,34 +1,36 @@
-## Equipotenzialità negli ambienti domestici e nelle stazioni radio
+## Equipotenzialità
 
-* In ogni ambiente domestico e in ogni stazione radioamatoriale esistono numerosi oggetti elettricamente conduttivi (ad esempio conduttori di terra, tubazioni dell’acqua, tubi di riscaldamento, cavi coassiali, custodie metalliche)
-* Guasti, errori nell’impianto elettrico, cariche elettrostatiche o fulmini possono causare pericolose differenze di potenziale
+* Molti oggetti conduttivi: conduttori di messa a terra, tubazioni dell'acqua, tubi del riscaldamento, cavi coassiali, involucri metallici
+* Guasti, errori di installazione, cariche elettrostatiche o fulmini possono portare a differenze di potenziale pericolose
 
 ---
+## Rimedio
 
-* Collegando tutti i componenti conduttivi in un’area si ottiene un’equipotenzialità che protegge le persone da scosse elettriche
-* I collegamenti devono essere a bassa impedenza per garantire un’equipotenzialità sicura
+* Collegando tutte le parti conduttive in un'area si ottiene un'equipotenzialità che protegge le persone dalla scossa elettrica
+* Le connessioni devono essere a bassa resistenza per garantire un'equipotenzialità sicura
 
 ---
 [question:AK202]
 
 ---
-## Risonanza nei conduttori di messa a terra separati
+## Risonanza in conduttori di messa a terra separati
 
-* I dispositivi vengono messi a terra per scaricare in sicurezza potenziali estranei
-* Le correnti ad alta frequenza spesso seguono percorsi propri – conduttori di messa a terra separati possono quindi entrare in risonanza con la frequenza di trasmissione
+* I dispositivi sono messi a terra per scaricare in sicurezza potenziali estranei
+* Le correnti ad alta frequenza spesso cercano percorsi propri – i conduttori di messa a terra separati possono quindi entrare in risonanza con la frequenza di trasmissione
 
 ---
+## Conduttore di messa a terra in risonanza
 
-* Con una lunghezza del conduttore pari a $ \lambda/4 $ o a un multiplo dispari di essa si verifica la risonanza
-* Poiché la fine del conduttore è messa a terra, non può formarsi un ventre di tensione – al contrario, si genera una tensione elevata nel punto di collegamento del conduttore di messa a terra al trasmettitore
-* Il telaio del trasmettitore diventa «caldo» e sensibile al tatto, il che può causare scosse elettriche o ustioni
+* Con una lunghezza del conduttore di $ \lambda/4 $ o un suo multiplo dispari si verifica risonanza
+* Poiché l'estremità del conduttore è a terra, lì non può formarsi un ventre di tensione – invece, all'attacco del conduttore di messa a terra al trasmettitore si forma un'alta tensione
+* L'involucro del trasmettitore diventa «caldo»: al contatto si rischia scossa elettrica o ustioni
 
 ---
 [question:AK203]
 
-
 ---
-### Consigli
+## Suggerimento
 
-* Modifica la lunghezza del conduttore di messa a terra separato in modo che non entri in risonanza con una delle bande radioamatoriali
-* Se necessario, il conduttore di messa a terra esistente deve essere allungato
+* Modificare la lunghezza del conduttore di messa a terra in modo che non si verifichi risonanza con nessuna delle bande radioamatoriali
+* Se necessario, un conduttore di messa a terra esistente deve essere allungato
+

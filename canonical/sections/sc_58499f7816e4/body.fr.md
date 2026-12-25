@@ -1,17 +1,17 @@
-Un *filtre réjecteur (Notch-Filter)* est un filtre très étroit qui vise à supprimer une fréquence spécifique dans le spectre BF du signal reçu. Cela permet, par exemple, de masquer délibérément une porteuse perturbatrice dans une transmission tout en laissant le reste de la transmission presque inchangé. Les filtres réjecteurs peuvent être réalisés aussi bien dans la bande BF que dans la bande FI. Les filtres dans la bande FI présentent l'avantage de pouvoir supprimer plus efficacement les signaux parasites plus forts et de réduire leur influence sur l'ALC (contrôle automatique de gain).
+Un *filtre coupe-bande (filtre à encoche)* est un filtre très étroit qui doit supprimer une fréquence spécifique du signal de réception. Cela sert, par exemple, à masquer sélectivement une porteuse gênante dans une transmission, tout en laissant le reste de la transmission presque inchangé. Les filtres coupe-bande peuvent être réalisés aussi bien dans la bande BF que dans la bande FI. Les filtres dans la bande FI ont ici l'avantage de pouvoir supprimer plus efficacement les signaux perturbateurs plus forts et de réduire leur influence sur la CAG.
 
 [question:EF215]
 
 <margin>
-[picture:242:frequenzverlauf_notchfilter:Caractéristique de fréquence d'un filtre réjecteur]
+[picture:242:frequenzverlauf_notchfilter:Caractéristique de filtre d'un filtre coupe-bande]
 </margin>
 
 ---
 
-La caractéristique de fréquence d'un filtre réjecteur est conçue de telle sorte qu'une petite partie de la fréquence du signal BF est fortement atténuée. Cela crée une encoche dans le spectre. D'où le nom de filtre réjecteur.
+La caractéristique de filtre d'un filtre coupe-bande est conçue de telle manière que seule une bande de fréquences étroite est très fortement atténuée. Il en résulte une encoche dans le spectre. D'où le nom de filtre à encoche.
 
 [question:EF216]
 
 <tip>
-De nombreux appareils modernes réalisent les filtres réjecteurs à l'aide de technologies de filtrage numérique. Dans ce cas, la bande passante ainsi que la caractéristique et la fréquence du filtre peuvent souvent être paramétrées avec précision. Un autre avantage de cette approche est la possibilité d'utiliser des filtres réjecteurs automatiques (Auto-Notch), qui détectent automatiquement les composantes de porteuse fixes dans le signal BF et les masquent automatiquement.
+De nombreux appareils modernes réalisent des filtres coupe-bande à l'aide de la technologie des filtres numériques. Ici, la bande passante ainsi que la caractéristique de filtre et la fréquence peuvent souvent être paramétrées avec précision. Un autre avantage dans ce contexte sont les filtres coupe-bande automatiques, qui peuvent détecter et masquer automatiquement les composantes porteuses fixes dans le signal BF.
 </tip>

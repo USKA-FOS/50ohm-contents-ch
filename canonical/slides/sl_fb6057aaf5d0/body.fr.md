@@ -1,46 +1,46 @@
-## Transformée de Fourier et décomposition des signaux
+## Transformée de Fourier et décomposition de signal
 
-* Les signaux peuvent être représentés dans le domaine temporel ou dans le domaine des fréquences  
-* Dans le domaine temporel : axe X → temps, axe Y → tension ou puissance  
-* Dans le domaine des fréquences : axe X → fréquence, axe Y → amplitude ou puissance
+* Les signaux peuvent être représentés à la fois dans le domaine temporel et dans le domaine fréquentiel  
+* Dans le domaine temporel : axe X $\rightarrow$ temps, axe Y $\rightarrow$ tension ou puissance  
+* Dans le domaine fréquentiel : axe X $\rightarrow$ fréquence, axe Y $\rightarrow$ amplitude ou puissance
 
 ---
 
-### Décomposition des signaux
+## Décomposition des signaux
 
-* Tout signal peut être représenté comme une superposition d'oscillations sinusoïdales  
-* Chaque oscillation sinusoïdale possède une amplitude et une phase déterminées  
+* Tout signal périodique peut être représenté comme une superposition d’oscillations sinusoïdales  
+* Chaque oscillation sinusoïdale a une fréquence, une amplitude et une phase déterminées  
 * Ce principe permet de décomposer des signaux complexes en leurs composantes
 
 ---
 
-### Transformée de Fourier (FT)
+## Transformée de Fourier
 
 * Procédé mathématique complexe qui analyse un signal temporel  
-* Montre quelles oscillations sinusoïdales (fréquences) sont présentes dans le signal  
-* Le résultat est représenté sous forme de spectre de fréquences (axe X : fréquence, axe Y : amplitude/puissance)
+* Montre quelles oscillations sinusoïdales (fréquences) sont contenues dans le signal  
+* Le résultat est représenté sous forme de spectre fréquentiel (axe X : fréquence, axe Y : amplitude/puissance)
 
 ---
 
-### Fast Fourier Transform (FFT)
+## Transformée de Fourier rapide (FFT)
 
-* Calcul efficace de la transformée de Fourier discrète (TFD)  
+* Calcul efficace de la transformée de Fourier discrète (DFT)  
 * Réduit considérablement la charge de calcul  
-* Très répandu dans les logiciels et matériels pour le traitement des signaux
+* Très répandue dans les logiciels et matériels de traitement du signal
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
-## Spectres de formes d'onde typiques
+## Spectres de formes de signal typiques
 
-* *Sinusoïdal* : une seule fréquence : $f$
-* *Carré* : seulement des multiples impairs : $f$, $3f$, $5f$, $7f$, ...
+* *Sinus* : une seule fréquence : $f$
+* *Carré* : uniquement des multiples impairs : $f$, $3f$, $5f$, $7f$, ...
 * *Dent de scie* : tous les multiples entiers : $f$, $2f$, $3f$, $4f$, ...
-* *Triangulaire* : seulement des multiples impairs : $f$, $3f$, $5f$, $7f$, ... (les harmoniques décroissent plus rapidement que pour le signal carré)
+* *Triangulaire* : uniquement des multiples impairs : $f$, $3f$, $5f$, $7f$, ... (les harmoniques élevées décroissent plus vite que pour le signal carré)
 
-À l'examen, il faut uniquement savoir distinguer le signal sinusoïdal et le signal carré.
+À l’examen, il faut seulement savoir distinguer le sinus du signal carré. 
 
 <note>
-Les signaux carré et triangulaire contiennent tous deux uniquement des harmoniques impaires. La différence réside dans la décroissance des amplitudes : pour le signal triangulaire, les harmoniques supérieures diminuent beaucoup plus rapidement.
+Le signal carré et le signal triangulaire contiennent tous deux uniquement des harmoniques impaires. La différence réside dans la décroissance des amplitudes : pour le signal triangulaire, les harmoniques supérieures deviennent nettement plus petites plus rapidement.
 </note>
 
 ---

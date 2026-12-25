@@ -1,39 +1,37 @@
---- style=« font-size: smaller; »
-
 ## Filtres dans la conversion A/N et N/A
 
 [picture:1131:a_adc_dac_filter:Conversion A/N et N/A avec filtre anti-repliement et filtre de reconstruction]
 
-* Avant le convertisseur A/N : *filtre anti-repliement*
-* Après le convertisseur N/A : *filtre de reconstruction*
-* Les deux filtres suppriment les composantes fréquentielles indésirables
+* Avant le convertisseur A/N : *Filtre anti-repliement*
+* Après le convertisseur N/A : *Filtre de reconstruction*
+* Les deux filtres atténuent les composantes fréquentielles indésirables
 
 <note>
-L'illustration montre toute la chaîne de traitement du signal, d'un signal d'entrée analogique à travers le traitement numérique du signal (DSP) jusqu'à un signal de sortie analogique.
+La figure montre toute la chaîne de traitement du signal, depuis un signal d'entrée analogique, en passant par le traitement numérique du signal, jusqu'au retour à un signal de sortie analogique.
 
 Avant le convertisseur A/N se trouve le filtre anti-repliement. Après le convertisseur N/A se trouve le filtre de reconstruction.
 
-Pourquoi ces deux filtres sont nécessaires, nous allons l'examiner plus en détail.
+Nous allons maintenant examiner plus en détail pourquoi ces deux filtres sont nécessaires.
 </note>
 
 ---
 
-## Repliement spectral au convertisseur A/N
+## Repliement au niveau du convertisseur A/N
 
-* Pour l'échantillonnage, la règle suivante s'applique : $f_\mathrm{S}>2\cdot f_\mathrm{max}$
-* Le signal d'entrée peut contenir des fréquences plus élevées indésirables
-* Si la fréquence d'échantillonnage est trop faible, des fréquences apparentes se produisent
-* Ces fréquences sont appelées *replis spectraux*
+* Pour l'échantillonnage, on a : $f_\mathrm{S}>2\cdot f_\mathrm{max}$
+* À l'entrée, des fréquences plus élevées indésirables peuvent également être présentes
+* Si la fréquence d'échantillonnage est trop faible pour celles-ci, des fréquences apparentes apparaissent
+* Celles-ci sont appelées *repliements*
 
 <note>
-Par une antenne, nous recevons généralement non seulement le signal souhaité, mais aussi de nombreuses autres composantes fréquentielles.
+Via une antenne, nous recevons généralement non seulement le signal souhaité, mais aussi de nombreuses autres composantes fréquentielles.
 
-Si la fréquence d'échantillonnage est trop faible pour l'une de ces composantes, elle peut apparaître après la numérisation comme une fréquence différente de celle présente dans le signal d'origine.
+Si la fréquence d'échantillonnage est trop faible pour l'une de ces composantes fréquentielles, elle peut apparaître après la numérisation comme une autre fréquence qui n'était pas du tout présente dans le signal d'origine.
 
-Nous avons déjà rencontré cet effet lors du théorème d'échantillonnage.
+Nous avons déjà rencontré cet effet avec le théorème d'échantillonnage.
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## Filtre anti-repliement
 
@@ -42,18 +40,18 @@ Nous avons déjà rencontré cet effet lors du théorème d'échantillonnage.
 * Le filtre se trouve *avant* le convertisseur A/N
 * Il limite la bande de fréquences du signal d'entrée
 * Des filtres passe-bas ou passe-bande peuvent être utilisés
-* Les composantes fréquentielles critiques doivent être suffisamment supprimées
+* Les composantes fréquentielles critiques doivent être suffisamment atténuées
 
 <fragment>
-En particulier, les fréquences supérieures à $\frac{f_\mathrm{S}}{2}$ ne doivent pas atteindre le convertisseur A/N sans être atténuées.
+En particulier, les fréquences au-dessus de $\frac{f_\mathrm{S}}{2}$ ne doivent pas atteindre librement le convertisseur A/N.
 </fragment>
 
 <note>
-Le filtre anti-repliement empêche que des fréquences, pour lesquelles la fréquence d'échantillonnage n'est pas suffisamment élevée, n'atteignent le convertisseur A/N.
+Le filtre anti-repliement empêche les fréquences d'atteindre le convertisseur A/N pour lesquelles la fréquence d'échantillonnage n'est pas suffisamment élevée.
 
-Selon l'application, un filtre passe-bas ou passe-bande peut être utilisé. Pour les signaux vocaux, par exemple, un filtre passe-bande peut être approprié.
+Selon l'application, un filtre passe-bas ou passe-bande peut par exemple être utilisé. Pour les signaux vocaux, un passe-bande peut par exemple être judicieux.
 
-Il est essentiel que les composantes fréquentielles pouvant entraîner un repliement spectral soient suffisamment supprimées avant la numérisation.
+Il est crucial que les composantes fréquentielles qui pourraient provoquer un repliement soient suffisamment atténuées avant la numérisation.
 </note>
 
 ---
@@ -65,23 +63,22 @@ Il est essentiel que les composantes fréquentielles pouvant entraîner un repli
 [question:AF623]
 
 ---
-
-## Générateur d'horloge d'échantillonnage
+## Générateur de fréquence d'échantillonnage
 
 <left>
 [picture:1132:a_anit_alias:Filtre anti-repliement, convertisseur A/N et générateur d'horloge]
 </left>
 <right>
-* Le convertisseur A/N nécessite une horloge pour l'échantillonnage
+* Le convertisseur A/N a besoin d'une horloge pour l'échantillonnage
 * L'horloge détermine les instants des différents échantillons
-* Sa fréquence définit la fréquence d'échantillonnage
-* La fréquence d'horloge peut être fixe ou réglable
+* Sa fréquence détermine la fréquence d'échantillonnage
+* La fréquence d'horloge peut être fixe ou pilotable
 </right>
 
 <note>
-Le générateur d'horloge d'échantillonnage indique au convertisseur A/N quand il doit prendre un nouvel échantillon.
+Le générateur de fréquence d'échantillonnage détermine quand le convertisseur A/N acquiert chaque nouvel échantillon.
 
-Sa fréquence détermine directement la fréquence d'échantillonnage. La fréquence d'horloge peut être prédéfinie ou contrôlée, par exemple, par un microcontrôleur.
+Sa fréquence détermine donc directement la fréquence d'échantillonnage. La fréquence d'horloge peut être fixe ou, par exemple, être pilotée par un microcontrôleur.
 </note>
 
 ---
@@ -92,20 +89,20 @@ Sa fréquence détermine directement la fréquence d'échantillonnage. La fréqu
 
 ## Retour au signal analogique
 
-* Le convertisseur N/A génère à partir des échantillons numériques des valeurs de tension analogiques
-* Les valeurs sont émises à intervalles de temps fixes
-* En sortie, on obtient d'abord une courbe de signal non parfaitement lisse
-* Les transitions abruptes contiennent des composantes fréquentielles élevées
+* Le convertisseur N/A génère à nouveau des valeurs de tension analogiques à partir d'échantillons numériques
+* Les valeurs sont délivrées à intervalles de temps fixes
+* À la sortie, une forme de signal idéalement lisse n'apparaît pas d'emblée
+* Des transitions abruptes contiennent des composantes haute fréquence
 
 <note>
-Du côté de la sortie, le processus inverse se produit.
+Du côté de la sortie, le processus inverse a lieu.
 
-Le convertisseur N/A émet les différentes valeurs numériques sous forme de valeurs de tension analogiques. En raison de la sortie discrète dans le temps, on obtient d'abord une courbe non parfaitement lisse.
+Le convertisseur N/A délivre les différentes valeurs numériques sous forme de valeurs de tension analogiques. En raison de la sortie discrète dans le temps, une forme de signal idéalement lisse n'apparaît pas initialement.
 
-En particulier, les arêtes vives et les transitions contiennent des composantes fréquentielles supplémentaires de haute fréquence.
+En particulier, des transitions et des bords abrupts contiennent des composantes de signal haute fréquence supplémentaires.
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## Filtre de reconstruction
 
@@ -118,21 +115,21 @@ En particulier, les arêtes vives et les transitions contiennent des composantes
 
 * Le filtre de reconstruction se trouve *après* le convertisseur N/A
 * Il laisse passer la bande de fréquences utile souhaitée
-* Les composantes fréquentielles indésirables de haute fréquence sont supprimées
+* Les composantes de signal haute fréquence indésirables sont atténuées
 * Des filtres passe-bas ou passe-bande peuvent être utilisés
 
 <fragment>
-Cela permet d'obtenir à nouveau un signal de sortie analogique aussi propre que possible.
+Il en résulte à nouveau un signal de sortie analogique aussi propre que possible.
 </fragment>
 
 <note>
-Le filtre de reconstruction élimine les composantes fréquentielles indésirables de haute fréquence en sortie du convertisseur N/A.
+Le filtre de reconstruction élimine les composantes de signal haute fréquence indésirables à la sortie du convertisseur N/A.
 
-À gauche, un signal avant le filtrage est représenté. Les arêtes clairement visibles contiennent des composantes fréquentielles élevées.
+À gauche est représenté un signal avant le filtrage. Les bords clairement visibles contiennent des composantes haute fréquence.
 
-Après le filtrage, on obtient une courbe de signal plus lisse, qui se rapproche du signal analogique souhaité.
+Après le filtrage, une forme de signal plus lisse apparaît, se rapprochant du signal analogique souhaité.
 
-Selon l'application, un filtre passe-bas ou passe-bande peut être utilisé.
+Selon l'application, un filtre passe-bas ou passe-bande peut par exemple être utilisé pour cela.
 </note>
 
 ---

@@ -1,12 +1,12 @@
 <left>
-[picture:946:Vollwegleichrichter D1 D2:Raddrizzamento a onda intera con due diodi]
+[picture:946:Vollwegleichrichter D1 D2:Raddrizzatore a doppia semionda]
 Trasformatore con presa centrale e due diodi
 </left>
 <right>
-* Semi-onda positiva sul avvolgimento superiore rispetto alla presa centrale $\rightarrow D_1$ conduce
-* Sul $D_2$ in questo momento è presente una semi-onda negativa $\rightarrow$ blocca
+* Semionda positiva sull'avvolgimento superiore rispetto alla presa centrale $\rightarrow D_1$ conduce
+* In questo momento su $D_2$ è presente una semionda negativa $\rightarrow$ blocca
 </right>
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 [include:applet_gleichrichter_1]
 
 ---
@@ -14,16 +14,16 @@ Trasformatore con presa centrale e due diodi
 ---
 ### Tensione d’uscita negativa
 
-* Gli anodi sono collegati all’uscita
-* La tensione continua viene generata rispetto alla presa centrale in modo negativo
-* Le semi-onde si trovano sotto la linea dello zero
+* Gli anodi sono collegati all'uscita
+* La tensione continua è negativa rispetto alla presa centrale
+* Le semionde si trovano al di sotto della linea dello zero
 
 ---
 [question:AD308]
 ---
 ### Frequenza fondamentale
 
-Dopo la raddrizzazione esiste una tensione continua pulsante con frequenza doppia rispetto alla tensione d’ingresso.
+Dopo il raddrizzamento si crea una tensione continua pulsante con frequenza doppia rispetto alla tensione d’ingresso.
 
 ---
 [question:AD310]

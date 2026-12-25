@@ -1,8 +1,8 @@
 <left>
-* Due bobine su un nucleo comune accoppiate magneticamente
-* L'energia viene trasmessa attraverso di esse
-* È possibile modificare le tensioni e le correnti
-* *Trasformatore* o *trasformatore* abbreviato in trafo
+* Due bobine accoppiate magneticamente su un nucleo comune
+* L'energia viene trasferita attraverso di esso
+* È possibile modificare tensioni e correnti
+* *Trasformatore* o *trasformatore*, abbreviato in trafo
 </left>
 <right>
 [picture:197:e_uebertrager:Schema di un trasformatore]
@@ -12,7 +12,7 @@
 ## Rapporto di trasformazione
 
 <left>
-* Le tensioni ai morsetti del trasformatore sono proporzionali al numero di spire
+* Le tensioni ai terminali del trasformatore stanno tra loro come il numero di spire
 
 $r = \dfrac{N_P}{N_S} = \dfrac{U_P}{U_S}$
 </left>

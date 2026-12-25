@@ -1,9 +1,9 @@
 <left>
 * Les ampèremètres mesurent le courant électrique
-* Symbole électrique : « A dans un cercle »
+* Symbole électrique « A dans un cercle »
 </left>
 <right>
-[picture:624:n_messgeraete_symbol_strommessgerät:Symbole électrique ampèremètre]
+[picture:624:n_messgeraete_symbol_strommessgerät:Schaltsymbol Strommessgerät]
 </right>
 
 ---
@@ -11,16 +11,16 @@
 ## Mesurer correctement
 
 <left>
-* Le courant se mesure en série avec les composants
+* Le courant est mesuré en série avec les composants
 * Cela permet de déterminer l'intensité du courant traversant le composant
 </left>
 <right>
-[picture:616:n_messgeraete_strommessung:Mesure du courant]
+[picture:616:n_messgeraete_strommessung:Strommessung]
 </right>
 <note>
-* Les ampèremètres n'ont pas de résistance
-* En mesurant le courant d'une batterie, cela provoque un court-circuit
-* Peut détruire le fusible de précision de l'appareil de mesure
+* Les ampèremètres ont une résistance très faible
+* Connectés directement aux pôles d'une batterie, l'appareil de mesure provoque un court-circuit
+* Peut détruire le fusible de protection dans l'appareil de mesure
 </note>
 
 ---
@@ -28,12 +28,12 @@
 ## Multimètre
 
 * Fil de mesure noir sur « COM », rouge sur la borne marquée A
-* Selon la plage de mesure, marquée avec $\unit{\micro\ampere}$, $\unit{\milli\ampere}$ ou $\unit{\ampere}$
-* Pour la mesure, sélectionner « A = » (courant continu) ou « A ~ » (courant alternatif)
-* Commencer par la plage de mesure la plus élevée, puis éventuellement la réduire – il peut être nécessaire de changer de fil de mesure
+* Selon la plage de mesure, marqué avec $\unit{\micro\ampere}$, $\unit{\milli\ampere}$ ou $\unit{\ampere}$
+* Pour la mesure, choisir « A = » (courant continu) ou « A ~ » (courant alternatif)
+* Choisir d'abord la plus grande plage de mesure possible, puis la réduire si nécessaire – éventuellement en changeant la prise du fil de mesure
 
 <note>
-Ici aussi : les tensions alternatives supérieures à $\qty{50}{\volt}$ et continues supérieures à $\qty{120}{\volt}$ peuvent être mortelles
+Ici aussi : les tensions alternatives supérieures à $\qty{50}{\volt}$ et les tensions continues supérieures à $\qty{120}{\volt}$ peuvent être mortelles
 </note>
 
 ---

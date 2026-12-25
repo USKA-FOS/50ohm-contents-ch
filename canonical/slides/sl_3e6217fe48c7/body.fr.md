@@ -1,29 +1,29 @@
-## Fonctionnement d’un ROSmètre
+## Fonctionnement d’un mesureur d’ondes stationnaires
 
 <left>
-[picture:499:a_stehwellenmessgeraet:Schaltung eines Stehwellenmessgeräts]
+[picture:499:a_stehwellenmessgeraet:Schéma d’un mesureur d’ondes stationnaires]
 </left>
 <right>
-* Couplage d’une partie de la puissance incidente
-* Couplage d’une partie de la puissance réfléchie
-* Affichage via une échelle appropriée (par exemple, instrument à aiguilles croisées)
+* Couple une partie de la puissance incidente  
+* Couple une partie de la puissance réfléchie  
+* Affichage via une échelle appropriée (par ex. instrument à aiguilles croisées)  
 * Lecture du rapport d’ondes stationnaires
-</right>
+</right>  
 
----
+---  
 [question:AI401]
 
----
+---  
 [question:AI402]
 
----
-### Rapport d’ondes stationnaires et rapport d’impédance
+---  
+## Rapport d’ondes stationnaires et rapport d’impédance  
 
-* Le rapport d’ondes stationnaires correspond au rapport d’impédance
-* Valable pour une charge présentant une composante purement résistive
-* Règle importante pour la question suivante
+* Le rapport d’ondes stationnaires correspond au rapport d’impédance  
+* Valable pour une charge purement résistive (résistance active uniquement)  
+* Point important à retenir pour la question suivante  
 
----
+---  
 [question:AI403]
 ---
 #### Méthode de résolution

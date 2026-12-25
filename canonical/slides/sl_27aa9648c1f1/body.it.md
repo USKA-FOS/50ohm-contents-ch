@@ -1,26 +1,27 @@
-* Impiego: dove lo spazio è limitato
-* Anche negli strumenti di misura ad alta frequenza
+--- style="font-size: 0.8em;"
+## Connettori SMA
+
+* Dimensioni ridotte – dove lo spazio è limitato
+* Per le frequenze elevate e altissime, i connettori *N* e *SMA* sono i più adatti
+* Anche sugli strumenti di misura per alta frequenza
+
+--- style="font-size: 0.7em;"
+## Costruttiva
 
 [photo:74:n_koaxsteckverbinder_sma:Connettore SMA, qui fortemente ingrandito]
 
----
+--- style="font-size: 0.8em;"
+## Reverse-SMA
 
-* Nel settore Wi-Fi esistono connettori «Reverse-SMA»
+* Dal settore Wi‑Fi: *Reverse-SMA* (RP-SMA)
 * La denominazione differisce
-  * Il connettore Reverse-SMA è una presa
-  * Il giunto Reverse-SMA è un connettore
+  * Connettore Reverse-SMA: apertura del contatto invece del perno centrale
+  * Presa Reverse-SMA: perno centrale invece dell’apertura del contatto
 * Alto rischio di confusione
 * Entrambe le varianti sono utilizzate nel radioamatoriale
 
-
 ---
 [question:NG205]
-
-
----
-
-Per alte e altissime frequenze i sistemi di connettori *N* e *SMA* sono i più adatti
-
 
 ---
 [question:NG206]

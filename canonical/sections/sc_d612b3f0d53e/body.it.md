@@ -1,26 +1,26 @@
-La frequenza di un VFO dipende direttamente dalla sua tensione di servizio (tensione continua). Questo è dovuto principalmente alla dipendenza del punto di lavoro del transistor nell'oscillatore.  
-Per ottenere una stabilità di frequenza il più possibile elevata di un VFO rispetto alle fluttuazioni della tensione di servizio, quest'ultima *deve essere stabilizzata* il più possibile tramite opportune misure circuitali. La tensione di servizio di un VFO deve quindi essere indipendente dalle tensioni di servizio di altre sezioni (stabilizzata) e deve essere il più possibile *filtrata e disaccoppiata*. Questo può essere ottenuto, ad esempio, tramite un regolatore di tensione (cfr. figura [ref:a_osc_stab]).
+La frequenza di un VFO dipende direttamente dalla sua tensione di servizio (tensione continua). Ciò è dovuto principalmente al fatto che il punto di funzionamento del transistor oscillatore dipende dalla tensione di servizio.
+Per ottenere la massima stabilità di frequenza di un VFO rispetto alle fluttuazioni della tensione di servizio, questa deve essere *stabilizzata* il più possibile mediante adeguate misure circuitali. La tensione di servizio di un VFO dovrebbe quindi essere indipendente dalle tensioni di servizio di altri stadi (stabilizzata) ed essere il più possibile *filtrata e disaccoppiata*. Ciò può essere ottenuto, ad esempio, mediante un regolatore di tensione fissa (cfr. figura [ref:a_osc_stab]).
 
 [question:AD612]
 [question:AD608]
 [question:AD607]
 
 <margin>
-[picture:200:a_osc_stab:Regolatore di tensione]
+[picture:200:a_osc_stab:Regolatore di tensione fissa]
 </margin>
 
 ---
 
-Con una scarsa stabilizzazione della tensione di servizio, nei trasmettitori CW molto semplici può verificarsi una distorsione della tonalità chiamata *chirp*: all'inizio di ogni singolo punto o linea la tonalità è inizialmente più alta o più bassa e poi si avvicina alla tonalità corretta. La parola inglese «chirp» significa letteralmente «cinguettio». Se la tonalità si avvicina dall'alto, l'effetto acustico ricorda effettivamente un cinguettio.
+Con una scarsa stabilizzazione della tensione di servizio, nei trasmettitori CW molto semplici può verificarsi una distorsione dell'altezza tonale, chiamata *Chirp*: all'inizio di ogni Dit o Dah, l'altezza tonale è inizialmente leggermente più alta o più bassa e poi si avvicina all'altezza tonale effettiva. La parola inglese «Chirp» significa letteralmente «cinguettio». Quando l'altezza tonale si avvicina dall'alto, l'effetto acustico ricorda effettivamente un cinguettio.
 
 [question:AD609]
 
 <margin>
-Ecco un esempio di un segnale con chirp:
+Ecco un esempio di tale segnale di chirp:
 
 [include:applet_chirp_1]
 
-Un altro esempio, un QSO tra RA1OW e OM3YCY, in cui l'effetto chirp è chiaramente udibile nel secondo passaggio:
+Un altro esempio, un QSO tra RA1OW e OM3YCY, in cui l'effetto chirp è chiaramente udibile nella seconda parte:
 
 [include:applet_chirp_2]
 

@@ -1,6 +1,4 @@
---- style=«font-size: smaller;»
-
-## Filtri nel convertitore A/D e D/A
+## Filtri nella conversione A/D e D/A
 
 [picture:1131:a_adc_dac_filter:Conversione A/D e D/A con filtro anti-aliasing e filtro di ricostruzione]
 
@@ -9,31 +7,31 @@
 * Entrambi i filtri sopprimono componenti di frequenza indesiderate
 
 <note>
-La figura mostra l'intera catena del segnale da un segnale di ingresso analogico attraverso l'elaborazione digitale del segnale fino a un segnale di uscita analogico.
+La figura mostra l'intera catena del segnale da un segnale di ingresso analogico, passando per l'elaborazione digitale del segnale, fino al ritorno a un segnale di uscita analogico.
 
-Prima del convertitore A/D si trova il filtro anti-aliasing. Dopo il convertitore D/A si trova il filtro di ricostruzione.
+Prima del convertitore A/D si trova il filtro anti-aliasing. Dietro il convertitore D/A si trova il filtro di ricostruzione.
 
-Perché entrambi i filtri sono necessari, lo esamineremo ora più nel dettaglio.
+Perché sono necessari entrambi i filtri, lo esaminiamo ora più in dettaglio.
 </note>
 
 ---
 
-## Aliasing al convertitore A/D
+## Aliasing nel convertitore A/D
 
 * Per il campionamento vale: $f_\mathrm{S}>2\cdot f_\mathrm{max}$
 * All'ingresso possono essere presenti anche frequenze più alte indesiderate
-* Se la frequenza di campionamento è troppo bassa, si generano frequenze apparenti
-* Queste vengono definite *aliasing*
+* Se la frequenza di campionamento è troppo bassa per queste, si generano frequenze apparenti
+* Queste vengono chiamate *alias*
 
 <note>
-Tramite un'antenna riceviamo di solito non solo il segnale desiderato, ma anche molte altre componenti di frequenza.
+Tramite un'antenna riceviamo di solito non solo il segnale desiderato, ma molte altre componenti di frequenza.
 
-Se la frequenza di campionamento è troppo bassa per una di queste componenti di frequenza, dopo la digitalizzazione può apparire come una frequenza diversa, che non era presente nel segnale originale.
+Se la frequenza di campionamento per una di queste componenti di frequenza è troppo bassa, essa può apparire dopo la digitalizzazione come una frequenza diversa, che nel segnale originale non era affatto presente.
 
-Questo effetto lo abbiamo già incontrato con il teorema di campionamento.
+Questo effetto lo abbiamo già conosciuto con il teorema di campionamento.
 </note>
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ## Filtro anti-aliasing
 
@@ -42,18 +40,18 @@ Questo effetto lo abbiamo già incontrato con il teorema di campionamento.
 * Il filtro si trova *prima* del convertitore A/D
 * Limita la banda di frequenza del segnale di ingresso
 * Possono essere utilizzati filtri passa-basso o passa-banda
-* Le componenti di frequenza critiche devono essere sufficientemente attenuate
+* Le componenti di frequenza critiche devono essere sufficientemente soppresse
 
 <fragment>
-In particolare, le frequenze superiori a $\frac{f_\mathrm{S}}{2}$ non devono raggiungere il convertitore A/D senza essere attenuate.
+In particolare, le frequenze superiori a $\frac{f_\mathrm{S}}{2}$ non devono raggiungere indisturbate il convertitore A/D.
 </fragment>
 
 <note>
-Il filtro anti-aliasing impedisce che frequenze che richiederebbero una frequenza di campionamento più alta raggiungano il convertitore A/D.
+Il filtro anti-aliasing impedisce che frequenze per cui la frequenza di campionamento non è sufficientemente alta raggiungano il convertitore A/D.
 
-A seconda dell'applicazione, può essere utilizzato un filtro passa-basso o passa-banda. Per i segnali vocali, ad esempio, un filtro passa-banda può essere utile.
+A seconda dell'applicazione, può essere utilizzato ad esempio un filtro passa-basso o passa-banda. Per segnali vocali può essere ad esempio sensato un filtro passa-banda.
 
-Ciò che conta è che le componenti di frequenza che potrebbero causare aliasing vengano attenuate sufficientemente prima della digitalizzazione.
+È decisivo che le componenti di frequenza che potrebbero portare ad aliasing vengano sufficientemente soppresse prima della digitalizzazione.
 </note>
 
 ---
@@ -65,23 +63,22 @@ Ciò che conta è che le componenti di frequenza che potrebbero causare aliasing
 [question:AF623]
 
 ---
-
-## Generatore di clock
+## Generatore di frequenza di campionamento
 
 <left>
 [picture:1132:a_anit_alias:Filtro anti-aliasing, convertitore A/D e generatore di clock]
 </left>
 <right>
 * Il convertitore A/D necessita di un clock per il campionamento
-* Il clock definisce i momenti in cui vengono prelevati i singoli campioni
+* Il clock determina i punti temporali dei singoli campioni
 * La sua frequenza determina la frequenza di campionamento
-* La frequenza di clock può essere fissa o controllabile
+* La frequenza del clock può essere fissa o controllabile
 </right>
 
 <note>
-Il generatore di clock determina quando il convertitore A/D preleva un nuovo campione.
+Il generatore di frequenza di campionamento stabilisce quando il convertitore A/D acquisisce un nuovo campione.
 
-La sua frequenza definisce direttamente la frequenza di campionamento. La frequenza di clock può essere fissa o controllata, ad esempio, da un microcontrollore.
+La sua frequenza determina quindi direttamente la frequenza di campionamento. La frequenza del clock può essere prefissata o, ad esempio, controllata da un microcontrollore.
 </note>
 
 ---
@@ -92,20 +89,20 @@ La sua frequenza definisce direttamente la frequenza di campionamento. La freque
 
 ## Ritorno al segnale analogico
 
-* Il convertitore D/A genera di nuovo valori di tensione analogici dai campioni digitali
-* I valori vengono emessi a intervalli di tempo fissi
-* All'uscita non si ottiene inizialmente un andamento del segnale idealmente liscio
-* Le transizioni nette contengono componenti di frequenza elevate
+* Il convertitore D/A genera dai campioni digitali nuovamente valori di tensione analogici
+* I valori vengono emessi a intervalli temporali fissi
+* All'uscita si forma inizialmente un andamento del segnale non idealmente liscio
+* Transizioni nette contengono componenti di alta frequenza
 
 <note>
 Sul lato di uscita avviene il processo inverso.
 
-Il convertitore D/A emette i singoli valori digitali come valori di tensione analogici. A causa dell'emissione a tempo discreto, inizialmente non si ottiene un andamento idealmente liscio.
+Il convertitore D/A emette i singoli valori digitali come valori di tensione analogici. A causa dell'emissione a tempo discreto, inizialmente non si forma un andamento idealmente liscio.
 
-In particolare, le transizioni nette e i bordi contengono componenti di segnale ad alta frequenza aggiuntive.
+In particolare, bordi e transizioni netti contengono ulteriori componenti di segnale ad alta frequenza.
 </note>
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ## Filtro di ricostruzione
 
@@ -118,7 +115,7 @@ In particolare, le transizioni nette e i bordi contengono componenti di segnale 
 
 * Il filtro di ricostruzione si trova *dopo* il convertitore D/A
 * Lascia passare la banda di frequenza utile desiderata
-* Attenua le componenti di segnale ad alta frequenza indesiderate
+* Le componenti di segnale ad alta frequenza indesiderate vengono soppresse
 * Possono essere utilizzati filtri passa-basso o passa-banda
 
 <fragment>
@@ -128,11 +125,11 @@ In questo modo si ottiene nuovamente un segnale di uscita analogico il più puli
 <note>
 Il filtro di ricostruzione rimuove le componenti di segnale ad alta frequenza indesiderate all'uscita del convertitore D/A.
 
-A sinistra è mostrato un segnale prima della filtrazione. I bordi chiaramente visibili contengono componenti di frequenza elevate.
+A sinistra è rappresentato un segnale prima della filtrazione. I bordi chiaramente visibili contengono componenti di alta frequenza.
 
-Dopo la filtrazione si ottiene un andamento del segnale più liscio, che si avvicina maggiormente al segnale analogico desiderato.
+Dopo la filtrazione si forma un andamento del segnale più liscio, che si avvicina di più al segnale analogico desiderato.
 
-A seconda dell'applicazione, può essere utilizzato un filtro passa-basso o passa-banda.
+A seconda dell'applicazione, può essere utilizzato ad esempio un filtro passa-basso o passa-banda.
 </note>
 
 ---

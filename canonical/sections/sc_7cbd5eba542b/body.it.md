@@ -1,13 +1,13 @@
-Nella scelta della posizione di un'antenna, occorre considerare che si devono evitare interazioni con altre installazioni e apparecchiature elettriche presenti nell'abitazione propria e dei vicini. Tali interazioni possono disturbare sia la ricezione radio che, in funzionamento in trasmissione, il corretto funzionamento di altri dispositivi.
+Nella scelta della posizione di un'antenna, si deve tenere conto di evitare interazioni con altre installazioni elettriche e dispositivi nella propria abitazione e presso i vicini. Tali interazioni possono disturbare la propria ricezione radio e, in funzionamento in trasmissione, compromettere il funzionamento di altri dispositivi.
 
-Una prima regola è che un'antenna dovrebbe essere posizionata possibilmente all'esterno, in modo da ridurre al minimo l'accoppiamento tra l'antenna e i cavi elettrici presenti nell'edificio.
+Una prima regola è che un'antenna dovrebbe essere installata possibilmente all'esterno, in modo da evitare il più possibile un accoppiamento tra l'antenna e i cavi elettrici in casa.
 
-%TODO: Distrattore "soggetta a irradiazioni in misura minore" sembra non del tutto errato.
+%TODO: Il distrattore "soggetta in misura minore a irradiazioni" non sembra del tutto sbagliato.
 [question:EG223]
 
-Nelle bande delle onde corte, è opportuno far correre l'antenna possibilmente ad angolo retto rispetto all'edificio. In questo modo si evita che l'antenna sia parallela ai cavi elettrici.
+Nella gamma delle onde corte, è consigliabile far passare l'antenna il più possibile perpendicolarmente lontano dalla casa. In questo modo si evita che l'antenna sia parallela ai cavi elettrici.
 [question:EJ110]
 
-Le antenne direttive dovrebbero essere posizionate il più in alto e il più lontano possibile, poiché l'intensità di campo (anche nella direzione di massima radiazione) diminuisce con la distanza.
+Le antenne direttive dovrebbero essere posizionate in linea di principio il più in alto e il più lontano possibile dagli edifici vicini, poiché l'intensità di campo (anche nella direzione del lobo principale) diminuisce con la distanza.
 
 [question:EG112]

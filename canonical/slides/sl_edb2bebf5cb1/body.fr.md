@@ -1,22 +1,22 @@
-## Antenne up-and-outer
+## Antenne Up-and-Outer
 <left>
-[picture:659:n_up_and_outer:Antenne up-and-outer]
+[picture:659:n_up_and_outer:Antenne Up-and-Outer]
 </left>
 <right>
 * Un brin du dipôle est orienté verticalement (*radiateur*), l'autre horizontalement (*radial*/*contrepoids*)
-* Longueur totale de $\lambda / 2$, donc $\lambda / 4$ chacun
-* Appartient aux *antennes verticales*
+* Ensemble de longueur $\lambda / 2$, donc chacun $\lambda / 4$
+* Fait partie des *antennes verticales*
 </right>
 <note>
-Ce n'est pas seulement le radiateur qui émet, mais l'ensemble formé par le radiateur et le contrepoids. Des champs électriques élevés (champ proche) peuvent également apparaître sur les radiales - il faut en tenir compte lors de l'évaluation de la distance de sécurité !
+Ce n'est pas seulement le radiateur qui rayonne, mais l'ensemble formé par le radiateur et le contrepoids. Des champs élevés (champ proche) peuvent également apparaître sur les radiaux - il faut donc en tenir compte lors de l'examen de la distance de sécurité !
 </note>
 
 ---
 
-Si l'on multiplie le radial, on obtient une *antenne groundplane*
+Lorsque le radial est multiplié, on obtient une *antenne Groundplane*
 
 <note>
-Dans la bande VHF, les antennes groundplane sont souvent utilisées pour les communications locales et les relais.
+Dans la bande VHF/UHF, les antennes Groundplane sont souvent utilisées pour les liaisons locales et les relais.
 </note>
 
 ---
@@ -31,15 +31,15 @@ Dans la bande VHF, les antennes groundplane sont souvent utilisées pour les com
 <left>
 [picture:669:n_marconi_antenne:Antenne Marconi]
 
-[picture:544:n_schaltzeichen_erde:Symbole électrique de la terre]
+[picture:544:n_schaltzeichen_terre:symbole de circuit pour terre]
 </left>
 <right>
-* Le radial est remplacé par la terre
-* Le radiateur reste long de $\lambda / 4$
-* Appelée aussi « antenne verticale excitée contre la terre de $\lambda / 4$ »
+* Le radial est remplacé par le sol
+* Le radiateur reste de longueur $\lambda / 4$
+* Également appelée « antenne verticale $\lambda / 4$ excitée contre terre »
 </right>
 <note>
-En pratique, par exemple avec un piquet de terre (tige métallique dans le sol) ou de nombreux fils enterrés comme les radiales d'une antenne groundplane
+En pratique, par exemple avec une prise de terre (tige métallique dans le sol) ou de nombreux fils enterrés comme les radiaux d'une Groundplane
 </note>
 
 ---
@@ -51,9 +51,9 @@ En pratique, par exemple avec un piquet de terre (tige métallique dans le sol) 
 ---
 
 ## Antenne omnidirectionnelle
-* Les antennes groundplane et Marconi émettent uniformément dans toutes les directions
-* Contrairement aux antennes directionnelles, elles conviennent pour atteindre des stations dans différentes directions sans nécessiter de réorientation
-* Doivent être positionnées aussi haut que possible et dégagées dans toutes les directions, par exemple sur un mât ou le toit d'une maison
+* Les antennes Groundplane et Marconi rayonnent uniformément dans toutes les directions
+* Contrairement aux antennes directives, elles conviennent pour atteindre des stations dans différentes directions sans avoir à être réorientées
+* Doivent être positionnées aussi haut que possible et librement tout autour, par exemple sur un mât ou le toit d'une maison
 
 ---
 [question:NG110]
@@ -62,5 +62,5 @@ En pratique, par exemple avec un piquet de terre (tige métallique dans le sol) 
 [question:NG111]
 
 <note>
-Les *antennes à base magnétique* (mentionnées dans la mauvaise réponse) sont souvent utilisées pour les communications mobiles sur le toit d'une voiture - le toit de la voiture servant alors de contrepoids
+Les *antennes à pied magnétique* mentionnées dans la mauvaise réponse sont souvent utilisées pour les opérations mobiles sur le toit d'une voiture - le toit de la voiture forme alors le contrepoids
 </note>

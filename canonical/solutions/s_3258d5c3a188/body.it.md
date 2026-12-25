@@ -1,7 +1,7 @@
-La domanda potrebbe anche essere formulata come «Quali sono le larghezze di banda tipiche nel radioamatore?». La risposta si trova nei piani delle bande IARU negli strumenti di supporto. Alle pagine 9 e 10, nella colonna «Max.», sono elencati i seguenti valori:
-* $\qty{500}{\hertz}$
-* $\qty{2,7}{\kilo\hertz}$
-* $\qty{12}{\kilo\hertz}$
-* $\qty{20}{\kilo\hertz}$
+La domanda potrebbe anche essere «Quali sono le larghezze di banda tipiche in radioamatoriale?». La risposta si trova nei piani di banda IARU negli ausili. Lì nella colonna «Max.» si trovano i seguenti valori:
+* max. $\qty{500}{\hertz}$
+* max. $\qty{2,7}{\kilo\hertz}$
+* max. $\qty{12}{\kilo\hertz}$
+* max. $\qty{20}{\kilo\hertz}$
 
-L'unica tra le quattro risposte che contiene esclusivamente questi valori è quella corretta: «SSB: $\qty{2,7}{\kilo\hertz}$; RTTY: $\qty{500}{\hertz}$; FM: $\qty{12}{\kilo\hertz}$».
+L'unica delle quattro risposte che consiste solo di questi valori è quella corretta: «SSB: $\qty{2,7}{\kilo\hertz}$; RTTY: $\qty{500}{\hertz}$; FM: $\qty{12}{\kilo\hertz}$».

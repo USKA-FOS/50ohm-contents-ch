@@ -1,15 +1,15 @@
-* *Circuito integrato (IC)*: Circuiti integrati
+* *Circuito Integrato (IC)*: Circuiti integrati
 * Circuito complesso su un substrato semiconduttore
 * Facilitano la costruzione di circuiti elettronici
 
 ---
 [question:AC601]
 ---
-## Circuito integrato a microonde (MMIC)
+## Monolithic Microwave Integrated Circuit (MMIC)
 
 * Amplificatore a larga banda con pochi componenti
-* Impedenza di ingresso e di uscita tipicamente di $\qty{50}{\ohm}$
-* Integra componenti attivi e passivi
+* Tipicamente impedenza di ingresso e di uscita di $\qty{50}{\ohm}$
+* Combina elementi attivi e passivi
 
 ---
 [question:AC602]
@@ -18,16 +18,16 @@
 ---
 [question:AC604]
 ---
-### Collegamento di un MMIC
+### Circuitazione del MMIC
 
 <left>
-[picture:773:a_mmic:Collegamento di un MMIC]
+[picture:773:a_mmic:Circuito MMIC]
 </left>
 <right>
-* Il punto di funzionamento viene impostato tramite $R_{\textrm{BIAS}}$
+* Il punto di funzionamento è impostato tramite $R_{\textrm{BIAS}}$
 * I condensatori isolano la tensione continua
-* I morsetti 2 e 4 sono collegati a massa rispetto a $U_{\textrm{CC}}$
-* Il morsetto 1 è aperto
+* I terminali 2 e 4 sono a massa
+* Terminale 1: ingresso RF, terminale 3: uscita RF e alimentazione (bias)
 * $U_{\textrm{CC}}$ cade su $R_{\textrm{BIAS}}$ e sul MMIC
 </right>
 <note>
@@ -61,13 +61,13 @@ $R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \
 
 ---
 [question:AF427]
----
+--- style="font-size: 0.8em;"
 #### Procedimento di soluzione
 * dato: $U = \qty{9}{\volt}$
 * dato: $R_{\textrm{BIAS}} = \qty{470}{\ohm}$
 * dato: $U_{\textrm{D}} = \qty{4}{\volt}$
 * cercato: $P$
-* Approccio: la corrente attraverso $R_{\textrm{BIAS}}$ è ovunque uguale, poiché non è presente un altro utilizzatore ohmico nel circuito
+* Approccio: la corrente attraverso $R_{\textrm{BIAS}}$ è ovunque la stessa, perché non c'è altro carico ohmico nel circuito
 
 <fragment>
 $I_{\textrm{D}} = \frac{U_{\textrm{BIAS}}}{R_{\textrm{BIAS}}} = \frac{U-U_{\textrm{D}}}{R_{\textrm{BIAS}}} = \frac{\qty{9}{\volt}-\qty{4}{\volt}}{\qty{470}{\ohm}} = \qty{10,64}{\milli\ampere}$

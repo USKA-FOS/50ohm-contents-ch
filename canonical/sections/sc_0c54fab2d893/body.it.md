@@ -1,7 +1,6 @@
-Nel radioamatoriale ci troviamo spesso a lavorare sia con numeri molto grandi che con numeri molto piccoli. L’unità di misura della frequenza – l’hertz ($\unit{\hertz}$) – e i prefissi tipici per i numeri grandi come *chilo* ($\unit{\kilo}$), *mega* ($\unit{\mega}$) e *giga* ($\unit{\giga}$) ci sono già familiari.
+Nella radioamatoriale abbiamo spesso a che fare sia con numeri molto grandi che molto piccoli. L'unità della frequenza – l'hertz ($\unit{\hertz}$) – così come i prefissi tipici per i numeri grandi come *Kilo* ($\unit{\kilo}$), *Mega* ($\unit{\mega}$) e *Giga* ($\unit{\giga}$) li abbiamo già incontrati.
 
-Anche per i numeri piccoli esistono questi prefissi. Un esempio noto è *milli*, abbreviato con $\unit{\milli}$. Un millimetro corrisponde a un millesimo di metro, cioè $\qty{0,001}{\meter}$. I prefissi più utilizzati per numeri grandi e piccoli sono riportati nella tabella [ref:e_einheitenvorzeichen].
-
+Anche per i numeri piccoli esistono tali prefissi di unità. Noto è ad esempio *Milli*, abbreviato con $\unit{\milli}$. Un millimetro corrisponde a un millesimo di metro, cioè $\qty{0,001}{\meter}$. I prefissi più utilizzati per numeri grandi e piccoli sono riportati nella tabella [ref:e_einheitenvorzeichen].
 
 <margin>
 | c: Prefisso | c: Abbreviazione | l: Valore |
@@ -10,65 +9,53 @@ Anche per i numeri piccoli esistono questi prefissi. Un esempio noto è *milli*,
 | Micro | $\unit{\micro}$ | $10^{-6} = 0,000001$ |
 | Milli | $\unit{\milli}$ | $10^{-3} = 0,001$ |
 | |  | $10^{0} = 1$ |
-| Chilo | $\unit{\kilo}$ | $10^{3} = 1000$ |
+| Kilo | $\unit{\kilo}$ | $10^{3} = 1000$ |
 | Mega | $\unit{\mega}$ | $10^{6} = 1000000$ |
 | Giga | $\unit{\giga}$ | $10^{9} = 1000000000$ |
 [table:e_einheitenvorzeichen:Prefissi di unità per potenze di dieci]
 </margin>
 
-Oltre all’hertz e al metro, che già conosciamo, esistono molte altre unità di misura fisiche che affronteremo nel prosieguo del corso. Tra queste figurano, ad esempio, la tensione elettrica, misurata in volt ($\unit{\volt}$), la corrente elettrica in ampere ($\unit{\ampere}$), la potenza in watt ($\unit{\watt}$), la resistenza elettrica in ohm ($\unit{\ohm}$) e altre ancora.
+Oltre alle unità hertz e metro, che abbiamo già conosciuto, esistono molte altre unità fisiche, che approfondiremo nel prosieguo del corso. Tra queste ci sono ad esempio la tensione elettrica, misurata in volt ($\unit{\volt}$), la corrente elettrica in ampere ($\unit{\ampere}$), la potenza in watt ($\unit{\watt}$), la resistenza elettrica in ohm ($\unit{\ohm}$) e altre.
 
+Per comprendere i seguenti concetti, non è ancora necessario conoscere queste unità nel dettaglio. È importante inizialmente solo capire il significato e l'applicazione dei prefissi di unità.
 
-Per comprendere i concetti che seguiranno non è ancora necessario conoscere queste unità nel dettaglio. È importante, innanzitutto, capire il significato e l’applicazione dei prefissi delle unità di misura.
-
-Purtroppo, questi prefissi non possono essere inseriti direttamente in ogni calcolatrice tascabile. Per questo si utilizzano le cosiddette potenze di dieci.
+Purtroppo non è possibile inserire direttamente questi prefissi di unità mostrati in ogni calcolatrice. Per questo si utilizzano le cosiddette potenze di dieci.
 
 ---
 
-
-Analizziamo inizialmente l’esempio del prefisso chilo, che corrisponde a $1000$. Invece di $1000$ si può scrivere anche $10 \cdot 10 \cdot 10$. Per questo esiste l’abbreviazione $10^3$ (si legge «10 alla terza» o «terza potenza di 10»). Le indicazioni $\qty{1500}{\hertz}$, $\qty{1,5}{\kilo\hertz}$ e $\qty{1,5e3}{\hertz}$ rappresentano lo stesso valore.
-
+Osserviamolo prima con l'esempio del prefisso Kilo, che sta per $1000$: Invece di $1000$ si può anche scrivere $10 \cdot 10 \cdot 10$. Per questo esiste l'abbreviazione $10^3$ (pronunciato «10 alla terza» o «terza potenza di 10»). Le indicazioni $\qty{1500}{\hertz}$, $\qty{1,5}{\kilo\hertz}$ e $\qty{1,5e3}{\hertz}$ rappresentano lo stesso valore.
 
 <tip>
-Si può ricordare anche così: si moltiplica il numero tante volte per 10 quante indicate dall’esponente. Per i numeri senza virgola, si aggiungono semplicemente tanti zeri quanti indicati nell’esponente.
+Si può ricordare anche diversamente: si moltiplica il numero per 10 tante volte quante indica l'esponente. Con numeri senza virgola si aggiungono semplicemente tanti zeri quanti sono indicati nell'esponente.
 </tip>
 
+Per un milione non si devono moltiplicare tre, ma sei esemplari del numero 10 tra loro. Quindi il prefisso Mega corrisponde al valore $10^6$. La scrittura $\qty{28e6}{\hertz}$ significa dunque lo stesso di $\qty{28}{\mega\hertz}$.
 
-Per un milione non si devono moltiplicare tre, ma sei volte il numero 10. Quindi il prefisso mega corrisponde al valore $10^6$. La notazione $\qty{28e6}{\hertz}$ significa quindi lo stesso di $\qty{28}{\mega\hertz}$.
-
-
-Per i numeri piccoli funziona in modo analogo. Un millesimo è $\frac{1}{10} \cdot \frac{1}{10} \cdot \frac{1}{10}$. Lo si scrive come $10^{-3}$ («dieci alla meno tre»). Il valore $\qty{3,5e-3}{\volt}$ non è altro che $\qty{3,5}{\milli\volt}$ e $\qty{22e-6}{\volt}$ corrisponde a $\qty{22}{\micro\volt}$. I prefissi più importanti delle potenze di dieci sono riportati nuovamente nella tabella [ref:e_einheitenvorzeichen].
-
+Per i numeri piccoli funziona in modo simile. Un millesimo è $\frac{1}{10} \cdot \frac{1}{10} \cdot \frac{1}{10}$. Questo si scrive come $10^{-3}$ («dieci alla meno tre»). Il valore $\qty{3,5e-3}{\volt}$ non è quindi altro che $\qty{3,5}{\milli\volt}$ e $\qty{22e-6}{\volt}$ sta per $\qty{22}{\micro\volt}$. Le potenze di dieci più importanti sono riportate di nuovo nella tabella [ref:e_einheitenvorzeichen].
 
 ---
 
+Le calcolatrici tecnico-scientifiche dispongono generalmente di un tasto per le potenze, solitamente indicato con $x^y$. Alcuni modelli offrono inoltre una modalità di inserimento semplificata per le potenze di dieci: un tasto con la dicitura *Exp*, *E* o $\cdot 10^x$. Questo sta per «per dieci alla …» e facilita l'inserimento di numeri molto grandi o molto piccoli.
 
-Le calcolatrici tecnico-scientifiche dispongono solitamente di un tasto per le potenze, generalmente indicato con $x^y$. Alcuni modelli offrono inoltre una modalità semplificata per l’inserimento delle potenze di dieci: un tasto con la dicitura *Exp*, *E* o $\cdot 10^x$. Questo tasto significa «per dieci alla…» e facilita notevolmente l’inserimento di numeri molto grandi o molto piccoli.
-
-
-Esempio: Per inserire il valore $\num{3,5e6}$, premere: 3.5 → Exp → 6
-
+Esempio: Per inserire il valore $\num{3,5e6}$, si preme: 3.5 → Exp → 6
 
 <tip>
-Consulta la guida dell’utente della tua calcolatrice per trovare la combinazione esatta dei tasti.
+È meglio consultare il manuale d'uso della tua calcolatrice per trovare la combinazione di tasti esatta.
 </tip>
 
-La visualizzazione di valori particolarmente grandi o piccoli dipende dall’apparecchio. Alcuni li scrivono come potenze di dieci normali, altri con *Exp* o *E* per *per dieci alla…*. Spesso il tasto *S/D* consente di passare tra le diverse rappresentazioni. Nella notazione delle potenze di dieci, i tasti come *ENG*, *<ENG* o *ENG>* spostano la virgola o aggiungono zeri alla fine, adattando di conseguenza l’esponente in modo che il valore non cambi. Consulta anche in questo caso la guida dell’utente della tua calcolatrice.
+La visualizzazione di valori particolarmente grandi o piccoli dipende dall'apparecchio. Alcuni li scrivono come normali potenze di dieci, altri con *Exp* o *E* per *per 10 alla*. Spesso il tasto *S/D* commuta tra diverse rappresentazioni. Nella scrittura in potenze di dieci, tasti come *ENG*, *<ENG* o *ENG>* spostano la virgola o aggiungono zeri alla fine e adattano l'esponente in modo che il valore non cambi. È meglio consultare qui il manuale d'uso della tua calcolatrice.
 
 ---
 
-
-La figura [ref:e_taschenrechner] mostra tre rappresentazioni dello stesso numero in un’app calcolatrice. I tre pulsanti per la gestione delle potenze di dieci sono stati evidenziati in rosso.
-
+La figura [ref:e_taschenrechner] mostra tre rappresentazioni dello stesso numero in un'applicazione calcolatrice. I tre pulsanti per gestire le potenze di dieci sono stati contrassegnati in rosso.
 
 <margin>
-[photo:172:e_taschenrechner:Diverse rappresentazioni del numero 0,007 in un’app calcolatrice]
+[photo:172:e_taschenrechner:Diverse rappresentazioni del numero 0,007 in un'applicazione calcolatrice]
 </margin>
 
-Di seguito trovi diversi quesiti d’esame che puoi risolvere con l’aiuto della tua calcolatrice. Inserisci il numero corrispondente secondo le indicazioni del compito – prestando attenzione, se necessario, ai prefissi delle unità e utilizzando la modalità esponenziale. Con il tasto ENG puoi far eseguire automaticamente la conversione.
+Di seguito trovi diverse domande d'esame, che puoi risolvere con l'aiuto della tua calcolatrice. Per farlo, inserisci il rispettivo numero secondo le indicazioni del compito – presta eventualmente attenzione ai prefissi delle unità e utilizza la modalità esponenziale. Con il tasto ENG puoi eseguire automaticamente la conversione.
 
-Con un po’ di pratica, questi esercizi possono essere risolti anche a mente. In questi esempi le unità possono essere trascurate, poiché qui l’obiettivo principale è la corretta rappresentazione in notazione esponenziale o l’uso del prefisso appropriato. Nelle future esercitazioni sarà sempre più importante scegliere o convertire un risultato con un determinato prefisso di unità.
-
+Con un po' di pratica, gli esercizi possono naturalmente essere risolti anche a mente. Le unità possono essere trascurate in questi esempi, poiché qui si tratta principalmente della corretta rappresentazione in notazione esponenziale o del prefisso di unità appropriato. Nei calcoli futuri sarà sempre più importante scegliere un risultato con un determinato prefisso di unità o convertirlo di conseguenza.
 
 %EA110
 [question:EA110]

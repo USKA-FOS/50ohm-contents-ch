@@ -1,88 +1,89 @@
 ## Signal différentiel et courants de gaine
 
-* Idéalement, des courants de même amplitude mais de sens opposés circulent dans le conducteur intérieur et le conducteur extérieur d’un câble coaxial
+* Idéalement, des courants de même amplitude mais opposés circulent dans l’âme et la gaine d’un câble coaxial
 * Leur somme est nulle – signal purement différentiel
-* Un signal purement différentiel empêche l’apparition de courants de gaine
+* Un signal différentiel pur empêche l’apparition de courants de gaine
 
 ---
-### Signal en mode commun et courant de gaine
+## Signal de mode commun et courant de gaine
 
-* Si la somme des courants n’est pas nulle, un signal en mode commun apparaît
-* La composante en mode commun circule sur la face externe du conducteur extérieur sous forme de courant de gaine
+* Si la somme des courants n’est pas nulle, un signal de mode commun apparaît
+* La composante de mode commun circule sur la surface extérieure de la gaine sous forme de courant de gaine
 * Le courant de gaine génère une onde de gaine autour du câble
 
 ---
 [question:AG425]
 
 ---
-### Self de mode commun
+## Self de mode commun
 
-* Un câble coaxial enroulé autour d’un noyau ferrite supprime les ondes de gaine
+* Un câble coaxial enroulé autour d’un noyau en ferrite supprime les courants de gaine
 * Cette configuration est appelée self de mode commun
 
 ---
 [question:AG426]
 
 ---
-## Transformateur HF pour le blocage des ondes de gaine
+## Transformateur HF d’isolement pour la suppression des courants de gaine
 
-* Alternative : transformateur HF dont les enroulements primaire et secondaire ne sont pas connectés
-* Le courant entrant dans un pôle ressort presque intégralement de l’autre pôle – la composante en mode commun est éliminée
+* Alternative : transformateur HF d’isolement, où les enroulements primaire et secondaire ne sont pas connectés
+* Le courant qui entre par une borne ressort presque intégralement par l’autre – la composante de mode commun est éliminée
 
 <note>
-Entre les spires de la bobine, une capacité parasite se forme, qui ne supprime pas totalement la composante en mode commun
+Des capacités se forment entre les spires et entre les enroulements, ce qui empêche une suppression totale de la composante de mode commun
 </note>
 
 ---
 [question:AJ115]
 
----
-### Tensions HF et ondes de gaine
+--- style="font-size: 0.8em;"
+## Tensions HF et courants de gaine
 
-* En l’absence de signaux HF en mode commun : le conducteur extérieur ne présente pas de tension haute fréquence par rapport à la terre
-* Avec des signaux différentiels, le champ électrique se forme exclusivement entre le conducteur intérieur et le conducteur extérieur
-* Effet externe : les courants s’annulent – pas d’ondes de gaine
-* Les ondes de gaine sont directement liées aux tensions HF sur le conducteur extérieur
-
----
-## Antennes symétriques et tension sur le conducteur extérieur
-
-* Pour une antenne symétrique, chaque branche du dipôle présente une tension par rapport à la terre
-* Le raccordement des branches de l’antenne aux conducteurs du câble coaxial entraîne une tension HF sur le conducteur extérieur
+* En l’absence de signaux HF de mode commun : la gaine ne présente aucune tension haute fréquence par rapport à la terre
+* Avec des signaux différentiels, le champ électrique se forme uniquement entre l’âme et la gaine
+* Effet externe : les courants s’annulent – pas de courants de gaine
+* Les courants de gaine sont directement liés aux tensions HF sur la gaine
 
 ---
-### Influence de la mise à la terre des antennes
+## Antennes symétriques et tension sur la gaine
 
-* Les antennes bien mises à la terre (par exemple, une groundplane avec des radiales accordées ou enterrées) présentent une tension quasi nulle de $\qty{0}{\volt}$ au point d’alimentation
-* Les groundplanes mal mises à la terre peuvent être sensibles aux ondes de gaine
+* Avec une antenne symétrique, chaque bras du dipôle présente une tension par rapport à la terre
+* La connexion des bras de l’antenne aux conducteurs du câble coaxial induit une tension HF sur la gaine
 
 ---
-## Couplage sans contact dans le blindage coaxial
+## Influence de la mise à la terre sur les antennes
 
-* Les ondes de gaine peuvent apparaître par couplage sans contact
-* Si l’on fait passer un câble d’alimentation parallèlement à une branche de dipôle, le champ proche de l’antenne se couple dans le blindage coaxial
+* Les antennes bien mises à la terre (par exemple une groundplane avec des radiaux accordés ou enterrés) présentent environ $\qty{0}{\volt}$ au point d’alimentation
+* Les antennes groundplane mal mises à la terre peuvent être sensibles aux courants de gaine
+
+---
+## Couplage sans contact dans la gaine coaxiale
+
+* Les courants de gaine peuvent apparaître par couplage sans contact
+* Si un câble d’alimentation est placé parallèlement à un bras de dipôle, le champ proche de l’antenne se couple dans la gaine coaxiale
 
 ---
 [question:AG427]
 
----
-### Balun de tension / autotransformateur
+--- style="font-size: 0.7em;"
+## Balun de tension / transformateur autotransformateur
 
 <left>
 [picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </left>
 <right>
-* Pour des antennes parfaitement symétriques, un balun de tension peut symétriser les courants dans le câble coaxial
-* Autotransformateur typique : le câble coaxial est connecté au milieu et à l’extrémité d’une bobine, l’antenne aux deux extrémités de la bobine
+* Pour des antennes parfaitement symétriques, un balun de tension peut équilibrer les courants dans le câble coaxial
+* Transformateur autotransformateur typique : câble coaxial connecté au milieu et à une extrémité d’une bobine, antenne connectée aux deux extrémités de la bobine
 </right>
 
 ---
+## Transformation d’impédance 1:4
 
 <left>
 [picture:447:a_mantelwellen_spannungsbalun:Structure d’un balun de tension]
 </left>
 <right>
-* Le doublement de la tension ($r = 2$) et l’abaissement du courant par deux entraînent une adaptation d’impédance de 1:4
+* Le doublement de la tension ($r = 2$) et la division par deux du courant produisent une transformation d’impédance 1:4
 * Un câble coaxial de $\qty{50}{\ohm}$ est idéalement connecté à une antenne d’environ $\qty{200}{\ohm}$
 </right>
 
@@ -92,13 +93,14 @@ Entre les spires de la bobine, une capacité parasite se forme, qui ne supprime 
 ---
 [question:AG422]
 
----
-## Limites du blocage des ondes de gaine
+--- style="font-size: 0.8em;"
+## Limitations de la suppression des courants de gaine
 
-* Le balun de tension ne fonctionne que si l’antenne connectée est effectivement symétrique
-* Une charge asymétrique peut favoriser les ondes de gaine
-* Le couplage sans contact via les champs proches électromagnétiques reste possible
-* Une self de mode commun supplémentaire, placée à distance, peut apporter un soutien
+
+* Le balun de tension ne fonctionne que si l’antenne connectée est réellement symétrique
+* Une charge asymétrique peut favoriser les courants de gaine
+* Un couplage sans contact via les champs proches électromagnétiques reste possible
+* Une suppression supplémentaire des courants de gaine avec un espacement physique peut être utile
 
 ---
 [question:AG428]

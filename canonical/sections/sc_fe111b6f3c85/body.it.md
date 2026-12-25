@@ -1,5 +1,4 @@
-La forma più semplice di un segnale di alta frequenza è una portante costante (non modulata), che ha ampiezza, frequenza e fase costanti. Poiché a questa portante non viene impressa alcuna modulazione e occupa quindi esattamente una frequenza, la sua forma d'onda è un segnale sinusoidale costante. Con una portante non modulata non è possibile trasmettere informazioni, ad esempio accendendo o spegnendo la trasmissione, senza ulteriori tecniche di modulazione.
-
+La forma più semplice di un segnale HF è una portante costante (non modulata), che ha ampiezza, frequenza e fase costanti. Poiché alla portante non viene impressa alcuna modulazione e occupa quindi esattamente una frequenza, la sua forma d'onda è un segnale sinusoidale con ampiezza costante. Con una portante non modulata da sola non può essere trasmessa alcuna informazione. A questo scopo deve essere modulata, ad esempio accendendola e spegnendola.
 
 [question:EE101]
 

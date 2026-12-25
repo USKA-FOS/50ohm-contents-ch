@@ -1,15 +1,15 @@
-Al posto di un raddrizzatore a ponte, è possibile ottenere una raddrizzazione a doppia semionda utilizzando due diodi e un trasformatore con presa centrale.
+Invece di un raddrizzatore a ponte, si può ottenere una raddrizzatura a doppia semionda anche con due diodi e un trasformatore con presa centrale.
 
 <latexonly>
-La figura [ref:a_vollweggleichrichter] mostra un tale cosiddetto raddrizzatore a doppia semionda. 
+La figura [ref:a_vollweggleichrichter] mostra un tale cosiddetto raddrizzatore a doppia semionda.
 
 <margin>
-[picture:946:a_vollweggleichrichter:Raddrizzamento a doppia semionda con due diodi]
+[picture:946:a_vollweggleichrichter:Raddrizzatura a doppia semionda con due diodi]
 </margin>
 </latexonly>
 
 <webonly>
-L’applet qui accanto [ref:a_vollweggleichrichter] mostra un tale cosiddetto raddrizzatore a doppia semionda. 
+L'applet a lato mostra un tale raddrizzatore a doppia semionda.
 
 <margin>
 [include:applet_gleichrichter_1]
@@ -18,16 +18,16 @@ L’applet qui accanto [ref:a_vollweggleichrichter] mostra un tale cosiddetto ra
 
 ---
 
-Per comprendere il funzionamento, è necessario analizzare separatamente la semionda positiva e quella negativa. Quando sulla parte superiore dell’avvolgimento è presente una semionda positiva rispetto alla presa centrale sull’anodo del diodo $D_1$, solo questo diodo conduce e trasferisce la semionda all’uscita, indicata con il segno +. In questo momento, sul diodo $D_2$ è presente una semionda negativa all’anodo rispetto alla presa centrale. Questo diodo rimane bloccato durante questa semionda.
+Per comprendere la funzione, è necessario considerare separatamente la semionda positiva e quella negativa. Se sull'avvolgimento superiore è presente una semionda positiva rispetto alla presa centrale sull'anodo del diodo $D_1$, allora conduce solo questo diodo e trasmette la semionda all'uscita contrassegnata con +. In quel momento, sul diodo $D_2$ è presente una semionda negativa sull'anodo rispetto alla presa centrale. Questo diodo rimane bloccato durante questa semionda.
 
-Nella semionda successiva, il diodo $D_1$ è bloccato e il diodo $D_2$ conduce, poiché in questo caso è presente una semionda positiva rispetto alla presa centrale del trasformatore. All’uscita della tensione continua compaiono ora due semionde, ma sempre in direzione positiva rispetto alla presa centrale. La presa centrale forma il polo negativo della tensione continua d’uscita.
+Nella semionda successiva, il diodo $D_1$ è bloccato e il diodo $D_2$ conduce, poiché ora su di esso è presente una semionda positiva rispetto alla presa centrale del trasformatore. All'uscita della tensione continua compaiono ora due semionde, ma sempre nella direzione positiva rispetto alla presa centrale. La presa centrale costituisce il polo negativo della tensione continua d'uscita.
 
 <tip>
-Stesso trucco mnemonico del raddrizzatore a ponte: i due catodi dei diodi sono collegati insieme al polo positivo della tensione d’uscita.
+Stessa regola mnemonica del raddrizzatore a ponte: i due catodi dei diodi sono collegati insieme al polo positivo della tensione d'uscita.
 </tip>
 
 [question:AD307]
 
-Se due anodi sono collegati insieme a un polo d’uscita, in quel punto la tensione continua pulsante sarà negativa rispetto alla presa centrale del trasformatore. Entrambe le semionde si trovano al di sotto della linea dello zero.
+Se due anodi sono collegati insieme a un polo d'uscita, allora lì la tensione continua pulsante sarà negativa rispetto alla presa centrale del trasformatore. Entrambe le semionde si trovano al di sotto della linea zero.
 
 [question:AD308]

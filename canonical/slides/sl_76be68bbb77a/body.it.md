@@ -1,18 +1,20 @@
-* Impiego: banda dei $\qty{2}{\meter}$ fino a frequenze nell’ordine dei $\unit{\giga\hertz}$, anche per alte potenze
-* Collegamento a vite
-* Contatti a molla intorno al perno centrale per un ottimo collegamento del conduttore esterno
+--- style="font-size: 0.8em;"
+## Connettore N
 
-<left>
-[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Presa e spina N incorporate]
-</left>
-<right>
-[photo:72:n_koaxsteckverbinder_n_stecker:Spina N prima del montaggio]
-</right>
+* Impiego: banda dei $\qty{2}{\meter}$ fino alla regione dei $\unit{\giga\hertz}$, anche per alte potenze
+* Connessione filettata
+* Contatti a molla attorno al perno centrale per una connessione particolarmente buona del conduttore esterno
+* **Attenzione:** Non confondere mai con i connettori PL – una spina PL può distruggere una presa N!
 
 ---
+## Forma costruttiva
 
-Non confondere mai con i connettori PL! Una spina PL in una presa N può danneggiarla!
-
+<left>
+[photo:73:n_koaxsteckverbinder_n_buchse_und_stecker:Presetta N da pannello e spina N]
+</left>
+<right>
+[photo:72:n_koaxsteckverbinder_n_stecker:Una spina N prima del suo montaggio]
+</right>
 
 ---
 [question:NG204]

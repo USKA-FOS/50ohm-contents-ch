@@ -1,18 +1,29 @@
+## Carica statica
+
 <left>
-* Tensioni indesiderate sulle antenne dovute a cariche statiche
-* Nel caso di antenne filari non messe a terra
-* Ad esempio a causa di pioggia e grandine
-* Provoca disturbi di crepitio durante la ricezione
+* Tensioni indesiderate dovute a carica statica
+* Soprattutto con antenne a filo non messe a terra
+* Ad es. a causa di pioggia o grandine
+* Conseguenza: disturbi di crepitio in ricezione
 </left>
 <right>
-* Soluzione: inserire resistenze di scarica tra i conduttori dell’alimentazione dell’antenna e la messa a terra della stazione radioamatoriale
-* Ad alta impedenza, ad esempio $\qty{100}{\kilo\ohm}$
-* In questo modo non viene compromessa la funzione dell’impianto radio
+* Rimedio: resistenze di scarica tra i conduttori dell'antenna e la messa a terra della stazione radioamatoriale
+* Alta resistenza (ad es. $\qty{100}{\kilo\ohm}$), in modo da non compromettere la funzione dell'antenna
 </right>
 <note>
-* I $\qty{100}{\kilo\ohm}$ derivano dal Rothammel
+* I $\qty{100}{\kilo\ohm}$ provengono dal Rothammel
 </note>
 ---
 [question:EK206]
 ---
 [question:EK207]
+---
+## Conduttori verso l'interno dell'abitazione
+
+* All'ingresso dell'abitazione, dotare i conduttori dell'antenna e di controllo di protezione da sovratensioni
+* Non far mai passare i conduttori dell'antenna attraverso locali a rischio di incendio o esplosione
+
+---
+[question:EK213]
+---
+[question:EK215]

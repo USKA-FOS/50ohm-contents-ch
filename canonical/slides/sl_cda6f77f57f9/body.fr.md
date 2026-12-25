@@ -1,10 +1,10 @@
 ## Conducteur parcouru par un courant
 
 <left>
-* Lorsqu’un courant traverse un conducteur, des champs magnétiques concentriques se forment autour de celui-ci
+* Lorsqu'un courant circule dans un conducteur, des lignes de champ magnétique concentriques se forment autour du conducteur
 </left>
 <right>
-Graphique d’un conducteur parcouru par un courant avec des lignes de champ magnétique concentriques à venir
+[picture:833:e_konzentrisch:Lignes de champ magnétique concentriques autour d'un conducteur parcouru par un courant]
 </right>
 ---
 [question:EB201]
@@ -12,57 +12,59 @@ Graphique d’un conducteur parcouru par un courant avec des lignes de champ mag
 ## Champ magnétique homogène
 
 <left>
-* Lorsqu’un conducteur parcouru par un courant est enroulé en une bobine cylindrique, un champ magnétique homogène (*champ H*) se forme à l’intérieur
-* Une bobine stocke de l’énergie magnétique
+* Si un conducteur parcouru par un courant est enroulé pour former une bobine cylindrique, un champ magnétique homogène (*champ H*) apparaît à l'intérieur
+* Une bobine stocke de l'énergie magnétique
 </left>
 <right>
 [picture:50:e_h_feld_spule:Lignes de champ magnétique dans une bobine cylindrique]
 * Unité : $\unit{\ampere\per\meter}$
 </right>
 <note>
-* Le champ H, ou intensité de champ magnétique, sera abordé dans quelques diapositives
+* Le champ H désigne l'intensité de champ magnétique $H$ (formule quelques diapositives plus loin)
 </note>
 
 ---
-[question:EB202]
----
 [question:EA104]
 ---
-## Noyau toroïdal
+[question:EB202]
+---
+## Noyau torique
 
 <left>
-* Le conducteur est enroulé autour d’un noyau magnétique en anneau, par exemple en fer
-* Avantages : gain de place et stabilité accrue
+* Le conducteur est enroulé sur un noyau torique magnétiquement conducteur, par exemple en fer
+* Avantages : champ de fuite quasi nul, encombrement réduit
 </left>
 <right>
-[picture:40:e_ringkern:Bobine à noyau toroïdal]
+[picture:40:e_ringkern:Bobine à noyau torique]
 </right>
 
 ---
+## Intensité de champ magnétique
+
 <left>
 * Intensité de champ magnétique $H = \dfrac{I\cdot N}{l_m}$ en $\unit{\ampere\per\meter}$
-* avec $N$ comme nombre de spires et $l_m$ longueur moyenne de l’anneau
+* avec $N$ comme nombre de spires et $l_m$ comme longueur moyenne du tore
 </left>
 <right>
-[picture:40:e_ringkern:Bobine à noyau toroïdal]
+[picture:40:e_ringkern:Bobine à noyau torique]
 </right>
 
 ---
 [question:EB203]
 <note>
-* Calculer la longueur moyenne de l’anneau à partir de la circonférence avec le diamètre
+* Calculer la circonférence comme longueur moyenne du tore à partir du diamètre
 * $l_m = \pi \cdot d$
 </note>
 ---
 
-## Champ magnétique d’une antenne
+## Champ magnétique d'une antenne
 
 <left>
-* Autour d’une antenne, le champ magnétique agit autour du conducteur
-* Ici, autour d’une antenne verticale, de manière concentrique autour de l’antenne
+* Autour d'une antenne, le champ magnétique agit autour du conducteur
+* Ici, autour d'une antenne verticale, concentrique autour de l'antenne
 </left>
 <right>
-[picture:192:e_vertikalantenne_magnetfeld:Champ magnétique autour d’une antenne verticale]
+[picture:192:e_vertikalantenne_magnetfeld:Champ magnétique autour d'une antenne verticale]
 </right>
 ---
 [question:EB206]

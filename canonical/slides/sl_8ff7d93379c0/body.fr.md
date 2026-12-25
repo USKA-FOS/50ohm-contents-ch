@@ -1,26 +1,26 @@
-## Analogie : circuit hydraulique
+## Analogie : cycle de l’eau
 
 <left>
-[picture:667:n_stromkreis_wasserkreislauf:Circuit hydraulique]
+[picture:667:n_stromkreis_wasserkreislauf:Cycle de l’eau]
 </left>
 <right>
-1. La pompe génère une pression et fait monter l'eau
-2. L'eau s'écoule à travers une vanne ouverte
-3. La roue hydraulique est entraînée par l'eau en mouvement
+1. La pompe crée une pression et pompe l’eau vers le haut
+2. L’eau s’écoule à travers une vanne ouverte
+3. La roue à aubes est entraînée par l’eau qui coule
 </right>
 <note>
-Si l'on ferme la vanne, le circuit hydraulique est interrompu et la roue hydraulique s'arrête. Cette analogie n'est qu'un modèle et ne s'applique pas à tous les cas de l'électrotechnique, mais elle aide à la compréhension.
+Si l’on ferme la vanne, le cycle de l’eau est interrompu et la roue à aubes ne tourne plus. L’analogie n’est qu’un modèle et ne correspond pas à tous les aspects de l’électrotechnique, mais elle aide à la compréhension.
 </note>
 
 ---
 
 <left>
-* Composé d'une source de tension et d'un consommateur
+* Composé d’une source de tension et d’un consommateur
 * La tension fait circuler le courant
-* Comme la pompe, qui génère une tension au lieu d'une pression
+* Comme la pompe, qui au lieu d’une pression génère une tension
 </left>
 <right>
-[picture:662:n_stromkreis_geschlossen:Circuit électrique fermé]
+[picture:662:n_stromkreis_geschlossen:Circuit fermé]
 </right>
 
 ---
@@ -28,32 +28,32 @@ Si l'on ferme la vanne, le circuit hydraulique est interrompu et la roue hydraul
 ## Interrupteur
 
 <left>
-* Interrompt ou ferme le circuit électrique
-* En position ouverte, le flux de courant est interrompu
+* Interrompt ou ferme le circuit
+* Lorsque l’interrupteur est ouvert, le flux de courant est interrompu
 
-[picture:663:n_stromkreis_offen:Circuit électrique ouvert]
+[picture:663:n_stromkreis_offen:Circuit ouvert]
 </left>
 <right>
-[photo:202:n_stromkreis_schalter:Symboles et formes de construction des interrupteurs]
+[photo:202:n_stromkreis_schalter:Symboles de circuit et formes de construction des interrupteurs]
 </right>
 
 ---
 
 [question:NB701]
 
----
+--- style="font-size: 0.8em;"
 
 ## Résistance
 
 <left>
 * Limite le flux de courant
-* Convertit le courant en chaleur
-* Toujours utiliser une résistance dans un circuit électrique !
-  * Sinon, un court-circuit peut se produire
-  * Un courant élevé peut circuler et endommager la source de tension ou les câbles
+* Convertit l’énergie électrique en chaleur
+* Toujours utiliser un circuit avec une résistance !
+  * Sinon, un court-circuit se produit
+  * Un courant élevé peut circuler et la source de tension ou les câbles peuvent surchauffer
 </left>
 <right>
-[photo:203:n_stromkreis_widerstand:Symboles et formes de construction des résistances]
+[photo:203:n_stromkreis_widerstand:Symboles de circuit et formes de construction des résistances]
 </right>
 
 ---
@@ -62,14 +62,14 @@ Si l'on ferme la vanne, le circuit hydraulique est interrompu et la roue hydraul
 
 ---
 
-## Sens conventionnel du courant
+## Sens du courant
 
-[picture:662:n_stromkreis_geschlossen:Circuit électrique fermé]
+[picture:662:n_stromkreis_geschlossen:Circuit fermé]
 
-Du pôle positif au pôle négatif : *sens conventionnel du courant*
+De la borne positive à la borne négative : *sens conventionnel du courant*
 
 <note>
-Dans le sens de la flèche
+Dans la direction de la flèche
 </note>
 
 ---

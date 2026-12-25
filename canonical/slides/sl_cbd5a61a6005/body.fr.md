@@ -1,8 +1,11 @@
-[picture:828:begrenzverstärker:Fonctionnement d'un limiteur d'amplificateur]
+--- style="font-size: 0.8em;"
+## Fonction
 
-* Utilisation dans la FI en FM
+[picture:828:begrenzverstärker:Fonctionnement d'un amplificateur limiteur]
+
+* Application dans la FI pour la FM
 * Le signal d'entrée est amplifié
-* Ensuite, les amplitudes sont limitées
+* L'amplitude est ensuite limitée
 * L'information reste présente dans la variation de fréquence
 * Les fluctuations d'amplitude sont supprimées
 

@@ -1,28 +1,12 @@
-### Frais et cotisations
+## Redevances (GebV-FMG)
 
-* Selon la loi sur les télécommunications (TKG) et la loi sur la compatibilité électromagnétique (EMVG), les radioamateurs doivent payer des cotisations annuelles
-* Les détails sont fixés par le règlement sur les cotisations de protection des fréquences (FSBeitrV)
-* Le FSBeitrV limite le paiement aux radioamateurs titulaires d’une autorisation
-* L’avis de paiement est envoyé par la Bundesnetzagentur sous forme de notification de frais
-
----
-[question:VE701]
-
----
-[question:VE702]
+* Examen : 75 fr. frais de base + 40 fr. technique + 10 fr. règlements
+* Indicatif d’appel : 110 fr. une fois, puis 50 fr. par an
+* Perçus par l’OFCOM
 
 ---
 
-* En plus des cotisations courantes, d’autres frais sont perçus, régis par le « Règlement particulier des frais de la Bundesnetzagentur (BNetzABGebV) »
-* Cela inclut par exemple les frais d’examen de radioamateur et ceux relatifs à la délivrance de l’autorisation
+## Non payé ?
 
----
-
-* En cas de non-paiement d’un frais, l’État peut le recouvrer selon la loi sur l’exécution administrative (VwVG)
-* La Bundesnetzagentur dispose à cet effet de différents moyens de recouvrement
-
----
-[question:VE703]
-
----
-[question:VE704]
+* L’OFCOM peut révoquer l’indicatif d’appel (art. 11 AEFV)
+* Montants : état 2024, valeurs actuelles auprès de l’OFCOM

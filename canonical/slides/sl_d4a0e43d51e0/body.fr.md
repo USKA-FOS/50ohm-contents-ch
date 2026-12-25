@@ -1,19 +1,23 @@
+## Fonction
+
 <left>
 * *Filtre coupe-bande* ou filtre à encoche
 * Filtre à bande étroite
-* Supprime une fréquence BF spécifique
-* Réalisable en BF ou en FI
+* Supprime une certaine fréquence BF
+* Réalisable dans la gamme BF ou la gamme FI
 </left>
 <right>
-[picture:242:frequenzverlauf_notchfilter:Caractéristique de fréquence d'un filtre coupe-bande]
+[picture:242:frequenzverlauf_notchfilter:Caractéristique de filtre d'un filtre coupe-bande]
 </right>
 <note>
-* Permet d'éliminer un signal parasite, par exemple une porteuse
-* En FI, les signaux parasites plus forts peuvent être supprimés plus efficacement
-* A alors moins d'influence sur l'ALC
-* Les filtres coupe-bande dans l'appareil radio sont souvent réglables (fréquence, bande passante, caractéristique du filtre)
-* Possibilité de filtre coupe-bande automatique
+* Masquer un signal gênant, par exemple la porteuse
+* Dans la gamme FI, les signaux perturbateurs plus forts peuvent être supprimés plus efficacement
+* Cela a alors moins d'influence sur l'AGC
+* Les filtres coupe-bande sont souvent ajustables dans l'appareil radio (fréquence, bande passante, caractéristique de filtre)
+* Peut aussi être un filtre coupe-bande automatique
 </note>
 
+---
+[question:EF215]
 ---
 [question:EF216]

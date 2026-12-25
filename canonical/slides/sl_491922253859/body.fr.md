@@ -1,4 +1,4 @@
-* Liaison radio sur de longues distances
+* Liaison radio sur de grandes distances
 * DX $\rightarrow$ « long distance » (issu de la télégraphie Morse)
 * Distinction entre ondes courtes et VHF
 
@@ -6,8 +6,8 @@
 
 ## DX ondes courtes
 <left>
-* Contact avec des radioamateurs d’un autre continent
-* Les radioamateurs du même continent ne doivent pas répondre
+* Contact avec des radioamateurs d'un autre continent
+* Les radioamateurs du même continent ne devraient pas répondre
 </left>
 <right>
 <qso>
@@ -20,23 +20,23 @@ CQ DX
 ---
 [question:BE114]
 <note>
-HB9AFN est une station suisse
+HB9AOI est une station de Suisse
 </note>
 
 ---
 [question:BB105]
 <note>
-La bande des 80m est ouverte de nuit pour les liaisons DX (onde spatiale au lieu d’onde de sol)
+La bande des 80 m est ouverte la nuit pour les liaisons DX (onde spatiale au lieu d'onde de sol)
 </note>
 
 ---
 
-## DX sur VHF/UHF
-* Les autres continents ne sont que très rarement atteints
-* Par conséquent, contacts radio sur quelques centaines de kilomètres seulement
+## DX en VHF/UHF
+* Atteindre d'autres continents est très rare sur ces bandes
+* C'est pourquoi les contacts radio se font sur des distances reconnaissables de plusieurs centaines de kilomètres
 
 <note>
-Identification possible via les préfixes nationaux, les locators ou les bases de données d’indicatifs
+La reconnaissance est possible via le préfixe national, le locator ou les bases de données d'indicatifs avec QTH
 </note>
 
 ---
@@ -48,21 +48,21 @@ Identification possible via les préfixes nationaux, les locators ou les bases d
 ## Appel CQ ciblé
 <left>
 * Pour des liaisons vers un pays spécifique
-* Utiliser le préfixe national lors de l’appel CQ
+* Utiliser le préfixe national dans l'appel CQ
 </left>
 <right>
 <qso>
 CQ VK/ZL
 </qso>
 <fragment>
-Appeler des stations en Australie ou en Nouvelle-Zélande
+Appelle des stations en Australie ou en Nouvelle-Zélande
 </fragment>
 </right>
 
 ---
 [question:BE110]
 <note>
-4U1ITU est une station spéciale de l’UIT basée à Genève
+4U1ITU est une station spéciale de l'UIT à Genève
 </note>
 
 ---
@@ -70,11 +70,12 @@ Appeler des stations en Australie ou en Nouvelle-Zélande
 ---
 
 ## Langue anglaise
-* Les liaisons internationales sont généralement menées en anglais
+* Les liaisons internationales se font généralement en anglais
 * Répondre en anglais
+* Si une station appelle en allemand : répondre en allemand
 
 <note>
-Il est toujours possible de convenir d’une autre langue au cours de la conversation
+On peut toujours convenir d'une autre langue plus tard dans la conversation
 </note>
 
 ---
@@ -82,31 +83,31 @@ Il est toujours possible de convenir d’une autre langue au cours de la convers
 ---
 
 ## Appel CQ DX sans réponse
-* Si un appel CQ DX reste sans réponse pendant longtemps
+* Si un appel CQ DX reste longtemps sans réponse
 * Recommandation : passer à un appel CQ normal
-* Établir un contact avec des stations locales
+* Prendre contact avec des stations des environs
 
 ---
 
-## Expédition DX
-* Réaliser des activités radio DX depuis des endroits particuliers de la Terre
-* Généralement dans les endroits les plus reculés du monde
-* Désigné sous le terme de « DX-Pedition »
+## DX-pédition
+* Mener des activités radio DX depuis des endroits particuliers de la Terre
+* Le plus souvent dans les endroits les plus reculés du monde
+* Appelée « DX-pédition »
 
 <note>
 * Certaines régions ont leurs propres préfixes
-* Par exemple, depuis des îles rares, des régions inexplorées ou des pays peu actifs en radio
+* Par exemple, des îles rares, des régions inaccessibles ou des pays avec peu d'activité radio
 </note>
 
 ---
 [question:BE312]
 ---
 
-## Raisons d’une expédition DX
-* Il existe des programmes de diplômes exigeant des liaisons avec différents pays
-* Pour cela, il faut prouver des contacts radio avec 100 pays différents
-* Les expéditions DX permettent de compléter les pays manquants
+## Raisons d'une DX-pédition
+* Il existe des programmes de diplômes nécessitant des contacts avec différents pays
+* Pour le diplôme DXCC, il faut des liaisons confirmées avec au moins 100 pays
+* Les DX-péditions permettent de combler les pays manquants
 
 <note>
-Par exemple, le DX Century Club (DXCC)
+Par exemple, DX Century Club (DXCC)
 </note>

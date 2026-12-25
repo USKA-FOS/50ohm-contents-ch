@@ -1,112 +1,90 @@
-## Antenne di eccitazione in un riflettore parabolico
+## Antenna di eccitazione (Feed)
+
 <left>
 [picture:850:a_parabolspiegel_schnitt:Sezione di un riflettore parabolico con antenna]
 </left>
 <right>
-* Le antenne di eccitazione vengono posizionate nel punto focale davanti al riflettore parabolico
-* Le antenne elicoidali, che generano una polarizzazione circolare, sono particolarmente adatte per la gamma delle microonde
+* Nel fuoco davanti al riflettore parabolico viene posizionata l'antenna di eccitazione
+* Adatte: dipoli, antenne elicoidali (polarizzazione circolare) e antenne a tromba
 </right>
 
 ---
-## Antenna a tromba e guide d'onda
+## Antenna a tromba e guida d'onda
+
 <left>
-Immagine di un'antenna a tromba in seguito
+[picture:1105:a_hornstrahler_folie:Antenna a tromba]
 </left>
 <right>
-* Le antenne a tromba possono essere alimentate tramite una guida d'onda
-* Nelle guide d'onda, cioè tubi metallici, l'energia a microonde viene guidata tramite riflessione sulle pareti esterne
+* Le antenne a tromba possono essere alimentate da una guida d'onda
+* Nelle guide d'onda, cioè tubi metallici, l'energia a microonde viene guidata per riflessione sulle pareti esterne
 </right>
 
 ---
-## Guide d'onda in dettaglio
+## Guida d'onda in dettaglio
 
-* Le guide d'onda guidano le microonde riflettendole sulle loro pareti metalliche esterne
-* In questo modo l'onda viene indirizzata verso un'antenna a tromba, da cui viene irradiata o immessa nella guida d'onda
+* Le guide d'onda conducono le microonde riflettendole sulle loro pareti esterne metalliche
+* Attraverso una tromba l'onda viene irradiata; le onde ricevute, al contrario, entrano nella guida d'onda attraverso la tromba
 
 ---
 [question:AG225]
----
+--- style="font-size: 0.8em;"
 ## Guadagno di un riflettore parabolico
 
 $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}$
 
 * Calcolo con la formula nella raccolta di formule
-* Dipendente dal diametro
+* Dipende dal rapporto diametro/lunghezza d’onda e dal rendimento $\eta$
 * Solitamente guadagno molto elevato
 
 ---
 [question:AG226]
----
-#### Procedimento di soluzione
-<left>
-* dati: $d = \qty{30}{\centi\meter}$
-* dati: $\eta_{eff} = 1$
-</left>
-<right>
-* dati: $f = \qty{5,7}{\giga\hertz}$
-* richiesto: $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Procedimento di soluzione
+
+* dati: $d = \qty{30}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$; richiesto: $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} = \qty{0,053}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,3}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)} \unit{\dBi}\\ &= \qty{25,1}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,3}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{25,1}{\dBi}$
 </fragment>
 ---
 [question:AG227]
----
-#### Procedimento di soluzione
-<left>
-* dati: $d = \qty{80}{\centi\meter}$
-* dati: $\eta_{eff} = 1$
-</left>
-<right>
-* dati: $f = \qty{5,7}{\giga\hertz}$
-* richiesto: $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Procedimento di soluzione
+
+* dati: $d = \qty{80}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$; richiesto: $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} = \qty{0,053}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{33,6}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{33,6}{\dBi}$
 </fragment>
 ---
 [question:AG228]
----
-#### Procedimento di soluzione
-<left>
-* dati: $d = \qty{80}{\centi\meter}$
-* dati: $\eta_{eff} = 1$
-</left>
-<right>
-* dati: $f = \qty{10,4}{\giga\hertz}$
-* richiesto: $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Procedimento di soluzione
+
+* dati: $d = \qty{80}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$; richiesto: $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} = \qty{0,029}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{38,8}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{38,8}{\dBi}$
 </fragment>
 ---
 [question:AG229]
----
-#### Procedimento di soluzione
-<left>
-* dati: $d = \qty{120}{\centi\meter}$
-* dati: $\eta_{eff} = 1$
-</left>
-<right>
-* dati: $f = \qty{10,4}{\giga\hertz}$
-* richiesto: $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Procedimento di soluzione
+
+* dati: $d = \qty{120}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$; richiesto: $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} = \qty{0,029}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{1,2}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{42,3}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{1,2}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{42,3}{\dBi}$
 </fragment>

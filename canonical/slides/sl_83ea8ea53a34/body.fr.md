@@ -1,16 +1,16 @@
-## Valeurs grandes et petites
+## Grandes et petites valeurs
 
 * En radioamateurisme, nous avons des valeurs grandes et petites
-* Pour éviter d'écrire de nombreux zéros, on utilise déjà des préfixes d'unités, par exemple milli ($\unit{\milli}$) ou kilo ($\unit{\kilo}$)
+* Pour éviter de nombreux zéros, on a déjà abrégé avec des préfixes d'unités, par exemple avec milli ($\unit{\milli}$) ou kilo ($\unit{\kilo}$)
 
 ---
 
 ## Puissances de dix
 
-* Les préfixes d'unités ne peuvent généralement pas être saisis directement sur les calculatrices
-* On utilise donc la puissance de dix
+* Les préfixes d'unités ne peuvent généralement pas être saisis directement sur la plupart des calculatrices
+* À la place, on utilise la puissance de dix
 * Kilo correspond à $1000$ ou $10 \cdot 10 \cdot 10$
-* Abréviation : $10^3$
+* Abrégé $10^3$
 
 <fragment>
 $\qty{1500}{\hertz} \rArr \qty{1,5}{\kilo\hertz} \rArr \qty{1,5e3}{\hertz}$
@@ -18,19 +18,19 @@ $\qty{1500000}{\hertz} \rArr \qty{1,5}{\mega\hertz} \rArr \qty{1,5e6}{\hertz}$
 </fragment>
   
 <note>
-* Prononcé : « 10 puissance 3 » ou « 3ème puissance de 10 »
+* Prononcé : « 10 puissance 3 » ou « 3e puissance de 10 »
 </note>
 
 ---
 
 * Milli correspond à $\frac{1}{1000}$ ou $\frac{1}{10 \cdot 10 \cdot 10}$
-* Abréviation : $10^{-3}$
+* Abrégé $10^{-3}$
 
 <fragment>
 $\qty{0,0035}{\volt} \rArr \qty{3,5}{\milli\volt} \rArr \qty{3,5e-3}{\volt}$
 </fragment>
 
---- style=« font-size: 0.5em; »
+--- style="font-size: 0.5em;"
 ### Préfixes d'unités et puissances de dix
 
 | c: Désignation | c: Abréviation | l: Valeur |
@@ -40,7 +40,7 @@ $\qty{0,0035}{\volt} \rArr \qty{3,5}{\milli\volt} \rArr \qty{3,5e-3}{\volt}$
 | Milli | $\unit{\milli}$ | $10^{-3} = \num{0,001}$ |
 | |  | $10^{0} = \num{1}$ |
 | Kilo | $\unit{\kilo}$ | $10^{3} = \num{1000}$ |
-| Méga | $\unit{\mega}$ | $10^{6} = \num{1000000}$ |
+| Mega | $\unit{\mega}$ | $10^{6} = \num{1000000}$ |
 | Giga | $\unit{\giga}$ | $10^{9} = \num{1000000000}$ |
 [table:e_einheitenvorzeichen:Préfixes d'unités pour les puissances de dix]
 
@@ -52,10 +52,10 @@ $\qty{0,0035}{\volt} \rArr \qty{3,5}{\milli\volt} \rArr \qty{3,5e-3}{\volt}$
 * Touche *EXP* ou *$\times 10^x$*
 * Saisie : $145,3 \rightarrow$ Exp $\rightarrow 6$
 * La touche *ENG* décale l'exposant de 3
-* Souvent, la touche *S/D* permet de basculer entre différentes représentations
+* Souvent la touche *S/D* bascule entre différentes représentations
 </left>
 <right>
-[photo:172:e_taschenrechner:Différentes représentations du nombre $\num{0,007}$ dans une application de calculatrice]
+[photo:172:e_taschenrechner:Différentes représentations du nombre 0,007 dans une application de calculatrice]
 </right>
 
 ---

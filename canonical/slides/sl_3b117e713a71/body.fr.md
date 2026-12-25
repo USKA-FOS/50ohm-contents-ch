@@ -1,20 +1,25 @@
 <left>
-[photo:83:n_antennen_hausdach:Installation d'antennes pour les bandes HF, VHF et UHF sur un toit de maison]
+[photo:83:n_antennen_hausdach:Antennenanlage für KW, VHF und UHF auf einem Hausdach]
 </left>
 <right>
-* Réglementations de construction du canton
-* Hauteur, distances par rapport aux propriétés voisines, charge due au vent, etc.
-* Le propriétaire ou l'exploitant de l'installation d'antennes est responsable
+* Règlements de construction de la commune et du canton (hauteur, distances aux propriétés voisines, charge due au vent, etc.)
+* Procédure d’autorisation simplifiée possible, mais non obligatoire (art. 37a LFMG)
+* L’entretien ou le remplacement par une antenne de taille similaire ne nécessite pas d’autorisation
+* Le propriétaire ou l’exploitant de l’installation d’antenne est responsable
 </right>
 <note>
-* Se renseigner auprès du service cantonal de construction
-* L'assurance responsabilité civile pour les installations d'antennes est incluse dans l'adhésion au DARC (à condition que l'installation soit conforme aux normes)
+* Se renseigner auprès du service des constructions de la commune de localisation
+* Les membres de l’USKA reçoivent le soutien de la commission des antennes de l’USKA
 </note>
 
 ---
 
-[question:VE602]
+[question:VM002]
 
 ---
 
-[question:VE707]
+[question:VM001]
+
+---
+
+[question:VU022]

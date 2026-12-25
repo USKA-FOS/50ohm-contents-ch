@@ -1,9 +1,12 @@
+--- style="font-size: 0.8em;"
+## Funzione
+
 [picture:828:begrenzverstärker:Funzionamento di un amplificatore limitatore]
 
-* Applicazione nella IF in FM
+* Applicazione nell'IF per FM
 * Il segnale di ingresso viene amplificato
-* Successivamente le ampiezze vengono limitate
-* L'informazione nella variazione di frequenza rimane comunque presente
+* Successivamente l'ampiezza viene limitata
+* L'informazione nella variazione di frequenza è ancora presente
 * Le fluttuazioni di ampiezza vengono soppresse
 
 ---

@@ -1,22 +1,23 @@
-## Tensions élevées sur les antennes d'émission
+## Ventres de tension
 
 <left>
-[picture:851:a_spannungsbauch:Comme pour un dipôle classique, une antenne demi-onde alimentée en bout présente des ventres de tension aux deux extrémités. Le contact y est particulièrement dangereux]
+[picture:851:a_spannungsbauch:Comme pour le dipôle classique, des ventres de tension se forment aux deux extrémités de l'antenne demi-onde alimentée à l'extrémité. Un contact y est particulièrement dangereux.]
 </left>
 <right>
-* Les tensions sont inégalement réparties
-* Pour un dipôle classique, des ventres de tension apparaissent aux deux extrémités avec des tensions élevées, représentant un danger important même pour de faibles puissances d'émission (quelques watts)
+* Les tensions sur l'antenne sont réparties de manière inégale
+* Pour un dipôle : ventres de tension aux deux extrémités
+* Même avec quelques watts, risque de blessure considérable
 </right>
 
 ---
-## Dépendance du type d'antenne et sécurité
+## Position des ventres de tension
 
 <left>
-[picture:852:a_spannungsbauch_multiband:Une antenne demi-onde alimentée en bout pour la bande des $\qty{80}{\meter}$ peut être utilisée sans problème pour la bande des $\qty{20}{\meter}$. Dans ce cas, plusieurs ventres de tension se forment. Le risque de blessure n'est donc pas seulement élevé aux extrémités de l'antenne, mais aussi aux ventres de tension intermédiaires]
+[picture:852:a_spannungsbauch_multiband:Une antenne demi-onde alimentée à l'extrémité pour la bande des $\qty{80}{\meter}$ peut être utilisée sans problème également pour la bande des $\qty{20}{\meter}$. Dans ce cas, plusieurs ventres de tension se forment. C'est pourquoi le risque de blessure est particulièrement élevé non seulement aux extrémités de l'antenne, mais aussi aux ventres de tension intermédiaires.]
 </left>
 <right>
-* L'emplacement des ventres de tension dépend du type d'antenne (par exemple, antenne monobande, antenne multibande)
-* *Ne touchez jamais une antenne d'émission en fonctionnement !*
+* La position des ventres de tension dépend du type d'antenne (par ex. antenne monobande, antenne multibande)
+* *On ne touche pas une antenne d'émission en fonctionnement !*
 </right>
 
 ---

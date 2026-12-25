@@ -1,23 +1,23 @@
-La qualità dei collegamenti radio dipende da diversi fattori: la potenza di trasmissione, l’antenna utilizzata, la distanza e, non ultimo, le condizioni di propagazione attuali. Spesso è interessante sapere quanto bene il proprio segnale viene ricevuto dalla stazione ricevente. Per valutare la qualità della ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapport [index:Rapport]. Nel radioamatoriale si utilizza quasi sempre il sistema RST [index:RST-System].
+La qualità delle comunicazioni radio dipende da diversi fattori: potenza di trasmissione, antenna utilizzata, distanza e, non da ultimo, le condizioni di propagazione attuali. Pertanto, è spesso interessante sapere quanto bene il proprio segnale arriva alla stazione ricevente. Per valutare la qualità di ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapporto [index:Rapport]. Nel radioamatoriale, per questo si utilizza quasi sempre il sistema RST [index:RST-System].
 
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Display di un ricetrasmettitore IC-9700, in evidenza l’S-metro che indica il livello di ricezione attuale][index:S-Meter]
+[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
 </margin>
 
 ---
 
-Un rapporto secondo il sistema RST è composto dai seguenti tre valori:
+Un rapporto secondo il sistema RST consiste nei seguenti tre valori:
 
-* R (Readability)[index:RST-System:Leggibilità]: questo numero indica la *leggibilità* del segnale e va da 1 a 5. Con leggibilità si intende la comprensibilità. Un numero più alto indica una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Alcuni punti di riferimento per la valutazione sono riportati nella tabella [ref:n_rst_r].
-* S (Signal Strength)[index:RST-System:Intensità del segnale]: questo numero indica l’*intensità del segnale* e va da 1 a 9. Un numero più alto indica un segnale più forte. L’intensità del segnale viene solitamente letta dallo strumento di visualizzazione del livello di ricezione (S-metro) dell’apparecchio radio. Molti S-metri possono anche indicare valori superiori a 9. Tuttavia, la visualizzazione di tali valori avviene in modo diverso, in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato, ad esempio, come 9+20dB. Questa particolarità è ben riconoscibile anche nell’S-metro del ricetrasmettitore. Come mostrato nell’immagine [ref:n_rst_s-meter], l’S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
-* T (Tone)[index:RST-System:Qualità del tono]: questo numero viene utilizzato solo per la telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
+* R (Readability)[index:RST-System:Legibilità]: Questo numero indica la *leggibilità* del segnale e va da 1 a 5. Per leggibilità si intende la comprensibilità. Un numero più alto significa una migliore comprensibilità. La leggibilità viene valutata soggettivamente in base a fattori come volume, chiarezza, interferenze e distorsioni. Indicazioni per la valutazione si trovano nella tabella [ref:n_rst_r].
+* S (Signal Strength)[index:RST-System:Intensità del segnale]: Questo numero indica la *forza del segnale* e va da 1 a 9. Un numero più alto significa una maggiore intensità del segnale. L'intensità del segnale viene normalmente letta dall'indicatore del livello di ricezione (S-metro) dell'apparecchio radio. Molti S-metri possono visualizzare anche valori superiori a 9. La visualizzazione di tali valori avviene però in modo diverso in decibel (dB) sopra il livello 9. Il valore S nel rapporto viene quindi indicato ad esempio così: 9+20dB. Da questa particolarità si riconosce bene anche l'S-metro sull'apparecchio radio. Come si vede nell'immagine [ref:n_rst_s-meter], l'S-metro è solitamente etichettato con valori da 1 a 9 seguiti da valori in dB.
+* T (Tone)[index:RST-System:Qualità del tono]: Questo numero viene utilizzato solo nella telegrafia Morse e indica la *qualità del tono*. Nella radiotelefonia questo valore viene omesso.
 
-Alcuni esempi di possibili rapporti sono riportati nella tabella [ref:n_rst_beispiele].
+Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiele].
 
 <webmargin>
-| l: Valore | l: Campo | l: Significato | X: Inglese |
+| l: Valore | l: Intervallo | l: Significato | X: Inglese |
 | R | 1 - 5 | Leggibilità | Readability |
 | S | 1 - 9 | Intensità del segnale | Signal Strength |
 | T | 1 - 9 | Qualità del tono | Tone |
@@ -27,17 +27,17 @@ Alcuni esempi di possibili rapporti sono riportati nella tabella [ref:n_rst_beis
 <webmargin>
 | l: R | X: Valutazione | 
 | 1 | non leggibile |
-| 2 | leggibile solo occasionalmente |
-| 3 | leggibile con difficoltà |
+| 2 | leggibile occasionalmente |
+| 3| leggibile con difficoltà |
 | 4 | leggibile senza difficoltà |
-| 5 | perfettamente leggibile |
-[table:n_rst_r:Punti di riferimento per la valutazione soggettiva della leggibilità]
+| 5 | leggibile perfettamente |
+[table:n_rst_r:Indicazioni per la valutazione soggettiva della leggibilità (comprensibilità)]
 </webmargin>
 
 <webmargin>
 | X: Comprensibilità | l: S-metro | l: Rapporto RST |
 | perfettamente | +20 dB | 59+20dB |
-| perfettamente | 9 | 59 |
+| perfettamente| 9 | 59 |
 | senza difficoltà | 5 | 45 |
 | con difficoltà | 3 | 33 |
 | incomprensibile | 3 | 13 |
@@ -49,7 +49,7 @@ Alcuni esempi di possibili rapporti sono riportati nella tabella [ref:n_rst_beis
 
 ---
 <indepth>
-La telegrafia Morse nel radioamatoriale viene indicata con CW, abbreviazione di «Continuous Wave». Maggiori informazioni sono disponibili in un capitolo successivo.
+La telegrafia Morse nel radioamatoriale è indicata come CW per «Continuous Wave». Maggiori informazioni saranno fornite in un capitolo successivo.
 </indepth>
 
 [question:BE211]
@@ -57,12 +57,13 @@ La telegrafia Morse nel radioamatoriale viene indicata con CW, abbreviazione di 
 [question:NF103]
 [question:NF301]
 
-Nelle domande seguenti è importante *leggere correttamente l’S-metro*. In tutte le domande si assume un segnale in telefonia (radiotelefonia). Il valore T viene quindi omesso.
+Nelle domande seguenti è importante *leggere correttamente* l'S-metro. In tutte le domande si presuppone un segnale in telefonia (radiotelefonia). Il valore T viene quindi omesso.
 
 ---
 <indepth>
-Con SSB-telefonia si intende un metodo di trasmissione per la radiotelefonia. Altri metodi sono, ad esempio, la telefonia FM o AM.
+Come telefonia SSB si intende un metodo di trasmissione per la radiotelefonia. Altri metodi sono ad esempio la telefonia FM o AM.
 </indepth>
+
 
 [question:BE204]
 [question:BE205]

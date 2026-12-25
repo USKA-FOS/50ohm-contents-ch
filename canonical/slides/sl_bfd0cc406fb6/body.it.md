@@ -1,62 +1,67 @@
+### Segnali di fumo
+
 <left>
-[photo:104:n_modulation_love:Comunicazione di messaggi con segnali di fumo]
+[photo:104:n_modulation_love:Trasmissione di messaggi con segnali di fumo]
 </left>
 <right>
-* Fin dall’antichità, le persone cercano di trasmettere messaggi su lunghe distanze
-* Ad esempio, con segnali di fumo
-* È necessario accordarsi su quale significato abbiano un certo numero di segnali di fumo in un determinato intervallo di tempo
+* Sin dalla preistoria, gli esseri umani cercano di trasmettere messaggi su grandi distanze
+* Ad esempio con segnali di fumo
+* È necessario concordare il significato di quanti segnali di fumo in un dato intervallo di tempo
 </right>
 
 <note>
-Esempio: 3 nuvole di fumo con un intervallo di 30 secondi ciascuna significano «CQ»
+Esempio: 3 colonne di fumo con un intervallo di 30 secondi ciascuna significano «CQ»
 </note>
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ## Segnali Morse
 <left>
 * Sono simili ai segnali di fumo
-* L’apparecchio radio genera un’oscillazione tramite un oscillatore
-* Premendo il tasto Morse, questa oscillazione viene inviata all’antenna
+* L'apparecchio radio genera un'oscillazione con un oscillatore
+* Premendo il tasto telegrafico, questa oscillazione viene inviata all'antenna
 * Il ricevitore rende udibile questa emissione
-* È possibile distinguere tra pressione breve o lunga e pause
+* È possibile distinguere tra una pressione breve o lunga e le pause
 </left>
 <right>
-[photo:109:n_cwtast:Tasti Morse]
+[photo:109:n_cwtast:Tasti telegrafici]
 </right>
 <note>
 * I segnali Morse vengono «dati»
-* Tutto questo viene definito come Continuous Wave (CW)
+* L'insieme è chiamato Continuous Wave (CW)
 </note>
 
 ---
+
+### Codice Morse
+
 [photo:216:n_cqcq_horiz:«CQ CQ» in telegrafia Morse]
 
-* Accordo su cosa significano determinate sequenze di intervalli di tempo diversi
-* A metà del XIX secolo, si è giunti all’adozione del codice Morse ancora in uso oggi
+* Accordo su ciò che significano determinate sequenze di intervalli di tempo diversi
+* Metà del XIX secolo: comunicazione tramite il codice Morse, ancora oggi in uso
 
 <note>
 Esempio:
-* *lungo, breve, lungo, breve*: C
-* *lungo, lungo, breve, lungo*: Q
+* *lungo, corto, lungo, corto*: C
+* *lungo, lungo, corto, lungo*: Q
 </note>
 
 ---
 
 ## Telegrafia
-* Procedimento di trasmissione con l’ausilio di un mezzo
-* Il fumo o l’oscillazione elettrica vengono modificati per trasmettere un messaggio
-* Il mezzo è il *portante*
-* Nel campo radio, a causa delle alte frequenze, si parla anche di *portante ad alta frequenza* o *portante HF*
-* Il procedimento per modificare il portante è la *modulazione*
+* Metodo di trasmissione con ausilio
+* Il fumo o l'oscillazione elettrica viene influenzato intenzionalmente per trasmettere un messaggio
+* L'ausilio è la *portante*
+* In radio, a causa delle alte frequenze, anche *portante ad alta frequenza* o *portante HF*
+* Il procedimento per modificare la portante è la *modulazione*
 
 <note>
 Telegrafia dal greco antico:
-* τῆλε (tele) &rarr; lontano
-* γράφειν (graphein) &rarr; scrivere o disegnare
+* τῆλε (tele) → lontano
+* γράφειν (graphein) → scrivere o disegnare
 
 Modulazione dal latino:
-* Modulatio &rarr; ritmo o cadenza
+* Modulatio → misura del tempo o ritmo
 </note>
 
 ---
@@ -67,6 +72,7 @@ Modulazione dal latino:
 
 ## Altri tipi di modulazione
 
-L’oscillazione elettrica può essere modulata in altri modi
+L'oscillazione elettrica può essere modulata in altri modi
 * Intensità (ampiezza)
 * Periodo (frequenza)
+

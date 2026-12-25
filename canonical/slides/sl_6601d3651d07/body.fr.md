@@ -1,29 +1,29 @@
-## Types d'accumulateurs
+## Types d’accumulateurs
 
-Les types d'accumulateurs les plus courants en radioamateurisme :
+Les types d’accumulateurs les plus courants en radioamateurisme :
 * Accumulateur au plomb (Pb)
 * Nickel-hydrure métallique (NiMH)
-* Lithium-phosphate de fer (LiFePO₄)
+* Lithium-fer-phosphate (LiFePO4)
 
 ---
-[photo:175:a_akku_lifepo4:LiFePO₄]
+[photo:175:a_akku_lifepo4:LiFePO4]
 
 <left>
 * Capacité : $\qty{4200}{\milli\ampere\hour}$
 * Tension : 4S1P / $\qty{13,2}{\volt}$
 </left>
 <right>
-* Décharge : 30C en continu / 40C en crête
-* Connecteur d'équilibrage : JST-XH
+* Décharge : 30C continu / 40C crête
+* Connecteur d’équilibrage : JST-XH
 </right>
 
 ---
-### Montages d'accumulateurs
+### Montages
 
 Exemples :
 
-* 4S1P : 4 cellules en série, 1 en parallèle
-* 4S2P : 4 cellules en série, 2 en parallèle
+* 4S1P : 4 cellules en série, 1 branche
+* 4S2P : 4 cellules en série, 2 branches en parallèle
 
 <fragment>
 Par cellule environ $\qty{3,2}{\volt}$ à $\qty{3,3}{\volt}$, donc<br/>$\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$
@@ -32,10 +32,10 @@ Par cellule environ $\qty{3,2}{\volt}$ à $\qty{3,3}{\volt}$, donc<br/>$\qty{3,3
 ---
 ### Capacité
 
-Exemple d'accumulateur : $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
+Exemple d’accumulateur : $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ Charge de $\qty{4,2}{\ampere}$ pendant 1 heure ou $\qty{2,1}{\ampere}$ pendant 2 heures
+$\rightarrow$ charger pendant 1 heure avec $\qty{4,2}{\ampere}$ ou 2 heures avec $\qty{2,1}{\ampere}$
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$
@@ -44,60 +44,60 @@ $t = \frac{Q}{I}$
 $t = \frac{\qty{4,2}{\ampere\hour}}{\qty{4,2}{\ampere}} = \qty{1}{\hour}$
 </fragment>
 <note>
-Convertir éventuellement les heures en secondes avec $\qty{1}{\hour} = \qty{3600}{\second}$
+si nécessaire, convertir les heures en secondes avec $\qty{1}{\hour} = \qty{3600}{\second}$
 </note>
 ---
 ### Énergie électrique
 
-Énergie électrique stockée dans l'accumulateur
+Énergie électrique stockée dans l’accumulateur
 
 $E = Q \cdot U$
 
 <fragment>
-Exemple d'accumulateur : $E = \qty{4,2}{\ampere\hour} \cdot \qty{13,2}{\volt} = \qty{55,44}{\watt\hour}$
+Exemple d’accumulateur : $E = \qty{4,2}{\ampere\hour} \cdot \qty{13,2}{\volt} = \qty{55,44}{\watt\hour}$
 </fragment>
 ---
 ### Courant de décharge
 
-Indication sur l'exemple d'accumulateur : 30C
+Indication sur l’accumulateur exemple : 30C
 
-La décharge peut s'effectuer à 30 fois la capacité $Q$
+La décharge peut se faire à 30 fois la capacité $Q$
 
 <fragment>
 Courant de décharge = $30 \cdot \frac{1}{\unit{\hour}} \cdot \qty{4,2}{\ampere\hour} = \qty{126}{\ampere}$
 </fragment>
 
 <fragment>
-L'accumulateur serait déchargé en 128 secondes.
+L’accumulateur serait déchargé en 120 secondes.
 </fragment>
 
 <note>
-Tenir compte de la section des câbles
+La section des câbles doit être prise en compte
 </note>
 
 ---
-### Montage en série d'accumulateurs
+### Montage en série d’accumulateurs
 
 <left>
 [photo:176:a_akku_4S1P:Montage en série]
 </left>
 <right>
-* Les tensions s'additionnent
+* Les tensions s’additionnent
 * Ne connecter que des cellules ayant les mêmes caractéristiques
 </right>
 <note>
-Avec des cellules différentes, elles peuvent s'influencer ou s'endommager
+Avec des caractéristiques différentes, les cellules s’influencent ou s’endommagent mutuellement
 </note>
 
 ---
-### Montage en parallèle d'accumulateurs
+### Montage en parallèle d’accumulateurs
 
 <left>
 [photo:177:a_akku_4S2P:Montage en parallèle]
 </left>
 <right>
-* Les tensions restent identiques
-* Les capacités s'additionnent
+* Les tensions restent égales
+* Les capacités s’additionnent
 </right>
 <note>
 </note>
@@ -106,13 +106,13 @@ Avec des cellules différentes, elles peuvent s'influencer ou s'endommager
 ### Équilibreur
 
 <left>
-[photo:178:a_akku_lifepo4_anschluss:Connexions LiFePO₄]
+[photo:178:a_akku_lifepo4_anschluss:Connecteurs LiFePO4]
 </left>
 <right>
-* L'équilibreur permet d'accéder à la tension de chaque cellule
-* Circuit d'équilibrage pour compenser les tensions
+* Le connecteur d’équilibrage peut accéder à la tension de chaque cellule
+* Circuit d’équilibrage pour égaliser les tensions
 * Protection des cellules
-* Surveillance de la batterie
+* Moniteur de batterie
 </right>
 <note>
 </note>
@@ -126,13 +126,13 @@ Avec des cellules différentes, elles peuvent s'influencer ou s'endommager
 * donné : $U = \qty{2}{\volt}$
 * donné : $Q = \qty{10}{\ampere\hour}$
 * donné : $N = 6$
-* recherché : $U_{\mathrm{total}}, Q_{\mathrm{total}}$
+* recherché : $U_{\mathrm{ges}}, Q_{\mathrm{ges}}$
 
 <fragment>
-$U_{\mathrm{total}} = N \cdot U = 6 \cdot \qty{2}{\volt} = \qty{12}{\volt}$
+$U_{\mathrm{ges}} = N \cdot U = 6 \cdot \qty{2}{\volt} = \qty{12}{\volt}$
 </fragment>
 <fragment>
-$Q_{\mathrm{total}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
+$Q_{\mathrm{ges}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 </fragment>
 ---
 
@@ -140,7 +140,7 @@ $Q_{\mathrm{total}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 ---
 #### Méthode de résolution
 * donné : $Q_{\mathrm{max}} = \qty{60}{\ampere\hour}$
-* donné : $Q_{\qty{10}{\percent}} = 0,1 \cdot Q_{\mathrm{max}} = \qty{6}{\ampere\hour}$
+* donné : $Q_{\qty{10}{\percent}} = 0,1 \cdot Q_\mathrm{max} = \qty{6}{\ampere\hour}$
 * donné : $I = \qty{0,8}{\ampere}$
 * recherché : $t$
 

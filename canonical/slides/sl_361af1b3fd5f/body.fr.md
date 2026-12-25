@@ -1,12 +1,15 @@
-* Utilisation : émetteurs-récepteurs de faible puissance jusqu'à la bande des $\qty{70}{\centi\meter}$ et en technique de mesure
+--- style="font-size: 0.8em;"
+## Connecteurs BNC
+
+* Utilisation : émetteurs-récepteurs de faible puissance jusqu'à la bande des $\qty{70}{\centi\meter}$ et dans les techniques de mesure
 * Particularité : *verrouillage à baïonnette*
+* Démontage plus rapide que les connexions filetées des connecteurs PL ou N : tourner le verrou d'environ $\qty{90}{\degree}$
+* Un mécanisme à ressort protège contre un déverrouillage accidentel
 
-[photo:71:n_koaxsteckverbinder_bnc:Adaptateur coudé BNC avec fiche à gauche et embase à droite]
+--- style="font-size: 0.7em;"
+## Forme de construction
 
----
-
-* Plus rapide à débrancher que les connexions à vis de type PL ou N : rotation d'environ 90°
-* Mécanisme à ressort protège contre un débranchement accidentel
+[photo:71:n_koaxsteckverbinder_bnc:Adaptateur coudé BNC avec fiche à gauche et prise à droite]
 
 ---
 [question:NG203]

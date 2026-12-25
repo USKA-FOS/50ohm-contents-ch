@@ -1,4 +1,6 @@
-La puissance d'émission générée par l'émetteur doit être rayonnée par l'antenne de manière aussi complète et sans pertes que possible
+## Lignes de transmission
+
+La puissance d'émission générée par l’émetteur doit idéalement être rayonnée par l’antenne de manière aussi complète et sans pertes que possible.
 
 ---
 ## Câble coaxial
@@ -7,12 +9,13 @@ La puissance d'émission générée par l'émetteur doit être rayonnée par l'a
 </left>
 <right>
 * Le plus répandu
-* Conducteur intérieur et extérieur isolés l'un de l'autre
-* Entouré d'une gaine de protection
-* Différentes exécutions possibles
+* Conducteur intérieur et extérieur isolés l’un de l’autre
+* Entouré d’une gaine de protection
+* Différentes versions possibles
 </right>
+
 <note>
-Langage courant : « câble coaxial »
+Langage courant : « câble coaxial »
 </note>
 
 ---
@@ -20,10 +23,10 @@ Langage courant : « câble coaxial »
 [photo:66:n_Koaxialkabel:Exemples de câbles coaxiaux courants]
 
 ---
-## Affaiblissement du câble
-* Dans le câble coaxial, une perte se produit par conversion de la puissance d'émission en chaleur
-* Cette perte est appelée *affaiblissement du câble*
-* Mesure en décibels ($\unit{\dB}$) par $\qty{100}{\meter}$
+## Atténuation du câble
+* Dans le câble coaxial, des pertes surviennent par conversion de la puissance d’émission en chaleur
+* Cette perte est appelée *atténuation du câble*
+* Indiquée en décibels ($\unit{\dB}$) pour $\qty{100}{\meter}$
 * Les pertes augmentent avec la longueur et la fréquence
 
 ---
@@ -33,18 +36,19 @@ Langage courant : « câble coaxial »
 ## Impédance caractéristique
 
 <left>
-* Exprimée en ohms ($\unit{\ohm}$)
-* Propriété de la ligne, dépendant de sa structure (par exemple, distance entre le conducteur intérieur et extérieur)
-* La longueur n'a pas d'influence
+* Exprimée en ohm ($\unit{\ohm}$)
+* Dépend de la structure de la ligne (par ex. distance entre conducteur intérieur et extérieur)
+* La longueur n’a aucun effet
 </left>
 <right>
 <fragment>
-* Connexion d'antenne des appareils radioamateur : $\qty{50}{\ohm}$
-* Câbles coaxiaux en radioamateurisme : $\qty{50}{\ohm}$
-* Technique de télévision : $\qty{75}{\ohm}$
-* On trouve rarement des câbles de $\qty{60}{\ohm}$
+* Connexion d’antenne des équipements radioamateurs : $\qty{50}{\ohm}$
+* Câble coaxial en radioamateurisme : $\qty{50}{\ohm}$
+* Technique de télévision : $\qty{75}{\ohm}$
+* Rare : $\qty{60}{\ohm}$
 </fragment>
 </right>
+
 <note>
 * Il existe des exceptions aux $\qty{50}{\ohm}$
 </note>
@@ -53,9 +57,9 @@ Langage courant : « câble coaxial »
 
 ## Désadaptation
 
-* Connexion de lignes d'impédances différentes $\rightarrow$ réflexions au niveau de la jonction
-* Une partie de la puissance d'émission est réfléchie vers l'émetteur et n'est pas rayonnée
-* Dans le pire des cas, cela peut endommager l'émetteur
+* Des impédances caractéristiques différentes connectées $\rightarrow$ réflexions au point de jonction
+* Une partie de la puissance d’émission est réfléchie vers l’émetteur et n’est pas rayonnée
+* Peut, dans le pire des cas, endommager l’émetteur
 
 ---
 [question:NG201]

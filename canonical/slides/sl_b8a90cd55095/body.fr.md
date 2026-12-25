@@ -1,17 +1,19 @@
+### Fonction
+
 <left>
 *Sans compresseur*
-* La parole présente de fortes variations d'amplitude
-* Cela entraîne une modulation variable du signal
-* Parfois, le signal est mal compris par le récepteur
+* La parole est soumise à de fortes variations d’amplitude
+* Cela entraîne une modulation de l’émetteur plus ou moins forte
+* Parfois, le signal peut être mal compris par le récepteur
 </left>
 <right>
 *Avec compresseur*
-* Un *compresseur de dynamique* relève les signaux faibles par rapport aux forts
-* Le signal est compressé en termes de variations d'amplitude
-* Permet une meilleure compréhension au niveau du récepteur
+* Un *compresseur dynamique* amplifie les signaux silencieux par rapport aux forts
+* Le signal est compressé en ce qui concerne ses variations d’amplitude
+* Améliore l’intelligibilité au récepteur
 </right>
 <note>
-* De nombreux postes radio disposent aujourd'hui d'un compresseur intégré
+* De nombreux émetteurs-récepteurs intègrent aujourd’hui un compresseur
 </note>
 
 ---

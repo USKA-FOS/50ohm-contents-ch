@@ -1,44 +1,44 @@
-Si l’on oriente une partie d’un dipôle verticalement vers le haut et l’autre parallèlement au sol, on obtient une antenne « Up- and Outer » (figure [ref:n_up_and_outer]). La partie verticale de cette antenne est appelée *radiateur*, tandis que la partie horizontale est désignée par *radial* ou *contrepoids*.
+Si l'on oriente une partie d'un dipôle verticalement vers le haut et l'autre parallèlement au sol, on obtient une antenne « Up and Outer » (figure [ref:n_up_and_outer]). La partie verticale de cette antenne est appelée *radiateur*, la partie horizontale *radial* ou *contrepoids*.
 
 <margin>
-[picture:659:n_up_and_outer:Antenne Up- and Outer]
+[picture:659:n_up_and_outer:Antenne Up and Outer]
 </margin>
 
 <indepth>
-Bien que la partie verticale des antennes verticales comme l’Up- and Outer soit appelée *radiateur*, cela ne signifie pas qu’elle est la seule partie de l’antenne à émettre l’onde radio. En réalité, l’onde radio est émise par l’ensemble formé par le radiateur et le contrepoids. Ce n’est que dans certaines configurations que l’onde émise est déterminée presque exclusivement par le radiateur, par exemple dans le cas d’une antenne Groundplane avec des contrepoids horizontaux et parfaitement symétriques. Cependant, même dans ces antennes, un « champ proche » peut se former sur les contrepoids, présentant des champs de haute intensité. C’est pourquoi les radiaux doivent toujours être pris en compte lors de l’évaluation de la distance de sécurité.
+Même si la partie verticale des antennes verticales comme l'antenne Up and Outer est appelée *radiateur*, cela ne signifie pas qu'elle est la seule partie de l'antenne à rayonner l'onde radio. En réalité, l'onde radio est émise par l'ensemble constitué du radiateur et du contrepoids. Seulement pour certaines constructions, l'onde rayonnée est presque exclusivement déterminée par le radiateur, par exemple pour une groundplane avec des contrepoids disposés horizontalement et parfaitement symétriques. Mais même sur ces antennes, un champ dit « proche » peut se former sur les contrepoids, pouvant présenter des intensités de champ élevées. C'est pourquoi les radials doivent toujours être pris en compte lors de l'examen de la distance de sécurité.
 </indepth>
 
-L’antenne Up- and Outer fait partie des antennes verticales, car le radiateur est disposé verticalement. Comme pour le dipôle, la longueur totale des deux parties de l’Up- and Outer est de $\lambda{} / 2$, soit une demi-longueur d’onde. Le radiateur et le contrepoids mesurent donc chacun $\lambda{} / 4$.
+L'antenne Up and Outer fait partie des antennes dites verticales, car le radiateur est disposé verticalement. Comme pour le dipôle, la longueur totale des deux parties de l'antenne Up and Outer est de $\lambda{} / 2$, soit une demi-longueur d’onde. Le radiateur et le contrepoids ont donc chacun une longueur de $\lambda{} / 4$.
 
-Si l’on multiplie le radial parallèle au sol, on obtient une *antenne Groundplane*, couramment utilisée en radioamateurisme.
+Si l'on multiplie le radial parallèle au sol, on obtient une *antenne groundplane*, fréquemment utilisée en radioamateurisme.
 
 [question:NG105]
 [question:NG106]
 
 ---
 
-On peut également remplacer le radial d’une antenne Up- and Outer par la terre. On obtient alors l’*antenne Marconi*, illustrée dans la figure [ref:n_marconi_antenne]. Le contrepoids, c’est-à-dire la deuxième partie de l’antenne, est alors formé par la *terre*, qui doit idéalement être très conductrice. Dans les schémas, le symbole utilisé pour représenter la terre est montré dans la figure [ref:n_schaltzeichen_erde].
+On peut aussi remplacer le radial d'une antenne Up and Outer par le sol. On obtient alors l'*antenne Marconi* montrée dans la figure [ref:n_marconi_antenne]. Le contrepoids, c'est-à-dire la deuxième partie de l'antenne, est maintenant formé par la *terre*, qui idéalement conduit très bien l'électricité. Pour représenter la terre, on utilise dans les schémas électriques le symbole montré dans la figure [ref:n_schaltzeichen_erde].
 
 <margin>
 [picture:669:n_marconi_antenne:Antenne Marconi]
 </margin>
 
 <margin>
-[picture:544:n_schaltzeichen_erde:Symbole de circuit pour la terre]
+[picture:544:n_schaltzeichen_erde:symbole de circuit pour la terre]
 </margin>
 
 <tip>
-En pratique, il n’est pas toujours simple d’établir une bonne connexion entre le câble d’antenne et la *terre*. La solution la plus simple consiste à utiliser un piquet de terre : une tige métallique est enfoncée dans le sol et reliée au câble d’antenne à la place du radial. Une méthode plus complexe, mais souvent plus efficace, consiste par exemple à enterrer plusieurs fils dans le sol et à les disposer autour de l’antenne comme des radiaux d’une antenne Groundplane. Cela permet d’obtenir une bonne connexion à la terre, adaptée également aux hautes fréquences.
+En pratique, il n'est parfois pas si simple d'établir une bonne connexion entre le câble d'antenne et la *terre*. Dans le cas le plus simple, on utilise un piquet de terre : une tige métallique est enfoncée dans le sol et connectée au câble d'antenne à la place du radial. Un peu plus élaboré – mais souvent aussi plus efficace – est par exemple d'enterrer de nombreux fils dans le sol et de les disposer comme les radials d'une groundplane tout autour de l'antenne. Ainsi, on peut établir une bonne connexion à la terre, également adaptée à la haute fréquence.
 </tip>
 
-Comme pour l’antenne Up- and Outer, le radiateur vertical de l’antenne Marconi mesure $\lambda{} / 4$. Comme la terre remplace le contrepoids, on peut décrire l’antenne Marconi comme une « antenne verticale de $\lambda{} / 4$ excitée par rapport à la terre ».
+Comme pour l'antenne Up and Outer, le radiateur vertical de l'antenne Marconi a une longueur de $\lambda{} / 4$. Puisque la terre est utilisée à la place d'un contrepoids, on peut décrire l'antenne Marconi comme une « antenne verticale $\lambda{} / 4$ excitée contre terre ».
 
 [question:NG104]
 [question:NG102]
 
-Les antennes Groundplane et Marconi émettent uniformément dans toutes les directions. C’est pourquoi on les appelle aussi des « antennes omnidirectionnelles ». Contrairement aux antennes directionnelles, elles permettent de contacter des radioamateurs ou des relais situés dans différentes directions autour de l’antenne. Une antenne directionnelle devrait en revanche être réorientée en permanence.
+L'antenne groundplane et l'antenne Marconi rayonnent toutes deux uniformément dans toutes les directions. C'est pourquoi on appelle aussi ces deux antennes des « antennes omnidirectionnelles ». Contrairement aux antennes directionnelles, les antennes omnidirectionnelles conviennent pour atteindre des radioamateurs ou des relais dans différentes directions alentour. Une antenne directionnelle devrait être réorientée sans cesse.
 
-Pour qu’une antenne omnidirectionnelle fonctionne correctement, elle doit être placée aussi haut que possible et dégagée de tout obstacle. La position optimale est donc au sommet d’un mât élevé, dépassant les bâtiments et les arbres environnants, ou sur le toit d’une maison.
+Pour qu'une antenne omnidirectionnelle fonctionne bien, elle doit être positionnée le plus haut possible et libre tout autour. La position optimale est donc sur un mât élevé, dominant les bâtiments et arbres environnants, ou sur le toit de la maison.
 
 [question:NG110]
 
@@ -47,5 +47,6 @@ Pour qu’une antenne omnidirectionnelle fonctionne correctement, elle doit êtr
 [question:NG111]
 
 <indepth>
-Les *antennes à pied magnétique*, mentionnées dans la mauvaise réponse, sont souvent utilisées pour les communications mobiles depuis le toit d’une voiture. Le toit de la voiture joue alors un rôle similaire à celui de la terre dans l’antenne Marconi, en servant de contrepoids. Nous aborderons plus en détail les communications radio depuis des véhicules dans un chapitre ultérieur intitulé « Installation d’équipements radio dans des véhicules motorisés ».
+Les *antennes à pied magnétique* mentionnées dans la mauvaise réponse sont d'ailleurs souvent utilisées pour un fonctionnement mobile sur un toit de voiture. Le toit de la voiture forme alors – de manière similaire à la terre pour l'antenne Marconi – le contrepoids. Nous reviendrons plus en détail sur le fonctionnement radio depuis les véhicules à moteur dans la section [sec:einbau_kfz].
 </indepth>
+

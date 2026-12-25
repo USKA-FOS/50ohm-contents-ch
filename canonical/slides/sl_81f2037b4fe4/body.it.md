@@ -13,7 +13,7 @@
 * A temperatura più alta ci sono più elettroni liberi
 * La corrente di saturazione aumenta con l'aumentare della temperatura
 * Ma la mobilità cambia
-* Per questo la tensione diretta diminuisce (di circa $\qty{-2}{\milli\volt\per\kelvin}$)
+* Per questo la tensione diretta diminuisce (con circa $\qty{-2}{\milli\volt\per\kelvin}$)
 
 ---
 [question:AC403]
@@ -22,8 +22,8 @@
 
 <left>
 * Il diodo a capacità variabile utilizza la capacità attraverso la zona di carica spaziale
-* Non deve scorrere corrente continua
-* Viene utilizzato in polarizzazione inversa
+* Non deve fluire corrente continua
+* Viene operato in polarizzazione inversa
 </left>
 <right>
 <fragment>
@@ -38,12 +38,12 @@ Più negativa è la tensione del diodo, più si espande la zona di carica spazia
 
 * Diodi antiparalleli
 * Limitazione dell'ampiezza di una tensione alternata
-* Silicio: tensione di soglia di circa $\qty{0,6}{\volt}$
-* Germanio: tensione di soglia di circa $\qty{0,3}{\volt}$
+* Silicio: circa $\qty{0,6}{\volt}$ tensione di soglia
+* Germanio: circa $\qty{0,3}{\volt}$ tensione di soglia
 * $\rightarrow$ *Clipping*
 
 <note>
-Le tensioni di soglia fanno parte del programma del corso HB3
+Le tensioni di soglia sono materia del corso HB3
 </note>
 
 --- style="font-size: smaller;"
@@ -55,12 +55,12 @@ Le tensioni di soglia fanno parte del programma del corso HB3
 
 * La luce viene assorbita nella zona di carica spaziale
 * Si generano coppie elettrone-lacuna
-* Gli elettroni si muovono verso la regione p, le lacune verso la regione n
-* Se viene collegato un carico (con tensione negativa sul terminale p), il fotodiodo funziona come sorgente di corrente
-* La corrente è proporzionale all'intensità luminosa
+* Gli elettroni si muovono verso la regione n, le lacune verso la regione p
+* Se viene collegato un carico, il fotodiodo agisce come una sorgente di corrente (polo positivo sul terminale p)
+* La corrente è proporzionale all'intensità della luce
 
 <note>
-Misura della luce, sensori di immagine nelle fotocamere, celle solari
+Misurazione della luce, sensori di immagine nelle fotocamere, celle solari
 </note>
 
 ---
@@ -74,7 +74,7 @@ Misura della luce, sensori di immagine nelle fotocamere, celle solari
 * Entrambi sono galvanicamente isolati l'uno dall'altro
 
 <note>
-Isolare galvanicamente le interfacce, ad esempio per evitare loop di massa
+Isolare galvanicamente le interfacce, ad esempio per prevenire loop di massa
 </note>
 ---
 [question:AC408]

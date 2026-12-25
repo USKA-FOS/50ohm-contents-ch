@@ -1,26 +1,25 @@
-Une antenne de réception peut être constituée d’un simple fil court à l’intérieur ou d’une installation extérieure plus grande. Dès qu’une antenne est montée en extérieur, il faut respecter les règles de sécurité mécaniques, les distances et les réglementations locales.
+Une antenne de réception peut être constituée d’un court fil à l’intérieur ou être installée comme une structure plus grande à l’extérieur. Dès qu’une antenne est montée en extérieur, il faut tenir compte de la sécurité mécanique, des distances et des règlements locaux.
 
 * Les antennes et mâts doivent résister au vent et aux intempéries.
-* Il faut respecter une grande distance de sécurité par rapport aux lignes aériennes et autres lignes électriques.
-* Pour la protection contre la foudre et la mise à la terre, il est nécessaire de faire appel à un expert (par exemple, un spécialiste en protection contre la foudre).
-* Les chemins, terrains voisins et espaces publics ne doivent pas être mis en danger.
-* Les règles de location, de construction et de protection des monuments doivent être respectées.
+* Une grande distance de sécurité doit être respectée par rapport aux lignes aériennes et autres conducteurs d’énergie.
+* Pour la protection contre la foudre et la mise à la terre, un avis d’expert (par exemple par un spécialiste en protection foudre) est nécessaire.
+* Les chemins, les terrains voisins et les espaces publics ne doivent pas être mis en danger.
+* Le droit du bail, de la construction et de la protection des monuments doit être respecté.
 
 <attention>
-Une antenne qui tombe ou une approche d’une ligne électrique peut être mortelle. Ne jamais monter ou démonter une antenne extérieure seul(e) et jamais pendant un orage.
+Une antenne qui tombe ou l’approche d’une ligne électrique peut mettre la vie en danger. Ne montez ni ne démontez jamais une antenne extérieure seul ou pendant un orage.
 </attention>
 
 ---
 
-Le responsable de l’installation d’antenne est généralement tenu responsable des dommages causés à des tiers. Cela s’applique même si l’antenne n’est utilisée que pour la réception.
-
+En principe, l’exploitant de l’installation d’antenne est responsable des dommages causés à des tiers. Cela vaut également si l’installation est utilisée uniquement pour la réception.
 
 <tip>
-Les membres du DARC bénéficient automatiquement d’une assurance responsabilité civile pour les installations d’antenne qu’ils exploitent, à condition qu’elles soient montées conformément aux prescriptions. La couverture d’assurance est déjà incluse dans la cotisation.
+Les membres du DARC bénéficient automatiquement d’une assurance responsabilité civile pour leurs installations d’antenne exploitées, à condition qu’elles soient construites conformément aux règlements. La prestation d’assurance est déjà incluse dans la cotisation.
 
-Pour débuter, une petite antenne de réception bien montée est préférable à une grande construction improvisée. La section locale du DARC peut aider à la planification et à la construction.
+Pour débuter, une petite antenne de réception montée en toute sécurité est préférable à une grande construction improvisée. La section locale du DARC peut aider à la planification et à l’installation.
 
-[Devenir membre du DARC !](https://50ohm.de/mw)
+[Devenir membre du DARC maintenant !](https://50ohm.de/mw)
 </tip>
 
 [question:VE707]

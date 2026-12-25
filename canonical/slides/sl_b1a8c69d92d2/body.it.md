@@ -1,18 +1,18 @@
 ## Campionamento e quantizzazione
 
-Quando si digitalizza un segnale analogico, è necessario considerare due proprietà:
+Nella digitalizzazione di un segnale analogico devono essere considerate due proprietà:
 
 * **Quando** viene misurato il segnale?
   * Campionamento
   * a tempo continuo → a tempo discreto
-* **Quanto precisamente** viene rappresentato il valore misurato?
+* **Con quale precisione** viene rappresentato il valore misurato?
   * Quantizzazione
   * a valori continui → a valori discreti
 
 <note>
-Campionamento e quantizzazione sono due passaggi distinti.
+Il campionamento e la quantizzazione sono due passaggi distinti.
 
-Nel campionamento viene discretizzata l'asse temporale: il segnale viene considerato solo in determinati istanti di campionamento.
+Nel campionamento l'asse del tempo viene discretizzato: consideriamo il segnale solo in determinati istanti di campionamento.
 
 Nella quantizzazione, invece, viene discretizzato l'asse dei valori: un valore misurato viene assegnato a uno di un numero finito di livelli possibili.
 </note>
@@ -21,36 +21,36 @@ Nella quantizzazione, invece, viene discretizzato l'asse dei valori: un valore m
 
 ## Segnale analogico
 
-[picture:408:a_wertkont_zeitkont:Segnale a valori e tempo continui]
+[picture:408:a_wertkont_zeitkont:Segnale a valori continui e a tempo continuo]
 
-* In qualsiasi istante è presente un valore del segnale
+* In ogni istante di tempo è presente un valore del segnale
 * Il valore del segnale può assumere qualsiasi valore intermedio
-* Un segnale analogico ideale è quindi *a tempo e a valori continui*
+* Un segnale analogico ideale è quindi *a tempo continuo* e *a valori continui*
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ## Campionamento
 
 <left>
-[picture:408:a_wertkont_zeitkont:Segnale a valori e tempo continui]
+[picture:408:a_wertkont_zeitkont:Segnale a valori continui e a tempo continuo]
 </left>
 <right>
-[picture:409:a_wertkont_zeitdisk:Segnale a valori continui e tempo discreto]
+[picture:409:a_wertkont_zeitdisk:Segnale a valori continui e a tempo discreto]
 </right>
 
 <fragment>
 * Il segnale viene campionato solo in determinati istanti di tempo
-* I singoli valori di campionamento sono chiamati *campioni*
+* I singoli valori campionati si chiamano *sample*
 * Da un segnale a tempo continuo si ottiene un segnale *a tempo discreto*
-* I valori stessi possono inizialmente assumere ancora qualsiasi valore
+* I valori stessi possono inizialmente continuare ad assumere qualsiasi valore
 </fragment>
 
 <note>
-Nel campionamento idealizzato, inizialmente viene modificata solo l'asse temporale.
+Nel campionamento idealizzato, inizialmente cambia solo l'asse del tempo.
 
-Prima del campionamento, il segnale è definito in ogni istante. Successivamente, sono disponibili valori solo in determinati istanti di campionamento.
+Prima del campionamento il segnale è definito in ogni istante. Dopo, esistono valori solo in determinati istanti di campionamento.
 
-I singoli valori dei campioni non devono ancora essere quantizzati in questa fase. Pertanto, il segnale a destra è a tempo discreto, ma ancora a valori continui.
+I singoli valori dei sample a questo punto non devono ancora essere quantizzati. Per questo il segnale a destra è a tempo discreto, ma ancora a valori continui.
 </note>
 
 ---
@@ -65,9 +65,9 @@ I singoli valori dei campioni non devono ancora essere quantizzati in questa fas
 
 ## Campionamento
 
-* Il processo di campionamento temporale è chiamato *campionamento*
-* I singoli valori di campionamento sono chiamati *campioni*
-* Tra due campioni, il segnale analogico può continuare a variare
+* L'operazione di campionamento temporale è detta *campionamento*
+* I singoli valori campionati si chiamano *sample*
+* Tra due sample il segnale analogico può continuare a cambiare
 
 <fragment>
 Il campionamento significa quindi:
@@ -83,13 +83,13 @@ Il campionamento significa quindi:
 
 ## Frequenza di campionamento
 
-* La *frequenza di campionamento* o *Abtastrate* indica quante campioni vengono acquisiti per unità di tempo
-* Unità: campioni per secondo
+* La *frequenza di campionamento* o *Abtastrate* indica quanti sample per unità di tempo vengono acquisiti
+* Unità: sample per secondo
 
 <fragment>
 Esempio CD audio:
 
-$\num{44100}$ campioni per secondo
+$\num{44100}$ sample al secondo
 
 corrispondono a
 
@@ -97,9 +97,9 @@ $\qty{44,1}{\kilo\sps}$
 </fragment>
 
 <note>
-Più alta è la frequenza di campionamento, minore è l'intervallo temporale tra due campioni consecutivi.
+Più alta è la frequenza di campionamento, minore è la distanza temporale tra due sample consecutivi.
 
-Quale frequenza di campionamento sia necessaria almeno, verrà trattato successivamente con il teorema di campionamento.
+Quale frequenza di campionamento sia almeno necessaria, lo tratteremo in seguito con il teorema di campionamento.
 </note>
 
 ---
@@ -110,44 +110,44 @@ Quale frequenza di campionamento sia necessaria almeno, verrà trattato successi
 
 ## Quantizzazione
 
-* I valori dei segnali analogici possono assumere qualsiasi valore intermedio: *a valori continui*
+* I valori di un segnale analogico possono assumere qualsiasi valore intermedio: *a valori continui*
 * In digitale sono disponibili solo un numero finito di valori possibili: *a valori discreti*
 * Un valore misurato deve essere assegnato a uno dei livelli disponibili
 
 <fragment>
-Questo processo è chiamato *quantizzazione*.
+Questa operazione è detta *quantizzazione*.
 </fragment>
 
 <note>
-Dopo il campionamento, sappiamo in quali istanti considerare il segnale.
+Dopo il campionamento sappiamo in quali istanti osserviamo il segnale.
 
-Ora dobbiamo decidere con quale valore numerico digitale rappresentare il valore analogico misurato.
+Ora dobbiamo ancora decidere con quale valore numerico digitale rappresentare il rispettivo valore analogico misurato.
 
 Se il valore effettivo si trova tra due livelli possibili, viene assegnato a un livello appropriato.
 </note>
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
 ## A valori continui e a valori discreti
 
 <left>
-[picture:410:a_wertdisk_zeitkont:Segnale a valori discreti e tempo continuo]
+[picture:410:a_wertdisk_zeitkont:Segnale a valori discreti e a tempo continuo]
 </left>
 <right>
-[picture:411:a_wertdisk_zeitdisk:Segnale a valori e tempo discreti]
+[picture:411:a_wertdisk_zeitdisk:Segnale a valori discreti e a tempo discreto]
 </right>
 
-* A sinistra: i valori sono già discreti, il tempo è ancora continuo
-* A destra: valori e tempo sono discreti
+* Sinistra: i valori sono già discreti, il tempo è ancora continuo
+* Destra: i valori e il tempo sono discreti
 
 <fragment>
-Combinando **campionamento e quantizzazione** si ottiene la rappresentazione digitale di un segnale analogico.
+Dalla combinazione di **campionamento e quantizzazione** nasce la rappresentazione digitale di un segnale analogico.
 </fragment>
 
 <note>
-La rappresentazione a sinistra serve principalmente a mostrare che la discrezione temporale e quella dei valori sono due proprietà indipendenti.
+La rappresentazione a sinistra serve principalmente a mostrare che la discretezza temporale e quella dei valori sono due proprietà indipendenti.
 
-Per la digitalizzazione è particolarmente importante la rappresentazione a destra: dopo il campionamento e la quantizzazione, sono disponibili solo singoli campioni che possono assumere solo un numero finito di valori possibili.
+Per la digitalizzazione è particolarmente importante la rappresentazione a destra: dopo il campionamento e la quantizzazione esistono solo singoli sample, che inoltre possono assumere solo un numero finito di valori possibili.
 </note>
 
 ---
@@ -166,12 +166,12 @@ Per la digitalizzazione è particolarmente importante la rappresentazione a dest
 
 ## Esempio pratico: Dimmer vs. interruttore a gradini
 
-* Un dimmer analogico consente regolazioni fini e senza gradini della luminosità
-* Un interruttore a gradini (ad esempio $\num{5}$ gradini) permette solo valori di luminosità fissi – non sono possibili valori intermedi
-* Quantizzazione: selezione del gradino più adatto per rappresentare il valore analogico
+* Un dimmer analogico permette regolazioni di luminosità fini e senza gradini  
+* Un interruttore a gradini (ad es. $\num{5}$ gradini) permette solo valori di luminosità fissi – i valori intermedi non sono possibili
+* Quantizzazione: selezione del livello più adatto per rappresentare il valore analogico
 
 ---
-## Riepilogo
+## Riassunto
 
 <left>
 [include:quantisierung_und_sampling]
@@ -179,13 +179,13 @@ Per la digitalizzazione è particolarmente importante la rappresentazione a dest
 <right>
 * Il campionamento determina **quando** viene considerato un valore
 * La quantizzazione determina **quale valore digitale** ne risulta
-* Solo entrambi i passaggi insieme danno origine a un segnale a tempo e a valori discreti
+* Solo entrambi i passaggi insieme danno un segnale a tempo discreto e a valori discreti
 </right>
 
 <note>
-Con l'applet è possibile osservare insieme campionamento e quantizzazione.
+Con l'applet è possibile osservare insieme il campionamento e la quantizzazione.
 
-La frequenza di campionamento influisce sull'intervallo temporale tra i campioni. La quantizzazione, invece, determina quali valori possibili possono assumere i campioni.
+La frequenza di campionamento influenza la distanza temporale dei sample. La quantizzazione determina invece quali valori possibili i sample possono assumere.
 
-In questo modo, i due passaggi inizialmente indipendenti possono essere compresi insieme.
+In questo modo è possibile ripercorrere insieme i due passaggi inizialmente indipendenti.
 </note>

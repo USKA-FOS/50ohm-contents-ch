@@ -1,19 +1,20 @@
-%ARK: Elvetizzazione di base e allineamento delle domande effettuato
+%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
 
-### Split-Verkehr in dettaglio
+## Split-Verkehr nel dettaglio
 
-* Lo Split-Verkehr è il metodo più utilizzato per consentire a molte chiamate di stabilire un collegamento.
-* In questo caso, la stazione desiderata riceve su una frequenza diversa da quella su cui trasmette.
-* La stazione che chiama CQ annuncia lo Split-Verkehr indicando la frequenza o la banda di frequenza su cui riceve.
-* Le indicazioni sono sempre in kHz.
+* Il split-Verkehr è il metodo più utilizzato per consentire a molti chiamanti di stabilire una connessione
+* In questo caso, la stazione desiderata riceve su una frequenza diversa da quella su cui trasmette
+* La stazione che chiama CQ annuncia il split-Verkehr indicando la frequenza o la banda di frequenza su cui riceve
+* Le indicazioni sono sempre fornite in kHz
 
 <note>
-Un vantaggio dello Split-Verkehr è che la stazione particolare rimane chiaramente ricevibile e non viene essa stessa «sommersa» nel pile-up.
+Un vantaggio del split-Verkehr è che la stazione particolare rimane chiaramente ricevibile e non viene «sommersa» essa stessa nel pile-up.
 </note>
 
 ---
+## Risposta su una frequenza
 
-* «5 up» significa: la stazione che chiama ascolta $\qty{5}{\kilo\hertz}$ sopra la propria frequenza di trasmissione
+* «5 up» significa: la stazione chiamante ascolta $\qty{5}{\kilo\hertz}$ al di sopra della propria frequenza di trasmissione
 * Esempio: se la stazione trasmette su $\qty{28410}{\kilo\hertz}$, bisogna rispondere su $\qty{28415}{\kilo\hertz}$
 
 [picture:672:n_split_verkehr_anruffrequenz:Split-Verkehr, frequenza di trasmissione della stazione desiderata e frequenza di risposta su cui riceve]
@@ -24,11 +25,12 @@ Un vantaggio dello Split-Verkehr è che la stazione particolare rimane chiaramen
 ---
 [question:BE310]
 
----
+--- style="font-size: 0.7em;"
+## Risposta in una banda di frequenza
 
 * Più spesso viene indicata un'intera banda di frequenza, ad esempio «split up 28420 to 28430» o brevemente «tuning 420 to 430 up»
-* Significa: la stazione riceve su frequenze variabili nell'intervallo indicato
-* Poiché nessuno sa su quale frequenza sta ascoltando in quel momento, bisogna scegliere a caso una frequenza dall'intervallo e rispondere lì
+* Significa: la stazione riceve su frequenze variabili nella banda indicata
+* Poiché nessuno sa su quale frequenza sta ascoltando in quel momento, bisogna scegliere a caso una frequenza dalla banda e rispondere lì
 
 [picture:673:n_split_verkehr_anrufbereich:Split-Verkehr, frequenza di trasmissione della stazione desiderata e banda di frequenza per le risposte su cui riceve]
 

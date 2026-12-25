@@ -1,23 +1,13 @@
-Il est bien sûr réglementé ce qui est précisément désigné comme une station radioamateur. Pour cela, examinons d’abord comment le terme de station radio est défini au niveau international. Les règlements des radiocommunications (RR) stipulent qu’une station radio ne se compose pas uniquement de l’émetteur et du récepteur à un même endroit, mais inclut également tout équipement supplémentaire nécessaire à son fonctionnement.
+Il est bien sûr également réglementé ce qui est précisément désigné comme station de radioamateur. Pour cela, nous allons d'abord examiner comment le terme de station radio est défini internationalement. Le règlement des radiocommunications (RR) stipule qu'une station radio ne consiste pas seulement en un récepteur et un émetteur à un endroit, mais que tout équipement supplémentaire nécessaire à son fonctionnement en fait également partie.
 
 [question:VA201]
 
-La définition générale d’une station radio selon les règlements des radiocommunications (RR) s’applique également aux stations radioamateurs. Les RR définissent donc simplement la station radioamateur comme « une station du service d’amateur ».
+La définition générale d'une station radio du règlement des radiocommunications (RR) s'applique également aux stations de radioamateur. Le règlement des radiocommunications définit donc la station de radioamateur tout simplement comme « une station radio du service de radioamateur ».
 
 [question:VA202]
 
-Pour la définition nationale de la station radioamateur, nous nous référons à nouveau à la loi sur la radio amateur (AFuG), et plus précisément à l’article 2, paragraphe 3 :
+Internationalement, le règlement des radiocommunications (RR) limite le contenu : les communications radio entre stations de radioamateur de différents pays doivent être limitées à des messages liés à l'objet du service de radioamateur et à des remarques de nature personnelle. Le droit suisse réglemente également le contenu : selon l'art. 47 de l'[ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47), l'installation radio ne peut être utilisée que pour transmettre des informations techniques sur les essais d'émission et de réception, des messages personnels et des messages en cas d'urgence (voir [sec:gewerblich]). Pour nos correspondants radio dans d'autres États, il peut en outre exister des réglementations nationales propres. Celles-ci doivent être respectées.
 
-
-« Au sens de la présente loi, une station radioamateur est une station composée d’une ou plusieurs installations d’émission et de réception radio, y compris les installations d’antenne et les équipements supplémentaires nécessaires à leur fonctionnement, et pouvant être exploitée sur au moins une des fréquences désignées dans le plan d’utilisation des fréquences pour le service d’amateur. »
-
-
-La définition d’une station radioamateur nous est déjà apparue dans les règlements des radiocommunications (RR). Ici encore, il n’y a pas de différences fondamentales avec notre loi sur la radio amateur (AFuG). Une station radioamateur se compose d’une ou plusieurs installations d’émission et de réception radio, y compris les installations d’antenne et les équipements supplémentaires nécessaires à leur fonctionnement. La station doit pouvoir être exploitée sur au moins une fréquence radioamateur.
-
-[question:VC103]
-
-Il est remarquable que le droit allemand de la radio amateur ne mentionne à aucun moment le contenu des émissions. Le législateur suppose ici une utilisation responsable entre radioamateurs. Sur le plan international, les choses sont différentes : selon les règlements des radiocommunications (RR), le contenu des liaisons internationales doit se limiter aux sujets liés au radioamateurisme et aux remarques de nature personnelle. Cette prescription n’a pas été reprise dans le droit allemand. Cependant, nos partenaires radio dans d’autres États peuvent avoir des réglementations nationales correspondantes qu’il nous faut respecter.
-
-Il doit toujours être clair que le contenu d’une liaison radio peut être écouté et l’est effectivement par quiconque. Toutes les déclarations sont des propos tenus publiquement. Il convient donc de s’exprimer avec soin et de toujours rester courtois et poli. À l’inverse, les propos tenus à titre privé bénéficient d’une protection particulière, ce que nous aborderons plus tard.
+Il doit également être toujours clair que le contenu d'une liaison radio peut et doit être écouté par tous. Toutes les déclarations sont des paroles prononcées publiquement. Par conséquent, il faut s'exprimer de manière consciente et rester toujours juste et poli. En revanche, la parole non prononcée publiquement est particulièrement protégée, ce que nous aborderons plus tard.
 
 [question:VA302]

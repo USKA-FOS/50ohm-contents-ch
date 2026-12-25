@@ -1,42 +1,34 @@
-### Station radioamateur
+## Station radioamateur
 
-Le règlement des radiocommunications (RR) définit :
+Le règlement des radiocommunications (RR) stipule :
 
-* Une station radio ne se compose pas uniquement de l’émetteur et du récepteur situés en un même lieu
-* Elle inclut également tout équipement supplémentaire nécessaire à son fonctionnement
+* Une station radio ne se compose pas seulement du récepteur et de l’émetteur à un endroit
+* Toute installation supplémentaire nécessaire à son fonctionnement en fait également partie
 
 ---
 [question:VA201]
 
 ---
 
-* La définition générale d’une station radio selon le règlement des radiocommunications (RR) s’applique également aux stations radioamateurs
-* Le RR définit donc simplement la station radioamateur comme « une station du service d’amateur »
+* La définition générale d’une station radio du règlement des radiocommunications (RR) s’applique également aux stations radioamateurs
+* Le RR définit donc la station radioamateur tout simplement comme « une station radio du service radioamateur »
 
 ---
 [question:VA202]
 
 ---
 
-La loi sur la radioamateur décrit la même chose en substance, mais ajoute des détails :
+## Contenu des émissions
 
-* Une station radioamateur se compose d’une ou plusieurs installations d’émission et de réception, y compris les antennes et les équipements supplémentaires nécessaires à leur fonctionnement
-* Une station radioamateur doit pouvoir fonctionner sur au moins une fréquence radioamateur
-
----
-[question:VC103]
+* RR : limiter les liaisons avec l’étranger à l’objet du service radioamateur et aux remarques de nature personnelle
+* Art. 47 VNF : uniquement des informations techniques sur les essais d’émission et de réception, des messages personnels et des messages en cas d’urgence
+* D’autres États peuvent avoir leurs propres règlements
 
 ---
 
-* Selon le règlement des radiocommunications (RR), les communications radio entre stations radioamateurs de différents pays doivent se limiter aux messages liés à l’objectif défini du service d’amateur et aux remarques de nature personnelle
-* Cette exigence n’a pas été reprise dans le droit allemand – les radioamateurs suisses privilégient une approche responsable
-* D’autres États peuvent cependant avoir des réglementations nationales correspondantes
-
----
-
-* Le contenu d’une liaison radio peut être écouté par quiconque – tout est un discours public
-* Il est donc important de s’exprimer de manière consciente, juste et polie
-* À l’inverse, le discours non public est particulièrement protégé (nous y reviendrons plus tard)
+* Le contenu d’une liaison radio peut être écouté par tous – tout est parole parlée publiquement
+* Il convient donc de s’exprimer de manière consciente et de toujours rester juste et poli
+* En revanche, la parole non publique est particulièrement protégée (plus à ce sujet plus tard)
 
 ---
 [question:VA302]

@@ -1,9 +1,11 @@
-Per questo ci serve dalla raccolta di formule:
+Per questo abbiamo bisogno dalla raccolta di formule:
 
 $R=\frac{\rho\cdot l}{A_{Dr}}$
 
-Riorganizzando in funzione di $l$ si ottiene:
+$\rho=\qty{0,018}{\ohm\milli\meter\squared\per\meter}$
 
-$l=\dfrac{R\cdot A_{DR}}{\rho}$
+Dati: $R=\qty{1,5}{\ohm}$ e $A_{Dr}=\qty{0,5}{\milli\meter\squared}$ come sezione trasversale. Si cerca $l$.
 
-$A_\text{Dr}=\qty{0,5}{\milli\meter\squared}$ è indicata come sezione.
+Risolvendo per $l$ si ottiene:
+
+$l=\dfrac{R\cdot A_{Dr}}{\rho}=\dfrac{\qty{1,5}{\ohm}\cdot\qty{0,5}{\milli\meter\squared}}{\qty{0,018}{\ohm\milli\meter\squared\per\meter}}\approx\qty{41,7}{\meter}$

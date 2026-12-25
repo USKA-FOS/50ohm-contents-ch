@@ -1,16 +1,19 @@
-* La régulation automatique du gain (*AGC*) ajuste le signal BF de sortie en fonction des variations du signal HF d'entrée
-* Utilisation par exemple en cas de fading
+## Tâche
+
+* Le contrôle automatique de gain (Automatic Gain Control, *AGC*) règle le signal de sortie BF en fonction du signal d'entrée HF fluctuant
+* Utilisation par exemple lors du fading
 * Les variations de volume sonore sont réduites
 
 ---
 ## Fonctionnement
 
 * Détection du niveau de réception à la sortie de la branche réceptrice
-* Cela permet de réguler le gain HF
-* Influence sur le volume sonore après la démodulation
-* Possibilité d'ajuster le comportement de réponse (temps de montée, temps de descente)
+* Cela permet de régler le gain HF
+* Influence du volume de réception après la démodulation
+* Adaptation du comportement de réponse (temps d'attaque, temps de déclin) possible
+
 <note>
-* Ne pas confondre avec la régulation automatique de niveau (ALC) dans l'émetteur
+* Ne pas confondre avec le contrôle automatique de niveau (Automatic Level Control, ALC) dans l'émetteur
 </note>
 
 ---
@@ -28,7 +31,7 @@
 * Modes numériques : AGC Rapide ou Désactivé
 </right>
 <note>
-* Un comportement de réponse plus rapide permet d'éviter que des signaux forts n'écrasent des signaux faibles et que la régulation suive rapidement
+* Comportement de réponse rapide en CW, afin que les signaux forts ne puissent pas masquer les signaux faibles et que la régulation suive rapidement
 </note>
 
 ---

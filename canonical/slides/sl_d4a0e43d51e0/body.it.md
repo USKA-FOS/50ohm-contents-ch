@@ -1,19 +1,23 @@
+## Funzione
+
 <left>
-* *Filtro notch* o filtro a tacca
+* *Notch-Filter* o filtro a intaglio
 * Filtro a banda stretta
-* Sopprime una determinata frequenza BF
-* Realizzabile nel campo BF o nel campo FI
+* Sopprime una specifica frequenza BF
+* Realizzabile nella gamma BF o nella gamma IF
 </left>
 <right>
-[picture:242:frequenzverlauf_notchfilter:Caratteristica di un filtro notch]
+[picture:242:frequenzverlauf_notchfilter:Caratteristica di un Notch-Filter]
 </right>
 <note>
-* Elimina un segnale disturbante, ad esempio una portante
-* Nel campo FI i segnali disturbanti più forti possono essere soppressi in modo più efficace
-* In tal modo hanno un'influenza minore sull'AGC
-* Nei ricetrasmettitori i filtri notch sono spesso regolabili (frequenza, larghezza di banda, caratteristica del filtro)
-* È possibile anche un filtro notch automatico
+* Segnale disturbante, ad es. sopprimere la portante
+* Nella gamma IF i segnali di disturbo più forti possono essere soppressi in modo più efficace
+* Ha quindi meno influenza sull'AGC
+* I Notch-Filter nell'apparecchio radio sono spesso regolabili (frequenza, larghezza di banda, caratteristica del filtro)
+* Possibile anche come Auto-Notch-Filter
 </note>
 
+---
+[question:EF215]
 ---
 [question:EF216]

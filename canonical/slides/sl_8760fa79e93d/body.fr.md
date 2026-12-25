@@ -3,12 +3,12 @@ Selon la fréquence, une onde radio se propage différemment autour de notre pla
 [picture:731:n_ionosphäre:Ionosphère, troposphère et E sporadique]
 </left>
 <right>
-* L’horizon radio, qui s’étend légèrement au-delà de l’horizon visible (VHF, UHF et plus)
-* Les portées exceptionnelles dues aux phénomènes météorologiques dans la troposphère (VHF, UHF et plus)
-* Les portées exceptionnelles particulières causées par l’E sporadique (VHF, UHF)
-* L’onde spatiale par réfraction dans l’ionosphère (ondes courtes)
+* Horizon radio : un peu plus loin que l’horizon visible (VHF, UHF et plus haut)
+* Portées exceptionnelles dues aux conditions météorologiques dans la troposphère (VHF, UHF et plus haut)
+* Portées exceptionnelles dues au E sporadique (hautes ondes courtes jusqu’à VHF)
+* Onde spatiale par réfraction dans l’ionosphère (ondes courtes)
 </right>
 <note>
-* Les termes seront expliqués en détail dans les prochaines diapositives
-* Le contenu est suffisant pour l’examen
+* Les termes seront expliqués en détail sur les diapositives suivantes
+* Cette profondeur est suffisante pour l’examen
 </note>

@@ -1,13 +1,13 @@
-Nous classons les matériaux en trois groupes : les *conducteurs*, les *isolants* et les *semi-conducteurs*. Les conducteurs sont des matériaux capables de transmettre le courant électrique. Les isolants, en revanche, ne laissent pas passer le courant électrique et agissent comme des *isolateurs*. Les semi-conducteurs, quant à eux, ne conduisent le courant électrique que dans certaines conditions.
+Nous classons les matériaux en trois groupes : les *conducteurs*, les *isolants* et les *semi-conducteurs*. Les conducteurs sont des matériaux capables de conduire le courant électrique. Les isolants sont en revanche des matériaux qui ne conduisent pas le courant électrique, mais agissent comme des *isolants*. Les semi-conducteurs sont des matériaux qui ne conduisent le courant électrique que dans certaines circonstances.
 
-Examinons d'abord les conducteurs de plus près. De nombreux conducteurs sont des métaux. Par exemple, les paratonnerres sont en acier et les lignes à haute tension en acier ou en aluminium. Mais même l'eau salée peut conduire le courant. Certains conducteurs peuvent conduire le courant mieux que d'autres. Le tableau [ref:leiter] présente tous les matériaux conducteurs mentionnés dans les questions d'examen, classés par ordre décroissant de leur conductivité.
+Examinons d'abord de plus près les conducteurs. Beaucoup de conducteurs sont des métaux. Par exemple, les paratonnerres sont en acier et les lignes à haute tension en acier ou en aluminium. Mais l'eau salée peut aussi conduire l'électricité. Certains conducteurs conduisent mieux le courant que d'autres. Le tableau [ref:leiter] présente tous les matériaux conducteurs apparaissant dans les questions d'examen, triés par ordre décroissant de leur conductivité.
 
 <indepth>
-La *conductivité* est une propriété des matériaux qui dépend de la structure atomique interne et est déterminée par la quantité d'électrons libres.
+La *conductivité* est une propriété du matériau qui dépend de sa structure atomique interne et est également déterminée par la quantité d'électrons libres mobiles.
 </indepth>
 
 <indepth>
-La *résistance* est l'inverse de la conductivité. Un matériau qui conduit bien a une résistance plus faible qu'un matériau qui conduit mal, et inversement : un matériau peu conducteur a une résistance plus élevée qu'un matériau très conducteur.
+La *résistance* est l'inverse de la conductivité. Un matériau qui conduit bien a une résistance plus faible qu'un matériau qui conduit mal – et inversement : un matériau qui conduit mal a une résistance plus élevée qu'un matériau qui conduit bien.
 </indepth>
 
 <margin>
@@ -19,12 +19,12 @@ La *résistance* est l'inverse de la conductivité. Un matériau qui conduit bie
 | 5 | Tungstène |
 | 6 | Zinc |
 | 7 | *Étain* |
-[table:leiter:Quelques matériaux conducteurs, classés des meilleurs aux moins bons conducteurs]
+[table:leiter:Quelques matériaux conducteurs, triés des matériaux particulièrement bons conducteurs aux matériaux moins bons conducteurs]
 </margin>
 
-Par exemple, l'argent conduit mieux le courant électrique que le cuivre. L'étain est, comparé aux autres matériaux mentionnés, un mauvais conducteur. Pourtant, l'étain est généralement utilisé pour le soudage car, comparé aux autres métaux, il a un point de fusion très bas, ce qui facilite le traitement.
+L'argent conduit par exemple le courant électrique mieux que le cuivre. L'étain est, comparé à tous les autres matériaux mentionnés, un mauvais conducteur. Néanmoins, l'étain est généralement utilisé pour la soudure, car il a un point de fusion très bas comparé aux autres métaux, ce qui simplifie le traitement.
 
-Dans la liste, nous avons mis en évidence les matériaux à retenir pour l'examen. Si l'on retient l'ordre *Argent - Cuivre - Étain*, on peut résoudre toutes les questions d'examen sur les conducteurs.
+Dans la liste, nous avons mis en évidence les matériaux qu'il faut retenir pour l'examen. En mémorisant l'ordre *Argent - Cuivre - Étain*, on peut résoudre toutes les questions d'examen sur les conducteurs.
 
 [question:NB101]
 [question:NB102]
@@ -32,21 +32,22 @@ Dans la liste, nous avons mis en évidence les matériaux à retenir pour l'exam
 
 ---
 
-Passons maintenant aux isolants, c'est-à-dire aux non-conducteurs. Le tableau [ref:nichtleiter] présente tous les isolants mentionnés dans les questions d'examen. Nous avons à nouveau mis en évidence les entrées à retenir pour l'examen.
+Passons maintenant aux isolants, c'est-à-dire aux non-conducteurs. Le tableau [ref:nichtleiter] répertorie tous les isolants apparaissant dans les questions d'examen. Nous avons à nouveau mis en évidence les entrées qu'il faut retenir pour l'examen.
 
 <margin>
-| l:Désignation | l:Abréviation |
+| l: Désignation | l: Abréviation |
 | *Porcelaine* | |
 | *Polyéthylène* | *PE* |
 | *Polystyrène* | *PS* |
 | Liège | |
-| Chlorure de polyvinyle | PVC |
+| Polychlorure de vinyle | PVC |
 | Polytétrafluoroéthylène | PTFE |
 [table:nichtleiter:Quelques matériaux non conducteurs]
 </margin>
 
 <indepth>
-On connaît la *porcelaine* surtout pour la vaisselle. Pourtant, elle est aussi souvent utilisée comme isolant, par exemple pour les lignes à haute tension.
+On connaît la *porcelaine* plutôt par la vaisselle. Mais elle est aussi volontiers utilisée comme isolant, par exemple pour les lignes à haute tension.
 </indepth>
 
 [question:NB104]
+  

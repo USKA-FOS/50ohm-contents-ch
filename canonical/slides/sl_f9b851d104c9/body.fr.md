@@ -1,25 +1,28 @@
+--- style="font-size: 0.8em;"
+## Choix de l'emplacement
+
 * Éviter les interactions avec d'autres installations et appareils électriques
-* En particulier dans son propre logement et celui des voisins
-* Les interactions peuvent également perturber la réception radio
-* Et en fonctionnement en émission, perturber le bon fonctionnement de l'appareil
-* $\rightarrow$ Installer l'antenne de préférence en extérieur
+* En particulier dans son propre logement et chez les voisins
+* Les interactions peuvent également perturber sa propre réception radio
+* En fonctionnement en émission, d'autres appareils peuvent être perturbés
+* $\rightarrow$ Installer l'antenne de préférence à l'extérieur
 
 ---
 [question:EG223]
 ---
 ## Installation d'une antenne ondes courtes
 
-* Mieux vaut l'éloigner du bâtiment en formant un angle droit
-* La direction principale de rayonnement ne doit pas pointer vers le bâtiment ni celui des voisins
-* Moins de perturbations par couplage dans les câbles du bâtiment
+* Mieux vaut la diriger perpendiculairement à la maison
+* La direction du lobe principal ne doit pas viser son propre bâtiment ni celui des voisins
+* Moins de perturbations par couplage dans les câblages de la maison
 
 ---
 [question:EJ110]
 ---
 ## Installation d'une antenne directionnelle
 
-* De préférence aussi haute et aussi éloignée que possible
-* L'intensité de champ dans la direction principale de rayonnement diminue avec la distance
+* Le plus haut et le plus loin possible
+* L'intensité de champ dans la direction du lobe principal diminue avec la distance
 
 ---
 [question:EG112]

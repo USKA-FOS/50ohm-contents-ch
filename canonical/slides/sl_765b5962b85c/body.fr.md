@@ -1,7 +1,7 @@
-Rappel rapide :
+Bref rappel :
 * Les charges électriques sont séparées dans les sources de tension, ce qui crée une tension électrique. Lettre $U$, unité volt ($\unit{\volt}$).
-* La tension électrique provoque un courant électrique dans un circuit fermé. Lettre $I$, unité ampère ($\unit{\ampere}$).
-* Les récepteurs exercent une résistance dans un circuit électrique et freinent le flux de courant. Lettre $R$, unité ohm ($\unit{\ohm}$).
+* La tension électrique permet la circulation d’un courant électrique dans un circuit fermé. Lettre $I$, unité ampère ($\unit{\ampere}$).
+* Les consommateurs exercent une résistance dans un circuit et freinent le flux de courant. Lettre $R$, unité ohm ($\unit{\ohm}$).
 
 ---
 
@@ -12,7 +12,7 @@ Rappel rapide :
 ## Relation
 
 <left>
-[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Circuit électrique avec batterie]
+[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Stromkreis mit Batterie]
 </left>
 <right>
 * Tension $\qty{10}{\volt}$
@@ -21,26 +21,26 @@ Rappel rapide :
 
 ---
 
-* Pour $\qty{20}{\volt}$, le courant augmente à $\qty{2}{\milli\ampere}$
-* Pour $\qty{5}{\volt}$, le courant diminue à $\qty{0,5}{\milli\ampere}$
+* À $\qty{20}{\volt}$, le courant augmente à $\qty{2}{\milli\ampere}$
+* À $\qty{5}{\volt}$, le courant diminue à $\qty{0,5}{\milli\ampere}$
 
 <fragment>
 $\dfrac{U}{I} = \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{\volt}}{\qty{0,002}{\ampere}} = \dfrac{\qty{5}{\volt}}{\qty{0,0005}{\ampere}} = \qty{10000}{\volt\per\ampere}$
 </fragment>
 <fragment>
-Proportionnalité : $I$ est proportionnel à $U$ avec un *facteur de proportionnalité* de $\num{10000}$
+Proportionnalité : $U$ est proportionnel à $I$ avec un *facteur de proportionnalité* de $\num{10000}$
 </fragment>
 <note>
-Le *facteur de proportionnalité* est le rapport numérique entre deux grandeurs proportionnelles.
+Le *facteur de proportionnalité* est le rapport numérique entre deux grandeurs proportionnelles l’une à l’autre.
 </note>
 
 ---
 
 ## Résistance
 
-* Le facteur de proportionnalité de $\num{10000}$ de l'exemple est la résistance $R$
-* Unité : $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$
-* La résistance de l'exemple est de $\qty{10000}{\ohm}$ ou $\qty{10}{\kilo\ohm}$
+* Le facteur de proportionnalité de $\num{10000}$ dans l’exemple est la résistance $R$
+* Unité : $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$
+* La résistance dans l’exemple est de $\qty{10000}{\ohm}$ ou $\qty{10}{\kilo\ohm}$
 
 ---
 
@@ -51,7 +51,7 @@ La résistance est le *rapport entre la tension et le courant*
 $ R = \dfrac{U}{I} $
 
 <note>
-Le physicien allemand *Georg Simon Ohm* a découvert en 1826 la relation entre la tension électrique, le courant électrique et la résistance. En son honneur, la formule $ R = \frac{U}{I} $ est appelée loi d'Ohm.
+Le physicien allemand *Georg Simon Ohm* a découvert en 1826 la relation entre la tension électrique, le courant électrique et la résistance. En son honneur, la formule $ R = \frac{U}{I} $ est appelée loi d’Ohm.
 </note>
 
 ---
@@ -60,7 +60,7 @@ Le physicien allemand *Georg Simon Ohm* a découvert en 1826 la relation entre l
 
 ---
 
-## Réarrangement des formules
+## Transformation de formule
 
 <left>
 * Tension et résistance connues
@@ -69,13 +69,13 @@ Le physicien allemand *Georg Simon Ohm* a découvert en 1826 la relation entre l
 $ I = \dfrac{U}{R} $
 </left>
 <right>
-* Courant et résistance connues
+* Courant et résistance connus
 * Tension inconnue
 
 $ U = R\cdot I $
 </right>
 <note>
-* Les formules sont disponibles dans le recueil de formules
+* Les formules figurent dans le recueil de formules
 </note>
 
 ---

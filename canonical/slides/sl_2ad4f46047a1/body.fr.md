@@ -1,8 +1,8 @@
 <left>
-* Sélectionner correctement la grandeur à mesurer avec l’interrupteur
-* Choisir la bonne échelle en fonction de la plage de mesure
-* Le cas échéant, multiplier ou diviser par un facteur 10 ou 100
-* Avantage : c’est intuitif et on voit les variations en continu
+* Choisir la grandeur à mesurer avec l’interrupteur
+* Choisir l’échelle correcte en fonction de la plage de mesure
+* Si nécessaire, multiplier ou diviser par un facteur 10 ou 100
+* Avantage : c’est intuitif et on voit les variations continues
 </left>
 <right>
 [photo:197:e_zeigerinstrument:Instrument à aiguille avec plusieurs échelles]
@@ -12,15 +12,15 @@
 
 ## Erreur de parallaxe
 <left>
-* Éviter l’erreur de parallaxe en regardant droit devant soi
-* De nombreux instruments à aiguille disposent d’un miroir derrière l’aiguille
-* Si l’aiguille se superpose à son reflet dans le miroir, on regarde droit devant soi
+* Éviter l’erreur de parallaxe en regardant droit dessus
+* De nombreux instruments à aiguille ont un miroir derrière l’aiguille
+* Quand l’aiguille coïncide avec son image dans le miroir, on regarde droit dessus
 </left>
 <right>
 [photo:196:e_parallaxenfehler:Instrument à aiguille avec miroir et erreur de parallaxe lors de la lecture]
 </right>
 <note>
-* La parallaxe est le fait de regarder un objet de côté
+* Parallaxe : déplacement apparent de l’aiguille par rapport à l’échelle lorsqu’on regarde obliquement
 </note>
 
 ---

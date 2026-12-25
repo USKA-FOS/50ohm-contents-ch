@@ -1,15 +1,15 @@
-Se si ascolta una frequenza su cui non sta trasmettendo nessuna stazione, si sente rumore. Con la modulazione FM il rumore è particolarmente fastidioso e può risultare molto disturbante. Quasi tutti i ricevitori FM dispongono quindi di un *squelch*, che consente di eliminare questo rumore. Spesso per questa funzione viene utilizzato il termine inglese *squelch* (abbreviato in SQL).
+Quando si ascolta una frequenza su cui nessuna stazione sta trasmettendo, si sente rumore. In FM il rumore è particolarmente forte e può quindi essere molto fastidioso. Quasi ogni ricevitore FM è dotato quindi di una *soppressione del rumore*, che permette di eliminare questo rumore. Per questa funzione si usa spesso il termine inglese *Squelch* (abbreviazione: SQL).
 
 <webmargin>
-[picture:737:squelch:Andamento temporale dell'ampiezza su una frequenza, visibile una trasmissione forte e una debole, intorno nessuna trasmissione (rumore); lo squelch elimina sia il rumore che i segnali deboli quando l'ampiezza scende sotto il valore impostato.]
+[picture:737:squelch:Andamento temporale dell'ampiezza su una frequenza, si vedono una trasmissione forte e una debole, intorno nessuna trasmissione (rumore), lo squelch elimina sia il rumore che i segnali deboli quando l'ampiezza è inferiore al valore impostato.]
 </webmargin>
 
-Affinché lo squelch funzioni correttamente, deve essere regolato tramite i comandi o i pulsanti previsti in modo che durante le pause di trasmissione non si senta più rumore. Se è troppo debole, il rumore si sente. Se invece è troppo forte, vengono eliminati anche i segnali deboli.
+Affinché la soppressione del rumore funzioni correttamente, deve essere regolata tramite i potenziometri o i pulsanti previsti in modo che durante le pause di trasmissione non ci sia più rumore. Se è impostata troppo debole, si sente rumore. Se invece la soppressione del rumore è impostata troppo forte, anche i segnali deboli vengono eliminati.
 
 <indepth>
-Lo squelch sfrutta il fatto che il rumore ha sempre un'ampiezza inferiore a quella della portante ad alta frequenza che si può ricevere in modo significativo. Se l'ampiezza della portante ad alta frequenza fosse infatti più debole del rumore, non sarebbe più possibile demodulare. Lo squelch funziona quindi in modo che solo quando viene superata una certa ampiezza, il segnale demodulato viene inviato all'altoparlante. Altrimenti, rimane muto.
+La soppressione del rumore sfrutta il fatto che il rumore ha sempre un'ampiezza inferiore rispetto alla portante in alta frequenza che si può ricevere in modo utile. Se infatti l'ampiezza della portante in alta frequenza fosse più debole del rumore, non sarebbe più possibile demodulare. Pertanto, la soppressione del rumore funziona in modo che solo quando viene superata una certa ampiezza, il segnale demodulato viene inviatò all'altoparlante. Altrimenti rimane silenzioso.
 
-Esistono squelch anche per i segnali modulati in AM e SSB. Tuttavia, tecnicamente funzionano in modo diverso rispetto ai segnali a modulazione di frequenza. Alla fine, però, producono lo stesso risultato.
+Per i segnali modulati in AM e SSB esistono anche soppressioni del rumore. Tecnicamente funzionano però in modo diverso rispetto ai segnali modulati in frequenza. Alla fine producono però lo stesso risultato.
 </indepth>
 
 [question:NF302]

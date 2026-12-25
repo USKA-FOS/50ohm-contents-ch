@@ -1,12 +1,14 @@
+## Compensazione di potenziale
+
 <left>
-Problema:
-* Oggetti conduttivi possono presentare potenziali (tensioni) indesiderati
-* Ad esempio, carica elettrica, fulmini o guasti nell'apparecchio
+#### Problema
+* Oggetti conduttori possono presentare potenziali (tensioni) indesiderati
+* Ad esempio, carica elettrostatica, fulmine o guasto in un impianto elettrico
 </left>
 <right>
-Misure:
+#### Misure
 * Collegare tra loro le parti elettricamente conduttive
-* Nei cavi coassiali, collegare tra loro le schermature e connetterle alla barra di terra principale
+* Per i cavi coassiali, collegare tra loro le calze schermanti e collegarle alla barra di terra principale
 </right>
 
 ---

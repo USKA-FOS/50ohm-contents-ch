@@ -1,29 +1,29 @@
 <left>
-[photo:75:n_mobilfunkgeraet:Montage de la partie commande d'un appareil radio VHF/UHF dans la console centrale d'une voiture]
+[photo:75:n_mobilfunkgeraet:Installation du panneau de commande d'un appareil radio VHF/UHF dans la console centrale d'une voiture particulière]
 </left>
 <right>
 * Discuter avec d'autres radioamateurs pendant la conduite
-* Recevoir des conseils ou des informations routières
-* Utilisation uniquement avec un kit mains-libres
+* Recevoir des conseils ou des informations sur la circulation
+* Utilisation uniquement avec un dispositif mains libres
 </right>
 <note>
-Les informations routières proviennent naturellement d'autres radioamateurs qui, éventuellement, sont également en voiture et coincés dans le même embouteillage
+Les informations sur la circulation proviennent bien sûr d'autres radioamateurs, qui peuvent être également en voiture et coincés dans le même embouteillage
 </note>
 ---
 ## Installation
 <left>
-[photo:64:n_magnetfussantenne:Antenne à aimant sur le toit du véhicule]
-* Antenne groundplane avec le toit métallique du véhicule comme contre-élément
+[photo:64:n_magnetfussantenne:Antenne à pied magnétique sur le toit d'un véhicule]
+* Antenne Groundplane avec le toit du véhicule comme contre-élément
 </left>
 <right>
-* De préférence au centre du toit métallique du véhicule
-* Respecter les prescriptions du constructeur automobile
-* Câbles aussi courts que possible et éloignés des autres câbles du véhicule
+* Si possible au centre du toit métallique du véhicule
+* Respecter les prescriptions du constructeur du véhicule
+* Câbles aussi courts que possible et éloignés des autres câblages du véhicule
 </right>
 <note>
-* Certains constructeurs automobiles disposent de documents indiquant où une antenne doit être installée (notamment pour les véhicules utilisés par la police ou les services de secours)
-* L'aimant peut ne pas tenir à haute vitesse
-* L'électronique embarquée pourrait être perturbée
+* Certains constructeurs automobiles disposent de documents indiquant où une antenne doit être installée (en particulier pour les véhicules utilisés par la police et les services de secours)
+* Le pied magnétique peut ne pas tenir à haute vitesse
+* L'électronique de bord pourrait être perturbée
 </note>
 
 ---
@@ -44,12 +44,12 @@ Les informations routières proviennent naturellement d'autres radioamateurs qui
 <right>
 * La tension du réseau de bord de $\qty{12}{\volt}$ ou $\qty{24}{\volt}$ semble inoffensive
 * Des courants élevés sont possibles
-* En cas de court-circuit, des arcs électriques, un incendie de câble ou un incendie du véhicule sont possibles
-* Installer un fusible de valeur adaptée pour l'appareil radio
+* En cas de court-circuit, un arc électrique, un incendie de câble ou un incendie du véhicule sont possibles
+* Installer un fusible de la valeur appropriée pour l'appareil radio
 </right>
 <note>
-* Plus d'informations dans un chapitre ultérieur
-* Idéalement, placer le fusible sur les câbles positif et négatif
+* Différence entre tension et courant : voir chapitre 6
+* De préférence, placer un fusible sur le fil positif et sur le fil négatif
 </note>
 
 ---

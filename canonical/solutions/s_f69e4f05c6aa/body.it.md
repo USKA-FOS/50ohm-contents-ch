@@ -1,21 +1,21 @@
 ## Formule necessarie
 
-Formula da utilizzare tratta dagli strumenti della Bundesnetzagentur per il calcolo dell’intensità di campo nel campo lontano:
+Formula da utilizzare dalla raccolta di formule dell'UFCOM per il calcolo dell'intensità di campo nella zona lontana:
 
-$E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{potenza\ irradiata\ equivalente}}}{d}$ 
+$E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{d}$ 
 
-nonché per la relazione tra $P_\mathrm{potenza\ irradiata\ equivalente}$ e $P_\mathrm{potenza\ irradiata\ effettiva}$:
+e per la relazione tra $P_\mathrm{EIRP}$ e $P_\mathrm{ERP}$:
 
-$P_\mathrm{potenza\ irradiata\ equivalente} = P_\mathrm{potenza\ irradiata\ effettiva} \cdot 1,64$
+$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 1,64$
 
-da cui:
+quindi:
 
-$E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{potenza\ irradiata\ effettiva} \cdot 1,64}}{d}$ 
+$E = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{ERP} \cdot 1,64}}{d}$ 
 
 
-## Dati forniti dal testo del problema
+## Dati del problema
 
-1. La potenza irradiata effettiva è: $P_\mathrm{potenza\ irradiata\ effettiva} = \qty{100}{\watt}$
+1. La potenza irradiata equivalente è: $P_\mathrm{ERP} = \qty{100}{\watt}$
 2. La distanza è: $d = \qty{100}{\meter}$
 
 ## Soluzione
@@ -26,5 +26,5 @@ $E = \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{100}{\watt} \cdot \qty{1,64}{}}}{\qty
 
 ## Interpretazione
 
-L’intensità del campo elettrico determinata è pari a $\qty{0,7}{\volt\per\meter}$.
+L'intensità del campo elettrico calcolata è $\qty{0,7}{\volt\per\meter}$.
 

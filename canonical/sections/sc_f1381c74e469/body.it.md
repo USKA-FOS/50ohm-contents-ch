@@ -1,30 +1,31 @@
 % Fonte: % https://www.bfs.de/DE/themen/emf/hff/wirkung/hff-nachgewiesen/hff-nachgewiesen.html
 
-Nelle comunicazioni radioamatoriali con microonde si utilizzano spesso antenne paraboliche o elicoidali. Entrambe le tipologie di antenna consentono di ottenere un guadagno d'antenna molto elevato. Da pochi watt, addirittura da pochi milliwatt, si possono ottenere potenze irradiate notevoli. Con antenne paraboliche è relativamente semplice raggiungere un guadagno di $\qty{20}{\dB}$. Da una potenza di trasmissione di $\qty{1}{\watt}$ si ottiene così una potenza irradiata di $\qty{100}{\watt}$. Se lo specchio ha un guadagno di $\qty{30}{\dB}$, la potenza irradiata sale addirittura a $\qty{1000}{\watt}$. Di conseguenza, i campi elettromagnetici nella zona di radiazione principale sono molto intensi.
+Nelle microonde, in radioamatoriale si usano spesso antenne paraboliche o antenne elicoidali. Entrambe le antenne hanno in comune la possibilità di ottenere un guadagno d'antenna molto elevato. Da pochi watt, persino da pochi milliwatt, si ottengono potenze irradiate considerevoli. Con le antenne paraboliche è relativamente facile raggiungere un guadagno di $\qty{20}{\dB}$. Così, da una potenza di trasmissione di $\qty{1}{\watt}$ si ottiene una potenza irradiata di $\qty{100}{\watt}$. Se lo specchio ha un guadagno di $\qty{30}{\dB}$, si arriva addirittura a $\qty{1000}{\watt}$. Di conseguenza, i campi elettromagnetici nel lobo di radiazione sono molto intensi.
 
-I campi elettromagnetici ad alta frequenza agiscono sul corpo umano principalmente in modo termico, cioè riscaldando i tessuti. Le aree del corpo con una minore capacità di dissipare calore, come gli occhi, il cervello o i testicoli, sono particolarmente sensibili. Per questo motivo, misure di protezione adeguate sono necessarie per tutte le persone.
+I campi elettromagnetici ad alta frequenza agiscono sul corpo umano principalmente per via termica, cioè riscaldando i tessuti. Particolarmente sensibili sono le parti del corpo con ridotta dissipazione del calore, come gli occhi, il cervello o i testicoli. Per questo motivo, sono necessarie misure di protezione adeguate per tutte le persone.
 
-La permanenza nel percorso diretto del fascio di un'antenna trasmittente è pericolosa. In particolare con le microonde, deve essere assolutamente evitata!
+Stare nel percorso diretto del fascio di un'antenna trasmittente è pericoloso. È assolutamente da evitare, specialmente con le microonde!
 
 <indepth>
-Nella raccolta di formule è possibile trovare la formula per calcolare il guadagno d'antenna delle antenne paraboliche:
+Nella raccolta di formule si trova la formula per calcolare il guadagno d'antenna delle antenne paraboliche:
 
 $g_\text{i} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right) ^2 \cdot\eta~\right] \unit{\dB}$
-
-La lunghezza d’onda entra nel calcolo al denominatore, cioè: minore è la lunghezza d’onda, maggiore è il guadagno.
-
-Nel Hamnet vengono utilizzate le bande di frequenza $\qtyrange{5650}{5850}{\mega\hertz}$ ($\lambda = \qty{5,2}{\centi\meter}$ al centro della banda). Con uno specchio di diametro pari a $\qty{0,80}{\meter}$ si ottiene già un guadagno di circa $\qty{33}{\dB}$ (con $\eta=1$). Per ottenere un guadagno simile nella banda dei $\qty{70}{\centi\meter}$, sarebbe necessario un diametro di $\qty{10}{\meter}$. Antenne paraboliche così grandi non possono essere installate ovunque. Per questo motivo si pone particolare attenzione all'uso delle microonde, dove il pericolo può essere sottovalutato a causa delle antenne relativamente piccole.
+  
+La lunghezza d’onda entra nel calcolo. È al denominatore, cioè più piccola è la lunghezza d’onda, maggiore è il guadagno.
+  
+Nel Hamnet, i collegamenti operano nella banda di frequenza $\qtyrange{5650}{5850}{\mega\hertz}$ ($\lambda = \qty{5,2}{\centi\meter}$ al centro della banda). Già con uno specchio di diametro $\qty{0,80}{\meter}$ si ottiene un guadagno di circa $\qty{33}{\dB}$ (con $\eta=1$). Per un guadagno comparabile nella banda dei $\qty{70}{\centi\meter}$ servirebbe un diametro di $\qty{10}{\meter}$. Antenne paraboliche così grandi non si potrebbero installare ovunque. Per questo si pone particolare attenzione all'uso delle microonde, dove il pericolo, a causa delle antenne relativamente piccole, può essere facilmente sottovalutato.
 </indepth>
 
 ---
 
 [question:EK201]
-% se comparabile a "bfs" dalla Svizzera, sostituire.
 <attention>
-L’[Ufficio federale tedesco per la protezione dalle radiazioni](https://50ohm.de/bfs) informa sulla sua pagina web sugli effetti biologici dei campi elettromagnetici ad alta frequenza sul corpo umano.
-
+L'[Ufficio federale dell'ambiente (UFAM)](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte) informa sul suo sito sui valori limite per la protezione dalle radiazioni non ionizzanti. Per l'effetto biologico dei campi ad alta frequenza sul corpo umano vale:
+  
 * I campi elettromagnetici ad alta frequenza vengono assorbiti dal corpo.
-* L’intensità dell’assorbimento di energia dipende dall’intensità e dalla frequenza dei campi elettromagnetici.
-* Effetti chiaramente dimostrati sono le interazioni meccaniche e gli effetti termici dei campi ad alta frequenza.
-* L’effetto termico è determinante per possibili effetti sulla salute umana.
+* L'intensità dell'assorbimento di energia dipende dall'intensità e dalla frequenza dei campi elettromagnetici.
+* Sono chiaramente dimostrati effetti di forza e un effetto termico dei campi ad alta frequenza.
+* L'effetto termico è decisivo per possibili effetti sulla salute nell'uomo.
 </attention>
+
+% Fonte tedesca remota: [Ufficio federale per la protezione dalle radiazioni](https://50ohm.de/bfs)

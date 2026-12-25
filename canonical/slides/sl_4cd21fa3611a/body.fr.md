@@ -1,5 +1,7 @@
+## Analyseur de réseau vectoriel (VNA)
+
 <left>
-* Un multimètre simple ne peut pas mesurer des résistances dépendantes de la fréquence
+* Un multimètre simple ne peut pas mesurer les résistances dépendantes de la fréquence
 * Pour cela, on utilise un *analyseur de réseau vectoriel (VNA)*
 </left>
 <right>
@@ -12,18 +14,20 @@
 ## Applications
 
 <left>
-* Résistances grandes et petites d'un circuit oscillant
-* Fréquence de résonance d'un circuit oscillant
-* Comportement des filtres
-* Mesure d'impédance
-* Rapport d'onde stationnaire
+* Résistances grandes et petites d’un circuit résonant
+* Fréquence de résonance d’un circuit résonant
+* Comportement de filtre
+* Mesure d’impédance
+* Rapports d’ondes stationnaires
 </left>
 <right>
-[photo:201:e_vna_tiefpassmessung:Mesure d'un filtre passe-bas avec fréquence de coupure à $\qty{30}{\mega\hertz}$]
+[photo:201:e_vna_tiefpassmessung:Mesure d’un filtre passe-bas avec une fréquence de coupure à $\qty{30}{\mega\hertz}$]
 </right>
+
 <note>
-* Sur l'image, la mesure est effectuée de $\qtyrange{0}{100}{\mega\hertz}$ et le passage jusqu'à environ $\qty{30}{\mega\hertz}$ est visible
+* Sur l’image, la mesure est effectuée de $\qty{0}{\mega\hertz}$ à $\qty{100}{\mega\hertz}$ et le passage jusqu’à environ $\qty{30}{\mega\hertz}$ est visible
 </note>
+
 ---
 [question:EI201]
 ---
@@ -36,9 +40,9 @@
 ## Étalonnage
 
 * Étalonner avant utilisation
-* État *ouvert* : résistance infinie
-* État *court-circuit* : résistance proche de zéro
-* État *adapté* : par exemple, avec une résistance de $\qty{50}{\ohm}$, le ROS devrait indiquer $\num{1}$
+* État *ouvert* : résistance infinie
+* État *court-circuit* : résistance proche de zéro
+* État *adapté* : par exemple avec une résistance de terminaison de $\qty{50}{\ohm}$, un ROS de $\num{1}$ doit être affiché
 
 ---
 [question:EI205]

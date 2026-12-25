@@ -1,12 +1,12 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, tutte le domande presenti, ma in ordine diverso.
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, aber in anderer Reihenfolge.
 
 ## Frequenza massima utilizzabile (MUF)
 
 <left>
-* HB3: Frequenza più alta con cui è possibile stabilire un collegamento tramite onda spaziale
+* HB3: Frequenza massima con cui è possibile stabilire un collegamento tramite onda spaziale
 </left>
 <right>
-[picture:997:e_muf_luf2:Simulazione delle distanze di salto per diverse frequenze e una MUF di circa $\qty{7,5}{\mega\hertz}$ in una notte d'agosto 2024 con un angolo di irradiazione di $\qty{45}{\degree}$]
+[picture:997:e_muf_luf2:Simulazione delle distanze di salto per varie frequenze e una MUF di circa $\qty{7,5}{\mega\hertz}$ in una notte di agosto 2024 con un angolo di irradiazione di $\qty{45}{\degree}$]
 </right>
 
 ---
@@ -14,7 +14,7 @@
 ## Frequenza massima utilizzabile (MUF)
 
 <left>
-* HB9: Dipendente dall'angolo di irradiazione $\alpha$
+* HB9: Dipende dall'angolo di irradiazione $\alpha$
 </left>
 <right>
 [picture:870:e_muf_winkel:Gli angoli per il calcolo della MUF]
@@ -47,7 +47,7 @@
 <left>
 * Con un angolo di irradiazione di $\qty{90}{\degree}$, il segnale deve compiere una svolta di $\qty{180}{\degree}$ nella ionosfera
 * Frequenza critica $f_c$ alla quale il segnale viene riflesso
-* La MUF è maggiore di $f_c$, poiché di norma non si trasmette verticalmente verso l'alto
+* La MUF è maggiore di $f_c$, poiché di solito non si trasmette verticalmente verso l'alto
 </left>
 <right>
 [picture:870:e_muf_winkel:Gli angoli per il calcolo della MUF]
@@ -64,7 +64,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 
 ## Esempio Ionosonda Juliusruh
 
-[picture:999:e_muf_fof2:MUF 3000 (irradiazione piatta) e $f_\text{c}$ l'08.09.2025]
+[picture:999:e_muf_fof2:MUF 3000 (Irradiazione piatta) e $f_\text{c}$ dell'08.09.2025]
 
 ---
 
@@ -74,28 +74,28 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 ## Frequenza ottimale
 
 * La pianificazione delle frequenze commerciali utilizza una *Frequency of optimal transmition*, frequenza di trasmissione ottimale
-* Frequenza che, su un determinato percorso di segnale, consente statisticamente un collegamento radio il 90% di tutti i giorni
-* Si trova al 15% sotto la media mensile della MUF
+* Frequenza che su un determinato percorso del segnale consente statisticamente un collegamento radio il 90% di tutti i giorni
+* Si trova il 15% al di sotto della media mensile della MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
-* Non ha grande importanza per il radioamatoriale, poiché non viene stabilito un collegamento permanente
-* Nel radioamatoriale si lavora fino a vicino alla MUF
+* Non ha grande importanza per la radioamatoriale, poiché non viene stabilito un collegamento permanente
+* Nella radioamatoriale si lavora fino a vicino alla MUF
 
 ---
 [question:AH209]
 ---
-### Procedimento di soluzione
+### Procedimento risolutivo
 <left>
 * dato: $\alpha = \qty{45}{\degree}$
-* dato: $f_c = 3MHz$
+* dato: $f_k = \qty{3}{\mega\hertz}$
 </left>
 <right>
-* cercato: $\mathrm{MUF}$
-* cercato: $f_{\mathrm{opt}}$
+* richiesto: $\mathrm{MUF}$
+* richiesto: $f_{\mathrm{opt}}$
 </right>
 
 <left>
 <fragment>
-$\begin{split} \text{MUF} & \approx \frac{f_c}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
+$\begin{split} \text{MUF} & \approx \frac{f_k}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
 </fragment>
 </left>
 <right>
@@ -107,7 +107,7 @@ $\begin{split} f_{\mathrm{opt}} &= \mathrm{MUF}\cdot 0,85\\ &= \qty{4,2}{\mega\h
 ---
 ## Frequenza minima utilizzabile (LUF)
 
-Frequenza più bassa con cui è possibile stabilire un collegamento tramite onda spaziale
+Frequenza minima con cui è possibile stabilire un collegamento tramite onda spaziale
 
 ---
 [question:AH210]
@@ -124,7 +124,7 @@ Ripetizione
 <right>
 * Con un angolo di irradiazione di $\qty{90}{\degree}$, il segnale deve compiere una svolta di $\qty{180}{\degree}$ nella ionosfera
 * Frequenza critica $f_c$ alla quale il segnale viene riflesso
-* La MUF è superiore a $f_c$, poiché di norma non si trasmette verticalmente verso l'alto
+* La MUF è superiore a $f_c$, poiché di solito non si trasmette verticalmente verso l'alto
 </right>
 
 <note>
@@ -133,7 +133,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 ---
 
 * La frequenza critica varia a seconda della regione ionosferica, della posizione e del tempo
-* Indicazioni separate per ciascuna regione ionosferica sono possibili
+* Indicazioni separate per ogni regione ionosferica sono possibili
 * Simbolo: fo
 * Integrato dallo strato, ad es. foF2
 

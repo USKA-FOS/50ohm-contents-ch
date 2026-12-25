@@ -13,7 +13,7 @@ Dal corso HB3 è noto:
 $P_{\mathrm{ERP}} = (P_{\mathrm{Sender}} - P_{\mathrm{Verluste}}) \cdot G_{\mathrm{Antenne}}$
 
 <fragment>
-Nella calcolazione utilizzare $\unit{\dB}$:
+Per il calcolo con $\unit{\dB}$ da usare:
 
 $P_{\mathrm{ERP}} = P_{\mathrm{Sender}} - a + g_d$
 </fragment>
@@ -67,7 +67,7 @@ $\begin{split} P_{\mathrm{EIRP}} &= P_{\mathrm{Sender}} \cdot 10^{\frac{g_i - a}
 [question:EG504]
 
 <note>
-* Procedimento di soluzione uguale a prima
+* Procedimento uguale a prima
 </note>
 ---
 [question:EG511]
@@ -84,7 +84,7 @@ $\begin{split} P_{\mathrm{EIRP}} &= P_{\mathrm{Sender}} \cdot 10^{\frac{g_i - a}
 </fragment>
 
 <note>
-Più strade portano al risultato. Ad esempio, si può calcolare direttamente con i logaritmi.
+Più strade portano al risultato. Si può anche calcolare direttamente con i logaritmi.
 </note>
 ---
 [question:EG505]
@@ -95,8 +95,8 @@ Guadagno: $\qty{10}{\dB}$, quindi anche fattore $\num{10}$
 ---
 
 <note>
-* $\qty{10}{\dB}$ di perdita è un fattore $\num{10}$, quindi all'antenna arrivano $\qty{10}{\watt}$ ERP
-* Il fattore da ERP a EIRP è $\num{1,64}$
+* $\qty{10}{\dB}$ di perdita è fattore $\num{10}$, quindi all'antenna arrivano $\qty{10}{\watt}$ ERP
+* Fattore da ERP a EIRP è $\num{1,64}$
 </note>
 ---
 [question:EG506]
@@ -106,7 +106,7 @@ Guadagno: $\qty{10}{\dB}$, quindi anche fattore $\num{10}$
 </note>
 ---
 
-* Se il guadagno dell'antenna è riferito al dipolo, dobbiamo considerare ulteriormente il guadagno del dipolo quando viene richiesta l'EIRP.
+* Se il guadagno d'antenna è riferito al dipolo, dobbiamo considerare ulteriormente il guadagno del dipolo quando viene richiesta l'EIRP.
 
 ---
 [question:EG507]
@@ -130,11 +130,11 @@ $\begin{split} P_{\mathrm{EIRP}} &= P_{\mathrm{Sender}} \cdot 10^{\frac{g_d - a 
 [question:EG509]
 
 <note>
-Procedimento di soluzione uguale a prima
+Procedimento uguale a prima
 </note>
 ---
 [question:EG510]
 
 <note>
-Procedimento di soluzione uguale a prima
+Procedimento uguale a prima
 </note>

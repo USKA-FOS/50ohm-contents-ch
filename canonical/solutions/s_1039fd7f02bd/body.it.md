@@ -1,5 +1,5 @@
-Un transistor PNP è composto da due regioni drogate di tipo P e una regione drogata di tipo N interposta. La regione drogata di tipo N forma lo strato di controllo sottile del transistor.
+Un transistor PNP è costituito da due regioni drogati di tipo P e una regione drogata di tipo N in mezzo. La regione drogata di tipo N forma il sottile strato di controllo del transistor.
 
 Questa regione drogata di tipo N è collegata al terminale di base.
 
-Si consiglia, ad esempio, di ricordare il transistor NPN. Nel caso del PNP tutto è invertito.
+Si consiglia di memorizzare, ad esempio, il transistor NPN. Per il PNP tutto è invertito.

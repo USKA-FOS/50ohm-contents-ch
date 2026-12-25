@@ -1,4 +1,4 @@
-La coordinazione mondiale delle frequenze radio da parte dell'ITU avviene suddividendo il pianeta in tre regioni (figura [ref:n_itu_regionen_karte] e tabella [ref:n_itu_regionen]). Questa suddivisione è stata introdotta per consentire assegnazioni diverse delle bande di frequenza ai servizi di radiocomunicazione nelle varie regioni. L'Antartide ha uno status particolare: è suddivisa nelle tre regioni.
+Il coordinamento mondiale delle frequenze radio da parte dell'ITU avviene separatamente per tre regioni (figura [ref:n_itu_regionen_karte] e tabella [ref:n_itu_regionen]). La suddivisione è stata effettuata per consentire nelle regioni assegnazioni diverse di bande di frequenza ai servizi di radiocomunicazione. L'Antartide ha uno status speciale. È suddivisa tra le tre regioni.
 
 <margin>
 [picture:658:n_itu_regionen_karte:Rappresentazione cartografica delle regioni ITU]
@@ -7,10 +7,16 @@ La coordinazione mondiale delle frequenze radio da parte dell'ITU avviene suddiv
 <margin>
 | l: Regione ITU | X: Continenti e paesi |
 | 1 | Africa, Europa, Russia, Mongolia e Medio Oriente |
-| 2 | America del Nord e del Sud e Groenlandia |
+| 2 | Nord e Sud America e Groenlandia |
 | 3 | Asia meridionale e orientale, Australia e Oceania |
-[table:n_itu_regionen:Regioni ITU e relativi continenti e paesi]
+[table:n_itu_regionen:Regioni ITU e i relativi continenti e paesi]
 </margin>
+
+<indepth>
+L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, ITU) è stata fondata nel 1865 ed è oggi un'agenzia specializzata delle Nazioni Unite con sede a Ginevra. Coordina l'uso mondiale delle frequenze radio e delle posizioni orbitali dei satelliti e sviluppa standard internazionali per le telecomunicazioni. Con il regolamento delle radiocomunicazioni (Radio Regulations) crea le basi per una convivenza il più possibile priva di interferenze tra i vari servizi di radiocomunicazione.
+
+[Link diretto all'ITU](https://www.itu.int/en/about/Pages/default.aspx)
+</indepth>
 
 [question:VA402]
 [question:VA401]

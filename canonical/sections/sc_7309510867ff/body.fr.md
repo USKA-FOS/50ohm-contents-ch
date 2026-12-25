@@ -1,80 +1,73 @@
-%TODO Modifier l’image. Si une meilleure image est disponible.
+%TODO Bild ändern. Wenn besseres Bild vorhanden.
 <margin>
-[photo:58:n_klubstationen_klubstation:La station club DL0AO de l’association locale DARC d’Amberg]
+[photo:58:n_klubstationen_klubstation:La station de club DL0AO de la section locale DARC d'Amberg]
 </margin>
 
 ---
 
-En règle générale, une station de radioamateurisme est exploitée par une seule personne. Cependant, il existe aussi des associations de radioamateurisme qui gèrent une station, appelée alors station club. En plus des indicatifs d’appel attribués à des personnes, il existe des indicatifs spéciaux pour ces groupes, utilisés à la station club. On les appelle des indicatifs d’association.
+En règle générale, une station de radioamateurisme n'est exploitée que par une seule personne. Il existe cependant des associations de radioamateurisme qui exploitent une station, appelée alors station de club. Outre les indicatifs d’appel personnels, il existe pour ces groupes des indicatifs spéciaux pour l'utilisation à la station de club. Ceux-ci sont appelés indicatifs d’association.
 
 ---
-% Réutiliser le tableau pour un exemple des différents indicatifs (associations, concours, armée)
 <margin>
 | l: Indicatif d’appel | l: | l: | X: Classe |
-| DAØAA | - | DAØZZZ | A |
-| DAØA | - | DA3Z | A |
-| DBØA | - | DD9Z | A |
-| DFØA | - | DH9Z | A |
-| DJØA | - | DM9Z | A |
-| DFØAA | - | DFØZZZ | A |
-| DKØAA | - | DKØZZZ | A |
-| DLØAA | - | DLØZZZ | A |
-| DNØA | - | DNØZ | E |
-| DNØAA | - | DNØZZZ | E |
-| DOØA | - | DO9Z | E |
-| DP3A | - | DP9Z | A |
-| DQØA | - | DR9Z | A |
-[table:n_klubstation_rufzeichen:Indicatifs pour stations club]
+| HB1AA | - | HB1ZZ | Indicatif de concours |
+| HB2AA | - | HB2ZZ | Indicatif de concours |
+| HB4AA | - | HB4ZZ | Indicatif d’association à caractère militaire |
+| HB5AA | - | HB5ZZ | Indicatif de concours |
+| HB6AA | - | HB6ZZ | Indicatif de concours |
+| HB7AA | - | HB7ZZ | Indicatif de concours |
+| HB8AA | - | HB8ZZ | Indicatif de concours |
+| **HB9AA** | - | **HB9ZZ** | indicatifs d’association normaux |
+[table:klubstation_rufzeichen:Indicatifs d’appel pour les stations de club]
 </margin>
 
+<attention>
+Il existe encore quelques indicatifs *personnels à deux lettres*. Ils datent d'une époque où il n'y avait pas encore autant de radioamateurs et où tout le monde recevait un indicatif à deux lettres. Il existe aussi des exceptions comme l'astronaute suisse Claude Nicollier, qui a reçu un indicatif spécial personnel HB9CN.
+</attention>
 
+
+% Muster für externe Verlinkung. Welchen Begriff soll der Link sein?
+%tbd welche Schreibweise besser ist. Oder noch eine andere. 
+%Todo. Alle Law-Boxen mit Link ins eGov entsprechned anpassen. 
+%Direktlink ins [eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
+%[Direktlink ins eGov](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) zur Beantragung eines Vereinsrufzeichen sowie Contest- und Sonderrufzeichen für Amateurfunkvereine
 
 ---
 <law>
-Lien direct vers le site [eGov](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) pour la demande d’un indicatif d’association ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
-
-[Lien direct vers eGov](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) pour la demande d’un indicatif d’association ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
-
-Lien direct vers eGov pour [la demande d’un indicatif d’association](https://www.egov.swiss/fr/amateurfunk/rufzeichen-vereine-beschreibung) ainsi que d’indicatifs de concours et d’indicatifs spéciaux pour les associations de radioamateurisme.
-
+Lien direct vers eGov pour la [demande d’un indicatif d’association](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) ainsi que pour les indicatifs de concours et spéciaux pour les associations de radioamateurisme.
 </law>
 
-%tbd quelle formulation est la meilleure. Ou une autre.
-%Todo. Adapter tous les éléments <law> avec lien vers eGov selon le modèle.
 
+Les indicatifs d’association sont des indicatifs avec un suffixe à deux lettres et ne sont attribués qu'aux associations de radioamateurisme. Les souhaits concernant l'indicatif peuvent être pris en compte, à condition que l'indicatif souhaité soit libre depuis au moins 5 ans.
 
-Les indicatifs d’association sont des indicatifs dont le suffixe comporte deux caractères et sont attribués uniquement aux associations de radioamateurisme. Les souhaits d’indicatifs peuvent être pris en compte, à condition que l’indicatif souhaité soit libre depuis au moins 5 ans.
-
-Pour commander un indicatif d’association, les documents suivants doivent être soumis à l’OFCOM :
-* Copie des statuts de l’association ;
-* Composition actuelle du comité de l’association ;
-* Le nom et l’indicatif d’appel du responsable technique. Celui-ci doit être titulaire d’un certificat de compétence CEPT (HB9) avec accès à toutes les bandes et tous les modes du service d’amateur ;
-* La demande s’effectue via le service correspondant sur le portail eGov.
-
-
-
+Pour commander un indicatif d’association, les documents suivants doivent être soumis à l'OFCOM :
+* copie des statuts de l'association ;
+* composition actuelle du comité de l'association ;
+* le nom et l'indicatif d’appel du responsable technique. Celui-ci doit être titulaire d'un certificat de capacité CEPT (HB9) ;
+* la demande s'effectue via le portail eGov. - Lien dans la boîte bleue de la colonne de droite
 
 [question:BD103]
 
-Une station club peut être utilisée par tout radioamateur disposant d’une autorisation pour participer au service d’amateur.
+Une station de club peut être utilisée par tout radioamateur disposant d'une autorisation de participer au service d'amateur.
 [question:VN028]
-Son utilisation n’est *pas* limitée aux membres du groupe.
+L'utilisation *n'est pas* limitée aux membres du groupe.
 [question:VU008]
 
-Un radioamateur titulaire d’un certificat de compétence NOVICE (HB3) peut également utiliser une station club pour des émissions radio, mais uniquement dans le cadre de ses autorisations (bandes et puissance).
-%TODO: Adapter le certificat de compétence à la version finale de la question
+Un radioamateur titulaire d'un certificat de capacité NOVICE (HB3) peut également effectuer des émissions radio depuis une station de club, mais uniquement dans le cadre de ses autorisations (bandes de fréquences et puissance).
+%TODO: Fähigkeitszeugnis an Endfassung der Frage anpassen 
 [question:VU009]
-% Sous la supervision d’un HB9, une utilisation complète est également possible. Une autorisation de parole est-elle nécessaire ? À clarifier avec EXR.
+% Unter Aufsicht eines HB9ers auch volle Nutzung. Sprechfreigabe nötig dazu? EXR klärt das ab.
 
 
 ---
 <law>
-Lien direct vers la [fiche d’information Radioamateur](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk) 1.1.2 + 1.1.3
+Lien direct vers la [brochure Radioamateurisme](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk). Chapitres 1.1.2 + 1.1.3
 </law>
 
-Les associations peuvent, en plus de leur indicatif d’association normal, demander des indicatifs de concours spéciaux.
-Les indicatifs de concours peuvent être structurés comme suit : HB1... / HB2... / HB5... / HB6... / HB7... / HB8... 
+Les associations peuvent, en plus de l'indicatif d’association normal, demander des indicatifs spéciaux pour concours.
+Les indicatifs de concours peuvent être structurés comme suit : HB1... / HB2... / HB5... / HB6... / HB7... / HB8...
 [question:BD111]
-Les indicatifs commençant par HB4… sont réservés exclusivement aux associations et stations ayant un lien avec l’armée.
+Les indicatifs avec HB4… sont exclusivement réservés aux associations et stations à caractère militaire.
 [question:BD110]
 [question:BD116]
+

@@ -1,54 +1,54 @@
-Perché esiste una rete a $\qty{230}{\volt}$ in tensione alternata? La tensione alternata offre un vantaggio decisivo rispetto alla tensione continua: può essere convertita in altri valori di tensione in modo semplice ed efficiente con l’ausilio di trasformatori, con perdite ridotte. Ciò consente un adattamento efficiente della tensione per la trasmissione e l’utilizzo.
+Perché esiste una rete a tensione alternata di $\qty{230}{\volt}$? La tensione alternata offre un vantaggio decisivo rispetto alla tensione continua: può essere convertita facilmente e con basse perdite in altri valori di tensione utilizzando trasformatori. Ciò consente un adattamento efficiente della tensione per la trasmissione e l'utilizzo.
 
-Grazie all’autoinduzione nelle bobine, l’energia può essere trasmessa tra due bobine, come mostrato nella figura [ref:e_netztrafo], in caso di tensione alternata. Nasce così un nuovo componente, il *trasformatore* o *trasmettitore*, abbreviato in *Trafo*. Esso è costituito da due bobine accoppiate magneticamente tramite un nucleo di ferro o di ferrite. Per distinguerle, si parla di lato primario con numero di spire $N_P$ e di lato secondario con numero di spire $N_S$.
+Grazie all'induzione reciproca (controinduzione) tra le bobine, l'energia può essere trasferita tra due bobine con tensione alternata, come mostrato nella figura [ref:e_netztrafo]. Nasce un nuovo componente, il *trasformatore*, abbreviato *trafo*. È costituito da due bobine accoppiate magneticamente tramite un nucleo di ferro o ferrite. Per distinguere i lati, si parla del lato primario con il numero di spire $N_P$ e del lato secondario con il numero di spire $N_S$.
 
 <margin>
-[picture:1017:e_netztrafo:Schema del trasformatore]
+[picture:1017:e_netztrafo:Schema circuitale trasformatore]
 </margin>
 
 <margin>
-[photo:239:e_Trafo mit getrennten Wicklungen:Trasformatore con avvolgimenti visibilmente separati]
+[photo:239:e_Trafo mit getrennten Wicklungen:Trafo con avvolgimenti visibilmente separati]
 </margin>
 
-Un trasformatore serve per convertire una tensione alternata elevata, ad esempio $\qty{230}{\volt}$, in una tensione alternata più bassa, ad esempio $\qty{13,8}{\volt}$. Un trasformatore può trasmettere solo tensioni alternate. Se si applica erroneamente una tensione continua a un trasformatore, questo, a causa della bassa resistenza ohmica dell’avvolgimento primario, si comporta come un cortocircuito. Il trasformatore può surriscaldarsi notevolmente e, nel peggiore dei casi, bruciarsi.
+Un trasformatore serve a convertire un'alta tensione alternata, ad esempio $\qty{230}{\volt}$, in una tensione alternata più bassa, ad esempio $\qty{13,8}{\volt}$. Un trasformatore può trasmettere solo tensioni alternate. Se si applica erroneamente una tensione continua a un trasformatore, questo, a causa della bassa resistenza ohmica dell'avvolgimento primario, si comporta come un cortocircuito. Il trasformatore può surriscaldarsi fortemente e, nel peggiore dei casi, bruciarsi.
 
 ---
 
-Il rapporto di trasformazione di un trasformatore può essere espresso come segue:
+Il rapporto di trasformazione di un trasformatore può essere indicato come segue:
 
 $r = \frac{N_P}{N_S} = \frac{U_P}{U_S}$
 
-Il rapporto tra il numero di spire corrisponde quindi al rapporto tra le tensioni. Riorganizzando questa equazione fondamentale, è possibile calcolare sia le tensioni $U$ che il numero di spire $N$ sul lato primario o secondario.
+Il rapporto dei numeri di spire corrisponde quindi al rapporto delle tensioni. Riorganizzando questa equazione fondamentale, è possibile calcolare sia le tensioni $U$ che i numeri di spire $N$ sul lato primario o secondario.
 
 <indepth>
-Queste relazioni valgono per il caso ideale di un trasformatore scarico, cioè per la cosiddetta condizione a vuoto. Il termine a vuoto significa che non è collegata alcuna utenza al lato secondario.
+Queste relazioni valgono per il caso ideale di un trasformatore a vuoto, cioè per il cosiddetto funzionamento a vuoto. Vuoto significa che sul lato secondario non è collegato alcun carico.
 </indepth>
 
 [question:EC401]
 
-Eseguiamo il calcolo:
+Calcoliamo:
 
 $\begin{align*}r = \frac{15}{1} = 15 &= \frac{\qty{230}{\volt}}{U_S} &\quad\quad\quad &|~\cdot~U_S\\[1.5ex]15 \cdot U_S &= \qty{230}{\volt} &\quad\quad\quad &|~:~15\\[1.5ex]U_S &= \frac{\qty{230}{\volt}}{15} = \qty{15,33}{\volt}\end{align*}$
 
 [question:EC402]
 
-Osserviamo innanzitutto che $N_P = 5\cdot N_S$ e che $U_P = \qty{230}{\volt}$ è dato. Si cerca nuovamente la tensione $U_S$.
+Innanzitutto notiamo che $N_P = 5\cdot N_S$ e che è data $U_P = \qty{230}{\volt}$. Cerchiamo di nuovo la tensione $U_S$.
 
 $r = \frac{5\cdot N_S}{N_S} = \frac{\qty{230}{\volt}}{U_S}$
 
-Le $N_S$ si semplificano, rimane solo:
+Le $N_S$ si semplificano, quindi rimane solo:
 
 $r = 5 = \frac{\qty{230}{\volt}}{U_S}$
 
 Moltiplichiamo entrambi i lati per $U_S$ e dividiamo entrambi i lati per 5.
 
-$U_S = \frac{\qty{230}{\volt}}{5}$
+$U_S = \frac{\qty{230}{\volt}}{5} = \qty{46}{\volt}$
 
-Nella domanda seguente si cerca il numero di spire secondarie.
+Nella domanda seguente è richiesto il numero di spire secondarie.
 
 [question:EC403]
 
-Dati: $N_P=600$, $U_P=\qty{230}{\volt}$ e $U_S=\qty{11,5}{\volt}$. Si cerca il numero di spire secondarie $N_S$.
+Sono dati $N_P=600$, $U_P=\qty{230}{\volt}$ e $U_S=\qty{11,5}{\volt}$. Si cerca il numero di spire secondarie $N_S$.
 
 $\frac{600}{N_S} = \frac{\qty{230}{\volt}}{\qty{11,5}{\volt}}$
 
@@ -56,24 +56,24 @@ Questo si semplifica in:
 
 $\frac{600}{N_S} = 20$
 
-Moltiplichiamo entrambi i lati per $N_S$ e dividiamo entrambi i lati per 20.
+Moltiplichiamo entrambi i lati per $N_S$ e dividiamo entrambi i lati per $20$.
 
 $N_S = \frac{600}{20} = 30$
 
-Il trasformatore seguente aumenta la tensione d’uscita $U_S$, pertanto il numero di spire secondarie deve essere maggiore di quello primario.
+Il seguente trasformatore aumenta la tensione d’uscita $U_S$, quindi il numero di spire secondarie deve essere maggiore del numero di spire primarie.
 
 [question:EC404]
 
-Dati: $N_P= 150$, $U_P=\qty{45}{\volt}$ e $U_S=\qty{180}{\volt}$. Si cerca $N_S$.
+Sono dati $N_P= 150$, $U_P=\qty{45}{\volt}$ e $U_S=\qty{180}{\volt}$. Si cerca $N_S$.
 
-Inseriamo i valori:
+Sostituiamo:
 
 $ \frac{150}{N_S} = \frac{\qty{45}{\volt}}{\qty{180}{\volt}}$
 
-Questo si semplifica in:
+Questo si semplifica in
 
 $ \frac{150}{N_S} =0,25 $
 
-Moltiplichiamo nuovamente entrambi i lati per $N_S$ e dividiamo entrambi i lati per 0,25.
+Moltiplichiamo di nuovo entrambi i lati per $N_S$ e dividiamo entrambi i lati per $0,25$.
 
 $ N_S= \frac{150}{0,25} = 600$

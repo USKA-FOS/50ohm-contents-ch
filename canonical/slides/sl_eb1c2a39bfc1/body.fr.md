@@ -1,22 +1,22 @@
 ## Transistor bipolaire
 
 
-[picture:864:a_bauelemente_bipolartransistor:Schéma d'un transistor bipolaire NPN et PNP avec collecteur (C), base (B) et émetteur (E)]
+[picture:864:a_bauelemente_bipolartransistor:Schéma de circuit d'un transistor bipolaire npn et pnp avec collecteur (C), base (B) et émetteur (E)]
 
 * Trois zones semi-conductrices
-* Dopage alterné n et p
-* Transistor NPN et PNP
+* Alternativement dopées de type n et p
+* Transistor npn et transistor pnp
 
 ---
 [question:AC503]
 ---
 [question:AC504]
 ---
-### Commande par courant et facteur
+### Commande du courant et facteur
 
-* La tension base-émetteur $U_{\textrm{BE}}$ commande le courant de collecteur $I_{\textrm{C}}$ de manière exponentielle
+* La tension base-émetteur $U_{\textrm{BE}}$ commande le courant collecteur $I_{\textrm{C}}$ de manière exponentielle
 * Dans un transistor bipolaire, un courant de base $I_{\textrm{B}}$ dépendant exponentiellement de $U_{\textrm{BE}}$ circule toujours
-* Le facteur $B$ est le *facteur d'amplification de courant* du transistor
+* Le facteur $B$ est le *facteur d'amplification en courant* du transistor
 * Il est d'environ 20 à 500
 
 <fragment>
@@ -24,16 +24,16 @@ $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Un facteur plus élevé nécessite un courant de base plus faible pour commander un courant de collecteur plus élevé
+Un facteur plus élevé nécessite un courant de base plus faible pour commander un courant collecteur plus important
 </note>
 ---
 [question:AC501]
 ---
 ### Transistor bipolaire conducteur
 
-* Un courant de collecteur significatif circule
+* Un courant collecteur significatif circule
 * La diode base-émetteur est en polarisation directe
-* La diode collecteur-base est bloquée, empêchant ainsi les porteurs de charge de passer du collecteur à la base
+* La diode collecteur-base est bloquée, empêchant les porteurs de charge de passer du collecteur à la base
 
 ---
 [question:AC505]
@@ -41,8 +41,8 @@ Un facteur plus élevé nécessite un courant de base plus faible pour commander
 [question:AC515]
 ---
 #### Méthode de résolution
-* La valeur de $R_1$ détermine le courant de base $I_B$
-* $I_B$ est 298 fois plus petit que $I_C$
+* La valeur de $R_1$ règle le courant de base $I_B$
+* $I_B$ est 298 fois plus faible que $I_C$
 * Pour la tension aux bornes de $R_1$, il faut soustraire la chute de tension du transistor
 
 ---
@@ -60,28 +60,12 @@ $R_1 = \frac{U-U_{\textrm{BE}}}{I_{\textrm{B}}} = \frac{\qty{12}{\volt} - \qty{0
 </fragment>
 
 <note>
-L'inconvénient de ce circuit est une amplification de courant mal contrôlée
+L'inconvénient de ce circuit est un facteur d'amplification en courant mal contrôlé
 </note>
 ---
 [question:AC518]
----
-### Stabilisation du point de fonctionnement
 
-<left>
-[picture:361:a_bauteile_arbeitspunkteinstellung:Circuit à transistor avec diviseur de tension de base]
-</left>
-<right>
-* Le point de fonctionnement est réglé via le diviseur de tension
-* Le courant de fuite à travers $R_2$ doit être suffisamment élevé pour que le courant de base n'ait pas d'influence majeure sur le point de fonctionnement
-</right>
-<note>
-Le courant de collecteur dépend de manière exponentielle de la tension base-émetteur ; la tolérance des résistances peut avoir un impact important sur le courant de collecteur. La dépendance thermique du transistor peut également influencer le courant de collecteur.
-</note>
-
----
-[question:AC516]
-
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 #### Méthode de résolution
 <left>
 * donné : $U = \qty{10}{\volt}$
@@ -108,15 +92,37 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{11
 </fragment>
 
 ---
+### Stabilisation du point de fonctionnement
+
+<left>
+[picture:361:a_bauteile_arbeitspunkteinstellung:Circuit à transistor avec diviseur de tension de base]
+</left>
+<right>
+* Le point de fonctionnement est réglé via le diviseur de tension
+* Le courant de fuite à travers $R_2$ doit être suffisamment élevé pour que le courant de base n'ait pas une grande influence sur le point de fonctionnement
+</right>
+<note>
+Le courant collecteur dépend exponentiellement de la tension base-émetteur ; la tolérance des résistances peut avoir un impact important sur le courant collecteur. Une forte dépendance à la température dans le transistor peut influencer le courant collecteur.
+</note>
+
+---
+[question:AC516]
+---
+#### Méthode de résolution
+* Le courant de fuite à travers $R_2$ est environ 10 fois plus grand que le courant de base $I_{\textrm{B}}$
+* Le courant de base ne charge alors que peu le diviseur de tension → la tension de base reste quasiment constante
+* Le point de fonctionnement reste stable, même si $B$ ou la température changent
+
+---
 [question:AC517]
 ---
 #### Méthode de résolution
 
-* $U_{\textrm{R2}}$ est égale à $U_{\textrm{BE}} + U_{\textrm{RE}}$
-* Le courant de collecteur est principalement déterminé par $R_{\textrm{E}}$
+* $U_{\textrm{R2}}$ est égal à $U_{\textrm{BE}} + U_{\textrm{RE}}$
+* Le courant collecteur est principalement déterminé par $R_{\textrm{E}}$
 * Circuit très stable
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 <left>
 * donné : $U = \qty{10}{\volt}$
 * donné : $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
@@ -150,42 +156,42 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 ---
 #### Méthode de résolution
 
-* Aucun courant à travers $R_1$ → aucune tension aux bornes de $R_2$
-* La base est au potentiel de masse → le transistor est hors circuit
-* Aucune chute de tension aux bornes de $R_{\textrm{C}}$ → le potentiel du collecteur monte à la tension de service
+* Pas de courant à travers $R_1 \rightarrow$ pas de tension aux bornes de $R_2$
+* La base est au potentiel de masse $\rightarrow$ le transistor est sans courant
+* Pas de chute de tension aux bornes de $R_{\textrm{C}} \rightarrow$ le potentiel du collecteur monte à la tension de service
 
 ---
 [question:AC520]
 ---
 #### Méthode de résolution
 
-* $R_2$ est hors circuit → la base est connectée à la tension de service via $R_1$
+* $R_2$ est sans courant $\rightarrow$ la base est connectée à la tension de service via $R_1$
 * En raison du dimensionnement, le courant de base est maintenant 11 fois plus élevé que prévu
-* Le courant de collecteur augmentera fortement → la chute de tension aux bornes de $R_{\textrm{C}}$ augmentera fortement
-* $U_{\textrm{CE}}$ chute à la valeur de saturation d'environ $\qty{0,1}{\volt}$
+* Le courant collecteur augmentera fortement $\rightarrow$ la chute de tension aux bornes de $R_{\textrm{C}}$ augmente fortement
+* $U_{\textrm{CE}}$ descend à la valeur de saturation d'environ $\qty{0,1}{\volt}$
 
 ---
 ## Transistor à effet de champ (FET)
 
-[picture:271:a_bauelemente_fet:Schéma de transistors à effet de champ]
+[picture:271:a_bauelemente_fet:Symboles de circuit pour les transistors à effet de champ]
 
 * Structure différente
 * Il existe un canal semi-conducteur
 * Le flux de courant est commandé par un champ électrique
-* Commande donc par tension
+* Ainsi, il est commandé en tension
 
 <note>
-La ligne verticale symbolise le canal, qui est en contact avec le drain (en haut) et la source (en bas) ; à gauche se trouve la grille et la flèche rappelle une diode
+La ligne verticale symbolise le canal, avec le drain (en haut) et la source (en bas) en contact ; à gauche se trouve la grille et la flèche rappelle une diode
 </note>
 ---
 [question:AC502]
 ---
 [question:AC506]
 ---
-### Bornes du FET
+### Broches du FET
 
 * *Source* : source des porteurs de charge dans le canal
-* *Drain* : évacuation des porteurs de charge dans le canal
+* *Drain* : écoulement des porteurs de charge dans le canal
 * *Grille* : commande le flux des porteurs de charge dans le canal
 
 ---
@@ -196,32 +202,32 @@ La ligne verticale symbolise le canal, qui est en contact avec le drain (en haut
 [question:AC514]
 
 <note>
-Il serait préférable de dire : commande le courant du canal au lieu de résistance, car ce comportement résistif ne se produit qu'à de faibles tensions drain-source
+Il serait préférable de dire : commande le courant du canal plutôt que la résistance, car ce comportement de résistance ne se produit qu'avec de faibles tensions drain-source
 </note>
 ---
-### Types de FET
+### Types de construction du FET
 
+* *FET à déplétion* : sans tension grille-source, le FET est conducteur
 * *autobloquant* : sans tension grille-source, le FET est bloqué
-* *autolettant* : sans tension grille-source, le FET est conducteur
-* *FET à canal n* : le courant dans le canal est porté par des électrons
-* *FET à canal p* : le courant dans le canal est porté par des trous
+* *FET à canal n* : le courant dans le canal est transporté par des électrons
+* *FET à canal p* : le courant dans le canal est transporté par des trous
 * *JFET* : la grille est une diode
 * *transistor FET à grille isolée* : la grille est une structure de condensateur (par exemple MOSFET)
 
 <note>
-MOSFET : transistor à effet de champ à grille métal-oxyde-semi-conducteur
+MOSFET : transistor FET à grille isolée (metal oxide semiconductor FET)
 </note>
 ---
 ### Symboles de circuit du FET
 
 <left>
-[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:MOSFET à canal p autobloquant]
-[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:MOSFET à canal n autolettant]
+[picture:273:a_bauelemente_selbstleitender_p_kanal_mosfet:MOSFET à canal p à déplétion]
+[picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:MOSFET à canal n autobloquant]
 </left>
 <right>
-* *autobloquant*/*autolettant* : grille continue/pointillée
-* *canal p* /*canal n* : la flèche pointe vers l'extérieur/vers le canal
-* *grille isolée* (MOSFET) : grille et canal comme un condensateur
+* *FET à déplétion*/*autobloquant* : grille continue/pointillée
+* *canal p*/*canal n* : la flèche pointe loin du/vers le canal
+* *Grille isolée* (MOSFET) : grille et canal comme un condensateur
 </right>
 
 ---
@@ -245,7 +251,7 @@ MOSFET : transistor à effet de champ à grille métal-oxyde-semi-conducteur
 * donné : $R_2 = \qty{1}{\kilo\ohm}$
 * donné : $R_3 = \qty{2,2}{\kilo\ohm}$
 * recherché : $U_{\textrm{GS}}$
-* Approche : diviseur de tension non chargé sur $R_1$ et $R_2$, avec $U_{\textrm{GS}} = U_{\textrm{R2}}$
+* Approche : Diviseur de tension non chargé sur $R_1$ et $R_2$, avec $U_{\textrm{GS}} = U_{\textrm{R2}}$
 </left>
 <right>
 <fragment>
@@ -291,11 +297,11 @@ Le MOSFET se comporte comme une résistance ohmique
 ---
 ### Diode de roue libre
 
-* Un relais est commandé par un transistor bipolaire en série
-* Le transistor s'allume → le courant circule dans la bobine du relais
-* Le transistor s'éteint → le courant dans la bobine induit une tension négative aux bornes du transistor
-* Cela peut détruire le transistor
-* Solution : placer une *diode de roue libre* en parallèle avec le relais, en polarisation inverse
+* Le relais est commandé via un transistor bipolaire connecté en série
+* Le transistor s'allume $\rightarrow$ un courant circule dans la bobine du relais
+* Le transistor s'éteint $\rightarrow$ le courant dans la bobine induit une tension négative aux bornes du transistor
+* Cela peut entraîner la destruction du transistor
+* Pour l'éviter : monter une *diode de roue libre* en parallèle avec le relais, en sens inverse
 * La tension d'induction est limitée à la tension de la diode
 
 ---

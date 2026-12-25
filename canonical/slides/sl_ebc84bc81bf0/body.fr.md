@@ -1,15 +1,18 @@
+--- style="font-size: 0.7em;"
+## Champ électromagnétique
+
 <left>
-* Lorsqu'un courant variable dans le temps circule dans un conducteur, par exemple une antenne, il se crée à la fois un champ électrique et un champ magnétique.
-* Ceux-ci forment ensemble un champ électromagnétique.
-* Les deux champs sont perpendiculaires l'un à l'autre, formant un angle de $\qty{90}{\degree}$.
+* Lorsqu'un courant variable dans le temps circule dans un conducteur, par exemple une antenne, un champ électrique et un champ magnétique se créent
+* Les deux ensemble sont appelés champ électromagnétique
+* Dans le champ lointain, les deux champs sont perpendiculaires l'un à l'autre
 </left>
 <right>
-[picture:885:e_vertikalantenne_magnetfeld:Champs électrique et magnétique sur une antenne]
+[picture:885:e_vertikalantenne_em:Champ électrique et champ magnétique sur une antenne]
 </right>
 ---
-[question:EB301]
----
 [question:EB302]
+---
+[question:EB301]
 ---
 [question:EB303]
 ---

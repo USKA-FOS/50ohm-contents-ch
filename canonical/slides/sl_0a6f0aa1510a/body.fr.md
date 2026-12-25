@@ -1,17 +1,17 @@
 ## Retards dans la transmission du signal
 
-* Des retards surviennent lors de la transmission et du traitement du signal
-* Vitesse de la lumière : temps nécessaire aux ondes électromagnétiques pour aller de l’émetteur au récepteur
-* Retards supplémentaires dus au stockage intermédiaire (buffer) et aux filtres
+* Lors de la transmission et du traitement du signal, des retards surviennent  
+* Propagation à la vitesse de la lumière : temps que les ondes électromagnétiques mettent pour aller de l’émetteur au récepteur  
+* D’autres retards dus à la mise en mémoire tampon (buffer) et aux filtres
 
 ---
 
 ## Latence dans le traitement du signal
 
-* Temps de propagation entre l’émetteur et le récepteur ou entre les étapes de traitement
-* La latence est mesurée en secondes
-* Valeurs typiques : quelques millisecondes à plusieurs secondes
-* Les procédés analogiques ont souvent des latences plus faibles que les procédés numériques, car ils impliquent moins de stockage intermédiaire
+* Temps de propagation entre l’émetteur et le récepteur ou entre les étapes de traitement  
+* La latence se mesure en secondes  
+* Valeurs typiques : quelques millisecondes à quelques secondes  
+* Les procédés analogiques ont souvent des latences plus faibles que les numériques, car il y a moins de mise en mémoire tampon
 
 ---
 

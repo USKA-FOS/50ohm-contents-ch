@@ -1,24 +1,31 @@
-* Nella tecnica digitale, i simboli rappresentano le diverse unità di informazione trasmesse.
-* Il numero di simboli trasmessi per unità di tempo è la velocità di simbolo e viene espresso nell'unità baud ($\unit{\baud}$).
+## Simboli e velocità di simbolo
+
+* In tecnica digitale, i simboli sono le diverse unità di carattere utilizzate per trasmettere il contenuto informativo.
+* Il numero di simboli trasmessi per unità di tempo è la velocità di simbolo ed è espressa nell'unità Baud ($\unit{\baud}$).
 
 ---
-* In ogni commutazione tra due simboli, l'ampiezza, la frequenza o la fase di una portante vengono modificate.
-* Più velocemente vengono modificate ampiezza, frequenza o fase, più il segnale generato diventa a banda larga.
+
+## Commutazione e larghezza di banda
+
+* Ad ogni commutazione tra due simboli, l'ampiezza, la frequenza o la fase di una portante vengono modificate.
+* Più rapidamente vengono modificate l'ampiezza, la frequenza o la fase, più ampia è la banda del segnale generato.
 * Più frequentemente si commuta tra simboli diversi, maggiore è la larghezza di banda.
 
 ---
 [question:AE415]
 
 ---
-[question:AE214]
 
----
+## Clic di manipolazione
 
 * Dalla telegrafia Morse conosciamo già i clic di manipolazione, che rappresentano disturbi a banda larga.
-* Essi si verificano quando, premendo o rilasciando il tasto Morse, la portante viene accesa o spenta improvvisamente.
+* Si verificano quando la portante viene accesa o spenta bruscamente premendo o rilasciando il tasto Morse.
 
 ---
 [question:AJ221]
 
 ---
 [question:AJ220]
+
+---
+[question:AE214]

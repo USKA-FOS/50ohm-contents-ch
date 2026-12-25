@@ -1,46 +1,47 @@
 <left>
-[photo:299:StepUpDownWandler: Convertisseur abaisseur (Buck) / élévateur (Boost)]
+[photo:299:StepUpDownWandler: Convertisseurs abaisseur et élévateur (Buck-Boost)]
 </left>
 <right>
-* Convertit les tensions continues → convertisseur DC/DC
-* Par exemple, de $\qty{13,8}{\volt}$ à $\qty{5}{\volt}$ → abaisseur (Buck)
-* Par exemple, de $\qty{12}{\volt}$ à $\qty{19}{\volt}$ → élévateur (Boost)
+* Convertit des tensions continues $\rightarrow$ convertisseur DC/DC
+* Par ex. de $\qty{13,8}{\volt}$ à $\qty{5}{\volt}\rightarrow$ Step-DOWN (abaisseur)
+* Par ex. de $\qty{12}{\volt}$ à $\qty{19}{\volt}\rightarrow$ Step-UP (élévateur)
 </right>
 <note>
-Le convertisseur Buck-Boost de l’image permet de régler la tension de sortie entre 0,5 V et 25 V. La puissance maximale est de 25 W.
+Le convertisseur Buck-Boost sur l’image peut être réglé de 0,5 V à 25 V en sortie. La puissance maximale est de 25 W.
 </note>
 ---
 ### Rendement
 
-* Des pertes surviennent en raison des composants du circuit
-* Rendement $\eta$, généralement exprimé en $\%$
+* Des pertes surviennent à cause des composants dans le circuit
+* Rendement $\eta$, généralement indiqué en $\%$
 
 <fragment>
-$\eta = \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}}$
+$\eta = \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$
 </fragment>
 
 ---
 [question:AB213]
 ---
 #### Méthode de résolution
-* donné : $U_{\mathrm{entrée}} = \qty{12}{\volt}$
-* donné : $U_{\mathrm{sortie}} = \qty{5}{\volt}$
-* donné : $I_{\textrm{entrée}} = \qty{2}{\ampere}$
-* donné : $I_{\mathrm{sortie}} = \qty{3}{\ampere}$
-* recherché : $\eta$
+* donné : $U_{\textrm{in}} = \qty{12}{\volt}$
+* donné : $U_{\textrm{out}} = \qty{5}{\volt}$
+* donné : $I_{\textrm{in}} = \qty{2}{\ampere}$
+* donné : $I_{\textrm{out}} = \qty{3}{\ampere}$
+* recherché : $\eta$
 
 <fragment>
-$\begin{split} \eta &= \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}} = \frac{U_{\mathrm{sortie}} \cdot I_{\mathrm{sortie}}}{U_{\mathrm{entrée}} \cdot I_{\mathrm{entrée}}}\\ &= \frac{\qty{5}{\volt} \cdot \qty{3}{\ampere}}{\qty{12}{\volt} \cdot \qty{2}{\ampere}} = \frac{\qty{15}{\watt}}{\qty{24}{\watt}} = \num{0,625} = \qty{62,5}{\percent} \end{split}$
+$\begin{split} \eta &= \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot I_{\mathrm{out}}}{U_{\mathrm{in}} \cdot I_{\mathrm{in}}}\\ &= \frac{\qty{5}{\volt} \cdot \qty{3}{\ampere}}{\qty{12}{\volt} \cdot \qty{2}{\ampere}} = \frac{\qty{15}{\watt}}{\qty{24}{\watt}} = \num{0,625} = \qty{62,5}{\percent} \end{split}$
 </fragment>
 ---
 [question:AB214]
 ---
-* donné : $U_{\mathrm{entrée}} = \qty{5}{\volt}$
-* donné : $U_{\mathrm{sortie}} = \qty{12}{\volt}$
-* donné : $I_{\mathrm{entrée}} = \qty{3}{\ampere}$
-* donné : $I_{\mathrm{sortie}} = \qty{1}{\ampere}$
-* recherché : $\eta$
+#### Méthode de résolution
+* donné : $U_{\mathrm{in}} = \qty{5}{\volt}$
+* donné : $U_{\mathrm{out}} = \qty{12}{\volt}$
+* donné : $I_{\mathrm{in}} = \qty{3}{\ampere}$
+* donné : $I_{\textrm{out}} = \qty{1}{\ampere}$
+* recherché : $\eta$
 
 <fragment>
-$\begin{split} \eta &= \frac{P_{\mathrm{sortie}}}{P_{\mathrm{entrée}}} = \frac{U_{\mathrm{sortie}} \cdot I_{\mathrm{sortie}}}{U_{\mathrm{entrée}} \cdot I_{\mathrm{entrée}}}\\ &= \frac{\qty{12}{\volt} \cdot \qty{1}{\ampere}}{\qty{5}{\volt} \cdot \qty{3}{\ampere}} = \frac{\qty{12}{\watt}}{\qty{15}{\watt}} = \num{0,8} = \qty{80}{\percent} \end{split}$
+$\begin{split} \eta &= \frac{P_{\mathrm{out}}}{P_{\mathrm{in}}} = \frac{U_{\mathrm{out}} \cdot I_{\mathrm{out}}}{U_{\mathrm{in}} \cdot I_{\mathrm{in}}}\\ &= \frac{\qty{12}{\volt} \cdot \qty{1}{\ampere}}{\qty{5}{\volt} \cdot \qty{3}{\ampere}} = \frac{\qty{12}{\watt}}{\qty{15}{\watt}} = \num{0,8} = \qty{80}{\percent} \end{split}$
 </fragment>

@@ -1,12 +1,12 @@
-* Collegamento radio su lunghe distanze
-* DX $\rightarrow$ «long distance» (dal codice Morse)
+* Collegamento radio su lunga distanza
+* DX $\rightarrow$ «long distance» (dalla telegrafia Morse)
 * Distinzione tra onde corte e VHF/UHF
 
 ---
 
-## DX in onde corte
+## DX onde corte
 <left>
-* Contatto con radioamatori di un altro continente
+* Contatto con radioamatori da un altro continente
 * I radioamatori dello stesso continente non dovrebbero rispondere
 </left>
 <right>
@@ -20,23 +20,23 @@ CQ DX
 ---
 [question:BE114]
 <note>
-HB9AFN è una stazione della Svizzera
+HB9AOI è una stazione dalla Svizzera
 </note>
 
 ---
 [question:BB105]
 <note>
-La banda dei 80m è aperta di notte per i collegamenti DX (onda spaziale invece di onda di terra)
+La banda degli 80 m è aperta di notte per collegamenti DX (onda spaziale invece di onda di terra)
 </note>
 
 ---
 
 ## DX su VHF/UHF
-* Su queste bande raramente si raggiungono altri continenti
-* Pertanto, i contatti radio avvengono solitamente a poche centinaia di chilometri di distanza
+* Raggiungere altri continenti è molto raro
+* Pertanto, contatti radio a distanze riconoscibilmente di alcune centinaia di chilometri
 
 <note>
-La riconoscibilità è possibile tramite prefissi nazionali, locatori o database di indicativi con località (QTH)
+Riconoscibilità possibile tramite prefisso nazionale, locatore o database di nominativi con QTH
 </note>
 
 ---
@@ -55,14 +55,14 @@ La riconoscibilità è possibile tramite prefissi nazionali, locatori o database
 CQ VK/ZL
 </qso>
 <fragment>
-Chiamare stazioni in Australia o Nuova Zelanda
+Chiamo stazioni in Australia o Nuova Zelanda
 </fragment>
 </right>
 
 ---
 [question:BE110]
 <note>
-4U1ITU è una stazione speciale dell’ITU da Ginevra
+4U1ITU è una stazione speciale dell'ITU di Ginevra
 </note>
 
 ---
@@ -70,11 +70,12 @@ Chiamare stazioni in Australia o Nuova Zelanda
 ---
 
 ## Lingua inglese
-* I collegamenti internazionali vengono generalmente condotti in inglese
+* I collegamenti internazionali sono generalmente condotti in inglese
 * Rispondere in inglese
+* Se una stazione chiama in tedesco: rispondere in tedesco
 
 <note>
-Nel prosieguo della conversazione è possibile accordarsi su un’altra lingua
+Durante la conversazione ci si può sempre accordare per passare a un'altra lingua
 </note>
 
 ---
@@ -83,19 +84,19 @@ Nel prosieguo della conversazione è possibile accordarsi su un’altra lingua
 
 ## Chiamata CQ DX senza risposta
 * Se una chiamata CQ DX rimane a lungo senza risposta
-* Consigliato: passare a una chiamata CQ normale
-* Stabilire un contatto con stazioni della zona circostante
+* Raccomandazione: passare a una chiamata CQ normale
+* Stabilire contatti con stazioni della zona
 
 ---
 
 ## Spedizione DX
-* Attività radioamatoriali DX da luoghi particolari della Terra
-* Solitamente in località remote del pianeta
-* Viene definita «spedizione DX»
+* Svolgere attività radio DX da luoghi particolari della Terra
+* Di solito nei luoghi più remoti del mondo
+* Viene chiamata «spedizione DX»
 
 <note>
 * Alcune regioni hanno prefissi propri
-* Ad esempio, isole remote, regioni inesplorate o paesi con scarsa attività radio
+* ad esempio da isole rare, regioni inesplorate o paesi con scarsa attività radio
 </note>
 
 ---
@@ -103,10 +104,10 @@ Nel prosieguo della conversazione è possibile accordarsi su un’altra lingua
 ---
 
 ## Motivi per una spedizione DX
-* Esistono programmi di diplomi che richiedono collegamenti con diversi paesi
-* Per questi è necessario dimostrare collegamenti radio con 100 paesi diversi
-* Con le spedizioni DX è possibile integrare i paesi mancanti
+* Esistono programmi di diploma che richiedono di lavorare con diversi paesi
+* Per il diploma DXCC servono collegamenti confermati con almeno 100 paesi
+* Con le spedizioni DX si possono integrare i paesi mancanti
 
 <note>
-Ad esempio, il DX Century Club (DXCC)
+ad esempio DX Century Club (DXCC)
 </note>

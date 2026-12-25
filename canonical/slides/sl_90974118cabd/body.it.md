@@ -1,9 +1,9 @@
 <left>
-[photo:82:n_Dachstaender:Sostegno del tetto con linea aerea]
+[photo:82:n_Dachstaender:Dachständer con linea aerea]
 </left>
 <right>
-* Mantenere l'antenna lontana dalle linee elettriche
-* In caso di danni all'antenna, nessuna parte o linea deve toccare le linee di alimentazione dell'energia
+* Mantenere l'antenna libera dalle linee elettriche
+* In caso di danneggiamento dell'antenna, nessuna parte o cavo deve toccare le linee di alimentazione
 </right>
 <note>
 * Questo vale anche per le linee ad alta tensione
@@ -12,8 +12,10 @@
 
 ---
 ## Attenzione
+#### L'antenna tocca una linea di alimentazione
 
-Se un'antenna tocca una linea di alimentazione dell'energia, sussiste un pericolo acuto di scosse elettriche potenzialmente letali!
+* Pericolo acuto di scosse elettriche mortali!
+* Tensioni pericolosamente elevate possono entrare nell'impianto radio.
 
 ---
 [question:NK311]

@@ -1,6 +1,9 @@
+--- style="font-size: 0.8em;"
+## ROS-mètre
+
 <left>
-* Mesure l’adaptation de ligne
-* À quel point l’impédance caractéristique correspond-elle à la résistance d’alimentation de l’antenne ou à l’impédance de l’émetteur ?
+* Mesure l’adaptation de la ligne
+* Dans quelle mesure l’impédance caractéristique correspond-elle à l’impédance d’alimentation de l’antenne ou à l’impédance du transceiver ?
 * Appelé aussi pont de mesure du ROS
 </left>
 <right>
@@ -13,11 +16,12 @@
 [question:EI402]
 ---
 [question:EI403]
----
+--- style="font-size: 0.8em;"
+## Position de mesure
 
 <left>
-* Mesure de l’adaptation d’antenne : aussi près que possible de l’antenne pour éviter les variations de la ligne d’alimentation
-* Mesure de l’ensemble de l’installation : aussi près que possible derrière l’émetteur
+* Mesure de l’adaptation de l’antenne : aussi près que possible de l’antenne, pour exclure l’influence de la ligne d’alimentation
+* Mesure de l’installation complète : aussi près que possible derrière l’émetteur
 </left>
 <right>
 [picture:670:e_swr_meter_messung:Principe de mesure d’un ROS-mètre]

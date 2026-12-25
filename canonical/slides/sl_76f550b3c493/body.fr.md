@@ -1,27 +1,29 @@
-%ARK: Helvétisation de base effectuée 
+%ARK: Grundhelvetisierung ausgeführt 
 
 ## Champ électrique homogène
 
 <left>
-* Dans un condensateur, de l’énergie électrique est stockée
+* Un condensateur stocke de l’énergie électrique
 * Le type le plus simple de condensateur est le *condensateur à plaques*
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Champ homogène dans un condensateur à plaques]
+[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
 </right>
 
----
+--- style="font-size: 0.8em;"
+## Intensité du champ électrique
+
 <left>
-* Les pôles positif et négatif sont connectés respectivement à deux plaques conductrices
+* Les bornes positive et négative sont connectées à deux plaques conductrices
 * Un champ électrique homogène (*champ E*) s’établit entre les plaques
-* Intensité du champ électrique : $E = \dfrac{U}{d}$ en $\unit{\volt\per\meter}$
+* Intensité du champ électrique : $E = \dfrac{U}{d}$ en $\unit{\volt\per\meter}$
 * Avec $d$ comme distance entre les plaques
 </left>
 <right>
-[picture:881:e_kondensator_homogenes_feld:Champ homogène dans un condensateur à plaques]
+[picture:881:e_kondensator_homogenes_feld:Homogenes Feld in einem Plattenkondensator]
 </right>
 <note>
-* champ homogène : champ uniformément orienté, car toutes les lignes de champ vont dans la même direction
+* Champ homogène : partout de même intensité et de même direction – les lignes de champ sont parallèles et à égale distance
 * La capacité ne sera calculée que dans le cours pour HB9
 </note>
 
@@ -32,27 +34,27 @@
 ---
 [question:EB102]
 ---
-## Condensateur bobiné
+## Condensateur enroulé
 
 <left>
-* Dans un condensateur bobiné, un isolant est introduit comme *diélectrique / matériau isolant* entre les deux plaques qui sont les revêtements métalliques
-* Avantages : gain de place et possibilité d’une plus grande surface de plaque
+* Deux feuilles métalliques (armatures) avec un isolant comme *diélectrique / matériau isolant* entre elles sont enroulées
+* Avantages : gain de place et plus grande surface de plaques possible
 </left>
 <right>
-[picture:49:e_wickelkondensator:Représentation schématique d’un condensateur bobiné]
+[picture:49:e_wickelkondensator:Schematische Darstellung eines Wickelkondensators]
 </right>
 ---
 [question:EB103]
 ---
 [question:EB104]
 --- style="font-size: 0.7em;"
-### Méthode de résolution
+## Méthode de résolution
 
 L’astuce ici est que la rigidité diélectrique est l’intensité du champ électrique $E$.
 
-* Données : $d = \qty{0,15}{\milli\meter}$ et $E = \qty{400}{\kilo\volt\per\centi\meter}$
-* Recherché : $U$
-* Solution :
+* Données : $d = \qty{0,15}{\milli\meter}$ et $E = \qty{400}{\kilo\volt\per\centi\meter}$
+* Recherché : $U$
+* Solution :
 
 $E = \frac{U}{d} \Rightarrow U = E\cdot d$
 $U = 400 \cdot \frac{\qty{10^3}{\volt}}{\qty{10^{-2}}{\meter}}\cdot \qty{0,15e-3}{\meter}$
@@ -62,11 +64,11 @@ $U = \qty{6e3}{\volt} = \qty{6}{\kilo\volt}$
 ## Antenne verticale
 
 <left>
-* Des lignes de champ électrique se forment également sur une antenne
-* Les lignes de champ d’une antenne verticale vont de l’« extrémité positive » vers la terre
+* Des lignes de champ électrique apparaissent également sur une antenne
+* Les lignes de champ d’une antenne verticale vont de l’« extrémité positive » à la terre
 </left>
 <right>
-[picture:884:e_feldlinien_vertikalantenne:Lignes de champ sur une antenne verticale]
+[picture:884:e_feldlinien_vertikalantenne:Feldlinien an einer Vertikalantenne]
 </right>
 <note>
 * Pour l’examen HB3, la reconnaissance suffit

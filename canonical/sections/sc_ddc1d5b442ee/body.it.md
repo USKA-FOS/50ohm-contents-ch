@@ -1,6 +1,6 @@
-La *precisione in frequenza* indica di quanto una frequenza generata, impostata o misurata può discostarsi dal suo valore effettivo. Viene spesso espressa in percentuale ($\unit{\percent}$), in *parti per milione* ($\unit{\ppm}$) o direttamente come scostamento relativo.
+L'*accuratezza di frequenza* indica quanto una frequenza generata, impostata o misurata può discostarsi dal suo valore effettivo. Viene spesso espressa in percentuale ($\unit{\percent}$), in *parti per milione* ($\unit{\ppm}$) o direttamente come deviazione relativa.
 
-In questo caso vale:
+Vale quanto segue:
 
 $\qty{1}{\percent} = 1 \cdot 10^{-2}$
 
@@ -8,25 +8,26 @@ e
 
 $\qty{1}{\ppm} = 1 \cdot 10^{-6}$
 
-Per un frequenzimetro, la precisione raggiungibile dipende in modo significativo dalla sua *base temporale*. Il frequenzimetro determina la frequenza del segnale di ingresso tramite una frequenza di riferimento interna. Se questa frequenza di riferimento si discosta dal suo valore nominale, tale scostamento si ripercuote direttamente sul risultato della misurazione.
+Per un frequenzimetro, l'accuratezza raggiungibile dipende essenzialmente dalla sua *base dei tempi*. Il frequenzimetro determina la frequenza del segnale in ingresso utilizzando una frequenza di riferimento interna. Se questa riferimento si discosta dal suo valore nominale, questa deviazione influisce di conseguenza sul risultato della misura.
 
-Per questo motivo, come base temporale vengono utilizzati oscillatori il più possibile stabili. Frequenzimetri di alta qualità impiegano, ad esempio, un TCXO o un OCXO. Per misurazioni particolarmente precise, è possibile collegare anche una frequenza di riferimento esterna, ad esempio un oscillatore sincronizzato con GPS (GPSDO).
+Per la base dei tempi vengono quindi utilizzati oscillatori il più possibile stabili. Frequenzimetri di alta qualità utilizzano ad esempio un TCXO o un OCXO. Per misurazioni particolarmente precise, spesso può essere collegato anche un riferimento di frequenza esterno, ad esempio un oscillatore sincronizzato GPS (GPSDO).
 
-Se è nota la precisione relativa in frequenza, è possibile calcolare la massima deviazione di frequenza attesa:
+Se l'accuratezza relativa di frequenza è nota, da essa si può calcolare la massima deviazione di frequenza attesa:
 
 $\Delta f = f \cdot a$
 
-In questa formula, $f$ rappresenta la frequenza considerata e $a$ la precisione relativa in frequenza.
+Dove $f$ è la frequenza considerata e $a$ è l'accuratezza relativa di frequenza.
 
 <indepth>
-  Nota sulla conversione/rappresentazione delle potenze in base 10:
+  Nota riguardo alla conversione/rappresentazione delle potenze di 10:
   
   $1 \cdot {\num{10^{-2}}} = \frac{1}{\num{10^2}}$
+
   $1 \cdot {\num{10^{-6}}} = \frac{1}{\num{10^6}}$
   
   ecc.
 </indepth>
-
+  
 [question:AA115]
 
 [question:AA116]

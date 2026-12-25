@@ -1,8 +1,8 @@
 ### Bande passante
 
-* Exploiter de manière optimale le spectre de fréquences
-* L’écart minimal entre les signaux BLU doit être de $\qty{3}{\kilo\hertz}$
-* La bande passante de modulation ne doit alors pas dépasser $\qty{2,7}{\kilo\hertz}$
+* Exploiter au mieux le spectre de fréquences
+* L'espacement minimal entre signaux BLU devrait être de $\qty{3}{\kilo\hertz}$
+* La largeur de bande de modulation ne doit alors pas dépasser $\qty{2,7}{\kilo\hertz}$
 
 ---
 [question:AE209]
@@ -11,8 +11,8 @@
 ---
 ### Surmodulation
 
-* La surmodulation dans le modulateur génère des distorsions
-* Cela entraîne des émissions parasites $\rightarrow$ splatter
+* Une surmodulation dans le modulateur provoque des distorsions
+* Conduit à des émissions parasites $\rightarrow$ splatter
 * La bande passante augmente
 * Peut perturber les émissions voisines
 
@@ -22,22 +22,22 @@
 ### Égaliseur
 
 * La voix est individuelle
-* Objectif : meilleure exploitation de la bande de $\qty{2,7}{\kilo\hertz}$
-* Rehaussement dans les fréquences élevées
-* Atténuation dans les fréquences basses
-* Souvent un égaliseur intégré à l’amplificateur du microphone
+* Objectif : Mieux exploiter le spectre de $\qty{2,7}{\kilo\hertz}$
+* Renforcement dans les fréquences plus élevées
+* Atténuation dans les fréquences plus basses
+* Souvent un égaliseur dans le préamplificateur de microphone
 
 ---
 [question:AE213]
 ---
 ### Signal de test à deux tons
 
-* Pour évaluer la qualité et la linéarité d’un émetteur BLU
+* Pour évaluer la qualité et la linéarité d'un émetteur BLU
 * Signal BF composé de deux fréquences sinusoïdales
-* Ne doivent pas être dans un rapport entier l’une par rapport à l’autre
+* Pas de multiples entiers l'une de l'autre
 * Généralement $\qty{700}{\hertz}$ et $\qty{1200}{\hertz}$
 * Produit une « battement HF » à $\qty{500}{\hertz}$
-* Permet de mesurer la puissance d’enveloppe (PEP)
+* Mesure de la puissance d’enveloppe (PEP) possible
 
 <note>
 PEP = Peak Envelope Power

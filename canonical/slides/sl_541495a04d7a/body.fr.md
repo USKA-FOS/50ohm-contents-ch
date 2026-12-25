@@ -1,12 +1,14 @@
+## Mise à la masse
+
 <left>
-Problème :
+#### Problème
 * Des objets conducteurs peuvent présenter des potentiels (tensions) indésirables
-* Par exemple, charge électrique, foudre ou défaut dans l'appareil
+* Par exemple, une charge électrostatique, la foudre ou un défaut dans une installation électrique
 </left>
 <right>
-Mesures :
-* Relier entre eux les parties conductrices
-* Pour les câbles coaxiaux, relier les blindages entre eux et les connecter à la barre de terre principale
+#### Mesures
+* Relier entre elles les parties conductrices de l'électricité
+* Pour les câbles coaxiaux, connecter les blindages entre eux et les raccorder à la barre de terre principale
 </right>
 
 ---

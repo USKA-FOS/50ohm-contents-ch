@@ -1,23 +1,23 @@
-Se si orienta una parte di un dipolo verso l’alto in verticale e l’altra parallelamente al suolo, si ottiene un’antenna «Up- and Outer» (Figura [ref:n_up_and_outer]). La parte verticale di questa antenna viene chiamata *radiatore*, mentre quella orizzontale è detta *radiale* o *contrapeso*.
+Se si orienta una parte di un dipolo verticalmente verso l'alto e l'altra parallela al terreno, si ottiene un'antenna «Up- and Outer» (figura [ref:n_up_and_outer]). La parte verticale di questa antenna è chiamata *radiatore*, la parte orizzontale è chiamata *radiale* o *contrappeso*.
 
 <margin>
 [picture:659:n_up_and_outer:Antenna Up- and Outer]
 </margin>
 
 <indepth>
-Sebbene la parte verticale delle antenne verticali come l’Up- and Outer venga chiamata *radiatore*, ciò non significa che sia l’unica parte dell’antenna a emettere l’onda radio. In realtà, l’onda radio viene emessa dall’intera struttura composta dal radiatore e dal contrapeso. Solo in alcune configurazioni costruttive l’onda emessa è determinata quasi esclusivamente dal radiatore, ad esempio in un’antenna Groundplane con contrapesi orizzontali e simmetrici. Tuttavia, anche in queste antenne, sui contrapesi può formarsi un cosiddetto «campo vicino», che può presentare elevate intensità di campo. Per questo motivo, i radiali devono sempre essere considerati quando si valuta la distanza di sicurezza.
+Anche se la parte verticale delle antenne verticali come l'antenna Up- and Outer è chiamata *radiatore*, ciò non significa che sia l'unica parte dell'antenna che irradia l'onda radio. Piuttosto, l'onda radio è *emesso* dall'intera struttura composta dal radiatore e dal contrappeso. Solo in alcune configurazioni costruttive l'onda irradiata è determinata quasi esclusivamente dal radiatore, ad esempio in una groundplane con contrappesi disposti orizzontalmente e perfettamente simmetrici. Tuttavia, anche in queste antenne può formarsi sui contrappesi un cosiddetto «campo vicino», che può presentare elevate intensità di campo. Per questo motivo, i radiali devono sempre essere presi in considerazione quando si valuta la distanza di sicurezza.
 </indepth>
 
-L’antenna Up- and Outer appartiene alle cosiddette antenne verticali, poiché il radiatore è disposto verticalmente. Come nel dipolo, la lunghezza complessiva delle due parti dell’antenna Up- and Outer è pari a λ/2, cioè mezza lunghezza d’onda. Di conseguenza, il radiatore e il contrapeso sono ciascuno lungo λ/4.
+L'antenna Up- and Outer appartiene alle cosiddette antenne verticali, poiché il radiatore è disposto verticalmente. Come nel dipolo, la *lunghezza* totale delle due parti dell'antenna Up- and Outer è $\lambda{} / 2$, cioè mezza *lunghezza d’onda*. Di conseguenza, il radiatore e il contrappeso sono ciascuno lunghi $\lambda{} / 4$.
 
-Se si moltiplicano i radiali disposti parallelamente al suolo, si ottiene un’*antenna Groundplane*, molto utilizzata nel radioamatorismo.
+Se il radiale parallelo al terreno viene moltiplicato, si ottiene un'*antenna groundplane*, che è spesso utilizzata nel *radioamatoriale*.
 
 [question:NG105]
 [question:NG106]
 
 ---
 
-È possibile sostituire il radiale di un’antenna Up- and Outer con la *terra*. In questo caso si ottiene l’antenna Marconi mostrata nella Figura [ref:n_marconi_antenne]. Il contrapeso, cioè la seconda parte dell’antenna, è ora rappresentato dalla *terra*, che idealmente deve essere molto conduttiva. Nei diagrammi di circuito, per rappresentare la terra viene utilizzato il simbolo mostrato nella Figura [ref:n_schaltzeichen_erde].
+Il radiale di un'antenna Up- and Outer può anche essere sostituito dal terreno. Si ottiene così l'*antenna Marconi* mostrata nella figura [ref:n_marconi_antenne]. Il contrappeso, cioè la seconda parte dell'antenna, è ora formato dalla *terra*, che idealmente conduce molto bene. Per rappresentare la terra negli schemi elettrici si utilizza il *simbolo di circuito* mostrato nella figura [ref:n_schaltzeichen_erde].
 
 <margin>
 [picture:669:n_marconi_antenne:Antenna Marconi]
@@ -28,17 +28,17 @@ Se si moltiplicano i radiali disposti parallelamente al suolo, si ottiene un’*
 </margin>
 
 <tip>
-In pratica, non è sempre semplice ottenere un buon collegamento tra il cavo dell’antenna e la *terra*. Nel caso più semplice, si utilizza un picchetto di terra: una barra metallica viene conficcata nel terreno e collegata al cavo dell’antenna al posto del radiale. Un metodo più complesso, ma spesso più efficace, consiste ad esempio nel seppellire diversi fili nel terreno e disporli intorno all’antenna come radiali di un’antenna Groundplane. In questo modo si ottiene un buon collegamento con la terra, adatto anche per l’alta frequenza.
+Nella pratica, a volte non è così semplice stabilire una buona connessione tra il cavo dell'antenna e la *terra*. Nel caso più semplice si usa un picchetto di terra: una barra metallica viene conficcata nel terreno e collegata al cavo dell'antenna al posto del radiale. Un metodo più elaborato - ma spesso anche più efficace - è, ad esempio, interrare molti fili nel terreno e disporli come i radiali di una groundplane attorno all'antenna. In questo modo si può stabilire una buona connessione a terra, adatta anche per l'*alta frequenza*.
 </tip>
 
-Come nell’antenna Up- and Outer, il radiatore verticale dell’antenna Marconi è lungo λ/4. Poiché al posto di un contrapeso viene utilizzata la terra, l’antenna Marconi può essere descritta anche come un’«antenna verticale λ/4 eccitata rispetto alla terra».
+Come per l'antenna Up- and Outer, il radiatore verticale dell'antenna Marconi è lungo $\lambda{} / 4$. Poiché al posto di un contrappeso si utilizza la terra, l'antenna Marconi può anche essere descritta come un'«antenna verticale $\lambda{} / 4$ eccitata contro terra».
 
 [question:NG104]
 [question:NG102]
 
-Sia l’antenna Groundplane che quella Marconi emettono uniformemente in tutte le direzioni. Per questo motivo, queste due antenne vengono chiamate anche «antenne omnidirezionali». A differenza delle antenne direzionali, le antenne omnidirezionali sono adatte per raggiungere radioamatori o stazioni ripetitrici in direzioni diverse nell’area circostante. Un’antenna direzionale dovrebbe invece essere continuamente riorientata.
+Sia l'antenna groundplane che quella Marconi irradiano uniformemente in tutte le direzioni. Per questo motivo, queste due antenne sono anche chiamate «*antenna omnidirezionale*». A differenza delle *antenna direzionale*, le antenne omnidirezionali sono adatte per raggiungere radioamatori o *relè* in direzioni diverse nell'area circostante. Un'*antenna direzionale* dovrebbe essere riorientata continuamente.
 
-Affinché un’antenna omnidirezionale funzioni correttamente, dovrebbe essere posizionata il più in alto possibile e libera da ostacoli. La posizione ottimale è quindi su un palo alto che supera gli edifici e gli alberi circostanti, o sul tetto di una casa.
+Affinché un'*antenna omnidirezionale* funzioni bene, dovrebbe essere posizionata il più in alto possibile e libera tutt'intorno. La posizione ottimale è quindi su un alto palo che supera gli edifici e gli alberi circostanti, o sul tetto della casa.
 
 [question:NG110]
 
@@ -47,5 +47,5 @@ Affinché un’antenna omnidirezionale funzioni correttamente, dovrebbe essere p
 [question:NG111]
 
 <indepth>
-Le *antenne a base magnetica*, menzionate nella risposta errata, vengono spesso utilizzate per il traffico radio mobile sul tetto di un’auto. Il tetto dell’auto, simile alla terra nell’antenna Marconi, funge da contrapeso. Il traffico radio da veicoli a motore verrà trattato in modo più approfondito nel capitolo successivo «Installazione di impianti radio in veicoli a motore».
+Le *antenne a base magnetica* menzionate nella risposta errata, tra l'altro, sono spesso utilizzate per il funzionamento mobile su un tetto di auto. Il tetto dell'auto forma quindi - simile alla terra nell'antenna Marconi - il contrappeso. Sul funzionamento radio da veicoli a motore torneremo più dettagliatamente nella sezione [sec:einbau_kfz].
 </indepth>

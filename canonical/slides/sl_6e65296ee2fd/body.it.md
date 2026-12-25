@@ -1,10 +1,12 @@
+### Modulazione della portante
+
 <left>
-[picture:905:a_amplitudenmodulation:Segnale AM con due toni]
+[picture:905:a_amplitudenmodulation:Segnale modulato in ampiezza]
 </left>
 <right>
 * Senza modulazione, in AM viene trasmesso solo il segnale portante con ampiezza costante
-* La modulazione modifica il segnale
-* Si generano escursioni più ampie sia nel campo positivo che in quello negativo
+* Attraverso la modulazione il segnale viene influenzato
+* Si creano escursioni più forti nell'area positiva e negativa
 </right>
 
 ---
@@ -13,13 +15,13 @@
 <left>
 [picture:24:a_amplitudenmodulation_modulationsgrad1:Segnale di ampiezza con un grado di modulazione di $\qty{100}{\percent}$]
 <fragment>
-$m = \frac{\hat{U}_{BF}}{\hat{U}_{portante}}$
+$m = \frac{\hat{U}_{mod}}{\hat{U}_{T}}$
 </fragment>
 </left>
 <right>
-* Rapporto tra l’inviluppo BF modulato e il portante HF
-* Il valore massimo possibile è $m=1$ o $\qty{100}{\percent}$
-* Il segnale oscilla tra il valore del portante e il valore massimo possibile
+* Rapporto tra l'inviluppo BF modulante e la portante HF
+* Il massimo consentito è $m=1$ o $\qty{100}{\percent}$
+* L'inviluppo oscilla tra zero e il doppio dell'ampiezza della portante
 </right>
 
 ---
@@ -29,13 +31,13 @@ $m = \frac{\hat{U}_{BF}}{\hat{U}_{portante}}$
 ---
 #### Procedimento di soluzione
 
-Dalla lettura del grafico:
-* dato: $\hat{U}_{BF} = \qty{1}{\div} = \qty{3}{\volt}$
-* dato: ${\hat{U}_{portante}} = \qty{2}{\div} = \qty{6}{\volt}$
-* cercato: $m$
+Da leggere dal grafico:
+* dato: $\hat{U}_{mod} = \qty{1}{\oszidiv} = \qty{3}{\volt}$
+* dato: ${\hat{U}_{T}} = \qty{2}{\oszidiv} = \qty{6}{\volt}$
+* richiesto: $m$
 
 <fragment>
-$m = \frac{\hat{U}_{BF}}{\hat{U}_{portante}} = \frac{\qty{3}{\volt}}{\qty{6}{\volt}} = 0,5 = \qty{50}{\percent}$
+$m = \frac{\hat{U}_{mod}}{\hat{U}_{T}} = \frac{\qty{3}{\volt}}{\qty{6}{\volt}} = 0,5 = \qty{50}{\percent}$
 </fragment>
 
 ---
@@ -45,9 +47,9 @@ $m = \frac{\hat{U}_{BF}}{\hat{U}_{portante}} = \frac{\qty{3}{\volt}}{\qty{6}{\vo
 [picture:28:a_amplitudenmodulation_modulationsgrad2:Segnale di ampiezza con un grado di modulazione superiore a $\qty{100}{\percent}$]
 </left>
 <right>
-* Quando $m > 1$
-* Provoca la soppressione temporanea o completa del segnale portante
-* Causa distorsioni e splatter della banda laterale
+* Con $m > 1$
+* La portante viene temporaneamente soppressa completamente
+* Porta a distorsioni e splatter della banda laterale
 </right>
 
 ---

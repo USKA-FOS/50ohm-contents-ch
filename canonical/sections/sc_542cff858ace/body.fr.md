@@ -1,27 +1,35 @@
-Toute installation de radioamateur fixe doit être déclarée à l’OFCOM, conformément à l’article 9 de l’ordonnance sur la protection contre les rayonnements non ionisants (ORNI), lorsque sa puissance isotrope rayonnée équivalente (EIRP) atteint ou dépasse $\qty{10}{\watt}$. Cette déclaration doit être effectuée avant le début des émissions. Le radioamateur doit fournir la preuve que les valeurs limites sont respectées, que les distances de sécurité nécessaires ont été déterminées et que celles-ci se situent dans la zone contrôlée. Dans le langage courant, les radioamateurs parlent de *déclaration sur l’honneur* pour désigner cette procédure.
+Si une installation de radioamateur fixe émet avec une puissance rayonnée efficace supérieure à $\qty{6}{\watt}$ ERP, le radioamateur doit prouver par calcul que les valeurs limites d’immission de l’ORNI sont respectées (calcul des immissions de rayonnement non ionisant ou *déclaration d’émission*). La valeur déterminante est de $\qty{6}{\watt}$ ERP – et non $\qty{6}{\watt}$ de puissance d’émission !
 
-Il est possible de renoncer à cette déclaration uniquement si la puissance isotrope rayonnée équivalente (EIRP) est *inférieure* à $\qty{10}{\watt}$ EIRP – et non $\qty{10}{\watt}$ de puissance d’émission, ni $\qty{10}{\watt}$ de puissance rayonnée effective (ERP) !
+% Règle allemande supprimée : Déclaration auprès de la BNetzA selon § 9 BEMFV à partir de 10 W EIRP ("autodéclaration")
 
-Même sans calcul précis, il est rapidement évident que la combinaison d’une puissance d’émission de $\qty{6}{\watt}$ et d’un gain d’antenne de $\qty{13}{\dBd}$ (facteur $\num{20}$) dépasse largement la valeur limite de $\qty{10}{\watt}$ EIRP.
+Même sans calcul précis, il apparaît rapidement que la combinaison d’une puissance d’émission de $\qty{6}{\watt}$ et d’un gain d’antenne de $\qty{13}{\dBd}$ (facteur $\num{20}$) dans la question suivante dépasse nettement la limite de $\qty{6}{\watt}$ ERP.
 
 <indepth>
-Pour s’entraîner, on peut tout de même effectuer le calcul : nous utilisons à nouveau la formule du recueil de formules :
+Pour s’exercer, on peut tout de même le calculer : nous utilisons à nouveau la formule du recueil de formules : 
 
-$P_\mathrm{EIRP} = P_\mathrm{émetteur} \cdot 10^{\frac{g_d-a+\qty{2,15}{\dB}}{\qty{10}{\dB}}} = \qty{6}{\watt} \cdot 10^{\frac{\qty{13}{\dBd}+\qty{2,15}{\dB}}{\qty{10}{\dB}}} \approx \qty{197}{\watt}$
+$P_\mathrm{ERP} = P_\mathrm{Sender} \cdot 10^{\frac{g_d-a}{\qty{10}{\dB}}} = \qty{6}{\watt} \cdot 10^{\frac{\qty{13}{\dBd}}{\qty{10}{\dB}}} \approx \qty{120}{\watt}$
 
-Ce calcul peut également être effectué mentalement en décomposant le gain total en parties significatives :
-
-$\qty{13}{\dBd} + \qty{2,15}{\dB} = \qty{10}{\dBd} + \qty{3}{\dB} + \qty{2,15}{\dB}$
+Ce calcul peut également être effectué facilement de tête, en décomposant le gain en parties significatives individuelles :
+  
+$\qty{13}{\dBd} = \qty{10}{\dB} + \qty{3}{\dB}$
 
 On obtient ainsi :
 
-$P_\mathrm{EIRP} = \qty{6}{\watt} \cdot 10 \cdot 2 \cdot 1,64 \approx \qty{197}{\watt}$
+$P_\mathrm{ERP} = \qty{6}{\watt} \cdot 10 \cdot 2 = \qty{120}{\watt}$
 </indepth>
 
 [question:EK104]
+  
+La [Directive pour la déclaration d’émission pour les installations de radioamateur](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) de l’USKA décrit comment la distance de sécurité est déterminée. Les valeurs limites d’immission doivent être respectées partout où des personnes peuvent se trouver (ORNI art. 13).
 
-Dans le [guide pour la déclaration des installations de radioamateur fixes selon l’article 9 de l’ORNI](https://50ohm.de/abemfv), il est précisé ce qu’il faut entendre par distance de sécurité. La distance de sécurité liée au site décrit l’écartement nécessaire entre l’antenne de référence et la zone où les valeurs limites doivent être respectées. Il faut également prendre en compte les intensités de champ pertinentes des installations radio fixes environnantes.
+<margin>
+L’*USKA* soutient ses membres pour la déclaration d’émission de leur propre station de radioamateur.
 
-Il est important de noter que la distance de sécurité ne se réfère pas à un point unique de l’antenne, mais à l’ensemble de la structure de l’antenne. En d’autres termes, pour chaque point de l’antenne, il doit être garanti que les valeurs limites sont respectées en dehors de la distance de sécurité calculée.
+[Devenir membre de l’USKA maintenant !](https://uska.ch/de/uska-beitreten/)
+</margin>
+
+% Source allemande supprimée : [Guide pour la réalisation de la déclaration des installations de radioamateur fixes selon §9 de la BEMFV](https://50ohm.de/abemfv)
+
+Il est important de noter : la distance de sécurité ne se réfère pas à un point unique de l’antenne, mais à l’ensemble de la structure de l’antenne. Autrement dit, pour chaque point de l’antenne, il faut s’assurer qu’en dehors de la distance de sécurité calculée, les valeurs limites sont respectées.
 
 [question:EK107]

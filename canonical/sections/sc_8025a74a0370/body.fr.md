@@ -1,19 +1,19 @@
-Dans le recueil de formules, nous trouvons la formule suivante pour calculer la fréquence de coupure des circuits RC, par exemple des filtres passe-haut ou passe-bas :
+Dans le recueil de formules, nous trouvons la formule suivante pour le calcul de la fréquence de coupure des circuits RC, par exemple des filtres passe-haut ou passe-bas :
 
 $f_g = \frac{1}{2 \pi \cdot R \cdot C}$
 
-Avec cette formule, nous pouvons résoudre une série de questions d’examen.
+Avec cette formule, nous pouvons résoudre une série de questions d'examen.
 
 <indepth>
-Pour les lecteurs intéressés par les mathématiques : la formule de la fréquence de coupure d’un circuit RC peut également être dérivée en considérant les impédances complexes de la résistance et du condensateur. Nous considérons le filtre passe-bas RC comme un diviseur de tension dépendant de la fréquence.
+Pour les lecteurs intéressés par les mathématiques : la formule de la fréquence de coupure d'un circuit RC peut également être dérivée en considérant les impédances complexes de la résistance et du condensateur. Nous considérons le passe-bas RC comme un diviseur de tension dépendant de la fréquence.
 
-[picture:175:a_rc_tiepass:Filtre passe-bas RC comme diviseur de tension dépendant de la fréquence]
+[picture:175:a_rc_tiepass:Passe-bas RC comme diviseur de tension dépendant de la fréquence]
 
-Pour le rapport entre la tension de sortie et la tension d’entrée, nous avons :
+Pour le rapport entre la tension de sortie et la tension d'entrée, nous avons :
 
 $\frac{|U_A|}{|U_E|} = \frac{|X_C|}{|R + X_C|}$
 
-La réactance capacitive du condensateur s’exprime par :
+La réactance capacitive du condensateur est :
 
 $X_C = \frac{1}{j\omega C}$
 
@@ -21,47 +21,47 @@ Ce qui donne :
 
 $\frac{|U_A|}{|U_E|} = \frac{\left|\frac{1}{j\omega C}\right|}{\left|R + \frac{1}{j\omega C}\right|}$
 
-Pour les valeurs absolues, nous obtenons :
+Pour les modules, nous obtenons :
 
 $\frac{|U_A|}{|U_E|} = \frac{\frac{1}{\omega C}}{\sqrt{R^2 + \frac{1}{\omega^2 C^2}}}$
 
-En multipliant le numérateur et le dénominateur par $\omega C$, l’expression se simplifie en :
+En multipliant le numérateur et le dénominateur par $\omega C$, l'expression se simplifie en :
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{1 + R^2\omega^2 C^2}}$
 
-La fréquence de coupure est définie comme la fréquence à laquelle la tension de sortie chute à un facteur de $\frac{1}{\sqrt{2}} \approx 0{,}707$ de sa valeur initiale. Cela correspond à environ $\qty{70}{\percent}$ de la tension de sortie ou à une chute de niveau de $\qty{3}{\dB}$.
+La fréquence de coupure est définie de telle sorte que la tension de sortie soit tombée au facteur $\frac{1}{\sqrt{2}} \approx 0{,}707$ de la valeur initiale. Cela correspond à environ $\qty{70}{\percent}$ de la valeur initiale, soit une chute de niveau de $\qty{3}{\dB}$.
 
 $\frac{|U_A|}{|U_E|} = \frac{1}{\sqrt{2}}$
 
-D’où il découle :
+Il s'ensuit que :
 
 $\frac{1}{\sqrt{1 + R^2\omega^2 C^2}} = \frac{1}{\sqrt{2}}$
 
-Par conséquent, il doit être satisfait que :
+Ainsi, il faut que :
 
 $R^2\omega^2 C^2 = 1$
 
-et donc :
+donc :
 
 $\omega R C = 1$
 
-Avec $\omega = 2\pi f$, nous obtenons :
+Avec $\omega = 2\pi f$, on obtient :
 
 $2\pi f_g R C = 1$
 
-Ce qui donne pour la fréquence de coupure :
+D'où, pour la fréquence de coupure :
 
 $f_g = \frac{1}{2\pi R C}$
 </indepth>
 
-[question:AD201]
-[question:AD202]
-[question:AD203]
+[question:AD201] 
+[question:AD202] 
+[question:AD203] 
 
 ---
 
-L’impédance d’un circuit oscillant série composé d’une résistance, d’une bobine et d’un condensateur, comme illustré dans la figure [ref:a_serienschwingkreis], se calcule à l’aide de la formule suivante :
-
+La réponse en fréquence en module d'un circuit oscillant série composé d'une résistance, d'une bobine et d'un condensateur, comme représenté sur la figure [ref:a_serienschwingkreis], se calcule selon la formule suivante :
+  
 $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
 
 <margin>
@@ -70,165 +70,167 @@ $Z = \sqrt{R^2+\left(X_\text{L} - X_\text{C}\right)^2}$
 
 ---
 
-Lorsque la réactance de la bobine est exactement égale à la réactance du condensateur, c’est-à-dire $X_\text{L} = X_\text{C}$, l’impédance devient :
+Lorsque la réactance de la bobine est égale à la réactance du condensateur, c'est-à-dire $X_\text{L} = X_\text{C}$, alors l'impédance devient :
 
 $Z=\sqrt{R^2+\left(0\right)^2}=\sqrt{R^2}=R$
 
-Dans ce cas, il s’agit de la *fréquence de résonance* $f_0$ du circuit oscillant, où l’impédance n’est déterminée que par la résistance ohmique. Aux fréquences supérieures ou inférieures à la fréquence de résonance, l’impédance est supérieure à la résistance ohmique, car soit la bobine, soit le condensateur présente une réactance plus élevée. La figure [ref:a_serienschwingkreis_frequenzgang] montre la réponse en fréquence d’un circuit oscillant série, où la fréquence de résonance est clairement visible. Aux fréquences supérieures ou inférieures à la fréquence de résonance, le circuit oscillant série présente une impédance totale élevée (impédance). À haute fréquence, la bobine présente une résistance élevée. À basse fréquence, le condensateur présente une résistance élevée.
+Dans ce cas, il s'agit de la *fréquence de résonance* $f_0$ du circuit oscillant, pour laquelle l'impédance n'est déterminée que par la résistance ohmique. Aux fréquences supérieures et inférieures à la fréquence de résonance, l'impédance est plus grande que la résistance ohmique, car soit la bobine, soit le condensateur a une réactance plus élevée. La figure [ref:a_serienschwingkreis_frequenzgang] montre la réponse en fréquence en module d'un circuit oscillant série, où la fréquence de résonance est clairement visible. Aux fréquences supérieures et inférieures à la fréquence de résonance, nous avons donc, pour le circuit oscillant série, une impédance totale élevée. À haute fréquence, la bobine a une impédance élevée. À basse fréquence, le condensateur a une impédance élevée.
 
 <margin>
-[picture:1037:a_serienschwingkreis_frequenzgang:Réponse en fréquence d’un circuit oscillant série]
+[picture:1037:a_serienschwingkreis_frequenzgang:Réponse en fréquence en module d'un circuit oscillant série]
 </margin>
 
 [question:AD206]
-[question:AD207]
-[question:AD204]
+[question:AD207] 
+[question:AD204] 
 
-Pour les circuits oscillants parallèles et séries, la relation suivante s’applique en cas de résonance, comme montré ci-dessus :
+Pour les circuits oscillants parallèles et série, en résonance, comme montré ci-dessus, la relation suivante s'applique donc :
 
 $X_\text{C} = X_\text{L}$
 
-Si nous substituons les formules des réactances de la bobine et du condensateur dans l’équation ci-dessus, nous obtenons :
+Si nous substituons maintenant les formules des réactances de la bobine et du condensateur dans l'équation ci-dessus, nous obtenons :
 
 $2\pi f \cdot L = \frac{1}{2\pi f \cdot C}$
-
-Ce qui donne la formule :
-
+  
+Ainsi, on obtient la formule : 
+  
 $f_0 = \frac{1}{2\pi \sqrt{L\cdot C}}$
 
 ---
 
-Cette formule est appelée formule d’oscillation de Thomson et s’applique aussi bien aux circuits oscillants parallèles que séries. Dans le recueil de formules, elle se trouve dans la section « Circuits oscillants ». Elle indique que la fréquence de résonance d’un circuit oscillant dépend uniquement de l’inductance de la bobine et de la capacité du condensateur. Les résistances ohmiques et les pertes n’ont pas d’influence sur la fréquence de résonance. Avec cette formule, nous pouvons calculer la fréquence de résonance des circuits oscillants.
+Cette formule s'appelle la formule de Thomson et s'applique aussi bien aux circuits oscillants parallèles que série. Dans le recueil de formules, nous la trouvons sous le thème « circuits oscillants ». Elle indique que la fréquence de résonance d'un circuit oscillant ne dépend que de l'inductance de la bobine et de la capacité du condensateur. Les résistances ohmiques et les pertes n'ont aucune influence sur la fréquence de résonance. Avec cette formule, nous pouvons calculer la fréquence de résonance des circuits oscillants.
 
 <indepth>
-Les résistances ohmiques dans les circuits oscillants parallèles et séries influencent cependant le facteur de qualité ($Q$) et donc la bande passante ($B$) du circuit oscillant – nous y reviendrons plus en détail ultérieurement.
+Cependant, les résistances ohmiques dans les circuits oscillants parallèles et série affectent le facteur de qualité ($Q$) et donc la bande passante ($B$) du circuit oscillant – nous y reviendrons plus en détail plus tard.
 </indepth>
 
-[question:AD208]
+
+[question:AD208] 
 [question:AD209]
-[question:AD210]
+[question:AD210] 
 
 ---
 
-La fréquence de résonance des circuits oscillants parallèles se calcule de la même manière que pour les circuits oscillants séries, à l’aide de la formule d’oscillation de Thomson mentionnée précédemment.
+La fréquence de résonance des circuits oscillants parallèles se calcule exactement comme pour les circuits oscillants série avec la formule de Thomson mentionnée précédemment.
 
-[question:AD211]
-[question:AD212]
+[question:AD211] 
+[question:AD212] 
 
 ---
 
-Pour modifier la fréquence de résonance des circuits oscillants, il est possible de faire varier soit l’inductance de la bobine, soit la capacité du condensateur dans le circuit oscillant.
-Comme le montre la formule d’oscillation de Thomson, les grandeurs $L$ et $C$ se trouvent chacune au dénominateur. Ainsi, une augmentation de $L$ ou $C$ entraîne une réduction de la fréquence du circuit oscillant, car le dénominateur de la formule devient plus grand. À l’inverse, une diminution de $L$ et $C$ entraîne une augmentation de la fréquence de résonance du circuit oscillant.
+Pour modifier la fréquence de résonance des circuits oscillants, on peut soit modifier l'inductance de la bobine, soit la capacité du condensateur dans le circuit oscillant.
+Comme on peut le voir dans la formule de Thomson, les grandeurs $L$ et $C$ se trouvent chacune sous la barre de fraction. Ainsi, une augmentation de $L$ ou $C$ provoque une réduction de la fréquence du circuit oscillant, car le dénominateur de la formule devient plus grand. À l'inverse, une diminution de $L$ ou $C$ entraîne une augmentation de la fréquence de résonance du circuit oscillant.
 
 <indepth>
-La racine carrée n’a pas d’influence sur cette relation, car la racine d’un nombre plus grand est également un nombre plus grand. Cependant, la relation n’est pas linéaire.
+La racine carrée n'a aucune influence sur cette relation, car la racine d'un nombre plus grand est également un nombre plus grand. Cependant, la relation n'est pas linéaire.
 </indepth>
 
-L’inductance d’une bobine peut être augmentée en augmentant le nombre de spires, en resserrant les spires ou en insérant un noyau en ferrite.
-À l’inverse, l’inductance d’une bobine peut être réduite en diminuant le nombre de spires, en écartant les spires, en retirant un noyau en ferrite ou en insérant un noyau en cuivre. La capacité des condensateurs peut être modifiée en remplaçant le condensateur ou en utilisant des condensateurs variables ou ajustables.
+L'inductance d'une bobine peut être augmentée en augmentant le nombre de spires, en rapprochant les spires ou en introduisant un noyau en ferrite.
+Inversement, l'inductance d'une bobine peut être réduite en diminuant le nombre de spires, en écartant les spires, en retirant un noyau en ferrite ou en introduisant un noyau en cuivre. La capacité des condensateurs peut être influencée par le remplacement ou l'utilisation de condensateurs ajustables ou variables.
 
 Avec ces connaissances, nous pouvons maintenant répondre aux questions suivantes.
 
-[question:AD213]
-[question:AD214]
-[question:AD215]
-[question:AD216]
-[question:AD217]
+[question:AD213] 
+[question:AD214] 
+[question:AD215] 
+[question:AD216] 
+[question:AD217] 
 
-Une combinaison de circuits oscillants parallèles et séries, disposés de manière appropriée, peut être utilisée comme filtre passe-bande. En cas de résonance, les circuits oscillants parallèles se comportent comme des résistances de forte impédance, tandis que le circuit oscillant série se comporte comme une résistance de faible impédance.
+Une combinaison de circuits oscillants parallèles et série peut, avec un agencement approprié, être utilisée comme filtre passe-bande. En résonance, les circuits oscillants parallèles se comportent comme des résistances de haute valeur et le circuit oscillant série comme une résistance de faible valeur.
 
 [question:AD205]
 
-La bande passante des filtres et des filtres passe-bande est souvent indiquée par rapport à une valeur d’atténuation spécifique. L’atténuation décrit dans quelle mesure un signal est affaibli par rapport au passage maximal.
+La bande passante des filtres et des passe-bandes est souvent donnée par rapport à une valeur d'atténuation spécifique. L'atténuation décrit la mesure dans laquelle un signal est affaibli par rapport au passage maximal.
 
-En général, la *bande passante* d’un filtre est définie par le point à $\qty{-3}{\dB}$.
+Habituellement, la *bande passante* d'un filtre est définie par le point dit $\qty{-3}{\dB}$.
 
-Au point à $\qty{-3}{\dB}$, nous avons :
+Au point $\qty{-3}{\dB}$, on a :
 
-- Seule la moitié de la puissance traverse le filtre
-- La tension de signal atteint environ $0{,}7$ fois la valeur maximale
+- Seulement la moitié de la puissance passe à travers le filtre
+- La tension de signal est encore environ $0{,}7$ fois la valeur maximale
 
-La bande passante résulte de la différence entre la fréquence de coupure supérieure et inférieure au point à $\qty{-3}{\dB}$ :
+La bande passante résulte de la différence entre la fréquence de coupure supérieure et inférieure à $\qty{-3}{\dB}$ :
 
 $ B = f_\mathrm{o} - f_\mathrm{u} $
-
-[question:AD220]
 
 Où :
 
 - $f_\mathrm{o}$ : fréquence de coupure supérieure
 - $f_\mathrm{u}$ : fréquence de coupure inférieure
 
-La bande passante à $\qty{-3}{\dB}$ est utilisée pour décrire l’adéquation d’un filtre à certains modes de fonctionnement :
+[question:AD220]
 
-- Filtre à bande étroite d’environ $\qty{500}{\hertz}$ de bande passante : adapté pour la CW (télégraphie)
-- Filtre plus large d’environ $\qty{2,7}{\kilo\hertz}$ de bande passante : adapté pour la transmission vocale en BLU
+La bande passante à $\qty{-3}{\dB}$ est utilisée pour décrire l'adéquation d'un filtre à certains modes de fonctionnement :
 
-[question:AD221]
+- Filtre à bande étroite d'environ $\qty{500}{\hertz}$ de bande passante : adapté pour la CW (télégraphie)
+- Filtre plus large d'environ $\qty{2,7}{\kilo\hertz}$ de bande passante : adapté pour la transmission vocale SSB
+
+[question:AD221] 
 [question:AD222]
 
-Dans la question suivante, il ne faut pas lire la bande passante au point à $\qty{-3}{\dB}$, mais au point à $\qty{-60}{\dB}$.
+Pour la question suivante, il ne faut pas lire le point $\qty{-3}{\dB}$, mais la bande passante au point $\qty{-60}{\dB}$.
 
 [question:AD219]
 
-Le facteur de qualité d’un circuit oscillant (appelé Q en anglais) est déterminé par le rapport entre les réactances de la capacité et de l’inductance en cas de résonance et la résistance de perte ohmique. Si un circuit oscillant ne contenait aucune résistance de perte ohmique, son facteur Q serait infini. Cependant, les composants réels présentent toujours des pertes. Les inductances ont toujours une résistance de perte ohmique, les condensateurs ont des pertes diélectriques qui se traduisent également par une résistance ohmique. Plus les résistances ohmiques dans un circuit oscillant sont élevées, plus son facteur Q est faible. Pour les filtres à haute qualité et à flancs raides, on utilise souvent des filtres à quartz.
+Le facteur de qualité d'un circuit oscillant (en anglais Q-factor) est déterminé par le rapport des réactances de la capacité et de l'inductance en résonance à la résistance de perte ohmique. Si un circuit oscillant ne contenait aucune résistance de perte ohmique, son facteur Q serait infini. Cependant, les composants réels ont toujours des pertes. Les inductances ont toujours une résistance de perte ohmique, les capacités ont des pertes diélectriques qui se manifestent également comme une résistance ohmique. Plus les résistances ohmiques dans un circuit oscillant sont grandes, plus son facteur Q est faible. Pour les filtres à haute sélectivité et à flancs raides, on utilise souvent des filtres à quartz.
 
-Pour calculer le facteur Q, nous utilisons les formules correspondantes du recueil de formules, selon qu’il s’agit d’un circuit oscillant série ou parallèle :
+Pour le calcul du facteur Q, nous utilisons les formules correspondantes du recueil de formules, selon qu'il s'agit d'un circuit oscillant parallèle ou série :
 
-Pour le circuit oscillant série, en cas de résonance ($X_\text{L} = X_\text{C}$) :
+Pour le circuit oscillant série, en résonance ($X_\text{L} = X_\text{C}$) :
 
 $Q = \frac{f_0}{B} = \frac{X_\text{L}}{R_\text{S}}$
 
-Pour le circuit oscillant parallèle, en cas de résonance ($X_\text{L} = X_\text{C}$) :
+Pour le circuit oscillant parallèle, en résonance ($X_\text{L} = X_\text{C}$) :
 
 $Q = \frac{f_0}{B} = \frac{R_\text{P}}{X_\text{L}}$
 
 [question:AD225]
 
+
 ---
 
-D’après l’exemple de calcul ci-dessus, nous pouvons maintenant également calculer le facteur de qualité du circuit oscillant parallèle. La fréquence de résonance est calculée comme dans l’exemple précédent. Il faut cependant noter que pour le calcul de $Q$, il faut utiliser la formule du circuit oscillant parallèle :
+Conformément à l'exemple de calcul ci-dessus, nous pouvons maintenant aussi calculer le facteur de qualité du circuit oscillant parallèle. La fréquence de résonance est calculée comme dans l'exemple précédent. Il faut cependant noter que pour le calcul de $Q$, il faut utiliser la formule pour le circuit oscillant parallèle :
 
 $Q = \frac{f_0}{B} = \frac{R_\text{P}}{X_\text{L}}$
 
 [question:AD226]
 
-La bande passante des circuits oscillants parallèles et séries peut également être calculée simplement à partir de la fréquence de résonance du circuit oscillant et de son facteur de qualité à l’aide de la formule suivante (disponible dans le recueil de formules) :
+La bande passante des circuits oscillants parallèles et série peut maintenant également être simplement calculée à partir de la fréquence de résonance du circuit oscillant et de son facteur de qualité comme suit (formule dans le recueil de formules) :
 
 $Q = \frac{f_0}{B}$
 
-En réarrangeant la formule, nous obtenons la bande passante $B$ :
+En réarrangeant la formule, on obtient la bande passante $B$ :
 
 $B = \frac{f_0}{Q}$
 
-La formule ci-dessus s’applique aussi bien au circuit oscillant série qu’au circuit oscillant parallèle !
+La formule mentionnée ci-dessus s'applique aussi bien au circuit oscillant série qu'au circuit oscillant parallèle !
 
 [question:AD224]
 
-Grâce aux connaissances décrites précédemment, nous pouvons maintenant calculer étape par étape la question suivante.
+En conséquence, la question suivante peut maintenant être calculée étape par étape avec les connaissances décrites précédemment.
 [question:AD223]
 
 ---
 
-Pour transmettre des signaux entre des étages de circuit ainsi que dans les filtres des émetteurs et récepteurs, on utilise souvent des circuits oscillants couplés. Dans ce cas, deux circuits oscillants sont couplés de manière inductive ou capacitive. La figure [ref:a_gekoppelte_schwingkreise] montre un couplage inductif. Selon l’application, ce couplage peut être :
+Pour la transmission de signaux entre étages de circuits ainsi que dans les filtres des émetteurs et récepteurs, on utilise souvent des circuits oscillants couplés. Ici, deux circuits oscillants sont couplés inductivement ou capacitivement. La figure [ref:a_gekoppelte_schwingkreise] montre un couplage inductif. Ce couplage peut, selon l'application, être
 
 - *faible* (d),
 - *sous-critique* (c),
 - *critique* (b) ou
-- *sur-critique* (a)
+- *sur-critique* (a).
 
-Le degré de couplage détermine l’influence mutuelle et donc la bande passante et la courbe de réponse du dispositif.
+Le degré de couplage détermine l'influence mutuelle et donc la bande passante et la courbe de transmission de l'ensemble du montage.
 
 <margin>
-[picture:184:a_gekoppelte_schwingkreise:Circuits oscillants couplés]
+[picture:184:a_gekoppelte_schwingkreise:Couplage de circuits oscillants]
 </margin>
 
-En cas de couplage faible ou sous-critique, il y a peu d’influence mutuelle ; en revanche, l’atténuation d’insertion du dispositif est relativement élevée et la bande passante est relativement faible.
+Avec un couplage faible et sous-critique, il y a à peine d'influence mutuelle ; en revanche, la perte d’insertion du montage est relativement élevée et la bande passante relativement faible.
 
-En cas de couplage critique, les deux circuits oscillants s’influencent mutuellement de telle sorte qu’une courbe de réponse plate avec une faible atténuation est obtenue dans la bande passante, et celle-ci est parfaitement plane dans la bande passante souhaitée (plateau). La bande passante du dispositif est alors plus grande qu’en cas de couplage faible ou sous-critique. C’est ainsi qu’un couplage critique peut être reconnu.
+Avec un couplage critique, les deux circuits oscillants s'influencent mutuellement de telle sorte qu'une courbe de transmission plate avec une faible atténuation se forme dans la bande passante et qu'elle est complètement plate (plateau) dans la bande passante souhaitée. La bande passante du montage est ici plus grande qu'avec un couplage faible et sous-critique. Un couplage critique est également facilement reconnaissable à cela.
 
-En cas de couplage sur-critique, l’influence mutuelle des deux circuits oscillants est très forte, ce qui entraîne une forte modification des deux fréquences de résonance et donc une grande bande passante. La courbe de réponse est alors fortement déformée dans la bande passante et deux points de résonance apparaissent à gauche et à droite de la fréquence centrale. La courbe de réponse présente une « encoche ». C’est ainsi qu’un couplage sur-critique peut être reconnu.
+Avec un couplage sur-critique, l'influence mutuelle des deux circuits oscillants est très forte, ce qui entraîne un fort changement des deux fréquences de résonance et donc une grande bande passante. Cela déforme fortement la courbe de transmission dans la bande passante, et deux points de résonance se forment à gauche et à droite de la fréquence centrale. La courbe de transmission présente un « creux ». Un couplage sur-critique est facilement reconnaissable à cela.
 
-[question:AD227]
-[question:AD228]
-[question:AD229]
+[question:AD227] 
+[question:AD228] 
+[question:AD229] 

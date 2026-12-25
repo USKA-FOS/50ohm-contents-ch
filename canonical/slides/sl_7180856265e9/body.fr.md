@@ -1,9 +1,9 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, toutes les questions présentes, mais dans un ordre différent.
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, mais dans un ordre différent.
 
 ## Fréquence maximale utilisable (MUF)
 
 <left>
-* HB3 : Fréquence la plus élevée avec laquelle une liaison peut être établie par onde spatiale
+* HB3 : Fréquence la plus élevée avec laquelle une liaison peut être établie via l’onde spatiale
 </left>
 <right>
 [picture:997:e_muf_luf2:Simulation des distances de saut pour différentes fréquences et une MUF d’environ $\qty{7,5}{\mega\hertz}$ lors d’une nuit d’août 2024 avec un angle de rayonnement de $\qty{45}{\degree}$]
@@ -57,12 +57,12 @@ $\mathrm{MUF} \approx \frac{f_c}{\sin(\alpha)}$
 </right>
 
 <note>
-La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
+La fréquence critique est également indiquée comme $f_k$ ou $f_\mathrm{krit}$
 </note>
 
 ---
 
-## Exemple ionosonde Juliusruh
+## Exemple Ionosonde Juliusruh
 
 [picture:999:e_muf_fof2:MUF 3000 (rayonnement plat) et $f_\text{c}$ le 08.09.2025]
 
@@ -73,12 +73,12 @@ La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
 --- style="font-size: smaller;"
 ## Fréquence optimale
 
-* La planification commerciale des fréquences utilise une *Frequency of optimal transmition*, fréquence d’émission optimale
-* Fréquence qui, sur un trajet de signal donné, permet statistiquement une liaison radio 90 % de tous les jours
-* Se situe 15 % sous la moyenne mensuelle de la MUF
+* La planification de fréquences commerciale utilise une *Frequency of optimal transmition*, fréquence d’émission optimale
+* Fréquence qui, sur un trajet de signal donné, permet statistiquement une liaison radio 90 % des jours
+* Se situe 15 % en dessous de la moyenne mensuelle de la MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
 * Ne joue pas un grand rôle en radioamateurisme, car aucune liaison permanente n’est établie
-* En radioamateurisme, on travaille jusqu’à proximité de la MUF
+* En radioamateurisme, on travaille jusqu’à près de la MUF
 
 ---
 [question:AH209]
@@ -86,7 +86,7 @@ La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
 ### Démarche de résolution
 <left>
 * donné : $\alpha = \qty{45}{\degree}$
-* donné : $f_c = 3MHz$
+* donné : $f_k = \qty{3}{\mega\hertz}$
 </left>
 <right>
 * recherché : $\mathrm{MUF}$
@@ -95,7 +95,7 @@ La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
 
 <left>
 <fragment>
-$\begin{split} \text{MUF} & \approx \frac{f_c}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
+$\begin{split} \text{MUF} & \approx \frac{f_k}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
 </fragment>
 </left>
 <right>
@@ -107,7 +107,7 @@ $\begin{split} f_{\mathrm{opt}} &= \mathrm{MUF}\cdot 0,85\\ &= \qty{4,2}{\mega\h
 ---
 ## Fréquence minimale utilisable (LUF)
 
-Fréquence la plus basse avec laquelle une liaison peut être établie par onde spatiale
+Fréquence la plus basse avec laquelle une liaison peut être établie via l’onde spatiale
 
 ---
 [question:AH210]
@@ -128,7 +128,7 @@ Répétition
 </right>
 
 <note>
-La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
+La fréquence critique est également indiquée comme $f_k$ ou $f_\mathrm{krit}$
 </note>
 ---
 
@@ -138,7 +138,7 @@ La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
 * Complété par la couche, par ex. foF2
 
 <note>
-fo avec un petit « o » pour ordinary wave
+fo avec un « o » minuscule pour ordinary wave
 </note>
 ---
 [question:AH204]

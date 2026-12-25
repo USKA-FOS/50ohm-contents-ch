@@ -1,18 +1,18 @@
 ## Carica elettrica
 
-Corrente nel tempo
+Corrente per tempo
 
 $Q = I\cdot t$
-in Amperesecondo (As)
+in ampere-secondo (As)
 ---
 [question:AA102]
 ---
 ## Energia elettrica
 
-Potenza nel tempo
+Potenza per tempo
 
 $W = P\cdot t$
-in Joule ($\unit{\joule}$) riferiti al secondo o Wattora ($\unit{\watt\hour}$)
+in joule ($\unit{\joule} = \unit{\watt\second}$) o wattora ($\unit{\watt\hour}$)
 
 ---
 [question:AA103]
@@ -23,8 +23,7 @@ in Joule ($\unit{\joule}$) riferiti al secondo o Wattora ($\unit{\watt\hour}$)
 * dati: $U = \qty{230}{\volt}$
 * dati: $I = \qty{0,63}{\ampere}$
 * dati: $t = \qty{7}{\hour}$
-* cercato: $W$
-
+* richiesto: $W$
 
 <fragment>
 $$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \cdot \qty{7}{\hour} = \qty{1,01}{\kilo\watt\hour}$$
@@ -37,8 +36,7 @@ $$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \c
 * dati: $U = \qty{10}{\volt}$
 * dati: $R = \qty{100}{\ohm}$
 * dati: $t = \qty{1}{\hour}$
-* cercato: $W$
-
+* richiesto: $W$
 
 <fragment>
 $\begin{split} W = P\cdot t = \frac{U^2}{R} \cdot t = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} \cdot \qty{1}{\hour} &= \qty{1}{\watt\hour} \cdot \qty{3600}{\second\per\hour}\\ &= \qty{3600}{\joule}\end{split}$

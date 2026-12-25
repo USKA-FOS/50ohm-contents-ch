@@ -1,34 +1,30 @@
-Suddividiamo i materiali in tre gruppi: *conduttori*, *isolanti* e *semiconduttori*. I conduttori sono materiali in grado di condurre la corrente elettrica. Gli isolanti, invece, sono materiali che non conducono la corrente elettrica, ma fungono da *isolatori*. I semiconduttori, infine, sono materiali che conducono la corrente elettrica solo in determinate condizioni.
+Classifichiamo i *materiale* in tre gruppi: *conduttori*, *isolanti* e *semiconduttori*. I conduttori sono materiali in grado di condurre la *corrente* elettrica. Gli isolanti, invece, sono materiali che non conducono la corrente elettrica, ma agiscono come cosiddetti *isolatori*. I semiconduttori sono a loro volta materiali che conducono la corrente elettrica solo in determinate circostanze.
 
-
-Consideriamo ora più da vicino i conduttori. Molti conduttori sono metalli. Ad esempio, i parafulmini sono in acciaio e le linee ad alta tensione in acciaio o alluminio. Anche l'acqua salata può condurre corrente. Alcuni conduttori conducono meglio di altri. Nella tabella [ref:leiter] sono elencati tutti i materiali conduttori che compaiono nei quesiti d'esame, ordinati in ordine decrescente di conduttività.
-
+Esaminiamo prima più da vicino i conduttori. Molti conduttori sono metalli. Ad esempio, i parafulmini sono in acciaio e le linee ad alta tensione sono in acciaio o *alluminio*. Ma anche l'acqua salata può condurre corrente. Alcuni conduttori conducono la corrente meglio di altri. Nella tabella [ref:leiter] sono elencati tutti i materiali conduttori che compaiono nelle domande d'esame, ordinati in ordine decrescente di *conduttività*.
 
 <indepth>
-La *conduttività* è una proprietà del materiale che dipende dalla struttura atomica interna ed è determinata anche dalla quantità di elettroni liberi di muoversi.
+La *conduttività* è una proprietà del materiale che dipende dalla struttura atomica interna ed è inoltre determinata dalla quantità di elettroni liberamente mobili.
 </indepth>
 
 <indepth>
-La *resistenza* è l'opposto della conduttività. Un materiale che conduce bene ha una resistenza inferiore rispetto a un materiale che conduce male — e viceversa: un materiale che conduce male ha una resistenza maggiore rispetto a uno che conduce bene.
+La *resistenza* è l'opposto della conduttività. Un materiale che conduce bene ha una *resistenza* inferiore rispetto a un materiale che conduce male - e viceversa: un materiale che conduce male ha una *resistenza* maggiore rispetto a uno che conduce bene.
 </indepth>
-
 
 <margin>
-| c:Ordine | X:Materiale |
+| c:Ordnung | X:Material |
 | 1 | *argento* |
 | 2 | *rame* |
-| 3 | oro |
-| 4 | alluminio |
-| 5 | tungsteno |
-| 6 | zinco |
-| 7 | *stagno* |
-[table:leiter:Alcuni materiali conduttori, ordinati dai migliori conduttori a quelli peggiori]
+| 3 | Oro |
+| 4 | Alluminio |
+| 5 | *tungsteno* |
+| 6 | Zinco |
+| 7 | *Stagno* |
+[table:leiter:Alcuni materiali conduttori, ordinati dai materiali particolarmente conduttivi a quelli meno conduttivi]
 </margin>
 
-Ad esempio, l'argento conduce la corrente elettrica meglio del rame. Lo stagno, rispetto a tutti gli altri materiali citati, è un cattivo conduttore. Tuttavia, lo stagno viene generalmente utilizzato per la saldatura perché, rispetto agli altri metalli, ha un punto di fusione molto basso, il che semplifica l'elaborazione.
+L'*argento*, ad esempio, conduce la corrente elettrica meglio del *rame*. Lo *stagno* è un cattivo conduttore rispetto a tutti gli altri materiali menzionati. Tuttavia, lo stagno viene generalmente utilizzato per la saldatura perché, rispetto agli altri metalli, ha un punto di fusione molto basso, il che semplifica l'*elaborazione*.
 
-
-Nella lista abbiamo evidenziato i materiali che è importante ricordare per l'esame. Se si ricorda la sequenza *argento — rame — stagno*, si possono risolvere tutti i quesiti d'esame sui conduttori.
+Nell'elenco abbiamo evidenziato i materiali che dovrebbero essere ricordati per l'esame. Ricordando l'ordine *argento - rame - stagno*, si possono risolvere tutte le domande d'esame sui conduttori.
 
 [question:NB101]
 [question:NB102]
@@ -36,22 +32,21 @@ Nella lista abbiamo evidenziato i materiali che è importante ricordare per l'es
 
 ---
 
-Passiamo ora agli isolanti, cioè ai non conduttori. Nella tabella [ref:nichtleiter] sono elencati tutti gli isolanti che compaiono nei quesiti d'esame. Anche in questo caso abbiamo evidenziato gli elementi che è importante ricordare per l'esame.
-
+Passiamo ora agli isolatori, cioè ai non conduttori. Nella tabella [ref:nichtleiter] sono elencati tutti gli isolatori che compaiono nelle domande d'esame. Abbiamo nuovamente evidenziato le voci che dovrebbero essere ricordate per l'esame.
 
 <margin>
-| l: Denominazione | l: Abbreviazione |
-| *porcellana* | |
-| *polietilene* | *PE* |
-| *poliestirene* | *PS* |
-| sughero | |
-| cloruro di polivinile | PVC |
-| politetrafluoroetilene | PTFE |
+| l: Bezeichnung | l: Abkürzung |
+| *Porcellana* | |
+| *Polietilene* | *PE* |
+| *Polistirene* | *PS* |
+| Sughero | |
+| Cloruro di polivinile | PVC |
+| Politetrafluoroetilene | PTFE |
 [table:nichtleiter:Alcuni materiali non conduttori]
 </margin>
 
 <indepth>
-La *porcellana* è nota soprattutto per gli oggetti in ceramica. Tuttavia, viene spesso utilizzata anche come isolante, ad esempio nelle linee ad alta tensione.
+La *porcellana* è nota soprattutto per le stoviglie. Ma viene anche utilizzata volentieri come isolante, ad esempio nelle linee ad alta tensione.
 </indepth>
 
 [question:NB104]

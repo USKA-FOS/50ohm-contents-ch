@@ -1,12 +1,12 @@
-Un segnale ideale puramente sinusoidale è composto solo dalla sua *onda fondamentale*, che viene anche chiamata *1ª armonica*. Non appena un segnale non corrisponde più alla forma sinusoidale e devia anche leggermente da essa, il segnale contiene *multipli interi* della sua frequenza fondamentale, che vengono anche chiamati *armoniche superiori* o semplicemente *armoniche*. È importante qui distinguere tra i due concetti di armoniche superiori e armoniche.
+Un segnale ideale puramente sinusoidale consiste solo nella sua *onda fondamentale*, chiamata anche *1ª armonica*. Non appena un segnale si discosta anche solo leggermente dalla forma sinusoidale, contiene *multipli interi* della sua oscillazione fondamentale, chiamati anche *armoniche superiori o armoniche*. È importante distinguere tra i due termini armoniche superiori e armoniche.
 
-La figura [ref:zusammenhang_oberwellen_harmonische] e la tabella [ref:a_harmonische] mostrano la relazione tra armoniche superiori e armoniche, che è sufficiente memorizzare una volta per tutte. La 1ª armonica superiore corrisponde alla 2ª armonica della frequenza fondamentale e si trova alla frequenza doppia rispetto a quest'ultima. La 2ª armonica superiore corrisponde alla 3ª armonica della frequenza fondamentale e si trova alla frequenza tripla rispetto a quest'ultima. Secondo questo principio, tutte le armoniche e armoniche superiori vengono riferite alla frequenza fondamentale e numerate con un numero d'ordine $N$.
+La figura [ref:zusammenhang_oberwellen_harmonische] e la tabella [ref:a_harmonische] mostrano la relazione tra armoniche superiori e armoniche, che basta memorizzare una volta. La 1ª armonica superiore corrisponde alla 2ª armonica dell'oscillazione fondamentale e si trova al doppio della frequenza dell'oscillazione fondamentale. La 2ª armonica superiore corrisponde alla 3ª armonica dell'oscillazione fondamentale e si trova al triplo della frequenza dell'oscillazione fondamentale. Secondo questo principio, tutte le armoniche e le armoniche superiori sono riferite all'onda fondamentale e numerate con un numero d'ordine $N$.
 
 <margin>
 [picture:869:zusammenhang_oberwellen_harmonische:Relazione tra armoniche superiori e armoniche]
 
 | l: Multiplo della frequenza fondamentale | l: Armonica | l: Armonica superiore |
-| $f_0$ | 1 | ~ |
+| $f_0$ | 1 | – |
 | $2 \cdot f_0$ | 2 | 1 |
 | $3 \cdot f_0$ | 3 | 2 |
 | $4 \cdot f_0$ | 4 | 3 |
@@ -14,15 +14,15 @@ La figura [ref:zusammenhang_oberwellen_harmonische] e la tabella [ref:a_harmonis
 </margin>
 
 <indepth>
-A seconda del tipo di distorsione di un segnale, nel suo spettro di frequenza si generano più armoniche superiori pari o dispari. I segnali a forma d'onda rettangolare, che ad esempio si formano a causa della sovraeccitazione degli stadi amplificatori (in questo caso i picchi delle ampiezze vengono limitati e appiattiti), contengono armoniche dispari o armoniche superiori pari.
+A seconda del tipo di distorsione di un segnale, nel suo spettro di frequenza si generano proporzionalmente più armoniche superiori pari o dispari. Segnali rettangolari, che ad esempio si generano per sovraeccitazione di stadi amplificatori (in cui le punte delle ampiezze vengono limitate e appiattite), contengono armoniche dispari, cioè armoniche superiori pari.
 
 <webonly>
 [include:applet_rectangle]
 
-Nelle discontinuità, l'approssimazione di Fourier mostra il cosiddetto fenomeno di Gibbs: anche con molte armoniche, in corrispondenza di tali punti rimane una piccola oscillazione in eccesso e in difetto.
+Nei punti di discontinuità, l'approssimazione di Fourier mostra il cosiddetto fenomeno di Gibbs: anche con molte armoniche, rimane una piccola oscillazione sopra e sotto.
 </webonly>
 
-I segnali a forma d'onda a dente di sega contengono prevalentemente armoniche pari o armoniche superiori dispari.
+Segnali a dente di sega contengono sia armoniche pari che dispari.
 </indepth>
 
 [question:AB403]
@@ -35,14 +35,14 @@ $f_N = N \cdot f_0$
 
 Per la $N$-esima armonica superiore vale invece:
 
-$f_\mathrm{armonica\ superiore,N} = (N+1)\cdot f_0$
+$f_\mathrm{Oberwelle,N} = (N+1)\cdot f_0$
 
 [question:AJ201]
 [question:AJ205]
 [question:AJ202]
 [question:AJ206]
 
-Anche se un segnale appare inizialmente sinusoidale sull'oscilloscopio, può comunque contenere componenti significative di armoniche superiori (o armoniche della frequenza fondamentale). Per valutare quantitativamente e qualitativamente la componente di armoniche superiori di un segnale, è necessario un *analizzatore di spettro* che possa rappresentare il segnale nel dominio delle frequenze (Frequency-Domain) e mostrare i valori di ampiezza delle singole armoniche superiori in modo logaritmico, in modo da poter misurare le loro proporzioni rispetto al segnale complessivo.
+Anche se un segnale appare inizialmente sinusoidale sull'oscilloscopio, può comunque contenere componenti di armoniche superiori significative (cioè armoniche dell'onda fondamentale). Per valutare quantitativamente e qualitativamente la componente di armoniche superiori di un segnale, è necessario un *analizzatore di spettro*, che può rappresentare il segnale nel dominio della frequenza (frequency-domain) e rappresentare i valori di ampiezza delle singole armoniche superiori in modo logaritmico, in modo che la loro quota sul segnale totale sia misurabile.
 
 [question:AI615]
 [question:AI614]

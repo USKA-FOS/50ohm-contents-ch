@@ -1,13 +1,14 @@
-## Radiatore sferico o radiatore isotropo
+## Radiatore isotropo
 
 <left>
-[picture:751:n_Kugelstrahler:Radiatore isotropo al centro di una sfera che genera la stessa potenza irradiata in tutti i punti della superficie sferica]
+[picture:751:n_Kugelstrahler:Radiatore isotropo al centro di una sfera, che produce la stessa potenza irradiata in tutti i punti della superficie sferica]
 </left>
 <right>
+* Chiamato anche radiatore sferico
 * Antenna teorica
-* Infinitesimale
+* Infinitamente piccola
 * Le onde radio vengono irradiate uniformemente in tutte le direzioni
-* Non esiste una direzione principale di irradiazione
+* Non esiste una direzione di massima radiazione
 </right>
 
 <note>
@@ -17,22 +18,22 @@ isotropo: dal greco antico ἴσος isos «uguale» e τρόπος tropos «rot
 ---
 ## EIRP
 
-*Potenza isotropica irradiata equivalente*
+*Equivalent isotropic radiated power*
 
-* Nel calcolo della potenza irradiata rispetto al radiatore isotropo si parla di «potenza isotropica irradiata equivalente»
+* Quando la potenza irradiata è riferita al radiatore isotropo, si parla di «potenza isotropa irradiata equivalente»
 
----
+--- style="font-size: 0.8em;"
 ## Calcolo
 
-* Procedimento analogo all’ERP
-* Se un’antenna ha un fattore di guadagno di $\num{3}$ rispetto al radiatore isotropo, allora in direzione principale irradia tre volte più potenza di un radiatore isotropo in qualsiasi direzione
-* Con una potenza di trasmissione di $\qty{5}{\watt}$ su un’antenna con fattore di guadagno $\num{3}$ rispetto al radiatore isotropo si ottiene una potenza irradiata di $\qty{15}{\watt}$ EIRP
+* Si effettua come per l'ERP
+* Se un'antenna ha un fattore di guadagno di $\num{3}$ rispetto al radiatore isotropo, allora questa antenna irradia nella direzione di massima radiazione tre volte più forte di un radiatore isotropo in qualsiasi direzione
+* Con una potenza di trasmissione di $\qty{5}{\watt}$ su un'antenna con fattore di guadagno $\num{3}$ rispetto al radiatore isotropo, si ottiene una potenza irradiata di $\qty{15}{\watt}$ EIRP
 
 ---
 ## Riferimento al dipolo a semionda
 
 * Il dipolo a semionda ha un fattore di guadagno di $\num{1,64}$ rispetto al radiatore isotropo
-* Un’antenna con un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda ha un fattore di guadagno di $2 \cdot 1,64 = 3,28$ rispetto al radiatore isotropo
+* Un'antenna con fattore di guadagno $\num{2}$ rispetto al dipolo a semionda ha un fattore di guadagno di $2 \cdot 1,64 = 3,28$ rispetto al radiatore isotropo
 
 ---
 [question:NG402]

@@ -1,28 +1,12 @@
-### Tasse e contributi
+## Tasse (GebV-FMG)
 
-* Secondo il TKG e l’EMVG, i radioamatori devono pagare contributi annuali
-* I dettagli sono stabiliti dal regolamento sui contributi per la protezione delle frequenze (FSBeitrV)
-* La FSBeitrV limita il pagamento ai radioamatori con autorizzazione
-* La richiesta di pagamento viene ricevuta tramite avviso di tassa dalla Bundesnetzagentur
-
----
-[question:VE701]
-
----
-[question:VE702]
+* Esame: 75 Fr. tassa base + 40 Fr. tecnica + 10 Fr. regolamenti
+* Nominativo: una tantum 110 Fr., poi annualmente 50 Fr.
+* Riscosse dall'UFCOM
 
 ---
 
-* Oltre ai contributi correnti, sono previste altre tasse, regolamentate dalla «Disposizione speciale sulle tasse della Bundesnetzagentur (BNetzABGebV)»
-* Tra queste, ad esempio, le tasse per l’esame di radioamatore e per il rilascio dell’autorizzazione
+## Non pagate?
 
----
-
-* Se una tassa non viene pagata, lo Stato la riscuote secondo la legge di esecuzione amministrativa (VwVG)
-* La Bundesnetzagentur dispone di diverse possibilità di esecuzione
-
----
-[question:VE703]
-
----
-[question:VE704]
+* L'UFCOM può revocare il nominativo (art. 11 AEFV)
+* Importi: stato 2024, valori attuali presso l'UFCOM

@@ -2,47 +2,44 @@
 
 * Indipendente dalla lunghezza della linea
 * Indipendente dai dispositivi collegati alla linea
-* Dipendente dalla struttura della sezione trasversale (conduttore, eventualmente materiale dielettrico)
-* Nell’ambito dell’alta frequenza, l’impedenza caratteristica è in gran parte costante
+* Dipende dalla struttura della sezione trasversale (conduttore, eventuale materiale dielettrico/isolante)
+* Nella gamma delle alte frequenze, l'impedenza caratteristica è largamente costante
 
 ---
 [question:EG301]
----
-## Linee di alimentazione
+--- style="font-size: 0.8em;"
+## Linee
 
-<left>
-* Linea di alimentazione bifilare
-* Cavo coassiale
-</left>
-<right>
-* Il cavo coassiale evita irradiazioni indesiderate
-* Irradiazioni indesiderate possono verificarsi a causa delle *correnti sulla calza*
-* Le correnti sulla calza possono essere soppresse mediante filtri per correnti sulla calza
-</right>
+* Linee importanti per l'alta frequenza: cavo coassiale e linea di alimentazione bifilare («linea bifilare»)
+* Il cavo coassiale evita, se usato correttamente, l'irradiazione indesiderata
+* Irradiazioni indesiderate possono verificarsi a causa di *correnti sulla calza*
+* Le correnti sulla calza possono essere soppresse con dei blocchi per correnti di calza
+
 <note>
-* Maggiori informazioni sulle correnti sulla calza in seguito
+* Maggiori informazioni sulle correnti sulla calza più avanti
 </note>
+
 ---
 [question:EG302]
 ---
-## Accoppiamenti indesiderati
+## Accoppiamenti
 
-* Cavi posizionati direttamente accanto a cavi coassiali possono subire accoppiamenti indesiderati
-* Di conseguenza, l’alta frequenza può penetrare, ad esempio, nella rete elettrica
-* E si perdono potenza verso l’antenna
+* I cavi posati direttamente accanto a cavi coassiali possono subire accoppiamenti
+* In questo modo, l'alta frequenza può ad esempio penetrare nella rete elettrica
+* Una parte della potenza non raggiunge l'antenna
 
 ---
 [question:EG306]
----
-### Linea di alimentazione asimmetrica
+--- style="font-size: 0.8em;"
+## Linea di alimentazione asimmetrica
 
 <left>
-[photo:65:e_uebertragungsleitungen_koaxialkabel:Sezione di un cavo coassiale aperto che mostra calza, schermatura, materiale dielettrico e conduttore interno]
+[photo:65:e_uebertragungsleitungen_koaxialkabel:Cavo coassiale aperto con calza, schermatura, materiale dielettrico/isolante e conduttore interno]
 </left>
 <right>
-* Come nelle antenne, una linea di alimentazione è asimmetrica quando sono presenti tensioni diverse
+* Come per le antenne, una linea di alimentazione è asimmetrica se sono presenti tensioni diverse
 * Nel cavo coassiale i due conduttori hanno forme diverse
-* La calza non presenta tensione rispetto a terra
+* Lo schermo non presenta tensione rispetto alla terra
 </right>
 
 ---
@@ -50,16 +47,17 @@
 ---
 ## Tenuta in tensione
 
-* Nel cavo coassiale si verificano perdite nel materiale dielettrico
+* Nel cavo coassiale si verificano perdite nel materiale dielettrico/isolante
 * A tensioni elevate può verificarsi una scarica disruptiva
+* Linea di alimentazione bifilare: attenuazione minore e tenuta in tensione maggiore
 
 ---
 [question:EG305]
----
+--- style="font-size: 0.8em;"
 ## Connettori coassiali
 
 <left>
-[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Connettore e presa tipo N]
+[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Presa N e connettore N]
 </left>
 <right>
 * *Connettore N*: per bassa e alta frequenza e alta potenza

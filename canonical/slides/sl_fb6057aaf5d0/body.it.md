@@ -1,46 +1,46 @@
 ## Trasformata di Fourier e scomposizione dei segnali
 
-* I segnali possono essere rappresentati sia nel dominio del tempo che in quello della frequenza
-* Nel dominio del tempo: asse X → tempo, asse Y → tensione o potenza
-* Nel dominio della frequenza: asse X → frequenza, asse Y → ampiezza o potenza
+* I segnali possono essere rappresentati sia nel dominio del tempo che in quello della frequenza  
+* Nel dominio del tempo: asse X $\rightarrow$ tempo, asse Y $\rightarrow$ tensione o potenza  
+* Nel dominio della frequenza: asse X $\rightarrow$ frequenza, asse Y $\rightarrow$ ampiezza o potenza
 
 ---
 
-### Scomposizione dei segnali
+## Scomposizione dei segnali
 
-* Ogni segnale può essere rappresentato come una sovrapposizione di oscillazioni sinusoidali
-* Ogni oscillazione sinusoidale ha una determinata ampiezza e fase
-* Questo principio consente di scomporre segnali complessi nei loro componenti fondamentali
-
----
-
-### Trasformata di Fourier
-
-* Procedimento matematico complesso che analizza un segnale nel tempo
-* Mostra quali oscillazioni sinusoidali (frequenze) sono contenute nel segnale
-* Il risultato viene rappresentato come uno spettro di frequenza (asse X: frequenza, asse Y: ampiezza/potenza)
+* Ogni segnale periodico può essere rappresentato come sovrapposizione di oscillazioni sinusoidali  
+* Ogni oscillazione sinusoidale ha una determinata frequenza, ampiezza e fase  
+* Questo principio permette di scomporre segnali complessi nelle loro componenti
 
 ---
 
-### Fast Fourier Transform (FFT)
+## Trasformata di Fourier
 
-* Calcolo efficiente della trasformata discreta di Fourier (DFT)
-* Riduce notevolmente il carico computazionale
-* Ampiamente diffuso in software e hardware per l'elaborazione dei segnali
+* Procedimento matematico complesso che analizza un segnale nel tempo  
+* Mostra quali oscillazioni sinusoidali (frequenze) sono contenute nel segnale  
+* Il risultato è rappresentato come spettro di frequenza (asse X: frequenza, asse Y: ampiezza/potenza)
 
---- style=«font-size: smaller;»
+---
+
+## Trasformata di Fourier veloce (FFT)
+
+* Calcolo efficiente della trasformata di Fourier discreta (DFT)  
+* Riduce notevolmente il carico computazionale  
+* Ampiamente diffusa in software e hardware per l'elaborazione dei segnali
+
+--- style="font-size: smaller;"
 
 ## Spettri di forme d'onda tipiche
 
-* *Seno*: solo una frequenza: $f$
+* *Sinusoide*: solo una frequenza: $f$
 * *Onda quadra*: solo multipli dispari: $f$, $3f$, $5f$, $7f$, ...
-* *Dente di sega*: tutti i multipli interi: $f$, $2f$, $3f$, $4f$, ...
-* *Triangolare*: solo multipli dispari: $f$, $3f$, $5f$, $7f$, ... (le armoniche superiori diminuiscono più rapidamente che nell'onda quadra)
+* *Onda a dente di sega*: tutti i multipli interi: $f$, $2f$, $3f$, $4f$, ...
+* *Onda triangolare*: solo multipli dispari: $f$, $3f$, $5f$, $7f$, ... (le armoniche superiori decadono più rapidamente rispetto all'onda quadra)
 
-All'esame è necessario saper distinguere solo tra seno e onda quadra.
+Nell'esame bisogna solo saper distinguere la sinusoide dall'onda quadra. 
 
 <note>
-Sia il segnale ad onda quadra che quello triangolare contengono solo armoniche dispari. La differenza risiede nella diminuzione delle ampiezze: nel segnale triangolare le armoniche superiori si attenuano molto più rapidamente che nell'onda quadra.
+Sia il segnale a onda quadra che quello triangolare contengono solo armoniche dispari. La differenza sta nel decadimento delle ampiezze: nel segnale triangolare le armoniche superiori diventano significativamente più piccole più rapidamente.
 </note>
 
 ---

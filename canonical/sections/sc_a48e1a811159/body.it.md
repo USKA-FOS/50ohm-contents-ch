@@ -1,5 +1,5 @@
-I nominativi personali sono i più comunemente assegnati. In Svizzera esistono due diverse classi di autorizzazione, ciascuna con i propri ambiti nel piano dei nominativi. Le due classi sono CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può vedere quali prefissi e cifre sono assegnati alle classi radioamatoriali. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] si trovano alcuni esempi di nominativi personali per le due classi. *La maggior parte dei radioamatori in Svizzera possiede l'autorizzazione radioamatoriale CEPT, motivo per cui per essa viene utilizzato anche l'intero blocco di lettere del primo carattere del suffisso.*
-% *Testo* eventualmente integrare altrove e/o modificare o eliminare.
+I nominativi personali sono i più comunemente assegnati. In Svizzera esistono due diverse classi di licenza, ciascuna con il proprio ambito nel piano dei nominativi. Le due classi sono CEPT e NOVICE. Dalla tabella [ref:n_persoenliche_rufzeichen_praefixe] si può vedere quali prefissi e cifre sono assegnati alle classi radioamatoriali. Nella tabella [ref:n_persoenliche_rufzeichen_beispiele] si trovano alcuni esempi di nominativi personali per le due classi. *La maggior parte dei radioamatori in Svizzera possiede la licenza radioamatoriale CEPT, pertanto per essa viene utilizzato anche l'intero blocco di lettere del primo carattere del suffisso.*
+% *Testo* eventualmente da inserire altrove e/o modificare o eliminare.
 
 
 
@@ -31,18 +31,18 @@ I nominativi personali sono i più comunemente assegnati. In Svizzera esistono d
 [question:BD106]
 
 
-Dopo aver superato l'esame, è possibile richiedere all'UFCOM un nominativo personale di radioamatore. *Al termine dell'elaborazione si riceve il certificato di autorizzazione con il nominativo personale. Solo con questa autorizzazione è possibile iniziare l'attività radio.* L'autorizzazione è strettamente personale e vale solo per il radioamatore indicato nel certificato. Non è trasferibile.
-% *Testo* chiarire esattamente. YPA attualmente non sa se arriva ancora per posta o solo via eGov. Il documento della carta di credito arriva sicuramente per posta.
+Dopo aver superato l'esame, si può richiedere all'UFCOM un nominativo personale per la radioamatoriale. *Al termine dell'elaborazione si riceve il certificato di licenza con il nominativo personale (per posta o eGov). Solo con questa licenza è possibile iniziare l'attività radio.* La licenza è valida solo personalmente per il radioamatore registrato sul certificato. Non è trasferibile.
+% *Testo* da chiarire esattamente. Attualmente non si sa se YPA arrivi ancora per posta o solo tramite eGov. Il documento per la carta di credito arriva sicuramente per posta.
 
 [question:VU002]
 
 <law>
-Link diretto all'eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+Collegamento diretto a eGov per l'[ordinazione del nominativo](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschrizione)
 </law>
 
 ---
 
-L'UFCOM assegna i nominativi ai titolari di un certificato di competenza in sequenza dalla serie di nominativi corrente. Non è possibile tenere conto di desideri riguardanti il nominativo. I nominativi una volta assegnati non possono essere cambiati.
+L'UFCOM assegna i nominativi ai titolari di un certificato di abilità in sequenza dalla serie corrente di nominativi. Non è possibile prendere in considerazione richieste per nominativi specifici. I nominativi una volta assegnati non possono essere modificati.
 I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi prima di poter richiedere un nuovo nominativo CEPT (HB9).
 [question:VU006]
 [question:VP001]

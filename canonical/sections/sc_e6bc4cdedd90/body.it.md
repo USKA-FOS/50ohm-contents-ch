@@ -1,3 +1,2 @@
-Le antenne installate sui tetti o all’esterno di un edificio sono esposte al rischio di fulmini diretti. Pertanto, durante la costruzione delle antenne, devono essere adottate misure di protezione conformi alle *regole tecniche riconosciute*. Electrosuisse, l’associazione per la tecnica elettrotecnica, energetica e dell’informazione, pubblica norme che documentano lo stato attuale della tecnica. Se si rispettano queste norme, si applicano le regole tecniche riconosciute.
+Le antenne sul tetto o all'esterno di un edificio sono a rischio di fulmini diretti. Nella struttura delle antenne devono quindi essere adottate misure di protezione conformi alle *norme tecniche riconosciute*. Electrosuisse, l'associazione per l'elettrotecnica, l'energia e la tecnologia dell'informazione, pubblica norme che documentano lo stato dell'arte attuale. Rispettando le norme, si rispettano le norme tecniche riconosciute.
 
-[question:VE603]

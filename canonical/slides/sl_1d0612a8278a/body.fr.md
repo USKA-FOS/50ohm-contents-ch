@@ -1,35 +1,35 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alte Fragen gelöscht, neue Fragen eingefügt 
 
 <left>
-[picture:648:n_relaisfunkstellen_aufbau:Schéma d'une station relais avec des utilisateurs]
+[picture:648:n_relaisfunkstellen_aufbau:Représentation schématique d'un relais avec des utilisateurs]
 </left>
 <right>
 * Permet une portée plus grande qu'avec une liaison directe
-* Souvent situées à des endroits exposés, par exemple des sommets de montagnes, des gratte-ciel, des tours (d'église)
+* Souvent situés dans des endroits exposés, par exemple sommets de montagnes, gratte-ciels, tours (d'église)
 * Ou dans des satellites
 </right>
 
 <note>
-* On ne peut pas émettre à travers la montagne
-* Grâce au relais, les deux radioamateurs peuvent établir une liaison
-* Plus d'informations sur les satellites plus tard
+* On ne peut pas communiquer directement à travers la montagne
+* Avec le relais, les deux radioamateurs peuvent établir une liaison
+* Plus sur les satellites plus tard
 </note>
 
 ---
 
 ## Définition du relais
-une station de radioamateur télécommandée (également dans des satellites) qui, déclenchée à distance, émet des émissions de radioamateur reçues, des parties de celles-ci ou d'autres signaux injectés ou stockés, et sert ainsi à augmenter la portée des stations de radioamateur
+une station de radioamateur télécommandée (également dans des satellites), qui émet à distance des émissions de radioamateur reçues, des parties de celles-ci ou d'autres signaux injectés ou stockés, et sert ainsi à augmenter l'accessibilité des stations de radioamateur
 
 ---
 <left>
-* Aussi appelé brièvement : relais ou répéteur
+* Également appelé brièvement : relais ou répéteur
 * Émettent régulièrement leur indicatif d’appel
 </left>
 <fragment>
 <right>
 * Les relais ne sont pas exploités avec des indicatifs d’appel personnels.
 * Les relais ne sont généralement pas occupés en permanence.
-* Les relais ne doivent pas nécessairement être exploités à des endroits géographiquement exposés.
+* Les relais ne doivent pas nécessairement être exploités dans des endroits géographiquement exposés.
 * Les endroits géographiquement exposés augmentent considérablement la portée
 </right>
 </fragment>
@@ -41,8 +41,8 @@ une station de radioamateur télécommandée (également dans des satellites) qu
 ## Fonctionnement
 <left>
 * Reçoit sur la fréquence d'entrée le signal d'une station de radioamateur
-* Le réémet simultanément sur la fréquence de sortie
-* Pour que l'émetteur ne perturbe pas, les fréquences sont différentes
+* Le rayonne simultanément sur la fréquence de sortie
+* Pour que l'émetteur ne gêne pas, les fréquences sont différentes
 </left>
 <right>
 <fragment>
@@ -86,8 +86,8 @@ Exemple d'un relais $\qty{70}{\centi\meter}$ :
 * Des champs de données individuels peuvent être modifiés
 
 <note>
-* Pour le Packet Radio, populaire dans les années 90 avant Internet
-* Sera abordé un peu plus en détail plus tard
+* Pour Packet Radio, qui était populaire dans les années 90 avant Internet
+* Sera abordé plus en détail plus tard
 </note>
 
 ---
@@ -95,9 +95,9 @@ Exemple d'un relais $\qty{70}{\centi\meter}$ :
 ---
 
 ## Réglages particuliers
-* Des réglages supplémentaires (par exemple sous-ton avec CTCSS) peuvent être nécessaires pour la liaison avec le relais
-* Ces informations sont disponibles dans les répertoires de relais, sur des sites web ou auprès du responsable du relais
-* Outre les répéteurs FM, il en existe pour la parole numérique comme DMR ou D-Star
+* Si nécessaire, des réglages supplémentaires (par exemple sous-ton avec CTCSS) sont requis pour la connexion au relais
+* Ces informations sont disponibles dans les répertoires de relais, sur les sites web ou auprès du responsable du relais
+* Outre les relais FM, il existe des relais pour la parole numérique comme DMR ou D-Star
 
 <note>
 Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
@@ -113,7 +113,7 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 * L'espace requis dans le spectre des fréquences
 * Wide-FM : $\qty{25}{\kilo\hertz}$
 * Narrow-FM : $\qty{12,5}{\kilo\hertz}$
-* Les répéteurs préfèrent le Narrow-FM, sinon les signaux sont déformés et les fréquences voisines perturbées
+* Les relais préfèrent le Narrow-FM, sinon les signaux sont déformés et les fréquences voisines sont perturbées
 
 ---
 [question:BE407]
@@ -121,15 +121,15 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 
 ## Fonctionnement sans perturbation
 * En principe, tous les radioamateurs peuvent utiliser les relais avec leur indicatif d’appel attribué
-%* L'exploitant peut exclure des radioamateurs pour garantir un fonctionnement sans perturbation
+%* L'opérateur peut exclure des radioamateurs pour garantir un fonctionnement sans perturbation
 %* L'OFCOM doit en être informé
 
 ---
 [question:BE417]
 ---
 
-## Trafic sur les répéteurs
-* Brèves transmissions
+## Fonctionnement radio via un relais
+* Transmissions courtes
 * pas d'appels CQ, seulement donner son propre indicatif d’appel
 * lors de l'appui sur la touche d'émission pour tester, toujours donner son propre indicatif d’appel
 * Les stations mobiles et portables ne sont souvent que temporairement à portée de réception
@@ -143,8 +143,8 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 
 ## Doublage
 * Lors d'une entrée vocale simultanée, l'émission est perturbée jusqu'à devenir illisible
-* Éviter le « doublage » par une passation correcte
-* Ne commencer à émettre que lorsque la station précédente a terminé
+* Éviter le « doublage » par une transmission ordonnée
+* Ne commencer l'émission que lorsque la station précédente a terminé
 
 ---
 [question:NE310]
@@ -163,4 +163,4 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 * L'intensité du signal (S) reçue est celle du relais
 * On y renonce
 * Seule la lisibilité (R) est évaluée dans le rapport
-* Il n'est pas habituel de confirmer les QSO via des relais par une QSL
+* Il n'est pas habituel de confirmer les QSO via un relais par une QSL

@@ -1,16 +1,16 @@
---- data-transition=« none »
+--- data-transition="none"
 ### 1. Antenne
 
 <left>
 [picture:736:aufbau_empfaenger_blockdiagramm:Diagramme en blocs d’un récepteur simple]
 </left>
 <right>
-* Reçoit une multitude d’ondes radio
+* Capture une multitude d’ondes radio
 * Les transmet sous forme d’oscillations électriques
-* Ce type de récepteur s’appelle *récepteur à amplification directe* : la fréquence du signal n’est pas modifiée avant le démodulateur
+* Ce type de récepteur s’appelle *récepteur à amplification directe* : la fréquence du signal n’est pas modifiée jusqu’au démodulateur
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 2. Filtre passe-bande
 
@@ -18,12 +18,12 @@
 [picture:736:aufbau_empfaenger_blockdiagramm:Diagramme en blocs d’un récepteur simple]
 </left>
 <right>
-* Laisse passer uniquement la plage de fréquences souhaitée
+* Ne laisse passer que la bande de fréquences souhaitée
 * Bloque toutes les autres fréquences indésirables
 * Le symbole montre deux ondes barrées au-dessus et en dessous de l’onde passante
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 3. Amplificateur HF
 
@@ -34,7 +34,7 @@
 * Amplifie le signal filtré
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 4. Démodulateur
 
@@ -42,16 +42,16 @@
 [picture:736:aufbau_empfaenger_blockdiagramm:Diagramme en blocs d’un récepteur simple]
 </left>
 <right>
-* Permet de récupérer le signal d’origine à partir de la porteuse haute fréquence modulée, par exemple un signal vocal
+* Récupération du signal d’origine à partir de la porteuse haute fréquence modulée, par exemple un signal vocal
 * Le résultat est le signal basse fréquence (BF)
 </right>
 
 <note>
 * Le symbole est le symbole de circuit d’une diode, composant principal de nombreux démodulateurs
-* Sera abordé plus tard dans le cours
+* A été traité dans la section *Diode I*
 </note>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 5. Amplificateur BF
 
@@ -63,7 +63,7 @@
 * Amplificateur BF pour amplifier le signal destiné au haut-parleur
 </right>
 
---- data-transition=« none »
+--- data-transition="none"
 
 ### 6. Haut-parleur
 
@@ -72,7 +72,7 @@
 </left>
 <right>
 * Convertit l’oscillation électrique en onde sonore
-* Le signal devient audible
+* Le signal est rendu audible
 </right>
 
 ---
@@ -82,10 +82,10 @@
 ---
 ## Sensibilité
 
-* Selon leur structure, les récepteurs présentent différentes propriétés
-* Propriété importante : la *sensibilité*
+* Selon leur structure, les récepteurs ont des propriétés différentes
+* Propriété importante : la *sensibilité*
 * Capacité à recevoir des signaux faibles
-* Plus le récepteur est sensible, plus il peut recevoir des signaux faibles
+* Plus il est sensible, plus il peut recevoir des signaux faibles
 
 ---
 

@@ -1,19 +1,22 @@
+--- style="font-size: 0.8em;"
+## Connecteurs coaxiaux
+
 <left>
 * Composés d’un conducteur intérieur et d’un conducteur extérieur
-* Le boîtier extérieur est relié au conducteur extérieur
-* Le conducteur intérieur est relié à une broche de contact ou à une ouverture de contact
+* Le boîtier extérieur est connecté au conducteur extérieur
+* Le conducteur intérieur est connecté à une broche de contact ou à une ouverture de contact
 * Connexion par soudure ou sertissage
 </left>
 <right>
 * *Fiche* : broche de contact vers l’extérieur
-* *Connecteur femelle* : ouverture de contact vers l’intérieur
-* Forme spéciale *douille* : connecteur femelle intégré à l’appareil
-* Forme spéciale *fiche encastrable* : fiche intégrée à l’appareil
+* *Douille* : ouverture de contact vers l’intérieur
+* Forme spéciale *Prise* : douille intégrée dans l’appareil
+* Forme spéciale *Fiche encastrée* : fiche intégrée dans l’appareil
 </right>
 
 ---
 
-### Connecteurs coaxiaux courants en radioamateurisme
+## Connecteurs courants
 
 <left>
 * PL
@@ -22,15 +25,15 @@
 * SMA
 </left>
 <right>
-Selon l’usage prévu
-* Bande de fréquences
-* Puissance d’émission
-* Type de câble
+Choix dépendant de :
+* La bande de fréquences
+* La puissance d'émission
+* Le type de câble
 </right>
 
 <note>
-* Explication détaillée dans les sections suivantes
-* Ces 4 connecteurs coaxiaux suffisent pour l’examen – en pratique, d’autres sont utilisés
+* Ils seront expliqués plus en détail dans les sections suivantes
+* Ces 4 connecteurs coaxiaux suffisent pour l’examen – en pratique, d’autres sont également utilisés
 </note>
 
 ---
@@ -38,13 +41,13 @@ Selon l’usage prévu
 ## Conseils d’utilisation
 
 <left>
-* Manipulation prudente
+* Manipulation soigneuse
 * Serrage ferme
-* La broche intérieure peut se casser
-* Le blindage peut se déplacer
-* Vérifier éventuellement l’absence de court-circuit
+* Le conducteur intérieur peut se casser
+* La tresse peut glisser
+* Vérifier éventuellement les courts-circuits
 </left>
 <right>
-* Utiliser une fiche adaptée au diamètre/épaisseur du câble
-* Impédance caractéristique identique à celle du câble coaxial $\rightarrow$ évite les réflexions indésirables
+* Utiliser une fiche adaptée au diamètre/à l’épaisseur du câble
+* Même impédance caractéristique que le câble coaxial $\rightarrow$ évite les réflexions indésirables
 </right>

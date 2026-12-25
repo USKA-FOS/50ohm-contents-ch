@@ -1,29 +1,29 @@
 <left>
-[photo:75:n_mobilfunkgeraet:Installazione del pannello di controllo di un apparecchio radio VHF/UHF nella consolle centrale di un’automobile]
+[photo:75:n_mobilfunkgeraet:Installazione dell'unità di controllo di un apparecchio radio VHF/UHF nella console centrale di un'autovettura]
 </left>
 <right>
-* Durante la guida conversare con altri radioamatori
-* Ricevere consigli o informazioni sul traffico
-* Utilizzo solo con vivavoce
+* Conversare con altri radioamatori durante la guida
+* Ricevere suggerimenti o informazioni sul traffico
+* Utilizzo solo con dispositivo viva-voce
 </right>
 <note>
-Le informazioni sul traffico provengono naturalmente da altri radioamatori che, ad esempio, sono anch’essi in viaggio e bloccati nel traffico
+Le informazioni sul traffico provengono naturalmente da altri radioamatori, che eventualmente sono anch'essi in viaggio in auto e bloccati nello stesso traffico
 </note>
 ---
 ## Installazione
 <left>
-[photo:64:n_magnetfussantenne:Antennna a magnete sul tetto dell’auto]
-* Antenna groundplane con il tetto metallico dell’auto come elemento opposto
+[photo:64:n_magnetfussantenne:Antenna a piedino magnetico sul tetto del veicolo]
+* Antenna groundplane con il tetto del veicolo come elemento di controparte
 </left>
 <right>
-* Posizionare possibilmente al centro del tetto metallico dell’auto
-* Rispettare le indicazioni del produttore del veicolo
-* Cavi il più corti possibile e lontano da altri cavi dell’auto
+* Il più possibile al centro del tetto metallico del veicolo
+* Rispettare le specifiche del costruttore del veicolo
+* Cavi il più corti possibile e lontani da altri cavi del veicolo
 </right>
 <note>
-* Alcuni produttori di veicoli hanno documenti che indicano dove installare un’antenna (in particolare per veicoli utilizzati per polizia e soccorso)
-* Il magnete potrebbe non reggere a velocità elevate
-* L’elettronica di bordo potrebbe essere disturbata
+* Alcuni costruttori di veicoli hanno documenti che indicano dove dovrebbe essere installata un'antenna (specialmente veicoli utilizzati per servizi di polizia e soccorso)
+* Il piedino magnetico potrebbe non tenere ad alta velocità
+* L'elettronica di bordo potrebbe essere disturbata
 </note>
 
 ---
@@ -39,17 +39,17 @@ Le informazioni sul traffico provengono naturalmente da altri radioamatori che, 
 ## Attenzione
 
 <left>
-[photo:76:n_Kabelsicherung:Filo di alimentazione con portafusibile]
+[photo:76:n_Kabelsicherung:Cavo di alimentazione con portafusibile]
 </left>
 <right>
-* La tensione di rete di bordo di $\qty{12}{\volt}$ o $\qty{24}{\volt}$ sembra innocua
+* La tensione di bordo di $\qty{12}{\volt}$ o $\qty{24}{\volt}$ sembra innocua
 * Sono possibili correnti elevate
-* In caso di cortocircuito sono possibili archi elettrici, incendio dei cavi o incendio del veicolo
-* Installare la protezione con il valore corretto per l’apparecchio radio
+* In caso di cortocircuito sono possibili arco elettrico, incendio del cavo o incendio del veicolo
+* Installare un fusibile del valore corretto per l'apparecchio radio
 </right>
 <note>
-* In un capitolo successivo verranno fornite ulteriori informazioni
-* La protezione è meglio installarla sia sul cavo positivo che su quello negativo
+* Differenza tra tensione e corrente: vedere capitolo 6
+* Fusibile preferibilmente sia nel cavo positivo che in quello negativo
 </note>
 
 ---

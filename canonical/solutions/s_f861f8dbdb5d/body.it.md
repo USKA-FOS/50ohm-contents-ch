@@ -1,4 +1,6 @@
-La quarta armonica ha una frequenza quadrupla della frequenza fondamentale:
+La terza armonica superiore è la quarta armonica: l'armonica fondamentale è la prima armonica, la prima armonica superiore è la seconda armonica, e così via.
+
+La quarta armonica ha una frequenza quadrupla rispetto alla frequenza fondamentale:
 
 $f_4 = 4 \cdot f_0$
 

@@ -1,12 +1,12 @@
-Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, si possono creare rapidamente fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Tre Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
+Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, ciò può rapidamente portare a fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel] in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere, si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Tre Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
 
-Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione internazionale delle telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è stabilito nell'appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Questo viene utilizzato non solo nel radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
+Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è definito nell'Appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Viene utilizzato non solo nel radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
 
 <margin>
 | c: Lettera | l: Parola | X: Pronuncia |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -16,7 +16,7 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MAIK |
+| M | Mike | MÄIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
@@ -29,23 +29,34 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
-| Z | Zulu | SUH-LUH |
+| 1 | one | UAN |
+| 2 | two | TUU |
+| 3 | three | THRII |
+| 4 | four | FOR |
+| 5 | five | FEIV |
+| 6 | six | SIKS |
+| 7 | seven | SÄ-WEN |
+| 8 | eight | E-IT |
+| 9 | nine | NEIN |
+| 0 | zero | SIR-ROU |
+| / | stroke | STROUK |
 [table:n_buchstabiertafel:L'alfabeto fonetico ITU]
 </margin>
 
-L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio nazionale le cifre si pronunciano in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
+L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radiofonico di lingua tedesca, le cifre si pronunciano in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radiofonico internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
 
-L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o un'indicazione di luogo. L'alfabeto fonetico internazionale, tuttavia, non contiene le vocali con dieresi tedesche [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
+L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o un'indicazione di luogo. L'alfabeto fonetico internazionale, tuttavia, non contiene le vocali con dieresi tedesche[index:Buchstabiertafel:Umlaute]. Pertanto, la Ä si compita come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
 
-L'alfabeto fonetico internazionale deve essere imparato a memoria. All'inizio può essere un po' difficile, ma più lo si utilizza, più diventa fluido.
+L'alfabeto fonetico internazionale deve essere memorizzato. All'inizio può essere un po' difficile, ma più lo si utilizza, più diventa fluido.
 
 <tip>
-Nella pratica, nell'annuncio del nominativo si varia anche con altre possibilità, ad esempio Nancy, Sugar, Ocean e Queen. Ciò è consentito e viene fatto soprattutto per aumentare la comprensibilità. Ad esempio, quando si chiede più volte conferma e si viene chiaramente fraintesi.
+Nella pratica, nell'annuncio del nominativo si varia anche con altre possibilità, ad esempio Nancy, Sugar, Ocean e Queen. Ciò è consentito e viene fatto soprattutto per aumentare la comprensibilità. Ad esempio, quando si viene richiamati più volte e si viene chiaramente fraintesi.
+Anche i numeri a più cifre possono essere pronunciati come numeri interi, ad esempio «venti» invece di «due zero» o «twenty» invece di «two zero».
 </tip>
 
 
 
-%TODO stroke erklären
+%TODO spiegare stroke
 
 [question:BA103]
 [question:BA104]

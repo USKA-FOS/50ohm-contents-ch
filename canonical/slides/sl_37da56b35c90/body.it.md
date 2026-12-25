@@ -1,48 +1,50 @@
-* Gli impianti di antenna non aumentano la probabilità di un fulmine
-* Tuttavia, se un fulmine colpisce, lo fa nell'antenna esposta
-* Per questo motivo gli *impianti di antenna devono essere messi a terra* o integrati in un *concept di protezione contro i fulmini* esistente
+* Gli impianti d'antenna non aumentano la probabilità di un fulmine
+* Se però un fulmine colpisce, lo fa sull'antenna esposta
+* Pertanto, *gli impianti d'antenna devono essere messi a terra* o integrati in un esistente *sistema di protezione dai fulmini*
 
 <note>
-* Lettura consigliata: [«Guida alla protezione degli impianti radio su edifici in caso di fulmini»](https://50ohm.de/vde-blitz) del VDE
+* Buona lettura: [«Guida alla protezione degli impianti radio su edifici contro i fulmini»](https://50ohm.de/vde-blitz) del VDE
 </note>
 ---
-### Sovratensione
+## Sovratensione
 
 <left>
-[photo:191::Condensatore completamente distrutto da una sovratensione in un alimentatore. La causa è stata un fulmine caduto vicino alla stazione. In questo caso la sovratensione è giunta tramite la rete elettrica.]
+[photo:191:e_ueberspannung_blitz:Condensatore completamente distrutto da sovratensione in un alimentatore. La causa è stata un fulmine vicino alla stazione. Qui la sovratensione è arrivata attraverso la rete elettrica.]
 </left>
 <right>
-* Anche un fulmine nelle vicinanze può causare gravi danni tramite sovratensione
+* Anche un fulmine nelle vicinanze può causare gravi danni per sovratensione
 * La causa è l'induzione nella rete elettrica o telefonica
 </right>
 
 ---
-### Protezione contro i fulmini
+## Protezione dai fulmini
 
-<left>
-* Presa intermedia di protezione contro i fulmini per cavo coassiale con tubo a scarica a gas
-* Messa a terra della linea di alimentazione dell'antenna dopo l'uso, ad esempio sulla messa a terra dell'edificio
-* Per questo è necessario un conduttore di messa a terra
-</left>
-<right>
-* Filo massiccio, non filo a trefoli
-* Rame $\qty{16}{\milli\meter\squared}$
-* Alluminio $\qty{25}{\milli\meter\squared}$
-* Acciaio $\qty{50}{\milli\meter\squared}$
-</right>
+* Adattatore di protezione per cavo coassiale con tubo a scarica di gas
+* Mettere a terra il cavo d'antenna dopo l'operazione radio, ad esempio alla messa a terra dell'edificio (da parte di un professionista della protezione dai fulmini)
+* Per questo è necessario un conduttore di messa a terra: filo massiccio, non filo a trefoli
+* Rame $\qty{16}{\milli\meter\squared}$, alluminio $\qty{25}{\milli\meter\squared}$ o acciaio $\qty{50}{\milli\meter\squared}$
+
 <note>
-* Messa a terra dell'antenna: scollegare il cavo dell'antenna e collegarlo a terra
+* Mettere a terra l'antenna: svitare il cavo d'antenna e collegarlo alla terra
 </note>
 ---
 [question:EK209]
 ---
 [question:EK210]
 ---
-### Concept di protezione contro i fulmini
+[question:EK216]
+---
+[question:EK217]
+---
+## Concetto di protezione dai fulmini
 
-* In caso di modifiche all'impianto di protezione contro i fulmini, coinvolgere un tecnico specializzato in protezione contro i fulmini
-* In particolare quando si collegano i tubi di supporto dell'antenna all'impianto di protezione contro i fulmini
-* Inserire le modifiche nel concept di protezione contro i fulmini dell'edificio
+* Coinvolgere un professionista della protezione dai fulmini per modifiche all'impianto di protezione
+* In particolare per il collegamento di pali d'antenna autonomi all'impianto di protezione
+* Inserimento delle modifiche nel concetto di protezione dai fulmini dell'edificio
 
 ---
 [question:EK211]
+---
+[question:EK212]
+---
+[question:EK214]

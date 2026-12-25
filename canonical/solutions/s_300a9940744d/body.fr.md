@@ -1,19 +1,19 @@
 ## Formules nécessaires
 
-Formules à utiliser à partir des outils de la Bundesnetzagentur pour le calcul de la distance de sécurité en champ lointain :
+Formules à utiliser du recueil de formules de l'OFCOM pour calculer la distance de sécurité dans le champ lointain :
 
-$d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$ 
+$d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$
 
-et pour la relation de puissance entre EIRP et ERP :
+et pour la relation entre la puissance de l'émetteur $P_\mathrm{S}$ et l'EIRP :
 
-$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 10^{\frac{g_i - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$
 
-## Données issues de l'énoncé
+## Données de l'énoncé
 
-1. Comme il s'agit d'un dipôle, on a : $g_i = \qty{2,15}{\dBi}$ 
-2. L'atténuation du câble est de : $a = \qty{0,5}{\dB}$
-3. La puissance est de : $P_\mathrm{ERP} = \qty{700}{\watt}$
-4. La valeur limite pour la distance de protection des personnes est : $E = \qty{28}{\volt\per\meter}$
+1. Comme il s'agit d'un dipôle, on a : $g_i = \qty{2,15}{\dBi}$
+2. L'atténuation du câble est : $a = \qty{0,5}{\dB}$
+3. La puissance de l'émetteur est : $P_\mathrm{S} = \qty{700}{\watt}$
+4. La limite pour la distance de protection des personnes est : $E = \qty{28}{\volt\per\meter}$
 
 ## Étapes de résolution
 
@@ -29,3 +29,4 @@ $d = \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{1023,5}{\watt}}}{\qty{28}{\volt\per\m
 ## Interprétation
 
 La distance de sécurité recherchée est de $\qty{6,26}{\meter}$.
+

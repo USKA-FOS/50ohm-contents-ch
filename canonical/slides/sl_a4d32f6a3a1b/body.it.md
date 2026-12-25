@@ -2,23 +2,23 @@
 
 Breve ripasso sulle antenne:
 
-* L'antenna Groundplane irradia in modo quasi uniforme in tutte le direzioni orizzontali, ma non verso l'alto o verso il basso
+* L'antenna groundplane irradia in tutte le direzioni orizzontali quasi uniformemente, ma non verso l'alto o il basso
 * L'antenna Yagi-Uda concentra i raggi radio in avanti e li riduce in tutte le altre direzioni
 
 ---
 
 * I limiti per la protezione delle persone devono essere rispettati in ogni direzione
-* Se sono rispettati nella direzione dell'irradiazione più forte, ciò vale alla stessa distanza anche per tutte le altre direzioni
+* Se sono rispettati nella direzione dell'irradiazione più forte, vale lo stesso alla stessa distanza anche per tutte le altre direzioni
 * La direzione dell'irradiazione più forte è chiamata *direzione del lobo principale*
 
 ---
 ## Fattore di guadagno
 
 * Quanto meglio un'antenna irradia nella direzione del lobo principale rispetto a un dipolo a semionda
-* Fattore di guadagno $\num{2}$: l'antenna irradia nella direzione del lobo principale il doppio rispetto a un dipolo a semionda nella sua direzione del lobo principale
+* Fattore di guadagno $\num{2}$: l'antenna irradia nella direzione del lobo principale il doppio più forte di un dipolo a semionda nella sua direzione del lobo principale
 
 <note>
-* Invece di fattore di guadagno si indica spesso «guadagno in decibel ($\unit{dB}$)»
+* Invece di fattore di guadagno viene spesso indicato «guadagno in decibel ($\unit{\dB}$)»
 * Questo è materia per l'esame HB3
 </note>
 
@@ -31,7 +31,7 @@ Breve ripasso sulle antenne:
 * Corrisponde alla potenza che si dovrebbe immettere in un dipolo a semionda affinché questo irradi con la stessa intensità dell'antenna considerata
 
 ---
-Esempio: $\qty{5}{\watt}$ su un'antenna con fattore di guadagno $\num{2}$ dà una potenza irradiata effettiva di $\qty{10}{\watt}$
+Esempio: $\qty{5}{\watt}$ su un'antenna con fattore di guadagno $\num{2}$ dà una potenza irradiata effettiva di $\qty{10}{\watt}$ ERP
 
 <note>
 Una Yagi-Uda a 9 elementi può avere un fattore di guadagno di 10, quindi $\qty{100}{\watt}$ di potenza d’ingresso sono $\qty{1000}{\watt}$ ERP

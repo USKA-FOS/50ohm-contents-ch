@@ -3,10 +3,10 @@
 I tipi di accumulatori più comuni nel radioamatoriale:
 * Accumulatore al piombo (Pb)
 * Nickel-metallo idruro (NiMH)
-* Litio-fosfato di ferro (LiFePO₄)
+* Litio-ferro-fosfato (LiFePO4)
 
 ---
-[photo:175:a_akku_lifepo4:LiFePO₄]
+[photo:175:a_akku_lifepo4:LiFePO4]
 
 <left>
 * Capacità: $\qty{4200}{\milli\ampere\hour}$
@@ -22,8 +22,8 @@ I tipi di accumulatori più comuni nel radioamatoriale:
 
 Esempi:
 
-* 4S1P: 4 celle in serie, 1 in parallelo
-* 4S2P: 4 celle in serie, 2 in parallelo
+* 4S1P: 4 celle in serie, 1 stringa
+* 4S2P: 4 celle in serie, 2 stringhe in parallelo
 
 <fragment>
 Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$
@@ -32,10 +32,10 @@ Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3
 ---
 ### Capacità
 
-Esempio di accumulatore: $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
+Accumulatore di esempio: $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ Caricare per 1 ora con $\qty{4,2}{\ampere}$ o per 2 ore con $\qty{2,1}{\ampere}$
+$\rightarrow$ caricare per 1 ora con $\qty{4,2}{\ampere}$ o 2 ore con $\qty{2,1}{\ampere}$
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$
@@ -44,7 +44,7 @@ $t = \frac{Q}{I}$
 $t = \frac{\qty{4,2}{\ampere\hour}}{\qty{4,2}{\ampere}} = \qty{1}{\hour}$
 </fragment>
 <note>
-Eventualmente convertire le ore in secondi con $\qty{1}{\hour} = \qty{3600}{\second}$
+se necessario, convertire le ore in secondi con $\qty{1}{\hour} = \qty{3600}{\second}$
 </note>
 ---
 ### Energia elettrica
@@ -54,49 +54,49 @@ Energia elettrica immagazzinata nell'accumulatore
 $E = Q \cdot U$
 
 <fragment>
-Esempio di accumulatore: $E = \qty{4,2}{\ampere\hour} \cdot \qty{13,2}{\volt} = \qty{55,44}{\watt\hour}$
+Accumulatore di esempio: $E = \qty{4,2}{\ampere\hour} \cdot \qty{13,2}{\volt} = \qty{55,44}{\watt\hour}$
 </fragment>
 ---
 ### Corrente di scarica
 
-Dati dell'esempio di accumulatore: 30C
+Indicazione sull'accumulatore di esempio: 30C
 
-La scarica può avvenire con 30 volte la capacità $Q$
+La scarica può avvenire a 30 volte la capacità $Q$
 
 <fragment>
 Corrente di scarica = $30 \cdot \frac{1}{\unit{\hour}} \cdot \qty{4,2}{\ampere\hour} = \qty{126}{\ampere}$
 </fragment>
 
 <fragment>
-L'accumulatore si scaricherebbe in 128 secondi.
+L'accumulatore sarebbe scaricato in 120 secondi.
 </fragment>
 
 <note>
-Attenzione alla sezione dei cavi
+È necessario considerare la sezione del cavo
 </note>
 
 ---
 ### Collegamento in serie di accumulatori
 
 <left>
-[photo:176:a_akku_4S1P:collegamento in serie]
+[photo:176:a_akku_4S1P:Collegamento in serie]
 </left>
 <right>
 * Le tensioni si sommano
 * Collegare solo celle con dati identici
 </right>
 <note>
-Con dati non omogenei le celle si influenzano o danneggiano reciprocamente
+Con dati diversi, le celle si influenzano o si danneggiano a vicenda
 </note>
 
 ---
 ### Collegamento in parallelo di accumulatori
 
 <left>
-[photo:177:a_akku_4S2P:collegamento in parallelo]
+[photo:177:a_akku_4S2P:Collegamento in parallelo]
 </left>
 <right>
-* Le tensioni rimangono invariate
+* Le tensioni rimangono uguali
 * Le capacità si sommano
 </right>
 <note>
@@ -106,11 +106,11 @@ Con dati non omogenei le celle si influenzano o danneggiano reciprocamente
 ### Bilanciatore
 
 <left>
-[photo:178:a_akku_lifepo4_anschluss:Connessioni LiFePO₄]
+[photo:178:a_akku_lifepo4_anschluss:Connettori LiFePO4]
 </left>
 <right>
-* Il connettore del bilanciatore permette l'accesso alla tensione di ogni cella
-* Circuito di bilanciamento per l'equilibrio delle tensioni
+* Il connettore del bilanciatore può accedere alla tensione di ogni cella
+* Circuito di bilanciamento per equalizzare le tensioni
 * Protezione delle celle
 * Monitor della batteria
 </right>
@@ -122,26 +122,26 @@ Con dati non omogenei le celle si influenzano o danneggiano reciprocamente
 ---
 [question:AB209]
 ---
-#### Soluzione
-* dati: $U = \qty{2}{\volt}$
-* dati: $Q = \qty{10}{\ampere\hour}$
-* dati: $N = 6$
-* richiesto: $U_{\mathrm{tot}}, Q_{\mathrm{tot}}$
+#### Procedimento di soluzione
+* dato: $U = \qty{2}{\volt}$
+* dato: $Q = \qty{10}{\ampere\hour}$
+* dato: $N = 6$
+* richiesto: $U_{\mathrm{ges}}, Q_{\mathrm{ges}}$
 
 <fragment>
-$U_{\mathrm{tot}} = N \cdot U = 6 \cdot \qty{2}{\volt} = \qty{12}{\volt}$
+$U_{\mathrm{ges}} = N \cdot U = 6 \cdot \qty{2}{\volt} = \qty{12}{\volt}$
 </fragment>
 <fragment>
-$Q_{\mathrm{tot}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
+$Q_{\mathrm{ges}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 </fragment>
 ---
 
 [question:AB211]
 ---
-#### Soluzione
-* dati: $Q_{\mathrm{max}} = \qty{60}{\ampere\hour}$
-* dati: $Q_{\qty{10}{\percent}} = 0,1 \cdot Q_\mathrm{max} = \qty{6}{\ampere\hour}$
-* dati: $I = \qty{0,8}{\ampere}$
+#### Procedimento di soluzione
+* dato: $Q_{\mathrm{max}} = \qty{60}{\ampere\hour}$
+* dato: $Q_{\qty{10}{\percent}} = 0,1 \cdot Q_\mathrm{max} = \qty{6}{\ampere\hour}$
+* dato: $I = \qty{0,8}{\ampere}$
 * richiesto: $t$
 
 <fragment>
@@ -151,9 +151,9 @@ $Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{
 ---
 [question:AB501]
 ---
-#### Soluzione
-* dati: $U = \qty{12}{\volt}$
-* dati: $Q = \qty{5}{\ampere\hour}$
+#### Procedimento di soluzione
+* dato: $U = \qty{12}{\volt}$
+* dato: $Q = \qty{5}{\ampere\hour}$
 * richiesto: $W$
 
 <fragment>

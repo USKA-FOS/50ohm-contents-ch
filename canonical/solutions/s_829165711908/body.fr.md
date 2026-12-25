@@ -1,26 +1,26 @@
 ## Explication
 
-Même avec des puissances d'émission relativement faibles, de quelques watts seulement, des tensions haute fréquence élevées peuvent apparaître aux bornes des antennes d'émission et des lignes d'alimentation. Le risque ne dépend pas uniquement de la puissance, mais surtout de la tension locale et de la répartition de l'impédance.
+Même avec des puissances d'émission relativement faibles de seulement quelques watts, des tensions haute fréquence élevées peuvent apparaître sur les antennes d'émission et les lignes d'alimentation. Le danger dépend non seulement de la puissance, mais aussi de manière déterminante de la tension locale et de la distribution d'impédance.
 
-La relation entre puissance, tension et résistance est donnée par :
+La relation entre puissance, tension et résistance découle de :
 
 $P= \frac{U^2}{R}$
 
-Avec :
+Où :
 
 * $P$ = puissance
 * $U$ = tension
-* $R$ = impédance (ou résistance active à l'endroit considéré)
+* $R$ = impédance (ou résistance active à la position considérée)
 
-En cas d'impédances élevées ou fortement variables localement, notamment en cas de désadaptation et d'ondes stationnaires, des tensions HF élevées peuvent déjà apparaître avec seulement quelques watts de puissance d'émission.
+Avec des impédances élevées ou localement très variables, notamment en raison d'un désadaptation et d'ondes stationnaires, des tensions HF élevées peuvent déjà apparaître avec seulement quelques watts de puissance d'émission.
 
-De plus, les tensions haute fréquence présentent des risques potentiels pour les raisons suivantes :
+De plus, la tension haute fréquence est potentiellement dangereuse car
 
-* elles peuvent provoquer des brûlures cutanées,
-* le courant traversant le corps peut générer un échauffement local intense,
-* la sensation d'un choc électrique classique est souvent absente,
-* des décharges HF involontaires peuvent se produire.
+* elle peut provoquer des brûlures cutanées,
+* le courant traversant le corps génère un échauffement local important,
+* la perception d'un électrocution classique fait souvent défaut,
+* des arcs HF involontaires peuvent se produire.
 
-Exemple : Sur une antenne mal adaptée avec des ondes stationnaires, des tensions HF de plusieurs centaines de volts peuvent déjà apparaître avec seulement 5 à 10 watts de puissance d'émission.
+Exemple : Sur une antenne mal adaptée avec des ondes stationnaires, des tensions HF de l'ordre de plusieurs centaines de volts peuvent déjà apparaître avec seulement 5 à 10 watts de puissance d'émission.
 
-Par conséquent, même avec de faibles puissances d'émission, il existe un risque significatif lié aux tensions haute fréquence aux bornes des antennes et des lignes d'alimentation.
+Par conséquent, même avec de faibles puissances d'émission, il existe un danger pertinent dû aux tensions haute fréquence sur les antennes et les lignes d'alimentation.

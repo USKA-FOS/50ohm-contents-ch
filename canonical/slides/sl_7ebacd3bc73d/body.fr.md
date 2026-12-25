@@ -1,16 +1,16 @@
 <left>
-[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises intermédiaires dans un adaptateur d’antenne auto-construit]
+[photo:291:a_Spule mit Anzapfungen:Bobine avec 14 prises dans un circuit d'adaptation d'antenne fait maison]
 
-$L_{\mathrm{total}} = L_1 + L_2 + L_3 + \dots$
+$L_{\mathrm{ges}} = L_1 + L_2 + L_3 + \dots$
 </left>
 <right>
-* Dans le cas d’une bobine en série, les inductances s’additionnent
-* Plusieurs bobines en série → l’enroulement est prolongé
+* Pour des bobines en série, les inductances s'additionnent
+* Plusieurs bobines l'une après l'autre $\rightarrow$ l'enroulement est allongé
 </right>
 
 ---
 [question:AD102]
 ---
-#### Chemin de résolution
+#### Méthode de résolution
 
-$L_{\mathrm{total}} = \qty{2200}{\nano\henry} + \qty{0,033}{\milli\henry} + \qty{150}{\micro\henry} = \qty{185,2}{\micro\henry}$
+$\begin{split} L_{\mathrm{ges}} &= \qty{2200}{\nano\henry} + \qty{0,033}{\milli\henry} + \qty{150}{\micro\henry} \\ &= \qty{2,2}{\micro\henry} + \qty{33}{\micro\henry} + \qty{150}{\micro\henry} = \qty{185,2}{\micro\henry}\end{split}$

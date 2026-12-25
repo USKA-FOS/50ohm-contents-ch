@@ -11,7 +11,7 @@ Dans le rapport, la station réceptrice décrit la qualité de la liaison
 </fragment>
 
 <note>
-* Le rapport est un compte-rendu de réception
+* Un rapport est un compte-rendu de réception
 </note>
 
 ---
@@ -28,17 +28,17 @@ Dans le rapport, la station réceptrice décrit la qualité de la liaison
 [table:n_rst:Les composantes du rapport RST]
 
 <note>
-* Tout sera expliqué en détail dans les prochaines diapositives
+* Tout sera expliqué plus en détail dans les diapositives suivantes
 * R : Subjectif
 * S : Lecture sur le S-mètre
-* T : Uniquement pour la télégraphie Morse et les transmissions numériques
+* T : Uniquement en télégraphie Morse et pour les transmissions numériques
 </note>
 
---- style=« font-size: 0.8em; »
+--- style="font-size: 0.8em;"
 
-#### Lisibilité
+#### Readability (Lisibilité)
 
-Évaluation subjective de la lisibilité (compréhensibilité)
+Évaluation subjective de la lisibilité (intelligibilité)
 
 | l: R | l: Évaluation |
 | 1 | illisible |
@@ -46,42 +46,42 @@ Dans le rapport, la station réceptrice décrit la qualité de la liaison
 | 3 | lisible avec difficulté |
 | 4 | lisible sans difficulté |
 | 5 | parfaitement lisible |
-[table:n_rst_r:Repères pour l'évaluation subjective de la lisibilité (compréhensibilité)]
+[table:n_rst_r:Points de repère pour l'évaluation subjective de la lisibilité (intelligibilité)]
 
 ---
 
-#### Intensité du signal
+#### Signal Strength (Intensité du signal)
 
 À lire sur l'appareil radio
 
-[photo:123:n_rst_s-meter:Écran d'un transceiver IC-9700, le S-mètre est mis en évidence, indiquant le niveau de réception actuel]
+[photo:123:n_rst_s-meter:Écran d'un émetteur-récepteur IC9700, le S-mètre est mis en évidence, indiquant le niveau de réception actuel]
 
 <note>
 * S de 1 à 9
 * plus de +x dB
-* par exemple 9+20dB
+* par ex. 9+20dB
 </note>
 
 ---
 
-#### Qualité du ton
+#### Tone (Ton)
 
-* Utilisé uniquement en télégraphie Morse et pour les procédés de transmission numériques
-* Évaluation subjective de la qualité du ton
-* Non utilisé en radiotéléphonie
+* Utilisé uniquement en télégraphie Morse et pour les procédés de transmission numérique
+* Évaluation subjective du ton
+* Omis en radiotéléphonie
 
---- style=« font-size: 0.8em; »
+--- style="font-size: 0.8em;"
 
 ### Exemples de rapports RST
 
-En radiotéléphonie
+en radiotéléphonie
 
-| l: Compréhensibilité | l: S-mètre | c: $\rightarrow$ | l: Rapport RST |
-| parfaitement (5) | +20 dB | $\rightarrow$ | 59+20dB |
-| parfaitement (5) | 9 | $\rightarrow$ | 59 |
-| sans difficulté (4) | 5 | $\rightarrow$ | 45 |
-| avec difficulté (3) | 3 | $\rightarrow$ | 33 |
-| incompréhensible (1) | 3 | $\rightarrow$ | 13 |
+| l: Intelligibilité | l: S-mètre | c: $\rightarrow$ | l: Rapport RST |
+| parfaite (=5) | +20 dB | $\rightarrow$| 59+20dB |
+| parfaite (=5) | 9 | $\rightarrow$ | 59 |
+| sans difficulté (=4) | 5 | $\rightarrow$ | 45 |
+| avec difficulté (=3) | 3 | $\rightarrow$ | 33 |
+| inintelligible (=1) | 3 | $\rightarrow$ | 13 |
 [table:n_rst_beispiele:Exemples de rapports RST en radiotéléphonie]
 
 ---
@@ -89,12 +89,16 @@ En radiotéléphonie
 ---
 [question:BE203]
 ---
+[question:BE211]
+---
+[question:BE212]
+---
 [question:NF103]
 ---
 [question:NF301]
 ---
 
-Pour les questions d'examen suivantes, il est important de savoir lire correctement le S-mètre. Dans toutes les questions d'examen, on part d'un signal parfait en téléphonie (radiotéléphonie). La valeur R est donc toujours 5 et la valeur T est omise.
+Pour les questions d'examen suivantes, il s'agit de lire correctement le S-mètre. Dans toutes les questions d'examen, on part du principe d'un signal parfait en téléphonie (radiotéléphonie). La valeur R est donc toujours 5 et la valeur T est omise.
 
 ---
 [question:BE204]

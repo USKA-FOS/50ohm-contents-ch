@@ -1,24 +1,31 @@
-* En technique numérique, les différentes unités de caractères transmettant le contenu informationnel sont appelées symboles.
-* Le nombre de symboles transmis par unité de temps est le débit de symboles et s’exprime en bauds ($\unit{\baud}$).
+## Symboles et débit de symboles
+
+* En technique numérique, les symboles désignent les différentes unités de caractères pour transmettre le contenu informationnel.
+* Le nombre de symboles transmis par intervalle de temps est le débit de symboles et s'exprime en bauds ($\unit{\baud}$).
 
 ---
-* À chaque commutation entre deux symboles, l’amplitude, la fréquence ou la phase d’une porteuse est modifiée.
-* Plus les variations d’amplitude, de fréquence ou de phase sont rapides, plus le signal généré est large bande.
-* Plus les commutations entre différents symboles sont fréquentes, plus la bande passante est grande.
+
+## Commutation et bande passante
+
+* À chaque commutation entre deux symboles, l'amplitude, la fréquence ou la phase d'une porteuse est modifiée.
+* Plus l'amplitude, la fréquence ou la phase changent rapidement, plus le signal généré est large bande.
+* Plus la commutation entre différents symboles est fréquente, plus la bande passante est grande.
 
 ---
 [question:AE415]
 
 ---
-[question:AE214]
 
----
+## Clics de manipulation
 
-* La télégraphie Morse nous est déjà familière avec les clics de manipulation, qui représentent des perturbations large bande.
-* Ils apparaissent lorsque la porteuse est allumée ou éteinte brusquement en appuyant ou relâchant la clé Morse.
+* De la télégraphie Morse, nous connaissons déjà les clics de manipulation, qui représentent des interférences large bande.
+* Ils se produisent lorsque la porteuse est soudainement activée ou désactivée lors de l'appui ou du relâchement de la clé Morse.
 
 ---
 [question:AJ221]
 
 ---
 [question:AJ220]
+
+---
+[question:AE214]

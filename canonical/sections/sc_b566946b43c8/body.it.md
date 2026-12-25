@@ -1,13 +1,13 @@
-I radioamatori possono aprire e modificare gli apparecchi. Per la propria sicurezza, ci sono alcune precauzioni da osservare. Si inizia scollegando l’apparecchio dalla rete elettrica. Tuttavia, questo non elimina completamente il rischio di scosse elettriche!
+I radioamatori possono aprire e modificare gli apparecchi. Per la propria protezione, ci sono alcune cose da considerare. Inizia con lo scollegare l'apparecchio dalla rete elettrica. Tuttavia, il pericolo di una scossa elettrica non è ancora scongiurato!
 
 <danger>
-I lavori sulla parte dell’apparecchio alimentata a $\qty{230}{\volt}$ devono essere eseguiti esclusivamente da personale qualificato in elettrotecnica!
+I lavori sul lato a $\qty{230}{\volt}$ della rete di un apparecchio possono essere eseguiti in linea di principio solo da una persona qualificata in elettrotecnica!
 </danger>
 
-Dobbiamo prestare particolare attenzione ai condensatori nell’alimentatore. Essi immagazzinano energia sotto forma di cariche elettriche anche dopo essere stati scollegati dalla tensione di alimentazione. La durata dipende dalla qualità dei componenti utilizzati e dal circuito esterno.
+Dobbiamo prestare particolare attenzione ai condensatori nell'alimentatore. Essi immagazzinano energia sotto forma di cariche elettriche anche dopo essere stati scollegati dalla tensione di alimentazione. La durata dipende dalla qualità dei componenti utilizzati e dal circuito esterno.
 
 <danger>
-Negli alimentatori a commutazione, una parte dei condensatori è sottoposta a una tensione molto elevata e, di conseguenza, anche altri componenti del circuito. *Al contatto sussiste pericolo di morte*. Questo vale anche per un certo periodo dopo lo scollegamento dalla rete elettrica.
+In tutti gli alimentatori a commutazione, su una parte dei condensatori è presente una tensione molto elevata e quindi anche su altri componenti del circuito. *Il contatto comporta un pericolo di morte*. Ciò vale anche per un certo periodo dopo lo scollegamento dalla rete elettrica.
 </danger>
 
 [question:EK203]

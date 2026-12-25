@@ -1,36 +1,35 @@
 ## Sicurezza durante le riparazioni
 
-* Riparare i propri apparecchi è per molti radioamatori un dovere d’onore
-* Non dimenticare la sicurezza – non si devono causare ulteriori danni
-* Indossare guanti isolanti di classe di protezione adeguata
+* Riparare i propri apparecchi è per molti radioamatori una questione d'onore
+* Non dimenticare la sicurezza – i danni non devono essere ampliati
+* Indossare guanti isolanti di una classe di protezione sufficiente
 * Utilizzare attrezzi isolati
 
 ---
 ## Ricerca dei guasti e preparazione
 
-* La riparazione inizia sempre con l’individuazione del guasto
-* L’apparecchio deve essere scollegato dalla rete prima di essere aperto
-* *Attenzione*: i condensatori nell’alimentatore rimangono carichi anche senza corrente di rete
+* La riparazione inizia sempre con la ricerca dei guasti
+* L'apparecchio viene prima scollegato dalla rete, prima di essere aperto
+* *Attenzione*: i condensatori nell'alimentatore rimangono carichi anche senza corrente di rete
 
 ---
-### Tensioni pericolose
+## Tensioni pericolose
 
-* Gli alimentatori switching per stadi finali a transistor possono presentare tensioni superiori alla tensione nominale di rete ai morsetti dei condensatori
-* Negli stadi finali a valvole la tensione è ancora più elevata
-* Tale situazione può essere letale
-
----
-### Scarica sicura dei condensatori
-
-* Senza interventi la carica si dissipa lentamente – ma non abbastanza velocemente per garantire la sicurezza
-* Cortocircuitare direttamente i condensatori è pericoloso e può causare folgorazioni mortali o incendi
+* Gli alimentatori a commutazione per gli stadi finali a transistor possono presentare, ai morsetti dei condensatori, tensioni superiori alla tensione nominale di rete
+* Negli stadi finali a valvole la tensione è ancora significativamente più alta
+* *Pericolo di morte!*
 
 ---
-### Scarica sicura con resistenza
+## Scarica dei condensatori
 
-* La scarica avviene tramite una resistenza isolata ad alta impedenza – lentamente e in sicurezza
-* La capacità di carico della resistenza deve essere adattata alla capacità del condensatore
+* Senza interventi, la carica si dissipa lentamente – ma non abbastanza velocemente per la sicurezza
+* Il cortocircuito diretto dei condensatori è pericoloso e può portare a scosse mortali o incendi
 
+---
+## Scarica sicura con resistenza
+
+* La scarica avviene con una resistenza isolata ad alto valore ohmico – lentamente e in sicurezza
+* La capacità di carico della resistenza deve essere adattata all'energia immagazzinata nel condensatore (capacità e tensione)
 
 ---
 [question:AK201]

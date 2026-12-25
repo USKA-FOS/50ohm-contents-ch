@@ -1,37 +1,37 @@
-## Alimentazione in estremità di un dipolo a mezza onda
+## Alimentazione all'estremità del dipolo a mezz'onda
 
 <left>
-[picture:310:a_antennenformen_fuchskreis:Circuito di Fuchs]
+[picture:310:a_antennenformen_fuchskreis:Ciruito di Fuchs]
 </left>
 
 <right>
-* Un dipolo a mezza onda può essere alimentato anche a un'estremità
-* Con una lunghezza del filo di λ/2 (o multipli), l'impedenza di alimentazione risulta elevata (circa $\qtyrange{2000}{2500}{\ohm}$)
-* Come soluzione di adattamento si utilizza il circuito di Fuchs
+* Un'antenna a mezz'onda può essere alimentata anche a un'estremità
+* Con una lunghezza del filo di λ/2 (o multipli) l'impedenza di alimentazione è alta (circa $\qtyrange{2000}{2500}{\ohm}$)
+* Come possibilità di adattamento serve il circuito di Fuchs
 </right>
 ---
 [question:AG419]
 
 ---
-### Trasformatore per l'adattamento dell'impedenza
+## Trasformatore per l'adattamento di impedenza
 
-* Un trasformatore con un rapporto di trasformazione di 1:7 determina una trasformazione dell'impedenza di 1:49, poiché il rapporto delle spire entra al quadrato
-* In questo modo, tensione e corrente vengono moltiplicate o divise per un fattore $\num{7}$
-* Spesso si verificano confusione quando, invece del rapporto di impedenza, viene indicato solo il rapporto delle spire
+* Un trasformatore con un rapporto di trasformazione di 1:7 produce una trasformazione di impedenza di 1:49, poiché il rapporto delle spire entra al quadrato
+* In questo caso, tensione e corrente vengono moltiplicate o divise per il fattore $\num{7}$
+* Spesso si verifica confusione quando viene indicato il puro rapporto delle spire invece del rapporto di impedenza
 
 ---
 [question:AG123]
 
 ---
-### Controantenne nell'adattamento dell'impedenza
+## Contropeso nell'adattamento di impedenza
 
 <left>
-[picture:260:a_antennenformen_endfed_multiband:Antenna multibanda alimentata in estremità]
+[picture:260:a_antennenformen_endfed_multiband:Antenna multibanda risonante alimentata all'estremità]
 </left>
 
 <right>
-* Come controantenne si utilizza spesso un corto spezzone di filo (almeno 1/20 λ) o una parte del cavo coassiale di alimentazione
-* Un'induttanza di modo comune impedisce che il cavo diventi parte dell'antenna
+* Come contropeso viene spesso utilizzato un breve tratto di filo (almeno 1/20 λ) o una parte del cavo coassiale di alimentazione
+* Un'induttanza di modo comune impedisce che il resto del cavo diventi parte dell'antenna
 </right>
 ---
 [question:AG124]
@@ -40,34 +40,34 @@
 ## Antenna Zeppelin come alternativa
 
 <left>
-[picture:314:a_antennenformen_zeppelinantenne:Antenne Zeppelin]
+[picture:314:a_antennenformen_zeppelinantenne:Antenna Zeppelin]
 </left>
 
 <right>
-* In alternativa a un circuito di Fuchs o a un trasformatore, si può utilizzare una linea bifilare con lunghezza λ/4
-* Questa configurazione viene chiamata antenna Zeppelin
+* Invece di un circuito di Fuchs o di un trasformatore, può essere utilizzata anche una linea bifilare con una lunghezza di λ/4
+* Questa costruzione è chiamata antenna Zeppelin
 </right>
 ---
 [question:AG120]
 
---- style=«font-size: smaller;»
-## Adattamento dell'impedenza per loop a onda intera
+--- style="font-size: smaller;"
+## Adattamento di impedenza nelle loop a onda intera
 
 <left>
-[picture:311:a_antennenformen_deltaloop:Delta Loop]
+[picture:311:a_antennenformen_deltaloop:Delta-Loop]
 </left>
 <right>
-* Un'antenna Delta Loop, con bracci di uguale lunghezza, presenta un'impedenza di alimentazione di circa $\qty{100}{\ohm}$
-* Utilizzando una linea λ/4 con impedenza caratteristica di $\qty{75}{\ohm}$, si ottiene un adattamento a circa $\qty{50}{\ohm}$
-* L'impedenza caratteristica ottimale è la media geometrica $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
+* Un'antenna Delta-Loop con bracci di uguale lunghezza ha un'impedenza di alimentazione di circa $\qty{100}{\ohm}$
+* Utilizzando una linea λ/4 con un'impedenza caratteristica di $\qty{75}{\ohm}$ si ottiene un adattamento a circa $\qty{50}{\ohm}$
+* L'ideale è l'impedenza caratteristica come media geometrica $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
 </right>
 ---
 [question:AG117]
 
 ---
-## Antenna loop quadrata a onda intera
+## Antenna loop a onda intera quadrata
 
-* Se la loop a onda intera viene realizzata come quadrato, ogni lato deve avere una lunghezza esatta di 1/4 λ
+* Se il loop a onda intera è realizzato come quadrato, la lunghezza di ogni lato deve essere esattamente 1/4 λ
 
 ---
 [question:AG119]
@@ -76,12 +76,12 @@
 ## Antenne multibanda (Parte 1)
 
 <left>
-[picture:313:a_antennenformen_g5rv:Antenne G5RV]
+[picture:313:a_antennenformen_g5rv:Antenna G5RV]
 </left>
 
 <right>
-* Le antenne multibanda consentono l'utilizzo su molte bande di frequenza
-* Esempi: antenna G5RV (due bracci di uguale lunghezza + linea bifilare) e antenna Windom alimentata asimmetricamente
+* Le antenne multibanda permettono l'operazione su molte bande di frequenza
+* Esempi: antenna G5RV (due bracci di uguale lunghezza + linea bifilare) e antenna Windom eccitata asimmetricamente
 </right>
 ---
 [question:AG121]
@@ -90,22 +90,22 @@
 ## Antenne multibanda (Parte 2)
 
 <left>
-[picture:309:a_antennenformen_windom:Antenne Windom]
+[picture:309:a_antennenformen_windom:Antenna Windom]
 </left>
 
 <right>
-* Grazie a dimensioni ben studiate, si ottengono numerose risonanze, permettendo l'utilizzo di molte bande radioamatoriali
+* Con dimensioni astute si realizzano numerose risonanze, permettendo l'uso di molte bande radioamatoriali
 </right>
 ---
 [question:AG122]
 
 ---
-## Risonanza e diagramma di irradiazione
+## Risonanza e caratteristica di radiazione
 
-* La sola risonanza non garantisce necessariamente un buon diagramma di irradiazione
-* Per antenne verticali eccitate rispetto a terra, una lunghezza di circa 5/8 λ risulta ottimale
-* Poiché un singolo filo con terra come polo opposto a 5/8 λ non è risonante, di solito si utilizza una bobina che allunga la lunghezza elettrica a 6/8 λ (ovvero 3/4 λ)
-* Per dipoli alimentati al centro, il rapporto ottimale è spesso 5/4 λ
+* La risonanza da sola non garantisce necessariamente una buona caratteristica di radiazione
+* Per le antenne verticali eccitate rispetto a terra, una lunghezza di circa 5/8 λ è ottimale
+* Poiché un singolo filo con terra come contropolo a 5/8 λ non è risonante, si usa solitamente una bobina che allunga la lunghezza elettrica a 6/8 λ (cioè 3/4 λ)
+* Per i dipoli alimentati al centro (in spazio libero o verticalmente appena sopra il terreno) la lunghezza ottimale è di 5/4 λ
 
 ---
 [question:AG223]

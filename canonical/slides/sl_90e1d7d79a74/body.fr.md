@@ -1,20 +1,20 @@
+--- style="font-size: 0.8em;"
 %ARK: Grundhelvetisierung und Fragenabgleich durchgeführt 
-
-### Slow-Scan-Television (SSTV)
+## Slow-Scan-Television (SSTV)
 
 <left>
-* Transmission d’images fixes avec une faible résolution
+* Transmission d’images fixes à faible résolution
 * Pratiquée pour la première fois en 1958 par des radioamateurs américains
-* Généralement des photos de son propre shack, de l’antenne ou du paysage
+* Principalement des photos de son propre shack, de l’antenne ou du paysage
+* Uniquement avec le certificat de capacité (HB9), pas avec la licence d’initiation (HB3)
 </left>
 
 <right>
 [photo:84:n_sstv:Une image transmise par SSTV]
-* L’indicatif d’appel et le rapport sont écrits directement dans l’image
+* L’indicatif d’appel et le rapport sont écrits directement sur l’image
 </right>
 
----
-
+--- style="font-size: 0.8em;"
 ## Système de rapport RSV
 
 * R et S comme en téléphonie et télégraphie : lisibilité et intensité du signal

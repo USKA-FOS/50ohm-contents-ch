@@ -1,15 +1,18 @@
+--- style="font-size: 0.7em;"
+## Campo elettromagnetico
+
 <left>
-* Se un corrente variabile nel tempo attraversa un conduttore, ad esempio un'antenna, si generano sia un campo elettrico che un campo magnetico
-* Questo viene definito campo elettromagnetico
-* I due campi sono perpendicolari tra loro, con un angolo di $\qty{90}{\degree}$
+* Quando una corrente variabile nel tempo scorre attraverso un conduttore, ad esempio un'antenna, si crea sia un campo elettrico che un campo magnetico
+* Insieme sono chiamati campo elettromagnetico
+* Nel campo lontano, i due campi sono ad angolo di $\qty{90}{\degree}$ l'uno rispetto all'altro
 </left>
 <right>
-[picture:885:e_vertikalantenne_magnetfeld:Campo elettrico e magnetico su un'antenna]
+[picture:885:e_vertikalantenne_em:Campo elettrico e magnetico su un'antenna]
 </right>
 ---
-[question:EB301]
----
 [question:EB302]
+---
+[question:EB301]
 ---
 [question:EB303]
 ---

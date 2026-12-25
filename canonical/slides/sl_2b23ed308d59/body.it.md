@@ -1,21 +1,23 @@
-## Regola dei nodi e delle maglie
+## Legge delle maglie e legge dei nodi
 
-*Regola delle maglie*: In ogni circuito chiuso (maglia) la somma delle tensioni è uguale a zero.
-*Regola dei nodi*: In ogni nodo la somma delle correnti in entrata è uguale alla somma delle correnti in uscita.
+*Legge delle maglie*: In ogni circuito chiuso (maglia) la somma delle tensioni è uguale a zero.
+*Legge dei nodi*: In ogni nodo la somma delle correnti entranti è uguale alla somma delle correnti uscenti.
 
 <note>
 Leggi di Kirchhoff
 </note>
 ---
 [question:AD106]
----
-#### Procedimento di soluzione
+
+--- style="font-size: smaller;"
+#### Procedimento risolutivo
 * dati: $R_1 = R_2 = R_3 = \qty{10}{\kilo\ohm}$
-* dati: $I_3 = I_2 = \qty{1}{\milli\ampere}$
+* dati: $I_3 = \qty{1}{\milli\ampere}$
+* poiché $R_2 = R_3$: $I_2 = I_3 = \qty{1}{\milli\ampere}$
 * richiesto: $U$
 
 <fragment>
-$R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
+$\small R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
 </fragment>
 <fragment>
 $I = I_2 + I_3 = \qty{1}{\milli\ampere} + \qty{1}{\milli\ampere} = \qty{2}{\milli\ampere}$
@@ -26,18 +28,19 @@ $U = R_{\mathrm{ges}} \cdot I = \qty{15}{\kilo\ohm} \cdot \qty{2}{\milli\ampere}
 
 ---
 [question:AD107]
----
-#### Procedimento di soluzione
+--- style="font-size: smaller;"
+
+#### Procedimento risolutivo
 * dati: $R_1 = R_2 = R_3 = \qty{10}{\kilo\ohm}$
 * dati: $U=\qty{15}{\volt}$
 * richiesto: $I_3$
 
 <fragment>
-$R_{\mathrm{ges}} = R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3} = \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}$
+$\begin{split}R_{\mathrm{ges}} &= R_1 + \frac{R_2 \cdot R_3}{R_2 + R_3}\\ &= \qty{10}{\kilo\ohm} + \frac{\qty{10}{\kilo\ohm} \cdot \qty{10}{\kilo\ohm}}{\qty{10}{\kilo\ohm} + \qty{10}{\kilo\ohm}} = \qty{15}{\kilo\ohm}\end{split}$
 </fragment>
 
 <fragment>
-$\frac{U_3}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_3 = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U = \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt}$
+$\begin{split}\frac{U_3}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_3 &= \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U\\ &= \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt}\end{split}$
 </fragment>
 
 <fragment>
@@ -47,7 +50,7 @@ $I_3 = \frac{U_3}{R_3} = \frac{\qty{5}{\volt}}{\qty{10}{\kilo\ohm}} = \qty{0,5}{
 ---
 [question:AD108]
 ---
-#### Procedimento di soluzione
+#### Procedimento risolutivo
 * dati: $R_1 = R_2 = R_3 = \qty{10}{\kilo\ohm}$
 * dati: $U=\qty{15}{\volt}$
 * richiesto: $P_2$
@@ -61,8 +64,8 @@ $P_2 = \frac{U_2^2}{R_2} = \frac{(\qty{5}{\volt})^2}{\qty{10}{\kilo\ohm}} = \qty
 </fragment>
 ---
 [question:AD109]
---- style=«font-size: 0.7em;»
-#### Procedimento di soluzione
+--- style="font-size: 0.7em;"
+#### Procedimento risolutivo
 
 <left>
 * dati: $R = \qtyrange{0}{1}{\kilo\ohm}$
@@ -88,7 +91,7 @@ $R_{\mathrm{ges}} = \qty{200}{\ohm} + \frac{\qty{100}{\ohm} \cdot (\qty{200}{\oh
 ---
 [question:AD110]
 ---
-#### Procedimento di soluzione
+#### Procedimento risolutivo
 * dati: $R_1 = R_3 = \qty{2,2}{\kilo\ohm}$
 * dati: $R_2 = R_4 = \qty{220}{\ohm}$
 * richiesto: $R_{\mathrm{ges}}$
@@ -98,8 +101,8 @@ $R_1 || R_3 + R_2 || R_4 = \qty{1100}{\ohm} + \qty{110}{\ohm} = \qty{1210}{\ohm}
 </fragment>
 ---
 [question:AD114]
---- style=«font-size: 0.7em;»
-#### Procedimento di soluzione
+--- style="font-size: 0.7em;"
+#### Procedimento risolutivo
 * dati: $R_1 = \qty{10}{\kilo\ohm}$
 * dati: $R_2 = \qty{2,2}{\kilo\ohm}$
 * dati: $R_L = \qty{8,2}{\kilo\ohm}$

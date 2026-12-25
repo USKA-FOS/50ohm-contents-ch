@@ -1,6 +1,6 @@
-* Evitare scosse elettriche!
-* Rispettare le norme tecniche riconosciute
-* Secondo l’Associazione tedesca di ingegneria elettrica, elettronica e tecnologie dell’informazione (VDE)
+* Evitare la scossa elettrica!
+* Rispettare le regole riconosciute della tecnica
+* Dell'Associazione per l'elettrotecnica, l'elettronica e la tecnologia dell'informazione e. V. (VDE)
 * Protezione di persone, animali e cose
 
 ---
@@ -13,12 +13,12 @@
 
 * Tensione alternata (AC) superiore a $\qty{50}{\volt}$
 * Tensione continua (DC) superiore a $\qty{120}{\volt}$
-* Al di sotto di questi valori non si verificano danni gravi per l’organismo umano
+* Al di sotto non si verificano compromissioni pericolose per la vita del corpo umano
 
 <note>
-* La ragione dei valori diversi è dovuta agli effetti differenti sul corpo umano
+* La ragione dei valori diversi è legata ai diversi effetti sul corpo
 * La tensione alternata può influenzare il ritmo cardiaco
-* La tensione continua provoca più facilmente ustioni
+ * La tensione continua porta piuttosto a ustioni
 </note>
 
 ---
@@ -27,44 +27,44 @@
 
 ---
 
-## Incidenti da corrente elettrica
+## Incidenti elettrici
 
 <left>
-* Dipendono dall’intensità di corrente e dalla durata del flusso di corrente
+* Dipendono dall'intensità di corrente e dalla durata del flusso di corrente
 * Percorso attraverso il corpo
-* Da $\qty{30}{\milli\ampere}$ in su, danni potenzialmente letali
+* Da $\qty{30}{\milli\ampere}$ danni pericolosi per la vita
 </left>
 <right>
-[picture:681:n_fehlerstrom:Scossa elettrica / passaggio di corrente attraverso il corpo]
+[picture:681:n_fehlerstrom:Scossa elettrica / Corrente attraverso il corpo]
 </right>
 
 ---
 
-### Effetti sul corpo umano
+### Effetti sul corpo
 
-* *Aritmie cardiache*, fibrillazione ventricolare o arresto cardiaco, in particolare se il percorso della corrente attraversa il torace
+* *Disturbi del ritmo cardiaco*, fibrillazione ventricolare o arresto cardiaco, specialmente con un percorso della corrente nell'area toracica
 * *Ustioni*, solitamente nei punti di ingresso e uscita della corrente elettrica
-* *Contrattura dei muscoli*
-* *Incidenti secondari* come una caduta, causata dallo spavento o dalla contrattura muscolare
-* Inoltre possibile *arco elettrico (di disturbo)* con intensa emissione luminosa attraverso l’aria
+* *Contrazione muscolare*
+* *Incidenti secondari* come una caduta, causata dallo spavento provocato o da una contrazione muscolare
+* Inoltre possibile un *arco (di disturbo)* con luce brillante attraverso l'aria
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 
-### 5 regole di sicurezza nell’elettrotecnica
+### 5 regole di sicurezza nell'elettrotecnica
 
-1. *Messa fuori tensione*, ad es. spegnere l’apparecchio
-2. *Proteggere contro il reinserimento*, ad es. staccare la spina
-3. *Verificare l’assenza di tensione*, ad es. misurare con un multimetro
-4. *Messa a terra e cortocircuito*, ad es. mettere a terra l’involucro e i cavi di alimentazione
-5. *Coprire o schermare le parti adiacenti sotto tensione* (di solito non applicabile ai singoli apparecchi)
+1. *Isolare*, ad esempio spegnere l'apparecchio
+2. *Impedire la riattivazione*, ad esempio staccare la spina
+3. *Verificare l'assenza di tensione*, ad esempio misurare con un multimetro
+4. *Mettere a terra e cortocircuitare*, ad esempio mettere a terra il telaio e i conduttori di alimentazione
+5. *Coprire o delimitare le parti adiacenti sotto tensione* (di solito non si applica ai singoli apparecchi)
 
 ---
 
-### Pericolo nell’apertura di apparecchi
+### Pericolo nell'apertura di apparecchi
 
-* I condensatori possono accumulare alte tensioni
+* I condensatori possono immagazzinare alte tensioni
 * Negli apparecchi spenti possono ancora essere presenti tensioni pericolose
-* Quando si aprono apparecchi, rivolgersi a un radioamatore esperto o a un elettricista specializzato
+* Quando si aprono apparecchi, chiedere aiuto a un radioamatore esperto o a una persona competente in elettrotecnica
 
 ---
 
@@ -78,14 +78,15 @@
 
 ### Primo soccorso
 
-* I primi minuti sono decisivi per la gravità delle conseguenze dell’incidente
+* Decisivo per la gravità delle conseguenze dell'incidente nei primi minuti
 * Consultare assolutamente un medico
-* Aritmie cardiache e fibrillazione ventricolare possono manifestarsi anche ore dopo l’incidente
+* Disturbi del ritmo cardiaco e fibrillazione ventricolare possono verificarsi ore dopo l'incidente
 
 <note>
-Il medico può verificare il battito cardiaco con un elettrocardiogramma (ECG)
+Il medico può controllare il battito cardiaco con un elettrocardiogramma (ECG)
 </note>
 
 ---
 
 [question:NK304]
+

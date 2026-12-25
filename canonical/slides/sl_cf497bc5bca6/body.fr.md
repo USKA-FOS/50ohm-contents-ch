@@ -1,20 +1,22 @@
-* Les indicatifs reçus via les modes numériques peuvent être envoyés vers des plateformes Internet
-* Ceux-ci peuvent être affichés sur une carte avec la bande reçue
+## Rapports de réception sur Internet
+
+* Les indicatifs d’appel reçus via des modes numériques peuvent être envoyés à des plateformes Internet
+* Ils peuvent être affichés sur une carte avec la bande
 * Pour tester ses propres conditions de propagation
 
 <note>
 * Exemples : [PSK-Reporter](https://pskreporter.info)
 </note>
 
----
+--- style="font-size: 0.8em;"
 ## WSPR
 
 * *Weak Signal Propagation Reporter Network*
-* Mode numérique QRP développé uniquement pour tester les conditions de propagation
-* Aucun QSO bidirectionnel n'est possible
-* Transmission très lente avec une forte correction d'erreurs
-* 1 minute d'émission, plusieurs minutes de réception
-* Les résultats sont envoyés à un serveur et peuvent être visualisés sur [WSPRnet](https://www.wsprnet.org/drupal/wsprnet/map)
+* Mode numérique QRP, développé uniquement pour tester ses propres conditions de propagation
+* Un QSO bidirectionnel n'est pas possible
+* Transmission très lente avec une correction d'erreurs élevée
+* Émission d'environ 2 minutes, réception de plusieurs minutes
+* Les résultats sont envoyés à un serveur et peuvent être affichés sur [WSPRnet](https://www.wsprnet.org/drupal/wsprnet/map)
 
 ---
 

@@ -1,19 +1,19 @@
-## Formule d'approximation pour l'intensité de champ
+## Formule approchée pour l'intensité de champ
 <left>
 * Calcul de l'intensité de champ électrique
-* À une distance donnée d'un radiateur
+* À une distance d'un radiateur
 * Pour une puissance et un gain donnés
-* Valable uniquement en espace libre <br/> ($d > \frac{\lambda}{2\pi}$)
+* Valable seulement pour $d > \frac{\lambda}{2\pi}$ <br/> (en dehors du champ proche réactif)
 </left>
 <right>
 $\begin{split} E &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{d} \end{split}$
 </right>
 
 ---
-## Formule d'approximation pour la distance
+## Formule approchée pour la distance
 <left>
 * Pour une intensité de champ donnée
-* Résolution par rapport à $d$
+* Réarrangement pour $d$
 </left>
 <right>
 $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\\ &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E} \end{split}$
@@ -29,7 +29,7 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{E}\\ &= \d
 * donné : $P_S = \qty{100}{\watt}$
 </left>
 <right>
-* donné : $a_{\textrm{câble}} = \qty{1,5}{\dB}$
+* donné : $a_{\textrm{Kabel}} = \qty{1,5}{\dB}$
 * recherché : $P_{\textrm{EIRP}}$
 * recherché : $d$
 </right>
@@ -48,10 +48,10 @@ $\begin{split} d &= \dfrac{\sqrt{\qty{30}{\ohm} \cdot P_{\textrm{EIRP}}}}{E}\\ &
 ---
 ### Question bonus
 
-Les $\qty{5}{\meter}$ calculés ne se situent-ils pas dans le champ proche pour la bande des $\qty{10}{\meter}$ mentionnée dans la question ?
+Les $\qty{5}{\meter}$ calculés ne se trouvent-ils pas dans le champ proche réactif pour la bande des $\qty{10}{\meter}$ de la question ?
 
 <fragment>
-$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &\gtrapprox \qty{1,6}{\meter} \end{split}$
+$\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\meter}}{2\pi}\\ \qty{5}{\meter} &> \qty{1,6}{\meter} \end{split}$
 </fragment>
 
 ---
@@ -59,8 +59,7 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 ---
 ### Solution
 
-* La distance de sécurité pour la protection des personnes ne s'applique qu'en espace libre
-* $d > \frac{\lambda}{2\pi}$
+* La distance de sécurité pour la protection des personnes n'est valable que pour $d > \frac{\lambda}{2\pi}$ (en dehors du champ proche réactif)
 * Bande des $\qty{160}{\meter}$ : $\qty{25,5}{\meter}$
 * Bande des $\qty{80}{\meter}$ : $\qty{12,7}{\meter}$
 
@@ -68,5 +67,6 @@ $\begin{split} d &> \frac{\lambda}{2\pi}\\ \qty{5}{\meter} &> \frac{\qty{10}{\me
 [question:EK105]
 
 <note>
-Se situe dans le champ proche, comme nous l'avons calculé précédemment
+Se trouve dans le champ proche réactif, ce que nous avons calculé précédemment
 </note>
+
