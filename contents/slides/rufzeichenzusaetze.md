@@ -7,14 +7,14 @@ Die Angabe ist freiwillig. Kann aber für die Gegenstelle interessant sein, fall
 
 --- style="font-size: 0.7em;"
 | l: Zusatz | l: Gesprochen | l: Bedeutung |
-| am | aeronautisch mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
+| am | aeronautical mobil | An Bord eines Luftfahrzeugs, das sich im Flug befindet |
 | mm | maritim mobil | An Bord eines Schiffs auf See |
 | m | mobil | Von einem Landfahrzeug oder einem Schiff auf Binnengewässern aus |
 | p | portabel | Zu Fuß unterwegs oder vorübergehend ortsfest |
 [table:n_rufzeichenzusaetze:Mögliche Rufzeichenzusätze]
 
 <note>
-Es dürfen nur diese Zusätze verwendet werden. Keine anderen.
+Andere Zusätze sind nur erlaubt, wenn sie betrieblich notwendig sind. Sie werden mit einem Binde- oder Schrägstrich vom Rufzeichen getrennt.
 </note>
 
 --- style="font-size: 0.7em;"
@@ -26,7 +26,7 @@ Es dürfen nur diese Zusätze verwendet werden. Keine anderen.
 | HB9FRV/m | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Mobil |
 | HB9EVT/p | Hotel Bravo Neun Echo Victor Tango (Stroke) Portabel |
 | HB9HQ/mm | Hotel Bravo Neun Hotel Quebec (Stroke) Maritim Mobil |
-| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aeronautisch Mobil |
+| HB9XYZ/am| Hotel Bravo Neun X-Ray Yankee Zulu (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
 
 </fragment>
@@ -35,7 +35,7 @@ Es dürfen nur diese Zusätze verwendet werden. Keine anderen.
 [question:VO020]
 
 ---
-## Aeronautisch Mobil
+## Aeronautical Mobil
 * An Bord eines Luftfahrzeugs (Flugzeug, Heißluftballon, Zeppelin, o.ä.)
 * Muss sich komplett in der Luft befinden
 * Keine Verbindung zum Boden

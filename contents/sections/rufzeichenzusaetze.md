@@ -2,11 +2,11 @@
 
 <law>
 Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
-über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. b](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+über die Nutzung des Funkfrequenzspektrums (VVNF) Art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
 </law>
 
 
-Wenn man nicht von zuhause aus, sondern von einem anderen Standort funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze dürfen *nicht* verwendet werden. 
+Wenn man nicht von zuhause aus, sondern von einem anderen Standort funkt, kann man *freiwillig* einen Rufzeichenzusatz verwenden. In der Tabelle [ref:n_rufzeichenzusaetze] sind die offiziellen Zusätze aufgelistet, die dafür an das Rufzeichen angehängt werden dürfen. Andere Zusätze sind nur erlaubt, wenn sie betrieblich notwendig sind. Sie werden mit einem Binde- oder Schrägstrich vom Rufzeichen getrennt. 
 
 
 | l: Zusatz | l: Gesprochen | X: Bedeutung |

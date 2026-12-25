@@ -9,7 +9,7 @@ Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsw
 Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt.
 
 <law>
-Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 42, Abs.2, Bst. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
+Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 47, Abs. 2, Bst. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
 </law>
 
 Zwei Beispiele: 
