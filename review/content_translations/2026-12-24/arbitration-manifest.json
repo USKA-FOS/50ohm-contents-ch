@@ -1,0 +1,70 @@
+{
+  "kind": "canonical-content-arbitration-manifest",
+  "generated_at": "2026-12-25T14:28:32+01:00",
+  "frozen_source_revision": "e51a39799229b089861d88ab49173d47dbcd2b47",
+  "canonical_commit": "661da76a7d301c4a487be68b6e9ecd4970e49d9a",
+  "canonical_tree": "357652e1881c233c7f2794306640e8870e4c1197",
+  "canonical_modified": false,
+  "tool_commit": "226930129d14d24fff8d1a027dffe428371e19f6",
+  "tool_working_files_sha256": {
+    "question_pipeline/source_format_contract.py": "1e24b11668dfb25768b5de6cb2685ca381204b938b2e8fc35536602fb890ea01",
+    "question_pipeline/generic_content_translation.py": "4680687ada16d53bad25be244e2ae4f7b16b675a32a1e163d040ecda9cfb135b",
+    "question_pipeline/arbitrate_canonical_content_review.py": "e2d2b0b5e7e61c72bdcae6677c6f3aaaf0fef38e17db8b1f56ae9fa08ba11872"
+  },
+  "glossary_sha256": "257635c9b577522b1b5e2db392b5e6f82e0e458d63049c38bc0121b773dcd89a",
+  "translation_tasks": {
+    "fr": "content-fr-e51a39799-20261224-deepseek-v3.2-v1",
+    "it": "content-it-e51a39799-20261224-deepseek-v3.2-v1"
+  },
+  "luna_task_id": "content-review-e51a39799-20261224-luna-filtered-v1",
+  "luna_model": "openai/gpt-5.6-luna",
+  "review_sha256": "d8451eeece7fd7e4d9b9e38e5039899d87522a67051c39f391108d32ac281a03",
+  "luna_review_completed_at": "2026-12-25T14:10:37+01:00",
+  "luna_expected": 505,
+  "luna_assessed": 505,
+  "luna_failures": 0,
+  "initial_batch_size": 3,
+  "final_resume_batch_size": 1,
+  "final_resume_checkpointed_count": 502,
+  "batch_change_authorization": "Operator explicitly resumed with batch size 1 after two failed batches. Existing accepted results were retained.",
+  "findings": 636,
+  "decision_counts": {
+    "Take_Proposal": 576,
+    "Rejected": 58,
+    "To_Be_Reviewed": 2
+  },
+  "accepted_unique_field_language_groups": 509,
+  "unresolved_rows": [
+    {
+      "row": 462,
+      "review_id": "76b220aabad49dd99001",
+      "language": "fr",
+      "reason": "Aussteuerung : confirmer la préférence entre « modulation » et « excitation/niveau de commande » dans cette explication de compresseur; aucun changement physique de principe n’est proposé."
+    },
+    {
+      "row": 463,
+      "review_id": "76b220aabad49dd99001",
+      "language": "it",
+      "reason": "Même décision que pour le français : modulation/pilotaggio dans l’explication de la compression du signal."
+    }
+  ],
+  "hard_source_format_errors": 0,
+  "merge_conflicts": 0,
+  "asymmetric_html_fields": {
+    "count": 3,
+    "object_id": "in_bdcf15c10815",
+    "reason": "Language-specific existing HTML segments differ: Phase/Fase, 0&deg;/0°, phi entity/Unicode. Candidate coverage verified independently for all 703 FR and 702 IT units; no missing translation unit."
+  },
+  "artifacts": {
+    "arbitration.xlsx": "7424241b46ecb834c88864af0a49848fe16fa809cc5c774828705ef1adfca69a",
+    "arbitration-decisions.json": "89127ff882bf868b6ef586af067ebe60f491fa07924dcf9742a353882d8210e9"
+  },
+  "human_validated": false,
+  "provider_calls_during_arbitration": 0,
+  "drawing_tex_included": false,
+  "limitations": [
+    "Human decision remains pending for the two compressor terminology rows.",
+    "This arbitration does not authorize canonical import, question-pool changes, drawing translation, release builds or review-branch reset.",
+    "Source-mode Mistral wording is a legacy software enum; the actual translations are DeepSeek v3.2."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "human-content-translation-validation",
+  "recorded_at": "2026-12-25T15:35:22+01:00",
+  "human_reviewer": "ISQ",
+  "authorization": "User confirms keeping modulation for both open cases and authorizes canonical update with the arbitration decisions.",
+  "operator_workbook_sha256": "c1dcf73af930d6059b3583eb54fc8ad3db3e9ce89c8a0f7d8a94a03a2aade5e1",
+  "validated_workbook_sha256": "b443cd8c9c9a091bff76ea31d6681a02a1e86e8116e17efd3a5a6e5ae92f7d58",
+  "luna_review_sha256": "d8451eeece7fd7e4d9b9e38e5039899d87522a67051c39f391108d32ac281a03",
+  "resolved_choices": [
+    {
+      "language": "fr",
+      "review_id": "76b220aabad49dd99001",
+      "workbook_row": 462,
+      "decision": "Rejected",
+      "reason": "Keep existing modulation wording, as explicitly confirmed by ISQ."
+    },
+    {
+      "language": "it",
+      "review_id": "76b220aabad49dd99001",
+      "workbook_row": 463,
+      "decision": "Rejected",
+      "reason": "Keep existing modulation wording, as explicitly confirmed by ISQ."
+    }
+  ],
+  "decision_counts": {
+    "Take_Proposal": 576,
+    "Rejected": 60
+  },
+  "unresolved_decisions": [],
+  "canonical_modified_at_preparation": false,
+  "glossary_modified": false
+}

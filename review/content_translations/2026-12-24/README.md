@@ -82,6 +82,14 @@ popd >/dev/null
 
 ## 3. Arbitration and human validation
 
+Arbitration is prepared on 25 December: see [the arbitration report](ARBITRATION.md)
+and `arbitration.xlsx`. Luna assessed all 505 items without failures after the
+operator resumed with batch size 1. Codex retained 576 findings (509 consolidated
+field/language replacements), rejected 58, and left two FR/IT rows concerning
+compressor terminology for human decision. No canonical import has been made.
+The decisions and input hashes are recorded in `arbitration-decisions.json` and
+`arbitration-manifest.json`. Do not rerun workbook preparation over human edits.
+
 Codex checks every finding against German, the glossary and deterministic
 format/technical evidence. Preserve complete provider responses and original
 workbooks. The existing arbitration command prepares the human decision workbook:
@@ -134,3 +142,17 @@ This phase creates no release or FR/IT review export. Drawing-label translation,
 SVG generation, the later German delta and site/review publication follow the
 separate agreed stages. The complete synchronization plan remains
 `docs/CONTENT_ALIGNMENT_TRANSLATION_REVIEW_PLAN.md`.
+
+## Human validation — 25 December 2026
+
+ISQ rejected both open compressor terminology proposals and explicitly confirmed
+keeping modulation in French and Italian. The remaining arbitration decisions
+are approved for canonical import. The exact operator workbook is preserved in
+`human_decisions.xlsx`; `review_validated.xlsx` consolidates those choices into
+the importer sheet. Final decisions: 576 retained findings, 60 rejected, none
+unresolved. `human-validation.json` records the authorization and input hashes.
+
+Import sequence: validate and stage all accepted candidate units, commit that
+baseline, then dry-run and apply the reviewed field corrections with the existing
+guarded importer. German and media remain unchanged; drawing 1113 follows the
+separate TeX workflow. No release or review-branch reset is included.
