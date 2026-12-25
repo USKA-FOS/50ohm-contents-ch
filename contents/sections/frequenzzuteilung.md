@@ -13,6 +13,7 @@ Im Fernmeldegesetz [index:Fernmeldegesetz] (FMG) ist das Prinzip verankert, dass
 [Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" VVNF
 
 </law>
+
 Funkamateure dürfen Funkbetrieb nur auf den ihnen zugeteilten Frequenzen durchführen.
 Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF) geregelt. 
 Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließlich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
@@ -30,7 +31,7 @@ Der Anhang 4 besteht aus zwei Tabellen. Die eine Tabelle gilt für die Amateurfu
 
 Denn neben den Frequenzbereichen enthält der Anhang 4 auch ausführliche Nutzungsbestimmungen [index:Frequenzzuteilung:Nutzungsbestimmungen] u.a. mit welcher maximalen Leistung man senden darf, die ebenfalls von jedem Funkamateur einzuhalten sind. 
 
-Zudem unterliegen gewisse Frequenzen *speziellen* Nutzungsbestimmungen. So gibt es Frequenzen auf welchen andere Nutzer Vorrang haben, sprich der Amateurfunk nur *sekundäre* Nutzungsrechte hat und somit dafür sorgen muss, dass er den *primären* Dienst nicht stört. Mehr dazu später im Abschnitt [sec:primaerer_sekundaerer_funkdienst].
+Zudem unterliegen gewisse Frequenzen *speziellen* Nutzungsbestimmungen. So gibt es Frequenzen auf welchen andere Nutzer Vorrang haben, sprich der Amateurfunk nur *sekundäre* Nutzungsrechte hat und somit dafür sorgen muss, dass er den *primären* Dienst nicht stört. Mehr dazu im Abschnitt [sec:primaerer_sekundaerer_funkdienst].
 
 [question:VN008]
 
