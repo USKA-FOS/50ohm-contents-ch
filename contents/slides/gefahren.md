@@ -45,7 +45,7 @@
 * *Herzrhythmusstörungen*, Herzkammerflimmern oder Herzstillstand, insbesondere bei einem Stromweg im Brustbereich
 * *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms
 * *Verkrampfen der Muskulatur*
-* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenden Schreck oder eine Muskelverkrampfung
+* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenen Schreck oder eine Muskelverkrampfung
 * Zusätzlich *(Stör-)Lichtbogen* mit hellem Leuchten über die Luft möglich
 
 --- style="font-size: smaller;"

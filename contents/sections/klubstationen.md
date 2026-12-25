@@ -22,7 +22,7 @@ In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gib
 </margin>
 
 <attention>
-Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch aus einer Zeit, als es noch nicht soviele Funkamateure gab und alle ein zweistelliges Rufzeichen bekamen. Es gibt aber auch Ausnahmen wie der Schweizer Astronaut Claude Nicollier, der ein persönliches Sonderrufzeichen HB9CN bekommen hat.
+Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch aus einer Zeit, als es noch nicht so viele Funkamateure gab und alle ein zweistelliges Rufzeichen bekamen. Es gibt aber auch Ausnahmen wie der Schweizer Astronaut Claude Nicollier, der ein persönliches Sonderrufzeichen HB9CN bekommen hat.
 </attention>
 
 

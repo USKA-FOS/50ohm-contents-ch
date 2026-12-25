@@ -23,7 +23,7 @@ Stromunfälle können verschiedene Auswirkungen auf den Körper haben:
 * *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms (sogenannte Strommarken)
 * *Gewebezerstörung*, durch Wärmebildung, der elektrische Widerstand des Gewebes erzeugt starke Hitze, die Zellen von innen heraus verbrennt und zerstört
 * *Verkrampfen der Muskulatur*
-* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenden Schreck oder eine Muskelverkrampfung
+* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenen Schreck oder eine Muskelverkrampfung
 
 
 <attention>

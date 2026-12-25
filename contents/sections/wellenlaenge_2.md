@@ -22,7 +22,7 @@ $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 
 [question:EB315]
 
-Bei dieser Frage ist die Wellenlänge in Milimeter angegeben. Für die Formel benötigen wir aber Meter. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
+Bei dieser Frage ist die Wellenlänge in Millimeter angegeben. Für die Formel benötigen wir aber Meter. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
 
 <attention>
 Achte beim Einsetzen von Werten in eine Formel stets darauf, die Grundeinheiten zu verwenden. Das bedeutet, dass Werte gegebenenfalls umgerechnet werden müssen – zum Beispiel von Millimetern in Meter.

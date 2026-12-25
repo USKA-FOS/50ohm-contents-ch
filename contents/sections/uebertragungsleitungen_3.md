@@ -24,7 +24,7 @@ Als geschirmtes Kabel bietet sich das Koaxialkabel an, welches wir in den Abschn
 * die Kabeldämpfung und der
 * Verkürzungsfaktor,
 
-den wir gleich näher betrachten. Der Biegeradius hingegen ist eine mechanische Eigenschaft, die angibt, wie eng das Kabel in einer Kurve verlegt werden darf. Die Rückflussdämpfung gibt an, wieviele Reflexionen vorhanden sind, was von der an einer Leitung angeschlossenen Last abhängt und somit keine Kabeleigenschaft ist.
+den wir gleich näher betrachten. Der Biegeradius hingegen ist eine mechanische Eigenschaft, die angibt, wie eng das Kabel in einer Kurve verlegt werden darf. Die Rückflussdämpfung gibt an, wie viele Reflexionen vorhanden sind, was von der an einer Leitung angeschlossenen Last abhängt und somit keine Kabeleigenschaft ist.
 
 [question:AG303]
 

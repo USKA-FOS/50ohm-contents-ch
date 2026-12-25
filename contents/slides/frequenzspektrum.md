@@ -3,7 +3,7 @@
 
 * Frequenzbereich elektromagnetischer Wellen ist sehr groß
 * Funkwellen nutzen nur ein Teil dieses Spektrums
-* Überlicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
+* Üblicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
 * Für Prüfung $\qty{3}{\mega\hertz}$-$\qty{3}{\giga\hertz}$ mit Bezeichnungen wichtig
 
 ---

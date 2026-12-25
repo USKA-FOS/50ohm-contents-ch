@@ -1,4 +1,4 @@
-Im Abschnittt [sec:wellenlaenge] haben wir den Zusammenhang zwischen der Frequenz ($f$) und der Wellenlänge ($\lambda$) kennengelernt. Dort wurden dazu zwei speziell zugeschnittene Größengleichungen angegeben.
+Im Abschnitt [sec:wellenlaenge] haben wir den Zusammenhang zwischen der Frequenz ($f$) und der Wellenlänge ($\lambda$) kennengelernt. Dort wurden dazu zwei speziell zugeschnittene Größengleichungen angegeben.
 % Diesen Teilsatz in den vorherigen Satz einfügen, wenn die Formeln in der Sammlung drin sind. "... aus der Formelsammlung für die Prüfung..."
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$

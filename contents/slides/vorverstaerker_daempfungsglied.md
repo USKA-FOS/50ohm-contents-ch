@@ -3,7 +3,7 @@
 <left>
 * Kurzwellenempfänger können durch starke Signale übersteuern
 * Insbesondere im Empfangsbereich und 1. Mischer
-* Verzerrrte und unverständliche Wiedergabe der Signale
+* Verzerrte und unverständliche Wiedergabe der Signale
 </left>
 <right>
 * Zuschalten von Abschwächer (*Attenuator*) im TRX

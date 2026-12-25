@@ -84,7 +84,7 @@
 * Verschwindet etwa 1 Stunde nach Sonnenuntergang
 * Sprungdistanz ca. $\qty{2000}{\kilo\meter}$ bis $\qty{10}{\mega\hertz}$
 * Starke Ionisation $\rightarrow$ Sporadic-E
-* Namensgebene: *E*(lektrische)*-Schicht*
+* Namensgebend: *E*(lektrische)*-Schicht*
 
 <note>
 * Die Schichten darüber und darüber wurden mit Buchstaben davor und dahinter benannt

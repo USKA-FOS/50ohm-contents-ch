@@ -30,7 +30,7 @@ Für die Linearität eines Senders ist ebenfalls eine stabilisierte und von ande
 
 [question:EF405]
 
-Nicht nur beim Lautsprecher am Funkgerät findet man NF-Verstärker, sondern auch bereits am Mikrofon. Diese dienen hierbei z. B. für die Verstärkung des Mikrofon-Signals. Üblicherweise werden hierbei tiefere (unter $\qty{300}{\hertz}$) und höhere Frequenzanteile (über $\qty{3}{\kilo\hertz}$) des Mikrofonsignals bereits innerhalb des Mikrofonverstärkers durch eine Bandpasscharakteristik unterdrückt, um die Bandbreite des NF-Signals zu begrenzen und tiefere Frequenzanteile wie z.B. Netzbrummen zu unterdrücken (vgl. Abbildung [ref:e_frequenzgang_mikrofonverstaerker]). Für eine gute Sprachverständlichkeit ist bei Sprachkommunkation eine NF-Bandbreite von ca. $\qtyrange{2,5}{3}{\kilo\hertz}$ erforderlich.
+Nicht nur beim Lautsprecher am Funkgerät findet man NF-Verstärker, sondern auch bereits am Mikrofon. Diese dienen hierbei z. B. für die Verstärkung des Mikrofon-Signals. Üblicherweise werden hierbei tiefere (unter $\qty{300}{\hertz}$) und höhere Frequenzanteile (über $\qty{3}{\kilo\hertz}$) des Mikrofonsignals bereits innerhalb des Mikrofonverstärkers durch eine Bandpasscharakteristik unterdrückt, um die Bandbreite des NF-Signals zu begrenzen und tiefere Frequenzanteile wie z.B. Netzbrummen zu unterdrücken (vgl. Abbildung [ref:e_frequenzgang_mikrofonverstaerker]). Für eine gute Sprachverständlichkeit ist bei Sprachkommunikation eine NF-Bandbreite von ca. $\qtyrange{2,5}{3}{\kilo\hertz}$ erforderlich.
 
 <margin>
 [picture:246:e_frequenzgang_mikrofonverstaerker:Typischer Frequenzgang für einen Amateurfunk-Mikrofonverstärker]

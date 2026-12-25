@@ -3,7 +3,7 @@ Hier folgt zur Erinnerung nur noch eine kurze Zusammenfassung. Dann betrachten w
 
 ---
 
-Die zulässige Senderausgangsleistung unterscheidet sich je nach Konzessionklasse und Frequenzbereich.
+Die zulässige Senderausgangsleistung unterscheidet sich je nach Konzessionsklasse und Frequenzbereich.
 Die maximal zulässige Senderausgangsleistung (PEP) ist begrenzt:
 
 * Sendekonzession HB3:  100 Watt

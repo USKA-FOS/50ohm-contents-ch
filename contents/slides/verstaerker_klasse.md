@@ -32,7 +32,7 @@ Die Buchstabenbezeichnungen gehen auf eine frühe systematische Klassifizierung 
 ---
 ### Ruhestrom
 
-* Ruhestrom ergibt sich duch die Wahl des Arbeitspunktes
+* Ruhestrom ergibt sich durch die Wahl des Arbeitspunktes
 * Fließt auch ohne Eingangssignal
 * Beeinflusst die Effizienz eines Verstärkers
 * Erhöht thermische Verlustleistung

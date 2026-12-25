@@ -31,5 +31,5 @@ Fernsehen (ATV/SSTV) ist gemäss [VNF Art. 45](https://www.fedlex.admin.ch/eli/c
 
 <indepth>
 Bei ATV wird heute DVB-T eingesetzt. 
-Eine Amateurfunkvereinugung, die sich intensiv mit ATV befasst ist neben einer kleinen Gruppe HB9-er um HB9ATV und HB9TV der British Amateur Television Club  [BATC](https://batc.org.uk/)
+Eine Amateurfunkvereinigung, die sich intensiv mit ATV befasst ist neben einer kleinen Gruppe HB9-er um HB9ATV und HB9TV der British Amateur Television Club  [BATC](https://batc.org.uk/)
 </indepth>
