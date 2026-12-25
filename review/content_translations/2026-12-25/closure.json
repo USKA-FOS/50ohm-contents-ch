@@ -1,0 +1,25 @@
+{
+  "kind": "canonical-primary-checkout-reconciliation",
+  "checked_at": "2026-12-25T20:36:21+01:00",
+  "primary_branch": "sync/german-content-20261223",
+  "integrated_commit": "6e06efa0e1f19d8f8b88e42a7ffcef0ab84c7c6d",
+  "integration_branch": "integrate/approved-content-715e51029-20261225",
+  "fast_forward_only": true,
+  "canonical_and_project_tree_clean": true,
+  "operator_workbook_preserved": true,
+  "source_revision": "715e51029c79c02140537ccc2bd4cbf01ff9262a",
+  "later_source_changes_not_imported": true,
+  "local_release_requested": {
+    "release_id": "Beta-2026-12-25",
+    "question_tag": "Revision_3.1.0",
+    "languages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "output": "work/build",
+    "publication_authorized": false
+  },
+  "review_branches_refreshed": false,
+  "pdf_generated": false
+}
