@@ -67,16 +67,9 @@ Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
 
 --- style="font-size: smaller;"
 #### Lösungsweg
-<left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
-</left>
-<right>
-* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* gegeben: $U = \qty{10}{\volt}$, $I_{\textrm{C}} = \qty{2}{\milli\ampere}$, $B = 200$
+* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$, $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
 * gesucht: $R_1$
-</right>
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$

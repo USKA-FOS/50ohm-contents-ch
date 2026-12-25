@@ -56,7 +56,7 @@ $R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \
 * gesucht: $R_{\textrm{BIAS}}$
 
 <fragment>
-$R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \frac{\qty{13,8}{\volt} - \qty{4}{\volt}}{\qty{15}{\milli\ampere}} = \qty{653,3}{\ohm} \rightarrow \qty{680}{\ohm}$
+$\begin{split} R_{\textrm{BIAS}} &= \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \frac{\qty{13,8}{\volt} - \qty{4}{\volt}}{\qty{15}{\milli\ampere}}\\ &= \qty{653,3}{\ohm} \rightarrow \qty{680}{\ohm} \end{split}$
 </fragment>
 
 ---

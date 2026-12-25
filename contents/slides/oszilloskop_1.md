@@ -71,8 +71,7 @@ $0,05 \cdot \frac{1}{\qty{10^{-3}}{\second}} = 0,05 \cdot \qty{10^3}{\hertz} = \
 
 Eine Periode ist 4 Kästchen lang
 $T = 4 \cdot \qty{3}{\micro\second} = \qty{12}{\micro\second}$
-$f = \dfrac{1}{T} = \dfrac{1}{\qty{12e-6}{\second}} = $
-$0,0833 \cdot \frac{1}{\qty{10^{-6}}{\second}} = 0,0833 \cdot \qty{10^6}{\hertz} = \qty{0,0833}{\mega\hertz} = \qty{83,3}{\kilo\hertz}$
+$\begin{split} f &= \dfrac{1}{T} = \dfrac{1}{\qty{12e-6}{\second}}\\ &= 0,0833 \cdot \dfrac{1}{\qty{10^{-6}}{\second}} = 0,0833 \cdot \qty{10^6}{\hertz}\\ &= \qty{0,0833}{\mega\hertz} = \qty{83,3}{\kilo\hertz} \end{split}$
 ---
 [question:EB411]
 ---

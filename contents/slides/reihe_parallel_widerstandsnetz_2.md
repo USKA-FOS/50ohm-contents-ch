@@ -56,7 +56,7 @@ $I_3 = \frac{U_3}{R_3} = \frac{\qty{5}{\volt}}{\qty{10}{\kilo\ohm}} = \qty{0,5}{
 * gesucht: $P_2$
 
 <fragment>
-$\frac{U_2}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_2 = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U = \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt}$
+$\begin{split} \frac{U_2}{U} = \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \Rightarrow U_2 &= \frac{R_2 \parallel R_3}{R_{\mathrm{ges}}} \cdot U\\ &= \frac{\qty{5}{\kilo\ohm}}{\qty{15}{\kilo\ohm}} \cdot \qty{15}{\volt} = \qty{5}{\volt} \end{split}$
 </fragment>
 
 <fragment>
