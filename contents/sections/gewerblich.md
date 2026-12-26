@@ -20,10 +20,6 @@ Der Austausch von Preis-Informationen ist erlaubt ("Ich nutze ein Yaesu FT-991A.
 Reine Vereinsinformationen ohne finanzielle Anreize sind normaler Funkbetrieb ("Unser Verein führt ein Fest durch. Wir freuen uns über Besucher und Helfer."). Das Versprechen von Gegenleistungen (Gutscheine, Geld, Gratis-Leistungen) macht den Aufruf jedoch zu einem unzulässigen rechtsgeschäftlichen Angebot ("Unser Verein sucht noch Helfer für das Fest. Wer mithilft, bekommt Gratisverpflegung.").
 [question:VN016]
 
-
-[question:VC114]
-[question:VC115]
-
 <latexonly>
 \newpage
 </latexonly>
