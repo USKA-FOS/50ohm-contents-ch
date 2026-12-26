@@ -7,11 +7,11 @@ Bei Kreuzmodulation äußert sich dieser Effekt so, dass das gewünschte Empfang
 [question:AF222]
 [question:AF218]
 
-Um ein starkes unerwünschtes Signal bereits vor dem Empfängereingang zu unterdrücken kann beispielsweise ein Saugkreis, welcher auf die exakte Frequenz des störenden Signals abgestimmt wird vor dem Empfängereingang für Abhilfe sorgen.
+Um ein starkes unerwünschtes Signal bereits vor dem Empfängereingang zu unterdrücken, kann beispielsweise ein Saugkreis, welcher auf die exakte Frequenz des störenden Signals abgestimmt wird, vor dem Empfängereingang für Abhilfe sorgen.
 
 [question:AF223]
 
-Die Großsignalfestigkeit eines Empfängers kann durch den sog. Intercept Point dritter Ordnung (IP3) beschrieben werden. Er ist ein Maß für den Punkt an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignales erreichen. Je höher der IP3 eines Empfängers ist, desto größere Signale kann dieser noch störungsfrei verarbeiten.
+Die Großsignalfestigkeit eines Empfängers kann durch den sog. Intercept Point dritter Ordnung (IP3) beschrieben werden. Er ist ein Maß für den Punkt, an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignales erreichen. Je höher der IP3 eines Empfängers ist, desto größere Signale kann dieser noch störungsfrei verarbeiten.
 
 <indepth>
 Wir betrachten in dieser Vertiefung den IP3 als Kenngröße für die Großsignalfestigkeit eines Empfängers. Allgemein entstehen Mischprodukte durch Nichtlinearitäten in Verstärkern, Mischern oder anderen Empfängerstufen. Bei zwei Eingangssignalen $f_1$ und $f_2$ können Intermodulationsprodukte der Form
@@ -45,7 +45,7 @@ Je höher der IP3 eines Empfängers ist, desto besser ist seine Großsignalfesti
 
 **Berechnungsbeispiel**
 
-Wenn die Signale $f_1$ und $f_2$ durch eine Nichtlinearität gemischt werden, entstehen durch mathematische Kombinationen (Summen und Differenzen der Vielfachen der Ursprungsfrequenzen nach der obigen Formel $n \cdot f_1 \pm m \cdot f_2$) neue Frequenzprodukte:
+Wenn die Signale $f_1$ und $f_2$ durch eine Nichtlinearität gemischt werden, entstehen durch mathematische Kombinationen (Summen und Differenzen der Vielfachen der Ursprungsfrequenzen nach der obigen Formel $m \cdot f_1 \pm n \cdot f_2$) neue Frequenzprodukte:
 
 *Interpretation der allgemeinen Formel*
 
@@ -57,7 +57,7 @@ Wenn die Signale $f_1$ und $f_2$ durch eine Nichtlinearität gemischt werden, en
 
 **Zahlenbeispiel zu IM3**
   
-Welche Sendefrequenzen würden ein Intermodulationsproduktsignal in einem auf 146,7 MHz abgestimmten Empfänger verursachen, wenn eine nahegelegene Station ("Störsender") auf 146,52 MHz sendet?
+Welche Sendefrequenzen würden ein Intermodulationsproduktsignal in einem auf 145,7 MHz abgestimmten Empfänger verursachen, wenn eine nahegelegene Station ("Störsender") auf 145,52 MHz sendet?
 
 **Lösungsweg:**
 Gesucht sind die beiden Frequenzen, die zusammen mit der Störsenderfrequenz ein Mischprodukt 3. Ordnung ergeben, welches auf die Empfangsfrequenz trifft.
@@ -65,17 +65,17 @@ Gesucht sind die beiden Frequenzen, die zusammen mit der Störsenderfrequenz ein
 1. Kombination
 $f_{\mathrm{IM3}} = 2f_1 - f_2$
 
-$146{,}700=2\cdot146{,}520-f_2$
-$f_2=146{,}340\mathrm{MHz}$
+$145{,}700=2\cdot145{,}520-f_2$
+$f_2=145{,}340\,\mathrm{MHz}$
 
 2. Kombination
 $f_{\mathrm{IM3}} = 2f_2 - f_1$
 
-$146{,}700=2f_2-146{,}520$
-$f_2=146{,}610\mathrm{MHz}$
+$145{,}700=2f_2-145{,}520$
+$f_2=145{,}610\,\mathrm{MHz}$
 
 Das entstandene, unerwünschte Intermodulationsprodukt muss auf die Empfangsfrequenz fallen,
-sonst würde es ja nicht stören. Oder anders gesagt: Welche (zwei) Frequenzen ergeben zusammen mit dem Störsendersignal ein Intermodulationsprodukt 3. Ordnung, welches genau auf die Empfangsfrequenz zu liegen kommt.
+sonst würde es ja nicht stören. Oder anders gesagt: Welche (zwei) Frequenzen ergeben zusammen mit dem Störsendersignal ein Intermodulationsprodukt 3. Ordnung, welches genau auf die Empfangsfrequenz zu liegen kommt?
 </indepth>
 
 <unit>
@@ -83,11 +83,11 @@ Abkürzungen
   
 - IM3 bezeichnet Intermodulationsprodukte 3. Ordnung
 
-- IP3 bezeichnet den Interceptpunkt, wenn man die Kurve in der Abbildung [ref:a_zweitontest] extrapoliert. Der IP3 ist ein Maß für die Großsignalfestigkeit eine Empfängers.
+- IP3 bezeichnet den Interceptpunkt, wenn man die Kurve in der Abbildung [ref:a_zweitontest] extrapoliert. Der IP3 ist ein Maß für die Großsignalfestigkeit eines Empfängers.
 </unit>
 
 [question:AF221]
 
-Um das Entstehen von unerwünschten Mischprodukten im Empfängereingang durch starke Signale zu verringern kann ein schaltbares Dämpfungsglied (Attenuator) am Empfängereingang vorgeschaltet werden. Hierdurch werden Intermodulationsprodukte sowie Kreuzmodulation im Empfänger verringert. Das Nutzsignal wird hierbei nur um den Faktor des Dämpfungsgliedes reduziert - störende Mischprodukte werden jedoch aufgrund der mathematischen Gegebenheiten beim Mischprozess um den Faktor $\num{3}$ (3. Ordnung) in $\unit{\dB}$ abgeschwächt. Beispielsweise reduziert ein $\qty{10}{\dB}$ Dämpfungsglied das Nutzsignal nur um $\qty{10}{\dB}$ während unerwünschte Mischprodukte bereits um $\qty{30}{\dB}$ gedämpft werden.
+Um das Entstehen von unerwünschten Mischprodukten im Empfängereingang durch starke Signale zu verringern, kann ein schaltbares Dämpfungsglied (Attenuator) am Empfängereingang vorgeschaltet werden. Hierdurch werden Intermodulationsprodukte sowie Kreuzmodulation im Empfänger verringert. Das Nutzsignal wird hierbei nur um den Faktor des Dämpfungsgliedes reduziert - störende Mischprodukte werden jedoch aufgrund der mathematischen Gegebenheiten beim Mischprozess um den Faktor $\num{3}$ (3. Ordnung) in $\unit{\dB}$ abgeschwächt. Beispielsweise reduziert ein $\qty{10}{\dB}$ Dämpfungsglied das Nutzsignal nur um $\qty{10}{\dB}$, während unerwünschte Mischprodukte bereits um $\qty{30}{\dB}$ gedämpft werden.
 
 [question:AF220]

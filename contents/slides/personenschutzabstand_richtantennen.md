@@ -17,6 +17,6 @@
 #### Lösungsweg
 
 * Bei Sicherheitsabständen ist die dort befindliche elektrische Feldstärke $E$ in $\unit{\volt\per\meter}$ entscheidend.
-* Bei $\qty{40}{\degree}$ ist die Strahlungsleistung um $\qty{6}{\dB}$ (Faktor $\frac{1}{4}$) geringer, die Feldstärke ist also nur halb so gross
-* Dadurch kann der Sicherheitsabstand um die Hälfte von $\qty{20}{\meter}$ auf $\qty{10}{\meter}$ verringert werden
+* Bei $\qty{40}{\degree}$ ist die Strahlungsleistung um $\qty{6}{\dB}$ (Faktor $\frac{1}{4}$) geringer, die Feldstärke ist also nur halb so gross.
+* Dadurch kann der Sicherheitsabstand um die Hälfte von $\qty{20}{\meter}$ auf $\qty{10}{\meter}$ verringert werden.
 
