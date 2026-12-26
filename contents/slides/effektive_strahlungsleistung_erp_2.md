@@ -18,7 +18,7 @@
 
 ### ERP im Amateurfunk – Praxisbeispiel
 
-* Der Frequenzplan für das $\qty{630}{\meter}$-Band gibt eine maximale ERP von $\qty{1}{\watt}$ vor
+* Im $\qty{630}{\meter}$-Band sind in der Schweiz maximal $\qty{5}{\watt}$ EIRP erlaubt
 * Ein Halbwellendipol hätte bei $\qty{630}{\meter}$ eine Länge von $\qty{315}{\meter}$ – meist nicht realisierbar, daher werden verkürzte Antennen eingesetzt
 * Verkürzte Antennen haben einen geringeren Wirkungsgrad, z. B. ein Antennengewinn von $\qty{-20}{\dBd}$
 * Leistungsverhältnis: $\qty{-20}{\dB}$ entspricht einem Faktor von $\num{0,01}$; Beispiel: $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ ERP
