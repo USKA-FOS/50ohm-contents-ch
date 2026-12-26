@@ -26,7 +26,7 @@ in Joule ($\unit{\joule} = \unit{\watt\second}$) oder Wattstunden ($\unit{\watt\
 * gesucht: $W$
 
 <fragment>
-$$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \cdot \qty{7}{\hour} = \qty{1,01}{\kilo\watt\hour}$$
+$\begin{split} W &= P\cdot t = U\cdot I\cdot t\\ &= \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \cdot \qty{7}{\hour} = \qty{1,01}{\kilo\watt\hour} \end{split}$
 </fragment>
 
 ---
@@ -39,5 +39,5 @@ $$W = P\cdot t = U\cdot I\cdot t = \qty{230}{\volt} \cdot \qty{0,63}{\ampere} \c
 * gesucht: $W$
 
 <fragment>
-$\begin{split} W = P\cdot t = \frac{U^2}{R} \cdot t = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} \cdot \qty{1}{\hour} &= \qty{1}{\watt\hour} \cdot \qty{3600}{\second\per\hour}\\ &= \qty{3600}{\joule}\end{split}$
+$\begin{split} W &= P\cdot t = \frac{U^2}{R} \cdot t = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} \cdot \qty{1}{\hour}\\ &= \qty{1}{\watt\hour} \cdot \qty{3600}{\second\per\hour} = \qty{3600}{\joule} \end{split}$
 </fragment>

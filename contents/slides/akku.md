@@ -145,7 +145,7 @@ $Q_{\mathrm{ges}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 * gesucht: $t$
 
 <fragment>
-$Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I} = \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour}$
+$\begin{split} Q = I \cdot t \Rightarrow t &= \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I}\\ &= \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour} \end{split}$
 </fragment>
 
 ---
@@ -157,5 +157,5 @@ $Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{
 * gesucht: $W$
 
 <fragment>
-$W = P \cdot t = U \cdot I \cdot t = U \cdot Q = \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour}$
+$\begin{split} W &= P \cdot t = U \cdot I \cdot t = U \cdot Q\\ &= \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour} \end{split}$
 </fragment>
