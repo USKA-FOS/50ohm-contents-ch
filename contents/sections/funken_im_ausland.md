@@ -5,7 +5,7 @@ Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_ce
 
 <margin>
 | l: CEPT-Empfehlung | X: Erläuterung |
-| ERC-Report 32 | Grundlage für ECC Report (05) 06 |
+| ERC-Report 32 | Grundlage für ECC-Empfehlung (05) 06 |
 | ECC-Empfehlung (05) 06 | HB3 (CEPT-NOVICE)|
 | T/R 61-01 | HB9 (CEPT-Full Licence)|
 | T/R 61-02 | HAREC |
@@ -16,11 +16,11 @@ Das Abkommen der CEPT besteht aus den in der Tabelle [ref:n_funken_im_ausland_ce
 
 ---
 
-Nicht alle Mitgliedsstaaten der CEPT setzen die Regelungen zum Amateurfunk auch um. Amateurfunkbetrieb darf daher nur in den Staaten durchgeführt werden, welche die CEPT-Regelungen auch anwenden. Man darf dort keinen festen Wohnsitz haben und sich nur vorübergehend für bis zu 3 Monaten dort aufhalten.
+Nicht alle Mitgliedsstaaten der CEPT setzen die Regelungen zum Amateurfunk auch um. Amateurfunkbetrieb darf daher nur in den Staaten durchgeführt werden, welche die CEPT-Regelungen auch anwenden. Man darf dort keinen festen Wohnsitz haben und sich nur vorübergehend für bis zu 3 Monate dort aufhalten.
 
 
 <tip>
-In der [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferat kann für jedes Land nachgeschlagen werden, welche Regelungen dort genau gelten und zu beachten sind.
+In der [CEPT-Länderliste](https://50ohm.de/cll) des DARC-Auslandsreferats kann für jedes Land nachgeschlagen werden, welche Regelungen dort genau gelten und zu beachten sind.
 
 </tip>
 
@@ -34,11 +34,11 @@ Es gibt auch Staaten, die dieser Konferenz nicht angehören, aber trotzdem die R
 
 ---
 
-Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix gekennzeichnet werden. Nehmen wir beispielsweise an, die Funkamateure mit den Rufzeichen HB3YPA und HB9EVT reisen nach Deutschland und wollen dort funken. Abhängig von der Klasse muss in Deutschland ein anderer Präfix verwendet werden, DO für die HB3er und DL für die HB9er. In Deutschland müssen die beiden Funkamateure also die Rufzeichen DO/HB3YPA bzw. DL/HB9EVT verwenden. In anderen Ländern gibt es ähnliche Regelungen. Welcher Präfix jeweils verwendet werden muss, ist von Land zu Land unterschiedlich. 
+Wenn man im Ausland funkt, muss das mit einem zusätzlichen Rufzeichenpräfix gekennzeichnet werden. Nehmen wir beispielsweise an, die Funkamateure mit den Rufzeichen HB3YPA und HB9EVT reisen nach Deutschland und wollen dort funken. Abhängig von der Klasse muss in Deutschland ein anderes Präfix verwendet werden, DO für die HB3er und DL für die HB9er. In Deutschland müssen die beiden Funkamateure also die Rufzeichen DO/HB3YPA bzw. DL/HB9EVT verwenden. In anderen Ländern gibt es ähnliche Regelungen. Welches Präfix jeweils verwendet werden muss, ist von Land zu Land unterschiedlich. 
 
 
 <attention>
-Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen muss durch das Zeichen “/” (Telegrafie) oder das Wort “stroke” (Telefonie) getrennt werden!
+Das ausländische Präfix und das eigene Rufzeichen müssen durch das Zeichen “/” (Telegrafie) oder das Wort “stroke” (Telefonie) getrennt werden!
 
 "Stroke" ist die im britischen Englisch gebräuchliche Bezeichnung für den Schrägstrich (/), der insbesondere in der IT auch hierzulande als "Slash" bekannt ist.
 </attention>
@@ -47,7 +47,7 @@ Die Trennung zwischen dem ausländischen Präfix und dem eigenen Rufzeichen muss
 [question:BD214]
 
 
-Ausländischen Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Schweiz Funkbetrieb aufnehmen. Je nachdem welcher Klasse die Amateurfunkzulassung aus dem Heimatland in der Schweiz zugeordnet ist, muss er das Präfix *HB3/* oder *HB9/* seinem persönlichen Rufzeichen voranstellen.
+Ausländische Funkamateure dürfen auf Grundlage der CEPT-Regelungen in der Schweiz Funkbetrieb aufnehmen. Je nachdem, welcher Klasse die Amateurfunkzulassung aus dem Heimatland in der Schweiz zugeordnet ist, müssen sie das Präfix *HB3/* oder *HB9/* ihrem persönlichen Rufzeichen voranstellen.
 
 [question:VB110]
 [question:BD212]
@@ -84,7 +84,7 @@ Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kan
 ---
 <margin>
 | l: CEPT-Empfehlung | X: Erläuterung für FL|
-| ERC-Report 32 | Grundlage für ECC Report (05) 06 |
+| ERC-Report 32 | Grundlage für ECC-Empfehlung (05) 06 |
 | ECC-Empfehlung (05) 06 | HBØY (CEPT-NOVICE)|
 | T/R 61-01 | HBØ (CEPT-Full Licence)|
 | T/R 61-02 | HAREC |
