@@ -3,8 +3,8 @@
 %YPA Die zwei Beispiele zum Rechtsgeschäftlich sind von mir.
 %YPA: der Seitentitel muss geändert werden. Neu tbd. Deshalb noch kein Issue eröffnet.
 
-
-Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
+Ein Funkamateur befasst sich mit dem Amateurfunk nur aus persönlichem Interesse und nicht aus wirtschaftlichen, bzw. geschäftlichen Gründen. 
+Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
 
 Auch sind *rechtsgeschäftliche Mitteilungen* explizit untersagt.
 
