@@ -19,7 +19,7 @@ Rufzeichen HB-PBW im Bild zeigen
 * Persönliches Rufzeichen wird zugeteilt
 * Weltweit eindeutig
 * Muss am Anfang jeder Verbindung genannt werden
-* Danach alle 10 Minuten wiederholen
+* Danach mindestens alle 10 Minuten wiederholen
 
 <note>
 VVNF Art. 2, Abs. 1. In Liechtenstein, Deutschland und Österreich zusätzlich am Ende der Verbindung.

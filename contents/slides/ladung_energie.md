@@ -3,7 +3,7 @@
 Strom über Zeit
 
 $Q = I\cdot t$
-in Amperesekunde (As)
+in Coulomb (C) bzw. Amperesekunden (As)
 ---
 [question:AA102]
 ---
