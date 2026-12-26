@@ -41,8 +41,8 @@ und Hilfsmittel zur Umsetzung finden sich in den Unterlagen der USKA für ihre M
 --- style="font-size: smaller;"
 ## Nachweisverfahren nach NISV
 
-* *Funkamateure stellen vor der Inbetriebnahme ihrer Funkanlage eigenständig sicher und dokumentieren, dass keine Gefährdung für Personen besteht*
-* Funkamateure genießen als einzige Gruppe das Privileg, dieses Verfahren selbstständig durchzuführen
+* *Funkamateure stellen vor der Inbetriebnahme mit einer Immissionsberechnung sicher, dass die Grenzwerte eingehalten sind*
+* Der Behörde müssen sie auf Verlangen Auskunft geben (Art. 10 NISV)
 
 ---
 [question:VT006]
@@ -51,7 +51,20 @@ und Hilfsmittel zur Umsetzung finden sich in den Unterlagen der USKA für ihre M
 [question:VT003]
 
 ---
+## Elektromagnetische Verträglichkeit (EMV)
+
+* Vom Personenschutz zu unterscheiden
+* Geräte sollen einander nicht stören und selbst störfest sein
+* Bei einer ortsfesten Amateurfunkstation ist auch dafür der Betreiber verantwortlich
+
+---
+[question:VS003]
+
+---
+[question:VS004]
+
+---
 * Es geht um den Schutz von Menschen!
 * Deshalb: Nachweisverfahren ist wichtiger Bestandteil der Amateurfunkprüfung
 * Nachweisverfahren wird in den nächsten Abschnitten ausführlicher behandelt
-* Wird aber erst bei Überschreiten eines bestimmten Werts der Strahlungsleistung (6 Watt ERP) der Antenne benötigt
+* Immissionsgrenzwerte gelten unabhängig von der Leistung
