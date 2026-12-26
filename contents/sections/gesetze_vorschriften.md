@@ -11,8 +11,7 @@ Während die ITU mit den RR die grundsätzlichen Fragen zum Amateurfunk weltweit
 
 ---
 <law>
-RR verlinken
-[Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+TODO [RR verlinken - Platzhalter](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
 </law>
 
 Dass die Regeln in den RR oder die Empfehlungen der CEPT kein unmittelbar geltendes Recht in der Schweiz ist, haben wir bereits gelernt. Die Regelungen dieser internationalen Vereinbarungen wurden aber bei den betroffenen Gesetzen berücksichtigt. 
@@ -37,4 +36,4 @@ Es gibt noch weitere Regeln in anderen Gesetzen, von denen einige auch den Amate
 [question:VC104]
 %Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die Bundesnetzagentur (BNetzA) wahr. 
 Das Bundesamt für Kommunikation (BAKOM) ist für die Belange des Amateurfunks zuständig.  
-% extra den Originaltext stehen lassen als Vergleich. Der Satz gefällt mir noch nicht. Auch ohne VC104 find ich ihn nichtunwichtig. Habe extra nicht "alle Belange" geschrieben weil ja NISV nicht BAKOM ist.
+% extra den Originaltext stehen lassen als Vergleich. Der Satz gefällt mir noch nicht. Auch ohne VC104 find ich ihn nicht unwichtig. Habe extra nicht "alle Belange" geschrieben weil ja NISV nicht BAKOM ist.
