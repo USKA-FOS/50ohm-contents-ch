@@ -1,4 +1,5 @@
 %YPA: Warum wurde VD103 gelöscht? Steht das nicht im RR und ist somit gültig? Reaktiviert weil Gesetzesgrundlage in RR gefunden.
+% Bezogen auf #107 Letzer Absatz: Sollte man den etsprechenden Satzteil in der Vertiefung entfernen? (Damit nicht noch andere auf diese Spitzfindigkeit kommen)
 
 Eine Besonderheit im Amateurfunk ist die Verpflichtung zu offener Sprache [index:Sprache:Offene]. Das bedeutet, dass es unzulässig ist, Verschleierungsverfahren wie geheime Codes zu verwenden, die dazu dienen, dass Zuhörer nicht verstehen, worüber man sich austauscht. Digitale Kodierungen, Morsezeichen und Abkürzungen sind jedoch zulässig, wenn sie nicht dazu dienen, dass andere die Inhalte nicht verstehen können.
 
