@@ -17,7 +17,7 @@ Neben Funkbaken gibt es heute weitere Systeme, mit denen sich die aktuellen Ausb
 
 Diese Systeme sind keine Funkbaken. Sie sammeln automatisch Empfangsberichte bzw. Informationen über erkannte Aussendungen von Amateurfunkstationen und stellen diese nahezu in Echtzeit auf einer Landkarte dar.
 
-Auch [WSPR](https://www.wsprnet.org/) wird häufig zur Untersuchung der Ausbreitungsbedingungen eingesetzt. Dabei werden sehr schwache, standardisierte Signale ausgesendet, die von zahlreichen automatisch betriebenen Empfangsstationen empfangen und ausgewertet werden.
+Auch [WSPR](https://www.wsprnet.org/drupal/wsprnet/map) wird häufig zur Untersuchung der Ausbreitungsbedingungen eingesetzt. Dabei werden sehr schwache, standardisierte Signale ausgesendet, die von zahlreichen automatisch betriebenen Empfangsstationen empfangen und ausgewertet werden.
 
 Eine ausführliche Beschreibung dieser Systeme würde den Umfang dieses Kapitels überschreiten. Sie sind jedoch im praktischen Funkbetrieb nützliche Ergänzungen zur Beobachtung der aktuellen Ausbreitungsbedingungen.
 </indepth>
