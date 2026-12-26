@@ -1,10 +1,7 @@
-* Jede Frequenznutzung bedarf einer vorherigen *Frequenzzuteilung*
-* Verankert im Fernmeldegesetz (FMG)
-* Einzelzuteilung
-  * Einem Unternehmen, z.B. Betriebsfunk
-* Allgemeinzuteilung
-  * Allgemeinheit oder bestimmter Personenkreis, z.B. Funkamateure
-* Dokumentiert im Nationalen Frequenzzuweisungsplan (NaFZ) des BAKOM
+* Funkfrequenzen dürfen unter Einhaltung der Nutzungsvorschriften *frei* genutzt werden (Art. 22 FMG)
+* Für bestimmte Frequenzen nötig: Konzession, Meldung oder Fähigkeitszeugnis
+* Amateurfunk: Fähigkeitszeugnis und Rufzeichen (Art. 44 VNF)
+* Zuweisung der Frequenzbereiche an Funkdienste: Nationaler Frequenzzuweisungsplan (NaFZ) des BAKOM
 
 ---
 
