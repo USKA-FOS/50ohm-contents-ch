@@ -34,7 +34,7 @@ Funkamateure stellen vor der Inbetriebnahme mit einer Immissionsberechnung siche
 Da es bei diesem Verfahren um den Schutz von Menschen geht, wird der Personenschutzabstand in der Amateurfunkprüfung ausführlich behandelt. Im Folgenden werden wir uns daher näher mit den Details zum Nachweisverfahren beschäftigen. Die Immissionsgrenzwerte gelten unabhängig von der Leistung. Massgebend für die Berechnung ist die von der Antenne abgestrahlte Leistung, die sogenannte *Strahlungsleistung*. Darum beschäftigen wir uns zunächst mit ihr.
 
 <margin>
-Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation. Sie stellt ihren Mitgliedern für die [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) ein NIS-Standortdatenblatt zur Verfügung.
-  
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+
+Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation. Sie stellt ihren Mitgliedern für die [Emissions-Berechnung (NISV)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) ein NIS-Standortdatenblatt zur Verfügung.
 </margin>
