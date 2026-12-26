@@ -24,6 +24,7 @@ Der Auszubildende benutzt dann das Rufzeichen des Vereins und hängt den Zusatz 
 Nimmt der Verein unter seinem Rufzeichen an einem Wettbewerb teil, muss der Name des Operators nicht übermittelt werden.
 [question:BD210] 
 [question:BD209] 
+
+Die Sprecherlaubnis gilt nur für den Sprechfunk. In Morsetelegrafie und digitalen Übertragungsverfahren ist aktives Mitmachen nicht vorgesehen.
 [question:BD211]
 
-% Erklärtext zu BD211?

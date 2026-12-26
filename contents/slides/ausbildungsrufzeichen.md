@@ -1,9 +1,8 @@
 %ARK: Grundhelvetisierung durchgeführt
 
 * Funkamateurinnen HB3 und HB9 dürfen Kurse für die jeweilige Konzession unterrichten
-* Mit einer gültigen Sprechbewilligung des BAKOM dürfen Kursteilnehmende unter Aufsicht funken
-* Im Berechtigungsumfang des Ausbildners
-* Personengebundenes Rufzeichen + Operator Silvia
+* Verein muss eine gültige BAKOM-Sprecherlaubnis haben
+* Damit dürfen Kursteilnehmende unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) funken
 * Klubstationsrufzeichen + Operator Silvia
 
 <note>
@@ -32,7 +31,6 @@
 * bei Bedienung und Betriebsabwicklung anleiten
 * greift regulierend in den Ausbildungsfunkbetrieb ein
 * schaltet den Sender im Extremfall ab
-* muss im Besitz einer gültigen BAKOM-Sprecherlaubnis sein
 
 <note>
 * Betreuung nicht über größere Entfernung
