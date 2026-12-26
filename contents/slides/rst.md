@@ -98,7 +98,7 @@ im Sprechfunk
 [question:NF301]
 ---
 
-Bei den folgenden Prüfungsfragen kommt es darauf an, das S-Meter richtig abzulesen. In allen Prüfungsfragen wird von einem einwandfreien Signal in Telefonie (Sprechfunk) ausgegangen. Der R-Wert ist daher jeweils 5 und der T-Wert entfällt.
+Bei den folgenden Prüfungsfragen kommt es darauf an, das S-Meter richtig abzulesen. In allen Prüfungsfragen wird von einem Signal in Telefonie (Sprechfunk) ausgegangen. Der T-Wert entfällt deshalb. Der R-Wert ergibt sich aus der Beschreibung in der Frage.
 
 ---
 [question:BE204]
