@@ -19,6 +19,15 @@ Direktlink zur BAKOM Website [Sprecherlaubnis bestellen](https://www.bakom.admin
 
 Der Verein muss beim BAKOM mindestens zwei Wochen vorher schriftlich eine Bewilligung (Sprecherlaubnis oder auch Sprechfreigabe genannt) einholen. Die verantwortlichen Stationsleiter müssen im Gesuch klar bezeichnet werden.
 
+---
+<attention>
+**Was darf HB3 an der Klubstation?**
+
+* *HB3 beaufsichtigt Personen ohne Fähigkeitszeugnis:* Nein, nicht vorgesehen. Verlangt ist die ständige Aufsicht eines Funkamateurs CEPT (HB9). Das Gesuch stellt der Verein (BAKOM-Merkblatt, Kapitel 1.2).
+* *HB3 funkt selbst, im eigenen Umfang:* Ja, ohne Sprecherlaubnis und ohne Aufsicht ([VNF Art. 50](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_50), Fragen VN028 und VU009).
+* *HB3 funkt über den eigenen Umfang hinaus:* Ja, unter Aufsicht eines Funkamateurs CEPT (HB9) mit Zugang zu allen Bändern und Sendearten, mit dem Vereinsrufzeichen und dem Namen des Operators (BAKOM-Merkblatt, Kapitel 1.2). Ob es dafür zusätzlich eine Sprecherlaubnis braucht, sagt das Merkblatt nicht. Im Zweifel beim BAKOM nachfragen.
+</attention>
+
 Der Auszubildende benutzt dann das Rufzeichen des Vereins und hängt den Zusatz "operator" und seinen Vornamen an. Ein Auszubildender vom Verein HB9FZ sagt beispielsweise als Rufzeichen "HB9FZ operator Eva". Damit ist für andere erkennbar, dass ein Auszubildender funkt.
 
 Nimmt der Verein unter seinem Rufzeichen an einem Wettbewerb teil, muss der Name des Operators nicht übermittelt werden.
