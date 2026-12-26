@@ -15,7 +15,7 @@ Teilt man also 300 durch die Wellenlänge in Metern, erhält man die Frequenz in
 
 
 
-Setzen wir die Wellenlänge von 2,06 m in die erste Formel ein, dann kommt die ursprüngliche Frequenz heraus:
+Setzen wir die Wellenlänge von 2,06 m in die erste Formel ein, dann erhalten wir die Frequenz:
 
 $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} = \dfrac{300}{\qty{2,06}{\meter}} \approx \qty{145,3}{\mega\hertz}$
 
