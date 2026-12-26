@@ -28,19 +28,17 @@
 [question:VN005]
 ---
 [question:VN027]
----
 
-## Betriebssicherheit
-* Ununterbrochene, mittelbare und vollständige Kontrolle der Station
-* Kann über Hilfsmittel oder Helfer erfolgen
-* Bei Störungen muss die Station in einen sicheren Zustand versetzt werden
-
-<note>
-* z.B. bei Verbindungsverlust durch Netzabschaltung
-</note>
-
----
-
-## Berechtigte Funkamateure
-* Erlaubnis des Betreibers für Nutzung notwendig
-* Betreiber darf nur berechtigte Funkamateure die Remote-Station nutzen lassen
+% Folien «Betriebssicherheit» und «Berechtigte Funkamateure» (DE-Recht, AFuV) deaktiviert wie auf der Webseite, bis geklärt ist, ob es in HB eine Rechtsgrundlage gibt.
+% ---
+% ## Betriebssicherheit
+% * Ununterbrochene, mittelbare und vollständige Kontrolle der Station
+% * Kann über Hilfsmittel oder Helfer erfolgen
+% * Bei Störungen muss die Station in einen sicheren Zustand versetzt werden
+% <note>
+% * z.B. bei Verbindungsverlust durch Netzabschaltung
+% </note>
+% ---
+% ## Berechtigte Funkamateure
+% * Erlaubnis des Betreibers für Nutzung notwendig
+% * Betreiber darf nur berechtigte Funkamateure die Remote-Station nutzen lassen
