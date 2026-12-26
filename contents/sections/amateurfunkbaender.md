@@ -4,7 +4,7 @@
 Für den Funkbetrieb ist es wichtig zu wissen, welche Frequenzbereiche durch Funkamateure genutzt werden dürfen. Die Bereiche werden auch als Bänder bezeichnet. Man spricht dann von einem Frequenzband [index:Frequenzband], Amateurfunkband oder kurz Band, z. B. dem $\qty{2}{\meter}$-Band.
 
 ---
-Wenn man über Frequenzbereiche spricht wird die gerundete Wellenlänge ($\lambda$ (Lambda)) verwendet. Dehalb werden diese Bänder in Meter (oder dessen Untereinheiten) angeben.
+Wenn man über Frequenzbereiche spricht wird die gerundete Wellenlänge ($\lambda$ (Lambda)) verwendet. Deshalb werden diese Bänder in Meter (oder dessen Untereinheiten) angegeben.
 
 <margin>
 Wie man das umrechnet haben wir in anderen Abschnitten schon gesehen.
@@ -15,7 +15,7 @@ $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \
 
 
 
-Hier kommt jetzt nochmal die Tabelle aus [sec:frequenzspektrum] ins Spiel. In der Tabelle wir der Bezug von der Frequenz zu den Metern bereits aufgeführt.
+Hier kommt jetzt nochmal die Tabelle aus [sec:frequenzspektrum] ins Spiel. In der Tabelle wird der Bezug von der Frequenz zu den Metern bereits aufgeführt.
 
 
 
@@ -33,12 +33,11 @@ In der Tabelle [ref:n_funkwellen_baender] finden sich beispielsweise drei Amateu
 </margin>
 
 <law>
-Die Bezeichngen dieser Bänder sind in den ITU RR Appendix 3 definiert.
+Die Bezeichnungen der Frequenzbereiche (HF, VHF, UHF usw.) sind in [Artikel 2 des Radioreglements (RR)](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=36) der ITU festgelegt (Ausgabe 2024, englisch).
 </law>
-%Todo EXR: Link zu RR zufügen
 
 %übernommen von 2.11
-An der Prüfung muss man nur die sehr häufig genutzen Bänder, den jeweiligen Frequenzbereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.
+Für die folgenden Fragen muss man häufig genutzte Bänder den jeweiligen Frequenzbereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.
 [question:BC101]
 [question:BC102]
 [question:BC103]

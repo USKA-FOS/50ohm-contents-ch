@@ -1,5 +1,4 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen mit den Fragen auf der Webseite abgeglichen.
-%ARK: Die Fragen BC101, BC102 und BC103 kommen auf der Webseite nicht vor. Da sie passen wurden sie auf den Slides stehengelassen. 
 
 * Frequenzbereich elektromagnetischer Wellen ist sehr groß
 * Funkwellen nutzen nur einen Teil dieses Spektrums
@@ -36,10 +35,3 @@
 [question:BC105]
 ---
 [question:BC106]
----
-[question:BC101]
----
-[question:BC102]
----
-[question:BC103]
-

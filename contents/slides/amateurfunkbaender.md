@@ -1,40 +1,14 @@
-* Funkamateure müssen wissen, welche Frequenzen genutzt werden dürfen
-* Lässt sich aus Anlage 1 AfuV ablesen
-* Die Anlage 1 liegt in der Prüfung als Hilfsmittel bereit
+* Welche Frequenzen Funkamateure nutzen dürfen, steht im Anhang 4 der *VVNF*
+* Anhang 4 wird an der Prüfung als Hilfstabelle abgegeben
+* Bänder werden nach der gerundeten Wellenlänge benannt, z.B. $\qty{2}{\meter}$-Band
 
---- style="font-size: 0.5em;"
-
-[picture:829:amateuerfunkbaender_2:Frequenzbereiche im Amateurfunk unter $\qty{300}{\mega\hertz}$]
-
---- style="font-size: 0.5em;"
-
-[picture:830:amateuerfunkbaender_1:Frequenzbereiche im Amateurfunk über $\qty{300}{\mega\hertz}$]
+% Bilder deaktiviert: Sie zeigen die deutschen Bandgrenzen, nicht jene nach Anhang 4 VVNF.
+%[picture:829:amateuerfunkbaender_2:Frequenzbereiche im Amateurfunk unter $\qty{300}{\mega\hertz}$]
+%[picture:830:amateuerfunkbaender_1:Frequenzbereiche im Amateurfunk über $\qty{300}{\mega\hertz}$]
 
 ---
-[question:VD709]
+[question:BC101]
 ---
-[question:VD710]
+[question:BC102]
 ---
-[question:VD711]
----
-[question:VD712]
----
-[question:VD713]
----
-[question:VD714]
----
-[question:VD715]
----
-[question:VD716]
----
-[question:VD717]
----
-[question:VD718]
----
-[question:VD719]
----
-[question:VD720]
----
-[question:VD721]
----
-[question:VD722]
+[question:BC103]
