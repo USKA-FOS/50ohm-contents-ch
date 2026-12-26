@@ -9,5 +9,7 @@ Da auch der Amateurfunk ein offizieller Funkdienst ist, beinhaltet er sinn- und 
 
 
 <law>
-Hier die RR verlinken. Welche Seite?
+Hier die RR verlinken. 
+
+Funkanwendungen ohne Konzession, Meldung und Fähigkeitszeugnis sind in der [VNF Art. 8, Abs. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_8) definiert.
 </law>
