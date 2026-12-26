@@ -12,7 +12,7 @@ Inhaberinnen und Inhaber eines Einsteigerausweises (HB3) dürfen dagegen nur *im
 
 ---
 
-Grundsätzlich gilt, dass alle *im Handel erhältlichen, seriengefertigten Funkanlagen* - also auch sämtliche kommerziell gefertigten Amateurfunkgeräte - die *grundlegenden Anforderungen der Verordnung über Fernmeldeanlagen (FAV)* einhalten müssen. Das bedeutet praktisch, dass Hersteller bzw. Importeure von Amateurfunkgeräten eine sogenannte Konformitätserklärung erstellen müssen, bevor sie die Geräte in Verkehr bringen. Wir Funkamateure dürfen vom Markt bereitgestellte Anlagen nur in Betrieb nehmen und nutzen, wenn sie diesen Anforderungen entsprechen.
+Grundsätzlich gilt, dass alle *im Handel erhältlichen, seriengefertigten Funkanlagen* - also auch sämtliche kommerziell gefertigten Amateurfunkgeräte - die *grundlegenden Anforderungen der Verordnung über Fernmeldeanlagen (FAV)* einhalten müssen. Das bedeutet praktisch, dass Hersteller bzw. Importeure von Amateurfunkgeräten eine sogenannte Konformitätserklärung erstellen müssen, bevor sie die Geräte in Verkehr bringen. Wir Funkamateure dürfen auf dem Markt bereitgestellte Anlagen nur in Betrieb nehmen und nutzen, wenn sie diesen Anforderungen entsprechen.
 
 <indepth>
 Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts, dass es den geltenden Anforderungen genügt, die in der Europäischen Union für solche Geräte verlangt werden.
@@ -20,7 +20,7 @@ Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts
 
 [question:VQ008]
 
-Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
+Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute, aus Bausätzen zusammengebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
 
 <law>
 [Verordnung über Fernmeldeanlagen (FAV) Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25): Ausnahmen für Amateurfunkanlagen

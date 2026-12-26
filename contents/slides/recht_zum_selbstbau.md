@@ -41,7 +41,7 @@ Mehr dazu in den kommenden Abschnitten
 
 * Alle *im Handel erhältlichen, seriengefertigten Funkanlagen* müssen die *grundlegenden Anforderungen der FAV* einhalten
 * Konformitätserklärung vor dem Inverkehrbringen erstellen
-* Nur dann dürfen vom Markt bereitgestellte Anlagen in Betrieb genommen werden
+* Nur dann dürfen auf dem Markt bereitgestellte Anlagen in Betrieb genommen werden
 
 <note>
 * Gilt auch für kommerziell gefertigte Amateurfunkgeräte
@@ -56,7 +56,7 @@ Mehr dazu in den kommenden Abschnitten
 
 ## Selbstbau
 
-* Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen
+* Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen, auch Bausätze
 * Müssen die Anforderungen der FAV nicht erfüllen
 * Fallen nicht unter die VEMV
 * Funkamateur verantwortlich für Störungsfreiheit
