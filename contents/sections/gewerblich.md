@@ -6,7 +6,7 @@
 
 Der Amateurfunk darf nicht wirtschaftlich genutzt werden. Es ist also beispielsweise unzulässig, gegen Geld die Nutzung des Amateurfunks anzubieten oder den Amateurfunk für Absprachen in einem Unternehmen zu benutzen, z. B. als Taxi-Funk.
 
-Auch sind *rechtsgeschäftliche Mitteilung* explizit untersagt.
+Auch sind *rechtsgeschäftliche Mitteilungen* explizit untersagt.
 
 <law>
 Den vollständigen Gesetzestext findet man in der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 47, Abs. 2, Bst. a](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
