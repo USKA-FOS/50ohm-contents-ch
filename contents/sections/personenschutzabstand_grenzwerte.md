@@ -41,9 +41,9 @@ Im Amateurfunk wird meist nicht ständig gesendet. Durch die Mittelung werden Se
 
 ---
 
-Wann muss ein Funkamateur die Einhaltung der NISV rechnerisch nachweisen? Massgebend ist die effektive Strahlungsleistung: Sendet eine Antenne mit mehr als $\qty{6}{\watt}$ ERP, ist eine NIS-Immissionsberechnung nötig. Das gilt auch für eine Antenne, die nur vorübergehend aufgebaut wird. Schon eine Station mit $\qty{100}{\watt}$ an einem Dipol liegt deutlich über dieser Grenze.
+Wann braucht es eine NIS-Immissionsberechnung? Die Immissionsgrenzwerte kennen keine Leistungsschwelle. Sie müssen überall eingehalten sein, wo sich Menschen aufhalten können (NISV Art. 13). Zum Bau einer Antenne gehört deshalb immer eine Immissionsberechnung, auch bei einer Station mit $\qty{100}{\watt}$ an einem Dipol. Für eine Antenne, die nur für wenige Stunden aufgebaut wird, ist sie ebenfalls sinnvoll, denn auch dort können sich Menschen in der Nähe aufhalten.
 
-Zusätzlich zu den Immissionsgrenzwerten muss an Orten mit empfindlicher Nutzung ein Anlagegrenzwert eingehalten werden, wenn eine Anlage mit mehr als $\qty{6}{\watt}$ ERP mehr als 800 Stunden pro Jahr sendet. Das ist im Amateurfunk nur selten der Fall (siehe Abschnitt [sec:effektive_strahlungsleistung_erp_1]).
+Die Schwelle von $\qty{6}{\watt}$ ERP spielt nur beim strengeren *Anlagegrenzwert* eine Rolle. Er muss an Orten mit empfindlicher Nutzung zusätzlich eingehalten werden, wenn eine Anlage mit mehr als $\qty{6}{\watt}$ ERP mindestens 800 Stunden pro Jahr sendet (NISV Anhang 1, Ziffer 71). Das ist im Amateurfunk nur selten der Fall (siehe Abschnitt [sec:effektive_strahlungsleistung_erp_1]).
 
 [question:VT001]
 [question:VT002]

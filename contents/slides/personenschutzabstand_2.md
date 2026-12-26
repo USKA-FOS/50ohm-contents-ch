@@ -1,8 +1,8 @@
 ## Personenschutzgrenzwerte
 
-* Müssen ab einer Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP nachgewiesen werden
-* Trotz kleiner Leistung kann es einen hohen Antennengewinn geben
-* Dann besteht eine Pflicht zur Nachweisführung
+* Gelten für jede ortsfeste Anlage, unabhängig von der Leistung
+* Für die Berechnung zählt die Strahlungsleistung (ERP), nicht die Sendeleistung allein
+* Auch bei kleiner Sendeleistung kann die ERP durch den Antennengewinn hoch sein
 
 ---
 [question:EK104]

@@ -48,9 +48,9 @@ Eindringtiefe der Strahlung:
 
 ---
 ## NIS-Immissionsberechnung
-* Nötig ab einer Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP
-* Gilt auch für vorübergehend aufgebaute Antennen
-* Anlagegrenzwert zusätzlich erst bei mehr als 800 Stunden Sendezeit pro Jahr
+* Gehört zum Bau jeder Antenne: Immissionsgrenzwerte gelten unabhängig von der Leistung
+* Auch bei vorübergehend aufgebauten Antennen sinnvoll
+* Anlagegrenzwert zusätzlich nur bei mehr als $\qty{6}{\watt}$ ERP und mindestens 800 Stunden Sendezeit pro Jahr
 
 ---
 
