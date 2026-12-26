@@ -48,7 +48,7 @@ Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m
 
 Bei Wasserfahrzeugen ist zu beachten, wo man sich befindet. Befindet man sich *innerhalb* der 12-Meilen-Zone oder auf Flüssen, Seen oder ähnlichen Binnengewässern, dann darf "/m" (mobil) verwendet werden.
 Wenn man sich mit einem Motorboot, einer Segelyacht oder einem anderen Wasserfahrzeug auf dem Wasser *außerhalb* der 12-Meilen-Zone in internationalen Gewässern befindet, dann darf der Zusatz "/mm" (maritim mobil) angehängt werden. 
-% an EXR: Gilt das auch in HB? "Vor dem Sendebetrieb muss der Schiffsführer seine Zustimmung geben."
+Der Funkbetrieb muss vor Betriebsaufnahme vom Schiffsführer (Kapitän) erlaubt, jedoch nicht vom BAKOM genehmigt werden.
 
 [question:VO021]
 [question:BD205]
