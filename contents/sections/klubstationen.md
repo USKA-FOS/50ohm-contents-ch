@@ -5,7 +5,7 @@
 
 ---
 
-In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenem Rufzeichen gibt es für solche Gruppen spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
+In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenen Rufzeichen gibt es für solche Gruppen spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
 
 ---
 <margin>
@@ -28,7 +28,7 @@ Es gibt noch vereinzelte *zweistellige persönliche* Rufzeichen. Diese sind noch
 
 ---
 <law>
-Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichen](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie für Contest- und Sonderrufzeichen für Amateurfunkvereine.
+Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichens](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung) sowie für Contest- und Sonderrufzeichen für Amateurfunkvereine.
 </law>
 
 
@@ -37,12 +37,12 @@ Vereinsrufzeichen sind Rufzeichen mit zweistelligem Suffix und werden nur an Ama
 Um ein Vereinsrufzeichen zu bestellen, müssen dem BAKOM folgende Unterlagen eingereicht werden:
 * Kopie der Vereinsstatuten;
 * aktuelle Zusammensetzung des Vereinsvorstandes;
-* der Name und das Rufzeichen des technischen Leiters. Dieser muss Inhaber eines Fähigkeitszeugnis CEPT (HB9) sein;
+* der Name und das Rufzeichen des technischen Leiters. Dieser muss Inhaber eines Fähigkeitszeugnisses CEPT (HB9) sein;
 * der Antrag erfolgt über das eGov Portal. - Link in der blauen Box in der rechten Spalte
 
 [question:BD103]
 
-Eine Klubstation darf von jedem Funkamateur genutzt werden, der über eine Zulassung zur Teilnahme am Amateurfunkdienst verfügt. 
+Eine Klubstation darf von jedem Funkamateur genutzt werden, der ein Fähigkeitszeugnis NOVICE (HB3) oder CEPT (HB9) besitzt. Ein persönliches Rufzeichen ist dafür nicht nötig. 
 [question:VN028]
 Die Benutzung ist *nicht* auf Mitglieder der Gruppe beschränkt.
 [question:VU008]

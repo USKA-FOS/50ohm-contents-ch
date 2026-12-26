@@ -30,7 +30,7 @@
 
 ## Nutzung
 
-* Von jedem Funkamateur mit Zulassung
+* Von jedem Funkamateur mit Fähigkeitszeugnis NOVICE (HB3) oder CEPT (HB9)
 * Nicht auf die Mitglieder des Vereins beschränkt
 * NOVICE (HB3): nur im Rahmen der eigenen Berechtigung (Bänder und Leistung)
 
