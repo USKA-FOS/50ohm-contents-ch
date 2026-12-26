@@ -35,7 +35,7 @@ $\lambda \cdot f = c_0$
 
 ---
 #### 2. Schritt
-Dividieren auf beiden Seiten mit $\lambda$, um es nach rechts zu bekommen.
+Dividieren auf beiden Seiten durch $\lambda$, um es nach rechts zu bekommen.
 
 <fragment>
 $\lambda \cdot f = c_0 \quad\quad\quad |: \lambda$

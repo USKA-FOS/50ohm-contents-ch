@@ -9,7 +9,7 @@ Gleichungen, bei denen bereits angegeben wird, in welcher Einheit die Werte zu s
 
 In Wirklichkeit ist das aber nur eine Gleichung, die jeweils, im ersten Fall, nach der Frequenz und im zweiten Fall nach der Wellenlänge umgestellt wurde. 
 
-In technischen Rechnungen müssen wir immer wieder Gleichungen so umstellen, dass die gesuchte Größe allein auf einer Seite steht. Dazu wenden wir die nötigen mathematischen Operationen (Multiplizieren, Dividieren, Addieren, Subtrahieren, ...) auf beide der Seiten der Gleichung *gleichzeitig* an. Mit etwas Übung ist das viel einfacher, als sich alle nötigen Formen einer Beziehung separat zu merken. In der Formelsammlung sind einfache Gleichungen nur in ihrer Grundform angegeben. Das Umstellen von einfachen Formeln ist Prüfungsstoff.
+In technischen Rechnungen müssen wir immer wieder Gleichungen so umstellen, dass die gesuchte Größe allein auf einer Seite steht. Dazu wenden wir die nötigen mathematischen Operationen (Multiplizieren, Dividieren, Addieren, Subtrahieren, ...) auf beide Seiten der Gleichung *gleichzeitig* an. Mit etwas Übung ist das viel einfacher, als sich alle nötigen Formen einer Beziehung separat zu merken. In der Formelsammlung sind einfache Gleichungen nur in ihrer Grundform angegeben. Das Umstellen von einfachen Formeln ist Prüfungsstoff.
 
 ---
 
@@ -18,7 +18,7 @@ In Grundeinheiten ($\unit{\second}$, $\unit{\meter}$) lautet der Zusammenhang zw
 
 $\lambda = \dfrac{c_0}{f}$
 
-Dabei ist $c_0$ die Ausbreitungsgeschwindigkeit von elektromagnetischen Wellen im Vakuum ("Lichtgeschwindigkeit"), $c_o \approx \qty{300000000}{\meter\per\second}$
+Dabei ist $c_0$ die Ausbreitungsgeschwindigkeit von elektromagnetischen Wellen im Vakuum ("Lichtgeschwindigkeit"), $c_0 \approx \qty{300000000}{\meter\per\second}$
 </indepth>
 
 Wir betrachten den Zusammenhang zwischen Frequenz und Wellenlänge hier in der abstrakteren Form:
@@ -59,4 +59,4 @@ $f = \dfrac{\qty{300000000}{\meter\per\second}}{\qty{2,069}{\meter}} = \dfrac{\n
 
 Dabei haben wir berücksichtigt, dass $\frac{1}{\unit{\second}} = \qty{1}{\hertz}$ ist.
 
-Wir können Formeln nun mithilfe von Multiplikation und Division umstellen. Später begegnen uns weitere Formeln, bei denen auch Addition und Subtraktion, Potenzen und Wurzeln erforderlich sind. Im Kapitel [sec:dezibel_1] und  [sec:dezibel_2] kommen schließlich sogar Logarithmen hinzu. Keine Angst, an den jeweiligen Stellen werden wir genau erklären, wie diese Formeln Schritt für Schritt umgestellt werden.
+Wir können Formeln nun mithilfe von Multiplikation und Division umstellen. Später begegnen uns weitere Formeln, bei denen auch Addition und Subtraktion, Potenzen und Wurzeln erforderlich sind. In den Abschnitten [sec:dezibel_1] und [sec:dezibel_2] kommen schließlich sogar Logarithmen hinzu. Keine Angst, an den jeweiligen Stellen werden wir genau erklären, wie diese Formeln Schritt für Schritt umgestellt werden.
