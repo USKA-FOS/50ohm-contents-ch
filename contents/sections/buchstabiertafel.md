@@ -29,6 +29,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
 | 1 | one | UAN |
 | 2 | two | TUU |
 | 3 | three | THRII |
@@ -45,7 +46,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 
 % TODO später: Phonetisch bessere Tabelle
 
-Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
+Für Ziffern [index:Buchstabiertafel:Ziffern] verwendet man im Amateurfunk keine eigenen Buchstabierwörter. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
 
 Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu buchstabieren, z. B. einen Namen oder eine Ortsangabe. Die internationale Buchstabiertafel enthält jedoch keine deutschen Umlaute[index:Buchstabiertafel:Umlaute]. Daher wird das Ä als "Alfa Echo", das Ö als "Oscar Echo", das Ü als "Uniform Echo" buchstabiert.
 
