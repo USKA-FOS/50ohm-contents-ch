@@ -18,6 +18,3 @@ Beispielsweise dürfen keine Grüße für Angehörige eines Funkamateurs gesende
 [question:VN015]
 % Hinweis: VN016 (rechtsgeschäftliche) ist im nächsten Abschnitt.
 
-[question:VC111]
-[question:VD703]
-[question:VC112]
