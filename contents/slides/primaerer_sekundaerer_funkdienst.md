@@ -1,6 +1,6 @@
 Einige Frequenzbereiche sind uns primär und andere sekundär zugewiesen
-* *Primär* bedeutet, dass wir vor anderen Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen
-* *Sekundär* bedeutet, dass wir als Funkamateure andere Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen
+* *Primär* bedeutet, dass wir vor sekundären Funkdiensten Vorrang haben und von diesen keine Störungen hinnehmen müssen
+* *Sekundär* bedeutet, dass wir als Funkamateure primäre Funkdienste nicht stören dürfen und Störungen durch diese hinnehmen müssen
 * Der Status steht im Anhang 4 der VVNF in der Spalte «Status für terrestrische Verbindungen»
 
 <note>
@@ -39,5 +39,5 @@ Das hochgestellte b verweist auf die Legende: Der Frequenzbereich steht auch and
 </right>
 
 <note>
-In Deutschland ist der Amateurfunk dort eigentlich primär, muss Störungen durch ISM-Geräte aber ausnahmsweise hinnehmen.
+In Deutschland ist der Amateurfunk dort primär. Störungen durch ISM-Anwendungen muss er aber in beiden Ländern hinnehmen (Radioreglement, Ziffer 5.280).
 </note>
