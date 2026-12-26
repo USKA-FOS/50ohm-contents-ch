@@ -1,4 +1,4 @@
-Der Frequenzbereich elektromagnetischer Wellen ist sehr groß (Abbildung [ref:n_frequenzspektrum]). Für Funkwellen wird nur ein Teil dieses Spektrums [index:Spektrum] genutzt, üblicherweise der Frequenzbereich zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$. In der Tabelle [ref:n_frequenzspektrum_bereiche_HB] ist zu sehen, welche Frequenzen welchen Bereichen zugeordnet sind. Den Frequenzbereichen [index:Spektrum:Frequenzbereiche] werden Abkürzungen zugeordnet, welche von der englischen Bezeichung abgeleitet sind. 
+Der Frequenzbereich elektromagnetischer Wellen ist sehr groß. Für Funkwellen wird nur ein Teil dieses Spektrums [index:Spektrum] genutzt, üblicherweise der Frequenzbereich zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$. In der Tabelle [ref:n_frequenzspektrum_bereiche_HB] ist zu sehen, welche Frequenzen welchen Bereichen zugeordnet sind. Den Frequenzbereichen [index:Spektrum:Frequenzbereiche] werden Abkürzungen zugeordnet, welche von der englischen Bezeichnung abgeleitet sind. 
 
 %YPA: In der neuen HB Version fehlt die ausgeschriebene Englische Bezeichnung, dadurch auch der Bezug zur Abkürzung und zudem zu den Antworten in den vorhandenen Fragen. Mit der Zusatzspalte (Bänder) in der HB Version wird die Liste zu breit für Marginale. Tabelle in Hauptspalte ist auch nicht schön. Vorschlag: saubere Liste machen und als Bild einfügen. Hinweis: Liste wird auch in 2.13 Amateurfunkbänder verwendet (evtl mit anderem Schwerpunkt).
 %Diverse Tabellen getestet gehabt. Jetzt für diese entschieden. Die andern Versionen gesichert in Word.siehe Issue #106
@@ -8,11 +8,11 @@ Der Frequenzbereich elektromagnetischer Wellen ist sehr groß (Abbildung [ref:n_
 | Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Kilometerwellen (Langwellen) | 2200m |
 | Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
 | High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
-| Very High Frequency | VHF | $\qty{30}{\mega\hertz}$ - $\qty{300}{\mega\hertz}$ | Meterwellen (Ultrakurzwellen/UKW) | 6m, 2m |
+| Very High Frequency | VHF | $\qty{30}{\mega\hertz}$ - $\qty{300}{\mega\hertz}$ | Meterwellen (Ultrakurzwellen/UKW) | 6m, 4m, 2m |
 | Ultra High Frequency | UHF | $\qty{300}{\mega\hertz}$ - $\qty{3000}{\mega\hertz}$ | Dezimeterwelle | 70cm, 23cm, 13cm |
 | Super High Frequency | SHF |  $\qty{3}{\giga\hertz}$ - $\qty{30}{\giga\hertz}$ | Zentimeterwellen | 6cm, 3cm, 1,2cm |
 | Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Millimeterwellen | 6mm, 4mm, 2,5mm, 2mm, 1mm |
-[table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen_HB]
+[table:n_frequenzspektrum_bereiche_HB:Frequenzbereiche und ihre üblichen Bezeichnungen]
 
 - *ausschliesslich untere Grenze; einschliesslich obere Grenze
 

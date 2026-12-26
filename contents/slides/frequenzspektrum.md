@@ -2,9 +2,9 @@
 %ARK: Die Fragen BC101, BC102 und BC103 kommen auf der Webseite nicht vor. Da sie passen wurden sie auf den Slides stehengelassen. 
 
 * Frequenzbereich elektromagnetischer Wellen ist sehr groß
-* Funkwellen nutzen nur ein Teil dieses Spektrums
+* Funkwellen nutzen nur einen Teil dieses Spektrums
 * Üblicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
-* Für Prüfung $\qty{3}{\mega\hertz}$-$\qty{3}{\giga\hertz}$ mit Bezeichnungen wichtig
+* Für die Prüfung alle Bereiche mit Bezeichnungen wichtig
 
 ---
 
