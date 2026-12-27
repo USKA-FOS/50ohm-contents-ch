@@ -50,10 +50,6 @@ Mehr dazu in den kommenden Abschnitten
 
 ---
 
-[question:VQ008]
-
----
-
 ## Selbstbau
 
 * Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen, auch Bausätze
@@ -65,6 +61,10 @@ Mehr dazu in den kommenden Abschnitten
 <note>
 VEMV: Verordnung über die elektromagnetische Verträglichkeit
 </note>
+
+---
+
+[question:VQ008]
 
 ---
 

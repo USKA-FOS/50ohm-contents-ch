@@ -18,8 +18,6 @@ Grundsätzlich gilt, dass alle *im Handel erhältlichen, seriengefertigten Funka
 Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts, dass es den geltenden Anforderungen genügt, die in der Europäischen Union für solche Geräte verlangt werden.
 </indepth>
 
-[question:VQ008]
-
 Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute, aus Bausätzen zusammengebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
 
 <law>
@@ -27,6 +25,8 @@ Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute, aus Bausät
 
 [Verordnung über die elektromagnetische Verträglichkeit (VEMV) Art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3): Ausnahmen für Selbstbau, Bausätze und Umbau
 </law>
+
+[question:VQ008]
 
 ---
 
@@ -46,8 +46,13 @@ Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit ein
 [question:VN025]
 
 ---
-%Erklärenden Text erfassen. Evtl Absatz mit Frage und Lawbox verschieben nach weiter oben.
 <law>
-Den vollständigen Gesetzestext findet man im [Fernmeldegesetz (FMG) Art. 31, Abs. 4](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_31)
+[Starkstromverordnung Art. 4](https://www.fedlex.admin.ch/eli/cc/1994/1199_1199_1199/de#art_4): Anerkannte Regeln der Technik und Normen für die elektrische Sicherheit
+
+[Fernmeldegesetz (FMG) Art. 31, Abs. 4](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_31): Anerkannte Regeln der Fernmeldetechnik
 </law>
+Auch die Stromversorgung von Eigenbaugeräten muss sicher sein. Sie darf weder Personen noch Sachen gefährden, auch nicht bei einem voraussehbaren Fehler. Deshalb ist sie nach den *anerkannten Regeln der Technik* aufzubauen, wie sie in den entsprechenden *Normen* festgelegt sind. Das gilt auch für Funkamateure, die über das nötige Fachwissen verfügen.
+
+Am einfachsten verwendet man ein im Handel erhältliches Netzgerät mit einer kleinen Ausgangsspannung, zum Beispiel $\qty{13,8}{\volt}$. Dann muss man im Eigenbaugerät nicht mit der gefährlichen Netzspannung arbeiten.
+
 [question:VM003]
