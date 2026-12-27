@@ -9,7 +9,7 @@ Da auch der Amateurfunk ein offizieller Funkdienst ist, beinhaltet er sinn- und 
 
 
 <law>
-TODO [RR verlinken mit Art. - Platzhalter](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+[Radioreglement (RR) der ITU, Artikel 1, Nr. 1.56 «amateur service» und Nr. 1.57 «amateur-satellite service»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (Ausgabe 2024, englisch)
 
 Funkanwendungen ohne Konzession, Meldung und Fähigkeitszeugnis sind in der [VNF Art. 8, Abs. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_8) definiert.
 </law>
