@@ -1,5 +1,5 @@
-%Inhalt erfassen gemäss #111 Vorsclag von ARK
-%DARC Ingalte entsprechend anpasen oder entfernen.
+%Inhalt erfassen gemäss #111 Vorschlag von ARK
+%DARC Inhalte entsprechend anpassen oder entfernen.
 
 ---
 Ab hier ist alles Origonal 50Ohm DE
