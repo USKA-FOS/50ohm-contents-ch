@@ -11,7 +11,7 @@ Während die ITU mit den RR die grundsätzlichen Fragen zum Amateurfunk weltweit
 
 ---
 <law>
-TODO [RR verlinken - Platzhalter](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+[Radioreglement (RR) der ITU, Artikel 25 «Amateur services»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=345) (Ausgabe 2024, englisch)
 </law>
 
 Dass die Regeln in den RR oder die Empfehlungen der CEPT kein unmittelbar geltendes Recht in der Schweiz ist, haben wir bereits gelernt. Die Regelungen dieser internationalen Vereinbarungen wurden aber bei den betroffenen Gesetzen berücksichtigt. 
