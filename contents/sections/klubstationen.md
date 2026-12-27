@@ -47,8 +47,7 @@ Eine Klubstation darf von jedem Funkamateur genutzt werden, der ein Fähigkeitsz
 Die Benutzung ist *nicht* auf Mitglieder der Gruppe beschränkt.
 [question:VU008]
 
-Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (HB3) darf an einer Klubstation Funkbetrieb machen, jedoch nur im Rahmen seiner Berechtigung (Bänder und Leistung).
-%TODO: Fähigkeitszeugnis an Endfassung der Frage anpassen 
+Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (Einsteigerausweis) darf an einer Klubstation Funkbetrieb machen, jedoch nur im Rahmen seiner Berechtigung (Bänder und Leistung).
 [question:VU009]
 % Unter Aufsicht eines HB9ers auch volle Nutzung. Sprechfreigabe nötig dazu? EXR klärt das ab.
 
