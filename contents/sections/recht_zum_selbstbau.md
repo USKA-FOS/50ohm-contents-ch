@@ -48,6 +48,6 @@ Abgeänderte und selbst gebaute Sendeanlagen dürfen nur an Funkamateure mit ein
 ---
 %Erklärenden Text erfassen. Evtl Absatz mit Frage und Lawbox verschieben nach weiter oben.
 <law>
-Den vollständigen Gesetzestext findet man im [Fernmeldegesetz (FMG) Art 31, Art. 4 ](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_31)
+Den vollständigen Gesetzestext findet man im [Fernmeldegesetz (FMG) Art. 31, Abs. 4](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_31)
 </law>
 [question:VM003]
