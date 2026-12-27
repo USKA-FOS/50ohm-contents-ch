@@ -3,7 +3,7 @@ Nicht jeder darf sich Funkamateur nennen. Nach den Radio Regulations (RR) dürfe
 [question:VA104]
 
 <law>
-TODO [RR verlinken mit Art. - Platzhalter](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+[Radioreglement (RR) der ITU, Artikel 1, Nr. 1.56 «amateur service»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (Ausgabe 2024, englisch)
 </law>
 
 Wer in der Schweiz am Amateurfunkdienst teilnehmen darf, regelt Art. 44 der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Für die Teilnahme am Amateurfunkdienst ist ein vom Bundesamt für Kommunikation (BAKOM) zugeteiltes Rufzeichen erforderlich. Voraussetzung dafür ist ein *Fähigkeitszeugnis für den Amateurfunk* (HB9) oder ein *Einsteigerausweis für Funkamateurinnen und Funkamateure* (HB3), die durch eine erfolgreiche Prüfung beim BAKOM erlangt werden.
