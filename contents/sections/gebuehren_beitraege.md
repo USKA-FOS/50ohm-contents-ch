@@ -1,6 +1,7 @@
 % Reaktivierte Gebührenfragen einfügen
 % GebV-FMG – Art. 42, 45, 46 
 %GebV-FGM in Lawbox verschieben, nicht im Lauftext verlinken
+% Zeile 17 ebenfalls in Lawbox verschieben
 
 Ohne Gebühren geht es auch im Amateurfunk nicht. Sie sind in der [Fernmeldegebührenverordnung (GebV-FMG)](https://www.fedlex.admin.ch/eli/cc/2020/1028/de) festgelegt und werden vom BAKOM erhoben.
 
