@@ -18,7 +18,7 @@ Grundsätzlich gilt, dass alle *im Handel erhältlichen, seriengefertigten Funka
 Mit der *CE-Kennzeichnung* erklärt der Hersteller oder Importeur eines Produkts, dass es den geltenden Anforderungen genügt, die in der Europäischen Union für solche Geräte verlangt werden.
 </indepth>
 
-Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute, aus Bausätzen zusammengebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen folgt im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
+Es gibt jedoch eine Ausnahme für von Funkamateuren *selbst gebaute, aus Bausätzen zusammengebaute und umgebaute* Funkanlagen. Diese müssen die Anforderungen der FAV nicht erfüllen und fallen auch nicht unter die Verordnung über die elektromagnetische Verträglichkeit (VEMV). Der Funkamateur ist aber selbst dafür verantwortlich, dass sein Gerät keine Störungen verursacht. Mehr zur elektromagnetischen Verträglichkeit und zu den Regeln bei Störungen erfährt man im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
 
 <law>
 [Verordnung über Fernmeldeanlagen (FAV) Art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25): Ausnahmen für Amateurfunkanlagen
