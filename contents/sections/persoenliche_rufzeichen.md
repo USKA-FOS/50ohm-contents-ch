@@ -1,7 +1,16 @@
-Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
-% *Text* evtl irgendwo anders einbauen und oder umbauen oder löschen.
+% *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
+% erster Absatz von 22.5 Zulassung hierher gezügelt. Nicht sinnvoll es erst dort und extra zu bringen.
+Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt (Post oder eGov). Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* 
+[question:VN011]
 
+Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
+[question:VU002]
 
+<law>
+Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+</law>
+
+Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. 
 
 % unnötiges löschen. Wurde nur zu Anschauungszwecken stehen gelassen, bzw erweitert.
 <margin>
@@ -23,6 +32,8 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 | FL-CEPT | HB0AA - HB0ZZ |
 | FL-NOVICE| HB0YAA - HB0YZZ |
 [table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
+
+Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.
 </margin>
 
 <law>
@@ -34,16 +45,6 @@ Art. 19 RR; Appendix 42 RR
 
 [question:BD105]
 [question:BD106]
-
-
-Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt (Post oder eGov). Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
-% *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
-
-[question:VU002]
-
-<law>
-Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
-</law>
 
 ---
 
