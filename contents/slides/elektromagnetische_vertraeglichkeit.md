@@ -44,7 +44,7 @@ Mögliche Folgen
 ## Kein Freibrief
 
 * Bei Störungen kann das BAKOM die Ursache ermitteln und Massnahmen anordnen
-* Kosten der Untersuchung können verrechnet werden (Art. 15 VNF)
+* Kosten der Untersuchung werden verrechnet, wenn die Anlage nicht dem Stand der Technik entspricht (Art. 15 VNF)
 * Selbstbau verlangt Verantwortung: technisch einwandfrei, unerwünschte Aussendungen gering
 * Störfestigkeit liegt im eigenen Interesse
 * Verantwortlich für die EMV: Betreiber der ortsfesten Amateurfunkstation

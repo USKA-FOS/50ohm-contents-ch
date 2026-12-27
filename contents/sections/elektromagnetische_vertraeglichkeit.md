@@ -37,9 +37,9 @@ Bausätze sowie für den Eigenbedarf selbst gebaute oder umgebaute Amateurfunkge
 
 Nein. Die Ausnahme ist kein Freibrief. Verursacht eine Anlage Störungen, kann das BAKOM die Ursache ermitteln und Massnahmen zu ihrer Behebung anordnen. Entspricht eine Anlage beispielsweise nicht dem Stand der Technik, werden dem Betreiber die Kosten der Untersuchung verrechnet (Art. 15 VNF).
 
-Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anlage selbst baut oder verändert, muss selbst dafür sorgen, dass sie technisch einwandfrei arbeitet und unerwünschte Aussendungen möglichst gering bleiben.
+Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anlage selbst baut oder verändert, muss selbst dafür sorgen, dass sie technisch einwandfrei arbeitet und unerwünschte Aussendungen möglichst gering bleiben. Die Grenzwerte für unerwünschte Aussendungen im Radioreglement der ITU ([Nr. 3.6](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=38) und Anhang 3) gelten auch für selbst gebaute Sender.
 
-%TODO: Gelten für Anlagen nach lit. c/d weitere verbindliche Grenzwerte für unerwünschte Aussendungen (RIR1101, Radioreglement)? Allenfalls beim BAKOM nachfragen.
+%Rechtsgrundlage: RR Nr. 3.6 (Sendestationen müssen Anhang 3 einhalten), Nr. 25.8 (RR gilt für Amateurfunkstationen), Anhang 3 Tabelle I; RR in der Schweiz in Kraft: SR 0.784.403.1
 
 *Elektromagnetische Verträglichkeit (EMV)* bedeutet: Geräte sollen einander nicht stören und selbst störfest sein. Bei einer ortsfesten Amateurfunkstation ist der Betreiber dafür verantwortlich. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
 
