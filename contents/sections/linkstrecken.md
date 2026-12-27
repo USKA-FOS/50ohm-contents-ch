@@ -12,7 +12,6 @@ Eine Linkstrecke ist eine fest eingerichtete Funkverbindung, die der Vernetzung 
 [photo:1003:n_linkstrecken_HB9:Standort Titlis Anlage der SWISS-ARTG, Dieter HB9CJD am Einrichten des HAMNET-Links nach HB9BA (Weissenstein), ein 85 cm Spiegel für 5 GHz]
 </margin>
 
-%TODO ARK: im Text auf die Bilder bezugnehmen!
 %TODO ARK: Beim Titlisbild, 1001, den linken, schwarzen Rand abschneiden! 
 %TODO ARK: Eines der Bilder in den Abschnitt 16.11 Paketvermittelte Netzwerke verschieben!  
 
