@@ -77,3 +77,21 @@ VEMV: Verordnung über die elektromagnetische Verträglichkeit
 ---
 
 [question:VN025]
+
+---
+
+## Stromversorgung von Eigenbaugeräten
+
+* Darf weder Personen noch Sachen gefährden
+* Aufbau nach den *anerkannten Regeln der Technik*, festgelegt in den *Normen*
+* Gilt auch für Funkamateure mit Fachwissen
+* Am einfachsten: Netzgerät aus dem Handel mit kleiner Ausgangsspannung, z. B. $\qty{13,8}{\volt}$
+
+<note>
+* Rechtsgrundlage: Starkstromverordnung Art. 4
+* Mit einem Netzgerät aus dem Handel muss man im Eigenbaugerät nicht mit der gefährlichen Netzspannung arbeiten
+</note>
+
+---
+
+[question:VM003]
