@@ -35,11 +35,10 @@ Bausätze sowie für den Eigenbedarf selbst gebaute oder umgebaute Amateurfunkge
 
 *Dürfen solche Geräte also beliebig stören?*
 
-Nein. Die Ausnahme ist kein Freibrief. Verursacht eine Anlage Störungen, kann das BAKOM die Ursache ermitteln und Massnahmen zu ihrer Behebung anordnen. Entspricht eine Anlage beispielsweise nicht dem Stand der Technik, können dem Betreiber die Kosten der Untersuchung verrechnet werden (Art. 15 VNF).
+Nein. Die Ausnahme ist kein Freibrief. Verursacht eine Anlage Störungen, kann das BAKOM die Ursache ermitteln und Massnahmen zu ihrer Behebung anordnen. Entspricht eine Anlage beispielsweise nicht dem Stand der Technik, werden dem Betreiber die Kosten der Untersuchung verrechnet (Art. 15 VNF).
 
 Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anlage selbst baut oder verändert, muss selbst dafür sorgen, dass sie technisch einwandfrei arbeitet und unerwünschte Aussendungen möglichst gering bleiben.
 
-%TODO: Kontrolle durch rechtskundige Person erforderlich.
 %TODO: Gelten für Anlagen nach lit. c/d weitere verbindliche Grenzwerte für unerwünschte Aussendungen (RIR1101, Radioreglement)? Allenfalls beim BAKOM nachfragen.
 
 *Elektromagnetische Verträglichkeit (EMV)* bedeutet: Geräte sollen einander nicht stören und selbst störfest sein. Bei einer ortsfesten Amateurfunkstation ist der Betreiber dafür verantwortlich. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
