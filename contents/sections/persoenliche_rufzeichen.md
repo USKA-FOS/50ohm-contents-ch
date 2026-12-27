@@ -26,11 +26,11 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 </margin>
 
 <law>
-BAKOM-Merkblatt Amateurfunk; Kapitel 1.1.1: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
-Art 47f AEFV; 
+[Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
+
 Art. 19 RR; Appendix 42 RR
 </law>
-%unverlinktes noch verlinken
+%TODO unverlinktes noch verlinken
 
 [question:BD105]
 [question:BD106]
