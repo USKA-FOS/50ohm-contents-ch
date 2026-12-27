@@ -1,3 +1,5 @@
-Ändern sich Name oder Adresse, teilt man dies dem BAKOM mit, am einfachsten über das [eGovernment Portal UVEK](https://www.bakom.admin.ch/de/amateurfunk). Damit das BAKOM einen jederzeit per Post erreichen kann, muss es stets die aktuelle Adresse kennen.
+Adressänderungen sind dem Bakom zu melden. Ändern sich Name oder Adresse, kann man dies selber im eGov im eigenen Profil anpassen. [eGovernment Portal UVEK](https://www.bakom.admin.ch/de/amateurfunk).
+
 
 Wenn man sich nicht sicher ist, ob man den Namen eines Funkpartners richtig verstanden hat, kann man auf der Internetseite [QRZ.COM](https://www.qrz.com) nach dem Rufzeichen suchen. Dort tragen viele Funkamateure Name, Standort und weitere Angaben selbst ein.
+Es gibt in der Schweiz kein öffentlich einsehbares Rufzeichenverzeichnis. Weder beim BAKOM noch bei der USKA.
