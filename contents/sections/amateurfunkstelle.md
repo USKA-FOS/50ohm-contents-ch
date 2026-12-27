@@ -1,7 +1,9 @@
 Es ist natürlich auch geregelt, was eigentlich genau als Amateurfunkstation bezeichnet wird. Dazu schauen wir uns aber zuerst an, wie der Begriff Funkstation international definiert wird. Die Radio Regulations (RR) legen fest, dass eine Funkstation nicht nur aus dem Empfänger und dem Sender an einem Ort besteht, sondern dass auch jede Zusatzeinrichtung dazugehört, die zum Betrieb erforderlich ist.
 
 <law>
-TODO [RR verlinken mit Art. - Platzhalter](https://www.fedlex.admin.ch/eli/cc/2020/914/de)
+[Radioreglement (RR) der ITU, Artikel 1, Nr. 1.61 «station»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (Ausgabe 2024, englisch)
+
+[Radioreglement (RR) der ITU, Artikel 1, Nr. 1.96 «amateur station»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=25) (Ausgabe 2024, englisch)
 </law>
 
 [question:VA201]
