@@ -37,9 +37,16 @@ Bei allen Computern, die sich im selben Netzwerk befinden, ist der Anfang der IP
 Die Länge des Netzanteils gibt man am einfachsten mit einem Schrägstrich hinter der IP-Adresse an. 141.17.5.18/24 bedeutet zum Beispiel, dass der Netzanteil 24 Bit lang ist. Bei allen Rechnern im gleichen Netzwerk beginnt die Adresse mit 141.17.5. Zum Durchnummerieren aller Stationen bleiben nur 8 der 32 Bits übrig. Es handelt sich also um ein relativ kleines Netzwerk.
 
 <indepth>
-Manchmal werden Netzwerke einer sogenannten Klasse zugeordnet, obwohl dieses System schon lange abgeschafft wurde. Klasse A bedeutete /8, Klasse B /16 und Klasse C /24.
+*Classless Inter-Domain Routing (CIDR)*
+
+Die Schreibweise mit dem Schrägstrich gehört zum Verfahren CIDR. Früher gab es nur drei feste Netzgrössen, die Klassen A (/8), B (/16) und C (/24). Für 300 Computer war ein Netz der Klasse C zu klein und eines der Klasse B mit rund 65 000 Adressen viel zu gross.
+
+Seit 1993 darf der Netzanteil beliebig lang sein. Jedes zusätzliche Bit halbiert die Zahl der Adressen: Ein /24-Netz hat 256, ein /25-Netz 128 und ein /26-Netz 64. Je zwei davon sind normalerweise reserviert.
+
+Benachbarte Netze lassen sich zudem zusammenfassen: Aus 141.17.4.0/24 und 141.17.5.0/24 wird 141.17.4.0/23. Entfernte Router brauchen dafür nur noch einen Eintrag statt zwei.
+
+Die alten Bezeichnungen hört man trotzdem noch, vor allem «Klasse C» für ein /24-Netz.
 </indepth>
-%TODO Classless Inter-Domain Routing (CIDR) als Vertiefung hinzufügen.
 
 ---
 
