@@ -1,5 +1,7 @@
 % 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
 
+% TODO YPA: Foto Ausbildungsfunkbetrieb mit drei Generationen liefern und hier als Randbild einbauen. Einverständnis der abgebildeten Personen nötig.
+
 Wie in [sec:ausbildungsfunk] erklärt, kann das Rufzeichen von Klubstationen zur Ausbildung benutzt werden, wenn eine *Sprecherlaubnis* vorliegt. Der Auszubildende darf damit Funkbetrieb unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) durchführen.
 % Leider aktuell nicht korrekt: "unter Aufsicht und im Berechtigungsumfang des Ausbilders durchführen"
 
