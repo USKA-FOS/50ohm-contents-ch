@@ -1,14 +1,5 @@
-Anm. YPA:  Diese Fragen haben wir alle nicht übernommen, weil das alles nicht so klar definiert ist.
-Wir nutzen den Platz jetzt vorläufig für die Import Fragen
-[question:VQ001]
-[question:VQ002]
-[question:VQ003]
-[question:VQ004]
-[question:VQ005]
-[question:VQ006]
-[question:VQ007]
-
-
+%Inhalt erfassen gemäss #111 Vorsclag von ARK
+%DARC Ingalte entsprechend anpasen oder entfernen.
 
 ---
 Ab hier ist alles Origonal 50Ohm DE
