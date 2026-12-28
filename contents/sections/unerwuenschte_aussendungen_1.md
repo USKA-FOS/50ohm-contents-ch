@@ -7,7 +7,6 @@ Damit wir weder andere Funkdienste noch unsere Nachbarn beim Radioempfang störe
 Da die tatsächlich verfügbaren Filter nicht perfekt sind, lassen sich unerwünschte Aussendungen damit nicht vollständig vermeiden. In der Praxis sind unerwünschte Aussendungen daher auf das *geringstmögliche Maß* zu beschränken.
 
 <indepth>
-% TODO: Editionsspezifisch machen
 Auch wenn die Amateurfunkvorschriften nur allgemein verlangen, dass unerwünschte Aussendungen auf das geringstmögliche Maß zu beschränken sind, gibt es Normen, die konkrete Grenzwerte nennen. Diese werden im Abschnitt [sec:unerwuenschte_aussendungen_3] behandelt.
 </indepth>
 
