@@ -1,3 +1,4 @@
+--- style="font-size: 0.8em;"
 <left>
 [photo:83:n_antennen_hausdach:Antennenanlage für KW, VHF und UHF auf einem Hausdach]
 </left>

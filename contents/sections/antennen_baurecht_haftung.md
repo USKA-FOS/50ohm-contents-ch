@@ -31,5 +31,5 @@ Die Grenzwerte für den Personenschutz müssen beim Aufbau jeder Antenne berück
 </attention>
 
 <tip>
-Für temporäre Antennen, zum Beispiel an einem Contest, braucht es keine Baubewilligung.
+Für Antennen, die nur wenige Tage stehen, zum Beispiel an einem Contest, braucht es in der Regel keine Baubewilligung. Im Zweifel fragt man die Gemeinde. Die Zustimmung des Grundeigentümers braucht es immer.
 </tip>

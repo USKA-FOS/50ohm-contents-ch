@@ -18,4 +18,4 @@
 ---
 ## Achtung
 
-Den Anschluss von Potentialausgleich und Erdung am besten einer Elektrofachperson überlassen. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
+Der Anschluss von Potentialausgleich und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!

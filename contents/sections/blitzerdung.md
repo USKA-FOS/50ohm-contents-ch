@@ -2,6 +2,8 @@ Antennenanlagen erhöhen in der Regel nicht die Wahrscheinlichkeit, dass ein Bli
 
 Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit der Schutz erhalten bleibt, muss man wissen, was man tut. Änderungen müssen deshalb Fachleute vornehmen. Soll eine Verbindung mit einer vorhandenen Blitzschutzanlage hergestellt werden, ist dies mit einer *Blitzschutz-Fachperson* zu besprechen und nach deren Vorgabe installieren zu lassen.
 
+Hat das Gebäude eine Blitzschutzanlage, muss die Antenne darin einbezogen werden, zum Beispiel mit einer getrennten Fangstange. Wie das geschieht, legt eine Blitzschutz-Fachperson fest. Ohne Blitzschutzanlage wird der Mast mit der Gebäudeerdung oder mit einem eigenen Stab- oder Banderder verbunden.
+
 [question:EK211]
 [question:EK209]
 [question:EK212]
@@ -9,7 +11,7 @@ Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit 
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Den Anschluss von Potentialausgleich und Erdung überlässt man am besten einer Elektrofachperson. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
+Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Der Anschluss von Potentialausgleich (siehe Abschnitt [sec:blitzschutz]) und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!
 </danger>
 
 % TODO electrosuisse hat sowas nur in Papier. Link dazu wiird bei Bearbeitung gesetzt. VDE Version ist nicht falsch und sinngemäss auch in der Schweiz zulässig.
@@ -26,6 +28,8 @@ Häufig geht ein Blitz nur in der Nähe unserer Station nieder. Das ist weniger 
 </margin>
 
 Wie können wir unsere Geräte vor Überspannungen durch Blitze schützen? Es gibt Blitzschutz-Zwischenstecker für Koaxkabel, die mittels einer Gasentladungsröhre Überspannungen ableiten, oder man kann die Antennenzuleitung nach dem Funkbetrieb direkt erden. In beiden Fällen braucht man eine Erdungsleitung (massiver Draht, keine Litze), deren Querschnitt den Electrosuisse-Vorgaben entspricht. Jede vorhandene Gebäudeerdung kann genutzt werden, wenn die Arbeiten durch eine Blitzschutz-Fachperson ausgeführt werden.
+
+Für die Erdungsleitung zwischen Standrohr und Erdungsanlage eignet sich ein massiver Draht aus Kupfer ($\qty{16}{\milli\meter\squared}$), Aluminium ($\qty{25}{\milli\meter\squared}$) oder Stahl ($\qty{50}{\milli\meter\squared}$). Für Fang- und Ableitungen einer Blitzschutzanlage aus blankem Kupfer ist ein Durchmesser von mindestens $\qty{6}{\milli\meter}$ vorgeschrieben. Andere Metalle sind erlaubt, wenn der Querschnitt stimmt.
 
 
 [question:EK216]

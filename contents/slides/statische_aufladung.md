@@ -4,7 +4,7 @@
 * Unerwünschte Spannungen durch statische Aufladung
 * Vor allem bei ungeerdeten Drahtantennen
 * Z. B. durch Regen oder Hagel
-* Folge: Prasselstörungen beim Empfang
+* Folge: Prasselstörungen beim Empfang, aber auch Gefahr für Geräte und Personen
 </left>
 <right>
 * Abhilfe: Ableitwiderstände zwischen Antennenleitern und Erdung der Amateurfunkstation
