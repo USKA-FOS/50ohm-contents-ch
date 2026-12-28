@@ -69,7 +69,6 @@ Ein Dipol strahlt nicht, wie man irrigerweise vermuten könnte, in Richtung des 
 
 <indepth>
 Eine im Querschnitt *kreisförmige Keule* ergibt sich bei einer Skala, die linear zur Feldstärke ist, dann wenn ein stark verkürzter Dipol (hertzscher Dipol) betrachtet wird. Ein Halbwellendipol hat eigentlich einen etwas höheren Gewinn entsprechend einer etwas schmaleren Keule. Dennoch finden wir in den Prüfungsfragen eine kreisförmige Darstellung, die so nur näherungsweise stimmt. Bei einer Skala, die linear zur Strahlungsleistung in der jeweiligen Richtung wäre, müsste die Keule sogar noch schmaler ausfallen.
-% TODO: ggf. Fragenbild korrigieren
 </indepth>
 
 [question:EG215]
