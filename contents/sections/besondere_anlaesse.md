@@ -4,7 +4,13 @@
 
 Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historische Ereignisse, Stadtfeste und Sportereignisse, können *Amateurfunkvereine* in der Schweiz Sonderrufzeichen mit vier- bis siebenstelligem Suffix beantragen. So kann die ganze Amateurfunkwelt an einem Ereignis teilhaben.
 
-Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglemnt der ITU in Art. 19.68 und 19.68A . Dort gibt es folgende Bestimmungen zum Suffix eines Amateurfunkrufzeichens:
+---
+
+<margin>
+[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
+</margin
+
+Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglement der ITU in Art. 19.68 und 19.68A (vgl. Kapitel [sec: rufzeichenaufbau]). Dort sind folgende Bestimmungen zum Suffix eines Amateurfunkrufzeichens festgelegt:
 
 - Ein Suffix kann aus Ziffern und Buchstaben bestehen.
 - Das letzte Zeichen des Suffix ist zwingend ein Buchstabe.
@@ -22,7 +28,8 @@ BAKOM: Direktlink ins eGov zur [Beantragung eines Sonderrufzeichens](https://www
 </law>
 
 ---
-% - Woher stammt diese Info? in Law-Box verlinken.
+%YPA : Woher stammt diese Info? Bitte in Law-Box verlinken.
+
 Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 
 - Ein Sonderrufzeichen wird für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich.
@@ -34,10 +41,8 @@ Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 
 Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 
-<margin>
-  **Beispiele von Sonderrufzeichen**
-</margin>
 <webmargin>
+ <b>Beispiele von Sonderrufzeichen</b>
 | l: Rufzeichen | l: Zuteilung | X: Ereignis |
 | HB600NVF | 2017 | 600. Geburtstag von Niklaus von Flüe (Bruder Klaus) |
 | HB60ANT | 2021 | 60 Jahre Inkrafttreten des Antarktisvertrags |
@@ -63,9 +68,7 @@ Funkamateure haben national und international die Möglichkeit, Sonderstationen 
 Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
 
 
-<margin>
-[photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
-</margin>
+>
 
 [question:BD114]
 
