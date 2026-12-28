@@ -32,7 +32,7 @@ Direktlink ins eGov zur [Beantragung eines Vereinsrufzeichens](https://www.egov.
 </law>
 
 
-Vereinsrufzeichen sind Rufzeichen mit zweistelligem Suffix und werden nur an Amateurfunkvereine vergeben. Rufzeichenwünsche können berücksichtigt werden, sofern das gewünschte Rufzeichen seit mindestens 5 Jahren frei ist.
+Vereinsrufzeichen werden nur an Amateurfunkvereine vergeben. Rufzeichenwünsche können berücksichtigt werden, sofern das gewünschte Rufzeichen seit mindestens 5 Jahren frei ist.
 
 Um ein Vereinsrufzeichen zu bestellen, müssen dem BAKOM folgende Unterlagen eingereicht werden:
 * Kopie der Vereinsstatuten;
