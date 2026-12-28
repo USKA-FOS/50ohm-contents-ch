@@ -1,9 +1,58 @@
-% TODO Titel ändern - Titel tbd definieren nachdem Inhalt steht. - Issue eröffnen für Titeländerung, Issue ARK zuweisen
-% TODO erfassen von Erklärtexten zu den nachfolgenden Fragen
-% Hinweis: Evtl. steht das was nutzbares drin https://uska.ch/wp-content/uploads/2025/08/darc_Erlaeuterungen_zum_IARU_Region_1_Bandplan_17Juni2016.pdf 
+%EVT: Bitte Titel ändern auf:
 
-In der Amateurfunkprüfung wird nur das allgemeine Verständnis der IARU-Bandpläne wie auf dieser Seite beschrieben geprüft.
-Zum Verständnis der Bandpläne werden hier en paar "Lesebeispiele" erklärt.
-[question:BC223]
-[question:BC224]
-[question:BC226]
+((Neuer Titel: **2.17 Bandpläne für 2m- und 70cm-Band**  ))
+
+%EVT: Info an Review: Gewisse Inhalte (Anruffrequenz, SSB-Telefonie) wurden aus dem bisherigem Kapitel 2.16 hierhin verschoben. Die weiteren Inhalte sind neu dazu gekommen. 
+
+In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
+- sie werden gerne für lokale und regionale Funkkontakte genutzt;
+- jedes Handfunkgerät und jedes in einem Auto eingebaute Funkgerät kann im Minimum auf diesen zwei Bändern senden und empfangen;
+- viele Relais sind auf diesen zwei Bändern vorhanden;
+- beide Bänder sind allen Funkamateuren zugänglich, auch jenen mit der Novice-Lizenz.
+
+Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten:
+
+----
+
+<margin>
+
+Begriffe:
+
+**VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1m bis 9,9m
+
+**UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10cm bis 99cm.
+
+Diese Bezeichnungen werden in Kapitel [sec:frequenzspektrum] näher betrachtet.
+
+</margin>
+
+**Anruf-Frequenzen**
+
+Bei den Bandplänen zu den VHF-Bändern (6m-, 4m- und 2m-Band) und UHF-Bändern (70cm-, 23cm- und 13cm-Band) gibt es für gewisse Sprechfunk-Modi sogenannte «Anruffrequenzen» (im IARU-Bandplan mit "calling" bezeichnet). Konkret gibt es:
+
+- FM-Sprechfunk (im IARU-Bandplan als «FM calling» bezeichnet)
+- Digitale Telefonie («digital voice calling»)
+
+Bei FM-Sprechfunk handelt es sich um ein analoges Übertragungsverfahren. Digitale Telefonie fasst alle digitalen Übertragungsverfahren für den Sprechfunk zusammen. Den technischen Unterschied zwischen analog und digital sowie zwischen verschiedenen Übertragungsverfahren werden wir noch im weiteren Verlauf des Kurses behandeln.
+
+---
+
+<margin>
+
+Wenn du in naher Zukunft die Amateurfunkprüfung bestanden hast, solltest du folgende zwei Frequenzen auswendig kennen: Die Anruffrequenzen für den klassischen FM-Sprechfunk liegen auf dem 2m-Band auf 145,500 MHz und auf dem 70cm-Band auf 433,500 MHz.
+
+</margin>
+
+Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. sobald nach einem Anruf eine Verbindung hergestellt wurde, soll man sich auf eine andere Frequenz verständigen und die Funkverbindung dort fortsetzen. Dazu genügt es, auf eine freie Frequenz in der näheren Umgebung dieses Frequenzsegments zu wechseln, die mindestens eine Bandbreite von der Anruffrequenz entfernt ist.
+
+**SSB-Sprechfunk ohne Anruffrequenz**
+
+Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern hat ein «Aktivitätszentrum» (wie im Kapitel [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie  Frequenz und rufe CQ) oder als suchende Station  (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
+
+NOCH UNERLEDIGT
+
+- Satelliten-Up- und Downlink («satellite uplink», «satellite downlink»)
+- Baken («beacons»)
+- Relais, Eingabe und Ausgabe («repeater input», «repeater output»)
+- Weltraumkommunikation («space communication»)
+
