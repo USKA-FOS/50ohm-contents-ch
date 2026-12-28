@@ -12,7 +12,7 @@ Eine Blitzschutzanlage soll das Gebäude bei Blitzeinschlägen schützen. Damit 
 Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Den Anschluss von Potentialausgleich und Erdung überlässt man am besten einer Elektrofachperson. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
 </danger>
 
-% TODO: Muss es ersetzt werden. Vergleichbares von electrosuisse wird noch gesucht. 
+% TODO electrosuisse hat sowas nur in Papier. Link dazu wiird bei Bearbeitung gesetzt. VDE Version ist nicht falsch und sinngemäss auch in der Schweiz zulässig.
 <indepth>
 Der VDE hat einen [Leitfaden zum Schutz von Funkanlagen auf Gebäuden bei Blitzschlag](https://50ohm.de/vde-blitz) veröffentlicht.
 </indepth>
