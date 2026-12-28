@@ -22,12 +22,12 @@ BAKOM: Direktlink ins eGov zur [Beantragung eines Sonderrufzeichens](https://www
 </law>
 
 ---
-
+% - Woher stammt diese Info? in Law-Box verlinken.
 Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 
 - Ein Sonderrufzeichen wird für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich.
-- Der Prefix ist «HB».
-- Die Ziffer nach dem Prefix ist wählbar von 1 bis 9. 
+- Der Präfix ist «HB».
+- Die Ziffer nach dem Präfix ist wählbar von 1 bis 9. 
 - Der Suffix darf aus Ziffern und Buchstaben bestehen.
 - Das letzte Zeichen des Suffix ist zwingend ein Buchstabe.
 - Der Suffix kann bis zu sieben Zeichen lang sein.
@@ -54,15 +54,14 @@ Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 
 **Ausnahmen sind (selten) möglich**
 
-Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation antragsfrei in diesem  Jahr den Prefix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix verwenden durften. Inhaber eines HB3-Rufzeichens durften antragsfrei den Prefix HB8 verwenden.
-
+Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation antragsfrei in diesem  Jahr den Präfix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix verwenden durften. Inhaber eines HB3-Rufzeichens durften antragsfrei den Präfix HB8 verwenden.
+% Bitte Beispiele erfassen. Ich kann mir nicht vorstellen wie die Calls aussahen.
 </margin>
 
 Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich
 
 Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
 
-% HB Sonderrufzeichen zusammensuchen. per Mail bei sekr@uska angefragt ob Liste vorhanden (17.8.26; Nachfrage 14.12.26, Rufzeichen gemeldet von JOE, Jahr und Anlass ermittelt von YPA).
 
 <margin>
 [photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
