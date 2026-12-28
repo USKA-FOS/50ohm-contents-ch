@@ -5,7 +5,7 @@
 
 ---
 
-In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenen Rufzeichen gibt es für solche Gruppen spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
+In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine, die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenen Rufzeichen gibt es für solche Gruppen spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
 
 ---
 <margin>
