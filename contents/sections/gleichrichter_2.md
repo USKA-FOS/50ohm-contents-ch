@@ -38,8 +38,7 @@ Zu berücksichtigen sind dann noch das Übersetzungsverhältnis $5 : 1$  des Net
 [question:AD304]
 
 <indepth>
-%TODO Simulation einbauen: https://tinyurl.com/22m65xlw
-%ARK:tinyurl-Link aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
+%ARK:tinyurl-Link (https://tinyurl.com/22m65xlw) aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
 %ARK:Der Parameter running=true bewirkt einen sofortigen Start der Simulation.
 %ARK:Der Parameter ctz bezeichnet die simulierte Schaltung. 
 

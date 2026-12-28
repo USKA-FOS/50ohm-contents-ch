@@ -43,7 +43,7 @@ Je nach Verfahren kann es auch eine Vielzahl weiterer Einstellungen geben, beisp
 
 [question:NE307]
 
-% TODO: Auf die Tabelle wird nicht eingegangen und sie ist nicht komplett ... 
+% Tabelle ausgeblendet: Im Text wird nicht darauf eingegangen und sie ist nicht vollständig.
 %<webmargin>
 %| l: Verfahren | l: Eigene Kennung | l: Gruppenruf | l: Direktruf | X: Sonstige |
 %| M17 | Rufzeichen | - | Rufzeichen | Channel Access Number (CAN), Übertragungsrate (1600 oder 3200 Bit/s) |
