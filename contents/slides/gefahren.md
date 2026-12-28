@@ -1,11 +1,7 @@
 * Stromschlag vermeiden!
 * An anerkannte Regeln der Technik halten
-* Vom Verband der Elektrotechnik Elektronik und Informationstechnik e. V. (VDE)
+* In der Schweiz: Normen von electrosuisse
 * Schutz von Menschen, Tieren und Sachen
-
----
-
-[question:VE601]
 
 ---
 

@@ -25,5 +25,3 @@ Für die folgende Frage ist es wichtig, sich daran zu erinnern, dass ein Sender 
 
 Eine Amateurfunkanlage muss nach den allgemein anerkannten Regeln der Technik aufgebaut und betrieben werden. Das gilt natürlich auch ganz besonders für Sender.
 
-[question:VD106]
-

@@ -23,9 +23,7 @@ Der *Frequenzhub* wird genauso wie die Bandbreite in Hz angegeben, darf aber mit
 $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 </indepth>
 
-In diesem Zusammenhang sollte auch der IARU-Bandplan berücksichtigt werden, da er Hinweise auf die jeweils maximal empfohlene Bandbreite einer Aussendung in unterschiedlichen Frequenzbereichen gibt. Beispielsweise sollen im Bereich für FM-Telefonie im $\qty{2}{\meter}$-Band maximal $\qty{12}{\kilo\hertz}$ Bandbreite belegt werden. Dies entspricht NFM. Die folgende Frage kann gut mit diesem Wissen und dem IARU-Bandplan gelöst werden, der bei der Prüfung als Hilfsmittel vorliegt.
-
-[question:BC216]
+In diesem Zusammenhang sollte auch der IARU-Bandplan berücksichtigt werden, da er Hinweise auf die jeweils maximal empfohlene Bandbreite einer Aussendung in unterschiedlichen Frequenzbereichen gibt. Beispielsweise sollen im Bereich für FM-Telefonie im $\qty{2}{\meter}$-Band maximal $\qty{12}{\kilo\hertz}$ Bandbreite belegt werden. Dies entspricht NFM.
 
 Wenn sich der Hub nicht oder nicht ausreichend klein einstellen lässt, kann dies in der Praxis dazu führen, dass eine Aussendung mehr Bandbreite belegt, als für den Frequenzbereich vorgesehen ist. Gerade viele ältere Handfunkgeräte und Mobil-Transceiver verfügen aber über einen fest eingestellten Hub, der dazu führt, dass bis zu $\qty{25}{\kilo\hertz}$ Bandbreite belegt wird.
 

@@ -48,10 +48,6 @@ $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 
 ---
 
-[question:BC216]
-
----
-
 [question:NE306]
 
 <note>

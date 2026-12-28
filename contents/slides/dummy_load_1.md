@@ -19,7 +19,7 @@
 * Ansonsten kann die Reflektion der Leistung die Endstufe zerstören
 
 ---
-[question:VD111]
+[question:VU004]
 
 ---
 [question:NJ202]
@@ -37,4 +37,4 @@
 * Auf freier Frequenz
 
 ---
-[question:VD112]
+[question:VU005]
