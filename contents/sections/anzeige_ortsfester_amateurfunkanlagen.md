@@ -1,6 +1,6 @@
 % in HB NUR DOKUMENTATIONSPFLICHT
-%Titel ändern
-%Texte sinngemäss übernehmen, löschen, ergänzen
+%TODO - Titel ändern
+%TODO Texte sinngemäss übernehmen, löschen, ergänzen, Law-Box verlinken
 %Vorsorglich alle DARC Fragen inativ gesetzt - TODO löschen nach Bearbeitung 
 
 
