@@ -1,11 +1,9 @@
 Eine Antenne kann vertikal ([ref:n_vpol_antenne]) oder horizontal ([ref:n_hpol_antenne]) polarisiert sein. Das erkennt man bei den meisten Antennenbauformen  daran, dass die Antennen-Elemente senkrecht (vertikal) oder waagerecht (horizontal) ausgerichtet sind.
 
-% TODO Big Picture: In Bild n_vpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
 <margin>
 [picture:51:n_vpol_antenne:vertikal polarisierte Antenne]
 </margin>
 
-% TODO Big Picture: In Bild n_hpol_antenne horizontalen und vertikalen Pfeil mit Beschriftung einfügen
 <margin>
 [picture:326:n_hpol_antenne:horizontal polarisierte Antenne]
 </margin>
