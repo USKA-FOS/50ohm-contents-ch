@@ -36,8 +36,10 @@ Eingänge von Frequenzzählern können einen hohen Innenwiderstand haben. Das ke
 
 Frequenzzähler werden für einen bestimmten Wertebereich gebaut, zum Beispiel $\qty{100}{\kilo\hertz}$ bis $\qty{2}{\giga\hertz}$. Außerhalb dieses Bereichs messen sie ungenau oder gar nicht. Zum Messen höherer Frequenzen gibt es Frequenzteiler. Sie teilen die Frequenz eines Signals, das man an ihren Eingang anlegt, durch einen festen Wert und geben das Ergebnis als elektrische Schwingung am Ausgang aus. Man nennt sie auch Vorteiler, weil sie zwischen Messobjekt und Zähler geschaltet werden.
 
-%TODO Bild Frequenzteiler
+<margin>
+[picture:10108:e_frequenzteiler:Frequenzteiler zwischen Messobjekt und Frequenzzähler]
+</margin>
 
-Häufig teilen Vorteiler die Frequenz durch zehn. Wenn man an den Eingang eines solchen 10:1-Teilers $\qty{2,4}{\giga\hertz}$ anlegt, zeigt der Frequenzzähler dahinter $\qty{240}{\mega\hertz}$ an.
+Häufig teilen Vorteiler die Frequenz durch zehn. Wenn man an den Eingang eines solchen 10:1-Teilers $\qty{2,4}{\giga\hertz}$ anlegt, zeigt der Frequenzzähler dahinter $\qty{240}{\mega\hertz}$ an (siehe Abbildung [ref:e_frequenzteiler]).
 
 [question:EI504]
