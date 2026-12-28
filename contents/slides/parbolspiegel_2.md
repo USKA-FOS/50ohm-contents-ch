@@ -9,6 +9,17 @@
 </right>
 
 ---
+## Helixantenne
+
+<left>
+[picture:10107:a_helixantenne_folie:Helixantenne]
+</left>
+<right>
+* Drahtwendel vor einer Reflektorscheibe
+* Erzeugt zirkulare Polarisation
+</right>
+
+---
 ## Hornstrahler und Hohlleiter
 
 <left>
