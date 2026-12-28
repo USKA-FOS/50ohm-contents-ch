@@ -1,8 +1,9 @@
 <left>
 * Spannungen lassen sich mit einem Messgerät ermitteln
-* Schaltsymbol "V mit einem Kreis"
+* Schaltsymbol "V in einem Kreis"
 * Messgerät richtig einstellen
 * An den richtigen Stellen messen
+* Sonst falsche Werte, Schäden am Messgerät oder sogar ein Kurzschluss
 </left>
 <right>
 [picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]

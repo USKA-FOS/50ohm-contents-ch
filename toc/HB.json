@@ -601,7 +601,7 @@
                     "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=1161s"
                 },
                 {
-                    "title": "Strom messen",
+                    "title": "Strommessung",
                     "ident": "strommessung",
                     "status": "prod",
                     "class": "N",
@@ -2176,14 +2176,14 @@
                     "video_url": null
                 },
                 {
-                    "title": "Antennenformen II",
+                    "title": "Antennenformen I",
                     "ident": "antennenformen_2",
                     "status": "prod",
                     "class": "E",
                     "video_url": null
                 },
                 {
-                    "title": "Antennenformen III",
+                    "title": "Antennenformen II",
                     "ident": "antennenformen_3",
                     "status": "alpha",
                     "class": "A",
