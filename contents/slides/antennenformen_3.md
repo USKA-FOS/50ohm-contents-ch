@@ -99,7 +99,7 @@
 ---
 [question:AG122]
 
----
+--- style="font-size: 0.9em;"
 ## Resonanz und Abstrahlcharakteristik
 
 * Resonanz allein garantiert nicht zwangsläufig eine gute Abstrahlcharakteristik

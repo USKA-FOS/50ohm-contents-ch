@@ -93,7 +93,6 @@ Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$
 
 <attention>
 Das Optimum von $5/8 \lambda$ gilt nur für gegenüber Erde erregte Antennen. Betrachtet man beispielsweise mittengespeiste Dipole, die sich entweder im Freiraum oder vertikal, knapp über dem Erdboden befinden, dann liegt das Optimum bei $5/4 \lambda$.
-% TODO: Frage ist falsch, siehe 2. Review von DL9JBE.
 </attention>
 
 [question:AG223]
