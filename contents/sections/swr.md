@@ -23,16 +23,15 @@ Ein SWR-Meter misst gleichzeitig die vorlaufende Sendeleistung, die der Sender z
 ---
 
 <margin>
-[photo:67:n_swr_display:Display eines Transceivers]
+[photo:1011:n_swr_display:Display eines Transceivers, SWR-Skala orange umrahmt]
 </margin>
 
-Moderne Transceiver haben bereits ein SWR-Meter eingebaut. Die Anzeige ist meistens im Display zu finden, siehe Abbildung [ref:n_swr_display].
+Moderne Transceiver haben bereits ein SWR-Meter eingebaut. Die Anzeige ist meistens im Display zu finden, siehe Abbildung [ref:n_swr_display]. Dort liegen unter der Frequenz zwei Skalen an einem gemeinsamen Balken: oben die des S-Meters (S), unten die des SWR-Meters (SWR). Man erkennt die SWR-Skala daran, dass sie bei $\num{1}$ beginnt und bei $\infty$ endet.
 
 <attention>
 SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter misst das Stehwellenverhältnis beim Senden und das S-Meter misst die Signalstärke beim Empfang.
 </attention>
 
-% TODO Big Picture: Im Bild Trx_Display "SWR" kennzeichnen
 [question:NF101] 
 
 ---

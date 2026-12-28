@@ -37,7 +37,7 @@ Wird zwischen Transceiver und Antenne eingeschleift oder ist bereits im Transcei
 [picture:670:n_trx_kabel_swr_antenne:Prinzipbild SWR-Meter zwischen Transceiver und Antenne]
 </left>
 <right>
-[photo:67:n_swr_display:Display eines Transceivers]
+[photo:1011:n_swr_display:Display eines Transceivers, SWR-Skala orange umrahmt]
 </right>
 <note>
 SWR-Meter und S-Meter klingen ähnlich, sind aber verschieden: Das SWR-Meter misst das Stehwellenverhältnis beim Senden, das S-Meter die Signalstärke beim Empfang
