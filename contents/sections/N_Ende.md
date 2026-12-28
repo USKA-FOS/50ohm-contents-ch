@@ -5,7 +5,7 @@ Der Originalinhalt ist noch immer hier drin, weil bisher unklar ist ob der noch 
 
 
 **Vorlagen**
-TEST
+
 <margin>
 Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
 
