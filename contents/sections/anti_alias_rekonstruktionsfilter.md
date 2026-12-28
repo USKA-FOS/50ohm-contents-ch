@@ -22,12 +22,9 @@ Die Ursache ist ähnlich wie beim Abtasten eines elektrischen Signals. Ein Kamer
 
 Beim A/D-Wandler wirkt das gleiche Prinzip auf der Zeitachse: Wird eine zu hohe Signalfrequenz mit einer zu niedrigen Samplingrate abgetastet, erscheint im digitalisierten Signal eine andere, niedrigere Frequenz, die ursprünglich gar nicht vorhanden war.
 
-Ein Moiré-Muster kann daher als sichtbares Beispiel dafür betrachtet werden, wie durch eine unzureichende Abtastung neue, scheinbare Strukturen entstehen.
+Ein Moiré-Muster (siehe Abbildung [ref:a_moire]) kann daher als sichtbares Beispiel dafür betrachtet werden, wie durch eine unzureichende Abtastung neue, scheinbare Strukturen entstehen.
 
-% TODO: Bild besorgen
-%<margin>
-%[picture:XXXX:a_moire:Moiré-Muster als Beispiel für räumliches Aliasing]
-%</margin>
+[photo:1012:a_moire:Moiré-Muster als Beispiel für räumliches Aliasing, oben das Original, unten mit zu wenigen Bildpunkten erfasst]
 </indepth>
 
 ---
