@@ -18,6 +18,10 @@
 * Drahtwendel vor einer Reflektorscheibe
 * Erzeugt zirkulare Polarisation
 </right>
+<note>
+* Der Wickelsinn der Wendel bestimmt die Drehrichtung, die Reflektorscheibe kehrt sie nicht um
+* Der Parabolspiegel kehrt die Drehrichtung um: Für rechtszirkulare Abstrahlung (z. B. Uplink zu QO-100) braucht es eine linksgängige Wendel
+</note>
 
 ---
 ## Hornstrahler und Hohlleiter
