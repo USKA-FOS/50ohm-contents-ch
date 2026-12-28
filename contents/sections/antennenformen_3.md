@@ -82,8 +82,6 @@ Da Frequenzbänder unterschiedliche Ausbreitungsbedingungen zu unterschiedlichen
 
 ---
 
-% TODO: Darstellung von $5/8 \lambda$ prüfen
-
 Dass eine Antenne resonant ist, bedeutet noch nicht, dass sie auch eine gute Abstrahlcharakteristik aufweist. Oftmals ist es gewünscht, eine möglichst flache Abstrahlung zu erreichen. Bei gegenüber Erde erregten Vertikalantennen ergibt sich eine Länge von ca. $5/8 \lambda$ als Optimum.
 
 <indepth>
