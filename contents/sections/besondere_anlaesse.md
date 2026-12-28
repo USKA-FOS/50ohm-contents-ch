@@ -10,7 +10,7 @@ Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historisc
 [photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
 </margin>
 
-Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglement der ITU in Art. 19.68 und 19.68A (vgl. Kapitel [sec: rufzeichenaufbau]). Dort sind folgende Bestimmungen zum Suffix eines Amateurfunkrufzeichens festgelegt:
+Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglement der ITU in Art. 19.68 und 19.68A (vgl. Abschnitt [sec:rufzeichenaufbau]). In diesen zwei Artikeln sind folgende Bestimmungen zum Suffix eines Amateurfunkrufzeichens festgelegt:
 
 - Ein Suffix kann aus Ziffern und Buchstaben bestehen.
 - Das letzte Zeichen des Suffix ist zwingend ein Buchstabe.
@@ -61,15 +61,16 @@ Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 <margin>
 **Ausnahmen sind (selten) möglich**
 
-Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation antragsfrei in diesem  Jahr den Präfix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix verwenden durften. Inhaber eines HB3-Rufzeichens durften antragsfrei den Präfix HB8 verwenden.
-% Bitte Beispiele erfassen. Ich kann mir nicht vorstellen wie die Calls aussahen.
+Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation in diesem  Jahr den Präfix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix antragsfrei verwenden durften. Inhaber eines HB3-Rufzeichens durften den Präfix HB8 antragsfrei verwenden.
+
+Beispiele: HB9ARK durfte 2009 auch HE8ARK nutzen, HB3YPA durfte auch HB8YPA nutzen. 
 </margin>
 
-Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich
+Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich.
 
 [question:VP002]
 [question:BD114]
 
-%EVT: Damit der folgende Abschnitt wie eine Bildunterschrift an der Katalogfrage klebt, brauchts hier zwingend eine Zeilenbstand. Deshalb brauchts ein 'br' :
+%EVT: Damit der folgende Abschnitt nicht wie eine Bildunterschrift an der Katalogfrage klebt, brauchts hier zwingend eine Zeilenbstand. Deshalb brauchts ein 'br' :
 
 <br/> Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
