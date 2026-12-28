@@ -8,7 +8,7 @@ Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historisc
 
 <margin>
 [photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
-</margin
+</margin>
 
 Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglement der ITU in Art. 19.68 und 19.68A (vgl. Kapitel [sec: rufzeichenaufbau]). Dort sind folgende Bestimmungen zum Suffix eines Amateurfunkrufzeichens festgelegt:
 
@@ -43,6 +43,7 @@ Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 
 <webmargin>
  <b>Beispiele von Sonderrufzeichen</b>
+ 
 | l: Rufzeichen | l: Zuteilung | X: Ereignis |
 | HB600NVF | 2017 | 600. Geburtstag von Niklaus von Flüe (Bruder Klaus) |
 | HB60ANT | 2021 | 60 Jahre Inkrafttreten des Antarktisvertrags |
