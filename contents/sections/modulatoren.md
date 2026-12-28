@@ -110,7 +110,7 @@ Das Ausgangssignal enthält damit nur noch das obere und das untere Seitenband. 
 Damit sich das Oszillatorsignal am Ausgang möglichst vollständig aufhebt, muss die Schaltung symmetrisch, also *ausbalanciert*, sein. Bereits kleine Unterschiede in Amplitude oder Phase zwischen den beiden Signalwegen führen dazu, dass ein Rest des Trägers am Ausgang verbleibt. Die Amplitudensymmetrie kann beispielsweise mit einem Potentiometer abgeglichen werden. Für den Phasenabgleich wird in manchen Schaltungen zusätzlich ein Trimmkondensator verwendet. Ziel des Abgleichs ist eine möglichst hohe Trägerunterdrückung, während die beiden Modulationsseitenbänder erhalten bleiben.
 
 <webonly>
-Das folgende Applet zeigt den Trägerabgleich. Wenn der Regler auf der rechten Seite verschoben wird, zeigt sich der Träger plötzlich im Spektrum. 
+Das folgende Applet zeigt den Trägerabgleich. Im Spektrum sind die beiden Seitenbänder als zwei hohe Spitzen zu sehen, der Träger dazwischen ist unterdrückt. Verschiebt man den Regler «Trägerabgleich» nach rechts, erscheint dazwischen der Träger. Er überragt die Seitenbänder schnell, sodass fast nur noch eine einzige hohe Spitze zu sehen ist. In der Mittelstellung ist der Träger wieder unterdrückt. Auf schmalen Bildschirmen wird der Regler erst nach einem Klick auf «‖» am rechten Rand sichtbar.
 
 [include:applet_dsp]
 </webonly>
