@@ -2,7 +2,7 @@ Für besondere Anlässe, die von allgemeiner Bedeutung sind, wie z. B. historisc
 
 Diese speziellen Rufzeichen werden vom BAKOM für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich. Das Suffix kann, im Gegensatz zu den bisher erwähnten Rufzeichen, aus Ziffern und Buchstaben bestehen. Das letzte Zeichen muss immer ein Buchstabe sein. So sind zum Beispiel auch Kombinationen wie HB100USKA möglich.
 
-%TODO Bild ändern.
+%TODO Bild ändern. Anfrage bei HB9GL für die Verrwendung von HB25ESAF QSL-Karte gestartet.
 <margin>
 [photo:59:n_besondere_anlaesse_qsl_karte_DA200TF:QSL-Karte der Klubstation mit dem Sonderrufzeichen DA200TF anlässlich des 200. Geburtstags von Theodor Fontane]
 </margin>
