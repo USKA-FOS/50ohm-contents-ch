@@ -28,11 +28,11 @@ BAKOM: Direktlink ins eGov zur [Beantragung eines Sonderrufzeichens](https://www
 </law>
 
 ---
-%YPA : Woher stammt diese Info? Bitte in Law-Box verlinken.
 
 Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 
-- Ein Sonderrufzeichen wird für maximal ein Jahr zugeteilt. Eine Verlängerung ist nicht möglich.
+- Nur Amateurfunkvereine können ein Sonderrufzeichen beantragen.
+- Ein Sonderrufzeichen wird für maximal ein Jahr zugeteilt; eine Verlängerung ist nicht möglich.
 - Der Präfix ist «HB».
 - Die Ziffer nach dem Präfix ist wählbar von 1 bis 9. 
 - Der Suffix darf aus Ziffern und Buchstaben bestehen.
@@ -40,6 +40,8 @@ Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 - Der Suffix kann bis zu sieben Zeichen lang sein.
 
 Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
+
+%YPA : Woher stammt diese Infos? Bitte in Law-Box verlinken.
 
 <webmargin>
  <b>Beispiele von Sonderrufzeichen</b>
@@ -57,7 +59,6 @@ Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 </webmargin>
 
 <margin>
-
 **Ausnahmen sind (selten) möglich**
 
 Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation antragsfrei in diesem  Jahr den Präfix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix verwenden durften. Inhaber eines HB3-Rufzeichens durften antragsfrei den Präfix HB8 verwenden.
@@ -66,11 +67,9 @@ Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Pr
 
 Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich
 
-Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
-
-
->
-
+[question:VP002]
 [question:BD114]
 
-[question:VP002]
+%EVT: Damit der folgende Abschnitt wie eine Bildunterschrift an der Katalogfrage klebt, brauchts hier zwingend eine Zeilenbstand. Deshalb brauchts ein 'br' :
+
+<br/> Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
