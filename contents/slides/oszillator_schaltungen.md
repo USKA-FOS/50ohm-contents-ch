@@ -24,7 +24,8 @@
 * Oszillator in Kollektorschaltung
 </right>
 <note>
-Transistorschaltungen kommen etwas später im Kapitel
+* Transistorschaltungen kommen etwas später im Kapitel
+* Dreipunkt-Oszillator: Der Transistor liegt an drei Punkten des kapazitiven Spannungsteilers – oben die Basis, in der Mitte der Emitter, unten der Kollektor (wechselspannungsmäßig über Masse)
 </note>
 
 ---
