@@ -8,7 +8,7 @@ Abbildung [ref:e_frequenzzaehler1] zeigt das Display eines Frequenzzählers. Die
 [photo:187:e_frequenzzaehler1:Display eines Frequenzzählers, der $\qty{455}\cdot \qty{10^3}{\hertz}$ anzeigt]
 </margin>
 
-% Ich hab das mal aus Platzgründen entfernt
+% Ich (DL9MJ) hab das mal aus Platzgründen entfernt
 %<margin> 
 %[photo:189:e_frequenzzaehler2:Multimeter, das im Frequenzmessbereich $\qty{455}{\kilo\hertz}$ anzeigt. Darüber erscheinen ein Symbol für niedrige %Batteriespannung, die Luftfeuchtigkeit und die Temperatur. Diese Werte haben nichts mit der Frequenzmessung zu tun.]
 %</margin>
