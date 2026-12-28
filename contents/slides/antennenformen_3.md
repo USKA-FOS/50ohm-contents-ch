@@ -1,3 +1,4 @@
+--- style="font-size: 0.85em;"
 ## Endspeisung des Halbwellendipols
 
 <left>
