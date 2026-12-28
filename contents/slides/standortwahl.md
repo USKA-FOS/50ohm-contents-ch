@@ -12,8 +12,9 @@
 ---
 ## Installation Kurzwellenantenne
 
-* Am besten rechtwinklig vom Haus wegführen
-* Hauptstrahlrichtung zeigt nicht auf das eigene Gebäude und das der Nachbarn
+* Drahtantenne am besten rechtwinklig vom Haus wegführen
+* Nur ein Ende der Antenne liegt nahe am Haus
+* Ein Halbwellendipol strahlt in Richtung des Drahtes am wenigsten ab
 * Weniger Störungen durch Einkopplung in die Leitungen im Haus
 
 ---
@@ -22,7 +23,8 @@
 ## Installation Richtantenne
 
 * Am besten so hoch und so weit weg wie möglich
-* Feldstärke in Hauptstrahlrichtung nimmt mit der Entfernung ab
+* Feldstärke nimmt mit der Entfernung ab, auch in Hauptstrahlrichtung
+* Eine hohe Antenne strahlt über die Nachbargebäude hinweg
 
 ---
 [question:EG112]
