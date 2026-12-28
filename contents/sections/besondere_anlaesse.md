@@ -34,8 +34,10 @@ Für die Vergabe von Sonderrufzeichen hat das BAKOM aktuell folgende Praxis:
 
 Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 
+<margin>
+  **Beispiele von Sonderrufzeichen**
+</margin>
 <webmargin>
-**Beispiele von Sonderrufzeichen**
 | l: Rufzeichen | l: Zuteilung | X: Ereignis |
 | HB600NVF | 2017 | 600. Geburtstag von Niklaus von Flüe (Bruder Klaus) |
 | HB60ANT | 2021 | 60 Jahre Inkrafttreten des Antarktisvertrags |
