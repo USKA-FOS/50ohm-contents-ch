@@ -26,7 +26,7 @@ Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann d
 
 | l: Schreibweise | X: Aussprache |
 | HB9ARK/p | Hotel Bravo Neun Alpha Romeo Kilo (Stroke) Portabel |
-| HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
+| HB9EXR/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
 | HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritim Mobil |
 | HB9ISQ/am | Hotel Bravo Neun India Sierra Quebec (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
