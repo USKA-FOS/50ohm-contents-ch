@@ -174,21 +174,21 @@
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1394s"
                 },
                 {
-                    "title": "IARU-Bandpläne",
+                    "title": "Bandpläne der IARU",
                     "ident": "iaru_bandplan",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1539s"
                 },
                 {
-                    "title": "IARU-Bandplan für 2 m und 70 cm",
+                    "title": "Bandpläne für die Kurzwellenbänder",
                     "ident": "iaru_bandplan_2m",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1603s"
                 },
                 {
-                    "title": "IARU-Bandplan für 70 cm",
+                    "title": "Bandpläne für 2 m- und 70 cm-Band",
                     "ident": "iaru_bandplan_70cm",
                     "status": "prod",
                     "class": "N",
