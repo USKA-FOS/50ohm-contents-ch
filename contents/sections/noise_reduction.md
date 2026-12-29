@@ -10,8 +10,8 @@ Moderne Empfänger verfügen über entsprechende Systeme, welche Rauschanteile i
 
 Impulsförmige Störungen können hingegen mittels eines Störaustasters bzw. *Noise Blankers (NB)* aus dem Empfangssignal ausgetastet werden.
 
+[question:EF214]
+
 <webonly>
 [include:applet_nr_nb]
 </webonly>
-
-[question:EF214]
