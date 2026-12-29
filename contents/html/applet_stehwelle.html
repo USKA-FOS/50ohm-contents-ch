@@ -12,6 +12,12 @@ Verstelle den Speisewiderstand der Antenne und die Kabeldämpfung. Die Leitung h
   <input type="range" class="form-range" id="stw-a" min="0" max="6" step="1" value="0" style="display: block; width: 100%; max-width: 500px;">
 </div>
 
+<!-- Der unsichtbare längste Text hält die Höhe fest, damit beim Schieben nichts springt -->
+<div class="mb-3" style="display: grid; max-width: 500px;">
+  <div id="stw-platz" aria-hidden="true" style="grid-area: 1 / 1; visibility: hidden;"></div>
+  <div id="stw-text" aria-live="polite" style="grid-area: 1 / 1;"></div>
+</div>
+
 <div class="d-flex gap-2 flex-wrap mb-2">
   <button type="button" class="btn btn-primary" id="stw-lauf">Anhalten</button>
 </div>
@@ -27,8 +33,6 @@ Verstelle den Speisewiderstand der Antenne und die Kabeldämpfung. Die Leitung h
     <tr><td>rücklaufende Leistung</td><td id="stw-p-tx"></td><td id="stw-p-ant"></td></tr>
   </tbody>
 </table>
-
-<p id="stw-text" class="mb-3" aria-live="polite"></p>
 
 <script>
 (function () {
@@ -161,7 +165,7 @@ Verstelle den Speisewiderstand der Antenne und die Kabeldämpfung. Die Leitung h
     }
   }
 
-  function erklaerung() {
+  function erklaerung(w) {
     if (w.g === 0) return "Anpassung: Die Antenne nimmt die ganze ankommende Leistung auf, es entsteht keine Stehwelle.";
     let t;
     if (w.r === 0) t = "Kurzschluss: Am Ende der Leitung wird alles reflektiert, die Spannung ist dort immer null.";
@@ -182,7 +186,7 @@ Verstelle den Speisewiderstand der Antenne und die Kabeldämpfung. Die Leitung h
     const p = function (x) { return zahl(100 * x, 0) + " %"; };
     el("s-tx").textContent = s(w.sTx); el("s-ant").textContent = s(w.sAnt);
     el("p-tx").textContent = p(w.pTx); el("p-ant").textContent = p(w.pAnt);
-    el("text").textContent = erklaerung();
+    el("text").textContent = erklaerung(w);
     zeichnen();
   }
 
@@ -199,6 +203,7 @@ Verstelle den Speisewiderstand der Antenne und die Kabeldämpfung. Die Leitung h
   if (window.IntersectionObserver) {
     new IntersectionObserver(function (e) { sichtbar = e[e.length - 1].isIntersecting; weiter(); }).observe(el("bild"));
   }
+  el("platz").textContent = erklaerung(rechne(Infinity, 1));   // längster Text
   anzeigen();
   setzeLauf(!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches));
 })();
