@@ -8,6 +8,12 @@ Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eing
 [question:VU002]
 
 <law>
+National: [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
+
+International: Radio Regulations (RR) als ZIP-File (mit 4 PDF) downloadbar auf [ITU, Webseite 'Radio Regulations'](https://www.itu.int/pub/R-REG-RR-2020):
+- Art. 19 RR (Aufbau Amateurfunkrufzeichen) in PDF Band 1, Chapter V;
+- Appendix 42 RR (Zuweisung Präfixe) im PDF Band 2.
+
 BAKOM: Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 </law>
 
@@ -33,14 +39,6 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 
 Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.
 </margin>
-
-<law>
-National: [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
-
-International: Radio Regulations (RR) als ZIP-File (mit 4 PDF) downloadbar auf [ITU, Webseite 'Radio Regulations'](https://www.itu.int/pub/R-REG-RR-2020):
-- Art. 19 RR (Aufbau Amateurfunkrufzeichen) in PDF Band 1, Chapter V;
-- Appendix 42 RR (Zuweisung Präfixe) im PDF Band 2.
-</law>
 
 [question:BD105]
 
