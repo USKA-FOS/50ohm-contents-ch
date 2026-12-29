@@ -35,9 +35,11 @@ Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, 
 </margin>
 
 <law>
-Nationala: [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
+National: [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
 
-International: Auf [dieser Seite](https://www.itu.int/pub/R-REG-RR-2020) der Webpräsenz der ITU kann das internationale Radioreglement (radio regulations) als ZIP-File mit 4 PDF-Dokumenten runtergeladen werden. Die Vorgaben der ITU an den Aufbau einas Amateurfunkrufzeichen (Präfix-Ziffer-Suffix) ist in Art. 19 RR geregelt (zu finden im PDF Band 1, Chapter V, Article 19); die Zuweisung der Präfixe an die Länder in Appendix 42 RR (zu finden im PDF Band 2).
+International: Radio Regulations (RR) als ZIP-File (mit 4 PDF) downloadbar auf [ITU, Webseite 'Radio Regulations'](https://www.itu.int/pub/R-REG-RR-2020):
+- Art. 19 RR (Aufbau Amateurfunkrufzeichen) in PDF Band 1, Chapter V;
+- Appendix 42 RR (Zuweisung Präfixe) im PDF Band 2.
 </law>
 
 [question:BD105]
