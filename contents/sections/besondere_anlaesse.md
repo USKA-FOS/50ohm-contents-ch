@@ -63,7 +63,7 @@ Siehe hierzu die Beispiele in Tabelle [ref:n_besondere_anlaesse]
 
 Anlässlich des Jubiläums *80 Jahre USKA* im Jahr 2009 machte das BAKOM beim Prefix eine Ausnahme: Als Geburtstagsgeschenk an die USKA genehmigte das BAKOM, dass jeder Schweizer Funkamateur mit HB9-Rufzeichen und jede Clubstation in diesem  Jahr den Präfix **HE8** («hotel echo 8») in Kombination mit seinem regulären Suffix antragsfrei verwenden durften. Inhaber eines HB3-Rufzeichens durften den Präfix HB8 antragsfrei verwenden.
 
-Beispiele: HB9ARK durfte 2009 auch HE8ARK nutzen, HB3YPA durfte auch HB8YPA nutzen. 
+Beispiele: HB9CEM durfte 2009 auch HE8CEM nutzen, HB3YPF durfte auch HB8YPF nutzen. 
 </margin>
 
 Funkamateure haben national und international die Möglichkeit, Sonderstationen zu betreiben. Im Ausland können diese Vorgaben jedoch abweichen, so sind beispielsweise in anderen Ländern auch noch längere Rufzeichen möglich.
