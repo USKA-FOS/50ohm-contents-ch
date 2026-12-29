@@ -22,7 +22,7 @@ Die gesetzliche Grundlage dazu findet man beim internationalen Radioreglement de
 Diese Vorgaben bilden den zulässigen Rahmen. Es steht der nationalen Behörde frei, die Rufzeichenvergabe weiter einzuschränken. So zum Beispiel werden in den meisten Ländern - so auch in der Schweiz - für normale Rufzeichen (Personengebundene, Club- und Contest-Rufzeichen) nur Suffix mit ausschliesslich Buchstaben vergeben.
 
 <law>
-BAKOM: Merkblatt Amateurfunk; Kapitel 1.1.4: [Sonderrufzeichen](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+[BAKOM, Webseite 'Amateurfunk'](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk), 'Merkblatt Amateurfunk' (PDF), Kapitel 1.1.4: 'Sonderrufzeichen' sowie Auswertung der genehmigten Sonderrufzeichen der letzten Jahre.
 
 BAKOM: Direktlink ins eGov zur [Beantragung eines Sonderrufzeichens](https://www.egov.swiss/de/amateurfunk/rufzeichen-vereine-beschreibung)  
 </law>
