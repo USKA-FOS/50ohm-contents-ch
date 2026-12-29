@@ -71,6 +71,6 @@ Funkamateure haben national und international die Möglichkeit, Sonderstationen 
 [question:VP002]
 [question:BD114]
 
-%EVT: Damit der folgende Abschnitt nicht wie eine Bildunterschrift an der Katalogfrage klebt, brauchts hier zwingend eine Zeilenbstand. Deshalb brauchts ein 'br' :
+%EVT: Damit der folgende Abschnitt nicht wie eine Bildunterschrift an der Katalogfrage klebt, brauchts hier zwingend eine Zeilenbstand. Deshalb brauchts ein 'br' : br/> 
 
-<br/> Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
+Aus der Tabelle [ref:n_besondere_anlaesse] kann man erkennen, dass es eine Vielzahl von Möglichkeiten gibt, Funkaktivitäten durchzuführen. Die Aktivierung einer Sonderstation kann sowohl den Aktivierenden als auch den Sammlern sehr viel Freude bereiten. Der Aktivierende ist der Bediener einer Sonderstation. Der Sammler versucht, möglichst viele solche Sonderstationen zu erreichen.
