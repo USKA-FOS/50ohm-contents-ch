@@ -6,11 +6,13 @@
 
 **Gliederung eines Bandplans**
 
-<margin>
-**Bezugsquelle:** <br/> Kurzwellen-Bandpläne abrufbar bei [IARU-R1, Webseite 'Band plans'](www.iaru-r1.org/on-the-air/band-plans/)
-</margin>
-
 Die Bandpläne für die Kurzwellenbänder gliedern das Band im Wesentlichen nach Segmente mit unterschiedlichen Bandbreiten. Dabei ist je Frequenzsegment die maximale Bandbreite angegeben. Dabei sind die Segmente mit kleinster Bandbreite oft am Bandanfang und die Segmente mit grosser Bandbreitee in der oberen Hälfte des Bandes. So kommt es, dass das Segment für CW (Morsetelegrafie) am oder unweit des Bandanfangs anzutreffen ist.
+
+---
+
+<margin>
+**Bezugsquelle:** <br/> Kurzwellen-Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](www.iaru-r1.org/on-the-air/band-plans/)
+</margin>
 
 Wo es mehrere Frequenzsegmente mit identischer maximaler Bandbreite gibt, ist zudem deklariert, welche Modi in welchem Segment willkommen sind.
 
@@ -21,7 +23,7 @@ Wo es mehrere Frequenzsegmente mit identischer maximaler Bandbreite gibt, ist zu
 
 Am rechten Rand  des Bandplan-Dokuments sind zudem einzelne Frequenzen genannt, welche als «Aktivitätszentrum» (im IARU-Bandplan mit *Center of Activity*  bezeichnet) oder als «Notfall-Aktivitätszentrum» (*Emergency Center of Activity*) bezeichnet sind.
 
-Ein Aktivitätszentrum benennt meisten ein Betriebsart oder eine spezielle Konfiguration einer Betriebsart. Das Aktivitätszentrum dient dazu, dass Funkamateure mit gleichem Interesse sich einfacher auf dem Frequenzband finden. Wer zum Beispiel an einer Morsetelegrafie-Verbindung mit kleinen Leistungen von maximal 5W interessiert ist, sucht am Besten beim entsprechenden Aktivitätszentrum namens «CW QRP Centre of Activity»  nach einem Funkpartner («QRP heisst im Funker-Slang "Kleine Leistung» , seine Bedeutung als Q-Code wird in Kapitel X.XX erklärt)
+Ein Aktivitätszentrum benennt meisten ein Betriebsart oder eine spezielle Konfiguration einer Betriebsart. Das Aktivitätszentrum dient dazu, dass Funkamateure mit gleichem Interesse sich einfacher auf dem Frequenzband finden. Wer zum Beispiel an einer Morsetelegrafie-Verbindung mit kleinen Leistungen von maximal 5W interessiert ist, sucht am Besten beim entsprechenden Aktivitätszentrum namens «CW QRP Centre of Activity»  nach einem Funkpartner («QRP heisst im Funker-Slang "Kleine Leistung», seine Bedeutung als Q-Code wird in Kapitel [ref:q_schluessel] erklärt).
 
 Auch wenn pro Aktivitätszentrum nur eine einzelne Frequenz genannt ist, so ist damit nicht bloss diese eine Frequenz exakt gemeint, sondern immer ein Frequenzbereich in unmittelbarer Nähe der genannten Frequenz. Sucht man also einen Gesprächspartner, muss man auch etwas oberhalb und unterhalb der genannten Frequenz hören gehen. Und wer selbst CQ rufen will, der sucht sich eine freie Frequenz wenig unterhalb oder oberhalb der genannten Frequenz wenn diese bereits besetzt oder gestört sein sollte.
 
@@ -43,5 +45,3 @@ Die Bezeichnung «contest preferred» kennzeichnet im Bandplan, wo Funkkontakte 
 **Sendeverbot im Baken-Segment**
 
 Gänzlich unerwünscht sind Funkverbindungen jeglicher Art in den Segmenten mit der Bezeichnung «International Beacon Projekt» und dem Hinweis «beacons  excluslively».
-
-**Sendeverbot im Baken-SegmenGänzlich unerwünscht sind Funkverbindungen jeglicher Art in den Segmenten mit der Bezeichnung «International Beacon Projekt» und dem Hinweis «beacons  excluslively».
