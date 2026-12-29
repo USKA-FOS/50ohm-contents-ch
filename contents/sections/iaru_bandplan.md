@@ -50,8 +50,4 @@ Entsprechend sind die Formulierungen im Bandplan: Wäre es ein Behördendokument
 % Frage BC201 zur Verbindlichkeit von Bandplänen.
 [question:BC201]
 
-%EVT: Hier brauchts zwingend eine Zeile Abstand zum nächsten Absatz. Deshalb:$
-
-<br/>
-
 Die Bandplan-Inhalte werden in den folgenden zwei Kapitel näher erklärt.
