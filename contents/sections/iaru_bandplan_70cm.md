@@ -10,7 +10,7 @@ In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkb
 - viele Relais sind auf diesen zwei Bändern vorhanden;
 - beide Bänder sind allen Funkamateuren zugänglich, auch jenen mit der Novice-Lizenz.
 
-Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten (vgl. [ref:n_iaru_bandplan_2m] und [ref:n_iaru_bandplan_70cm]):
+Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten (vgl. Abbildungen [ref:n_iaru_bandplan_2m] und [ref:n_iaru_bandplan_70cm]):
 
 ----
 
