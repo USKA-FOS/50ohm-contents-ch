@@ -21,7 +21,7 @@ Dabei ist auf folgende Punkte zu achten:
 
 * Die gewählte Betriebsart bestimmt die belegte Bandbreite: CW benötigt weniger als SSB, SSB weniger als AM oder FM.
 * Die gesamte Aussendung muss innerhalb der zugeteilten Frequenzbereiche liegen, also auch in der Nähe der Bandgrenzen.
-* Die Empfehlungen des IARU-Bandplans [sec:iaru_bandplan] zu Betriebsarten und Bandbreiten sollen eingehalten werden. Die Abbildungen [ref:n_bandplan_80m] und [ref:n_bandplan_20m] zeigen die Aufteilung der Betriebsarten innerhalb eines Amateurfunkbands exemplarisch für das 80-m-Band und das 20-m-Band (nur HB9). 
+* Die Empfehlungen des IARU-Bandplans (siehe [sec:iaru_bandplan]) zu Betriebsarten und Bandbreiten sollen eingehalten werden. Die Abbildungen [ref:n_bandplan_80m] und [ref:n_bandplan_20m] zeigen die Aufteilung der Betriebsarten innerhalb eines Amateurfunkbands exemplarisch für das 80-m-Band und das 20-m-Band (nur HB9). 
 * Unerwünschte Aussendungen wie Nebenaussendungen und Oberwellen müssen vermieden werden (siehe [sec:unerwuenschte_aussendungen_1]).
 
 <indepth>
