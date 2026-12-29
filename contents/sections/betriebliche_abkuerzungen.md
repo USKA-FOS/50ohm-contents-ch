@@ -1,5 +1,5 @@
 % Tabelle Abk., Bedeutung, Merkhilfe durch Markierung 
-% Lerntext: Erklärung der Bedeutung und ANwendungsbeispiel. zu jeder Abk.
+% Lerntext: Erklärung der Bedeutung und Anwendungsbeispiel. zu jeder Abk.
 % Sortierung entweder ABC oder thematisch.
 
 
@@ -56,7 +56,7 @@ Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein kön
 </webmargin>
 
 <tip>
-Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9AAP/SK".
+Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9ABC/SK".
 </tip>
 % TODO YPA: klären bei Familie ob Erwähnung von AAP okay ist
 
