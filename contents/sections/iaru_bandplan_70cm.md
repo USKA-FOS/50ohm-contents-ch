@@ -10,17 +10,15 @@ In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkb
 - viele Relais sind auf diesen zwei Bändern vorhanden;
 - beide Bänder sind allen Funkamateuren zugänglich, auch jenen mit der Novice-Lizenz.
 
-Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten:
+Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten (vgl. [ref:n_iaru_bandplan_2m] und [ref:n_iaru_bandplan_70cm]):
 
 ----
 
 <margin>
 
-Begriffe:
-
-**VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1m bis 9,9m
-
-**UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10cm bis 99cm.
+**Begriffe:**
+- **VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1m bis 9,9m
+- **UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10cm bis 99cm.
 
 Diese Bezeichnungen werden in Kapitel [sec:frequenzspektrum] näher betrachtet.
 
@@ -37,13 +35,22 @@ Bei FM-Sprechfunk handelt es sich um ein analoges Übertragungsverfahren. Digita
 
 ---
 
-<margin>
-
-Wenn du in naher Zukunft die Amateurfunkprüfung bestanden hast, solltest du folgende zwei Frequenzen auswendig kennen: Die Anruffrequenzen für den klassischen FM-Sprechfunk liegen auf dem 2m-Band auf 145,500 MHz und auf dem 70cm-Band auf 433,500 MHz.
-
-</margin>
+<tip>
+Wenn du in naher Zukunft die Amateurfunkprüfung bestanden hast, solltest du folgende zwei **Anruffrequenzen für FM-Sprechfunk** auswendig kennen:
+- im 2m-Band: 145,500 MHz
+- im 70cm-Band: 433,500 MHz
+</tip>
 
 Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. sobald nach einem Anruf eine Verbindung hergestellt wurde, soll man sich auf eine andere Frequenz verständigen und die Funkverbindung dort fortsetzen. Dazu genügt es, auf eine freie Frequenz in der näheren Umgebung dieses Frequenzsegments zu wechseln, die mindestens eine Bandbreite von der Anruffrequenz entfernt ist.
+
+---
+
+<margin>
+[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
+</margin>
+<margin>
+[photo:103:n_iaru_bandplan_70cm:IARU-Bandplan $\qty{70}{\centi\meter}$]
+</margin>
 
 **SSB-Sprechfunk ohne Anruffrequenz**
 
