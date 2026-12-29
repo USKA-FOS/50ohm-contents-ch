@@ -3,7 +3,7 @@ Hohe Wechselspannungen sind gefährlich; dies gilt selbstverständlich auch für
 Deshalb gilt immer: Eine Sendeantenne in Betrieb berührt man nicht!
 
 <danger>
-Die Gefahren durch elektrischen Strom wurden bereits im Abschnitt [sec:gefahren] behandelt.
+Die Gefahren durch elektrischen Strom werden im Abschnitt [sec:gefahren] gesondert behandelt.
 </danger>
 
 [question:EK202]
