@@ -1,0 +1,6 @@
+{
+  "build_profile": "publication",
+  "shuffle_answers": true,
+  "show_rationale": false,
+  "review_workflow": false
+}

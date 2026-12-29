@@ -48,6 +48,7 @@ GENERATOR_EXTRA_CONTENT_ROOT = CONTENT_REPO / "generator_extra_content"
 EDITION_ROOT = CONTENT_REPO / "canonical" / "structure" / "editions"
 LANGUAGES = ("de", "fr", "it")
 DEFAULT_GENERATOR_SEED = 50
+PRESENTATION_CONFIG_KEYS = {"shuffle_answers", "show_rationale", "review_workflow", "build_profile"}
 DEFAULT_FEEDBACK_URL = "https://50ohm.jp2s.ch/feedback"
 RELEASE_MANIFEST_NAME = "release-manifest.json"
 RELEASE_REPOSITORY = "isqsoft/50ohm-site-releases"
@@ -306,6 +307,8 @@ def build_release_manifest(
     generator_seed: int,
     review_workflow: bool = False,
     shuffle_answers: bool = False,
+    show_rationale: bool = True,
+    build_profile: str = "publication",
     sources: dict[str, dict[str, Any]],
     build_root: Path | None = None,
 ) -> dict[str, Any]:
@@ -333,6 +336,8 @@ def build_release_manifest(
         "generator_seed": generator_seed,
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
+        "show_rationale": show_rationale,
+        "build_profile": build_profile,
         "languages": list(LANGUAGES),
         "artifacts": artifacts,
     }
@@ -1229,6 +1234,7 @@ def build_config(
     generator_seed: int,
     review_workflow: bool = False,
     shuffle_answers: bool = False,
+    show_rationale: bool = True,
     release_id: str | None = None,
     beta: bool = False,
     feedback_url: str = DEFAULT_FEEDBACK_URL,
@@ -1243,6 +1249,7 @@ def build_config(
         "generator_status": False,
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
+        "show_rationale": show_rationale,
     }
     if release_id is not None:
         config.update(
@@ -1276,6 +1283,7 @@ def run_generator(
     generator_seed: int,
     review_workflow: bool = False,
     shuffle_answers: bool = False,
+    show_rationale: bool = True,
     release_id: str | None = None,
     beta: bool = False,
     feedback_url: str = DEFAULT_FEEDBACK_URL,
@@ -1299,6 +1307,7 @@ def run_generator(
             generator_seed=generator_seed,
             review_workflow=review_workflow,
             shuffle_answers=shuffle_answers,
+            show_rationale=show_rationale,
             release_id=release_id,
             beta=beta,
             feedback_url=feedback_url,
@@ -1368,16 +1377,22 @@ def run(
     generator_seed: int = DEFAULT_GENERATOR_SEED,
     review_workflow: bool = False,
     shuffle_answers: bool = False,
+    show_rationale: bool = True,
+    build_profile: str | None = None,
     release_id: str | None = None,
     release_output: Path | None = None,
     beta: bool = False,
     feedback_url: str = DEFAULT_FEEDBACK_URL,
     question_pool_tag: str | None = None,
 ) -> dict[str, Any]:
-    # Keep training artifacts and preview links outside the normal Beta trees.
-    build_root = BUILD_ROOT.with_name("build-training") if shuffle_answers else BUILD_ROOT
-    review_root = REVIEW_BUILD_ROOT.with_name("build-training") if shuffle_answers else REVIEW_BUILD_ROOT
-    if (shuffle_answers and release_output is not None
+    profile = build_profile or ("training" if shuffle_answers else "publication")
+    if profile not in {"training", "publication"}:
+        raise ValueError("build_profile must be publication or training")
+    # An explicit publication profile may shuffle; legacy shuffle-only calls stay isolated.
+    training = profile == "training"
+    build_root = BUILD_ROOT.with_name("build-training") if training else BUILD_ROOT
+    review_root = REVIEW_BUILD_ROOT.with_name("build-training") if training else REVIEW_BUILD_ROOT
+    if (training and release_output is not None
             and release_output.resolve() == (WORKSPACE_ROOT / "50ohm-site-releases").resolve()):
         raise ValueError("Training builds cannot replace the Beta release checkout; use a separate repository.")
     validate_release_request(
@@ -1421,6 +1436,7 @@ def run(
                         generator_seed=generator_seed,
                         review_workflow=review_workflow,
                         shuffle_answers=shuffle_answers,
+                        show_rationale=show_rationale,
                         release_id=release_id,
                         beta=beta,
                         feedback_url=feedback_url,
@@ -1438,6 +1454,8 @@ def run(
             generator_seed=generator_seed,
             review_workflow=review_workflow,
             shuffle_answers=shuffle_answers,
+            show_rationale=show_rationale,
+            build_profile=profile,
             sources=release_sources,
             build_root=build_root,
         )
@@ -1472,6 +1490,8 @@ def run(
         "generator_seed": generator_seed,
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
+        "show_rationale": show_rationale,
+        "build_profile": profile,
         "staged": staged,
         "builds": builds,
         "comparison": comparison,
@@ -1481,16 +1501,41 @@ def run(
     return report
 
 
+def load_presentation_config(path: Path | None) -> dict[str, Any]:
+    if path is None:
+        return {}
+    payload = load_json(path)
+    if not isinstance(payload, dict):
+        raise ValueError("Presentation config must be a JSON object")
+    unknown = set(payload) - PRESENTATION_CONFIG_KEYS
+    if unknown:
+        raise ValueError(f"Unknown presentation config keys: {sorted(unknown)}")
+    for key in PRESENTATION_CONFIG_KEYS - {"build_profile"}:
+        if key in payload and not isinstance(payload[key], bool):
+            raise ValueError(f"Presentation config {key} must be a JSON boolean")
+    if "build_profile" in payload and (
+        not isinstance(payload["build_profile"], str) or payload["build_profile"] not in {"publication", "training"}
+    ):
+        raise ValueError("build_profile must be publication or training")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--skip-build", action="store_true")
+    parser.add_argument("--config", type=Path, help="Presentation JSON; explicit CLI settings override its values.")
+    parser.add_argument("--build-profile", choices=("publication", "training"),
+                        help="Choose output isolation explicitly, independently of answer shuffling.")
+    parser.add_argument("--show-rationale", action=argparse.BooleanOptionalAction, default=None,
+                        help="Include editorial rationale in rendered questions (default: shown).")
     parser.add_argument(
-        "--shuffle-answers", action="store_true",
-        help="Shuffle answers on page load; write separate work/build-training/ output (disabled by default).",
+        "--shuffle-answers", action=argparse.BooleanOptionalAction, default=None,
+        help="Shuffle answers on page load. Defaults to isolated training output unless publication profile is explicit.",
     )
     parser.add_argument(
         "--enable-review-workflow",
-        action="store_true",
+        action=argparse.BooleanOptionalAction,
+        default=None,
         help="Include chapter and section review controls (disabled by default).",
     )
     parser.add_argument(
@@ -1543,12 +1588,17 @@ def main() -> None:
         parser.error("--feedback-url requires --release-id")
     languages = (args.language,) if args.language else LANGUAGES
     try:
+        presentation = load_presentation_config(args.config)
+        def setting(argument, key, default):
+            return argument if argument is not None else presentation.get(key, default)
         report = run(
             skip_build=args.skip_build,
             languages=languages,
             generator_seed=args.generator_seed,
-            review_workflow=args.enable_review_workflow,
-            shuffle_answers=args.shuffle_answers,
+            review_workflow=setting(args.enable_review_workflow, "review_workflow", False),
+            shuffle_answers=setting(args.shuffle_answers, "shuffle_answers", False),
+            show_rationale=setting(args.show_rationale, "show_rationale", True),
+            build_profile=setting(args.build_profile, "build_profile", None),
             release_id=args.release_id,
             release_output=args.release_output.expanduser().resolve() if args.release_output else None,
             beta=args.beta,

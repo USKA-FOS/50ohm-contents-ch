@@ -162,6 +162,9 @@ def test_release_manifest_describes_each_language_tree(tmp_path: Path, monkeypat
         beta=True,
         feedback_url=build.DEFAULT_FEEDBACK_URL,
         generator_seed=50,
+        shuffle_answers=True,
+        show_rationale=False,
+        build_profile="publication",
         sources=sources,
     )
 
@@ -169,6 +172,9 @@ def test_release_manifest_describes_each_language_tree(tmp_path: Path, monkeypat
     assert manifest["release_tag"] == "beta-test-1"
     assert manifest["beta"] is True
     assert manifest["review_workflow"] is False
+    assert manifest["shuffle_answers"] is True
+    assert manifest["show_rationale"] is False
+    assert manifest["build_profile"] == "publication"
     assert manifest["sources"] == sources
     assert set(manifest["artifacts"]) == set(build.LANGUAGES)
     assert all(manifest["artifacts"][language]["file_count"] == 1 for language in build.LANGUAGES)
@@ -355,3 +361,63 @@ def test_training_rejects_beta_release_checkout_before_any_writes(monkeypatch):
     with pytest.raises(ValueError, match="cannot replace the Beta"):
         build.run(shuffle_answers=True, release_id="training-test",
                   release_output=build.WORKSPACE_ROOT / "50ohm-site-releases")
+
+
+def test_presentation_file_and_explicit_cli_precedence(tmp_path, monkeypatch):
+    path = tmp_path / "presentation.json"
+    path.write_text(json.dumps({"build_profile": "publication", "shuffle_answers": True,
+                                "show_rationale": False, "review_workflow": False}))
+    captured = {}
+    monkeypatch.setattr(build, "run", lambda **kwargs: captured.update(kwargs) or {})
+    monkeypatch.setattr(build.sys, "argv", ["build", "--config", str(path)])
+    build.main()
+    assert captured["build_profile"] == "publication"
+    assert captured["shuffle_answers"] is True
+    assert captured["show_rationale"] is False
+    monkeypatch.setattr(build.sys, "argv", ["build", "--config", str(path),
+                                            "--no-shuffle-answers", "--show-rationale"])
+    build.main()
+    assert captured["shuffle_answers"] is False
+    assert captured["show_rationale"] is True
+
+
+@pytest.mark.parametrize("payload", [[], {"shuffle_answers": "false"}, {"show_rational": False},
+                                      {"build_profile": []}, {"build_profile": "unknown"}])
+def test_invalid_presentation_file_is_rejected(payload, tmp_path):
+    path = tmp_path / "presentation.json"
+    path.write_text(json.dumps(payload))
+    with pytest.raises(ValueError):
+        build.load_presentation_config(path)
+
+
+def test_shuffled_publication_and_training_destinations_are_independent(tmp_path, monkeypatch):
+    from contextlib import nullcontext
+
+    root = tmp_path / "build"
+    monkeypatch.setattr(build, "BUILD_ROOT", root)
+    monkeypatch.setattr(build, "REVIEW_BUILD_ROOT", tmp_path / "preview")
+    monkeypatch.setattr(build, "DB_PATH", Path(":memory:"))
+    monkeypatch.setattr(build, "reset_runtime_state", lambda: None)
+    monkeypatch.setattr(build, "validation_run_root", lambda _: tmp_path / "validation")
+    monkeypatch.setattr(build, "prepare_canonical_database", lambda: {
+        "counts": {}, "reused": True, "reason": "test", "state": {},
+    })
+    monkeypatch.setattr(build, "question_pool_catalogs", lambda _: nullcontext({}))
+    monkeypatch.setattr(build, "language_locks", lambda _: nullcontext())
+    monkeypatch.setattr(build, "stage_language", lambda *args, **kwargs: {})
+    def generate(language, *, build_root, **kwargs):
+        output = build_root / language
+        output.mkdir(parents=True)
+        config = build.build_config(Path("input"), output, generator_seed=50,
+                                    shuffle_answers=kwargs["shuffle_answers"],
+                                    show_rationale=kwargs["show_rationale"])
+        (output / "config.json").write_text(json.dumps(config))
+        return {"exit_code": 0}
+    monkeypatch.setattr(build, "run_generator", generate)
+    training = build.run(shuffle_answers=True)
+    before = build.tree_manifest(Path(training["build_root"]))
+    public = build.run(shuffle_answers=True, show_rationale=False, build_profile="publication")
+    assert public["build_root"] == str(root)
+    assert build.tree_manifest(Path(training["build_root"])) == before
+    assert json.loads((root / "de/config.json").read_text())["show_rationale"] is False
+    assert json.loads((root / "de/config.json").read_text())["shuffle_answers"] is True
