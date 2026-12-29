@@ -7,11 +7,7 @@ Der Unterhalt oder der Ersatz einer Antenne durch eine ähnlich grosse Antenne i
 [question:VM001]
 
 <law>
-[Fernmeldegesetz (FMG), Art. 37a Amateurfunk](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_37_a)
-
-1 Die Behörden können für einfache Draht- und Stabantennen sowie für Antennen auf leichten Masten mit ähnlichem Erscheinungsbild wie Fahnenmasten ein vereinfachtes Bewilligungsverfahren vorsehen.
-
-2 Der Unterhalt oder der Ersatz einer Antenne durch eine ähnlich grosse Antenne ist nicht bewilligungspflichtig.
+Den vollständigen Gesetzestext findet man im [Fernmeldegesetz (FMG), Art. 37a Amateurfunk](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_37_a).
 </law>
 
 Es ist wichtig zu wissen, dass der Betreiber für seine Antennenanlage selbst voll verantwortlich ist und für Schäden gegenüber Dritten haftet!
