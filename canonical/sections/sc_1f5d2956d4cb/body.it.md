@@ -15,9 +15,8 @@ La causa di queste deformazioni è costituita dalle capacità e dalle induttanze
 </indepth>
 
 [question:AI303]
-[question:EI303]
+[question:AI307]
 
-% TODO La domanda EI303 non è presente. Si prega di vedere Issue #52.
 
 Gli oscilloscopi possono rappresentare segnali con frequenze e andamenti molto diversi. Affinché questi segnali appaiano stabili sullo schermo, gli oscilloscopi possiedono un cosiddetto sistema di trigger (dall'inglese trigger = «innescare»). In questo caso, l'apparecchio monitora continuamente il segnale di ingresso e avvia l'acquisizione esattamente quando una condizione precedentemente definita è soddisfatta – ad esempio, quando il segnale supera una determinata tensione, la cosiddetta tensione di trigger. Da quel momento inizia il campionamento e la memorizzazione dei valori misurati, che successivamente vengono rappresentati come curva sullo schermo.
 

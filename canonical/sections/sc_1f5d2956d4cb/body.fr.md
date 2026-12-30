@@ -15,9 +15,8 @@ La raison de ces déformations réside dans les capacités et inductances inévi
 </indepth>
 
 [question:AI303]
-[question:EI303]
+[question:AI307]
 
-% TODO La question EI303 n'existe pas. Veuillez consulter l'issue #52.
 
 Les oscilloscopes peuvent représenter des signaux avec des fréquences et des formes d'onde très variées. Pour que ces signaux apparaissent de manière stable sur l'écran, les oscilloscopes possèdent un dispositif de déclenchement (anglais : trigger = « déclencher »). L'appareil surveille continuellement le signal d'entrée et démarre l'acquisition exactement lorsqu'une condition préalablement définie est remplie – par exemple, lorsque le signal dépasse une certaine tension, appelée tension de déclenchement. À partir de ce moment, l'échantillonnage et le stockage des valeurs mesurées commencent, qui sont ensuite affichées sous forme de courbe sur l'écran.
 
