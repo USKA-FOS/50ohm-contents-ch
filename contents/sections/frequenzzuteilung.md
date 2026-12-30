@@ -19,7 +19,7 @@ Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließ
 [question:VO037]
 
 ---
-
+%TODO EXR: Bild updaten
 <margin>
 [photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
 </margin>
@@ -47,6 +47,7 @@ Hier gehts direkt zur [Hilfstabelle](https://www.bakom.admin.ch/de/amateurfunk-p
 Weil in Artikel 6 der VVNF definiert ist, wer diese Frequenzen nutzen darf und dort auf die Liste im Anhang 4 verwiesen wird, trägt auch die Liste den "Titel" Art. 6 VVNF, obwohl es strenggenommen der Anhang 4 zur VVNF ist.
 </law>
 
+%TODO EXR: Bild updaten
 <margin>
 [photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
 </margin>
@@ -56,7 +57,7 @@ Das BAKOM bezeichnet den "Anhang 4" auch als "Hilfstabelle". Dies weil diese Tab
 % der folgende Satz muss spätestens mit den zukünftigen Bedingungen hier stehen: Es ist zu beachten, dass dies nur Musterfragen sind, damit man eine Vorstellung hat, wie solche Fragen aussehen könnten. An der Prüfung können auch Fragen zu anderen Frequenzen oder Nutzungsbedingungen gestellt werden.
 % Alternative: Den Satz heute schon platzieren, dafür nur noch 3-4 Fragen hier und im Katalog haben.
 
-% Fragen dieser Art (DL-VD727-737) sind in DL in 14.7. Entscheid EXR/YPA, dass hier sinnvoller und stimmiger
+% INFO: Fragen dieser Art (DL-VD727-737) sind in DL in 14.7. Entscheid EXR/YPA, dass hier sinnvoller und stimmiger
 [question:VO004]
 [question:VO005]
 [question:VO006]
