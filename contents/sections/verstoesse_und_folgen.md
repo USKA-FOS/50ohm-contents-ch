@@ -33,9 +33,3 @@ Unabhängig von einer Busse kann das BAKOM bei einer Rechtsverletzung
 
 Für die Teilnahme am Amateurfunkdienst braucht es ein Fähigkeitszeugnis und ein Rufzeichen. Fehlt eines davon, darf man nicht mehr senden.
 
-%Deutsche Fragen vorläufig stehen lassen (#111, HB3YPA): Evtl. kann noch eine davon adaptiert werden.
-[question:VC122]
-[question:VC123]
-[question:VC124]
-[question:VC125]
-[question:VE103]
