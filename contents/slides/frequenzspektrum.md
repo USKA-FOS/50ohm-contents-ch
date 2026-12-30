@@ -5,7 +5,7 @@
 * Üblicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
 * Für die Prüfung alle Bereiche mit Bezeichnungen wichtig
 
----
+--- style="zoom: 1.25; width: 900px; left: -66px; margin-top: -32px; font-size: 0.8em;"
 
 [picture:10109:n_frequenzspektrum:Frequenzbereiche nach ITU mit den Amateurfunkbändern]
 
