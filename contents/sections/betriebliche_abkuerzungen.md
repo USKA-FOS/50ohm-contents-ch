@@ -8,7 +8,7 @@ Der Ursprung vieler Abkürzungen liegt in der Morsetelegrafie. Die Abkürzung CQ
 Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen, insbesondere die C-Codes, sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Phonie verwendet. 
 
 Viele der Abkürzungen aus der Telegrafie kommen in verschiedenen Abschnitten des Kurses vor.
-Die Tabelle [ref:n_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen. 
+Die Tabelle [ref:betriebliche_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen. 
 
 Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Ankürzungen welche markiert sind können an der Prüfung vorkommen.
 
@@ -37,7 +37,7 @@ Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein kön
 | VY | sehr (vom Englischen "very") |
 | 73 | viele Grüße |
 | = | Trennzeichen |
-[table:n_funkfernschreiben_abkuerzungen:Betriebliche Abkürzungen vollständige Liste]
+[table:betriebliche_abkuerzungen:Betriebliche Abkürzungen vollständige Liste]
 </webmargin>
 
 <tip>
