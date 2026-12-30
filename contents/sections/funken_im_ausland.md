@@ -96,6 +96,7 @@ Verlegt man seinen Wohnsitz länger als 3 Monate oder dauerhaft ins Ausland, kan
 **Amateurfunkbetrieb als Gast im Fürstentum Liechtenstein**
 
 Funkamateure aus Ländern, welche die CEPT-Empfehlung T/R 61-01 oder die ECC-Empfehlung (05)06 anwenden, müssen beim Amateurfunkbetrieb im Fürstentum Liechtenstein ihrem Heimatrufzeichen je nach Zulassung HBØ/ (CEPT-Lizenz) oder HBØY/ (CEPT-Novice-Lizenz) voranstellen.
+% TODO Mitarbeitercalls Calls Bsp
 
 Beim Gastbetrieb in Liechtenstein muss HB9XYZ demnach als HBØ/HB9XYZ auftreten, während HB3ABC das Rufzeichen HBØY/HB3ABC verwenden muss.
 [question:VB115]
