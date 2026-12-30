@@ -4,7 +4,7 @@
 Für den Funkbetrieb ist es wichtig zu wissen, welche Frequenzbereiche durch Funkamateure genutzt werden dürfen. Die Bereiche werden auch als Bänder bezeichnet. Man spricht dann von einem Frequenzband [index:Frequenzband], Amateurfunkband oder kurz Band, z. B. dem $\qty{2}{\meter}$-Band.
 
 ---
-Wenn man über Frequenzbereiche spricht wird die gerundete Wellenlänge ($\lambda$ (Lambda)) verwendet. Deshalb werden diese Bänder in Meter (oder dessen Untereinheiten) angegeben.
+Wenn man über Amateurfunkbänder spricht, wird die gerundete Wellenlänge ($\lambda$ (Lambda)) verwendet. Deshalb werden die Bänder in Meter (oder dessen Untereinheiten) angegeben.
 
 <margin>
 Wie man das umrechnet haben wir in anderen Abschnitten schon gesehen.
