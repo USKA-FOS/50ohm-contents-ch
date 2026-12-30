@@ -1,4 +1,4 @@
-% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
+%INFO: 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
 
 % TODO YPA: Foto Ausbildungsfunkbetrieb mit drei Generationen liefern und hier als Randbild einbauen. Einverständnis der abgebildeten Personen nötig. DreiGenerationenbild war in der Erinnerung besser als es ist. YPA sucht nach weiteren Bildern.
 
