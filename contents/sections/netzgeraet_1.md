@@ -1,4 +1,4 @@
-Un bloc d'alimentation convertit la tension alternative de $\qty{230}{\volt}$ de la prise murale en une tension continue plus faible (figure [ref:n_netzgeraet]). En radioamateurisme, nous utilisons souvent des blocs d'alimentation qui fournissent à leur sortie une tension continue de $\qty{13,8}{\volt}$ pour alimenter, par exemple, un émetteur-récepteur. 
+Un bloc d'alimentation convertit la tension alternative de $\qty{230}{\volt}$ de la prise murale en une tension continue plus faible (figure [ref:n_netzgeraet]). En radioamateurisme, nous utilisons souvent des blocs d'alimentation qui fournissent à leur sortie une tension continue de $\qty{13,8}{\volt}$ pour alimenter, par exemple, un émetteur-récepteur.
 
 <margin>
 [picture:740:n_netzgeraet:Bloc d'alimentation]
