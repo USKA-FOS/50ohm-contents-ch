@@ -29,10 +29,6 @@ Mögliche Folgen
 * Geräte aus dem Handel: FAV und ETSI EN 301 489-15
 
 ---
-[question:VS001]
----
-[question:VS002]
----
 
 ## Die Lizenz zum Basteln
 

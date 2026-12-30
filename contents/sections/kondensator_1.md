@@ -118,8 +118,7 @@ Je nach Aufbau unterscheidet man außerdem:
 
 ---
 
-*Luftkondensatoren* und *Keramikkondensatoren*, wie in Abbildung [ref:e_aufbau_keramik_c] gezeigt, werden z.B. gerne für HF-Filter verwendet. 
-[question:ED216] 
+*Luftkondensatoren* und *Keramikkondensatoren*, wie in Abbildung [ref:e_aufbau_keramik_c] gezeigt, werden z.B. gerne für HF-Filter verwendet. Warum das so ist, sehen wir im Abschnitt [sec:schwingkreis_1].
 
 <margin>
 [picture:923:e_aufbau_keramik_c: Keramikkondensator]

@@ -40,6 +40,8 @@ $T = \dfrac{1}{f} \Rightarrow f = \dfrac{1}{T}$
 ---
 [question:EI301]
 ---
+[question:EI305]
+---
 
 ## Frequenz ermitteln
 
@@ -61,6 +63,8 @@ $f = \dfrac{1}{T} = \dfrac{1}{\qty{20e-3}{\second}} = $
 $0,05 \cdot \frac{1}{\qty{10^{-3}}{\second}} = 0,05 \cdot \qty{10^3}{\hertz} = \qty{0,05}{\kilo\hertz} = \qty{50}{\hertz}$
 ---
 [question:EI302]
+---
+[question:EI306]
 --- 
 [question:EB409]
 <note>

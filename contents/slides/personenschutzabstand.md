@@ -51,19 +51,6 @@ und Hilfsmittel zur Umsetzung finden sich in den Unterlagen der USKA für ihre M
 [question:VT003]
 
 ---
-## Elektromagnetische Verträglichkeit (EMV)
-
-* Vom Personenschutz zu unterscheiden
-* Geräte sollen einander nicht stören und selbst störfest sein
-* Bei einer ortsfesten Amateurfunkstation ist auch dafür der Betreiber verantwortlich
-
----
-[question:VS003]
-
----
-[question:VS004]
-
----
 * Es geht um den Schutz von Menschen!
 * Deshalb: Nachweisverfahren ist wichtiger Bestandteil der Amateurfunkprüfung
 * Nachweisverfahren wird in den nächsten Abschnitten ausführlicher behandelt
