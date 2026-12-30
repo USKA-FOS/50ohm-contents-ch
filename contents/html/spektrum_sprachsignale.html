@@ -1,7 +1,7 @@
 <html>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
-    <style>.reveal section:has(> p #Spectrum) p { font-size: 0.7em; margin: 0.4em 0; } .reveal section:has(> p #Spectrum) button { font-size: 1em; } .reveal #Spectrum { max-height: 300px !important; } /* Folie: alles sichtbar */</style>
+    <style>.reveal section:has(> p #Spectrum) p { font-size: 0.7em; margin: 0.4em 0; } .reveal section:has(> p #Spectrum) button, .reveal #micselect { font-size: 1em; } .reveal #Spectrum { max-height: 300px !important; } /* Folie: alles sichtbar */</style>
 
     <p>
     Mit der Schaltfläche „Mikrofon einschalten“ wird das Mikrofon des Browsers
@@ -12,6 +12,7 @@
     <p>
         <button onclick="start()">Mikrofon einschalten</button>
         <button onclick="stop()">Mikrofon ausschalten</button>
+        <label id="micchoice" hidden>Mikrofon: <select id="micselect" style="max-width: 100%;" onchange="changeMic(this.value)" onkeydown="event.stopPropagation()"></select></label>
         <span id="micstatus" role="status"></span>
     </p>
 
@@ -33,11 +34,18 @@
         var frequencyData;
         var animationId;
         var mediaStream;
+        var micId; // gewähltes Mikrofon, leer = Standard des Browsers
+        var runId = 0; // erkennt überholte Mikrofon-Anfragen
         var peakIndex = -1; // Stelle des roten Punkts, -1 = keiner (Stille)
 
         // Folie: grössere und dafür weniger Zahlen an der Achse
         const onSlide = document.querySelector('.reveal') !== null;
         const axisFont = { size: onSlide ? 20 : 12 };
+
+        // Folie neu ausrichten, wenn sich die Höhe des Inhalts ändert
+        const relayout = () => {
+            if (onSlide && window.Reveal?.isReady()) Reveal.layout();
+        }
 
         spectrum = new Chart("Spectrum", {
             type: 'scatter',
@@ -60,6 +68,7 @@
             },    
             options: {
                 responsive:true,
+                onResize: relayout,
                 plugins: {
                     legend: {
                         display: false,
@@ -108,7 +117,20 @@
             return biggestIndex;
         }
 
+        // Zeigt, welches Mikrofon benutzt wird, und lässt ein anderes wählen
+        const showMics = async (stream, run) => {
+            const current = stream.getAudioTracks()[0].getSettings().deviceId;
+            const mics = (await navigator.mediaDevices.enumerateDevices())
+                .filter(d => d.kind === 'audioinput' && d.deviceId !== 'communications');
+            if (run !== runId) return;
+            document.getElementById('micselect').replaceChildren(
+                ...mics.map(d => new Option(d.label, d.deviceId, false, d.deviceId === current)));
+            document.getElementById('micchoice').hidden = mics.length === 0;
+            relayout();
+        }
+
         const init = () => {
+            const run = ++runId;
             var fftSize = 2048;
             var lastUpdate = 0;
 
@@ -146,10 +168,14 @@
             }
 
             const micRequest = navigator.mediaDevices
-                ? navigator.mediaDevices.getUserMedia({ audio: true, video: false })
+                ? navigator.mediaDevices.getUserMedia({ audio: micId ? { deviceId: { exact: micId } } : true, video: false })
                 : Promise.reject();
 
             micRequest.then(stream => {
+                if (run !== runId) { // inzwischen ausgeschaltet oder gewechselt
+                    stream.getTracks().forEach(track => track.stop());
+                    return;
+                }
                 mediaStream = stream;
 
                 var source = audioContext.createMediaStreamSource(stream);
@@ -161,7 +187,10 @@
                 frequencyData = new Uint8Array(analyserNode.frequencyBinCount);
 
                 animationId = requestAnimationFrame(update);
+                showMics(stream, run).catch(() => {}); // Auswahl ist nur eine Zugabe
             }).catch(() => {
+                if (run !== runId) return;
+                micId = undefined; // nächstes Mal wieder mit dem Standard versuchen
                 stop();
                 document.getElementById('micstatus').textContent = 'Kein Zugriff auf das Mikrofon.';
             });
@@ -175,7 +204,17 @@
             }
         }
 
+        const changeMic = (id) => {
+            micId = id;
+            stop();
+            start();
+        }
+
         const stop = () => {
+            runId++;
+            document.getElementById('micchoice').hidden = true;
+            relayout();
+
             // Animation stoppen
             if (animationId) {
                 cancelAnimationFrame(animationId);
