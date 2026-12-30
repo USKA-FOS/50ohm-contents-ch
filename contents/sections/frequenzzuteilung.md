@@ -1,16 +1,14 @@
-%YPA an EXR: Zeile 3 = c&p aus "Prinzipien der Frequenzverwaltung". Zeile 6 helvetisiert, aber nicht auf Korrektheit kontrolliert. Fachgebiet EXR.
-
 Da Funkfrequenzen eine beschränkt verfügbare Ressource sind, ist eine effiziente Nutzung dieser Ressource für das Funktionieren moderner Kommunikationsgesellschaften unabdingbar. Das Fernmeldegesetz (FMG) beinhaltet deswegen einen direkten Auftrag an das mit der Frequenzverwaltung beauftragte Organ (BAKOM), geeignete Massnahmen zur Gewährleistung einer effizienten und störungsfreien Nutzung zu ergreifen (Art. 25 Abs. 1 FMG)
 
 ---
 Nach dem Fernmeldegesetz [index:Fernmeldegesetz] (Art. 22 FMG) darf das Funkfrequenzspektrum [index:Frequenzzuteilung] unter Einhaltung der Nutzungsvorschriften *frei* genutzt werden. Für bestimmte Frequenzen kann der Bundesrat aber eine Konzession, eine Meldung an das BAKOM oder ein Fähigkeitszeugnis verlangen. Für den Amateurfunk braucht es ein Fähigkeitszeugnis und ein vom BAKOM zugeteiltes Rufzeichen (Art. 44 VNF). Welche Frequenzbereiche welchen Funkdiensten zugewiesen sind, steht im "Nationalen Frequenzzuweisungsplan" (NaFZ) des BAKOM.
 
-<indepth>
-["Nationalen Frequenzzuweisungsplan" (NaFZ)](https://www.bakom.admin.ch/dam/de/sd-web/Y3GtudExOtP2/Swiss_National_Frequency_Allocation_Plan_2026.pdf) 
-</indepth>
+
 ---
 <law>
 [Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" VVNF
+
+Alle Informationen zum ["Nationalen Frequenzzuweisungsplan" (NaFZ)](https://www.bakom.admin.ch/de/nationaler-frequenzzuweisungsplan) findet man auf dieser Webseite des BAKOM.
 
 </law>
 
