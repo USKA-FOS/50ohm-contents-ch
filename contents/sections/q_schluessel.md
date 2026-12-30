@@ -1,7 +1,6 @@
-% YPA beantragt QTC zu streichen aus der Liste. Dafür darf QRZ bleiben (was jetzt nicht auf der Liste ist)
 % Tabelle Codes, Stichwort(e), Merkhilfe(n)
-% Lerntext: Original Frage/Antwort (in deutsch) und heutige Verwendung.
-% Sortierung entweder ABC oder thematisch.
+% Lerntext: Original Frage/Antwort (in Landessprache) und heutige Verwendung.
+% Sortierung entweder ABC oder thematisch. ABC!
 
 Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
 
@@ -76,7 +75,6 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | *QSO? | Erreichen Sie Station ... ? |  |
 | *QSY | Frequenzwechsel | Change Frequenc*y* |
 | *QTH | Mein Standort | *H*ome, *H*eimat |
-| QTC | How many telegrams have you to send?| Calls | 
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
 </webmargin>
 
