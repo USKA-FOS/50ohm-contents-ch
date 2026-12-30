@@ -4,7 +4,7 @@ Die äquivalente isotrope Strahlungsleistung (EIRP) einer realen Antenne bezieht
 
 $P_\mathrm{EIRP} = (P_\mathrm{Sender} - P_\mathrm{Verluste}) \cdot G_\mathrm{Antenne}$
 
-Wobei $G_\mathrm{Antenne}$ hier den Antennengewinn darstellt und ($P_\mathrm{Sender}$) die Senderleistung. EIRP ($P_\mathrm{EIRP}$) also ist das Produkt aus der Leistung, die unmittelbar der Antenne zugeführt wird, und ihrem Gewinn in einer Richtung, bezogen auf den isotropen Strahler.
+Wobei $G_\mathrm{Antenne}$ hier den Antennengewinn darstellt und $P_\mathrm{Sender}$ die Senderleistung. EIRP ($P_\mathrm{EIRP}$) also ist das Produkt aus der Leistung, die unmittelbar der Antenne zugeführt wird, und ihrem Gewinn in einer Richtung, bezogen auf den isotropen Strahler.
 
 <margin>
 [picture:751:e_Kugelstrahler:Isotroper Strahler in der Mitte einer Kugel, der an allen Stellen der Kugeloberfläche die gleiche Strahlungsleistung erzeugt]
