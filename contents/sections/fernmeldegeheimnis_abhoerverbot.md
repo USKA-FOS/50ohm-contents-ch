@@ -1,10 +1,8 @@
 %INFO: Anm. YPA:  Abhörverbot Fragen haben wir alle nicht übernommen, weil das alles nicht so klar definiert ist. Wir nutzen den Platz jetzt  für die Import Fragen
 
-# Konformität und Import von Amateurfunkanlagen
-
 Die Verordnung über Fernmeldeanlagen (FAV) regelt unter anderem das Inverkehrbringen, die Inbetriebnahme und den Betrieb von Funkanlagen. Für den Amateurfunk gelten dabei aufgrund der technischen Kenntnisse der Funkamateure teilweise besondere Bestimmungen.
 
-## Definition einer Funkanlage
+**Definition einer Funkanlage**
 
 Als Funkanlage gilt ein elektrisches oder elektronisches Gerät, das mithilfe von Funkwellen gezielt Informationen sendet oder empfängt. Dazu zählen auch Geräte, die hierfür eine externe Antenne benötigen.
 
@@ -12,7 +10,7 @@ Neben Amateurfunkgeräten zählen beispielsweise auch Mobiltelefone, Bluetooth-H
 
 [question:VQ001]
 
-## Konformität von Amateurfunkanlagen
+**Konformität von Amateurfunkanlagen**
 
 Funkanlagen, die auf dem Schweizer Markt angeboten werden, müssen grundsätzlich die Anforderungen der FAV erfüllen. Diese betreffen insbesondere:
 
@@ -36,7 +34,7 @@ Unabhängig von diesen Ausnahmen sind die geltenden Betriebsvorschriften einzuha
 
 [question:VQ008]
 
-## Import und Inverkehrbringen
+**Import und Inverkehrbringen**
 
 Als Inverkehrbringen gilt die erstmalige Bereitstellung einer Fernmeldeanlage auf dem Schweizer Markt.
 
@@ -48,7 +46,7 @@ Wer eine Funkanlage direkt aus dem Ausland importiert, gilt somit rechtlich als 
 
 [question:VQ005]
 
-## Verantwortung beim Direktimport
+**Verantwortung beim Direktimport**
 
 Beim Kauf einer Funkanlage bei einem Schweizer Händler liegt die Verantwortung für das ordnungsgemässe Inverkehrbringen bei den beteiligten Wirtschaftsakteuren, insbesondere beim Importeur.
 
@@ -60,7 +58,7 @@ Er ist damit auch für die Einhaltung der geltenden Konformitätsvorschriften ve
 
 [question:VQ003]
 
-## Besonderheiten für Funkamateure mit HB9-Zulassung
+**Besonderheiten für Funkamateure mit HB9-Zulassung**
 
 Aufgrund ihrer technischen Kenntnisse duldet das BAKOM bei Funkamateuren mit einer HB9-Zulassung den Direktimport von Amateurfunkanlagen für den Eigengebrauch, für die kein europäisches Konformitätsbewertungsverfahren vorliegt.
 
@@ -84,8 +82,11 @@ Weiterführende Informationen:
 <law>
 Weiterführende Informationen:
 Begriffserklärung in Artikel 2 der [Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_2)
+
 Ausnahmen in Kapitel 3 der [Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25)
+
 [Präzisierungen zur Konformität von Amateurfunkanlagen](https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen)
+
 [Nicht konforme Geräte](https://www.bakom.admin.ch/de/nicht-konforme-geraete)
 </law>
 
