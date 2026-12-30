@@ -18,5 +18,10 @@ Es muss auch stets klar sein, dass der Inhalt einer Funkverbindung von jedem mit
 
 [question:VA302]
 
-YPA: TODO : in Satz umwandeln : FAV Art 2 Abs 1a Funkanalge: ein elektrisches oder elektronisches Erzeugnis, das per Funkwellen bewusst Informationen sendet oder empfängt, oder ein elektrisches oder elektronisches Erzeugnis, das Zubehör, wie eine Antenne, benötigt, damit es per Funkwellen bewusst Informationen senden oder empfangen kann
+---
+<law>
+[Verordnung über Fernmeldeanlagen (FAV) Art. 2 Abs- 1a](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_2)
+</law>
+
+Die *Verordnung über Fernmeldeanlagen (FAV)* definiert in Artikel 2 Absatz 1a Funkanlagen wie folgt: ein elektrisches oder elektronisches Erzeugnis, das per Funkwellen bewusst Informationen sendet oder empfängt, oder ein elektrisches oder elektronisches Erzeugnis, das Zubehör, wie eine Antenne, benötigt, damit es per Funkwellen bewusst Informationen senden oder empfangen kann.
 [question:VQ001]
