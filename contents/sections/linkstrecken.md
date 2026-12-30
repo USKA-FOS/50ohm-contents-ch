@@ -16,7 +16,8 @@ Eine Linkstrecke ist eine fest eingerichtete Funkverbindung, die der Vernetzung 
 - Direktlink ins eGov zur Meldung sogenannter ["Spezieller Frequenznutzungen"](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 </law>
-%EXR: im Merkblatt sind Linkstrecken nicht speziell erwähnt. Nur die Echolinks (diese wurden zu "Relais" verschoben).
+%EXR: im Merkblatt sind Linkstrecken nicht speziell erwähnt. Nur die Echolinks (diese wurden zu "Relais" verschoben). EXR versucht Linkstrecken in Merkblatt zu bringen.
+
 
 Linkstrecken können digitale Daten übertragen oder als analoge Brücke zwischen Relais dienen. Linkstrecken arbeiten häufig im $\unit{\giga\hertz}$-Bereich des Amateurfunkspektrums. Mehrere miteinander verbundene Linkstrecken können beispielsweise das HAMNET (Highspeed Amateurradio Multimedia NETwork) aufbauen, ein von Funkamateuren betriebenes IP-Datennetz.
 
