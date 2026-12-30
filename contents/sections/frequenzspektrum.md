@@ -21,20 +21,11 @@ High Frequency (HF) wird auch Shortwave (SW) genannt. Daher kommt der Begriff de
 </indepth>
 
 An der Prüfung können Fragen aus der gesamten Liste vorkommen. Die angezeigten Fragen bilden nur eine Auswahl wie solche Fragen gestellt werden könnten. 
-% TODO YPA: Neuerstele Fragen BC107/108 einfügen
-% YPA/EXR: Es sind alle Fragen in derselben Frageart. Es gibt keine mit den alten Fragestellungen. Zusätzliche erstellt
 
 [question:BC104]
 [question:BC105]
 [question:BC106]
+% TODO YPA: Neuerstellte Fragen BC107/108 einfügen
 
 % INFO: verschoben nach 2.13 Amateurfunkbänder. Für die folgenden Fragen muss man die sehr häufig genutzen Bänder, den jeweiligen Bereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.[question:BC101][question:BC102][question:BC103]
 
-
-%YPA: Mich stört, dass es zu dem Bild keine zusätzlichen Infos gibt. Bsp: was die einzelnen "Spalten" zeigen, keine Markierung des Funkwellenbereichs. Ein anderes/besseres/aussagekräftigeres Bild, das nicht soviel Platz einnimmt fänd ich besser. Deshalb das Bild 847 inaktiv gesetzt.
-%Dieses Bild wäre bei 2.6 Funkwellen glaub besser aufgehoben. Aber auch dort müsste ein Bezug hergestellt werden. bsp. könnte der Funkwellenbereich iwie markiert werden. Man könnte es auch liegend bringen (Platzsparender  dafür besser lesbar, wobei ob besser lesbar, weil ja kleiner geschrieben weiss ich nicht). Und warum ist eigentlich f unten und Lambda oben angeschrieben, und warum ist das Licht da eigentlich so prominent hervorgehoben? Wenn dann müste Funkwellenberich hervorgehoben werden und mit dn Beszeichungen versehen.
-%EXR: Bild Frequencydesignators von EXR für den Kurs angepasst und als Bild 10109 oben eingebaut. Rückmeldung EXR/YPA offen. (Stand 261230)
-
-%<margin>
-%[picture:847:n_frequenzspektrum:Spektrum der elektromagnetischen Wellen]
-%</margin>
