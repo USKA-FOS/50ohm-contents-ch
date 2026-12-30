@@ -39,6 +39,13 @@ Nicht mit der Brückenschaltung verwechseln!
 --- style="font-size: smaller;"
 [include:applet_ringmodulator]
 
+<note>
+* Applet zeigt beide Schaltzustände des Ringmodulators getrennt
+* Schwellenspannungen der Dioden vernachlässigt, Übertrager 1:1 angenommen
+* Für $U_2$ rechteckförmige Spannung angenommen, es wird hart umgeschaltet
+* Ein Ausgangsfilter muss die dadurch entstehenden hohen Frequenzen später filtern
+</note>
+
 ---
 [question:AF213]
 ---
