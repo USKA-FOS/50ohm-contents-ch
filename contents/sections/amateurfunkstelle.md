@@ -17,3 +17,6 @@ International schränken die Radio Regulations (RR) den Inhalt ein: Funkverkehr 
 Es muss auch stets klar sein, dass der Inhalt einer Funkverbindung von jedem mitgehört werden kann und darf. Alle Äußerungen sind öffentlich gesprochene Worte. Daher sollte man sich bewusst ausdrücken und stets fair und höflich bleiben. Im Gegensatz dazu ist das nicht öffentlich gesprochene Wort besonders geschützt, worauf wir noch eingehen werden.
 
 [question:VA302]
+
+YPA: TODO : in Satz umwandeln : FAV Art 2 Abs 1a Funkanalge: ein elektrisches oder elektronisches Erzeugnis, das per Funkwellen bewusst Informationen sendet oder empfängt, oder ein elektrisches oder elektronisches Erzeugnis, das Zubehör, wie eine Antenne, benötigt, damit es per Funkwellen bewusst Informationen senden oder empfangen kann
+[question:VQ001]
