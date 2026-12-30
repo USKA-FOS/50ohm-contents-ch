@@ -31,9 +31,5 @@ Der Amateurfunk in der Schweiz ist nicht in einem eigenen Gesetz geregelt. Die R
 Details und Erläuterungen sind zudem in Mitteilungen und Merkblättern sowie auf der Website des BAKOM zu finden. 
 Es gibt noch weitere Regeln in anderen Gesetzen, von denen einige auch den Amateurfunk betreffen. Dies ist beispielsweise bei der *Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)* der Fall. 
 
-%YPA an EXR: Warum haben wir VC104 nicht adaptiert?
-
-% noch löschen. Ist noch hier zum Verständnis des Folgeabschnitts.[question:VC104]
-%Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die Bundesnetzagentur (BNetzA) wahr. 
 Das Bundesamt für Kommunikation (BAKOM) ist für die Belange des Amateurfunks zuständig.  
-% extra den Originaltext stehen lassen als Vergleich. Der Satz gefällt mir noch nicht. Auch ohne VC104 find ich ihn nicht unwichtig. Habe extra nicht "alle Belange" geschrieben weil ja NISV nicht BAKOM ist.
+
