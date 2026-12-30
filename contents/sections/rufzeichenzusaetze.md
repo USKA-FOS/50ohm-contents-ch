@@ -1,5 +1,3 @@
-%EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"? Habs gewechselt. Kann aber auch wieder zurück.
-
 <law>
 Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
 über die Nutzung des Funkfrequenzspektrums (VVNF) Art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
