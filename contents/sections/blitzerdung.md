@@ -11,7 +11,7 @@ Hat das Gebäude eine Blitzschutzanlage, muss die Antenne darin einbezogen werde
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Der Anschluss von Potentialausgleich (siehe Abschnitt [sec:blitzschutz]) und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!
+Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Der Anschluss von Potentialausgleich und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!
 </danger>
 
 
