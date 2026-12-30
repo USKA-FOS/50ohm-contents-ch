@@ -13,7 +13,7 @@ Für die Amateurfunkprüfung (Einsteigerausweis HB3 oder Fähigkeitszeugnis HB9)
 Für die Zuteilung des Rufzeichens verlangt das BAKOM einmalig 110 Franken, ab dem Folgejahr für die Verwaltung des Rufzeichens jährlich 50 Franken.
 Die Zulassung (Rufzeichen) verlängert sich automatisch durch die Bezahlung der Rechnung für die Verwaltungsgebühr.
 
-Die Beträge entsprechen dem Stand 2026. Aktuelle Angaben findet man in der GebV-FMG und auf der [Amateurfunkseite des BAKOM](https://www.bakom.admin.ch/de/amateurfunk).
+Die Beträge entsprechen dem Stand 2026. Aktuelle Angaben findet man in der GebV-FMG und im eGov bei den entsprechenden Services.
 
 [question:VP003]
 
