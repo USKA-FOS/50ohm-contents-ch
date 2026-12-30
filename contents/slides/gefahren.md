@@ -1,6 +1,6 @@
 * Stromschlag vermeiden!
 * An anerkannte Regeln der Technik halten
-* In der Schweiz: Normen von electrosuisse
+* In der Schweiz: Normen von Electrosuisse
 * Schutz von Menschen, Tieren und Sachen
 
 ---
@@ -75,6 +75,8 @@
 ### Erste Hilfe
 
 * In den ersten Minuten entscheidend für die Schwere der Unfallfolgen
+* *Selbstschutz:* zuerst den Strom abschalten
+* Bei Beschwerden *Notruf 144*
 * Unbedingt Arzt aufsuchen
 * Herzrhythmusstörungen und Herzkammerflimmern können Stunden nach dem Unfall auftreten
 

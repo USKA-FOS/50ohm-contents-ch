@@ -1,4 +1,4 @@
-Damit es nicht zur Schlagzeile *"Funkamateur erleidet gefährlichen Stromschlag beim Senderbau"* kommt, müssen wichtige Regeln beachtet werden. Beim Aufbau einer Funkstation muss man sich an die anerkannten Regeln der Technik halten. Wie wir noch im Kapitel 21-Sicherheit (Blitzschutz u.ä.) lernen werden, gibt die electrosuisse, Normen heraus, die den jeweils aktuellen Stand der Technik dokumentieren und als anerkannt gelten. Diese Regeln dienen dem Schutz von Menschen, Tieren und Sachen.
+Damit es nicht zur Schlagzeile *"Funkamateur erleidet gefährlichen Stromschlag beim Senderbau"* kommt, müssen wichtige Regeln beachtet werden. Beim Aufbau einer Funkstation muss man sich an die anerkannten Regeln der Technik halten. Wie wir noch im Kapitel 21 "Sicherheit" (Blitzschutz u. Ä.) lernen werden, gibt Electrosuisse Normen heraus, die den jeweils aktuellen Stand der Technik dokumentieren und als anerkannt gelten. Diese Regeln dienen dem Schutz von Menschen, Tieren und Sachen.
 
 Hier wird erst auf die allgemeinen Gefahren eingegangen.
 
@@ -21,13 +21,13 @@ Bei einer Einwirkung des Stroms auf den Körper kann das Gewebe geschädigt werd
 Stromunfälle können verschiedene Auswirkungen auf den Körper haben:
 * *Herzrhythmusstörungen*, Herzkammerflimmern oder Herzstillstand, insbesondere bei einem Stromweg im Brustbereich
 * *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms (sogenannte Strommarken)
-* *Gewebezerstörung*, durch Wärmebildung, der elektrische Widerstand des Gewebes erzeugt starke Hitze, die Zellen von innen heraus verbrennt und zerstört
+* *Gewebezerstörung* durch Wärmebildung: Der elektrische Widerstand des Gewebes erzeugt starke Hitze, die Zellen von innen heraus verbrennt und zerstört
 * *Verkrampfen der Muskulatur*
 * *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenen Schreck oder eine Muskelverkrampfung
 
 
 <attention>
-Die *5 Sicherheitsregeln der Elektrotechnik* sollten für alle Arbeiten an elektrischen Anlagen beachten werden. Diese sollten auch bei Arbeiten an Funkgeräten oder anderen elektrischen Geräten beachtet werden:
+Die *5 Sicherheitsregeln der Elektrotechnik* sollten für alle Arbeiten an elektrischen Anlagen beachtet werden. Diese sollten auch bei Arbeiten an Funkgeräten oder anderen elektrischen Geräten beachtet werden:
 1. *Freischalten*, z. B. Gerät ausschalten
 2. *Gegen Wiedereinschalten sichern*, z. B.  Stecker ziehen
 3. *Spannungsfreiheit feststellen*, z. B. mit einem Multimeter messen
@@ -52,8 +52,9 @@ Bei einem Kurzschluss kann ein *Lichtbogen* entstehen, also eine elektrische Ent
 
 ---
 
-Erste-Hilfe-Maßnahmen sind in den ersten Minuten entscheidend für die Schwere der Unfallfolgen. Trotzdem auf keinen Fall den *Selbstschutz* vergessen. Immer zuerst die Stromquelle abstellen, bzw unterbrechen.
-Nach einem Stromunfall ist in *jedem* Fall *zeitnah* ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern, sowie unsichtbare Gewebe- und Organzerstörung, nur durch Ärzte erkannt und behandelt werden können. 
+Erste-Hilfe-Maßnahmen sind in den ersten Minuten entscheidend für die Schwere der Unfallfolgen. Trotzdem darf man auf keinen Fall den *Selbstschutz* vergessen: Immer zuerst die Stromquelle abstellen bzw. unterbrechen. Bei Bewusstlosigkeit, Atemnot oder Herzbeschwerden sofort den *Notruf 144* wählen.
+
+Nach einem Stromunfall ist in *jedem* Fall *zeitnah* ein Arzt aufzusuchen. Herzrhythmusstörungen und Herzkammerflimmern können auch noch viele Stunden später auftreten. Unsichtbare Gewebe- und Organschäden können nur durch Ärzte erkannt und behandelt werden.
 
 <indepth>
 Ein Arzt kann nach einem Stromunfall beispielsweise mit einem *Elektrokardiogramm (EKG)* überprüfen, ob das Herz unregelmäßig schlägt oder andere Störungen aufweist. Eine unsichtbare Gewebe- und Organzerstörung, entstanden durch die Wärmebildung des Stroms (die sogenannte *Joule-Erwärmung*), kann nur in einem Spital durch eine Kombination aus Labordiagnostik, kontinuierlicher Überwachung und bildgebenden Verfahren festgestellt werden. Ein *Spital ist einem Hausarzt vorzuziehen*, da dieses nebst dem EKG auch die Laboruntersuchungen machen und im Bedarfsfall Massnahmen einleiten kann.
