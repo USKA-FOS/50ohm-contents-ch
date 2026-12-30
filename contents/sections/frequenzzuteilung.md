@@ -19,7 +19,7 @@ Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließ
 [question:VO037]
 
 ---
-%TODO EXR: Bild updaten
+%INFO: Bild 1005 neu aus der Hilfstabelle des BAKOM vom 27.10.2025 erstellt (Stand 261230)
 <margin>
 [photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
 </margin>
