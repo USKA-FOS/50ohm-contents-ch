@@ -24,7 +24,6 @@ Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein kön
 | *K* | Aufforderung zum Senden |
 | *MSG* | Nachricht (vom Englischen "Message") |
 | *PSE* | Bitte (vom Englischen "Please") |
-| QSL | Ich bestätige den Empfang |
 | *R* | Received (Empfangsbestätigung) |
 | RPRT | Rapport (vom Englischen „Report“) |
 | *RST* | RST-Rapport |
