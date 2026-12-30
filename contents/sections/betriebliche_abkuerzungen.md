@@ -32,6 +32,7 @@ Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein kön
 | SK | Ende der Verbindung (vom Englischen "Silent Key")* |
 | *TEST* | Contest |
 | TNX | Danke (vom Englischen "Thanks") |
+| **TRX** | Transceiver (engl. Sendeempfänger) |
 | *TX* | Transmitter (engl. Sender) |
 | *UR* | du bist (im Sinne von "dein Signal ist", vom Englischen "you are") |
 | VY | sehr (vom Englischen "very") |
