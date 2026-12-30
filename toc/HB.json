@@ -2547,25 +2547,11 @@
                     "video_url": null
                 },
                 {
-                    "title": "Sendeleistung Klasse N",
-                    "ident": "sendeleistung_klasse_n",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2188s"
-                },
-                {
                     "title": "Dokumentation ortsfester Amateurfunkanlagen",
                     "ident": "anzeige_ortsfester_amateurfunkanlagen",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2209s"
-                },
-                {
-                    "title": "Standortbescheinigung",
-                    "ident": "standortbescheinigung",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2264s"
                 },
                 {
                     "title": "Personenschutzabstand II",
