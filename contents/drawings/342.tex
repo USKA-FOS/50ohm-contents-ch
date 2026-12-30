@@ -6,7 +6,7 @@
         circuitikz/resistors/scale=\getDarcImageFactor,
         circuitikz/sources/scale=\getDarcImageFactor
     }	
-    \draw (0,1) coordinate(I1) to [sV, l2_={$R_\mathrm{L}$} and \qty{50}{\ohm}, name={gen}] ++(0,-3) coordinate(I2) ;
+    \draw (0,1) coordinate(I1) to [sV, l2_={$R_\mathrm{i}$} and \qty{50}{\ohm}, name={gen}] ++(0,-3) coordinate(I2) ;
     \draw (I1) to [short, -*] ++(1.5,0) coordinate(C0)
     to [european resistor, l={$R_\mathrm{2}$}] ++(3,0) coordinate(C1);
     \draw (C0) to [european resistor, l={$R_\mathrm{1}$}] ++ (0,-3)
