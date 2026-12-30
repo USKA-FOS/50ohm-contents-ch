@@ -8,16 +8,16 @@ Im Abschnitt [sec:dipol] haben wir uns mit dem Dipol als Grundform aller Antenne
 Die Grenzwerte, die eine Sendeanlage einhalten muss, sind in der Verordnung über den Schutz vor nichtionisierender Strahlung
 ([NISV](https://www.fedlex.admin.ch/eli/cc/2000/38/de)) festgelegt. Die *NISV* ist ziemlich umfangreich und betrifft auch die kommerziellen Funkdienste. Deshalb ist hier das für Amateurfunkanlagen relevante zusammengefasst:
 
-*Grenzwerte für Amateurfunkanlagen* 
+*Grenzwerte für Amateurfunkantennenanlagen* 
 
-Amateurfunkanlagen müssen die *Immissionsgrenzwerte* der NISV einhalten. Je nach Frequenz liegen diese zwischen $\qty{28}{\volt\per\meter}$ und $\qty{87}{\volt\per\meter}$.
+Amateurfunkantennenanlagen müssen die *Immissionsgrenzwerte* der NISV einhalten. Je nach Frequenz liegen diese zwischen $\qty{28}{\volt\per\meter}$ und $\qty{87}{\volt\per\meter}$.
 Zur Berechnung der einzuhaltenden Abstände gibt es im Mitgliederbereich der USKA geeignete Programme bzw. Excel-Tabellen:
 
 [Hilfsmittel zur NISV-Berechnung](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/)
 
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
 
-Darüber hinaus ist *kein Anlagegrenzwert* einzuhalten, solange die Betriebsdauer *unter 800 Stunden pro Jahr* liegt. Dies ist bei Amateurfunkanwendungen praktisch immer der Fall. Sendet eine Anlage ausnahmsweise doch mehr, so muss sie an Orten mit empfindlicher Nutzung (OMEN) einen Anlagegrenzwert einhalten. Dieser beträgt bei Langwellen- und Mittelwellensendern $\qty{8,5}{\volt\per\meter}$ und für alle übrigen Frequenzbänder $\qty{3,0}{\volt\per\meter}$.
+Darüber hinaus ist *kein Anlagegrenzwert* einzuhalten, solange die Betriebsdauer *unter 800 Stunden pro Jahr* liegt. Dies ist bei Amateurfunkanwendungen praktisch immer der Fall. Sendet eine Antennenanlage ausnahmsweise doch mehr, so muss sie an Orten mit empfindlicher Nutzung (OMEN) einen Anlagegrenzwert einhalten. Dieser beträgt bei Langwellen- und Mittelwellensendern $\qty{8,5}{\volt\per\meter}$ und für alle übrigen Frequenzbänder $\qty{3,0}{\volt\per\meter}$.
 [Quellenangabe](https://www.bafu.admin.ch/de/amateurfunk-als-elektrosmog-quelle)
 
 Als *Orte mit empfindlicher Nutzung* (OMEN) gelten Orte, an denen sich Personen regelmässig während längerer Zeit aufhalten.
