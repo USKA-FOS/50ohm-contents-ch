@@ -12,43 +12,28 @@ Die Tabelle [ref:n_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen.
 
 Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Ankürzungen welche markiert sind können an der Prüfung vorkommen.
 
-<webmargin>
-| c: Abkürzung | X: Bedeutung |
-| BK | Unterbrechung der Sendung; Formlose Übergabe (*B*rea*k*) |
-| CQ | Allgemeiner Anruf |
-| CW | *C*ontinuous *W*ave (Synonym für Morsetelegraphie) |
-| K | Aufforderung zum Senden ("*K*ommen") |
-| PSE | Bitte, *P*lea*se* | 
-| R | Received (Empfangsbestätigung, *R*oger) |
-| RX | Receiver (Empfänger) |
-| TX | Transmitter (Sender) | 
-| TRX | Transceiver (Sendeempfänger) |
-[table:n_abkuerzungen:Zusammenfassung der Abkürzungen]
-</webmargin>
-
-% die obere Liste braucht es nur noch als Spick für die Markierungen
 
 <webmargin>
 | l: | X: |
 | Abkz. | Bedeutung |
+| *BK* | Unterbrechung der Sendung; Formlose Übergabe (vom Englischen "Break") |
 | *CQ* | Allgemeiner Anruf |
-| QSL | Ich bestätige den Empfang |
-| *R* | Received (Empfangsbestätigung) |
-| *K* | Aufforderung zum Senden |
-| *BK* | Unterbrechung der Sendung; Formlose Übergabe (vom Englischen "Break")  |
-| RPRT | Rapport (vom Englischen „Report“) |
-| *RST* | RST-Rapport |  
-| *UR* | du bist (im Sinne von "dein Signal ist", vom Englischen "you are") |
-| *DE* | von |
 | *CW* | Continuous wave |
+| *DE* | von |
 | *DX* | Long distance |
-| *RX* | Receiver (engl. Empfänger) |
-| *TX* | Transmitter (engl. Sender)|
-| *TEST* | Contest |
+| *K* | Aufforderung zum Senden |
 | *MSG* | Nachricht (vom Englischen "Message") |
 | *PSE* | Bitte (vom Englischen "Please") |
-| TNX | Danke (vom Englischen "Thanks") |
+| QSL | Ich bestätige den Empfang |
+| *R* | Received (Empfangsbestätigung) |
+| RPRT | Rapport (vom Englischen „Report“) |
+| *RST* | RST-Rapport |
+| *RX* | Receiver (engl. Empfänger) |
 | SK | Ende der Verbindung (vom Englischen "Silent Key")* |
+| *TEST* | Contest |
+| TNX | Danke (vom Englischen "Thanks") |
+| *TX* | Transmitter (engl. Sender) |
+| *UR* | du bist (im Sinne von "dein Signal ist", vom Englischen "you are") |
 | VY | sehr (vom Englischen "very") |
 | 73 | viele Grüße |
 | = | Trennzeichen |
@@ -58,7 +43,7 @@ Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein kön
 <tip>
 Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9ABC/SK".
 </tip>
-% TODO YPA: klären bei Familie ob Erwähnung von AAP okay ist
+
 
 Der Ursprung des Amateurfunks ist in den USA. Deshalb kommen viele unserer Fachbegriffe aus dem amerikanischen Englisch, beispielsweise Transmitter statt Sender und Receiver statt Empfänger. Der Transmitter wird mit TX, der Receiver mit RX und der Transceiver, also der Sendeempfänger, mit TRX abgekürzt.
 
