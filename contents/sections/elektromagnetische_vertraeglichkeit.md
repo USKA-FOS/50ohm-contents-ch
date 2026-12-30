@@ -41,11 +41,11 @@ Dieses Privileg verlangt deshalb einen verantwortungsvollen Umgang: Wer eine Anl
 
 %Rechtsgrundlage: RR Nr. 3.6 (Sendestationen müssen Anhang 3 einhalten), Nr. 25.8 (RR gilt für Amateurfunkstationen), Anhang 3 Tabelle I; RR in der Schweiz in Kraft: SR 0.784.403.1
 
-*Elektromagnetische Verträglichkeit (EMV)* bedeutet: Geräte sollen einander nicht stören und selbst störfest sein. Bei einer ortsfesten Amateurfunkstation ist der Betreiber dafür verantwortlich. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit.
+*Elektromagnetische Verträglichkeit (EMV)* bedeutet: Geräte sollen einander nicht stören und selbst störfest sein. Bei einer ortsfesten Amateurfunkstation ist der Betreiber dafür verantwortlich. Es liegt somit im eigenen Interesse, die Anlage ausreichend störfest aufzubauen. Auf dem Markt bereitgestellte Amateurfunkgeräte müssen dagegen bei der Bereitstellung die Anforderungen der FAV erfüllen, auch jene zur elektromagnetischen Verträglichkeit. Mehr Details zu den entsprechenden Vorschriften findet man im Abschnitt [sec:recht_zum_selbstbau].
 
-[question:VS001]
+%[question:VS001]
 %VS001 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: d. Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen und für solche Personen umgebaut werden
-[question:VS002]
+%[question:VS002]
 %VS002 Rechtsgrundlage VEMV Art. 3 Ausnahmen: Diese Verordnung gilt nicht für: c. Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25. November 2015 über Fernmeldeanlagen für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen
 [question:VS003]
 [question:VS004]
