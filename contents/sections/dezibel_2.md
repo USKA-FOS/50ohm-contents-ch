@@ -33,7 +33,6 @@ Mit diesen beiden Formeln können wir also leicht zwischen $\unit{\dB}$-Angaben 
 ---
 
 [question:AA105]
-[question:AA106]
 [question:AD426]
 
 <tip>
