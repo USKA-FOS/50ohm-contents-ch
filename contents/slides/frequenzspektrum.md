@@ -7,7 +7,7 @@
 
 ---
 
-[picture:471:n_frequenzspektrum:Spektrum der elektromagnetischen Wellen]
+[picture:10109:n_frequenzspektrum:Frequenzbereiche nach ITU mit den Amateurfunkbändern]
 
 <note>
 * Es werden Abkürzungen verwendet

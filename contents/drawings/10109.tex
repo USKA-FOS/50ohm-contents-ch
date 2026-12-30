@@ -1,0 +1,86 @@
+% Author: Martin HB9ARK, nach einer Vorlage von David HB9EXR
+% Year: 2026
+\begin{tikzpicture}[font=\sffamily]
+    % Schrift wächst mit der Bildbreite
+    \pgfpointxy{1}{0}\pgfgetlastxy{\breite}{\hoehe}
+    \pgfmathsetmacro{\faktor}{\breite/1cm}
+    \tikzset{every node/.append style={scale=\faktor}}
+
+    % 1 ITU-Bereich (= 1 Dekade) ist \D breit; Bereich n beginnt bei 3*10^(n-1) Hz, also x = (lg f - lg 3)*\D
+    \def\D{1.65}
+    \def\L{-3.1}
+    \definecolor{bnBlauA}{RGB}{153,204,255}
+    \definecolor{bnBlauB}{RGB}{51,153,255}
+    \definecolor{bnGruenA}{RGB}{185,224,165}
+    \definecolor{bnGruenB}{RGB}{151,208,119}
+    \definecolor{bnGrau}{RGB}{230,230,230}
+    \definecolor{bnFunk}{RGB}{255,230,170}
+
+    % Zeilenbeschriftung
+    \fill[bnBlauB] (\L,3.2) rectangle (0,4.4);
+    \fill[bnGruenB] (\L,2.0) rectangle (0,3.2);
+    \fill[bnGrau] (\L,0) rectangle (0,2.0);
+    \fill[bnGrau] (\L,-1.7) rectangle (0,0);
+    \node[right, font=\sffamily\bfseries\large] at (\L,3.8) {Wellenlänge $\lambda$};
+    \node[right, font=\sffamily\bfseries\large] at (\L,2.6) {Frequenz $f$};
+    \node[right, align=left, font=\sffamily\bfseries\large] at (\L,1.0) {ITU\\designations};
+    \node[right, align=left, font=\sffamily\bfseries\large] at (\L,-0.85) {Amateur-\\funkbänder};
+
+    % Farbige Zellen, Funkwellenbereich 30 kHz bis 300 GHz hervorgehoben
+    \foreach \n in {1,...,12}{
+        \pgfmathtruncatemacro{\odd}{mod(\n,2)}
+        \ifnum\odd=1
+            \fill[bnBlauA] ({(\n-1)*\D},3.2) rectangle ({\n*\D},4.4);
+            \fill[bnGruenA] ({(\n-1)*\D},2.0) rectangle ({\n*\D},3.2);
+        \else
+            \fill[bnBlauB!70] ({(\n-1)*\D},3.2) rectangle ({\n*\D},4.4);
+            \fill[bnGruenB] ({(\n-1)*\D},2.0) rectangle ({\n*\D},3.2);
+        \fi
+    }
+    \fill[bnBlauA] ({12*\D},3.2) rectangle ({12*\D+0.85},4.4);
+    \fill[bnGruenA] ({12*\D},2.0) rectangle ({12*\D+0.85},3.2);
+    \fill[bnGrau] ({12*\D},0) rectangle ({12*\D+0.85},2.0);
+    \fill[bnFunk] ({4*\D},0) rectangle ({11*\D},2.0);
+
+    % Skalenstriche: oben Wellenlänge (0,9 ... 0,2 der linken Grenze), unten Frequenz (4 ... 10, 20)
+    \foreach \n in {0,...,11}{
+        \foreach \m in {4,5,6,7,8,9,10,20}{
+            \pgfmathsetmacro{\x}{(\n+log10(\m/3))*\D}
+            \draw (\x,3.2) -- ++(0,-0.2);
+        }
+        \foreach \m in {2,...,9}{
+            \pgfmathsetmacro{\x}{(\n+1-log10(\m))*\D}
+            \draw (\x,3.2) -- ++(0,0.2);
+        }
+    }
+    % Bereichsgrenzen
+    \foreach \n/\w/\f in {0/100~Mm/3~Hz, 1/10~Mm/30~Hz, 2/1~Mm/300~Hz, 3/100~km/3~kHz, 4/10~km/30~kHz, 5/1~km/300~kHz,
+        6/100~m/3~MHz, 7/10~m/30~MHz, 8/1~m/300~MHz, 9/10~cm/3~GHz, 10/1~cm/30~GHz, 11/1~mm/300~GHz, 12/0{,}1~mm/3~THz}{
+        \draw[thick] ({\n*\D},2.85) -- ({\n*\D},3.55);
+        \node[anchor=base] at ({\n*\D},3.82) {\strut\w};
+        \node[anchor=base] at ({\n*\D},2.3) {\strut\f};
+    }
+
+    % ITU-Bereiche
+    \foreach \n/\a/\b in {1/ELF/Extremely\\low, 2/SLF/Super low, 3/ULF/Ultra low, 4/VLF/Very low, 5/LF/Low, 6/MF/Medium,
+        7/HF/High, 8/VHF/Very high, 9/UHF/Ultra high, 10/SHF/Super high, 11/EHF/Extremely\\high, 12/THF/Terahertz}{
+        \draw ({(\n-1)*\D},0) rectangle ({\n*\D},2.0);
+        \node at ({(\n-0.5)*\D},1.6) {\n: \textbf{\large\a}};
+        \node[align=center, font=\sffamily\small, inner sep=0pt] at ({(\n-0.5)*\D},0.72) {\b\\frequency};
+    }
+
+    % Amateurfunkbänder: alle Bänder als Strich, Auswahl beschriftet (Werte: lg f - lg 3, f in Hz)
+    \foreach \f in {4.655,5.197,5.781,6.067,6.251,6.368,6.527,6.669,6.780,6.845,6.919,6.970,7.222,7.368,7.681,8.156,
+        8.616,8.885,9.275,9.523,9.903,10.195,10.404,10.610,10.650,10.905}{
+        \pgfmathsetmacro{\x}{\f*\D}
+        \draw[red!80!black, very thick] (\x,-0.4) -- (\x,-0.02);
+    }
+    \foreach \f/\b in {4.655/2200~m,5.197/630~m,5.781/160~m,6.067/80~m,6.368/40~m,6.669/20~m,6.970/10~m,7.222/6~m,
+        7.681/2~m,8.156/70~cm,8.616/23~cm,8.885/13~cm,9.275/6~cm,9.523/3~cm,9.903/1{,}2~cm,10.195/6~mm,10.404/4~mm,10.650/2~mm,10.905/1~mm}{
+        \pgfmathsetmacro{\x}{\f*\D}
+        \node[rotate=90, anchor=east, font=\sffamily\small] at (\x,-0.4) {\b};
+    }
+
+    \draw[thick] (\L,-1.7) rectangle ({12*\D+0.85},4.4);
+    \foreach \y in {0,2.0,3.2}{ \draw[thick] (\L,\y) -- ({12*\D+0.85},\y); }
+\end{tikzpicture}
