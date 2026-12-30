@@ -1,6 +1,7 @@
 <html>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+    <style>.reveal section:has(> p #Spectrum) p { font-size: 0.7em; margin: 0.4em 0; } .reveal section:has(> p #Spectrum) button { font-size: 1em; } .reveal #Spectrum { max-height: 300px !important; } /* Folie: alles sichtbar */</style>
 
     <p>
     Mit der Schaltfläche „Mikrofon einschalten“ wird das Mikrofon des Browsers
@@ -11,6 +12,7 @@
     <p>
         <button onclick="start()">Mikrofon einschalten</button>
         <button onclick="stop()">Mikrofon ausschalten</button>
+        <span id="micstatus" role="status"></span>
     </p>
 
     <p>
@@ -31,6 +33,11 @@
         var frequencyData;
         var animationId;
         var mediaStream;
+        var peakIndex = -1; // Stelle des roten Punkts, -1 = keiner (Stille)
+
+        // Folie: grössere und dafür weniger Zahlen an der Achse
+        const onSlide = document.querySelector('.reveal') !== null;
+        const axisFont = { size: onSlide ? 20 : 12 };
 
         spectrum = new Chart("Spectrum", {
             type: 'scatter',
@@ -40,18 +47,12 @@
                     {
                         fill: false,
                         pointRadius: function(context) {
-                            var index = context.dataIndex;
-                            var value = context.dataset.data[index];
-                            var max = Math.max.apply(null,context.dataset.data);
-                            return value == max ? 6 : 0;
+                            return context.dataIndex === peakIndex ? 6 : 0;
                         },
                         lineTension: 0.8,
                         showLine: true,
                         borderColor: function(context) { 
-                            var index = context.dataIndex;
-                            var value = context.dataset.data[index];
-                            var max = Math.max.apply(null,context.dataset.data);
-                            return value == max ? "#FF756D" : "#00AEDF";
+                            return context.dataIndex === peakIndex ? "#FF756D" : "#00AEDF";
                         },
                         data: [],
                     },
@@ -69,21 +70,26 @@
                         min: 0,
                         max: 100,
                         ticks: {
+                            font: axisFont,
+                            maxTicksLimit: 6,
                             callback: function(value) {
                                 return value + "%";
                             }
                         }
                     },
                     x: {
-                        min: 0,
+                        min: 10, // logarithmische Achse: 0 ist nicht darstellbar
                         max: 24000,
                         type: 'logarithmic',
                         title: {
                             display: true,
-                            text: 'Frequenz'
+                            text: 'Frequenz',
+                            font: axisFont
                         },
                         ticks: {
+                            font: axisFont,
                             callback: function(val) {
+                                if (onSlide && !/^([13]0*|24000)$/.test(val)) return "";
                                 return val+"Hz";
                             },
                         }
@@ -119,6 +125,7 @@
                     analyserNode.getByteFrequencyData(frequencyData);
 
                     const bigBinIndex = getBigBinIndex(frequencyData);
+                    peakIndex = frequencyData[bigBinIndex] > 0 ? bigBinIndex : -1;
                     const mainFrequencyStart = Math.floor(bigBinIndex * audioContext.sampleRate / fftSize);
 
                     document.getElementById('mainfrequency').textContent = mainFrequencyStart;
@@ -138,10 +145,11 @@
                 animationId = requestAnimationFrame(update);
             }
 
-            navigator.mediaDevices.getUserMedia({
-                audio: true,
-                video: false
-            }).then(stream => {
+            const micRequest = navigator.mediaDevices
+                ? navigator.mediaDevices.getUserMedia({ audio: true, video: false })
+                : Promise.reject();
+
+            micRequest.then(stream => {
                 mediaStream = stream;
 
                 var source = audioContext.createMediaStreamSource(stream);
@@ -153,11 +161,15 @@
                 frequencyData = new Uint8Array(analyserNode.frequencyBinCount);
 
                 animationId = requestAnimationFrame(update);
+            }).catch(() => {
+                stop();
+                document.getElementById('micstatus').textContent = 'Kein Zugriff auf das Mikrofon.';
             });
         }
 
         const start = () => {
             if (!initialized) {
+                document.getElementById('micstatus').textContent = '';
                 init();
                 initialized = true;
             }
@@ -177,6 +189,7 @@
             // AudioContext schließen
             if (audioContext) {
                 audioContext.close();
+                audioContext = null;
             }
 
             initialized = false;
