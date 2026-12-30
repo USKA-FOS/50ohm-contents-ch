@@ -1,5 +1,5 @@
 % in HB NUR DOKUMENTATIONSPFLICHT
-%TODO - Titel ändern
+%TODO - Titel ändern - Dokumentation statt ANzeige - an ARK gemeldet
 %TODO Texte sinngemäss übernehmen, löschen, ergänzen, Law-Box verlinken
 %Vorsorglich alle DARC Fragen inativ gesetzt - TODO löschen nach Bearbeitung 
 
@@ -10,8 +10,11 @@ Bevor wir auf die Strahlungsleistung eingegangen sind, haben wir besprochen, das
 ---
 [question:VN021]
 
+TODO YPA
+
 <law>
 Gesetzesgrundlage zu VN021 erfassen
+  VNF Art 48
 </law>
 
 
@@ -38,9 +41,6 @@ Außer der Anzeige, die aus einigen Formblättern besteht, ist eine *nachvollzie
 
 ---
 
-<tip>
-Das Schlüsselwort für die richtige Antwort ist bei dieser und der nächsten Frage jeweils der Begriff "nachvollziehbar".
-</tip>
 
 %[question:VE512]
 
