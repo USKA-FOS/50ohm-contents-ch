@@ -5,7 +5,7 @@ Der Frequenzbereich elektromagnetischer Wellen ist sehr groß. Für Funkwellen w
 
 | l: | c: | l: | X: | X: |
 | Bezeichnung (engl.) | Abk. | Frequenzbereich* | Metrische Unterteilung | Amateurfunkbänder |
-| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Kilometerwellen \newline (Langwellen) | 2200m |
+| Low Frequency  | LF | $\qty{30}{\kilo\hertz}$ - $\qty{300}{\kilo\hertz}$ | Kilometerwellen (Langwellen) | 2200m |
 | Medium Frequency | MF | $\qty{300}{\kilo\hertz}$ - $\qty{3000}{\kilo\hertz}$ | Hektometerwellen (Mittelwellen/MW) | 630m, 160m |
 | High Frequency | HF |  $\qty{3}{\mega\hertz}$ - $\qty{30}{\mega\hertz}$  |  Dekameterwellen (Kurzwellen/KW) |80m, 60m, 40m, 30m, 20m, 17m, 15m,  12m, 10m |
 | Very High Frequency | VHF | $\qty{30}{\mega\hertz}$ - $\qty{300}{\mega\hertz}$ | Meterwellen (Ultrakurzwellen/UKW) | 6m, 4m, 2m |
