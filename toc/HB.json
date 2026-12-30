@@ -2750,13 +2750,6 @@
                     "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=576s"
                 },
                 {
-                    "title": "Zulassung",
-                    "ident": "zulassung",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=651s"
-                },
-                {
                     "title": "Adresse und Adressänderung",
                     "ident": "anschrift",
                     "status": "prod",
@@ -2783,6 +2776,13 @@
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=965s"
+                },
+                {
+                    "title": "Begriffe",
+                    "ident": "zulassung",
+                    "status": "prod",
+                    "class": "N",
+                    "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=651s"
                 }
             ]
         },
