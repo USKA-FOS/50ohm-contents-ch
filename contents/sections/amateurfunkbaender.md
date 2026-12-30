@@ -1,5 +1,5 @@
-%YPA an EXR:  Keine entsprechenden Fragen in HB. Verbindung Frequenz - Band trotzdem wichtig.  Die Listen in der Marginale sind nicht sehr hübsch. Irgend welcher sinnvoller, zweckmässiger, Inhalt muss erschaffen werden. BC101-103 von Frequenzspektrum 2.11 nach hierhin verschoben um Fragen dazu zu haben.
-%YPA an EXR: weiteren Text von Wellenlänge 2.7 nach hier verschoben, weil logischer.
+% INFO: YPA an EXR:  Keine entsprechenden Fragen in HB. Verbindung Frequenz - Band trotzdem wichtig.  Die Listen in der Marginale sind nicht sehr hübsch. Irgend welcher sinnvoller, zweckmässiger, Inhalt muss erschaffen werden. BC101-103 von Frequenzspektrum 2.11 nach hierhin verschoben um Fragen dazu zu haben.
+% INFO:YPA an EXR: weiteren Text von Wellenlänge 2.7 nach hier verschoben, weil logischer.
 
 Für den Funkbetrieb ist es wichtig zu wissen, welche Frequenzbereiche durch Funkamateure genutzt werden dürfen. Die Bereiche werden auch als Bänder bezeichnet. Man spricht dann von einem Frequenzband [index:Frequenzband], Amateurfunkband oder kurz Band, z. B. dem $\qty{2}{\meter}$-Band.
 
