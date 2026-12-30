@@ -49,7 +49,7 @@ Die Benutzung ist *nicht* auf Mitglieder der Gruppe beschränkt.
 
 Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (Einsteigerausweis) darf an einer Klubstation Funkbetrieb machen, jedoch nur im Rahmen seiner Berechtigung (Bänder und Leistung).
 [question:VU009]
-% Unter Aufsicht eines HB9ers auch volle Nutzung. Sprechfreigabe nötig dazu? EXR klärt das ab.
+%INFO:  Unter Aufsicht eines HB9ers auch volle Nutzung. Sprechfreigabe nötig dazu? EXR klärt das ab. AW: Ja Freigabe nötig. Text nicht erweitert, weil Sprechfreigabe in keiner Frage enthalten ist. Evtl wird es noch erweitert
 
 
 ---
