@@ -48,7 +48,9 @@ GENERATOR_EXTRA_CONTENT_ROOT = CONTENT_REPO / "generator_extra_content"
 EDITION_ROOT = CONTENT_REPO / "canonical" / "structure" / "editions"
 LANGUAGES = ("de", "fr", "it")
 DEFAULT_GENERATOR_SEED = 50
-PRESENTATION_CONFIG_KEYS = {"shuffle_answers", "show_rationale", "review_workflow", "build_profile"}
+PRESENTATION_CONFIG_KEYS = {"shuffle_answers", "show_rationale", "review_workflow", "build_profile",
+                            "hide_missing_questions", "buttons"}
+PRESENTATION_BUTTON_NAMES = {"video", "slides", "download_tools", "edit", "review_feedback", "diff", "quiz_mode"}
 DEFAULT_FEEDBACK_URL = "https://50ohm.jp2s.ch/feedback"
 RELEASE_MANIFEST_NAME = "release-manifest.json"
 RELEASE_REPOSITORY = "isqsoft/50ohm-site-releases"
@@ -308,6 +310,8 @@ def build_release_manifest(
     review_workflow: bool = False,
     shuffle_answers: bool = False,
     show_rationale: bool = True,
+    hide_missing_questions: bool = False,
+    buttons: dict[str, bool] | None = None,
     build_profile: str = "publication",
     sources: dict[str, dict[str, Any]],
     build_root: Path | None = None,
@@ -337,6 +341,8 @@ def build_release_manifest(
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
         "show_rationale": show_rationale,
+        "hide_missing_questions": hide_missing_questions,
+        "buttons": deepcopy(buttons or {}),
         "build_profile": build_profile,
         "languages": list(LANGUAGES),
         "artifacts": artifacts,
@@ -1235,6 +1241,8 @@ def build_config(
     review_workflow: bool = False,
     shuffle_answers: bool = False,
     show_rationale: bool = True,
+    hide_missing_questions: bool = False,
+    buttons: dict[str, bool] | None = None,
     release_id: str | None = None,
     beta: bool = False,
     feedback_url: str = DEFAULT_FEEDBACK_URL,
@@ -1250,6 +1258,8 @@ def build_config(
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
         "show_rationale": show_rationale,
+        "hide_missing_questions": hide_missing_questions,
+        "buttons": deepcopy(buttons or {}),
     }
     if release_id is not None:
         config.update(
@@ -1284,6 +1294,8 @@ def run_generator(
     review_workflow: bool = False,
     shuffle_answers: bool = False,
     show_rationale: bool = True,
+    hide_missing_questions: bool = False,
+    buttons: dict[str, bool] | None = None,
     release_id: str | None = None,
     beta: bool = False,
     feedback_url: str = DEFAULT_FEEDBACK_URL,
@@ -1308,12 +1320,16 @@ def run_generator(
             review_workflow=review_workflow,
             shuffle_answers=shuffle_answers,
             show_rationale=show_rationale,
+            hide_missing_questions=hide_missing_questions,
+            buttons=buttons,
             release_id=release_id,
             beta=beta,
             feedback_url=feedback_url,
         ),
     )
     generator_environment = os.environ.copy()
+    # The wrapper owns the generated input/output configuration.
+    generator_environment.pop("OHM_CONFIG", None)
     generator_environment.setdefault("UV_CACHE_DIR", str(CONTENT_REPO / "work" / "uv-cache"))
     completed = subprocess.run(
         ["uv", "run", "python", "build.py"],
@@ -1330,6 +1346,16 @@ def run_generator(
         raise RuntimeError(
             f"Generator build failed for {language}; see log {log_path}"
         )
+    omitted_info = None
+    if hide_missing_questions:
+        omitted_path = output_root / "omitted-questions.json"
+        if not omitted_path.is_file():
+            raise RuntimeError("Generator did not produce the omitted-question report; update the generator before enabling filtering.")
+        omitted = load_json(omitted_path)
+        report_path = validation_root / f"{language}-omitted-questions.json"
+        shutil.move(str(omitted_path), report_path)
+        omitted_info = {"report": str(report_path), "sha256": sha256_file(report_path),
+                        "hidden_question_count": omitted["hidden_question_count"]}
     review_output_root = sync_review_build(language, output_root, review_root=review_root)
     return {
         "exit_code": completed.returncode,
@@ -1339,6 +1365,7 @@ def run_generator(
         "review_output_root": str(review_output_root),
         "generator_seed": generator_seed,
         "ui_patch": None,
+        "omitted_questions": omitted_info,
     }
 
 
@@ -1378,6 +1405,8 @@ def run(
     review_workflow: bool = False,
     shuffle_answers: bool = False,
     show_rationale: bool = True,
+    hide_missing_questions: bool = False,
+    buttons: dict[str, bool] | None = None,
     build_profile: str | None = None,
     release_id: str | None = None,
     release_output: Path | None = None,
@@ -1437,6 +1466,8 @@ def run(
                         review_workflow=review_workflow,
                         shuffle_answers=shuffle_answers,
                         show_rationale=show_rationale,
+                        hide_missing_questions=hide_missing_questions,
+                        buttons=buttons,
                         release_id=release_id,
                         beta=beta,
                         feedback_url=feedback_url,
@@ -1455,6 +1486,8 @@ def run(
             review_workflow=review_workflow,
             shuffle_answers=shuffle_answers,
             show_rationale=show_rationale,
+            hide_missing_questions=hide_missing_questions,
+            buttons=buttons,
             build_profile=profile,
             sources=release_sources,
             build_root=build_root,
@@ -1491,6 +1524,8 @@ def run(
         "review_workflow": review_workflow,
         "shuffle_answers": shuffle_answers,
         "show_rationale": show_rationale,
+        "hide_missing_questions": hide_missing_questions,
+        "buttons": deepcopy(buttons or {}),
         "build_profile": profile,
         "staged": staged,
         "builds": builds,
@@ -1510,9 +1545,14 @@ def load_presentation_config(path: Path | None) -> dict[str, Any]:
     unknown = set(payload) - PRESENTATION_CONFIG_KEYS
     if unknown:
         raise ValueError(f"Unknown presentation config keys: {sorted(unknown)}")
-    for key in PRESENTATION_CONFIG_KEYS - {"build_profile"}:
+    for key in PRESENTATION_CONFIG_KEYS - {"build_profile", "buttons"}:
         if key in payload and not isinstance(payload[key], bool):
             raise ValueError(f"Presentation config {key} must be a JSON boolean")
+    if "buttons" in payload:
+        controls = payload["buttons"]
+        if (not isinstance(controls, dict) or set(controls) - PRESENTATION_BUTTON_NAMES
+                or any(not isinstance(value, bool) for value in controls.values())):
+            raise ValueError("buttons requires known keys and JSON boolean values")
     if "build_profile" in payload and (
         not isinstance(payload["build_profile"], str) or payload["build_profile"] not in {"publication", "training"}
     ):
@@ -1528,6 +1568,8 @@ def main() -> None:
                         help="Choose output isolation explicitly, independently of answer shuffling.")
     parser.add_argument("--show-rationale", action=argparse.BooleanOptionalAction, default=None,
                         help="Include editorial rationale in rendered questions (default: shown).")
+    parser.add_argument("--hide-missing-questions", action=argparse.BooleanOptionalAction, default=None,
+                        help="Omit missing/retired/empty questions, their search entries and orphan solutions (default: false).")
     parser.add_argument(
         "--shuffle-answers", action=argparse.BooleanOptionalAction, default=None,
         help="Shuffle answers on page load. Defaults to isolated training output unless publication profile is explicit.",
@@ -1598,6 +1640,8 @@ def main() -> None:
             review_workflow=setting(args.enable_review_workflow, "review_workflow", False),
             shuffle_answers=setting(args.shuffle_answers, "shuffle_answers", False),
             show_rationale=setting(args.show_rationale, "show_rationale", True),
+            hide_missing_questions=setting(args.hide_missing_questions, "hide_missing_questions", False),
+            buttons=presentation.get("buttons", {}),
             build_profile=setting(args.build_profile, "build_profile", None),
             release_id=args.release_id,
             release_output=args.release_output.expanduser().resolve() if args.release_output else None,

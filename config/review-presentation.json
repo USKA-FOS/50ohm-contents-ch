@@ -2,5 +2,7 @@
   "build_profile": "publication",
   "shuffle_answers": false,
   "show_rationale": true,
-  "review_workflow": true
+  "review_workflow": true,
+  "hide_missing_questions": false,
+  "buttons": {}
 }

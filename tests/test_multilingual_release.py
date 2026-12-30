@@ -366,7 +366,8 @@ def test_training_rejects_beta_release_checkout_before_any_writes(monkeypatch):
 def test_presentation_file_and_explicit_cli_precedence(tmp_path, monkeypatch):
     path = tmp_path / "presentation.json"
     path.write_text(json.dumps({"build_profile": "publication", "shuffle_answers": True,
-                                "show_rationale": False, "review_workflow": False}))
+                                "show_rationale": False, "review_workflow": False,
+                                "hide_missing_questions": True, "buttons": {"edit": False}}))
     captured = {}
     monkeypatch.setattr(build, "run", lambda **kwargs: captured.update(kwargs) or {})
     monkeypatch.setattr(build.sys, "argv", ["build", "--config", str(path)])
@@ -374,15 +375,20 @@ def test_presentation_file_and_explicit_cli_precedence(tmp_path, monkeypatch):
     assert captured["build_profile"] == "publication"
     assert captured["shuffle_answers"] is True
     assert captured["show_rationale"] is False
+    assert captured["hide_missing_questions"] is True
+    assert captured["buttons"] == {"edit": False}
     monkeypatch.setattr(build.sys, "argv", ["build", "--config", str(path),
-                                            "--no-shuffle-answers", "--show-rationale"])
+                                            "--no-shuffle-answers", "--show-rationale", "--no-hide-missing-questions"])
     build.main()
     assert captured["shuffle_answers"] is False
     assert captured["show_rationale"] is True
+    assert captured["hide_missing_questions"] is False
 
 
 @pytest.mark.parametrize("payload", [[], {"shuffle_answers": "false"}, {"show_rational": False},
-                                      {"build_profile": []}, {"build_profile": "unknown"}])
+                                      {"build_profile": []}, {"build_profile": "unknown"},
+                                      {"buttons": []}, {"buttons": {"unknown": True}},
+                                      {"buttons": {"edit": "false"}}, {"hide_missing_questions": "yes"}])
 def test_invalid_presentation_file_is_rejected(payload, tmp_path):
     path = tmp_path / "presentation.json"
     path.write_text(json.dumps(payload))
@@ -421,3 +427,40 @@ def test_shuffled_publication_and_training_destinations_are_independent(tmp_path
     assert build.tree_manifest(Path(training["build_root"])) == before
     assert json.loads((root / "de/config.json").read_text())["show_rationale"] is False
     assert json.loads((root / "de/config.json").read_text())["shuffle_answers"] is True
+
+
+@pytest.mark.parametrize("filtering", [False, True])
+def test_generator_diagnostics_are_archived_outside_public_site(tmp_path, monkeypatch, filtering):
+    from types import SimpleNamespace
+
+    source = tmp_path / "generator"
+    (source / "config").mkdir(parents=True)
+    validation = tmp_path / "validation"
+    output = tmp_path / "site" / "fr"
+    monkeypatch.setattr(build, "GENERATOR_ROOT", source)
+    monkeypatch.setenv("OHM_CONFIG", "standalone-config-must-not-override-wrapper.json")
+    monkeypatch.setattr(build, "validate_staged_generator_input", lambda _: None)
+    monkeypatch.setattr(build, "sync_review_build", lambda *args, **kwargs: str(output))
+
+    def generate(*args, cwd, **kwargs):
+        assert "OHM_CONFIG" not in kwargs["env"]
+        config = build.load_json(cwd / "config/config.json")
+        assert config["hide_missing_questions"] is filtering
+        assert config["buttons"] == {"edit": False}
+        output.mkdir(parents=True)
+        (output / "index.html").write_text("Site")
+        if filtering:
+            build.write_json(output / "omitted-questions.json", {"hidden_question_count": 1})
+        return SimpleNamespace(returncode=0, stdout="Build complete")
+
+    monkeypatch.setattr(build.subprocess, "run", generate)
+    result = build.run_generator("fr", validation_root=validation,
+                                 build_root=output.parent, generator_seed=0,
+                                 hide_missing_questions=filtering, buttons={"edit": False})
+    assert not (output / "omitted-questions.json").exists()
+    if filtering:
+        archived = validation / "fr-omitted-questions.json"
+        assert result["omitted_questions"]["hidden_question_count"] == 1
+        assert result["omitted_questions"]["sha256"] == build.sha256_file(archived)
+    else:
+        assert result["omitted_questions"] is None
