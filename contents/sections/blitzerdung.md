@@ -14,10 +14,7 @@ Hat das Gebäude eine Blitzschutzanlage, muss die Antenne darin einbezogen werde
 Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Der Anschluss von Potentialausgleich (siehe Abschnitt [sec:blitzschutz]) und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!
 </danger>
 
-% TODO electrosuisse hat sowas nur in Papier. Link dazu wiird bei Bearbeitung gesetzt. VDE Version ist nicht falsch und sinngemäss auch in der Schweiz zulässig.
-<indepth>
-Der VDE hat einen [Leitfaden zum Schutz von Funkanlagen auf Gebäuden bei Blitzschlag](https://50ohm.de/vde-blitz) veröffentlicht.
-</indepth>
+
 
 ---
 
@@ -37,4 +34,3 @@ Für die Erdungsleitung zwischen Standrohr und Erdungsanlage eignet sich ein mas
 [question:EK210]
 
 
-% Querschnitte aus Zeile 22 entfernt: wegen aufwändiger Formatierung aber nicht gelöscht (falls trotzdem wieder gebraucht wird). (Kupfer $\qty{16}{\milli\meter\squared}$, Alu $\qty{25}{\milli\meter\squared}$, Stahl $\qty{50}{\milli\meter\squared}$)
