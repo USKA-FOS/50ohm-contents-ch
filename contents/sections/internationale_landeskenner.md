@@ -10,55 +10,63 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 
 
 <webmargin>
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| *CT* | CosTa (Küste) | Portugal |
-| *DA-DR* | | Deutschland |
-| *EA* | EspaniA | Spanien |
-| EI | | Irland |
-| *EM* | | Ukraine |
-| ES | | Estland |
-| EU | | Belarus |
-| F | Frankreich | Frankreich |
-| G | Großbritannien | Vereinigtes Königreich |       
-| HBØ | Hohe Berge (klein) | Liechtenstein |
-| HB9 | Hohe Berge (groß) | Schweiz |
-| HV | Heiliger Vater | Vatikan |
-| I | | Italien |
-| LA | LAchse (Links Außen) | Norwegen| 
-| LX | | Luxemburg |
-| LZ | | Bulgarien |
-| OE | OEsterreich | Österreich |
-| OH | Oben Hinten | Finnland |
-| OK | | Tschechien |
-| OM | | Slowakei |
-| ON | | Belgien |
-| *OZ* | Oberer Zipfel | Dänemark |
-| PA | | Niederlande |
-| S5 | | Slowenien |
-| *SM* | Schwedische Möbel | Schweden |
-| *SP* | Schönes Polen | Polen |
-| SV | | Griechenland |
+| l: Landeskenner | l: Land | X: Eselsbrücke |
+| *CT* | Portugal | CosTa (Küste) |
+| *DA-DR* | Deutschland | |
+| *E7* | Bosnien und Herzegowina | |
+| *EA* | Spanien | EspaniA |
+| *EI* | Irland | |
+| *ES* | Estland | |
+| *EU* | Belarus | |
+| *F* | Frankreich | Frankreich |
+| *G* | Vereinigtes Königreich | Großbritannien |
+| *HA* | Ungarn | |
+| *HBØ* | Liechtenstein | Hohe Berge (klein) |
+| *HB1-9* | Schweiz | Hohe Berge (gross) |
+| HV | Vatikan | Heiliger Vater |
+| *I* | Italien | |
+| *LA* | Norwegen | LAchse (Links Außen) |
+| LX | Luxemburg | |
+| *LY* | Litauen | |
+| *LZ* | Bulgarien | |
+| *OE* | Österreich | OEsterreich |
+| *OH* | Finnland | Oben Hinten |
+| *OK* | Tschechien | |
+| *OM* | Slowakei | |
+| *ON* | Belgien | |
+| *OZ* | Dänemark | Oberer Zipfel |
+| *PA* | Niederlande | |
+| *S5* | Slowenien | |
+| *SM* | Schweden | Schwedische Möbel |
+| *SP* | Polen | Schönes Polen |
+| *SV* | Griechenland | |
+| *UA* | Russland | |
+| *UR-UZ* | Ukraine | |
+| *YO* | Rumänien | |
+| *YT* | Serbien | |
+| *9A* | Kroatien | |
 [table:n_europaeische_landeskenner_eselsbruecken:Europäische Landeskenner und Eselsbrücken]
 </webmargin>
 
 <webmargin>
-| l: Landeskenner | l: Eselsbrücke | X: Land |
-| *BY* | bezahle in Yuan | China |
-| CE | | Chile |
-| DS-DT | | Südkorea |
-| DU-DZ | | Philippinen |
-| EK | | Armenien |
-| *JA* | JApan | Japan |
-| *K*, *W*, N, AA-AL | Keiner Will Nach Amerika | USA |
-| LU | Links Unten | Argentinien |
-| *PY* | "Pyranhas" | Brasilien |
-| *VE* | Viele Elche | Kanada |
-| VK | Viele Kängurus | Australien |
-| *VU* | | Indien |
-| *XE* | mEXiko | Mexiko |
-| *ZL* | Zea-Land | Neuseeland |
-| ZS | | Südafrika |
-| 4X | | Israel |
+| l: Landeskenner | l: Land | X: Eselsbrücke |
+| BY | China | bezahle in Yuan |
+| CE | Chile | |
+| DS-DT | Südkorea | |
+| DU-DZ | Philippinen | |
+| EK | Armenien | |
+| *HC* | Ecuador | |
+| *JA* | Japan | JApan |
+| *K*, W, N, AA-AL | USA | Keiner Will Nach Amerika |
+| *LU* | Argentinien | Links Unten |
+| *PY* | Brasilien | "Pyranhas" |
+| *VE* | Kanada | Viele Elche |
+| *VK* | Australien | Viele Kängurus |
+| VU | Indien | |
+| XE | Mexiko | mEXiko |
+| ZL | Neuseeland | Zea-Land |
+| ZS | Südafrika | |
+| *4X* | Israel | |
 [table:n_internationale_landeskenner_eselsbruecken:Weitere Landeskenner und Eselsbrücken]
 </webmargin>
 
