@@ -20,6 +20,8 @@ Grundsätzlich kann jede Art von elektronischem Gerät gestört werden. Möglich
 - Für auf dem Markt bereitgestellte Amateurfunkgeräte gilt der **Harmonisierte Europäische Standard**:
 [ETSI EN 301 489-15](https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf)
 
+- Auf diese Norm verweist für die Amateurfunkbänder unter 10 GHz auch das BAKOM in den technischen Schnittstellen-Anforderungen [RIR1101 «Amateurfunkanlagen»](https://www.ofcomnet.ch/api/RIR/1101).
+
 - Massnahmen bei Störungen regelt [Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15) der **Verordnung über die Nutzung des Funkfrequenzspektrums** (VNF).
 
 </law>

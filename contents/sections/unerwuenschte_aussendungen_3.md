@@ -42,7 +42,12 @@ Sollen bestimmte Oberwellen oder Harmonische eines Signals einzeln unterdrückt 
 ---
 
 Das BAKOM verweist bezüglich der einzuhaltenden technischen Daten auf die **Radio Interface Regulations** 
-**RIR**. RIR1101 enthält die Anforderungen an Amateurfunkanlagen. Die Schweiz lehnt sich hierbei eng an das ITU Radioreglement (Anhang 3) und die harmonisierten europäischen Normen (ETSI EN 301 783) an.
+**RIR**. [RIR1101](https://www.ofcomnet.ch/api/RIR/1101) enthält die Anforderungen an Amateurfunkanlagen. Die Schweiz lehnt sich hierbei eng an das ITU Radioreglement (Anhang 3) und die harmonisierten europäischen Normen (ETSI EN 301 783) an.
+
+<law>
+BAKOM: [RIR1101 «Amateurfunkanlagen»](https://www.ofcomnet.ch/api/RIR/1101), technische Schnittstellen-Anforderungen mit Verweis auf ETSI EN 301 783
+</law>
+
 Die Dämpfung der Nebenaussendungen (*Spurious Emissions*) relativ zur Leistung der Hauptfrequenz muss folgende Mindestwerte einhalten.
 
 | **Frequenzen**   | **Grenzwert für Nebenaussendungen**                     |
