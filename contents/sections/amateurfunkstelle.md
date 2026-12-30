@@ -12,9 +12,9 @@ Die allgemeine Definition einer Funkstation der Radio Regulations (RR) gilt auch
 
 [question:VA202]
 
-International schränken die Radio Regulations (RR) den Inhalt ein: Funkverkehr zwischen Amateurfunkstationen verschiedener Länder ist auf Mitteilungen im Zusammenhang mit dem Zweck des Amateurfunkdienstes und auf Bemerkungen persönlicher Art zu beschränken. In [sec:nur_mit_afu_stellen] wird das vertief behandelt. Für unsere Funkpartner in anderen Staaten kann es zudem eigene nationale Vorschriften geben. Diese müssen wir beachten.
+International schränken die Radio Regulations (RR) den Inhalt ein: Funkverkehr zwischen Amateurfunkstationen verschiedener Länder ist auf Mitteilungen im Zusammenhang mit dem Zweck des Amateurfunkdienstes und auf Bemerkungen persönlicher Art zu beschränken. In [sec:nur_mit_afu_stellen] wird das vertieft behandelt. Für unsere Funkpartner in anderen Staaten kann es zudem eigene nationale Vorschriften geben. Diese müssen wir beachten.
 
-Es muss auch stets klar sein, dass der Inhalt einer Funkverbindung von jedem mitgehört werden kann und darf. Alle Äußerungen sind öffentlich gesprochene Worte. Daher sollte man sich bewusst ausdrücken und stets fair und höflich bleiben. Im Gegensatz dazu ist das nicht öffentlich gesprochene Wort besonders geschützt, worauf wir noch eingehen werden.
+Es muss auch stets klar sein, dass der Inhalt einer Funkverbindung von jedem mitgehört werden kann und darf. Alle Äusserungen sind öffentlich gesprochene Worte. Daher sollte man sich bewusst ausdrücken und stets fair und höflich bleiben. Im Gegensatz dazu ist das nicht öffentlich gesprochene Wort besonders geschützt, worauf wir noch eingehen werden.
 
 [question:VA302]
 
