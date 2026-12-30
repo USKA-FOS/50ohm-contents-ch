@@ -2648,7 +2648,7 @@
                     "title": "Öffnen elektrischer Geräte II",
                     "ident": "elektrische_geaete_oeffnen_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
@@ -2683,7 +2683,7 @@
                     "title": "Schutzerdung und Potentialausgleich II",
                     "ident": "schutzerdung_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
@@ -2704,7 +2704,7 @@
                     "title": "Berühren von Antennen II",
                     "ident": "antennen_beruehrung_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
