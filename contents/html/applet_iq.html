@@ -7,7 +7,7 @@
                 <p style="color:#00AEDF">$I(t)=$</p>
             </td>
             <td>
-                <input type="range" class="slider" value="0" min="-100" max="100" id="ipoints">
+                <input type="range" class="slider" value="50" min="-100" max="100" id="ipoints">
             </td>
             <td>
                 <div id="ipercent">50%</div>
@@ -18,7 +18,7 @@
                 <p style="color:#40C08C">$Q(t)=$</p>
             </td>
             <td>
-                <input type="range" class="slider" value="0" min="-100" max="100" id="qpoints">
+                <input type="range" class="slider" value="50" min="-100" max="100" id="qpoints">
             </td>
             <td>
                 <div id="qpercent">50%</div>
@@ -26,19 +26,19 @@
         </tr>
     </table>
   <br>
-    <canvas id="IQ" style="width:100%; min-height:100px; max-width:600px"></canvas>
+    <div style="position:relative; width:100%; max-width:600px; aspect-ratio:2/1"><canvas id="IQ" style="position:absolute; top:0; left:0"></canvas></div>
     
     $A=$<div id="ares" style="display:inline;">0</div> und $\phi=$<div id="phires" style="display:inline;">0</div>
     
-    <canvas id="SUM" style="width:100%; min-height:100px; max-width:600px"></canvas>
+    <div style="position:relative; width:100%; max-width:600px; aspect-ratio:2/1"><canvas id="SUM" style="position:absolute; top:0; left:0"></canvas></div>
     <br>
     Man kann das auch als Konstellationsdiagramm betrachten:
     <br>
     <canvas id="KONST" style="max-height:200px; max-width:200px"></canvas>
     
     <script>
-        var i = 0;
-        var q = 0;
+        var i = 50;
+        var q = 50;
 
         iq = new Chart("IQ", {
             type: "line",
@@ -63,6 +63,7 @@
             },    
             options: {
                 responsive:true,
+                maintainAspectRatio: false,
                 scales: {
                     x: {
                         title: {
@@ -103,6 +104,7 @@
                 ]
             },    
             options: {
+                maintainAspectRatio: false,
                 scales: {
                     y: {
                         min: -150,
@@ -191,12 +193,12 @@
 
         generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
 
-        $("#ipoints").on("change", function() {
+        $("#ipoints").on("input", function() {
             i = $(this).val();
             generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
         });
 
-        $("#qpoints").on("change", function() {
+        $("#qpoints").on("input", function() {
             q = $(this).val();
             generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
         });
