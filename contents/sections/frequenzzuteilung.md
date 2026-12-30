@@ -47,7 +47,7 @@ Hier gehts direkt zur [Hilfstabelle](https://www.bakom.admin.ch/de/amateurfunk-p
 Weil in Artikel 6 der VVNF definiert ist, wer diese Frequenzen nutzen darf und dort auf die Liste im Anhang 4 verwiesen wird, trägt auch die Liste den "Titel" Art. 6 VVNF, obwohl es strenggenommen der Anhang 4 zur VVNF ist.
 </law>
 
-%TODO EXR: Bild updaten
+%INFO: Bild 1004 neu aus der Hilfstabelle des BAKOM vom 27.10.2025 erstellt (Stand 261230)
 <margin>
 [photo:1004:hb9_frequenzen:Ausschnitt der Hilfstabelle]
 </margin>
