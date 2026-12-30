@@ -1,3 +1,8 @@
+% Ausblenden, nicht löschen.
+% Vorgesehener Inhalt: Anwendungunden die nicht RIR-Konform sind betreiben, bspw Frequenzband, Bandbreite, Versuche. Funkversuchskonzesion https://www.bakom.admin.ch/de/funkversuche
+%TODO YPA: Rest beseitigen. ARK informiern
+
+
 % Gibt es das in der Schweiz? Will man die Seite stehen lassen und DL als Beispiel nennen (Text leicht anpassen) oder die Seite ersatzlos streichen, wenn HB %%eine solche Stationen hat.
 %Hinweis auf Rufzeichenpan und Fragen gelöscht, weil eh nicht anwendbar in HB.
 
