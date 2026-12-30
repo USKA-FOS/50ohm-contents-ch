@@ -15,13 +15,6 @@ Der Gesetzgeber hat Grenzwerte für die Strahlung von Sendeanlagen festgelegt, d
 [question:VT006]
 [question:VT003]
 
-Vom Personenschutz zu unterscheiden ist die *elektromagnetische Verträglichkeit (EMV)*: Geräte sollen einander nicht stören und selbst störfest sein. Bei einer ortsfesten Amateurfunkstation ist auch dafür der Betreiber verantwortlich. Mehr dazu im Abschnitt [sec:elektromagnetische_vertraeglichkeit].
-
-[question:VS003]
-[question:VS004]
-%[question:VE501] - VS003 ist Ersatz
-%[question:VE502] - VS004 ist Ersatz
-%[question:VE505] - Gestrichen, geht zutief, zu ungenau definiert in den Gesetzen
 
 ---
 
