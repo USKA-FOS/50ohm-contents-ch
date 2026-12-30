@@ -1,5 +1,4 @@
-Anm. YPA:  Diese Fragen haben wir alle nicht übernommen, weil das alles nicht so klar definiert ist.
-Wir nutzen den Platz jetzt vorläufig für die Import Fragen
+%INFO: Anm. YPA:  Abhörverbot Fragen haben wir alle nicht übernommen, weil das alles nicht so klar definiert ist. Wir nutzen den Platz jetzt  für die Import Fragen
 [question:VQ001]
 [question:VQ002]
 [question:VQ003]
@@ -7,33 +6,4 @@ Wir nutzen den Platz jetzt vorläufig für die Import Fragen
 [question:VQ005]
 [question:VQ006]
 [question:VQ007]
-
-
-
-%Schweizer Grundlage für Abhörverbot?
-Ab hier OROGINAL DARC
-In dem Gesetz mit dem sperrigen Namen Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), ehemals TTDSG, werden im § 5 auch die Funkamateure angesprochen. In dem Paragrafen geht es um das Abhörverbot und die Geheimhaltungspflicht für alle Betreiber von Funkanlagen. Nur Nachrichten, die *an die Allgemeinheit, einen unbestimmten Personenkreis oder an Funkamateure* gerichtet sind, dürfen empfangen werden. Alles andere ist verboten. Dazu gehört bereits der Empfang selbst, aber auch die Verwertung und Weitergabe von Nachrichten, die nicht für die Allgemeinheit, für einen unbestimmten Personenkreis oder für Funkamateure bestimmt sind, verstoßen gegen das TDDDG.
-
-Sollte man versehentlich solche Nachrichten empfangen, muss man den Inhalt dieser Nachricht und sogar die Tatsache des Empfangs für sich behalten. Für immer und ewig! Die einzigen Ausnahmen sind Not- und Katastrophenfälle. Formal ist dies eine sogenannte Rechtsgüterabwägung: Was ist wichtiger, der Rechtsverstoß der Nachrichtenweitergabe oder die Hilfe in einem Notfall?
-
-[question:VE202]
-
-[question:VE203]
-
-Der Besitz und die Herstellung von Geräten, die einen anderen Gegenstand vortäuschen und dadurch besonders geeignet sind, das nicht öffentlich gesprochene Wort heimlich abzuhören ("Wanzen"), ist verboten. Als Beispiel sei hier ein Kugelschreiber mit eingebautem Mikrofon genannt. Dieses Verbot gilt für alle und somit selbstverständlich auch für Funkamateure.
-
-[question:VE204]
-
-Das Abhören des nicht öffentlich gesprochenen Wortes ist ein *Straftatbestand*. Wer gegen das Abhörverbot verstößt, muss mit einer Freiheitsstrafe von bis zu zwei Jahren rechnen. Schauen wir uns dazu die Strafvorschriften des § 27 des TDDDG an:
-
-" (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer
-1. entgegen § 5 Absatz 1 eine Nachricht abhört oder in vergleichbarer Weise zur Kenntnis nimmt,
-2. entgegen § 5 Absatz 2 Satz 1 eine Mitteilung macht oder
-3. entgegen § 8 Absatz 1 eine dort genannte Telekommunikationsanlage herstellt oder auf dem Markt bereitstellt.
-
-(2) Handelt der Täter in den Fällen des Absatzes 1 Nummer 3 fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe."
-
-[question:VE201]
-
-
 
