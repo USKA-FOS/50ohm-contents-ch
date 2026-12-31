@@ -12,19 +12,19 @@ Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte na
 
 Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen können, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
 
-* QRV: Ich bin bereit (ich bin *v*orbereitet)
 * QRM: Störung, bzw. als Frage: Werden Sie gestört? Werden Sie durch "*M*enschengemachte" Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. eine Photovoltaikanlage oder eine Sendung durch einen Funkamateur auf einer benachbarten Frequenz.
-* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Bern" soviel wie "Mein Standort ist Bern".
-* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT". Man sagt damit "Tschüss".
-* QRZ?: Damit fragt man, wer einen gerufen hat (Es ist ein "*Z*uruf")
-* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (Es ist im *L*og)
-* QRO: steht für "Sendeleistung erhöhen" Leichter merken kann man sich das vielleicht mit: "Leistung nach *o*ben" "gr*o*sse Leistung".
-* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?", deshalb bietet sich "von *O*hr zu *O*hr" als Merkhilfe an.
-* QRX: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt *X* wieder rufen?
 * QRN: Atmosphärische Störungen. *N*atürliche Störungen ist eine gute Gedächtnisstütze und eine gute Abgrenzung zu QRM, den menschengemachten Störungen.
-* QSB: bedeutet Fading beziehungsweise schwankende Zeichen. Denke an "*b*ergauf und *b*ergab".
-* QSY: Frequenzwechsel, kann auch ein Spurwechsel an einer Weggabelung sein. Das *Y* sieht ja wie eine Weggabelung aus.
+* QRO: steht für "Sendeleistung erhöhen" Leichter merken kann man sich das vielleicht mit: "Leistung nach *o*ben" "gr*o*sse Leistung".
 * QRP: Die Aufforderung, die Sendeleistung zu verringern, lässt sich gut mit den Merkhilfen *P*iano (in der Musik für «leise») oder *P*ssst! merken.
+* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT". Man sagt damit "Tschüss".
+* QRV: Ich bin bereit (ich bin *v*orbereitet)
+* QRX: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt *X* wieder rufen?
+* QRZ?: Damit fragt man, wer einen gerufen hat (Es ist ein "*Z*uruf")
+* QSB: bedeutet Fading beziehungsweise schwankende Zeichen. Denke an "*b*ergauf und *b*ergab".
+* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (Es ist im *L*og)
+* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?", deshalb bietet sich "von *O*hr zu *O*hr" als Merkhilfe an.
+* QSY: Frequenzwechsel, kann auch ein Spurwechsel an einer Weggabelung sein. Das *Y* sieht ja wie eine Weggabelung aus.
+* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Bern" soviel wie "Mein Standort ist Bern".
 
 [question:BB207]
 [question:BB208]
