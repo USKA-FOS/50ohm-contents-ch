@@ -16,7 +16,7 @@ Alle Informationen zum ["Nationalen Frequenzzuweisungsplan" (NaFZ)](https://www.
 
 Funkamateure dürfen Funkbetrieb nur auf den ihnen zugeteilten Frequenzen durchführen.
 Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF), 
-dem NaFZ (nationalen Frequenzzuweisungsplan) und den Radio Intrerface Regulations (RIRs) geregelt. 
+dem NaFZ (nationalen Frequenzzuweisungsplan) und den Radio Interface Regulations (RIRs) geregelt. 
 Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließlich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
 [question:VO034]
 [question:VO037]
