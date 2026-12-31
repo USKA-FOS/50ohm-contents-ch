@@ -67,3 +67,35 @@ def test_staging_retains_legacy_rationale_normalization(tmp_path):
         staged = json.loads((target / "contents/questions" / name).read_text())
         assert staged["sections"][0]["sections"][0]["questions"][0]["HB.rationale"] == ["First", "Second"]
     assert json.loads(source.read_text()) == payload
+
+
+def test_presentation_outputs_follow_the_same_question_snapshot(tmp_path):
+    from tools import run_multilingual_canonical_build as build
+
+    catalog = tmp_path / "catalog.json"
+    catalog.write_text('{"sections": []}')
+    metadata = tmp_path / "metadata-ch.json"
+    metadata.write_text('{"AI307": {"picture_question": 57}}')
+    layout = tmp_path / "question_layout-ch.json"
+    layout.write_text('{}')
+    target = tmp_path / "input"
+    report = build.stage_questions(target, "de", {"de": catalog, "question_metadata": metadata, "question_layout": layout})
+    assert (target / "contents/questions/metadata-ch.json").read_bytes() == metadata.read_bytes()
+    assert (target / "contents/metadata/question_layout-ch.json").read_bytes() == layout.read_bytes()
+    assert len(report["presentation_files"]) == 2
+    config = build.build_config(target, tmp_path / "output", generator_seed=1)
+    assert config["question_metadata_file"] == "metadata-ch.json"
+
+
+def test_old_snapshot_removes_stale_presentation_files(tmp_path):
+    catalog = tmp_path / "catalog.json"
+    catalog.write_text('{"sections": []}')
+    target = tmp_path / "input"
+    for relative in ["contents/questions/metadata-ch.json", "contents/metadata/question_layout-ch.json"]:
+        path = target / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('{}')
+    build.stage_questions(target, "de", {"de": catalog})
+    assert not (target / "contents/questions/metadata-ch.json").exists()
+    assert not (target / "contents/metadata/question_layout-ch.json").exists()
+    assert build.build_config(target, tmp_path / "output", generator_seed=1)["question_metadata_file"] == "metadata3b.json"

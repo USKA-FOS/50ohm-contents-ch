@@ -75,3 +75,20 @@ This diagnostic is not published with the site. It does not change canonical
 question status or remove source references; those require a separate content
 operation. Use a generator containing these configuration options before
 selecting the updated publication profile.
+
+## Canonical question presentation files
+
+For question snapshots containing the presentation migration, the wrapper checks
+and stages `metadata-ch.json` and `question_layout-ch.json` alongside the five
+question catalogs. Both originate from the same selected question commit or
+`--tag`; local unrelated content-support copies are not their source. The files
+are placed under `contents/questions/` and `contents/metadata/` respectively.
+The generator config explicitly selects `metadata-ch.json`. Historical snapshots
+without presentation exports retain the legacy metadata input path.
+
+The HTML generator does not consume the LaTeX layout/scaling file. Staging it
+keeps the input contract available to the separate slide builder; it does not
+introduce new HTML scaling. Existing legacy support assets remain archival or
+backward-compatibility inputs until review CI consumers have been migrated.
+Transfer the new metadata file with the selected question catalog when updating
+those workflows; do not rename an unsynchronized old file on the server.
