@@ -22,9 +22,9 @@ Auch Experimente müssen sich an die Vorschriften halten. Wichtig sind hier vor 
 - Frequenzbereiche: [Anhang 4 der VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) listet auf, welche Frequenzbereiche mit welchem Ausweis benützt werden dürfen. Er legt auch die maximale Sendeleistung fest und ob ein Bereich primär oder sekundär zugewiesen ist.
 - Technische Anforderungen: Die Schnittstellen-Anforderung [RIR1101 «Amateurfunkanlagen»](https://www.ofcomnet.ch/api/RIR/1101) beschreibt die technischen Parameter für die einzelnen Amateurfunkbänder.
 
-Einzelne Nutzungen müssen dem BAKOM aber vorgängig gemeldet werden, zum Beispiel fernbediente Anlagen oder der Betrieb im Bereich 1240–1260 MHz.
+Einzelne Nutzungen müssen dem BAKOM aber vorgängig gemeldet werden, zum Beispiel fernbediente Anlagen, der Betrieb im Bereich 1240–1260 MHz oder im Bereich 2300–2450 MHz mit mehr als 20 W Sendeleistung.
 
-Wer sich ausserhalb diesem Rahmen bewegt, braucht für einen Versuch eine Funkversuchskonzession. 
+Wer sich ausserhalb dieses Rahmens bewegt, braucht für einen Versuch eine Funkversuchskonzession. 
 
 **Wenn der Versuch nicht in den Rahmen passt**
 
