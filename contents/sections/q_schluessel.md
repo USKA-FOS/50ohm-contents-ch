@@ -6,7 +6,7 @@ Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie 
 
 Oft ist es möglich, ein Fragezeichen anzuhängen und damit aus einer Aussage eine Frage zu machen. Während beispielsweise "QRV" bedeutet, dass man empfangsbereit ist, stellt "QRV?" der Gegenstation die Frage, ob diese empfangsbereit ist.
 
-Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin". Dabei geht es um den aktuellen Standort, nicht um den Wohnort.
+Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Bern". Dabei geht es um den aktuellen Standort, nicht um den Wohnort.
 
 [question:VA407]
 
@@ -14,43 +14,24 @@ Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen könne
 
 * QRV: Ich bin bereit (ich bin *v*orbereitet)
 * QRM: Störung, bzw. als Frage: Werden Sie gestört? Werden Sie durch "*M*enschengemachte" Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. eine Photovoltaikanlage oder eine Sendung durch einen Funkamateur auf einer benachbarten Frequenz.
-* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Berlin" soviel wie "Mein Standort ist Berlin".
-
-[question:BB204]
-
-* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT".
-* QRZ?: Damit fragt man, wer einen gerufen hat (Aufforderung an die Gegenstation: bitte nenne das Rufzeichen ein *z*weites Mal)
-* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (alles ge*l*oggt?)
- 
-[question:BB203]
-
-"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
-
-[question:BE115]
-
-* QRO: steht für gr*o*ße Leistung. Beziehungsweise als Frage: Soll ich die Sendeleistung erhöhen? Leichter merken kann man sich das vielleicht mit: "Soll ich noch ein paar Watt *o*bendrauf legen?"
-* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?"
+* QTH: Mein Standort ("*H*ome") ist ..., z. B. bedeutet "QTH Bern" soviel wie "Mein Standort ist Bern".
+* QRT: Stellen Sie die Übermittlung ein (*t*erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis "ich mache QRT". Man sagt damit "Tschüss".
+* QRZ?: Damit fragt man, wer einen gerufen hat (Es ist ein "*Z*uruf")
+* QSL: bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (Es ist im *L*og)
+* QRO: steht für "Sendeleistung erhöhen" Leichter merken kann man sich das vielleicht mit: "Leistung nach *o*ben" "gr*o*sse Leistung".
+* QSO: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet "QSO?": "Können Sie direkt Funkverkehr aufnehmen mit ...?", deshalb bietet sich "von *O*hr zu *O*hr" als Merkhilfe an.
 * QRX: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt *X* wieder rufen?
-
-[question:BB202]
-
-<margin>
-Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Regel weniger als $\qty{5}{\watt}$ - möglichst große Distanzen zu überbrücken. Dabei spricht man nach der gleich lautenden Q-Gruppe von *QRP-Betrieb*. Telegrafie mittels CW oder digitalen Übertragungsverfahren ist für QRP-Betrieb besonders gut geeignet.
-</margin>
-
-* QRP: Selbst wenn man sich erst seit kurzem mit dem Amateurfunk befasst, hat man den Begriff "QRP" vielleicht schon gehört. Wenn wir von QRP-Geräten oder QRP-Verbindungen reden, meinen wir Geräte beziehungsweise Funkverbindungen mit kleiner Sendeleistung. Der ursprüngliche Sinn ist naheliegend. "QRP" ist die Aufforderung, die Sendeleistung zu verringern.
-
-[question:BB205]
-
 * QRN: Atmosphärische Störungen. *N*atürliche Störungen ist eine gute Gedächtnisstütze und eine gute Abgrenzung zu QRM, den menschengemachten Störungen.
 * QSB: bedeutet Fading beziehungsweise schwankende Zeichen. Denke an "*b*ergauf und *b*ergab".
-* QSY: Frequenzwechsel, "Change Frequenc*y*"
+* QSY: Frequenzwechsel, kann auch ein Spurwechsel an einer Weggabelung sein. Das *Y* sieht ja wie eine Weggabelung aus.
+* QRP: Die Aufforderung, die Sendeleistung zu verringern, lässt sich gut mit den Merkhilfen *P*iano (in der Musik für «leise») oder *P*ssst! merken.
 
-[question:BB201]
 [question:BB207]
 [question:BB208]
 [question:BB206]
 [question:BE107]
+[question:BE115]
+[question:BB205]
 
 <webmargin>
 | l: | l: Bedeutung | X: Merkhilfe |
@@ -58,7 +39,7 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | QRL | Beschäftigt sein | *L*ästig |
 | QRM | Ich werde gestört | *M*enschengemachte Störung |
 | QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | *O*ben |
+| QRO | Erhöhen Sie die Sendeleistung! | *O*ben, gr*o*sse Leistung |
 | QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst! |
 | QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden), *T*schüss |
 | QRU | Haben Sie etwas für mich? / Ich habe nichts für Sie. | *U*nterlagen |
@@ -76,5 +57,12 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 An der Prüfung können alle Q-Codes aus der Liste vorkommen. Die obigen Fragen sind lediglich Beispiele dafür, wie die Prüfungsfragen gestellt werden könnten.
 
 <attention>
-Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch rechthaberisch und zurechtweisend kundtun.
+Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch zurechtweisend kundtun.
 </attention>
+
+"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
+
+
+<margin>
+Der Begriff "QRP" bezeichnet ursprünglich die Aufforderung, die Sendeleistung zu verringern. Im Amateurfunk wird er auch für Geräte und Funkverbindungen mit geringer Sendeleistung (in der Regel weniger als $\qty{5}{\watt}$) verwendet. Beim sogenannten *QRP-Betrieb* versuchen Funkamateure, mit möglichst geringer Sendeleistung möglichst grosse Distanzen zu überbrücken. CW und digitale Übertragungsverfahren eignen sich dafür besonders gut.
+</margin>
