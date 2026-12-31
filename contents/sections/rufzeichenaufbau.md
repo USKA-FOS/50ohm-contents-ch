@@ -105,13 +105,7 @@ Die Zuweisung der Präfixe an die Länder ist in einem Anhang der Radio Regulati
 Der Schweiz sind die Präfixe HB und HE zugeordnet. Davon hat die Schweiz den Landeskenner HB0 an Liechtenstein abgetreten. Für Amateurfunkrufzeichen wird das Präfix HB verwendet. Das Präfix HE wird aktuell an Höramateure vergeben. Die Verwendung des Präfixes HE für Amateurfunkrufzeichen ist grundsätzlich möglich, das BAKOM macht aktuell jedoch keinen Gebrauch davon.
 
 (Wenn HB und HE der Schweiz zugewiesen sind und nicht alle Präfixe, die mit H beginnen, so gehört 'H' bestimmt nicht zu den Buchstaben, die ein einstelliges Präfix bilden können. Gut zu wissen für die eine Aufgabe.)
-% TODO Einzigartigkeit der Schweiz beschreiben, betreffend 1-9 für CH und 0 für FL.
+
+% TODO 2027 Einzigartigkeit der Schweiz beschreiben, betreffend 1-9 für CH und 0 für FL.
 % als Vertiefungsbox: Warum findet man Liechtenstein nicht in Appendix 42?
-
-
-% TODO Law-Box zu RR Art. 19 richtig verlinken- geht jetzt noch nach irgendwo ins eGov
-%<law>
-%RR Art. 19 [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
-%</law>
-
 
