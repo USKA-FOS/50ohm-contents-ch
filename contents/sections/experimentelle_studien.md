@@ -23,18 +23,20 @@
 
 </law>
 
-**Experimentieren im Amateurfunk: Wann braucht es eine Funkversuchskonzession?**
+
 
 Amateurfunk ist ein experimentelles Hobby. Funkamateurinnen und Funkamateure bauen Antennen, testen Betriebsarten und untersuchen, wie sich Funkwellen ausbreiten. Mit dem Fähigkeitszeugnis für den Amateurfunk darf man Funkanlagen sogar selber herstellen und ändern. Mit dem Einsteigerausweis sind nur im Handel erhältliche Funkanlagen erlaubt, und Änderungen am Senderteil sind nicht zulässig ([Art. 47 VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)).
 
-**Der Rahmen für eigene Versuche**
+**Experimentieren im Amateurfunk: Wann braucht es eine Funkversuchskonzession?**
 
 Auch Experimente müssen sich an die Vorschriften halten. Wichtig sind hier vor allem:
 
 - Frequenzbereiche: [Anhang 4 der VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) listet auf, welche Frequenzbereiche mit welchem Ausweis benützt werden dürfen. Er legt auch die maximale Sendeleistung fest und ob ein Bereich primär oder sekundär zugewiesen ist.
 - Technische Anforderungen: Die Schnittstellen-Anforderung [RIR1101 «Amateurfunkanlagen»](https://www.ofcomnet.ch/api/RIR/1101) beschreibt die technischen Parameter für die einzelnen Amateurfunkbänder.
 
-Wer sich in diesem Rahmen bewegt, braucht für einen Versuch keine Konzession. Einzelne Nutzungen müssen dem BAKOM aber vorgängig gemeldet werden, zum Beispiel fernbediente Anlagen oder der Betrieb im Bereich 1240–1260 MHz.
+Einzelne Nutzungen müssen dem BAKOM aber vorgängig gemeldet werden, zum Beispiel fernbediente Anlagen oder der Betrieb im Bereich 1240–1260 MHz.
+
+Wer sich ausserhalb diesem Rahmen bewegt, braucht für einen Versuch eine Funkversuchskonzession. 
 
 **Wenn der Versuch nicht in den Rahmen passt**
 
