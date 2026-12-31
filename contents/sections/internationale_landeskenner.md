@@ -1,13 +1,12 @@
-Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der Landeskennerliste der [ITU](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
+Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des Präfixes erkennen, aus welchem Land ein Funkpartner kommt. Eine detaillierte Liste mit allen Landeskennern findet sich in der [Landeskennerliste der ITU](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx) (RR Appendix 42), Amateurfunkhandbüchern, dem Internet und in diversen Rufzeichenlisten. 
 
+[question:BD301]
+[question:BD319]
 
 ---
-% Die Liste gut anschauen ob das unserer Liste entspricht. Keine Markierungen
 Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Eselsbrücken gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:n_europaeische_landeskenner_eselsbruecken] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:n_internationale_landeskenner_eselsbruecken] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Eselsbrücken. 
 
 Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren alle Fragen im Fragenkatalog über die Landeskenner beantworten.
-%Eselsbrücke in 3. Spalte, weil die ist ja optional zu lernen. 1 oder 2 Listen nach Gutdünken
-
 
 <webmargin>
 | l: Landeskenner | l: Land | X: Eselsbrücke |
@@ -70,8 +69,7 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 [table:n_internationale_landeskenner_eselsbruecken:Weitere Landeskenner und Eselsbrücken]
 </webmargin>
 
-[question:BD301]
-[question:BD319]
+
 [question:BD320]
 [question:BD302]
 [question:BD321]
