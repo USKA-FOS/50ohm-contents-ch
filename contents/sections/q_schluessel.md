@@ -31,8 +31,10 @@ Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen könne
 
 [question:BB207]
 [question:BB208]
-[question:BB206]
+
+QSY steht für einen Frequenzwechsel. Im Amateurfunkalltag wird QSY auch in der Sprechfunkkommunikation verwendet, wobei das Y häufig englisch («wai») ausgesprochen wird. Insbesondere im 2-Meter-Band und im 70-Zentimeter-Band wird QSY verwendet, um nach der Kontaktaufnahme auf eine andere Frequenz zu wechseln und damit die Anruffrequenz wieder freizugeben.
 [question:BE107]
+[question:BB206]
 
 "QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
 [question:BE115]
