@@ -16,6 +16,11 @@
 [Anhang 4 der Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4): Frequenzbereiche für den Amateurfunk
 
 [Technische Schnittstellen-Anforderungen (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101): Frequenzen und Anwendungsparameter
+
+[Art. 32 der Verordnung über die Nutzung des Funkfrequenzspektrums](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_32): Voraussetzungen für die Erteilung von Funkversuchskonzessionen
+
+[Art. 47 der Verordnung über die Nutzung des Funkfrequenzspektrums](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47): Nutzung der Funkanlage
+
 </law>
 
 **Experimentieren im Amateurfunk: Wann braucht es eine Funkversuchskonzession?**
