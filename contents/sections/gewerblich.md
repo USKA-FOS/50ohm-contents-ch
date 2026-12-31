@@ -18,7 +18,7 @@ Zwei Beispiele:
 
 Der Austausch von Preis-Informationen ist erlaubt ("Ich nutze ein Yaesu FT-991A. Kostet auf dem Gebrauchtmarkt aktuell ca. 700 Franken."). Das konkrete Anbieten, Verhandeln oder Abschliessen eines Verkaufs hingegen ist ein Rechtsgeschäft und damit verboten („Ich habe ein Yaesu FT-991A. Wer zuerst 700 Franken bietet, bekommt es. Deal?").
 
-Reine Vereinsinformationen ohne finanzielle Anreize sind normaler Funkbetrieb ("Unser Verein führt ein Fest durch. Wir freuen uns über Besucher und Helfer."). Das Versprechen von Gegenleistungen (Gutscheine, Geld, Gratis-Leistungen) macht den Aufruf jedoch zu einem unzulässigen rechtsgeschäftlichen Angebot ("Unser Verein sucht noch Helfer für das Fest. Wer mithilft, erhält bei Dienstschluss 200 bar auf die Hand.").
+Reine Vereinsinformationen ohne finanzielle Anreize sind normaler Funkbetrieb ("Unser Verein führt ein Fest durch. Wir freuen uns über Besucher und Helfer."). Das Versprechen von Gegenleistungen (Gutscheine, Geld, Leistungen) macht den Aufruf jedoch zu einem unzulässigen rechtsgeschäftlichen Angebot ("Unser Verein sucht noch Helfer für das Fest. Wer mithilft, erhält bei Dienstschluss 200 bar auf die Hand.").
 [question:VN016]
 
 <latexonly>
