@@ -12,7 +12,7 @@ Bei *nicht industriell gefertigten Sendern und Empfängern* ist ein Schaltschema
 Alle erstellten Unterlagen sollten regelmässig auf Aktualität geprüft werden. Wird die Amateurfunkanlage so verändert, dass die bisherige Dokumentation nicht mehr den tatsächlichen Gegebenheiten entspricht, muss diese angepasst werden. Das trifft z. B. beim Aufbau eines weiteren Antennenmastes zu oder wenn durch einen Antennenwechsel oder eine höhere Sendeleistung ein grösserer Abstand als bisher erforderlich wird.
 
 <law>
-Vollständiger Gesetzestext der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF), Art. 48](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_48](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_48)
+Vollständiger Gesetzestext der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 48](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_48) 
 </law>
 
 
