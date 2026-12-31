@@ -4,12 +4,12 @@ Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des
 [question:BD319]
 
 
-Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Eselsbrücken gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:n_europaeische_landeskenner_eselsbruecken] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:n_internationale_landeskenner_eselsbruecken] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Eselsbrücken. 
+Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Merkhilfen gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:europaeische_landeskenner_Merkhilfen] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:internationale_landeskenner_merkhilfen] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Merkhilfen. 
 
 Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren alle Fragen im Fragenkatalog über die Landeskenner beantworten.
 
 <webmargin>
-| l: Landeskenner | l: Land | X: Eselsbrücke |
+| l: Landeskenner | l: Land | X: Merkhilfe |
 | *CT* | Portugal | CosTa (Küste) |
 | *DA-DR* | Deutschland | |
 | *E7* | Bosnien und Herzegowina | |
@@ -44,11 +44,11 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 | *YO* | Rumänien | |
 | *YT* | Serbien | |
 | *9A* | Kroatien | |
-[table:n_europaeische_landeskenner_eselsbruecken:Europäische Landeskenner und Eselsbrücken]
+[table:europaeische_landeskenner_merkhilfen:Europäische Landeskenner und Merkhilfen]
 </webmargin>
 
 <webmargin>
-| l: Landeskenner | l: Land | X: Eselsbrücke |
+| l: Landeskenner | l: Land | X: Merkhilfe |
 | BY | China | bezahle in Yuan |
 | CE | Chile | |
 | DS-DT | Südkorea | |
@@ -66,7 +66,7 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 | ZL | Neuseeland | Zea-Land |
 | ZS | Südafrika | |
 | *4X* | Israel | |
-[table:n_internationale_landeskenner_eselsbruecken:Weitere Landeskenner und Eselsbrücken]
+[table:internationale_landeskenner_merkhilfen:Weitere Landeskenner und Merkhilfen]
 </webmargin>
 
 
