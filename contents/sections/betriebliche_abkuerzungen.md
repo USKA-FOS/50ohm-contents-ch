@@ -5,7 +5,7 @@ Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkü
 Viele der Abkürzungen aus der Telegrafie kommen in verschiedenen Abschnitten des Kurses vor.
 Die Tabelle [ref:betriebliche_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen. 
 
-Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Abkürzungen welche markiert sind können an der Prüfung vorkommen.
+Die Musterfragen vermitteln einen Eindruck davon, wie die Fragen an der Prüfung gestellt werden könnten. Alle markierten Abkürzungen können an der Prüfung vorkommen.
 
 
 <webmargin>
