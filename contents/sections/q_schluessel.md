@@ -1,6 +1,6 @@
 Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
 
-Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst.
+Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst. In der Empfehlung [M.1172](https://www.itu.int/rec/R-REC-M.1172-0-199510-I/en) finden sich alle offiziellen Q-Codes. Für die Prüfung brauchen wir aber bei weitem nicht alle zu kennen.
 
 Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie können als Frage, als Antwort oder als Aufforderung genutzt werden.
 
@@ -10,7 +10,7 @@ Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise bedeutet 
 
 [question:VA407]
 
-Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen können, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:n_q_gruppen] sind diese Informationen zusätzlich kompakt zusammengefasst.
+Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen können, geben Merkhilfen und erläutern auch die übliche Verwendung im Amateurfunk, wenn diese von der ursprünglichen Bedeutung abweicht. In der Tabelle [ref:q_gruppen_frage_antwort] sind die Q-Gruppen zusätzlich kompakt zusammengefasst.
 
 * **QRG**: Die exakte Frequenz angeben (Frequenz *G*eben). Im Amateurfunkalltag wird QRG auch als Synonym für Frequenz verwendet, beispielsweise «Du bist aber selten auf der QRG». Damit ist sinngemäss gemeint: «Du bist aber selten am Funken» oder «Ich habe dich schon lange nicht mehr gehört».
 * **QRL**: Ich bin beschäftigt. Im Amateurfunkalltag wird QRL für Beschäftigungen aller Art verwendet, beispielsweise auch für die berufliche Tätigkeit. Wenn jemand sagt «Ich bin QRL», bedeutet das sinngemäss «Ich habe gerade keine Zeit». Wer beschäftigt ist, möchte nicht gestört werden, deshalb bietet sich «*L*ästig» als Merkhilfe an.
@@ -30,7 +30,6 @@ Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen könne
 * **QTH**: Mein Standort («*H*ome», «*H*eimat») ist ... Beispielsweise bedeutet «QTH Bern» so viel wie «Mein Standort ist Bern». Trotz der Merkhilfe «Home» ist damit nicht der Wohnort oder das Zuhause gemeint, sondern der aktuelle Standort, an dem man sich gerade befindet.
 
 
-
 Die Q-Codes können in der Prüfung sowohl im Fragetext als auch in den Antwortmöglichkeiten vorkommen.
 [question:BB207]
 [question:BB208]
@@ -46,24 +45,23 @@ Der Begriff "QRP" bezeichnet ursprünglich die Aufforderung, die Sendeleistung z
 [question:BB205]
 
 <webmargin>
-| l: | l: Bedeutung | X: Merkhilfe |
-| QRG | Die exakte Frequenz angeben | Frequenz *G*eben |
-| QRL | Beschäftigt sein | *L*ästig |
-| QRM | Ich werde gestört | *M*enschengemachte Störung |
-| QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | *O*ben, gr*o*sse Leistung |
-| QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst! |
-| QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden), *T*schüss |
-| QRU | Haben Sie etwas für mich? / Ich habe nichts für Sie. | *U*nterlagen |
-| QRV | Ich bin bereit | *v*orbereitet |
-| QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
-| QRZ? | Wer ruft mich? | *Z*uruf |
-| QSB | Fading, Schwankungen der Signalstärke | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | *L*og |
-| QSO? | Können Sie mit Station ... direkt Funkkontakt aufnehmen? | von *O*hr zu *O*hr |
-| QSY | Frequenzwechsel | Spurwechsel, Weggabelung (*Y*) |
-| QTH | Mein Standort | *H*ome, *H*eimat |
-[table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
+| l: Abkürzung | X: Frage | X: Antwort oder Mitteilung |
+| QRG | Teilen Sie mir meine genaue Frequenz (oder die Frequenz von …) mit? | Ihre genaue Frequenz (oder die Frequenz von …) ist … kHz (oder MHz) |
+| QRL | Sind Sie beschäftigt? | Ich bin beschäftigt (oder Ich bin beschäftigt mit … (Name und/oder Rufzeichen)). Bitte nicht stören. |
+| QRM | Wird meine Übermittlung gestört? | Ihre Übermittlung wird gestört …<br>1. nicht<br>2. schwach<br>3. mässig<br>4. stark<br>5. sehr stark |
+| QRN | Werden Sie durch atmosphärische Störungen beeinträchtigt? | Ich werde durch atmosphärische Störungen beeinträchtigt …<br>1. nicht<br>2. schwach<br>3. mässig<br>4. stark<br>5. sehr stark |
+| QRO | Soll ich die Sendeleistung erhöhen? | Erhöhen Sie die Sendeleistung |
+| QRP | Soll ich die Sendeleistung vermindern? | Vermindern Sie die Sendeleistung |
+| QRT | Soll ich die Übermittlung einstellen? | Stellen Sie die Übermittlung ein. |
+| QRV | Sind Sie bereit? | Ich bin bereit. |
+| QRX | Wann werden Sie mich wieder rufen? | Ich werde Sie um ... Uhr auf ... kHz (oder MHz) wieder rufen. |
+| QRZ | Von wem werde ich gerufen? | Sie werden von ... (auf ... kHz [oder MHz]) gerufen. |
+| QSB | Schwankt die Stärke meiner Zeichen? | Die Stärke Ihrer Zeichen schwankt |
+| QSL | Können Sie mir Empfangsbestätigung geben? | Ich gebe Ihnen Empfangsbestätigung |
+| QSO | Können Sie mit … (Rufzeichen) unmittelbar (oder durch Vermittlung) verkehren? | Ich kann mit … (Rufzeichen) unmittelbar (oder durch Vermittlung von …) verkehren |
+| QSY | Soll ich zum Senden auf eine andere Frequenz wechseln? | Wechseln Sie zum Senden auf eine andere Frequenz (oder auf … kHz [oder MHz]). |
+| QTH | Wie ist Ihr Standort nach Breite und Länge (oder nach jeder anderen Angabe)? | Mein Standort ist … Breite, … Länge (oder jede andere Angabe) |
+[table:q_gruppen_frage_antwort:Q-Gruppen mit Frage und Antwort oder Mitteilung]
 </webmargin>
 
 An der Prüfung können alle Q-Codes aus der Liste vorkommen. Die obigen Fragen sind lediglich Beispiele dafür, wie die Prüfungsfragen gestellt werden könnten.
