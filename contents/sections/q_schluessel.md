@@ -1,7 +1,3 @@
-% Tabelle Codes, Stichwort(e), Merkhilfe(n)
-% Lerntext: Original Frage/Antwort (in Landessprache) und heutige Verwendung.
-% Sortierung entweder ABC oder thematisch. ABC!
-
 Die Q-Gruppen sind etwas Besonderes in der Welt des Funks. Sie wurden schon sehr früh festgelegt und sind entsprechend tief in vielen Funkdiensten verwurzelt, nicht nur im Amateurfunk. Sie wurden vor allem geschaffen, um immer wiederkehrende Begriffe schnell und einfach übermitteln zu können.
 
 Das wichtigste internationale Regelwerk für den Funk sind die Radio Regulations (RR). Die Q-Gruppen wurden dort festgelegt, aber der Amateurfunk hat sie teilweise für seine Bedürfnisse angepasst.
@@ -10,8 +6,7 @@ Alle Q-Gruppen sind 3 Zeichen lang und beginnen immer mit dem Buchstaben Q. Sie 
 
 Oft ist es möglich, ein Fragezeichen anzuhängen und damit aus einer Aussage eine Frage zu machen. Während beispielsweise "QRV" bedeutet, dass man empfangsbereit ist, stellt "QRV?" der Gegenstation die Frage, ob diese empfangsbereit ist.
 
-Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin".
-% QTH nicht das beste Beispiel. QRX mit Zeitangabe wäre besser. 
+Bei einigen Q-Gruppen muss eine konkrete Angabe folgen. Beispielsweise sollte nach "QTH", das soviel bedeutet wie "Mein Standort ist...", im Anschluss die eigene Ortsangabe gesendet werden. Eine korrekte Verwendung wäre also beispielsweise "QTH Berlin". Dabei geht es um den aktuellen Standort, nicht um den Wohnort.
 
 [question:VA407]
 
@@ -78,7 +73,7 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
 </webmargin>
 
-An der Prüfung können alle Q-Codes aus der Liste erscheinen. Die obigen Fragen sind nur Beispiele wie die Fragen gestellt sen könnten.
+An der Prüfung können alle Q-Codes aus der Liste vorkommen. Die obigen Fragen sind lediglich Beispiele dafür, wie die Prüfungsfragen gestellt werden könnten.
 
 <attention>
 Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch rechthaberisch und zurechtweisend kundtun.
