@@ -4,7 +4,7 @@
 
 Wird eine Amateurfunkstation außerhalb des Hoheitsgebietes eines Landes betrieben und kein anderes Land hat an diesem Standort ein Hoheitsgebiet, so spricht man von einer "exterritorialen Station". In Deutschland beispielsweise erhalten solche Stationen ein Rufzeichen aus dem Block DPØAA bis DP2ZZZ. Ein aktuelles Schweizer Beispiel ist nicht bekannt.
 
-Beispiele für exterritoriale Stationen sind die Internationale Raumstation (ISS), die Neumayer III-Forschungsstation in der Antarktis und das Forschungsschiff Polarstern mit den Rufzeichen DPØISS, DP0GVN und DP0POL.
+Beispiele für exterritoriale Stationen sind die Internationale Raumstation (ISS), die Neumayer III-Forschungsstation in der Antarktis und das Forschungsschiff Polarstern mit den Rufzeichen DPØISS, DPØGVN und DPØPOL.
 
 Die Internationale Raumstation (ISS) verwendet je nach Modul, Land und Betriebsart verschiedene Rufzeichen:
 - NA1SS: USA (häufig im Columbus-Modul genutzt)
