@@ -16,7 +16,7 @@
 ---
 ## Frequenzbereiche für den Amateurfunkdienst
 
-* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt
+* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt, dazu im NaFZ und in den Radio Interface Regulations (RIR)
 * Zwei Tabellen: Amateurfunkzulassung (HB9) und NOVICE (HB3)
 * Senden nur auf den der Zulassung zugewiesenen Frequenzen
 
@@ -50,6 +50,28 @@
 ---
 [question:VO005]
 ---
+[question:VO006]
+---
+[question:VO007]
+---
+[question:VO008]
+---
+[question:VO009]
+---
 [question:VO010]
+---
+[question:VO011]
+---
+[question:VO012]
+---
+[question:VO013]
+---
+[question:VO014]
+---
+[question:VO015]
+---
+[question:VO016]
+---
+[question:VO017]
 ---
 [question:VO019]
