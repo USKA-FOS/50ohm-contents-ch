@@ -32,8 +32,9 @@ Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um opti
 ---
 
 <margin>
-Bandpläne der IARU-R1 sind (in englischer Sprache) unter [www.iaru-r1.org/on-the-air/band-plans/](https://www.iaru-r1.org/on-the-air/band-plans/) downloadbar
+**Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
+
 
 **Bandpläne sind mehr als nur eine Empfehlung**
 
@@ -50,4 +51,4 @@ Entsprechend sind die Formulierungen im Bandplan: Wäre es ein Behördendokument
 % Frage BC201 zur Verbindlichkeit von Bandplänen.
 [question:BC201]
 
-Die Bandplan-Inhalte werden in den folgenden zwei Kapitel näher erklärt.
+Die Bandplan-Inhalte werden in den folgenden zwei Abschnitten näher erklärt.
