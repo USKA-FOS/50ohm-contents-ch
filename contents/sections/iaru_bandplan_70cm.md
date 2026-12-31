@@ -59,14 +59,17 @@ Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein
 
 Typisch für die Bandpläne des 2m- und 70cm-Bandplanes  (und teilweise auch der anderen VHF- und UHF-Bandpläne) ist, dass es diverse Bandsegmente hat, die exklusiv für eine Nutzung reserviert sind:
 
-- Kommunikation mit Amateurfunk-Satelliten bzw. Kommunikationssatelliten, die unter anderem auch eine Amateurfunk-Nutzlast haben.
 - Kommunikation über Relais
+- Kommunikation über Amateurfunk-Satelliten bzw. Kommunikationssatelliten, die unter anderem auch eine Amateurfunk-Nutzlast haben.
 - Weltraum-Kommunikation
 
+Für die Kommunikation über Relais (engl. *repeater*) gibt jeweils zwei Bandsegmente: Im Segment «repeater output» soll mannur hören, weil dort die Relais  senden. Und im Segment «repeater input» soll man nur dann senden, wenn man gezielt über ein bestimmtes Relais kommunizieren will. Dazu muss man sich im Empfangsgebiet dieses Relais befinden und die Eingabefrequenz und ggf. den Subaudioeton kennen. All dies wird in Abschnitt [sec:relaisfunkstellen] im Detail erklärt.  Jegliche anderen Aussendungen sind unerwünscht.
 
+Für die Kommunikation über Satelliten gibt es  Segmente, die «satellite downlink»,  «satellite exclusive» oder  «satellite downlink» heissen. Auch hier soll man diese  Frequenzen nur nutzen, wenn man über einen bestimmten Satelliten kommunizieren will und dessen  Uplink- und Download-Frequenz kennt, die geeignete Ausrüstung besitzt und die Überflugszeiten kennt.
 
-HIER GEHTS WEITER
+Der Segmentbereich  «Space Communication» ist für Amateurfunkstationen reserviert, die sich im Weltraum (engl. *space*) befinden. Zum Beispiel die Astronauten der ISS nutzen diesen Frequenzbereich für Amateurfunkverbindungen.
 
+Und auch im VHF- und UHF-Band gibt es vereinzelt Segmente, die für Baken reserviert sind. Dies wurde bereits in Abschnitt [sec:iaru_bandplan_2m] behandelt.
 
 <margin>
 **Abkürzung 'MGM' im Bandplan:** <br/> MGM steht für Machine Generated Mode' (maschinell erzeugte Betriebsarten) und bezeichnet Betriebsarten, die mittels Computer bei der sendenden Station generiert und mittels Computer bei der empfangenden Station decodiert werden (Dieser Computer ist v.a. bei älteren Funkgeräten mit dem Funkgerät verbunden, bei neueren Funkgeräten oft auch im Funkgerät integriert). Typische Beispiele von MGM sind die Betriebsarten RTTY, PSK31, Olivia, MSK144. JT 65, FT8, FT4, JTTY, usw. 
