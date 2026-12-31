@@ -6,6 +6,8 @@ Der Aufbau des Amateurfunkrufzeichens ist International geregelt und stellt sich
 
 Geregelt ist es im internationalen Vertrag Radio Regulations (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende.
 
+[question:VA408]
+
 **Begriffdefinition**
 
 Ein Rufzeichen besteht aus mehreren Zeichen. Ein **Zeichen** kann entweder ein **Buchstabe** von A bis Z (die typischerweise in Grossbuchstaben geschrieben werden) oder eine **Ziffer** von 0 bis 9 sein.
@@ -35,6 +37,9 @@ Siehe Beispiele in Abbildung [ref:n_amateurfunkstrationen_aufbau_rufzeichen]
 [picture:654:n_amateurfunkstrationen_aufbau_rufzeichen:Aufbau Rufzeichen - K4EAX, WZ6Y, DL1FLO]
 </margin>
 
+[question:VA409]
+[question:VA410]
+
 **Landeskenner**
 
 Jene Zeichenfolge, die definiert, welchem Land dieses Rufzeichen zugewiesen ist, nennt man **Landeskenner.** Häufig ist der Präfix zugleich auch der Landeskenner, jedoch nicht immer. Der Landeskenner besteht manchmal nur aus dem ersten Zeichen des Rufzeichens, häufig aus dem zweistelligen Präfix und zweistelligen Präfix  und dder nachfolgenden Ziffer.
@@ -60,38 +65,31 @@ Bei allen Rufzeichen, die mit einem anderen Zeichen als B, F, G, I, K, M, N, R o
 
 Bei jenen 9 Buchstaben, die einen einstelligen Präfix ermöglichen, ist dies zugleich auch der Landeskenner. Ihre Zuweisung ist:
 
-- Mit B beginnen = Volksrepublik China
-- Mit F beginnen = Frankreich
-- Mit I beginnen = Italien
-- Mit K, N oder W beginnen = USA 
-- Mit M beginnen = Grossbritanien
-- Mit R beginnen = Russland
+- Rufzeichen beginnt mit B = Volksrepublik China
+- Rufzeichen beginnt mit F = Frankreich
+- Rufzeichen beginnt mit I = Italien
+- Rufzeichen beginnt mit K, N oder W = USA 
+- Rufzeichen beginnt mit M = Grossbritanien
+- Rufzeichen beginnt mit R = Russland
 
 Der Umkehrschluss (z.B. russische Rufzeichen beginnen immer mit  R) ist **nicht** zulässig. Mehrere der genannten Länder haben noch weitere Landeskenner.
 
-**Suffix**
+[question:VA411]
+[question:VA412]
 
-**Zulassung zum Amateurfunk**
-Am Amteurfunk teilnehmen (d.h. ein Signal aussenden) darf. wer im Besitz eines gültigen Rufzeichen ist. Die Rufzeichen werden von den nationalen Kommunkiationsbehöeden herausgegeben.
-In der Schweiz ist dies das *Bundesamt für Kommunikation* (BAKOM).
-eltweit eindeutig**
+**Weltweit eindeutig**
 
 Die Zuweisung der Präfixe an die Länder ist in einem Anhang der Radio Regulations geregelt. Die jeweilige Landesbehörde ist für die Vergabe der Rufzeichen zuständig und muss dabei sicherstellen, dass jedes Rufzeichen nur an eine Person oder Organisation vergeben wird. In dieser Kombination ist sichergestellt, dass jedes Rufzeichen weltweit nur einmal existiert.
+
+[question:VA406]
 
 **Präfixe der Schweiz**
 
 Der Schweiz sind die Präfixe HB und HE zugeordnet. Davon hat die Schweiz den Landeskenner HB0 an Liechtenstein abgetreten. Für Amateurfunkrufzeichen wird das Präfix HB verwendet. Der Präfix HE wird aktuell an Höramateure  vergeben. Die Verwendung des Präfixes HE für Amateurfunkrufzeichen ist grundsätzlich möglich, wird aktuell aber vom BAKOM nicht gemacht.
 
-Das Präfix ist länderspezifisch zugeordnet und kann zur Lokalisierung der Amateurfunkstation dienen. Die Präfixe werden durch die Internationale Fernmeldeunion (International Telecommunication Union, ITU) in den Radio Regulations (RR) festgelegt. Alle Mitgliedstaaten der ITU sind angehalten, diese in nationales Recht umzusetzen.
-
-
-
-Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen. HE wird für die Höramateure verwendet.
 % TODO Einzigartigkeit der Schweiz beschreiben, betreffs 1-9 für CH und 0 für FL.
+% als Veriefungsbox: Warum findet man Lichtenstein nicht in Appendix 42
 
-[question:VA406]
-[question:VA408]
-[question:VA409]
 
 ---
 % TODO Erklärung der Rufzeichenbildung
@@ -99,6 +97,5 @@ Für die Schweiz sind in den Radio Regulations die Präfixe HB und HE vorgesehen
 %<law>
 %RR Art. 19 [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
 %</law>
-[question:VA410]
-[question:VA411]
-[question:VA412]
+
+
