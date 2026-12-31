@@ -6,14 +6,17 @@ Nach dem Fernmeldegesetz [index:Fernmeldegesetz] (Art. 22 FMG) darf das Funkfreq
 
 ---
 <law>
-[Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" VVNF
+[Anhang 4 der Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4): Frequenzbereiche für den Amateurfunk
+
+[Technische Schnittstellen-Anforderungen (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101): Frequenzen und Anwendungsparameter
 
 Alle Informationen zum ["Nationalen Frequenzzuweisungsplan" (NaFZ)](https://www.bakom.admin.ch/de/nationaler-frequenzzuweisungsplan) findet man auf dieser Webseite des BAKOM.
 
 </law>
 
 Funkamateure dürfen Funkbetrieb nur auf den ihnen zugeteilten Frequenzen durchführen.
-Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF) geregelt. 
+Die Frequenzbereiche für den Amateurfunkdienst in der Schweiz sind im Anhang 4 der "Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums" (VVNF), 
+dem NaFZ (nationalen Frequenzzuweisungsplan) und den Radio Intrerface Regulations (RIRs) geregelt. 
 Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließlich die nationalen Bestimmungen massgebend, die sich jedoch an den internationalen Vereinbarungen orientieren.
 [question:VO034]
 [question:VO037]
@@ -24,7 +27,7 @@ Auch wenn die Frequenzbereiche international vereinbart werden, sind ausschließ
 [photo:1005:Legende_zu_Verweiszeichen:Legende zu den Verweiszeichen]
 </margin>
 
-Der Anhang 4 besteht aus zwei Tabellen. Die eine Tabelle gilt für die Amateurfunkzulassung (HB9), die andere Tabelle gilt für die Amateurfunkzulassung NOVICE (HB3). Zu beiden Listen gibt es eine Legende, welche die in der Tabelle verwendeten hochgestellten Verweiszeichen erläutert, die die speziellen Nutzungsbestimmungen kennzeichnen.
+Der Anhang 4 der VVNF besteht aus zwei Tabellen. Die eine Tabelle gilt für die Amateurfunkzulassung (HB9), die andere Tabelle gilt für die Amateurfunkzulassung NOVICE (HB3). Zu beiden Listen gibt es eine Legende, welche die in der Tabelle verwendeten hochgestellten Verweiszeichen erläutert, die die speziellen Nutzungsbestimmungen kennzeichnen. Diese Tabellen werden an der Prüfung abgegeben und müssen *nicht* auswendig gelernt werden.
 %Evtl Bild von Legende in Marginale?
 
 Denn neben den Frequenzbereichen enthält der Anhang 4 auch ausführliche Nutzungsbestimmungen [index:Frequenzzuteilung:Nutzungsbestimmungen] u.a. mit welcher maximalen Leistung man senden darf, die ebenfalls von jedem Funkamateur einzuhalten sind. 
@@ -44,7 +47,9 @@ Hier gehts direkt zum System zur Meldung für [Spezielle Frequenznutzung](https:
 <law>
 Hier gehts direkt zur [Hilfstabelle](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) wie sie an der Prüfung abgegeben wird.
 
-Weil in Artikel 6 der VVNF definiert ist, wer diese Frequenzen nutzen darf und dort auf die Liste im Anhang 4 verwiesen wird, trägt auch die Liste den "Titel" Art. 6 VVNF, obwohl es strenggenommen der Anhang 4 zur VVNF ist.
+% EXR (31.12.2026): sollte in den nächsten Tagen gefixt sein
+% Weil in Artikel 6 der VVNF definiert ist, wer diese Frequenzen nutzen darf und dort auf die Liste im Anhang 4 verwiesen wird, trägt auch die Liste den "Titel" Art. 6 VVNF, obwohl es strenggenommen der Anhang 4 zur VVNF ist.
+
 </law>
 
 %INFO: Bild 1004 neu aus der Hilfstabelle des BAKOM vom 27.10.2025 erstellt (Stand 261230)
