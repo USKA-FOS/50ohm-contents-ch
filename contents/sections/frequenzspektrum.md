@@ -25,8 +25,8 @@ An der Prüfung können Fragen aus der gesamten Liste vorkommen. Die angezeigten
 [question:BC104]
 [question:BC105]
 [question:BC106]
-[question:BC105]
-[question:BC106]
+[question:BC107]
+[question:BC108]
 
 
 % INFO: verschoben nach 2.13 Amateurfunkbänder. Für die folgenden Fragen muss man die sehr häufig genutzen Bänder, den jeweiligen Bereichen zuordnen können. Das $\qty{10}{\meter}$-Band gehört gerade noch zur Kurzwelle, $\qty{2}{\meter}$ liegt im VHF- und $\qty{70}{\centi\meter}$ liegt im UHF-Bereich.[question:BC101][question:BC102][question:BC103]
