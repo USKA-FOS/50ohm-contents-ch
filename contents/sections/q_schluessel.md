@@ -70,3 +70,20 @@ An der Prüfung können alle Q-Codes aus der Liste vorkommen. Die obigen Fragen 
 Die von der ursprünglichen Bedeutung abweichende Verwendung einiger Q-Codes im Amateurfunkalltag gefällt so manchen Puristen nicht sonderlich gut. Es kann daher durchaus vorkommen, dass man deswegen zurechtgewiesen wird.
 </attention>
 
+TEST: 
+* **QRG**: Die exakte Frequenz angeben (Frequenz **G**eben). Im Amateurfunkalltag wird QRG auch als Synonym für Frequenz verwendet, beispielsweise «Du bist aber selten auf der QRG». Damit ist sinngemäss gemeint: «Du bist aber selten am Funken» oder «Ich habe dich schon lange nicht mehr gehört».
+* **QRL**: Ich bin beschäftigt. Im Amateurfunkalltag wird QRL für Beschäftigungen aller Art verwendet, beispielsweise auch für die berufliche Tätigkeit. Wenn jemand sagt «Ich bin QRL», bedeutet das sinngemäss «Ich habe gerade keine Zeit». Wer beschäftigt ist, möchte nicht gestört werden, deshalb bietet sich «**L**ästig» als Merkhilfe an.
+* **QRM**: Störung bzw. als Frage: Werden Sie gestört? Werden Sie durch «**m**enschengemachte» Störungen gestört? Damit sind Störungen gemeint, die von Menschen bzw. durch von Menschen betriebene Geräte hervorgerufen werden, z. B. durch eine Photovoltaikanlage oder eine Sendung eines Funkamateurs auf einer benachbarten Frequenz.
+* **QRN**: Atmosphärische Störungen. «**N**atürliche Störungen» ist eine gute Gedächtnisstütze und eine gute Abgrenzung zu QRM, den menschengemachten Störungen.
+* **QRO**: Steht für «Sendeleistung erhöhen». Leichter merken kann man sich das vielleicht mit «Leistung nach **o**ben» oder «gr**o**sse Leistung». Im Amateurfunkalltag wird QRO auch als Bezeichnung für den Betrieb mit hoher Sendeleistung verwendet, ähnlich wie QRP für tiefe Sendeleistung.
+* **QRP**: Die Aufforderung, die Sendeleistung zu verringern, lässt sich gut mit den Merkhilfen **P**iano (in der Musik für «leise») oder **P**ssst! merken.
+* **QRT**: Stellen Sie die Übermittlung ein (**t**erminate = beenden)! Im Amateurfunkalltag beenden viele Funkamateure ihre Aussendung mit dem Hinweis «Ich mache QRT». Man sagt damit «**T**schüss».
+* **QRU**: Bedeutet eigentlich «Ich habe nichts für Sie» bzw. als Frage (QRU?): «Haben Sie etwas für mich?» Deshalb bieten sich «**U**nterlagen» als Merkhilfe an. Im Amateurfunkalltag hört man QRU gelegentlich zusammen mit QRT als Verabschiedung: «QRU, QRT» bedeutet sinngemäss «Ich habe nichts mehr mitzuteilen, ich sage Tschüss».
+* **QRV**: Ich bin bereit (ich bin **v**orbereitet). Im Amateurfunkalltag wird QRV auch verwendet, um auszudrücken, dass man auf einem bestimmten Band oder einer bestimmten Frequenz erreichbar ist. Beispielsweise: «Ich bin heute Abend auf 80 m QRV».
+* **QRX**: Ich rufe Sie wieder. Als Frage (QRX?): Wann werden Sie mich wieder rufen? Werden Sie mich zum Zeitpunkt **X** wieder rufen?
+* **QRZ?**: Damit fragt man, wer einen gerufen hat (es ist ein «**Z**uruf»).
+* **QSB**: Bedeutet Fading beziehungsweise schwankende Zeichen. Als Merkhilfen bieten sich «**b**ald stärker, **b**ald schwächer» oder «**S**chwankender **B**alken» (Signalstärkeanzeige am Empfänger) an.
+* **QSL**: Bedeutet Empfangsbestätigung bzw. als Frage: Bitte um Empfangsbestätigung (es ist im **L**og).
+* **QSO**: Im Alltag wird die Abkürzung für eine Funkverbindung gebraucht. Das ist eine freizügige, aber übliche Interpretation. Korrekt bedeutet «QSO?»: «Können Sie direkt Funkverkehr mit ... aufnehmen?» Deshalb bietet sich «von **O**hr zu **O**hr» als Merkhilfe an.
+* **QSY**: Frequenzwechsel. Als Merkhilfe kann auch ein Spurwechsel an einer Weggabelung dienen. Das **Y** sieht ja wie eine Weggabelung aus.
+* **QTH**: Mein Standort («**H**ome», «**H**eimat») ist ... Beispielsweise bedeutet «QTH Bern» so viel wie «Mein Standort ist Bern». Trotz der Merkhilfe «Home» ist damit nicht der Wohnort oder das Zuhause gemeint, sondern der aktuelle Standort, an dem man sich gerade befindet.
