@@ -1,14 +1,12 @@
 Ein Relais ermöglicht eine größere Reichweite als dies bei direkter Verbindung zwischen zwei Amateurfunkstationen oftmals möglich ist. Relais werden meist an exponierten Standorten, z. B. auf Berggipfeln, Hochhäusern, Kirch- und sonstigen Türmen, errichtet. Es gibt auch Relais in Satelliten, die um die Erde kreisen. 
 
-Aufbau und Funktion eines terrestrischen Relais sind im Bild [ref:n_relaisfunkstellen_aufbau] schematisch dargestellt. Senden und Empfangen erfolgt auf unterschiedlichen Frequenzen. Das Zahlenbeispiel stammt vom Relais auf dem Üetliberg.
+Ist zum Beispiel ein Berg zwischen zwei Funkstationen, so ist es unmöglich, durch den Berg hindurchzusenden. Ein Relais auf dem Berggipfel ermöglicht es trotzdem, eine Verbindung aufzubauen, da beide Stationen das Relais direkt erreichen können.
 
 <margin>
 [picture:648:n_relaisfunkstellen_aufbau:Schematische Darstellung einer Relaisfunkstelle mit Nutzern]
 </margin>
 
-Ist zum Beispiel ein Berg zwischen zwei Funkstationen, so ist es unmöglich, durch den Berg hindurchzusenden. Ein Relais auf dem Berggipfel ermöglicht es trotzdem, eine Verbindung aufzubauen, da beide Stationen das Relais direkt erreichen können.
-
-
+Aufbau und Funktion eines terrestrischen Relais sind im Bild [ref:n_relaisfunkstellen_aufbau] schematisch dargestellt. Senden und Empfangen erfolgt auf unterschiedlichen Frequenzen. Das Zahlenbeispiel stammt vom Relais auf dem Üetliberg ZH.
 
 ---
 
@@ -20,8 +18,7 @@ Merkblatt Amateurfunk des BAKOM; Kapitel 1.3: [Betrieb von unbedienten Stationen
 VNF, [Art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) Abs. 2: Unbediente Amateurfunkanlagen dürfen nur von Amateurfunkvereinen in Betrieb genommen werden.
 </law>
 
-
-In der Schweiz dürfen nur Amateurfunkvereine unbediente Stationen, also auch Relais, betreiben.
+In der Schweiz dürfen nur Amateurfunkvereine Relais betreiben, weil nur sie unbediente Stationen betreiben dürfen.
 
 Amateurfunkvereine, die eine unbediente Station errichten möchten, unterliegen der Meldepflicht an das BAKOM (Registrierung). Diese muss vor der Inbetriebnahme beim BAKOM eingeholt werden.
 Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür kann sich der Verein an die USKA wenden (Kontakt: [qrg@uska.ch](mailto:qrg@uska.ch)), die ihn auf freiwilliger Basis dabei unterstützt. Danach kann er die Meldung beim BAKOM über das eGov-Portal durchführen.
@@ -154,4 +151,5 @@ Eine Besonderheit gibt es bei der Beurteilung einer Funkverbindung über eine Re
 % Den Titel von Relaisfunkstelle auf Relais geändert.
 % Weitere Vorkommen von Relaisfunkstelle auf Relais geändert.
 % TODO für Helvetisierung des Rufzeichenplans eingefügt. 
-%YPA: Alles was nach Deutschland aussieht o.ä. deakiviert % 
+%YPA: Alles was nach Deutschland aussieht o.ä. deakiviert (%)
+%ARK hat alles kontrolliert ob das was sichtbar ist passt. Details werden später noch ausgearbeitet (Stand 31.12.26, 17.10)
