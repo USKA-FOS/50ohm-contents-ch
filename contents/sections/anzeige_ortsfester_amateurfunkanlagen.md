@@ -4,13 +4,14 @@
 
 Funkamateure müssen über ihre Funkanlage eine Dokumentation führen. Diese muss man allerdings nicht vorsorglich einreichen, sondern an der Amateurfunkstation bereitzuhalten und dem BAKOM auf Verlangen zur Verfügung stellen.
 
-Diese Dokumentation besteht aus einem Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbereiche, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage. Unter *Charakteristiken der Antennenanlage* wird eine *nachvollziehbare* Dokumentation über die Einhaltung der Anforderungen, Antennendiagramme, Lagepläne, Bauzeichnung oder Skizze mit Bemassung, verstanden. Unter *Einhaltung der Anforderungen* versteht man die *Personenschutzsicherheitsabstände", NISV-Berechnungen, etc.
+Diese Dokumentation besteht aus einem Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbereiche, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage. Unter *Charakteristiken der Antennenanlage* wird eine *nachvollziehbare* Dokumentation über die Einhaltung der Anforderungen, Antennendiagramme, Lagepläne, Bauzeichnung oder Skizze mit Bemassung, verstanden. Unter *Einhaltung der Anforderungen* versteht man die Personenschutzsicherheitsabstände, NISV-Berechnungen, etc.
 
 Bei *nicht industriell gefertigten Sender und Empfänger* ist ein Schaltschema erforderlich. Unter diese Kategorie fallen alle Selbstbaugeräte und Bausätze, aber auch modifizierte handelsübliche Geräte.
 
 [question:VN021]
 
----
+Alle erstellten Unterlagen sollten regelmäßig auf Aktualität geprüft werden. Wenn an der Amateurfunkanlage etwas so verändert wurde, dass sie nicht mehr den bisherigen Gegebenheiten entspricht, muss die Dokumentation angepasst werden. Das trifft z. B. bei Aufbau eines weiteren Antennenmastes zu oder wenn durch einen Antennenwechsel oder höhere Sendeleistung ein größerer Abstand als bisher erforderlich wird.
+
 <law>
 Vollständiger Gesetzestext der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 48](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_48) 
 </law>
@@ -25,8 +26,4 @@ Die Berechnung darf mit dem vereinfachten Bewertungsverfahren, per Fern- oder Na
 Manchmal senden Funkamateure auf mehreren Frequenzen gleichzeitig. Bei der Berechnung des Personenschutzabstands müssen deshalb alle zeitgleichen Aussendungen einer ortsfesten Amateurfunkstation berücksichtigt werden. Wird dabei mit mehr als einer Antenne gleichzeitig gesendet, so müssen alle Antennen für den Personenschutzabstand zusammen betrachtet werden. Das ist immer dann der Fall, wenn sich die jeweiligen Sicherheitsabstände überschneiden.
 
 Das ganze Kapitel 20 beschäftigt sich intensiv mit dieser Thematik. Die Berechungen und entsprechende Hilfsmittel werden ausführlich im Kapitel 20 behandelt.
-
-
-Alle erstellten Unterlagen sollten regelmäßig auf Aktualität geprüft werden. Wenn an der Amateurfunkanlage etwas so verändert wurde, dass sie nicht mehr den bisherigen Gegebenheiten entspricht, muss die Dokumentation angepasst werden. Das trifft z. B. bei Aufbau eines weiteren Antennenmastes zu oder wenn durch einen Antennenwechsel oder höhere Sendeleistung ein größerer Abstand als bisher erforderlich wird.
-
 
