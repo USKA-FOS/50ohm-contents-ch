@@ -85,8 +85,9 @@ Da Frequenzbänder unterschiedliche Ausbreitungsbedingungen zu unterschiedlichen
 Dass eine Antenne resonant ist, bedeutet noch nicht, dass sie auch eine gute Abstrahlcharakteristik aufweist. Oftmals ist es gewünscht, eine möglichst flache Abstrahlung zu erreichen. Bei gegenüber Erde erregten Vertikalantennen ergibt sich eine Länge von ca. $5/8 \lambda$ als Optimum.
 
 <indepth>
-Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$ nicht resonant. Resonanzen ergeben sich nur bei $1/4$, $3/4$, $5/4$ usw. Daher ist eine Anpassung nötig. Dies wird in der Regel durch Einfügen einer Spule erreicht, welche die elektrische Länge von $5/8$ auf $6/8$ (also $3/4$) verlängert. Solche Spulen sieht man oft bei Antennen für Motorfahrzeuge.
-% TODO: Bild VHF oder CB-Fahrzeugantenne
+Ein einfacher Draht mit Erde als Gegenpol ist bei einer Länge von $5/8 \lambda$ nicht resonant. Resonanzen ergeben sich nur bei $1/4$, $3/4$, $5/4$ usw. Daher ist eine Anpassung nötig. Dies wird in der Regel durch Einfügen einer Spule erreicht, welche die elektrische Länge von $5/8$ auf $6/8$ (also $3/4$) verlängert. Solche Spulen sieht man oft bei Antennen für Motorfahrzeuge (vgl. Abbildung [ref:a_fahrzeugantennen]).
+
+[photo:1013:a_fahrzeugantennen:Fahrzeugantennen mit Spulen]
 </indepth>
 
 <attention>
