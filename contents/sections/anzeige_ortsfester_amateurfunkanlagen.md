@@ -1,13 +1,13 @@
 % in HB NUR DOKUMENTATIONSPFLICHT
-%TODO Texte sinngemäss übernehmen, löschen, ergänzen, Law-Box verlinken
+%TODO Texte sinngemäss übernehmen, löschen, ergänzen
 
 Funkamateure müssen über ihre Funkanlage eine Dokumentation führen. Diese muss allerdings nicht vorsorglich eingereicht, sondern an der Amateurfunkstation bereitgehalten und dem BAKOM auf Verlangen zur Verfügung gestellt werden.
 
-Diese Dokumentation besteht aus einem Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbereiche, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage. Unter Charakteristiken der Antennenanlage versteht man eine nachvollziehbare Dokumentation über die Einhaltung der Anforderungen sowie Antennendiagramme, Lagepläne, Bauzeichnungen oder Skizzen mit Bemassung. Zur Dokumentation der Einhaltung der Anforderungen gehören unter anderem die Angaben zu den Personenschutz-Sicherheitsabständen und die NISV-Berechnungen.
+Diese Dokumentation besteht aus einem Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbereiche, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage. Unter *Charakteristiken der Antennenanlage* versteht man eine nachvollziehbare Dokumentation über die Einhaltung der Anforderungen sowie Antennendiagramme, Lagepläne, Bauzeichnungen oder Skizzen mit Bemassung. Zur *Dokumentation der Einhaltung der Anforderungen* gehören unter anderem die Angaben zu den Personenschutz-Sicherheitsabständen und die NISV-Berechnungen.
 
 Bei *nicht industriell gefertigten Sendern und Empfängern* ist ein Schaltschema erforderlich. Unter diese Kategorie fallen alle Selbstbaugeräte und Bausätze, aber auch modifizierte handelsübliche Geräte.
 
-[question\:VN021]
+[question:VN021]
 
 Alle erstellten Unterlagen sollten regelmässig auf Aktualität geprüft werden. Wird die Amateurfunkanlage so verändert, dass die bisherige Dokumentation nicht mehr den tatsächlichen Gegebenheiten entspricht, muss diese angepasst werden. Das trifft z. B. beim Aufbau eines weiteren Antennenmastes zu oder wenn durch einen Antennenwechsel oder eine höhere Sendeleistung ein grösserer Abstand als bisher erforderlich wird.
 
