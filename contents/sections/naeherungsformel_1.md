@@ -29,7 +29,7 @@ Für die Berechnung selbst stehen im Mitgliederbereich unter [Emissions-Berechnu
 % Entfernte deutsche Quelle: [Erläuterungen zur BEMFV](https://50ohm.de/ebemfv)
 </indepth>
 
-%TODO Applet basteln: https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-wellen/versuche/dipolstrahlung-animation
+%TODO-DARC Applet basteln: https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-wellen/versuche/dipolstrahlung-animation 
 
 Auf diesen Sachverhalt zielt die folgende Frage ab:
 
