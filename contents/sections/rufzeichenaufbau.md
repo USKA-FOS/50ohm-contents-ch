@@ -2,9 +2,9 @@ Am Amteurfunk teilnehmen (d.h. ein Signal aussenden) darf. wer im Besitz eines g
 
 **International geregelt**
 
-Der Aufbau des Amateurfunkrufzeichens ist International geregelt und stellt sicher, dass jedes Rufzeichen weltweit einmalig ist.
+Der Aufbau des Amateurfunkrufzeichens ist International geregelt und es gibt Mecchanismen, die sicherstellen, dass jedes Rufzeichen weltweit einmalig ist. sDer Aufbau eines Amateurfunkrufzeichens ist es im internationalen Vertrag *Radio Regulations* (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende. Die Aufteilung von Rufzeichenblöcke auf die einzelnen Länder ist in den Radio Regulations, Band 2, Appendix 42 geregelt.
 
-Geregelt ist es im internationalen Vertrag Radio Regulations (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende.
+(Prüfungsrelevant ist, dass dies in den *Radio Regulations* international festgelegt ist. Die Artikelnummern muss man nicht auswendig kennen.)
 
 [question:VA408]
 
@@ -21,7 +21,9 @@ Der **Präfix** besteht entweder aus
 - einem einzelnen Buchstaben,
 - aus zwei Buchstaben,
 - aus einem Buchstaben und einer Ziffer
-- oder aus einer Ziffer und einem Buchstaben. 
+- oder aus einer Ziffer und einem Buchstaben.
+
+ (Daraus folgt u.a.: es gibt keine Präfixe, die nur aus Ziffern bestehen.)
 
 Nach dem Präfix folgt immer eine **Ziffer**, ganz unabhängig davon, ob das letzte Zeichen des Präfixes ein Buchstabe oder eine Ziffer war.
 
