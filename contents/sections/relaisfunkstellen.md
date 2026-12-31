@@ -110,10 +110,14 @@ Bei Funkbetrieb über Relaisstationen sollten die Durchgänge möglichst kurz ge
 Bei einer gleichzeitigen Spracheingabe zweier unterschiedlicher Stationen wird die Aussendung des Relais bis zur Unlesbarkeit gestört. Um dieses sogenannte *Doppeln* zu vermeiden, sollte stets eine ordentliche Übergabe zwischen den Repeaternutzern erfolgen. Das bedeutet auch, erst dann mit der Aussendung zu beginnen, wenn die vorherige Station ihre Aussendung beendet hat.
 
 ---
-<indepth>
-Ordentliche Übergabe erklären
-</indepth>
-%Todo Margin-Box sinnvoll füllen
+
+% ------------------------------
+%YPA: Auftrag an EVT: Indepth-Marginale zu Ordentliche Übergabe erklären
+
+%EVT: Der Text dazu habe ich erstellt. Er ist jedoch zu lang für eine Marginale (2860 Zeichen inkl. Leerschläge).
+
+%YPA: In diesem Fall in Kapitel 18 eine eigene Section machen dafür. Auf diese in 4.9 verweisen. Umsetzung erst im Januar. Hierzu ein Issue eröffnen.
+% ------------------------------
 
 [question:NE310]
 [question:BE405]
@@ -122,10 +126,10 @@ Ordentliche Übergabe erklären
 Eine Besonderheit gibt es bei der Beurteilung einer Funkverbindung über eine Relaisfunkstation. Da die Signalstärke, mit der man den Funkpartner empfängt, die Signalstärke der Relaisstation ist und nicht die Signalstärke des Funkpartners, verzichtet man auf deren Angabe. Im Rapport wird nur die Lesbarkeit (R) beurteilt.
 
 ---
+
 <indepth>
-Rapport auf Relais mit Beispiel erklären.
+**Korrekter Rapport bei Funkverbindungen übers  Relais** <br/> Bei einer direkten Funkverbindung in Phonie gebe ich einen RS-Rapport (z.B. 59). Findet die gleiche Funkverbindung übers Relais statt, kann ich die Sendeleistung meines Gesprächspartner nicht beurteilen, da ich ja nicht die ursprüngliche Aussendung meines Gesprächspartners empfange sondern die Wiederausstrahlung durch das Relais. Deshalb kann nur eine Aussage über die Verständlichkeit des ankommenden Signals gemacht werden. Der Rapport beschränkt sich auf das R im RST-Rapport: "Dein Rapport: R = 5". Mit "R=5" kommt es auch ins Log und auf die QSL-Karte. Wer mag kann mündlich ergänzen (ohne Eintrag ins RST-Feld im Log und auf der QSL-Karte): "... und das Relais empfange ich mit S = 9".
 </indepth>
-%Todo Margin-Box sinnvoll füllen
 
 [question:BE408]
 
