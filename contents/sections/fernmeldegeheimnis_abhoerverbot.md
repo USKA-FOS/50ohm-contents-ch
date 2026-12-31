@@ -76,9 +76,7 @@ Die Liste ist nicht abschliessend. Ist ein Gerät nicht auf der Liste aufgeführ
 
 [question:VQ007]
 
-Weiterführende Informationen:
-
-- 
+ 
 <law>
 Weiterführende Informationen:
 
