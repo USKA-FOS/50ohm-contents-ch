@@ -58,16 +58,16 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | *QRL | Beschäftigt sein | *L*ästig |
 | *QRM | Ich werde gestört | *M*enschengemachte Störung |
 | *QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| *QRO | Erhöhen Sie die Sendeleistung! | Ein paar Watt *o*bendrauf legen |
-| *QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst!|
-| *QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden) |
-| *QRU | Haben sie etwas für mich? | ??? |
+| *QRO | Erhöhen Sie die Sendeleistung! | Leistung nach *o*ben |
+| *QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst! |
+| *QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden), *T*schüss |
+| *QRU | Haben Sie etwas für mich? / Ich habe nichts für Sie. | *U*nterlagen |
 | *QRV | Ich bin bereit | *v*orbereitet |
 | *QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
-| QRZ? | Wer hat mich gerufen? | Bitte nenne das Rufzeichen ein *z*weites Mal! |
-| *QSB | Fading, Schwankungen | *B*ergauf, *B*ergab |
+| QRZ? | Wer ruft mich? | *z*urufen |
+| *QSB | Fading, Schwankungen der Signalstärke | *B*ergauf, *B*ergab |
 | *QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
-| *QSO? | Erreichen Sie Station ... ? |  |
+| *QSO? | Können Sie mit Station ... direkt Funkkontakt aufnehmen? | von *O*hr zu *O*hr |
 | *QSY | Frequenzwechsel | Change Frequenc*y* |
 | *QTH | Mein Standort | *H*ome, *H*eimat |
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
