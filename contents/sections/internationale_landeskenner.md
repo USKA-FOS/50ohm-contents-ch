@@ -4,7 +4,7 @@ Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des
 [question:BD319]
 
 
-Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Merkhilfen gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:europaeische_landeskenner_Merkhilfen] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:internationale_landeskenner_merkhilfen] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Merkhilfen. 
+Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Merkhilfen gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:europaeische_landeskenner_merkhilfen] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:internationale_landeskenner_merkhilfen] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Merkhilfen. 
 
 
 <webmargin>
