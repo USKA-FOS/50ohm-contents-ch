@@ -2,9 +2,11 @@ Am Amteurfunk teilnehmen (d.h. ein Signal aussenden) darf. wer im Besitz eines g
 
 **International geregelt**
 
-Der Aufbau des Amateurfunkrufzeichens ist International geregelt und es gibt Mecchanismen, die sicherstellen, dass jedes Rufzeichen weltweit einmalig ist. sDer Aufbau eines Amateurfunkrufzeichens ist es im internationalen Vertrag *Radio Regulations* (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende. Die Aufteilung von Rufzeichenblöcke auf die einzelnen Länder ist in den Radio Regulations, Band 2, Appendix 42 geregelt.
+Amateurfunkrufzeichens sind international geregelt und es gibt Mecchanismen, die sicherstellen, dass jedes Rufzeichen weltweit einmalig ist. 
 
-(Prüfungsrelevant ist, dass dies in den *Radio Regulations* international festgelegt ist. Die Artikelnummern muss man nicht auswendig kennen.)
+Der  Rufzeichenaufbau ist im internationalen Vertrag *Radio Regulations* (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende geregelt. Die Aufteilung von Rufzeichenblöcke auf die einzelnen Länder ist in den Radio Regulations, Band 2, Appendix 42 geregelt.
+
+(Prüfungsrelevant ist, dass de Rufzeichenaufbau in den *Radio Regulations* (RR) international festgelegt ist und die Zuweisung der Rufzeichenblöcke auf die Länder in einem Anhang (engl. *Appendix*) der RR. Die Artikelnummern muss man hingegen nicht auswendig kennen.)
 
 [question:VA408]
 
@@ -23,11 +25,19 @@ Der **Präfix** besteht entweder aus
 - aus einem Buchstaben und einer Ziffer
 - oder aus einer Ziffer und einem Buchstaben.
 
- (Daraus folgt u.a.: es gibt keine Präfixe, die nur aus Ziffern bestehen.)
+----
+
+(Daraus folgt u.a.: es gibt keine Präfixe, die nur aus Ziffern bestehen.)
+
+<tip>
+Beacchte die Sätze in Klammeern. Sie geben die wertvolle Hinweise, um die Aufgaben VA 411 und VA412 zu lösen. ;-)
+</tip>
 
 Nach dem Präfix folgt immer eine **Ziffer**, ganz unabhängig davon, ob das letzte Zeichen des Präfixes ein Buchstabe oder eine Ziffer war.
 
 Nach der Ziffer folgt der **Suffix**. Er kann aus Ziffern und/oder Buchstaben bestehen. Das letzte Zeichen eines Suffixes ist jedoch immer ein Buchstabe. Im Normalfall besteht ein Suffix aus maximal 4 Zeichen. Ausnahmen sind möglich (siehe [sec:besondere_anlaesse]
+
+(Daraus folgt u.a.: Hat ein Rufzeichen nur eine einzige Ziffer, müssen die Zeichen davor der Präfix sein und die Zeichen danach der Suffix.)
 
 ---
 
@@ -89,8 +99,10 @@ Die Zuweisung der Präfixe an die Länder ist in einem Anhang der Radio Regulati
 
 Der Schweiz sind die Präfixe HB und HE zugeordnet. Davon hat die Schweiz den Landeskenner HB0 an Liechtenstein abgetreten. Für Amateurfunkrufzeichen wird das Präfix HB verwendet. Der Präfix HE wird aktuell an Höramateure  vergeben. Die Verwendung des Präfixes HE für Amateurfunkrufzeichen ist grundsätzlich möglich, wird aktuell aber vom BAKOM nicht gemacht.
 
+(Wenn HB und HE der Schweiz zugewiesen sind und nicht alle, die mit H beginnen, so gehört 'H¨ bestimmt nicht zu den Buchstaben, die einen einziffrigen Präfix bilden können. Gut zu wissen, für die eine Aufgabe.)
 % TODO Einzigartigkeit der Schweiz beschreiben, betreffs 1-9 für CH und 0 für FL.
 % als Veriefungsbox: Warum findet man Lichtenstein nicht in Appendix 42
+
 
 
 ---
