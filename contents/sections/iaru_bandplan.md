@@ -27,7 +27,7 @@ Die ITU (siehe ganz oben) ist unterteilt in drei Weltregionen:
 
 Diese drei Regionen haben teilweise voneinander abweichende Frequenzuweisungen. So gibt es auch Abweichungen bei den Bandgrenzen der einzelnen Amateurfunk-Bänder.
 
-Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um optimal bei der ITU lobbieren zu können. Wegen der unterschiedlichen Bandgrenzen gibt es für jede Region eigene Bandpläne. Für uns in  Europa sind also nur die Bandpläne der IARU Region 1 (Kurzschreibweise: **IARU-R1**) von Relevanz.
+Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um optimal bei der ITU lobbieren zu können. Wegen der unterschiedlichen Bandgrenzen gibt es für jede Region eigene Bandpläne. Für uns in  Europa sind also nur die Bandpläne der IARU Region 1 (Kurzschreibweise: **IARU-R1**) von Relevanz. Dies wird in Abschnitt [sec:itu_regionen] vertieft.
 
 ---
 
