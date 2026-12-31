@@ -36,7 +36,7 @@ Die Musterfragen vermitteln einen Eindruck davon, wie die Fragen an der Prüfung
 </webmargin>
 
 <tip>
-Silent Key wird im Amateurfunk auch verwendet für verstorbenen Amateurfunkkollegen. Man sagt dann beispielsweise "der ist Silent Key" anstatt der ist versorben oder auch bei Erwähnungen in schiftlicher Form mit dem Rufzeichen "HB9ABC/SK".
+Silent Key wird im Amateurfunk auch als Bezeichnung für verstorbene Amateurfunkkollegen verwendet. Man sagt dann beispielsweise «Er ist Silent Key» anstatt «Er ist verstorben». Bei schriftlichen Erwähnungen kann das Rufzeichen auch mit dem Zusatz SK versehen werden, beispielsweise «HB9ABC/SK».
 </tip>
 
 
