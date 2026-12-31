@@ -78,12 +78,13 @@ Die Liste ist nicht abschliessend. Ist ein Gerät nicht auf der Liste aufgeführ
 
  
 <law>
-Weiterführende Informationen:
 
 Begriffserklärung in Artikel 2 der [Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_2)
 
-Ausnahmen in Kapitel 3 der [Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25)
+[Verordnung über Fernmeldeanlagen (FAV)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25), Artikel 25
 
+
+Weiterführende Informationen des BAKOM:
 [Präzisierungen zur Konformität von Amateurfunkanlagen](https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen)
 
 [Nicht konforme Geräte](https://www.bakom.admin.ch/de/nicht-konforme-geraete)
