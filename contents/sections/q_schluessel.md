@@ -33,7 +33,11 @@ Im Folgenden besprechen wir alle Q-Gruppen, die in der Prüfung vorkommen könne
 [question:BB208]
 [question:BB206]
 [question:BE107]
+
+"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
 [question:BE115]
+
+Der Begriff "QRP" bezeichnet ursprünglich die Aufforderung, die Sendeleistung zu verringern. Im Amateurfunk wird er auch für Geräte und Funkverbindungen mit geringer Sendeleistung (in der Regel weniger als $\qty{5}{\watt}$) verwendet. Beim sogenannten *QRP-Betrieb* versuchen Funkamateure, mit möglichst geringer Sendeleistung möglichst grosse Distanzen zu überbrücken. CW und digitale Übertragungsverfahren eignen sich dafür besonders gut.
 [question:BB205]
 
 <webmargin>
@@ -66,6 +70,5 @@ Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich geda
 "QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
 
 
-<margin>
-Der Begriff "QRP" bezeichnet ursprünglich die Aufforderung, die Sendeleistung zu verringern. Im Amateurfunk wird er auch für Geräte und Funkverbindungen mit geringer Sendeleistung (in der Regel weniger als $\qty{5}{\watt}$) verwendet. Beim sogenannten *QRP-Betrieb* versuchen Funkamateure, mit möglichst geringer Sendeleistung möglichst grosse Distanzen zu überbrücken. CW und digitale Übertragungsverfahren eignen sich dafür besonders gut.
-</margin>
+
+
