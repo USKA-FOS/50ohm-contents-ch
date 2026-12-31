@@ -89,9 +89,10 @@ German synchronization, translations and human validation are complete:
 3. Establish **new dated baseline references** for these exact trees. Preserve
    the existing `Start_of_Revision_fr` and `Start_of_Revision_it` tags as historical
    records; do not move them to the newer content.
-4. Refresh the training/reset procedure and manifest proposed in PR #88 to name
-   these new baseline commits. Do not use its old commits as the final reset
-   input, since they predate the chapter Markdown migration and later content.
+4. Prepare fresh FR/IT review branches following the
+   [initialization procedure](REVIEW_FRESH_START_AFTER_SYNCHRONIZATION.md), which
+   replaces closed PR #88. Do not restore the old training baselines: they
+   predate the chapter Markdown migration and later content.
 5. Coordinate the end of testing, back up the relevant review databases, and
    reset only the authorized test progress. Preserve the separate language
    instances, accounts, permissions and applicable German review eligibility.
@@ -99,10 +100,9 @@ German synchronization, translations and human validation are complete:
    update, and pin its `original` worktree to the same initial exported content.
    Build and verify the sites, editing links and comparison references.
 
-With the migration included in the new baseline, resets retain it automatically;
-there is no need to reapply it after every reset. Do not merge or execute PR #88
-as part of the present canonical change. Final baseline commits and reset date
-will be recorded after the end-of-December synchronization, not guessed now.
+With the migration included in the new baseline, recreation retains it without
+reapplying the migration separately. PR #88 is closed. Final baseline commits
+and the execution date will be recorded after the end-of-December synchronization.
 
 ### Morse playback labels — required reset follow-up
 

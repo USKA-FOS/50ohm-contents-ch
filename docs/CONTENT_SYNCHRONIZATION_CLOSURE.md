@@ -12,6 +12,14 @@ separate worktree does not update another checkout automatically.
 - Start canonical-writing work from a clean, committed baseline. Preserve any
   unrelated local work explicitly rather than carrying it through implicitly.
 - Create the documented local recovery reference before a risky import.
+- Inventory question presentation/support files separately, including
+  `contents/questions/metadata3b.json` (or its coordinated successor). The
+  incremental content importer's families do not cover `contents/questions/`.
+  Compare the frozen upstream version to its canonical support asset and to
+  each reconstructed language input; a successful content import or file-existence
+  check does not prove these files are current. Record imported deltas, hashes
+  and intentional deviations. Validate metadata/image coverage of all rendered
+  question references. Swiss question text remains owned by the question-pool.
 
 ## After validation and merge
 
