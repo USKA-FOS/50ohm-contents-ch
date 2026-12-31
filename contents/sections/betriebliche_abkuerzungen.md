@@ -1,8 +1,3 @@
-% Tabelle Abk., Bedeutung, Merkhilfe durch Markierung 
-% Lerntext: Erklärung der Bedeutung und Anwendungsbeispiel. zu jeder Abk.
-% Sortierung entweder ABC oder thematisch.
-
-
 Der Ursprung vieler Abkürzungen liegt in der Morsetelegrafie. Die Abkürzung CQ ist schneller zu telegrafieren als die Bedeutung "Allgemeiner Anruf". Viele Abkürzungen sind in den Radio Regulations (RR) definiert. Dazu gehören insbesondere die betrieblichen Abkürzungen für Morsetelegrafie und die sogenannten [sec:q_schluessel]. 
 
 Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkürzungen hinzu und die Bedeutung mancher Abkürzung verändert sich über die Zeit auch. Die Anwendung dieser Abkürzung ist aber keineswegs auf die Telegrafie beschränkt. Viele dieser Abkürzungen, insbesondere die C-Codes, sind fester Bestandteil der Umgangssprache unter Funkamateuren und werden auch in der Phonie verwendet. 
@@ -10,7 +5,7 @@ Mit der Weiterentwicklung der Technik kommen natürlich nach und nach neue Abkü
 Viele der Abkürzungen aus der Telegrafie kommen in verschiedenen Abschnitten des Kurses vor.
 Die Tabelle [ref:betriebliche_abkuerzungen] fasst die wichtigsten Abkürzungen zusammen. 
 
-Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Ankürzungen welche markiert sind können an der Prüfung vorkommen.
+Die Fragen sind Musterfragen dafür wie die Prüfungsfragen formuliert sein könnten. Die Abkürzungen welche markiert sind können an der Prüfung vorkommen.
 
 
 <webmargin>
@@ -49,7 +44,7 @@ Der Ursprung des Amateurfunks ist in den USA. Deshalb kommen viele unserer Fachb
 
 [question:BB106]
 
-Kennengelernt haben wir auch schon die Abkürzung CW für Continuous Wave, die meist für die Morsetelegrafie durch Ein- und Ausschalten eines Hochfrequenzträgers gebraucht wird.
+Die Abkürzung CW für Continuous Wave, wird meist für die Morsetelegrafie durch Ein- und Ausschalten eines Hochfrequenzträgers gebraucht.
 
 [question:BB107]
 
