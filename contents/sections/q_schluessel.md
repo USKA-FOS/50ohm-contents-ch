@@ -67,7 +67,7 @@ An der Prüfung können alle Q-Codes aus der Liste vorkommen. Die obigen Fragen 
 Teilweise werden C-Codes nicht mehr ganz so verwendet wie sie ursprünglich gedacht waren. Was so manchen Puristen nicht sonderlich gut gefällt. Was sie dann mitunter auch zurechtweisend kundtun.
 </attention>
 
-"QRZ?" steht eigentlich für die Frage "Von wem werde ich gerufen?". Auf den Amateurfunkbändern hört man es allerdings häufiger anstelle von "CQ". Meistens geschieht dies bei einem sogenannten "Pile Up", wenn viele Stationen versuchen, eine begehrte Station zu erreichen. Nachdem die begehrte Station einen Anrufer "abgearbeitet" hat, sendet sie kurz "QRZ?", um weitere Stationen aufzurufen.
+
 
 
 
