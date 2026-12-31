@@ -1,10 +1,10 @@
-%EVT: Bitte Titel ändern auf:
-
-((Neuer Titel: **2.17 Bandpläne für 2m- und 70cm-Band**  ))
-
 %EVT: Info an Review: Gewisse Inhalte (Anruffrequenz, SSB-Telefonie) wurden aus dem bisherigem Kapitel 2.16 hierhin verschoben. Die weiteren Inhalte sind neu dazu gekommen. 
 
-In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
+<margin>
+**Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](https://www.iaru-r1.org/on-the-air/band-plans/)
+</margin>
+
+In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du veermutlich ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
 - sie werden gerne für lokale und regionale Funkkontakte genutzt;
 - jedes Handfunkgerät und jedes in einem Auto eingebaute Funkgerät kann im Minimum auf diesen zwei Bändern senden und empfangen;
 - viele Relais sind auf diesen zwei Bändern vorhanden;
@@ -20,7 +20,7 @@ Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten (vgl. Ab
 - **VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1m bis 9,9m
 - **UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10cm bis 99cm.
 
-Diese Bezeichnungen werden in Kapitel [sec:frequenzspektrum] näher betrachtet.
+Diese Bezeichnungen werden im Abschnitt [sec:frequenzspektrum] näher betrachtet.
 
 </margin>
 
@@ -47,8 +47,7 @@ Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. 
 
 <margin>
 [photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
-</margin>
-<margin>
+
 [photo:103:n_iaru_bandplan_70cm:IARU-Bandplan $\qty{70}{\centi\meter}$]
 </margin>
 
@@ -56,10 +55,18 @@ Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. 
 
 Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern hat ein «Aktivitätszentrum» (wie im Kapitel [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie  Frequenz und rufe CQ) oder als suchende Station  (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
 
-NOCH UNERLEDIGT
+**Diverse Bandsegmente mit exklusiver Nutzung**
 
-- Satelliten-Up- und Downlink («satellite uplink», «satellite downlink»)
-- Baken («beacons»)
-- Relais, Eingabe und Ausgabe («repeater input», «repeater output»)
-- Weltraumkommunikation («space communication»)
+Typisch für die Bandpläne des 2m- und 70cm-Bandplanes  (und teilweise auch der anderen VHF- und UHF-Bandpläne) ist, dass es diverse Bandsegmente hat, die exklusiv für eine Nutzung reserviert sind:
 
+- Kommunikation mit Amateurfunk-Satelliten bzw. Kommunikationssatelliten, die unter anderem auch eine Amateurfunk-Nutzlast haben.
+- Kommunikation über Relais
+- Weltraum-Kommunikation
+
+
+
+HIER GEHTS WEITER
+
+
+<margin>
+**Abkürzung 'MGM' im Bandplan:** <br/> MGM steht für Machine Generated Mode' (maschinell erzeugte Betriebsarten) und bezeichnet Betriebsarten, die mittels Computer bei der sendenden Station generiert und mittels Computer bei der empfangenden Station decodiert werden (Dieser Computer ist v.a. bei älteren Funkgeräten mit dem Funkgerät verbunden, bei neueren Funkgeräten oft auch im Funkgerät integriert). Typische Beispiele von MGM sind die Betriebsarten RTTY, PSK31, Olivia, MSK144. JT 65, FT8, FT4, JTTY, usw. 
