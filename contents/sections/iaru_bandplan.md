@@ -32,7 +32,7 @@ Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um opti
 ---
 
 <margin>
-**Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](www.iaru-r1.org/on-the-air/band-plans/)
+**Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
 
