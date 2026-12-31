@@ -9,8 +9,6 @@ Aufbau und Funktion eines terrestrischen Relais sind im Bild [ref:n_relaisfunkst
 Ist zum Beispiel ein Berg zwischen zwei Funkstationen, so ist es unmöglich, durch den Berg hindurchzusenden. Ein Relais auf dem Berggipfel ermöglicht es trotzdem, eine Verbindung aufzubauen, da beide Stationen das Relais direkt erreichen können.
 
 
-</tip>
-
 
 ---
 
@@ -18,15 +16,16 @@ Ist zum Beispiel ein Berg zwischen zwei Funkstationen, so ist es unmöglich, dur
 Direktlink zum eGov zur [Meldeseite](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
 Merkblatt Amateurfunk des BAKOM; Kapitel 1.3: [Betrieb von unbedienten Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (Seite 4)
+
+VNF, [Art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) Abs. 2: Unbediente Amateurfunkanlagen dürfen nur von Amateurfunkvereinen in Betrieb genommen werden.
 </law>
 
 
 In der Schweiz dürfen nur Amateurfunkvereine unbediente Stationen, also auch Relais, betreiben.
 
 Amateurfunkvereine, die eine unbediente Station errichten möchten, unterliegen der Meldepflicht an das BAKOM (Registrierung). Diese muss vor der Inbetriebnahme beim BAKOM eingeholt werden.
-Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA [Kontakt:](qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
+Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür kann sich der Verein an die USKA wenden (Kontakt: [qrg@uska.ch](mailto:qrg@uska.ch)), die ihn auf freiwilliger Basis dabei unterstützt. Danach kann er die Meldung beim BAKOM über das eGov-Portal durchführen.
 % Sollte das auf die "einführende Infoseite" fernbediente_automatische_stationen?
-%TODO: USKA Link kontrollieren
 [question:VN007]
 
 
@@ -44,24 +43,25 @@ Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, e
 % gibt es dazu eine HB Rechtgrundlage? 
 
 ---
-%TODO Stimmt das mit der "Ablage". Gibt es für die Schweiz eine solche Liste. Stimmen Tabelle NE-4.9.2? 
-Relais werden auch als Repeater oder als Relaisfunkstellen bezeichnet. Man kann sie daran erkennen, dass sie regelmäßig ihr Rufzeichen aussenden. 
+% ARK: Ablagen mit der Relaisliste der USKA abgeglichen (Tabelle vom 17.12.2026).
+Relais werden auch als Repeater oder als Relaisfunkstellen bezeichnet. Man kann sie daran erkennen, dass sie regelmäßig ihr Rufzeichen aussenden, z. B. HB9UF beim Relais auf dem Üetliberg. 
 
-Ein Relais empfängt auf seiner Eingabefrequenz das Signal einer Amateurfunkstation und sendet es zeitgleich auf seiner Ausgabefrequenz aus. Damit der Sender des Relais den eigenen Empfänger nicht stört, sind Sende- und Empfangsfrequenz in der Regel unterschiedlich. Den Abstand zwischen Sende- und Empfangsfrequenz nennt man Frequenzablage oder auch einfach nur Ablage. Die in Deutschland üblicherweise verwendeten Ablagen findest du in der Tabelle [ref:n_relaisfunkstellen_ablage].
+Ein Relais empfängt auf seiner Eingabefrequenz das Signal einer Amateurfunkstation und sendet es zeitgleich auf seiner Ausgabefrequenz aus. Damit der Sender des Relais den eigenen Empfänger nicht stört, sind Sende- und Empfangsfrequenz in der Regel unterschiedlich. Den Abstand zwischen Sende- und Empfangsfrequenz nennt man Frequenzablage oder auch einfach nur Ablage. Die in der Schweiz üblicherweise verwendeten Ablagen findest du in der Tabelle [ref:n_relaisfunkstellen_ablage].
 
 <margin>
 | r: Band | X: Ablage |
 | $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
+| $\qty{6}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
 | $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
 | $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
-| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ |
+| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ oder $\qty{35}{\mega\hertz}$ |
 [table:n_relaisfunkstellen_ablage:Frequenzablage]
 </margin>
 
-Beispielsweise wird die Frequenz eines $\qty{70}{\centi\meter}$ Relais so angegeben:
-* Eingabefrequenz: $\qty{431,275}{\mega\hertz}$
+Beispielsweise werden die Frequenzen des $\qty{70}{\centi\meter}$-Relais HB9UF auf dem Pilatus so angegeben:
+* Eingabefrequenz: $\qty{431,200}{\mega\hertz}$
 * Ablage: $\qty{-7,600}{\mega\hertz}$
-* Ausgabefrequenz: $\qty{438,875}{\mega\hertz}$
+* Ausgabefrequenz: $\qty{438,800}{\mega\hertz}$
 
 [question:BE401]
 [question:BE402]
@@ -86,22 +86,32 @@ Das Bild zeigt die Montage einer Uplink-Antenne auf dem Campus in Windisch für 
 
 Bevor man über ein Relais den Funkbetrieb aufnehmen kann, muss man seine technischen Besonderheiten und Parameter kennen. Für bestimmte Relais sind zusätzlich zur Frequenz noch weitere Einstellungen am eigenen Transceiver notwendig, um einen störungsfreien Betrieb zu gewährleisten. Neben analogem FM (Frequenzmodulation) werden noch digitale Verfahren, wie zum Beispiel DMR und D-Star, als Sprachübertragungsverfahren genutzt.
 
+Damit ein FM-Relais nicht durch Störungen eingeschaltet wird, reagiert es meist nur auf Signale mit einem bestimmten Ton. Dafür gibt es zwei Verfahren:
+* *Subton (CTCSS)* [index:CTCSS]: Dein Funkgerät sendet während der ganzen Aussendung einen tiefen, kaum hörbaren Ton mit. Die Relais HB9UF auf dem Üetliberg und dem Pilatus verlangen $\qty{71,9}{\hertz}$. Fehlt der Subton oder ist er falsch eingestellt, bleibt das Relais stumm.
+* *Tonruf* [index:Tonruf]: Du sendest zu Beginn kurz einen hörbaren Ton von $\qty{1750}{\hertz}$, meist über eine eigene Taste. Dieses Verfahren verwenden in der Schweiz nur noch wenige Relais.
+
+Manche Relais, z. B. jene von HB9UF, senden den Subton auch selbst aus. Dann kannst du an deinem Funkgerät den *Tonsquelch* [index:Tonsquelch] einschalten (Anzeige z. B. *TSQ*): Der Lautsprecher öffnet nur, wenn der richtige Subton empfangen wird. Störungen und andere Stationen auf derselben Frequenz hörst du so nicht.
+
 %<tip>
 %Informationen zu Relais sowie den technischen Parametern und Besonderheiten erhält man vom nächstgelegenen DARC-Ortsverband, der relaisverantwortlichen Person oder aus dem Internet.
 %</tip>
-% Wo erhält man die in der Schweiz? USKA? https://uska.ch/bandplan/ (Achtung Umbau USKA Webseite September 26)
+<tip>
+Frequenzen, Töne, Betriebsarten und Kanalabstände der Schweizer Relais findest du in der [Relaisliste der USKA](https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/hb-voice-repeater-list/).
+</tip>
+
 [question:NE309]
 [question:NE308]
 
-Eine wichtige Einstellung ist die Kanalbandbreite bei FM-Betrieb. Wir erinnern uns: Die Bandbreite gibt an, wieviel "Platz" man im Frequenzspektrum mit der Aussendung belegt. Hier gibt es einerseits das Wide-FM, die Bandbreite beträgt hier $\qty{25}{\kilo\hertz}$ und wird am Display beispielsweise als *FM-W* angezeigt. Andererseits gibt es das Schmalband-FM (Narrow-FM), welches eine Bandbreite von nur $\qty{12,5}{\kilo\hertz}$ belegt und z. B. am Funkgerät als *FM-N* dargestellt wird. Viele Repeater mögen es gar nicht, wenn die Signale zu breit sind. Denn dadurch können verzerrte Signale entstehen und benachbarte Relaisfrequenzen gestört werden.
-% Zusätzliche Erklärung für 25kHz nötig. FRV wollte die Frage unbedingt.
+Eine wichtige Einstellung ist die Kanalbandbreite bei FM-Betrieb. Wir erinnern uns: Die Bandbreite gibt an, wieviel "Platz" man im Frequenzspektrum mit der Aussendung belegt. Hier gibt es einerseits das Wide-FM für einen Kanalabstand von $\qty{25}{\kilo\hertz}$. Es wird am Display beispielsweise als *FM-W* angezeigt. Andererseits gibt es das Schmalband-FM (Narrow-FM), welches für einen Kanalabstand von nur $\qty{12,5}{\kilo\hertz}$ ausgelegt ist und z. B. am Funkgerät als *FM-N* dargestellt wird. In der Schweiz sind beide Kanalabstände verbreitet. Relais mit $\qty{12,5}{\kilo\hertz}$ mögen es gar nicht, wenn die Signale zu breit sind. Denn dadurch können verzerrte Signale entstehen und benachbarte Relaisfrequenzen gestört werden.
+
+Umgekehrt solltest du bei einem Relais mit $\qty{25}{\kilo\hertz}$ Kanalabstand nicht Schmalband-FM einstellen. Der Hub deines Signals ist sonst zu gering, und du bist nur leise zu hören. Zudem kann dein Funkgerät die Aussendung des Relais verzerrt wiedergeben.
+
 [question:BE407]
 [question:BE417]
 
-Der Funkbetrieb über fernbediente Amateurfunkstellen ist grundsätzlich allen Funkamateuren mit zugeteiltem Rufzeichen zu gestatten. Zur Sicherstellung eines störungsfreien Betriebs kann der Betreiber allerdings andere Funkamateure von der Nutzung der Amateurfunkstelle ausschließen. 
+% ARK: Regel aus der deutschen Verordnung, in VNF, VVNF und Merkblatt des BAKOM nicht enthalten.
+%Der Funkbetrieb über fernbediente Amateurfunkstellen ist grundsätzlich allen Funkamateuren mit zugeteiltem Rufzeichen zu gestatten. Zur Sicherstellung eines störungsfreien Betriebs kann der Betreiber allerdings andere Funkamateure von der Nutzung der Amateurfunkstelle ausschließen. 
 %Die BNetzA ist hiervon zu unterrichten.
-[question:VD504]
-% Gibt es eine HB Rechtsgrundlage? Text stehen lassen soweit sinnvoll?
 
 Bei Funkbetrieb über Relaisstationen sollten die Durchgänge möglichst kurz gehalten werden, damit mobile und portable Stationen das Relais leichter nutzen können, insbesondere, wenn sie sich nur kurzzeitig im Empfangsbereich befinden. Zwischen den Durchgängen sollte man eine Pause einhalten, um weiteren Stationen eine Möglichkeit zu geben, sich reinzumelden.
 
@@ -131,7 +141,7 @@ Eine Besonderheit gibt es bei der Beurteilung einer Funkverbindung über eine Re
 ---
 
 <indepth>
-**Korrekter Rapport bei Funkverbindungen übers  Relais** <br/> Bei einer direkten Funkverbindung in Phonie gebe ich einen RS-Rapport (z.B. 59). Findet die gleiche Funkverbindung übers Relais statt, kann ich die Sendeleistung meines Gesprächspartner nicht beurteilen, da ich ja nicht die ursprüngliche Aussendung meines Gesprächspartners empfange sondern die Wiederausstrahlung durch das Relais. Deshalb kann nur eine Aussage über die Verständlichkeit des ankommenden Signals gemacht werden. Der Rapport beschränkt sich auf das R im RST-Rapport: "Dein Rapport: R = 5". Mit "R=5" kommt es auch ins Log und auf die QSL-Karte. Wer mag kann mündlich ergänzen (ohne Eintrag ins RST-Feld im Log und auf der QSL-Karte): "... und das Relais empfange ich mit S = 9".
+**Korrekter Rapport bei Funkverbindungen übers Relais** <br/> Bei einer direkten Funkverbindung in Phonie gebe ich einen RS-Rapport (z.B. 59). Findet die gleiche Funkverbindung übers Relais statt, kann ich die Signalstärke meines Gesprächspartners nicht beurteilen, da ich ja nicht die ursprüngliche Aussendung meines Gesprächspartners empfange, sondern die Wiederausstrahlung durch das Relais. Deshalb kann nur eine Aussage über die Verständlichkeit des ankommenden Signals gemacht werden. Der Rapport beschränkt sich auf das R im RST-Rapport: "Dein Rapport: R = 5". Mit "R=5" kommt es auch ins Log und auf die QSL-Karte. Wer mag kann mündlich ergänzen (ohne Eintrag ins RST-Feld im Log und auf der QSL-Karte): "... und das Relais empfange ich mit S = 9".
 </indepth>
 
 [question:BE408]
