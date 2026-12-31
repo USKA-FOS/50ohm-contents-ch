@@ -6,7 +6,6 @@ Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des
 
 Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Merkhilfen gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:europaeische_landeskenner_Merkhilfen] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:internationale_landeskenner_merkhilfen] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Merkhilfen. 
 
-Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren alle Fragen im Fragenkatalog über die Landeskenner beantworten.
 
 <webmargin>
 | l: Landeskenner | l: Land | X: Merkhilfe |
@@ -17,7 +16,7 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 | *EI* | Irland | |
 | *ES* | Estland | |
 | *EU* | Belarus | |
-| *F* | Frankreich | Frankreich |
+| *F* | Frankreich | |
 | *G* | Vereinigtes Königreich | Großbritannien |
 | *HA* | Ungarn | |
 | *HBØ* | Liechtenstein | Hohe Berge (klein) |
@@ -40,7 +39,7 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 | *SP* | Polen | Schönes Polen |
 | *SV* | Griechenland | |
 | *UA* | Russland | |
-| *UR-UZ* | Ukraine | |
+| *UR* | Ukraine | |
 | *YO* | Rumänien | |
 | *YT* | Serbien | |
 | *9A* | Kroatien | |
@@ -49,7 +48,7 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 
 <webmargin>
 | l: Landeskenner | l: Land | X: Merkhilfe |
-| BY | China | bezahle in Yuan |
+| BY | China | Bezahle in Yuan |
 | CE | Chile | |
 | DS-DT | Südkorea | |
 | DU-DZ | Philippinen | |
