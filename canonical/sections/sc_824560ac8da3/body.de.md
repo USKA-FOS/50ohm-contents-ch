@@ -72,6 +72,5 @@ Das BAKOM bezeichnet den "Anhang 4" auch als "Hilfstabelle". Dies weil diese Tab
 [question:VO015]
 [question:VO016]
 [question:VO017]
-[question:VO018]
 [question:VO019]
 

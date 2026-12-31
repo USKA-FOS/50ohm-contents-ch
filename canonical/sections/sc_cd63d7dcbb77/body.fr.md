@@ -28,12 +28,11 @@ Si l'on veut déterminer un facteur de rapport à partir d'une valeur en $\unit{
 
 $\begin{align*} g &= 10 \cdot \log_{10}\left( x \right) \unit{\dB} & \quad\quad\quad &|: \qty{10}{\dB} \\ \frac{g}{\qty{10}{\dB}} &= \log_{10}\left( x \right) &~&| \quad 10^{x}\\ x &= 10^{\frac{g}{\qty{10}{\dB}}} &~&~\end{align*}$
 
-Avec ces deux formules, nous pouvons donc facilement convertir entre les indications en $\unit{\dB}$ et les facteurs de rapport. Essayez maintenant de calculer les trois questions suivantes :
+Avec ces deux formules, nous pouvons donc facilement convertir entre les indications en $\unit{\dB}$ et les facteurs de rapport. Essayez maintenant de calculer les deux questions suivantes :
 
 ---
 
 [question:AA105]
-[question:AA106]
 [question:AD426]
 
 <tip>

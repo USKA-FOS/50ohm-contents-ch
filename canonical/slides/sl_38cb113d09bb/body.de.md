@@ -119,29 +119,18 @@ $\qty{1}{\watt} = \qty{1000}{\milli\watt}$
 $\qty{10}{\dB} = \text{Faktor 10}$
 $\qty{1000}{\milli\watt} \cdot 10 = \qty{10000}{\milli\watt} = \qty{40}{\dBm}$
 ---
-[question:AA106]
----
-## Lösungsweg
-* $\qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
-* $\qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
-
-<note>
-Aus der Tabelle in der Formelsammlung
-</note>
-
----
 [question:AD426]
 ---
 #### Lösungsweg
-* gegeben: $g = \qty{16}{\dB}$
+* gegeben: $g = \qty{13}{\dB}$
 * gegeben: $P_1 = \qty{1}{\watt}$
 * gesucht: $P_2$
 
 <fragment>
-$g = \qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
+$g = \qty{13}{\dB} = \qty{10}{\dB} + \qty{3}{\dB} \Rightarrow 10 \cdot 2 \approx 20$
 </fragment>
 <fragment>
-$P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
+$P_2 \approx \qty{1}{\watt} \cdot 20 = \qty{20}{\watt}$
 </fragment>
 
 ---

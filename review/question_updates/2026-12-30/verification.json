@@ -1,0 +1,55 @@
+{
+  "active_questions": 1670,
+  "chapter_refs_valid_and_unique": true,
+  "retired_objects_absent": true,
+  "retirement_reasons_recorded": true,
+  "AD426_power_watts": 19.952623149688797,
+  "AD426_correct_answer_watts": 20,
+  "canonical_correct_answer": "A",
+  "all_surviving_question_metadata_unchanged": true,
+  "AI103_VO014_BD211_unchanged": true,
+  "active_content_references_absent": true,
+  "exports": {
+    "de": {
+      "question_count": 1670,
+      "retired_markers_absent": true,
+      "orphan_solution_absent": true,
+      "AD426_solution_corrected": true
+    },
+    "fr": {
+      "question_count": 1670,
+      "retired_markers_absent": true,
+      "orphan_solution_absent": true,
+      "AD426_solution_corrected": true
+    },
+    "it": {
+      "question_count": 1670,
+      "retired_markers_absent": true,
+      "orphan_solution_absent": true,
+      "AD426_solution_corrected": true
+    }
+  },
+  "focused_tests_passed": 19,
+  "darcdown_comparisons": {
+    "pairs": 8,
+    "findings": 0
+  },
+  "publications": {
+    "mode": "check",
+    "synchronized": true,
+    "canonical_sha256": "7f17a5d9b19810da09d36f888f895cbc5dcdfb985982bb1b4ca6904bb6896086",
+    "outputs_checked": 5,
+    "mismatches": []
+  },
+  "content_model": {
+    "canonical_root": "/home/jjcarron/proj/50-Ohms/ham-translator/50ohm-contents-ch/canonical",
+    "object_count": 2369,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": [],
+    "valid": true
+  },
+  "server_deployment": false,
+  "historical_evidence_and_support_catalogs": "retained; not active references"
+}

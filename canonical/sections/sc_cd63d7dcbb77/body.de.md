@@ -28,12 +28,11 @@ Möchte man aus einem $\unit{\dB}$-Wert einen Verhältnisfaktor ermitteln, so mu
 
 $\begin{align*} g &= 10 \cdot \log_{10}\left( x \right) \unit{\dB} & \quad\quad\quad &|: \qty{10}{\dB} \\ \frac{g}{\qty{10}{\dB}} &= \log_{10}\left( x \right) &~&| \quad 10^{x}\\ x &= 10^{\frac{g}{\qty{10}{\dB}}} &~&~\end{align*}$
 
-Mit diesen beiden Formeln können wir also leicht zwischen $\unit{\dB}$-Angaben und Verhältnisfaktoren umrechnen. Versuche nun die drei folgenden Fragen zu berechnen: 
+Mit diesen beiden Formeln können wir also leicht zwischen $\unit{\dB}$-Angaben und Verhältnisfaktoren umrechnen. Versuche nun die beiden folgenden Fragen zu berechnen: 
 
 ---
 
 [question:AA105]
-[question:AA106]
 [question:AD426]
 
 <tip>

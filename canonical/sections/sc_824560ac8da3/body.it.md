@@ -72,5 +72,4 @@ L’UFCOM designa l’«allegato 4» anche come «tabella di riferimento». Ques
 [question:VO015]
 [question:VO016]
 [question:VO017]
-[question:VO018]
 [question:VO019]

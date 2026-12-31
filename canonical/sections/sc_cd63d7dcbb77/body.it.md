@@ -28,12 +28,11 @@ Se si vuole determinare un fattore di rapporto da un valore in $\unit{\dB}$, la 
 
 $\begin{align*} g &= 10 \cdot \log_{10}\left( x \right) \unit{\dB} & \quad\quad\quad &|: \qty{10}{\dB} \\ \frac{g}{\qty{10}{\dB}} &= \log_{10}\left( x \right) &~&| \quad 10^{x}\\ x &= 10^{\frac{g}{\qty{10}{\dB}}} &~&~\end{align*}$
 
-Con queste due formule possiamo quindi convertire facilmente tra indicazioni in $\unit{\dB}$ e fattori di rapporto. Prova ora a calcolare le tre seguenti domande:
+Con queste due formule possiamo quindi convertire facilmente tra indicazioni in $\unit{\dB}$ e fattori di rapporto. Prova ora a calcolare le due seguenti domande:
 
 ---
 
 [question:AA105]
-[question:AA106]
 [question:AD426]
 
 <tip>
