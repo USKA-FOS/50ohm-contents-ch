@@ -3,7 +3,7 @@ Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des
 [question:BD301]
 [question:BD319]
 
----
+
 Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Eselsbrücken gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:n_europaeische_landeskenner_eselsbruecken] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:n_internationale_landeskenner_eselsbruecken] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Eselsbrücken. 
 
 Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren alle Fragen im Fragenkatalog über die Landeskenner beantworten.
@@ -78,25 +78,4 @@ Wenn man sich die Landeskenner gut merkt, kann man mit dem Ausschlussverfahren a
 [question:BD113]
 [question:BD314]
 [question:BD307]
-
-
-
-
-Alle ab hier löschen
-
-[question:BD311]
-[question:BD304]
-[question:BD303]
-[question:BD305]
-[question:BD306]
-[question:BD308]
-[question:BD310]
-[question:BD312]
-[question:BD313]
-[question:BD316]
-[question:BD318]
-[question:BD317]
-[question:BD309]
-[question:BD315]
-
 
