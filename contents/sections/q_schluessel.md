@@ -58,7 +58,7 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | QRL | Beschäftigt sein | *L*ästig |
 | QRM | Ich werde gestört | *M*enschengemachte Störung |
 | QRN | Atmosphärische Störungen | *N*atürliche Störung |
-| QRO | Erhöhen Sie die Sendeleistung! | Leistung nach *o*ben |
+| QRO | Erhöhen Sie die Sendeleistung! | *O*ben |
 | QRP | Senken Sie die Sendeleistung! | *P*iano (sanft, leise), *P*ssst! |
 | QRT | Stellen Sie die Übermittlung ein! | *T*erminate (Beenden), *T*schüss |
 | QRU | Haben Sie etwas für mich? / Ich habe nichts für Sie. | *U*nterlagen |
@@ -66,9 +66,9 @@ Einige Funkamateure versuchen, mit besonders geringer Sendeleistung - in der Reg
 | QRX? | Wann rufen Sie mich wieder? | Zeitpunkt *X* |
 | QRZ? | Wer ruft mich? | *Z*uruf |
 | QSB | Fading, Schwankungen der Signalstärke | *B*ergauf, *B*ergab |
-| QSL | Ich bestätige den Empfang | Ich habe ge*l*oggt |
+| QSL | Ich bestätige den Empfang | *L*og |
 | QSO? | Können Sie mit Station ... direkt Funkkontakt aufnehmen? | von *O*hr zu *O*hr |
-| QSY | Frequenzwechsel | Change Frequenc*y* |
+| QSY | Frequenzwechsel | Spurwechsel, Weggabelung (*Y*) |
 | QTH | Mein Standort | *H*ome, *H*eimat |
 [table:n_q_gruppen:Alle prüfungsrelevanten Q-Gruppen in der Übersicht mit Merkhilfen]
 </webmargin>
