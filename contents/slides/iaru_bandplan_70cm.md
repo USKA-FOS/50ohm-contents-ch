@@ -35,13 +35,13 @@ Um schnell Funkpartner zu finden
 
 * Anruffrequenzen für Anrufe freihalten
 * Nach Verbindungsaufbau auf eine andere Frequenz verständigen
-* Nützliche Frequenz aus dem Bandplan entnehmen
-* Frequenz wechseln
+* Freie Frequenz in der Nähe suchen, mindestens eine Bandbreite entfernt
+* Funkverbindung dort fortsetzen
 
 ---
 ## Analoge SSB-Telefonie
 
-* Es gibt keine Anruffrequenz
+* Es gibt keine Anruffrequenz, die man freihalten muss
 * Stattdessen ein *Aktivitätszentrum* bzw. *center of activity*
 * Anrufe sollen im Umfeld dieser Frequenz stattfinden
 * Es kann aber der ganze "SSB"-Bereich genutzt werden
@@ -49,12 +49,23 @@ Um schnell Funkpartner zu finden
 ---
 ## Reservierte Frequenzbereiche
 
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
+* Relais, Ausgabe ("repeater output"): nur hören
+* Relais, Eingabe ("repeater input"): nur senden, um ein bestimmtes Relais zu benutzen
+* Satelliten ("satellite uplink", "satellite downlink", "satellite exclusive")
+* Weltraumkommunikation ("space communication"), z. B. mit der ISS
 * Baken ("beacons")
-* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
 
 <note>
 * Andersartige Verbindungen darauf sollten vermieden werden
+</note>
+
+---
+## Abkürzung MGM
+
+* *MGM* = Machine Generated Mode (maschinell erzeugte Betriebsart)
+* Ein Computer erzeugt und decodiert die Signale
+* Beispiele: RTTY, PSK31, Olivia, MSK144, JT65, FT8, FT4
+
+<note>
+Der Computer ist bei älteren Funkgeräten extern angeschlossen, bei neueren oft im Funkgerät integriert.
 </note>

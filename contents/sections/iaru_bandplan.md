@@ -5,14 +5,14 @@
 
 **Weshalb gibt es Bandpläne**
 
-Die Frequenzbänder, die durch die **ITU** (International Telecommunication Union, eine Organisation der UNO) dem Amateurfunk zugewiesen worden sind, sind in den meisten Fällen nur durch die zwei Frequenzen definiert, die das Band nach unten und oben abgrenzen. Innerhalb dieser Bandgrenzen sind die Funkamateure frei, wie sie diese Bänder nutzen. Die Funkamateure wiederum haben erkannt, dass es sinnvoll ist, sich international abzusprechen, um ein geordnetes Nebeneinander der verschiedenen Betriebsarten zu gewährleisten, um einerseits gegenseitige Störungen zu minimieren und leichter Gesprächspartner zur aktuell gewählten Betriebsart zu finden.
+Die Frequenzbänder, die durch die **ITU** (International Telecommunication Union, eine Organisation der UNO) dem Amateurfunk zugewiesen worden sind, sind in den meisten Fällen nur durch die zwei Frequenzen definiert, die das Band nach unten und oben abgrenzen. Innerhalb dieser Bandgrenzen sind die Funkamateure frei, wie sie diese Bänder nutzen. Die Funkamateure wiederum haben erkannt, dass es sinnvoll ist, sich international abzusprechen, um ein geordnetes Nebeneinander der verschiedenen Betriebsarten zu gewährleisten, um einerseits gegenseitige Störungen zu minimieren und andererseits leichter Gesprächspartner zur aktuell gewählten Betriebsart zu finden.
 
-Zu diesem Zweck hat die **IARU** (International Amateur Radio Union), der internationale Verband aller nationalen Amateurfunkverbände, sogenannte Bandpläne definiert. Die Bandpläne teilen ein Band in einzelne Frequenzsegmente auf. Für jeden Frequenzbereich (Spalte «Frequency Segment», siehe Abbildungen rechts) werden bevorzugte Übertragungsverfahren und Nutzungen (Spalte «Preferred Mode and Usage») ausgewiesen.
+Zu diesem Zweck hat die **IARU** (International Amateur Radio Union), der internationale Verband aller nationalen Amateurfunkverbände, sogenannte Bandpläne definiert. Die Bandpläne teilen ein Band in einzelne Frequenzsegmente auf. Für jeden Frequenzbereich (Spalte «Frequency Segment», siehe Abbildungen in Abschnitt [sec:iaru_bandplan_70cm]) werden bevorzugte Übertragungsverfahren und Nutzungen (Spalte «Preferred Mode and Usage») ausgewiesen.
 
 ---
 
 <margin>
-Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen seiner Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
+Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amateur Radio Union (IARU) organisiert und vertritt dort die Interessen ihrer Mitglieder in der weltweiten Gemeinschaft der Funkamateure.
 
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
 </margin>
@@ -21,13 +21,13 @@ Die *USKA* ist als Verband der Schweizer Funkamateure in der International Amate
 
 Die ITU (siehe ganz oben) ist unterteilt in drei Weltregionen:
 
-* Region 1: Europa, Afrika sowie Naher Osten und Arabien.
+* Region 1: Europa, Afrika, Russland, Mongolei und Naher Osten.
 * Region 2: Nord-, Mittel- und Südamerika.
-* Region 3: Asien (ohne Naher Osten und Arabien) und Ozeanien.
+* Region 3: Süd- und Ostasien, Australien und Ozeanien.
 
-Diese drei Regionen haben teilweise voneinander abweichende Frequenzuweisungen. So gibt es auch Abweichungen bei den Bandgrenzen der einzelnen Amateurfunk-Bänder. Dies wird später in Abschnitt [sec:itu_regionen] weiter vertieft.
+Diese drei Regionen haben teilweise voneinander abweichende Frequenzzuweisungen. So gibt es auch Abweichungen bei den Bandgrenzen der einzelnen Amateurfunk-Bänder. Dies wird später in Abschnitt [sec:itu_regionen] weiter vertieft.
 
-Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um optimal bei der ITU lobbieren zu können. Wegen der unterschiedlichen Bandgrenzen gibt es für jede Region eigene Bandpläne. Für uns in  Europa sind also nur die Bandpläne der IARU Region 1 (Kurzschreibweise: **IARU-R1**) von Relevanz.
+Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert, um optimal bei der ITU lobbyieren zu können. Wegen der unterschiedlichen Bandgrenzen gibt es für jede Region eigene Bandpläne. Für uns in Europa sind also nur die Bandpläne der IARU Region 1 (Kurzschreibweise: **IARU-R1**) von Relevanz.
 
 ---
 
@@ -38,15 +38,15 @@ Die IARU (siehe oben) ist ebenfalls in diesen drei Regionen organisiert. um opti
 
 **Bandpläne sind mehr als nur eine Empfehlung**
 
-Die Bandgrenzen und die zugehörigen Bestimmungen in den nationalen Frequenzzuweisungspläne sind behördliche Vorgaben, die zwingend einzuhalten sind. Bandpläne hingegen sind Vorgaben des internationalen Amateurfunkverbands IARU und haben somit keine behördliche Verbindlichkeit. Bandpläne sind damit Empfehlungen, die von jedem Funkamateur eingehalten werden sollen.
+Die Bandgrenzen und die zugehörigen Bestimmungen in den nationalen Frequenzzuweisungsplänen sind behördliche Vorgaben, die zwingend einzuhalten sind. Bandpläne hingegen sind Vorgaben des internationalen Amateurfunkverbands IARU und haben somit keine behördliche Verbindlichkeit. Bandpläne sind damit Empfehlungen, die von jedem Funkamateur eingehalten werden sollen.
 
 ---
 
 <tip>
-Wer innerhalb der Amateurfunk-Community sich nicht unbeliebt machen will, ist gut beraten, den Bandplänen Beachtung zu schenken.
+Wer sich innerhalb der Amateurfunk-Community nicht unbeliebt machen will, ist gut beraten, den Bandplänen Beachtung zu schenken.
 </tip>
 
-Entsprechend sind die Formulierungen im Bandplan: Wäre es ein Behördendokument, hätte es Aussagen, was «gestattet ist» bwz. «nicht gestattet ist». Doch  in den Bandplänen ist von «bevorzugte Betriebsart» («preferred mode») bzw. «bevorzugte Verwendung» («preferred usage») die Rede. Nichts desto trotz ist gemeint, dass man sich freiwillig daran halten soll. Andernfalls wirst du unweigerlich den Unmut anderer Funkamateure zu hören bekommen.
+Entsprechend sind die Formulierungen im Bandplan: Wäre es ein Behördendokument, hätte es Aussagen, was «gestattet ist» bzw. «nicht gestattet ist». Doch in den Bandplänen ist von «bevorzugte Betriebsart» («preferred mode») bzw. «bevorzugte Verwendung» («preferred usage») die Rede. Nichtsdestotrotz ist gemeint, dass man sich freiwillig daran halten soll. Andernfalls wirst du unweigerlich den Unmut anderer Funkamateure zu hören bekommen.
 
 % Frage BC201 zur Verbindlichkeit von Bandplänen.
 [question:BC201]

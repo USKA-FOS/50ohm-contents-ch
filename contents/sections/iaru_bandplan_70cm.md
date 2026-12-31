@@ -4,9 +4,9 @@
 **Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
-In diesem Abschnitt geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du veermutlich ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
+In diesem Abschnitt geht es unter anderem um die Bandpläne jener zwei Amateurfunkbänder, die du vermutlich ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
 - sie werden gerne für lokale und regionale Funkkontakte genutzt;
-- jedes Handfunkgerät und jedes in einem Auto eingebaute Funkgerät kann im Minimum auf diesen zwei Bändern senden und empfangen;
+- fast jedes Handfunkgerät und fast jedes in einem Auto eingebaute Funkgerät kann mindestens auf diesen zwei Bändern senden und empfangen;
 - viele Relais sind auf diesen zwei Bändern vorhanden;
 - beide Bänder sind allen Funkamateuren zugänglich, auch jenen mit der Novice-Lizenz.
 
@@ -17,8 +17,8 @@ Deshalb lohnt es sich, die zugehörigen Bandpläne näher zu betrachten (vgl. Ab
 <margin>
 
 **Begriffe:**
-- **VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1m bis 9,9m
-- **UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10cm bis 99cm.
+- **VHF** steht für *Very High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 1 m bis 10 m
+- **UHF** steht für *Ultra High Frequency* und bezeichnet den Frequenzbereich mit Wellenlängen von 10 cm bis 1 m.
 
 Diese Bezeichnungen werden im Abschnitt [sec:frequenzspektrum] näher betrachtet.
 
@@ -53,23 +53,24 @@ Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. 
 
 **SSB-Sprechfunk ohne Anruffrequenz**
 
-Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern hat ein «Aktivitätszentrum» (wie im Abschnitt [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie  Frequenz und rufe CQ) oder als suchende Station  (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
+Für ein weiteres Übertragungsverfahren, den analogen SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern ein «Aktivitätszentrum» (wie im Abschnitt [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie Frequenz und rufe CQ) oder als suchende Station (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
 
 **Diverse Bandsegmente mit exklusiver Nutzung**
 
-Typisch für die Bandpläne des 2m- und 70cm-Bandplanes  (und teilweise auch der anderen VHF- und UHF-Bandpläne) ist, dass es diverse Bandsegmente hat, die exklusiv für eine Nutzung reserviert sind:
+Typisch für die Bandpläne des 2m- und 70cm-Bandes (und teilweise auch der anderen VHF- und UHF-Bandpläne) ist, dass es diverse Bandsegmente hat, die exklusiv für eine Nutzung reserviert sind:
 
 - Kommunikation über Relais
 - Kommunikation über Amateurfunk-Satelliten bzw. Kommunikationssatelliten, die unter anderem auch eine Amateurfunk-Nutzlast haben.
 - Weltraum-Kommunikation
 
-Für die Kommunikation über Relais (engl. *repeater*) gibt jeweils zwei Bandsegmente: Im Segment «repeater output» soll man nur hören, weil dort die Relais  senden. Und im Segment «repeater input» soll man nur dann senden, wenn man gezielt über ein bestimmtes Relais kommunizieren will. Dazu muss man sich im Empfangsgebiet dieses Relais befinden und die Eingabefrequenz und ggf. den Subaudioeton kennen. All dies wird in Abschnitt [sec:relaisfunkstellen] im Detail erklärt.  Jegliche anderen Aussendungen sind unerwünscht.
+Für die Kommunikation über Relais (engl. *repeater*) gibt es jeweils zwei Bandsegmente: Im Segment «repeater output» soll man nur hören, weil dort die Relais senden. Und im Segment «repeater input» soll man nur dann senden, wenn man gezielt über ein bestimmtes Relais kommunizieren will. Dazu muss man sich im Empfangsgebiet dieses Relais befinden und die Eingabefrequenz und ggf. den Subaudioton kennen. All dies wird in Abschnitt [sec:relaisfunkstellen] im Detail erklärt. Jegliche anderen Aussendungen sind unerwünscht.
 
-Für die Kommunikation über Satelliten gibt es  Segmente, die «satellite downlink»,  «satellite exclusive» oder  «satellite downlink» heissen. Auch hier soll man diese  Frequenzen nur nutzen, wenn man über einen bestimmten Satelliten kommunizieren will und dessen  Uplink- und Download-Frequenz kennt, die geeignete Ausrüstung besitzt und die Überflugszeiten kennt.
+Für die Kommunikation über Satelliten gibt es Segmente, die «satellite uplink», «satellite downlink» oder «satellite exclusive» heissen. Auch hier soll man diese Frequenzen nur nutzen, wenn man über einen bestimmten Satelliten kommunizieren will und dessen Uplink- und Downlink-Frequenz kennt, die geeignete Ausrüstung besitzt und die Überflugszeiten kennt.
 
-Der Segmentbereich  «Space Communication» ist für Amateurfunkstationen reserviert, die sich im Weltraum (engl. *space*) befinden. Zum Beispiel die Astronauten der ISS nutzen diesen Frequenzbereich für Amateurfunkverbindungen.
+Der Segmentbereich «Space Communication» ist für Amateurfunkstationen reserviert, die sich im Weltraum (engl. *space*) befinden. Zum Beispiel die Astronauten der ISS nutzen diesen Frequenzbereich für Amateurfunkverbindungen.
 
-Und auch im VHF- und UHF-Band gibt es vereinzelt Segmente, die für Baken reserviert sind. Dies wurde bereits in Abschnitt [sec:iaru_bandplan_2m] behandelt.
+Und auch in den VHF- und UHF-Bändern gibt es vereinzelt Segmente, die für Baken reserviert sind. Dies wurde bereits in Abschnitt [sec:iaru_bandplan_2m] behandelt.
 
 <margin>
-**Abkürzung 'MGM' im Bandplan:** <br/> MGM steht für Machine Generated Mode' (maschinell erzeugte Betriebsarten) und bezeichnet Betriebsarten, die mittels Computer bei der sendenden Station generiert und mittels Computer bei der empfangenden Station decodiert werden (Dieser Computer ist v.a. bei älteren Funkgeräten mit dem Funkgerät verbunden, bei neueren Funkgeräten oft auch im Funkgerät integriert). Typische Beispiele von MGM sind die Betriebsarten RTTY, PSK31, Olivia, MSK144. JT 65, FT8, FT4, JTTY, usw. 
+**Abkürzung 'MGM' im Bandplan:** <br/> MGM steht für «Machine Generated Mode» (maschinell erzeugte Betriebsarten) und bezeichnet Betriebsarten, die mittels Computer bei der sendenden Station generiert und mittels Computer bei der empfangenden Station decodiert werden (Dieser Computer ist v.a. bei älteren Funkgeräten mit dem Funkgerät verbunden, bei neueren Funkgeräten oft auch im Funkgerät integriert). Typische Beispiele von MGM sind die Betriebsarten RTTY, PSK31, Olivia, MSK144, JT65, FT8, FT4, JTTY usw.
+</margin>

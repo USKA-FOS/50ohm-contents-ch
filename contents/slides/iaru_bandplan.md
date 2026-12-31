@@ -28,9 +28,9 @@
 
 ## Drei Weltregionen
 
-* Region 1: Europa, Afrika, Naher Osten und Arabien
+* Region 1: Europa, Afrika, Russland, Mongolei und Naher Osten
 * Region 2: Nord-, Mittel- und Südamerika
-* Region 3: übriges Asien und Ozeanien
+* Region 3: Süd- und Ostasien, Australien und Ozeanien
 * Für uns gelten die Bandpläne der *IARU Region 1* (IARU-R1)
 
 <note>
