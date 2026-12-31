@@ -4,7 +4,7 @@
 **Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
-In diesem Kapitel geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du veermutlich ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
+In diesem Abschnitt geht es unter anderem um die Bandpläne jene zwei Amateurfunkbänder, die du veermutlich ab deinem ersten Tag als frisch gebackener Funkamateur nutzen wirst - das 2m-Band und das 70cm-Band:
 - sie werden gerne für lokale und regionale Funkkontakte genutzt;
 - jedes Handfunkgerät und jedes in einem Auto eingebaute Funkgerät kann im Minimum auf diesen zwei Bändern senden und empfangen;
 - viele Relais sind auf diesen zwei Bändern vorhanden;
@@ -53,7 +53,7 @@ Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. 
 
 **SSB-Sprechfunk ohne Anruffrequenz**
 
-Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern hat ein «Aktivitätszentrum» (wie im Kapitel [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie  Frequenz und rufe CQ) oder als suchende Station  (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
+Für ein weiteres Übertragungsverfahren, der analoge SSB-Sprechfunk, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern hat ein «Aktivitätszentrum» (wie im Abschnitt [sec:iaru_bandplan_2m] kennengelernt). Mit diesem Begriff sind hier zwei Aussagen verknüpft: zum einen muss die genannte Frequenz nicht für Anrufe freigehalten bzw. wieder freigegeben werden. Zum anderen ist dies die Empfehlung in der näheren Umgebung dieser Frequenz einen Gesprächspartner zu suchen, egal ob als rufende Station (d.h. ich setze mich auf eine freie  Frequenz und rufe CQ) oder als suchende Station  (d.h. ich suche dieses Bandsegment ab, ob ich jemanden CQ rufen höre und antworte ihm dann).
 
 **Diverse Bandsegmente mit exklusiver Nutzung**
 
@@ -63,7 +63,7 @@ Typisch für die Bandpläne des 2m- und 70cm-Bandplanes  (und teilweise auch der
 - Kommunikation über Amateurfunk-Satelliten bzw. Kommunikationssatelliten, die unter anderem auch eine Amateurfunk-Nutzlast haben.
 - Weltraum-Kommunikation
 
-Für die Kommunikation über Relais (engl. *repeater*) gibt jeweils zwei Bandsegmente: Im Segment «repeater output» soll mannur hören, weil dort die Relais  senden. Und im Segment «repeater input» soll man nur dann senden, wenn man gezielt über ein bestimmtes Relais kommunizieren will. Dazu muss man sich im Empfangsgebiet dieses Relais befinden und die Eingabefrequenz und ggf. den Subaudioeton kennen. All dies wird in Abschnitt [sec:relaisfunkstellen] im Detail erklärt.  Jegliche anderen Aussendungen sind unerwünscht.
+Für die Kommunikation über Relais (engl. *repeater*) gibt jeweils zwei Bandsegmente: Im Segment «repeater output» soll man nur hören, weil dort die Relais  senden. Und im Segment «repeater input» soll man nur dann senden, wenn man gezielt über ein bestimmtes Relais kommunizieren will. Dazu muss man sich im Empfangsgebiet dieses Relais befinden und die Eingabefrequenz und ggf. den Subaudioeton kennen. All dies wird in Abschnitt [sec:relaisfunkstellen] im Detail erklärt.  Jegliche anderen Aussendungen sind unerwünscht.
 
 Für die Kommunikation über Satelliten gibt es  Segmente, die «satellite downlink»,  «satellite exclusive» oder  «satellite downlink» heissen. Auch hier soll man diese  Frequenzen nur nutzen, wenn man über einen bestimmten Satelliten kommunizieren will und dessen  Uplink- und Download-Frequenz kennt, die geeignete Ausrüstung besitzt und die Überflugszeiten kennt.
 
