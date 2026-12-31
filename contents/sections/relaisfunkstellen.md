@@ -117,6 +117,8 @@ Bei einer gleichzeitigen Spracheingabe zweier unterschiedlicher Stationen wird d
 %EVT: Der Text dazu habe ich erstellt. Er ist jedoch zu lang für eine Marginale (2860 Zeichen inkl. Leerschläge).
 
 %YPA: In diesem Fall in Kapitel 18 eine eigene Section machen dafür. Auf diese in 4.9 verweisen. Umsetzung erst im Januar. Hierzu ein Issue eröffnen.
+
+%EVT: Issue #133 eröffnet: https://github.com/USKA-FOS/50ohm-contents-ch/issues/133
 % ------------------------------
 
 [question:NE310]
