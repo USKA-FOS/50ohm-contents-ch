@@ -6,7 +6,7 @@ Amateurfunkrufzeichens sind international geregelt und es gibt Mecchanismen, die
 
 Der  Rufzeichenaufbau ist im internationalen Vertrag *Radio Regulations* (Internationales Radio Reglement) der ITU, in Band 1, Chapter V, Art 19.45 sowie Art. 19.67 und  folgende geregelt. Die Aufteilung von Rufzeichenblöcke auf die einzelnen Länder ist in den Radio Regulations, Band 2, Appendix 42 geregelt.
 
-(Prüfungsrelevant ist, dass de Rufzeichenaufbau in den *Radio Regulations* (RR) international festgelegt ist und die Zuweisung der Rufzeichenblöcke auf die Länder in einem Anhang (engl. *Appendix*) der RR. Die Artikelnummern muss man hingegen nicht auswendig kennen.)
+(Prüfungsrelevant ist, dass der Rufzeichenaufbau in den *Radio Regulations* (RR) international festgelegt ist und die Zuweisung der Rufzeichenblöcke auf die Länder in einem Anhang (engl. *Appendix*) der RR. Die Artikelnummern muss man hingegen nicht auswendig kennen.)
 
 [question:VA408]
 
@@ -30,18 +30,18 @@ Der **Präfix** besteht entweder aus
 (Daraus folgt u.a.: es gibt keine Präfixe, die nur aus Ziffern bestehen.)
 
 <tip>
-Beacchte die Sätze in Klammeern. Sie geben die wertvolle Hinweise, um die Aufgaben VA 411 und VA412 zu lösen. ;-)
+Beachte auch die Sätze in Klammern. Sie geben die wertvolle Hinweise, um die Aufgaben VA 411 und VA412 zu lösen. ;-)
 </tip>
 
 Nach dem Präfix folgt immer eine **Ziffer**, ganz unabhängig davon, ob das letzte Zeichen des Präfixes ein Buchstabe oder eine Ziffer war.
 
 Nach der Ziffer folgt der **Suffix**. Er kann aus Ziffern und/oder Buchstaben bestehen. Das letzte Zeichen eines Suffixes ist jedoch immer ein Buchstabe. Im Normalfall besteht ein Suffix aus maximal 4 Zeichen. Ausnahmen sind möglich (siehe [sec:besondere_anlaesse]
 
-(Daraus folgt u.a.: Hat ein Rufzeichen nur eine einzige Ziffer, müssen die Zeichen davor der Präfix sein und die Zeichen danach der Suffix.)
+(Daraus folgt u.a.: Hat ein Rufzeichen nur eine einzige Ziffer, müssen die Zeichen davor der Präfix sein und die Zeichen danach der Suffix sein.)
 
 ---
 
-Personengebundene Rufzeichen bestehen in der Regel nur aus Buchstaben und haben eine Länge von ein, zwei oder drei Zeichen. 
+Bei personengebundenen Rufzeichen besteht der Suffix in der Regel nur aus Buchstaben und hat eine Länge von ein, zwei oder drei Zeichen. 
 
 Siehe Beispiele in Abbildung [ref:n_amateurfunkstrationen_aufbau_rufzeichen]
 
@@ -104,9 +104,6 @@ Der Schweiz sind die Präfixe HB und HE zugeordnet. Davon hat die Schweiz den La
 % als Veriefungsbox: Warum findet man Lichtenstein nicht in Appendix 42
 
 
-
----
-% TODO Erklärung der Rufzeichenbildung
 % TODO Law-Box zu RR Art. 19 richtig verlinken- geht jetzt noch nach irgendwo ins eGov
 %<law>
 %RR Art. 19 [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
