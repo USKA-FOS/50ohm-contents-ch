@@ -6,68 +6,55 @@ Wie im Kapitel Amateurfunkstationen erklärt, kann man im Funkbetrieb anhand des
 
 Die Landeskenner benötigt man im Laufe des Amateurfunklebens immer wieder. So mancher Funkamateur hat sich für die einzelnen Präfixe Merkhilfen gebaut, um sich die Landeskenner besser merken zu können. In der Tabelle [ref:europaeische_landeskenner_merkhilfen] finden sich die europäischen Landeskenner mit den zugehörigen Ländern. Die Tabelle [ref:internationale_landeskenner_merkhilfen] zeigt weitere aussereuropäische Landeskenner. Für einige gibt es auch oft genutzte Merkhilfen. 
 
-
 <webmargin>
 | l: Landeskenner | l: Land | X: Merkhilfe |
 | *CT* | Portugal | CosTa (Küste) |
-| *DA-DR* | Deutschland | |
+| *DA-DR* | Deutschland | DeutschLand (DL) |
 | *E7* | Bosnien und Herzegowina | |
 | *EA* | Spanien | EspaniA |
 | *EI* | Irland | |
-| *ES* | Estland | |
-| *EU* | Belarus | |
-| *F* | Frankreich | |
-| *G* | Vereinigtes Königreich | Großbritannien |
-| *HA* | Ungarn | |
+| *ES* | Estland | EStland |
+| *EU* | Belarus | Kenner EU, aber nicht in der EU |
+| *F* | Frankreich | Frankreich |
+| *G* | Grossbritannien | Grossbritannien |
+| *HA* | Ungarn | HungAry |
 | *HBØ* | Liechtenstein | Hohe Berge (klein) |
 | *HB1-9* | Schweiz | Hohe Berge (gross) |
-| HV | Vatikan | Heiliger Vater |
-| *I* | Italien | |
-| *LA* | Norwegen | LAchse (Links Außen) |
-| LX | Luxemburg | |
+| *I* | Italien | Italien |
+| *LA* | Norwegen | LAchse (Links Aussen) |
 | *LY* | Litauen | |
 | *LZ* | Bulgarien | |
 | *OE* | Österreich | OEsterreich |
 | *OH* | Finnland | Oben Hinten |
-| *OK* | Tschechien | |
+| *OK* | Tschechien | "Okay, noch ein Pils!" |
 | *OM* | Slowakei | |
-| *ON* | Belgien | |
+| *ON* | Belgien | OosteNde |
 | *OZ* | Dänemark | Oberer Zipfel |
-| *PA* | Niederlande | |
+| *PA* | Niederlande | PAys-Bas |
 | *S5* | Slowenien | |
 | *SM* | Schweden | Schwedische Möbel |
 | *SP* | Polen | Schönes Polen |
 | *SV* | Griechenland | |
-| *UA* | Russland | |
-| *UR* | Ukraine | |
+| *UA* | Russland | rUsslAnd |
+| *UR* | Ukraine | UkRaine |
 | *YO* | Rumänien | |
 | *YT* | Serbien | |
-| *9A* | Kroatien | |
-[table:europaeische_landeskenner_merkhilfen:Europäische Landeskenner und Merkhilfen]
+| *9A* | Kroatien | A wie Adria |
+[table:cept_landeskenner_merkhilfen:Europäische Landeskenner und Merkhilfen]
 </webmargin>
 
 <webmargin>
 | l: Landeskenner | l: Land | X: Merkhilfe |
-| BY | China | Bezahle in Yuan |
-| CE | Chile | |
-| DS-DT | Südkorea | |
-| DU-DZ | Philippinen | |
-| EK | Armenien | |
-| *HC* | Ecuador | |
+| *HC* | Ecuador | HoChland der Anden |
 | *JA* | Japan | JApan |
 | *K*, W, N, AA-AL | USA | Keiner Will Nach Amerika |
 | *LU* | Argentinien | Links Unten |
 | *PY* | Brasilien | "Pyranhas" |
 | *VE* | Kanada | Viele Elche |
 | *VK* | Australien | Viele Kängurus |
-| VU | Indien | |
-| XE | Mexiko | mEXiko |
-| ZL | Neuseeland | Zea-Land |
-| ZS | Südafrika | |
 | *4X* | Israel | |
 [table:internationale_landeskenner_merkhilfen:Weitere Landeskenner und Merkhilfen]
 </webmargin>
-
 
 [question:BD320]
 [question:BD302]
