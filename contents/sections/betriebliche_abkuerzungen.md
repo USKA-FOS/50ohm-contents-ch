@@ -48,6 +48,6 @@ Die Abkürzung CW für Continuous Wave, wird meist für die Morsetelegrafie durc
 
 [question:BB107]
 
-Das "R" (received, bzw. roger) als Empfangsbestätigung am Anfang eines Durchgangs ist eines der wenigen Zeichen, das ausschließlich in der Telegrafie genutzt wird. Das Gleiche gilt für das Zeichen "K". Eine Eselsbrücke ist "Kommen" als Aufforderung zum Senden. Bei "BK" drängt sich "*B*rea*k*" als Merkhilfe geradezu auf. 
+Das "R" (received, bzw. roger) als Empfangsbestätigung am Anfang eines Durchgangs ist eines der wenigen Zeichen, das ausschließlich in der Telegrafie genutzt wird. Das Gleiche gilt für das Zeichen "K". Eine Merkhilfe ist "Kommen" als Aufforderung zum Senden. Bei "BK" drängt sich "*B*rea*k*" geradezu auf. 
 
 
