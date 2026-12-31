@@ -8,6 +8,12 @@ Der  Rufzeichenaufbau ist im internationalen Vertrag *Radio Regulations* (Intern
 
 (Prüfungsrelevant ist, dass der Rufzeichenaufbau in den *Radio Regulations* (RR) international festgelegt ist und die Zuweisung der Rufzeichenblöcke auf die Länder in einem Anhang (engl. *Appendix*) der RR. Die Artikelnummern muss man hingegen nicht auswendig kennen.)
 
+<law>
+Radio Regulations (RR) als ZIP-File (mit 4 PDF) downloadbar auf [ITU, Webseite 'Radio Regulations'](https://www.itu.int/pub/R-REG-RR-2020):
+- Art. 19 RR (Aufbau Amateurfunkrufzeichen) in PDF Band 1, Chapter V;
+- Appendix 42 RR (Zuweisung Präfixe) im PDF Band 2.
+</law>
+
 [question:VA408]
 
 **Begriffdefinition**
