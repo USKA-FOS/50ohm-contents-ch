@@ -32,26 +32,26 @@ In der Schweiz dürfen nur Amateurfunkvereine unbediente Stationen, also auch Re
 
 Amateurfunkvereine, die eine unbediente Station errichten möchten, unterliegen der Meldepflicht an das BAKOM (Registrierung). Diese muss vor der Inbetriebnahme beim BAKOM eingeholt werden.
 Um eine störungsfreie Frequenznutzung der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA [Kontakt:](qrg@uska.ch) wenden, die sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das eGov Portal durchführen.
-% Sollte das auf die "einführende Infoseite"?
-%TODO: USKA Link korrigieren 
+% Sollte das auf die "einführende Infoseite" fernbediente_automatische_stationen?
+%TODO: USKA Link kontrollieren
 [question:VN007]
 
 
 
-Das Rufzeichen eines Relais beginnt gemäß [Rufzeichenplan](https://50ohm.de/rzp) in der Regel mit DB0, DM0 oder DO0.
+%Das Rufzeichen eines Relais beginnt gemäß [Rufzeichenplan](https://50ohm.de/rzp) in der Regel mit DB0, DM0 oder DO0.
 
-%TODO: Rufzeichenplan helvetisieren
+%TODO: Rufzeichenplan helvetisieren - falls es das überhaupt gibt
 
-Die amtliche Definition von Repeatern liest sich etwas trockener: *"Relaisfunkstelle": eine fernbediente Amateurfunkstelle (auch in Satelliten), die empfangene Amateurfunkaussendungen, Teile davon oder sonstige eingespeiste oder eingespeicherte Signale fern ausgelöst aussendet und dabei zur Erhöhung der Erreichbarkeit von Amateurfunkstellen dient*
-Die folgende Frage zu dieser Definition lässt sich aber auch gut im Ausschlussverfahren lösen, wenn man folgendes weiß:
-* Relais werden nicht mit persönlichen Rufzeichen betrieben.
-* Relais sind üblicherweise nicht ständig besetzt.
-* Relais müssen nicht zwingend an geografisch exponierten Standorten betrieben werden.
-[question:VD118]
+%Die amtliche Definition von Repeatern liest sich etwas trockener: *"Relaisfunkstelle": eine fernbediente Amateurfunkstelle (auch in Satelliten), die empfangene Amateurfunkaussendungen, Teile davon oder sonstige eingespeiste oder eingespeicherte Signale fern ausgelöst aussendet und dabei zur Erhöhung der Erreichbarkeit von Amateurfunkstellen dient*
+%Die folgende Frage zu dieser Definition lässt sich aber auch gut im Ausschlussverfahren lösen, wenn man folgendes weiß:
+%* Relais werden nicht mit persönlichen Rufzeichen betrieben.
+%* Relais sind üblicherweise nicht ständig besetzt.
+%* Relais müssen nicht zwingend an geografisch exponierten Standorten betrieben werden.
+%[question:VD118]
 % gibt es dazu eine HB Rechtgrundlage? 
 
 ---
-% Stimt das mit der "Ablage". Gibt es für die Schweiz eine solche Liste. Stimmen Tabelle NE-4.9.2? 
+%TODO Stimmt das mit der "Ablage". Gibt es für die Schweiz eine solche Liste. Stimmen Tabelle NE-4.9.2? 
 Relais werden auch als Repeater oder als Relaisfunkstellen bezeichnet. Man kann sie daran erkennen, dass sie regelmäßig ihr Rufzeichen aussenden. 
 
 Ein Relais empfängt auf seiner Eingabefrequenz das Signal einer Amateurfunkstation und sendet es zeitgleich auf seiner Ausgabefrequenz aus. Damit der Sender des Relais den eigenen Empfänger nicht stört, sind Sende- und Empfangsfrequenz in der Regel unterschiedlich. Den Abstand zwischen Sende- und Empfangsfrequenz nennt man Frequenzablage oder auch einfach nur Ablage. Die in Deutschland üblicherweise verwendeten Ablagen findest du in der Tabelle [ref:n_relaisfunkstellen_ablage].
@@ -86,9 +86,9 @@ Ein Relais, das nicht Sprache sondern Daten übermittelt, wird Digipeater genann
 
 Bevor man über ein Relais den Funkbetrieb aufnehmen kann, muss man seine technischen Besonderheiten und Parameter kennen. Für bestimmte Relais sind zusätzlich zur Frequenz noch weitere Einstellungen am eigenen Transceiver notwendig, um einen störungsfreien Betrieb zu gewährleisten. Neben analogem FM (Frequenzmodulation) werden noch digitale Verfahren, wie zum Beispiel DMR und D-Star, als Sprachübertragungsverfahren genutzt.
 
-<tip>
-Informationen zu Relais sowie den technischen Parametern und Besonderheiten erhält man vom nächstgelegenen DARC-Ortsverband, der relaisverantwortlichen Person oder aus dem Internet.
-</tip>
+%<tip>
+%Informationen zu Relais sowie den technischen Parametern und Besonderheiten erhält man vom nächstgelegenen DARC-Ortsverband, der relaisverantwortlichen Person oder aus dem Internet.
+%</tip>
 % Wo erhält man die in der Schweiz? USKA? https://uska.ch/bandplan/ (Achtung Umbau USKA Webseite September 26)
 [question:NE309]
 [question:NE308]
@@ -137,10 +137,11 @@ Eine Besonderheit gibt es bei der Beurteilung einer Funkverbindung über eine Re
 [question:BE408]
 
 
-In der bereits besprochenen Anlage 1 der AFuV finden sich auch Vorgaben für die Sendeleistungen von Relaisstationen. Oberhalb von 30 MHz darf eine automatisch arbeitende Station mit maximal 50 W ERP betrieben werden.
-[question:VD503]
+%In der bereits besprochenen Anlage 1 der AFuV finden sich auch Vorgaben für die Sendeleistungen von Relaisstationen. Oberhalb von 30 MHz darf eine automatisch arbeitende Station mit maximal 50 W ERP betrieben werden.
+%[question:VD503]
 % Gibt es eine HB Rechtsgrundlage? 
 
 % Den Titel von Relaisfunkstelle auf Relais geändert.
 % Weitere Vorkommen von Relaisfunkstelle auf Relais geändert.
 % TODO für Helvetisierung des Rufzeichenplans eingefügt. 
+%YPA: Alles was nach Deutschland aussieht o.ä. deakiviert % 
