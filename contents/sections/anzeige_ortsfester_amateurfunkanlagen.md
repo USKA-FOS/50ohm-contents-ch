@@ -13,8 +13,7 @@ Bevor wir auf die Strahlungsleistung eingegangen sind, haben wir besprochen, das
 TODO YPA
 
 <law>
-Gesetzesgrundlage zu VN021 erfassen
-  VNF Art 48
+Vollständiger Gesetzestext der [Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) Art. 48](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_48) 
 </law>
 
 
