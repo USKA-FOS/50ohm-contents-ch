@@ -11,23 +11,40 @@
 
 %ARK: Gemäss Angaben auf der BAKOM Webseite für die Schweiz angepasst.
 
-**Meldung Spezielle Frequenznutzung**
+%EXR: Funkversuchskonzessionen
+<law>
+[Anhang 4 der Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4): Frequenzbereiche für den Amateurfunk
 
-Die spezifische Nutzung von Frequenzen für die folgenden Anwendungen muss dem BAKOM gemeldet werden:
+[Technische Schnittstellen-Anforderungen (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101): Frequenzen und Anwendungsparameter
+</law>
 
-- Unbediente Anlagen z.B. Relais
+**Experimentieren im Amateurfunk: Wann braucht es eine Funkversuchskonzession?**
 
-- Fernbediente Anlagen (Remote-Stationen)
+Amateurfunk ist ein experimentelles Hobby. Funkamateurinnen und Funkamateure bauen Antennen, testen Betriebsarten und untersuchen, wie sich Funkwellen ausbreiten. Mit dem Fähigkeitszeugnis für den Amateurfunk darf man Funkanlagen sogar selber herstellen und ändern. Mit dem Einsteigerausweis sind nur im Handel erhältliche Funkanlagen erlaubt, und Änderungen am Senderteil sind nicht zulässig ([Art. 47 VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)).
 
-- Satellitenlinks (z.B. QO-100 mit mehr als 20 W Senderleistung)
+**Der Rahmen für eigene Versuche**
 
-- Conteststationen
+Auch Experimente müssen sich an die Vorschriften halten. Wichtig sind hier vor allem:
 
+- Frequenzbereiche: [Anhang 4 der VVNF](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) listet auf, welche Frequenzbereiche mit welchem Ausweis benützt werden dürfen. Er legt auch die maximale Sendeleistung fest und ob ein Bereich primär oder sekundär zugewiesen ist.
+- Technische Anforderungen: Die Schnittstellen-Anforderung [RIR1101 «Amateurfunkanlagen»](https://www.ofcomnet.ch/api/RIR/1101) beschreibt die technischen Parameter für die einzelnen Amateurfunkbänder.
 
-**Spezialanwendungen**
+Wer sich in diesem Rahmen bewegt, braucht für einen Versuch keine Konzession. Einzelne Nutzungen müssen dem BAKOM aber vorgängig gemeldet werden, zum Beispiel fernbediente Anlagen oder der Betrieb im Bereich 1240–1260 MHz.
 
-Um eine störungsfreie Frequenznutzung auf der unbedienten Anlage sicherzustellen, empfiehlt es sich vorgängig eine Frequenzkoordination durchzuführen. Hierfür können Sie sich an die USKA (Kontakt: [qrg@uska.ch](mailto:qrg@uska.ch)) wenden, die Sie auf freiwilliger Basis dabei unterstützt. Danach können Sie die Meldung beim BAKOM über das [eGov-Portal](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail) durchführen.
+**Wenn der Versuch nicht in den Rahmen passt**
 
-<latexonly>
-\newpage
-</latexonly>
+Soll ein Experiment zum Beispiel ausserhalb der Amateurfunkbänder oder mit mehr als der erlaubten Leistung oder Bandbreite stattfinden, muss man beim BAKOM eine [Funkversuchskonzession](https://www.bakom.admin.ch/de/funkversuche) beantragen. Gesendet werden darf erst, wenn sie erteilt ist.
+
+Das BAKOM prüft, ob der Versuch zulässig ist und voraussichtlich keine Störungen verursacht. Nach [Art. 32 VNF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_32) müssen insbesondere folgende Voraussetzungen erfüllt sein:
+
+- Die gewünschten Frequenzen sind verfügbar.
+- Der Versuch beeinträchtigt keinen aktuellen oder zukünftigen Regelbetrieb in diesem Frequenzbereich.
+- Eine technische Leiterin oder ein technischer Leiter überwacht den Versuch. Anerkannt sind zum Beispiel diplomierte Elektroingenieurinnen und Elektroingenieure (ETH, FH oder HTL). Das BAKOM kann im Einzelfall auch andere geeignete Personen anerkennen.
+
+Die Konzession umschreibt den Versuch und die Berichterstattung. Sie gilt nur in dem Rahmen, den das BAKOM festlegt, und ist insbesondere örtlich und zeitlich eingeschränkt.
+
+**Wenn trotzdem Störungen auftreten**
+
+Auch ein bewilligter Versuch kann unerwartet andere Funkdienste stören. In diesem Fall muss der Versuch sofort abgeschaltet werden.
+
+**Merke:** Innerhalb der Amateurfunkvorschriften darf frei experimentiert werden. Für alles andere braucht es zuerst eine Funkversuchskonzession. Bei Störungen gilt: sofort abschalten.
