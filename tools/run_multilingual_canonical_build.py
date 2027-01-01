@@ -1027,7 +1027,6 @@ def question_pool_catalogs(question_pool_tag: str | None):
                 "it": source_root / "builds/it/question_pool_rev1_ch-it.json",
             }
             if "presentation_sources" in load_json(source_root / "pool/catalog.meta.json"):
-                catalogs["question_metadata"] = source_root / "metadata-ch.json"
                 catalogs["question_layout"] = source_root / "question_layout-ch.json"
             yield catalogs
             return
@@ -1092,26 +1091,21 @@ def stage_questions(target_root: Path, language: str, question_catalogs: dict[st
             write_json(questions_dir / filename, payload)
         else:
             (questions_dir / filename).write_bytes(source_bytes)
-    # The question revision owns both generated presentation files.
-    present = [key in question_catalogs for key in ("question_metadata", "question_layout")]
-    if any(present) and not all(present):
-        raise ValueError("Both canonical presentation exports are required")
+    # All web presentation comes from this language's catalog. Never stage an
+    # independent image/layout source, including files exported from support data.
+    for filename in ("metadata3b.json", "metadata-ch.json"):
+        (questions_dir / filename).unlink(missing_ok=True)
     presentation_usage = []
-    if not any(present):
-        # An older snapshot must not reuse generated files left by a newer one.
-        (target_root / "contents/questions/metadata-ch.json").unlink(missing_ok=True)
-        (target_root / "contents/metadata/question_layout-ch.json").unlink(missing_ok=True)
-    if all(present):
-        for key, relative in (
-            ("question_metadata", "contents/questions/metadata-ch.json"),
-            ("question_layout", "contents/metadata/question_layout-ch.json"),
-        ):
-            destination = target_root / relative
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(question_catalogs[key], destination)
-            presentation_usage.append({"path": relative, "action": "generated_from_question_pool",
-                                       "origin": "question_pool", "object_id": None,
-                                       "object_type": "question_presentation", "slot_keys": []})
+    relative = "contents/metadata/question_layout-ch.json"
+    destination = target_root / relative
+    if "question_layout" in question_catalogs:
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(question_catalogs["question_layout"], destination)
+        presentation_usage.append({"path": relative, "action": "generated_from_question_pool",
+                                   "origin": "question_pool", "object_id": None,
+                                   "object_type": "question_presentation", "slot_keys": []})
+    else:
+        destination.unlink(missing_ok=True)
     return {
         "presentation_files": presentation_usage,
         "question_catalog": str(source_build),
@@ -1221,9 +1215,6 @@ def validate_staged_generator_input(target_root: Path) -> None:
     required_files = [
         target_root / "contents" / "questions" / "fragenkatalog_4.json",
         target_root / "contents" / "questions" / "fragenkatalog_4pre.json",
-        target_root / "contents" / "questions" / (
-            "metadata-ch.json" if (target_root / "contents/questions/metadata-ch.json").exists() else "metadata3b.json"
-        ),
     ]
     if EDITION_ROOT.is_dir():
         for edition_dir in sorted(EDITION_ROOT.iterdir()):
@@ -1278,9 +1269,6 @@ def build_config(
         "input": str(input_root),
         "questions": "fragenkatalog_4.json",
         "questions_upstream": "fragenkatalog_4pre.json",
-        "question_metadata_file": (
-            "metadata-ch.json" if (input_root / "contents/questions/metadata-ch.json").exists() else "metadata3b.json"
-        ),
         "repo_base_url": "https://github.com/USKA-FOS/50ohm-contents-ch",
         "output": str(output_root),
         "random_seed": generator_seed,

@@ -78,17 +78,20 @@ selecting the updated publication profile.
 
 ## Canonical question presentation files
 
-For question snapshots containing the presentation migration, the wrapper checks
-and stages `metadata-ch.json` and `question_layout-ch.json` alongside the five
-question catalogs. Both originate from the same selected question commit or
-`--tag`; local unrelated content-support copies are not their source. The files
-are placed under `contents/questions/` and `contents/metadata/` respectively.
-The generator config explicitly selects `metadata-ch.json`. Historical snapshots
-without presentation exports retain the legacy metadata input path.
+The selected language catalog supplies all website question presentation:
+`picture_question`, `picture_a` through `picture_d`, and `layout`. The question
+snapshot's own publication check runs before staging. The wrapper copies the
+catalog to both `fragenkatalog_4.json` and `fragenkatalog_4pre.json` without
+changing current publication bytes. It never copies presentation from an
+independent metadata file. Stale staged `metadata3b.json` and `metadata-ch.json`
+are removed, and no `question_metadata_file` option is generated.
 
-The HTML generator does not consume the LaTeX layout/scaling file. Staging it
-keeps the input contract available to the separate slide builder; it does not
-introduce new HTML scaling. Existing legacy support assets remain archival or
-backward-compatibility inputs until review CI consumers have been migrated.
-Transfer the new metadata file with the selected question catalog when updating
-those workflows; do not rename an unsynchronized old file on the server.
+The independent `question_layout-ch.json` is staged under `contents/metadata/`
+when present in the same snapshot. Its absence does not prevent website
+construction. HTML does not consume its LaTeX scaling factors.
+
+Transfer enriched catalogs before deploying the new generator or updating
+review CI. The generator reads only the configured catalog, even if an old web
+metadata file still exists. An explicit empty `layout` means the standard CSS
+arrangement. Missing/invalid question presentation produces diagnostic warnings
+and safe rendering; missing or invalid global catalogs remain build errors.

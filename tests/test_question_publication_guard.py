@@ -69,33 +69,28 @@ def test_staging_retains_legacy_rationale_normalization(tmp_path):
     assert json.loads(source.read_text()) == payload
 
 
-def test_presentation_outputs_follow_the_same_question_snapshot(tmp_path):
-    from tools import run_multilingual_canonical_build as build
-
+def test_slide_layout_is_independent_from_web_catalog(tmp_path):
     catalog = tmp_path / "catalog.json"
     catalog.write_text('{"sections": []}')
-    metadata = tmp_path / "metadata-ch.json"
-    metadata.write_text('{"AI307": {"picture_question": 57}}')
     layout = tmp_path / "question_layout-ch.json"
     layout.write_text('{}')
     target = tmp_path / "input"
-    report = build.stage_questions(target, "de", {"de": catalog, "question_metadata": metadata, "question_layout": layout})
-    assert (target / "contents/questions/metadata-ch.json").read_bytes() == metadata.read_bytes()
+    report = build.stage_questions(target, "de", {"de": catalog, "question_layout": layout})
     assert (target / "contents/metadata/question_layout-ch.json").read_bytes() == layout.read_bytes()
-    assert len(report["presentation_files"]) == 2
-    config = build.build_config(target, tmp_path / "output", generator_seed=1)
-    assert config["question_metadata_file"] == "metadata-ch.json"
+    assert len(report["presentation_files"]) == 1
+    assert "question_metadata_file" not in build.build_config(target, tmp_path / "output", generator_seed=1)
 
 
-def test_old_snapshot_removes_stale_presentation_files(tmp_path):
+def test_staging_removes_legacy_web_metadata_and_stale_slide_layout(tmp_path):
     catalog = tmp_path / "catalog.json"
     catalog.write_text('{"sections": []}')
     target = tmp_path / "input"
-    for relative in ["contents/questions/metadata-ch.json", "contents/metadata/question_layout-ch.json"]:
+    obsolete = ["contents/questions/metadata3b.json", "contents/questions/metadata-ch.json",
+                "contents/metadata/question_layout-ch.json"]
+    for relative in obsolete:
         path = target / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text('{}')
+        path.write_text('{invalid')
     build.stage_questions(target, "de", {"de": catalog})
-    assert not (target / "contents/questions/metadata-ch.json").exists()
-    assert not (target / "contents/metadata/question_layout-ch.json").exists()
-    assert build.build_config(target, tmp_path / "output", generator_seed=1)["question_metadata_file"] == "metadata3b.json"
+    assert all(not (target / relative).exists() for relative in obsolete)
+    assert "question_metadata_file" not in build.build_config(target, tmp_path / "output", generator_seed=1)
