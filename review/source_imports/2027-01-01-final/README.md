@@ -35,7 +35,8 @@ remain for translation. Script bodies and functional attributes remain protected
 Question presentation files, runtime extra content and publication-specific
 overrides are audited separately: the incremental family importer does not own
 them. In particular, retain the AI307 rename rather than restoring duplicate
-EI303, and process the new EI305/EI306 metadata in the question-pool. BD211 remains
-a blocking final-publication check until its inactive selection and residual
-references are handled. No site publication, review reset or provider call is
-performed by this import.
+EI303. EI305/EI306 metadata are now imported in the question-pool's matching
+presentation-update audit. BD211 is handled by the separate
+`review/question_updates/2027-01-01-bd211/` audit; its final generated-site check
+remains required. No site publication, review reset or provider call is performed
+by this import.

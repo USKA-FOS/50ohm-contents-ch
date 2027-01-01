@@ -12,7 +12,7 @@
   "footer_developed_with": "vom",
   "footer_team": "50ohm-Team",
   "footer_developed_by": "entwickelt",
-  "footer_offer": "Ein Angebot der Union Schweizerischer Kurzwellen Amateure (USKA)",
+  "footer_offer": "Ein Angebot der Union Schweizerischer Kurzwellen-Amateure (USKA)",
   "footer_imprint": "Impressum",
   "footer_privacy": "Datenschutz",
   "video_open_title": "Video öffnen",
@@ -61,5 +61,6 @@
   "course_titles": {"A": "Upgrade-Kurs auf HB9", "NE": "Einsteigerkurs HB3", "NEA": "Gesamtkurs HB3 und HB9"},
   "quiz_mode_show_questions": "Nur Fragen anzeigen",
   "quiz_mode_show_all": "Alles anzeigen",
-  "quiz_mode_no_questions": "Keine Fragen auf dieser Seite gefunden."
+  "quiz_mode_no_questions": "Keine Fragen auf dieser Seite gefunden.",
+  "morse_play_label": "Morsezeichen abspielen"
 }
