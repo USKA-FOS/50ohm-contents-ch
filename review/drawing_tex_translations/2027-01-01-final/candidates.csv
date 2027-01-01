@@ -1,0 +1,20 @@
+canonical_reference,figure_number,index,raw_tex_fragment,format_commands,protected_tokens,translatable_text,category,to_be_translated
+canonical/drawings/dr_0ae9a482d585,342,1,{Dämpfungsglied},[],[],Dämpfungsglied,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,1,{Taktgenerator},[],[],Taktgenerator,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,2,{Adresszähler},[],[],Adresszähler,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,3,{Sinus-Tabelle},[],[],Sinus-Tabelle,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,4,{Register},[],[],Register,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,5,{D/A-Wandler},[],[],D/A-Wandler,node_text,true
+canonical/drawings/dr_13830c29cac5,1082,6,{Bits},[],[],Bits,node_text,true
+canonical/drawings/dr_2cad4b4dbb02,10109,1,{Wellenlänge $\lambda$},[],"[""$\\lambda$""]",Wellenlänge,node_command_text,true
+canonical/drawings/dr_2cad4b4dbb02,10109,2,{Frequenz $f$},[],"[""$f$""]",Frequenz,node_command_text,true
+canonical/drawings/dr_2cad4b4dbb02,10109,3,{ITU-\\Bezeichnungen},[],[],ITU- Bezeichnungen,node_command_text,true
+canonical/drawings/dr_2cad4b4dbb02,10109,4,{Amateur-\\funkbänder},[],[],Amateur- funkbänder,node_command_text,true
+canonical/drawings/dr_8fa8caf5275a,1130,1,{A/D-Wandler},[],[],A/D-Wandler,circuitikz_label,true
+canonical/drawings/dr_8fa8caf5275a,1130,2,{D/A-Wandler},[],[],D/A-Wandler,circuitikz_label,true
+canonical/drawings/dr_a7a7722dfbc9,10102,1,{Sperrrichtung: kein Durchfluss},[],[],Sperrrichtung: kein Durchfluss,node_command_text,true
+canonical/drawings/dr_a7a7722dfbc9,10102,2,{$U < U_{th}$: kein Durchfluss},[],"[""$U < U_{th}$""]",: kein Durchfluss,node_command_text,true
+canonical/drawings/dr_a7a7722dfbc9,10102,3,{$U > U_{th}$: Durchfluss},[],"[""$U > U_{th}$""]",: Durchfluss,node_command_text,true
+canonical/drawings/dr_eca5aaff3c85,10108,1,{Messobjekt},[],[],Messobjekt,node_command_text,true
+canonical/drawings/dr_eca5aaff3c85,10108,2,"{Frequenzteiler\\10\,:\,1}",[],[],Frequenzteiler 10 : 1,node_command_text,true
+canonical/drawings/dr_eca5aaff3c85,10108,3,{Frequenzzähler},[],[],Frequenzzähler,node_command_text,true

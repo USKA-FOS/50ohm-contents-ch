@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/html/applet_aurora.html": "aa7d4e66b3a930ea97409418bf8e1bf3319c2e6301c0174c8330e8bb65dfd8b9"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
+    }
+  },
   "object_type": "html_include",
   "reconstruction": {
     "strategy": "replace_source_file",

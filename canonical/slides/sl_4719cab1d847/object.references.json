@@ -1,16 +1,5 @@
 [
   {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[include:applet_interferenz]",
-    "relation_type": "includes_object",
-    "sort_order": 2,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "include_key",
-    "target_id_value": "applet_interferenz",
-    "target_object_type": "html_include"
-  },
-  {
     "inline_alias": "a_mehrwegeausbreitung_reflexion",
     "inline_label": "Mehrwegeausbreitung durch Reflexion",
     "raw_marker": "[picture:1064:a_mehrwegeausbreitung_reflexion:Mehrwegeausbreitung durch Reflexion]",
@@ -20,6 +9,17 @@
     "target_id_system": "drawing_id",
     "target_id_value": "1064",
     "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[include:applet_interferenz]",
+    "relation_type": "includes_object",
+    "sort_order": 2,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "include_key",
+    "target_id_value": "applet_interferenz",
+    "target_object_type": "html_include"
   },
   {
     "inline_alias": null,

@@ -11,10 +11,21 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/slides/mehrwegeausbreitung.md": "1fa201f318f7dc33e9573acc05233c41a627e663d50624e081ec3e98a990ca46"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
+    }
+  },
   "object_type": "slide_article",
   "reconstruction": {
     "strategy": "replace_source_file",

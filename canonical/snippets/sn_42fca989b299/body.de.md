@@ -1,8 +1,5 @@
-**50ohm.uska.ch befindet sich noch im Aufbau.**
+Unsere 50Ω-Plattform befindet sich noch im Aufbau und ist zurzeit in einer öffentlichen Beta-Phase. Die Inhalte von [50ohm.de](https://www.50ohm.de) wurden von uns an die Schweizer Gegebenheiten angepasst und wir sind aktuell am Feinschliff. Das bedeutet, dass wir noch nicht jede Seite abschliessend auf ihre Korrektheit hin kontrolliert haben, dass wir die Fragen noch mit ihren ursprünglichen Nummern gemäss Vorlage auf [50ohm.de](https://www.50ohm.de) führen und dass wir uns noch eine Reihe weiterer Verbesserungen vorgenommen haben.
 
-Die deutschsprachige Version wird derzeit bearbeitet. 
-Danach folgen dann die französische und italienische Versionen.
+Gleichzeitig denken wir, dass unsere Plattform inzwischen als Begleitmaterial für Amateurfunkkurse und auch für Selbstlerner geeignet ist. Wir haben den aktuellen Stand deshalb als Beta-Release freigegeben und aktualisieren diese Releases regelmässig.
 
-Hast Du Lust mitzuarbeiten? Melde Dich gerne auf [50ohm@uska.ch](mailto:50ohm@uska.ch)
-
-Fehler und Feedback bitte an [50ohm@uska.ch](mailto:50ohm@uska.ch) melden. 
+Hast du Lust mitzuarbeiten? Melde dich gerne auf [50ohm@uska.ch](mailto:50ohm@uska.ch). Falls du Fehler gefunden hast oder Feedback zur Seite geben möchtest, sind wir sehr daran interessiert! Du kannst uns dies unter derselben Adresse mitteilen oder den Button nutzen, der auf jeder Seite ganz unten rechts eingeblendet ist.

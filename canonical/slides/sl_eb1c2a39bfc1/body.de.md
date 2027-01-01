@@ -24,7 +24,7 @@ $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Höherer Faktor benötigt kleineren Basistrom zur Steuerung eines größeren Kollektorstroms
+Höherer Faktor benötigt kleineren Basisstrom zur Steuerung eines größeren Kollektorstroms
 </note>
 ---
 [question:AC501]
@@ -67,16 +67,9 @@ Nachteil der Schaltung ist eine schlecht kontrollierte Stromverstärkung
 
 --- style="font-size: smaller;"
 #### Lösungsweg
-<left>
-* gegeben: $U = \qty{10}{\volt}$
-* gegeben: $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* gegeben: $B = 200$
-</left>
-<right>
-* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* gegeben: $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* gegeben: $U = \qty{10}{\volt}$, $I_{\textrm{C}} = \qty{2}{\milli\ampere}$, $B = 200$
+* gegeben: $U_{\textrm{R2}} = \qty{0,6}{\volt}$, $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
 * gesucht: $R_1$
-</right>
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$
@@ -301,7 +294,7 @@ MOSFET verhält sich wie ein ohmscher Widerstand
 * Transistor schaltet ein $\rightarrow$ Strom fließt durch die Relaisspule
 * Transistor schaltet ab $\rightarrow$ Strom in der Spule induziert negative Spannung am Transistor
 * Kann zur Zerstörung des Transistors führen
-* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrichtung verbauen
+* Verhindern: *Freilaufdiode* parallel zum Relais in Sperrrichtung verbauen
 * Induktionsspannung wird auf Diodenspannung begrenzt
 
 ---

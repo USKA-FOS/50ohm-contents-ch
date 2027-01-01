@@ -4,6 +4,10 @@ Die Trennschärfe eines Empfängers wird durch die Bandbreite der Filter in dess
 
 Die Filterbandbreite muss sich immer nach der zu empfangenden Modulationsart richten. Für den Empfang von SSB-Sprachsignalen wird z.B. eine Filterbandbreite von ca. $\qty{2,7}{\kilo\hertz}$ verwendet. CW-Signale sowie RTTY können mit Filterbandbreiten von $\qty{500}{\hertz}$ empfangen werden, damit diese gut von benachbarten Signalen unterscheidbar sind. FM-Signale benötigen eine deutlich größere Bandbreite von ca. $\qty{12}{\kilo\hertz}$.
 
+<webonly>
+[include:applet_cw_filter]
+</webonly>
+
 [question:AF206]
 [question:AF207]
 

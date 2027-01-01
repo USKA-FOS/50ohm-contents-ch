@@ -8,8 +8,8 @@ Sobald die Basis-Emitter-Spannung $U_\mathrm{BE}$ durch Einschalten des Schalter
 Dieser kleine Basisstrom bewirkt, dass aus dem Emitter viele Elektronen in die dünne Basis eingebracht werden. Da die Basis sehr schmal ist, gelangen die meisten dieser Ladungsträger weiter zum Kollektor. Dort werden sie durch die anliegende Kollektor-Emitter-Spannung $U_\mathrm{CE}$ "abgesaugt", der Kollektorstrom $I_\mathrm{C}$ fließt. Er ist um den Faktor $B$ größer als der Basisstrom, wobei $B$ die sogenannte Stromverstärkung des Transistors ist. Typische Werte für $B$ liegen im Bereich von $\num{20}$ bis $\num{500}$.
 
 <margin>
-[picture:1071:a_bipolartransistor_aus:NPN Bipolartransistor im augeschaltenen Zustand]
-[picture:1072:a_bipolartransistor_ein:NPN Bipolartransistor im eingesschalteten Zustand]
+[picture:1071:a_bipolartransistor_aus:NPN Bipolartransistor im ausgeschalteten Zustand]
+[picture:1072:a_bipolartransistor_ein:NPN Bipolartransistor im eingeschalteten Zustand]
 </margin>
 
 [question:AC503]

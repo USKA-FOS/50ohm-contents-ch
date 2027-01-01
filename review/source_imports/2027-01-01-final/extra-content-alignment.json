@@ -1,0 +1,37 @@
+{
+  "created_at": "2027-01-01T08:39:51.963069+00:00",
+  "source_commit": "df833f1490150020648c1a26252191dcdc1fa832",
+  "entries": [
+    {
+      "path": "generator_extra_content/de/labels.json",
+      "action": "merge_source_labels",
+      "before_sha256": "72dd2945a6f47909d46e012094430651820e8ff8d06b216c60c6b020fefbc428",
+      "after_sha256": "5695cf28c258de59c2bdd8064c21816d48967005caa53f455f2fe7cf8b383e6c",
+      "source_sha256": "7aa679abf7ffa5fd8bcf04f30c25a7fc70967268ced7886f609d35f488c7b581",
+      "retained_local_keys": [
+        "quiz_mode_no_questions",
+        "quiz_mode_show_all",
+        "quiz_mode_show_questions"
+      ]
+    },
+    {
+      "path": "generator_extra_content/de/templates/html/index.html",
+      "action": "import_exact_frozen_source",
+      "before_sha256": "1177a4d46fc9b8d9b671505e955198938a85f79b949629ca560e69623e284d12",
+      "after_sha256": "11dffd7d0eed40c8765734bd0bdb27b7839af774f4e2f1943d5c9a5dd6cd93fa",
+      "target_translation_followup": "FR/IT landing templates need the new source content and matching presentation."
+    },
+    {
+      "path": "generator_extra_content/de/templates/html/header-language-controls.html",
+      "action": "keep_configured_languages",
+      "canonical_sha256": "365422bbc70b25bdb3874c07b20f06365d761d6f1152a27608f17adf391faf99",
+      "source_sha256": "a05729c4ecca532828ed2eed1428fd6b9887dd549c2e9421640a62c85ce8c095",
+      "reason": "Retain the approved generic configured-language loop, rather than restoring a hardcoded list."
+    }
+  ],
+  "FR_IT_templates_modified": false,
+  "pending": [
+    "FR/IT home-page content/layout alignment and validation",
+    "FR/IT Morse playback labels before fresh review baselines"
+  ]
+}

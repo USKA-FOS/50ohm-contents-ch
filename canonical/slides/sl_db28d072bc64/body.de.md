@@ -1,122 +1,64 @@
-Für ortsfeste Amateurfunkstellen muss das Nachweisverfahren nur dann durchgeführt werden, wenn die Sendeanlage eine Strahlungsleistung von *$\qty{10}{\watt}$ EIRP* oder höher erreicht.
+%ARK: Folien an die Webseite angepasst (Dokumentationspflicht CH statt Anzeige bei der BNetzA).
+
+## Dokumentation der Funkanlage
+
+* Funkamateure müssen über ihre Funkanlage eine Dokumentation führen (Art. 48 VNF)
+* Sie muss nicht vorsorglich eingereicht werden
+* An der Amateurfunkstation bereithalten und dem BAKOM auf Verlangen zur Verfügung stellen
 
 ---
+## Inhalt der Dokumentation
 
-* Erlaubt in Klasse N:
-  * $\qty{70}{\centi\meter}$-Band: *$\qty{10}{\watt}$ EIRP*
-  * $\qty{2}{\meter}$-Band: *$\qty{10}{\watt}$ EIRP*
-  * $\qty{10}{\meter}$-Band: $\qty{10}{\watt}$ ERP
-  * $\qty{10}{\watt}$ ERP $\cdot 1,64 =$ *$\qty{16,4}{\watt}$ EIRP*
-* Auch in Klasse N kann es notwendig werden, das Nachweisverfahren durchzuführen
-
----
-[question:VE508]
+* Verzeichnis der Sender und Empfänger: Frequenzbereiche, Sendearten und Leistung
+* Charakteristiken der Antennenanlage:
+  * Nachweis, dass die Anforderungen eingehalten sind, z. B. Sicherheitsabstände und NISV-Berechnungen
+  * Antennendiagramme
+  * Lagepläne, Bauzeichnungen oder Skizzen mit Bemassung
 
 ---
-[question:VE507]
+## Selbstbaugeräte
+
+* Schaltschema erforderlich bei nicht industriell gefertigten Sendern und Empfängern
+* Dazu gehören:
+  * Selbstbaugeräte und Bausätze
+  * Modifizierte handelsübliche Geräte
 
 ---
-## Anzeige bei BNetzA
-
-<left>
-[photo:79:n_Deckblatt_Anleitung:Deckblatt der Anleitung]
-</left>
-<right>
-* vor der Aufnahme des Betriebs der ortsfesten Amateurfunkanlage
-* bei zuständiger Außenstelle der BNetzA
-* Die zuständige Außenstelle kann auf der Webseite der Bundesnetzagentur ermittelt werden
-</right>
+[question:VN021]
 
 ---
-[question:VE509]
+## Änderungen an der Anlage
 
----
-### Inhalt der Anzeige
-
-
-Nachvollziehbare zeichnerische Darstellung mit
-* Standortbezogener Sicherheitsabstand
-* Vom Betreiber kontrollierbarer Bereich
-
----
-### Zusätzlich zur Anzeige
-
-An der Funkstation liegend und auf Verlangen der BNetzA vorzulegen:
-* Einhaltung der Anforderungen
-* ggf. Antennendiagramme
-* Lageplan
-* Bauzeichnung oder Skizze mit Bemaßung
-* Konfiguration der Funkanlage
+* Unterlagen regelmässig auf Aktualität prüfen
+* Bei Änderungen die Dokumentation anpassen
 
 <note>
-Schlüsselwort für die richtige Antwort bei dieser und der nächsten Frage: "nachvollziehbar"
+z. B. weiterer Antennenmast, Antennenwechsel oder höhere Sendeleistung mit grösserem Abstand
 </note>
 
 ---
-[question:VE512]
+## Personenschutz-Sicherheitsabstand
+
+* Abstand um die Antenne, in dem die Grenzwerte zum Schutz von Personen *nicht* eingehalten werden
+* Beim Senden dürfen sich dort keine unbefugten Personen aufhalten
+* Erfüllt, wenn er ganz im kontrollierbaren Bereich liegt, z. B. auf dem eigenen Grundstück
 
 ---
-[question:VE513]
+## Nachweis
 
----
-[question:VD107]
-
----
-### Änderungen
-
-* Fortlaufend prüfen, ob die Anlage gleich zu der in der Anzeige ist
-* Bei wesentlichen Änderungen erneute Anzeige durchführen
-
-<note>
-z.B. weiterer Antennenmast, Antennenwechsel oder höhere Sendeleistung mit größerem Abstand
-</note>
-
----
-[question:VE514]
-
----
-[question:VE510]
-
----
-### Nachweisverfahren
-
-<left>
-* Berechnung des Personen-Sicherheitsabstands
-* Während des Sendebetriebs dürfen keine unbefugten Personen in diesem Bereich sein
-* Ist erfüllt, wenn dieses im kontrollierbaren Bereich stattfindet, z.B. eigenes Grundstück
-</left>
-<right>
-Hilfsmittel:
-* Software "[Watt Wächter](https://50ohm.de/ww)"
-* vereinfachtes Bewertungsverfahren
-* Feldstärkemessung
-* Fernfeldberechnung
-* Nahfeldberechnung
-</right>
-
----
-
-[photo:80:n_Bewertungsverfahren:In diesem Dokument sind die Bewertungsverfahren beschrieben.]
-
----
-[question:VE506]
-
----
-[question:VE515]
+* Durch Berechnung oder Feldstärkemessung, nachvollziehbar dokumentiert
+* Berechnungsverfahren:
+  * Vereinfachtes Bewertungsverfahren
+  * Fernfeldberechnung
+  * Nahfeldberechnung
+* Nachvollziehbare Zeichnung von Sicherheitsabstand und kontrollierbarem Bereich beifügen
 
 ---
 ## Mehrere Aussendungen gleichzeitig
 
-* Es können mehrere Aussendungen gleichzeitig an einer Anlage auf verschiedenen Frequenzen senden
-* In der Regel über verschiedene Antennen
-* Alle Antennen zusammen müssen für den Personenschutzabstand berücksichtigt werden
+* Alle zeitgleichen Aussendungen der Station berücksichtigen
+* Überschneiden sich die Sicherheitsabstände mehrerer Antennen, müssen diese zusammen betrachtet werden
 
 <note>
-z.B. Clubstation
+z. B. Clubstation
 </note>
-
----
-[question:VE516]
-
----
-[question:VE517]

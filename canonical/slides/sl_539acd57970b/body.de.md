@@ -1,52 +1,60 @@
-* Aufteilung des Bandes in verschiedene Frequenzsegmente
-* Bevorzugte Übertragungsverfahren und Nutzung
+## Gliederung eines Bandplans
 
----
-
-[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
-
----
-
-## Anruffrequenz
-
-Um schnell Funkpartner zu finden
-
-* FM-Sprechfunk ("FM calling")
-* Digitale Telefonie ("digital voice calling")
-* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
+* Kurzwellenbänder sind nach Segmenten mit unterschiedlicher Bandbreite gegliedert
+* Je Segment ist die maximale Bandbreite angegeben
+* Kleine Bandbreiten oft am Bandanfang, grosse in der oberen Hälfte
+* Morsetelegrafie (CW) liegt deshalb am Bandanfang oder in dessen Nähe
 
 <note>
-* FM-Sprechfunk ist analog
-* Digitale Telefonie fasst alle digitalen Sprechfunk-Verfahren zusammen
-* Mehr dazu später im Kurs
+* Bei mehreren Segmenten mit gleicher Bandbreite steht dabei, welche Modi wo willkommen sind
+* Bandpläne der Region 1 (englisch): https://www.iaru-r1.org/on-the-air/band-plans/
 </note>
 
 ---
-
-## Frequenzwechsel
-
-* Anruffrequenzen für Anrufe freihalten
-* Nach Verbindungsaufbau auf eine andere Frequenz verständigen
-* Nützliche Frequenz aus dem Bandplan entnehmen
-* Frequenz wechseln
-
+[question:BC204]
 ---
-## Analoge SSB-Telefonie
 
-* Es gibt keine Anruffrequenz
-* Stattdessen ein *Aktivitätszentrum* bzw. *center of activity*
-* Anrufe sollen im Umfeld dieser Frequenz stattfinden
-* Es kann aber der ganze "SSB"-Bereich genutzt werden
+## Aktivitätszentren
 
----
-## Reservierte Frequenzbereiche
-
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
-* Baken ("beacons")
-* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
+* Im Bandplan als *Center of Activity* bezeichnet
+* Funkamateure mit gleichem Interesse finden sich leichter
+* Gemeint ist die Umgebung der Frequenz, nicht nur die Frequenz selbst
+* Reine Empfehlung
 
 <note>
-* Andersartige Verbindungen darauf sollten vermieden werden
+* Beispiel: «CW QRP Centre of Activity» für Morsetelegrafie mit kleiner Leistung bis $\qty{5}{\watt}$
+* Es gibt auch Notfall-Aktivitätszentren («Emergency Center of Activity»)
+* Auch etwas oberhalb und unterhalb der Frequenz hören
+* Für einen eigenen CQ-Ruf eine freie Frequenz in der Nähe suchen
+</note>
+
+---
+[question:BC223]
+---
+[question:BC226]
+---
+
+## Was ist in einem Segment zulässig?
+
+* Betriebsart muss im Segment vorgesehen sein
+* Maximale Bandbreite darf nicht überschritten werden
+* Beispiel «All modes» mit $\qty{2700}{\hertz}$: SSB-Sprechfunk *und* Morsetelegrafie sind zulässig
+
+<note>
+* SSB-Sprechfunk benötigt $\qty{2700}{\hertz}$, Morsetelegrafie $\qty{200}{\hertz}$
+* Oft ist es wenig sinnvoll, dort zu morsen, weil die anderen CW-Stationen am Bandanfang sind
+</note>
+
+---
+[question:BC224]
+---
+
+## Funkwettbewerbe und Baken
+
+* «contest preferred»: Hier sollen Funkwettbewerbe stattfinden
+* Fehlt diese Angabe, sind Contest-Verbindungen unerwünscht
+* Baken-Segmente («beacons exclusively») freihalten: keine Funkverbindungen
+
+<note>
+* Baken-Segmente sind mit «International Beacon Project» gekennzeichnet
 </note>

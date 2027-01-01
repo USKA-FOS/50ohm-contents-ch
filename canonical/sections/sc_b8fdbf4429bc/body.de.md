@@ -46,9 +46,6 @@ Beim Anklicken ertönt das entsprechende Morsezeichen.
 [table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Morsecode (Ziffern und Satzzeichen)]
 </webmargin>
 
-% TODO ARK: Die Prosigns bk, sk und irrung funktionieren noch nicht ohne den störenden Zwischenraum. Das Programm morse.py im Generator muss ersetzt
-% werden durch das im issue xxx angegebene Programm morse.py.
-
 <webmargin>
 | l: | l: |
 |  |  |

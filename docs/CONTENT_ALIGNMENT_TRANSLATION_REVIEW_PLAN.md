@@ -1,14 +1,20 @@
 # Content alignment, translation and human-review integration plan
 
-**Current staged synchronization: German source through 23 December is imported
-and validated on `sync/german-content-20261223`, from frozen source
-`e51a39799229b089861d88ab49173d47dbcd2b47`.** Steps 1–4 are complete; this branch
-has not been merged into the canonical working branch or published. FR/IT
-translations have not been refreshed. See the
-[accepted import and verification](../review/source_imports/2026-12-23/README.md).
-ISQ's next stages are separate question-pool corrections, a German site and
-image-review output for inspection, then assessment of actual translation needs.
-No translation provider calls or builds are authorized by completion of this stage.
+For the first public beta, the 29 December FRV–ISQ decisions set the current
+source freeze, release identity and publication schedule. Follow the orchestrator
+`docs/PUBLIC_BETA_PUBLICATION_PLAN_2027-01-08.md`: final source is FRV's frozen
+publication branch, public release is `v1.0.0-beta.1`, protected deployment is
+6 January and opening/fresh FR/IT reviews are 8 January. Earlier snapshot notes
+below remain provenance, not the new release's publication authority.
+
+**Current German synchronization: the frozen public-beta source
+`release/v1.0.0-beta.1-de` at `df833f1490150020648c1a26252191dcdc1fa832` is
+imported and validated on `sync/final-public-beta-20261231`.** See the
+[current state and remaining work](FINAL_BETA_GERMAN_SYNCHRONIZATION.md) and
+[accepted evidence](../review/source_imports/2027-01-01-final/README.md).
+The preceding 25 December translations remain the target baseline; affected
+FR/IT text/media are pending their next translation and validation cycle.
+No provider call, publication or review-branch reset follows from source import.
 
 **Previously integrated baseline: the validated German content snapshot of
 7 December and its FR/IT translations are integrated into
@@ -19,8 +25,10 @@ publication migration is also integrated; no later German content import is
 implied by that structural change.
 
 The next synchronization and translations are planned for the end of December.
-After validation, establish new dated FR/IT review baselines and update the reset
-procedure proposed by PR #88. Do not reuse or move the historical baseline tags.
+After validation, recreate the FR/IT test review branches from final exports and
+establish new dated baselines using the
+[fresh initialization procedure](REVIEW_FRESH_START_AFTER_SYNCHRONIZATION.md).
+PR #88 is closed; do not reuse or move the historical baseline tags.
 See [chapter introductions and review baselines](CHAPTER_INTRODUCTION_MARKDOWN.md).
 The reset checklist also includes the FR/IT Morse playback labels from content
 issue #10: retain them in the export inputs/new baselines, verify them after
@@ -316,13 +324,12 @@ the German alignment/translations have been accepted. Check Git and live
 workflow state again before replacing test data; if unexpected human work has
 appeared, stop rather than treating it as disposable.
 
-Prefer an ordinary new commit on the existing branches over deleting or
-force-resetting refs. This preserves test history and remains compatible with
-the server's fast-forward-only pull. Preserve deployment workflows, language
-configuration, reviewer access and secrets. Start a clearly identified real
-review cycle; record its fresh baseline and the preceding test commit. Old test
-manifests remain recoverable in Git, not misrepresented as the new real baseline.
-Publish the fresh baseline to `original` before reviewers start.
+For the one-time transition agreed on 27 December, prepare replacement branches
+from final exports after archiving test branch tips and backing up databases.
+Follow the fresh initialization procedure linked above, including server
+worktree alignment: a rewritten branch cannot be updated with `pull --ff-only`.
+Preserve deployment workflows, language configuration, reviewer access and
+secrets. Record new dated baselines and align `original` before real review.
 
 This empty-test-to-real transition does not require a generic recurring
 canonical-to-review synchronizer. The following three-way rules are safeguards

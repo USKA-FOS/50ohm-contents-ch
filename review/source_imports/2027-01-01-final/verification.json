@@ -1,0 +1,16 @@
+{
+  "source_commit": "df833f1490150020648c1a26252191dcdc1fa832",
+  "imported": 348,
+  "retained_exceptions": 4,
+  "german_payloads_match_frozen_source": true,
+  "protected_local_objects_unchanged": true,
+  "AA106_solution_absent": true,
+  "canonical_validation": {
+    "object_count": 2377,
+    "error_count": 0,
+    "warning_count": 0,
+    "valid": true
+  },
+  "translation_object_count": 283,
+  "translation_node_count": 8
+}

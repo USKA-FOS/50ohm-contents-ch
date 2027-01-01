@@ -14,7 +14,7 @@
 
 * Hohe elektromagnetische Felder in der Strahlungskeule
 * Gefahr für Körper, insbesondere Augen, Gehirn und Hoden
-* Kann zu Erkrankungen dieser Organe führen
+* Starke Felder erwärmen das Gewebe und können es schädigen
 * Die Strahlung ist nicht direkt zu spüren
 * *Der Aufenthalt im direkten Strahlengang von Sendeantennen ist zu vermeiden!*
 

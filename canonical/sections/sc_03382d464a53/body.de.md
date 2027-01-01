@@ -17,7 +17,6 @@ oder
 
 $\frac{U_{2}}{U_g} = \frac{R_{2}}{R_{1} + R_{2}}$
 
-% TODO implementiere Attention in CSS!
 <danger>
 Bei einem belasteten Spannungsteiler gelten diese Formeln nicht. Fragen dazu folgen im Kapitel [sec:spannungsteiler_2].
 </danger>

@@ -17,51 +17,57 @@
 
 ---
 
-## Definition Relais
-eine fernbediente Amateurfunkstation (auch in Satelliten), die empfangene Amateurfunkaussendungen, Teile davon oder sonstige eingespeiste oder eingespeicherte Signale fernausgelöst aussendet und dabei zur Erhöhung der Erreichbarkeit von Amateurfunkstationen dient
+% ARK: Definition aus der deutschen Verordnung, für die Schweiz nicht gültig (wie auf der Webseite auskommentiert)
+%eine fernbediente Amateurfunkstation (auch in Satelliten), die empfangene Amateurfunkaussendungen, Teile davon oder sonstige eingespeiste oder eingespeicherte Signale fernausgelöst aussendet und dabei zur Erhöhung der Erreichbarkeit von Amateurfunkstationen dient
+
+## Relais
+
+* Auch *Repeater* oder Relaisfunkstelle genannt
+* Senden regelmäßig ihr Rufzeichen aus, z.B. HB9UF
+* Exponierte Standorte erhöhen die Reichweite beträchtlich
 
 ---
-<left>
-* Auch kurz genannt: Relais oder Repeater
-* Senden regelmäßig ihr Rufzeichen aus
-</left>
-<fragment>
-<right>
-* Relais werden nicht mit persönlichen Rufzeichen betrieben.
-* Relais sind üblicherweise nicht ständig besetzt.
-* Relais müssen nicht zwingend an geografisch exponierten Standorten betrieben werden.
-* Geografisch exponierte Standorte erhöhen die Reichweite beträchtlich
-</right>
-</fragment>
+
+## Wer darf ein Relais betreiben?
+
+* Relais sind *unbediente Stationen*
+* In der Schweiz nur durch *Amateurfunkvereine*
+* Meldung an das BAKOM vor der Inbetriebnahme
+* Empfohlen: Frequenzkoordination durch die USKA
+
+<note>
+* Rechtsgrundlage: Art. 44 Abs. 2 VNF und Merkblatt Amateurfunk des BAKOM, Kapitel 1.3
+* Meldung über das eGov-Portal
+* Kontakt für die Frequenzkoordination: qrg@uska.ch
+</note>
 
 ---
 [question:VN007]
 ---
 
 ## Funktionsweise
-<left>
+
 * Empfängt auf der Eingabefrequenz das Signal einer Amateurfunkstation
 * Strahlt es zeitgleich auf der Ausgabefrequenz aus
 * Damit der Sender nicht stört, sind die Frequenzen unterschiedlich
-</left>
-<right>
-<fragment>
-Den Abstand nennt man *Frequenzablage* oder kurz *Ablage*
+* Den Abstand nennt man *Frequenzablage* oder kurz *Ablage*
+
+---
+
+## Übliche Ablagen in der Schweiz
 
 | r: Band | r: Ablage |
 | $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
-| $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
+| $\qty{6}{\meter}$ und $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
 | $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
-| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ |
+| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ oder $\qty{35}{\mega\hertz}$ |
 [table:n_relaisfunkstellen_ablage:Frequenzablage]
-</fragment>
-</right>
 
 ---
-Beispiel eines $\qty{70}{\centi\meter}$-Relais:
-* Eingabefrequenz: $\qty{431,275}{\mega\hertz}$
+Beispiel $\qty{70}{\centi\meter}$-Relais HB9UF auf dem Pilatus:
+* Eingabefrequenz: $\qty{431,200}{\mega\hertz}$
 * Ablage: $\qty{-7,600}{\mega\hertz}$
-* Ausgabefrequenz: $\qty{438,875}{\mega\hertz}$
+* Ausgabefrequenz: $\qty{438,800}{\mega\hertz}$
 
 ---
 [question:BE401]
@@ -73,7 +79,7 @@ Beispiel eines $\qty{70}{\centi\meter}$-Relais:
 ---
 
 ## Crossband-Betrieb
-* Sendet und empfängt gleichzeitig auf zwei verschiedenen Bändern, z.B. $\qty{10}{\meter}$ und $\qty{70}{\centi\meter}$
+* Sendet und empfängt gleichzeitig auf zwei verschiedenen Bändern, z.B. $\qty{2}{\meter}$ und $\qty{70}{\centi\meter}$
 * Umsetzung der Sendeart auch möglich, z.B. SSB auf FM
 
 ---
@@ -95,12 +101,12 @@ Beispiel eines $\qty{70}{\centi\meter}$-Relais:
 ---
 
 ## Besondere Einstellungen
-* Ggf. sind weitere Einstellungen (z. B. Subton mit CTCSS) für die Verbindung zum Relais notwendig
-* Diese Informationen sind in Relaisverzeichnissen, auf Webseiten oder beim Relaisverantwortlichen erhältlich
+* Ggf. sind weitere Einstellungen für die Verbindung zum Relais notwendig
+* Alle Angaben stehen in der *Relaisliste der USKA*
 * Neben FM-Relais gibt es welche für digitale Sprache wie DMR oder D-Star
 
 <note>
-Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
+Relaisliste: https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/hb-voice-repeater-list/
 </note>
 
 ---
@@ -109,21 +115,31 @@ Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
 [question:NE308]
 ---
 
-## Kanalbandbreite
-* Der benötigte Platz im Frequenzspektrum
-* Wide-FM: $\qty{25}{\kilo\hertz}$
-* Narrow-FM: $\qty{12,5}{\kilo\hertz}$
-* Relais mögen Narrow-FM, da sonst Signale verzerrt sind und benachbarte Frequenzen gestört werden
+## Tonruf und Tonsquelch
+
+* Die meisten FM-Relais öffnen nur mit dem richtigen Ton
+* *Subton (CTCSS)*: tiefer Ton während der ganzen Aussendung, z.B. $\qty{71,9}{\hertz}$ bei HB9UF
+* *Tonruf*: kurzer Ton von $\qty{1750}{\hertz}$ zu Beginn, heute selten
+* *Tonsquelch (TSQ)*: Der eigene Lautsprecher öffnet nur beim richtigen Subton
+
+<note>
+* Der Ton verhindert, dass Störungen das Relais einschalten
+* Fehlt der Subton oder ist er falsch, bleibt das Relais stumm
+* Tonsquelch geht nur, wenn das Relais den Subton auch aussendet
+</note>
+
+---
+
+## Kanalabstand
+
+* Wide-FM (FM-W): für Kanalabstand $\qty{25}{\kilo\hertz}$
+* Narrow-FM (FM-N): für Kanalabstand $\qty{12,5}{\kilo\hertz}$
+* In der Schweiz sind beide verbreitet
+* Relais mit $\qty{12,5}{\kilo\hertz}$: Wide-FM ist zu breit, verzerrt und stört benachbarte Frequenzen
+* Relais mit $\qty{25}{\kilo\hertz}$: Narrow-FM hat zu wenig Hub und ist zu leise
 
 ---
 [question:BE407]
----
-
-## Störungsfreier Betrieb
-* Grundsätzlich können alle Funkamateure mit ihrem zugeteilten Rufzeichen Relais nutzen
-%* Betreiber kann zur Sicherstellung des störungsfreien Betriebs Funkamateure ausschließen
-%* Das BAKOM ist hiervon zu unterrichten
-
 ---
 [question:BE417]
 ---
@@ -151,16 +167,19 @@ Ein Beispiel für weitere Einstellungen ist ein Subton mit CTCSS
 ---
 [question:BE405]
 
-%## Sendeleistung
-%* Nach Anlage 1 der AFuV
-%* Für automatische Station oberhalb von $\qty{30}{\mega\hertz}$ mit $\qty{50}{\watt}$ ERP
+% ARK: Sendeleistung nach der deutschen AFuV entfernt, gilt nicht für die Schweiz
 
----
-[question:BE408]
 ---
 
 ## Rapport
+
 * Empfangene Signalstärke (S) ist die des Relais
-* Es wird darauf verzichtet
 * Nur die Lesbarkeit (R) wird im Rapport beurteilt
-* Es ist nicht üblich, QSOs über Relais mit einer QSL zu bestätigen
+* Beispiel: «Dein Rapport: R = 5», so auch im Log und auf der QSL-Karte
+
+<note>
+Mündlich kann man ergänzen: «... und das Relais empfange ich mit S = 9.»
+</note>
+
+---
+[question:BE408]

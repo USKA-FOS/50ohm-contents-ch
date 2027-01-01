@@ -72,5 +72,4 @@ L'OFCOM désigne également l'« annexe 4 » comme « table d'aide ». En ef
 [question:VO015]
 [question:VO016]
 [question:VO017]
-[question:VO018]
 [question:VO019]

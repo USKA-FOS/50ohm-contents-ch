@@ -38,17 +38,13 @@ Bandplan beachten, wo maximal 12 kHz Bandbreite belegt werden darf.
 ## Frequenzhub und Bandbreite
 * Hub wird wie die Bandbreite in $\unit{\hertz}$ angegeben, ist aber nicht dasselbe
 * Hub: maximale Änderung der Trägerfrequenz
-* $\text{Bandbreite} \approx 2 \cdot (\text{Hub} + \text{Bandbreite des NF-Signals})$
+* $\text{Bandbreite} \approx 2 \cdot (\text{Hub} + \text{NF-Bandbreite})$
 
 <note>
 Beispiel: NF-Signal mit $\qty{3}{\kilo\hertz}$ Bandbreite, moduliert mit einem Hub von $\qty{3}{\kilo\hertz}$
 
 $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 </note>
-
----
-
-[question:BC216]
 
 ---
 

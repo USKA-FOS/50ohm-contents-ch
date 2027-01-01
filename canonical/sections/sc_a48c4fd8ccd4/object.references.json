@@ -31,5 +31,16 @@
     "target_id_system": "question_code",
     "target_id_value": "EF214",
     "target_object_type": "question"
+  },
+  {
+    "inline_alias": null,
+    "inline_label": null,
+    "raw_marker": "[include:applet_nr_nb]",
+    "relation_type": "includes_object",
+    "sort_order": 4,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "include_key",
+    "target_id_value": "applet_nr_nb",
+    "target_object_type": "html_include"
   }
 ]

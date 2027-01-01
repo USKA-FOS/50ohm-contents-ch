@@ -14,7 +14,7 @@
 
   .sq-applet .sq-controls {
     display: grid;
-    grid-template-columns: minmax(9.5em, 1.2fr) minmax(8em, 2fr) minmax(7.5em, auto);
+    grid-template-columns: minmax(9.5em, 1.2fr) minmax(8em, 2fr) minmax(11em, auto);
     gap: .55rem .8rem;
     align-items: center;
     min-width: 0;
@@ -40,7 +40,7 @@
 
   .sq-applet output {
     display: block;
-    min-width: 7.5em;
+    min-width: 11em;
     text-align: left;
     font-variant-numeric: tabular-nums;
   }
@@ -61,16 +61,32 @@
     height: 100% !important;
   }
 
+  /* Schmal (Handy, Folie): Regler unter Beschriftung und Wert */
   @container (max-width: 520px) {
     .sq-applet .sq-controls {
-      grid-template-columns: minmax(7.5em, auto) minmax(6em, 1fr) 6.8em;
-      gap: .45rem .55rem;
+      grid-template-columns: auto 1fr;
+      gap: .35rem .8rem;
     }
 
+    .sq-applet label { grid-column: 1; }
+
     .sq-applet output {
-      min-width: 6.8em;
+      grid-column: 2;
+      min-width: 0;
+      text-align: right;
     }
+
+    .sq-applet input[type="range"] { grid-column: 1 / -1; }
+
+    .sq-applet [data-sq-time] { grid-row: 2; }
+    .sq-applet [data-sq-time] + output { grid-row: 1; }
+
+    .sq-applet [data-sq-value] { grid-row: 4; }
+    .sq-applet [data-sq-value] + output { grid-row: 3; }
   }
+
+  .reveal .sq-applet { font-size: 22px; }
+  .reveal .sq-applet .sq-chart-wrap { height: 330px; }
 </style>
 
 <div class="sq-applet" aria-label="Sampling und Quantisierung ausprobieren">
@@ -81,7 +97,7 @@
 
     <label>Wert-Quantisierung:</label>
     <input data-sq-value type="range" value="16" min="1" max="16" step="1" aria-label="Quantisierungsbits">
-    <output data-sq-value-output>16 Bit</output>
+    <output data-sq-value-output>16 Bit (65536 Stufen)</output>
   </div>
 
   <div class="sq-chart-wrap">
@@ -98,6 +114,7 @@
       const canvas = applet.querySelector('[data-sq-chart]');
       const amplitude = 100;
       const duration = 1;
+      const fontSize = applet.closest('.reveal') ? 18 : 12;
 
       const chart = new Chart(canvas, {
         type: 'scatter',
@@ -135,7 +152,7 @@
                 boxWidth: 28,
                 boxHeight: 10,
                 padding: 12,
-                font: { size: 12 }
+                font: { size: fontSize }
               }
             }
           },
@@ -145,15 +162,17 @@
               max: 120,
               ticks: {
                 maxTicksLimit: 5,
+                font: { size: fontSize },
                 callback: function (value) { return value + '%'; }
               }
             },
             x: {
               min: 0,
               max: duration,
-              title: { display: true, text: 'Zeit' },
+              title: { display: true, text: 'Zeit', font: { size: fontSize } },
               ticks: {
                 stepSize: 1,
+                font: { size: fontSize },
                 callback: function (value) { return value + ' s'; }
               }
             }
@@ -166,7 +185,7 @@
         const bits = Number(valueInput.value);
         const levels = Math.pow(2, bits);
         const sampleDistance = duration / samples;
-        const quantizationStep = 2 * amplitude / levels;
+        const quantizationStep = 2 * amplitude / (levels - 1);
         const continuous = [];
         const quantized = [];
 
@@ -176,10 +195,8 @@
 
         for (let x = 0; x <= duration + 1e-9; x += sampleDistance) {
           const value = amplitude * Math.sin(2 * Math.PI * x);
-          const quantizedValue = Math.max(
-            -amplitude,
-            Math.min(amplitude, Math.sign(value) * quantizationStep * Math.floor(Math.abs(value) / quantizationStep + 1))
-          );
+          // nächstgelegene von 2^n gleichmässig verteilten Stufen zwischen -100 % und +100 %
+          const quantizedValue = Math.round((value + amplitude) / quantizationStep) * quantizationStep - amplitude;
           quantized.push({ x: x, y: quantizedValue });
         }
 
@@ -187,7 +204,7 @@
         chart.data.datasets[1].data = continuous;
         chart.update('none');
         timeOutput.textContent = samples + ' Samples/s';
-        valueOutput.textContent = bits + ' Bit';
+        valueOutput.textContent = bits + ' Bit (' + levels + ' Stufen)';
       }
 
       timeInput.addEventListener('input', update);

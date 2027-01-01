@@ -33,7 +33,7 @@
 * Zuerst größtmöglichen Messbereich wählen, dann ggf. verkleinern - dabei ggf. auch die Messleitung umstecken
 
 <note>
-Auch hier: Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein
+Achtung: Wechselspannungen über $\qty{50}{\volt}$ und Gleichspannungen über $\qty{120}{\volt}$ können lebensgefährlich sein
 </note>
 
 ---

@@ -4,8 +4,9 @@
 [photo:117:n_erste_schritte_transceiver:Ein Transceiver (Funkgerät) für den Amateurfunk]
 </left>
 <right>
-* Jeder darf Funkgeräte kaufen und besitzen
+* Jeder darf Empfänger kaufen und besitzen
 * und Amateurfunksendungen empfangen
+* Sendefähige Geräte kaufen: nur mit Rufzeichen
 </right>
 <note>
 Wort _Transceiver_ einführen: Kofferwort aus Transmitter (Sender) und Receiver (Empfänger)

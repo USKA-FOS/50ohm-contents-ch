@@ -107,6 +107,26 @@ def initialize_families(canonical: Path) -> None:
     (canonical / "structure" / "editions").mkdir(parents=True, exist_ok=True)
 
 
+def test_explicit_keep_canonical_does_not_recreate_retired_source_object(tmp_path: Path) -> None:
+    canonical, source = tmp_path / "canonical", tmp_path / "source"
+    initialize_families(canonical)
+    make_source(source)
+    write_text(source / "contents/solutions/AA106.md", "Obsolete worked solution")
+    plan = run_import(source, canonical_root=canonical, report_path=tmp_path / "plan.json")
+    workbook_path = approve_candidates(plan, tmp_path / "review.xlsx")
+    workbook = load_workbook(workbook_path)
+    workbook.active.cell(2, 5, "keep_canonical")
+    workbook.save(workbook_path)
+    report = run_import(
+        source, canonical_root=canonical, apply=True,
+        report_path=tmp_path / "applied.json", review_workbook=workbook_path,
+    )
+    assert report["imported_change_count"] == 0
+    assert report["skipped_change_count"] == 1
+    assert report["translation_object_ids"] == []
+    assert not (canonical / "solutions" / stable_id("s", "solution_article", "AA106")).exists()
+
+
 def approve_candidates(report: dict, path: Path) -> Path:
     workbook = Workbook()
     sheet = workbook.active

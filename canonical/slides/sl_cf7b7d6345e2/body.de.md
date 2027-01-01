@@ -27,13 +27,13 @@
 * ITU und Radio Regulations werden später vertieft
 </note>
 
---- style="font-size: 0.7em;"
+--- style="font-size: 0.65em;"
 
 <left>
 | c: Buchstabe | l: Wort | l: Aussprache |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -51,7 +51,7 @@
 | N | November | NO&#8209;WEM&#8209;BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |

@@ -1,16 +1,16 @@
-% Hier wird der ganze Fähigkeitszeugnis, Rufzeichen, Zulassungs - Benennungs Erklärung - Kram eingefügt. Inkl Links zum eGov
+Hier könnte der ganze Fähigkeitszeugnis, Rufzeichen, Zulassungs - Benennungs Erklärung - Kram eingefügt werden. Inkl Links zum eGov. Nur Erklärungen ohne Fragen. "Es gibt unterschiedliche Bezeichungen für dasselbe."
 
-Wenn man jetzt diesen Kurs abgeschlossen und die Prüfung zum Funkamateur bestanden hat, dann erhält man einen *Prüfungsbescheid* sowie eine *Amateurfunk-Prüfungsbescheinigung* und darf sich Funkamateur nennen. Darf man damit dann eine Amateurfunkstelle betreiben? Eindeutig nein! Man braucht zusätzlich noch eine *Zulassung zur Teilnahme am Amateurfunkdienst*. Erst mit dem Zulassungsbescheid wird das persönliche Rufzeichen zugeteilt. 
+%YPA/EXR: 261230. Umbennenen in Begriffe, inaktivisetzen bis Befüllung. Übersetzungen sind sehr aufwändig.
 
-<margin>
-[photo:91:n_zulassung_urkunde:Der Zulassungsbescheid zur Teilnahme am Amateurfunkdienst]
-</margin>
-
-[question:VC106]
-
-Wenn man die Gelegenheit hatte, Amateurfunkmagazine zu lesen, sind einem vielleicht schon Meldungen aufgefallen wie "Simon (14) und Sophie (11) haben am 8. Februar erfolgreich ihre Prüfung bei der Bundesnetzagentur Dortmund bestanden". Unser Amateurfunkgesetz kennt nämlich kein Mindestalter für Funkamateure. Im § 4 des AFuG heißt es dazu: "Jede natürliche Person mit Wohnsitz in Deutschland ist auf Antrag zur fachlichen Prüfung für Funkamateure zuzulassen."
-
-[question:VC108]
+%Der Inhalt hier zum Rufzeichen und VN 011 kann nach 4.2 verschoben werden. A) machts dort sowieso mehr Sinn und B) macht es keinen Sinn das hier erst zu bringen. 
+%Wenn man die Prüfung zum Funkamateur bestanden hat, dann erhält man einen *Prüfungsbescheid* im eGov, sowie eine *Fähigkeitszeugnis* und darf sich Funkamateur nennen. Darf man damit dann eine Amateurfunkstelle betreiben? Eindeutig nein! Man braucht zusätzlich noch eine *Zulassung zur Teilnahme am Amateurfunkdienst*. Erst mit dem Zulassungsbescheid wird das persönliche Rufzeichen zugeteilt. 
+%TODO: Klärung genauer Wortlaut der "Dokumente"
 
 
-[question:VN011]
+%<margin>
+%[photo:91:n_zulassung_urkunde:Der Zulassungsbescheid zur Teilnahme am Amateurfunkdienst]
+%</margin>
+%Fotos von Dokumenten und Ausweisen, etc evtl einfügen.
+
+
+

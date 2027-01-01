@@ -118,14 +118,13 @@ Je nach Aufbau unterscheidet man außerdem:
 
 ---
 
-*Luftkondensatoren* und *Keramikkondensatoren*, wie in Abbildung [ref:e_aufbau_keramik_c] gezeigt, werden z.B. gerne für HF-Filter verwendet. 
-[question:ED216] 
+*Luftkondensatoren* und *Keramikkondensatoren*, wie in Abbildung [ref:e_aufbau_keramik_c] gezeigt, werden z.B. gerne für HF-Filter verwendet. Warum das so ist, sehen wir im Abschnitt [sec:schwingkreis_1].
 
 <margin>
 [picture:923:e_aufbau_keramik_c: Keramikkondensator]
 </margin>
 
-*Elektrolytkondensatoren* (kurz ELKO), wie in Abbildung [ref:e_spannungsfestigkeit_elkos] gezeigt, enthalten eine dünne, aufgerauhte ALU-Folie, die in einen Elektrolyten (z.B. Borax) eingetaucht ist. Dabei verursacht der Elektrolyt eine chemische Oxidation der Aluminiumoberfläche. Die entstehende Oxidschicht ist sehr dünn und deshalb steigt die Kapazität bei geringer Baugröße sehr stark an. Allerdings hat die dünne Schicht nur eine begrenzte Spannungsfestigkeit, die auf dem ELKO angegeben wird.
+*Elektrolytkondensatoren* (kurz ELKO), wie in Abbildung [ref:e_spannungsfestigkeit_elkos] gezeigt, enthalten eine dünne, aufgeraute ALU-Folie, die in einen Elektrolyten (z.B. Borax) eingetaucht ist. Dabei verursacht der Elektrolyt eine chemische Oxidation der Aluminiumoberfläche. Die entstehende Oxidschicht ist sehr dünn und deshalb steigt die Kapazität bei geringer Baugröße sehr stark an. Allerdings hat die dünne Schicht nur eine begrenzte Spannungsfestigkeit, die auf dem ELKO angegeben wird.
 Elektrolytkondensatoren dürfen nur an Gleichspannung betrieben werden. Die Polung ist deshalb zu beachten, da sich sonst die Oxidschicht abbaut und somit die Spannungsfestigkeit sinkt. Der Kondensator wird zerstört. Alle anderen Kondensatoren können auch an Wechselspannung angeschlossen werden.
 [question:EC207]
 

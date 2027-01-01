@@ -54,6 +54,13 @@
 * Angelegte Frequenz wird durch einen festen Wert geteilt
 * Ergebnis wird als elektrische Schwingung ausgegeben
 * *Vorteiler* genannt, da zwischen Messobjekt und Zähler geschaltet
+
+---
+
+## Frequenzteiler
+
+[picture:10108:e_frequenzteiler_folie:Frequenzteiler zwischen Messobjekt und Frequenzzähler]
+
 * 10:1-Teiler bei $\qty{2,4}{\giga\hertz} \rightarrow \qty{240}{\mega\hertz}$
 
 ---

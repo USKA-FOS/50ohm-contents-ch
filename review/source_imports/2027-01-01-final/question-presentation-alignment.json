@@ -1,0 +1,19 @@
+{
+  "source_commit": "df833f1490150020648c1a26252191dcdc1fa832",
+  "source_records": 1753,
+  "generated_records": 1752,
+  "excluded_duplicate": "EI303",
+  "retained_code": "AI307",
+  "imported_active_metadata": [
+    "EI305",
+    "EI306"
+  ],
+  "question_pool_commit": "77652f10d",
+  "source_sha256": "35acd44abb31d8ed2c780d6d517f5b6dcda9264bdbdca1b9b4be459d9a05ac72",
+  "generated_sha256": "98f57fc6bf8716f92fce76e6685d372231848870db59779afe35ef446d7594f1",
+  "slide_layout_records": 330,
+  "slide_layout_json_identical": true,
+  "active_questions": 1671,
+  "historical_BD211_presentation_retained": true,
+  "old_support_asset_policy": "Retained as migration/legacy evidence; canonical presentation is owned by question-pool and staged by the companion metadata wrapper."
+}

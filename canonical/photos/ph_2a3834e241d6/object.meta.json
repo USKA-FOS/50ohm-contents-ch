@@ -1,0 +1,116 @@
+{
+  "active": true,
+  "asset_files": {},
+  "id": "ph_2a3834e241d6",
+  "identifiers": [
+    {
+      "id_system": "photo_id",
+      "id_value": "1011",
+      "preferred": true
+    },
+    {
+      "id_system": "file_stem",
+      "id_value": "1011",
+      "preferred": false
+    }
+  ],
+  "language_variants": {
+    "de": {
+      "asset_files": {
+        "image": "1011.de.png"
+      },
+      "review_state": "imported_approved"
+    }
+  },
+  "languages": [
+    "de"
+  ],
+  "metadata": {
+    "asset": {
+      "description_source_path": "contents/photos/1011.txt",
+      "image_path": "contents/photos/1011.png"
+    },
+    "language_asset": {
+      "de.image": {
+        "canonical_file": "1011.de.png",
+        "source_path": "contents/photos/1011.png"
+      }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {
+      "description_canonical_files": {
+        "de": "1011.de.txt"
+      },
+      "description_source_format": "single_description"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/photos/1011.png": "67d0d8629ee661ddfa2804dba247a69bf58fcebc86fb062aae2a8ffcd6a24ec2",
+        "contents/photos/1011.txt": "1abb3ce78fd9c4370e477796a0b1d5c810aebe3d293b598a9287582812a3cc17"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
+    }
+  },
+  "object_type": "photo",
+  "reconstruction": {
+    "strategy": "render_photo_description_file",
+    "targets": [
+      {
+        "kind": "rendered_description_file",
+        "path": "contents/photos/1011.txt",
+        "slot_keys": [
+          "short_description",
+          "long_description"
+        ]
+      }
+    ]
+  },
+  "review_states": [
+    {
+      "language": "de",
+      "state": "imported_approved"
+    },
+    {
+      "language": "fr",
+      "state": "to_be_translated"
+    },
+    {
+      "language": "it",
+      "state": "to_be_translated"
+    }
+  ],
+  "source": {
+    "format": "grouped_asset",
+    "key": "1011",
+    "path": "contents/photos/1011"
+  },
+  "text_slots": [
+    {
+      "slot_key": "short_description",
+      "slot_type": "plain_text",
+      "sort_order": 1,
+      "storage": {
+        "files": {
+          "de": "1011.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "photo:ph_2a3834e241d6"
+    },
+    {
+      "slot_key": "long_description",
+      "slot_type": "plain_text",
+      "sort_order": 2,
+      "storage": {
+        "files": {
+          "de": "1011.de.txt"
+        },
+        "kind": "description_file_bundle"
+      },
+      "translation_group_key": "photo:ph_2a3834e241d6"
+    }
+  ]
+}

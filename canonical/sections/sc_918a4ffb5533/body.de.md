@@ -34,6 +34,6 @@ Ein Nachteil von Koaxialkabeln ist, dass im Dielektrikum ein Verlust auftritt un
 [photo:73:e_uebertragungsleitungen_n_stecker_buchse:N-Buchse und N-Stecker]
 </margin>
 
-Im Falle hoher Spannungen und/oder Leistungen müssen auch geeignete Stecker eingesetzt werden. Besonders geeignet ist der N-Stecker.
-%TODO: Gehört das in Leitungen?
+Im Falle hoher Spannungen und/oder Leistungen müssen auch geeignete Stecker eingesetzt werden. Besonders geeignet ist der N-Stecker: Er hat bis in den Gigahertz-Bereich einen definierten Wellenwiderstand von $\qty{50}{\ohm}$ und eignet sich für hohe Leistungen. Mehr dazu steht in den Abschnitten [sec:koaxsteckverbinder] und [sec:steckverbinder_n].
+
 [question:EG303]

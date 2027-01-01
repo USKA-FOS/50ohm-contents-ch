@@ -32,6 +32,10 @@ ACCEPTED_REPORT_ROOT = REPO_ROOT / "review" / "source_imports"
 TARGET_LANGUAGES = ("fr", "it")
 MARKER_RE = re.compile(r"\[(question|photo|picture|table|include|ref|index|class|morse):([^\]]*)\]")
 HTML_TOKEN_RE = re.compile(r"(?is)(<script\b.*?</script\s*>|<style\b.*?</style\s*>|<!--.*?-->|<[^>]+>)")
+TRANSLATABLE_HTML_ATTRIBUTE_RE = re.compile(
+    r'''(?P<prefix>\s(?:aria-label|aria-description|alt|title|placeholder)\s*=\s*)'''
+    r'''(?P<quote>["'])(?P<value>.*?)(?P=quote)''', re.IGNORECASE | re.DOTALL,
+)
 
 
 @dataclass(frozen=True)
@@ -110,10 +114,13 @@ def load_review_decisions(path: Path, changes: list[dict[str, Any]]) -> dict[tup
 
 
 def decision_allows_import(change: dict[str, Any], decisions: dict[tuple[str, str], str]) -> bool:
+    decision = decisions.get((str(change["object_type"]), str(change["source_key"])))
+    if decision == "keep_canonical":
+        return False
     # New source objects are safe to create without an additional approval.
     if change["action"] == "added":
         return True
-    return decisions.get((str(change["object_type"]), str(change["source_key"]))) == "to_be_imported"
+    return decision == "to_be_imported"
 
 
 def sha256_bytes(payload: bytes) -> str:
@@ -330,21 +337,48 @@ def html_tokens(html: str) -> tuple[list[str], list[tuple[int, str]], list[str]]
     return text_slots, segments, structural
 
 
-def rebuild_html(html: str, replacements: dict[int, str]) -> str:
+def html_attribute_matches(token: str) -> list[re.Match[str]]:
+    if re.match(r"(?is)<(?:script|style)\b|<!--", token):
+        return []
+    return list(TRANSLATABLE_HTML_ATTRIBUTE_RE.finditer(token))
+
+
+def html_structure_key(token: str) -> str:
+    for match in reversed(html_attribute_matches(token)):
+        token = token[:match.start("value")] + "{localized}" + token[match.end("value"):]
+    return token
+
+
+def preserve_html_attributes(old: str, new: str, target: str) -> tuple[str, int]:
+    old_values = {match.group("prefix").strip().split("=")[0].strip().lower(): match.group("value")
+                  for match in html_attribute_matches(old)}
+    target_values = {match.group("prefix").strip().split("=")[0].strip().lower(): match.group("value")
+                     for match in html_attribute_matches(target)}
+    preserved = 0
+    for match in reversed(html_attribute_matches(new)):
+        name = match.group("prefix").strip().split("=")[0].strip().lower()
+        if name in target_values and old_values.get(name) == match.group("value"):
+            new = new[:match.start("value")] + target_values[name] + new[match.end("value"):]
+            preserved += 1
+    return new, preserved
+
+
+def rebuild_html(html: str, replacements: dict[int, str], tags: dict[int, str] | None = None) -> str:
     text_slots, _, structural = html_tokens(html)
     result: list[str] = []
     for index, text in enumerate(text_slots):
         result.append(replacements.get(index, text))
         if index < len(structural):
-            result.append(structural[index])
+            result.append((tags or {}).get(index, structural[index]))
     return "".join(result)
 
 
 def merge_html_target(old_source: str, new_source: str, old_target: str) -> tuple[str, dict[str, int]]:
     _, old_segments, old_structure = html_tokens(old_source)
-    _, new_segments, _ = html_tokens(new_source)
+    _, new_segments, new_structure = html_tokens(new_source)
     target_slots, _, target_structure = html_tokens(old_target)
-    if old_structure != target_structure:
+    old_keys = [html_structure_key(token) for token in old_structure]
+    if old_keys != [html_structure_key(token) for token in target_structure]:
         raise RuntimeError("existing target HTML is not structurally aligned with the previous German payload")
     replacements: dict[int, str] = {}
     matcher = difflib.SequenceMatcher(
@@ -357,11 +391,24 @@ def merge_html_target(old_source: str, new_source: str, old_target: str) -> tupl
             old_slot = old_segments[old_start + offset][0]
             new_slot = new_segments[new_start + offset][0]
             replacements[new_slot] = target_slots[old_slot]
-    return rebuild_html(new_source, replacements), {
+    tags: dict[int, str] = {}
+    preserved_attributes = 0
+    structural_matcher = difflib.SequenceMatcher(
+        a=old_keys, b=[html_structure_key(token) for token in new_structure], autojunk=False,
+    )
+    for old_start, new_start, size in structural_matcher.get_matching_blocks():
+        for offset in range(size):
+            old_index, new_index = old_start + offset, new_start + offset
+            tags[new_index], count = preserve_html_attributes(
+                old_structure[old_index], new_structure[new_index], target_structure[old_index],
+            )
+            preserved_attributes += count
+    return rebuild_html(new_source, replacements, tags), {
         "old_segments": len(old_segments),
         "new_segments": len(new_segments),
         "preserved_translations": len(replacements),
         "pending_segments": len(new_segments) - len(replacements),
+        "preserved_translated_attributes": preserved_attributes,
     }
 
 

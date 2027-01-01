@@ -32,7 +32,6 @@ Es gibt Länder, in denen weiterhin eine Morseprüfung notwendig ist, wenn man d
 |  |  |  |  | @ | [morse:@] |
 [table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Morsecode (Ziffern und Satzzeichen)]
 
-%TODO: Update to correct notation when morse generator can handle "double-characters"
 | l:  | l:  |
 | Unterbrechung (BK) | [morse:BK] |
 | Trennung innerhalb eines Durchgangs (BT, =) | [morse:=] |

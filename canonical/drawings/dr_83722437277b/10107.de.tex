@@ -1,0 +1,37 @@
+% Helixantenne: Wendel mit 4 Windungen vor runder Reflektorscheibe, schräg von vorne gesehen
+% Linksgängig (linkszirkular), wie als Erregerantenne im Parabolspiegel für QO-100 (Uplink rechtszirkular)
+\begin{tikzpicture}
+
+  % Parameter (Wellenlänge = 4 cm: Umfang einer Windung = 1 Wellenlänge)
+  \pgfmathsetmacro{\R}{0.64}     % Radius der Wendel
+  \pgfmathsetmacro{\p}{0.92}     % Steigung pro Windung
+  \pgfmathsetmacro{\D}{1.5}      % Radius der Reflektorscheibe
+  \pgfmathsetmacro{\xs}{0.35}    % Abstand Reflektor - Wendel
+  \pgfmathsetmacro{\ca}{cos(25)} % Blickwinkel
+  \pgfmathsetmacro{\sa}{sin(25)}
+  \def\n{3}                      % letzte Windung (Zählung ab 0)
+
+  % Koaxialkabel hinter dem Reflektor
+  \draw[line width=3pt] ({-1.9*\ca},\R) -- (0,\R);
+
+  % Reflektorscheibe
+  \draw[thick, fill=white] (0,0) ellipse [x radius=\D*\sa, y radius=\D];
+
+  % hintere Halbwindungen
+  \foreach \k in {0,...,\n}
+    \draw[thick, DARCblue!60] plot[domain=0:180, samples=40, smooth]
+      ({(\xs+\p*(\k+\x/360))*\ca+\R*sin(\x)*\sa},{\R*cos(\x)});
+
+  % Trägerstab in der Mitte
+  \draw[thick, fill=white] (0,-0.06) rectangle ({(\xs+\p*(\n+1.25))*\ca},0.06);
+
+  % Anschluss vom Reflektor zur Wendel
+  \draw[very thick, DARCblue] (0,\R) -- ({\xs*\ca},\R);
+  \fill (0,\R) circle (0.07);
+
+  % vordere Halbwindungen
+  \foreach \k in {0,...,\n}
+    \draw[very thick, DARCblue] plot[domain=180:360, samples=40, smooth]
+      ({(\xs+\p*(\k+\x/360))*\ca+\R*sin(\x)*\sa},{\R*cos(\x)});
+
+\end{tikzpicture}

@@ -1,6 +1,6 @@
-Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstation, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene des Gebäudes verbunden sein. Bei vielen Geräten findet man dafür auf der Rückseite einen speziellen Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
+Zur Vermeidung von Gefährdungen durch elektrischen Schlag sollten die Metallgehäuse aller Geräte einer Amateurfunkstation, z. B. Transceiver, Netzteil und Anpassgerät, jeweils über kurze Leitungen zusammengeführt und mit der Haupterdungsschiene (Potentialausgleichsschiene) des Gebäudes verbunden sein. Bei vielen Geräten findet man dafür auf der Rückseite einen speziellen Schraubanschluss. Diese Maßnahme dient dem *Potentialausgleich* und der *Erdung* und sollte ebenfalls nach den anerkannten Regeln der Technik durchgeführt werden.
 
-Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspannung zwischen den einzelnen Geräten entstehen kann. Unter *Erdung* versteht man, dass z. B. aufgrund eines Defekts auftretende unerwünschte elektrische Ströme vom Gehäuse in die Erde abgeleitet werden können.
+Unter *Potentialausgleich* versteht man, dass alle leitfähigen Teile miteinander verbunden werden, damit zwischen ihnen keine gefährliche Berührungsspannung entstehen kann. Unter *Erdung* versteht man, dass z. B. aufgrund eines Defekts auftretende unerwünschte elektrische Ströme vom Gehäuse in die Erde abgeleitet werden können.
 
 <margin>
 [photo:81:n_Schraubanschluss_GND:Schraubanschluss Ground (GND) am TRX]
@@ -8,7 +8,7 @@ Unter *Potentialausgleich* versteht man, dass keine gefährliche Berührungsspan
 
 
 <danger>
-Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Den Anschluss von Potentialausgleich und Erdung überlässt man am besten einer Elektrofachperson. Wer ihn selbst ausführt, muss ihn anschließend von einer Blitzschutz-Fachperson abnehmen lassen!
+Arbeiten an einem Blitzschutzsystem dürfen ausschließlich Blitzschutz-Fachpersonen mit entsprechender Ausbildung vornehmen. Der Anschluss von Potentialausgleich und Erdung an die Gebäudeinstallation gehört in die Hände einer Elektrofachperson mit Installationsbewilligung!
 </danger>
 
 <latexonly>

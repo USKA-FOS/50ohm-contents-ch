@@ -14,3 +14,6 @@
 ## Achtung
 
 Arbeiten an einem Blitzschutzsystem sollten ausschließlich durch Fachpersonen für Blitzschutz vorgenommen werden, die über eine entsprechende Ausbildung verfügen!
+
+---
+[question:VU023]

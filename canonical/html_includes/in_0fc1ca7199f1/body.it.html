@@ -29,6 +29,7 @@
 
   .qpsk-applet input[type="range"] {
     grid-column: 1 / -1;
+    grid-row: 2;
     width: 100%;
     min-width: 0;
   }
@@ -86,6 +87,12 @@
     background: var(--bs-body-bg, #fff);
   }
 
+  .reveal .qpsk-applet { margin-top: 0; }
+  .reveal .qpsk-applet button {
+    padding: .3em .7em;
+    font-size: 18px;
+  }
+
   @media (min-width: 800px) {
     .course .qpsk-applet { width: 59.3%; }
     .course .margin .qpsk-applet { width: 100%; }
@@ -125,6 +132,8 @@
         '00': { angle: 225, i: -1, q: -1 },
         '10': { angle: 315, i:  1, q: -1 }
       };
+      const onSlide = Boolean(applet.closest('.reveal'));
+      const fontSize = onSlide ? 20 : 13;
       const symbolOrder = ['11', '01', '00', '10'];
       const pointColors = {
         '11': '#d85a30',
@@ -247,8 +256,10 @@
           canvas.height = pixelHeight;
         }
         const ctx = canvas.getContext('2d');
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        return { ctx: ctx, width: rect.width, height: rect.height };
+        // Folien werden skaliert: in Layoutpixeln zeichnen, damit die Schrift mitwächst
+        const scale = onSlide && canvas.offsetWidth ? rect.width / canvas.offsetWidth : 1;
+        ctx.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
+        return { ctx: ctx, width: rect.width / scale, height: rect.height / scale };
       }
 
       function line(ctx, x0, y0, x1, y1) {
@@ -317,7 +328,7 @@
         line(ctx, x(-limit), cy, x(limit), cy);
         line(ctx, cx, y(-limit), cx, y(limit));
         ctx.fillStyle = textColor;
-        ctx.font = '13px system-ui, sans-serif';
+        ctx.font = fontSize + 'px system-ui, sans-serif';
         ctx.fillText('I', x(limit) - 7, cy - 9);
         ctx.fillText('Q', cx + 9, y(limit) + 11);
 
@@ -326,7 +337,7 @@
           const symbol = mapping[bits];
           drawCross(ctx, x(symbol.i), y(symbol.q), 6, pointColors[bits]);
           ctx.fillStyle = textColor;
-          ctx.font = '600 13px ui-monospace, monospace';
+          ctx.font = '600 ' + fontSize + 'px ui-monospace, monospace';
           ctx.textAlign = symbol.i > 0 ? 'left' : 'right';
           ctx.fillText(bits, x(symbol.i) + (symbol.i > 0 ? 11 : -11), y(symbol.q) - 9);
         });

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "annotation_key": "CTCSS",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:CTCSS]",
+    "sort_order": 12,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Tonruf",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Tonruf]",
+    "sort_order": 13,
+    "source_slot_key": "body_markdown"
+  },
+  {
+    "annotation_key": "Tonsquelch",
+    "annotation_type": "index_term",
+    "annotation_value": null,
+    "raw_marker": "[index:Tonsquelch]",
+    "sort_order": 14,
+    "source_slot_key": "body_markdown"
+  }
+]

@@ -51,10 +51,10 @@
     },
     "source_tracking": {
       "files": {
-        "contents/photos/1002.png": "089afcbdbb71b7f13d3c64d72191ed27b5608ea998c41c79f9dbea5a6716b49e",
+        "contents/photos/1002.png": "92a9467f09ab47d7ebb4645570a33a0614dbc244bd684883689159a7e13c0af8",
         "contents/photos/1002.txt": "15d17c242631d0e63a7e7f7db3d9797bc4c4cea9038409df80ec9780d571d482"
       },
-      "revision": "1b1bc3d6adcdb0bc3ae49ce997414d66cfc1c564",
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
       "status": "active"
     }
   },

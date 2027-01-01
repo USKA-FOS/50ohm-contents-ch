@@ -158,8 +158,8 @@ Typische Werte:
 </left>
 <right>
 * $U_Z$ ist die Spannung, auf die die Z-Diode stabilisiert
-* $U_V = U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt} = \qty{8,8}{\volt}$
-* $R_V = \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}} \approx \qty{293}{\ohm}$
+* $\begin{split} U_V &= U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt}\\ &= \qty{8,8}{\volt} \end{split}$
+* $\begin{split} R_V &= \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}}\\ &\approx \qty{293}{\ohm} \end{split}$
 </right>
 ---
 [question:EC521]

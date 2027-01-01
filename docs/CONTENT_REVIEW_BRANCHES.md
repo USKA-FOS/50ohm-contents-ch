@@ -21,13 +21,16 @@ export is handled independently from normal review-to-canonical repatriation.
 
 The operator confirmed the current FR/IT exports were tool tests with no human
 work. For the planned alignment operation, refreshing/recreating them as the
-first real review cycle is authorized after translation. Prefer new commits on
-the existing branches, preserving deployment configuration and test history.
+first real review cycle is planned after translation. For this one-time training
+transition, follow the [fresh initialization procedure](REVIEW_FRESH_START_AFTER_SYNCHRONIZATION.md):
+archive the test state, then prepare replacement branches from final exports.
+Preserve deployment configuration and historical references.
 ISQ confirmed that the French reservations were tests and released them all.
 A subsequent read-only server check confirms zero assignments and blank stages
 for all 380 sections in both languages. The 28 French audit events remain as
-test history, not evidence of editorial corrections. Keep initial manifests and
-audit history; never initialize an existing workflow database again.
+test history, not evidence of editorial corrections. These observations must be
+rechecked before replacement. Back up existing databases and use an inspected
+reset procedure; do not blindly initialize an existing database again.
 
 ## Eligibility and isolation
 
@@ -104,7 +107,7 @@ export file hashes, section eligibility, and mappings to canonical text slots,
 including German and target text hashes. Exported publication JSON payloads
 match the selected language; serialization whitespace may differ.
 
-Keep the first export commit and all subsequent review history. Do not reset the
+For active real reviews, keep the first export commit and all subsequent review history. Do not reset the
 branches from the canonical, delete/recreate their databases, force-push them,
 or enable an unchanged copy of the German deployment workflow. The preparation
 command does not install Actions workflows. The published FR/IT branches have

@@ -21,7 +21,7 @@ Der Betrieb einer Remote-Station bedarf einer vorherigen Meldung ans BAKOM.
 <law>
 Direktlink ins eGov zur [Meldung einer Remote-Station](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail)
 
-BAKOM-Merkblatt Amateurfunk; Kapitel 1.7 [Fernbediente Stationen](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
+BAKOM-Merkblatt Amateurfunk; Kapitel 1.7 [Fernbediente Stationen](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=5)
 </law>
 
 [question:VN005] 

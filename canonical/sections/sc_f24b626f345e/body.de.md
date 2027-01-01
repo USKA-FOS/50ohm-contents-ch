@@ -6,7 +6,9 @@ Gerade bei den heute üblichen Schaltnetzteilen für Transistorendstufen ist die
 
 Ohne weitere Eingriffe würde sich die Ladung erst nach und nach abbauen. Zur Sicherheit können wir die Kondensatoren entladen. Sie einfach kurzzuschließen ist keine gute Idee. Bei dieser Vorgehensweise ist ein tödlicher Stromschlag durchaus möglich. Im harmloseren Fall können die hohen Kurzschlussströme die Kondensatoren und andere Bauteile zerstören und einen Brand auslösen. 
 
-Mit einem hochohmigen, isolierten Widerstand erfolgt die Entladung langsam und sicher. Die Belastbarkeit des Widerstandes muss an die im Kondensator gespeicherte Energie (Kapazität und Spannung) angepasst werden. 
+Mit einem hochohmigen, isolierten Widerstand erfolgt die Entladung langsam und sicher. Der Widerstand muss für die Spannung am Kondensator geeignet und genügend belastbar sein. Maßgebend ist die Leistung zu Beginn der Entladung: $P = \frac{U^2}{R}$. Bei $\qty{400}{\volt}$ und $\qty{100}{\kilo\ohm}$ sind das $\qty{1,6}{\watt}$.
+
+Wie lange die Entladung dauert, hängt von der Kapazität und vom Widerstand ab. Bei $\qty{470}{\micro\farad}$ und $\qty{100}{\kilo\ohm}$ beträgt die Zeitkonstante $\qty{47}{\second}$. Nach fünf Zeitkonstanten, also nach rund 4 Minuten, ist der Kondensator praktisch entladen. *Danach misst man nach, ob wirklich keine Spannung mehr anliegt!*
 
 [question:AK201]
 

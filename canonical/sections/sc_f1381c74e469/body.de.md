@@ -13,14 +13,16 @@ $g_\text{i} = 10 \cdot \log_{10} \left[\left(\frac{\pi\cdot d}{\lambda}\right) ^
   
 Die Wellenlänge geht in die Berechnung mit ein. Sie steht im Nenner, d. h., je kleiner die Wellenlänge, desto größer ist der Gewinn.
   
-Links im Hamnet werden im Frequenzbereich $\qtyrange{5650}{5850}{\mega\hertz}$ betrieben ($\lambda = \qty{5,2}{\centi\meter}$ in der Bandmitte). Schon mit einem Spiegel mit einem Durchmesser von $\qty{0,80}{\meter}$ erzielt man einen Gewinn von rund $\qty{33}{\dB}$ (bei $\eta=1$). Für einen vergleichbaren Gewinn wäre im $\qty{70}{\centi\meter}$-Band ein Durchmesser von $\qty{10}{\meter}$ erforderlich. So große Parabolantennen könnte man nicht einfach irgendwo aufstellen. Deshalb wird speziell nach dem Umgang mit Mikrowellen gefragt, bei denen die Gefahr, wegen der relativ kleinen Antennen, leicht unterschätzt werden kann. 
+Links im Hamnet werden im Frequenzbereich $\qtyrange{5650}{5850}{\mega\hertz}$ betrieben ($\lambda = \qty{5,2}{\centi\meter}$ in der Bandmitte). Schon mit einem Spiegel mit einem Durchmesser von $\qty{0,80}{\meter}$ erzielt man einen Gewinn von rund $\qty{34}{\dB}$ (bei $\eta=1$). In der Praxis sind es bei einem Wirkungsgrad von etwa $\qty{55}{\percent}$ rund $\qty{31}{\dB}$. Für einen vergleichbaren Gewinn wäre im $\qty{70}{\centi\meter}$-Band ein Durchmesser von mehr als $\qty{10}{\meter}$ erforderlich. So große Parabolantennen könnte man nicht einfach irgendwo aufstellen. Deshalb wird speziell nach dem Umgang mit Mikrowellen gefragt, bei denen die Gefahr, wegen der relativ kleinen Antennen, leicht unterschätzt werden kann. 
 </indepth>
 
 ---
 
 [question:EK201]
 <attention>
-Das [Bundesamt für Umwelt (BAFU)](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte) informiert auf seiner Seite über die Grenzwerte zum Schutz vor nichtionisierender Strahlung. Zur biologischen Wirkung von hochfrequenten Feldern auf den menschlichen Körper gilt:
+Das [Bundesamt für Umwelt (BAFU)](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte) informiert auf seiner Seite über die Grenzwerte zum Schutz vor nichtionisierender Strahlung.
+
+Zur biologischen Wirkung von hochfrequenten Feldern auf den menschlichen Körper gilt:
   
 * Hochfrequente elektromagnetische Felder werden vom Körper aufgenommen.
 * Die Stärke der Energieabsorption hängt von der Stärke und der Frequenz der elektromagnetischen Felder ab.

@@ -12,6 +12,26 @@ separate worktree does not update another checkout automatically.
 - Start canonical-writing work from a clean, committed baseline. Preserve any
   unrelated local work explicitly rather than carrying it through implicitly.
 - Create the documented local recovery reference before a risky import.
+- Inventory question presentation/support files separately, including
+  `contents/questions/metadata3b.json` (or its coordinated successor). The
+  incremental content importer's families do not cover `contents/questions/`.
+  Compare the frozen upstream version to its canonical support asset and to
+  each reconstructed language input; a successful content import or file-existence
+  check does not prove these files are current. Record imported deltas, hashes
+  and intentional deviations. Validate metadata/image coverage of all rendered
+  question references. Swiss question text remains owned by the question-pool.
+
+For HTML imports, localized accessibility/presentation attributes (`aria-label`,
+`aria-description`, `alt`, `title`, `placeholder`) may differ from German without
+changing the structure. Preserve their translations only when the corresponding
+German attribute is unchanged. Changed source labels remain pending translation.
+Functional attributes and script/style bodies must still match the previous
+source before automatic target alignment; do not bypass a genuine mismatch.
+
+Use an explicit `keep_canonical` review decision for previously approved local
+exceptions, including a retired solution still present upstream. This decision
+also prevents the importer's automatic creation of a nominally new object.
+Record the reason and the earlier approval in the synchronization audit.
 
 ## After validation and merge
 

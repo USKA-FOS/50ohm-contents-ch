@@ -108,6 +108,3 @@ Wenn ein Mischer zwei Signale zusammenfügt, dann entspricht das mathematisch ei
 ---
 
 Eine Amateurfunkanlage muss nach den allgemein anerkannten Regeln der Technik aufgebaut und betrieben werden. Das gilt natürlich auch ganz besonders für Sender.
-
----
-[question:VD106]

@@ -1,0 +1,117 @@
+{
+  "created_at": "2027-01-01T08:41:19.893589+00:00",
+  "authority": "ISQ confirmed 30 December: BD211 inactive until the applicable rule is clearly established.",
+  "question": "BD211",
+  "question_id": "q_a59de5f07f08",
+  "question_files_preserved_sha256": {
+    "question.it.json": "42aaba722cb7fa3f1d18e4ff145b21c2f99fb22cdd0c9d7b610b9d0153c822a3",
+    "question.fr.json": "073100e4d414d9a0ecebce0f213471c1131be2776ce8a8cd8da70a22586d82a0",
+    "question.meta.json": "46e54c1dadd0336a7eb2e85b8824ed4c59fbcfc9cdea1feb67855ec01aab181f",
+    "question.de.json": "1eec495e8a069395b8eddd71eb9febd9b04e1c1fd8da120c02bda0ea84517318"
+  },
+  "question_text_and_answer_key_not_changed": true,
+  "chapter_changes": [
+    {
+      "chapter": "ch_af4f59579e9a",
+      "removed_references": [
+        {
+          "id": "cqr_87b85aed1436",
+          "chapter_id": "ch_af4f59579e9a",
+          "question_id": "q_a59de5f07f08",
+          "sort_order": 10,
+          "visible_question_code": "BD211",
+          "relation_status": "active"
+        }
+      ]
+    }
+  ],
+  "content_changes": [
+    {
+      "path": "canonical/sections/sc_d6b009c1441f/body.it.md",
+      "removed_lines": [
+        "[question:BD211]\n"
+      ],
+      "before_sha256": "57ca2e0979b1531e99f5d5c5a4ac5fac5ef8f78a9624efae17ab41c8ceebe35d",
+      "after_sha256": "cd38ab8c8210a30e8213a04dd66ab26b69f8c82f5a16eab1139c5669e73b39a7"
+    },
+    {
+      "path": "canonical/sections/sc_d6b009c1441f/body.de.md",
+      "removed_lines": [
+        "%[question:BD211]\n"
+      ],
+      "before_sha256": "48b6786315b5bef4583a61f4d39944ec351ea021b6e4c58a16fac41538bf4cd5",
+      "after_sha256": "21e533e74c3ebf68f33458ba2bbb1cf58a490d5f918639bcf9459f7902eadcea"
+    },
+    {
+      "path": "canonical/sections/sc_d6b009c1441f/body.fr.md",
+      "removed_lines": [
+        "[question:BD211]\n"
+      ],
+      "before_sha256": "fa8f15f3efc163afad04e4a86f7768f3e110457168802676e13444b1c422c6db",
+      "after_sha256": "d323cf55d6a9d158c36eb771e4ce1c39797fed17f862855d3f8bd7a276ea008c"
+    },
+    {
+      "path": "canonical/sections/sc_d6b009c1441f/object.references.json",
+      "removed_references": [
+        {
+          "inline_alias": null,
+          "inline_label": null,
+          "raw_marker": "[question:BD211]",
+          "relation_type": "references_question",
+          "sort_order": 3,
+          "source_slot_key": "body_markdown",
+          "target_id_system": "question_code",
+          "target_id_value": "BD211",
+          "target_object_type": "question"
+        }
+      ]
+    },
+    {
+      "path": "canonical/slides/sl_dca6b04210aa/body.it.md",
+      "removed_lines": [
+        "[question:BD211]\n"
+      ],
+      "before_sha256": "b7c288164cfc374f40fa254d632b535e52b49f196cb82d1a0ca781aea192dd79",
+      "after_sha256": "89072e378c7ad6ef3c4fb1323022e4296dff4376013a063f241fa17f145f5670",
+      "removed_empty_question_slide_separator": true
+    },
+    {
+      "path": "canonical/slides/sl_dca6b04210aa/body.de.md",
+      "removed_lines": [
+        "[question:BD211]\n"
+      ],
+      "before_sha256": "b31f812ff432b918db122dec56df4095a6817f90054bf0f5c50c9fb2a95113b8",
+      "after_sha256": "5a83c509bf8a9d9a762b4edfa6c323ed2e37a02bc6dd629308d317575191bfc2",
+      "removed_empty_question_slide_separator": true
+    },
+    {
+      "path": "canonical/slides/sl_dca6b04210aa/body.fr.md",
+      "removed_lines": [
+        "[question:BD211]\n"
+      ],
+      "before_sha256": "95790d51bb7dbda8ea574b61b27fdf8871f4fe915783946d8eac222dc2536d3e",
+      "after_sha256": "5917c823e4834acac407d9122c2f7deb4173c8730403d2afbcd41521f38d8568",
+      "removed_empty_question_slide_separator": true
+    },
+    {
+      "path": "canonical/slides/sl_dca6b04210aa/object.references.json",
+      "removed_references": [
+        {
+          "inline_alias": null,
+          "inline_label": null,
+          "raw_marker": "[question:BD211]",
+          "relation_type": "references_question",
+          "sort_order": 3,
+          "source_slot_key": "body_markdown",
+          "target_id_system": "question_code",
+          "target_id_value": "BD211",
+          "target_object_type": "question"
+        }
+      ]
+    }
+  ],
+  "historical_presentation_preserved": true,
+  "associated_solution_exists": false,
+  "reactivation": "Requires an explicit owner decision; restore the saved stable-ID object and chapter references.",
+  "public_site_validation": "Still required after the final translated build."
+}

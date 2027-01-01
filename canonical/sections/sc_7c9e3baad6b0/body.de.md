@@ -44,7 +44,7 @@ Wir lösen nach $I^2$ auf, indem wir beide Seiten durch R teilen:
 
 $\begin{align*} P &= I^2 \cdot R &\quad\quad\quad &|~:~R\\ I^2 &= \frac{P}{R} \end{align*}$
 
-Im letzen Schritt ziehen wir dann die Wurzel:
+Im letzten Schritt ziehen wir dann die Wurzel:
 
 $\begin{align*} I^2 &= \frac{P}{R} &\quad\quad\quad &|~\sqrt{~~}\\ I &= \sqrt{\frac{P}{R}}\end{align*}$
 

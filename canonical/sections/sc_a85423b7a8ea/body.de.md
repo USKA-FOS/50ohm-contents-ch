@@ -16,11 +16,11 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MÄIK |
+| M | Mike | MAIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |
@@ -29,6 +29,7 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
 | 1 | one | UAN |
 | 2 | two | TUU |
 | 3 | three | THRII |
@@ -36,16 +37,14 @@ Es gibt verschiedene Buchstabiertafeln, z. B. die deutsche, die österreichische
 | 5 | five | FEIV |
 | 6 | six | SIKS |
 | 7 | seven | SÄ-WEN |
-| 8 | eight | E-IT |
+| 8 | eight | ÄIT |
 | 9 | nine | NEIN |
 | 0 | zero | SIR-ROU |
 | / | stroke | STROUK |
 [table:n_buchstabiertafel:Die ITU-Buchstabiertafel]
 </margin>
 
-% TODO später: Phonetisch bessere Tabelle
-
-Die Buchstabiertafel enthält jedoch keine Ziffern [index:Buchstabiertafel:Ziffern]. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
+Für Ziffern [index:Buchstabiertafel:Ziffern] verwendet man im Amateurfunk keine eigenen Buchstabierwörter. Im deutschsprachigen Funkverkehr spricht man Ziffern auf Deutsch aus, z. B. Hotel Bravo *Drei* Charlie Golf Foxtrot. Im internationalen Funkverkehr wird die englische Sprache verwendet, z. B. Hotel Bravo *Three* Charlie Golf Foxtrot.
 
 Die Buchstabiertafel kann natürlich auch verwendet werden, um andere Wörter zu buchstabieren, z. B. einen Namen oder eine Ortsangabe. Die internationale Buchstabiertafel enthält jedoch keine deutschen Umlaute[index:Buchstabiertafel:Umlaute]. Daher wird das Ä als "Alfa Echo", das Ö als "Oscar Echo", das Ü als "Uniform Echo" buchstabiert.
 
@@ -57,9 +56,6 @@ In der Praxis wird bei der Rufzeichennennung auch mit anderen Möglichkeiten var
 Das ist zulässig und wird vor allem gemacht, um die Verständlichkeit zu erhöhen. Zum Beispiel wenn mehrfach zurückgefragt wird und man offensichtlich nicht richtig verstanden wird.
 </tip>
 
-
-
-%TODO stroke erklären
 
 [question:BA103]
 [question:BA104]

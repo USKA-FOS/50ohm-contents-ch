@@ -15,8 +15,6 @@
 ---
 [question:BD209]
 ---
-[question:BD211]
----
 
 ## Le trafic radio de formation est un trafic radio …
 

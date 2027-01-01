@@ -1,5 +1,3 @@
-%EXR: lassen wir "aeronautisch" oder wechseln wir zu "aeronautical"? Habs gewechselt. Kann aber auch wieder zurück.
-
 <law>
 Den vollständigen Gesetzestext findet man in der [Verordnung des BAKOM
 über die Nutzung des Funkfrequenzspektrums (VVNF) Art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
@@ -26,7 +24,7 @@ Der Zusatz wird mit einem "/" an ein Rufzeichen angehängt. Im Sprechfunk kann d
 
 | l: Schreibweise | X: Aussprache |
 | HB9ARK/p | Hotel Bravo Neun Alpha Romeo Kilo (Stroke) Portabel |
-| HB9XX/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
+| HB9EXR/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
 | HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritim Mobil |
 | HB9ISQ/am | Hotel Bravo Neun India Sierra Quebec (Stroke) Aeronautical Mobil |
 [table:n_rufzeichenzusaetze_sprechweise:Sprechweise von Rufzeichenzusätzen, "Stroke" ist optional und kann weggelassen werden]
@@ -48,7 +46,7 @@ Befindet man sich in einem Landfahrzeug wie einem Auto oder einem Zug, kann  "/m
 
 Bei Wasserfahrzeugen ist zu beachten, wo man sich befindet. Befindet man sich *innerhalb* der 12-Meilen-Zone oder auf Flüssen, Seen oder ähnlichen Binnengewässern, dann darf "/m" (mobil) verwendet werden.
 Wenn man sich mit einem Motorboot, einer Segelyacht oder einem anderen Wasserfahrzeug auf dem Wasser *außerhalb* der 12-Meilen-Zone in internationalen Gewässern befindet, dann darf der Zusatz "/mm" (maritim mobil) angehängt werden. 
-% an EXR: Gilt das auch in HB? "Vor dem Sendebetrieb muss der Schiffsführer seine Zustimmung geben."
+Der Funkbetrieb muss vor Betriebsaufnahme vom Schiffsführer (Kapitän) erlaubt, jedoch nicht vom BAKOM genehmigt werden.
 
 [question:VO021]
 [question:BD205]

@@ -28,7 +28,7 @@
 [photo:1010:n_locator_jn:Das Feld JN des Maidenhead-Locator-Systems. Kartendaten © OpenStreetMap-Mitwirkende]
 
 <note>
-Es sind die Squares des Feldes JO gezeigt
+Es sind die Squares des Feldes JN gezeigt
 </note>
 
 --- style="font-size: 0.7em;"

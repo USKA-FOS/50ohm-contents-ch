@@ -24,7 +24,7 @@ Definition: Die Pulsbreite liegt bei 50% des Spitzenwerts
 ### Trigger
 
 <left>
-[photo:219:a_oszilloskop_x-ablenkung:Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszillokops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.]
+[photo:219:a_oszilloskop_x-ablenkung:Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszilloskops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.]
 </left>
 <right>
 * Trigger wertet das anliegende Signal aus

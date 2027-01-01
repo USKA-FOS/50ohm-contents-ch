@@ -45,13 +45,13 @@
   },
   {
     "inline_alias": "n_swr_display",
-    "inline_label": "Display eines Transceivers",
-    "raw_marker": "[photo:67:n_swr_display:Display eines Transceivers]",
+    "inline_label": "Display eines Transceivers, SWR-Skala orange umrahmt",
+    "raw_marker": "[photo:1011:n_swr_display:Display eines Transceivers, SWR-Skala orange umrahmt]",
     "relation_type": "embeds_photo",
     "sort_order": 5,
     "source_slot_key": "body_markdown",
     "target_id_system": "photo_id",
-    "target_id_value": "67",
+    "target_id_value": "1011",
     "target_object_type": "photo"
   },
   {

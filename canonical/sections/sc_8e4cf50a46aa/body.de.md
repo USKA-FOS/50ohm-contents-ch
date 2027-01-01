@@ -1,6 +1,6 @@
-% Der Erklärtext zu den Fragen nimmt dauernd Bezug zu den Afu-Bändern. Erstens geht es hier um de Anwenung von $f = \frac{c_0}{\lambda}$ und nicht um das "Raten" von Frequenzen oder Bänder und zweitens wurden die Bändern noch gar nicht behandelt. Dass kommt er 4 Sectionn später. ENtweder man zieht 2.13 Amateurfunkbänder vor, dann kann man das so lassen, oder man textet hier um.
+% Der Erklärtext zu den Fragen nimmt dauernd Bezug zu den Afu-Bändern. Erstens geht es hier um de Anwenung von $f = \frac{c_0}{\lambda}$ und nicht um das "Raten" von Frequenzen oder Bänder und zweitens wurden die Bändern noch gar nicht behandelt. Dass kommt erst 4 Sectionn später. Entweder man zieht 2.13 Amateurfunkbänder vor, dann kann man das so lassen, oder man textet hier um.
 
-Im Abschnitt [sec:formeln_umstellen] haben wir bereits gesehen, wie wir den Zusammenhang zwischen Frequenz $f$, Wellenlänge $\lambda$ und Lichtgeschwindigkeit im Freiraum $c_0$ 
+Im Abschnitt [sec:formeln_umstellen] wird erklärt, wie man den Zusammenhang zwischen Frequenz $f$, Wellenlänge $\lambda$ und Lichtgeschwindigkeit im Freiraum $c_0$ 
 
 $f = \frac{c_0}{\lambda}$
 
@@ -8,7 +8,7 @@ bzw. als zugeschnittene Grössengleichung
 
 $f[\unit{\mega\hertz}] = \frac{300}{\lambda[\unit{\meter}]}$
 
-wahlweise nach der Frequenz oder der Wellenlänge umstellen können.
+wahlweise nach der Frequenz oder der Wellenlänge umstellen kann.
 
 In diesem Abschnitt betrachten wir praktische Anwendungen. Versuche zunächst immer, selbstständig die Lösung zu finden. Deshalb ist, entgegen der gewohnten Darstellung, die Information *nach* der Frage platziert.
 
@@ -22,7 +22,7 @@ $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 
 [question:EB315]
 
-Bei dieser Frage ist die Wellenlänge in Milimeter angegeben. Für die Formel benötigen wir aber Meter. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
+Bei dieser Frage ist die Wellenlänge in Millimeter angegeben. Für die Formel benötigen wir aber Meter. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Das Ergebnis lässt sich mit dem Taschenrechner – oder sogar im Kopf – berechnen.
 
 <attention>
 Achte beim Einsetzen von Werten in eine Formel stets darauf, die Grundeinheiten zu verwenden. Das bedeutet, dass Werte gegebenenfalls umgerechnet werden müssen – zum Beispiel von Millimetern in Meter.

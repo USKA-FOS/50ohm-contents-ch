@@ -26,7 +26,6 @@ Bei elektrischen Schleifenantennen gibt es im Gegensatz zum Verkürzungsfaktor e
 
 Bei einer Paralleldrahtleitung befindet sich die elektromagnetische Welle weitgehend zwischen den Leitern und dringt aufgrund des Skineffekts auch nicht tief in das Metall ein, so dass der Verkürzungsfaktor annähernd $\num{1}$ entsprechend einer Freiraumausbreitung beträgt.
 
-% TODO: Komma in Frage Q1636 nicht richtig dargestellt.
 [question:AG313]
 
 ---
@@ -36,8 +35,6 @@ Im Koaxialkabel befindet sich die elektromagnetische Welle weitgehend zwischen d
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 
 Der Formelsammlung können wir für Polyethylen (ältere Schreibweise Polyäthylen) eine relative Dielektrizitätszahl von $\epsilon_\mathrm{r} = 2,29$ entnehmen.
-
-% TODO: lt. Formelsammlung Polyäthylen, lt. Fragen Polyethylen. ARK: Klammer ergänzt)
 
 [question:AG315]
 [question:AG316]

@@ -1,5 +1,3 @@
-% TODO: Idee Soundbeispiele dafür zeigen.
-
 Das Empfangssignal eines Transceivers wird beispielsweise durch Rauschen oder impulsförmige Störungen beeinträchtigt. Diese können verschiedenste Ursachen haben. Ein schwaches Empfangssignal kann durch Rauschanteile überlagert sein oder es sind z.B. Störungen durch Zündfunken von Fahrzeugen, Aussendungen von Schaltnetzteilen oder Maschinen aller Art im Signal vorhanden.
 
 Moderne Empfänger verfügen über entsprechende Systeme, welche Rauschanteile im Empfangssignal erkennen und unterdrücken können. Diese Funktion nennt man *Noise Reduction (NR)*. Sind diese digital ausgeführt, nennt man sie auch Digital Noise Reduction (DNR). Die digitale Rauschunterdrückung hat hierbei den Vorteil, dass sie aktiv zwischen Nutzsignal und Rauschen differenzieren kann, solange das Nutzsignal nicht zu tief im Rauschen liegt. Hierdurch ist eine effektive Rauschunterdrückung möglich.
@@ -13,3 +11,7 @@ Moderne Empfänger verfügen über entsprechende Systeme, welche Rauschanteile i
 Impulsförmige Störungen können hingegen mittels eines Störaustasters bzw. *Noise Blankers (NB)* aus dem Empfangssignal ausgetastet werden.
 
 [question:EF214]
+
+<webonly>
+[include:applet_nr_nb]
+</webonly>

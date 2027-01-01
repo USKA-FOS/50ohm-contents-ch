@@ -5,7 +5,7 @@
 * Langsam "über das Band drehen", um andere Stationen zu hören
 
 ---
-## Amplitudenspektrum und Wassefalldiagramm
+## Amplitudenspektrum und Wasserfalldiagramm
 
 <left>
 [photo:95:n_wasserfall_starke_station:Display eines ICOM IC-9700 mit Frequenzanzeige, Amplitudenspektrum und Wasserfalldiagramm. Eine starke Station wird empfangen.]

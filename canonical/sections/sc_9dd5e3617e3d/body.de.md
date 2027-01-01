@@ -26,7 +26,7 @@ Somit wird sich ohne Last eine Leerlaufspitzenspannung von ca. $\qty{21}{\volt}$
 
 [question:AD302]
 
-Bei nachfolgender Frage müssen wir das Übersetzungsverhältnis vom Trafo anwenden, um unsere Ausgangsspannung zu ermitteln. Wir setzten also für die effektive Eingangsspannung $U_{\mathrm{eff}}$ ein zwanzigstel der Trafoeingangsspannung von $\qty{230}{\volt}$ ein. Von der Spitzenspannung können wir dann die Hälfte der Spannung nochmal addieren um den Sicherheitsaufschlag zu berücksichtigen.
+Bei nachfolgender Frage müssen wir das Übersetzungsverhältnis vom Trafo anwenden, um unsere Ausgangsspannung zu ermitteln. Wir setzen also für die effektive Eingangsspannung $U_{\mathrm{eff}}$ ein zwanzigstel der Trafoeingangsspannung von $\qty{230}{\volt}$ ein. Von der Spitzenspannung können wir dann die Hälfte der Spannung nochmal addieren um den Sicherheitsaufschlag zu berücksichtigen.
 
 [question:AD303]
 
@@ -38,8 +38,7 @@ Zu berücksichtigen sind dann noch das Übersetzungsverhältnis $5 : 1$  des Net
 [question:AD304]
 
 <indepth>
-%TODO Simulation einbauen: https://tinyurl.com/22m65xlw
-%ARK:tinyurl-Link aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
+%ARK:tinyurl-Link (https://tinyurl.com/22m65xlw) aufgelöst, um direkt - ohne Werbung und Delay - auf die falstad-Simulation zu kommen. 
 %ARK:Der Parameter running=true bewirkt einen sofortigen Start der Simulation.
 %ARK:Der Parameter ctz bezeichnet die simulierte Schaltung. 
 

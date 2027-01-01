@@ -71,7 +71,7 @@
 </left>
 <right>
 * Spannungsverstärkung ca. $100\dots 300$
-* Entfernung des Emitterkondensators $\rightarrow$ Verstärkungfaktor sinkt erheblich
+* Entfernung des Emitterkondensators $\rightarrow$ Verstärkungsfaktor sinkt erheblich
 * Verstärkungsfaktor nur noch durch Verhältnis Kollektor- zu Emitterwiderstand definiert
 </right>
 <note>

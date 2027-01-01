@@ -1,5 +1,3 @@
-% TODO: Wenn der Fragenkatalog 4 kommt, dann fallen hier einige Fragen weg! 
-
 Den elektrischen Widerstand haben wir bereits im Zusammenhang mit dem ohmschen Gesetz kennengelernt. Widerstände können aus unterschiedlichen Materialien realisiert werden. Aus diesem Grund unterscheidet man verschiedene Widerstandsmaterialien, z. B.:
 
 - Drahtwiderstände

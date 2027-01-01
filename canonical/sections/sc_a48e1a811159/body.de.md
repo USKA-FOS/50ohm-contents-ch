@@ -1,9 +1,24 @@
-Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. *Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.*
-% *Text* evtl irgendwo anders einbauen und oder umbauen oder löschen.
 
+Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt (Post oder eGov). Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.
 
+[question:VN011]
 
-% unnötiges löschen. Wurde nur zu Anschauungszwecken stehen gelassen, bzw erweitert.
+Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
+
+[question:VU002]
+
+<law>
+National: [Verordnung über die Adressierungselemente im Fernmeldebereich (AEFV) Art 47f AEF](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_47_f)
+
+International: Radio Regulations (RR) als ZIP-File (mit 4 PDF) downloadbar auf [ITU, Webseite 'Radio Regulations'](https://www.itu.int/pub/R-REG-RR-2020):
+- Art. 19 RR (Aufbau Amateurfunkrufzeichen) in PDF Band 1, Chapter V;
+- Appendix 42 RR (Zuweisung Präfixe) im PDF Band 2.
+
+BAKOM: Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
+</law>
+
+Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In der Schweiz gibt es zwei unterschiedliche Zulassungsklassen, mit jeweils eigenen Bereichen im Rufzeichenplan. Die beiden Klassen lauten CEPT und NOVICE. Aus der Tabelle [ref:n_persoenliche_rufzeichen_praefixe] kann man entnehmen, welche Präfixe und Ziffern den Amateurfunkklassen zugeordnet sind. In der Tabelle [ref:n_persoenliche_rufzeichen_beispiele] finden sich einige Beispiele für personengebundene Rufzeichen der beiden Klassen. 
+
 <margin>
 | l: Klasse | X: Präfix und Ziffer |
 | NOVICE | HB3 |
@@ -14,8 +29,6 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 [table:n_persoenliche_rufzeichen_praefixe:Präfixe und Ziffern für personengebundene Rufzeichen]
 </margin>
 
-
-% FL-CEPT immer noch 2stelliges Suffix?? Muss geklärt werden.
 <margin>
 | l: Klasse | X: Rufzeichen |
 | CEPT | HB9AAA - HB9ZZZ |
@@ -23,32 +36,27 @@ Personengebundene Rufzeichen sind die am häufigsten vergebenen Rufzeichen. In d
 | FL-CEPT | HB0AA - HB0ZZ |
 | FL-NOVICE| HB0YAA - HB0YZZ |
 [table:n_persoenliche_rufzeichen_beispiele:Beispiele für personengebundene Rufzeichen]
+
+Die meisten Funkamateure in der Schweiz besitzen die Amateurfunkzulassung CEPT, deshalb wird dafür auch der vollständige Buchstabenblock des ersten Suffixzeichens verwendet.
 </margin>
 
-<law>
-BAKOM-Merkblatt Amateurfunk; Kapitel 1.1.1: [Sprechfreigabe für Personen ohne Fähigkeitszeugnis](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
-Art 47f AEFV; 
-Art. 19 RR; Appendix 42 RR
-</law>
-%unverlinktes noch verlinken
-
 [question:BD105]
+
 [question:BD106]
-
-
-Nach bestandener Prüfung kann man ein persönliches Rufzeichen Amateurfunk beim BAKOM beantragen. *Nach abgeschlossener Bearbeitung bekommt man die Zulassungsurkunde mit dem persönlichen Rufzeichen zugestellt (Post oder eGov). Erst mit dieser Zulassung darf der Funkbetrieb aufgenommen werden.* Die Zulassung gilt nur persönlich für den Funkamateur, der in der Urkunde eingetragen ist. Sie ist nicht übertragbar.
-% *Text* ganz genau klären. YPA aktuell unbekannt ob das noch per Post kommt oder nur im eGov. Der Kreditkartenausweis kommt sicher per Post.
-
-[question:VU002]
-
-<law>
-Direktlink ins eGov zur [Rufzeichenbestellung](https://www.egov.swiss/de/amateurfunk/rufzeichen-privatpersonen-beschreibung)
-</law>
 
 ---
 
-
-Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu. Rufzeichenwünsche können nicht berücksichtigt werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
+Das BAKOM teilt Rufzeichen an Inhaber eines Fähigkeitszeugnisses fortlaufend aus der aktuellen Rufzeichenreihe zu mit einem aus drei Buchstaben bestehenden Suffix. Rufzeichenwünsche können nicht eingereicht werden. Einmal zugeteilte Rufzeichen können nicht gewechselt werden.
 Inhaber eines NOVICE-Rufzeichens (HB3) müssen zuerst auf dieses verzichten, bevor sie ein neues CEPT-Rufzeichen (HB9) beantragen können.
+
 [question:VU006]
+
 [question:VP001]
+
+<margin>
+**Rufzeichen mit zweistelligem Suffix**
+
+Die ersten Rufzeichen, welche mit Präfix HB9 herausgegeben wurden, hatten einen einstelligen Suffix. Danach wurden HB9-Rufzeichen mit zweistelligem Suffix vergeben. Seit 1951 werden HB9-Rufzeichen mit dreistelligem Suffix vergeben. Heutzutage wird ein zurückgegebenes Rufzeichen mit ein- oder zweistelligem Suffix nur an Amateurfunkvereine neu vergeben.
+
+Wenn du also am Funk ein HB9-Rufzeichen mit zweistelligem Rufzeichen hörst, könnte es entweder ein Vereinsrufzeichen sein ... oder ein älterer Funkamateur, der es damals als persönliches Rufzeichen zugeteilt bekommen hat und es noch immer nutzt.
+</margin>

@@ -27,6 +27,7 @@ Wird das Phaseninkrement auf $K=2$ verdoppelt, erhöht sich der Phasenwert mit j
 </margin>
 
 [question:AD620]
+[question:AD621]
 
 <indepth>
 Besitzt der Phasenakkumulator eine Breite von $N$ Bit, kann er $2^N$ unterschiedliche Phasenwerte darstellen. Wird der größte Wert überschritten, läuft der Zähler über und beginnt wieder am Anfang:

@@ -3,7 +3,7 @@ Hier folgt zur Erinnerung nur noch eine kurze Zusammenfassung. Dann betrachten w
 
 ---
 
-Die zulässige Senderausgangsleistung unterscheidet sich je nach Konzessionklasse und Frequenzbereich.
+Die zulässige Senderausgangsleistung unterscheidet sich je nach Konzessionsklasse und Frequenzbereich.
 Die maximal zulässige Senderausgangsleistung (PEP) ist begrenzt:
 
 * Sendekonzession HB3:  100 Watt
@@ -53,7 +53,7 @@ Im Kapitel [sec:frequenzzuteilung] wurden die Frequenzen der Amateurfunkbänder,
 
 <law>
 
-Zur Erinnerung: Erlaubte Bänder und maximal zulässige Sendeleistung für **HB9**
+Zur Erinnerung: Auswahl der erlaubten Bänder und maximal zulässige Sendeleistung für **HB9**
 
 | Frequenzband | Max. Leistung |
 |              |               |
@@ -76,4 +76,6 @@ Zur Erinnerung: Erlaubte Bänder und maximal zulässige Sendeleistung für **HB9
 | 2300–2450 MHz | 100 W |
 | 5650–5850 MHz | 100 W |
 | 10000–10450 MHz | 100 W |
+
+Die vollständige Liste steht in [VVNF Anhang 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4).
 </law>

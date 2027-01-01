@@ -1,8 +1,8 @@
 ## Stromspeisung bei ungeradzahligen Vielfachen
 
 * Mittengespeister Halbwellendipol  
-* Strom an Grundfrequenz und ungeraden Vielfachen  
-* Ungerade Frequenzen: zusätzliche Stromzufuhr
+* Stromgespeist bei der Grundfrequenz und ihren ungeradzahligen Vielfachen  
+* Speisepunkt liegt am Strombauch: Serienresonanz, niederohmig
 
 ---
 
@@ -14,7 +14,7 @@
 
 * Bei geraden Vielfachen: Spannungsspeisung  
 * Speisepunkt liegt am Spannungsbauch  
-* Erzeugt hohe Spannung statt Strom
+* Parallelresonanz, hochohmig
 
 ---
 

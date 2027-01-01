@@ -30,7 +30,7 @@ Häufige Ursachen
 
 <note>
 * NISV, ETSI EN-301783: Verordnungen und Normen über die elektromagnetische Verträglichkeit
-* USKA EMV Gtuppe für elektromagnetische Verträglichkeit
+* USKA EMV Gruppe für elektromagnetische Verträglichkeit
 * Hier USKA-Werbung machen
 </note>
 
