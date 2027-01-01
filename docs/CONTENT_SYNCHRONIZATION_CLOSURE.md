@@ -21,6 +21,13 @@ separate worktree does not update another checkout automatically.
   and intentional deviations. Validate metadata/image coverage of all rendered
   question references. Swiss question text remains owned by the question-pool.
 
+For HTML imports, localized accessibility/presentation attributes (`aria-label`,
+`aria-description`, `alt`, `title`, `placeholder`) may differ from German without
+changing the structure. Preserve their translations only when the corresponding
+German attribute is unchanged. Changed source labels remain pending translation.
+Functional attributes and script/style bodies must still match the previous
+source before automatic target alignment; do not bypass a genuine mismatch.
+
 ## After validation and merge
 
 1. Record the exact integrated canonical commit and accepted audit locations.
