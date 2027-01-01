@@ -2,11 +2,11 @@
   <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
 
-  <p>Hier kann die Fourier-Näherung eines symmetrischen Rechtecksignals mit einer variablen Anzahl ungerader Harmonischer untersucht werden. Die Schalter erlauben Werte von 1 bis 500.</p>
+  <p>Hier kann die Fourier-Näherung eines symmetrischen Rechtecksignals untersucht werden. Einstellbar ist die höchste berücksichtigte ungerade Harmonische von 1 bis 499.</p>
 
   <table>
     <tr>
-      <td>Harmonische $N$:</td>
+      <td>Höchste Harmonische $N$:</td>
       <td>
         <input type="range" id="harmonicsRange" min="1" max="499" value="1" step="2">
       </td>
@@ -64,14 +64,13 @@
               display: true,
               text: 't'
             },
+            afterBuildTicks: function(axis) {
+              axis.ticks = [-3, -2, -1, 0, 1, 2, 3].map(i => ({ value: i * Math.PI / 2 }));
+            },
             ticks: {
+              autoSkip: false,
               callback: function(value) {
-                if (Math.abs(value) < 1e-8) return '0';
-                if (Math.abs(value - Math.PI) < 1e-8) return 'π';
-                if (Math.abs(value + Math.PI) < 1e-8) return '-π';
-                if (Math.abs(value - 1.5 * Math.PI) < 1e-8) return '3π/2';
-                if (Math.abs(value + 1.5 * Math.PI) < 1e-8) return '-3π/2';
-                return value.toFixed(2);
+                return ['−3π/2', '−π', '−π/2', '0', 'π/2', 'π', '3π/2'][Math.round(value / (Math.PI / 2)) + 3];
               }
             }
           },
@@ -85,7 +84,7 @@
             ticks: {
               stepSize: 0.5,
               callback: function(value) {
-                return value.toFixed(1);
+                return value.toFixed(1).replace('.', ',').replace('-', '−');
               }
             }
           }
@@ -127,10 +126,9 @@
       return { samples, idealPoints };
     }
 
-    function updateChart() {
-      const n = clampHarmonics(harmonicsInput.value);
+    function updateChart(value) {
+      const n = clampHarmonics(value);
       harmonicsRange.value = n;
-      harmonicsInput.value = n;
 
       const { samples, idealPoints } = buildFourierSeries(n);
 
@@ -141,19 +139,20 @@
 
     harmonicsRange.addEventListener('input', function() {
       harmonicsInput.value = this.value;
-      updateChart();
+      updateChart(this.value);
     });
 
+    // Während des Tippens nur gültige Werte zeichnen, die Eingabe selbst nicht verändern
     harmonicsInput.addEventListener('input', function() {
-      harmonicsRange.value = this.value;
-      updateChart();
+      if (Number(this.value) === clampHarmonics(this.value)) updateChart(this.value);
     });
 
+    // Beim Verlassen des Felds oder mit Enter auf einen gültigen Wert korrigieren
     harmonicsInput.addEventListener('change', function() {
-      harmonicsRange.value = this.value;
-      updateChart();
+      this.value = clampHarmonics(this.value);
+      updateChart(this.value);
     });
 
-    updateChart();
+    updateChart(harmonicsInput.value);
   </script>
 </html>

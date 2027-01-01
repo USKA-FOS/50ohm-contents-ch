@@ -35,7 +35,7 @@ Bei frequenzselektiver Anpassung gibt es zwei grundlegende Möglichkeiten diese 
 - durch einen induktiven Spannungsteiler (Spule mit Anzapfung und Parallelkondensator)
 - durch einen kapazitiven Spannungsteiler (zwei Kondensatoren in Reihenschaltung mit Spule in Parallelschaltung)
 
-Diese Spulen und Kondenstatoren können in unterschiedlichen Konfigurationen angeordnet sein (Parallel- oder Serien-kreis) um die gewünschte Impedanztransformation zu erreichen und gegebenenfalls gleichzeitig Oberwellen zu unterdrücken (Pi-Filter).
+Diese Spulen und Kondensatoren können in unterschiedlichen Konfigurationen angeordnet sein (Parallel- oder Serien-kreis) um die gewünschte Impedanztransformation zu erreichen und gegebenenfalls gleichzeitig Oberwellen zu unterdrücken (Pi-Filter).
 
 [question:AF409]
 [question:AF410]

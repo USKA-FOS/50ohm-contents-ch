@@ -286,11 +286,33 @@
     "target_object_type": "question"
   },
   {
+    "inline_alias": "a_fahrzeugantennen",
+    "inline_label": null,
+    "raw_marker": "[ref:a_fahrzeugantennen]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 27,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "a_fahrzeugantennen",
+    "target_object_type": null
+  },
+  {
+    "inline_alias": "a_fahrzeugantennen",
+    "inline_label": "Fahrzeugantennen mit Spulen",
+    "raw_marker": "[photo:1013:a_fahrzeugantennen:Fahrzeugantennen mit Spulen]",
+    "relation_type": "embeds_photo",
+    "sort_order": 28,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "photo_id",
+    "target_id_value": "1013",
+    "target_object_type": "photo"
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
     "raw_marker": "[question:AG223]",
     "relation_type": "references_question",
-    "sort_order": 27,
+    "sort_order": 29,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "AG223",

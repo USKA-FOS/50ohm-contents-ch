@@ -6,7 +6,7 @@
 </left>
 <right>
 * Fest zugewiesene Frequenz
-* Fester Standort
+* Meist fester Standort
 * Rufzeichen in regelmäßigen Abständen
 * Meist in Morsetelegrafie
 </right>
@@ -20,7 +20,7 @@
 * Durch Peilung Antennenausrichtung überprüfen
 
 <note>
-* Hört man auf Kurzwelle eine Bake aus Südamerika, dann ist auch eine Funkverbindung dahin möglich
+* Hört man auf Kurzwelle eine Bake aus Südamerika, dann können die Bedingungen für eine Funkverbindung dahin günstig sein
 </note>
 
 ---
@@ -31,8 +31,8 @@
 ## Internationales Bakenprojekt (IBP)
 <left>
 * Größere Anzahl Baken auf allen Kontinenten verteilt
-* Senden in einem festgelegten zeitlichen Ablauf nacheinander aus
-* Alle auf der gleichen Frequenz
+* Senden in einem festgelegten zeitlichen Ablauf nacheinander
+* Jede Bake je 10 Sekunden auf fünf Bändern
 </left>
 <right>
 | l: Band | X: Frequenzbereich |

@@ -11,8 +11,8 @@
   ],
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "lifecycle": {
@@ -20,9 +20,9 @@
     },
     "source_tracking": {
       "files": {
-        "contents/html/applet_traps.html": "33f4786c2144b8adb91f5a8704fb24a339632918d17b962885deec70fd393a13"
+        "contents/html/applet_traps.html": "2404ec0b4bd45fa6f2b12d76aef54782195a414a6d44dfc98025ca81864c7d78"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
       "status": "active"
     }
   },
@@ -63,8 +63,8 @@
       "storage": {
         "files": {
           "de": "body.de.html",
-          "it": "body.it.html",
-          "fr": "body.fr.html"
+          "fr": "body.fr.html",
+          "it": "body.it.html"
         },
         "kind": "text_file"
       },

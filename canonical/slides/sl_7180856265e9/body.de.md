@@ -73,7 +73,7 @@ Kritische Frequenz wird auch als $f_k$ oder $f_\mathrm{krit}$ angegeben
 --- style="font-size: smaller;"
 ## Optimale Frequenz
 
-* Kommerzielle Frequenzplanung verwendet eine *Frequency of optimal transmition*, optimale Sendefrequenz
+* Kommerzielle Frequenzplanung verwendet eine *Frequency of optimal transmission*, optimale Sendefrequenz
 * Frequenz, die auf einem bestimmten Signalweg statistisch an 90% aller Tage eine Funkverbindung erlaubt
 * Liegt 15% unter dem monatlichen Mittel der MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$

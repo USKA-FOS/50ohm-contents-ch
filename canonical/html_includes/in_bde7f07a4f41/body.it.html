@@ -15,6 +15,8 @@
     font-size: clamp(10px, 1.15vw, 15px);
   }
 
+  .reveal .iq169-applet { font-size: 22px; }
+
   .iq169-applet .iq169-controls {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) 4.4em auto minmax(0, 1fr) 4.4em;
@@ -247,7 +249,7 @@
         ctx.arc(cx, cy, 100 * unit, 0, 2 * Math.PI);
         ctx.stroke();
 
-        const axisFontSize = Math.max(9, width * .04);
+        const axisFontSize = Math.max(9, width * .06);
         ctx.fillStyle = textColor;
         ctx.font = axisFontSize + 'px system-ui, sans-serif';
         ctx.textBaseline = 'top';

@@ -99,7 +99,6 @@ USKA EmComm (Notfunk) stellt Empfehlungen für die Organisation von Notfallkommu
 ## Notfunkfrequenzen
 
 Die IARU hat für die ITU-Region 1 die folgenden Notfunkfrequenzen in den Bandplänen festgelegt, die für den Notfunkbetrieb frei zu halten sind:
-% TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
 * $\qty{3760}{\kilo\hertz}$ im $\qty{80}{\meter}$-Band
 * $\qty{7110}{\kilo\hertz}$ im $\qty{40}{\meter}$-Band
 * $\qty{14300}{\kilo\hertz}$ im $\qty{20}{\meter}$-Band

@@ -56,8 +56,8 @@
   },
   {
     "inline_alias": "a_oszilloskop_x-ablenkung",
-    "inline_label": "Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszillokops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.",
-    "raw_marker": "[photo:219:a_oszilloskop_x-ablenkung:Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszillokops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.]",
+    "inline_label": "Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszilloskops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.",
+    "raw_marker": "[photo:219:a_oszilloskop_x-ablenkung:Ohne Eingangsspannung wandert auf dem Bildschirm eines analogen Oszilloskops nur ein Punkt von links nach rechts, hier mit einer Geschwindigkeit von einem Skalenteil pro Sekunde.]",
     "relation_type": "embeds_photo",
     "sort_order": 6,
     "source_slot_key": "body_markdown",

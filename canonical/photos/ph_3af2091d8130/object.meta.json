@@ -33,21 +33,23 @@
         "canonical_file": "331.de.png",
         "source_path": "contents/photos/331.png"
       }
+    },
+    "lifecycle": {
+      "status": "active"
+    },
+    "reconstruction": {},
+    "source_tracking": {
+      "files": {
+        "contents/photos/331.png": "72045ee6e84d1bdb8b8e7060a880fb9ff00bca703e66dabf663229f2b52e45f0"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
     }
   },
   "object_type": "photo",
   "reconstruction": {
     "strategy": "render_photo_description_file",
-    "targets": [
-      {
-        "kind": "rendered_description_file",
-        "path": "contents/photos/331.txt",
-        "slot_keys": [
-          "short_description",
-          "long_description"
-        ]
-      }
-    ]
+    "targets": []
   },
   "review_states": [],
   "source": {

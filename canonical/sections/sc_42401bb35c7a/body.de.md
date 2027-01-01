@@ -1,33 +1,45 @@
-Die Bandpläne teilen ein Band in einzelne Frequenzsegmente auf. Für jeden Frequenzbereich (Spalte «Frequency Segment») werden bevorzugte Übertragungsverfahren und Nutzungen (Spalte «Preferred Mode and Usage») ausgewiesen.
+%EVT: Info an Review: Nach Rücksprache mit YPA wurde der bisherige Inhalt nach 2.17 verschoben,  während die neuen Inhalte hier von Grund auf neu erarbeitet worden ist.
 
-%YPA: Anderer Bandplan als Bild? Ohne Nummerierung im Titel. Übersichtlicher (Konsistentere Darstellung)?
-%ARK: Es ist zwar eine deutsches Bandplanbild, aber für IARU R1 schon gültig für HB.
+%EVT: Beim Review prüfen, was man knapper formulieren kann oder einzelne Sätze weglassen kann. Ziel ist es, dass ein Neuling einen Bandplan lesen kann und die wesentlichen Inhalte nun versteht.
+
+**Gliederung eines Bandplans**
+
+Die Bandpläne für die Kurzwellenbänder gliedern das Band im Wesentlichen nach Segmenten mit unterschiedlichen Bandbreiten. Dabei ist je Frequenzsegment die maximale Bandbreite angegeben. Die Segmente mit kleinster Bandbreite sind oft am Bandanfang und die Segmente mit grosser Bandbreite in der oberen Hälfte des Bandes. So kommt es, dass das Segment für CW (Morsetelegrafie) am oder unweit des Bandanfangs anzutreffen ist.
+
+---
+
 <margin>
-[photo:102:n_iaru_bandplan_2m:IARU-Bandplan $\qty{2}{\meter}$]
-</margin>
-<margin>
-[photo:103:n_iaru_bandplan_70cm:IARU-Bandplan $\qty{70}{\centi\meter}$]
+**Bezugsquelle:** <br/> Bandpläne der IARU Region 1 (in englischer Sprache) abrufbar bei [IARU-R1, Webseite 'Band plans'](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
-Um schnell einen Funkpartner zu finden, kann man einen CQ-Ruf auf der "Anruffrequenz" [index:Anruffrequenz] eines Bandes starten. Diese werden im IARU-Bandplan als *calling* gekennzeichnet. Dabei wird zwischen zwei Übertragungsverfahren unterschieden:
-* FM-Sprechfunk ("FM calling")
-* Digitale Telefonie ("digital voice calling")
+Wo es mehrere Frequenzsegmente mit identischer maximaler Bandbreite gibt, ist zudem deklariert, welche Modi in welchem Segment willkommen sind.
 
-Bei FM-Sprechfunk handelt es sich um ein analoges Übertragungsverfahren. Digitale Telefonie fasst alle digitalen Übertragungsverfahren für den Sprechfunk zusammen. Den technischen Unterschied zwischen analog und digital sowie zwischen verschiedenen Übertragungsverfahren werden wir noch im weiteren Verlauf des Kurses behandeln.
+% Aufgabe BC204 (CW-Segment am Bandanfang)
+[question:BC204]
 
-Anruffrequenzen sollten grundsätzlich für Anrufe freigehalten werden, d. h. sobald nach einem Anruf eine Verbindung hergestellt wurde, sollte man sich auf eine andere Frequenz verständigen und den Funkverkehr dort fortsetzen. Es bietet sich dafür eine Frequenz aus dem Bereich für FM-Sprechfunk und digitale Telefonie an, der im Bandplan als "FM/Digital Voice" gekennzeichnet ist.
+**Aktivitätszentren** 
 
-Die Anruffrequenzen für den klassischen FM-Sprechfunk liegen auf dem $\qty{2}{\meter}$-Band auf $\qty{145,500}{\mega\hertz}$ und auf dem $\qty{70}{\centi\meter}$-Band auf $\qty{433,500}{\mega\hertz}$.
+Am rechten Rand des Bandplan-Dokuments sind zudem einzelne Frequenzen genannt, welche als «Aktivitätszentrum» (im IARU-Bandplan mit *Center of Activity* bezeichnet) oder als «Notfall-Aktivitätszentrum» (*Emergency Center of Activity*) bezeichnet sind.
 
-<tip>
-Nachdem eine andere Station auf einen CQ-Anruf geantwortet hat, sollte man die Frequenz wechseln und die „Anruffrequenz“ freigeben.
-</tip>
+Ein Aktivitätszentrum benennt meistens eine Betriebsart oder eine spezielle Konfiguration einer Betriebsart. Das Aktivitätszentrum dient dazu, dass Funkamateure mit gleichem Interesse sich einfacher auf dem Frequenzband finden. Wer zum Beispiel an einer Morsetelegrafie-Verbindung mit kleinen Leistungen von maximal 5W interessiert ist, sucht am besten beim entsprechenden Aktivitätszentrum namens «CW QRP Centre of Activity» nach einem Funkpartner («QRP» heisst im Funker-Slang «kleine Leistung», seine Bedeutung als Q-Code wird in Abschnitt [sec:q_schluessel] erklärt).
 
-Für ein weiteres Übertragungsverfahren, die analoge SSB-Telefonie, ist es ein wenig anders geregelt. Hier ist keine Anruffrequenz vorgesehen, sondern ein sogenanntes "Aktivitätszentrum" [index:Aktivitätszentrum]. Damit wird zum einen angedeutet, dass die Frequenz nicht für Anrufe freizuhalten ist, und zum anderen, dass Anrufe auch im Umfeld dieser Frequenz stattfinden sollen. Dafür kann der ganze mit "SSB" gekennzeichnete Bereich genutzt werden. Aktivitätszentren werden im Bandplan als *center of activity* markiert.
+Auch wenn pro Aktivitätszentrum nur eine einzelne Frequenz genannt ist, so ist damit nicht bloss diese eine Frequenz exakt gemeint, sondern immer ein Frequenzbereich in unmittelbarer Nähe der genannten Frequenz. Sucht man also einen Gesprächspartner, muss man auch etwas oberhalb und unterhalb der genannten Frequenz hören gehen. Und wer selbst CQ rufen will, der sucht sich eine freie Frequenz wenig unterhalb oder oberhalb der genannten Frequenz wenn diese bereits besetzt oder gestört sein sollte.
 
-Für eine Vielzahl besonderer Anwendungen sind eigene Frequenzbereiche reserviert. Diese Frequenzbereiche sollten bevorzugt für die jeweils vorgesehenen Anwendungen genutzt werden. Es sollte beispielsweise vermieden werden, diese für eine Telefonie-Direktverbindung mit einem Funkamateur aus der Nähe zu verwenden. Häufige Anwendungen sind:
-* Satelliten-Up- und Downlink ("satellite uplink", "satellite downlink")
-* Baken ("beacons")
-* Relais, Eingabe und Ausgabe ("repeater input", "repeater output")
-* Weltraumkommunikation ("space communication")
-* Morsetelegrafie ("CW")
+Aktivitätszentren sind reine Empfehlungen. Wer Morsetelegrafie mit kleiner Leistung machen will, darf dies in jedem Frequenzsegment machen, das diese Betriebsart zulässt und dessen maximale Bandbreite genügend gross ist. So sind zum Beispiel in einem Frequenzsegment mit der Bezeichnung «All modes» und maximaler Bandbreite von 2700 Hz sowohl SSB-Sprechfunk (benötigt 2700 Hz Bandbreite) als auch Morsetelegrafie (200 Hz) zulässig. Eventuell ist es wenig sinnvoll, da alle anderen Morser im zugehörigen Frequenzsegment am Bandanfang sind. Hingegen zulässig ist es, da die im Bandplan genannten Bedingungen erfüllt sind.
+
+% Aufgabe BC223 (CW QRS Activity Center)
+[question:BC223]
+
+% Aufgabe BC224 (CW in 2700-Segment?)
+[question:BC224]
+
+% Aufgabe BC226 (CW QRP Activity Center)
+[question:BC226]
+
+**Funkwettbewerbe nur in den vorgesehenen Frequenzsegmenten**
+
+Die Bezeichnung «contest preferred» kennzeichnet im Bandplan, wo Funkkontakte im Zusammenhang mit einem Funkwettbewerb (*contest*) stattfinden sollen. Doch eigentlich ist damit folgendes gemeint: Wo bei einem Frequenzsegment die Bezeichnung «contest preferred» fehlt, da sind Contest-Funkverbindungen unerwünscht.
+
+**Baken-Segmente freihalten**
+
+Gänzlich unerwünscht sind Funkverbindungen jeglicher Art in den Segmenten mit der Bezeichnung «International Beacon Project» und dem Hinweis «beacons exclusively».

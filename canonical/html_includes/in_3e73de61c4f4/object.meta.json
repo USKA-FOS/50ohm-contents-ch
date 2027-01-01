@@ -14,7 +14,18 @@
     "fr",
     "it"
   ],
-  "metadata": {},
+  "metadata": {
+    "lifecycle": {
+      "status": "active"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/html/fourier.html": "c09dd8aa5cbc02f454f17dc89855de3343ae6a456b069ebe75800c28c8d02aa2"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
+    }
+  },
   "object_type": "html_include",
   "reconstruction": {
     "strategy": "replace_source_file",

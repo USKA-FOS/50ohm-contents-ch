@@ -1,8 +1,8 @@
-Sendet eine ortsfeste Amateurfunkanlage mit einer effektiven Strahlungsleistung von mehr als $\qty{6}{\watt}$ ERP, muss der Funkamateur rechnerisch nachweisen, dass die Immissionsgrenzwerte der NISV eingehalten werden (NIS-Immissionsberechnung bzw. *Emissionserklärung*). Massgebend sind $\qty{6}{\watt}$ ERP – nicht $\qty{6}{\watt}$ Sendeleistung!
+Die Immissionsgrenzwerte der NISV gelten für jede ortsfeste Amateurfunkanlage, unabhängig von der Leistung. Ob sie eingehalten sind, weist der Funkamateur rechnerisch nach (NIS-Immissionsberechnung bzw. *Emissionserklärung*), zum Beispiel für ein Baugesuch. Massgebend für die Berechnung ist die effektive Strahlungsleistung (ERP), nicht die Sendeleistung allein.
 
 % Entfernte deutsche Regelung: Anzeige bei der BNetzA nach § 9 BEMFV ab 10 W EIRP ("Selbsterklärung")
 
-Selbst ohne genaue Rechnung wird schnell deutlich, dass die Kombination aus $\qty{6}{\watt}$ Sendeleistung und einem Antennengewinn von $\qty{13}{\dBd}$ (Faktor $\num{20}$) in der folgenden Frage den Grenzwert von $\qty{6}{\watt}$ ERP deutlich überschreitet.
+Selbst ohne genaue Rechnung wird schnell deutlich, dass die Kombination aus $\qty{6}{\watt}$ Sendeleistung und einem Antennengewinn von $\qty{13}{\dBd}$ (Faktor $\num{20}$) in der folgenden Frage eine hohe Strahlungsleistung ergibt.
 
 <indepth>
 Zur Übung kann man das trotzdem rechnen: Wir nutzen erneut die Formel aus der Formelsammlung: 
@@ -28,9 +28,9 @@ Den vollständigen Gesetzestext findet man in der [Verordnung
 In der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) der USKA ist beschrieben, wie der Sicherheitsabstand ermittelt wird. Die Immissionsgrenzwerte müssen überall eingehalten sein, wo sich Menschen aufhalten können (NISV Art. 13).
 
 <margin>
-Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation.
-
 [Jetzt Mitglied der USKA werden!](https://uska.ch/de/uska-beitreten/)
+
+Die *USKA* unterstützt ihre Mitglieder bei der Emissionserklärung für die eigene Amateurfunkstation.
 </margin>
 
 % Entfernte deutsche Quelle: [Anleitung zur Durchführung der Anzeige ortsfester Amateurfunkanlagen nach §9 der BEMFV](https://50ohm.de/abemfv)

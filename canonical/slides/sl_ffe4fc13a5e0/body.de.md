@@ -1,14 +1,13 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen mit den Fragen auf der Webseite abgeglichen.
-%ARK: Die Fragen BC101, BC102 und BC103 kommen auf der Webseite nicht vor. Da sie passen wurden sie auf den Slides stehengelassen. 
 
 * Frequenzbereich elektromagnetischer Wellen ist sehr groß
-* Funkwellen nutzen nur ein Teil dieses Spektrums
-* Überlicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
-* Für Prüfung $\qty{3}{\mega\hertz}$-$\qty{3}{\giga\hertz}$ mit Bezeichnungen wichtig
+* Funkwellen nutzen nur einen Teil dieses Spektrums
+* Üblicherweise zwischen $\qty{30}{\kilo\hertz}$ und $\qty{300}{\giga\hertz}$
+* Für die Prüfung alle Bereiche mit Bezeichnungen wichtig
 
----
+--- style="zoom: 1.25; width: 900px; left: -66px; margin-top: -32px; font-size: 0.8em;"
 
-[picture:471:n_frequenzspektrum:Spektrum der elektromagnetischen Wellen]
+[picture:10109:n_frequenzspektrum:Frequenzbereiche nach ITU mit den Amateurfunkbändern]
 
 <note>
 * Es werden Abkürzungen verwendet
@@ -28,7 +27,7 @@
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
 | | | | (Dezimeterwelle) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |
-| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extemely High Frequency | EHF |
+| $\qty{30}{\giga\hertz}$ | - | $\qty{300}{\giga\hertz}$ | Extremely High Frequency | EHF |
 [table:n_frequenzspektrum_bereiche:Die Frequenzbereiche von $\qty{30}{\kilo\hertz}$ bis $\qty{300}{\giga\hertz}$ und ihre üblichen Bezeichnungen.]
 ---
 [question:BC104]
@@ -37,9 +36,6 @@
 ---
 [question:BC106]
 ---
-[question:BC101]
+[question:BC107]
 ---
-[question:BC102]
----
-[question:BC103]
-
+[question:BC108]

@@ -7,7 +7,6 @@ Anstatt in der Mitte kann man das Antennenkabel auch an einem Ende des Dipols an
 Eine häufige Bauform ist der endgespeiste Halbwellendipol. Die Länge des Drahtes beträgt dann $\lambda / 2$, entsprechend der Gesamtlänge des normalen Halbwellendipols. Damit die Antenne funktioniert, muss ein spezielles Anpassglied verwendet werden. 
 
 <indepth>
-% TODO: Editionsspezifisch machen
 Das *Anpassglied* ist erforderlich, da die Antenne im Gegensatz zu den bisher vorgestellten Antennen nicht über den richtigen Speisewiderstand verfügt. 
 Was das ist, behandeln wir im weiteren Verlauf dieses Kapitels. Wie ein Anpassglied funktioniert, wird in den Abschnitten [sec:strom_spannung_speisung_1] und [sec:antennenformen_2] erklärt.
 </indepth>
@@ -25,7 +24,7 @@ Wo ist eigentlich das *Gegengewicht bei der End-Fed-Antenne*? Wir haben ja geler
 Im Kurzwellenbereich werden oft besonders lange endgespeiste Antennen benutzt. Eine endgespeiste Antenne, deren Draht länger als $\lambda$ ist, nennt man *Langdraht-Antenne*.  Im VHF/UHF-Bereich werden üblicherweise keine Langdrahtantennen benutzt.
 
 <indepth>
-Der Begriff *Langdraht-Antenne* wird machmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
+Der Begriff *Langdraht-Antenne* wird manchmal auch fälschlicherweise für den endgespeisten Halbwellendipol benutzt, obwohl dieser kürzer als $\lambda$ ist.
 </indepth>
 
 [question:NG109]

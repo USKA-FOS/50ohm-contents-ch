@@ -10,7 +10,7 @@
 [picture:140:a_kollektorschaltung_schaltbild:Verstärker in Kollektorschaltung eines Bipolartransistors]
 </left>
 <right>
-* Eingangssignal: Quelle $\rightarrow$ Basis $\rightarrow$ Kollektor $\rightarrow$ Versorgungspannung $\rightarrow$ Quelle
+* Eingangssignal: Quelle $\rightarrow$ Basis $\rightarrow$ Kollektor $\rightarrow$ Versorgungsspannung $\rightarrow$ Quelle
 * Ausgangsignal: Kollektor $\rightarrow$ Last $\rightarrow$ Versorgungsspannung $\rightarrow$ Kollektor
 </right>
 ---
@@ -56,7 +56,7 @@
 </left>
 <right>
 * Abblockkondensator in der Betriebsspannung führt unerwünschte HF- und NF-Signale auf Masse ab
-* Rückkopplungseffekte in der Stufe und auf die Versorungsspannung werden vermieden
+* Rückkopplungseffekte in der Stufe und auf die Versorgungsspannung werden vermieden
 * Kollektor wird auf Masse gelegt $\rightarrow$ Ausgang ist auf gleichem Potenzial wie Eingang
 </right>
 ---

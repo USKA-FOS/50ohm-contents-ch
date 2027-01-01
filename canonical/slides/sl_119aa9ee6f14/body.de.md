@@ -1,10 +1,7 @@
-* Jede Frequenznutzung bedarf einer vorherigen *Frequenzzuteilung*
-* Verankert im Fernmeldegesetz (FMG)
-* Einzelzuteilung
-  * Einem Unternehmen, z.B. Betriebsfunk
-* Allgemeinzuteilung
-  * Allgemeinheit oder bestimmter Personenkreis, z.B. Funkamateure
-* Dokumentiert im Nationalen Frequenzzuweisungsplan (NaFZ) des BAKOM
+* Funkfrequenzen dürfen unter Einhaltung der Nutzungsvorschriften *frei* genutzt werden (Art. 22 FMG)
+* Für bestimmte Frequenzen nötig: Konzession, Meldung oder Fähigkeitszeugnis
+* Amateurfunk: Fähigkeitszeugnis und Rufzeichen (Art. 44 VNF)
+* Zuweisung der Frequenzbereiche an Funkdienste: Nationaler Frequenzzuweisungsplan (NaFZ) des BAKOM
 
 ---
 
@@ -19,7 +16,7 @@
 ---
 ## Frequenzbereiche für den Amateurfunkdienst
 
-* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt
+* Sind in der Schweiz im Anhang 4 der *VVNF* geregelt, dazu im NaFZ und in den Radio Interface Regulations (RIR)
 * Zwei Tabellen: Amateurfunkzulassung (HB9) und NOVICE (HB3)
 * Senden nur auf den der Zulassung zugewiesenen Frequenzen
 
@@ -53,6 +50,28 @@
 ---
 [question:VO005]
 ---
+[question:VO006]
+---
+[question:VO007]
+---
+[question:VO008]
+---
+[question:VO009]
+---
 [question:VO010]
+---
+[question:VO011]
+---
+[question:VO012]
+---
+[question:VO013]
+---
+[question:VO014]
+---
+[question:VO015]
+---
+[question:VO016]
+---
+[question:VO017]
 ---
 [question:VO019]

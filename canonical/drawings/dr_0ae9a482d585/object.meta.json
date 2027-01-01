@@ -39,8 +39,8 @@
   },
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "asset": {
@@ -74,6 +74,9 @@
         "source_path": "contents/drawings/342.tex"
       }
     },
+    "lifecycle": {
+      "status": "active"
+    },
     "reconstruction": {
       "description_canonical_files": {
         "de": "342.de.txt",
@@ -81,6 +84,15 @@
         "it": "342.it.txt"
       },
       "description_source_format": "single_description"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/drawings/342.svg": "fb942d357ccee4cb2615f42b18882e73f3866781d541ec826c751059bb5addd6",
+        "contents/drawings/342.tex": "010a6f19693ec69e2fbeb60b00f03290e973ef03853c7c0d2853d7a386d44103",
+        "contents/drawings/342.txt": "13521efb1a10d862c69b7c373f537bf54aa12837d19772d37c8196f6be2c4b39"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
     }
   },
   "object_type": "drawing",

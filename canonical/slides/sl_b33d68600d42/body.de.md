@@ -41,7 +41,7 @@ Mehr dazu in den kommenden Abschnitten
 
 * Alle *im Handel erhältlichen, seriengefertigten Funkanlagen* müssen die *grundlegenden Anforderungen der FAV* einhalten
 * Konformitätserklärung vor dem Inverkehrbringen erstellen
-* Nur dann dürfen vom Markt bereitgestellte Anlagen in Betrieb genommen werden
+* Nur dann dürfen auf dem Markt bereitgestellte Anlagen in Betrieb genommen werden
 
 <note>
 * Gilt auch für kommerziell gefertigte Amateurfunkgeräte
@@ -50,13 +50,9 @@ Mehr dazu in den kommenden Abschnitten
 
 ---
 
-[question:VQ008]
-
----
-
 ## Selbstbau
 
-* Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen
+* Ausnahme: von Funkamateuren *selbst gebaute und umgebaute* Funkanlagen, auch Bausätze
 * Müssen die Anforderungen der FAV nicht erfüllen
 * Fallen nicht unter die VEMV
 * Funkamateur verantwortlich für Störungsfreiheit
@@ -65,6 +61,10 @@ Mehr dazu in den kommenden Abschnitten
 <note>
 VEMV: Verordnung über die elektromagnetische Verträglichkeit
 </note>
+
+---
+
+[question:VQ008]
 
 ---
 
@@ -77,3 +77,21 @@ VEMV: Verordnung über die elektromagnetische Verträglichkeit
 ---
 
 [question:VN025]
+
+---
+
+## Stromversorgung von Eigenbaugeräten
+
+* Darf weder Personen noch Sachen gefährden
+* Aufbau nach den *anerkannten Regeln der Technik*, festgelegt in den *Normen*
+* Gilt auch für Funkamateure mit Fachwissen
+* Am einfachsten: Netzgerät aus dem Handel mit kleiner Ausgangsspannung, z. B. $\qty{13,8}{\volt}$
+
+<note>
+* Rechtsgrundlage: Starkstromverordnung Art. 4
+* Mit einem Netzgerät aus dem Handel muss man im Eigenbaugerät nicht mit der gefährlichen Netzspannung arbeiten
+</note>
+
+---
+
+[question:VM003]

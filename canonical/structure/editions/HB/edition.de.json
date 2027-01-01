@@ -827,7 +827,7 @@
             }
           ],
           "sort_order": 15,
-          "title": "IARU-Bandpläne"
+          "title": "Bandpläne der IARU"
         },
         {
           "abstract": null,
@@ -860,7 +860,7 @@
             }
           ],
           "sort_order": 16,
-          "title": "IARU-Bandplan für 2 m und 70 cm"
+          "title": "Bandpläne für die Kurzwellenbänder"
         },
         {
           "abstract": null,
@@ -893,7 +893,7 @@
             }
           ],
           "sort_order": 17,
-          "title": "IARU-Bandplan für 70 cm"
+          "title": "Bandpläne für 2 m- und 70 cm-Band"
         }
       ],
       "sort_order": 2,
@@ -2788,7 +2788,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Strom messen"
+          "title": "Strommessung"
         },
         {
           "abstract": null,
@@ -10044,7 +10044,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Antennenformen II"
+          "title": "Antennenformen I"
         },
         {
           "abstract": null,
@@ -10077,7 +10077,7 @@
             }
           ],
           "sort_order": 10,
-          "title": "Antennenformen III"
+          "title": "Antennenformen II"
         },
         {
           "abstract": null,
@@ -11751,39 +11751,6 @@
         },
         {
           "abstract": null,
-          "id": "se_86a394dc46b1",
-          "identifiers": [
-            {
-              "id_system": "toc_ident",
-              "id_value": "sendeleistung_klasse_n",
-              "preferred": true
-            }
-          ],
-          "metadata": {
-            "class": "N",
-            "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2188s"
-          },
-          "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_69e1a3a98c94",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "sendeleistung_klasse_n"
-            },
-            {
-              "object_id": "sl_693aecdbbbe7",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "sendeleistung_klasse_n"
-            }
-          ],
-          "sort_order": 6,
-          "title": "Sendeleistung Klasse N"
-        },
-        {
-          "abstract": null,
           "id": "se_cd7e2dd29920",
           "identifiers": [
             {
@@ -11812,41 +11779,8 @@
               "visible_label": "anzeige_ortsfester_amateurfunkanlagen"
             }
           ],
-          "sort_order": 7,
-          "title": "Anzeige ortsfester Amateurfunkanlagen"
-        },
-        {
-          "abstract": null,
-          "id": "se_b642c239d2b0",
-          "identifiers": [
-            {
-              "id_system": "toc_ident",
-              "id_value": "standortbescheinigung",
-              "preferred": true
-            }
-          ],
-          "metadata": {
-            "class": "N",
-            "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2264s"
-          },
-          "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_fceb47ac2fe6",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "standortbescheinigung"
-            },
-            {
-              "object_id": "sl_268751c424c8",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "standortbescheinigung"
-            }
-          ],
-          "sort_order": 8,
-          "title": "Standortbescheinigung"
+          "sort_order": 6,
+          "title": "Dokumentation ortsfester Amateurfunkanlagen"
         },
         {
           "abstract": null,
@@ -11878,7 +11812,7 @@
               "visible_label": "personenschutzabstand_2"
             }
           ],
-          "sort_order": 9,
+          "sort_order": 7,
           "title": "Personenschutzabstand II"
         },
         {
@@ -11911,7 +11845,7 @@
               "visible_label": "personenschutzabstand_grenzwerte"
             }
           ],
-          "sort_order": 10,
+          "sort_order": 8,
           "title": "Grenzwerte"
         },
         {
@@ -11944,7 +11878,7 @@
               "visible_label": "nahfeld"
             }
           ],
-          "sort_order": 11,
+          "sort_order": 9,
           "title": "Nah- und Fernfeld"
         },
         {
@@ -11977,7 +11911,7 @@
               "visible_label": "naeherungsformel_1"
             }
           ],
-          "sort_order": 12,
+          "sort_order": 10,
           "title": "Näherungsformel I"
         },
         {
@@ -12010,7 +11944,7 @@
               "visible_label": "naeherungsformel_2"
             }
           ],
-          "sort_order": 13,
+          "sort_order": 11,
           "title": "Näherungsformel II"
         },
         {
@@ -12043,7 +11977,7 @@
               "visible_label": "personenschutzabstand_3"
             }
           ],
-          "sort_order": 14,
+          "sort_order": 12,
           "title": "Personenschutzabstand III"
         },
         {
@@ -12076,7 +12010,7 @@
               "visible_label": "personenschutzabstand_richtantennen"
             }
           ],
-          "sort_order": 15,
+          "sort_order": 13,
           "title": "Personenschutz bei Richtantennen"
         }
       ],
@@ -12209,7 +12143,7 @@
             }
           ],
           "metadata": {
-            "class": "A",
+            "class": "E",
             "status": "alpha",
             "video_url": null
           },
@@ -12374,7 +12308,7 @@
             }
           ],
           "metadata": {
-            "class": "A",
+            "class": "E",
             "status": "alpha",
             "video_url": null
           },
@@ -12473,7 +12407,7 @@
             }
           ],
           "metadata": {
-            "class": "A",
+            "class": "E",
             "status": "alpha",
             "video_url": null
           },
@@ -12682,39 +12616,6 @@
         },
         {
           "abstract": null,
-          "id": "se_6429b13cd0b4",
-          "identifiers": [
-            {
-              "id_system": "toc_ident",
-              "id_value": "zulassung",
-              "preferred": true
-            }
-          ],
-          "metadata": {
-            "class": "N",
-            "status": "prod",
-            "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=651s"
-          },
-          "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_fb371f4d53c4",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "zulassung"
-            },
-            {
-              "object_id": "sl_49d6651f3900",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "zulassung"
-            }
-          ],
-          "sort_order": 5,
-          "title": "Zulassung"
-        },
-        {
-          "abstract": null,
           "id": "se_89b5b425afa0",
           "identifiers": [
             {
@@ -12743,7 +12644,7 @@
               "visible_label": "anschrift"
             }
           ],
-          "sort_order": 6,
+          "sort_order": 5,
           "title": "Adresse und Adressänderung"
         },
         {
@@ -12776,7 +12677,7 @@
               "visible_label": "gebuehren_beitraege"
             }
           ],
-          "sort_order": 7,
+          "sort_order": 6,
           "title": "Gebühren"
         },
         {
@@ -12809,8 +12710,8 @@
               "visible_label": "fernmeldegeheimnis_abhoerverbot"
             }
           ],
-          "sort_order": 8,
-          "title": "Fernmeldegeheimnis und Abhörverbot"
+          "sort_order": 7,
+          "title": "Konformität und Import von Geräten"
         },
         {
           "abstract": null,
@@ -12842,7 +12743,7 @@
               "visible_label": "verstoesse_und_folgen"
             }
           ],
-          "sort_order": 9,
+          "sort_order": 8,
           "title": "Verstöße und Folgen"
         }
       ],

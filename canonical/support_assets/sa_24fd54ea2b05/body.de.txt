@@ -174,21 +174,21 @@
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1394s"
                 },
                 {
-                    "title": "IARU-Bandpläne",
+                    "title": "Bandpläne der IARU",
                     "ident": "iaru_bandplan",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1539s"
                 },
                 {
-                    "title": "IARU-Bandplan für 2 m und 70 cm",
+                    "title": "Bandpläne für die Kurzwellenbänder",
                     "ident": "iaru_bandplan_2m",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1603s"
                 },
                 {
-                    "title": "IARU-Bandplan für 70 cm",
+                    "title": "Bandpläne für 2 m- und 70 cm-Band",
                     "ident": "iaru_bandplan_70cm",
                     "status": "prod",
                     "class": "N",
@@ -601,7 +601,7 @@
                     "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=1161s"
                 },
                 {
-                    "title": "Strom messen",
+                    "title": "Strommessung",
                     "ident": "strommessung",
                     "status": "prod",
                     "class": "N",
@@ -2176,14 +2176,14 @@
                     "video_url": null
                 },
                 {
-                    "title": "Antennenformen II",
+                    "title": "Antennenformen I",
                     "ident": "antennenformen_2",
                     "status": "prod",
                     "class": "E",
                     "video_url": null
                 },
                 {
-                    "title": "Antennenformen III",
+                    "title": "Antennenformen II",
                     "ident": "antennenformen_3",
                     "status": "alpha",
                     "class": "A",
@@ -2547,25 +2547,11 @@
                     "video_url": null
                 },
                 {
-                    "title": "Sendeleistung Klasse N",
-                    "ident": "sendeleistung_klasse_n",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2188s"
-                },
-                {
-                    "title": "Anzeige ortsfester Amateurfunkanlagen",
+                    "title": "Dokumentation ortsfester Amateurfunkanlagen",
                     "ident": "anzeige_ortsfester_amateurfunkanlagen",
                     "status": "prod",
                     "class": "N",
                     "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2209s"
-                },
-                {
-                    "title": "Standortbescheinigung",
-                    "ident": "standortbescheinigung",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2264s"
                 },
                 {
                     "title": "Personenschutzabstand II",
@@ -2648,7 +2634,7 @@
                     "title": "Öffnen elektrischer Geräte II",
                     "ident": "elektrische_geaete_oeffnen_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
@@ -2683,7 +2669,7 @@
                     "title": "Schutzerdung und Potentialausgleich II",
                     "ident": "schutzerdung_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
@@ -2704,7 +2690,7 @@
                     "title": "Berühren von Antennen II",
                     "ident": "antennen_beruehrung_2",
                     "status": "alpha",
-                    "class": "A",
+                    "class": "E",
                     "video_url": null
                 },
                 {
@@ -2750,13 +2736,6 @@
                     "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=576s"
                 },
                 {
-                    "title": "Zulassung",
-                    "ident": "zulassung",
-                    "status": "prod",
-                    "class": "N",
-                    "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=651s"
-                },
-                {
                     "title": "Adresse und Adressänderung",
                     "ident": "anschrift",
                     "status": "prod",
@@ -2771,7 +2750,7 @@
                     "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=739s"
                 },
                 {
-                    "title": "Fernmeldegeheimnis und Abhörverbot",
+                    "title": "Konformität und Import von Geräten",
                     "ident": "fernmeldegeheimnis_abhoerverbot",
                     "status": "prod",
                     "class": "N",

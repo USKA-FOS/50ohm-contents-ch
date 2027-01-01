@@ -1,11 +1,7 @@
 * Stromschlag vermeiden!
 * An anerkannte Regeln der Technik halten
-* Vom Verband der Elektrotechnik Elektronik und Informationstechnik e. V. (VDE)
+* In der Schweiz: Normen von Electrosuisse
 * Schutz von Menschen, Tieren und Sachen
-
----
-
-[question:VE601]
 
 ---
 
@@ -45,7 +41,7 @@
 * *Herzrhythmusstörungen*, Herzkammerflimmern oder Herzstillstand, insbesondere bei einem Stromweg im Brustbereich
 * *Verbrennungen*, meist an den Ein- und Austrittstellen des elektrischen Stroms
 * *Verkrampfen der Muskulatur*
-* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenden Schreck oder eine Muskelverkrampfung
+* *Sekundärunfälle* wie einen Sturz, verursacht durch den hervorgerufenen Schreck oder eine Muskelverkrampfung
 * Zusätzlich *(Stör-)Lichtbogen* mit hellem Leuchten über die Luft möglich
 
 --- style="font-size: smaller;"
@@ -79,6 +75,8 @@
 ### Erste Hilfe
 
 * In den ersten Minuten entscheidend für die Schwere der Unfallfolgen
+* *Selbstschutz:* zuerst den Strom abschalten
+* Bei Beschwerden *Notruf 144*
 * Unbedingt Arzt aufsuchen
 * Herzrhythmusstörungen und Herzkammerflimmern können Stunden nach dem Unfall auftreten
 

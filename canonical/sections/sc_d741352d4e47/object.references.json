@@ -122,8 +122,8 @@
   },
   {
     "inline_alias": "e_ausgangsleistung_ic",
-    "inline_label": "Bei vielen Transeiver lässt sich die Ausgangsleistung stufenlos, oder wie hier beim IC-705 in kleinen Schritten einstellen.",
-    "raw_marker": "[photo:229:e_ausgangsleistung_ic:Bei vielen Transeiver lässt sich die Ausgangsleistung stufenlos, oder wie hier beim IC-705 in kleinen Schritten einstellen.]",
+    "inline_label": "Bei vielen Transceivern lässt sich die Ausgangsleistung stufenlos, oder wie hier beim IC-705 in kleinen Schritten einstellen.",
+    "raw_marker": "[photo:229:e_ausgangsleistung_ic:Bei vielen Transceivern lässt sich die Ausgangsleistung stufenlos, oder wie hier beim IC-705 in kleinen Schritten einstellen.]",
     "relation_type": "embeds_photo",
     "sort_order": 12,
     "source_slot_key": "body_markdown",

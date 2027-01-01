@@ -96,7 +96,7 @@ Die Trennung mit dem Schrägstrich wird "stroke" gesprochen
 [question:VB116]
 ---
 
-## Ausländische Funkamateure der Schweiz
+## Ausländische Funkamateure in der Schweiz
 * Gegenseitige CEPT-Regelungen
 * Vorübergehender Funkbetrieb bis 3 Monate
 * Ohne festen Wohnsitz

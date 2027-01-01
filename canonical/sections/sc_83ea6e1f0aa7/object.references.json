@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "a_qo100_bias_t",
-    "inline_label": "QO-100 Station mit Fernspeiseweiche zur Spannungsverorgung des LNBs",
-    "raw_marker": "[picture:1080:a_qo100_bias_t:QO-100 Station mit Fernspeiseweiche zur Spannungsverorgung des LNBs]",
+    "inline_label": "QO-100 Station mit Fernspeiseweiche zur Spannungsversorgung des LNBs",
+    "raw_marker": "[picture:1080:a_qo100_bias_t:QO-100 Station mit Fernspeiseweiche zur Spannungsversorgung des LNBs]",
     "relation_type": "embeds_drawing",
     "sort_order": 2,
     "source_slot_key": "body_markdown",

@@ -1,4 +1,4 @@
-Um den Sicherheitsabstand zu berechnen, gibt es eine Näherungsformel. Wir finden sie in der Formelsammlung: 
+Um den Sicherheitsabstand zu einer Antenne zu berechnen, gibt es eine Näherungsformel. Wir finden sie in der Formelsammlung: 
 
 $ E = \frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{d} $
 
@@ -8,7 +8,7 @@ $ d = \frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{E} $
 
 Die Formelsammlung hat noch einen Hinweis, dass die obige Formel erst ausserhalb des reaktiven Nahfelds, also im strahlenden Nahfeld und im Fernfeld, ab $ d > \frac{\lambda}{2\pi} $ gilt.
 
-Das liegt daran, dass nur im Fernfeld das elektrische und das magnetische Feld eine feste, konstante Phasenbeziehung zueinander aufweisen. Im reaktiven Nahfeld kann es hingegen lokal zu starken Überhöhungen sowohl des elektrischen als auch des magnetischen Feldes kommen. Diese Effekte lassen sich mit den Näherungsformeln für das Fernfeld nicht zuverlässig erfassen. Für Berechnungen im reaktiven Nahfeld, also für Abstände $d \le \frac{\lambda}{2\pi}$, sind daher in der Regel numerische Simulationen, z. B. mit [EZNEC](https://www.eznec.com/) oder [Grasp/TICRA Student-Edition](https://www.ticra.com/software/ticra-tools-student-edition/) erforderlich. Diese Simulationsprogramme können auch das Fernfeld berechnen. Der Umgang mit numerischen Simulatoren ist für die Prüfung nicht relevant; er kann aber später in der Praxis für die Beurteilung von Antennen Bedeutung erlangen. Die Näherungsformel liefert mit Einschränkungen (nicht bei magnetischen Antennen, nicht bei sehr kurzen Antennen) auch im strahlenden Nahfeld brauchbare Ergebnisse.
+Das liegt daran, dass nur im Fernfeld das elektrische und das magnetische Feld eine feste, konstante Phasenbeziehung zueinander aufweisen. Im reaktiven Nahfeld um eine Antenne kann es hingegen lokal zu starken Überhöhungen sowohl des elektrischen als auch des magnetischen Feldes kommen. Diese Effekte lassen sich mit den Näherungsformeln für das Fernfeld nicht zuverlässig erfassen. Für Berechnungen im reaktiven Nahfeld, also für Abstände $d \le \frac{\lambda}{2\pi}$, sind daher in der Regel numerische Simulationen, z. B. mit [EZNEC](https://www.eznec.com/) oder [Grasp/TICRA Student-Edition](https://www.ticra.com/software/ticra-tools-student-edition/) erforderlich. Diese Simulationsprogramme können auch das Fernfeld berechnen. Der Umgang mit numerischen Simulatoren ist für die Prüfung nicht relevant; er kann aber später in der Praxis für die Beurteilung von Antennen Bedeutung erlangen. Die Näherungsformel liefert mit Einschränkungen (nicht bei magnetischen Antennen, nicht bei sehr kurzen Antennen) auch im strahlenden Nahfeld brauchbare Ergebnisse.
 
 <indepth>
 Das Fernfeld einer Strahlungsquelle ist der Bereich, in dem die Vektoren der elektrischen Feldstärke ($E$) und der magnetischen Feldstärke ($H$) senkrecht aufeinander stehen und keine Phasendifferenzen aufweisen. 
@@ -19,8 +19,8 @@ Das Nahfeld unterteilt sich in das *reaktive* und das *strahlende Nahfeld*. Prak
   
 Mit der Formel $ d > \frac{\lambda}{2\pi} $ stellen wir also sicher, dass wir außerhalb des *reaktiven Nahfelds* sind.
 
-Die USKA unterstützt ihre Mitglieder bei der Erstellung einer konkreten Emissionserklärung für die eigene Amateurfunkstation:
-Wie man dabei vorgeht, ist in der [Wegleitung zur Emissionserklärung für Amateurfunkanlagen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
+Die USKA unterstützt ihre Mitglieder bei der Erstellung einer konkreten Emissionserklärung für die eigene Amateurfunkantenne:
+Wie man dabei vorgeht, ist in der [Wegleitung zur Emissionserklärung für Amateurfunkantennen](https://uska.ch/de/download/wegleitung-d-08-03-02-rev-a-1/) beschrieben.
 Wie die Feldstärke berechnet wird, zeigt die [Immissionsberechnung der USKA](https://uska.ch/de/download/immissionsberechnung-d-08-02-03-rev-a/).
 Für die Berechnung selbst stehen im Mitgliederbereich unter [Emissions-Berechnung](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) Programme und Excel-Tabellen bereit (nur für USKA-Mitglieder).
 
@@ -29,7 +29,7 @@ Für die Berechnung selbst stehen im Mitgliederbereich unter [Emissions-Berechnu
 % Entfernte deutsche Quelle: [Erläuterungen zur BEMFV](https://50ohm.de/ebemfv)
 </indepth>
 
-%TODO Applet basteln: https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-wellen/versuche/dipolstrahlung-animation
+%TODO-DARC Applet basteln: https://www.leifiphysik.de/elektrizitaetslehre/elektromagnetische-wellen/versuche/dipolstrahlung-animation 
 
 Auf diesen Sachverhalt zielt die folgende Frage ab:
 
@@ -85,5 +85,5 @@ In der Tabelle im Abschnitt [sec:dezibel_1] steht für $\qty{6}{\dB}$ ein Faktor
 </indepth>
 
 <tip>
-Die Emissionserklärung braucht nicht eingereicht zu werden; sie muss allerdings bei Bedarf, z. B. auf Verlangen der Behörde oder bei einem Baugesuch, vorgelegt werden können.
+Die Emissionserklärung braucht nicht eingereicht zu werden; sie muss allerdings bei Bedarf, z. B. auf Verlangen der Behörde oder bei einem Baugesuch einer Antenne, vorgelegt werden können.
 </tip>

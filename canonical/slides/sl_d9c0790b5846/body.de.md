@@ -70,4 +70,4 @@
 
 Stellvertretend für das 50ohm.ch-Team:
 
-Sandy, HB3YPA und Matthias, HB9FRV
+Sandy, HB3YPA und Mathias, HB9FRV

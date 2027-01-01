@@ -1,5 +1,5 @@
-% 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
-% 1.6 nur Information, ohne Fragen.
+%INFO: 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
+%INFO 1.6 nur Information, ohne Fragen.
 
 Wie wir im [sec:erste_schritte] gelernt haben, dürfen nur Funkamateure auf den Amateurfunkfrequenzen senden. Davon gibt es eine Ausnahme; den Ausbildungsfunkbetrieb [index:Ausbildungsfunkbetrieb]. Dieser erlaubt es Personen, die nicht Inhaber eines Fähigkeitszeugnisses sind, bei speziellen Anlässen unter ständiger Aufsicht eines Funkamateurs CEPT (HB9) die Funkanlage eines Funkamateurvereins zu nutzen.
 

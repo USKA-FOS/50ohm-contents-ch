@@ -1,4 +1,4 @@
-* Antennenanlagen erhöhen nicht die Wahrscheinlichkeit für einen Blitzeinschlag
+* Antennenanlagen erhöhen in der Regel nicht die Wahrscheinlichkeit für einen Blitzeinschlag
 * Wenn aber ein Blitz einschlägt, dann in die exponierte Antenne
 * Deshalb müssen *Antennenanlagen geerdet* oder in ein vorhandenes *Blitzschutzsystem* integriert werden
 

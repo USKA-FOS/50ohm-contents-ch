@@ -9,38 +9,5 @@
     "target_id_system": "photo_id",
     "target_id_value": "91",
     "target_object_type": "photo"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:VC106]",
-    "relation_type": "references_question",
-    "sort_order": 2,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "VC106",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:VC108]",
-    "relation_type": "references_question",
-    "sort_order": 3,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "VC108",
-    "target_object_type": "question"
-  },
-  {
-    "inline_alias": null,
-    "inline_label": null,
-    "raw_marker": "[question:VN011]",
-    "relation_type": "references_question",
-    "sort_order": 4,
-    "source_slot_key": "body_markdown",
-    "target_id_system": "question_code",
-    "target_id_value": "VN011",
-    "target_object_type": "question"
   }
 ]

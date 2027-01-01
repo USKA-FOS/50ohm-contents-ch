@@ -12,10 +12,10 @@ Hierbei muss zum anderen die *Amplitude des rückgekoppelten Signals mindestens 
 [picture:760:a_oszillator_schaltungen_oszillator:Schaltung eines kapazitiv rückgekoppelten Oszillators]  
 </margin>
 
-%TODO: Evtl. Bild 760 ableiten und noch um die 3 Punkte der Dreipunktschaltung ergänzen (am kapazitiven Spannungsteiler - oben, in der Mitte und unten)
-
 Die in Abbildung [ref:a_oszillator_schaltungen_oszillator] abgebildete Schaltung stellt einen kapazitiv rückgekoppelten Dreipunktoszillator dar. Das Ausgangssignal wird vom Emitter der Schaltung über einen kapazitiven Spannungsteiler auf die Basis des Transistors rückgekoppelt. Die Frequenz des Oszillators wird überwiegend durch den Schwingkreis in der Basis (bestehend aus Spule und Trimmkondensator) sowie den zum Schwingkreis parallel geschalteten kapazitiven Spannungsteiler bestimmt.
 Bei der Schaltung handelt es sich um einen Oszillator in Kollektorschaltung, da der Kollektor wechselspannungsmäßig auf Masse liegt.
+
+Der Name *Dreipunktoszillator* kommt daher, dass der Transistor an drei Punkten mit dem Schwingkreis verbunden ist. In dieser Schaltung sind es die drei Punkte am kapazitiven Spannungsteiler: oben die Basis (über einen Koppelkondensator), in der Mitte der Emitter und unten, wechselspannungsmäßig über Masse, der Kollektor.
 
 [question:AD614]
 [question:AD616]

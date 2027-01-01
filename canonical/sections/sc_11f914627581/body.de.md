@@ -1,4 +1,4 @@
-Beim Senden entstehen auf jeder Antenne hohe Spannungen. Diese Spannungen sind nicht gleich verteilt. Beim klassischen Dipol bilden sich an beiden Enden Spannungsbäuche, von denen selbst bei geringen Sendeleistungen von wenigen Watt eine erhebliche Verletzungsgefahr ausgeht.
+Beim Senden entstehen auf jeder Antenne hohe Spannungen. Diese Spannungen sind nicht gleich verteilt. Beim klassischen Dipol bilden sich an beiden Enden Spannungsbäuche, von denen selbst bei geringen Sendeleistungen von wenigen Watt eine erhebliche Verletzungsgefahr ausgeht. Ein Beispiel: Nimmt man am Ende einer Halbwellenantenne eine Impedanz von $\qty{2500}{\ohm}$ an, liegen dort bei $\qty{5}{\watt}$ Sendeleistung schon rund $\qty{110}{\volt}$ an, bei $\qty{100}{\watt}$ sind es $\qty{500}{\volt}$.
 
 Wo die Spannungsbäuche entstehen, hängt vom Antennentyp ab (Monobandantenne, Mehrbandantenne u. a.).
 

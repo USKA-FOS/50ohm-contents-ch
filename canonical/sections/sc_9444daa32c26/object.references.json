@@ -1,8 +1,8 @@
 [
   {
     "inline_alias": "n_exterritoriale_stationen_neumeyer_station",
-    "inline_label": "Auf der Polarforschungsstation Neumayer III befindet sich die Amateurfunkstation DP0GVN.",
-    "raw_marker": "[photo:126:n_exterritoriale_stationen_neumeyer_station:Auf der Polarforschungsstation Neumayer III befindet sich die Amateurfunkstation DP0GVN.]",
+    "inline_label": "Auf der Polarforschungsstation Neumayer III befindet sich die Amateurfunkstation DPØGVN.",
+    "raw_marker": "[photo:126:n_exterritoriale_stationen_neumeyer_station:Auf der Polarforschungsstation Neumayer III befindet sich die Amateurfunkstation DPØGVN.]",
     "relation_type": "embeds_photo",
     "sort_order": 1,
     "source_slot_key": "body_markdown",
@@ -12,8 +12,8 @@
   },
   {
     "inline_alias": "n_exterritoriale_stationen_polarstern",
-    "inline_label": "Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DP0POL.",
-    "raw_marker": "[photo:125:n_exterritoriale_stationen_polarstern:Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DP0POL.]",
+    "inline_label": "Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DPØPOL.",
+    "raw_marker": "[photo:125:n_exterritoriale_stationen_polarstern:Die Amateurfunkstation an Bord des Forschungsschiffs Polarstern verwendet das Rufzeichen DPØPOL.]",
     "relation_type": "embeds_photo",
     "sort_order": 2,
     "source_slot_key": "body_markdown",

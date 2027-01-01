@@ -8,7 +8,7 @@ Der Begriff *Transceiver* [index:Transceiver] ist aus den beiden englischen Wort
 
 ---
 
-Um in der Schweiz ein sendefähiges Amateurfunkgerät zu erwerben, muss man im Besitz eines Rufzeiches sein. Dieses bekommt nur, wer die Amateurfunkprüfung erfolgreich bestanden hat. Das Fähigkeitszeugnis, welches man zur bestanden Prüfung bekommt, alleine reicht *nicht* zum Erwerb eines Funkgeräts. Laut Gesetzt reicht noch nicht mal das Rufzeichen alleine. Man muss mit der <Rechnung für die Verwaltungsgebühr für das laufende Jahr> belegen, dass man dieses Rufzeichen noch immer besitzt. Zudem muss beim Verkauf immer eine Quittung ausgestellt werden, auf welcher sowohl die Geräte, als auch Name und Rufzeichen des Käufers erfasst sind. Diese Regelungen gelten sowohl in Geschäften als auch bei Privatverkäufen. 
+Um in der Schweiz ein sendefähiges Amateurfunkgerät zu erwerben, muss man im Besitz eines Rufzeichens sein. Dieses bekommt nur, wer die Amateurfunkprüfung erfolgreich bestanden hat. Das Fähigkeitszeugnis, welches man zur bestandenen Prüfung bekommt, alleine reicht *nicht* zum Erwerb eines Funkgeräts. Laut Gesetz reicht noch nicht mal das Rufzeichen alleine. Man muss mit der Rechnung für die Verwaltungsgebühr für das laufende Jahr belegen, dass man dieses Rufzeichen noch immer besitzt. Zudem muss beim Verkauf immer eine Quittung ausgestellt werden, auf welcher sowohl die Geräte, als auch Name und Rufzeichen des Käufers erfasst sind. Diese Regelungen gelten sowohl in Geschäften als auch bei Privatverkäufen. 
 
 <indepth>
 Hier findet man den Wortlaut des Gesetzes in voller Länge. [VFAV Art. 7 Abs. 2](https://www.fedlex.admin.ch/eli/cc/2016/307/de#art_7)
@@ -24,7 +24,7 @@ Hier findet man den Wortlaut des Gesetzes in voller Länge. [VFAV Art. 7 Abs. 2]
 
 ---
 
-Auf Sendung gehen bedeutet praktisch gesagt, die PTT-Taste zu drücken. PTT [index:PTT] ist die Abkürzung für "push to talk", also "drücken, um zu senden". So wird die Funktion bezeichnet, die einen Transceiver auf Sendung schaltet. Normalerweise ist ein Transceiver erstmal im Empfangsbetrieb. Erst wenn man die PTT-Taste drückt und festhält, wird gesendet. Nachdem man die Taste loslässt, schaltet der Transceiver wieder zurück auf Empfang. Die PTT-Taste ist meistens am Mikrofon angebracht.
+Erst mit dem Rufzeichen darf man alleine *auf Sendung* gehen. Auf Sendung gehen bedeutet praktisch gesagt, die PTT-Taste zu drücken. PTT [index:PTT] ist die Abkürzung für "push to talk", also "drücken, um zu senden". So wird die Funktion bezeichnet, die einen Transceiver auf Sendung schaltet. Normalerweise ist ein Transceiver erstmal im Empfangsbetrieb. Erst wenn man die PTT-Taste drückt und festhält, wird gesendet. Nachdem man die Taste loslässt, schaltet der Transceiver wieder zurück auf Empfang. Die PTT-Taste ist meistens am Mikrofon angebracht.
 [question:NF108]
 
 <margin>

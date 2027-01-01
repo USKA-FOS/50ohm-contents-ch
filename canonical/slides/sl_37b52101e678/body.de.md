@@ -9,10 +9,6 @@ Es ist unzulässig, mit Funkstellen anderer Funkdienste zu funken.
 </note>
 
 ---
-[question:VC111]
----
-[question:VD703]
----
 
 ### Nachrichtenübermittlung
 
@@ -24,4 +20,8 @@ Es ist unzulässig, mit Funkstellen anderer Funkdienste zu funken.
 </note>
 
 ---
-[question:VC112]
+[question:VN014]
+---
+[question:VN017]
+---
+[question:VN015]

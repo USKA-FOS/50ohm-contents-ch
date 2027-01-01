@@ -29,8 +29,8 @@
 ---
 ### Großsignalfestigkeit IP3
 
-* Interception Point dritter Ordnung IP3
-* Maß für den Punkt, an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignal erreichen
+* Intercept Point dritter Ordnung IP3
+* Maß für den Punkt, an dem unerwünschte Mischprodukte 3. Ordnung den Amplitudenwert des Eingangssignals erreichen
 * Je höher der IP3 eines Empfängers, umso größere Signale können störungsfrei verarbeitet werden
 
 ---
@@ -42,7 +42,7 @@
 * Intermodulationsprodukte und Kreuzmodulation werden verringert
 * Nutzsignal wird um den Faktor des Dämpfungsglieds reduziert
 * Störsignale um den Faktor $\num{3}$ (3. Ordnung) in $\unit{dB}$ abgeschwächt
-* Beispiel: Attenuator $\qty{10}{\dB}\rightarrow$ Nutzsignal $\qty{10}{\dB}\rightarrow$ Mischprodukte $\qty{30}{\dB}$
+* Beispiel: Attenuator $\qty{10}{\dB}\rightarrow$ Nutzsignal $\qty{-10}{\dB}$, Mischprodukte $\qty{-30}{\dB}$
 
 ---
 [question:AF220]

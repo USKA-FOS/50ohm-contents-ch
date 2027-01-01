@@ -1,6 +1,6 @@
 In den Abschnitten [sec:swr] und [sec:swr_2] haben wir das SWR und die entsprechenden Formeln für die vorlaufende und rücklaufende Leistung kennen gelernt. In vielen Fällen kann man das Stehwellenverhältnis einfach angeben, wenn der Speisewiderstand einer Antenne bekannt ist. Sofern sich eine Antenne (oder Dummy-Load) weder induktiv noch kapazitiv verhält, sie also einen reinen Wirkwiderstand ($R_a$) darstellt, ergibt sich das Stehwellenverhältnis aus dem Verhältnis zwischen Lastwiderstand und Wellenwiderstand der Leitung, wobei Zähler und Nenner so zu wählen sind, dass sich ein SWR von größer gleich eins ergibt.
 
-Die Abbildung [ref:a_swr] zeigt die Spannungsverteilung einer stehenden Welle auf einer Leitung. An bestimmten Stellen erreicht die Spannung ein Maximum $U_\mathrm{max}$, an anderen ein Minimum $U_\mathrm{min}$. Der Abstand zwischen zwei benachbarten Spannungsmaxima beziehungsweise zwei benachbarten Spannungsminima beträgt dabei jeweils $\frac{\lambda}{2}$. Aus dem Verhältnis von maximaler zu minimaler Spannung lässt sich auch das Stehwellenverhältnis bestimmen:
+Die Abbildung [ref:a_swr] zeigt die Spannungsverteilung einer stehenden Welle auf einer Leitung. An bestimmten Stellen erreicht die Spannung ein Maximum $U_\mathrm{max}$, an anderen ein Minimum $U_\mathrm{min}$. Der Abstand zwischen zwei benachbarten Spannungsmaxima beziehungsweise zwei benachbarten Spannungsminima beträgt dabei jeweils $\frac{\lambda}{2}$. Aus dem Verhältnis von maximaler zu minimaler Spannung lässt sich auch das Stehwellenverhältnis bestimmen.
 
 Mathematisch ausgedrückt bedeutet dies:
 
@@ -10,6 +10,11 @@ $s = \frac{U_\mathrm{max}}{U_\mathrm{min}} = \begin{cases} \dfrac{R_a}{Z}, & \te
 [picture:978:a_swr:Stehende Welle]
 </margin>
 
+<webonly>
+[include:applet_stehwelle]
+</webonly>
+
+---
 Eine Antenne mit einem Speisewiderstand von $\qty{100}{\ohm}$ verursacht bei Speisung mit einem $\qty{50}{\ohm}$ Kabel ein Stehwellenverhältnis von $\num{2}$, da der Speisewiderstand doppelt so groß ist. Eine Antenne mit einem Speisewiderstand von $\qty{10}{\ohm}$ hätte ein Stehwellenverhältnis von $\num{5}$, da der Wellenwiderstand der Leitung fünf mal so groß ist.
 
 Zur Beantwortung der folgenden Frage müssen wir uns außerdem daran erinnern, dass der Widerstand eines Faltdipols knapp $\qtyrange{240}{300}{\ohm}$ beträgt.

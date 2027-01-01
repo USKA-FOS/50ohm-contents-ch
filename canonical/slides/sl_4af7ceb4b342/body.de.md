@@ -4,6 +4,7 @@
 <right>
 * Fest eingerichtete Funkverbindung zwischen zwei Amateurfunkstationen
 * Unbediente Station
+* Nur durch Amateurfunkvereine
 * Meldung an das BAKOM (eGov)
 * Rufzeichen der Kategorie HB9 erforderlich
 * Technischer Leiter permanent erreichbar

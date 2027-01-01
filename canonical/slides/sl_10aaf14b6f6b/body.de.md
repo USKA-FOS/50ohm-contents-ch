@@ -29,7 +29,9 @@
 ## Sichere Entladung mit Widerstand
 
 * Entladung erfolgt mit einem hochohmigen, isolierten Widerstand – langsam und sicher
-* Die Belastbarkeit des Widerstandes muss an die im Kondensator gespeicherte Energie (Kapazität und Spannung) angepasst werden
+* Der Widerstand muss für Spannung und Leistung ausgelegt sein: $P = \frac{U^2}{R}$, bei $\qty{400}{\volt}$ und $\qty{100}{\kilo\ohm}$ sind es $\qty{1,6}{\watt}$
+* Dauer: rund fünf Zeitkonstanten, bei $\qty{470}{\micro\farad}$ und $\qty{100}{\kilo\ohm}$ etwa 4 Minuten
+* *Danach nachmessen, ob keine Spannung mehr anliegt!*
 
 ---
 [question:AK201]

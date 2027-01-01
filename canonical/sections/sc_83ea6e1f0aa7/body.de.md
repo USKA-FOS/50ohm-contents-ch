@@ -1,7 +1,7 @@
 An den Antennen montierte, abgesetzte Vorverstärker oder Empfangskonverter benötigen eine Gleichspannungsversorgung. Um eine zusätzliche Gleichspannungsversorgungsleitung einzusparen, kann die Versorgungsspannung auch über das Koaxialkabel, parallel zum HF-Signal, übertragen werden, ohne dass sich die beiden Signale gegenseitig stören. Zur Einspeisung der Gleichspannung in das Koaxialkabel wird deshalb eine Fernspeiseweiche oder englisch BIAS-T eingesetzt. Die Abbildung [ref:a_qo100_bias_t] zeigt eine QO-100 Station mit Fernspeiseweiche zur Spannungsversorgung des Vorverstärkers (LNB).
 
 <margin>
-[picture:1080:a_qo100_bias_t:QO-100 Station mit Fernspeiseweiche zur Spannungsverorgung des LNBs]
+[picture:1080:a_qo100_bias_t:QO-100 Station mit Fernspeiseweiche zur Spannungsversorgung des LNBs]
 </margin>
 
 [question:AD322]

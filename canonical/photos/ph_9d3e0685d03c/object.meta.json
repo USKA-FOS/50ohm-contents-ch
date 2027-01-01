@@ -24,8 +24,8 @@
   },
   "languages": [
     "de",
-    "it",
-    "fr"
+    "fr",
+    "it"
   ],
   "metadata": {
     "asset": {
@@ -38,6 +38,9 @@
         "source_path": "contents/photos/73.png"
       }
     },
+    "lifecycle": {
+      "status": "active"
+    },
     "reconstruction": {
       "description_canonical_files": {
         "de": "73.de.txt",
@@ -45,6 +48,14 @@
         "it": "73.it.txt"
       },
       "description_source_format": "split_descriptions"
+    },
+    "source_tracking": {
+      "files": {
+        "contents/photos/73.png": "f12e36e77f17146820ee89b3a91b9fe66117c0d7adbff62b686bcb51316cf2c7",
+        "contents/photos/73.txt": "b7f3f09facae5de09fccd106f4c9c5043e2f31cdd5c81d05379210aa748d17fc"
+      },
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
+      "status": "active"
     }
   },
   "object_type": "photo",

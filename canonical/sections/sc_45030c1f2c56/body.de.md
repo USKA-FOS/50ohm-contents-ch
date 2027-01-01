@@ -159,8 +159,6 @@ Bei Parallelschwingkreisen ist daher der Widerstand bei der Resonanzfrequenz am 
 [question:ED206] 
 [question:ED207]
 
-% TODO ////
-
 Je nachdem, wie Parallel- und Serienschwingkreise im Signalweg eingesetzt werden, lassen sich nun Frequenzbereiche entweder bedämpfen oder herausfiltern. Hierzu wollen wir wieder unseren Spannungsteileransatz nutzen.
 
 ---

@@ -85,11 +85,11 @@
     },
     "source_tracking": {
       "files": {
-        "contents/drawings/1082.svg": "99bfb4b36bf6bc88abe68b62af471351651b6465ac559b09be59a6a086c1de3e",
-        "contents/drawings/1082.tex": "8b79dc541a1a14e8317c4c28867b4d0dc6ec50502c45dc0c6bd88355a3b30f9a",
+        "contents/drawings/1082.svg": "1e8017b0ee6b6470f27add6e21fe98f44fb3c26c8b58f4d13bd00a23fe49de1f",
+        "contents/drawings/1082.tex": "9767793e4dc225c79f8bafa12ee928bf041a444298b7069a20d66638c54f3740",
         "contents/drawings/1082.txt": "337e547a950fc8a98592f10d964c1e79a304961790a8da0ce449a1f000cefabb"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
       "status": "active"
     }
   },
@@ -124,11 +124,11 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     }
   ],
   "source": {

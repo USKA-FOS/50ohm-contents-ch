@@ -80,7 +80,7 @@ $L = N^2 \cdot A_{\textrm{L}}$
 </fragment>
   
 * Windungszahl $N$ erhöhen
-* Magnetisch leitfähigereres Material (mit größerer Induktivitätskonstante $A_{\textrm{L}}$) als Kern verwenden
+* Magnetisch leitfähigeres Material (mit größerer Induktivitätskonstante $A_{\textrm{L}}$) als Kern verwenden
 
 </right>
 

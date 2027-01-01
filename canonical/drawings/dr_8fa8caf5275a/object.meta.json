@@ -79,10 +79,10 @@
     "reconstruction": {},
     "source_tracking": {
       "files": {
-        "contents/drawings/1130.svg": "3cd01ce1ee447f9ebde1f8c293e6bd146ba3c7750c2081013da18ffea1c4efd7",
-        "contents/drawings/1130.tex": "1c0b0a60beca5c57540c14bbf2f39f13ad873bffea74074f227151637487c5c1"
+        "contents/drawings/1130.svg": "11c997e5c43e9e4984d0649faa68778209de378b14bbedc23b486d915c3d551a",
+        "contents/drawings/1130.tex": "463bb894bd1545789b8b329690dbda75662d30042f711a736bfe3ebc1ff813cb"
       },
-      "revision": "0ebada583debdfe4dcf699fbb4cbcff04e4bf822",
+      "revision": "df833f1490150020648c1a26252191dcdc1fa832",
       "status": "active"
     }
   },
@@ -109,11 +109,11 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     }
   ],
   "source": {

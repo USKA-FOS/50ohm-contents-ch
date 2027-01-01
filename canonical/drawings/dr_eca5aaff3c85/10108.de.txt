@@ -1,0 +1,3 @@
+1) Kurzbeschreibung: Blockschaltbild mit drei Kästen: Messobjekt, 10:1-Frequenzteiler und Frequenzzähler. Aus 2,4 GHz am Eingang des Teilers werden 240 MHz am Ausgang.
+
+2) Ausführliche Beschreibung: Die Abbildung zeigt drei Kästen nebeneinander, die mit Pfeilen von links nach rechts verbunden sind. Links steht das Messobjekt, in der Mitte der Frequenzteiler mit der Angabe 10:1, rechts der Frequenzzähler. Der Pfeil vom Messobjekt zum Teiler ist mit 2,4 GHz beschriftet, darüber sind in Orange zehn Sinusschwingungen gezeichnet. Der Pfeil vom Teiler zum Zähler ist mit 240 MHz beschriftet, darüber ist in Blau eine einzige rechteckförmige Schwingung gezeichnet, die gleich lang dauert wie die zehn Schwingungen am Eingang. Auf der Anzeige des Frequenzzählers steht 240 MHz.

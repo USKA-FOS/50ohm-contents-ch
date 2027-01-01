@@ -61,7 +61,7 @@ Beispiele:
 * gesucht: $R_\mathrm{D}$
 
 <fragment>
-$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{45,45}{\baud} \cdot \qty{1}{\bit\per\text{Symbol}} = \qty{45,45}{\bit\per\second}$
+$\begin{split} R_\mathrm{D} &= R_\mathrm{S} \cdot N\\ &= \qty{45,45}{\baud} \cdot \qty{1}{\bit\per\text{Symbol}} = \qty{45,45}{\bit\per\second} \end{split}$
 </fragment>
 
 ---
@@ -76,5 +76,5 @@ $R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{45,45}{\baud} \cdot \qty{1}{\bit\per
 * gesucht: $R_\mathrm{D}$
 
 <fragment>
-$R_\mathrm{D} = R_\mathrm{S} \cdot N = \qty{23,4}{\baud} \cdot \qty{2}{\bit\per\text{Symbol}} = \qty{46,8}{\bit\per\second}$
+$\begin{split} R_\mathrm{D} &= R_\mathrm{S} \cdot N\\ &= \qty{23,4}{\baud} \cdot \qty{2}{\bit\per\text{Symbol}} = \qty{46,8}{\bit\per\second} \end{split}$
 </fragment>

@@ -88,11 +88,33 @@
     "target_object_type": "question"
   },
   {
+    "inline_alias": "e_frequenzteiler",
+    "inline_label": "Frequenzteiler zwischen Messobjekt und Frequenzzähler",
+    "raw_marker": "[picture:10108:e_frequenzteiler:Frequenzteiler zwischen Messobjekt und Frequenzzähler]",
+    "relation_type": "embeds_drawing",
+    "sort_order": 9,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "drawing_id",
+    "target_id_value": "10108",
+    "target_object_type": "drawing"
+  },
+  {
+    "inline_alias": "e_frequenzteiler",
+    "inline_label": null,
+    "raw_marker": "[ref:e_frequenzteiler]",
+    "relation_type": "references_embedded_alias",
+    "sort_order": 10,
+    "source_slot_key": "body_markdown",
+    "target_id_system": "inline_alias",
+    "target_id_value": "e_frequenzteiler",
+    "target_object_type": null
+  },
+  {
     "inline_alias": null,
     "inline_label": null,
     "raw_marker": "[question:EI504]",
     "relation_type": "references_question",
-    "sort_order": 9,
+    "sort_order": 11,
     "source_slot_key": "body_markdown",
     "target_id_system": "question_code",
     "target_id_value": "EI504",

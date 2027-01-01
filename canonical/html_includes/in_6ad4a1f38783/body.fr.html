@@ -32,9 +32,10 @@
       width: 10px; height: 10px; border-radius: 50%;
       display: inline-block;
     }
-    canvas {
+    .applet-card canvas {
       display: block;
       width: 100%;
+      height: 300px;
       border: 1px solid var(--border);
       border-radius: 4px;
       background: var(--canvas-bg);
@@ -54,6 +55,11 @@
       align-items: center;
       gap: 16px;
       flex-wrap: wrap;
+    }
+
+    .control-row input[type="range"] {
+      flex: 1 1 10em;
+      min-width: 0;
     }
 
     .control-value {
@@ -119,6 +125,7 @@
 
     @media (max-width: 600px) {
       .control-row { flex-direction: column; align-items: flex-start; }
+      .control-row input[type="range"] { flex: none; width: 100%; }
       .control-value { text-align: left; }
     }
 </style>
@@ -131,7 +138,7 @@
         <div class="control-row">
           <span class="control-label">Fréquence d'échantillonnage $f_\text{s}$ :</span>
           <input type="range" id="sliderFs" min="1.0" max="8.0" step="0.025" value="3.0">
-          <span class="control-value" id="labelFs">3.0 kHz</span>
+          <span class="control-value" id="labelFs">3,00 kHz</span>
         </div>
       </div>
 
@@ -139,7 +146,7 @@
       <div class="panel">
         <div class="panel-label">
           <span class="dot" style="background:var(--signal-color)"></span>
-          Signal original — Sinusoïde à 1kHz
+          Originalsignal — Sinus mit 1 kHz
         </div>
         <canvas id="canvasOriginal" height="300"></canvas>
       </div>
@@ -165,11 +172,10 @@
       <!-- Info box -->
       <div class="info-box" id="infoBox">
         <strong>✓ Condition de Nyquist respectée :</strong>
-        f<sub>s</sub> = 3.0 kHz ≥ 2 · 1 kHz. Le signal reconstruit correspond au signal original.
+        f<sub>s</sub> = 3,00 kHz &gt; 2 · 1 kHz = 2,00 kHz. Das rekonstruierte Signal stimmt mit dem Original überein.
       </div><br>
     </div>
   </div>
-</main>
 
 <script>
 // ============================================================
@@ -179,10 +185,9 @@ const F_SIG   = 1.0;   // Signalfrequenz (normiert auf 1)
 const T_SHOW  = 3.0;   // Angezeigte Zeitdauer in Perioden
 const N_DRAW  = 1000;  // Stützpunkte für analoge Kurve
 
-// Sinc-Funktion (normierte Version: sinc(u) = sin(πu)/(πu))
-function sinc(u) {
-  if (Math.abs(u) < 1e-10) return 1.0;
-  return Math.sin(Math.PI * u) / (Math.PI * u);
+// Zahl mit Dezimalkomma
+function fmt(value, digits = 2) {
+  return value.toFixed(digits).replace('.', ',');
 }
 
 // Originalsignal
@@ -190,13 +195,13 @@ function signal(t) {
   return Math.sin(2 * Math.PI * F_SIG * t);
 }
 
-// Whittaker-Shannon-Rekonstruktion
-function reconstruct(t, samples, fs) {
-  let sum = 0;
-  for (let n = 0; n < samples.length; n++) {
-    sum += samples[n].y * sinc(fs * t - n);
-  }
-  return sum;
+// Ideale Rekonstruktion (Whittaker-Shannon) aus allen Abtastwerten, auch vor und
+// nach dem Bildausschnitt. Für einen Sinus ergibt die unendliche Summe wieder einen
+// Sinus: über 2*f das Original, darunter die Alias-Frequenz, genau bei 2*f null.
+function reconstruct(t, fs) {
+  if (fs === 2 * F_SIG) return 0;
+  const f = F_SIG - fs * Math.round(F_SIG / fs);
+  return Math.sin(2 * Math.PI * f * t);
 }
 
 // ============================================================
@@ -355,11 +360,11 @@ function render(fs) {
     analogPts.push({ t, y: signal(t) });
   }
 
-  // --- 3. Rekonstruktion (Sinc-Interpolation) ---
+  // --- 3. Rekonstruktion (ideales Tiefpassfilter) ---
   const reconPts = [];
   for (let i = 0; i <= N_DRAW; i++) {
     const t = (i / N_DRAW) * T_SHOW;
-    reconPts.push({ t, y: reconstruct(t, samples, fs) });
+    reconPts.push({ t, y: reconstruct(t, fs) });
   }
 
   // --- 4. Panel 1: Original ---
@@ -372,7 +377,7 @@ function render(fs) {
   plotSamp.drawStems(samples, '#FE756C');
 
   // --- 6. Panel 3: Rekonstruktion ---
-  const nyquistOk = fs >= 2 * F_SIG;
+  const nyquistOk = fs > 2 * F_SIG;
   const reconColor = nyquistOk ? '#3BB583' : '#FE756C';
   plotRecon.clear();
   // Original als gestrichelte Referenz
@@ -392,8 +397,7 @@ function render(fs) {
 function updateUI(fs, ok) {
   const infoBox   = document.getElementById('infoBox');
 
-  const ratio     = (fs / F_SIG).toFixed(2);
-  const fAlias    = Math.abs(fs - F_SIG).toFixed(2);  // Aliasing-Frequenz (vereinfacht)
+  const fAlias    = fmt(Math.abs(fs - F_SIG));  // Aliasing-Frequenz (vereinfacht)
 
 
   if (ok) {
@@ -401,16 +405,22 @@ function updateUI(fs, ok) {
     infoBox.style.background = '#DAEEFA';
     infoBox.innerHTML =
       `<strong>✓ Nyquist-Bedingung erfüllt:</strong> ` +
-      `f<sub>s</sub> = ${fs.toFixed(2)} kHz ≥ 2 · ${F_SIG} kHz = ${(2*F_SIG).toFixed(2)} kHz. ` +
+      `f<sub>s</sub> = ${fmt(fs)} kHz &gt; 2 · ${F_SIG} kHz = ${fmt(2*F_SIG)} kHz. ` +
       `Das rekonstruierte Signal stimmt mit dem Original überein.`;
+  } else if (fs === 2 * F_SIG) {
+    infoBox.style.borderLeftColor = '#c62828';
+    infoBox.style.background = '#FFE3E2';
+    infoBox.innerHTML =
+      `<strong>⚠ Grenzfall:</strong> Die Abtastrate ist genau doppelt so hoch wie die Signalfrequenz. ` +
+      `Das genügt nicht, das Signal geht hier ganz verloren.`;
   } else {
     infoBox.style.borderLeftColor = '#c62828';
     infoBox.style.background = '#FFE3E2';
     infoBox.innerHTML =
-      `<strong>⚠ Aliasing:</strong> f<sub>s</sub> = ${fs.toFixed(2)} kHz < 2 · ${F_SIG} kHz. ` +
+      `<strong>⚠ Aliasing:</strong> f<sub>s</sub> = ${fmt(fs)} kHz &lt; 2 · ${F_SIG} kHz. ` +
       `Das rekonstruierte Signal erscheint mit Aliasing-Frequenz ` +
       `f<sub>Alias</sub> = |f<sub>s</sub> − f<sub>Signal</sub>| ≈ ${fAlias} kHz. ` +
-      `Erhöhe die Abtastrate über ${(2*F_SIG).toFixed(1)} kHz, um das Signal korrekt darzustellen.`;
+      `Erhöhe die Abtastrate über ${fmt(2*F_SIG, 0)} kHz, um das Signal korrekt darzustellen.`;
   }
 }
 
@@ -422,7 +432,7 @@ const labelFs = document.getElementById('labelFs');
 
 slider.addEventListener('input', () => {
   const fs = parseFloat(slider.value);
-  labelFs.textContent = fs.toFixed(2) + ' kHz';
+  labelFs.textContent = fmt(fs) + ' kHz';
   render(fs);
 });
 
@@ -440,7 +450,7 @@ window.addEventListener('resize', onResize);
 window.addEventListener('load', () => {
   initPlots();
   const fs = parseFloat(slider.value);
-  labelFs.textContent = fs.toFixed(2) + ' kHz';
+  labelFs.textContent = fmt(fs) + ' kHz';
   render(fs);
 });
 </script>

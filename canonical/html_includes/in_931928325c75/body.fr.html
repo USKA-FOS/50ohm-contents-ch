@@ -1,16 +1,17 @@
 <html>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+    <style>.reveal table:has(#fading-phase) { font-size: 0.75em; } .reveal :is(#fading-wellen, #fading-summe) { max-height: 210px !important; } /* Folie: alles sichtbar */</style>
     <table>
         <tr>
             <td>
                 <p>Amplitude :</p>
             </td>
             <td>
-                <input type="range" class="slider" value="80" min="0" max="100" id="amplitude">
+                <input type="range" class="slider" value="80" min="0" max="100" id="fading-amplitude">
             </td>
             <td>
-                <div id="amplitudeV">80%</div>
+                <div id="fading-amplitudev">80%</div>
             </td>
         </tr>
         <tr>
@@ -18,23 +19,25 @@
                 <p>Phase :</p>
             </td>
             <td>
-                <input type="range" class="slider" value="180" min="0" max="360" id="phase">
+                <input type="range" class="slider" value="180" min="0" max="360" id="fading-phase">
             </td>
             <td>
-                <div id="phaseV"> 180 &deg; </div>
+                <div id="fading-phasev" style="white-space:nowrap;"> 180 &deg; </div>
             </td>
         </tr>
     </table>
-    <canvas id="FADING" style="width:100%; height:300px;"></canvas>
+    <canvas id="fading-wellen" style="width:100%; height:300px;"></canvas>
     
-    <canvas id="SUM" style="width:100%; height:300px;"></canvas>
+    <canvas id="fading-summe" style="width:100%; height:300px;"></canvas>
     <br>
     
     <script>
+        // Eigene Namen und eigener Bereich: mehrere Applets stehen im selben Foliensatz
+        (function () {
         var amplitude = 80;
         var phase = 180;
 
-        fading = new Chart("FADING", {
+        const fading = new Chart("fading-wellen", {
             type: "line",
             data: {
                 labels: [],
@@ -83,7 +86,7 @@
             }
         });
 
-        sum = new Chart("SUM", {
+        const sum = new Chart("fading-summe", {
             type: "line",
             data: {
                 labels: [],
@@ -127,12 +130,12 @@
 
         generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
 
-        $("#amplitude").on("input", function() {
+        $("#fading-amplitude").on("input", function() {
             amplitude = $(this).val();
             generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
         });
 
-        $("#phase").on("input", function() {
+        $("#fading-phase").on("input", function() {
             phase = $(this).val();
             generateValues(-1*Math.PI, 4*Math.PI, Math.PI/16);
         });
@@ -162,11 +165,12 @@
             sum.update();
 
             // Set Text:
-            $('#amplitudeV').html(amplitude+"%"); 
-            $('#phaseV').html(phase+"&deg;");
+            $('#fading-amplitudev').html(amplitude+"%"); 
+            $('#fading-phasev').html(phase+"&deg;");
             //$('#ares').html(Math.round(Math.sqrt(i*i+q*q))+"%"); 
             //$('#phires').html(Math.round((Math.atan2(i,q)*180)/Math.PI)+"&deg;");
 
         }
+        })();
     </script>
 </html>

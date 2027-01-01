@@ -11,4 +11,4 @@ Im Amateurfunk darf nur offene Sprache verwendet werden.
 
 ---
 
-[question:VD103]
+[question:VA305]

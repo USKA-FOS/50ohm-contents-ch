@@ -23,8 +23,8 @@
   },
   {
     "inline_alias": "a_bipolartransistor_aus",
-    "inline_label": "NPN Bipolartransistor im augeschaltenen Zustand",
-    "raw_marker": "[picture:1071:a_bipolartransistor_aus:NPN Bipolartransistor im augeschaltenen Zustand]",
+    "inline_label": "NPN Bipolartransistor im ausgeschalteten Zustand",
+    "raw_marker": "[picture:1071:a_bipolartransistor_aus:NPN Bipolartransistor im ausgeschalteten Zustand]",
     "relation_type": "embeds_drawing",
     "sort_order": 3,
     "source_slot_key": "body_markdown",
@@ -34,8 +34,8 @@
   },
   {
     "inline_alias": "a_bipolartransistor_ein",
-    "inline_label": "NPN Bipolartransistor im eingesschalteten Zustand",
-    "raw_marker": "[picture:1072:a_bipolartransistor_ein:NPN Bipolartransistor im eingesschalteten Zustand]",
+    "inline_label": "NPN Bipolartransistor im eingeschalteten Zustand",
+    "raw_marker": "[picture:1072:a_bipolartransistor_ein:NPN Bipolartransistor im eingeschalteten Zustand]",
     "relation_type": "embeds_drawing",
     "sort_order": 4,
     "source_slot_key": "body_markdown",

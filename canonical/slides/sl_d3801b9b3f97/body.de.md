@@ -25,13 +25,9 @@ Mögliche Folgen
 ## Rechtsgrundlagen
 
 * *Verordnung über die elektromagnetische Verträglichkeit* (VEMV)
-* Art. 3 VEMV: Bausätze und selbst gebaute Amateurfunkgeräte sind ausgenommen
+* Art. 3 VEMV: Bausätze, selbst gebaute und umgebaute Amateurfunkgeräte sind ausgenommen
 * Geräte aus dem Handel: FAV und ETSI EN 301 489-15
 
----
-[question:VS001]
----
-[question:VS002]
 ---
 
 ## Die Lizenz zum Basteln
@@ -44,9 +40,10 @@ Mögliche Folgen
 ## Kein Freibrief
 
 * Bei Störungen kann das BAKOM die Ursache ermitteln und Massnahmen anordnen
-* Kosten der Untersuchung können verrechnet werden (Art. 15 VNF)
+* Kosten der Untersuchung werden verrechnet, wenn die Anlage nicht dem Stand der Technik entspricht (Art. 15 VNF)
 * Selbstbau verlangt Verantwortung: technisch einwandfrei, unerwünschte Aussendungen gering
 * Störfestigkeit liegt im eigenen Interesse
+* Verantwortlich für die EMV: Betreiber der ortsfesten Amateurfunkstation
 
 ---
 [question:VS004]

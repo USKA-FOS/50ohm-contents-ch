@@ -2813,20 +2813,7 @@
             "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2188s"
           },
           "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_69e1a3a98c94",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "sendeleistung_klasse_n"
-            },
-            {
-              "object_id": "sl_693aecdbbbe7",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "sendeleistung_klasse_n"
-            }
-          ],
+          "placements": [],
           "sort_order": 18,
           "title": "Puissance d'émission classe N"
         },
@@ -2879,20 +2866,7 @@
             "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2264s"
           },
           "node_type": "curriculum_section",
-          "placements": [
-            {
-              "object_id": "sc_fceb47ac2fe6",
-              "placement_role": "section_article",
-              "sort_order": 1,
-              "visible_label": "standortbescheinigung"
-            },
-            {
-              "object_id": "sl_268751c424c8",
-              "placement_role": "slide_article",
-              "sort_order": 2,
-              "visible_label": "standortbescheinigung"
-            }
-          ],
+          "placements": [],
           "sort_order": 20,
           "title": "Attestation de site"
         },

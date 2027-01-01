@@ -1,0 +1,2827 @@
+{
+  "created_at": "2027-01-01T08:33:35.105873+00:00",
+  "source_branch": "release/v1.0.0-beta.1-de",
+  "source_commit": "df833f1490150020648c1a26252191dcdc1fa832",
+  "canonical_before": "a91e861850eb4d67e49ff6f447f70fa888720643",
+  "authorization": "ISQ authorized final synchronization from the named frozen German publication branch.",
+  "retained_exceptions_authority": "ISQ/YPA accepted 30 December corrections, committed in dd0003afe.",
+  "source_archive_sha256": "a400cd4102922201de6d6ec5e7d24a4125e6393564ba0292f4d3f4e6d07ad96c",
+  "decisions": [
+    {
+      "object_id": "dr_a7a7722dfbc9",
+      "object_type": "drawing",
+      "source_key": "10102",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_83722437277b",
+      "object_type": "drawing",
+      "source_key": "10107",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_eca5aaff3c85",
+      "object_type": "drawing",
+      "source_key": "10108",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_2cad4b4dbb02",
+      "object_type": "drawing",
+      "source_key": "10109",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_13830c29cac5",
+      "object_type": "drawing",
+      "source_key": "1082",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_8fa8caf5275a",
+      "object_type": "drawing",
+      "source_key": "1130",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "dr_0ae9a482d585",
+      "object_type": "drawing",
+      "source_key": "342",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_65662531b307",
+      "object_type": "html_include",
+      "source_key": "applet_aurora",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_f8bab83562ac",
+      "object_type": "html_include",
+      "source_key": "applet_brumm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_6048cfc0740b",
+      "object_type": "html_include",
+      "source_key": "applet_chirp_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_d3906564d865",
+      "object_type": "html_include",
+      "source_key": "applet_chirp_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_4dec73a5fa6b",
+      "object_type": "html_include",
+      "source_key": "applet_cw_filter",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_3590fb0e0a45",
+      "object_type": "html_include",
+      "source_key": "applet_daempfungsglied",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_84762f9d90cf",
+      "object_type": "html_include",
+      "source_key": "applet_gleichrichter_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_c6daaa34a7cb",
+      "object_type": "html_include",
+      "source_key": "applet_gleichrichter_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_b29209dfdf42",
+      "object_type": "html_include",
+      "source_key": "applet_interferenz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_0016fa80a949",
+      "object_type": "html_include",
+      "source_key": "applet_iq",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_bde7f07a4f41",
+      "object_type": "html_include",
+      "source_key": "applet_iq_169",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_bdcf15c10815",
+      "object_type": "html_include",
+      "source_key": "applet_iq_zeiger",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_5c5e737d4210",
+      "object_type": "html_include",
+      "source_key": "applet_lambda_und_f",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_ae1f0aa99d56",
+      "object_type": "html_include",
+      "source_key": "applet_nr_nb",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_6ad4a1f38783",
+      "object_type": "html_include",
+      "source_key": "applet_nyquist",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_770e9b0017d2",
+      "object_type": "html_include",
+      "source_key": "applet_pm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_0fc1ca7199f1",
+      "object_type": "html_include",
+      "source_key": "applet_qpsk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_5c236f6df86f",
+      "object_type": "html_include",
+      "source_key": "applet_rectangle",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_c9021856d718",
+      "object_type": "html_include",
+      "source_key": "applet_ringmodulator",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_a1601984d2e4",
+      "object_type": "html_include",
+      "source_key": "applet_schwingkreis",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_357c2dc1c4aa",
+      "object_type": "html_include",
+      "source_key": "applet_sinus_amplitude_und_periode",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_29a14902b2ac",
+      "object_type": "html_include",
+      "source_key": "applet_stehwelle",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_cb4209cc101f",
+      "object_type": "html_include",
+      "source_key": "applet_traps",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_89dc7420e1a8",
+      "object_type": "html_include",
+      "source_key": "doppler_visualisierung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_931928325c75",
+      "object_type": "html_include",
+      "source_key": "fading_applet",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_3e73de61c4f4",
+      "object_type": "html_include",
+      "source_key": "fourier",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_e8e26bd768a6",
+      "object_type": "html_include",
+      "source_key": "greyline",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_262539590c3b",
+      "object_type": "html_include",
+      "source_key": "maidenhead",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_0580fd58d975",
+      "object_type": "html_include",
+      "source_key": "quantisierung_und_sampling",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "in_93b2a1ea372b",
+      "object_type": "html_include",
+      "source_key": "spektrum_sprachsignale",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_7756de69369f",
+      "object_type": "photo",
+      "source_key": "1001",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_a4fc1aa21059",
+      "object_type": "photo",
+      "source_key": "1002",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_700047d15f4f",
+      "object_type": "photo",
+      "source_key": "1003",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_e45d121b3cbb",
+      "object_type": "photo",
+      "source_key": "1004",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_46ae2934d6e3",
+      "object_type": "photo",
+      "source_key": "1005",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_266ab4bef2f5",
+      "object_type": "photo",
+      "source_key": "1007",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_79bafcfd5256",
+      "object_type": "photo",
+      "source_key": "1008",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_2a3834e241d6",
+      "object_type": "photo",
+      "source_key": "1011",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_36548e6acdd0",
+      "object_type": "photo",
+      "source_key": "1012",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_78325609677c",
+      "object_type": "photo",
+      "source_key": "1013",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_c697b3ea0060",
+      "object_type": "photo",
+      "source_key": "104",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_e0f477ae96bf",
+      "object_type": "photo",
+      "source_key": "11",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_63de1fd04252",
+      "object_type": "photo",
+      "source_key": "124",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_29ccf4d97907",
+      "object_type": "photo",
+      "source_key": "125",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_5069769b174c",
+      "object_type": "photo",
+      "source_key": "126",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_80b522607ef7",
+      "object_type": "photo",
+      "source_key": "135",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_5a07bb7386d3",
+      "object_type": "photo",
+      "source_key": "136",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_eb7f115b13b4",
+      "object_type": "photo",
+      "source_key": "168",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_fb11eff28600",
+      "object_type": "photo",
+      "source_key": "175",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_39fbfa45618b",
+      "object_type": "photo",
+      "source_key": "185",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_5530310e8f7e",
+      "object_type": "photo",
+      "source_key": "190",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_cb0fead25f1b",
+      "object_type": "photo",
+      "source_key": "193",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_e4aa3f2491f9",
+      "object_type": "photo",
+      "source_key": "196",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_a92cfb1f6a0e",
+      "object_type": "photo",
+      "source_key": "197",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_43556188cec2",
+      "object_type": "photo",
+      "source_key": "199",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_75e5d0d58e7e",
+      "object_type": "photo",
+      "source_key": "201",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_2b81ec808f32",
+      "object_type": "photo",
+      "source_key": "217",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_b46b52818495",
+      "object_type": "photo",
+      "source_key": "223",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_772f6a35db6e",
+      "object_type": "photo",
+      "source_key": "229",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_c2c5d49cfd04",
+      "object_type": "photo",
+      "source_key": "303",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_4c0070d61b62",
+      "object_type": "photo",
+      "source_key": "318",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_f4359ce247ea",
+      "object_type": "photo",
+      "source_key": "320",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_e4496af9f4df",
+      "object_type": "photo",
+      "source_key": "323",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_75a9dfcd3031",
+      "object_type": "photo",
+      "source_key": "324",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_9523199c4763",
+      "object_type": "photo",
+      "source_key": "325",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_d11ef33612d4",
+      "object_type": "photo",
+      "source_key": "329",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_3af2091d8130",
+      "object_type": "photo",
+      "source_key": "331",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_9d901604b49c",
+      "object_type": "photo",
+      "source_key": "332",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_dd531ccdfdea",
+      "object_type": "photo",
+      "source_key": "333",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_19fb217d1f5c",
+      "object_type": "photo",
+      "source_key": "335",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_79076d7097ae",
+      "object_type": "photo",
+      "source_key": "338",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_689a4eafa588",
+      "object_type": "photo",
+      "source_key": "343",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_88d9f3a6d5a4",
+      "object_type": "photo",
+      "source_key": "344",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_9b4a7697ca5d",
+      "object_type": "photo",
+      "source_key": "345",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_881fef189170",
+      "object_type": "photo",
+      "source_key": "346",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_99413bf2a3de",
+      "object_type": "photo",
+      "source_key": "60",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_74348e17c135",
+      "object_type": "photo",
+      "source_key": "61",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_0c91b1134c81",
+      "object_type": "photo",
+      "source_key": "62",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_9ad11d5cd0e5",
+      "object_type": "photo",
+      "source_key": "63",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_1c16bb259fe7",
+      "object_type": "photo",
+      "source_key": "65",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_285aaf05d900",
+      "object_type": "photo",
+      "source_key": "66",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_316bea63d8ca",
+      "object_type": "photo",
+      "source_key": "68",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_45a39c3ad254",
+      "object_type": "photo",
+      "source_key": "69",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_8bee7dc1d17a",
+      "object_type": "photo",
+      "source_key": "70",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_368b98d9b67e",
+      "object_type": "photo",
+      "source_key": "71",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_b7f0cc0d79ec",
+      "object_type": "photo",
+      "source_key": "72",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_9d3e0685d03c",
+      "object_type": "photo",
+      "source_key": "73",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_53507ab9b3cc",
+      "object_type": "photo",
+      "source_key": "75",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_1e51d9ea429b",
+      "object_type": "photo",
+      "source_key": "76",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_48ea47a42d8b",
+      "object_type": "photo",
+      "source_key": "83",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_69540b015d1e",
+      "object_type": "photo",
+      "source_key": "86",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_dd6db6015bca",
+      "object_type": "photo",
+      "source_key": "89",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_72f57bfa4827",
+      "object_type": "photo",
+      "source_key": "90",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_608d7579382a",
+      "object_type": "photo",
+      "source_key": "91",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_13d932fbc74e",
+      "object_type": "photo",
+      "source_key": "92",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ph_a4d892be9697",
+      "object_type": "photo",
+      "source_key": "95",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0a9323bdb8e4",
+      "object_type": "section_article",
+      "source_key": "N_Ende",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_e873cbf8bfd2",
+      "object_type": "section_article",
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_d741352d4e47",
+      "object_type": "section_article",
+      "source_key": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4541c48572c8",
+      "object_type": "section_article",
+      "source_key": "am",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_3896cbeb43e2",
+      "object_type": "section_article",
+      "source_key": "amateurfunkbaender",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_6f831b658285",
+      "object_type": "section_article",
+      "source_key": "amateurfunkdienst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_be88700c91d5",
+      "object_type": "section_article",
+      "source_key": "amateurfunkstelle",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9ab4cb67c02d",
+      "object_type": "section_article",
+      "source_key": "anschrift",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_5ef4e508857b",
+      "object_type": "section_article",
+      "source_key": "antennen_baurecht_haftung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b359cde7416f",
+      "object_type": "section_article",
+      "source_key": "antennen_beruehrung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_11f914627581",
+      "object_type": "section_article",
+      "source_key": "antennen_beruehrung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0e29294f7d26",
+      "object_type": "section_article",
+      "source_key": "antennenformen_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_dbac0906100c",
+      "object_type": "section_article",
+      "source_key": "antennenformen_3",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_820e62893509",
+      "object_type": "section_article",
+      "source_key": "antennengewinn",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4e781323c82d",
+      "object_type": "section_article",
+      "source_key": "anti_alias_rekonstruktionsfilter",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0f33c2deb370",
+      "object_type": "section_article",
+      "source_key": "anzeige_ortsfester_amateurfunkanlagen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_25df6f887925",
+      "object_type": "section_article",
+      "source_key": "aufbau_sender",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_3981b62359b2",
+      "object_type": "section_article",
+      "source_key": "ausbildungsfunk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_d6b009c1441f",
+      "object_type": "section_article",
+      "source_key": "ausbildungsrufzeichen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1327fcc2a20d",
+      "object_type": "section_article",
+      "source_key": "ausgangsleistung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_146a46c69ace",
+      "object_type": "section_article",
+      "source_key": "baken",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1e9a2f2b3df0",
+      "object_type": "section_article",
+      "source_key": "bandbreite",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_8e771dcc573c",
+      "object_type": "section_article",
+      "source_key": "besondere_anlaesse",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_ebf7ad2e4744",
+      "object_type": "section_article",
+      "source_key": "betriebliche_abkuerzungen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_56a1b7c88387",
+      "object_type": "section_article",
+      "source_key": "bfo_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_633e25b0d77f",
+      "object_type": "section_article",
+      "source_key": "blitzerdung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0d61cdc64159",
+      "object_type": "section_article",
+      "source_key": "blitzschutz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_a85423b7a8ea",
+      "object_type": "section_article",
+      "source_key": "buchstabiertafel",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_ebc6772a04b8",
+      "object_type": "section_article",
+      "source_key": "daempfungsglieder",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_cd63d7dcbb77",
+      "object_type": "section_article",
+      "source_key": "dezibel_2",
+      "action": "changed",
+      "decision": "keep_canonical",
+      "reason": "Retain approved two-exercise count after AA106 retirement; source differs only at this count."
+    },
+    {
+      "object_id": "sc_a9a0e7388ebf",
+      "object_type": "section_article",
+      "source_key": "digimode_ssb",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_2aa461dfc249",
+      "object_type": "section_article",
+      "source_key": "digital_voice",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_93764ac00dae",
+      "object_type": "section_article",
+      "source_key": "diode_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_7215bf452d26",
+      "object_type": "section_article",
+      "source_key": "effektive_strahlungsleistung_erp_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b566946b43c8",
+      "object_type": "section_article",
+      "source_key": "elektrische_geaete_oeffnen_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_f24b626f345e",
+      "object_type": "section_article",
+      "source_key": "elektrische_geaete_oeffnen_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_f997d7f8d84f",
+      "object_type": "section_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_fcb469105a7c",
+      "object_type": "section_article",
+      "source_key": "emitterschaltung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_226244a8e05a",
+      "object_type": "section_article",
+      "source_key": "endgespeiste_antennen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_6f1be62c3ecf",
+      "object_type": "section_article",
+      "source_key": "erste_schritte",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_18fadf1cf0a1",
+      "object_type": "section_article",
+      "source_key": "experimentelle_studien",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9444daa32c26",
+      "object_type": "section_article",
+      "source_key": "exterritoriale_stationen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_79a78635f7fd",
+      "object_type": "section_article",
+      "source_key": "fernmeldegeheimnis_abhoerverbot",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_83ea6e1f0aa7",
+      "object_type": "section_article",
+      "source_key": "fernspeiseweiche",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_01c8586fef21",
+      "object_type": "section_article",
+      "source_key": "fm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_312f53d1d731",
+      "object_type": "section_article",
+      "source_key": "formeln_umstellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1dd8297838d1",
+      "object_type": "section_article",
+      "source_key": "frequenzmessung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0114c6ca37f1",
+      "object_type": "section_article",
+      "source_key": "frequenzspektrum",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_824560ac8da3",
+      "object_type": "section_article",
+      "source_key": "frequenzzuteilung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9b03c3afbf46",
+      "object_type": "section_article",
+      "source_key": "funkamateur",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_105e8d8fb742",
+      "object_type": "section_article",
+      "source_key": "funken_im_ausland",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_ffc96b64c0b2",
+      "object_type": "section_article",
+      "source_key": "gebuehren_beitraege",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_924dbf22b2a2",
+      "object_type": "section_article",
+      "source_key": "gefahren",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_d01c26dfb91b",
+      "object_type": "section_article",
+      "source_key": "gesetze_vorschriften",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_20c5f4d6f5c4",
+      "object_type": "section_article",
+      "source_key": "gewerblich",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9dd5e3617e3d",
+      "object_type": "section_article",
+      "source_key": "gleichrichter_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_134d420146a5",
+      "object_type": "section_article",
+      "source_key": "iaru_bandplan",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_42401bb35c7a",
+      "object_type": "section_article",
+      "source_key": "iaru_bandplan_2m",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_d0b0493e41f0",
+      "object_type": "section_article",
+      "source_key": "iaru_bandplan_70cm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_dc09b24a2ab0",
+      "object_type": "section_article",
+      "source_key": "innenwiderstand",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_c765d61109c3",
+      "object_type": "section_article",
+      "source_key": "intermodulation_kreuzmodulation",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0c91d4f63a9d",
+      "object_type": "section_article",
+      "source_key": "internationale_landeskenner",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4b0e090676fd",
+      "object_type": "section_article",
+      "source_key": "ionosphaere_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_7309510867ff",
+      "object_type": "section_article",
+      "source_key": "klubstationen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9b818b2a279f",
+      "object_type": "section_article",
+      "source_key": "kollektorschaltung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_12f25a3da45e",
+      "object_type": "section_article",
+      "source_key": "kondensator_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_7c9e3baad6b0",
+      "object_type": "section_article",
+      "source_key": "leistung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4f5be3ab2106",
+      "object_type": "section_article",
+      "source_key": "leistungsvertaerker",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_cab080e35968",
+      "object_type": "section_article",
+      "source_key": "linkstrecken",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_50aee8e0f614",
+      "object_type": "section_article",
+      "source_key": "mischer",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9004a722f484",
+      "object_type": "section_article",
+      "source_key": "modulatoren",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b8fdbf4429bc",
+      "object_type": "section_article",
+      "source_key": "morsetelegrafie",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_e6bc4cdedd90",
+      "object_type": "section_article",
+      "source_key": "n_blitzschutz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_f6570bda2a4f",
+      "object_type": "section_article",
+      "source_key": "naeherungsformel_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_ae65e22f3827",
+      "object_type": "section_article",
+      "source_key": "nahfeld",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_a48c4fd8ccd4",
+      "object_type": "section_article",
+      "source_key": "noise_reduction",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_cf766dcdfbd8",
+      "object_type": "section_article",
+      "source_key": "notfunk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b84ecc098bc3",
+      "object_type": "section_article",
+      "source_key": "nur_mit_afu_stellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_82d84a31980c",
+      "object_type": "section_article",
+      "source_key": "nvis",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_dbb299ef439f",
+      "object_type": "section_article",
+      "source_key": "offene_sprache",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_6ff04eb6f875",
+      "object_type": "section_article",
+      "source_key": "oszillator_dds",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_3f9cf431cd93",
+      "object_type": "section_article",
+      "source_key": "oszillator_schaltungen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_676bb0abe80e",
+      "object_type": "section_article",
+      "source_key": "oszilloskop_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1f5d2956d4cb",
+      "object_type": "section_article",
+      "source_key": "oszilloskop_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9fc65469be92",
+      "object_type": "section_article",
+      "source_key": "paketvermittelte_netzwerke",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1db665620331",
+      "object_type": "section_article",
+      "source_key": "parbolspiegel_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_a48e1a811159",
+      "object_type": "section_article",
+      "source_key": "persoenliche_rufzeichen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_7311cce10666",
+      "object_type": "section_article",
+      "source_key": "personenschutzabstand",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_542cff858ace",
+      "object_type": "section_article",
+      "source_key": "personenschutzabstand_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_adbd27a33e38",
+      "object_type": "section_article",
+      "source_key": "personenschutzabstand_grenzwerte",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_2c4cb6110791",
+      "object_type": "section_article",
+      "source_key": "physikalische_stromrichtung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_53b6eb87a9de",
+      "object_type": "section_article",
+      "source_key": "polarisation",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_c4ed2daa817d",
+      "object_type": "section_article",
+      "source_key": "primaerer_sekundaerer_funkdienst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_eafec4af57b8",
+      "object_type": "section_article",
+      "source_key": "psk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_319efa0c917e",
+      "object_type": "section_article",
+      "source_key": "q_schluessel",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_1188e80863d0",
+      "object_type": "section_article",
+      "source_key": "recht_zum_selbstbau",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4fc8774e334e",
+      "object_type": "section_article",
+      "source_key": "reihe_parallel_widerstand",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b64d33f83668",
+      "object_type": "section_article",
+      "source_key": "relaisfunkstellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_900a06cd7ae1",
+      "object_type": "section_article",
+      "source_key": "remote_station",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_a72602ef1e87",
+      "object_type": "section_article",
+      "source_key": "remote_stationen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_2f0d9b4fe1fb",
+      "object_type": "section_article",
+      "source_key": "rst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_65925bece85b",
+      "object_type": "section_article",
+      "source_key": "rufzeichenaufbau",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_12b4c59924c4",
+      "object_type": "section_article",
+      "source_key": "rufzeichenzusaetze",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0c04e7b7b366",
+      "object_type": "section_article",
+      "source_key": "satelliten_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_c9325fb984ec",
+      "object_type": "section_article",
+      "source_key": "scatter",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_01af15f20536",
+      "object_type": "section_article",
+      "source_key": "schutzerdung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4ece26ae5fcc",
+      "object_type": "section_article",
+      "source_key": "schutzerdung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_45030c1f2c56",
+      "object_type": "section_article",
+      "source_key": "schwingkreis_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_3fc6f3c69d0c",
+      "object_type": "section_article",
+      "source_key": "spannungsmessung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_03382d464a53",
+      "object_type": "section_article",
+      "source_key": "spannungsteiler_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_e7885a332244",
+      "object_type": "section_article",
+      "source_key": "spannungsteiler_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_c73fdf0c8268",
+      "object_type": "section_article",
+      "source_key": "spitze_effektiv_wert",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_62dfe8e84494",
+      "object_type": "section_article",
+      "source_key": "spule_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9e22cbc1199d",
+      "object_type": "section_article",
+      "source_key": "spule_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_7cbd5eba542b",
+      "object_type": "section_article",
+      "source_key": "standortwahl",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_2b643589d84b",
+      "object_type": "section_article",
+      "source_key": "statische_aufladung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_061dabd90ec9",
+      "object_type": "section_article",
+      "source_key": "stoerungen_elektronischer_geraete_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_f1381c74e469",
+      "object_type": "section_article",
+      "source_key": "strahlengang_aufenthalt",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_8f16ff813f48",
+      "object_type": "section_article",
+      "source_key": "strom_spannung_messung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_d8401b635363",
+      "object_type": "section_article",
+      "source_key": "strom_spannung_speisung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_773e1fe4be7f",
+      "object_type": "section_article",
+      "source_key": "strom_spannung_speisung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_fed06a79cdd8",
+      "object_type": "section_article",
+      "source_key": "strommessung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_5d8e7599c58f",
+      "object_type": "section_article",
+      "source_key": "swr",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_e750f8bf104c",
+      "object_type": "section_article",
+      "source_key": "swr_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_c968948f4d09",
+      "object_type": "section_article",
+      "source_key": "swr_3",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_9021b3a94776",
+      "object_type": "section_article",
+      "source_key": "transistor_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_61d96097333f",
+      "object_type": "section_article",
+      "source_key": "traps",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_db9f8dfb9812",
+      "object_type": "section_article",
+      "source_key": "trennschaerfe_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_918a4ffb5533",
+      "object_type": "section_article",
+      "source_key": "uebertragungsleitungen_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_b79fade4cf56",
+      "object_type": "section_article",
+      "source_key": "uebertragungsleitungen_3",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_09e3efe1f021",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_40ae517fd9a2",
+      "object_type": "section_article",
+      "source_key": "unerwuenschte_aussendungen_3",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_ac8e341d34ef",
+      "object_type": "section_article",
+      "source_key": "verkuerzungsfaktor_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_aa655ec4e335",
+      "object_type": "section_article",
+      "source_key": "verstaerker",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_10788e343f0a",
+      "object_type": "section_article",
+      "source_key": "verstoesse_und_folgen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_4bf134a6b809",
+      "object_type": "section_article",
+      "source_key": "wellenlaenge",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_8e4cf50a46aa",
+      "object_type": "section_article",
+      "source_key": "wellenlaenge_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_0795c881f319",
+      "object_type": "section_article",
+      "source_key": "widerstand_materialien",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_2b0f1c34580f",
+      "object_type": "section_article",
+      "source_key": "widerstand_toleranz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_de88f971cf98",
+      "object_type": "section_article",
+      "source_key": "yagi_uda_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_fb371f4d53c4",
+      "object_type": "section_article",
+      "source_key": "zulassung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_d9c0790b5846",
+      "object_type": "slide_article",
+      "source_key": "N_Ende",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_6601d3651d07",
+      "object_type": "slide_article",
+      "source_key": "akku",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_5c090b78dd6d",
+      "object_type": "slide_article",
+      "source_key": "amateurfunkbaender",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_c9d5e9773f65",
+      "object_type": "slide_article",
+      "source_key": "amateurfunkdienst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_3b117e713a71",
+      "object_type": "slide_article",
+      "source_key": "antennen_baurecht_haftung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_bd59e4fcb771",
+      "object_type": "slide_article",
+      "source_key": "antennen_beruehrung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_b1ff634cb166",
+      "object_type": "slide_article",
+      "source_key": "antennenformen_3",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_db28d072bc64",
+      "object_type": "slide_article",
+      "source_key": "anzeige_ortsfester_amateurfunkanlagen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_bf67bc80cc65",
+      "object_type": "slide_article",
+      "source_key": "aufbau_sender",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_2b89a218de70",
+      "object_type": "slide_article",
+      "source_key": "ausbildungsfunk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_dca6b04210aa",
+      "object_type": "slide_article",
+      "source_key": "ausbildungsrufzeichen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_71549c268f81",
+      "object_type": "slide_article",
+      "source_key": "baken",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_37da56b35c90",
+      "object_type": "slide_article",
+      "source_key": "blitzerdung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_624944948e0a",
+      "object_type": "slide_article",
+      "source_key": "blitzschutz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_cf7b7d6345e2",
+      "object_type": "slide_article",
+      "source_key": "buchstabiertafel",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_38cb113d09bb",
+      "object_type": "slide_article",
+      "source_key": "dezibel_2",
+      "action": "changed",
+      "decision": "keep_canonical",
+      "reason": "Retain approved AD426 calculations; upstream still has 16 dB / 40 W and a formula-table note."
+    },
+    {
+      "object_id": "sl_cd811d3f78a1",
+      "object_type": "slide_article",
+      "source_key": "diode_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_6c521434575d",
+      "object_type": "slide_article",
+      "source_key": "dummy_load_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_6bdd356d9797",
+      "object_type": "slide_article",
+      "source_key": "effektive_strahlungsleistung_erp_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_10aaf14b6f6b",
+      "object_type": "slide_article",
+      "source_key": "elektrische_geaete_oeffnen_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_d3801b9b3f97",
+      "object_type": "slide_article",
+      "source_key": "elektromagnetische_vertraeglichkeit",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_00ae48e9b7d2",
+      "object_type": "slide_article",
+      "source_key": "emitterschaltung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_2012153a591d",
+      "object_type": "slide_article",
+      "source_key": "empfangsstoerungen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_703be18939e4",
+      "object_type": "slide_article",
+      "source_key": "erste_schritte",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_0cf718c00e2a",
+      "object_type": "slide_article",
+      "source_key": "experimentelle_studien",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_165fa7601f84",
+      "object_type": "slide_article",
+      "source_key": "fernmeldegeheimnis_abhoerverbot",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_79c5d7d70085",
+      "object_type": "slide_article",
+      "source_key": "fm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_4aa12fb4e755",
+      "object_type": "slide_article",
+      "source_key": "formeln_umstellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_a2839bf5f456",
+      "object_type": "slide_article",
+      "source_key": "frequenzmessung_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_ffe4fc13a5e0",
+      "object_type": "slide_article",
+      "source_key": "frequenzspektrum",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_119aa9ee6f14",
+      "object_type": "slide_article",
+      "source_key": "frequenzzuteilung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_04458f3f405d",
+      "object_type": "slide_article",
+      "source_key": "funken_im_ausland",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_35c427acdaed",
+      "object_type": "slide_article",
+      "source_key": "gebuehren_beitraege",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_115ec9d3fcef",
+      "object_type": "slide_article",
+      "source_key": "gefahren",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_c913f723bfdd",
+      "object_type": "slide_article",
+      "source_key": "gesetze_vorschriften",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_6aa01cb7f4df",
+      "object_type": "slide_article",
+      "source_key": "gewerblich",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_e50538afb0d9",
+      "object_type": "slide_article",
+      "source_key": "halbleiter",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_8e448570882e",
+      "object_type": "slide_article",
+      "source_key": "iaru_bandplan",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_539acd57970b",
+      "object_type": "slide_article",
+      "source_key": "iaru_bandplan_2m",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_25132b81c8af",
+      "object_type": "slide_article",
+      "source_key": "iaru_bandplan_70cm",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_5844d866d13b",
+      "object_type": "slide_article",
+      "source_key": "integrierte_schaltkreise",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_fdde6bb3d65e",
+      "object_type": "slide_article",
+      "source_key": "intermodulation_kreuzmodulation",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_0c8f0203b539",
+      "object_type": "slide_article",
+      "source_key": "ionosphaere_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_ca5214a58dbb",
+      "object_type": "slide_article",
+      "source_key": "klubstationen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_e8145610c937",
+      "object_type": "slide_article",
+      "source_key": "kollektorschaltung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_dab51bc50a98",
+      "object_type": "slide_article",
+      "source_key": "kondensator_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_36c0a7ea4be7",
+      "object_type": "slide_article",
+      "source_key": "ladung_energie",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_4af7ceb4b342",
+      "object_type": "slide_article",
+      "source_key": "linkstrecken",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_05af4df11be8",
+      "object_type": "slide_article",
+      "source_key": "locator",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_4719cab1d847",
+      "object_type": "slide_article",
+      "source_key": "mehrwegeausbreitung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_36d817e4e3db",
+      "object_type": "slide_article",
+      "source_key": "mischer_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_751533fb1c27",
+      "object_type": "slide_article",
+      "source_key": "morsetelegrafie",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_7180856265e9",
+      "object_type": "slide_article",
+      "source_key": "muf_luf_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_4b7ff6a204e6",
+      "object_type": "slide_article",
+      "source_key": "n_blitzschutz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_c2d7a4d10ccf",
+      "object_type": "slide_article",
+      "source_key": "notfunk",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_37b52101e678",
+      "object_type": "slide_article",
+      "source_key": "nur_mit_afu_stellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_91ed6bb85759",
+      "object_type": "slide_article",
+      "source_key": "offene_sprache",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_765b5962b85c",
+      "object_type": "slide_article",
+      "source_key": "ohmsches_gesetz",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_3ad89d1de4cf",
+      "object_type": "slide_article",
+      "source_key": "oszillator_schaltungen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_d286a6dc2e84",
+      "object_type": "slide_article",
+      "source_key": "oszilloskop_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_cf0ddf1ed97e",
+      "object_type": "slide_article",
+      "source_key": "oszilloskop_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_2cca45ed4355",
+      "object_type": "slide_article",
+      "source_key": "parbolspiegel_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_98bcd1638ae9",
+      "object_type": "slide_article",
+      "source_key": "personenschutzabstand",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_75856fc5be8e",
+      "object_type": "slide_article",
+      "source_key": "personenschutzabstand_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_2dafa83ab445",
+      "object_type": "slide_article",
+      "source_key": "personenschutzabstand_grenzwerte",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_0af965d0780b",
+      "object_type": "slide_article",
+      "source_key": "personenschutzabstand_richtantennen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_1b6d87e5948f",
+      "object_type": "slide_article",
+      "source_key": "primaerer_sekundaerer_funkdienst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_5bb7b953caa3",
+      "object_type": "slide_article",
+      "source_key": "q_schluessel",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_b33d68600d42",
+      "object_type": "slide_article",
+      "source_key": "recht_zum_selbstbau",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_2b23ed308d59",
+      "object_type": "slide_article",
+      "source_key": "reihe_parallel_widerstandsnetz_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_1d0612a8278a",
+      "object_type": "slide_article",
+      "source_key": "relaisfunkstellen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_d7de39e29ddc",
+      "object_type": "slide_article",
+      "source_key": "remote_stationen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_793f06854729",
+      "object_type": "slide_article",
+      "source_key": "rst",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_aa2c167d1e3d",
+      "object_type": "slide_article",
+      "source_key": "rufzeichen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_e20a556e6d37",
+      "object_type": "slide_article",
+      "source_key": "spannungsmessung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_1c30daf0759e",
+      "object_type": "slide_article",
+      "source_key": "spule_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_e3ae43f6dd79",
+      "object_type": "slide_article",
+      "source_key": "ssb_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_f9b851d104c9",
+      "object_type": "slide_article",
+      "source_key": "standortwahl",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_49337db62827",
+      "object_type": "slide_article",
+      "source_key": "statische_aufladung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_306c6ed874cf",
+      "object_type": "slide_article",
+      "source_key": "strahlengang_aufenthalt",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_4f17c984dae5",
+      "object_type": "slide_article",
+      "source_key": "strom_spannung_speisung_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_c0f9e6b0f497",
+      "object_type": "slide_article",
+      "source_key": "strommessung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_bf0d913b4ad7",
+      "object_type": "slide_article",
+      "source_key": "swr",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_81871fa51fcb",
+      "object_type": "slide_article",
+      "source_key": "symbole_symbolrate",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_eb1c2a39bfc1",
+      "object_type": "slide_article",
+      "source_key": "transistor_2",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_1f8d7c8aec73",
+      "object_type": "slide_article",
+      "source_key": "unerwuenschte_aussendungen_1",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_83bf2b8fdf91",
+      "object_type": "slide_article",
+      "source_key": "verstaerker_klasse",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_838ebe0bb72e",
+      "object_type": "slide_article",
+      "source_key": "verstoesse_und_folgen",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_5f8695ab3c89",
+      "object_type": "slide_article",
+      "source_key": "vorverstaerker_daempfungsglied",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_6ec8979e1af8",
+      "object_type": "slide_article",
+      "source_key": "wasserfall",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_fae76fb2f999",
+      "object_type": "slide_article",
+      "source_key": "wellenlaenge",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sn_42fca989b299",
+      "object_type": "snippet",
+      "source_key": "index_content",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "s_7a23a376008e",
+      "object_type": "solution_article",
+      "source_key": "AA106",
+      "action": "added",
+      "decision": "keep_canonical",
+      "reason": "AA106 retired as duplicate; retain absent solution (ISQ/YPA, 30 December)."
+    },
+    {
+      "object_id": "s_0346f3fb95c8",
+      "object_type": "solution_article",
+      "source_key": "AD426",
+      "action": "changed",
+      "decision": "keep_canonical",
+      "reason": "Retain approved AD426 13 dB / 20 W calculation, not obsolete upstream 16 dB / 40 W."
+    },
+    {
+      "object_id": "s_8b9755f42bb0",
+      "object_type": "solution_article",
+      "source_key": "AG503",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sp_fe87910c7fc3",
+      "object_type": "static_page",
+      "source_key": "contributors",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sp_e8d983571b36",
+      "object_type": "static_page",
+      "source_key": "imprint",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sp_7e18d4441432",
+      "object_type": "static_page",
+      "source_key": "infos",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sp_1e56f612a634",
+      "object_type": "static_page",
+      "source_key": "privacy",
+      "action": "added",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sp_78349b68c87c",
+      "object_type": "static_page",
+      "source_key": "pruefung",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_69e1a3a98c94",
+      "object_type": "section_article",
+      "source_key": "sendeleistung_klasse_n",
+      "action": "missing",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sc_fceb47ac2fe6",
+      "object_type": "section_article",
+      "source_key": "standortbescheinigung",
+      "action": "missing",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_693aecdbbbe7",
+      "object_type": "slide_article",
+      "source_key": "sendeleistung_klasse_n",
+      "action": "missing",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "sl_268751c424c8",
+      "object_type": "slide_article",
+      "source_key": "standortbescheinigung",
+      "action": "missing",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ed_46880388a260",
+      "object_type": "curriculum_structure",
+      "source_key": "HB",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ed_213199bd6ba7",
+      "object_type": "curriculum_structure",
+      "source_key": "N",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ed_c82936368399",
+      "object_type": "curriculum_structure",
+      "source_key": "NE",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    },
+    {
+      "object_id": "ed_2488f8707d18",
+      "object_type": "curriculum_structure",
+      "source_key": "NEA",
+      "action": "changed",
+      "decision": "to_be_imported",
+      "reason": "Import selected frozen German publication source; target review follows separately."
+    }
+  ]
+}

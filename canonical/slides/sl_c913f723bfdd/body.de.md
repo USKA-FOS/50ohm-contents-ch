@@ -1,4 +1,4 @@
-### Internationale Vereinbarungen
+## Internationale Vereinbarungen
 
 * Die allgemeinen Regelungen der ITU Radio Regulations (RR) gelten auch für den Amateurfunkdienst
 * Hinzu kommen Empfehlungen der Europäischen Konferenz der Verwaltungen für Post und Telekommunikation (CEPT)
@@ -7,24 +7,6 @@
 
 * Diese internationalen Vereinbarungen gelten nicht direkt für Funkamateure
 * Sie gelten nur über ihre Umsetzung in die nationalen Gesetze und Verordnungen des jeweiligen Landes
-
----
-
-### Rechtsgrundlage in Deutschland
-
-* Die deutsche Rechtsgrundlage für den Amateurfunk ist das *Amateurfunkgesetz (AFuG)*
-* Details stehen in der *Amateurfunkverordnung (AFuV)* sowie in *Verfügungen oder Mitteilungen der Bundesnetzagentur*
-* Daneben gibt es weitere Vorschriften, die den Amateurfunk mit betreffen, z. B. zur CE-Kennzeichnung oder zum Fernmeldegeheimnis
-
---- style="font-size: smaller;"
-
-<left>
-[photo:3:n_gesetze_vorschriften_backstein:Backstein der Backsteinaktion von 1949]
-</left>
-<right>
-* Das erste Amateurfunkgesetz trat am 15. März 1949 in Kraft - noch vor dem Grundgesetz
-* Voraus ging die legendäre "Backsteinaktion": Funkamateure schickten im Januar 1949 Pakete mit Mauersteinen und Protestbriefen an den Vorsitzenden des Wirtschaftsrats, um die schleppende Verabschiedung des Gesetzes zu beschleunigen
-</right>
 
 ---
 
@@ -42,26 +24,25 @@
 
 ---
 
-* Die Regeln der RR und die Empfehlungen der CEPT sind kein unmittelbar geltendes Recht in Deutschland
-* Sie wurden aber beim Amateurfunkgesetz berücksichtigt
-* Das Amateurfunkgesetz heißt eigentlich *Gesetz über den Amateurfunk* und bildet die Rechtsgrundlage für den Amateurfunk in Deutschland
+## Rechtsgrundlage in der Schweiz
 
----
-[question:VC101]
-
----
-
-* Der Bundestag beschloss 1997 das derzeit gültige Amateurfunkgesetz (AFuG)
-* Die aktuelle Amateurfunkverordnung (AFuV) wurde durch den Bundesminister für Digitales und Verkehr in Kraft gesetzt
-* Die Aufgaben und Befugnisse, die aus dem AFuG und der AFuV erwachsen, nimmt die *Bundesnetzagentur (BNetzA)* wahr
-
----
-[question:VC104]
+* Die Regeln der RR und die Empfehlungen der CEPT sind kein unmittelbar geltendes Recht in der Schweiz
+* Sie wurden aber bei den betroffenen Gesetzen berücksichtigt
+* Der Amateurfunk ist nicht in einem eigenen Gesetz geregelt, sondern in verschiedenen Gesetzen und Verordnungen
 
 ---
 
-* Neben dem Amateurfunkgesetz gibt es weitere Gesetze mit Regeln, die den Amateurfunk mit betreffen
-* Beispiel: das *Telekommunikationsgesetz (TKG)*
+Die wichtigsten Grundlagen:
+
+* *Fernmeldegesetz (FMG)*
+* *Verordnung über die Nutzung des Funkfrequenzspektrums (VNF)*
+* *Verordnung des BAKOM über die Nutzung des Funkfrequenzspektrums (VVNF)*
 
 ---
-[question:VE101]
+[question:VU001]
+
+---
+
+* Zuständig für die Belange des Amateurfunks ist das *Bundesamt für Kommunikation (BAKOM)*
+* Details stehen in Mitteilungen und Merkblättern sowie auf der Website des BAKOM
+* Auch andere Erlasse betreffen den Amateurfunk, z. B. die *Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)*
