@@ -28,6 +28,11 @@ German attribute is unchanged. Changed source labels remain pending translation.
 Functional attributes and script/style bodies must still match the previous
 source before automatic target alignment; do not bypass a genuine mismatch.
 
+Use an explicit `keep_canonical` review decision for previously approved local
+exceptions, including a retired solution still present upstream. This decision
+also prevents the importer's automatic creation of a nominally new object.
+Record the reason and the earlier approval in the synchronization audit.
+
 ## After validation and merge
 
 1. Record the exact integrated canonical commit and accepted audit locations.

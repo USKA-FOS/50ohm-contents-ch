@@ -114,10 +114,13 @@ def load_review_decisions(path: Path, changes: list[dict[str, Any]]) -> dict[tup
 
 
 def decision_allows_import(change: dict[str, Any], decisions: dict[tuple[str, str], str]) -> bool:
+    decision = decisions.get((str(change["object_type"]), str(change["source_key"])))
+    if decision == "keep_canonical":
+        return False
     # New source objects are safe to create without an additional approval.
     if change["action"] == "added":
         return True
-    return decisions.get((str(change["object_type"]), str(change["source_key"]))) == "to_be_imported"
+    return decision == "to_be_imported"
 
 
 def sha256_bytes(payload: bytes) -> str:
