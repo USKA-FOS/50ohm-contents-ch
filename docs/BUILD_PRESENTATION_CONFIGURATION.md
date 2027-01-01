@@ -75,3 +75,23 @@ This diagnostic is not published with the site. It does not change canonical
 question status or remove source references; those require a separate content
 operation. Use a generator containing these configuration options before
 selecting the updated publication profile.
+
+## Canonical question presentation files
+
+The selected language catalog supplies all website question presentation:
+`picture_question`, `picture_a` through `picture_d`, and `layout`. The question
+snapshot's own publication check runs before staging. The wrapper copies the
+catalog to both `fragenkatalog_4.json` and `fragenkatalog_4pre.json` without
+changing current publication bytes. It never copies presentation from an
+independent metadata file. Stale staged `metadata3b.json` and `metadata-ch.json`
+are removed, and no `question_metadata_file` option is generated.
+
+The independent `question_layout-ch.json` is staged under `contents/metadata/`
+when present in the same snapshot. Its absence does not prevent website
+construction. HTML does not consume its LaTeX scaling factors.
+
+Transfer enriched catalogs before deploying the new generator or updating
+review CI. The generator reads only the configured catalog, even if an old web
+metadata file still exists. An explicit empty `layout` means the standard CSS
+arrangement. Missing/invalid question presentation produces diagnostic warnings
+and safe rendering; missing or invalid global catalogs remain build errors.

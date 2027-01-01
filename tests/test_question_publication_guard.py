@@ -67,3 +67,30 @@ def test_staging_retains_legacy_rationale_normalization(tmp_path):
         staged = json.loads((target / "contents/questions" / name).read_text())
         assert staged["sections"][0]["sections"][0]["questions"][0]["HB.rationale"] == ["First", "Second"]
     assert json.loads(source.read_text()) == payload
+
+
+def test_slide_layout_is_independent_from_web_catalog(tmp_path):
+    catalog = tmp_path / "catalog.json"
+    catalog.write_text('{"sections": []}')
+    layout = tmp_path / "question_layout-ch.json"
+    layout.write_text('{}')
+    target = tmp_path / "input"
+    report = build.stage_questions(target, "de", {"de": catalog, "question_layout": layout})
+    assert (target / "contents/metadata/question_layout-ch.json").read_bytes() == layout.read_bytes()
+    assert len(report["presentation_files"]) == 1
+    assert "question_metadata_file" not in build.build_config(target, tmp_path / "output", generator_seed=1)
+
+
+def test_staging_removes_legacy_web_metadata_and_stale_slide_layout(tmp_path):
+    catalog = tmp_path / "catalog.json"
+    catalog.write_text('{"sections": []}')
+    target = tmp_path / "input"
+    obsolete = ["contents/questions/metadata3b.json", "contents/questions/metadata-ch.json",
+                "contents/metadata/question_layout-ch.json"]
+    for relative in obsolete:
+        path = target / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('{invalid')
+    build.stage_questions(target, "de", {"de": catalog})
+    assert all(not (target / relative).exists() for relative in obsolete)
+    assert "question_metadata_file" not in build.build_config(target, tmp_path / "output", generator_seed=1)

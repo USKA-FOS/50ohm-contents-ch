@@ -1021,11 +1021,14 @@ def question_pool_catalogs(question_pool_tag: str | None):
                 ["rebuild_canonical_outputs.py", "--repo-root", str(source_root),
                  "--check", "--work-dir", str(staging / "publication-check")],
             )
-            yield {
+            catalogs = {
                 "de": source_root / "question_pool_ch-de.json",
                 "fr": source_root / "builds/fr/question_pool_rev1_ch-fr.json",
                 "it": source_root / "builds/it/question_pool_rev1_ch-it.json",
             }
+            if "presentation_sources" in load_json(source_root / "pool/catalog.meta.json"):
+                catalogs["question_layout"] = source_root / "question_layout-ch.json"
+            yield catalogs
             return
         if question_pool_tag is None:
             raise RuntimeError("Missing pool/catalog.meta.json; prepare synchronized question publications before building.")
@@ -1088,10 +1091,26 @@ def stage_questions(target_root: Path, language: str, question_catalogs: dict[st
             write_json(questions_dir / filename, payload)
         else:
             (questions_dir / filename).write_bytes(source_bytes)
+    # All web presentation comes from this language's catalog. Never stage an
+    # independent image/layout source, including files exported from support data.
+    for filename in ("metadata3b.json", "metadata-ch.json"):
+        (questions_dir / filename).unlink(missing_ok=True)
+    presentation_usage = []
+    relative = "contents/metadata/question_layout-ch.json"
+    destination = target_root / relative
+    if "question_layout" in question_catalogs:
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(question_catalogs["question_layout"], destination)
+        presentation_usage.append({"path": relative, "action": "generated_from_question_pool",
+                                   "origin": "question_pool", "object_id": None,
+                                   "object_type": "question_presentation", "slot_keys": []})
+    else:
+        destination.unlink(missing_ok=True)
     return {
+        "presentation_files": presentation_usage,
         "question_catalog": str(source_build),
         "questions": question_count,
-        "usage": [
+        "usage": presentation_usage + [
             {
                 "path": "contents/questions/fragenkatalog_4.json",
                 "action": "overwritten_from_question_pool",
@@ -1196,7 +1215,6 @@ def validate_staged_generator_input(target_root: Path) -> None:
     required_files = [
         target_root / "contents" / "questions" / "fragenkatalog_4.json",
         target_root / "contents" / "questions" / "fragenkatalog_4pre.json",
-        target_root / "contents" / "questions" / "metadata3b.json",
     ]
     if EDITION_ROOT.is_dir():
         for edition_dir in sorted(EDITION_ROOT.iterdir()):
