@@ -31,5 +31,4 @@ Nimmt der Verein unter seinem Rufzeichen an einem Wettbewerb teil, muss der Name
 [question:BD209] 
 
 %Die Sprecherlaubnis gilt nur für den Sprechfunk. In Morsetelegrafie und digitalen Übertragungsverfahren ist aktives Mitmachen nicht vorgesehen.
-%[question:BD211]
 

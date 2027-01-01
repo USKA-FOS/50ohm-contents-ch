@@ -15,8 +15,6 @@
 ---
 [question:BD209]
 ---
-[question:BD211]
----
 
 ## L'attività radio di addestramento è un'attività radio …
 

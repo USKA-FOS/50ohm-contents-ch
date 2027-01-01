@@ -24,6 +24,5 @@ L’allievo utilizza quindi il nominativo dell’associazione e aggiunge il suff
 Se l’associazione partecipa a un concorso sotto il proprio nominativo, il nome dell’operatore non deve essere comunicato.
 [question:BD210] 
 [question:BD209] 
-[question:BD211]
 
 % Erklärtext zu BD211?

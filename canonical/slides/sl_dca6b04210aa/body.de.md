@@ -14,8 +14,6 @@
 ---
 [question:BD209]
 ---
-[question:BD211]
----
 
 ## Ausbildungsfunkbetrieb ist Funkbetrieb …
 

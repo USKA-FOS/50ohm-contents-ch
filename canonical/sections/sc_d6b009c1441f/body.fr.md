@@ -24,6 +24,5 @@ Le stagiaire utilise alors l’indicatif d’appel de l’association et y ajout
 Si l’association participe à un concours sous son indicatif d’appel, le nom de l’opérateur n’a pas besoin d’être communiqué.
 [question:BD210] 
 [question:BD209] 
-[question:BD211]
 
 % Erklärtext zu BD211?
