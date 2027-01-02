@@ -1,0 +1,2267 @@
+{
+  "captured_at": "2027-01-02T13:43:08.644813+00:00",
+  "items": [
+    {
+      "id": "9600_port",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:04:44.492405"
+    },
+    {
+      "id": "N_Ende",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-31 17:38:30.019859"
+    },
+    {
+      "id": "abtasttheorem",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-05 14:53:20.010962"
+    },
+    {
+      "id": "aequivalente_isotrope_strahlungsleistung_eirp_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 20:58:29.563275"
+    },
+    {
+      "id": "aequivalente_isotrope_strahlungsleistung_eirp_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 21:40:36.184233"
+    },
+    {
+      "id": "afsk",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.084772"
+    },
+    {
+      "id": "agc_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:55:01.575661"
+    },
+    {
+      "id": "agc_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:53:45.624786"
+    },
+    {
+      "id": "akku",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 16:55:18.051557"
+    },
+    {
+      "id": "alc",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:56:40.711668"
+    },
+    {
+      "id": "am",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 17:58:13.230262"
+    },
+    {
+      "id": "am_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:37:36.860838"
+    },
+    {
+      "id": "amateurfunkbaender",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 11:26:17.263252"
+    },
+    {
+      "id": "amateurfunkdienst",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:02:01.856745"
+    },
+    {
+      "id": "amateurfunkstelle",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 21:52:15.351838"
+    },
+    {
+      "id": "amplitude_periode",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2027-01-02 10:57:23.075154"
+    },
+    {
+      "id": "analog_vs_digital",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:02:48.831812"
+    },
+    {
+      "id": "anschrift",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 09:08:14.692507"
+    },
+    {
+      "id": "antenne_laenge_resonanz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 15:27:13.988895"
+    },
+    {
+      "id": "antennen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:18:17.449098"
+    },
+    {
+      "id": "antennen_baurecht_haftung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:27:21.356250"
+    },
+    {
+      "id": "antennen_beruehrung_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:29:46.220385"
+    },
+    {
+      "id": "antennen_beruehrung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:30:02.337246"
+    },
+    {
+      "id": "antennen_energieleitungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:27:25.277796"
+    },
+    {
+      "id": "antennenformen_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 15:24:08.834793"
+    },
+    {
+      "id": "antennenformen_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-28 10:20:37.699221"
+    },
+    {
+      "id": "antennengewinn",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 11:49:18.668003"
+    },
+    {
+      "id": "anti_alias_rekonstruktionsfilter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:32:37.078889"
+    },
+    {
+      "id": "anzeige_ortsfester_amateurfunkanlagen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 10:39:08.443420"
+    },
+    {
+      "id": "ardf",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:53:34.216509"
+    },
+    {
+      "id": "ask_fsk_afsk",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 15:52:59.813279"
+    },
+    {
+      "id": "aufbau_empfaenger",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:53:27.805703"
+    },
+    {
+      "id": "aufbau_sender",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 11:21:55.780520"
+    },
+    {
+      "id": "aurora_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:12.041433"
+    },
+    {
+      "id": "aurora_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:31:07.559245"
+    },
+    {
+      "id": "ausbildungsfunk",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:44:52.252176"
+    },
+    {
+      "id": "ausbildungsrufzeichen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-28 20:33:07.874833"
+    },
+    {
+      "id": "ausgangsleistung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-12 14:21:09.320614"
+    },
+    {
+      "id": "automatische_empfangsberichte",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:23:54.778949"
+    },
+    {
+      "id": "baken",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 19:50:47.003706"
+    },
+    {
+      "id": "bandbreite",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-30 08:32:33.532443"
+    },
+    {
+      "id": "bandbreite_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-30 08:32:50.018371"
+    },
+    {
+      "id": "bandreite_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-30 08:32:56.107095"
+    },
+    {
+      "id": "batterien_und_akkus",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 16:54:57.043630"
+    },
+    {
+      "id": "bauelemente",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-29 15:11:38.523390"
+    },
+    {
+      "id": "begrenzerverstaerker",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:00:45.536276"
+    },
+    {
+      "id": "besondere_anlaesse",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-29 09:37:26.548923"
+    },
+    {
+      "id": "betriebliche_abkuerzungen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 09:38:08.537598"
+    },
+    {
+      "id": "betriebsabwicklung",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:29:24.668070"
+    },
+    {
+      "id": "bfo_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:54:34.047034"
+    },
+    {
+      "id": "bfo_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 18:58:29.117615"
+    },
+    {
+      "id": "binaer",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:03:03.630213"
+    },
+    {
+      "id": "blitzerdung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:48:27.790486"
+    },
+    {
+      "id": "blitzschutz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:28:15.107683"
+    },
+    {
+      "id": "bodenwelle",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:23.596902"
+    },
+    {
+      "id": "brueckengleichrichter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 10:56:37.314846"
+    },
+    {
+      "id": "brueckenschaltung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 10:07:02.217884"
+    },
+    {
+      "id": "buchstabiertafel",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:28:49.557703"
+    },
+    {
+      "id": "computersteuerung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:03:48.044521"
+    },
+    {
+      "id": "contest",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-25 10:02:29.741196"
+    },
+    {
+      "id": "dac_adc",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-12 12:10:49.909238"
+    },
+    {
+      "id": "daempfungsglieder",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:50:24.719420"
+    },
+    {
+      "id": "datenuebertragungsrate",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-20 08:43:07.316234"
+    },
+    {
+      "id": "demodulator",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:40:36.118501"
+    },
+    {
+      "id": "detektorempfänger",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-12 12:21:56.575021"
+    },
+    {
+      "id": "dezibel_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:50:30.190683"
+    },
+    {
+      "id": "dezibel_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:50:34.974743"
+    },
+    {
+      "id": "digimod_uebersteuerung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:23:25.754870"
+    },
+    {
+      "id": "digimode_ssb",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-20 08:46:50.004996"
+    },
+    {
+      "id": "digital_iq",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:37:20.648641"
+    },
+    {
+      "id": "digital_voice",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-12 12:31:35.610910"
+    },
+    {
+      "id": "digitale_filter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-22 08:28:28.756608"
+    },
+    {
+      "id": "digitale_signalverarbeitung_einleitung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:26:59.931951"
+    },
+    {
+      "id": "diode_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 17:10:56.130227"
+    },
+    {
+      "id": "diode_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:18:49.087873"
+    },
+    {
+      "id": "dipol",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:18:22.525075"
+    },
+    {
+      "id": "doppelueberlagerungsempfaenger_doppelsuper",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-29 08:31:08.141128"
+    },
+    {
+      "id": "dummy_load_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 14:29:50.687142"
+    },
+    {
+      "id": "dummy_load_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 10:36:37.908817"
+    },
+    {
+      "id": "dx",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-17 08:48:49.680805"
+    },
+    {
+      "id": "dynamik_compressor_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 18:28:10.581369"
+    },
+    {
+      "id": "dynamik_kompressor_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:52:17.054613"
+    },
+    {
+      "id": "e_feld",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-10-26 20:32:55.635487"
+    },
+    {
+      "id": "effektive_strahlungsleistung_erp_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 20:46:06.047877"
+    },
+    {
+      "id": "effektive_strahlungsleistung_erp_2",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:00:29.626576"
+    },
+    {
+      "id": "einbau_kfz",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-08 10:00:11.116156"
+    },
+    {
+      "id": "elektrische_geaete_oeffnen_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:27:30.589266"
+    },
+    {
+      "id": "elektrische_geaete_oeffnen_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:28:01.939896"
+    },
+    {
+      "id": "elektrische_verlaengerung_verkuerzung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:01:46.642817"
+    },
+    {
+      "id": "elektromagnetische_vertraeglichkeit",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 19:46:30.000492"
+    },
+    {
+      "id": "em_feld",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:16:29.255153"
+    },
+    {
+      "id": "emitterschaltung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 15:20:47.375606"
+    },
+    {
+      "id": "empfangsstoerungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-20 19:10:41.887172"
+    },
+    {
+      "id": "endgespeiste_antennen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 12:06:27.494046"
+    },
+    {
+      "id": "erste_schritte",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 11:23:28.117508"
+    },
+    {
+      "id": "experimentelle_studien",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 08:56:17.305681"
+    },
+    {
+      "id": "exterritoriale_stationen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 07:39:25.668030"
+    },
+    {
+      "id": "fading",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:02.567036"
+    },
+    {
+      "id": "fehlererkennung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 17:37:08.027610"
+    },
+    {
+      "id": "fehlerkorrektur",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 18:07:53.269677"
+    },
+    {
+      "id": "fernbediente_automatische_stationen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 19:50:14.762360"
+    },
+    {
+      "id": "fernmeldegeheimnis_abhoerverbot",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 09:06:53.418821"
+    },
+    {
+      "id": "fernspeiseweiche",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:28:29.396728"
+    },
+    {
+      "id": "fm",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:35:14.324281"
+    },
+    {
+      "id": "fm_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-12 12:41:27.177727"
+    },
+    {
+      "id": "fm_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-07 17:23:10.558854"
+    },
+    {
+      "id": "formeln_umstellen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 17:03:45.150569"
+    },
+    {
+      "id": "fourier_transformation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-05 15:02:46.389677"
+    },
+    {
+      "id": "frequenz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2027-01-02 10:57:37.741804"
+    },
+    {
+      "id": "frequenzgenauigkeit",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:51:42.584151"
+    },
+    {
+      "id": "frequenzmessung_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:56:06.065570"
+    },
+    {
+      "id": "frequenzmessung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:42:55.512659"
+    },
+    {
+      "id": "frequenzspektrum",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 12:07:17.934519"
+    },
+    {
+      "id": "frequenzvervielfacher_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:07:55.892551"
+    },
+    {
+      "id": "frequenzvervielfacher_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 14:50:41.916298"
+    },
+    {
+      "id": "frequenzzuteilung",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 11:04:11.178196"
+    },
+    {
+      "id": "funkamateur",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:02:08.856046"
+    },
+    {
+      "id": "funken_im_ausland",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 10:59:59.605753"
+    },
+    {
+      "id": "funkfernschreiben",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-20 09:06:37.355774"
+    },
+    {
+      "id": "funkhorizont",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:12:56.193338"
+    },
+    {
+      "id": "funkwellen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2027-01-02 10:57:16.120513"
+    },
+    {
+      "id": "fusspunktimpedanz_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-07 14:34:02.797137"
+    },
+    {
+      "id": "fusspunktimpedanz_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:00:32.978730"
+    },
+    {
+      "id": "gebuehren_beitraege",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 09:20:50.062109"
+    },
+    {
+      "id": "gefahren",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 21:48:06.222415"
+    },
+    {
+      "id": "gesetze_vorschriften",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:01:53.372754"
+    },
+    {
+      "id": "gewerblich",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 10:54:11.654032"
+    },
+    {
+      "id": "gleich_und_wechselspannung",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:10:53.614272"
+    },
+    {
+      "id": "gleichrichter_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.084779"
+    },
+    {
+      "id": "gleichrichter_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 21:15:01.063697"
+    },
+    {
+      "id": "greyline",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:40.602204"
+    },
+    {
+      "id": "h_feld",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-10-27 08:02:18.776156"
+    },
+    {
+      "id": "halbleiter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 08:12:51.731420"
+    },
+    {
+      "id": "halbleiter_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 09:51:08.583730"
+    },
+    {
+      "id": "halbwertsbreite",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:06:14.172337"
+    },
+    {
+      "id": "iaru_bandplan",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 11:51:38.169438"
+    },
+    {
+      "id": "iaru_bandplan_2m",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 11:51:32.728818"
+    },
+    {
+      "id": "iaru_bandplan_70cm",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 11:51:28.480146"
+    },
+    {
+      "id": "impedanztransformation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 09:48:41.051306"
+    },
+    {
+      "id": "innenwiderstand",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:50:42.417559"
+    },
+    {
+      "id": "integrierte_schaltkreise",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 09:58:58.851587"
+    },
+    {
+      "id": "intermodulation_kreuzmodulation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-24 20:15:21.803471"
+    },
+    {
+      "id": "internationale_landeskenner",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 07:43:24.776578"
+    },
+    {
+      "id": "ionosphaere",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:35.696754"
+    },
+    {
+      "id": "ionosphaere_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:41.576785"
+    },
+    {
+      "id": "ionosphaere_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:31:27.975255"
+    },
+    {
+      "id": "iq_verfahren",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-05 15:32:27.966391"
+    },
+    {
+      "id": "itu_regionen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-17 08:48:56.142040"
+    },
+    {
+      "id": "kabeldaempfung_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086380"
+    },
+    {
+      "id": "kabeldaempfung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:43:52.287245"
+    },
+    {
+      "id": "kanalcodierung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 17:34:52.445588"
+    },
+    {
+      "id": "klubstationen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-28 09:09:27.397654"
+    },
+    {
+      "id": "koaxsteckverbinder",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086382"
+    },
+    {
+      "id": "kollektorschaltung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 15:17:38.682224"
+    },
+    {
+      "id": "kondensator_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-10-29 08:07:56.640873"
+    },
+    {
+      "id": "kondensator_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:15:34.779681"
+    },
+    {
+      "id": "ladung_energie",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 15:05:28.658738"
+    },
+    {
+      "id": "langer_kurzer_weg_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 20:46:21.879244"
+    },
+    {
+      "id": "langer_kurzer_weg_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:32:17.937936"
+    },
+    {
+      "id": "latenz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-05 15:37:25.742537"
+    },
+    {
+      "id": "lecherleitung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 13:43:49.447038"
+    },
+    {
+      "id": "leistung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 12:32:42.759888"
+    },
+    {
+      "id": "leistung_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 08:15:18.955801"
+    },
+    {
+      "id": "leistungsvertaerker",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-02 09:29:11.202565"
+    },
+    {
+      "id": "leiter_nichtleiter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:52:43.016508"
+    },
+    {
+      "id": "leiterwiderstand",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 08:12:30.677655"
+    },
+    {
+      "id": "leitung_phasenverschiebung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 09:39:18.705381"
+    },
+    {
+      "id": "linkstrecken",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-27 15:59:03.525139"
+    },
+    {
+      "id": "locator",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-25 11:37:20.122321"
+    },
+    {
+      "id": "logbuch",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-28 10:32:51.508588"
+    },
+    {
+      "id": "low_noise_block",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:29:09.902693"
+    },
+    {
+      "id": "mantelwellen_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086384"
+    },
+    {
+      "id": "mantelwellen_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-11 16:54:02.945550"
+    },
+    {
+      "id": "mapping",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 16:18:17.537171"
+    },
+    {
+      "id": "mehrwegeausbreitung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:30:59.637831"
+    },
+    {
+      "id": "mischer",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-24 20:48:44.038122"
+    },
+    {
+      "id": "mischer_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-23 19:07:32.120083"
+    },
+    {
+      "id": "modulationsarten",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-24 20:50:14.471017"
+    },
+    {
+      "id": "modulatoren",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-28 20:11:36.317496"
+    },
+    {
+      "id": "moegel_dellinger_effekt",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:48.409357"
+    },
+    {
+      "id": "morsetelegrafie",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 15:35:09.095643"
+    },
+    {
+      "id": "muf_luf_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:16.868072"
+    },
+    {
+      "id": "muf_luf_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 12:36:41.942769"
+    },
+    {
+      "id": "n_blitzschutz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:28:06.307034"
+    },
+    {
+      "id": "naeherungsformel_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 20:46:49.219825"
+    },
+    {
+      "id": "naeherungsformel_2",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:00:55.322407"
+    },
+    {
+      "id": "nahfeld",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:00:44.989846"
+    },
+    {
+      "id": "netzgeraet_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-07 16:17:51.045992"
+    },
+    {
+      "id": "nicht_sinus_signale",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-02 09:17:08.117419"
+    },
+    {
+      "id": "noise_reduction",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-29 08:05:15.863722"
+    },
+    {
+      "id": "notchfilter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:55:43.963073"
+    },
+    {
+      "id": "notfunk",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:42:22.989002"
+    },
+    {
+      "id": "nur_mit_afu_stellen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:47:22.870566"
+    },
+    {
+      "id": "nvis",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-22 14:26:41.196308"
+    },
+    {
+      "id": "ofdm",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 07:25:25.802356"
+    },
+    {
+      "id": "offene_sprache",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:46:56.532863"
+    },
+    {
+      "id": "offsetspiegel",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-23 18:58:56.112410"
+    },
+    {
+      "id": "ohmsches_gesetz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:55:55.227707"
+    },
+    {
+      "id": "oszillator_dds",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:59:09.024171"
+    },
+    {
+      "id": "oszillator_gpsdo",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 14:46:48.752901"
+    },
+    {
+      "id": "oszillator_pll",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:03:52.393885"
+    },
+    {
+      "id": "oszillator_schaltungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:53:15.741485"
+    },
+    {
+      "id": "oszillator_spannungsstabilitaet",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:50:31.995817"
+    },
+    {
+      "id": "oszillator_tcxo_ocxo",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:46:13.618091"
+    },
+    {
+      "id": "oszillator_vco",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:41:42.798429"
+    },
+    {
+      "id": "oszillatoren",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-27 12:22:21.754879"
+    },
+    {
+      "id": "oszilloskop_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 12:43:41.465591"
+    },
+    {
+      "id": "oszilloskop_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:48:31.698567"
+    },
+    {
+      "id": "paketvermittelte_netzwerke",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:15:33.462477"
+    },
+    {
+      "id": "parabolspiegel_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086386"
+    },
+    {
+      "id": "parasitaere_schwingungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-02 09:29:41.406960"
+    },
+    {
+      "id": "parbolspiegel_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-23 19:42:26.729255"
+    },
+    {
+      "id": "persoenliche_rufzeichen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-28 23:00:24.089327"
+    },
+    {
+      "id": "personenschutzabstand",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 17:45:05.966629"
+    },
+    {
+      "id": "personenschutzabstand_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 20:46:49.219826"
+    },
+    {
+      "id": "personenschutzabstand_3",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:01:03.917034"
+    },
+    {
+      "id": "personenschutzabstand_grenzwerte",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-30 20:46:49.219826"
+    },
+    {
+      "id": "personenschutzabstand_richtantennen",
+      "status": "Freigegeben",
+      "stage": "2W",
+      "updated_at": "2027-01-02 11:01:13.771176"
+    },
+    {
+      "id": "phase",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 09:40:33.123194"
+    },
+    {
+      "id": "photovoltaik",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 12:28:38.824251"
+    },
+    {
+      "id": "physikalische_stromrichtung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 08:07:07.509421"
+    },
+    {
+      "id": "pileup",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-25 09:44:20.986416"
+    },
+    {
+      "id": "pm",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:57:50.453167"
+    },
+    {
+      "id": "polarisation",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 16:51:08.875622"
+    },
+    {
+      "id": "polarisation_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-23 23:40:01.804658"
+    },
+    {
+      "id": "polarisation_3",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-23 23:40:51.553007"
+    },
+    {
+      "id": "polarmodulation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:54:20.424622"
+    },
+    {
+      "id": "primaerer_sekundaerer_funkdienst",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 17:37:15.131542"
+    },
+    {
+      "id": "psk",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 11:06:17.220298"
+    },
+    {
+      "id": "q_schluessel",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 16:52:41.370745"
+    },
+    {
+      "id": "qam",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-11 07:27:37.658436"
+    },
+    {
+      "id": "qsl_karten",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-28 12:49:06.274791"
+    },
+    {
+      "id": "quellencodierung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 17:28:40.967570"
+    },
+    {
+      "id": "rauch_und_morsezeichen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:28:20.157801"
+    },
+    {
+      "id": "rauschen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:31:05.579096"
+    },
+    {
+      "id": "recht_zum_selbstbau",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 19:45:28.959325"
+    },
+    {
+      "id": "reihe_parallel_gemischt",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:23:05.359730"
+    },
+    {
+      "id": "reihe_parallel_kondensator",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 10:12:54.851272"
+    },
+    {
+      "id": "reihe_parallel_widerstand",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-11 11:37:55.690034"
+    },
+    {
+      "id": "reihe_parallel_widerstandsnetz_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-11 11:47:42.523343"
+    },
+    {
+      "id": "reihe_parallel_widerstandsnetz_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:20:56.428637"
+    },
+    {
+      "id": "reihenschaltung_spule",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 10:19:36.862296"
+    },
+    {
+      "id": "relaisfunkstellen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-31 16:15:37.705924"
+    },
+    {
+      "id": "remote_station",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 15:16:43.937816"
+    },
+    {
+      "id": "remote_stationen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 19:50:28.321802"
+    },
+    {
+      "id": "restwelligkeit",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 12:43:55.696647"
+    },
+    {
+      "id": "rit",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-29 13:53:29.904200"
+    },
+    {
+      "id": "rst",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 15:41:22.330300"
+    },
+    {
+      "id": "rufzeichen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 11:23:43.794492"
+    },
+    {
+      "id": "rufzeichenaufbau",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 18:04:29.650367"
+    },
+    {
+      "id": "rufzeichenzusaetze",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 16:14:23.690601"
+    },
+    {
+      "id": "rundstrahler",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:46:43.421643"
+    },
+    {
+      "id": "s_meter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:37:00.997295"
+    },
+    {
+      "id": "sampling_quantisierung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 09:29:23.501259"
+    },
+    {
+      "id": "satelliten",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-18 10:53:03.973037"
+    },
+    {
+      "id": "satelliten_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-25 13:22:44.546310"
+    },
+    {
+      "id": "scatter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 15:08:35.222276"
+    },
+    {
+      "id": "schaltnetzteil_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086390"
+    },
+    {
+      "id": "schaltnetzteil_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:27:49.038565"
+    },
+    {
+      "id": "schutzerdung_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:28:18.981112"
+    },
+    {
+      "id": "schutzerdung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:29:00.749370"
+    },
+    {
+      "id": "schwingkreis_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-07 16:37:25.783926"
+    },
+    {
+      "id": "schwingkreis_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 14:34:11.748009"
+    },
+    {
+      "id": "sende_empfangsketten",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-09 18:17:48.866485"
+    },
+    {
+      "id": "sender_messungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 10:30:37.363703"
+    },
+    {
+      "id": "senderausgangsleistung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-29 08:44:21.866489"
+    },
+    {
+      "id": "shannon_hartley_gesetzt",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 07:29:47.815563"
+    },
+    {
+      "id": "sicherungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086391"
+    },
+    {
+      "id": "sinusschwingung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2027-01-02 10:57:30.637449"
+    },
+    {
+      "id": "skineffekt",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-22 10:01:40.171519"
+    },
+    {
+      "id": "snr_rauschzahl",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:30:36.033153"
+    },
+    {
+      "id": "spannung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:51:42.032620"
+    },
+    {
+      "id": "spannungsmessung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-17 16:59:39.862311"
+    },
+    {
+      "id": "spannungsquelle",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 12:58:29.565184"
+    },
+    {
+      "id": "spannungsstabilisierung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:28:22.834308"
+    },
+    {
+      "id": "spannungsteiler_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:21:39.696965"
+    },
+    {
+      "id": "spannungsteiler_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:22:03.432487"
+    },
+    {
+      "id": "spannungswandler",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 10:49:06.391108"
+    },
+    {
+      "id": "spiegelfrequenzen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 18:45:01.993845"
+    },
+    {
+      "id": "spitze_effektiv_wert",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:50:22.959824"
+    },
+    {
+      "id": "split_betrieb",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-25 09:50:11.079802"
+    },
+    {
+      "id": "sporadic_e_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:25.751692"
+    },
+    {
+      "id": "sporadic_e_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:20:35.633930"
+    },
+    {
+      "id": "sporadic_e_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:31:18.048618"
+    },
+    {
+      "id": "sprachsignale",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-07 16:18:31.229576"
+    },
+    {
+      "id": "sprungdistanz_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:14:09.806268"
+    },
+    {
+      "id": "sprungdistanz_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:31:50.650992"
+    },
+    {
+      "id": "spule_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-10-27 08:14:57.837195"
+    },
+    {
+      "id": "spule_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 13:24:56.113126"
+    },
+    {
+      "id": "squelch",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:55:33.769359"
+    },
+    {
+      "id": "squelch_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 20:38:46.528144"
+    },
+    {
+      "id": "ssb",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 18:01:39.828773"
+    },
+    {
+      "id": "ssb_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 13:33:08.496725"
+    },
+    {
+      "id": "ssb_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:48:23.871681"
+    },
+    {
+      "id": "sstv",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:46:37.080403"
+    },
+    {
+      "id": "standortwahl",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-28 20:21:59.210916"
+    },
+    {
+      "id": "statische_aufladung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:29:40.299084"
+    },
+    {
+      "id": "steckverbinder_bnc",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086393"
+    },
+    {
+      "id": "steckverbinder_n",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086394"
+    },
+    {
+      "id": "steckverbinder_pl",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086394"
+    },
+    {
+      "id": "steckverbinder_sma",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086395"
+    },
+    {
+      "id": "stoerungen_elektronischer_geraete_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-25 15:05:51.412024"
+    },
+    {
+      "id": "stoerungen_elektronischer_geraete_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-25 15:06:26.644798"
+    },
+    {
+      "id": "stoerungen_vermeiden",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-25 15:05:39.818665"
+    },
+    {
+      "id": "strahlengang_aufenthalt",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-30 19:30:08.939121"
+    },
+    {
+      "id": "strom",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:51:57.479964"
+    },
+    {
+      "id": "strom_spannung_messung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 13:35:03.074732"
+    },
+    {
+      "id": "strom_spannung_messung_3",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-14 20:41:22.158629"
+    },
+    {
+      "id": "strom_spannung_speisung_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086395"
+    },
+    {
+      "id": "strom_spannung_speisung_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-07 16:53:19.903123"
+    },
+    {
+      "id": "stromkreis",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 08:48:13.642456"
+    },
+    {
+      "id": "strommessung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 09:03:38.577247"
+    },
+    {
+      "id": "swr",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-08 10:07:32.337369"
+    },
+    {
+      "id": "swr_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086396"
+    },
+    {
+      "id": "swr_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-29 12:06:30.860120"
+    },
+    {
+      "id": "swr_meter_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086397"
+    },
+    {
+      "id": "swr_meter_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 11:05:24.475454"
+    },
+    {
+      "id": "symbole_symbolrate",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-16 16:02:49.813074"
+    },
+    {
+      "id": "symbolumschaltung_bandbreite",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-04 16:33:34.301373"
+    },
+    {
+      "id": "synchronisation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-22 07:56:23.665671"
+    },
+    {
+      "id": "tote_zone_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:55.016995"
+    },
+    {
+      "id": "tote_zone_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-29 11:31:40.665216"
+    },
+    {
+      "id": "transistor_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 09:51:07.655000"
+    },
+    {
+      "id": "transistor_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:19:43.508377"
+    },
+    {
+      "id": "transverter_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-10 11:25:44.639796"
+    },
+    {
+      "id": "transverter_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 14:52:27.426450"
+    },
+    {
+      "id": "traps",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:30:35.844943"
+    },
+    {
+      "id": "trennschaerfe_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 19:18:16.362371"
+    },
+    {
+      "id": "trennschaerfe_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-29 13:50:45.164237"
+    },
+    {
+      "id": "troposphaere",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:13:03.535240"
+    },
+    {
+      "id": "troposphaere_2",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 20:33:05.923943"
+    },
+    {
+      "id": "troposphaere_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-19 21:48:27.035078"
+    },
+    {
+      "id": "trxmodulation",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 13:45:46.479298"
+    },
+    {
+      "id": "ueberlagerungsempfaenger_einfachsuper_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 14:01:45.947425"
+    },
+    {
+      "id": "ueberlagerungsempfaenger_einfachsuper_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 18:42:34.336394"
+    },
+    {
+      "id": "uebertrager_1",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-10 09:44:45.437686"
+    },
+    {
+      "id": "uebertrager_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-30 11:17:23.292084"
+    },
+    {
+      "id": "uebertragungsleitungen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086399"
+    },
+    {
+      "id": "uebertragungsleitungen_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-28 10:22:50.667715"
+    },
+    {
+      "id": "uebertragungsleitungen_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 14:09:30.876906"
+    },
+    {
+      "id": "umwegleitung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 09:54:14.524434"
+    },
+    {
+      "id": "unerwuenschte_aussendungen_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-12 19:54:48.242839"
+    },
+    {
+      "id": "unerwuenschte_aussendungen_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-30 08:36:49.532867"
+    },
+    {
+      "id": "unerwuenschte_aussendungen_3",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-11-30 11:37:28.289353"
+    },
+    {
+      "id": "unmodulierter_traeger",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:28:44.351466"
+    },
+    {
+      "id": "verkuerzungsfaktor_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-07 14:32:19.185157"
+    },
+    {
+      "id": "verkuerzungsfaktor_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 07:57:42.889020"
+    },
+    {
+      "id": "verstaerker",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 15:00:00.234340"
+    },
+    {
+      "id": "verstaerker_begrenzung_bandbreite",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:18:54.537482"
+    },
+    {
+      "id": "verstaerker_eigenschwingung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:17:53.385396"
+    },
+    {
+      "id": "verstaerker_klasse",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 15:22:20.974016"
+    },
+    {
+      "id": "verstaerker_linearverstaerker",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:15:19.544463"
+    },
+    {
+      "id": "verstaerker_wirkungsgrad",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 15:13:02.576423"
+    },
+    {
+      "id": "verstoesse_und_folgen",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-31 09:22:28.932185"
+    },
+    {
+      "id": "vielfachzugriff",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 08:26:01.667422"
+    },
+    {
+      "id": "vna_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086402"
+    },
+    {
+      "id": "vna_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 09:38:33.659177"
+    },
+    {
+      "id": "vollweggleichrichter",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 12:27:51.239821"
+    },
+    {
+      "id": "vor_rueck_verhaeltnis",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:05:40.787587"
+    },
+    {
+      "id": "vorverstaerker_daempfungsglied",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-01 19:48:10.905094"
+    },
+    {
+      "id": "vox",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-03 07:55:22.889046"
+    },
+    {
+      "id": "wasserfall",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 17:19:40.266225"
+    },
+    {
+      "id": "wechselstrom_leistung",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-26 08:15:18.955802"
+    },
+    {
+      "id": "wellenausbreitung",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-09-29 20:31:29.843609"
+    },
+    {
+      "id": "wellenlaenge",
+      "status": "Freigegeben",
+      "stage": "2F",
+      "updated_at": "2026-12-26 17:02:26.594021"
+    },
+    {
+      "id": "wellenlaenge_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-25 18:27:06.615502"
+    },
+    {
+      "id": "wellenwiderstand",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:39:04.167440"
+    },
+    {
+      "id": "widerstand_materialien",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-28 14:31:17.905772"
+    },
+    {
+      "id": "widerstand_ntc_ptc",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-12-10 09:29:16.286171"
+    },
+    {
+      "id": "widerstand_smd",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:56:27.541119"
+    },
+    {
+      "id": "widerstand_toleranz",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 11:02:27.790818"
+    },
+    {
+      "id": "widerstandsfarbcode",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-07-29 14:08:01.350758"
+    },
+    {
+      "id": "yagi_uda_1",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-11-09 19:05:45.120005"
+    },
+    {
+      "id": "yagi_uda_2",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-09-17 14:13:14.086404"
+    },
+    {
+      "id": "yagi_uda_3",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-10-21 08:03:54.171244"
+    },
+    {
+      "id": "zehnerpotenzen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2027-01-02 10:57:03.062044"
+    },
+    {
+      "id": "zeigerinstrumente_ablesen",
+      "status": "Freigegeben",
+      "stage": "1F",
+      "updated_at": "2026-08-05 10:54:41.609612"
+    }
+  ]
+}

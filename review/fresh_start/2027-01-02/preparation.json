@@ -1,0 +1,101 @@
+{
+  "kind": "fr_it_fresh_review_preparation",
+  "operator_decision": "ISQ confirms all FR/IT progress and reservations are training data to reset; retain accounts and permissions",
+  "german_modified": false,
+  "canonical_commit": "ae36ccb32402f3e642b4f9d310d44fe2a8354176",
+  "generator_tag": "v1.0.0-beta.1",
+  "questions_tag": "v1.0.0-beta.1-qp1",
+  "backup": {
+    "backup_directory": "/home/dev/50ohm-review-workflow-backups/fresh-start-20270102T134725Z",
+    "manifest_sha256": "db6f1883609f3e8caddfbe12b0c389e5695a1f400316d105baffc1b626e8f414",
+    "languages": {
+      "fr": {
+        "counts": {
+          "audit_log": 38,
+          "review_items": 377,
+          "users": 5
+        },
+        "integrity": "ok"
+      },
+      "it": {
+        "counts": {
+          "audit_log": 45,
+          "review_items": 377,
+          "users": 5
+        },
+        "integrity": "ok"
+      }
+    },
+    "services_preserved": true,
+    "reset_performed": false
+  },
+  "archival_tags": {
+    "fr": {
+      "tag": "archive/review-fr-before-reset-20270102",
+      "commit": "3de0bdf12888e4d7241554856884d9046e537d7c"
+    },
+    "it": {
+      "tag": "archive/review-it-before-reset-20270102",
+      "commit": "46cee15ffbc949a00262fee4bde2afe40fc95078"
+    }
+  },
+  "source_gate_snapshot_at": "2027-01-02T13:43:08.644813+00:00",
+  "sections": 377,
+  "eligible": 377,
+  "reset_executed": false,
+  "branches_replaced": false,
+  "candidates": {
+    "fr": {
+      "candidate_branch": "prepare/review-fr-start-20270102",
+      "commit": "0ed67b6ccd06d71e6847426c9c087418e4bcd981",
+      "worktree": "tmp/review-fresh-start-20270102/branches/fr",
+      "publication_branch": "review/fr/main",
+      "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
+      "pushed": false
+    },
+    "it": {
+      "candidate_branch": "prepare/review-it-start-20270102",
+      "commit": "7ee5a416671b01e4651fe8be8a45e5f3d61ec09d",
+      "worktree": "tmp/review-fresh-start-20270102/branches/it",
+      "publication_branch": "review/it/main",
+      "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
+      "pushed": false
+    }
+  },
+  "candidate_validation": {
+    "fr": {
+      "sections": 377,
+      "eligible": 377,
+      "chapter_introductions": 23,
+      "export_files_hashed": 4354,
+      "html_files": 1180,
+      "generator_status": true,
+      "section_chapter_solution_controls": true,
+      "language_paths": true,
+      "workflow_preserved": true
+    },
+    "it": {
+      "sections": 377,
+      "eligible": 377,
+      "chapter_introductions": 23,
+      "export_files_hashed": 4354,
+      "html_files": 1180,
+      "generator_status": true,
+      "section_chapter_solution_controls": true,
+      "language_paths": true,
+      "workflow_preserved": true
+    }
+  },
+  "reset_tool": {
+    "repository": "50ohm-review-workflow-tool",
+    "branch": "feature/fr-it-review-fresh-start",
+    "commit": "7af73de8ed411fb7f782adcc6e5b29f74d994a3d",
+    "file": "reset_training_review.py",
+    "sha256": "373fe10d79f20637a96e718a3a867e5ee6a2a2b2cd1d127c8fa19ad2b8daf4c7",
+    "unit_and_api_tests_passed": 10,
+    "real_schema_full_manifest_tests": 2,
+    "production_applied": false
+  },
+  "branch_update_policy": "Fast-forward replacement commits; old history and archive tags retained",
+  "preparation_complete": true
+}
