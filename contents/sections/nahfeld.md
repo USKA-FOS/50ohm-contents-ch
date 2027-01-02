@@ -15,7 +15,7 @@ Nach der Formelsammlung erstreckt sich das reaktive Nahfeld bis zum Beginn des s
 
 $d \le \dfrac{\lambda}{2 \cdot \pi}$
 
-von der Antenne, wobei $\lambda$ die Wellenlänge bezeichnet. Bei größeren Abständen beginnt das strahlende Nahfeld. Der Abstand dieser Grenze ist somit von der Wellenlänge abhängig. Bei einer Wellenlänge von beispielsweise $\qty{20}{\meter}$ ergibt sich:
+von der Antenne, wobei $\lambda$ die Wellenlänge bezeichnet. Bei grösseren Abständen beginnt das strahlende Nahfeld. Der Abstand dieser Grenze ist somit von der Wellenlänge abhängig. Bei einer Wellenlänge von beispielsweise $\qty{20}{\meter}$ ergibt sich:
 
 $d = \frac{\qty{20}{\meter}}{2 \cdot \pi} \approx \qty{3,18}{\meter}$
 
@@ -33,23 +33,23 @@ $\begin{split} \underline{E}(r)~=~&\left( \underbrace{\frac{A}{r^3}}_{\text{quas
 
 $ \underline{H}(r)~=~\left( \underbrace{j\,\frac{D}{r^2}}_{\text{induktiv}} + \underbrace{\frac{F}{r}}_{\text{Strahlung}} \right) e^{-jkr}. $
 
-Die unterstrichenen Größen sind komplex und beschreiben neben der Stärke auch die Phase der jeweiligen Feldanteile. Faktoren wie $j$ oder $-j$ in den vollständigen Feldgleichungen entsprechen dabei Phasenverschiebungen von $\qty{90}{\degree}$ beziehungsweise $\qty{-90}{\degree}$.
+Die unterstrichenen Grössen sind komplex und beschreiben neben der Stärke auch die Phase der jeweiligen Feldanteile. Faktoren wie $j$ oder $-j$ in den vollständigen Feldgleichungen entsprechen dabei Phasenverschiebungen von $\qty{90}{\degree}$ beziehungsweise $\qty{-90}{\degree}$.
 
 Da die einzelnen Anteile unterschiedlich schnell mit dem Abstand $r$ abnehmen, verändert sich ihr Verhältnis zueinander. Dadurch hängt auch die Phasendifferenz zwischen elektrischer und magnetischer Feldstärke im Nahfeld vom Abstand, von der Richtung und von der Antennenform ab.
 
-Für ein vollständiges Verständnis sind die einzelnen Vektorkomponenten der Feldgleichungen zu betrachten. Diese Zusammenhänge gehen deutlich über die Lerninhalte für die HB9-Konzession hinaus und sind für die Prüfung nicht relevant.
+Für ein vollständiges Verständnis sind die einzelnen Vektorkomponenten der Feldgleichungen zu betrachten. Diese Zusammenhänge gehen deutlich über die Lerninhalte für den HB9-Fähigkeitsausweis hinaus und sind für die Prüfung nicht relevant.
 </indepth>
 
 [question:AK101]
 
-Schaut man sich den Verlauf des elektrischen und magnetischen Feldes für eine Dipolantenne über diese Bereiche in Abbildung [ref:a_dipol_feld_e_h] an, so erkennt man, dass die beiden Feldgrößen nicht die gleichen Beträge haben. Das elektrische Feld ist wesentlich stärker als das magnetische Feld. Bei einer magnetischen Loop-Antenne in Abbildung [ref:a_loop_feld_e_h] ist es genau umgekehrt: Das magnetische Feld ist wesentlich stärker als das elektrische Feld.
+Schaut man sich den Verlauf des elektrischen und magnetischen Feldes für eine Dipolantenne über diese Bereiche in Abbildung [ref:a_dipol_feld_e_h] an, so erkennt man, dass die beiden Feldgrössen nicht die gleichen Beträge haben. Das elektrische Feld ist wesentlich stärker als das magnetische Feld. Bei einer magnetischen Loop-Antenne in Abbildung [ref:a_loop_feld_e_h] ist es genau umgekehrt: Das magnetische Feld ist wesentlich stärker als das elektrische Feld.
 
 <margin>
 [picture:1114:a_dipol_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Dipolantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).]
 [picture:1115:a_loop_feld_e_h:Verlauf der elektrischen und magnetischen Feldstärke einer Loopantenne über die Bereiche Nahfeld und Fernfeld (logarithmisch).]
 </margin>
 
-Insbesondere im reaktiven Nahfeld können aufgrund der starken, mit zunehmendem Abstand rasch abfallenden elektrischen oder magnetischen Feldanteile hohe lokale Feldstärken auftreten. Dieser Bereich wird als *reaktiv* bezeichnet, weil ein großer Teil der Feldenergie nicht abgestrahlt wird, sondern zwischen Antenne und Feld hin- und herpendelt. Genau wie bei einem Kondensator (elektrisches Feld) oder einer Spule (magnetisches Feld) wird die im reaktiven Nahfeld gespeicherte Energie nicht verbraucht, sondern phasenverschoben zur Antenne zurückgegeben – dieses Pendeln zwischen Feld und Antenne entspricht dem Blindanteil der Antennenimpedanz, während nur der Wirkanteil (Strahlungswiderstand) tatsächlich abgestrahlte Leistung beschreibt.
+Insbesondere im reaktiven Nahfeld können aufgrund der starken, mit zunehmendem Abstand rasch abfallenden elektrischen oder magnetischen Feldanteile hohe lokale Feldstärken auftreten. Dieser Bereich wird als *reaktiv* bezeichnet, weil ein grosser Teil der Feldenergie nicht abgestrahlt wird, sondern zwischen Antenne und Feld hin- und herpendelt. Genau wie bei einem Kondensator (elektrisches Feld) oder einer Spule (magnetisches Feld) wird die im reaktiven Nahfeld gespeicherte Energie nicht verbraucht, sondern phasenverschoben zur Antenne zurückgegeben – dieses Pendeln zwischen Feld und Antenne entspricht dem Blindanteil der Antennenimpedanz, während nur der Wirkanteil (Strahlungswiderstand) tatsächlich abgestrahlte Leistung beschreibt.
 
 Im *strahlenden Nahfeld* im Bereich
 
@@ -61,7 +61,7 @@ Das *Fernfeld* beginnt nach der hier verwendeten Definition bei einem Abstand vo
 
 $d \ge 4\cdot\lambda$
 
-von der Antenne. In diesem Bereich nehmen die elektrische und die magnetische Feldstärke jeweils proportional zu $\frac{1}{d}$ ab. Außerdem stehen beide Feldkomponenten in einem festen Verhältnis zueinander und besitzen eine konstante Phasenbeziehung.
+von der Antenne. In diesem Bereich nehmen die elektrische und die magnetische Feldstärke jeweils proportional zu $\frac{1}{d}$ ab. Ausserdem stehen beide Feldkomponenten in einem festen Verhältnis zueinander und besitzen eine konstante Phasenbeziehung.
 
 ---
 
@@ -69,17 +69,17 @@ Das Verhältnis der Beträge von elektrischer und magnetischer Feldstärke wird 
 
 $Z_\mathrm{F}(d)=\left|\frac{E(d)}{H(d)}\right|$
 
-Abbildung [ref:a_feldwellenwiderstand] zeigt, wie sich der Feldwellenwiderstand mit zunehmendem Abstand von der Antenne verändert. Im reaktiven Nahfeld hängt er stark von der Antennenform, der betrachteten Richtung und dem Abstand ab. Er kann dort deutlich größer oder kleiner als der Feldwellenwiderstand des freien Raums sein.
+Abbildung [ref:a_feldwellenwiderstand] zeigt, wie sich der Feldwellenwiderstand mit zunehmendem Abstand von der Antenne verändert. Im reaktiven Nahfeld hängt er stark von der Antennenform, der betrachteten Richtung und dem Abstand ab. Er kann dort deutlich grösser oder kleiner als der Feldwellenwiderstand des freien Raums sein.
 
 <margin>
 [picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (logarithmisch).]
 </margin>
 
-Im strahlenden Nahfeld nähert sich das Verhältnis von elektrischer und magnetischer Feldstärke zunehmend dem Wert des freien Raums an. Im Fernfeld ist der Feldwellenwiderstand schließlich konstant und beträgt näherungsweise:
+Im strahlenden Nahfeld nähert sich das Verhältnis von elektrischer und magnetischer Feldstärke zunehmend dem Wert des freien Raums an. Im Fernfeld ist der Feldwellenwiderstand schliesslich konstant und beträgt näherungsweise:
 
 $Z_0 = \sqrt{\dfrac{\mu_0}{\varepsilon_0}} \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 
-Der Feldwellenwiderstand des freien Raums verknüpft die elektrischen und magnetischen Feldgrößen miteinander. Er ist ein Maß dafür, wie stark die elektrische Feldstärke im Verhältnis zur magnetischen Feldstärke ist. 
+Der Feldwellenwiderstand des freien Raums (auch *Wellenwiderstand im Vakuum* genannt) verknüpft die elektrischen und magnetischen Feldgrössen miteinander. Er ist ein Mass dafür, wie stark die elektrische Feldstärke im Verhältnis zur magnetischen Feldstärke ist. 
 
 [question:AK102]
 
