@@ -1,5 +1,5 @@
 <left>
-[photo:58:n_klubstationen_klubstation:Die Klubstation DL0AO des DARC-Ortsverbands Amberg]
+[photo:1014:n_klubstationen_klubstation:Die Klubstation HB9CL]
 </left>
 <right>
 * Station eines Amateurfunkvereins = *Klubstation*

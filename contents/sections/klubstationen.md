@@ -1,10 +1,3 @@
-%TODO Bild ändern. Wenn besseres Bild vorhanden.
-<margin>
-[photo:58:n_klubstationen_klubstation:Die Klubstation DL0AO des DARC-Ortsverbands Amberg]
-</margin>
-
----
-
 In der Regel wird eine Amateurfunkstation nur von einer Person betrieben. Es gibt aber auch Amateurfunkvereine, die eine Station betreiben, die dann als Klubstation bezeichnet wird. Neben den personengebundenen Rufzeichen gibt es für solche Gruppen spezielle Rufzeichen zur Nutzung an der Klubstation. Diese werden Vereinsrufzeichen genannt. 
 
 ---
@@ -56,6 +49,10 @@ Auch ein Funkamateur mit Fähigkeitszeugnis NOVICE (Einsteigerausweis) darf an e
 <law>
 [BAKOM-Merkblatt Amateurfunk](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk) Kapitel 1.1.2 Vereinsrufzeichen + 1.1.3 Contestrufzeichen
 </law>
+
+<margin>
+[photo:1014:n_klubstationen_klubstation:Die Klubstation HB9CL]
+</margin>
 
 Vereine können zusätzlich zum normalen Vereinsrufzeichen spezielle Contestrufzeichen beantragen.
 Contestrufzeichen können wie folgt aufgebaut sein: HB1... / HB2... / HB5... / HB6... / HB7... / HB8... 
