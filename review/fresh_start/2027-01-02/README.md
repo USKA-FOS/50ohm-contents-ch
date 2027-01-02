@@ -55,3 +55,15 @@ on the actual application schema pass. No production database was reset.
 The server backups and archival Git tags exist. Replacement candidates, reset
 tool and local build reports are prepared; active review branches, original
 worktrees, services and databases have not been changed by preparation.
+
+## UISQ dry-run verified
+
+The reset script and both candidate manifests are transferred to a private
+mode-700 staging directory, with mode-600 files. All three SHA-256 values
+match the prepared local versions. `server-dry-runs.json` records successful
+read-only simulations on the actual existing FR/IT databases. They plan
+377 available sections per language, preserve five users per language, clear
+16 French and three Italian test stages/assignments, and archive/clear
+38 French and 45 Italian test journal events. No section is added or removed.
+All DE/FR/IT database fingerprints are unchanged across the simulations. Both
+FR/IT user services remain active. No reset or branch update is applied.

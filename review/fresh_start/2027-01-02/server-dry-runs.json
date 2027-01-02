@@ -1,0 +1,78 @@
+{
+  "captured_at": "2027-01-02T15:06:56.261335+00:00",
+  "mode": "dry_run",
+  "transferred_files_verified": {
+    "reset_training_review.py": "373fe10d79f20637a96e718a3a867e5ee6a2a2b2cd1d127c8fa19ad2b8daf4c7",
+    "fr-manifest.json": "d5910f845025bf7e3ab3cc671fc28ef01749f3e3e9001b34ce3bdd064b06676a",
+    "it-manifest.json": "3954e7466c00097f88dcd74e953afcf1ac5ee0c06673dc30cbbea8089a919dff"
+  },
+  "languages": {
+    "fr": {
+      "kind": "confirmed_training_review_reset",
+      "language": "fr",
+      "applied": false,
+      "manifest_sha256": "d5910f845025bf7e3ab3cc671fc28ef01749f3e3e9001b34ce3bdd064b06676a",
+      "expected_snapshot": "5f719e966055c0518dd0a46e1e186ab5a3a414790f422f0a6f4ae5f2266f2a7c",
+      "before": {
+        "audit_log": {
+          "count": 38,
+          "sha256": "4f620e06979ffe75c092de820d23574a7384e189879d2a3647d2c6e7421d12f8"
+        },
+        "review_items": {
+          "count": 377,
+          "sha256": "a594144a1b6a816e54a2317f1acaf5a5ce7a6e0988eee35987b5cc1ce9cbef15"
+        },
+        "users": {
+          "count": 5,
+          "sha256": "765902542efd11177e67634374201a3a4332fd13d12d5ccc952ccba5cc8fa0ac"
+        }
+      },
+      "desired_sections": 377,
+      "added": [],
+      "removed": [],
+      "assigned_before": 16,
+      "staged_before": 16,
+      "training_audit_events_to_clear": 38,
+      "available": 377,
+      "blocked": 0
+    },
+    "it": {
+      "kind": "confirmed_training_review_reset",
+      "language": "it",
+      "applied": false,
+      "manifest_sha256": "3954e7466c00097f88dcd74e953afcf1ac5ee0c06673dc30cbbea8089a919dff",
+      "expected_snapshot": "336efe4b174e26439942d069af13c782367ac23e8d21c0fbf5d09454d210b8e0",
+      "before": {
+        "audit_log": {
+          "count": 45,
+          "sha256": "a2d6ac157c689a03e9d608be4fc21a3831c8b1d35771fefe9f9bc9554697ca6b"
+        },
+        "review_items": {
+          "count": 377,
+          "sha256": "be163bda8027776b985e1521ed0a6bdff6442acfa413754b1ee94591ee0c7fe5"
+        },
+        "users": {
+          "count": 5,
+          "sha256": "a968d73cc09cfad3bb3452b20ff7e7827efb742a42ac1b5d057b0a84a583c907"
+        }
+      },
+      "desired_sections": 377,
+      "added": [],
+      "removed": [],
+      "assigned_before": 3,
+      "staged_before": 3,
+      "training_audit_events_to_clear": 45,
+      "available": 377,
+      "blocked": 0
+    }
+  },
+  "unchanged_databases": {
+    "de": true,
+    "fr": true,
+    "it": true
+  },
+  "services": {
+    "fr": "active",
+    "it": "active"
+  }
+}

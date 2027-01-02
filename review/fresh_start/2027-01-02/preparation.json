@@ -97,5 +97,21 @@
     "production_applied": false
   },
   "branch_update_policy": "Fast-forward replacement commits; old history and archive tags retained",
-  "preparation_complete": true
+  "preparation_complete": true,
+  "server_simulation": {
+    "file": "server-dry-runs.json",
+    "sha256": "628ad9dd14891477f84c590d51ea9ed9e4f23729b2d0dc74d88f6f6bef832af6",
+    "passed": true,
+    "applied": false,
+    "staging_directory": "/home/hb9isq/review-reset-staging-20270102",
+    "unchanged_databases": {
+      "de": true,
+      "fr": true,
+      "it": true
+    },
+    "services": {
+      "fr": "active",
+      "it": "active"
+    }
+  }
 }
