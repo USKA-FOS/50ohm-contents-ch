@@ -1,3 +1,10 @@
-En cas de changement de nom ou d’adresse, il faut en informer l’OFCOM, le plus simplement via le [portail eGovernment DETEC](https://www.bakom.admin.ch/de/amateurfunk). Pour que l’OFCOM puisse vous joindre à tout moment par courrier, il doit toujours connaître votre adresse actuelle.
+Les changements d'adresse doivent être signalés à l'OFCOM. Si le nom ou l'adresse change, on peut le modifier soi-même dans eGov dans son propre profil.
 
-Si vous n’êtes pas sûr d’avoir bien compris le nom d’un correspondant radio, vous pouvez rechercher l’indicatif d’appel sur le site internet [QRZ.COM](https://www.qrz.com). De nombreux radioamateurs y renseignent eux-mêmes leur nom, leur localisation et d’autres informations.
+
+Il n'existe pas en Suisse de répertoire public des indicatifs d'appel. Ni à l'OFCOM ni à l'USKA.
+Si l'on n'est pas sûr d'avoir correctement compris le nom d'un correspondant radio, on peut rechercher l'indicatif d'appel sur le site internet [QRZ.COM](https://www.qrz.com). De nombreux radioamateurs y renseignent eux-mêmes leur nom, leur localisation et d'autres informations.
+
+
+<law>
+[Page d'accueil eGov](https://www.egov.swiss/de/Servicekatalog)
+</law>

@@ -1,11 +1,12 @@
 <left>
 * Les tensions peuvent être déterminées avec un appareil de mesure
-* Symbole électrique « V avec un cercle »
+* Symbole électrique « V dans un cercle »
 * Régler correctement l'appareil de mesure
 * Mesurer aux bons endroits
+* Sinon valeurs erronées, dommages à l'appareil de mesure ou même un court-circuit
 </left>
 <right>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Schaltsymbol Spannungsmessgerät]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Symbol électrique voltmètre]
 </right>
 
 ---
@@ -17,7 +18,7 @@
 * En parallèle du composant à mesurer
 </left>
 <right>
-[picture:620:n_messgeraete_spannungsmessung:Spannungsmessung]
+[picture:620:n_messgeraete_spannungsmessung:Mesure de tension]
 </right>
 
 --- style="font-size: smaller;"
@@ -25,18 +26,18 @@
 ## Multimètre
 
 <left>
-[photo:11:n_messgeraete_multimeter:Multimeter]
+[photo:11:n_messgeraete_multimeter:Multimètre]
 </left>
 <right>
 * Appareil de mesure combiné pour la tension, le courant et d'autres grandeurs
-* Fil de mesure noir sur « COM » (commun), rouge sur « V »
+* Fil noir sur « COM » (commun), fil rouge sur « V »
 * Pour la mesure de tension, choisir « V ~ » (tension alternative) ou « V = » (tension continue)
 * Choisir d'abord la plage de mesure la plus grande possible, puis la réduire si nécessaire
 </right>
 
 ---
 
-* Confondre la mesure de courant/tension ou utiliser une plage de mesure incorrecte peut endommager l'appareil de mesure
+* Confondre la mesure de courant et de tension ou choisir une plage de mesure incorrecte peut endommager l'appareil
 * Attention : les tensions alternatives supérieures à $\qty{50}{\volt}$ et les tensions continues supérieures à $\qty{120}{\volt}$ peuvent présenter un danger de mort
 
 ---

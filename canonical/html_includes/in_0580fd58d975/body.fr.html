@@ -89,19 +89,19 @@
   .reveal .sq-applet .sq-chart-wrap { height: 330px; }
 </style>
 
-<div class="sq-applet" aria-label="Sampling und Quantisierung ausprobieren">
+<div class="sq-applet" aria-label="Essayer l&#x27;échantillonnage et la quantification">
   <div class="sq-controls">
     <label>Échantillonnage temporel :</label>
-    <input data-sq-time type="range" value="4" min="1" max="10" step="1" aria-label="Samplingrate">
+    <input data-sq-time type="range" value="4" min="1" max="10" step="1" aria-label="Fréquence d&#x27;échantillonnage">
     <output data-sq-time-output>16 échantillons/s</output>
 
     <label>Quantification des valeurs :</label>
-    <input data-sq-value type="range" value="16" min="1" max="16" step="1" aria-label="Quantisierungsbits">
-    <output data-sq-value-output>16 Bit (65536 Stufen)</output>
+    <input data-sq-value type="range" value="16" min="1" max="16" step="1" aria-label="Bits de quantification">
+    <output data-sq-value-output>16 bits (65536 niveaux)</output>
   </div>
 
   <div class="sq-chart-wrap">
-    <canvas data-sq-chart aria-label="Zeitkontinuierliches sowie zeit- und wertdiskretes Signal"></canvas>
+    <canvas data-sq-chart aria-label="Signal à temps continu ainsi que temporellement et en valeur discret"></canvas>
   </div>
 
   <script>

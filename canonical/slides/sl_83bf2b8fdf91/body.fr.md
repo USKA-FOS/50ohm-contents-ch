@@ -1,16 +1,16 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
-* *Classe A de l'amplificateur* : Peut amplifier le signal entier
-* *Classe B de l'amplificateur* : La moitié du signal est bien amplifiée
-* *Classe A/B de l'amplificateur* : Combinaison de A et B avec amplification d'un peu plus que la moitié du signal
-* *Classe C de l'amplificateur* : Moins que la moitié du signal est bien amplifiée
+* *Classe d'amplificateur A* : Peut amplifier le signal entier
+* *Classe d'amplificateur B* : La moitié du signal est bien amplifiée
+* *Classe d'amplificateur A/B* : Combinaison de A et B avec amplification d'un peu plus que la moitié du signal
+* *Classe d'amplificateur C* : Moins que la moitié du signal est bien amplifiée
 
 <fragment>
 Les classes d'amplificateurs sont déterminées par le choix du point de fonctionnement
 </fragment>
 
 <note>
-Les désignations par lettres remontent à une classification systématique précoce des amplificateurs à tubes et à transistors
+Les désignations par lettres remontent à une classification systématique ancienne des amplificateurs à tubes et à transistors
 </note>
 ---
 <left>
@@ -26,7 +26,7 @@ Les désignations par lettres remontent à une classification systématique pré
 ### Point de fonctionnement
 
 * Fonctionnement optimal avec un choix optimal du point de fonctionnement sur la caractéristique
-* Le point de fonctionnement est fixé par la polarisation sur la base ou la grille
+* Le point de fonctionnement est défini par la tension de polarisation sur la base ou la grille
 * Le gain agit alors autour du point de fonctionnement souhaité
 
 ---
@@ -34,8 +34,8 @@ Les désignations par lettres remontent à une classification systématique pré
 
 * Le courant de repos résulte du choix du point de fonctionnement
 * Il circule même sans signal d'entrée
-* Il influence l'efficacité d'un amplificateur
-* Augmente la puissance thermique dissipée
+* Influence l'efficacité d'un amplificateur
+* Augmente la puissance dissipée thermique
 * Diminue le rendement
 
 --- style="font-size: smaller;"
@@ -46,8 +46,8 @@ Les désignations par lettres remontent à une classification systématique pré
 <right>
 * Fonctionnement en classe C de l'amplificateur
 * sans polarisation
-* courant de repos nul
-* rendement environ $\qtyrange{80}{87}{\percent}$
+* Courant de repos nul
+* Rendement environ $\qtyrange{80}{87}{\percent}$
 * forte proportion d'harmoniques
 </right>
 --- style="font-size: smaller;"
@@ -70,7 +70,7 @@ Les désignations par lettres remontent à une classification systématique pré
 <right>
 * Fonctionnement en classe A/B de l'amplificateur
 * Polarisation plus élevée qu'en classe B, mais inférieure à celle de la classe A
-* Courant de repos supérieur à celui de la classe B, mais nettement inférieur à celui de la classe A
+* Courant de repos plus grand qu'en classe B, mais nettement inférieur à celui de la classe A
 * Rendement entre $\qty{50}{\percent}$ et $\qty{80}{\percent}$
 * faible proportion d'harmoniques
 </right>
@@ -81,7 +81,7 @@ Les désignations par lettres remontent à une classification systématique pré
 </left>
 <right>
 * Fonctionnement en classe A de l'amplificateur
-* Hauteur de la polarisation choisie de sorte que le courant de repos atteigne environ $\qty{50}{\percent}$ de la valeur maximale admissible
+* La hauteur de la polarisation est choisie de sorte que le courant de repos atteigne environ $\qty{50}{\percent}$ de la valeur maximale admissible
 * Rendement environ $\qty{40}{\percent}$
 * proportion d'harmoniques très faible
 </right>
@@ -103,7 +103,7 @@ Les désignations par lettres remontent à une classification systématique pré
 ---
 [question:AD424]
 ---
-#### Démarche de résolution
+#### Méthode de résolution
 * donné : $U=\qty{50}{\volt}$
 * donné : $I = \qty{2}{\ampere}$
 * donné : $\eta_\text{A} \approx \qty{40}{\percent}$
@@ -118,7 +118,7 @@ $\eta_\text{A} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ---
 [question:AD425]
 ---
-#### Démarche de résolution
+#### Méthode de résolution
 * donné : $U=\qty{50}{\volt}$
 * donné : $I = \qty{2}{\ampere}$
 * donné : $\eta_\text{C} \approx \qty{85}{\percent}$
@@ -135,7 +135,7 @@ $\eta_\text{C} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ---
 [question:AD417]
 ---
-### Fonctionnement SSB
+### Fonctionnement en BLU
 
 * Un gain linéaire est nécessaire
 * Gain en classe A, A/B ou B
@@ -151,7 +151,7 @@ $\eta_\text{C} = \frac{P_\text{ab}}{P_\text{zu}} \Rightarrow P_\text{ab} = \eta_
 ### Classe C
 
 * Le point de fonctionnement non linéaire génère des harmoniques
-* Elles doivent ensuite être supprimées par filtrage
+* Doivent ensuite être supprimées par filtrage
 * Blindage par un boîtier métallique
 
 ---

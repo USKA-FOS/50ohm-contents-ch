@@ -1,13 +1,14 @@
+--- style="font-size: 0.85em;"
 ## Alimentation à l’extrémité du dipôle demi-onde
 
 <left>
-[picture:310:a_antennenformen_fuchskreis:Circuit de Fuchs]
+[picture:310:a_antennenformen_fuchskreis:Couplage Fuchs]
 </left>
 
 <right>
-* Un dipôle demi-onde peut aussi être alimenté à une extrémité
-* Pour une longueur de fil de λ/2 (ou un multiple), l’impédance d’alimentation est élevée (environ $\qtyrange{2000}{2500}{\ohm}$)
-* Le circuit de Fuchs sert de dispositif d’adaptation
+* Une antenne demi-onde peut aussi être alimentée à une extrémité
+* Pour une longueur de fil de λ/2 (ou multiples), l’impédance d’alimentation est élevée (environ $\qtyrange{2000}{2500}{\ohm}$)
+* Le couplage Fuchs sert de moyen d’adaptation
 </right>
 ---
 [question:AG419]
@@ -15,9 +16,9 @@
 ---
 ## Transformateur pour l’adaptation d’impédance
 
-* Un transformateur avec un rapport de transformation de 1:7 produit une transformation d’impédance de 1:49, car le rapport des spires intervient au carré
-* La tension et le courant sont multipliés ou divisés par le facteur $\num{7}$
-* Il y a souvent confusion lorsque le simple rapport des spires est indiqué au lieu du rapport d’impédance
+* Un transformateur avec un rapport de transformation de 1:7 produit une transformation d’impédance de 1:49, car le rapport de spires intervient au carré
+* La tension et le courant sont ainsi multipliés ou divisés par un facteur $\num{7}$
+* Il y a souvent confusion lorsque le rapport de spires pur est indiqué au lieu du rapport d’impédance
 
 ---
 [question:AG123]
@@ -44,20 +45,20 @@
 </left>
 
 <right>
-* Au lieu d’un circuit de Fuchs ou d’un transformateur, on peut aussi utiliser une ligne bifilaire d’une longueur de λ/4
+* Au lieu d’un couplage Fuchs ou d’un transformateur, on peut aussi utiliser une ligne bifilaire d’une longueur de λ/4
 * Cette construction est appelée antenne Zeppelin
 </right>
 ---
 [question:AG120]
 
 --- style="font-size: smaller;"
-## Adaptation d’impédance pour les boucles d’onde entière
+## Adaptation d’impédance pour les boucles onde entière
 
 <left>
 [picture:311:a_antennenformen_deltaloop:Boucle Delta]
 </left>
 <right>
-* Une antenne en boucle Delta a une impédance d’alimentation d’environ $\qty{100}{\ohm}$ pour des branches de même longueur
+* Une antenne en boucle Delta a, pour des branches de même longueur, une impédance d’alimentation d’environ $\qty{100}{\ohm}$
 * En utilisant une ligne λ/4 avec une impédance caractéristique de $\qty{75}{\ohm}$, on obtient une adaptation à environ $\qty{50}{\ohm}$
 * L’impédance caractéristique optimale est la moyenne géométrique $(\sqrt{\qty{50}{\ohm}\cdot \qty{100}{\ohm}} \approx \qty{70,7}{\ohm})$
 </right>
@@ -65,9 +66,9 @@
 [question:AG117]
 
 ---
-## Antenne en boucle d’onde entière carrée
+## Antenne en boucle onde entière carrée
 
-* Si la boucle d’onde entière est réalisée en carré, chaque côté doit mesurer exactement 1/4 λ
+* Si la boucle onde entière est réalisée en carré, chaque côté doit mesurer exactement 1/4 λ
 
 ---
 [question:AG119]
@@ -80,7 +81,7 @@
 </left>
 
 <right>
-* Les antennes multibandes permettent l’utilisation sur de nombreuses bandes de fréquences
+* Les antennes multibandes permettent l’utilisation sur de nombreuses bandes de fréquence
 * Exemples : antenne G5RV (deux branches de même longueur + ligne bifilaire) et antenne Windom excitée asymétriquement
 </right>
 ---
@@ -99,12 +100,12 @@
 ---
 [question:AG122]
 
----
+--- style="font-size: 0.9em;"
 ## Résonance et caractéristique de rayonnement
 
 * La résonance seule ne garantit pas nécessairement une bonne caractéristique de rayonnement
 * Pour les antennes verticales excitées par rapport à la terre, une longueur d’environ 5/8 λ est optimale
-* Comme un fil unique avec la terre comme contre-pôle n’est pas résonant à 5/8 λ, on utilise généralement une bobine qui allonge la longueur électrique à 6/8 λ (soit 3/4 λ)
+* Comme un simple fil avec la terre comme contre-pôle n’est pas résonant à 5/8 λ, on utilise généralement une bobine qui allonge la longueur électrique à 6/8 λ (soit 3/4 λ)
 * Pour les dipôles alimentés au centre (en espace libre ou verticalement juste au-dessus du sol), la longueur optimale est de 5/4 λ
 
 ---

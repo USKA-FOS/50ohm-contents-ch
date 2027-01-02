@@ -10,7 +10,8 @@
     }
   ],
   "languages": [
-    "de"
+    "de",
+    "fr"
   ],
   "metadata": {
     "lifecycle": {
@@ -41,7 +42,7 @@
     },
     {
       "language": "fr",
-      "state": "to_be_translated"
+      "state": "to_be_reviewed"
     },
     {
       "language": "it",
@@ -60,7 +61,8 @@
       "sort_order": 0,
       "storage": {
         "files": {
-          "de": "body.de.html"
+          "de": "body.de.html",
+          "fr": "body.fr.html"
         },
         "kind": "text_file"
       },

@@ -2,7 +2,7 @@ Nous avions déjà
 
 $\lambda = \dfrac{c_0}{f}$
 
-Mais comment obtient-on
+Mais comment arrive-t-on à
 $c_0 = f \cdot \lambda$
 et
 $f = \dfrac{c_0}{\lambda}$
@@ -11,12 +11,11 @@ $f = \dfrac{c_0}{\lambda}$
 ---
 ## Approche mathématique
 
-On souhaite isoler $f$ dans l’équation
-$\lambda = \dfrac{c_0}{f}$.
+$\lambda = \dfrac{c_0}{f}$ doit être réarrangé pour $f$.
 
 ---
-#### 1<sup>re</sup> étape
-Multiplier les deux côtés par $f$ pour faire passer ce terme à gauche.
+#### 1. Étape
+Multiplication des deux côtés par $f$, pour le faire passer à gauche.
 
 <fragment>
 $\lambda = \dfrac{c_0}{f} \quad\quad\quad | \cdot f$
@@ -30,13 +29,13 @@ $\lambda \cdot f = c_0$
 </fragment>
 
 <note>
-* $|~\cdot f$ signifie que l’opération est appliquée des deux côtés
-* $f$ divisé par $f$ donne 1, ce qui permet la simplification
+* $|~\cdot f$ signifie que l’opération est effectuée des deux côtés
+* $f$ divisé par $f$ donne 1, c’est pourquoi on peut simplifier
 </note>
 
 ---
-#### 2<sup>e</sup> étape
-Diviser les deux côtés par $\lambda$ pour isoler $f$ à droite.
+#### 2. Étape
+Division des deux côtés par $\lambda$, pour le faire passer à droite.
 
 <fragment>
 $\lambda \cdot f = c_0 \quad\quad\quad |: \lambda$

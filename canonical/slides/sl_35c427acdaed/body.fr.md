@@ -1,12 +1,22 @@
-## Redevances (OREDT)
+## Taxes (OT-LFMG)
 
-* Examen : 75 fr. frais de base + 40 fr. technique + 10 fr. règlements
-* Indicatif d’appel : 110 fr. une fois, puis 50 fr. par an
-* Perçues par l’OFCOM
+* Examen : 75 fr. taxe de base + 40 fr. technique + 10 fr. règlements
+* Indicatif d’appel : unique 110 fr., puis annuellement 50 fr.
+* Perçues par l'OFCOM
+* Montants : état 2026, valeurs actuelles auprès de l'OFCOM
 
 ---
 
-## Non payé ?
+[question:VP003]
 
-* L’OFCOM peut révoquer l’indicatif d’appel (art. 11 ORAT)
-* Montants : état 2024, valeurs actuelles auprès de l’OFCOM
+---
+
+## Non payé ?
+
+* L'OFCOM peut révoquer l'indicatif d’appel (art. 11 OEF)
+* Sans indicatif d’appel, pas de participation au radioamateurisme (art. 44 ONF)
+* On perd ainsi l'*autorisation*
+
+---
+
+[question:VP004]

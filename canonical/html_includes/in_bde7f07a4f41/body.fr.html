@@ -117,14 +117,14 @@
   }
 </style>
 
-<div class="iq169-applet" aria-label="I/Q-Modulation im Format 16 zu 9">
+<div class="iq169-applet" aria-label="Modulation I/Q au format 16:9">
   <div class="iq169-controls">
     <label style="color:var(--iq169-i)"><var>I</var></label>
-    <input data-iq169-i type="range" min="-100" max="100" step="1" value="50" aria-label="I-Anteil">
+    <input data-iq169-i type="range" min="-100" max="100" step="1" value="50" aria-label="Composante I">
     <output data-iq169-i-output>50 %</output>
 
     <label style="color:var(--iq169-q)"><var>Q</var></label>
-    <input data-iq169-q type="range" min="-100" max="100" step="1" value="50" aria-label="Q-Anteil">
+    <input data-iq169-q type="range" min="-100" max="100" step="1" value="50" aria-label="composante Q">
     <output data-iq169-q-output>50 %</output>
   </div>
 
@@ -133,13 +133,13 @@
       <figure>
         <figcaption>composantes I et Q</figcaption>
         <div class="iq169-canvas-wrap">
-          <canvas data-iq169-parts aria-label="I- und Q-Anteil"></canvas>
+          <canvas data-iq169-parts aria-label="composantes I et Q"></canvas>
         </div>
       </figure>
       <figure>
         <figcaption>Signal I/Q sommé</figcaption>
         <div class="iq169-canvas-wrap">
-          <canvas data-iq169-sum aria-label="Summiertes I/Q-Signal"></canvas>
+          <canvas data-iq169-sum aria-label="Signal I/Q sommé"></canvas>
         </div>
       </figure>
     </div>
@@ -147,7 +147,7 @@
     <figure class="iq169-constellation-panel">
       <figcaption>Diagramme de constellation</figcaption>
       <div class="iq169-canvas-wrap">
-        <canvas data-iq169-constellation aria-label="Konstellationsdiagramm"></canvas>
+        <canvas data-iq169-constellation aria-label="Diagramme de constellation"></canvas>
       </div>
       <div class="iq169-result">
         <span><var>A</var> = <strong data-iq169-a>71 %</strong></span>

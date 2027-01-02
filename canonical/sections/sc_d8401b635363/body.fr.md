@@ -1,23 +1,23 @@
-L'alimentation d'une antenne se fait toujours avec une tension et un courant qui sont dans un rapport déterminé. Ce rapport est appelé résistance d'alimentation.
+L'alimentation d'une antenne s'effectue toujours avec une tension et un courant, qui sont dans un certain rapport l'un par rapport à l'autre. Ce rapport est appelé impédance d'alimentation.
 
-Pour qu'une puissance puisse être émise, il faut toujours qu'il y ait à la fois tension *et* courant, car la puissance résulte de la multiplication de la tension par le courant. Si la tension ou le courant était nul, il n'y aurait ni émission ni réception de puissance.
+Pour qu'une puissance puisse être émise, il faut toujours qu'une tension *et* un courant soient présents, car la puissance résulte de la multiplication de la tension et du courant. Si la tension ou le courant étaient nuls, il n'y aurait ni émission ni réception de puissance.
 
-Pourtant, on parle de certaines antennes comme d'*antennes alimentées en courant* et d'autres comme d'*antennes alimentées en tension*. Cela signifie que, pour certaines antennes, il y a un courant élevé avec une tension relativement faible au point d'alimentation, ou une tension élevée avec un courant relativement faible.
+Néanmoins, nous parlons d'antennes *alimentées en courant* pour certaines antennes et d'antennes *alimentées en tension* pour d'autres. Cela signifie que pour certaines antennes, un courant élevé est présent au point d'alimentation avec une tension relativement faible, ou une tension élevée avec un courant relativement faible.
 
 
 ---
 
-Pour un dipôle demi-onde, la résistance d'alimentation dépend du point où l'alimentation est appliquée. Cela s'explique par le fait que, dans un dipôle, les porteurs de charge oscillent d'avant en arrière, ce qui entraîne un mouvement particulièrement important de charges au centre (que l'on appelle ventre de courant), et des tensions particulièrement élevées aux extrémités (que l'on appelle ventre de tension). Là où il n'y a pas de mouvement de charges, on parle de nœud de courant, et là où la tension est nulle, on parle de nœud de tension. L'illustration [ref:e_strom_spannung_speisung_dipol] montre la répartition du courant et de la tension sur le dipôle.
+Pour un dipôle demi-onde, l'impédance d'alimentation dépend de l'endroit où se fait l'injection. Cela est dû au fait que sur le dipôle, les porteurs de charge oscillent d'avant en arrière, et qu'au milieu, un nombre particulièrement important de porteurs de charge est déplacé, ce que nous appelons un ventre de courant, et aux extrémités, des tensions particulièrement élevées apparaissent, ce que nous appelons un ventre de tension. Là où aucune charge n'est déplacée, nous parlons d'un nœud de courant, et là où la tension est nulle, nous parlons d'un nœud de tension. La figure [ref:e_strom_spannung_speisung_dipol] montre la distribution du courant et de la tension sur le dipôle.
 
 [question:EG203]
 
 <margin>
-[picture:787:e_strom_spannung_speisung_dipol:Dipôle demi-onde avec répartition du courant et de la tension]
+[picture:787:e_strom_spannung_speisung_dipol:Dipôle demi-onde avec distribution de tension et de courant]
 </margin>
 
 ---
 
-Si l'on alimente un dipôle demi-onde au centre, il faut déplacer de nombreuses charges, et on parle alors d'antenne alimentée en courant (faible résistance d'alimentation). Un dipôle demi-onde alimenté à l'extrémité est en revanche une antenne alimentée en tension (résistance d'alimentation élevée). Pour l'alimentation à l'extrémité, comme illustré dans l'image [ref:e_strom_spannung_speisung_dipol_ende], un élément d'adaptation est nécessaire. Nous aborderons ce point plus en détail dans la partie HB9.
+Si nous alimentons un dipôle demi-onde au milieu, de nombreuses charges doivent être déplacées et nous parlons d'une antenne alimentée en courant (faible impédance d'alimentation). Un dipôle demi-onde alimenté à l'extrémité, en revanche, est une antenne alimentée en tension (haute impédance d'alimentation). Pour l'alimentation à l'extrémité, comme le montre la figure [ref:e_strom_spannung_speisung_dipol_ende], un dispositif d'adaptation est nécessaire. Nous en parlerons plus en détail uniquement dans la partie HB9.
 
 <margin>
 [picture:851:e_strom_spannung_speisung_dipol_ende:Dipôle demi-onde alimenté à l'extrémité]
@@ -25,26 +25,26 @@ Si l'on alimente un dipôle demi-onde au centre, il faut déplacer de nombreuses
 
 ---
 
-Les antennes alimentées en courant présentent donc une faible résistance, tandis que les antennes alimentées en tension présentent une résistance élevée.
+Les antennes alimentées en courant présentent donc une faible résistance et les antennes alimentées en tension une haute résistance.
 
-Cela peut être illustré à l'aide de la loi d'Ohm :
+Cela peut être bien illustré à l'aide de la loi d'Ohm :
 
 $ R = \frac{U}{I} $
 
-Si l'on alimente un dipôle au centre, on y trouve une tension relativement faible avec un courant élevé. Le quotient de la tension par le courant est donc faible, et la résistance résultante est faible. Si l'alimentation est appliquée à l'extrémité du dipôle, on y trouve une tension élevée tandis que le courant tend vers zéro. Le quotient devient alors très grand, et la résistance résultante prend des valeurs élevées.
+Si l'on alimente un dipôle au milieu, une tension relativement faible y est présente avec un courant élevé simultané. Le quotient de la tension et du courant est donc petit, la résistance résultante est par conséquent faible. Si l'alimentation se fait à l'extrémité du dipôle, une tension élevée y est présente, tandis que le courant tend vers zéro. Ainsi, le quotient devient très grand et la résistance résultante prend des valeurs élevées.
 
-Pour les faibles résistances, on parle aussi de comportement *à basse impédance* ($\downarrow\unit{\ohm}$) et pour les résistances élevées, de comportement *à haute impédance* ($\uparrow\unit{\ohm}$).
+Pour les faibles résistances, nous parlons également de comportement *basse impédance* ($\downarrow\unit{\ohm}$) et pour les hautes résistances, de comportement *haute impédance* ($\uparrow\unit{\ohm}$).
 
 <indepth>
-Un ordre de grandeur courant pour la *résistance d'alimentation* d'une antenne alimentée en courant est par exemple de $\qty{36}{\ohm}$ à $\qty{100}{\ohm}$, et pour les antennes alimentées en tension de $\qty{1500}{\ohm}$ à $\qty{4000}{\ohm}$.
+Un ordre de grandeur courant pour l'*impédance d'alimentation* d'une antenne alimentée en courant est par exemple $\qty{36}{\ohm}$ à $\qty{100}{\ohm}$ et pour les antennes alimentées en tension $\qty{1500}{\ohm}$ à $\qty{4000}{\ohm}$.
 </indepth>
 
 ---
 
 <indepth>
-La répartition du courant sur un dipôle dépend de la fréquence à laquelle l'antenne est utilisée. L'illustration [ref:e_stromverteilungen] montre la répartition du courant pour des multiples entiers de la fréquence fondamentale $f$ sur un dipôle alimenté au centre. On peut y observer que, pour les multiples pairs de la fréquence fondamentale, un nœud de courant se forme au point d'alimentation. Dans ce cas, le courant y est très faible, tandis que la tension est élevée, et l'antenne apparaît comme à haute impédance au point d'alimentation. C'est pourquoi un dipôle alimenté au centre n'est résonant que pour des multiples impairs de la fréquence fondamentale. L'utilisation de plusieurs bandes peut être obtenue en déplaçant le point d'alimentation, par exemple vers l'un des ventres de courant comme dans l'illustration [ref:e_stromverteilungen]b (par exemple pour l'antenne Windom) ou vers l'extrémité de l'antenne (par exemple pour l'antenne EFHW ou l'antenne Fuchs). Dans ces cas, des dispositifs d'adaptation sont nécessaires, que nous aborderons plus en détail dans la partie HB9.
-
-[picture:1050:e_stromverteilungen:Répartition du courant pour différentes fréquences fondamentales]
+La distribution du courant sur un dipôle dépend de la fréquence à laquelle l'antenne est utilisée. La figure [ref:e_stromverteilungen] montre la distribution du courant pour des multiples entiers de la fréquence fondamentale $f$ sur un dipôle alimenté au milieu. On peut voir que pour des multiples pairs de la fréquence fondamentale, un nœud de courant apparaît au point d'alimentation. Dans ce cas, le courant y est très faible, la tension en revanche élevée, et l'antenne apparaît haute impédance au point d'alimentation. Pour cette raison, un dipôle alimenté au milieu n'est résonant que pour des multiples entiers impairs de la fréquence fondamentale. L'utilisation de plusieurs bandes peut être réalisée en déplaçant le point d'alimentation, par exemple vers l'un des ventres de courant comme dans la figure [ref:e_stromverteilungen]b (par exemple avec l'antenne Windom) ou vers l'extrémité de l'antenne (par exemple antenne EFHW ou Fuchs). Dans ces cas, des dispositifs d'adaptation sont nécessaires, que nous aborderons uniquement dans la partie HB9.
+  
+[picture:1050:e_stromverteilungen:Distributions de courant pour différentes fréquences fondamentales]
 </indepth>
 
 [question:EG204]

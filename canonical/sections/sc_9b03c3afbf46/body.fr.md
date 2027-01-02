@@ -1,7 +1,17 @@
-Tout le monde ne peut pas s’appeler radioamateur. Selon le règlement des radiocommunications (RR), seules les *personnes dûment autorisées* peuvent utiliser cette désignation. L’intérêt personnel pour le radioamateurisme est le seul motif autorisé. Les intérêts financiers sont incompatibles avec le radioamateurisme.
+Tout le monde ne peut pas se dire radioamateur. Selon le règlement des radiocommunications (RR), seules les *personnes dûment autorisées* peuvent se désigner ainsi. L'intérêt personnel pour le radioamateurisme est le seul motif autorisé. Les intérêts financiers sont incompatibles avec le radioamateurisme.
 
 [question:VA104]
 
-La participation au service d’amateur en Suisse est régie par l’art. 44 de l’[ordonnance sur l’utilisation du spectre des fréquences de radiocommunication (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44). Il est requis un *certificat de capacité pour le service radioamateur* (HB9) ou une *licence d’initiation pour radioamateurs* (HB3) ainsi qu’un indicatif d’appel attribué par l’OFCOM. Dans les deux cas, la voie passe uniquement par la réussite d’un examen.
+<law>
+[Règlement des radiocommunications (RR) de l'UIT, Article 1, N° 1.56 « amateur service »](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (Édition 2024, anglais)
+</law>
 
-Mais ce n’est pas tout. Un radioamateur s’occupe du radioamateurisme uniquement par intérêt personnel et non pour des raisons commerciales. Les communications relatives à des actes juridiques ne sont pas autorisées selon l’art. 47 OUS (voir [sec:gewerblich]). Exemple : des radioamateurs qui travaillent ensemble dans une entreprise artisanale ne peuvent pas coordonner leur travail via le relais radioamateur local.
+
+---
+
+<law>
+[Ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS) Art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44)
+</law>
+
+Qui peut participer au service d'amateur en Suisse est régi par l'art. 44, al. 1 de l'ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS). Pour participer au service d'amateur, un *indicatif d’appel* attribué par l'Office fédéral de la communication (OFCOM) est requis. La condition préalable est un *certificat de capacité pour le service radioamateur* (HB9) ou une *licence d’initiation pour les radioamateurs* (HB3), obtenus par la réussite d'un examen auprès de l'OFCOM.
+

@@ -1,3 +1,3 @@
 Ce texte alternatif n'a pas encore été vérifié.
 
-Un schéma électrique montre un cercle avec un générateur sinusoïdal à gauche, étiqueté « R_L 50 Ω ». Il y a trois résistances rectangulaires dans l'image, étiquetées « R_1 », « R_2 » et « R_3 ». À droite se trouve un autre cercle, également étiqueté « R_L ». Au centre figure le texte « atténuateur ».
+Un schéma électrique montre un circuit avec un générateur sinusoïdal à gauche, étiqueté « R_i 50 Ω ». Il y a trois résistances rectangulaires dans l'image, étiquetées « R_1 », « R_2 » et « R_3 ». À droite se trouve un autre circuit, également étiqueté « R_L ». Au centre se trouve le texte « atténuateur ».

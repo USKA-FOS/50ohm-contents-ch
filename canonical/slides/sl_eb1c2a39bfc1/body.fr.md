@@ -1,10 +1,10 @@
 ## Transistor bipolaire
 
 
-[picture:864:a_bauelemente_bipolartransistor:Schéma de circuit d'un transistor bipolaire npn et pnp avec collecteur (C), base (B) et émetteur (E)]
+[picture:864:a_bauelemente_bipolartransistor:Schéma d'un transistor bipolaire npn et pnp avec collecteur (C), base (B) et émetteur (E)]
 
 * Trois zones semi-conductrices
-* Alternativement dopées de type n et p
+* Dopées alternativement de type n et p
 * Transistor npn et transistor pnp
 
 ---
@@ -12,9 +12,9 @@
 ---
 [question:AC504]
 ---
-### Commande du courant et facteur
+### Commande par courant et facteur
 
-* La tension base-émetteur $U_{\textrm{BE}}$ commande le courant collecteur $I_{\textrm{C}}$ de manière exponentielle
+* La tension base-émetteur $U_{\textrm{BE}}$ commande le courant de collecteur $I_{\textrm{C}}$ de manière exponentielle
 * Dans un transistor bipolaire, un courant de base $I_{\textrm{B}}$ dépendant exponentiellement de $U_{\textrm{BE}}$ circule toujours
 * Le facteur $B$ est le *facteur d'amplification en courant* du transistor
 * Il est d'environ 20 à 500
@@ -24,16 +24,16 @@ $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}}$
 </fragment>
 
 <note>
-Un facteur plus élevé nécessite un courant de base plus faible pour commander un courant collecteur plus important
+Un facteur plus élevé nécessite un courant de base plus faible pour commander un courant de collecteur plus important
 </note>
 ---
 [question:AC501]
 ---
 ### Transistor bipolaire conducteur
 
-* Un courant collecteur significatif circule
+* Un courant de collecteur significatif circule
 * La diode base-émetteur est en polarisation directe
-* La diode collecteur-base est bloquée, empêchant les porteurs de charge de passer du collecteur à la base
+* La diode collecteur-base est bloquée, empêchant les porteurs de charge du collecteur d'atteindre la base
 
 ---
 [question:AC505]
@@ -42,7 +42,7 @@ Un facteur plus élevé nécessite un courant de base plus faible pour commander
 ---
 #### Méthode de résolution
 * La valeur de $R_1$ règle le courant de base $I_B$
-* $I_B$ est 298 fois plus faible que $I_C$
+* $I_B$ est 298 fois plus petit que $I_C$
 * Pour la tension aux bornes de $R_1$, il faut soustraire la chute de tension du transistor
 
 ---
@@ -60,23 +60,16 @@ $R_1 = \frac{U-U_{\textrm{BE}}}{I_{\textrm{B}}} = \frac{\qty{12}{\volt} - \qty{0
 </fragment>
 
 <note>
-L'inconvénient de ce circuit est un facteur d'amplification en courant mal contrôlé
+L'inconvénient de ce circuit est une amplification en courant mal contrôlée
 </note>
 ---
 [question:AC518]
 
 --- style="font-size: smaller;"
 #### Méthode de résolution
-<left>
-* donné : $U = \qty{10}{\volt}$
-* donné : $I_{\textrm{C}} = \qty{2}{\milli\ampere}$
-* donné : $B = 200$
-</left>
-<right>
-* donné : $U_{\textrm{R2}} = \qty{0,6}{\volt}$
-* donné : $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
+* donné : $U = \qty{10}{\volt}$, $I_{\textrm{C}} = \qty{2}{\milli\ampere}$, $B = 200$
+* donné : $U_{\textrm{R2}} = \qty{0,6}{\volt}$, $I_{\textrm{R2}} = 10 \cdot I_{\textrm{B}}$
 * recherché : $R_1$
-</right>
 
 <fragment>
 $B = \frac{I_{\textrm{C}}}{I_{\textrm{B}}} \Rightarrow I_{\textrm{B}} = \frac{I_{\textrm{C}}}{B} = \frac{\qty{2}{\milli\ampere}}{200} = \qty{10}{\micro\ampere}$
@@ -102,7 +95,7 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{9,4}{\volt}}{\qty{11
 * Le courant de fuite à travers $R_2$ doit être suffisamment élevé pour que le courant de base n'ait pas une grande influence sur le point de fonctionnement
 </right>
 <note>
-Le courant collecteur dépend exponentiellement de la tension base-émetteur ; la tolérance des résistances peut avoir un impact important sur le courant collecteur. Une forte dépendance à la température dans le transistor peut influencer le courant collecteur.
+Le courant de collecteur dépend exponentiellement de la tension base-émetteur ; la tolérance des résistances peut avoir un impact important sur le courant de collecteur. Une forte dépendance à la température dans le transistor peut influencer le courant de collecteur.
 </note>
 
 ---
@@ -110,7 +103,7 @@ Le courant collecteur dépend exponentiellement de la tension base-émetteur ; l
 ---
 #### Méthode de résolution
 * Le courant de fuite à travers $R_2$ est environ 10 fois plus grand que le courant de base $I_{\textrm{B}}$
-* Le courant de base ne charge alors que peu le diviseur de tension → la tension de base reste quasiment constante
+* Le courant de base charge alors peu le diviseur de tension → la tension de base reste quasiment constante
 * Le point de fonctionnement reste stable, même si $B$ ou la température changent
 
 ---
@@ -119,7 +112,7 @@ Le courant collecteur dépend exponentiellement de la tension base-émetteur ; l
 #### Méthode de résolution
 
 * $U_{\textrm{R2}}$ est égal à $U_{\textrm{BE}} + U_{\textrm{RE}}$
-* Le courant collecteur est principalement déterminé par $R_{\textrm{E}}$
+* Le courant de collecteur est principalement déterminé par $R_{\textrm{E}}$
 * Circuit très stable
 
 --- style="font-size: smaller;"
@@ -157,7 +150,7 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 #### Méthode de résolution
 
 * Pas de courant à travers $R_1 \rightarrow$ pas de tension aux bornes de $R_2$
-* La base est au potentiel de masse $\rightarrow$ le transistor est sans courant
+* La base est au potentiel de masse $\rightarrow$ le transistor est bloqué
 * Pas de chute de tension aux bornes de $R_{\textrm{C}} \rightarrow$ le potentiel du collecteur monte à la tension de service
 
 ---
@@ -167,7 +160,7 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 
 * $R_2$ est sans courant $\rightarrow$ la base est connectée à la tension de service via $R_1$
 * En raison du dimensionnement, le courant de base est maintenant 11 fois plus élevé que prévu
-* Le courant collecteur augmentera fortement $\rightarrow$ la chute de tension aux bornes de $R_{\textrm{C}}$ augmente fortement
+* Le courant de collecteur augmentera fortement $\rightarrow$ la chute de tension aux bornes de $R_{\textrm{C}}$ augmente fortement
 * $U_{\textrm{CE}}$ descend à la valeur de saturation d'environ $\qty{0,1}{\volt}$
 
 ---
@@ -181,14 +174,14 @@ $R_1 = \frac{U_{\textrm{R1}}}{I_{\textrm{R1}}} = \frac{\qty{8,4}{\volt}}{\qty{11
 * Ainsi, il est commandé en tension
 
 <note>
-La ligne verticale symbolise le canal, avec le drain (en haut) et la source (en bas) en contact ; à gauche se trouve la grille et la flèche rappelle une diode
+La ligne verticale symbolise le canal, le drain (en haut) et la source (en bas) le contactent ; à gauche se trouve la grille et la flèche rappelle une diode
 </note>
 ---
 [question:AC502]
 ---
 [question:AC506]
 ---
-### Broches du FET
+### Brochage du FET
 
 * *Source* : source des porteurs de charge dans le canal
 * *Drain* : écoulement des porteurs de charge dans le canal
@@ -202,20 +195,20 @@ La ligne verticale symbolise le canal, avec le drain (en haut) et la source (en 
 [question:AC514]
 
 <note>
-Il serait préférable de dire : commande le courant du canal plutôt que la résistance, car ce comportement de résistance ne se produit qu'avec de faibles tensions drain-source
+Il serait mieux de dire : commande le courant du canal plutôt que résistance, car ce comportement de résistance ne se produit qu'avec de faibles tensions drain-source
 </note>
 ---
 ### Types de construction du FET
 
-* *FET à déplétion* : sans tension grille-source, le FET est conducteur
-* *autobloquant* : sans tension grille-source, le FET est bloqué
-* *FET à canal n* : le courant dans le canal est transporté par des électrons
-* *FET à canal p* : le courant dans le canal est transporté par des trous
-* *JFET* : la grille est une diode
-* *transistor FET à grille isolée* : la grille est une structure de condensateur (par exemple MOSFET)
+* *à déplétion* : Sans tension grille-source, le FET est conducteur
+* *autobloquant* : Sans tension grille-source, le FET est bloqué
+* *FET à canal n* : Le courant dans le canal est transporté par des électrons
+* *FET à canal p* : Le courant dans le canal est transporté par des trous
+* *JFET* : La grille est une diode
+* *transistor FET à grille isolée* : La grille est une structure de condensateur (par exemple MOSFET)
 
 <note>
-MOSFET : transistor FET à grille isolée (metal oxide semiconductor FET)
+MOSFET : transistor à effet de champ métal-oxyde-semi-conducteur
 </note>
 ---
 ### Symboles de circuit du FET
@@ -225,8 +218,8 @@ MOSFET : transistor FET à grille isolée (metal oxide semiconductor FET)
 [picture:276:a_bauelemente_selbstsperrender_n_kanal_mosfet:MOSFET à canal n autobloquant]
 </left>
 <right>
-* *FET à déplétion*/*autobloquant* : grille continue/pointillée
-* *canal p*/*canal n* : la flèche pointe loin du/vers le canal
+* *à déplétion*/*autobloquant* : grille continue/traitillée
+* *canal p*/*canal n* : la flèche s'éloigne du/pointe vers le canal
 * *Grille isolée* (MOSFET) : grille et canal comme un condensateur
 </right>
 
@@ -297,11 +290,11 @@ Le MOSFET se comporte comme une résistance ohmique
 ---
 ### Diode de roue libre
 
-* Le relais est commandé via un transistor bipolaire connecté en série
-* Le transistor s'allume $\rightarrow$ un courant circule dans la bobine du relais
-* Le transistor s'éteint $\rightarrow$ le courant dans la bobine induit une tension négative aux bornes du transistor
+* Un relais est commandé via un transistor bipolaire connecté en série
+* Le transistor s'enclenche $\rightarrow$ un courant circule dans la bobine du relais
+* Le transistor se coupe $\rightarrow$ le courant dans la bobine induit une tension négative aux bornes du transistor
 * Cela peut entraîner la destruction du transistor
-* Pour l'éviter : monter une *diode de roue libre* en parallèle avec le relais, en sens inverse
+* Pour l'éviter : monter une *diode de roue libre* en parallèle au relais en polarisation inverse
 * La tension d'induction est limitée à la tension de la diode
 
 ---

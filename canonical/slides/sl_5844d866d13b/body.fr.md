@@ -5,11 +5,11 @@
 ---
 [question:AC601]
 ---
-## Circuit intégré hyperfréquence monolithique (MMIC)
+## Circuit intégré micro-ondes monolithique (MMIC)
 
 * Amplificateur large bande avec peu de composants
-* Impédances d’entrée et de sortie typiques de $\qty{50}{\ohm}$
-* Combine des éléments actifs et passifs
+* Impédance d'entrée et de sortie typique de $\qty{50}{\ohm}$
+* Combine des composants actifs et passifs
 
 ---
 [question:AC602]
@@ -18,7 +18,7 @@
 ---
 [question:AC604]
 ---
-### Câblage d’un MMIC
+### Câblage du MMIC
 
 <left>
 [picture:773:a_mmic:Circuit MMIC]
@@ -56,7 +56,7 @@ $R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \
 * cherché : $R_{\textrm{BIAS}}$
 
 <fragment>
-$R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \frac{\qty{13,8}{\volt} - \qty{4}{\volt}}{\qty{15}{\milli\ampere}} = \qty{653,3}{\ohm} \rightarrow \qty{680}{\ohm}$
+$\begin{split} R_{\textrm{BIAS}} &= \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \frac{\qty{13,8}{\volt} - \qty{4}{\volt}}{\qty{15}{\milli\ampere}}\\ &= \qty{653,3}{\ohm} \rightarrow \qty{680}{\ohm} \end{split}$
 </fragment>
 
 ---
@@ -67,7 +67,7 @@ $R_{\textrm{BIAS}} = \frac{U_{\textrm{CC}} - U_{\textrm{D}}}{I_{\textrm{D}}} = \
 * donné : $R_{\textrm{BIAS}} = \qty{470}{\ohm}$
 * donné : $U_{\textrm{D}} = \qty{4}{\volt}$
 * cherché : $P$
-* Approche : le courant traversant $R_{\textrm{BIAS}}$ est partout le même, car aucun autre consommateur ohmique n’est présent dans le circuit
+* Approche : le courant traversant $R_{\textrm{BIAS}}$ est le même partout, car aucun autre consommateur ohmique n'est présent dans le circuit
 
 <fragment>
 $I_{\textrm{D}} = \frac{U_{\textrm{BIAS}}}{R_{\textrm{BIAS}}} = \frac{U-U_{\textrm{D}}}{R_{\textrm{BIAS}}} = \frac{\qty{9}{\volt}-\qty{4}{\volt}}{\qty{470}{\ohm}} = \qty{10,64}{\milli\ampere}$

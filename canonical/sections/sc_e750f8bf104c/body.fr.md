@@ -1,12 +1,12 @@
 %  #20 à noter. Formule non incluse dans le recueil de formules.
 
-Nous avons appris : si une antenne est parfaitement adaptée à la ligne de transmission (par exemple, un câble coaxial), le ROS-mètre affiche la valeur 1. C'est le cas optimal, car toute la puissance d'émission est absorbée par l'antenne et aucune puissance n'est réfléchie vers l'émetteur. En revanche, si aucune antenne n'est connectée ou si la ligne de transmission est interrompue ou court-circuitée, la valeur du ROS tend vers l'infini ($\infty$). Dans ces cas, la puissance d'émission est réfléchie presque intégralement. Une telle réflexion totale peut, dans le pire des cas, endommager l'étage final de l'émetteur. Ici, nous approfondissons le sujet et découvrons également des valeurs comprises entre $\num{1}$ et $\infty$.
+Nous avons appris : si une antenne est parfaitement adaptée à la ligne d'alimentation (par exemple un câble coaxial), le ROS-mètre affiche la valeur 1. C'est le cas optimal, car toute la puissance d'émission est absorbée par l'antenne et aucune puissance n'est réfléchie vers l'émetteur. Si, en revanche, aucune antenne n'est connectée ou si la ligne de transmission est interrompue ou court-circuitée, la valeur du ROS tend vers l'infini ($\infty$). Dans ces cas, la puissance d'émission est réfléchie presque intégralement. Une telle réflexion totale peut, dans le pire des cas, endommager l'étage final de l'émetteur. Nous approfondissons ici le sujet et apprenons également les valeurs comprises entre $\num{1}$ et $\infty$.
 
 Le rapport d’ondes stationnaires (ROS), noté $s$, peut être calculé à partir de la puissance incidente $P_\text{V}$ et de la puissance réfléchie $P_\text{R}$. La relation correspondante est :
 
 $s = \frac{\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$
 
-Si, par exemple, l'émetteur émet une puissance de $P_\text{V}=\qty{100}{\watt}$ et que $P_\text{R}=\qty{25}{\watt}$ sont réfléchis par l'antenne vers l'émetteur, on obtient :
+Par exemple, si l'émetteur émet une puissance de $P_\text{V}=\qty{100}{\watt}$, et que $P_\text{R}=\qty{25}{\watt}$ sont réfléchis par l'antenne vers l'émetteur, on obtient :
 
 $s = \frac{\sqrt{100}+\sqrt{25}}{\sqrt{100}-\sqrt{25}} = \frac{10+5}{10-5} = \frac{15}{5} = 3$
 
@@ -24,7 +24,7 @@ Cela signifie qu'un ROS de $\num{3}$ correspond à une réflexion de $\frac{\qty
 | $\num{10}$ | $\qty{66,9}{\percent}$ |
 | $\num{20}$ | $\qty{81,9}{\percent}$ |
 | $\infty$ | $\qty{100}{\percent}$ |
-[table:e_swr_werte:Valeurs du ROS en fonction de la puissance réfléchie]
+[table:e_swr_werte:Valeurs du ROS par rapport à la puissance réfléchie]
 </margin>
 
 ---
@@ -36,9 +36,9 @@ Pour répondre aux questions suivantes, il suffit de savoir qu'un rapport d’on
 
 <indepth>
 Dérivation de la formule de puissance du ROS utilisée ici à partir du recueil de formules de l'OFCOM.
-On peut aussi simplement utiliser la formule ci-dessus. La compréhension de la dérivation n'est pas nécessaire ! 😉
+On peut aussi simplement utiliser la formule ci-dessus. Une compréhension de la dérivation n'est pas requise ! 😉
 
-1. Base de départ (recueil de formules de l'OFCOM)
+1. Base de départ (recueil de formules OFCOM)
 
 Le recueil de formules de l'OFCOM définit le rapport d’ondes stationnaires ($s$) et le coefficient de réflexion ($|r|$) par les deux équations suivantes :
 
@@ -68,7 +68,7 @@ $s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\t
 
 3. Adaptation à la notation utilisée ici
 
-En remplaçant les noms des variables ($s \rightarrow \text{ROS}$ et $P_\text{d} \rightarrow P_\text{v}$ pour la puissance incidente), on obtient exactement la formule cible :
+En remplaçant les noms des variables ($s \rightarrow \text{ROS}$ et $P_\text{d} \rightarrow P_\text{v}$ pour la puissance directe), on obtient exactement la formule cible :
 
 $\text{ROS} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$
 </indepth>

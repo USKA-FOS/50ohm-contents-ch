@@ -13,12 +13,12 @@ Les types d’accumulateurs les plus courants en radioamateurisme :
 * Tension : 4S1P / $\qty{13,2}{\volt}$
 </left>
 <right>
-* Décharge : 30C continu / 40C crête
+* Décharge : 30C continu / 40C en pointe
 * Connecteur d’équilibrage : JST-XH
 </right>
 
 ---
-### Montages
+### Connexions
 
 Exemples :
 
@@ -35,7 +35,7 @@ Par cellule environ $\qty{3,2}{\volt}$ à $\qty{3,3}{\volt}$, donc<br/>$\qty{3,3
 Exemple d’accumulateur : $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ soumettre à une charge de $\qty{4,2}{\ampere}$ pendant 1 heure ou de $\qty{2,1}{\ampere}$ pendant 2 heures
+$\rightarrow$ charge de 1 heure avec $\qty{4,2}{\ampere}$ ou 2 heures avec $\qty{2,1}{\ampere}$
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$
@@ -44,7 +44,7 @@ $t = \frac{Q}{I}$
 $t = \frac{\qty{4,2}{\ampere\hour}}{\qty{4,2}{\ampere}} = \qty{1}{\hour}$
 </fragment>
 <note>
-si nécessaire, convertir les heures en secondes avec $\qty{1}{\hour} = \qty{3600}{\second}$
+le cas échéant, convertir les heures en secondes avec $\qty{1}{\hour} = \qty{3600}{\second}$
 </note>
 ---
 ### Énergie électrique
@@ -59,7 +59,7 @@ Exemple d’accumulateur : $E = \qty{4,2}{\ampere\hour} \cdot \qty{13,2}{\volt} 
 ---
 ### Courant de décharge
 
-Indication sur l’accumulateur exemple : 30C
+Indication sur l’exemple d’accumulateur : 30C
 
 La décharge peut se faire à 30 fois la capacité $Q$
 
@@ -72,28 +72,28 @@ L’accumulateur serait déchargé en 120 secondes.
 </fragment>
 
 <note>
-La section des câbles doit être prise en compte
+La section des câbles est à prendre en compte
 </note>
 
 ---
-### Montage en série d’accumulateurs
+### Connexion en série d’accumulateurs
 
 <left>
-[photo:176:a_akku_4S1P:Montage en série]
+[photo:176:a_akku_4S1P:Connexion en série]
 </left>
 <right>
 * Les tensions s’additionnent
-* Ne connecter que des cellules ayant les mêmes caractéristiques
+* Ne connecter que des cellules ayant des caractéristiques identiques
 </right>
 <note>
 Avec des caractéristiques différentes, les cellules s’influencent ou s’endommagent mutuellement
 </note>
 
 ---
-### Montage en parallèle d’accumulateurs
+### Connexion en parallèle d’accumulateurs
 
 <left>
-[photo:177:a_akku_4S2P:Montage en parallèle]
+[photo:177:a_akku_4S2P:Connexion en parallèle]
 </left>
 <right>
 * Les tensions restent égales
@@ -145,7 +145,7 @@ $Q_{\mathrm{ges}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 * recherché : $t$
 
 <fragment>
-$Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I} = \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour}$
+$\begin{split} Q = I \cdot t \Rightarrow t &= \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I}\\ &= \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour} \end{split}$
 </fragment>
 
 ---
@@ -157,5 +157,5 @@ $Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{
 * recherché : $W$
 
 <fragment>
-$W = P \cdot t = U \cdot I \cdot t = U \cdot Q = \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour}$
+$\begin{split} W &= P \cdot t = U \cdot I \cdot t = U \cdot Q\\ &= \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour} \end{split}$
 </fragment>

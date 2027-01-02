@@ -1,29 +1,29 @@
-## Calcul de la puissance rayonnée effective (ERP)
+## Calcul de la puissance rayonnée efficace (ERP)
 
-* Ne prendre en compte que l'énergie qui arrive réellement à l'antenne – les pertes de câble sont déduites
+* Ne prendre en compte que l'énergie qui arrive effectivement à l'antenne – les pertes de câble sont soustraites
 * L'ERP est calculée comme le produit de la puissance fournie et du gain d'antenne (par rapport à un dipôle demi-onde)
 
 ---
 [question:AG501]
 ---
 
-### Conseils de calcul pour l'ERP
+### Indications de calcul pour l'ERP
 
-* Les pertes sont soustraites de la puissance d'émission avant d'appliquer le facteur de gain ($G_{antenne}$)
-* Le référentiel par rapport à un dipôle demi-onde doit être respecté dans le calcul
+* Les pertes sont soustraites de la puissance d'émission avant d'appliquer le facteur de gain ($G_{Antenne}$)
+* La référence à un dipôle demi-onde doit être respectée dans le calcul
 
 ---
 [question:AG502]
 ---
 
-### ERP en radioamateurisme – exemple pratique
+### ERP en radioamateurisme – Exemple pratique
 
-* Le plan de fréquences pour la bande des $\qty{630}{\meter}$ fixe une ERP maximale de $\qty{1}{\watt}$
-* Un dipôle demi-onde aurait une longueur de $\qty{315}{\meter}$ à $\qty{630}{\meter}$ – généralement irréalisable, donc des antennes raccourcies sont utilisées
-* Les antennes raccourcies ont un rendement inférieur, par exemple un gain d'antenne de $\qty{-20}{\dBd}$
-* Rapport de puissance : $\qty{-20}{\dB}$ correspond à un facteur de $\num{0,01}$ ; exemple : $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ d'ERP
+* Dans la bande des $\qty{630}{\meter}$, en Suisse, un maximum de $\qty{5}{\watt}$ EIRP est autorisé
+* Un dipôle demi-onde aurait à $\qty{630}{\meter}$ une longueur de $\qty{315}{\meter}$ – souvent irréalisable, donc des antennes raccourcies sont utilisées
+* Les antennes raccourcies ont un rendement plus faible, par ex. un gain d'antenne de $\qty{-20}{\dBd}$
+* Rapport de puissance : $\qty{-20}{\dB}$ correspond à un facteur de $\num{0,01}$ ; exemple : $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ ERP
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
 ### Rapports de puissance dans le recueil de formules
 

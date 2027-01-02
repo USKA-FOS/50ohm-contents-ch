@@ -16,7 +16,7 @@
 [picture:1005:a_impulsbreite:Détermination de la largeur d'impulsion d'un signal rectangulaire non idéal]
 </left>
 <right>
-Définition : la largeur d'impulsion se situe à 50 % de la valeur de crête
+Définition : La largeur d'impulsion se situe à 50 % de la valeur crête
 </right>
 ---
 [question:AI303]
@@ -28,8 +28,8 @@ Définition : la largeur d'impulsion se situe à 50 % de la valeur de crête
 </left>
 <right>
 * Le déclencheur évalue le signal présent
-* Par exemple, le passage de la tension de négatif à positif à travers zéro
-* Ainsi, une onde peut être affichée sous forme d'image fixe
+* Par ex. la tension 0 traversée de négatif à positif
+* Ainsi, une image stable peut être affichée pour une onde
 </right>
 ---
 [question:AI302]
@@ -41,8 +41,8 @@ Définition : la largeur d'impulsion se situe à 50 % de la valeur de crête
 </left>
 <right>
 * Pour mesurer la tension
-* Pointe construite comme un crochet ou une aiguille
-* La masse de référence est généralement assurée par une pince crocodile séparée
+* Pointe construite en crochet ou en aiguille
+* La masse de référence est généralement via une pince crocodile séparée
 * Les sondes 10:1 divisent la tension par dix
 </right>
 ---
@@ -77,7 +77,7 @@ $\begin{split} P_{\textrm{PEP}} &= \frac{U_{\textrm{eff}}^2}{R} = \frac{\left(\f
 
 <left>
 * Un signal passe d'une valeur à une valeur plus élevée et revient à un moment ultérieur
-* La durée de l'impulsion est mesurée du milieu du front montant au milieu du front descendant
+* La durée de l'impulsion est mesurée du milieu du flanc montant au milieu du flanc descendant
 </left>
 <right>
 [picture:57:e_impuls:Impulsion sur un oscilloscope]

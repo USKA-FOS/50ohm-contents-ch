@@ -9,6 +9,21 @@
 </right>
 
 ---
+## Antenne hélicoïdale
+
+<left>
+[picture:10107:a_helixantenne_folie:Antenne hélicoïdale]
+</left>
+<right>
+* Hélice de fil devant un disque réflecteur
+* Génère une polarisation circulaire
+</right>
+<note>
+* Le sens d’enroulement de l’hélice détermine le sens de rotation, le disque réflecteur ne l’inverse pas
+* Le réflecteur parabolique inverse le sens de rotation : pour un rayonnement circulaire droit (par ex. liaison montante vers QO-100), il faut une hélice gauche
+</note>
+
+---
 ## Antenne cornet et guide d’ondes
 
 <left>
@@ -22,8 +37,8 @@
 ---
 ## Guide d’ondes en détail
 
-* Les guides d’ondes guident les micro-ondes en les réfléchissant sur leurs parois extérieures métalliques
-* L’onde est rayonnée via un cornet ; inversement, les ondes reçues pénètrent dans le guide d’ondes via le cornet
+* Les guides d’ondes conduisent les micro-ondes en les réfléchissant sur leurs parois extérieures métalliques
+* L’onde est rayonnée via un cornet ; les ondes reçues parviennent inversement au guide d’ondes via le cornet
 
 ---
 [question:AG225]
@@ -41,7 +56,7 @@ $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot
 --- style="font-size: 0.8em;"
 ## Démarche de résolution
 
-* données : $d = \qty{30}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
+* donné : $d = \qty{30}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
 $\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
@@ -54,7 +69,7 @@ $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,3}{\meter}}{\qty{0,
 --- style="font-size: 0.8em;"
 ## Démarche de résolution
 
-* données : $d = \qty{80}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
+* donné : $d = \qty{80}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
 $\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
@@ -67,7 +82,7 @@ $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,
 --- style="font-size: 0.8em;"
 ## Démarche de résolution
 
-* données : $d = \qty{80}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
+* donné : $d = \qty{80}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
 $\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$
@@ -80,7 +95,7 @@ $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,
 --- style="font-size: 0.8em;"
 ## Démarche de résolution
 
-* données : $d = \qty{120}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
+* donné : $d = \qty{120}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
 $\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$

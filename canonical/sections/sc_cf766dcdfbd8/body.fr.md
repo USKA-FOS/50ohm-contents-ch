@@ -1,31 +1,30 @@
-Les radioamateurs peuvent, en cas d'urgence et de catastrophe, aider à gérer la situation d'urgence en transmettant des messages pour et à des tiers.
+Les radioamateurs peuvent, en cas d'urgence et de catastrophe, aider à gérer la situation en transmettant des messages pour et à des tiers.
 
-Lors de la réception d'un appel de détresse, il faut se concentrer et noter toutes les informations recueillies. Les règles de base suivantes doivent toujours être respectées lors du traitement des appels de détresse :
-* Celui qui entend un appel de détresse reste en réception et note tout !
-* Ne passer en émission que si l'on peut aider et ne pas perturber le trafic radio !
+Lors de la réception d'un appel de détresse, il faut se concentrer et noter toutes les informations reçues. Les règles de base suivantes doivent toujours être respectées lors du traitement des appels de détresse :
+* Celui qui entend un appel de détresse reste à l'écoute et note tout !
+* Ne passer en émission que si l'on peut aider et que l'on ne perturbe pas le trafic radio !
 * Ne quitter la fréquence que lorsque l'on est sûr que l'aide est apportée ou que l'urgence est terminée !
-* Suivre les instructions de la station en détresse ou de la station de contrôle (si présente) !
+* Suivre les instructions de la station en détresse ou de la station de contrôle (si elle existe) !
 * Transmettre les messages intégralement et mot pour mot aux services de secours, aux pompiers ou à la police !
 
-% Base légale dans HB non vérifiée jusqu'à présent. Nécessite une clarification.
-% La réglementation suisse est plus restrictive. Elle n'établit pas une obligation générale de porter secours dans % chaque accident ou situation d'urgence. Elle s'applique notamment en cas de danger de mort immédiat.
+%Base légale dans HB non encore vérifiée. Nécessite une clarification.
+%La réglementation suisse est plus restrictive. Elle ne fonde pas une obligation générale d'aide en cas de %chaque accident ou situation d'urgence. Elle s'applique notamment en cas de danger de mort immédiat.
 
 <law>
 Art. 128 CP – Omission de porter secours
 
-Celui qui n'apporte pas son aide à une personne qu'il a blessée ou à une personne en danger de mort immédiat, alors que les circonstances le lui permettraient, celui qui empêche d'autres personnes de porter secours ou qui les entrave, est puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.
+Celui qui n'apporte pas son aide à une personne qu'il a blessée ou à une personne en danger de mort immédiat, alors que les circonstances pouvaient raisonnablement l'exiger, celui qui empêche d'autres personnes de porter secours ou les entrave, est puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.
 </law>
 
 <law>
-Le comportement correct lors d'une communication radio d'urgence est régi par l'
-[ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS)](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) à l'art. 47.
+Les communications en cas d'urgence sont autorisées selon [VNF Art. 47](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) al. 1. Les signaux internationaux de détresse, d'urgence et de sécurité ne doivent pas être utilisés (al. 2 let. c).
 </law>
 
 <tip>
 Les *5 questions W* peuvent aider à transmettre toutes les informations importantes concernant une urgence :
-* *Où* se situe l'événement ?
+* *Où* se produit l'événement ?
 * *Qui* le signale ?
-* *Qu'est-ce* qui s'est passé ?
+* *Quoi* s'est-il passé ?
 * *Combien* de personnes sont concernées ?
 * *Attendre* les questions de retour !
 </tip>
@@ -36,35 +35,34 @@ Les *5 questions W* peuvent aider à transmettre toutes les informations importa
 [question:BF107]
 
 <tip>
-L'[USKA EmComm (radio d'urgence)](https://uska.ch/de/funkamateure/notfunk/) fournit des recommandations pour l'organisation des communications d'urgence et les maintient à jour.
+L'[USKA EmComm (radio d'urgence)](https://uska.ch/de/funkamateure/notfunk/) fournit et maintient à jour des recommandations pour l'organisation des communications d'urgence.
 
-[Devenez membre de l'USKA maintenant !](https://uska.ch/de/uska-beitreten/)
+[Devenez membre de l'USKA dès maintenant !](https://uska.ch/de/uska-beitreten/)
 </tip>
 
-Pour la question suivante, rappelons-nous la conversion de l'heure d'été d'Europe centrale en UTC. On a : UTC = CEST moins 2 heures. Inversement, CEST = UTC + 2 heures.
+Pour la question suivante, rappelons la conversion de l'heure d'été d'Europe centrale en UTC. On a : UTC = CEST moins 2 heures. Inversement, CEST = UTC + 2 heures.
 
 [question:BF108]
 
 ---
 
-Pour le trafic radio d'une station du service mobile aéronautique ou maritime, il existe les *signaux de détresse internationaux « Mayday » et « SOS »*. Il existe également des *signaux d'urgence et de sécurité*. Ceux-ci incluent notamment « PAN PAN » et « SÉCURITÉ ».
+Pour les communications radio d'une station du service mobile aéronautique ou maritime, il existe les *signaux de détresse internationaux « Mayday » et « SOS »*. Il existe également des *signaux d'urgence et de sécurité*, notamment « PAN PAN » et « SÉCURITÉ ».
 
 <indepth>
-Avec un *signal de détresse*, une station du service mobile maritime ou aéronautique à bord d'un navire ou d'un aéronef indique qu'elle est en détresse. En radiotéléphonie, « Mayday » est utilisé ; en télégraphie, c'est « SOS ». Les *signaux d'urgence et de sécurité* sont quant à eux utilisés dans des situations moins menaçantes.
+Un *signal de détresse* indique qu'une station du service mobile maritime ou aéronautique à bord d'un navire ou d'un aéronef est en détresse. En radiotéléphonie, on utilise « Mayday » ; en télégraphie, c'est « SOS ». Les *signaux d'urgence et de sécurité* sont utilisés dans des situations moins menaçantes.
 
-Comme tous ces signaux ne peuvent pas être utilisés en radioamateurisme, il est conseillé en cas d'urgence d'utiliser d'autres termes pertinents, tels que « urgence » ou « emergency », pour attirer l'attention.
+Comme tous ces signaux sont interdits en radioamateurisme, il est conseillé en cas d'urgence d'utiliser d'autres termes pertinents, tels que « urgence » ou « emergency », pour attirer l'attention.
 </indepth>
 
-% L'ordonnance sur le radioamateurisme est la loi allemande. Base légale pour l'interdiction SOS/MAYDAY OUS Art 47 al.2
-L'utilisation de ces signaux de détresse, d'urgence ou de sécurité est interdite en radioamateurisme. Cela ne signifie pas pour autant que les appels de détresse ne peuvent pas être émis. Il faut simplement veiller à ne pas utiliser MAYDAY par exemple.
+%L'Ordonnance sur le radioamateur est la loi allemande. Base légale pour l'interdiction SOS/MAYDAY VNF Art 47 al.2
+L'utilisation de ces signaux de détresse, d'urgence ou de sécurité est interdite en radioamateurisme. Cela ne signifie pas que les appels de détresse ne peuvent pas être émis. Il faut simplement veiller à ne pas utiliser, par exemple, MAYDAY.
 
 [question:BF101]
 [question:BF102]
 %[question:VD105]
 [question:BF103]
 
-L'IARU a établi pour la région UIT 1 les fréquences d'urgence suivantes dans les plans de bande, qui doivent être gardées libres pour le trafic radio en cas de catastrophe :
-% TODO : En fait, les indications de bande sont inutiles. Mais si seule la fréquence est indiquée, les espacements entre les lignes deviennent énormes
+L'IARU a défini pour la région UIT 1 les fréquences d'urgence suivantes dans les plans de bande, qui doivent être laissées libres pour les communications radio en cas de catastrophe :
 * $\qty{3760}{\kilo\hertz}$ dans la bande des $\qty{80}{\meter}$
 * $\qty{7110}{\kilo\hertz}$ dans la bande des $\qty{40}{\meter}$
 * $\qty{14300}{\kilo\hertz}$ dans la bande des $\qty{20}{\meter}$

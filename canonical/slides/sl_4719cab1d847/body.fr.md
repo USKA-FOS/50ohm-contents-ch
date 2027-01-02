@@ -1,7 +1,7 @@
 <left>
-* Le signal radio parvient au récepteur par plus d'un chemin
-* Réflexion sur des bâtiments, le relief, des avions, etc.
-* Réfraction dans l'ionosphère en ondes courtes
+* Le signal radio atteint le récepteur par plus d'un chemin depuis l'émetteur
+* Réflexion sur les bâtiments, le terrain, les avions, etc.
+* Réfraction dans l'ionosphère pour les ondes courtes
 * Conduit à des interférences avec amplification ou annulation du signal
 </left>
 <right>
@@ -11,9 +11,9 @@
 ---
 
 <left>
-* Le signal radio parvient au récepteur par plus d'un chemin
-* Réflexion sur des bâtiments, le relief, des avions, etc.
-* Réfraction dans l'ionosphère en ondes courtes
+* Le signal radio atteint le récepteur par plus d'un chemin depuis l'émetteur
+* Réflexion sur les bâtiments, le terrain, les avions, etc.
+* Réfraction dans l'ionosphère pour les ondes courtes
 * Conduit à des interférences avec amplification ou annulation du signal
 </left>
 <right>
@@ -22,9 +22,9 @@
 
 ---
 
-* En cas de mouvement supplémentaire (utilisation en voiture, réfraction dans un avion, variation dans l'ionosphère), le signal reçu au récepteur change constamment
-* Intensité du signal fluctuante $\rightarrow$ *affaiblissement*, *fading* ou *QSB*
-* Distorsions du signal et compréhension altérée
+* Avec un mouvement supplémentaire (fonctionnement en voiture, réfraction sur un avion, variation dans l'ionosphère), le signal résultant dans le récepteur change constamment
+* Intensité du signal fluctuante $\rightarrow$ *évanouissement*, *fading* ou *QSB*
+* Distorsions du signal et intelligibilité réduite
 
 ---
 

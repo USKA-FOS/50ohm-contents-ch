@@ -2,20 +2,20 @@
 
 ## Aide apportée par les radioamateurs
 
-* Les radioamateurs peuvent, en cas d'urgence et de catastrophe, soutenir la gestion d'une situation critique en transmettant des messages pour et à des tiers
-* Celui qui n'aide pas une personne en danger de mort immédiat, alors que cela serait raisonnable, se rend passible de poursuites (art. 128 CP – omission de porter secours)
+* Les radioamateurs peuvent, en cas d'urgence ou de catastrophe, apporter leur soutien en transmettant des messages pour et à destination de tiers afin de gérer une situation d'urgence
+* Quiconque n'aide pas une personne en danger de mort immédiat, alors qu'il le pourrait raisonnablement, se rend coupable d'une infraction (art. 128 CP – omission de porter secours)
 
 ---
 
 ## Comportement lors d'un message de détresse
 
 * Lors d'un message de détresse, il faut d'abord écouter attentivement et noter toutes les informations importantes
-* Les *5 questions W* sont utiles pour cela :
-  * *Où* se produit l'événement ?
+* Les *5 questions W* sont utiles à cet effet :
+  * *Où* se situe l'événement ?
   * *Qui* le signale ?
   * *Que* s'est-il passé ?
-  * *Combien* de personnes sont concernées ?
-  * *Attendre* les questions de retour !
+  * *Combien* de personnes concernées ?
+  * *Attendre* les questions complémentaires !
 
 ---
 
@@ -25,8 +25,8 @@
 
 ## Prise en charge par une organisation de secours
 
-* Si une organisation de secours répond au message de détresse, on se tient à l'écart pour ne pas perturber le trafic radio
-* Suivre les instructions de la station en détresse ou d'une station de contrôle
+* Si le message de détresse est pris en charge par une organisation de secours, on se met en retrait pour ne pas perturber les communications radio
+* Suivre les instructions de la station appelant à l'aide ou d'une station de contrôle
 
 ---
 
@@ -37,7 +37,7 @@
 ## Si personne ne répond initialement
 
 * Si aucune autre station radio ne réagit, on répond à l'appel et on informe la police ou le centre de coordination des secours
-* Transmettre le message de manière complète et textuelle
+* Transmettre le message intégralement et textuellement
 
 ---
 
@@ -75,8 +75,8 @@ USKA EmComm (radio de secours) fournit des recommandations pour l'organisation d
 * Les signaux de détresse en dehors du radioamateurisme sont SOS et MAYDAY
   * En radiotéléphonie « Mayday », en télégraphie « SOS »
 * Signaux d'urgence et de sécurité : PAN PAN et SÉCURITÉ
-* Ces signaux sont réservés aux services maritimes et aéronautiques et ne doivent pas être utilisés en radioamateurisme
-* Il est néanmoins permis de lancer des appels de détresse, par exemple avec les termes « Notfall » ou « Emergency »
+* Ces signaux sont réservés aux communications maritimes et aéronautiques et ne doivent pas être utilisés en radioamateurisme
+* Il est toutefois possible de lancer des appels de détresse, par exemple avec les termes « urgence » ou « Emergency »
 
 ---
 
@@ -96,10 +96,9 @@ USKA EmComm (radio de secours) fournit des recommandations pour l'organisation d
 
 ---
 
-## Fréquences de radio de secours
+## Fréquences de détresse
 
-L'IARU a défini pour la région UIT 1 les fréquences de radio de secours suivantes dans les plans de bande, qui doivent être laissées libres pour le trafic de secours :
-% TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
+L'IARU a défini pour la région UIT 1 les fréquences de détresse suivantes dans les plans de bandes, à garder libres pour les communications d'urgence :
 * $\qty{3760}{\kilo\hertz}$ dans la bande des $\qty{80}{\meter}$
 * $\qty{7110}{\kilo\hertz}$ dans la bande des $\qty{40}{\meter}$
 * $\qty{14300}{\kilo\hertz}$ dans la bande des $\qty{20}{\meter}$
@@ -107,7 +106,7 @@ L'IARU a défini pour la région UIT 1 les fréquences de radio de secours suiva
 * $\qty{21360}{\kilo\hertz}$ dans la bande des $\qty{15}{\meter}$
 
 <note>
-De plus, par exemple lors de tremblements de terre, d'autres fréquences sont communiquées par des organisations locales dans les « médias du radioamateurisme ».
+De plus, par exemple lors de tremblements de terre, des organisations locales communiquent d'autres fréquences dans les « médias radioamateurs ».
   </note>
 
 ---

@@ -1,16 +1,16 @@
 <right>
-[picture:668:n_remotestation:station à distance]
+[picture:668:n_remotestation:Remote-Station]
 </right>
 <left>
-* Les stations à distance permettent un fonctionnement depuis un autre emplacement
-* par exemple, lorsqu’une station personnelle ne peut pas être réalisée au domicile
-* L’ensemble de la commande s’effectue à distance
-* Utilisation partagée possible
+* Les stations à distance permettent d’opérer depuis un autre emplacement
+* par exemple lorsqu’une station personnelle ne peut être réalisée au domicile
+* Toute la commande s’effectue à distance
+* Une utilisation partagée est possible
 </left>
 
 <note>
-* ensemble de la commande : mise en marche et arrêt de l’émetteur, réglage de la fréquence, transmission des signaux d’émission et de réception
-* par exemple, via Internet
+* toute la commande : mise en marche et arrêt de l’émetteur, réglage de la fréquence, transmission des signaux d’émission et de réception
+* par exemple via Internet
 </note>
 
 ---
@@ -19,8 +19,8 @@
 
 ## Obligation de déclaration
 
-* Déclarer à l’OFCOM avant la mise en service (eGov)
-* Informations : emplacement exact, nom et indicatif d’appel du responsable technique
+* Déclarer avant la mise en service auprès de l’OFCOM (eGov)
+* Informations : emplacement exact, nom et indicatif d’appel du responsable technique
 * Possible également pour une personne seule disposant de l’autorisation correspondante
 * Le responsable technique doit être joignable pendant le fonctionnement
 
@@ -28,19 +28,17 @@
 [question:VN005]
 ---
 [question:VN027]
----
 
-## Sécurité d’exploitation
-* Contrôle ininterrompu, indirect et complet de la station
-* Peut être réalisé par des moyens auxiliaires ou un assistant
-* En cas de perturbations, la station doit être mise dans un état sûr
-
-<note>
-* par exemple, lors d’une perte de connexion due à une coupure réseau
-</note>
-
----
-
-## Radioamateurs autorisés
-* Autorisation de l’exploitant nécessaire pour l’utilisation
-* L’exploitant ne peut autoriser que des radioamateurs habilités à utiliser la station à distance
+% Folien « Betriebssicherheit » und « Berechtigte Funkamateure » (DE-Recht, AFuV) deaktiviert wie auf der Webseite, bis geklärt ist, ob es in HB eine Rechtsgrundlage gibt.
+% ---
+% ## Betriebssicherheit
+% * Ununterbrochene, mittelbare und vollständige Kontrolle der Station
+% * Kann über Hilfsmittel oder Helfer erfolgen
+% * Bei Störungen muss die Station in einen sicheren Zustand versetzt werden
+% <note>
+% * z.B. bei Verbindungsverlust durch Netzabschaltung
+% </note>
+% ---
+% ## Berechtigte Funkamateure
+% * Erlaubnis des Betreibers für Nutzung notwendig
+% * Betreiber darf nur berechtigte Funkamateure die Remote-Station nutzen lassen

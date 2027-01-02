@@ -1,8 +1,8 @@
 ## Alimentation en courant pour les multiples impairs
 
 * Dipôle demi-onde alimenté au centre  
-* Courant à la fréquence fondamentale et aux multiples impairs  
-* Fréquences impaires : alimentation en courant supplémentaire
+* Alimenté en courant à la fréquence fondamentale et à ses multiples impairs  
+* Le point d'alimentation se trouve au ventre de courant : résonance série, faible impédance
 
 ---
 
@@ -13,8 +13,8 @@
 ## Alimentation en tension pour les multiples pairs
 
 * Pour les multiples pairs : alimentation en tension  
-* Point d'alimentation situé au ventre de tension  
-* Produit une tension élevée au lieu d'un courant
+* Le point d'alimentation se trouve au ventre de tension  
+* Résonance parallèle, haute impédance
 
 ---
 

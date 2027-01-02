@@ -1,9 +1,9 @@
-### service d'amateur
+## Service d'amateur
 
-* Les services de radiocommunication sont définis internationalement dans le règlement des radiocommunications (RR) de l'UIT
-  * Exemples : radiocommunication maritime, radiodiffusion, radioamateurisme
-* Les applications radio bénéficiant d'une attribution générale peuvent également être réglementées au niveau international, mais ne constituent pas un service de radiocommunication selon le RR
-  * Exemples : CB, Wi-Fi
+* Les services de radiocommunication sont définis internationalement dans le règlement des radiocommunications (RR) de l’UIT
+  * Exemples : service maritime, radiodiffusion, service d’amateur
+* Les applications radio sans concession, déclaration et certificat de compétence (art. 8 al. 2 VNF) peuvent aussi être réglementées internationalement, mais ne constituent pas un service de radiocommunication selon les RR
+  * Exemples : CB, WLAN
 
 ---
 
@@ -11,12 +11,12 @@
 
 ---
 
-Comme le radioamateurisme est, selon le RR, un service de radiocommunication officiel, il implique des missions sensées et responsables :
+Puisque le radioamateurisme est selon les RR un service de radiocommunication officiel, il comprend des tâches sensées et responsables :
 
-* Pour sa propre formation
+* Formation personnelle
 * Études techniques
-* Trafic radio entre radioamateurs $\rightarrow$ compréhension internationale
-* Le service d'amateur par satellite ne diffère pas quant à son objectif
+* Trafic radio entre radioamateurs $\rightarrow$ compréhension entre les peuples
+* Le service d’amateur par satellite ne diffère pas de cela par son objectif
 
 ---
 
@@ -25,17 +25,3 @@ Comme le radioamateurisme est, selon le RR, un service de radiocommunication off
 ---
 
 [question:VA103]
-
----
-
-La loi sur le radioamateurisme le décrit globalement de la même manière :
-
-* Études expérimentales et techniques ou scientifiques
-* Formation personnelle continue
-* L'aspect de la compréhension internationale
-* Le soutien aux actions de secours en cas de sinistres ou de catastrophes
-* L'utilisation de stations spatiales radio
-
----
-
-[question:VC102]

@@ -1,9 +1,9 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+%ARK: Helvétisation de base effectuée, questions vérifiées
 
-* Les antennes ont une résistance d’alimentation ou au point d’alimentation, dépendant de la disposition précise des éléments de l’antenne
+* Les antennes ont une impédance d’alimentation ou de point d’alimentation, dépendant de la disposition précise des éléments de l’antenne
 * Si celle-ci ne correspond pas à l’impédance caractéristique du câble d’alimentation, une *réflexion* se produit
-* La puissance d’émission est réfléchie vers l’appareil radio $\rightarrow$ elle ne peut pas être rayonnée par l’antenne
-* Si l’impédance d’alimentation de l’antenne et l’impédance caractéristique de la ligne d’alimentation coïncident, il y a *adaptation*
+* La puissance d’émission est réfléchie vers l’appareil radio $\rightarrow$ ne peut pas être rayonnée par l’antenne
+* Si l’impédance d’alimentation de l’antenne et l’impédance caractéristique de la ligne d’alimentation correspondent, il y a *adaptation*
 
 ---
 
@@ -15,32 +15,32 @@
 * Mesuré avec un *ROS-mètre*, en abrégé *ROS-mètre*
 
 <note>
-Calcul précis : $\text{ROS} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$ avec $P_\text{V}$ puissance incidente et $P_\text{R}$ puissance réfléchie
+Calcul précis : $\text{ROS} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$ avec $P_\text{V}$ puissance incidente et $P_\text{R}$ puissance réfléchie
 </note>
 
 ---
 
 ## ROS-mètre
 
-Mesure simultanément la puissance d’émission vers l’antenne et la puissance réfléchie
+Mesure simultanément la puissance d’émission vers l’antenne et la puissance réfléchie, réfléchie
 
 <left>
-[photo:144:swr_meter:Un simple ROS-mètre pour déterminer le rapport d’ondes stationnaires]
+[photo:144:swr_meter:Un ROS-mètre simple pour déterminer le rapport d’ondes stationnaires]
 </left>
 <right>
-[photo:143:swr_meter_kreuzzeiger:ROS-mètre avec aiguille croisée, aiguille gauche pour la puissance incidente et aiguille droite pour la puissance réfléchie ; pour lire le ROS, on suit la ligne verte au point d’intersection des deux aiguilles vers le bas]
+[photo:143:swr_meter_kreuzzeiger:ROS-mètre à double aiguille, aiguille gauche pour la puissance incidente et aiguille droite pour la puissance réfléchie ; pour lire le ROS, suivre la ligne verte au point d’intersection des deux aiguilles vers le bas]
 </right>
 ---
-Il est inséré entre l’émetteur-récepteur et l’antenne ou est déjà intégré dans l’émetteur-récepteur
+Est inséré entre l’émetteur-récepteur et l’antenne ou est déjà intégré dans l’émetteur-récepteur
 
 <left>
 [picture:670:n_trx_kabel_swr_antenne:Schéma de principe d’un ROS-mètre entre l’émetteur-récepteur et l’antenne]
 </left>
 <right>
-[photo:67:n_swr_display:Affichage d’un émetteur-récepteur]
+[photo:1011:n_swr_display:Affichage d’un émetteur-récepteur, échelle ROS encadrée en orange]
 </right>
 <note>
-Le ROS-mètre et le S-mètre sonnent similaires, mais sont différents : le ROS-mètre mesure le rapport d’ondes stationnaires à l’émission, le S-mètre mesure l’intensité du signal à la réception
+ROS-mètre et S-mètre sonnent similaires, mais sont différents : le ROS-mètre mesure le rapport d’ondes stationnaires à l’émission, le S-mètre mesure l’intensité du signal à la réception
 </note>
 
 ---
@@ -73,12 +73,12 @@ Le ROS-mètre et le S-mètre sonnent similaires, mais sont différents : le ROS
 * En cas de mauvaise adaptation, une valeur proche de l’infini ($\infty$) est affichée
 * Aucune antenne connectée, ligne de transmission interrompue ou court-circuitée
 * Mauvaise adaptation de l’antenne ou ligne de transmission endommagée
-* Peut, dans le pire des cas, détruire l’émetteur
+* Peut dans le pire des cas détruire l’émetteur
 
 ---
 
-* Avec un ROS de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission sont réfléchies
-* Avec un ROS de $\num{3}$, $\qty{25}{\percent}$ de la puissance d’émission sont réfléchies
+* Avec un ROS de $\num{2}$, $\qty{11}{\percent}$ de la puissance d’émission sont réfléchis
+* Avec un ROS de $\num{3}$, $\qty{25}{\percent}$ de la puissance d’émission sont réfléchis
 * Les émetteurs-récepteurs modernes réduisent automatiquement la puissance d’émission pour protéger l’émetteur
 
 ---
@@ -89,7 +89,7 @@ Le ROS-mètre et le S-mètre sonnent similaires, mais sont différents : le ROS
 [question:NG303]
 
 ---
-## Atténuation élevée du câble
+## Forte atténuation du câble
 
 * Réduit le signal réfléchi
 * Conduit à une fausse mesure

@@ -1,8 +1,8 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
+%ARK: Helvétisation de base effectuée, questions vérifiées
 
 ## Champs électromagnétiques
 
-* Les ondes radio sont constituées de champs électriques et magnétiques qui se propagent
+* Les ondes radio sont composées de champs électriques et magnétiques qui se propagent
 * Collectivement appelés *champs électromagnétiques*
 * Des intensités de champ potentiellement élevées près de l'antenne !
 * Peuvent avoir un effet nocif sur les personnes qui s'y trouvent
@@ -10,7 +10,7 @@
 ---
 
 * Les champs générés, notamment à des puissances d'émission plus élevées, peuvent endommager le corps humain
-* Peuvent également interférer avec des aides corporelles actives, par exemple un stimulateur cardiaque ou une pompe à insuline
+* Peuvent également interférer avec des aides corporelles actives, par exemple des stimulateurs cardiaques ou des pompes à insuline
 * Il ne doit y avoir aucun danger pour les personnes causé par les installations de radioamateur
 * *Chaque radioamateur* doit connaître la *protection des personnes dans les champs électromagnétiques*
 
@@ -20,11 +20,11 @@
 ---
 ## ORNI : Ordonnance sur la protection contre le rayonnement non ionisant
 
-L'exploitant d'une installation de radioamateur est responsable d'assurer la protection contre le rayonnement non ionisant.
+L'exploitant d'une installation de radioamateur est responsable de la garantie de la protection contre le rayonnement non ionisant.
 
 <note>
 * Les valeurs limites doivent être respectées
-* L'endroit où se trouvent les valeurs limites sera indiqué dans un instant
+* Où se trouvent les valeurs limites, cela vient ensuite
 </note>
 
 --- style="font-size: smaller;"
@@ -34,15 +34,15 @@ Les valeurs limites se trouvent dans l'
 
 * [Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de)
 
-et des outils pour leur mise en œuvre se trouvent dans les documents de l'USKA pour ses membres
+et les outils pour leur mise en œuvre se trouvent dans les documents de l'USKA pour ses membres
 
-* [Calcul des émissions (ORNI)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) avec la fiche de données de site RNI
+* [Calcul des émissions (ORNI)](https://uska.ch/de/mitglieder/antennen/emissions-berechnung/) avec la fiche de données de site NIS
 
 --- style="font-size: smaller;"
 ## Procédure de vérification selon l'ORNI
 
-* *Les radioamateurs vérifient et documentent de manière autonome, avant la mise en service de leur installation radio, qu'il n'existe aucun danger pour les personnes*
-* Les radioamateurs sont le seul groupe à bénéficier du privilège de réaliser cette procédure de manière indépendante
+* *Les radioamateurs s'assurent avant la mise en service, par un calcul des immissions, que les valeurs limites sont respectées*
+* Ils doivent fournir des informations à l'autorité sur demande (art. 10 ORNI)
 
 ---
 [question:VT006]
@@ -54,4 +54,4 @@ et des outils pour leur mise en œuvre se trouvent dans les documents de l'USKA 
 * Il s'agit de la protection des personnes !
 * C'est pourquoi : la procédure de vérification est une partie importante de l'examen de radioamateur
 * La procédure de vérification sera traitée plus en détail dans les sections suivantes
-* Mais elle n'est nécessaire que lorsque la puissance rayonnée (6 W ERP) de l'antenne dépasse une certaine valeur
+* Les valeurs limites d'immission s'appliquent indépendamment de la puissance

@@ -1,6 +1,6 @@
-Si l’on écoute les indicatifs d’appel HB3CGF et HB3EGF prononcés, il est difficile de distinguer acoustiquement les lettres C et E. Surtout lors d’une réception faible ou bruyante, cela peut rapidement entraîner des malentendus. C’est pourquoi, en radioamateurisme, on utilise un tableau d’épellation [index:Buchstabiertafel] où chaque lettre est associée à un mot anglais précis. Au lieu des lettres, on prononce le mot correspondant. HB3CGF devient *Hotel Bravo Three Charlie Golf Foxtrot* et HB3EGF devient *Hotel Bravo Three Echo Golf Foxtrot*. Maintenant, les deux indicatifs sont bien distincts.
+En écoutant les indicatifs d’appel HB3CGF et HB3EGF prononcés, il est difficile de distinguer acoustiquement les lettres C et E. Surtout lors d’une réception faible ou bruyante, cela peut rapidement entraîner des malentendus. C’est pourquoi en radioamateurisme, on utilise un alphabet phonétique [index:Buchstabiertafel] où chaque lettre est associée à un mot anglais précis. Au lieu des lettres, on prononce le mot correspondant. HB3CGF devient *Hotel Bravo Three Charlie Golf Foxtrot* et HB3EGF devient *Hotel Bravo Three Echo Golf Foxtrot*. Maintenant, les deux indicatifs d’appel sont bien distincts.
 
-Il existe différents tableaux d’épellation, par exemple le tableau allemand, autrichien ou suisse, qui utilisent des mots différents. Les radioamateurs utilisent pour l’annonce de l’indicatif le tableau d’épellation international de l’UIT. L’Union internationale des télécommunications (International Telecommunication Union, UIT) a introduit pour la première fois un tableau d’épellation international [index:Buchstabiertafel:Internationale] en 1927 et l’a adapté plusieurs fois au fil du temps. Le tableau d’épellation international actuellement en vigueur est défini dans l’annexe 14 du règlement des radiocommunications (RR), publié par l’UIT. Il est reproduit dans le tableau [ref:n_buchstabiertafel]. Celui-ci est utilisé non seulement en radioamateurisme, mais aussi, entre autres, dans l’aviation et par l’OTAN.
+Il existe différents alphabets phonétiques, par exemple l’allemand, l’autrichien ou le suisse, qui utilisent des mots différents. Les radioamateurs utilisent pour l’annonce de l’indicatif l’alphabet phonétique international de l’UIT. L’Union internationale des télécommunications (International Telecommunication Union, UIT) a introduit pour la première fois en 1927 un alphabet phonétique international [index:Buchstabiertafel:Internationale] et l’a adapté plusieurs fois au fil du temps. L’alphabet phonétique international actuellement valable est défini dans l’annexe 14 du règlement des radiocommunications (RR), publié par l’UIT. Il est reproduit dans le tableau [ref:n_buchstabiertafel]. Il est utilisé non seulement en radioamateurisme, mais aussi notamment dans l’aviation et par l’OTAN.
 
 <margin>
 | c: Lettre | l: Mot | X: Prononciation |
@@ -16,11 +16,11 @@ Il existe différents tableaux d’épellation, par exemple le tableau allemand,
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MÄIK |
+| M | Mike | MAIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |
@@ -29,6 +29,7 @@ Il existe différents tableaux d’épellation, par exemple le tableau allemand,
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
 | 1 | one | UAN |
 | 2 | two | TUU |
 | 3 | three | THRII |
@@ -36,30 +37,25 @@ Il existe différents tableaux d’épellation, par exemple le tableau allemand,
 | 5 | five | FEIV |
 | 6 | six | SIKS |
 | 7 | seven | SÄ-WEN |
-| 8 | eight | E-IT |
+| 8 | eight | ÄIT |
 | 9 | nine | NEIN |
 | 0 | zero | SIR-ROU |
 | / | stroke | STROUK |
-[table:n_buchstabiertafel:Le tableau d’épellation de l’UIT]
+[table:n_buchstabiertafel:L’alphabet phonétique de l’UIT]
 </margin>
 
-% TODO plus tard : Tableau phonétiquement meilleur
+Pour les chiffres [index:Buchstabiertafel:Ziffern], on n’utilise pas de mots d’épellation propres en radioamateurisme. Dans les communications radio en langue allemande, on prononce les chiffres en allemand, par exemple Hotel Bravo *Drei* Charlie Golf Foxtrot. Dans les communications radio internationales, on utilise l’anglais, par exemple Hotel Bravo *Three* Charlie Golf Foxtrot.
 
-Le tableau d’épellation ne contient cependant pas de chiffres [index:Buchstabiertafel:Ziffern]. Dans les communications radio en langue allemande, on prononce les chiffres en allemand, par exemple Hotel Bravo *Drei* Charlie Golf Foxtrot. Dans les communications radio internationales, on utilise l’anglais, par exemple Hotel Bravo *Three* Charlie Golf Foxtrot.
+L’alphabet phonétique peut bien sûr aussi être utilisé pour épeler d’autres mots, par exemple un nom ou une indication de lieu. Cependant, l’alphabet phonétique international ne contient pas de voyelles avec tréma allemandes [index:Buchstabiertafel:Umlaute]. Ainsi, le Ä s’épelle « Alfa Echo », le Ö « Oscar Echo », le Ü « Uniform Echo ».
 
-Le tableau d’épellation peut bien sûr aussi être utilisé pour épeler d’autres mots, par exemple un nom ou une localité. Le tableau d’épellation international ne contient cependant pas de voyelles avec tréma allemandes [index:Buchstabiertafel:Umlaute]. Ainsi, le Ä s’épelle « Alfa Echo », le Ö « Oscar Echo », le Ü « Uniform Echo ».
-
-Le tableau d’épellation international doit être appris par cœur. Au début, cela peut être un peu difficile, mais plus on utilise le tableau d’épellation, plus cela devient fluide.
+L’alphabet phonétique international doit être appris par cœur. Au début, cela peut être un peu difficile, mais plus on l’utilise, plus cela devient fluide.
 
 <tip>
-En pratique, lors de l’annonce de l’indicatif, on varie aussi avec d’autres possibilités, par exemple Nancy, Sugar, Ocean et Queen. Les nombres à plusieurs chiffres peuvent aussi être énoncés en entier, par exemple « vingt » au lieu de « deux zéro » ou « twenty » au lieu de « two zero ».
+En pratique, lors de l’annonce de l’indicatif, on varie aussi avec d’autres possibilités, par exemple Nancy, Sugar, Ocean et Queen. Les nombres à plusieurs chiffres peuvent aussi être donnés en entier, par exemple « vingt » au lieu de « deux zéro » ou « twenty » au lieu de « two zero ».
 
-Cela est autorisé et se fait surtout pour améliorer la compréhension. Par exemple, si l’on demande plusieurs fois de répéter et que l’on est manifestement mal compris.
+Cela est autorisé et est principalement fait pour améliorer la compréhension. Par exemple, lorsqu’on demande plusieurs fois de répéter et qu’on n’est manifestement pas bien compris.
 </tip>
 
-
-
-%TODO expliquer stroke
 
 [question:BA103]
 [question:BA104]

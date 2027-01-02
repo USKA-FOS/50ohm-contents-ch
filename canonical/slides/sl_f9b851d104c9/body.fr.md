@@ -3,17 +3,18 @@
 
 * Éviter les interactions avec d'autres installations et appareils électriques
 * En particulier dans son propre logement et chez les voisins
-* Les interactions peuvent également perturber sa propre réception radio
+* Les interactions peuvent aussi perturber sa propre réception radio
 * En fonctionnement en émission, d'autres appareils peuvent être perturbés
 * $\rightarrow$ Installer l'antenne de préférence à l'extérieur
 
 ---
 [question:EG223]
 ---
-## Installation d'une antenne à ondes courtes
+## Installation d'une antenne ondes courtes
 
-* Mieux vaut la diriger perpendiculairement à la maison
-* La direction du lobe principal ne doit pas viser son propre bâtiment ni celui des voisins
+* Mieux vaut installer une antenne filaire perpendiculairement à la maison
+* Une seule extrémité de l'antenne est proche de la maison
+* Un dipôle demi-onde rayonne le moins dans la direction du fil
 * Moins de perturbations par couplage dans les câblages de la maison
 
 ---
@@ -21,8 +22,9 @@
 ---
 ## Installation d'une antenne directionnelle
 
-* Le plus haut et le plus loin possible
-* L'intensité de champ dans la direction du lobe principal diminue avec la distance
+* De préférence aussi haut et aussi loin que possible
+* L'intensité de champ diminue avec la distance, même dans la direction du lobe principal
+* Une antenne haute rayonne par-dessus les bâtiments voisins
 
 ---
 [question:EG112]

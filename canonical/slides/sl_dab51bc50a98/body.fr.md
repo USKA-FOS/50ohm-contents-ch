@@ -1,16 +1,15 @@
-%ARK: Grundhelvetisierung durchgeführt
-%ARK: Reihenfolge der Fragen teilweise anders als auf der Webseite. Kann ja auch erwünscht sein.
-%ARK: Die Frage ED216 kommt nur auf der Webseite vor.
+%ARK : Helvétisation de base effectuée
+%ARK : L'ordre des questions est parfois différent de celui du site web. Cela peut aussi être souhaité.
 
 ## Capacité
 
 * Propriété la plus importante du condensateur : stocker la charge
-* $\rightarrow$ capacité
+* $\rightarrow$ Capacité
 
 $C = \dfrac{Q}{U}$
 
 * avec $Q$ comme charge électrique
-* Unité : $\unit{\ampere\second\per\volt}$ soit le farad $\unit{\farad}$
+* Unité : $\unit{\ampere\second\per\volt}$ ou farad $\unit{\farad}$
 * La capacité est la charge électrique par volt
 
 <note>
@@ -21,22 +20,22 @@ $C = \dfrac{Q}{U}$
 ## Capacité par construction
 
 <left>
-[picture:922:e_kondensator_aufbau:Principe de construction d'un condensateur]
-
+[picture:922:e_kondensator_aufbau:Structure schématique d'un condensateur]
+  
 * La capacité peut être obtenue par la construction
 
 $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
-* $\rightarrow$ la capacité est plus grande avec une surface plus grande, un petit espacement ou un autre diélectrique / matériau isolant
+* $\rightarrow$ La capacité est plus grande avec une surface plus grande, une distance plus petite ou un autre diélectrique / matériau isolant
 </left>
 <right>
 * $\varepsilon_0 = \qty{0,885e-11}{\ampere\second\per\volt\meter}$ : permittivité du vide
-* $\varepsilon_r$ : permittivité relative, dépendant du diélectrique / matériau isolant (sans unité)
+* $\varepsilon_r$ : permittivité relative, dépend du diélectrique / matériau isolant (sans unité)
 * $A$ : surface des plaques du condensateur
 * $d$ : distance entre les plaques
 </right>
 <note>
-* Seule la compréhension est importante, le calcul est matière HB9
+* Seule la compréhension est importante, le calcul est matière pour HB9
 </note>
 
 ---
@@ -52,15 +51,15 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ### Condensateur variable
 
 <left>
-* Une plaque est fixe, l'autre plaque peut être déplacée par rotation
-* Le condensateur agit seulement là où les plaques se chevauchent
+* Une plaque est fixe, l'autre plaque peut être déplacée en rotation
+* Seulement là où les plaques se chevauchent, le condensateur agit
 * La surface est modifiée par rotation $\rightarrow$ changement de la capacité
 </left>
 <right>
 [picture:840:e_kondensator_drehkondensator:Condensateur variable]
 </right>
 <note>
-* Les plaques peuvent aussi être des segments circulaires
+* Les plaques peuvent aussi être des segments de cercle
 * Plusieurs plaques peuvent être empilées
 </note>
 ---
@@ -77,7 +76,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 * La polarité doit être respectée
 </left>
 <right>
-[photo:198:e_kondensator_elkos:Condensateurs électrolytiques avec marquage du pôle négatif]
+[photo:198:e_kondensator_elkos:Condensateurs électrolytiques avec marquage de la borne négative]
 </right>
 
 ---
@@ -96,11 +95,11 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
 ---
 [question:EC201]
----
+--- 
 
 ## Condensateur en courant alternatif
 
-* Dans un circuit à courant continu, le condensateur se charge, puis agit comme une résistance infiniment grande
+* Dans un circuit à courant continu, le condensateur se charge, mais agit ensuite comme une résistance infiniment grande
 * Avec du courant alternatif, le condensateur est constamment chargé et déchargé
 * Plus la fréquence est élevée, plus l'impédance du condensateur est faible
 

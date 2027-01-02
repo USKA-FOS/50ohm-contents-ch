@@ -4,64 +4,70 @@
 [picture:648:n_relaisfunkstellen_aufbau:Schéma d'un relais avec des utilisateurs]
 </left>
 <right>
-* Permet une portée plus grande qu'en liaison directe
-* Souvent situés dans des endroits exposés, par exemple sommets de montagnes, gratte-ciels, tours (d'église)
+* Permet une portée plus grande qu'une liaison directe
+* Souvent situés à des endroits exposés, par exemple des sommets de montagnes, des gratte-ciel, des tours (d'église)
 * Ou dans des satellites
 </right>
 
 <note>
-* On ne peut pas passer à travers la montagne
-* Grâce au *relais*, les deux radioamateurs peuvent établir une liaison
+* On ne peut pas émettre à travers la montagne
+* Grâce au relais, les deux radioamateurs peuvent établir une liaison
 * Plus sur les satellites plus tard
 </note>
 
 ---
 
-## Définition d'un relais
-une station de *radioamateurisme* télécommandée (également dans des satellites), qui émet à distance des *émissions* de *radioamateurisme* reçues, des parties de celles-ci ou d'autres *signaux* injectés ou stockés, et sert ainsi à *augmenter* l'accessibilité des stations de *radioamateurisme*
+% ARK: Définition du règlement allemand, non valable pour la Suisse (comme commenté sur le site web)
+%une station de radioamateur télécommandée (également dans des satellites), qui émet à distance des émissions de radioamateur reçues, des parties de celles-ci ou d'autres signaux injectés ou stockés, et sert à augmenter l'accessibilité des stations de radioamateur
+
+## Relais
+
+* Aussi appelé *repeater* ou station relais
+* Émettent régulièrement leur indicatif d’appel, par exemple HB9UF
+* Des emplacements exposés augmentent considérablement la portée
 
 ---
-<left>
-* Aussi appelé brièvement : *relais* ou répéteur
-* Émettent régulièrement leur *indicatif d’appel*
-</left>
-<fragment>
-<right>
-* Les *relais* ne sont pas exploités avec des *indicatifs d’appel* personnels.
-* Les *relais* ne sont généralement pas occupés en permanence.
-* Les *relais* ne doivent pas nécessairement être exploités dans des endroits géographiquement exposés.
-* Les endroits géographiquement exposés augmentent considérablement la portée
-</right>
-</fragment>
+
+## Qui peut exploiter un relais ?
+
+* Les relais sont des *stations non surveillées*
+* En Suisse, uniquement par des *associations de radioamateurisme*
+* Déclaration à l'OFCOM avant la mise en service
+* Recommandé : coordination des fréquences par l'USKA
+
+<note>
+* Base légale : art. 44 al. 2 OSR et notice sur le radioamateurisme de l'OFCOM, chapitre 1.3
+* Déclaration via le portail eGov
+* Contact pour la coordination des fréquences : qrg@uska.ch
+</note>
 
 ---
 [question:VN007]
 ---
 
 ## Fonctionnement
-<left>
-* Reçoit sur la fréquence d'entrée le *signal* d'une station de *radioamateurisme*
-* Le réémet simultanément sur la fréquence de sortie
-* Pour que l'*émetteur* ne perturbe pas, les fréquences sont différentes
-</left>
-<right>
-<fragment>
-L'écart est appelé *décalage de fréquence* ou simplement *décalage*
 
-| r: *Bande* | r: Décalage |
-| $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
-| $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
-| $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
-| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ |
-[table:n_relaisfunkstellen_ablage:Décalage de fréquence]
-</fragment>
-</right>
+* Reçoit sur la fréquence d'entrée le signal d'une station de radioamateurisme
+* Le réémet simultanément sur la fréquence de sortie
+* Pour que l'émetteur ne gêne pas, les fréquences sont différentes
+* Cet écart est appelé *décalage de fréquence* ou simplement *décalage*
 
 ---
-Exemple d'un *relais* $\qty{70}{\centi\meter}$ :
-* Fréquence d'entrée : $\qty{431,275}{\mega\hertz}$
-* Décalage : $\qty{-7,600}{\mega\hertz}$
-* Fréquence de sortie : $\qty{438,875}{\mega\hertz}$
+
+## Décalages usuels en Suisse
+
+| r: Bande | r: Décalage |
+| $\qty{10}{\meter}$ | $\qty{100}{\kilo\hertz}$ |
+| $\qty{6}{\meter}$ et $\qty{2}{\meter}$ | $\qty{600}{\kilo\hertz}$ |
+| $\qty{70}{\centi\meter}$ | $\qty{7,6}{\mega\hertz}$ |
+| $\qty{23}{\centi\meter}$ | $\qty{28}{\mega\hertz}$ ou $\qty{35}{\mega\hertz}$ |
+[table:n_relaisfunkstellen_ablage:Décalage de fréquence]
+
+---
+Exemple du relais $\qty{70}{\centi\meter}$ HB9UF sur le Pilatus :
+* Fréquence d'entrée : $\qty{431,200}{\mega\hertz}$
+* Décalage : $\qty{-7,600}{\mega\hertz}$
+* Fréquence de sortie : $\qty{438,800}{\mega\hertz}$
 
 ---
 [question:BE401]
@@ -73,21 +79,21 @@ Exemple d'un *relais* $\qty{70}{\centi\meter}$ :
 ---
 
 ## Fonctionnement crossband
-* Émet et reçoit simultanément sur deux *bandes* différentes, par exemple $\qty{10}{\meter}$ et $\qty{70}{\centi\meter}$
-* Conversion du mode d'*émission* également possible, par exemple SSB en FM
+* Émet et reçoit simultanément sur deux bandes différentes, par exemple $\qty{2}{\meter}$ et $\qty{70}{\centi\meter}$
+* Conversion du mode d'émission également possible, par exemple SSB en FM
 
 ---
 
 ## Digipeater
-* Transmet des données au lieu de la parole
-* Reçoit et émet des *paquets de données*
-* L'*émission* peut n'avoir lieu qu'en partie ou avec un décalage temporel
-* Les *paquets de données* peuvent être répétés
+* Transmet des données au lieu de la voix
+* Reçoit et émet des paquets de données
+* L'émission peut n'être que partielle ou différée
+* Les paquets de données peuvent être répétés
 * Des champs de données individuels peuvent être modifiés
 
 <note>
-* Pour Packet Radio, qui était populaire dans les années 90 avant Internet
-* Sera abordé un peu plus en détail plus tard
+* Pour le Packet Radio, populaire dans les années 90 avant Internet
+* Sera abordé plus en détail plus tard
 </note>
 
 ---
@@ -95,12 +101,12 @@ Exemple d'un *relais* $\qty{70}{\centi\meter}$ :
 ---
 
 ## Réglages particuliers
-* Si nécessaire, des réglages supplémentaires (par exemple sous-ton avec CTCSS) sont requis pour la connexion au *relais*
-* Ces informations sont disponibles dans les répertoires de *relais*, sur des sites web ou auprès du responsable du *relais*
-* Outre les *relais* FM, il en existe pour la voix numérique comme DMR ou D-Star
+* D'autres réglages peuvent être nécessaires pour se connecter au relais
+* Toutes les informations figurent dans la *liste des relais de l'USKA*
+* Outre les relais FM, il en existe pour la voix numérique comme DMR ou D-Star
 
 <note>
-Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
+Liste des relais : https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/hb-voice-repeater-list/
 </note>
 
 ---
@@ -109,30 +115,40 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 [question:NE308]
 ---
 
-## Largeur de bande de canal
-* L'espace requis dans le spectre des fréquences
-* Wide-FM : $\qty{25}{\kilo\hertz}$
-* Narrow-FM : $\qty{12,5}{\kilo\hertz}$
-* Les *relais* préfèrent le Narrow-FM, car sinon les *signaux* sont déformés et les fréquences voisines sont perturbées
+## Ton d'appel et squelch tonal
+
+* La plupart des relais FM ne s'ouvrent qu'avec le bon ton
+* *Sous-ton (CTCSS)* : ton grave pendant toute l'émission, par exemple $\qty{71,9}{\hertz}$ pour HB9UF
+* *Ton d'appel* : ton bref de $\qty{1750}{\hertz}$ au début, rare aujourd'hui
+* *Squelch tonal (TSQ)* : Le haut-parleur propre ne s'ouvre qu'avec le bon sous-ton
+
+<note>
+* Le ton empêche les interférences d'activer le relais
+* Si le sous-ton est absent ou incorrect, le relais reste silencieux
+* Le squelch tonal ne fonctionne que si le relais émet aussi le sous-ton
+</note>
+
+---
+
+## Espacement des canaux
+
+* Wide-FM (FM-W) : pour un espacement des canaux de $\qty{25}{\kilo\hertz}$
+* Narrow-FM (FM-N) : pour un espacement des canaux de $\qty{12,5}{\kilo\hertz}$
+* Les deux sont répandus en Suisse
+* Relais avec $\qty{12,5}{\kilo\hertz}$ : la Wide-FM est trop large, déforme et gêne les fréquences voisines
+* Relais avec $\qty{25}{\kilo\hertz}$ : la Narrow-FM a une excursion trop faible et est trop silencieuse
 
 ---
 [question:BE407]
 ---
-
-## Fonctionnement sans perturbation
-* En principe, tous les radioamateurs peuvent utiliser les *relais* avec leur *indicatif d’appel* attribué
-%* L'exploitant peut exclure des radioamateurs pour garantir un fonctionnement sans perturbation
-%* L'*OFCOM* doit en être informé
-
----
 [question:BE417]
 ---
 
-## Trafic radio via un *relais*
-* Brèves transmissions
-* pas d'appels CQ, seulement donner son propre *indicatif d’appel*
-* lors de l'appui sur la touche d'émission pour tester, toujours donner son propre *indicatif d’appel*
-* Les stations mobiles et portables ne sont souvent que temporairement à portée de réception
+## Trafic radio via relais
+* Transmissions courtes
+* pas d'appels CQ, seulement donner son propre indicatif d’appel
+* lors de l'appui sur PTT pour tester, toujours donner son indicatif d’appel
+* Les stations mobiles et portables ne sont souvent en portée de réception que brièvement
 * Pause entre les transmissions pour permettre à d'autres stations de s'annoncer
 
 ---
@@ -142,25 +158,28 @@ Un exemple de réglage supplémentaire est un sous-ton avec CTCSS
 ---
 
 ## Doublage
-* En cas de parole simultanée, l'*émission* est perturbée jusqu'à devenir illisible
-* Éviter le « doublage » par une transmission correcte
-* Ne commencer l'*émission* que lorsque la station précédente a terminé
+* En cas de parole simultanée, l'émission est perturbée jusqu'à l'illisibilité
+* Éviter le « doublage » par une passation correcte
+* Ne commencer à émettre que lorsque la station précédente a terminé
 
 ---
 [question:NE310]
 ---
 [question:BE405]
 
-%## *Puissance d'émission*
-%* Selon l'annexe 1 de l'AFuV
-%* Pour une station automatique au-dessus de $\qty{30}{\mega\hertz}$ avec $\qty{50}{\watt}$ ERP
+% ARK: Puissance d'émission selon le règlement allemand AFuV supprimée, ne s'applique pas à la Suisse
 
----
-[question:BE408]
 ---
 
 ## Rapport
-* L'*intensité du signal* (S) reçue est celle du *relais*
-* On y renonce
+
+* L'intensité du signal reçu (S) est celle du relais
 * Seule la lisibilité (R) est évaluée dans le rapport
-* Il n'est pas d'usage de confirmer les QSO via un *relais* par une QSL
+* Exemple : « Ton rapport : R = 5 », ainsi également dans le journal et sur la carte QSL
+
+<note>
+À l'oral, on peut ajouter : « ... et je reçois le relais avec S = 9. »
+</note>
+
+---
+[question:BE408]

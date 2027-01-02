@@ -1,0 +1,210 @@
+<b>Interactif : onde stationnaire sur la ligne</b>
+<p>
+Ajustez la résistance d’alimentation de l’antenne et l’atténuation du câble. La ligne a une impédance caractéristique de 50&nbsp;Ω.
+</p>
+
+<div class="mb-2">
+  <label for="stw-r">Résistance au point d’alimentation (Fusspunktwiderstand) de l’antenne : <b id="stw-r-text"></b></label>
+  <input type="range" class="form-range" id="stw-r" min="0" max="18" step="1" value="11" style="display: block; width: 100%; max-width: 500px;">
+</div>
+<div class="mb-2">
+  <label for="stw-a">Affaiblissement du câble (aller simple) : <b id="stw-a-text"></b></label>
+  <input type="range" class="form-range" id="stw-a" min="0" max="6" step="1" value="0" style="display: block; width: 100%; max-width: 500px;">
+</div>
+
+<!-- Der unsichtbare längste Text hält die Höhe fest, damit beim Schieben nichts springt -->
+<div class="mb-3" style="display: grid; max-width: 500px;">
+  <div id="stw-platz" aria-hidden="true" style="grid-area: 1 / 1; visibility: hidden;"></div>
+  <div id="stw-text" aria-live="polite" style="grid-area: 1 / 1;"></div>
+</div>
+
+<div class="d-flex gap-2 flex-wrap mb-2">
+  <button type="button" class="btn btn-primary" id="stw-lauf">Arrêter</button>
+</div>
+
+<canvas id="stw-bild" role="img" aria-label="Onde incidente et onde réfléchie sur la ligne, en dessous la somme des deux ondes avec l&#x27;onde stationnaire" style="display: block; width: 100%; max-width: 500px; height: 350px; background: #fff; border: 1px solid #ccc;"></canvas>
+
+<table class="table table-sm mt-2 mb-5" style="max-width: 500px;">
+  <thead>
+    <tr><th></th><th>à l’émetteur</th><th>à l’antenne</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>TOS</td><td id="stw-s-tx"></td><td id="stw-s-ant"></td></tr>
+    <tr><td>puissance réfléchie</td><td id="stw-p-tx"></td><td id="stw-p-ant"></td></tr>
+  </tbody>
+</table>
+
+<script>
+(function () {
+  const Z = 50;            // Wellenwiderstand der Leitung in Ohm
+  const LAENGE = 1.5;      // dargestellte Leitungslänge in Wellenlängen
+  const PERIODE = 3;       // Dauer einer Schwingung in Sekunden, stark verlangsamt
+  const WERTE = [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 100, 125, 150, 200, 250, 300, 500, Infinity];
+  const VOR = "#d9480f", RUECK = "#0077b6", SUMME = "#222";
+
+  const el = function (id) { return document.getElementById("stw-" + id); };
+  const zahl = function (x, n) { return x.toFixed(n).replace(".", ","); };
+
+  /* Alle Grössen aus Speisewiderstand r (Ohm) und Dämpfung a (dB, ein Weg) */
+  function rechne(r, a) {
+    const g = r === Infinity ? 1 : (r - Z) / (r + Z);      // Reflexionsfaktor an der Antenne
+    const gTx = Math.abs(g) * Math.pow(10, -2 * a / 20);   // am Sender: Dämpfung hin und zurück
+    const swr = function (x) { return x > 0.9999 ? Infinity : (1 + x) / (1 - x); };
+    return { g: g, a: a, r: r, sAnt: swr(Math.abs(g)), sTx: swr(gTx), pAnt: g * g, pTx: gTx * gTx };
+  }
+
+  /* Spannungen an der Stelle x (0 = Sender, 1 = Antenne), vorlaufende Welle am Sender = 1 */
+  function amplituden(w, x) {
+    return { v: Math.pow(10, -w.a * x / 20), r: w.g * Math.pow(10, -w.a * (2 - x) / 20) };
+  }
+  function phase(x) { return 2 * Math.PI * LAENGE * (1 - x); }   // Phase, von der Antenne aus gezählt
+  function huelle(w, x) {
+    const p = amplituden(w, x);
+    return Math.sqrt(p.v * p.v + p.r * p.r + 2 * p.v * p.r * Math.cos(2 * phase(x)));
+  }
+
+  let w = null, zeit = 0, letzte = null, laeuft = true, sichtbar = true, bild = 0;
+
+  function zeichnen() {
+    const c = el("bild"), B = c.clientWidth, H = c.clientHeight, dpr = window.devicePixelRatio || 1;
+    if (!B) return;
+    if (c.width !== Math.round(B * dpr) || c.height !== Math.round(H * dpr)) {
+      c.width = Math.round(B * dpr); c.height = Math.round(H * dpr);
+    }
+    const g = c.getContext("2d");
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.clearRect(0, 0, B, H);
+    const L = 14, R = B - 14, X = function (x) { return L + x * (R - L); };
+    const y1 = 88, h1 = 36, y2 = 242, h2 = 36;             // Mittellinien und Höhe für Spannung 1
+    const omega = 2 * Math.PI * zeit / PERIODE;
+
+    g.font = "13px sans-serif";
+    g.textBaseline = "alphabetic";
+    g.fillStyle = "#222";
+    g.textAlign = "left"; g.fillText("Sender", L, 16);
+    g.textAlign = "right"; g.fillText("Antenne", R, 16);
+
+    function achse(y) {
+      g.strokeStyle = "#bbb"; g.lineWidth = 1;
+      g.beginPath(); g.moveTo(L, y); g.lineTo(R, y); g.stroke();
+    }
+    function kurve(f, y, h, farbe, dicke) {
+      g.strokeStyle = farbe; g.lineWidth = dicke;
+      g.beginPath();
+      for (let px = 0; px <= R - L; px++) {
+        const v = y - h * f(px / (R - L));
+        if (px) g.lineTo(L + px, v); else g.moveTo(L, v);
+      }
+      g.stroke();
+    }
+
+    /* oben: die beiden Wellen einzeln */
+    g.textAlign = "left";
+    g.fillStyle = VOR; g.fillText("vorlaufende Welle →", L, 38);
+    g.textAlign = "right";
+    g.fillStyle = RUECK; g.fillText(w.g === 0 ? "keine rücklaufende Welle" : "← rücklaufende Welle", R, 38);
+    achse(y1);
+    kurve(function (x) { return amplituden(w, x).v * Math.cos(omega + phase(x)); }, y1, h1, VOR, 2);
+    if (w.g !== 0) kurve(function (x) { return amplituden(w, x).r * Math.cos(omega - phase(x)); }, y1, h1, RUECK, 2);
+
+    /* unten: Summe und Stehwelle (grösste Spannung an jeder Stelle) */
+    g.textAlign = "left"; g.fillStyle = SUMME;
+    g.fillText("Summe beider Wellen, grau: Stehwelle", L, 143);
+    g.fillStyle = "#e3e3e3";
+    g.beginPath();
+    for (let px = 0; px <= R - L; px++) g.lineTo(L + px, y2 - h2 * huelle(w, px / (R - L)));
+    for (let px = R - L; px >= 0; px--) g.lineTo(L + px, y2 + h2 * huelle(w, px / (R - L)));
+    g.closePath(); g.fill();
+    achse(y2);
+    kurve(function (x) {
+      const p = amplituden(w, x);
+      return p.v * Math.cos(omega + phase(x)) + p.r * Math.cos(omega - phase(x));
+    }, y2, h2, SUMME, 2);
+
+    /* Abstand zweier Minima = halbe Wellenlänge */
+    if (w.g !== 0) {
+      const n = w.g > 0 ? 0.25 : 0;                         // erstes Minimum ab Antenne in Wellenlängen
+      const a = X(1 - (n + 1) / LAENGE), b = X(1 - (n + 0.5) / LAENGE), y = 338;
+      g.strokeStyle = "#666"; g.lineWidth = 1;
+      g.beginPath();
+      g.moveTo(a, y2); g.lineTo(a, y + 4); g.moveTo(b, y2); g.lineTo(b, y + 4);
+      g.moveTo(a, y); g.lineTo(b, y);
+      g.moveTo(a + 6, y - 3); g.lineTo(a, y); g.lineTo(a + 6, y + 3);
+      g.moveTo(b - 6, y - 3); g.lineTo(b, y); g.lineTo(b - 6, y + 3);
+      g.stroke();
+      g.textAlign = "center"; g.fillStyle = "#222"; g.fillText("λ/2", (a + b) / 2, y - 5);
+
+      /* Umax und Umin, nur ohne Dämpfung überall gleich */
+      if (w.a === 0) {
+        const xMax = 1 - (n + 0.75) / LAENGE, xMin = 1 - (n + 1) / LAENGE;
+        [[xMax, "max"], [xMin, "min"]].forEach(function (m) {
+          const y0 = y2 - h2 * huelle(w, m[0]) - 6;
+          const schrift = function (text, x, y) {              // heller Rand, damit die Schrift auf der Kurve lesbar bleibt
+            g.strokeStyle = "#fff"; g.lineWidth = 4; g.lineJoin = "round";
+            g.strokeText(text, x, y); g.fillText(text, x, y);
+          };
+          g.textAlign = "right"; g.font = "italic 13px sans-serif"; schrift("U", X(m[0]) - 2, y0);
+          g.textAlign = "left"; g.font = "10px sans-serif"; schrift(m[1], X(m[0]) - 1, y0 + 3);
+        });
+      }
+    }
+  }
+
+  function takt(t) {
+    bild = 0;
+    if (letzte !== null) zeit += Math.min(0.1, (t - letzte) / 1000);
+    letzte = t;
+    zeichnen();
+    weiter();
+  }
+  function weiter() {
+    if (laeuft && sichtbar && !bild) bild = requestAnimationFrame(takt);
+    if (!laeuft || !sichtbar) {
+      if (bild) cancelAnimationFrame(bild);
+      bild = 0; letzte = null;
+    }
+  }
+
+  function erklaerung(w) {
+    if (w.g === 0) return "Anpassung: Die Antenne nimmt die ganze ankommende Leistung auf, es entsteht keine Stehwelle.";
+    let t;
+    if (w.r === 0) t = "Kurzschluss: Am Ende der Leitung wird alles reflektiert, die Spannung ist dort immer null.";
+    else if (w.r === Infinity) t = "Offenes Kabel: Am Ende der Leitung wird alles reflektiert, die Spannung hat dort ein Maximum.";
+    else t = "Fehlanpassung: Ein Teil der Leistung läuft zurück. Beide Wellen überlagern sich zur Stehwelle.";
+    if (w.a > 0) t += " Das Kabel dämpft die Welle auf dem Hinweg und auf dem Rückweg. Das SWR am Sender ist deshalb besser als an der Antenne.";
+    return t;
+  }
+
+  function anzeigen() {
+    w = rechne(WERTE[+el("r").value], +el("a").value);
+    const rt = w.r === 0 ? "0 Ω (Kurzschluss)" : w.r === Infinity ? "unendlich (offenes Kabel)" : w.r + " Ω";
+    el("r-text").textContent = rt;
+    el("r").setAttribute("aria-valuetext", rt);
+    el("a-text").textContent = w.a + " dB";
+    el("a").setAttribute("aria-valuetext", w.a + " dB");
+    const s = function (x) { return x === Infinity ? "∞" : zahl(x, x < 9.95 ? 1 : 0); };
+    const p = function (x) { return zahl(100 * x, 0) + " %"; };
+    el("s-tx").textContent = s(w.sTx); el("s-ant").textContent = s(w.sAnt);
+    el("p-tx").textContent = p(w.pTx); el("p-ant").textContent = p(w.pAnt);
+    el("text").textContent = erklaerung(w);
+    zeichnen();
+  }
+
+  function setzeLauf(an) {
+    laeuft = an;
+    el("lauf").textContent = an ? "Anhalten" : "Weiter";
+    weiter();
+  }
+
+  el("r").addEventListener("input", anzeigen);
+  el("a").addEventListener("input", anzeigen);
+  el("lauf").addEventListener("click", function () { setzeLauf(!laeuft); });
+  window.addEventListener("resize", zeichnen);
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (e) { sichtbar = e[e.length - 1].isIntersecting; weiter(); }).observe(el("bild"));
+  }
+  el("platz").textContent = erklaerung(rechne(Infinity, 1));   // längster Text
+  anzeigen();
+  setzeLauf(!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches));
+})();
+</script>

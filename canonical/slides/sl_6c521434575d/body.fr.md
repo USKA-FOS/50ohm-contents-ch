@@ -1,25 +1,25 @@
 <left>
-* Une *charge fictive* est utilisée pour les travaux d’ajustement et les mesures sur les émetteurs
-* C’est une résistance de charge
-* La puissance d’émission est presque entièrement convertie en chaleur
-* Autres termes : *résistance de terminaison* ou *antenne artificielle*
+* Le *Dummy Load* est utilisé pour les réglages et les mesures sur les émetteurs
+* C'est une résistance de charge
+* La puissance d'émission est presque entièrement convertie en chaleur
+* aussi appelé : *résistance de terminaison* ou *antenne artificielle*
 </left>
 <right>
-[photo:68:n_antennenanpassung_dummy_load:Charge fictive]
+[photo:68:n_antennenanpassung_dummy_load:Dummy Load]
 </right>
 
 <note>
-* La charge fictive ne peut pas être distinguée d’une antenne bien adaptée sur l’appareil radio
+* Le Dummy Load ne peut pas être distingué d'une antenne bien adaptée sur l'appareil radio
 </note>
 
 ---
-## Travaux d’ajustement et mesures
+## Réglages et mesures
 
-* Toujours sur une antenne bien adaptée ou une charge fictive
-* Sinon, la réflexion de puissance peut détruire l’étage final
+* Toujours sur une antenne aussi bien adaptée que possible ou sur un Dummy Load
+* Sinon, la réflexion de la puissance peut détruire l'étage final
 
 ---
-[question:VD111]
+[question:VU004]
 
 ---
 [question:NJ202]
@@ -29,12 +29,12 @@
 
 ---
 
-## Accord
+## Réglage
 
-* Les émissions d’accord ne peuvent pas être évitées
-* Par exemple avec des adaptateurs automatiques
-* Le plus court possible
+* Les émissions pour le réglage sont inévitables
+* Par exemple avec les dispositifs d'adaptation automatique
+* Aussi courtes que possible
 * Sur une fréquence libre
 
 ---
-[question:VD112]
+[question:VU005]

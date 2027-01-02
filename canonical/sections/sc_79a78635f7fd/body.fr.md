@@ -1,25 +1,94 @@
-Dans la loi au nom encombrant de Loi sur les télécommunications, les services numériques et la protection des données (TDDDG), anciennement TTDSG, l'article 5 s'adresse également aux radioamateurs. Ce paragraphe concerne l'interdiction d'écoute et l'obligation de confidentialité pour tous les opérateurs d'installations radio. Seuls les messages *destinés au grand public, à un cercle indéterminé de personnes ou aux radioamateurs* peuvent être reçus. Tout le reste est interdit. Cela concerne déjà la réception elle-même, mais l'utilisation et la transmission de messages qui ne sont pas destinés au grand public, à un cercle indéterminé de personnes ou aux radioamateurs contreviennent également à la TDDDG.
+%INFO: Anm. YPA : Nous n'avons pas repris toutes les questions sur l'interdiction d'écoute, car tout cela n'est pas si clairement défini. Nous utilisons maintenant l'espace pour les questions d'importation
 
-Si l'on reçoit accidentellement de tels messages, il faut garder pour soi le contenu de ce message et même le fait de la réception. Pour toujours et à jamais ! Les seules exceptions sont les situations d'urgence et de catastrophe. Formellement, il s'agit d'une soi-disant pondération des intérêts juridiques : Qu'est-ce qui est plus important, la violation de la loi par la transmission du message ou l'aide en cas d'urgence ?
+L'ordonnance sur les installations de télécommunication (OIT) régit notamment la mise sur le marché, la mise en service et l'exploitation des installations radio. Pour le radioamateurisme, des dispositions particulières s'appliquent en partie en raison des connaissances techniques des radioamateurs.
 
-[question:VE202]
+**Définition d'une installation radio**
 
-[question:VE203]
+Une installation radio est un appareil électrique ou électronique qui utilise délibérément des ondes radio pour émettre ou recevoir des informations. Cela inclut également les appareils nécessitant une antenne externe à cet effet.
 
-La possession et la fabrication d'appareils qui simulent un autre objet et sont ainsi particulièrement aptes à écouter secrètement la parole non publique (« micros cachés ») sont interdites. Un exemple ici serait un stylo à bille avec un microphone intégré. Cette interdiction s'applique à tous et donc naturellement aussi aux radioamateurs.
+Outre les équipements de radioamateur, les téléphones mobiles, les casques Bluetooth et les récepteurs radio sont par exemple des installations radio. En revanche, un four à micro-ondes classique n'est pas une installation radio, car les ondes électromagnétiques qu'il génèrent ne servent pas à la transmission d'informations.
 
-[question:VE204]
+[question:VQ001]
 
-L'écoute de la parole non publique est un *fait constitutif d'infraction pénale*. Quiconque enfreint l'interdiction d'écoute doit s'attendre à une peine d'emprisonnement pouvant aller jusqu'à deux ans. Examinons à ce sujet les dispositions pénales de l'article 27 de la TDDDG :
+**Conformité des installations de radioamateur**
 
-" (1) Est puni d'un emprisonnement pouvant aller jusqu'à deux ans ou d'une amende, quiconque
-1. écoute un message ou en prend connaissance de manière similaire, contrairement à l'article 5, paragraphe 1,
-2. fait une communication contrairement à l'article 5, paragraphe 2, phrase 1, ou
-3. fabrique ou met sur le marché une installation de télécommunication mentionnée là, contrairement à l'article 8, paragraphe 1.
+Les installations radio proposées sur le marché suisse doivent en principe satisfaire aux exigences de l'OIT. Celles-ci concernent notamment :
 
-(2) Si l'auteur agit par négligence dans les cas du paragraphe 1, numéro 3, la peine est un emprisonnement pouvant aller jusqu'à un an ou une amende."
+- la protection des personnes, des animaux et des biens,
+- la compatibilité électromagnétique,
+- l'utilisation efficace du spectre des fréquences radio.
 
-[question:VE201]
+Le respect de ces exigences est démontré par une procédure d'évaluation de la conformité et confirmé par le fabricant au moyen d'une déclaration de conformité.
 
+Pour le radioamateurisme, l'OIT prévoit à l'art. 25 al. 1 let. d à f des exceptions aux dispositions du deuxième chapitre. Celles-ci concernent :
+
+- les installations de radioamateur construites par soi-même, qui ne sont pas mises sur le marché,
+- les kits pour installations de radioamateur,
+- les installations de radioamateur modifiées dans le cadre de l'autorisation respective pour l'usage personnel.
+
+Pour ces installations, aucune procédure d'évaluation de la conformité selon l'OIT n'est requise.
+
+Les radioamateurs titulaires d'une autorisation HB9 peuvent construire et modifier eux-mêmes leurs installations de radioamateur. En revanche, les radioamateurs titulaires d'une autorisation HB3 ne peuvent exploiter que des installations radio disponibles dans le commerce et ne peuvent apporter aucune modification à la partie émettrice.
+
+Indépendamment de ces exceptions, les prescriptions d'exploitation en vigueur doivent être respectées.
+
+[question:VQ008]
+
+**Importation et mise sur le marché**
+
+La mise sur le marché d'une installation de télécommunication sur le marché suisse est considérée comme la première mise à disposition.
+
+Conformément à l'art. 2 al. 2 OIT, l'importation d'une installation de télécommunication pour le marché suisse est assimilée à la mise sur le marché. Ceci s'applique également lorsqu'un appareil est commandé directement depuis l'étranger et utilisé exclusivement à des fins personnelles.
+
+Quiconque importe directement une installation radio depuis l'étranger est donc juridiquement considéré comme importateur. Peu importe que l'appareil soit destiné à la revente ou qu'il s'agisse d'un seul appareil importé pour usage personnel.
+
+[question:VQ004]
+
+[question:VQ005]
+
+**Responsabilité lors de l'importation directe**
+
+Lors de l'achat d'une installation radio auprès d'un commerçant suisse, la responsabilité de la mise sur le marché régulière incombe aux acteurs économiques concernés, notamment à l'importateur.
+
+En revanche, quiconque achète directement une installation radio à l'étranger ou la commande via une boutique en ligne étrangère assume lui-même le rôle et la responsabilité d'importateur.
+
+Il est donc également responsable du respect des prescriptions de conformité en vigueur et peut faire l'objet de poursuites en cas de violation.
+
+[question:VQ002]
+
+[question:VQ003]
+
+**Particularités pour les radioamateurs titulaires d'une autorisation HB9**
+
+En raison de leurs connaissances techniques, l'OFCOM tolère pour les radioamateurs titulaires d'une autorisation HB9 l'importation directe d'installations de radioamateur pour usage personnel, pour lesquelles il n'existe pas de procédure européenne d'évaluation de la conformité.
+
+La condition préalable est que les appareils soient techniquement conformes. Ces appareils peuvent être exploités aussi bien dans leur état d'origine que sous forme modifiée.
+
+Cette pratique d'exception ne s'applique pas aux radioamateurs titulaires d'une autorisation HB3, ni aux appareils classés comme non conformes par l'OFCOM.
+
+L'OFCOM tient une liste publique des appareils non conformes. Les appareils figurant sur cette liste ne peuvent être ni importés ni exploités, même par les radioamateurs titulaires d'une autorisation HB9. Le droit de modifier les installations de radioamateur ne lève pas cette interdiction.
+
+L'importation non autorisée de tels appareils entraîne des conséquences pénales ainsi que la confiscation des appareils.
+
+La liste n'est pas exhaustive. Si un appareil ne figure pas sur la liste, cela ne signifie pas automatiquement qu'il est conforme.
+
+[question:VQ006]
+
+[question:VQ007]
+
+ 
+<law>
+
+Définitions à l'article 2 de l'[Ordonnance sur les installations de télécommunication (OIT)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_2)
+
+[Ordonnance sur les installations de télécommunication (OIT)](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25), article 25
+
+
+Informations complémentaires de l'OFCOM :
+[Précisions sur la conformité des installations de radioamateur](https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen)
+
+[Appareils non conformes](https://www.bakom.admin.ch/de/nicht-konforme-geraete)
+
+</law>
 
 

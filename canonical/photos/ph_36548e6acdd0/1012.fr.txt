@@ -1,0 +1,3 @@
+1) Brève description : Deux images l’une sous l’autre. En haut, un tissu avec de nombreuses fines rayures légèrement ondulées ; en bas, le même tissu capturé avec trop peu de pixels, ce qui fait apparaître de larges vagues erronées.
+
+2) Description détaillée : L’image du haut montre des rayures serrées, presque verticales, en bleu foncé et blanc, légèrement ondulées. Toutes les rayures ont à peu près la même largeur. L’image du bas montre la même zone, composée de pixels carrés grossiers. Comme il y a moins de deux pixels par rayure, les fines rayures ne sont plus discernables. À la place, apparaissent nettement des bandes beaucoup plus larges et fortement sinueuses en bleu foncé et blanc, qui n’existent pas dans l’original.

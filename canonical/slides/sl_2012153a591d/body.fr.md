@@ -1,4 +1,4 @@
-%ARK : Hélvétisation de base effectuée, anciennes questions commentées, nouvelles questions insérées
+%ARK: Helvétisation de base effectuée, anciennes questions commentées, nouvelles questions insérées
 
 ## Recherche dans son propre foyer
 
@@ -12,7 +12,7 @@ Causes fréquentes
 <note>
 * Identifier le responsable
 * Éteindre les appareils
-* Couper les disjoncteurs
+* Couper les fusibles
 * Le CPL a souvent des filtres pour les bandes radioamateurs, mais on ne sait pas s'ils reçoivent aussi les mises à jour
 </note>
 
@@ -22,16 +22,16 @@ Causes fréquentes
 
 ---
 
-## Perturbations tolérables
+## Perturbations acceptables
 
 * Essayer de déterminer les valeurs limites des appareils du voisinage
-* Si les valeurs limites (ORNI, ETSI EN-301783) sont respectées, la perturbation doit être tolérée
+* Si les valeurs limites (ORNI, ETSI EN-301783) sont respectées, la perturbation doit être acceptée
 * Le voisin peut éventuellement être coopératif pour y remédier
 
 <note>
 * ORNI, ETSI EN-301783 : Ordonnances et normes sur la compatibilité électromagnétique
 * Groupe CEM de l'USKA pour la compatibilité électromagnétique
-* Faire ici de la publicité pour l'USKA
+* Faire de la publicité pour l'USKA ici
 </note>
 
 ---
@@ -42,9 +42,9 @@ Causes fréquentes
 
 ### Impliquer l'USKA et l'OFCOM
 
-* Couper le courant de son propre logement ou de sa propre maison pour s'exclure soi-même comme source de perturbation
+* Couper le courant de son propre logement ou maison pour s'exclure soi-même comme source de perturbation
 * Établir un protocole des perturbations
-* Documenter le moment, le type de perturbation et la source présumée
+* Documenter le moment, le type de perturbation et la source supposée
 * Prendre contact avec le groupe CEM de l'USKA
 * Signaler à l'OFCOM
 

@@ -827,7 +827,7 @@
             }
           ],
           "sort_order": 15,
-          "title": "Bandpläne der IARU"
+          "title": "Plans de bande de l'IARU"
         },
         {
           "abstract": null,
@@ -860,7 +860,7 @@
             }
           ],
           "sort_order": 16,
-          "title": "Bandpläne für die Kurzwellenbänder"
+          "title": "Plans de bande pour les bandes des ondes courtes"
         },
         {
           "abstract": null,
@@ -893,7 +893,7 @@
             }
           ],
           "sort_order": 17,
-          "title": "Bandpläne für 2 m- und 70 cm-Band"
+          "title": "Plans de bande pour les bandes de 2 m et 70 cm"
         }
       ],
       "sort_order": 2,
@@ -2788,7 +2788,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Strommessung"
+          "title": "Mesure du courant"
         },
         {
           "abstract": null,
@@ -10044,7 +10044,7 @@
             }
           ],
           "sort_order": 9,
-          "title": "Antennenformen I"
+          "title": "Formes d'antennes I"
         },
         {
           "abstract": null,
@@ -10077,7 +10077,7 @@
             }
           ],
           "sort_order": 10,
-          "title": "Antennenformen II"
+          "title": "Formes d'antennes II"
         },
         {
           "abstract": null,
@@ -11780,7 +11780,7 @@
             }
           ],
           "sort_order": 6,
-          "title": "Dokumentation ortsfester Amateurfunkanlagen"
+          "title": "Documentation des stations radioamateur fixes"
         },
         {
           "abstract": null,
@@ -12711,7 +12711,7 @@
             }
           ],
           "sort_order": 7,
-          "title": "Konformität und Import von Geräten"
+          "title": "Conformité et importation d'appareils"
         },
         {
           "abstract": null,

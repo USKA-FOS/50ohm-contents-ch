@@ -1,14 +1,14 @@
-## Langage ouvert
+## Langage clair
 
-En radioamateurisme, seul un langage ouvert est autorisé.
+En radioamateurisme, seul le langage clair est autorisé.
 
-* Aucune méthode de dissimulation comme des codes secrets
+* Aucun procédé de dissimulation comme des codes secrets
 * Les codages numériques, les signaux Morse et les abréviations sont autorisés
 
 <note>
-* Issue de la période entre les deux guerres mondiales, afin d'éviter que le radioamateurisme ne soit utilisé pour la transmission d'informations à des fins guerrières
+* Héritage de l'entre-deux-guerres, pour éviter que le radioamateurisme ne soit utilisé pour la transmission d'informations militaires
 </note>
 
 ---
 
-[question:VD103]
+[question:VA305]

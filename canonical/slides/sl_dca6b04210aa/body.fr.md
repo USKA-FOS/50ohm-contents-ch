@@ -1,13 +1,12 @@
-%ARK : Helvétisation de base effectuée
+%ARK: Grundhelvetisierung durchgeführt
 
-* Les radioamatrices HB3 et HB9 peuvent enseigner des cours pour la concession respective
-* Avec une autorisation d’émettre valide de l’OFCOM, les participants aux cours peuvent émettre sous supervision
-* Dans le cadre des droits du formateur
-* Indicatif d’appel personnel + opérateur Silvia
-* Indicatif d’appel de station de club + opérateur Silvia
+* Les radioamateures HB3 et HB9 peuvent enseigner des cours pour la concession respective
+* L'association doit avoir une autorisation d’émettre OFCOM valide
+* Cela permet aux participants du cours d'émettre sous la surveillance constante d'un radioamateur CEPT (HB9)
+* Indicatif de station de club + opératrice Silvia
 
 <note>
-* Il n’existe pas d’indicatifs d’appel de formation spéciaux
+* Il n'existe pas d'indicatifs spéciaux pour la formation
 </note>
 
 ---
@@ -19,21 +18,20 @@
 ## Le trafic radio de formation est un trafic radio …
 
 * pour les personnes qui ne possèdent pas ou pas encore un certificat de compétence correspondant
-* pour la préparation pratique à la réussite de l’examen de radioamateurisme
-* pour des événements spéciaux, notamment dans le cadre d’événements STEM
+* pour la préparation pratique à la passation de l'examen de radioamateur
+* pour des événements spéciaux, notamment dans le cadre d'activités MINT
 
 ---
 
 ## Le formateur …
 
-* doit être à proximité immédiate de l’apprenant
-* doit guider lors de l’utilisation et de la conduite du trafic
+* doit être à proximité immédiate de l'apprenant
+* guide lors de la manipulation et de la conduite des opérations
 * intervient de manière régulatrice dans le trafic radio de formation
-* éteint l’émetteur en cas extrême
-* doit être en possession d’une autorisation d’émettre valide de l’OFCOM
+* éteint l'émetteur en cas extrême
 
 <note>
-* L’encadrement ne peut se faire à plus grande distance
+* L'encadrement ne peut pas se faire à plus grande distance
 * ni par radio
-* L’encadrement et la supervision immédiats doivent être garantis
+* L'encadrement et la surveillance immédiats doivent être garantis
 </note>

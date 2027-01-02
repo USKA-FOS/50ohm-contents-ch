@@ -1,3 +1,1 @@
-L'image montre un analogue mécanique d'une diode, qui peut servir à l'illustration.
-Dans un sens, l'eau ne coule jamais.
-Dans l'autre sens, l'eau peut couler après avoir franchi un seuil.
+Trois canaux d'eau avec une vanne à bille à ressort comme analogie de la diode. En haut, polarisation inverse : l'eau pousse la bille contre l'ouverture, pas d'écoulement. Au milieu, sens direct en dessous du seuil : le ressort maintient la bille sur l'ouverture, pas d'écoulement. En bas, sens direct au-dessus du seuil : la bille est soulevée, l'eau s'écoule autour d'elle.

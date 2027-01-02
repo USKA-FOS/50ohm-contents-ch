@@ -1,74 +1,61 @@
-Comme expliqué dans le chapitre sur les stations de radioamateur, lors des communications radio, on peut reconnaître le pays d'origine d'un correspondant grâce à son préfixe. Une liste détaillée de tous les préfixes nationaux se trouve dans la liste des préfixes nationaux de l'[UIT](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx), dans les manuels de radioamateur, sur Internet et dans diverses listes d'indicatifs.
-
-% Vérifier soigneusement la carte ou en utiliser une sans coloration et adapter le texte. La carte n'est pas du tout "jolie" avec ses préfixes parfois tronqués.
-La figure [ref:n_internationale_landeskenner_eu] regroupe les principaux préfixes nationaux en Europe. Les pays marqués apparaissent dans le catalogue de questions. Les autres pays servent de connaissances générales.
-
-<webmargin>
-[picture:656:n_internationale_landeskenner_eu:Préfixes nationaux en Europe]
-</webmargin>
-
----
-% Vérifier attentivement si cette liste correspond à notre liste
-Les préfixes nationaux sont régulièrement nécessaires tout au long de la vie d'un radioamateur. Plusieurs radioamateurs ont créé des moyens mnémotechniques pour les différents préfixes afin de mieux mémoriser les préfixes nationaux. Le tableau [ref:n_europaeische_landeskenner_eselsbruecken] présente les préfixes nationaux européens avec les pays correspondants. Le tableau [ref:n_internationale_landeskenner_eselsbruecken] montre d'autres préfixes nationaux hors Europe. Pour certains, il existe aussi des moyens mnémotechniques fréquemment utilisés.
-% La phrase suivante peut être vraie, mais je ne la trouve pas bonne. Même s'il s'agit ici de mémorisation. Je trouve discutable qu'une plateforme d'apprentissage donne des conseils pour "tricher". De plus, cela ne fonctionne de toute façon pas si ce ne sont que des questions types.
-% Si l'on mémorise bien les préfixes nationaux mis en évidence, on peut répondre à toutes les questions du catalogue sur les préfixes nationaux par la méthode d'élimination.
-%Moyen mnémotechnique dans la 3e colonne, car elle est optionnelle à apprendre
-
-<webmargin>
-| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
-| *CT* | CosTa (côte) | Portugal |
-| *DA-DR* | | Allemagne |
-| *EA* | EspagnA | Espagne |
-| EI | | Irlande |
-| *EM* | | Ukraine |
-| ES | | Estonie |
-| EU | | Biélorussie |
-| F | France | France |
-| G | Grande-Bretagne | Royaume-Uni |
-| HBØ | Hautes Montagnes (petit) | Liechtenstein |
-| HB9 | Hautes Montagnes (grand) | Suisse |
-| HV | Saint Père | Vatican |
-| I | | Italie |
-| LA | LAchse (à gauche à l'extérieur) | Norvège |
-| LX | | Luxembourg |
-| LZ | | Bulgarie |
-| OE | OEsterreich | Autriche |
-| OH | En Haut à l'arrière | Finlande |
-| OK | | République tchèque |
-| OM | | Slovaquie |
-| ON | | Belgique |
-| *OZ* | Partie supérieure | Danemark |
-| PA | | Pays-Bas |
-| S5 | | Slovénie |
-| *SM* | Meubles Suédois | Suède |
-| *SP* | Belle Pologne | Pologne |
-| SV | | Grèce |
-[table:n_europaeische_landeskenner_eselsbruecken:Préfixes nationaux européens et moyens mnémotechniques]
-</webmargin>
-
-<webmargin>
-| l: Préfixe national | l: Moyen mnémotechnique | X: Pays |
-| *BY* | payez en Yuan | Chine |
-| CE | | Chili |
-| DS-DT | | Corée du Sud |
-| DU-DZ | | Philippines |
-| EK | | Arménie |
-| *JA* | JApon | Japon |
-| *K*, *W*, N, AA-AL | Keiner Will Nach Amerika | États-Unis |
-| LU | En bas à gauche | Argentine |
-| *PY* | « Pyranhas » | Brésil |
-| *VE* | Vieux Elans | Canada |
-| VK | Vieux Kangourous | Australie |
-| *VU* | | Inde |
-| *XE* | mEXique | Mexique |
-| *ZL* | Zea-Land | Nouvelle-Zélande |
-| ZS | | Afrique du Sud |
-| 4X | | Israël |
-[table:n_internationale_landeskenner_eselsbruecken:Autres préfixes nationaux et moyens mnémotechniques]
-</webmargin>
+Comme expliqué dans le chapitre sur les stations de radioamateur, on peut reconnaître, lors d'un contact radio, de quel pays vient un correspondant grâce à son préfixe. Une liste détaillée de tous les préfixes nationaux se trouve dans la [liste des préfixes nationaux de l'UIT](https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx) (RR Appendice 42), dans les manuels de radioamateur, sur Internet et dans diverses listes d'indicatifs.
 
 [question:BD301]
 [question:BD319]
+
+
+Les préfixes nationaux sont nécessaires tout au long de la vie de radioamateur. Plus d'un radioamateur a créé des aides-mémoire pour les différents préfixes afin de mieux mémoriser les préfixes nationaux. Le tableau [ref:cept_landeskenner_merkhilfen] présente les préfixes nationaux européens avec les pays correspondants. Le tableau [ref:internationale_landeskenner_merkhilfen] montre d'autres préfixes nationaux hors d'Europe. Pour certains, il existe aussi des aides-mémoire fréquemment utilisées.
+
+<webmargin>
+| l: Landeskenner | l: Land | X: Merkhilfe |
+| *CT* | Portugal | CosTa (Côte) |
+| *DA-DR* | Allemagne | DeutschLand (DL) |
+| *E7* | Bosnie-Herzégovine | |
+| *EA* | Espagne | EspaniA |
+| *EI* | Irlande | |
+| *ES* | Estonie | EStonie |
+| *EU* | Biélorussie | Préfixe EU, mais pas dans l'UE |
+| *F* | France | France |
+| *G* | Royaume-Uni | Grande-Bretagne |
+| *HA* | Hongrie | HungAry |
+| *HBØ* | Liechtenstein | Hautes Montagnes (petit) |
+| *HB1-9* | Suisse | Hautes Montagnes (grand) |
+| *I* | Italie | Italie |
+| *LA* | Norvège | LAxe (Gauche Ailier) |
+| *LY* | Lituanie | |
+| *LZ* | Bulgarie | |
+| *OE* | Autriche | OEsterreich |
+| *OH* | Finlande | En Haut Derrière |
+| *OK* | République tchèque | « Okay, encore une Pils ! » |
+| *OM* | Slovaquie | |
+| *ON* | Belgique | OosteNde |
+| *OZ* | Danemark | Bout Supérieur |
+| *PA* | Pays-Bas | PAys-Bas |
+| *S5* | Slovénie | |
+| *SM* | Suède | Meubles Suédois |
+| *SP* | Pologne | Belle Pologne |
+| *SV* | Grèce | |
+| *UA* | Russie | rUsslAnd |
+| *UR* | Ukraine | UkRaine |
+| *YO* | Roumanie | |
+| *YT* | Serbie | |
+| *9A* | Croatie | A comme Adriatique |
+[table:cept_landeskenner_merkhilfen:Préfixes nationaux européens et aides-mémoire]
+</webmargin>
+
+<webmargin>
+| l: Landeskenner | l: Land | X: Merkhilfe |
+| *HC* | Équateur | Hautes Terres des Andes |
+| *JA* | Japon | JApon |
+| *K*, W, N, AA-AL | États-Unis | Keiner Will Nach Amerika |
+| *LU* | Argentine | Gauche En Bas |
+| *PY* | Brésil | « Pyranhas » |
+| *VE* | Canada | Beaucoup d'Élans |
+| *VK* | Australie | Beaucoup de Kangourous |
+| *4X* | Israël | |
+[table:internationale_landeskenner_merkhilfen:Autres préfixes nationaux et aides-mémoire]
+</webmargin>
+
 [question:BD320]
 [question:BD302]
 [question:BD321]
@@ -77,25 +64,4 @@ Les préfixes nationaux sont régulièrement nécessaires tout au long de la vie
 [question:BD113]
 [question:BD314]
 [question:BD307]
-
-
-
-
-Tout supprimer à partir d'ici
-
-[question:BD311]
-[question:BD304]
-[question:BD303]
-[question:BD305]
-[question:BD306]
-[question:BD308]
-[question:BD310]
-[question:BD312]
-[question:BD313]
-[question:BD316]
-[question:BD318]
-[question:BD317]
-[question:BD309]
-[question:BD315]
-
 
