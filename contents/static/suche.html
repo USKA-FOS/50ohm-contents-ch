@@ -38,16 +38,17 @@
   let questionIndex = {};
   let indexEntries = [];
 
-  const targetClassByEdition = { N: "N", E: "E", NE: "E", A: "A", EA: "A", NEA: "A" };
-  const targetColorByClass = { N: "#47ABE8", E: "#FE756C", A: "#3BB583" };
-  const editionOrder = ["N", "NE", "NEA", "E", "EA", "A"];
+  const targetClassByEdition = { NE: "HB3", A: "HB9upgrade", NEA: "HBfull" };
+  const backgroundByEdition = {
+    NE: "rgb(82,156,194)",
+    A: "rgb(223,137,18)",
+    NEA: "linear-gradient(105deg, rgb(82,156,194) calc(50% + 12px), rgb(223,137,18) calc(50% + 12px))",
+  };
+  const editionOrder = ["NE", "A", "NEA"];
   const editionLabelByEdition = {
-    N: "N",
-    NE: "N+E",
-    NEA: "N+E+A",
-    E: "N -> E",
-    EA: "N -> A",
-    A: "E -> A",
+    NE: "HB3",
+    A: "HB3 → HB9",
+    NEA: "HB3 & HB9",
   };
 
   function escapeHtml(value) {
@@ -96,10 +97,10 @@
         const editionSafe = escapeHtml(edition);
         const editionLabel = escapeHtml(getEditionLabel(edition));
         const targetClass = getTargetClass(edition);
-        const targetColor = targetColorByClass[targetClass] || "#6c757d";
+        const background = backgroundByEdition[(edition || "").toUpperCase()] || "#6c757d";
         const targetTitle = targetClass ? `Zielklasse ${targetClass}` : "Zielklasse unbekannt";
         const href = `${encodeURIComponent(edition)}_${encodeURIComponent(sectionIdentRaw)}.html#${encodeURIComponent(fragmentId)}`;
-        return `<a class="btn btn-sm text-white text-decoration-none d-inline-flex align-items-center gap-2 px-3 py-2 text-nowrap" style="background-color: ${targetColor}; border-color: ${targetColor};" href="${href}" title="${escapeHtml(targetTitle)}" aria-label="${editionSafe}: ${editionLabel}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false" style="width: 0.95rem; height: 0.95rem;"><path d="M96 0C43 0 0 43 0 96L0 416c0 53 43 96 96 96l288 0 32 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l0-64c17.7 0 32-14.3 32-32l0-320c0-17.7-14.3-32-32-32L384 0 96 0zm0 384l256 0 0 64L96 448c-17.7 0-32-14.3-32-32s14.3-32 32-32zm32-240c0-8.8 7.2-16 16-16l192 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-192 0c-8.8 0-16-7.2-16-16zm16 48l192 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-192 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z"></path></svg>${editionLabel}</a>`;
+        return `<a class="btn btn-sm text-white text-decoration-none d-inline-flex align-items-center gap-2 px-3 py-2 text-nowrap" style="background: ${background}; background-origin: border-box;" href="${href}" title="${escapeHtml(targetTitle)}" aria-label="${editionSafe}: ${editionLabel}"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false" style="width: 0.95rem; height: 0.95rem;"><path d="M96 0C43 0 0 43 0 96L0 416c0 53 43 96 96 96l288 0 32 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l0-64c17.7 0 32-14.3 32-32l0-320c0-17.7-14.3-32-32-32L384 0 96 0zm0 384l256 0 0 64L96 448c-17.7 0-32-14.3-32-32s14.3-32 32-32zm32-240c0-8.8 7.2-16 16-16l192 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-192 0c-8.8 0-16-7.2-16-16zm16 48l192 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-192 0c-8.8 0-16-7.2-16-16s7.2-16 16-16z"></path></svg>${editionLabel}</a>`;
       })
       .join("");
   }
