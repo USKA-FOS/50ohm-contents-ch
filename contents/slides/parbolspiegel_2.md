@@ -1,112 +1,105 @@
-## Antennes d'excitation dans un réflecteur parabolique
+## Antenne d’excitation (Feed)
+
 <left>
-[picture:850:a_parabolspiegel_schnitt:Coupe d'un réflecteur parabolique avec antenne]
+[picture:850:a_parabolspiegel_schnitt:Coupe d’un réflecteur parabolique avec antenne]
 </left>
 <right>
-* Les antennes d'excitation sont placées au point focal devant le réflecteur parabolique
-* Les antennes hélicoïdales, qui génèrent une polarisation circulaire, sont particulièrement adaptées pour la gamme des micro-ondes
+* L’antenne d’excitation est placée au point focal devant le réflecteur parabolique
+* Conviennent : dipôles, antennes hélicoïdales (polarisation circulaire) et antennes cornet
 </right>
 
 ---
-## Antennes cornet et guides d'ondes
+## Antenne hélicoïdale
+
 <left>
-Image d'une antenne cornet à suivre
+[picture:10107:a_helixantenne_folie:Antenne hélicoïdale]
 </left>
 <right>
-* Les antennes cornet peuvent être alimentées par un guide d'onde
-* Dans les guides d'ondes, c'est-à-dire des tubes métalliques, l'énergie des micro-ondes est guidée par réflexion sur les parois extérieures
+* Hélice de fil devant un disque réflecteur
+* Génère une polarisation circulaire
+</right>
+<note>
+* Le sens d’enroulement de l’hélice détermine le sens de rotation, le disque réflecteur ne l’inverse pas
+* Le réflecteur parabolique inverse le sens de rotation : pour un rayonnement circulaire droit (par ex. liaison montante vers QO-100), il faut une hélice gauche
+</note>
+
+---
+## Antenne cornet et guide d’ondes
+
+<left>
+[picture:1105:a_hornstrahler_folie:Antenne cornet]
+</left>
+<right>
+* Les antennes cornet peuvent être alimentées par un guide d’ondes
+* Dans les guides d’ondes, c’est-à-dire des tubes métalliques, l’énergie micro-ondes est guidée par réflexion sur les parois extérieures
 </right>
 
 ---
-## Les guides d'ondes en détail
+## Guide d’ondes en détail
 
-* Les guides d'ondes guident les micro-ondes en les réfléchissant sur leurs parois métalliques extérieures
-* Ainsi, l'onde parvient dans un cornet, d'où elle est rayonnée ou injectée dans le guide d'onde
+* Les guides d’ondes conduisent les micro-ondes en les réfléchissant sur leurs parois extérieures métalliques
+* L’onde est rayonnée via un cornet ; les ondes reçues parviennent inversement au guide d’ondes via le cornet
 
 ---
 [question:AG225]
----
-## Gain d'un réflecteur parabolique
+--- style="font-size: 0.8em;"
+## Gain d’un réflecteur parabolique
 
 $g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}$
 
-* Calcul à l'aide de la formule dans le recueil de formules
-* Dépend du diamètre
+* Calcul avec la formule dans le recueil de formules
+* Dépend du rapport diamètre sur longueur d’onde et du rendement $\eta$
 * Gain généralement très élevé
 
 ---
 [question:AG226]
----
-#### Méthode de résolution
-<left>
-* donné : $d = \qty{30}{\centi\meter}$
-* donné : $\eta_{eff} = 1$
-</left>
-<right>
-* donné : $f = \qty{5,7}{\giga\hertz}$
-* recherché : $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Démarche de résolution
+
+* donné : $d = \qty{30}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} = \qty{0,053}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,3}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)} \unit{\dBi}\\ &= \qty{25,1}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,3}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{25,1}{\dBi}$
 </fragment>
 ---
 [question:AG227]
----
-#### Méthode de résolution
-<left>
-* donné : $d = \qty{80}{\centi\meter}$
-* donné : $\eta_{eff} = 1$
-</left>
-<right>
-* donné : $f = \qty{5,7}{\giga\hertz}$
-* recherché : $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Démarche de résolution
+
+* donné : $d = \qty{80}{\centi\meter}$, $f = \qty{5,7}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} = \qty{0,053}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{5,7}{\giga\hertz}} \approx \qty{0,053}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{33,6}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,053}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{33,6}{\dBi}$
 </fragment>
 ---
 [question:AG228]
----
-#### Méthode de résolution
-<left>
-* donné : $d = \qty{80}{\centi\meter}$
-* donné : $\eta_{eff} = 1$
-</left>
-<right>
-* donné : $f = \qty{10,4}{\giga\hertz}$
-* recherché : $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Démarche de résolution
+
+* donné : $d = \qty{80}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} = \qty{0,029}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{38,8}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{0,8}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{38,8}{\dBi}$
 </fragment>
 ---
 [question:AG229]
----
-#### Méthode de résolution
-<left>
-* donné : $d = \qty{120}{\centi\meter}$
-* donné : $\eta_{eff} = 1$
-</left>
-<right>
-* donné : $f = \qty{10,4}{\giga\hertz}$
-* recherché : $g_i$
-</right>
+--- style="font-size: 0.8em;"
+## Démarche de résolution
+
+* donné : $d = \qty{120}{\centi\meter}$, $f = \qty{10,4}{\giga\hertz}$, $\eta_\mathrm{eff} = 1$ ; cherché : $g_i$
 
 <fragment>
-$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} = \qty{0,029}{\meter}$
+$\lambda = \frac{c}{f} = \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{10,4}{\giga\hertz}} \approx \qty{0,029}{\meter}$
 </fragment>
 <fragment>
-$\begin{split}g_i &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot d}{\lambda}\right)^2 \cdot \eta\right)}\unit{\dBi}\\ &= 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{1,2}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi}\\ &= \qty{42,3}{\dBi}\end{split}$
+$g_i = 10 \cdot \log_{10}{\left(\left(\frac{\pi \cdot \qty{1,2}{\meter}}{\qty{0,029}{\meter}}\right)^2 \cdot 1\right)}\unit{\dBi} \approx \qty{42,3}{\dBi}$
 </fragment>

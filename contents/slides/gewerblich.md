@@ -1,14 +1,13 @@
 ## Utilisation commerciale
 
-* Le radioamateurisme ne doit pas être utilisé à des fins économiques.
-* Il est interdit de proposer l'utilisation du radioamateurisme contre rémunération.
-* Le radioamateurisme ne doit pas être utilisé pour des accords au sein d'une entreprise.
+* Le radioamateurisme ne peut pas être utilisé à des fins économiques.
+* Il est interdit d’offrir l’utilisation du radioamateurisme contre de l’argent.
+* Le radioamateurisme ne peut pas être utilisé pour des accords au sein d’une entreprise.
+* Les communications relatives à des actes juridiques sont interdites.
 
 <note>
-* Exemple : radio taxi
+* Exemple : radio de taxi
 </note>
 
 ---
-[question:VC114]
----
-[question:VC115]
+[question:VN016]

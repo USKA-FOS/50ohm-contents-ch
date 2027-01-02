@@ -1,3 +1,8 @@
+<b>Animation : oscillation dans un circuit oscillant</b>
+<p>
+Les images défilent automatiquement et changent toutes les 2 secondes. En haut, vous voyez les champs dans la bobine et le condensateur, en bas l'évolution du courant.
+</p>
+
 <html>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
@@ -8,6 +13,7 @@
     <script>
         url = new URL(window.location.href);
         url.pathname = url.pathname.replace(/[^/]+$/, 'pictures/');
+        url.search = ''; // Zusätze wie ?fbclid=... gehören nicht in die Bildadresse
         base_url = url.href.split("#")[0];
       
         const asgnimage = [

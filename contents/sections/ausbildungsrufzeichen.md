@@ -1,28 +1,34 @@
-% Fusionner 1.6 + 4.4 (supprimer l'un des deux) ou les séparer plus clairement. Séparation claire discutée avec EXR et YPA.
+%INFO: 1.6 + 4.4 zusammenlegen (eines Streichen) oder sauberer trennen. Saubere Trennung durch EXR und YPA besprochen.
 
-%<margin>
-%[photo:57:n_ausbildungsrufzeichen_ausbildungsfunkbetrieb:Le trafic radio de formation relie souvent les générations]
-%</margin>
-% Nous n'avons malheureusement pas obtenu de consentement écrit des personnes... TODO nouvelle image.
-% La photo 57 provient du DARC. YPA pourrait éventuellement fournir une image appropriée, si souhaité, avec 3 générations.
+% TODO YPA: Foto Ausbildungsfunkbetrieb mit drei Generationen liefern und hier als Randbild einbauen. Einverständnis der abgebildeten Personen nötig. DreiGenerationenbild war in der Erinnerung besser als es ist. YPA sucht nach weiteren Bildern.
 
-Comme nous l'avons appris dès le début du cours dans la section [sec:ausbildungsfunk], l'indicatif d'une station de club peut être utilisé pour la formation, à condition qu'une *autorisation d’émettre* soit obtenue. L'apprenti peut ainsi effectuer des communications radio sous la supervision constante d'un radioamateur CEPT (HB9).
-% Actuellement, cette formulation n'est pas tout à fait exacte : l'apprenti doit agir sous la supervision et dans le cadre des autorisations de l'instructeur.
+Comme expliqué dans [sec:ausbildungsfunk], l’indicatif d’appel des stations de club peut être utilisé pour la formation lorsqu’une *autorisation d’émettre* est détenue. L’apprenti peut ainsi effectuer du trafic radio sous la surveillance constante d’un radioamateur CEPT (HB9).
+% Malheureusement, actuellement incorrect : "effectuer sous surveillance et dans le cadre des autorisations du formateur"
 
 ---
 <law>
-[Fiche OFCOM 1.2 Autorisation d’émettre pour les personnes sans certificat de capacité](https://www.bakom.admin.ch/fr/amateurfunk#Merkblatt-Amateurfunk)
+Document OFCOM ; chapitre 1.2 : [Autorisation de parler pour les personnes sans certificat de capacité](https://www.bakom.admin.ch/de/amateurfunk#Merkblatt-Amateurfunk)
 
-[Demander une autorisation d’émettre auprès de l'OFCOM](https://www.bakom.admin.ch/fr/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs)
+  
+Lien direct vers le site de l’OFCOM [Commander une autorisation d’émettre](https://www.bakom.admin.ch/de/amateurfunk#Gesuch-Sprecherlaubnis-f%C3%BCr-Funkamateurclubs) 
 </law>
 
-Le club doit obtenir une autorisation écrite (autorisation d’émettre ou autorisation de transmission) auprès de l'OFCOM au moins deux semaines à l'avance. Les responsables de station doivent être clairement désignés dans la demande.
+L’association doit demander par écrit une autorisation (autorisation d’émettre ou aussi appelée autorisation de parler) à l’OFCOM au moins deux semaines à l’avance. Les responsables de station doivent être clairement désignés dans la demande.
 
-L'apprenti utilise ensuite l'indicatif du club et ajoute le suffixe « operator » suivi de son prénom. Par exemple, un apprenti du club HB9FZ s'annonce comme « HB9FZ operator Hans ». Cela permet aux autres de savoir qu'un apprenti est en train d'émettre.
+---
+%<attention>
+%**Que peut faire HB3 à la station de club ?**
 
-Si le club participe à un concours sous son indicatif, le nom de l'opérateur n'a pas besoin d'être transmis.
-[question:BD210]
-[question:BD209]
-[question:BD211]
+%* *HB3 supervise des personnes sans certificat de capacité :* Non, pas prévu. La surveillance constante d’un radioamateur CEPT (HB9) est requise. La demande est faite par l’association (document OFCOM, chapitre 1.2).
+%* *HB3 opère lui-même, dans son propre cadre :* Oui, sans autorisation d’émettre et sans surveillance ([ONF Art. 50](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_50), questions VN028 et VU009).
+%* *HB3 opère au-delà de son propre cadre :* Oui, sous la surveillance d’un radioamateur CEPT (HB9) avec accès à toutes les bandes et modes d’émission, avec l’indicatif d’appel de l’association et le nom de l’opérateur (document OFCOM, chapitre 1.2). Le document ne précise pas si une autorisation d’émettre supplémentaire est nécessaire. En cas de doute, se renseigner auprès de l’OFCOM.
+%</attention>
 
-% Explication pour BD211 ?
+L’apprenti utilise alors l’indicatif d’appel de l’association et ajoute le suffixe « operator » suivi de son prénom. Une apprentie de l’association HB9FZ annonce par exemple comme indicatif « HB9FZ operator Eva ». Cela permet aux autres de reconnaître qu’une apprentie opère.
+
+Si l’association participe à un concours sous son indicatif d’appel, le nom de l’opérateur n’a pas besoin d’être transmis.
+[question:BD210] 
+[question:BD209] 
+
+%L’autorisation d’émettre ne vaut que pour la radiotéléphonie. La participation active en télégraphie Morse et en modes numériques n’est pas prévue.
+

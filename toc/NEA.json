@@ -425,18 +425,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=363s"
         },
         {
-          "title": "Indicatifs de formation",
-          "ident": "ausbildungsrufzeichen",
+          "title": "Indicatifs d’appel spéciaux",
+          "ident": "besondere_anlaesse",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
-        },
-        {
-          "title": "Stations distantes",
-          "ident": "remote_stationen",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
         },
         {
           "title": "Suffixes d’indicatif",
@@ -446,11 +439,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=890s"
         },
         {
-          "title": "Événements particuliers",
-          "ident": "besondere_anlaesse",
+          "title": "Utilisation de l'indicatif d’appel pendant la formation",
+          "ident": "ausbildungsrufzeichen",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
         },
         {
           "title": "Stations télécommandées et automatiques",
@@ -458,6 +451,13 @@
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1405s"
+        },
+        {
+          "title": "Stations distantes",
+          "ident": "remote_stationen",
+          "status": "prod",
+          "class": "N",
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
         },
         {
           "title": "Stations relais",

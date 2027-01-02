@@ -1,6 +1,8 @@
-* Dans le cas des procédés de modulation analogiques, la bande passante occupée dépend de la fréquence de modulation maximale du signal modulant
-* Pour respecter la bande passante du signal émis, la fréquence de modulation BF doit être limitée
-* Par exemple, des filtres passe-bas ou des filtres passe-bande dans l'amplificateur du microphone
+### Limitation de la bande passante
+
+* Pour les procédés de modulation analogiques, la largeur de bande occupée dépend de la fréquence de modulation maximale du signal modulé
+* Pour respecter la largeur de bande autorisée du signal émis, la fréquence de modulation BF doit être limitée
+* Par exemple, filtre passe-bas ou filtre passe-bande dans l'amplificateur de microphone
 
 ---
 [question:AD433]

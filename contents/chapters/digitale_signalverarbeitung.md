@@ -1,1 +1,1 @@
-Ce chapitre présente les bases et les applications du traitement numérique du signal, essentiel pour le traitement moderne de l'information.
+Ce chapitre éclaire les bases et les applications du traitement numérique du signal, qui est essentiel pour le traitement moderne de l'information. Nous apprenons comment les signaux analogiques sont échantillonnés et numérisés, ce que dit le théorème d'échantillonnage et comment les filtres numériques, la transformée de Fourier et le traitement I/Q sont utilisés dans les appareils radio modernes.

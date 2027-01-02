@@ -1,10 +1,12 @@
+## Définition
+
 <left>
 * Réception du signal souhaité
-* Tout en assurant la suppression des signaux indésirables proches
+* Avec suppression simultanée des signaux indésirables sur les fréquences adjacentes
 </left>
 <right>
-* Une haute sélectivité $\rightarrow$ nécessite une bande passante réduite
-* Idéalement, aussi étroite que le signal à recevoir
+* Sélectivité élevée $\rightarrow$ bande passante faible nécessaire
+* Idéalement, seulement aussi large que le signal à recevoir
 </right>
 
 ---

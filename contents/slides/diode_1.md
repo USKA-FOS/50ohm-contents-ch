@@ -2,14 +2,14 @@
 
 <left>
 * Une diode ne laisse passer le courant que dans une seule direction
-* Dans l'autre direction, elle agit comme une résistance élevée
-* Les diodes sont utilisées notamment pour le redressement de la tension alternative
+* Dans l'autre direction, elle se comporte comme une résistance élevée
+* Les diodes sont utilisées, entre autres, pour le redressement de la tension alternative
 </left>
 <right>
-[picture:689:e_led:Diverse LED in verschiedenen Bauformen und Farben]
+[picture:689:e_led:Diverses LED sous différentes formes et couleurs]
 </right>
 <note>
-* Nous avons déjà rencontré une forme spéciale sous le nom de LED
+* Nous avons déjà rencontré une forme spéciale : la LED
 </note>
 
 ---
@@ -30,7 +30,7 @@ Valeurs typiques :
 * Germanium : $\qtyrange{0,2}{0,4}{\volt}$
 * Silicium : $\qtyrange{0,6}{0,8}{\volt}$
 * LED (rouge) : $\qtyrange{1,6}{2,2}{\volt}$
-* LED (jaune, vert) : $\qtyrange{1,9}{2,5}{\volt}$
+* LED (jaune, verte) : $\qtyrange{1,9}{2,5}{\volt}$
 * LED (bleue, blanche) : $\qtyrange{2,7}{3,5}{\volt}$
 </right>
 
@@ -41,7 +41,7 @@ Valeurs typiques :
 ## Diode Schottky
 
 * Permet une fréquence de commutation élevée
-* Seule une tension de seuil très basse de $\qty{0,4}{\volt}$ à moins de $\qty{0,1}{\volt}$ est nécessaire
+* Nécessite seulement une tension de seuil très basse, de $\qty{0,4}{\volt}$ à moins de $\qty{0,1}{\volt}$
 
 ---
 [question:EC504]
@@ -63,11 +63,11 @@ Valeurs typiques :
 
 <left>
 * Une diode conduit toujours lorsque la tension à l'anode est plus positive d'environ la tension de seuil que celle à la cathode
-* Vaut également pour les tensions négatives
-* À l'examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ apparaissent
+* Ceci vaut également pour les tensions négatives
+* À l'examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ sont abordées
 </left>
 <right>
-[picture:113:e_leitende_siliziumdiode:Spannungen an einer leitenden Siliziumdiode]
+[picture:113:e_leitende_siliziumdiode:Tensions aux bornes d'une diode au silicium conductrice]
 </right>
 
 ---
@@ -88,7 +88,7 @@ Valeurs typiques :
 * Une LED sert d'indicateur lumineux
 </left>
 <right>
-[picture:324:e_led_schaltung:LED mit Vorwiderstand]
+[picture:324:e_led_schaltung:LED avec résistance en série]
 </right>
 
 ---
@@ -97,11 +97,11 @@ Valeurs typiques :
 ### Résistance en série
 
 <left>
-* Comme la LED elle-même a une résistance négligeable, elle agirait comme un court-circuit si elle était connectée directement à une source de tension
-* Avec une résistance en série, le courant direct est limité
+* Comme la LED elle-même a une résistance négligeable, elle se comporterait comme un court-circuit si elle était connectée directement à une source de tension
+* Une résistance en série limite le courant direct
 </left>
 <right>
-[picture:324:e_led_schaltung:LED mit Vorwiderstand]
+[picture:324:e_led_schaltung:LED avec résistance en série]
 </right>
 
 ---
@@ -124,10 +124,10 @@ Valeurs typiques :
 * Elles servent à la stabilisation de tension
 </left>
 <right>
-[picture:560:_e_z_diode:Schaltzeichen Z-Diode]
+[picture:560:_e_z_diode:Symbole de circuit de la diode Zener]
 </right>
 <note>
-* Nommée à l'origine d'après Clarence Melvin Zener
+* Nommée d'après Clarence Melvin Zener
 * Aujourd'hui, d'autres effets sont déterminants, mais le nom diode Zener est resté
 </note>
 
@@ -138,7 +138,7 @@ Valeurs typiques :
 * Les diodes Zener sont utilisées avec une résistance en série en polarisation inverse
 </left>
 <right>
-[picture:549:e_z_diode_polung:Z-Diode korrekt in Sperrrichtung eingesetzt]
+[picture:549:e_z_diode_polung:Diode Zener correctement utilisée en polarisation inverse]
 </right>
 
 ---
@@ -154,12 +154,12 @@ Valeurs typiques :
 ### Résistance en série
 
 <left>
-[picture:753:e_z_diode_spannungsstabilisierung:Z-Diode zur Spannungsstabilisierung]
+[picture:753:e_z_diode_spannungsstabilisierung:Diode Zener pour la stabilisation de tension]
 </left>
 <right>
-* $U_Z$ est la tension à laquelle la diode Zener stabilise
-* $U_V = U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt} = \qty{8,8}{\volt}$
-* $R_V = \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}} \approx \qty{293}{\ohm}$
+* $U_Z$ est la tension à laquelle la diode Zener stabilise la tension
+* $\begin{split} U_V &= U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt}\\ &= \qty{8,8}{\volt} \end{split}$
+* $\begin{split} R_V &= \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}}\\ &\approx \qty{293}{\ohm} \end{split}$
 </right>
 ---
 [question:EC521]
@@ -167,6 +167,6 @@ Valeurs typiques :
 [question:EC522]
 
 <note>
-* Les courants sur la résistance en série s'additionnent
-* Les lois de Kirchhoff n'étaient pas encore abordées
+* Les courants dans la résistance en série s'additionnent
+* Les lois de Kirchhoff n'ont pas encore été abordées
 </note>

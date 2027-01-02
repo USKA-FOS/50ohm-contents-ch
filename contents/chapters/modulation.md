@@ -1,1 +1,1 @@
-Ce chapitre explique comment la modulation permet de transmettre des informations, comme la voix humaine, sur une onde radio. Les principales techniques de modulation, AM, FM et BLU, y sont présentées.
+Dans ce chapitre, nous examinons comment les informations – par exemple la parole humaine – peuvent être imprimées sur une onde radio par ce qu’on appelle la modulation. Nous y découvrons les types de modulation fondamentaux AM, SSB, FM et PM.

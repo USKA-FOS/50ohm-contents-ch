@@ -1,9 +1,9 @@
-## Problématique
+## Énoncé du problème
 
-* Communiquer sa position, par exemple pour des mesures de distance
-* Il n’y a pas toujours une ville à proximité
+* Indiquer sa position, par exemple pour des mesures de distance
+* Il n'y a pas toujours une ville à proximité
 * Les coordonnées GPS sont trop longues
-* Une position approximative suffit souvent
+* Souvent, une position approximative suffit
 
 ---
 
@@ -11,46 +11,43 @@
 
 <left>
 * La surface de la terre est divisée en $\num{18662400}$ cases
-* Une case correspond en Allemagne à une précision d’environ $\qty{5}{\kilo\meter}\times\qty{5}{\kilo\meter}$
+* Une case correspond en Suisse grossièrement à $\qty{6}{\kilo\meter}\times\qty{5}{\kilo\meter}$
 * Ces cases sont appelées Subsquares
-* Au-dessus, on trouve les Squares et les Fields
+* Les niveaux supérieurs sont les Squares et les Fields
 </left>
 <right>
-[photo:4:n_locator_welt:Locator Maidenhead dans le monde. Données cartographiques © contributeurs OpenStreetMap, SRTM. Carte © OpenTopoMap (CC-BY-SA)]
+[photo:4:n_locator_welt:Locator Maidenhead dans le monde. Données cartographiques © contributeurs OpenStreetMap, SRTM. Représentation cartographique © OpenTopoMap (CC-BY-SA)]
 </right>
 
 <note>
-* Nommé d’après la ville de *Maidenhead*, située à l’ouest de Londres au Royaume-Uni.
-* En 1980, une conférence technique de l’IARU s’y est tenue et a réformé le système de locator QRA précédemment utilisé.
+* nommé d'après la *ville de Maidenhead*, située à l'ouest de Londres au Royaume-Uni.
+* Une conférence technique de l'IARU s'y est tenue en 1980, réformant le système de locator QRA utilisé précédemment.
 </note>
 
 ---
-[photo:2:n_locator_jo:Le champ JO du système de locator Maidenhead. Données cartographiques © contributeurs OpenStreetMap, SRTM. Carte © OpenTopoMap (CC-BY-SA)]
-
+[photo:1010:n_locator_jn:Le Field JN du système de locator Maidenhead. Données cartographiques © contributeurs OpenStreetMap]
 
 <note>
-Les Squares du champ JO sont représentés.
+Les Squares du Field JN sont affichés
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 ## Niveaux du locator Maidenhead
 
-
-| X: X : Désignation | l: l : Traduction | l: l : Désignation alternative | c: c : | c: c : Exemple |
-| Field | Champ | Grand champ | AA-RR | JO |
-| Square | Carré | Grand carré | 00-99 | 41 |
-| Subsquare | Sous-carré | Petit carré | AA-XX | RG |
+| X: Désignation | l: Traduction | l: Désignation alternative | c: | c: Exemple |
+| Field | Champ | Plus grand champ | AA-RR | JN |
+| Square | Carré | Grand champ | 00-99 | 36 |
+| Subsquare | Sous-carré | Petit champ | AA-XX | RW |
 [table:n_locator_stufen:Les différents niveaux du locator Maidenhead]
 
 <fragment>
-On obtient par exemple *JO41RG* pour le siège de la DARC à Baunatal près de Cassel.
+Cela donne par exemple *JN36RW* pour le Palais fédéral à Berne
 </fragment>
 <note>
-* Des cases encore plus petites sont possibles
+* Des champs encore plus petits sont possibles
 * [Carte interactive](https://f5len.org/tools/locator/)
 </note>
 
 ---
 [question:BE111]
-
 

@@ -1,15 +1,15 @@
-## Thermistance à coefficient de température négatif (CTN)
+## Thermistance NTC
 <left>
-* Une thermistance à coefficient de température négatif est une résistance dépendant de la température
-* En anglais : Negative Temperature Coefficient Thermistor (*NTC*)
-* Conduit mieux le courant électrique à *hautes températures*
+* Une thermistance NTC est une résistance dépendante de la température
+* Anglais : Negative Temperature Coefficient Thermistor (*NTC*)
+* Conduit mieux le courant électrique à *températures élevées*
 </left>
 <right>
-[picture:125:e_ntc:symbole de circuit d'une résistance CTN]
+[picture:125:e_ntc:symbole de circuit d'une résistance NTC]
 </right>
 <note>
-* Astuce : La première flèche indique la température, la deuxième la conductivité
-* Ici : Haute température, haute conductivité
+* Aide-mémoire : la première flèche indique la température, la seconde la résistance
+* Ici : Température élevée, conductivité élevée
 </note>
 
 ---
@@ -17,19 +17,19 @@
 ---
 [question:EC110]
 ---
-## Thermistance à coefficient de température positif (CTP)
+## Thermistance PTC
 
 <left>
-* Une thermistance à coefficient de température positif est une résistance dépendant de la température
-* En anglais : Positive Temperature Coefficient Thermistor (*PTC*)
+* Une thermistance PTC est une résistance dépendante de la température
+* Anglais : Positive Temperature Coefficient Thermistor (*PTC*)
 * Conduit mieux le courant électrique à *basses températures*
 </left>
 <right>
-[picture:126:e_ptc:symbole de circuit d'une résistance CTP]
+[picture:126:e_ptc:symbole de circuit d'une résistance PTC]
 </right>
 <note>
-* Astuce : La première flèche indique la température, la deuxième la conductivité
-* Ici : Basse température, haute conductivité
+* Aide-mémoire : la première flèche indique la température, la seconde la résistance
+* Ici : Basse température, conductivité élevée
 </note>
 ---
 [question:EC111]

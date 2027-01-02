@@ -1,15 +1,16 @@
-% Ici, toutes les informations sur le certificat de compétence, l’indicatif d’appel, l’autorisation et la désignation sont insérées, y compris les liens vers eGov.
+Ici pourrait être inséré tout le contenu relatif au certificat de capacité, à l'indicatif d’appel, à la déclaration de désignation d'autorisation – tout ce genre de choses. Y compris les liens vers eGov. Seulement des explications sans questions. « Il existe différentes appellations pour la même chose. »
 
-Une fois ce cours terminé et l’examen de radioamateur réussi, on reçoit un *avis d’examen* ainsi qu’un *certificat d’examen pour le service d’amateur* et on peut se nommer radioamateur. Peut-on alors exploiter une station radioamateur ? Non, absolument pas ! Il faut en plus une *autorisation de participation au service d’amateur*. Ce n’est qu’avec l’avis d’autorisation que l’indicatif d’appel personnel est attribué.
+%YPA/EXR: 261230. Renommer en Termes, désactiver jusqu'à remplissage. Les traductions sont très laborieuses.
 
-<margin>
-[photo:91:n_zulassung_urkunde:Avis d’autorisation de participation au service d’amateur]
-</margin>
+%Le contenu ici concernant l'indicatif d’appel et VN 011 peut être déplacé vers 4.2. A) cela a de toute façon plus de sens là-bas et B) cela n'a pas de sens de le présenter ici en premier.
+%Lorsqu'on a réussi l'examen de radioamateur, on reçoit un *avis d'examen* dans eGov, ainsi qu'un *certificat de capacité* et on peut se nommer radioamateur. Peut-on alors exploiter une station de radioamateur ? Clairement non ! Il faut en plus une *autorisation de participer au service d'amateur*. C'est seulement avec l'avis d'autorisation que l'indicatif d’appel personnel est attribué.
+%TODO : Clarifier la formulation exacte des « documents »
 
-[question:VC106]
 
-Si l’on a eu l’occasion de lire des magazines de radioamateurisme, on a peut-être remarqué des annonces comme « Simon (14 ans) et Sophie (11 ans) ont réussi leur examen à l’Agence fédérale des réseaux de Dortmund le 8 février ». En effet, notre loi sur le radioamateurisme ne prévoit pas d’âge minimum pour les radioamateurs. Le § 4 de l’AFuG précise à ce sujet : « Toute personne physique ayant son domicile en Allemagne peut, sur demande, être autorisée à passer l’examen technique pour les radioamateurs. »
+%<margin>
+%[photo:91:n_zulassung_urkunde:L'avis d'autorisation de participer au service d'amateur]
+%</margin>
+%Éventuellement insérer des photos de documents et de cartes, etc.
 
-[question:VC108]
 
-[question:VN011]
+

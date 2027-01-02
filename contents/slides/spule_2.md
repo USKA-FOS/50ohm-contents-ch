@@ -1,12 +1,12 @@
 <left>
-[photo:267:a_U_eilt_vor:Déphasage entre tension et courant dans une bobine]
+[photo:267:a_U_eilt_vor:Déphasage sur une bobine entre tension et courant]
 </left>
 <right>
 * Déphasage de $\qty{90}{\degree}$
 * La tension est en avance sur le courant
 </right>
 <note>
-À retenir : Avec les inductances, les courants sont en retard – ou bien : inductance, courant trop tard !
+À retenir : avec les inductances, les courants sont en retard – ou – inductaaaaance, courant en retaaaaard !
 </note>
 
 ---
@@ -16,31 +16,31 @@
 ### Puissance active
 
 <left>
-[picture:944:a_Blindleistung Spule:Le produit de $U \cdot I$ donne la courbe de puissance en vert]
+[picture:944:a_Blindleistung Spule:Le produit de $U \cdot I$ donne la courbe de puissance verte]
 </left>
 <right>
-* La courbe de puissance en vert est le produit de la tension et du courant
-* La puissance oscille symétriquement autour de la ligne zéro et s’annule
-* *Puissance réactive* aux bornes d’une *réactance*
+* La courbe de puissance verte est le produit du courant et de la tension
+* La puissance oscille symétriquement autour de la ligne zéro et s'équilibre
+* *Puissance réactive* sur une *réactance*
 </right>
 
 ---
 
-* Une réactance ne consomme pas d’énergie active
+* Une réactance ne consomme pas d'énergie active
 * Une bobine idéale ne chauffe pas
-* Cependant, une bobine est composée de fil et présente donc des pertes ohmiques
-* De plus, l’effet de peau intervient
+* Cependant, une bobine est constituée de fil et présente donc des pertes ohmiques
+* De plus, l'effet de peau intervient
 
 ---
 [question:AC202]
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 ### Réactance inductive $X_{\textrm{L}}$
 
-Une bobine connectée à une tension alternative fait varier en permanence le champ magnétique $\rightarrow$ impédance / réactance inductive
+Une bobine connectée à une tension alternative fait tourner constamment le champ magnétique $\rightarrow$ impédance / réactance inductive
 
-1. Si la fréquence de la tension alternative aux bornes d’une bobine augmente, le courant diminue ; cela signifie que la réactance inductive devient plus grande.
-2. Si l’inductance de la bobine augmente, le courant diminue également, c’est-à-dire que la réactance devient aussi plus grande.
+1. Si la fréquence de la tension alternative aux bornes d'une bobine augmente, alors le courant diminue ; cela signifie que la réactance inductive est devenue plus grande.
+2. Si l'inductance de la bobine augmente, alors le courant diminue également, c'est-à-dire que la réactance devient aussi plus grande.
 
 <fragment>
 $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
@@ -51,17 +51,17 @@ $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
 ---
 [question:AC204]
 ---
-#### Méthode de résolution
+#### Démarche de résolution
 * donné : $L = \qty{3}{\micro\henry}$
 * donné : $f = \qty{100}{\mega\hertz}$
-* recherché : $X_{\textrm{L}}$
+* cherché : $X_{\textrm{L}}$
 
 <fragment>
 $\begin{split} |X_{\textrm{L}}| &= \omega \cdot L = 2\pi \cdot f \cdot L\\ &= 2\pi \cdot \qty{100}{\mega\hertz} \cdot \qty{3}{\micro\henry}\\ &\approx \qty{1885}{\ohm} \end{split}$
 </fragment>
 
 ---
-### Augmentation de l’inductance
+### Augmentation de l'inductance
 <left>
 Bobine cylindrique
 <fragment>
@@ -70,22 +70,22 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 * Augmenter le nombre de spires $N$
 * Réduire la longueur de la bobine $l$
-* Agrandir la surface de la section transversale $A_S$ de la bobine
+* Augmenter la section transversale $A_S$ de la bobine
 
 </left>
 <right>
-Bobine à noyau toroïdal
+Bobine à noyau torique
 <fragment>
 $L = N^2 \cdot A_{\textrm{L}}$
 </fragment>
-
+  
 * Augmenter le nombre de spires $N$
-* Utiliser un matériau plus conducteur magnétiquement (avec une constante d’inductance $A_{\textrm{L}}$ plus élevée) comme noyau
+* Utiliser un matériau plus magnétiquement conducteur (avec une constante d'inductance $A_{\textrm{L}}$ plus grande) comme noyau
 
 </right>
 
 <note>
-C’est pourquoi on utilise des noyaux (toroïdaux)
+C'est pourquoi on utilise des noyaux (toriques)
 </note>
 ---
 [question:AC211]
@@ -93,10 +93,10 @@ C’est pourquoi on utilise des noyaux (toroïdaux)
 ---
 [question:AC205]
 ---
-#### Méthode de résolution
+#### Démarche de résolution
 * donné : $N = 14$
 * donné : $A_{\textrm{L}} = \qty{1,5}{\nano\henry}$
-* recherché : $L$
+* cherché : $L$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 14^2 \cdot \qty{1,5}{\nano\henry}\\ &= \qty{0,294}{\micro\henry} \end{split}$
@@ -105,10 +105,10 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 14^2 \cdot \qty{1,5}{\nano\hen
 ---
 [question:AC206]
 ---
-#### Méthode de résolution
+#### Démarche de résolution
 * donné : $N = 300$
 * donné : $A_{\textrm{L}} = \qty{1250}{\nano\henry}$
-* recherché : $L$
+* cherché : $L$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 300^2 \cdot \qty{1250}{\nano\henry}\\ &= \qty{112,5}{\milli\henry} \end{split}$
@@ -117,10 +117,10 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 300^2 \cdot \qty{1250}{\nano\h
 ---
 [question:AC207]
 ---
-#### Méthode de résolution
+#### Démarche de résolution
 * donné : $L = \qty{2}{\milli\henry}$
 * donné : $A_{\textrm{L}} = \qty{250}{\nano\henry}$
-* recherché : $N$
+* cherché : $N$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{2}{\milli\henry}}{\qty{250}{\nano\henry}}} \\ &= 89\,\text{spires} \end{split}$
@@ -129,19 +129,19 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 ---
 [question:AC208]
 ---
-#### Méthode de résolution
+#### Démarche de résolution
 * donné : $L = \qty{12}{\micro\henry}$
 * donné : $A_{\textrm{L}} = \qty{30}{\nano\henry}$
-* recherché : $N$
+* cherché : $N$
 
 <fragment>
 $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}}}} = \sqrt{\frac{\qty{12}{\micro\henry}}{\qty{30}{\nano\henry}}} \\ &= 20\,\text{spires} \end{split}$
 </fragment>
 
 ---
-### Pertes des bobines
+### Pertes dans les bobines
 
-* Facteur de perte $\tan(\delta) = \frac{R}{X_L}$
+* Facteur de pertes $\tan(\delta) = \frac{R}{X_L}$
 * Pertes dans le conducteur
 
 ---
@@ -150,11 +150,11 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 ---
 ### Impédance
 
-* Montage en série d’une réactance et d’une résistance active $\rightarrow$ impédance $Z$
-* N’apparaît qu’en courant alternatif
+* Association en série d'une réactance et d'une résistance active $\rightarrow$ impédance $Z$
+* Se produit uniquement avec une tension alternative
 * Ne peut pas être mesurée avec un ohmmètre
-* Bobine en radioélectricité $\rightarrow$ *impédance*
-* Impédance d’antenne, impédance d’entrée et de sortie, adaptateurs d’impédance, etc.
+* Bobine en technique radio $\rightarrow$ *impédance*
+* Impédance d'antenne, impédance d'entrée et de sortie, adaptateur d'impédance, …
 * Impédance $Z$ en $\unit{\ohm}$
 
 ---
@@ -165,8 +165,8 @@ $Z = \sqrt{R^2 + X^2}$
 </left>
 <right>
 * Résistance active $R$
-* Réactance $X_{\textrm{L}}$
-* L’impédance se calcule par le théorème de Pythagore
+* Réactance inductive $X_{\textrm{L}}$
+* L'impédance se calcule par Pythagore
 </right>
 
 ---
@@ -176,12 +176,12 @@ $Z = \sqrt{R^2 + X^2}$
 ### Blindage des champs magnétiques
 
 <left>
-* Pour le blindage : un boîtier en matériau très conducteur.
-* Exemple : godet de blindage en acier ou en fer.
-* Noyau ferrite réglable pour modifier l’inductance.
+* Pour le blindage : un boîtier en matériau bien conducteur.
+* Exemple : pot de blindage en acier ou fer.
+* Noyau ferrite réglable pour modifier l'inductance.
 </left>
 <right>
-[photo:333:a_abschirmbecher:Exemple de bobines avec godet de blindage pour le blindage des champs magnétiques]
+[photo:333:a_abschirmbecher:Exemple de bobines avec pot de blindage pour le blindage des champs magnétiques]
 </right>
 
 

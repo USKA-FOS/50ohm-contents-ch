@@ -1,16 +1,15 @@
-%ARK: Grundhelvetisierung durchgeführt
-%ARK: Reihenfolge der Fragen teilweise anders als auf der Webseite. Kann ja auch erwünscht sein.
-%ARK: Die Frage ED216 kommt nur auf der Webseite vor. 
+%ARK : Helvétisation de base effectuée
+%ARK : L'ordre des questions est parfois différent de celui du site web. Cela peut aussi être souhaité.
 
 ## Capacité
 
-* Propriété principale du condensateur : stocker de la charge
+* Propriété la plus importante du condensateur : stocker la charge
 * $\rightarrow$ Capacité
 
 $C = \dfrac{Q}{U}$
 
 * avec $Q$ comme charge électrique
-* Unité : $\unit{\ampere\second\per\volt}$ soit le farad $\unit{\farad}$
+* Unité : $\unit{\ampere\second\per\volt}$ ou farad $\unit{\farad}$
 * La capacité est la charge électrique par volt
 
 <note>
@@ -18,25 +17,25 @@ $C = \dfrac{Q}{U}$
 </note>
 
 --- style="font-size: 0.7em;"
-## Capacité par la structure
+## Capacité par construction
 
 <left>
-[picture:922:e_kondensator_aufbau:Structure de principe d'un condensateur]
+[picture:922:e_kondensator_aufbau:Structure schématique d'un condensateur]
   
-* La capacité peut être obtenue par la structure
+* La capacité peut être obtenue par la construction
 
 $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 
 * $\rightarrow$ La capacité est plus grande avec une surface plus grande, une distance plus petite ou un autre diélectrique / matériau isolant
 </left>
 <right>
-* $\varepsilon_0 = \qty{0,855e-11}{\ampere\second\per\volt\meter}$ : permittivité du vide
-* $\varepsilon_r$ : permittivité relative, dépendant du diélectrique / matériau isolant (sans unité)
+* $\varepsilon_0 = \qty{0,885e-11}{\ampere\second\per\volt\meter}$ : permittivité du vide
+* $\varepsilon_r$ : permittivité relative, dépend du diélectrique / matériau isolant (sans unité)
 * $A$ : surface des plaques du condensateur
 * $d$ : distance entre les plaques
 </right>
 <note>
-* Seule la compréhension est importante, le calcul est du programme HB9
+* Seule la compréhension est importante, le calcul est matière pour HB9
 </note>
 
 ---
@@ -52,8 +51,8 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ### Condensateur variable
 
 <left>
-* Une plaque est fixe, l'autre plaque peut être déplacée par rotation
-* Le condensateur agit uniquement là où les plaques se chevauchent
+* Une plaque est fixe, l'autre plaque peut être déplacée en rotation
+* Seulement là où les plaques se chevauchent, le condensateur agit
 * La surface est modifiée par rotation $\rightarrow$ changement de la capacité
 </left>
 <right>
@@ -87,7 +86,7 @@ $C = \dfrac{\varepsilon_0 \cdot \varepsilon_r \cdot A}{d}$
 ## Courbe de charge
 
 <left>
-* Un condensateur déchargé est connecté à une tension continue
+* Un condensateur vide est connecté à une tension continue
 * La tension monte rapidement puis s'aplatit vers la tension appliquée
 </left>
 <right>

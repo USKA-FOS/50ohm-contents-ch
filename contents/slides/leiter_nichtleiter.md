@@ -1,12 +1,12 @@
-Les matériaux peuvent être classés en trois groupes :
+Les matériaux peuvent être divisés en trois groupes :
 
 1. Conducteurs
 2. Isolants
 3. Semi-conducteurs
 
 <note>
-* Les conducteurs et les isolants seront abordés dans les prochaines diapositives
-* Les semi-conducteurs seront traités plus tard dans la section consacrée aux résistances
+* Les conducteurs et les isolants sont abordés dans les diapositives suivantes
+* Les semi-conducteurs sont traités un peu plus tard, dans la section après les résistances
 </note>
 
 ---
@@ -18,16 +18,16 @@ Les matériaux peuvent être classés en trois groupes :
 * Certains conduisent mieux le courant que d'autres
 
 <note>
-* Même l'eau salée peut conduire le courant
-* La conductivité dépend de la structure atomique et du nombre d'électrons libres
-* La *résistance* est l'inverse de la conductivité : les matériaux très conducteurs ont une faible résistance, les mauvais conducteurs une résistance élevée
+* L'eau salée peut aussi conduire le courant
+* La conductivité dépend de la structure atomique et de la quantité d'électrons libres mobiles
+* La *résistance* est l'inverse de la conductivité : les matériaux bons conducteurs ont une faible résistance, les mauvais conducteurs une résistance élevée
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
 ### Conducteurs, classés du meilleur au moins bon conducteur
 
-| c:Ordre | X:Matériau |
+| c:Ordnung | X:Material |
 | 1 | *Argent* |
 | 2 | *Cuivre* |
 | 3 | Or |
@@ -38,8 +38,8 @@ Les matériaux peuvent être classés en trois groupes :
 [table:leiter:Quelques matériaux conducteurs]
 
 <note>
-* L'étain est utilisé pour le soudage car il a un point de fusion bas
-* Pour les questions d'examen, retenez l'ordre : argent, cuivre, étain
+* L'étain est utilisé pour la soudure car il a un point de fusion bas
+* Retenir l'ordre argent, cuivre, étain pour les questions d'examen
 </note>
 
 ---
@@ -55,20 +55,20 @@ Les matériaux peuvent être classés en trois groupes :
 ## Isolants
 
 * Ne conduisent pas le courant électrique
-* Appelés aussi *isolateurs*
+* Aussi appelés *isolateurs*
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
 ### Isolateurs
 
-| l:Désignation | l:Abbréviation |
+| l: Bezeichnung | l: Abkürzung |
 | *Porcelaine* | |
 | *Polyéthylène* | *PE* |
 | *Polystyrène* | *PS* |
 | Liège | |
 | Polychlorure de vinyle | PVC |
 | Polytétrafluoroéthylène | PTFE |
-[table:nichtleiter:Quelques matériaux isolants]
+[table:nichtleiter:Quelques matériaux non conducteurs]
 
 <note>
 * La porcelaine est utilisée comme isolateur sur les lignes à haute tension

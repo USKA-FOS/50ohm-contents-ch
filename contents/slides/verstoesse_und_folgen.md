@@ -1,42 +1,30 @@
-%ARK: Hélvétisation de base effectuée, questions vérifiées, anciennes questions supprimées
-%ARK: nouvelles questions insérées provisoirement selon le commentaire sur le site web de YPA
-%ARK: Les aspects juridiques devraient être étayés par des sources.
+## Infractions et conséquences
 
-### Infractions et conséquences
-
-* Les infractions aux prescriptions de l'OFCOM peuvent être sanctionnées.
-* Les mesures possibles sont les avertissements, les amendes, la confiscation d'appareils
-* Les restrictions d'exploitation ou même une interdiction d'exploitation
+* L'*OFCOM* veille au respect du droit des télécommunications (art. 58 LTC)
+* En cas d'infraction, des amendes et d'autres mesures sont possibles
 
 ---
 
-* En cas d'infractions répétées, la concession d'émission peut même être révoquée - l'arme la plus sévère de l'OFCOM
-* Même après révocation de l'autorisation, on peut continuer à se nommer radioamateur, mais on est exclu de l'activité radioamateur
-* Une révocation du certificat de radioamateur lui-même n'est pas prévue - celui qui a réussi l'examen reste radioamateur
-% ARK: Veuillez vérifier ces affirmations
----
-[question:VQ001]
----
-[question:VQ002]
----
-[question:VQ003]
----
+## Amendes (art. 52 LTC)
 
-Les infractions administratives sont :
+Jusqu'à 100 000 CHF, en cas de négligence jusqu'à 50 000 CHF, entre autres pour :
 
-* Fonctionnement sans autorisation et donc sans indicatif d’appel (« pirate »)
-* Prestation commerciale de services de télécommunication
-* Transmission de messages pour et à des tiers
-* Utilisation de fréquences sans attribution de fréquence
-* Utilisation de fréquences en dehors des bandes radioamateur attribuées
-* Dépassement de la puissance d'émission maximale autorisée
+* Utilisation de fréquences sans certificat de capacité
+* Émission en dehors des *bandes* de *radioamateurisme* ou avec une *puissance* trop élevée
+* Utilisation d'un *indicatif d’appel* sans autorisation
+* Importation ou exploitation d'installations radio non conformes
 
 ---
 
-[question:VQ004]
+## Mesures de l'*OFCOM*
+
+* Exiger la correction du défaut
+* Restreindre ou interdire l'activité
+* Imposer des conditions ou *retirer le certificat de capacité* (art. 58 LTC)
+* *Révoquer l'indicatif d’appel* (art. 11 ORAT)
+* Confisquer les installations radio non conformes (art. 33 LTC)
+
 ---
-[question:VQ005]
----
-[question:VQ006]
----
-[question:VQ007]
+
+* Participation au *service d'amateur* uniquement avec certificat de capacité et *indicatif d’appel* (art. 44 OUS)
+* Si l'un manque, on ne peut plus émettre

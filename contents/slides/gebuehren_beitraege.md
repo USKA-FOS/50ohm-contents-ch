@@ -1,28 +1,22 @@
-### Frais et cotisations
+## Taxes (OREDT)
 
-* Selon la loi sur les télécommunications (TKG) et la loi sur la compatibilité électromagnétique (EMVG), les radioamateurs doivent payer des cotisations annuelles
-* Les détails sont fixés par le règlement sur les cotisations de protection des fréquences (FSBeitrV)
-* Le FSBeitrV limite le paiement aux radioamateurs titulaires d’une autorisation
-* L’avis de paiement est envoyé par la Bundesnetzagentur sous forme de notification de frais
-
----
-[question:VE701]
-
----
-[question:VE702]
+* Examen : 75 fr. taxe de base + 40 fr. technique + 10 fr. règlements
+* Indicatif d’appel : une fois 110 fr., puis annuellement 50 fr.
+* Perçues par l'OFCOM
+* Montants : état 2026, valeurs actuelles auprès de l'OFCOM
 
 ---
 
-* En plus des cotisations courantes, d’autres frais sont perçus, régis par le « Règlement particulier des frais de la Bundesnetzagentur (BNetzABGebV) »
-* Cela inclut par exemple les frais d’examen de radioamateur et ceux relatifs à la délivrance de l’autorisation
+[question:VP003]
 
 ---
 
-* En cas de non-paiement d’un frais, l’État peut le recouvrer selon la loi sur l’exécution administrative (VwVG)
-* La Bundesnetzagentur dispose à cet effet de différents moyens de recouvrement
+## Non payé ?
+
+* L'OFCOM peut révoquer l'indicatif d’appel (art. 11 ORAT)
+* Sans indicatif d’appel, pas de participation au radioamateurisme (art. 44 OUS)
+* On perd ainsi l'*autorisation*
 
 ---
-[question:VE703]
 
----
-[question:VE704]
+[question:VP004]

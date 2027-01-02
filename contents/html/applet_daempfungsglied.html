@@ -17,7 +17,7 @@
                 <span class="form-label d-block">Forme du circuit</span>
                 <div class="form-check form-check-inline">
                     <input class="form-check-input" id="attenuator-pi" type="radio" name="attenuator-topology" value="pi" checked>
-                    <label class="form-check-label" for="attenuator-pi">Pi</label>
+                    <label class="form-check-label" for="attenuator-pi">π</label>
                 </div>
                 <div class="form-check form-check-inline">
                     <input class="form-check-input" id="attenuator-t" type="radio" name="attenuator-topology" value="t">
@@ -193,8 +193,8 @@
                 }
 
                 return "\\begin{aligned}"
-                    + "R_1=R_2&=" + resistanceLatex(symmetricResistance) + "\\\\"
-                    + "R_3&=" + resistanceLatex(middleResistance)
+                    + "R_1=R_3&=" + resistanceLatex(symmetricResistance) + "\\\\"
+                    + "R_2&=" + resistanceLatex(middleResistance)
                     + "\\end{aligned}";
             }
 

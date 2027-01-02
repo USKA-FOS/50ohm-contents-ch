@@ -1,30 +1,5 @@
 <html>
 		<style>
-      /* HTML5 display-role reset for older browsers */
-      article, aside, details, figcaption, figure, 
-      footer, header, hgroup, menu, nav, section {
-	      display: block;
-      }
-      blockquote, q {
-	      quotes: none;
-      }
-      blockquote:before, blockquote:after,
-      q:before, q:after {
-	      content: '';
-	      content: none;
-      }
-      table {
-	      border-collapse: collapse;
-	      border-spacing: 0;
-      }
-
-      :focus {
-        outline: 0;
-      }
-
-      /* END RESET */
-
-
       #presets,
       #cameraPresets,
       #numberOfFreqs {
@@ -32,7 +7,8 @@
         margin-left: 1em;
       }
       
-      button {
+      #presets button,
+      #cameraPresets button {
         border: 0;
         background: #ddd;
         color: #000;
@@ -45,33 +21,38 @@
       }
   
 
-			#input {
-        margin: 20px;
-			  display: grid;
-			  grid-template-columns: 5em 1fr 1fr;
-			}
-			#input .head {
-			  font-weight: bold;
-			  text-align: center;
-			}
-			#input .frequency {
-			  text-align: right;
-			  padding-right: 0.3em;
-			}
-			canvas {
-			  margin-top: 20px;
-			  width: 100%;
-			  background: #fff;
-			}
-			#out1 {
-			  width: 400px;
-			}
+      #input {
+        margin: 20px 0;
+        display: grid;
+        grid-template-columns: 4em minmax(0, 1fr) minmax(0, 1fr);
+        column-gap: 0.5em;
+      }
+      #input input {
+        width: 100%;
+        min-width: 0;
+      }
+      #input .head {
+        font-weight: bold;
+        text-align: center;
+      }
+      #input .frequency {
+        text-align: right;
+      }
+      #fourierCanvas {
+        display: block;
+        margin-top: 20px;
+        width: 100%;
+        aspect-ratio: 2 / 1;
+        background: #fff;
+        cursor: grab;
+        touch-action: pan-y;
+      }
 		</style>
   <br>
   <p><b>Domaine temporel/fréquentiel</b></p>
-  <p>Dans l'applet suivant, on peut faire un essai : les curseurs de fréquence permettent d'augmenter l'amplitude des différentes oscillations sinusoïdales. Avec le préréglage « Rectangle », on peut voir qu'un signal rectangulaire est composé de nombreuses oscillations sinusoïdales.</p>
+  <p>Dans l'applet suivant, vous pouvez essayer cela : avec les curseurs de fréquence, vous pouvez augmenter l'amplitude des oscillations sinusoïdales individuelles. Avec le préréglage « Rectangle », vous pouvez voir qu'un rectangle est composé de nombreuses oscillations sinusoïdales. L'image peut être tournée en la faisant glisser.</p>
 	  <div id="presets">
-	    Préréglages : 
+	    Prescriptions : 
 	  </div>
 	  <div id="cameraPresets">
 	    Affichage : 
@@ -81,7 +62,7 @@
 	    <input type="range" id="numOfFreqs" min=1 max=30 value=9>
 	  </div>
 	  <div>
-	    <canvas></canvas>
+	    <canvas id="fourierCanvas"></canvas>
 	  </div>
 	  <div id="input">
 	  </div>
@@ -157,7 +138,7 @@
       cameras[0] = new THREE.PerspectiveCamera( 25, 2, 0.1, 1000 );
       cameras[1] = new THREE.OrthographicCamera(- 0.5 * aspect, 0.5 * aspect, 0.5, -0.5, 0.01, 1000 );
       camera = cameras[0];
-      const canvas = document.querySelector("canvas")
+      const canvas = document.getElementById("fourierCanvas");
 
       const renderer = new THREE.WebGLRenderer({
         premultipliedAlpha: false,
@@ -267,7 +248,6 @@
           var phase = phases[i];
           if (!phase) phase = 0;
           range2El.value = phase;
-          range2El.value = 0;
           range2El.addEventListener("input", inputChangeCallback(i));
           inputChangeCallback(i, norender)();
         }
@@ -407,36 +387,41 @@
         scene.add( planeY );
 
         updateLines();
-        
-        const canvas_geometry = canvas.getBoundingClientRect();
-        renderer.setSize(
-          Math.round(canvas_geometry.width),
-          Math.round(canvas_geometry.height)
-        );
+      }
 
-        canvas.addEventListener("mousedown", function(event) {
+      // Bildgrösse an die Breite der Seite und die Auflösung des Bildschirms anpassen
+      function resize() {
+        const width = canvas.clientWidth;
+        if (! width) return;
+        renderer.setPixelRatio(window.devicePixelRatio || 1);
+        renderer.setSize(width, Math.round(width / 2), false);
+        render();
+      }
+
+      // Drehen mit Maus oder Finger
+      function initRotation() {
+        canvas.addEventListener("pointerdown", function(event) {
           isMouseDown = event;
           oldTheta = theta;
           oldPhi = phi;
+          canvas.setPointerCapture(event.pointerId);
         });
-        
-        window.addEventListener("mousemove", function(event) {
+
+        canvas.addEventListener("pointermove", function(event) {
           if (isMouseDown) {
-            diffX = event.clientX - isMouseDown.clientX;
-            diffY = event.clientY - isMouseDown.clientY;
+            const diffX = event.clientX - isMouseDown.clientX;
+            const diffY = event.clientY - isMouseDown.clientY;
             theta = oldTheta - diffX * 0.5;
             phi = oldPhi + diffY * 0.5;
             phi = Math.min(90, Math.max(-50, phi));
             render();
           }
         });
-        
-        window.addEventListener("mouseup", function(event) {
-          isMouseDown = false;
-        });
-        
+
+        canvas.addEventListener("pointerup", function() { isMouseDown = false; });
+        canvas.addEventListener("pointercancel", function() { isMouseDown = false; });
       }
-      
+
       function render() {
         updateLines();
         
@@ -459,7 +444,8 @@
       
       initInput();
       initScene();
-      render();
-          
+      initRotation();
+      new ResizeObserver(resize).observe(canvas);
+      resize();
     </script>
 </html>

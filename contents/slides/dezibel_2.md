@@ -1,30 +1,30 @@
 ## Décibel
 
-* Représentation logarithmique de rapports, notamment pour les puissances
+* Expression logarithmique de rapports, notamment pour les puissances
 * Facilite le travail avec des puissances petites et grandes
-* Les amplifications et atténuations se calculent plus simplement
+* Les gains et les atténuations sont plus simples à calculer
 
 ---
 
-## Pourquoi le décibel ?
+## Pourquoi les décibels ?
 
-[picture:877:e_signalkette:Chaîne de signal avec trois amplificateurs]
+[picture:877:e_signalkette:Chaîne de signaux avec trois amplificateurs]
 
-[picture:1053:e_signalkette_2:Chaîne de signal avec deux amplificateurs et un atténuateur]
+[picture:1053:e_signalkette_2:Chaîne de signaux avec deux amplificateurs et un atténuateur]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 ## Niveau de puissance
 
 Facteur 10
 
-*Niveau de puissance par rapport à $\qty{1}{\milli\watt}$*
+*Puissance rapportée à $\qty{1}{\milli\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\milli\watt}}\right)\unit{\dBm}$
 <fragment>
 $\rightarrow\qty{0}{\dBm}$ correspond à $P = \qty{1}{\milli\watt}$
 </fragment>
 
 <fragment>
-*Niveau de puissance par rapport à $\qty{1}{\watt}$*
+*Puissance rapportée à $\qty{1}{\watt}$*
 $p = 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{\dBW}$
 </fragment>
 <fragment>
@@ -33,25 +33,25 @@ $\rightarrow\qty{0}{\dBW}$ correspond à $P = \qty{1}{\watt}$
 
 ---
 [question:AD428]
----
+--- style="font-size: 0.8em;"
 #### Méthode de résolution
-* donné : $P_1 = \qty{38}{\watt}$
-* donné : $P_2 = \qty{2,5}{\watt}$
+* donné : $P_1 = \qty{2,5}{\watt}$ (puissance d'entrée)
+* donné : $P_2 = \qty{38}{\watt}$ (puissance de sortie)
 * recherché : $g$
 
 <fragment>
-$\begin{split} g &= \qty{10\cdot \log_{10}{\left(\frac{P_2}{P_1}\right)}}{\dB}\\ &= \qty{10\cdot \log_{10}{\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)}}{\dB} = \qty{11,8}{\dB} \end{split}$
+$\begin{split} g &= 10\cdot \log_{10}\left(\frac{P_2}{P_1}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}\left(\frac{\qty{38}{\watt}}{\qty{2,5}{\watt}}\right)\,\unit{\dB}\\ &= 10\cdot \log_{10}(15{,}2)\,\unit{\dB} \approx \qty{11,8}{\dB} \end{split}$
 </fragment>
 
 ---
 [question:AA110]
 <note>
-Seulement à insérer
+Il suffit de substituer
 </note>
 ---
 [question:AA105]
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 
 ## Niveau de tension
 
@@ -60,20 +60,20 @@ Facteur $20$
 $u = 20\cdot \log_{10}\left(\frac{U}{\qty{0,775}{\volt}}\right)\unit{\dBu}$
 
 <fragment>
-*Niveau de tension par rapport à $\qty{0,775}{\volt}$*
+*Tension rapportée à $\qty{0,775}{\volt}$*
 $\rightarrow\qty{0}{\dBu}$ correspond à $U = \qty{0,775}{\volt}$
 </fragment>
 <fragment>
-*Niveau de tension par rapport à $\qty{1}{\volt}$*
+*Tension rapportée à $\qty{1}{\volt}$*
 $\rightarrow\qty{0}{\dBV}$ correspond à $U = \qty{1}{\volt}$
 </fragment>
 <fragment>
-*Niveau de tension par rapport à $\qty{1}{\micro\volt}$*
+*Tension rapportée à $\qty{1}{\micro\volt}$*
 $\rightarrow\qty{0}{\dBuV}$ correspond à $U = \qty{1}{\micro\volt}$
 </fragment>
 
 <note>
-Les détails du calcul du facteur 20 sont abordés dans le cours en ligne. Résumé : dans le rapport de tension, on travaille avec des carrés, ce qui peut être extrait comme facteur devant le logarithme.
+Les détails du calcul du facteur 20 sont dans le cours en ligne. En bref : dans le rapport de tension, on utilise des carrés, ce qui peut être extrait comme facteur devant le logarithme.
 </note>
 
 ---
@@ -116,44 +116,33 @@ $\begin{split} p &= 10\cdot \log_{10}\left(\frac{P}{\qty{1}{\watt}}\right)\unit{
 ### Méthode de résolution
 
 $\qty{1}{\watt} = \qty{1000}{\milli\watt}$
-$\qty{10}{\dB} = \text{Facteur 10}$
+$\qty{10}{\dB} = \text{facteur 10}$
 $\qty{1000}{\milli\watt} \cdot 10 = \qty{10000}{\milli\watt} = \qty{40}{\dBm}$
----
-[question:AA106]
----
-## Méthode de résolution
-* $\qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
-* $\qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
-
-<note>
-D'après le tableau du recueil de formules
-</note>
-
 ---
 [question:AD426]
 ---
 #### Méthode de résolution
-* donné : $g = \qty{16}{\dB}$
+* donné : $g = \qty{13}{\dB}$
 * donné : $P_1 = \qty{1}{\watt}$
 * recherché : $P_2$
 
 <fragment>
-$g = \qty{16}{\dB} = \qty{10}{\dB} + \qty{6}{\dB} = 10 \cdot 4 = 40$
+$g = \qty{13}{\dB} = \qty{10}{\dB} + \qty{3}{\dB} \Rightarrow 10 \cdot 2 \approx 20$
 </fragment>
 <fragment>
-$P_2 = P_1 \cdot g = \qty{1}{\watt} \cdot 40 = \qty{40}{\watt}$
+$P_2 \approx \qty{1}{\watt} \cdot 20 = \qty{20}{\watt}$
 </fragment>
 
 ---
 [question:AA112]
 ---
 ### Méthode de résolution
-* donné : $u = \qty{120}{\dBuV\per\meter}$
-* recherché : $U$
+* donné : $e = \qty{120}{\dBuV\per\meter}$
+* recherché : $E$
 
 <fragment>
-$\begin{split} u &= 20\cdot \log_{10}\left(\frac{U}{\qty{1}{\micro\volt}}\right)\unit{\dBuV}\\ \Rightarrow U &= 10^{\frac{u}{20}} \cdot \qty{1}{\micro\volt} = 10^{\frac{\qty{120}{\dBuV\per\meter}}{20}} \cdot \qty{1}{\micro\volt} = \qty{1}{\volt\per\meter} \end{split}$
+$\begin{split} e &= 20\cdot \log_{10}\left(\frac{E}{\qty{1}{\micro\volt\per\meter}}\right)\unit{\dBuV\per\meter}\\ \Rightarrow E &= 10^{\frac{e}{20}} \cdot \qty{1}{\micro\volt\per\meter}\\ &= 10^{\frac{120}{20}} \cdot \qty{1}{\micro\volt\per\meter} = \qty{1}{\volt\per\meter} \end{split}$
 </fragment>
 <fragment>
-Dans la littérature, on trouve souvent : $\qty{120}{\dBuV} = \qty{1}{\volt}$
+Dans la littérature, on trouve souvent : $\qty{120}{\dBuV\per\meter} = \qty{1}{\volt\per\meter}$
 </fragment>

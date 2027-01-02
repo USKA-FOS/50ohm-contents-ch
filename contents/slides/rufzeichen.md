@@ -1,25 +1,25 @@
-## Indicatif d’appel
+## Indicatif d'appel
 
 <left>
-[photo:1006:rufzeichen_flugzeug:Avion avec l’indicatif d’appel HB-PBW]
+[photo:1006:rufzeichen_flugzeug:Avion avec l'indicatif d'appel HB-PBW]
 </left>
 <right>
-* Les stations radio utilisent des indicatifs d’appel pour s’identifier
+* Les stations radio utilisent des indicatifs d'appel pour s'identifier
 * Séquence de lettres et de chiffres
-* Chaque avion et navire équipé de radio possède un indicatif d’appel
+* Chaque avion et navire équipé de radio possède un indicatif d'appel
 </right>
 <note>
-Montrer l’indicatif d’appel HB-PBW sur l’image
+Montrer l'indicatif d'appel HB-PBW sur l'image
 </note>
 
 ---
 
-### Indicatif d’appel de radioamateur
+## Indicatif d'appel de radioamateur
 
-* Indicatif d’appel personnel attribué
+* Indicatif d'appel personnel attribué
 * Unique dans le monde entier
-* Doit être annoncé au début de chaque liaison
-* Et toutes les 10 minutes lors de liaisons plus longues
+* Doit être mentionné au début de chaque liaison
+* Ensuite, répéter au moins toutes les 10 minutes
 
 <note>
 OOUS Art. 2, al. 1. Au Liechtenstein, en Allemagne et en Autriche, également à la fin de la liaison.

@@ -1,36 +1,32 @@
 # FR learning-material review
 
-This branch provides FR generator inputs for the Swiss learning-material
-review. Edit `contents/sections/<section-ident>.md` through the review site.
-Question catalogs are supporting inputs from `Revision_3.0.10`, not targets
-of this content review.
+This branch contains the FR canonical export for the first real review
+cycle following public beta `v1.0.0-beta.1`. Questions use
+`v1.0.0-beta.1-qp1`; the initial tested generator is `v1.0.0-beta.1`.
+Exact source commits and file hashes are recorded in `review/initial-export.json`.
 
-## Review eligibility
+## Review work
 
-Eligibility is per section: German stages `1F`, `2W`, `2A` and `2F` are allowed.
-Blank, `1W`, `1A`, missing and unknown stages are blocked. The proposed current
-snapshot contains 340 eligible and 40 blocked sections. German eligibility is
-not approval of the translation and is not an automatic live database refresh.
+Edit the Markdown files through the review site or GitHub on
+`review/fr/main`. Pushes rebuild only the FR review site using the
+preserved language-specific Actions workflow. Review widgets use
+`/review_workflow/fr/`; comparisons use separate `original` and `review`
+worktrees. All 377 sections are eligible in the captured German snapshot
+(first review at least `1F`). German approval is eligibility only: the
+FR workflow starts with blank stages and no reservations.
 
-## Builds
+## Baseline and synchronization
 
-`.github/workflows/review-build.yml` builds and deploys this branch on push.
-`review/build-config.json` selects the language, review widgets, diff routes and
-question catalogs. Language selection retains access to the German source.
-Opening or updating a PR against this branch does not trigger this deployment.
+The initial `original` checkout must match this complete export, including
+all chapter introductions. Keep `review/initial-export.json` unchanged after
+this cycle starts. `review/manifest.json` records the last accepted canonical
+synchronization; do not advance it on every reviewer edit.
 
-## Update and import
+These review edits are inputs to the canonical. Normal public-release builds
+must not replace this branch or reset its database. Future synchronized updates
+require a three-way comparison that preserves reviewer work. Questions and
+generated media are supporting inputs, not question-review targets.
 
-`review/initial-export.json` is immutable. `review/manifest.json` records the
-latest accepted canonical export and its file hashes. `review/updates/` records
-accepted update proposals and the pure export baseline commit for `original`.
-Reviewer changes must be compared against that baseline before any update.
-Never reset workflow databases, overwrite concurrent reviewer commits or
-force-push this branch. Existing reservations and audit history are preserved.
-
-For this initial refresh, reviewers do not yet have access and no editorial
-work has occurred; no coordination with reviewers is required. At rollout,
-update the comparison `original` worktree and eligibility without deleting
-audit history. For future refreshes after access is granted, preserve reviewer
-work and recheck the remote tip before merging. Human-review imports into
-canonical remain separate; branch publication does not import approvals.
+Users, permissions, OAuth configuration and session isolation remain server-owned.
+The one-time training reset is a separate guarded operation; do not run a new
+database initializer against an existing review.

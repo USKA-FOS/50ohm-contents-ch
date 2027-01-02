@@ -1,5 +1,5 @@
 * Certaines lettres sont difficiles à distinguer les unes des autres
-* C’est encore plus difficile en cas de réception faible ou mauvaise
+* Encore plus difficile lors d’une réception faible ou mauvaise
 * Des malentendus peuvent survenir lors de l’épellation
 
 <note>
@@ -10,30 +10,30 @@
 
 ### Solution
 
-* Un mot est attribué à chaque lettre
-* Le mot est prononcé à la place de la lettre
+* Chaque lettre se voit attribuer un mot
+* Au lieu de la lettre, le mot est prononcé
 
 ---
 
 ### Tables d’épellation
 
-* Il existe des tables d’épellation nationales (par exemple la table suisse)
-* Les radioamateurs utilisent la table d’épellation internationale pour l’indicatif d’appel
+* Il existe des tables d’épellation nationales (p. ex. la table suisse)
+* Les radioamateurs utilisent pour l’indicatif d’appel la table d’épellation internationale
 * Première introduction en 1927 par l’Union internationale des télécommunications (UIT)
 * Annexe 14 du règlement des radiocommunications (RR)
-* Également utilisée dans l’aviation, la radio maritime et par l’OTAN
+* Utilisée également dans l’aviation, la radio maritime et par l’OTAN
 
 <note>
 * L’UIT et le règlement des radiocommunications seront approfondis plus tard
 </note>
 
---- style="font-size: 0.7em;"
+--- style="font-size: 0.65em;"
 
 <left>
 | c: Lettre | l: Mot | l: Prononciation |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -44,14 +44,14 @@
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
 | M | Mike | MAIK |
-[table:n_buchstabiertafel_1:La table d’épellation UIT]
+[table:n_buchstabiertafel_1:La table d’épellation de l’UIT]
 </left>
 <right>
 | c: Lettre | l: Mot | l: Prononciation |
 | N | November | NO&#8209;WEM&#8209;BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |
@@ -61,27 +61,27 @@
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
 | Z | Zulu | SUH-LUH |
-[table:n_buchstabiertafel_2:La table d’épellation UIT]
+[table:n_buchstabiertafel_2:La table d’épellation de l’UIT]
 </right>
 
 <note>
-* Enseigner la prononciation correcte
+* Transmettre la prononciation correcte
 </note>
 
 ---
 
 ### Chiffres / Nombres
 
-* Les chiffres dans les communications radio nationales en allemand
-* Dans les communications radio internationales en anglais
+* Chiffres en trafic radio national en allemand
+* En trafic radio international en anglais
 
 ---
 
 ### Autres utilisations
 
-* Peut également être utilisé pour épeler des noms ou des lieux
+* Peut aussi être utilisé pour épeler des noms ou des lieux
 * Il existe des variantes (Nancy, Sugar, Ocean, Queen,…) qui peuvent être utilisées en plus
-* Épeler les lettres avec trémas comme Alfa Echo, Oscar Echo, Uniform Echo
+* Épeler les voyelles avec tréma comme Alfa Echo, Oscar Echo, Uniform Echo
 
 ---
 [question:BA103]

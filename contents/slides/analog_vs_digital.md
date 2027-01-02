@@ -1,8 +1,11 @@
-<left>
-Pour la transmission d'informations, on distingue fondamentalement les procédés analogiques et numériques.
+--- style="font-size: 0.8em;"
+## Analogique et digital
 
-* *Numérique* : par paliers, valeurs discrètes, pas de valeurs intermédiaires
-* *Analogique* : continu, valeurs intermédiaires possibles
+<left>
+Lors de la transmission d'informations, on distingue fondamentalement les procédés analogiques et numériques.
+
+* *Digital* : par paliers, seulement certaines valeurs, aucune valeur intermédiaire
+* *Analogique* : continu, n'importe quelle valeur intermédiaire
 </left>
 <right>
 [picture:411:n_digital_einleitung_digitales_signal:Signal numérique (par paliers)]
@@ -10,11 +13,12 @@ Pour la transmission d'informations, on distingue fondamentalement les procédé
 </right>
 <note>
 Digitus (latin) : doigt
-analogos (grec ancien) : correspondant, analogue, proportionnel, adapté, similaire
+analogos (grec ancien) : correspondant, de même nature, proportionnel, approprié, similaire
 </note>
 
 ---
+## Transmission numérique en radio
 
-* En radio, cela peut être réalisé par des paliers d'amplitude fixes (25 %, 50 %, 75 %, 100 %)
-* De nombreux procédés de transmission courants fonctionnent désormais en numérique
-  * Par exemple : WLAN, LTE ou DVB
+* En radio, par exemple réalisable par des paliers d'amplitude fixes (25 %, 50 %, 75 %, 100 %)
+* De nombreux procédés de transmission fonctionnent désormais de manière numérique dans la vie quotidienne
+  * par exemple WLAN, LTE ou DVB

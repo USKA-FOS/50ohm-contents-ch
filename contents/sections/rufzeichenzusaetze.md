@@ -1,29 +1,40 @@
-Lorsqu’on émet depuis un lieu autre que son domicile, on peut *volontairement* ajouter un suffixe à son indicatif d’appel. Le tableau [ref:n_rufzeichenzusaetze] présente les suffixes officiels qui peuvent être ajoutés à l’indicatif. Aucun autre suffixe n’est autorisé.
+<law>
+Le texte complet de la loi se trouve dans l’[ordonnance de l’OFCOM sur l’utilisation du spectre des fréquences radioélectriques (OOUS) art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+</law>
 
-| l: Suffixe | l: Prononciation | X: Signification |
-| am | aéro mobile | À bord d’un aéronef en vol |
+
+Lorsqu’on opère non pas depuis son domicile mais depuis un autre emplacement, on peut *volontairement* utiliser un suffixe d’indicatif. Le tableau [ref:n_rufzeichenzusaetze] liste les suffixes officiels qui peuvent être ajoutés à l’indicatif d’appel. D’autres suffixes ne sont autorisés que s’ils sont nécessaires pour l’exploitation. Ils sont séparés de l’indicatif par un trait d’union ou une barre oblique.
+
+
+| l: Suffixe | l: Prononcé | X: Signification |
+| am | aeronautical mobil | À bord d’un aéronef en vol |
 | mm | maritime mobile | À bord d’un navire en mer |
-| m | mobile | Depuis un véhicule terrestre ou un navire sur des eaux intérieures |
-| p | portable | En déplacement à pied ou temporairement fixe |
-[table:n_rufzeichenzusaetze:Suffixes d’indicatif d’appel possibles]
+| m | mobil | Depuis un véhicule terrestre ou un navire sur des eaux intérieures |
+| p | portabel | En déplacement à pied ou temporairement fixe |
+[table:n_rufzeichenzusaetze:Suffixes d’indicatif possibles]
 
+---
+<indepth>
+« Stroke » est le terme utilisé en anglais britannique pour désigner la barre oblique (/), qui est également connue localement, notamment en informatique, sous le nom de « slash ».
+</indepth>
 
-Le suffixe s’ajoute à l’indicatif avec un « / ». En radiotéléphonie, il peut être prononcé immédiatement après l’indicatif ou précédé du mot « Stroke ». Le tableau [ref:n_rufzeichenzusaetze_sprechweise] donne des exemples d’écriture et de prononciation.
+Le suffixe est ajouté à un indicatif avec un « / ». En radiotéléphonie, le suffixe peut être prononcé immédiatement après l’indicatif ou ajouté à l’indicatif avec le mot « Stroke ». Le tableau [ref:n_rufzeichenzusaetze_sprechweise] donne des exemples d’écriture et de prononciation.
+
 
 | l: Écriture | X: Prononciation |
-| HB9AOI/p | Hotel Bravo Neuf Alpha Oscar India (Stroke) Portable |
-| HB9XX/m | Hotel Bravo Neuf X-Ray X-Ray (Stroke) Mobile |
-| HB9PBK/mm | Hotel Bravo Deux Papa Bravo Kilo (Stroke) Maritime Mobile |
-| HB9PBK/am | Hotel Bravo Deux Papa Bravo Kilo (Stroke) Aéro Mobile |
-[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif, « Stroke » est optionnel et peut être omis]
+| HB9ARK/p | Hotel Bravo Neun Alpha Romeo Kilo (Stroke) Portabel |
+| HB9EXR/m | Hotel Bravo Neun X-Ray X-Ray (Stroke) Mobil |
+| HB9FRV/mm | Hotel Bravo Neun Foxtrott Romeo Victor (Stroke) Maritim Mobil |
+| HB9ISQ/am | Hotel Bravo Neun India Sierra Quebec (Stroke) Aeronautical Mobil |
+[table:n_rufzeichenzusaetze_sprechweise:Prononciation des suffixes d’indicatif, « Stroke » est facultatif et peut être omis]
 
-Si vous installez votre station temporairement, par exemple lors d’une activité radioamateur en pleine nature, vous pouvez ajouter le suffixe « /p » (Stroke Portable) à votre indicatif. Cela s’applique également si vous vous déplacez avec un appareil radio portable.
+Si on monte sa station temporairement quelque part, par exemple lors d’une activité de radioamateurisme dans la nature, on peut ajouter à l’indicatif un « /p » (Stroke Portabel). La même règle s’applique si on se déplace avec un appareil radio portable.
 
 [question:VO020]
 [question:BD206]
 [question:BD207]
 
-Si vous vous trouvez dans un véhicule terrestre comme une voiture ou un train, vous pouvez utiliser le suffixe « /m » pour indiquer un fonctionnement en mobilité. Cela s’applique également à bord d’un navire naviguant sur une voie d’eau intérieure.
+Si on se trouve dans un véhicule terrestre comme une voiture ou un train, on peut utiliser « /m » pour mobil. La même règle s’applique également à bord d’un navire naviguant sur des eaux intérieures.
 
 [question:BD203]
 [question:BD204]
@@ -32,15 +43,16 @@ Si vous vous trouvez dans un véhicule terrestre comme une voiture ou un train, 
 [question:VO030]
 [question:VO033]
 
-Pour les navires, il faut distinguer la zone de navigation. Si vous vous trouvez *à l’intérieur* de la zone des 12 milles marins ou sur des fleuves, lacs ou autres eaux intérieures, vous pouvez utiliser le suffixe « /m » (mobile).
-Si vous naviguez avec un bateau à moteur, un voilier ou tout autre navire *hors* de la zone des 12 milles en eaux internationales, vous pouvez ajouter le suffixe « /mm » (maritime mobile).
-% an EXR: Gilt das auch in HB? "Vor dem Sendebetrieb muss der Schiffsführer seine Zustimmung geben."
+Pour les navires, il faut faire attention à l’emplacement. Si on se trouve *à l’intérieur* de la zone des 12 milles marins ou sur des rivières, lacs ou autres eaux intérieures similaires, alors « /m » (mobil) peut être utilisé.
+Si on se trouve sur l’eau *en dehors* de la zone des 12 milles marins, dans les eaux internationales, avec un bateau à moteur, un voilier ou tout autre navire, alors le suffixe « /mm » (maritime mobile) peut être ajouté.
+L’exploitation radio doit être autorisée par le commandant du navire (capitaine) avant le début de l’opération, mais n’a pas besoin d’être approuvée par l’OFCOM.
 
 [question:VO021]
 [question:BD205]
 [question:VO032]
 
-Si vous vous trouvez à bord d’un aéronef, comme un avion, une montgolfière, un zeppelin ou autre, et souhaitez effectuer un fonctionnement en émission, vous pouvez ajouter le suffixe /am (aéro mobile) à votre indicatif. L’aéronef doit être entièrement en vol et ne pas être relié au sol, par exemple par des câbles de maintien. L’autorisation pour l’activité radio doit être donnée par le commandant de bord avant le début des opérations, mais pas par l’OFCOM.
+
+Si on se trouve à bord d’un aéronef, c’est-à-dire un avion, un ballon à air chaud, un zeppelin, etc., et qu’on souhaite effectuer une opération radio, on peut ajouter à son propre indicatif le suffixe /am (aeronautical mobil). L’aéronef doit être complètement en l’air et ne doit avoir aucune connexion avec le sol, par exemple par des câbles de retenue. L’exploitation radio doit être autorisée par le commandant de l’aéronef (pilote) avant le début de l’opération, mais n’a pas besoin d’être approuvée par l’OFCOM.
 
 [question:VO022]
 [question:BD201]
@@ -49,3 +61,4 @@ Si vous vous trouvez à bord d’un aéronef, comme un avion, une montgolfière,
 [question:VN002]
 [question:VN003]
 [question:VO031]
+

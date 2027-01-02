@@ -1,9 +1,11 @@
-*Ne touchez jamais une antenne d'émission en service !*
+## Toucher les antennes
 
-* Tensions alternatives élevées
-* Provoquent des troubles du rythme cardiaque, des brûlures et d'autres blessures
-* Peut entraîner la mort
-* Risque d'accidents secondaires comme une chute de l'échelle par surprise ou une contraction musculaire
+*On ne touche pas une antenne d'émission en fonctionnement !*
+
+* Tensions alternatives haute fréquence élevées sur l'antenne
+* Risque de brûlures, même profondes dans les tissus, et autres blessures
+* Accidents secondaires dus à la frayeur ou aux crampes, par exemple chute d'une échelle
+* Dans le pire des cas, danger de mort
 
 ---
 [question:EK202]

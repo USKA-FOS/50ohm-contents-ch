@@ -1,11 +1,11 @@
-Pour les appareils radio de faible puissance jusqu'à la bande des $\qty{70}{\centi\meter}$, ou encore pour les appareils de mesure, on utilise des connecteurs BNC. Dans l'illustration de la question NG203, on voit à gauche le connecteur mâle et à droite la prise femelle. Ce qui caractérise le connecteur BNC est son verrouillage à baïonnette.
+Pour les appareils radio de faible puissance jusqu’à la bande des $\qty{70}{\centi\meter}$ ou également sur les appareils de mesure, des connecteurs BNC sont utilisés. Dans la figure [ref:n_koaxsteckverbinder_bnc], on voit à gauche la fiche et à droite la prise. La particularité du connecteur BNC est la fermeture à baïonnette.
 
 <margin>
-[photo:71:n_koaxsteckverbinder_bnc:Adaptateur coudé BNC avec connecteur mâle à gauche et prise femelle à droite]
+[photo:71:n_koaxsteckverbinder_bnc:Adaptateur coudé BNC avec fiche à gauche et prise à droite]
 </margin>
 
 <tip>
-Le *verrouillage à baïonnette* est plus rapide à débrancher que les connexions à vis des connecteurs PL ou N. Pour l'ouvrir, il suffit de le tourner d'environ $\qty{90}{\degree}$. Un mécanisme à ressort protège contre un débranchement accidentel.
+La *fermeture à baïonnette* est plus rapide à déverrouiller que, par exemple, les connexions filetées des connecteurs PL ou N. Pour l’ouvrir, la fermeture est simplement tournée d’environ $\qty{90}{\degree}$. Un mécanisme à ressort est censé protéger contre un déverrouillage accidentel.
 </tip>
 
 [question:NG203]

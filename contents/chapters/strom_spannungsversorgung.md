@@ -1,1 +1,1 @@
-Les postes radio doivent être alimentés en tension et en courant pour fonctionner. Ce chapitre présente les bases de l’alimentation électrique à l’aide de blocs d’alimentation, de batteries et d’accumulateurs. Il traite également des dangers liés au courant électrique.
+Les appareils radio doivent être alimentés en tension et en courant électriques pour fonctionner. Dans ce chapitre, nous apprenons les bases de l'alimentation électrique avec des blocs d'alimentation, des batteries et des accumulateurs. Les dangers du courant électrique sont également abordés.

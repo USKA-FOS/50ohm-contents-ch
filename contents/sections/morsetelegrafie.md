@@ -1,12 +1,12 @@
-Dans le radioamateurisme également, de nombreux procédés de transmission numériques sont utilisés. Nous en avons déjà discuté un très simple. En télégraphie Morse avec onde entretenue (CW), une porteuse est activée et désactivée selon un certain rythme. Il n'y a donc que deux niveaux, $\qty{0}{\percent}$ et $\qty{100}{\percent}$ de l'amplitude maximale. La transmission est donc digitale.
+Dans le radioamateurisme également, de nombreuses méthodes de transmission digitales sont utilisées. Nous en avons déjà discuté une très simple. En télégraphie Morse avec onde entretenue (CW), une porteuse est activée et désactivée selon un certain rythme. Il n'y a donc que deux niveaux, $\qty{0}{\percent}$ et $\qty{100}{\percent}$ de l'amplitude maximale. La transmission est donc digitale.
 
-La télégraphie Morse est le plus ancien procédé de transmission utilisé en radio. Les premiers émetteurs radio ne connaissaient aucune autre méthode. La seule possibilité de transmettre des informations était d'activer et de désactiver brièvement l'émetteur à l'aide d'une touche. Au niveau du récepteur, cela s'entend alors comme un son qui s'allume et s'éteint selon le rythme donné.
+La télégraphie Morse est la plus ancienne méthode de transmission utilisée en radio. Les premiers émetteurs radio ne connaissaient aucune autre méthode. La seule possibilité de transmettre des informations était d'activer et de désactiver brièvement l'émetteur à l'aide d'une touche. Au niveau du récepteur, cela s'entend alors comme un son qui s'allume et s'éteint selon le rythme donné.
 
-Pour transmettre différents caractères, c'est-à-dire des lettres, des chiffres et des signes de ponctuation, on utilise le code Morse. Pour chaque caractère, une séquence spécifique de sons courts et longs est définie. Une partie du code Morse se trouve dans les tableaux [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] et [ref:n_morsetelegrafie_morsecode_spezial]. Un point ([morse:e]) (prononcé : « dit ») représente un son court et un trait ([morse:t]) (prononcé : « dah ») un son long. Le décodage, c'est-à-dire la traduction des sons en caractères au niveau du récepteur, se fait avec les oreilles et le cerveau – ou de nos jours aussi avec l'ordinateur.
+Pour transmettre différents caractères, c'est-à-dire des lettres, des chiffres et des signes de ponctuation, le code Morse est utilisé. Pour chaque caractère, une séquence spécifique de sons courts et longs est définie. Une partie du code Morse se trouve dans les tableaux [ref:n_morsetelegrafie_morsecode_buchstaben], [ref:n_morsetelegrafie_morsecode_ziffern_satzzeichen] et [ref:n_morsetelegrafie_morsecode_spezial]. Un point ([morse:e]) (prononcé : « dit ») représente un son court et un trait ([morse:t]) (prononcé : « dah ») un son long. Le décodage, c'est-à-dire la traduction des sons en caractères au niveau du récepteur, se fait avec les oreilles et le cerveau – ou de nos jours aussi avec l'ordinateur.
 
-**Le Morse est une manipulation temporellement définie d'une porteuse. L'information ne naît pas seulement du point et du trait, mais aussi des pauses exactement définies.**
+**Le Morse est une manipulation temporellement définie d'une porteuse. L'information ne provient pas seulement du point et du trait, mais aussi des pauses exactement définies.**
 
-Les rapports temporels du point, du trait et des pauses sont définis comme suit :
+Les rapports temporels du point, du trait et des pauses sont définis comme suit :
 
 * Point = 1 unité de temps
 * Trait = 3 unités de temps
@@ -14,7 +14,7 @@ Les rapports temporels du point, du trait et des pauses sont définis comme suit
 * Pause entre deux caractères = 3 unités de temps
 * Pause entre les mots = 7 unités de temps
 
-La « vitesse » est indiquée en mots par minute [WPM] (Words Per Minute), la référence internationale usuelle étant le mot PARIS.
+La « vitesse » est indiquée en mots par minute [WPM] (Words Per Minute), la référence internationale courante étant le mot PARIS.
 
 <webmargin>
 En cliquant, le caractère Morse correspondant est émis.
@@ -46,9 +46,6 @@ En cliquant, le caractère Morse correspondant est émis.
 [table:n_morsetelegrafie_morsecode_ziffern_satzzeichen:Code Morse (chiffres et signes de ponctuation)]
 </webmargin>
 
-% TODO ARK: Les prosignes bk, sk et irrung ne fonctionnent pas encore sans l'espace gênant. Le programme morse.py dans le générateur doit être remplacé
-% par celui indiqué dans l'issue xxx.
-
 <webmargin>
 | l: | l: |
 |  |  |
@@ -60,11 +57,11 @@ En cliquant, le caractère Morse correspondant est émis.
 [table:n_morsetelegrafie_morsecode_spezial:Code Morse (caractères spéciaux, sélection)]
 </webmargin>
 
-Pendant longtemps, il était obligatoire dans le monde entier que chaque radioamateur passe un examen de Morse avant de pouvoir émettre sur les ondes courtes. Depuis les années 1990, chaque pays peut décider lui-même s'il exige un examen de Morse. Dans la plupart des pays, y compris la Suisse, aucun examen de Morse n'est requis. Bien que des procédés de transmission pour la parole, les images et même la vidéo aient été inventés, la télégraphie Morse est encore pratiquée aujourd'hui en radioamateurisme. Elle a son charme particulier de permettre de communiquer dans le monde entier avec des moyens très simples.
+Pendant longtemps, il était obligatoire dans le monde entier que chaque radioamateur passe un examen de Morse avant de pouvoir émettre sur les ondes courtes. Depuis les années 1990, chaque pays peut décider lui-même s'il exige un examen de Morse. Dans la plupart des pays, y compris la Suisse, aucun examen de Morse n'est requis. Bien que des méthodes de transmission pour la parole, les images et même la vidéo aient été inventées, la télégraphie Morse est encore pratiquée aujourd'hui en radioamateurisme. Elle a son charme particulier de permettre une communication mondiale avec des moyens très simples.
 
 [question:VA304]
 
-Il y a une particularité à prendre en compte dans la conduite du trafic en télégraphie Morse : le choix d'une vitesse appropriée. Les caractères Morse peuvent être donnés à des vitesses différentes. Cependant, il faut beaucoup de pratique pour pouvoir recevoir des caractères Morse donnés rapidement. Il est donc important de veiller à ne pas surcharger la station correspondante avec la vitesse. Une bonne règle empirique est de ne pas transmettre plus vite que l'autre station et pas plus vite que l'on peut soi-même recevoir. Ainsi, on s'assure que tout le monde peut suivre.
+Il y a une particularité à prendre en compte dans la conduite du trafic en télégraphie Morse : le choix d'une vitesse appropriée. Les caractères Morse peuvent être transmis à des vitesses différentes. Cependant, il faut beaucoup de pratique pour pouvoir recevoir des caractères Morse transmis rapidement. Il est donc important de veiller à ne pas dépasser les capacités de la station correspondante avec la vitesse. Une bonne règle empirique est de ne pas transmettre plus vite que l'autre station et pas plus vite que l'on peut soi-même recevoir. Ainsi, on s'assure que tout le monde peut suivre.
 
 <indepth>
 Ce n'est pas un hasard si des lettres fréquentes (n, t, i, …) se voient attribuer des caractères Morse courts et des lettres rares (x, y, …) des caractères Morse longs.

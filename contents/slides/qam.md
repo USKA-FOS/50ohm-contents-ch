@@ -1,68 +1,68 @@
-## Situation initiale : ASK et PSK
+## Situation de départ : ASK et PSK
 
-* Avec l’ASK et la PSK, on peut utiliser davantage de symboles pour transmettre plus de bits par symbole
-* Avec un très grand nombre de symboles, les états possibles du signal sont de plus en plus proches les uns des autres
-* Le récepteur doit alors pouvoir distinguer des différences plus petites
-* La méthode devient plus sensible aux perturbations
+* Avec ASK et PSK, on peut utiliser plus de symboles pour transmettre plus de bits par symbole
+* Avec un très grand nombre de symboles, les états de signal possibles se rapprochent cependant toujours davantage
+* Le récepteur doit ainsi pouvoir détecter des différences plus petites
+* Le procédé devient plus sensible aux perturbations
 
 <note>
-Il peut sembler tentant d’augmenter simplement le nombre d’amplitudes ou de positions de phase. Cela permet effectivement de transmettre plus de bits par symbole, mais en contrepartie, il devient plus difficile pour le récepteur de distinguer clairement les symboles individuels.
+Il semble d'abord évident d'utiliser simplement toujours plus d'amplitudes ou de positions de phase. Cela permet certes de transmettre plus de bits par symbole, mais en même temps, il devient plus difficile pour le récepteur de distinguer sûrement les symboles individuels les uns des autres.
 </note>
 
 ---
 
-## Modulation d’amplitude en quadrature (QAM)
+## Modulation d'amplitude en quadrature (QAM)
 
-* Astuce : on ne modifie pas *un seul* paramètre
-* La QAM combine différents
+* Astuce : on ne modifie pas qu'*un* seul paramètre
+* La QAM combine différentes
   * amplitudes et
   * positions de phase
-* Un symbole correspond à une combinaison spécifique d’amplitude et de phase
+* Un symbole correspond à une combinaison spécifique d'amplitude et de phase
 
 <fragment>
-Avec le même débit de symboles, il est ainsi possible de transmettre davantage de bits par seconde.
+À débit de symboles égal, on peut ainsi transmettre plus de bits par seconde.
 </fragment>
 
 <note>
-Au lieu de devoir distinguer de nombreuses amplitudes différentes, comme dans le cas de l’ASK, la QAM exploite simultanément deux degrés de liberté : l’amplitude et la phase.
+Au lieu de devoir distinguer, par exemple avec l'ASK, un très grand nombre d'amplitudes différentes, la QAM utilise simultanément deux degrés de liberté : l'amplitude et la phase.
 
-Ainsi, même avec un nombre relativement restreint de valeurs distinctes, il est possible de générer un plus grand nombre de symboles différents.
+Ainsi, avec un nombre relativement restreint de valeurs différentes, on peut déjà générer un plus grand nombre de symboles distincts.
 </note>
 
---- style=« font-size: 0.7em; »
+--- style="font-size: 0.7em;"
 ## Exemple : 8-QAM
 
-[picture:702:a_8qam:Évolution du signal d’un signal 8QAM, chaque symbole étant caractérisé par une amplitude (0,5 ou 1), une position de phase et une séquence de 3 bits]
+[picture:702:a_8qam:Signal d'un signal 8-QAM, par symbole avec amplitude ($\num{0,5}$ ou $\num{1}$), position de phase et séquence binaire à 3 chiffres]
 
-* 8 symboles différents
-* Chaque symbole possède une amplitude et une position de phase déterminées
-* 8 symboles → 3 bits par symbole
+* $\num{8}$ symboles différents
+* Chaque symbole possède une amplitude et une position de phase spécifiques
+* $\num{8}$ symboles → $\num{3}$ bits par symbole
 
 <note>
-L’illustration montre un signal 8-QAM dans le domaine temporel.
+La figure montre un signal 8-QAM dans le domaine temporel.
 
-À chaque symbole est associée, par le biais d’un mappage, une séquence de 3 bits. Comme il existe huit symboles différents, trois bits peuvent être transmis à chaque symbole.
+À chaque symbole est attribuée, par le mapping, une séquence binaire à trois chiffres. Comme il existe huit symboles différents, trois bits peuvent être transmis avec chaque symbole.
 </note>
 
 ---
 ## Exemple : 16-QAM
 
 <left>
-[picture:1061:a_16qam:Diagramme I-Q pour un mappage 16-QAM]
+[picture:1061:a_16qam:Diagramme I/Q pour un mapping 16-QAM]
 </left>
 <right>
-* 16 points de signal différents
-* Chaque point correspond à une paire de valeurs (I, Q)
-* Cela donne lieu à différentes amplitudes et positions de phase
-* 16 symboles → 4 bits par symbole
+* $\num{16}$ points de signal différents
+* Chaque point correspond à une paire de valeurs $(I,Q)$
+* Il en résulte différentes amplitudes et positions de phase
+* $\num{16}$ symboles → $\num{4}$ bits par symbole
 </right>
 
 <note>
-Le diagramme de constellation permet de visualiser clairement comment la QAM génère de nombreux symboles différents.
+Le diagramme de constellation permet de voir particulièrement bien comment la QAM génère de nombreux symboles différents.
 
-Avec la 16-QAM, il existe 16 points de signal possibles. À chaque point est associée une combinaison de 4 bits.
+Avec la 16-QAM, il y a 16 points de signal possibles. À chaque point est attribuée une combinaison binaire à quatre chiffres.
 
-La position d’un point est décrite par les deux valeurs I et Q. Cela détermine à son tour l’amplitude et la position de phase du signal résultant.
+La position d'un point est décrite par les deux valeurs I et Q. Celles-ci déterminent à leur tour l'amplitude et la position de phase du signal résultant.
 </note>
 
 ---
@@ -85,57 +85,57 @@ Pour cela, on peut utiliser un *modulateur I/Q*.
 ## Modulateur I/Q
 
 <left>
-[picture:196:a_iq_modulator:Schéma bloc d’un modulateur I/Q]
+[picture:196:a_iq_modulator:Schéma bloc d'un modulateur I/Q]
 </left>
 <right>
 * Deux porteuses de même fréquence
-* Décalage de phase de 90°
+* Déphasage de $\qty{90}{\degree}$
 * Une porteuse est pondérée par le *signal I*
-* L’autre porteuse est pondérée par le *signal Q*
-* Les deux signaux sont ensuite additionnés
+* L'autre porteuse est pondérée par le *signal Q*
+* Ensuite, les deux signaux sont additionnés
 </right>
 
 <note>
-Un modulateur I/Q utilise deux porteuses sinusoïdales de même fréquence. Les deux porteuses sont déphasées de 90° l’une par rapport à l’autre.
+Un modulateur I/Q fonctionne avec deux porteuses sinusoïdales de même fréquence. Les deux porteuses sont déphasées de 90 degrés l'une par rapport à l'autre.
 
-La première est pondérée par la valeur I et la seconde par la valeur Q. Les deux composantes de signal sont ensuite additionnées.
+La première est pondérée par la valeur I et la seconde par la valeur Q. Ensuite, les deux composantes du signal sont additionnées.
 
-Selon la combinaison de I et Q, il en résulte un signal d’une amplitude et d’une position de phase déterminées.
+Selon la combinaison de I et Q, il en résulte un signal avec une amplitude et une position de phase spécifiques.
 </note>
 
 ---
-## I et Q déterminent l’amplitude et la phase
+## I et Q déterminent l'amplitude et la phase
 
-* Chaque point du diagramme de constellation correspond à une paire de valeurs (I, Q)
+* Chaque point de signal dans le diagramme de constellation correspond à une paire de valeurs $(I,Q)$
 * En modifiant I et Q, on modifie
-  * l’amplitude et
+  * l'amplitude et
   * la position de phase
   du signal résultant
 
 <fragment>
-Le modulateur I/Q peut ainsi générer n’importe quel point souhaité du mappage.
+Ainsi, le modulateur I/Q peut générer n'importe quel point souhaité du mapping.
 </fragment>
 
 <note>
-Voici le lien direct entre le diagramme de constellation et le circuit réel :
+C'est le lien direct entre le diagramme de constellation et le circuit réel :
 
-Les coordonnées d’un point de signal correspondent exactement aux valeurs I et Q qui commandent le modulateur I/Q.
+Les coordonnées d'un point de signal sont exactement les valeurs I et Q avec lesquelles le modulateur I/Q est piloté.
 
-Le diagramme de constellation ne se limite donc pas à une représentation du signal. Il décrit directement les valeurs I et Q à générer.
+Le diagramme de constellation n'est donc pas seulement une représentation du signal. Il décrit directement quelles valeurs I et Q doivent être générées.
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
-## Tester la modulation I/Q
+## Essayer la modulation I/Q
 
 [include:applet_iq_169]
 
 <note>
-Avec l’applet, il est possible de tester immédiatement l’effet des deux valeurs I et Q.
+L'applet permet d'expérimenter directement l'effet des deux valeurs I et Q.
 
-Lorsque I et Q sont modifiés, le point de signal se déplace dans le diagramme de constellation. On peut observer simultanément comment l’amplitude et la position de phase du signal résultant changent.
+Lorsque I et Q sont modifiés, le point de signal se déplace dans le diagramme de constellation. Simultanément, on peut observer comment l'amplitude et la phase du signal résultant changent.
 
-Cela permet également de comprendre comment un modulateur I/Q peut générer les différents points d’un mappage QAM.
+Cela permet également de comprendre comment un modulateur I/Q peut générer les différents points d'un mapping QAM.
 </note>
 
 ---
@@ -148,67 +148,67 @@ Cela permet également de comprendre comment un modulateur I/Q peut générer le
 
 ---
 
-## I et Q issus d’un logiciel
+## I et Q depuis le logiciel
 
-* Un microcontrôleur, un processeur de signal ou un SDR calcule les valeurs de I et Q
-* Pour chaque symbole, la paire de valeurs (I, Q) correspondante est déterminée
+* Un microcontrôleur, un processeur de signal ou un SDR calcule les valeurs pour I et Q
+* Pour chaque symbole, la paire de valeurs correspondante $(I,Q)$ est déterminée
 
 <fragment>
-Exemple avec la 16-QAM :
+Exemple 16-QAM :
 
-* 4 valeurs I possibles
-* 4 valeurs Q possibles
-* 4 × 4 = 16 points de signal possibles
+* $\num{4}$ valeurs I possibles
+* $\num{4}$ valeurs Q possibles
+* $\num{4}\cdot\num{4}=\num{16}$ points de signal possibles
 </fragment>
 
 <note>
-Les valeurs I et Q n’ont pas besoin d’être générées par un circuit analogique complexe.
+Les valeurs I et Q ne doivent pas être générées par un circuit analogique compliqué.
 
-Dans un système numérique, le logiciel peut simplement déterminer, pour chaque symbole à transmettre, les deux valeurs numériques correspondantes.
+Dans un système numérique, le logiciel peut simplement déterminer, pour chaque symbole à transmettre, les deux valeurs numériques associées.
 
-Avec une 16-QAM, on peut par exemple utiliser quatre valeurs différentes pour I et quatre pour Q. Les combinaisons donnent un total de 16 points de signal.
+Avec une 16-QAM, on peut par exemple utiliser respectivement quatre valeurs différentes pour I et Q. Les combinaisons donnent au total 16 points de signal.
 </note>
 
 ---
 
 ## De la valeur numérique au signal I/Q
 
-* I et Q existent d’abord sous forme de *valeurs numériques*
-* Les convertisseurs numérique-analogique (DAC) génèrent à partir de celles-ci des signaux analogiques I et Q
-* Ces signaux commandent le modulateur I/Q
+* I et Q sont d'abord disponibles sous forme de *valeurs numériques*
+* Des convertisseurs numérique-analogique en font des signaux analogiques I et Q
+* Ces signaux pilotent le modulateur I/Q
 
 <fragment>
-Le mappage souhaité peut ainsi être défini en grande partie dans le *logiciel*.
+Le mapping souhaité peut ainsi être défini en grande partie dans le *logiciel*.
 </fragment>
 
 <note>
-Le logiciel génère d’abord des valeurs numériques pour I et Q.
+Le logiciel génère d'abord des valeurs numériques pour I et Q.
 
-Les convertisseurs numérique-analogique (DAC) transforment ensuite ces valeurs en tensions analogiques, qui sont envoyées au modulateur I/Q.
+Des convertisseurs numérique-analogique les transforment ensuite en tensions analogiques qui peuvent être appliquées au modulateur I/Q.
 
-En simplifiant, le logiciel doit donc simplement calculer quel point du diagramme de constellation doit être généré à un instant donné.
+En simplifiant, le logiciel doit donc seulement calculer quel point du diagramme de constellation doit être généré.
 </note>
 
 ---
 
 ## Radio logicielle (SDR)
 
-* Avec une *radio logicielle (SDR)*, une grande partie du traitement du signal est effectuée par logiciel
+* Dans une *radio logicielle (SDR)*, une grande partie du traitement du signal est exécutée en logiciel
 * Le logiciel calcule les signaux I et Q nécessaires
-* Le matériel haute fréquence peut rester le même pour de nombreuses méthodes de modulation différentes
+* Le matériel radiofréquence peut rester le même pour de nombreux procédés de modulation différents
 
 <fragment>
-La méthode de modulation est ainsi déterminée en grande partie par le *logiciel*.
+Le procédé de modulation est ainsi déterminé en grande partie par le *logiciel*.
 </fragment>
 
 ---
 
-## Pas seulement pour la modulation numérique
+## Pas seulement la modulation numérique
 
-Un modulateur I/Q peut également traiter des signaux I et Q continûment variables.
+Un modulateur I/Q peut aussi traiter des signaux I et Q continûment variables.
 
 <fragment>
-Il permet ainsi de générer, par exemple :
+On peut ainsi générer par exemple :
 
 * AM
 * FM
@@ -219,34 +219,34 @@ Il permet ainsi de générer, par exemple :
 </fragment>
 
 <note>
-Le principe I/Q n’est en aucun cas limité à la QAM ou à d’autres méthodes de modulation numérique.
+Le principe I/Q n'est nullement limité à la QAM ou à d'autres procédés de modulation numérique.
 
-Le logiciel peut générer, au lieu de valeurs symboliques fixes, des évolutions continues pour I et Q.
+Le logiciel peut, au lieu de valeurs de symbole fixes individuelles, générer aussi des évolutions continûment variables pour I et Q.
 
-En AM, c’est principalement la valeur absolue du vecteur de signal qui est modifiée. En PM, c’est son angle qui est modifié.
+Avec l'AM, par exemple, c'est principalement la valeur absolue du vecteur signal qui est modifiée. Avec la PM, c'est son angle qui est modifié.
 
-La FM peut également être générée via la phase : la phase est modifiée en continu, la vitesse de variation de la phase correspondant à la fréquence instantanée.
+La FM peut aussi être générée via la phase : la phase est modifiée continuellement, la vitesse du changement de phase correspondant à la fréquence instantanée.
 
-Avec des signaux I et Q appropriés, il est également possible de générer un signal à bande latérale unique.
+Avec des signaux I et Q appropriés, on peut également générer un signal à bande latérale unique.
 </note>
 
 ---
 
-## Pas seulement pour la modulation numérique
+## Modulateur I/Q universel
 
-* Le même modulateur I/Q peut générer de nombreuses méthodes de modulation différentes
-* Il suffit de calculer différemment les évolutions de *I* et *Q*
-* Le matériel HF peut rester largement inchangé
+* Le même modulateur I/Q peut générer de nombreux procédés de modulation différents
+* Seules les évolutions de *I* et *Q* doivent être calculées différemment
+* Le matériel RF peut rester largement inchangé
 
 <fragment>
-Le modulateur I/Q est ainsi, pour ainsi dire, le
-**« couteau suisse des modulateurs »**. 
+Le modulateur I/Q est ainsi en quelque sorte le  
+**« couteau suisse des modulateurs »**.
 </fragment>
 
 <note>
-C’est précisément cette propriété qui rend la technologie SDR moderne si flexible.
+C'est précisément cette propriété qui rend la technologie SDR moderne si flexible.
 
-Au lieu de nécessiter un circuit de modulation distinct pour l’AM, la FM, la BLU, la PSK ou la QAM, on peut utiliser le même matériel I/Q de base.
+Au lieu de nécessiter un circuit modulateur distinct pour l'AM, la FM, la BLU, la PSK ou la QAM, on peut utiliser le même matériel I/Q de base.
 
-La méthode de modulation souhaitée est obtenue en calculant d’autres signaux I et Q dans le logiciel.
+Le procédé souhaité est obtenu parce que le logiciel calcule d'autres signaux I et Q.
 </note>

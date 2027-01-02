@@ -118,14 +118,14 @@
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=514s"
         },
         {
-          "title": "Longueur d’onde",
+          "title": "Longueur d’onde I",
           "ident": "wellenlaenge",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=588s"
         },
         {
-          "title": "Réarranger des formules I",
+          "title": "Transformation de formules",
           "ident": "formeln_umstellen",
           "status": "prod",
           "class": "E",
@@ -174,21 +174,21 @@
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1394s"
         },
         {
-          "title": "Plans de bandes de l’IARU",
+          "title": "Plans de bande de l'IARU",
           "ident": "iaru_bandplan",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1539s"
         },
         {
-          "title": "Plan de bande IARU pour 2 m et 70 cm",
+          "title": "Plans de bande pour les bandes des ondes courtes",
           "ident": "iaru_bandplan_2m",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1603s"
         },
         {
-          "title": "Plan de bandes IARU pour 70 cm",
+          "title": "Plans de bande pour les bandes de 2 m et 70 cm",
           "ident": "iaru_bandplan_70cm",
           "status": "prod",
           "class": "N",
@@ -216,7 +216,7 @@
           "video_url": "https://www.youtube.com/watch?v=MPSwrnhAbyY&t=1848s"
         },
         {
-          "title": "Formation d'inversion troposphérique",
+          "title": "Troposphère I",
           "ident": "troposphaere",
           "status": "prod",
           "class": "N",
@@ -258,7 +258,7 @@
           "video_url": null
         },
         {
-          "title": "E sporadique",
+          "title": "E sporadique I",
           "ident": "sporadic_e_1",
           "status": "prod",
           "class": "N",
@@ -279,7 +279,7 @@
           "video_url": null
         },
         {
-          "title": "Ionosphère",
+          "title": "Ionosphère I",
           "ident": "ionosphaere",
           "status": "prod",
           "class": "N",
@@ -335,7 +335,7 @@
           "video_url": null
         },
         {
-          "title": "MUF et LUF",
+          "title": "MUF et LUF I",
           "ident": "muf_luf_1",
           "status": "prod",
           "class": "E",
@@ -393,7 +393,7 @@
       ]
     },
     {
-      "title": "Stations radioamateurs",
+      "title": "Stations de radioamateur",
       "ident": "amateurfunkstationen",
       "video_url": null,
       "sections": [
@@ -419,18 +419,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=363s"
         },
         {
-          "title": "Indicatifs d’appel de formation",
-          "ident": "ausbildungsrufzeichen",
+          "title": "Indicatifs d’appel spéciaux",
+          "ident": "besondere_anlaesse",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
-        },
-        {
-          "title": "Stations à distance",
-          "ident": "remote_stationen",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
         },
         {
           "title": "Compléments d’indicatifs",
@@ -440,11 +433,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=890s"
         },
         {
-          "title": "Événements particuliers",
-          "ident": "besondere_anlaesse",
+          "title": "Utilisation de l'indicatif d’appel pendant la formation",
+          "ident": "ausbildungsrufzeichen",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
         },
         {
           "title": "Stations télécommandées et automatiques",
@@ -452,6 +445,13 @@
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1405s"
+        },
+        {
+          "title": "Stations à distance",
+          "ident": "remote_stationen",
+          "status": "prod",
+          "class": "N",
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
         },
         {
           "title": "Relais",
@@ -601,7 +601,7 @@
           "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=1161s"
         },
         {
-          "title": "Mesurer le courant",
+          "title": "Mesure du courant",
           "ident": "strommessung",
           "status": "prod",
           "class": "N",
@@ -699,31 +699,31 @@
           "video_url": null
         },
         {
-          "title": "Semi-conducteurs",
+          "title": "Semi-conducteurs I",
           "ident": "halbleiter",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=2058s"
         },
         {
-          "title": "Puissance",
+          "title": "Puissance I",
           "ident": "leistung",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=M6c2mlsrIvo&t=2243s"
         },
         {
-          "title": "Puissance en courant alternatif",
-          "ident": "wechselstrom_leistung",
-          "status": "alpha",
-          "class": "A",
-          "video_url": null
-        },
-        {
           "title": "Puissance II",
           "ident": "leistung_2",
           "status": "prod",
           "class": "E",
+          "video_url": null
+        },
+        {
+          "title": "Puissance en courant alternatif",
+          "ident": "wechselstrom_leistung",
+          "status": "alpha",
+          "class": "A",
           "video_url": null
         },
         {
@@ -953,7 +953,7 @@
       ]
     },
     {
-      "title": "Alimentations en courant et en tension",
+      "title": "Alimentation électrique en courant et tension",
       "ident": "strom_spannungsversorgung",
       "video_url": null,
       "sections": [
@@ -979,14 +979,14 @@
           "video_url": "https://www.youtube.com/watch?v=H9wytHFZ2Z0&t=679s"
         },
         {
-          "title": "Batteries et accumulateurs",
+          "title": "Batteries et accumulateurs I",
           "ident": "batterien_und_akkus",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=H9wytHFZ2Z0&t=959s"
         },
         {
-          "title": "Accumulateurs",
+          "title": "Accumulateurs II",
           "ident": "akku",
           "status": "alpha",
           "class": "A",
@@ -1168,14 +1168,14 @@
           "video_url": null
         },
         {
-          "title": "Mélangeur",
+          "title": "Mélangeur I",
           "ident": "mischer",
           "status": "prod",
           "class": "E",
           "video_url": null
         },
         {
-          "title": "Convertisseurs et transverters",
+          "title": "Convertisseurs et transverters I",
           "ident": "transverter_1",
           "status": "prod",
           "class": "E",
@@ -1280,7 +1280,7 @@
           "video_url": "https://www.youtube.com/watch?v=AeeffN4SOaE&t=344s"
         },
         {
-          "title": "Modulation d'amplitude (AM)",
+          "title": "Modulation d'amplitude (AM) I",
           "ident": "am",
           "status": "prod",
           "class": "N",
@@ -1294,7 +1294,7 @@
           "video_url": null
         },
         {
-          "title": "Modulation à bande latérale unique (BLU)",
+          "title": "Modulation à bande latérale unique (SSB) I",
           "ident": "ssb",
           "status": "prod",
           "class": "N",
@@ -1315,7 +1315,7 @@
           "video_url": null
         },
         {
-          "title": "Modulation de fréquence (FM)",
+          "title": "Modulation de fréquence (FM) I",
           "ident": "fm",
           "status": "prod",
           "class": "N",
@@ -1343,7 +1343,7 @@
           "video_url": null
         },
         {
-          "title": "Bande passante",
+          "title": "Bande passante I",
           "ident": "bandbreite",
           "status": "prod",
           "class": "N",
@@ -1553,7 +1553,7 @@
           "video_url": "https://www.youtube.com/watch?v=0bn_wZe4a2I&t=449s"
         },
         {
-          "title": "Squelch",
+          "title": "Squelch I",
           "ident": "squelch",
           "status": "prod",
           "class": "N",
@@ -1679,7 +1679,7 @@
           "video_url": null
         },
         {
-          "title": "Charge fictive",
+          "title": "Charge fictive I",
           "ident": "dummy_load_1",
           "status": "prod",
           "class": "N",
@@ -1693,7 +1693,7 @@
           "video_url": null
         },
         {
-          "title": "Émissions non désirées",
+          "title": "Émissions indésirables I",
           "ident": "unerwuenschte_aussendungen_1",
           "status": "prod",
           "class": "N",
@@ -2066,7 +2066,7 @@
       ]
     },
     {
-      "title": "Déroulement des opérations",
+      "title": "Procédure opérationnelle",
       "ident": "betriebsabwicklung",
       "video_url": null,
       "sections": [
@@ -2134,7 +2134,7 @@
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=89s"
         },
         {
-          "title": "Antenne Yagi-Uda",
+          "title": "Antenne Yagi-Uda I",
           "ident": "yagi_uda_1",
           "status": "prod",
           "class": "N",
@@ -2155,7 +2155,7 @@
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=527s"
         },
         {
-          "title": "polarisation",
+          "title": "Polarisation I",
           "ident": "polarisation",
           "status": "prod",
           "class": "N",
@@ -2176,14 +2176,14 @@
           "video_url": null
         },
         {
-          "title": "Formes d'antennes II",
+          "title": "Formes d'antennes I",
           "ident": "antennenformen_2",
           "status": "prod",
           "class": "E",
           "video_url": null
         },
         {
-          "title": "Formes d'antennes III",
+          "title": "Formes d'antennes II",
           "ident": "antennenformen_3",
           "status": "alpha",
           "class": "A",
@@ -2330,7 +2330,7 @@
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=652s"
         },
         {
-          "title": "Lignes de transmission",
+          "title": "Lignes de transmission I",
           "ident": "uebertragungsleitungen",
           "status": "prod",
           "class": "N",
@@ -2414,7 +2414,7 @@
           "video_url": null
         },
         {
-          "title": "Rapport d’ondes stationnaires (ROS)",
+          "title": "Rapport d’ondes stationnaires (ROS) I",
           "ident": "swr",
           "status": "prod",
           "class": "N",
@@ -2507,26 +2507,26 @@
       ]
     },
     {
-      "title": "Distance de protection des personnes",
+      "title": "Distance de sécurité des personnes",
       "ident": "personenschutzabstand",
       "video_url": null,
       "sections": [
         {
-          "title": "Protection des personnes",
+          "title": "Distance de sécurité des personnes I",
           "ident": "personenschutzabstand",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=1965s"
         },
         {
-          "title": "Puissance rayonnée effective (ERP)",
+          "title": "Puissance rayonnée effective (ERP) I",
           "ident": "effektive_strahlungsleistung_erp_1",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2053s"
         },
         {
-          "title": "Puissance isotrope rayonnée équivalente (EIRP)",
+          "title": "Puissance isotrope rayonnée équivalente (EIRP) I",
           "ident": "aequivalente_isotrope_strahlungsleistung_eirp_1",
           "status": "prod",
           "class": "N",
@@ -2547,25 +2547,11 @@
           "video_url": null
         },
         {
-          "title": "Puissance d'émission classe N",
-          "ident": "sendeleistung_klasse_n",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2188s"
-        },
-        {
-          "title": "Déclaration des installations radioamateurs fixes",
+          "title": "Documentation des installations de radioamateur fixes",
           "ident": "anzeige_ortsfester_amateurfunkanlagen",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2209s"
-        },
-        {
-          "title": "Attestation de site",
-          "ident": "standortbescheinigung",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=Oe2XpzhSVEQ&t=2264s"
         },
         {
           "title": "Distance de protection des personnes II",
@@ -2648,7 +2634,7 @@
           "title": "Ouverture d’appareils électriques II",
           "ident": "elektrische_geaete_oeffnen_2",
           "status": "alpha",
-          "class": "A",
+          "class": "E",
           "video_url": null
         },
         {
@@ -2683,7 +2669,7 @@
           "title": "Mise à la terre de protection et liaison équipotentielle II",
           "ident": "schutzerdung_2",
           "status": "alpha",
-          "class": "A",
+          "class": "E",
           "video_url": null
         },
         {
@@ -2704,7 +2690,7 @@
           "title": "Toucher des antennes II",
           "ident": "antennen_beruehrung_2",
           "status": "alpha",
-          "class": "A",
+          "class": "E",
           "video_url": null
         },
         {
@@ -2736,7 +2722,7 @@
           "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=299s"
         },
         {
-          "title": "Station radioamateur",
+          "title": "Station de radioamateur",
           "ident": "amateurfunkstelle",
           "status": "prod",
           "class": "N",
@@ -2750,28 +2736,21 @@
           "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=576s"
         },
         {
-          "title": "Autorisation",
-          "ident": "zulassung",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=651s"
-        },
-        {
-          "title": "Adresse et modification",
+          "title": "Adresse et changement d'adresse",
           "ident": "anschrift",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=707s"
         },
         {
-          "title": "Taxes et contributions",
+          "title": "Frais",
           "ident": "gebuehren_beitraege",
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=VdCP90XGQUU&t=739s"
         },
         {
-          "title": "Secret des télécommunications et interdiction d'écoute",
+          "title": "Conformité et importation d'appareils",
           "ident": "fernmeldegeheimnis_abhoerverbot",
           "status": "prod",
           "class": "N",

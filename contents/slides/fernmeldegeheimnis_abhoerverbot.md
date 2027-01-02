@@ -1,34 +1,89 @@
-### Secret des télécommunications et interdiction d'interception
+%ARK: Folien an die neue Webseite angepasst (Konformität und Import statt Abhörverbot).
 
-* Régi par la loi sur les télécommunications, les services numériques et la protection des données (LTSDN), anciennement LTSDN, art. 5
-* Seules les communications destinées au public, à un groupe de personnes indéterminé ou aux radioamateurs peuvent être reçues
-* Tout le reste est interdit : l'interception elle-même, mais aussi l'utilisation et la diffusion des informations interceptées
+## Qu’est-ce qu’une installation radio ?
 
----
-
-* En cas d'interception accidentelle d'un tel message, il faut garder le contenu ainsi que le fait de l'interception pour soi à jamais
-* La seule exception : les cas d'urgence et de catastrophe
-* Il s'agit formellement d'un équilibre entre les biens juridiques : violation de la loi par la diffusion par rapport à l'aide en cas d'urgence
+* Appareil électrique ou électronique qui envoie ou reçoit délibérément des informations à l’aide d’ondes radio
+* Y compris les appareils qui nécessitent pour cela une antenne externe
+* Exemples : appareil de radioamateurisme, téléphone mobile, casque Bluetooth, récepteur radio
+* N’est pas une installation radio : four à micro-ondes, il ne transmet pas d’informations
 
 ---
-[question:VE202]
+[question:VQ001]
 
 ---
-[question:VE203]
+## Conformité
+
+* Réglementée dans l’ordonnance sur les installations de télécommunication (OIT)
+* Exigences pour les installations radio sur le marché suisse :
+  * Protection des personnes, des animaux et des biens matériels
+  * Compatibilité électromagnétique
+  * Utilisation efficace du spectre des fréquences radioélectriques
+* Preuve : procédure d’évaluation de la conformité et déclaration de conformité du fabricant
 
 ---
+## Exceptions pour le radioamateurisme
 
-* La possession et la fabrication d'appareils simulant un autre objet et étant particulièrement adaptés pour écouter secrètement des paroles non publiques (« micros espions ») sont interdites
-* Exemple : un stylo équipé d'un microphone intégré
-* Cette interdiction s'applique à tous, y compris aux radioamateurs
+Aucune procédure d’évaluation de la conformité nécessaire pour (art. 25 OIT) :
 
----
-[question:VE204]
-
----
-
-* L'écoute de paroles non publiques constitue une infraction pénale
-* Selon l'art. 27 LTSDN, une peine privative de liberté pouvant aller jusqu'à deux ans ou une amende est encourue
+* Installations de radioamateur construites soi-même, qui ne sont pas mises sur le marché
+* Kits pour installations de radioamateur
+* Installations de radioamateur modifiées pour usage personnel, dans le cadre de l’autorisation respective
 
 ---
-[question:VE201]
+## Autoconstruction et modifications
+
+* *HB9* : Autoconstruction et modifications autorisées
+* *HB3* : Seules les installations radio disponibles dans le commerce, pas de modifications à la partie émettrice
+* Les prescriptions d’exploitation s’appliquent dans tous les cas
+
+---
+[question:VQ008]
+
+---
+## Importation et mise sur le marché
+
+* Mise sur le marché : première mise à disposition sur le marché suisse
+* L’importation est assimilée à la mise sur le marché (art. 2 OIT)
+* S’applique également à un seul appareil pour usage personnel
+* Celui qui commande directement à l’étranger est légalement importateur
+
+---
+[question:VQ004]
+
+---
+[question:VQ005]
+
+---
+## Responsabilité lors d’un import direct
+
+* Achat auprès d’un commerçant suisse : la responsabilité incombe notamment à l’importateur
+* Acheté directement à l’étranger : l’acheteuse ou l’acheteur assume lui-même la responsabilité
+* En cas de violation des prescriptions de conformité, on peut être poursuivi légalement
+
+---
+[question:VQ002]
+
+---
+[question:VQ003]
+
+---
+## Particularités pour HB9
+
+* L’OFCOM tolère l’import direct pour usage personnel même sans procédure d’évaluation de la conformité européenne
+* Condition : l’appareil est techniquement conforme
+* Exploitation dans son état d’origine ou modifié
+* Ne s’applique *pas* à HB3
+
+---
+## Liste des appareils non conformes
+
+* L’OFCOM tient une [liste](https://www.bakom.admin.ch/de/nicht-konforme-geraete) publique
+* Appareils sur la liste : importation et exploitation interdites, même avec HB9 et même après une modification
+* Des conséquences pénales et la saisie sont à craindre
+* La liste n’est pas exhaustive
+
+---
+[question:VQ006]
+
+---
+[question:VQ007]

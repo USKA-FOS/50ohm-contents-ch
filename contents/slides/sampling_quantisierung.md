@@ -1,56 +1,56 @@
 ## Échantillonnage et quantification
 
-Lors de la numérisation d'un signal analogique, deux propriétés doivent être prises en compte :
+Lors de la numérisation d'un signal analogique, deux propriétés doivent être considérées :
 
 * **Quand** le signal est-il mesuré ?
   * Échantillonnage
-  * à temps continu → à temps discret
+  * À temps continu → à temps discret
 * **Avec quelle précision** la valeur mesurée est-elle représentée ?
   * Quantification
-  * à valeurs continues → à valeurs discrètes
+  * À valeurs continues → à valeurs discrètes
 
 <note>
 L'échantillonnage et la quantification sont deux étapes distinctes.
 
-L'échantillonnage discrétise l'axe temporel : le signal n'est plus considéré qu'à des instants d'échantillonnage précis.
+Lors de l'échantillonnage, l'axe du temps est discrétisé : on ne considère plus le signal qu'à des instants d'échantillonnage spécifiques.
 
-La quantification, en revanche, discrétise l'axe des valeurs : une valeur mesurée est attribuée à l'un des niveaux finis possibles.
+Lors de la quantification, en revanche, l'axe des valeurs est discrétisé : une valeur mesurée est assignée à l'un d'un nombre fini de paliers possibles.
 </note>
 
 ---
 
 ## Signal analogique
 
-[picture:408:a_wertkont_zeitkont:Signal à valeurs et temps continus]
+[picture:408:a_wertkont_zeitkont:Signal à valeurs continues et à temps continu]
 
-* Une valeur de signal est présente à tout moment
+* À tout instant, une valeur de signal est présente
 * La valeur du signal peut prendre n'importe quelle valeur intermédiaire
-* Un signal analogique idéal est donc *à temps et à valeurs continus*
+* Un signal analogique idéal est donc *à temps continu* et *à valeurs continues*
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## Échantillonnage
 
 <left>
-[picture:408:a_wertkont_zeitkont:Signal à valeurs et temps continus]
+[picture:408:a_wertkont_zeitkont:Signal à valeurs continues et à temps continu]
 </left>
 <right>
-[picture:409:a_wertkont_zeitdisk:Signal à valeurs continues et temps discret]
+[picture:409:a_wertkont_zeitdisk:Signal à valeurs continues et à temps discret]
 </right>
 
 <fragment>
-* Le signal n'est échantillonné qu'à des instants précis
-* Les valeurs individuelles échantillonnées sont appelées *échantillons*
-* Un signal à temps continu devient un signal *à temps discret*
-* Les valeurs elles-mêmes peuvent encore prendre n'importe quelle valeur pour l'instant
+* Le signal n'est échantillonné qu'à des instants spécifiques
+* Les valeurs d'échantillonnage individuelles sont appelées *échantillons* (samples)
+* D'un signal à temps continu, on obtient un signal *à temps discret*
+* Les valeurs elles-mêmes peuvent initialement encore prendre n'importe quelle valeur
 </fragment>
 
 <note>
-Dans l'échantillonnage idéalisé, seule l'axe temporel change initialement.
+Dans l'échantillonnage idéalisé, seul l'axe du temps est modifié dans un premier temps.
 
-Avant l'échantillonnage, le signal est défini à tout moment. Après l'échantillonnage, seules des valeurs à des instants précis sont disponibles.
+Avant l'échantillonnage, le signal est défini à chaque instant. Après, seules des valeurs à des instants d'échantillonnage spécifiques sont disponibles.
 
-Les valeurs des échantillons individuels ne doivent pas encore être quantifiées à ce stade. C'est pourquoi le signal à droite est à temps discret, mais toujours à valeurs continues.
+Les valeurs individuelles des échantillons ne doivent pas encore être quantifiées à ce stade. C'est pourquoi le signal à droite est à temps discret, mais encore à valeurs continues.
 </note>
 
 ---
@@ -65,8 +65,8 @@ Les valeurs des échantillons individuels ne doivent pas encore être quantifié
 
 ## Échantillonnage
 
-* Le processus d'échantillonnage temporel est appelé *échantillonnage*
-* Les valeurs échantillonnées individuelles sont appelées *échantillons*
+* Le processus d'échantillonnage temporel est appelé *échantillonnage* (sampling)
+* Les valeurs d'échantillonnage individuelles sont appelées *échantillons* (samples)
 * Entre deux échantillons, le signal analogique peut continuer à évoluer
 
 <fragment>
@@ -83,11 +83,11 @@ L'échantillonnage signifie donc :
 
 ## Fréquence d'échantillonnage
 
-* La *fréquence d'échantillonnage* ou *Abtastrate* indique combien d'échantillons sont enregistrés par unité de temps
+* La *fréquence d'échantillonnage* ou *taux d'échantillonnage* indique combien d'échantillons sont prélevés par unité de temps
 * Unité : échantillons par seconde
 
 <fragment>
-Exemple CD audio :
+Exemple du CD audio :
 
 $\num{44100}$ échantillons par seconde
 
@@ -97,9 +97,9 @@ $\qty{44,1}{\kilo\sps}$
 </fragment>
 
 <note>
-Plus la fréquence d'échantillonnage est élevée, plus l'intervalle temporel entre deux échantillons consécutifs est petit.
+Plus la fréquence d'échantillonnage est élevée, plus l'intervalle de temps entre deux échantillons consécutifs est petit.
 
-Quelle fréquence d'échantillonnage est nécessaire au minimum sera abordé ensuite avec le théorème d'échantillonnage.
+La fréquence d'échantillonnage minimale requise sera abordée ensuite avec le théorème d'échantillonnage.
 </note>
 
 ---
@@ -110,9 +110,9 @@ Quelle fréquence d'échantillonnage est nécessaire au minimum sera abordé ens
 
 ## Quantification
 
-* Les valeurs de signal analogiques peuvent prendre n'importe quelle valeur intermédiaire : *à valeurs continues*
-* En numérique, seuls un nombre fini de valeurs possibles sont disponibles : *à valeurs discrètes*
-* Une valeur mesurée doit être attribuée à l'un des niveaux disponibles
+* Les valeurs d'un signal analogique peuvent prendre n'importe quelle valeur intermédiaire : *à valeurs continues*
+* En numérique, seul un nombre fini de valeurs possibles est disponible : *à valeurs discrètes*
+* Une valeur mesurée doit être assignée à l'un des paliers disponibles
 
 <fragment>
 Ce processus est appelé *quantification*.
@@ -121,33 +121,33 @@ Ce processus est appelé *quantification*.
 <note>
 Après l'échantillonnage, nous savons à quels instants nous observons le signal.
 
-Il nous faut maintenant décider avec quelle valeur numérique digitale la valeur analogique mesurée doit être représentée.
+Il nous faut maintenant décider avec quelle valeur numérique représenter chaque valeur analogique mesurée.
 
-Si la valeur réelle se situe entre deux niveaux possibles, elle est attribuée à un niveau approprié.
+Si la valeur réelle se situe entre deux paliers possibles, elle est assignée à un palier approprié.
 </note>
 
---- style=« font-size: smaller; »
+--- style="font-size: smaller;"
 
 ## À valeurs continues et à valeurs discrètes
 
 <left>
-[picture:410:a_wertdisk_zeitkont:Signal à valeurs discrètes et temps continu]
+[picture:410:a_wertdisk_zeitkont:Signal à valeurs discrètes et à temps continu]
 </left>
 <right>
-[picture:411:a_wertdisk_zeitdisk:Signal à valeurs et temps discrets]
+[picture:411:a_wertdisk_zeitdisk:Signal à valeurs et à temps discrets]
 </right>
 
-* À gauche : les valeurs sont déjà discrètes, mais le temps est encore continu
+* À gauche : les valeurs sont déjà discrètes, le temps est encore continu
 * À droite : les valeurs et le temps sont discrets
 
 <fragment>
-C'est par la combinaison de **l'échantillonnage et de la quantification** que se forme la représentation digitale d'un signal analogique.
+La combinaison de **l'échantillonnage et de la quantification** produit la représentation numérique d'un signal analogique.
 </fragment>
 
 <note>
-La représentation de gauche sert surtout à montrer que la discrétisation temporelle et la discrétisation des valeurs sont deux propriétés indépendantes.
+La représentation de gauche sert principalement à montrer que la discrétisation temporelle et la discrétisation des valeurs sont deux propriétés indépendantes.
 
-Pour la numérisation, la représentation de droite est particulièrement importante : après échantillonnage et quantification, seuls des échantillons individuels sont disponibles, qui ne peuvent prendre qu'un nombre fini de valeurs possibles.
+Pour la numérisation, la représentation de droite est particulièrement importante : après échantillonnage et quantification, il ne reste que des échantillons individuels, qui ne peuvent en plus prendre qu'un nombre fini de valeurs possibles.
 </note>
 
 ---
@@ -166,9 +166,9 @@ Pour la numérisation, la représentation de droite est particulièrement import
 
 ## Exemple pratique : variateur vs. interrupteur à gradins
 
-* Un variateur analogique permet des réglages de luminosité fins et continus
-* Un interrupteur à gradins (par exemple $\num{5}$ niveaux) ne permet que des valeurs de luminosité fixes – les valeurs intermédiaires ne sont pas possibles
-* Quantification : sélection du niveau le plus proche pour représenter la valeur analogique
+* Un variateur analogique permet des réglages fins et continus de la luminosité
+* Un interrupteur à gradins (par exemple $\num{5}$ positions) n'offre que des niveaux de luminosité fixes – les positions intermédiaires ne sont pas possibles
+* Quantification : sélection du palier le plus proche pour représenter la valeur analogique
 
 ---
 ## Résumé
@@ -178,14 +178,14 @@ Pour la numérisation, la représentation de droite est particulièrement import
 </left>
 <right>
 * L'échantillonnage détermine **quand** une valeur est considérée
-* La quantification détermine **quelle valeur digitale** en résulte
-* Ce n'est qu'ensemble que ces deux étapes donnent un signal à temps et à valeurs discrets
+* La quantification détermine **quelle valeur numérique** en résulte
+* Ce n'est que les deux étapes combinées qui produisent un signal à temps et à valeurs discrets
 </right>
 
 <note>
-Avec l'applet, l'échantillonnage et la quantification peuvent être observés ensemble.
+L'applet permet d'observer simultanément l'échantillonnage et la quantification.
 
-La fréquence d'échantillonnage influence l'intervalle temporel entre les échantillons. La quantification détermine en revanche quelles valeurs possibles les échantillons peuvent prendre.
+La fréquence d'échantillonnage influence l'intervalle de temps entre les échantillons. La quantification détermine, quant à elle, quelles valeurs possibles les échantillons peuvent prendre.
 
-Cela permet de comprendre à nouveau les deux étapes, initialement indépendantes, de manière conjointe.
+Ainsi, on peut retracer ensemble ces deux étapes initialement indépendantes.
 </note>

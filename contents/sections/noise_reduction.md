@@ -1,15 +1,17 @@
-% TODO: Idée : montrer des exemples sonores.
+Le signal reçu d'un transceiver est par exemple perturbé par du bruit ou des interférences impulsionnelles. Celles-ci peuvent avoir des causes très diverses. Un signal reçu faible peut être recouvert par des composantes de bruit ou il peut y avoir, par exemple, des interférences dues aux étincelles d'allumage des véhicules, aux émissions d'alimentations à découpage ou à des machines de toutes sortes dans le signal.
 
-Le signal reçu d’un transceiver est par exemple perturbé par du bruit ou des interférences impulsionnelles. Ces perturbations peuvent avoir des origines très variées. Un signal reçu faible peut être masqué par des composantes de bruit ou être perturbé, par exemple, par des étincelles d’allumage de véhicules, des émissions de blocs d’alimentation à découpage ou de machines de toutes sortes.
-
-Les récepteurs modernes disposent de systèmes correspondants qui permettent de détecter et de supprimer les composantes de bruit dans le signal reçu. Cette fonction s’appelle *Noise Reduction (NR)*. Si elle est implémentée de manière numérique, on parle aussi de Digital Noise Reduction (DNR). La réduction numérique du bruit présente l’avantage de pouvoir différencier activement le signal utile du bruit, tant que le signal utile n’est pas trop noyé dans le bruit. Cela permet une suppression efficace du bruit.
+Les récepteurs modernes disposent de systèmes correspondants qui peuvent détecter et supprimer les composantes de bruit dans le signal reçu. Cette fonction s'appelle *Noise Reduction (NR)*. Si elle est réalisée numériquement, on l'appelle aussi Digital Noise Reduction (DNR). La réduction numérique du bruit présente ici l'avantage de pouvoir différencier activement entre le signal utile et le bruit, tant que le signal utile n'est pas trop enfoui dans le bruit. Cela permet une réduction efficace du bruit.
 
 <margin>
-[photo:326:e_dnr:Touche DNR sur l’émetteur-récepteur HF FT-710]
+[photo:326:e_dnr:Touche DNR sur l'émetteur-récepteur ondes courtes FT-710]
 </margin>
 
 [question:EF213]
 
-Les interférences impulsionnelles peuvent quant à elles être supprimées du signal reçu à l’aide d’un réducteur de bruit impulsionnel, ou *Noise Blanker (NB)*.
+Les interférences impulsionnelles peuvent en revanche être éliminées du signal reçu à l'aide d'un écrêteur de bruit, ou *Noise Blanker (NB)*.
 
 [question:EF214]
+
+<webonly>
+[include:applet_nr_nb]
+</webonly>
