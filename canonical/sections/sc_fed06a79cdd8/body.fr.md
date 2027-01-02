@@ -11,7 +11,7 @@ Le courant électrique se mesure avec un ampèremètre. Comme les courants sont 
 Pour déterminer l'intensité du courant dans un composant, on branche l'appareil de mesure *en série* avec ce composant. Ainsi, le courant traversant l'appareil de mesure est le même que celui traversant le composant. Pour ce faire, on interrompt le conducteur à un endroit approprié et on insère l'appareil de mesure entre les deux parties. La figure [ref:n_messgeraete_strommessung] montre une possibilité d'insérer un ampèremètre dans un circuit.
 
 <danger>
-Les ampèremètres ont une résistance très faible, afin de ne pas influencer le circuit pendant la mesure. Si l'on connectait un ampèremètre directement aux deux pôles d'une batterie, cela créerait un court-circuit dangereux. Cela doit absolument être évité, car cela peut également déclencher le fusible de protection dans l'appareil de mesure, qui doit alors être remplacé.
+Les ampèremètres ont une résistance très faible, afin de ne pas influencer le circuit pendant la mesure. Si l'on connectait un ampèremètre directement aux deux pôles d'une batterie, cela créerait un court-circuit dangereux. Cela doit absolument être évité, car cela peut également déclencher le fusible miniature dans l'appareil de mesure, qui doit alors être remplacé.
 </danger>
 
 <webtip>

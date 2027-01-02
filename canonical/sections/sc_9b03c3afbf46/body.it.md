@@ -1,4 +1,4 @@
-Non tutti possono definirsi radioamatori. Secondo il regolamento delle radiocomunicazioni (RR), solo *persone debitamente autorizzate* possono fregiarsi di questo titolo. L'interesse personale per il radioamatoriale è l'unico motivo ammissibile. Interessi finanziari non sono compatibili con il radioamatoriale.
+Non tutti possono definirsi radioamatori. Secondo il regolamento delle radiocomunicazioni (RR), solo *persone debitamente autorizzate* possono definirsi tali. L'interesse personale per l'attività radioamatoriale è l'unico motivo ammissibile. Interessi finanziari non sono compatibili con l'attività radioamatoriale.
 
 [question:VA104]
 

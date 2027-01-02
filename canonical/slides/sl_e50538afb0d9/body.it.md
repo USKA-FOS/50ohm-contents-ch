@@ -51,7 +51,7 @@ Molto di più nel corso HB9
 <left>
 * Diodo luminoso, «light-emitting diode»
 * Si illumina non appena la corrente lo attraversa
-* Simbolo circuitale: diodo con due frecce aggiuntive verso l'esterno
+* Simbolo di circuito: diodo con due frecce aggiuntive verso l'esterno
 * Si comporta come un diodo, ma emette luce
 </left>
 <right>

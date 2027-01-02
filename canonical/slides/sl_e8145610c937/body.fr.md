@@ -46,7 +46,7 @@
 [picture:140:a_kollektorschaltung_schaltbild:Amplificateur en montage à collecteur commun d'un transistor bipolaire]
 </left>
 <right>
-* Couplage et découplage des signaux à la base et à l'émetteur via des *condensateurs de couplage*
+* Couplage d'entrée et de sortie des signaux à la base et à l'émetteur via des *condensateurs de couplage*
 * Ils éloignent les composantes continues de l'étage amplificateur
 * Le point de fonctionnement est stabilisé
 </right>
@@ -80,7 +80,7 @@
 ### Étage tampon
 
 * Application fréquente comme étage tampon entre un oscillateur et d'autres parties du circuit
-* Charge l'oscillateur de manière haute impédance
+* Charge l'oscillateur avec une impédance élevée
 * $\rightarrow$ Moins de courant tiré de l'oscillateur
 * $\rightarrow$ Découplage
 * $\rightarrow$ Meilleure stabilisation en fréquence de l'oscillateur

@@ -1,4 +1,4 @@
-Durante l'operazione di trasmettitori – in particolare di trasmettitori ad alta potenza – possono verificarsi vari disturbi ai dispositivi e agli impianti elettronici. Come comportarsi in caso di tali *disturbi* è stato trattato nella sezione [sec:stoerungen_vermeiden]. Qui esaminiamo le cause tecniche e le contromisure. In linea di principio, i dispositivi elettronici possono essere influenzati in due modi:
+Durante il funzionamento dei trasmettitori – in particolare di trasmettitori ad alta potenza – possono verificarsi vari disturbi ai dispositivi e agli impianti elettronici. Come comportarsi in caso di tali *disturbi* è stato trattato nella sezione [sec:stoerungen_vermeiden]. Qui esaminiamo le cause tecniche e le contromisure. In linea di principio, i dispositivi elettronici possono essere influenzati in due modi:
 
 - L'*irradiazione* si verifica quando l'alta frequenza raggiunge direttamente l'elettronica di un dispositivo attraverso l'antenna ricevente (figura [ref:e_antenne_einstrahlung]) o a causa di un contenitore schermato in modo insufficiente (figura [ref:e_direkteinstrahlung]), causando disturbi.
 - Le *correnti entranti* si verificano quando l'alta frequenza entra in un dispositivo attraverso conduttori o cavi, come ad esempio il cavo di alimentazione, il cavo dell'antenna, i cavi degli altoparlanti, ecc. (figura [ref:e_einstroemung])
@@ -23,7 +23,7 @@ Si distingue tra:
 [question:EJ102]
 [question:EJ101]
 
-Anche durante l'operazione conforme alla legge di un trasmettitore, i ricevitori nelle immediate vicinanze possono subire disturbi durante la ricezione di altre frequenze. A causa delle elevate potenze di trasmissione delle stazioni radioamatoriali e dell'uso di antenne ad alto guadagno, possono verificarsi intensità di campo molto elevate localmente e nell'area di irradiazione delle antenne. Queste possono sovramodulare i ricevitori e i loro stadi di ricezione, il che può portare a una riduzione della sensibilità del ricevitore fino al blocco completo della ricezione. Ciò può, ad esempio, far sì che i comandi dei cancelli automatici non funzionino più come al solito. In un decoder internet, la ricezione televisiva può essere interrotta. Spesso anche le luci a LED, controllate da sensori capacitivi, vengono influenzate dalle emissioni. In questo caso si parla di *sovraeccitazione* o *disturbo* dei dispositivi.
+Anche durante il funzionamento conforme alla legge di un trasmettitore, i ricevitori nelle immediate vicinanze possono subire disturbi durante la ricezione di altre frequenze. A causa delle elevate potenze di trasmissione delle stazioni radioamatoriali e dell'uso di antenne ad alto guadagno, possono verificarsi intensità di campo molto elevate localmente e nell'area di irradiazione delle antenne. Queste possono sovramodulare i ricevitori e i loro stadi di ricezione, il che può portare a una riduzione della sensibilità del ricevitore fino al blocco completo della ricezione. Ciò può, ad esempio, far sì che i comandi dei cancelli automatici non funzionino più come al solito. In un box Internet, la ricezione televisiva può essere interrotta. Spesso anche le luci a LED, controllate da sensori capacitivi, vengono influenzate dalle emissioni. In questo caso si parla di *sovraeccitazione* o *disturbo* dei dispositivi.
 
 [question:EJ106]
 [question:EJ107]
@@ -42,7 +42,7 @@ Contro i disturbi aiutano varie misure, come ad esempio:
 
 Esamineremo queste misure più in dettaglio di seguito.
 
-Se in un impianto di ricezione sono presenti contemporaneamente più segnali di ricezione forti (ad esempio a causa della ricezione di un trasmettitore locale di un altro servizio radio e di una forte stazione radioamatoriale nelle vicinanze), nel ricevitore possono generarsi armoniche indesiderate e i loro prodotti di miscelazione a causa della sovramodulazione degli stadi di ricezione del ricevitore. Questo fenomeno è chiamato *intermodulazione*. L'intermodulazione genera *segnali fantasma* che si presentano solo in presenza dei segnali coinvolti.
+Se in un impianto di ricezione sono presenti contemporaneamente più segnali di ricezione forti (ad esempio a causa della ricezione di un trasmettitore locale di un altro servizio di radiocomunicazione e di una forte stazione radioamatoriale nelle vicinanze), nel ricevitore possono generarsi armoniche indesiderate e i loro prodotti di miscelazione a causa della sovramodulazione degli stadi di ricezione del ricevitore. Questo fenomeno è chiamato *intermodulazione*. L'intermodulazione genera *segnali fantasma* che si presentano solo in presenza dei segnali coinvolti.
 
 [question:EJ120]
 
@@ -63,7 +63,7 @@ Se un'antenna trasmittente in onde corte si trova vicino e parallela a una linea
 [question:EJ109]
 [question:EJ111]
 
-Un'altra possibilità è l'*installazione di filtri nei cavi di alimentazione dei dispositivi* e le *induttanze di modo comune (induttori di blocco)* dei cavi di alimentazione.
+Un'altra possibilità è l'*installazione di filtri nei cavi di alimentazione dei dispositivi* e di *induttanze di modo comune (induttori di blocco)* sui cavi di alimentazione.
 
 In particolare, i filtri possono essere installati sul lato del dispositivo disturbato (ad es. radio FM o DAB+) nel percorso di ricezione. Ad esempio, un trasmettitore in onde corte (ad es. $\qty{28}{\mega\hertz}$) può disturbare la ricezione DAB+ ($\qtyrange{174}{230}{\mega\hertz}$). Installando un filtro passa-alto, l'influenza del segnale del trasmettitore radioamatoriale può essere significativamente ridotta: le componenti di frequenza al di sotto della banda di ricezione – in questo esempio quindi l'onda corta – vengono soppresse, in modo che gli stadi di ricezione del dispositivo non siano più sovramodulati.
 

@@ -1,6 +1,6 @@
-* Les fréquences radio peuvent être utilisées *librement* sous réserve du respect des conditions d'utilisation (art. 22 LFMG)
-* Pour certaines fréquences, nécessaires : concession, déclaration ou certificat de compétence
-* Radioamateurisme : certificat de compétence et indicatif d’appel (art. 44 ONF)
+* Les fréquences radio peuvent être utilisées *librement* sous réserve du respect des conditions d'utilisation (art. 22 LTC)
+* Pour certaines fréquences, sont nécessaires : une concession, une déclaration ou un certificat de compétence
+* Radioamateurisme : certificat de compétence et indicatif d’appel (art. 44 OUS)
 * Attribution des bandes de fréquences aux services de radiocommunication : Plan national d'attribution des fréquences (NaFZ) de l'OFCOM
 
 ---
@@ -16,7 +16,7 @@
 ---
 ## Bandes de fréquences pour le service d'amateur
 
-* Sont réglementées en Suisse dans l'annexe 4 de l'*ONF*, ainsi que dans le NaFZ et les Radio Interface Regulations (RIR)
+* Sont réglementées en Suisse dans l'annexe 4 de l'*OOUS*, ainsi que dans le NaFZ et les Radio Interface Regulations (RIR)
 * Deux tableaux : autorisation radioamateur (HB9) et NOVICE (HB3)
 * Émission uniquement sur les fréquences attribuées à l'autorisation
 
@@ -38,7 +38,7 @@
 [photo:1004:hb9_frequenzen:Extrait du tableau d'aide]
 </left>
 <right>
-* Annexe 4 ONF = « Tableau d'aide »
+* Annexe 4 OOUS = « Tableau d'aide »
 * Est remis lors de l'examen
 * Ne pas apprendre par cœur, mais savoir le lire correctement
 </right>

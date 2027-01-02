@@ -4,7 +4,7 @@
 </left>
 <right>
 * Norme edilizie del comune e del cantone (altezza, distanze dai terreni vicini, carico del vento, ecc.)
-* Procedura di autorizzazione semplificata possibile, ma non obbligatoria (Art. 37a FMG)
+* Procedura di autorizzazione semplificata possibile, ma non obbligatoria (Art. 37a LTC)
 * La manutenzione o la sostituzione con un'antenna di dimensioni simili non richiede autorizzazione
 * È responsabile il proprietario o il gestore dell'impianto di antenne
 </right>

@@ -2,7 +2,7 @@
 
 * Les services de radiocommunication sont définis internationalement dans le règlement des radiocommunications (RR) de l’UIT
   * Exemples : service maritime, radiodiffusion, service d’amateur
-* Les applications radio sans concession, déclaration et certificat de compétence (art. 8 al. 2 VNF) peuvent aussi être réglementées internationalement, mais ne constituent pas un service de radiocommunication selon les RR
+* Les applications radio sans concession, déclaration et certificat de compétence (art. 8 al. 2 OUS) peuvent aussi être réglementées internationalement, mais ne constituent pas un service de radiocommunication selon les RR
   * Exemples : CB, WLAN
 
 ---

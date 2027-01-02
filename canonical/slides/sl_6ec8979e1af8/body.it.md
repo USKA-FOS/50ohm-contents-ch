@@ -25,7 +25,7 @@ Spiegare la visualizzazione
 ### Spettro di ampiezza
 
 <left>
-[photo:135:n_wasserfall_amplitudenspektrum:Display di un ICOM IC-9700. Evidenziato lo spettro di ampiezza]
+[photo:135:n_wasserfall_amplitudenspektrum:Display di un ICOM IC-9700. È evidenziato lo spettro di ampiezza]
 </left>
 <right>
 * L'ampiezza è tanto più alta quanto più forte è il segnale
@@ -36,13 +36,13 @@ Spiegare la visualizzazione
 ### Diagramma a cascata
  
 <left>
-[photo:136:n_wasserfall_wasserfall:Display di un ICOM IC-9700. Evidenziato il diagramma a cascata]
+[photo:136:n_wasserfall_wasserfall:Display di un ICOM IC-9700. È evidenziato il diagramma a cascata]
 </left>
 <right>
 * Andamento temporale sull'asse verticale
 * La tonalità di colore o la luminosità mostra la forza del segnale
 * Scorre dall'alto verso il basso
-* Riconoscibile l'inizio e la fine di un'emissione
+* Sono riconoscibili l'inizio e la fine di un'emissione
 </right>
 
 ---

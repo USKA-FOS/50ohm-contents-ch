@@ -6,7 +6,7 @@
 <right>
 * Chiunque può acquistare e possedere ricevitori
 * e ricevere trasmissioni radioamatoriali
-* Acquistare dispositivi in grado di trasmettere: solo con nominativo
+* Acquistare apparecchi in grado di trasmettere: solo con nominativo
 </right>
 <note>
 Introdurre la parola *trasmettitore-ricevitore*: parola macedonia composta da trasmettitore e ricevitore
@@ -44,10 +44,10 @@ Andare in trasmissione (premere il tasto PTT)
 
 ### Conoscenze matematiche di base
 
-* Nel radioamatoriale sono necessarie conoscenze di base in matematica
-* In particolare operazioni aritmetiche fondamentali e regola del tre
-* A seconda della classe, è necessaria più conoscenza
-* Il corso di formazione supporta, ma non può fornire tutte le conoscenze necessarie
+* Nell'attività radioamatoriale sono necessarie conoscenze di base in matematica
+* In particolare, le operazioni aritmetiche fondamentali e la regola del tre
+* A seconda della classe, sono necessarie maggiori conoscenze
+* Il corso di formazione aiuta, ma non può fornire tutte le conoscenze necessarie
 
 ---
 

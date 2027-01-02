@@ -35,7 +35,7 @@
 * La portante ad alta frequenza è modulata in ampiezza
 </right>
 <note>
-Quando un mixer combina due segnali, ciò corrisponde matematicamente a una moltiplicazione dei due segnali. Per questo si trova anche il simbolo di moltiplicazione nel simbolo a blocchi per il mixer. Come funzioni esattamente un mixer è contenuto nel corso per l’esame HB9.
+Quando un mixer combina due segnali, ciò corrisponde matematicamente a una moltiplicazione dei due segnali. Per questo si trova anche il simbolo di moltiplicazione nel simbolo a blocchi per il mixer. Il funzionamento esatto di un mixer è trattato nel corso per l’esame HB9.
 </note>
 
 --- data-transition="none"
@@ -92,7 +92,7 @@ Quando un mixer combina due segnali, ciò corrisponde matematicamente a una molt
 [picture:735:aufbau_sender:Diagramma a blocchi di un trasmettitore semplice]
 </left>
 <right>
-* Il segnale HF viene dato all’antenna
+* Il segnale HF viene applicato all’antenna
 * L’antenna lo irradia come onda radio
 </right>
 

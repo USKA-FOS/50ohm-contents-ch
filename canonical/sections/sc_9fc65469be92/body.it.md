@@ -1,12 +1,12 @@
 <margin>
 [include:hamnet_map]
 
-[photo:1003:hamnet_link_titlis:Posizione dell'impianto Titlis della SWISS-ARTG, Dieter HB9CJD durante la configurazione del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio di 85 cm per 5 GHz]
+[photo:1003:hamnet_link_titlis:Posizione dell'impianto Titlis della SWISS-ARTG, Dieter HB9CJD durante la configurazione del collegamento HAMNET verso HB9BA (Weissenstein), un riflettore di 85 cm per 5 GHz]
 </margin>
 
 Nel capitolo [sec:linkstrecken] abbiamo appreso le basi dei collegamenti radio e le relative normative dell'UFCOM. Qui si tratta ora concretamente della tecnica di HAMNET.
 
-Un ruolo particolare nella radioamatoriale è svolto da HAMNET – una rete riservata esclusivamente ai radioamatori. HAMNET (Highspeed Amateurradio Multimedia Network) è una rete basata su IP sviluppata e gestita da radioamatori. Nel suo funzionamento assomiglia a Internet, ma utilizza prevalentemente collegamenti radio per la trasmissione dei dati.
+Un ruolo particolare nell'attività radioamatoriale è svolto da HAMNET – una rete riservata esclusivamente ai radioamatori. HAMNET (Highspeed Amateurradio Multimedia Network) è una rete basata su IP sviluppata e gestita da radioamatori. Nel suo funzionamento assomiglia a Internet, ma utilizza prevalentemente collegamenti radio per la trasmissione dei dati.
 
 Originariamente HAMNET era concepito come sostituto graduale della rete Packet Radio esistente dagli anni '80 e ormai l'ha quasi completamente sostituita. Le veloci connessioni dati tra i singoli punti di accesso e nodi sono realizzate principalmente attraverso le bande delle microonde di 6 cm, 9 cm e 13 cm. L'immagine [ref:hamnet_link_titlis] mostra come sul Titlis venga configurata l'antenna per una tale connessione. Per accedere a HAMNET è necessaria una linea di vista libera verso un nodo HAMNET con accesso utente e un adatto trasmettitore-ricevitore WLAN con antenna direzionale.
 
@@ -50,12 +50,12 @@ Tuttavia si sentono ancora le vecchie denominazioni, soprattutto «classe C» pe
 
 ---
 
-La maggior parte dei dispositivi di rete richiede un'altra notazione, cioè la subnet mask (vedi figura [ref:netzmaske]). Sono 32 bit nella stessa notazione degli indirizzi IP. I bit che rappresentano la parte di rete sono contrassegnati con un 1 e i bit della parte host con uno 0. La maschera di rete inizia quindi con tanti uno quanti è lunga la parte di rete. Il resto viene riempito con zeri. Le reti domestiche e le piccole reti aziendali utilizzano quasi sempre la maschera di rete 255.255.255.0, che significa la stessa cosa di /24.
+La maggior parte dei dispositivi di rete richiede un'altra notazione, cioè la maschera di sottorete (vedi figura [ref:netzmaske]). Sono 32 bit nella stessa notazione degli indirizzi IP. I bit che rappresentano la parte di rete sono contrassegnati con un 1 e i bit della parte host con uno 0. La maschera di sottorete inizia quindi con tanti uno quanti sono i bit della parte di rete. Il resto viene riempito con zeri. Le reti domestiche e le piccole reti aziendali utilizzano quasi sempre la maschera di sottorete 255.255.255.0, che significa la stessa cosa di /24.
 
-I dispositivi di rete possono comunicare direttamente tra loro solo all'interno della propria rete locale. Lo riconoscono dal fatto che dalla propria combinazione di indirizzo IP e subnet mask risulta la stessa parte di rete del partner. In tutti gli altri casi inviano i dati a un router. Questa è una stazione intermedia che collega due o più reti. Se un apparecchio è collegato direttamente a più reti, ha un proprio indirizzo IP in ciascuna. La figura [ref:netzwerk] mostra un esempio: il router di sinistra collega la rete interna con la rete dei server. Nella rete interna ha l'indirizzo 10.33.0.1, nella rete dei server l'indirizzo 141.17.5.18.
+I dispositivi di rete possono comunicare direttamente tra loro solo all'interno della propria rete locale. Lo riconoscono dal fatto che dalla propria combinazione di indirizzo IP e maschera di sottorete risulta la stessa parte di rete del partner. In tutti gli altri casi inviano i dati a un router. Questa è una stazione intermedia che collega due o più reti. Se un apparecchio è collegato direttamente a più reti, ha un proprio indirizzo IP in ciascuna. La figura [ref:netzwerk] mostra un esempio: il router di sinistra collega la rete interna con la rete dei server. Nella rete interna ha l'indirizzo 10.33.0.1, nella rete dei server l'indirizzo 141.17.5.18.
 
 <margin>
-[picture:699:netzmaske:Indirizzo IPv4 e maschera di rete in notazione decimale e binaria]
+[picture:699:netzmaske:Indirizzo IPv4 e maschera di sottorete in notazione decimale e binaria]
 </margin>
 
 <margin>

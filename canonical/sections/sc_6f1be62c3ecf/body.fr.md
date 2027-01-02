@@ -24,11 +24,11 @@ On trouve ici le texte intégral de la loi. [VFAV Art. 7 Abs. 2](https://www.fed
 
 ---
 
-Ce n’est qu’avec l’indicatif d’appel que l’on peut *émettre* seul. Émettre signifie concrètement appuyer sur la touche PTT. PTT [index:PTT] est l’abréviation de « push to talk », c’est-à-dire « appuyer pour parler ». C’est ainsi que l’on désigne la fonction qui met un émetteur-récepteur en mode émission. Normalement, un émetteur-récepteur est d’abord en mode réception. Ce n’est que lorsque l’on appuie et maintient la touche PTT que l’on émet. Après avoir relâché la touche, l’émetteur-récepteur repasse en mode réception. La touche PTT est généralement située sur le microphone.
+Ce n’est qu’avec l’indicatif d’appel que l’on peut *émettre* seul. Émettre signifie concrètement appuyer sur la touche PTT. PTT [index:PTT] est l’abréviation de « push to talk », c’est-à-dire « appuyer pour émettre ». C’est ainsi que l’on désigne la fonction qui met un émetteur-récepteur en mode émission. Normalement, un émetteur-récepteur est d’abord en mode réception. Ce n’est que lorsque l’on appuie sur la touche PTT et qu’on la maintient enfoncée que l’on émet. Après avoir relâché la touche, l’émetteur-récepteur repasse en mode réception. La touche PTT est généralement située sur le microphone.
 [question:NF108]
 
 <margin>
-[photo:118:n_erste_schritte_ptt:Microphone main avec touche PTT (en haut à gauche)]
+[photo:118:n_erste_schritte_ptt:Microphone à main avec touche PTT (en haut à gauche)]
 </margin>
 
 
@@ -41,7 +41,7 @@ Ce n’est qu’avec l’indicatif d’appel que l’on peut *émettre* seul. É
 %YPA: In DL müssen Formeln nicht umgestellt werden (siehe DLFS). Der Teil mit Mathegrundkenntnisse, bzw. was muss man in Mathe können, sollte einen eigenen Abschnitt bekommen. Dort könnte man das Formelumstellen auch gleich abhandeln (ich weiss nicht ob das dort wo das inhaltlich vorkommt auch gemacht wird). Der Abschnitt wurde jetzt mal auf die 3 bestehenden Fragen umgeschrieben. 
 
 Ce cours transmet toutes les connaissances nécessaires pour réussir l’examen. Cependant, nous présupposons quelques notions de mathématiques scolaires.
-Les opérations arithmétiques de base et la règle de trois doivent être maîtrisées. Avec cela, les questions d’examen suivantes peuvent être correctement répondues.
+Les opérations arithmétiques de base et la règle de trois doivent être maîtrisées. Avec cela, on peut répondre correctement aux questions d’examen suivantes.
 
 [question:NA101]
 [question:NA103]

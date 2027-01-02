@@ -115,11 +115,11 @@ Lista dei relè: https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/h
 [question:NE308]
 ---
 
-## Tonerias e squelch tonale
+## Tono di chiamata e squelch tonale
 
 * La maggior parte dei relè FM si apre solo con il tono corretto
 * *Sottotono (CTCSS)*: tono basso per tutta la durata dell'emissione, ad esempio $\qty{71,9}{\hertz}$ per HB9UF
-* *Tonerias*: tono breve di $\qty{1750}{\hertz}$ all'inizio, oggi raro
+* *Tono di chiamata*: tono breve di $\qty{1750}{\hertz}$ all'inizio, oggi raro
 * *Squelch tonale (TSQ)*: Il proprio altoparlante si apre solo con il sottotono corretto
 
 <note>
@@ -173,7 +173,7 @@ Lista dei relè: https://uska.ch/de/funkamateure/repeater-liste-und-bandplaene/h
 
 ## Rapporto
 
-* L'intensità del segnale ricevuta (S) è quella del relè
+* L'intensità del segnale ricevuto (S) è quella del relè
 * Solo la leggibilità (R) viene valutata nel rapporto
 * Esempio: «Il tuo rapporto: R = 5», così anche nel log e sulla cartolina QSL
 

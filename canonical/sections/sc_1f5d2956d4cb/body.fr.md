@@ -11,7 +11,7 @@ Dans la section [sec:oszilloskop_1], nous avons appris qu'un oscilloscope repré
 Outre les tensions alternatives sinusoïdales, les tensions rectangulaires apparaissent également avec la technologie numérique. Cependant, une évolution de tension parfaitement rectangulaire ne peut pas exister. Les flancs sont toujours un peu inclinés ou déformés. Le temps entre la montée et la descente d'un rectangle, que l'on appelle largeur d'impulsion ou durée d'impulsion, est donc toujours mesuré à mi-hauteur, c'est-à-dire à 50 % de la tension. Cela garantit que pour le même signal, tout le monde obtient le même résultat de mesure.
 
 <indepth>
-La raison de ces déformations sont les capacités et inductances inévitables dans les câbles et les composants, qui agissent comme des filtres et atténuent les composantes haute fréquence d'un signal rectangulaire.
+Ces déformations sont dues aux capacités et inductances inévitables dans les câbles et les composants, qui agissent comme des filtres et atténuent les composantes à haute fréquence d'un signal rectangulaire.
 </indepth>
 
 [question:AI303]
@@ -30,7 +30,7 @@ Grâce à cette procédure, chaque représentation commence toujours au même é
 
 Tout câble ne convient pas aux signaux haute fréquence – cela vaut aussi pour la connexion entre l'objet de mesure et l'oscilloscope. Pour cela, on utilise généralement des sondes de mesure. Elles établissent la connexion et veillent à ce que le signal soit transmis le plus fidèlement possible, sans trop charger le circuit. Pour cela, elles réduisent la tension de signal (par exemple dans un rapport 10:1), adaptent la résistance et la capacité et contiennent souvent une compensation pour les hautes fréquences.
 
-Une sonde de mesure est constituée d'un boîtier en forme de poignée, comparable à un stylo à bille. À son extrémité, différents crochets ou aiguilles peuvent être fixés pour contacter le point de mesure. La connexion de masse se fait via une pince crocodile (voir figure [ref:a_oszilloskop_messung]). La figure [ref:a_oszilloskop_tastkoepfe] montre trois exemples de telles sondes. Les modèles de haute qualité sont donc chers, car ils doivent offrir de grandes largeurs de bande, une distorsion minimale du signal et une mécanique précise.
+Une sonde de mesure est constituée d'un boîtier en forme de poignée, comparable à un stylo à bille. À son extrémité, différents crochets ou aiguilles peuvent être fixés pour contacter le point de mesure. La connexion de masse se fait via une pince crocodile (voir figure [ref:a_oszilloskop_messung]). La figure [ref:a_oszilloskop_tastkoepfe] montre trois exemples de telles sondes. Les modèles de haute qualité sont donc chers, car ils doivent offrir de grandes bandes passantes, une distorsion minimale du signal et une mécanique précise.
 
 <margin>
 [photo:224:a_oszilloskop_messung:Mesure avec une sonde de mesure. Entre les diodes D1 et D2, on voit la pointe de test et plus à gauche la pince crocodile pour la connexion de masse.]

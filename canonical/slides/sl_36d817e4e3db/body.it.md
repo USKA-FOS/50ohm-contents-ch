@@ -29,8 +29,8 @@ Le caratteristiche di controllo possono essere lineari o non lineari
 * All'uscita di un mixer deve apparire solo il prodotto di miscelazione
 * I prodotti di miscelazione indesiderati e i segnali di ingresso devono essere soppressi al massimo
 * 4 diodi in configurazione ad anello
-* L'oscillatore su $U_2$ commuta sempre due diodi in conduzione
-* $U_1$ raggiunge l'uscita alternativamente in modo diretto e invertito (invertitore di polarità)
+* L'oscillatore su $U_2$ porta sempre due diodi in conduzione
+* $U_1$ raggiunge l'uscita alternativamente in modo diretto e con polarità invertita (invertitore di polarità)
 </right>
 <note>
 Non confondere con il circuito a ponte!

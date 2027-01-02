@@ -1,4 +1,4 @@
-## Atténuation angulaire des antennes directives
+## Atténuation angulaire des antennes directionnelles
 <left>
 [picture:950:a_richtantenne_personenschutz:Sous un angle de $\qty{40}{\degree}$ en dessous de l'axe du lobe principal de rayonnement, la puissance rayonnée est inférieure de $\qty{6}{\dB}$ à celle de l'angle $\qty{0}{\degree}$.]
 </left>

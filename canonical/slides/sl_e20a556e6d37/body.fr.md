@@ -6,7 +6,7 @@
 * Sinon valeurs erronées, dommages à l'appareil de mesure ou même un court-circuit
 </left>
 <right>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Symbol électrique voltmètre]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Symbole électrique du voltmètre]
 </right>
 
 ---

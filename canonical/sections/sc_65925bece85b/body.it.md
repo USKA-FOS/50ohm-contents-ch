@@ -1,4 +1,4 @@
-Partecipare al radioamatoriale (cioè trasmettere un segnale) può farlo chi è in possesso di un nominativo valido. I nominativi sono assegnati dalle autorità nazionali delle comunicazioni. In Svizzera, questo è l'Ufficio federale delle comunicazioni (UFCOM).
+Partecipare all'attività radioamatoriale (cioè trasmettere un segnale) può farlo chi è in possesso di un nominativo valido. I nominativi sono assegnati dalle autorità nazionali delle comunicazioni. In Svizzera, questo è l'Ufficio federale delle comunicazioni (UFCOM).
 
 **Regolamentato a livello internazionale**
 
@@ -74,13 +74,13 @@ L'esempio della Germania mostra che a un paese possono essere assegnati anche pi
 
 **Prefisso con uno o due caratteri**
 
-Se un nominativo inizia con una B, F, G, I, K, M, N, R o W, il prefisso può consistere di questa singola lettera. Anche prefissi a due caratteri sono possibili qui.
+Se un nominativo inizia con una B, F, G, I, K, M, N, R o W, il prefisso può consistere in questa singola lettera. Anche prefissi a due caratteri sono possibili qui.
 
-Esempi: Sia N0WRL che NF0P sono nominativi validi dagli USA.
+Esempi: Sia N0WRL che NF0P sono nominativi validi degli USA.
 
 Per tutti i nominativi che iniziano con un carattere diverso da B, F, G, I, K, M, N, R o W, il prefisso deve obbligatoriamente essere composto da due caratteri.
 
-Per quelle 9 lettere che consentono un prefisso a una cifra, la rispettiva lettera è allo stesso tempo il prefisso nazionale. L'assegnazione ai paesi è la seguente:
+Per quelle 9 lettere che consentono un prefisso a un carattere, la rispettiva lettera è allo stesso tempo il prefisso nazionale. L'assegnazione ai paesi è la seguente:
 
 - Il nominativo inizia con B = Repubblica Popolare Cinese
 - Il nominativo inizia con F = Francia
@@ -104,7 +104,7 @@ L'assegnazione dei prefissi ai paesi è regolata in un'appendice dei Radio Regul
 
 Alla Svizzera sono assegnati i prefissi HB e HE. Di questi, la Svizzera ha ceduto il prefisso nazionale HB0 al Liechtenstein. Per i nominativi radioamatoriali viene utilizzato il prefisso HB. Il prefisso HE è attualmente assegnato agli audiolesi. L'uso del prefisso HE per i nominativi radioamatoriali è fondamentalmente possibile, ma l'UFCOM attualmente non ne fa uso.
 
-(Se HB e HE sono assegnati alla Svizzera e non tutti i prefissi che iniziano con H, allora «H» sicuramente non appartiene alle lettere che possono formare un prefisso a una cifra. Buono a sapersi per un compito.)
+(Se HB e HE sono assegnati alla Svizzera e non tutti i prefissi che iniziano con H, allora «H» sicuramente non appartiene alle lettere che possono formare un prefisso a un carattere. Buono a sapersi per un compito.)
 
 % TODO 2027 Descrivere l'unicità della Svizzera, riguardo a 1-9 per CH e 0 per FL.
 % come box di approfondimento: Perché il Liechtenstein non si trova nell'Appendice 42?

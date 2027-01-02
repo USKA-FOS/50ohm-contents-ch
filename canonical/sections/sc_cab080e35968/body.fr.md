@@ -19,7 +19,7 @@ Une liaison fixe est une liaison radio établie de manière permanente, servant 
 %EXR : dans la notice, les liaisons fixes ne sont pas spécifiquement mentionnées. Seulement les Echolinks (ceux-ci ont été déplacés vers « relais »). EXR tente d'introduire les liaisons fixes dans la notice.
 
 
-Les liaisons fixes peuvent transmettre des données numériques ou servir de pont analogique entre des relais. Les liaisons fixes fonctionnent souvent dans la bande des $\unit{\giga\hertz}$ du spectre radioamateur. Plusieurs liaisons fixes interconnectées peuvent par exemple constituer le HAMNET (Highspeed Amateurradio Multimedia NETwork), un réseau IP exploité par des radioamateurs.
+Les liaisons fixes peuvent transmettre des données digitales ou servir de pont analogique entre des relais. Les liaisons fixes fonctionnent souvent dans la bande des $\unit{\giga\hertz}$ du spectre radioamateur. Plusieurs liaisons fixes interconnectées peuvent par exemple constituer le HAMNET (Highspeed Amateurradio Multimedia NETwork), un réseau IP exploité par des radioamateurs.
 
 [question:NE405]
 

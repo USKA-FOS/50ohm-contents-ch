@@ -45,7 +45,7 @@ QTH Berna $\rightarrow$ QTH?
 [question:BE115]
 
 ---
-* QRO: potenza **o**ttimale, o come domanda: Devo aumentare la potenza di trasmissione?
+* QRO: potenza **e**levata, o come domanda: Devo aumentare la potenza di trasmissione?
 * QSO: colloquialmente per collegamento radio, correttamente come domanda: Potete stabilire direttamente un collegamento radio con ...?
 * QRX: Vi richiamerò, o come domanda: Quando mi richiamerete? (momento **X**)
 
@@ -65,7 +65,7 @@ QTH Berna $\rightarrow$ QTH?
 
 ---
 * QRN: Disturbi atmosferici (disturbo **n**aturale, per distinguerlo da QRM)
-* QSB: Fading, segnale fluttuante («**b**ald più forte, **b**ald più debole»)
+* QSB: Fading, segnale fluttuante («**a** volte più forte, **a** volte più debole»)
 * QSY: Cambio di frequenza (la **Y** assomiglia a una biforcazione)
 
 ---
@@ -93,7 +93,7 @@ QTH Berna $\rightarrow$ QTH?
 | QRV | Sono pronto | **v**eramente preparato |
 | QRX? | Quando mi richiamerete? | Momento **X** |
 | QRZ? | Da chi vengo chiamato? | **Z**uruf |
-| QSB | Fading, fluttuazioni | **b**ald più forte, **b**ald più debole |
+| QSB | Fading, fluttuazioni | **a** volte più forte, **a** volte più debole |
 | QSL | Confermo la ricezione | È nel **l**og |
 | QSO? | Raggiungete la stazione ... ? | Da **O**recchio a **O**recchio |
 | QSY | Cambio di frequenza | **Y** come una biforcazione |

@@ -4,7 +4,7 @@ Nella sezione [sec:uebertragungsleitungen_2] abbiamo già conosciuto la linea di
 [photo:324:a_huenerleiter:Linea bifilare, detta anche linea a due fili]
 </margin>
 
-Le correnti sui due conduttori fluiscono quindi in ogni momento in direzioni opposte. Si parla di *correnti in modo differenziale*. I campi elettromagnetici generati dai due conduttori agiscono quindi a maggiore distanza in gran parte l'uno contro l'altro e si annullano in gran parte. Una linea a due fili operata simmetricamente irradia quindi molto poco.
+Le correnti sui due conduttori fluiscono quindi in ogni momento in direzioni opposte. Si parla di *correnti differenziali*. I campi elettromagnetici generati dai due conduttori agiscono quindi a maggiore distanza in gran parte l'uno contro l'altro e si annullano in gran parte. Una linea a due fili utilizzata in modo simmetrico irradia quindi molto poco.
 
 <margin>
 [picture:1107:a_zweidrahtleitung:Distribuzione di corrente e tensione su una linea a due fili]
@@ -18,7 +18,7 @@ Inoltre, specialmente nel campo vicino di altri cavi o dispositivi elettrici, pu
 
 [question:AG301]
 
-Come cavo schermato, il cavo coassiale è una scelta adatta, che abbiamo già conosciuto nelle sezioni [sec:uebertragungsleitungen] e [sec:uebertragungsleitungen_2]. I cavi coassiali sono disponibili in molte varianti. Nella domanda seguente vengono considerate le *proprietà ad alta frequenza* dei cavi coassiali, cioè le loro proprietà elettriche riguardanti le alte frequenze. Queste sono essenzialmente:
+Come cavo schermato, il cavo coassiale è una scelta adatta, che abbiamo già visto nelle sezioni [sec:uebertragungsleitungen] e [sec:uebertragungsleitungen_2]. I cavi coassiali sono disponibili in molte varianti. Nella domanda seguente vengono considerate le *proprietà ad alta frequenza* dei cavi coassiali, cioè le loro proprietà elettriche riguardanti le alte frequenze. Queste sono essenzialmente:
 
 * l'impedenza caratteristica,
 * l'attenuazione del cavo e il
@@ -28,12 +28,12 @@ che esamineremo più da vicino tra poco. Il raggio di curvatura, invece, è una 
 
 [question:AG303]
 
-Il fattore di velocità deriva dal materiale dielettrico/isolante situato tra il conduttore interno e quello esterno. In esso si trova la maggior parte dell'onda elettromagnetica che viene guidata attraverso il cavo. La scelta del materiale dielettrico/isolante determina la velocità con cui un'onda può propagarsi attraverso il cavo. La velocità di propagazione nel cavo coassiale è inferiore alla velocità della luce nello spazio libero. Materiali comuni per il materiale dielettrico/isolante sono il polietilene (PE) e il teflon (PTFE). La schiumatura crea in un certo senso una miscela con aria, in cui l'attenuazione del cavo risulta inferiore.
+Il fattore di velocità deriva dal materiale dielettrico/isolante situato tra il conduttore interno e quello esterno. In esso si trova la maggior parte dell'onda elettromagnetica che viene guidata attraverso il cavo. La scelta del materiale dielettrico/isolante determina la velocità con cui un'onda può propagarsi attraverso il cavo. La velocità di propagazione nel cavo coassiale è inferiore alla velocità della luce nello spazio libero. I materiali comunemente utilizzati come materiale dielettrico/isolante sono il polietilene (PE) e il teflon (PTFE). La schiumatura crea in un certo senso una miscela con aria, in cui l'attenuazione del cavo risulta inferiore.
 
 [question:AG314]
 [question:AG302]
 
-La velocità di propagazione ridotta dal materiale dielettrico/isolante si riflette nel fattore di velocità, che indica di quanto un cavo deve essere accorciato meccanicamente per avere una certa lunghezza elettrica (ad esempio, essere lungo un quarto di lunghezza d’onda). Per il fattore di velocità, nella raccolta di formule troviamo la seguente relazione:
+La velocità di propagazione ridotta dal materiale dielettrico/isolante si riflette nel fattore di velocità, che indica di quanto un cavo deve essere accorciato meccanicamente per avere una certa lunghezza elettrica (ad esempio, avere una lunghezza pari a un quarto di lunghezza d’onda). Per il fattore di velocità, nella raccolta di formule troviamo la seguente relazione:
 
 $k_\mathrm{v} = \frac{L_\mathrm{G}}{L_\mathrm{E}} = \frac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 

@@ -11,7 +11,7 @@ La raccolta di formule ha anche un'annotazione, che la formula sopra è valida s
 Ciò è dovuto al fatto che solo nel campo lontano il campo elettrico e quello magnetico hanno una relazione di fase fissa e costante tra loro. Nel campo vicino reattivo attorno a un'antenna, invece, possono verificarsi localmente forti sovraelevazioni sia del campo elettrico che di quello magnetico. Questi effetti non possono essere rilevati in modo affidabile con le formule approssimate per il campo lontano. Per i calcoli nel campo vicino reattivo, cioè per distanze $d \le \frac{\lambda}{2\pi}$, sono quindi generalmente necessarie simulazioni numeriche, ad esempio con [EZNEC](https://www.eznec.com/) o [Grasp/TICRA Student-Edition](https://www.ticra.com/software/ticra-tools-student-edition/). Questi programmi di simulazione possono calcolare anche il campo lontano. L'uso di simulatori numerici non è rilevante per l'esame; può però acquisire importanza in pratica per la valutazione delle antenne. La formula approssimata fornisce risultati utili anche nel campo vicino radiativo, con alcune limitazioni (non per antenne magnetiche, non per antenne molto corte).
 
 <indepth>
-Il campo lontano di una sorgente di radiazione è la regione in cui i vettori dell'intensità di campo elettrico ($E$) e dell'intensità di campo magnetico ($H$) sono perpendicolari tra loro e non presentano differenze di fase. 
+Il campo lontano di una sorgente di radiazione è la regione in cui i vettori dell'intensità del campo elettrico ($E$) e dell'intensità del campo magnetico ($H$) sono perpendicolari tra loro e non presentano differenze di fase. 
 
 Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda.
 

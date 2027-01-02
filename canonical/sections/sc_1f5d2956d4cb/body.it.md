@@ -3,7 +3,7 @@ Nella sezione [sec:oszilloskop_1] abbiamo imparato che un oscilloscopio rapprese
 [question:AI301]
 
 <margin>
-[picture:1005:a_impulsbreite:Determinazione della durata dell'impulso di un segnale rettangolare non ideale]
+[picture:1005:a_impulsbreite:Determinazione della larghezza dell'impulso di un segnale rettangolare non ideale]
 </margin>
 
 ---
@@ -31,7 +31,7 @@ Grazie a questa procedura, ogni visualizzazione inizia sempre nello stesso stato
 
 Non ogni cavo è adatto per segnali ad alta frequenza – questo vale anche per la connessione tra l'oggetto di misura e l'oscilloscopio. A questo scopo si utilizzano generalmente le cosiddette sonde di misura. Esse stabiliscono la connessione e garantiscono che il segnale venga trasmesso il più possibile inalterato, senza caricare eccessivamente il circuito. Per fare ciò, riducono la tensione del segnale (ad esempio in un rapporto 10:1), adattano la resistenza e la capacità e spesso contengono una compensazione per le alte frequenze.
 
-Una sonda di misura è costituita da un alloggiamento simile a una penna, paragonabile a una penna a sfera. Alla sua estremità possono essere applicati vari ganci o aghi per contattare il punto di misura. La connessione di massa avviene tramite una pinza a coccodrillo (vedi figura [ref:a_oszilloskop_messung]). La figura [ref:a_oszilloskop_tastkoepfe] mostra tre esempi di tali sonde. I modelli di alta qualità sono di conseguenza costosi, poiché devono offrire ampiezze di banda elevate, una minima distorsione del segnale e una meccanica precisa.
+Una sonda di misura è costituita da un alloggiamento simile a un'impugnatura, paragonabile a una penna a sfera. Alla sua estremità possono essere applicati vari ganci o aghi per contattare il punto di misura. La connessione di massa avviene tramite una pinza a coccodrillo (vedi figura [ref:a_oszilloskop_messung]). La figura [ref:a_oszilloskop_tastkoepfe] mostra tre esempi di tali sonde. I modelli di alta qualità sono di conseguenza costosi, poiché devono offrire larghezze di banda elevate, una minima distorsione del segnale e una meccanica precisa.
 
 <margin>
 [photo:224:a_oszilloskop_messung:Misurazione con una sonda di misura. Tra i diodi D1 e D2 si vede la punta di prova e più a sinistra la pinza a coccodrillo per la connessione di massa.]

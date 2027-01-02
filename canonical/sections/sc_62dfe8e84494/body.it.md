@@ -13,7 +13,7 @@ Una bobina cilindrica ha una cosiddetta *induttanza* $L$, che si calcola con la 
 $L = \frac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 
 Esaminando la struttura di una bobina, si trovano quindi le seguenti grandezze:
-1. $\mu_0$ è la *permeabilità del vuoto*, una costante naturale con il valore $\qty{1,2566e-6}{\henry\per\metro}$. Il valore può sempre essere consultato nella raccolta di formule.
+1. $\mu_0$ è la *permeabilità del vuoto*, una costante naturale con il valore $\qty{1,2566e-6}{\henry\per\meter}$. Il valore può sempre essere consultato nella raccolta di formule.
 2. $\mu_r$ è una costante del materiale, poiché il nucleo della bobina può essere costituito da un materiale speciale in grado di amplificare i campi magnetici.
 3. Il numero $N$ di *spire della bobina* in filo di rame smaltato o filo di rame argentato.
 4. $A_S$ indica l'area della sezione trasversale del nucleo della bobina.
@@ -22,7 +22,7 @@ Esaminando la struttura di una bobina, si trovano quindi le seguenti grandezze:
 [question:EA102]
 
 <indepth>
-La lettera della formula $L$ è stata scelta in onore del professor Emil Lenz (1804–1864) di San Pietroburgo, che formulò la regola di Lenz che porta il suo nome.
+Il simbolo $L$ è stata scelta in onore del professor Emil Lenz (1804–1864) di San Pietroburgo, che formulò la regola di Lenz che porta il suo nome.
 </indepth>
 
 <unit>

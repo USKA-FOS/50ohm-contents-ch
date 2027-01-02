@@ -20,7 +20,7 @@ La télévision à balayage lent (SSTV) désigne la transmission d'images fixes 
 À l'opposé, la télévision amateur (ATV) transmet des images animées – c'est-à-dire de la véritable télévision. En raison de la quantité d'information nettement plus élevée, l'ATV nécessite une bande passante beaucoup plus large, typiquement plusieurs mégahertz, souvent $\qty{6}{\mega\hertz}$ ou plus. Pour cette raison, l'ATV n'est pas réalisable sur les bandes d'ondes courtes et n'est utilisée qu'à partir de gammes de fréquences plus élevées, généralement à partir de la bande des $\qty{70}{\centi\meter}$ et au-delà, ou par exemple dans la gamme des $\unit{\giga\hertz}$ via QO-100. Là, des plages de fréquences suffisamment larges sont disponibles pour fournir la bande passante nécessaire à la transmission d'images animées.
 
 <law>
-La télévision (ATV/SSTV) n'est autorisée qu'avec une licence HB9 selon l'[art. 45 de l'ONF](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
+La télévision (ATV/SSTV) n'est autorisée qu'avec une licence HB9 selon l'[art. 45 de l'OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_45).
 </law>
 
 [question:EE415]

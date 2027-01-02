@@ -54,7 +54,7 @@ Valutazione soggettiva della leggibilità (comprensibilità)
 
 Leggere dall'apparecchio radio
 
-[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro che mostra il livello di ricezione attuale]
+[photo:123:n_rst_s-meter:Visualizzazione di un trasmettitore-ricevitore IC9700, evidenziato è l'S-metro che mostra il livello di ricezione attuale]
 
 <note>
 * S da 1 a 9

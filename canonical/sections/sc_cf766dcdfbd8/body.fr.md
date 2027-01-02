@@ -17,7 +17,7 @@ Celui qui n'apporte pas son aide à une personne qu'il a blessée ou à une pers
 </law>
 
 <law>
-Les communications en cas d'urgence sont autorisées selon [VNF Art. 47](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) al. 1. Les signaux internationaux de détresse, d'urgence et de sécurité ne doivent pas être utilisés (al. 2 let. c).
+Les communications en cas d'urgence sont autorisées selon [OUS Art. 47](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) al. 1. Les signaux internationaux de détresse, d'urgence et de sécurité ne doivent pas être utilisés (al. 2 let. c).
 </law>
 
 <tip>

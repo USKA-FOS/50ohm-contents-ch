@@ -17,7 +17,7 @@
 * Requisiti per gli impianti radio sul mercato svizzero:
   * Protezione di persone, animali e beni materiali
   * Compatibilità elettromagnetica
-  * Utilizzo efficiente dello spettro delle frequenze radio
+  * Utilizzo efficiente dello spettro delle radiofrequenze
 * Prova: procedura di valutazione della conformità e dichiarazione di conformità del produttore
 
 ---

@@ -6,7 +6,7 @@
 * La télégraphie Morse (CW) se trouve donc au début de la bande ou à proximité
 
 <note>
-* Pour plusieurs segments de même largeur de bande, il est indiqué quels modes y sont les bienvenus
+* Pour plusieurs segments de même largeur de bande, il est indiqué quels modes de fonctionnement y sont les bienvenus
 * Plans de bande de la région 1 (anglais) : https://www.iaru-r1.org/on-the-air/band-plans/
 </note>
 
@@ -36,7 +36,7 @@
 
 ## Qu'est-ce qui est autorisé dans un segment ?
 
-* Le mode d'émission doit être prévu dans le segment
+* Le mode de fonctionnement doit être prévu dans le segment
 * La largeur de bande maximale ne doit pas être dépassée
 * Exemple « All modes » avec $\qty{2700}{\hertz}$ : la radiotéléphonie SSB *et* la télégraphie Morse sont autorisées
 
@@ -49,9 +49,9 @@
 [question:BC224]
 ---
 
-## Concours radio et balises
+## Concours radioamateurs et balises
 
-* « contest preferred » : C'est ici que doivent se dérouler les concours radio
+* « contest preferred » : C'est ici que doivent se dérouler les concours radioamateurs
 * Si cette mention est absente, les contacts de concours sont indésirables
 * Laisser libres les segments de balises (« beacons exclusively ») : pas de contacts radio
 

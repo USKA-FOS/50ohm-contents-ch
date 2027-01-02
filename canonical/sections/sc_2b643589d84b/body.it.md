@@ -1,4 +1,4 @@
-Anche senza fulmini e tuoni, sulle antenne possono verificarsi tensioni indesiderate. La causa sono spesso cariche statiche, che possono essere causate ad esempio da pioggia o grandine. Particolarmente colpite sono le antenne a filo non messe a terra. Ciò può rappresentare un pericolo per apparecchi e persone. Nel caso meno grave, porta solo a disturbi di crepitio in ricezione.
+Anche senza fulmini e tuoni, sulle antenne possono verificarsi tensioni indesiderate. La causa sono spesso cariche statiche, che possono essere causate ad esempio da pioggia o grandine. Particolarmente colpite sono le antenne filari non messe a terra. Ciò può rappresentare un pericolo per apparecchi e persone. Nel caso meno grave, porta solo a disturbi di crepitio in ricezione.
 
 [question:EK206]
 

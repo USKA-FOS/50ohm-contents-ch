@@ -8,7 +8,7 @@ Una misurazione di corrente o tensione dovrebbe influenzare il circuito il meno 
 
 Un amperometro viene collegato in serie al componente da misurare, ad esempio una resistenza. Attraverso il componente scorre quindi la stessa intensità di corrente che attraversa lo strumento. Affinché il flusso di corrente sia influenzato il meno possibile dallo strumento, l'amperometro ha una resistenza interna *bassa*.
 
-Al contrario, i voltmetri hanno una resistenza interna *alta*. Lo strumento viene installato in parallelo nel circuito. Collega così due punti diversi nel circuito. La tensione indicata è ora una misura della forza della separazione di carica tra questi due punti. Un flusso di corrente attraverso questo ramo parallelo ridurrebbe però proprio questa separazione di carica, e ciò è impedito dall'alta resistenza interna.
+Al contrario, i voltmetri hanno una resistenza interna *alta*. Lo strumento viene installato in parallelo nel circuito. Collega così due punti diversi nel circuito. La tensione indicata è ora una misura dell'intensità della separazione delle cariche tra questi due punti. Un flusso di corrente attraverso questo ramo parallelo ridurrebbe però proprio questa separazione di carica, e ciò è impedito dall'alta resistenza interna.
 
 <indepth>
 Idealmente, un amperometro avrebbe una resistenza di $\qty{0}{\ohm}$ e un voltmetro una resistenza di $\qty{\infty}{\ohm}$. Nella pratica ciò non è però raggiungibile. Proprio di questo ci occupiamo un po' più in dettaglio nel capitolo [sec:strom_spannung_messung_3].

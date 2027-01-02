@@ -5,7 +5,7 @@
 * En Suisse, aucun examen de Morse n'est requis
 
 <note>
-Il existe des pays où un examen de Morse reste nécessaire si l'on souhaite utiliser ce mode opératoire.
+Il existe des pays où un examen de Morse reste nécessaire si l'on souhaite utiliser ce mode de fonctionnement.
 </note>
 
 --- style="font-size: 0.7em;"

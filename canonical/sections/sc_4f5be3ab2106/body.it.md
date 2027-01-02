@@ -57,7 +57,7 @@ Non bisogna farsi ingannare dalla nota proprietà di un transistor a effetto di 
 
 ---
 
-Come già accennato sopra, gli elementi attivi in un amplificatore di potenza necessitano, oltre alla tensione di servizio richiesta, anche di una regolazione in corrente continua del punto di funzionamento (BIAS). Questo punto di funzionamento viene solitamente generato da partitori di tensione che, a partire da una tensione ausiliaria stabilizzata e utilizzando potenziometri di regolazione per un'impostazione ottimale, producono la tensione di polarizzazione desiderata sugli elementi.
+Come già accennato sopra, gli elementi attivi in un amplificatore di potenza necessitano, oltre alla tensione di servizio richiesta, anche di una regolazione in tensione continua del punto di funzionamento (BIAS). Questo punto di funzionamento viene solitamente generato da partitori di tensione che, a partire da una tensione ausiliaria stabilizzata e utilizzando potenziometri di regolazione per un'impostazione ottimale, producono la tensione di polarizzazione desiderata sugli elementi.
 
 <tip>
 Quando si considera la tensione di polarizzazione e i suoi effetti sugli elementi del circuito, il circuito va analizzato solo in corrente continua. In questa analisi, i condensatori, in quanto elementi che possono trasmettere solo tensioni alternate, vengono ignorati. Gli avvolgimenti dei trasformatori e le bobine vengono considerati come cortocircuiti nell'analisi in corrente continua. In linea di principio, per questi esercizi è sufficiente applicare le conoscenze di base delle sezioni [sec:ohmsches_gesetz] legge di Ohm, [sec:spannungsteiler_1] e [sec:spannungsteiler_2]!
@@ -91,7 +91,7 @@ Il circuito in figura [ref:a_fet_verstaerker_vhf] mostra un amplificatore di pot
 
 ---
 
-Un filtro Pi (cfr. figura [ref:a_pi_filter]) può adattare le impedenze al suo ingresso e uscita attraverso il rapporto delle due capacità. La bobina del filtro Pi definisce, insieme alle due capacità, la frequenza di progetto del filtro. Il filtro Pi sopprime contemporaneamente, grazie al suo carattere passa-basso, le armoniche indesiderate del segnale di trasmissione.
+Un filtro Pi (cfr. figura [ref:a_pi_filter]) può adattare le impedenze all'ingresso e all'uscita attraverso il rapporto delle due capacità. La bobina del filtro Pi definisce, insieme alle due capacità, la frequenza di progetto del filtro. Il filtro Pi sopprime contemporaneamente, grazie al suo carattere passa-basso, le armoniche indesiderate del segnale di trasmissione.
 
 <margin>
 [picture:1100:a_pi_filter:Filtro Pi]

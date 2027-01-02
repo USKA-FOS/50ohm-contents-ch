@@ -26,9 +26,9 @@
 ## Incidenti elettrici
 
 <left>
-* Dipendono dall'intensità di corrente e dalla durata del flusso
+* Dipendono dall'intensità di corrente e dalla durata del passaggio della corrente
 * Percorso attraverso il corpo
-* A partire da $\qty{30}{\milli\ampere}$ danni pericolosi per la vita
+* A partire da $\qty{30}{\milli\ampere}$ danni potenzialmente letali
 </left>
 <right>
 [picture:681:n_fehlerstrom:Scossa elettrica / Corrente attraverso il corpo]
@@ -42,16 +42,16 @@
 * *Ustioni*, solitamente nei punti di entrata e uscita della corrente elettrica
 * *Contrazione muscolare*
 * *Incidenti secondari* come una caduta, causati dallo spavento provocato o da una contrazione muscolare
-* Inoltre possibile un *arco (di disturbo)* con luce intensa attraverso l'aria
+* Inoltre, è possibile un *arco elettrico perturbatore* con una forte luminosità nell'aria
 
 --- style="font-size: smaller;"
 
 ### 5 regole di sicurezza nell'elettrotecnica
 
-1. *Isolare*, ad esempio spegnere l'apparecchio
+1. *Mettere fuori tensione*, ad esempio spegnere l'apparecchio
 2. *Impedire la riattivazione*, ad esempio staccare la spina
 3. *Verificare l'assenza di tensione*, ad esempio misurare con un multimetro
-4. *Messa a terra e cortocircuitare*, ad esempio mettere a terra il telaio e i conduttori di alimentazione
+4. *Mettere a terra e cortocircuitare*, ad esempio mettere a terra il telaio e i conduttori di alimentazione
 5. *Coprire o delimitare le parti vicine sotto tensione* (di solito non si applica per singoli apparecchi)
 
 ---
@@ -74,7 +74,7 @@
 
 ### Primo soccorso
 
-* Nei primi minuti decisivo per la gravità delle conseguenze dell'incidente
+* I primi minuti sono decisivi per la gravità delle conseguenze dell'incidente
 * *Autoprotezione:* prima spegnere la corrente
 * In caso di disturbi *numero di emergenza 144*
 * Consultare assolutamente un medico

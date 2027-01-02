@@ -1,4 +1,4 @@
-Nous sommes souvent confrontés au problème qu'une valeur de résistance souhaitée n'est pas incluse dans la série dite « normale de résistances ». Il pourrait aussi arriver qu'une résistance doive dissiper une grande puissance, ce qui n'est pas possible avec des résistances individuelles du commerce – pour ne citer que deux exemples. Nous allons maintenant examiner comment obtenir d'autres valeurs de résistance en connectant des résistances en série ou en montage en parallèle.
+Nous sommes souvent confrontés au problème qu'une valeur de résistance souhaitée n'est pas incluse dans la série dite « normalisée de résistances ». Il pourrait aussi arriver qu'une résistance doive dissiper une grande puissance, ce qui n'est pas possible avec des résistances individuelles du commerce – pour ne citer que deux exemples. Nous allons maintenant examiner comment obtenir d'autres valeurs de résistance en connectant des résistances en série ou en montage en parallèle.
 
 À partir de la loi d'Ohm, nous pouvons déduire les règles des circuits de résistances en série et en montage en parallèle :
 

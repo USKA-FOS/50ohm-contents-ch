@@ -6,7 +6,7 @@
 * La telegrafia Morse (CW) si trova quindi all'inizio della banda o nelle sue vicinanze
 
 <note>
-* In presenza di più segmenti con la stessa larghezza di banda, viene indicato quali modi sono graditi dove
+* In presenza di più segmenti con la stessa larghezza di banda, viene indicato quali modalità operative sono gradite dove
 * Piani di banda della Regione 1 (inglese): https://www.iaru-r1.org/on-the-air/band-plans/
 </note>
 
@@ -36,7 +36,7 @@
 
 ## Cosa è consentito in un segmento?
 
-* Il tipo di emissione deve essere previsto nel segmento
+* La modalità operativa deve essere prevista nel segmento
 * La larghezza di banda massima non deve essere superata
 * Esempio «All modes» con $\qty{2700}{\hertz}$: radiotelefonia SSB *e* telegrafia Morse sono consentite
 
@@ -49,9 +49,9 @@
 [question:BC224]
 ---
 
-## Concorsi radio e beacon
+## Competizioni radioamatoriali e beacon
 
-* «contest preferred»: qui dovrebbero svolgersi i concorsi radio
+* «contest preferred»: qui dovrebbero svolgersi le competizioni radioamatoriali
 * Se manca questa indicazione, i collegamenti in contest sono indesiderati
 * Lasciare liberi i segmenti beacon («beacons exclusively»): nessun collegamento radio
 

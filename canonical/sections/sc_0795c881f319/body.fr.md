@@ -21,14 +21,14 @@ Les *résistances bobinées* comptent parmi les formes les plus anciennes de ré
 %EC101 Forte puissance basse fréquence -> Résistance bobinée
 [question:EC101]
 
-Pour les résistances à couche de carbone, une fine couche de carbone est déposée par évaporation sur un support comme matériau résistif. Les résistances à couche de carbone sont peu coûteuses, mais présentent une tolérance de fabrication relativement grande.
+Pour les résistances à couche de carbone, le matériau résistif, sous la forme d'une fine couche de carbone, est déposé par évaporation sur un support. Les résistances à couche de carbone sont peu coûteuses, mais présentent une tolérance de fabrication relativement grande.
 
-Pour les *résistances à couche d'oxyde métallique*, le matériau résistif est appliqué sous forme d'une fine couche sur un matériau support. Ce type de résistance est largement exempt d'inductance et présente une bonne stabilité thermique, ce qui le rend particulièrement adapté à une utilisation à des fréquences plus élevées au-dessus de $\qty{30}{\mega\hertz}$.
+Pour les *résistances à couche d'oxyde métallique*, le matériau résistif est appliqué sous forme d'une fine couche sur un matériau support. Ce type de résistance présente une faible inductance et une bonne stabilité thermique, ce qui le rend particulièrement adapté à une utilisation à des fréquences supérieures à $\qty{30}{\mega\hertz}$.
 
 %EC103 Faible inductance 30 MHz -> Oxyde métallique
 [question:EC103]
 
-Les résistances à *couche métallique* peuvent être fabriquées avec une grande précision, c'est-à-dire avec une faible tolérance de fabrication. Elles conviennent comme résistances de précision. Elles sont indépendantes de la température, mais moins exemptes d'inductance.
+Les résistances à *couche métallique* peuvent être fabriquées avec une grande précision, c'est-à-dire avec une faible tolérance de fabrication. Elles conviennent comme résistances de précision. Elles sont indépendantes de la température, mais présentent une inductance plus élevée.
 
 %EC102 Résistance de précision -> Résistance à couche métallique
 [question:EC102]

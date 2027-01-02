@@ -1,6 +1,6 @@
 Imaginez que vous êtes un radioamateur fraîchement diplômé et que vous cherchez à établir une liaison DX avec une station de radioamateur située sur un autre continent. Cette connexion ne peut se réaliser que si les stations dans les différentes régions du monde peuvent utiliser les mêmes fréquences. Heureusement, il existe des accords internationaux à cet effet.
 
-Parmi les accords les plus importants qui régissent internationalement le radioamateurisme, mais aussi d'autres services de radiocommunication, figurent le traité international des télécommunications, les règlements des radiocommunications (RR), adoptés dans le cadre de l'Union internationale des télécommunications (UIT), ainsi que les recommandations de la Conférence européenne des administrations des postes et des télécommunications (CEPT).
+Parmi les accords les plus importants qui régissent internationalement le radioamateurisme, mais aussi d'autres services de radiocommunication, figurent le traité international des télécommunications, le règlement des radiocommunications (RR), adoptés dans le cadre de l'Union internationale des télécommunications (UIT), ainsi que les recommandations de la Conférence européenne des administrations des postes et des télécommunications (CEPT).
 
 Ces accords internationaux s'appliquent aux États membres de ces organisations. Ils sont transposés dans les lois et règlements nationaux. Par conséquent, ils ne s'appliquent pas directement aux radioamateurs, mais uniquement via leur mise en œuvre dans les lois et règlements nationaux du pays où l'on se trouve.
 

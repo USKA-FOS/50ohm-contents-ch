@@ -42,7 +42,7 @@ Cause frequenti
 
 ### Coinvolgere USKA e UFCOM
 
-* Disalimentare la propria abitazione o casa per escludersi come fonte di disturbo
+* Disalimentare il proprio appartamento o la propria casa per escludersi come fonte di disturbo
 * Creare un protocollo dei disturbi
 * Documentare momento, tipo di disturbo e fonte presunta
 * Contattare il gruppo EMC dell'USKA

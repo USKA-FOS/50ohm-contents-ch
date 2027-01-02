@@ -8,9 +8,9 @@
 ---
 
 ### Velocità di simbolo
-* La *velocità di simbolo* indica il numero di simboli trasmessi al secondo, l'unità della velocità di simbolo è il *Baud*
+* La *velocità di simbolo* indica il numero di simboli trasmessi al secondo, l'unità della velocità di simbolo è il *baud*
 * La velocità di trasmissione dati e la velocità di simbolo non sono quindi sempre identiche.
-* Se vengono utilizzati solo due simboli e quindi ogni bit viene inviato singolarmente, la velocità di simbolo in Baud corrisponde alla velocità di trasmissione dati in $\unit{\bit\per\second}$.
+* Se vengono utilizzati solo due simboli e quindi ogni bit viene inviato singolarmente, la velocità di simbolo in baud corrisponde alla velocità di trasmissione dati in $\unit{\bit\per\second}$.
 * Se invece vengono utilizzati più simboli e quindi più bit vengono trasmessi contemporaneamente, la velocità di trasmissione dati è superiore alla velocità di simbolo.
 
 ---
@@ -40,12 +40,12 @@
 Esempi:
 
 <fragment>
-*RTTY*: commutazione tra due frequenze simbolo, in modo che per simbolo possa essere trasmesso un bit ($\num{0}$ o $\num{1}$).
+*RTTY*: commutazione tra due frequenze di simbolo, in modo che per simbolo possa essere trasmesso un bit ($\num{0}$ o $\num{1}$).
 → velocità di trasmissione dati = velocità di simbolo
 </fragment>
 
 <fragment>
-*FT4*: commutazione tra quattro frequenze simbolo, in modo che per simbolo possano essere trasmessi due bit ($\num{00}$, $\num{01}$, $\num{10}$ o $\num{11}$).
+*FT4*: commutazione tra quattro frequenze di simbolo, in modo che per simbolo possano essere trasmessi due bit ($\num{00}$, $\num{01}$, $\num{10}$ o $\num{11}$).
 → velocità di trasmissione dati = 2 $\cdot$ velocità di simbolo
 </fragment>
 

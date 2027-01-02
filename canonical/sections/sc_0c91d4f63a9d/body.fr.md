@@ -4,10 +4,10 @@ Comme expliqué dans le chapitre sur les stations de radioamateur, on peut recon
 [question:BD319]
 
 
-Les préfixes nationaux sont nécessaires tout au long de la vie de radioamateur. Plus d'un radioamateur a créé des aides-mémoire pour les différents préfixes afin de mieux mémoriser les préfixes nationaux. Le tableau [ref:cept_landeskenner_merkhilfen] présente les préfixes nationaux européens avec les pays correspondants. Le tableau [ref:internationale_landeskenner_merkhilfen] montre d'autres préfixes nationaux hors d'Europe. Pour certains, il existe aussi des aides-mémoire fréquemment utilisées.
+Les préfixes nationaux sont nécessaires tout au long de la vie de radioamateur. Plus d'un radioamateur a créé des aides-mémoire pour les différents préfixes afin de mieux mémoriser les préfixes nationaux. Le tableau [ref:cept_landeskenner_merkhilfen] présente les préfixes nationaux européens avec les pays correspondants. Le tableau [ref:internationale_landeskenner_merkhilfen] montre d'autres préfixes nationaux hors d'Europe. Pour certains, il existe aussi des aides-mémoire fréquemment utilisés.
 
 <webmargin>
-| l: Landeskenner | l: Land | X: Merkhilfe |
+| l: Préfixe national | l: Pays | X: Aide-mémoire |
 | *CT* | Portugal | CosTa (Côte) |
 | *DA-DR* | Allemagne | DeutschLand (DL) |
 | *E7* | Bosnie-Herzégovine | |
@@ -44,7 +44,7 @@ Les préfixes nationaux sont nécessaires tout au long de la vie de radioamateur
 </webmargin>
 
 <webmargin>
-| l: Landeskenner | l: Land | X: Merkhilfe |
+| l: Préfixe national | l: Pays | X: Aide-mémoire |
 | *HC* | Équateur | Hautes Terres des Andes |
 | *JA* | Japon | JApon |
 | *K*, W, N, AA-AL | États-Unis | Keiner Will Nach Amerika |

@@ -20,12 +20,12 @@
 Pour trouver rapidement un correspondant
 
 * Radiotéléphonie FM (« FM calling »)
-* Téléphonie numérique (« digital voice calling »)
+* Téléphonie digitale (« digital voice calling »)
 * FM calling : $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
 
 <note>
 * La radiotéléphonie FM est analogique
-* La téléphonie numérique regroupe tous les procédés de radiotéléphonie numérique
+* La téléphonie digitale regroupe tous les procédés de radiotéléphonie digitale
 * Plus de détails plus tard dans le cours
 </note>
 
@@ -47,7 +47,7 @@ Pour trouver rapidement un correspondant
 * Mais toute la zone « BLU » peut être utilisée
 
 ---
-## Plages de fréquences réservées
+## Bandes de fréquences réservées
 
 * Relais, sortie (« repeater output ») : écoute uniquement
 * Relais, entrée (« repeater input ») : émission uniquement, pour utiliser un relais spécifique

@@ -2,14 +2,14 @@
 
 ## Documentazione dell'impianto radio
 
-* I radioamatori devono tenere una documentazione del proprio impianto radio (Art. 48 VNF)
+* I radioamatori devono tenere una documentazione del proprio impianto radio (Art. 48 OUS)
 * Non deve essere inviata preventivamente
 * Tenere pronta presso la stazione radioamatoriale e metterla a disposizione dell'UFCOM su richiesta
 
 ---
 ## Contenuto della documentazione
 
-* Elenco dei trasmettitori e ricevitori: gamme di frequenza, tipi di emissione e potenza
+* Elenco dei trasmettitori e ricevitori: bande di frequenza, tipi di emissione e potenza
 * Caratteristiche dell'impianto d'antenna:
   * Prova che i requisiti sono rispettati, ad es. distanze di sicurezza e calcoli ORNI
   * Diagrammi d'antenna

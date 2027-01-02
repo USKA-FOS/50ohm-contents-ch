@@ -6,7 +6,7 @@ L'ordonnance sur les installations de télécommunication (OIT) régit notamment
 
 Une installation radio est un appareil électrique ou électronique qui utilise délibérément des ondes radio pour émettre ou recevoir des informations. Cela inclut également les appareils nécessitant une antenne externe à cet effet.
 
-Outre les équipements de radioamateur, les téléphones mobiles, les casques Bluetooth et les récepteurs radio sont par exemple des installations radio. En revanche, un four à micro-ondes classique n'est pas une installation radio, car les ondes électromagnétiques qu'il génèrent ne servent pas à la transmission d'informations.
+Outre les équipements de radioamateur, les téléphones mobiles, les casques Bluetooth et les récepteurs radio sont par exemple des installations radio. En revanche, un four à micro-ondes classique n'est pas une installation radio, car les ondes électromagnétiques qu’il génère ne servent pas à la transmission d'informations.
 
 [question:VQ001]
 

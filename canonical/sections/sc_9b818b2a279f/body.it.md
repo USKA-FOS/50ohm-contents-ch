@@ -56,6 +56,6 @@ Il circuito a collettore comune possiede un notevole guadagno di corrente. La su
 
 [question:AD403]
 
-Per questo motivo il circuito a collettore comune viene spesso utilizzato come *stadio buffer tra l'oscillatore e ulteriori parti del circuito*, che altrimenti caricherebbero l'oscillatore in modo a bassa impedenza, per ottenere un disaccoppiamento e una migliore stabilizzazione di frequenza dell'oscillatore.
+Per questo motivo il circuito a collettore comune viene spesso utilizzato come *stadio buffer tra l'oscillatore e ulteriori parti del circuito*, che altrimenti caricherebbero l'oscillatore a bassa impedenza, per ottenere un disaccoppiamento e una migliore stabilizzazione di frequenza dell'oscillatore.
 
 [question:AD404]

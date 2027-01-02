@@ -30,7 +30,7 @@ Ciò significa che un ROS di $\num{3}$ corrisponde a una riflessione di $\frac{\
 ---
 
 <tip>
-Per rispondere alle seguenti domande è sufficiente sapere che un rapporto d'onda stazionaria di $\num{3}$ corrisponde a una riflessione del $\qty{25}{\percent}$ dell'energia, cioè l'onda riflessa trasporta un quarto dell'energia dell'onda incidente. Di conseguenza, solo il $\qty{75}{\percent}$ dell'energia viene emesso alla fine della linea, ad esempio a un'antenna o a una resistenza di perdita (quindi non riflesso).
+Per rispondere alle seguenti domande è sufficiente sapere che un rapporto d'onda stazionaria di $\num{3}$ corrisponde a una riflessione del $\qty{25}{\percent}$ dell'energia, cioè l'onda riflessa trasporta un quarto dell'energia dell'onda incidente. Di conseguenza, solo il $\qty{75}{\percent}$ dell'energia viene trasferito alla fine della linea, ad esempio a un'antenna o a una resistenza di perdita (quindi non riflesso).
 </tip>
 
 
@@ -68,7 +68,7 @@ $s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\t
 
 3. Adattamento alla notazione qui utilizzata
 
-Sostituendo i nomi delle variabili ($s \rightarrow \text{ROS}$ e $P_\text{d} \rightarrow P_\text{v}$ per la potenza diretta) si ottiene esattamente la formula obiettivo:
+Sostituendo i nomi delle variabili ($s \rightarrow \text{ROS}$ e $P_\text{d} \rightarrow P_\text{v}$ per la potenza incidente) si ottiene esattamente la formula obiettivo:
 
 $\text{ROS} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$
 </indepth>

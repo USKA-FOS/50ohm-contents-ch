@@ -1,6 +1,6 @@
 %INFO: Nota YPA:  Non abbiamo incluso tutte le domande sul divieto di intercettazione perché non tutto è definito chiaramente. Utilizziamo ora lo spazio per le domande sull'importazione
 
-L'Ordinanza sugli impianti di telecomunicazione (OIT) disciplina, tra l'altro, l'immissione sul mercato, la messa in servizio e l'esercizio degli impianti radio. Per la radioamatoriale, a causa delle conoscenze tecniche dei radioamatori, si applicano in parte disposizioni speciali.
+L'Ordinanza sugli impianti di telecomunicazione (OIT) disciplina, tra l'altro, l'immissione sul mercato, la messa in servizio e l'esercizio degli impianti radio. Per il radioamatorismo, a causa delle conoscenze tecniche dei radioamatori, si applicano in parte disposizioni speciali.
 
 **Definizione di impianto radio**
 
@@ -20,7 +20,7 @@ Gli impianti radio offerti sul mercato svizzero devono fondamentalmente soddisfa
 
 Il rispetto di questi requisiti è dimostrato mediante una procedura di valutazione della conformità e confermato dal produttore tramite una dichiarazione di conformità.
 
-Per la radioamatoriale, l'OIT prevede all'art. 25 cpv. 1 lett. d-f eccezioni alle disposizioni del secondo capitolo. Queste riguardano:
+Per il radioamatorismo, l'OIT prevede all'art. 25 cpv. 1 lett. d-f eccezioni alle disposizioni del secondo capitolo. Queste riguardano:
 
 - gli impianti radioamatoriali autocostruiti che non sono immessi sul mercato,
 - i kit per impianti radioamatoriali,

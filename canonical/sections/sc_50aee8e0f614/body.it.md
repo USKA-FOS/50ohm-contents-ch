@@ -60,6 +60,6 @@ Le domande seguenti funzionano secondo lo stesso principio.
 [question:EF204]
 [question:EF205]
 
-Poiché nei mixer vengono generate frequenze molto diverse attraverso il processo di mixing, *gli stadi mixer devono essere sempre ben schermati*, in modo che da questi non avvenga alcuna irradiazione verso altri stadi o dispositivi e soprattutto non vengano disturbati altri servizi di radiocomunicazione!
+Poiché nei mixer vengono generate frequenze molto diverse attraverso il processo di mixing, *gli stadi miscelatori devono essere sempre ben schermati*, in modo che da questi non avvenga alcuna irradiazione verso altri stadi o dispositivi e soprattutto non vengano disturbati altri servizi di radiocomunicazione!
 
 [question:EF206]

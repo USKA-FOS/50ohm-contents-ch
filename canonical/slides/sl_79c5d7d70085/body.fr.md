@@ -51,7 +51,7 @@ $2 \cdot (\qty{3}{\kilo\hertz} + \qty{3}{\kilo\hertz}) = \qty{12}{\kilo\hertz}$
 [question:NE306]
 
 <note>
-Sur les équipements radio plus anciens, l'excursion est peut-être fixée à $\qty{25}{\kilo\hertz}$.
+Sur les appareils radio plus anciens, l'excursion est peut-être fixée à $\qty{25}{\kilo\hertz}$.
 </note>
 
 ---

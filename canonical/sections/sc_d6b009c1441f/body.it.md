@@ -24,7 +24,7 @@ L'associazione deve richiedere per iscritto all'UFCOM un'autorizzazione (autoriz
 %* *HB3 opera oltre il proprio ambito:* Sì, sotto la supervisione di un radioamatore CEPT (HB9) con accesso a tutte le bande e modalità di trasmissione, con il nominativo dell'associazione e il nome dell'operatore (opuscolo UFCOM, capitolo 1.2). Se per questo sia necessaria un'ulteriore autorizzazione all’emissione, l'opuscolo non lo dice. In caso di dubbio, chiedere all'UFCOM.
 %</attention>
 
-L'apprendista utilizza quindi il nominativo dell'associazione e aggiunge il suffisso «operator» e il proprio nome di battesimo. Un'apprendista dell'associazione HB9FZ dice ad esempio come nominativo «HB9FZ operator Eva». In questo modo è riconoscibile per gli altri che sta operando un apprendista.
+L'apprendista utilizza quindi il nominativo dell'associazione e aggiunge il suffisso «operator» e il proprio nome di battesimo. Un'apprendista dell'associazione HB9FZ dice ad esempio come nominativo «HB9FZ operator Eva». In questo modo è riconoscibile per gli altri che un'apprendista sta operando.
 
 Se l'associazione partecipa a un concorso sotto il proprio nominativo, il nome dell'operatore non deve essere trasmesso.
 [question:BD210] 

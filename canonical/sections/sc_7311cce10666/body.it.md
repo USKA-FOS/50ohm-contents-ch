@@ -9,7 +9,7 @@ In particolare, i campi generati da potenze di trasmissione più elevate possono
 Il testo completo della legge si trova nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13). Per noi sono particolarmente importanti il capitolo 3 e l'allegato 2.
 </law>
 
-Il legislatore ha stabilito valori limite per le radiazioni degli impianti trasmittenti, che servono principalmente a proteggere le persone. I valori limite si trovano nell'*Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI), i valori limite di immissione nel suo allegato 2*. Il responsabile del rispetto è l'operatore di un impianto trasmittente. Ciò vale sia per gli operatori di reti di telefonia mobile che per ogni radioamatore che gestisce un impianto radioamatoriale. L'esecuzione dell'ORNI è di competenza dei Cantoni.
+Il legislatore ha stabilito valori limite per le radiazioni degli impianti trasmittenti, che servono principalmente a proteggere le persone. I valori limite si trovano nell'*Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI), i valori limite di immissione nel suo allegato 2*. Il rispetto di questi valori è responsabilità dell'operatore di un impianto trasmittente. Ciò vale sia per gli operatori di reti di telefonia mobile che per ogni radioamatore che gestisce un impianto radioamatoriale. L'esecuzione dell'ORNI è di competenza dei Cantoni.
 
 [question:VT006]
 [question:VT003]

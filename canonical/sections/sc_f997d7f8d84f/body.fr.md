@@ -13,20 +13,20 @@ Fondamentalement, tout type d'appareil électronique peut être perturbé. Les c
 
 <law>
 
-- La base légale pour la compatibilité électromagnétique est l'**ordonnance sur la compatibilité électromagnétique** ([VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)). Les exceptions pour les installations de radioamateurisme sont régies par [art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3).
+- La base légale pour la compatibilité électromagnétique est l'**ordonnance sur la compatibilité électromagnétique** ([VEMV](https://www.fedlex.admin.ch/eli/cc/2016/18/de)). Les exceptions pour les installations de radioamateur sont régies par [art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3).
 
-- Les exceptions à l'évaluation de conformité pour les installations de radioamateurisme sont régies par [art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) de l'**ordonnance sur les installations de télécommunication** (FAV). L'OFCOM les explique dans les [Précisions concernant la conformité des installations de radioamateurisme](https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen).
+- Les exceptions à l'évaluation de conformité pour les installations de radioamateur sont régies par [art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) de l'**ordonnance sur les installations de télécommunication** (FAV). L'OFCOM les explique dans les [Précisions concernant la conformité des installations de radioamateur](https://www.bakom.admin.ch/de/praezisierungen-zur-konformitaet-von-amateurfunkanlagen).
 
-- Pour les appareils de radioamateurisme mis sur le marché, la **norme européenne harmonisée** s'applique :
+- Pour les appareils radio mis sur le marché, la **norme européenne harmonisée** s'applique :
 [ETSI EN 301 489-15](https://www.etsi.org/deliver/etsi_en/301400_301499/30148915/02.02.01_60/en_30148915v020201p.pdf)
 
-- L'OFCOM fait référence à cette norme pour les bandes de radioamateurisme inférieures à 10 GHz dans les exigences techniques d'interface [RIR1101 « Installations de radioamateurisme »](https://www.ofcomnet.ch/api/RIR/1101).
+- L'OFCOM fait référence à cette norme pour les bandes radioamateur inférieures à 10 GHz dans les exigences techniques d'interface [RIR1101 « Installations de radioamateur »](https://www.ofcomnet.ch/api/RIR/1101).
 
 - Les mesures en cas d'interférences sont régies par [art. 15](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_15) de l'**ordonnance sur l'utilisation du spectre des fréquences de radiocommunication** (OUS).
 
 </law>
 
-Les kits ainsi que les appareils de radioamateurisme construits ou modifiés par soi-même pour usage personnel sont exemptés de la VEMV ([art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3)) et de l'évaluation de conformité selon la FAV ([art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25)).
+Les kits ainsi que les appareils radio construits ou modifiés par soi-même pour usage personnel sont exemptés de la VEMV ([art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3)) et de l'évaluation de conformité selon la FAV ([art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25)).
 
 *Qu'est-ce que cela signifie concrètement ?*
 
@@ -43,7 +43,7 @@ Ce privilège exige donc une utilisation responsable : celui qui construit ou mo
 
 %Base légale : RR n° 3.6 (les stations d'émission doivent respecter l'annexe 3), n° 25.8 (le RR s'applique aux stations de radioamateurisme), annexe 3 tableau I ; RR en vigueur en Suisse : RS 0.784.403.1
 
-*La compatibilité électromagnétique (CEM)* signifie : les appareils ne doivent pas se perturber mutuellement et doivent être eux-mêmes immunisés aux perturbations. Pour une station de radioamateurisme fixe, l'exploitant en est responsable. Il est donc dans son propre intérêt de construire l'installation avec une immunité suffisante aux perturbations. En revanche, les appareils de radioamateurisme mis sur le marché doivent satisfaire aux exigences de la FAV lors de leur mise sur le marché, y compris celles relatives à la compatibilité électromagnétique. Plus de détails sur les règlements correspondants se trouvent dans la section [sec:recht_zum_selbstbau].
+*La compatibilité électromagnétique (CEM)* signifie : les appareils ne doivent pas se perturber mutuellement et doivent être eux-mêmes immunisés aux perturbations. Pour une station radio fixe, l'exploitant en est responsable. Il est donc dans son propre intérêt de construire l'installation avec une immunité suffisante aux perturbations. En revanche, les appareils radio mis sur le marché doivent satisfaire aux exigences de la FAV lors de leur mise sur le marché, y compris celles relatives à la compatibilité électromagnétique. Plus de détails sur les règlements correspondants se trouvent dans la section [sec:recht_zum_selbstbau].
 
 %[question:VS001]
 %VS001 Base légale VEMV art. 3 Exceptions : La présente ordonnance ne s'applique pas à : d. les kits à monter par des radioamateurs et les installations mises sur le marché qui sont modifiées par ces personnes et pour ces personnes

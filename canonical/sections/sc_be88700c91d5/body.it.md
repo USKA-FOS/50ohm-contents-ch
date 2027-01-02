@@ -1,4 +1,4 @@
-È naturalmente anche regolato cosa esattamente si intenda per stazione radioamatoriale. Per questo, però, diamo prima un'occhiata a come il termine stazione radio è definito a livello internazionale. Il regolamento delle radiocomunicazioni (RR) stabilisce che una stazione radio non consiste solo nel ricevitore e nel trasmettitore in una posizione, ma che appartiene anche ogni apparecchiatura aggiuntiva necessaria per il funzionamento.
+È naturalmente anche regolato cosa esattamente si intenda per stazione radioamatoriale. Per questo, però, diamo prima un'occhiata a come il termine stazione radio è definito a livello internazionale. Il regolamento delle radiocomunicazioni (RR) stabilisce che una stazione radio non consiste solo nel ricevitore e nel trasmettitore in una posizione, ma che ne fa parte anche ogni apparecchiatura aggiuntiva necessaria per il funzionamento.
 
 <law>
 [Regolamento delle radiocomunicazioni (RR) dell'ITU, Articolo 1, Nr. 1.61 «station»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (Edizione 2024, inglese)
@@ -14,7 +14,7 @@ La definizione generale di stazione radio del regolamento delle radiocomunicazio
 
 A livello internazionale, il regolamento delle radiocomunicazioni (RR) limita il contenuto: il traffico radio tra stazioni radioamatoriali di diversi paesi deve essere limitato a messaggi relativi allo scopo del servizio di radioamatore e a osservazioni di natura personale. In [sec:nur_mit_afu_stellen] questo viene approfondito. Per i nostri corrispondenti radio in altri stati possono inoltre esistere regolamenti nazionali propri. Questi dobbiamo rispettarli.
 
-Deve anche essere sempre chiaro che il contenuto di un collegamento radio può e deve essere ascoltato da chiunque. Tutte le dichiarazioni sono parole pronunciate pubblicamente. Pertanto ci si dovrebbe esprimere consapevolmente e rimanere sempre corretti e cortesi. Al contrario, la parola non pronunciata pubblicamente è particolarmente protetta, su cui torneremo.
+Deve anche essere sempre chiaro che il contenuto di un collegamento radio può essere ascoltato da chiunque e che chiunque è autorizzato a farlo. Tutte le dichiarazioni sono parole pronunciate pubblicamente. Pertanto ci si dovrebbe esprimere consapevolmente e rimanere sempre corretti e cortesi. Al contrario, la parola non pronunciata pubblicamente è particolarmente protetta, su cui torneremo.
 
 [question:VA302]
 

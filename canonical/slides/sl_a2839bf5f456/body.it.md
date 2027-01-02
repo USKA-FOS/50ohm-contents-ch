@@ -2,7 +2,7 @@
 ## Taratura
 
 <left>
-* Taratura delle apparecchiature radio
+* Taratura degli apparecchi radio
 * Dopo una riparazione o a causa di cambiamenti dovuti all'invecchiamento
 * *Frequenzimetro* per misurare le frequenze degli oscillatori
 </left>
@@ -17,13 +17,13 @@
 
 <left>
 * Visualizzazione della frequenza
-* Sui dispositivi più vecchi c'è un moltiplicatore $10^x$ sul retro
+* Sugli apparecchi più vecchi c'è un moltiplicatore $10^x$ sul retro
 </left>
 <right>
-[photo:187:e_frequenzzaehler1:Display di un frequenzimetro che mostra $455 \cdot \qty{10^3}{\hertz}$]
+[photo:187:e_frequenzzaehler1:Visualizzazione di un frequenzimetro che mostra $455 \cdot \qty{10^3}{\hertz}$]
 </right>
 <note>
-* $\qty{455}{\kilo\hertz}$ è spesso una frequenza intermedia dei ricevitori a supereterodina
+* $\qty{455}{\kilo\hertz}$ è spesso una frequenza intermedia dei ricevitori supereterodina
 * Viene misurata quando il ricevitore è sintonizzato su un segnale forte
 </note>
 
@@ -38,7 +38,7 @@
 </left>
 <right>
 [picture:793:e_frequenzzaehler_stellen:Questo display rappresenta una frequenza in $\unit{\mega\hertz}$. Questo è anche il valore posizionale della cifra prima della virgola.]
-[picture:104:e_frequenzzaehler_weniger_stellen:Alcuni display di un frequenzimetro hanno meno cifre decimali]
+[picture:104:e_frequenzzaehler_weniger_stellen:Alcune visualizzazioni di un frequenzimetro hanno meno cifre decimali]
 </right>
 
 ---

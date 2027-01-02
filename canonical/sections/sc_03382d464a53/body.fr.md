@@ -1,11 +1,11 @@
-Un montage de deux résistances *en série* est souvent utilisé comme *diviseur de tension*. Nous examinons d’abord le *diviseur de tension non chargé*, tel qu’il apparaît également dans les exercices suivants. Dans un diviseur de tension non chargé, les tensions sont proportionnelles aux résistances. Cela signifie par exemple qu’une tension plus importante chute aux bornes d’une résistance de valeur élevée, tandis qu’une tension correspondamment plus faible est mesurable aux bornes d’une résistance de faible valeur.
+Un montage de deux résistances *en série* est souvent utilisé comme *diviseur de tension*. Nous examinons d’abord le *diviseur de tension non chargé*, tel qu’il apparaît également dans les exercices suivants. Dans un diviseur de tension non chargé, les tensions sont proportionnelles aux résistances. Cela signifie par exemple qu’une tension plus importante chute aux bornes d’une résistance de valeur élevée, tandis qu’une tension proportionnellement plus faible est mesurable aux bornes d’une résistance de faible valeur.
 
 <margin>
 [picture:819:E 63. Spannungsteiler:Spannungsteiler]
 </margin>
 
 <indepth>
-On trouve un diviseur de tension important par exemple à la *base* d’un transistor dans un circuit d’*amplificateur*. On parle donc de diviseur de tension de base. Nous l’examinerons plus en détail dans le chapitre sur les amplificateurs.
+On trouve un diviseur de tension important par exemple à la base d’un transistor dans un circuit d’amplificateur. On parle donc de diviseur de tension de base. Nous l’examinerons plus en détail dans le chapitre sur les amplificateurs.
 </indepth>
 
 Cette relation peut être exprimée par différentes formules, que l’on trouve dans le *recueil de formules* :

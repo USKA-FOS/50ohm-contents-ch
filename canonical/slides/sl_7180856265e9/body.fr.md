@@ -1,6 +1,6 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, aber in anderer Reihenfolge.
 
-## Fréquence maximale utilisable (MUF)
+## Fréquence utilisable maximale (MUF)
 
 <left>
 * HB3 : Fréquence la plus élevée avec laquelle une liaison peut être établie par onde spatiale
@@ -11,7 +11,7 @@
 
 ---
 
-## Fréquence maximale utilisable (MUF)
+## Fréquence utilisable maximale (MUF)
 
 <left>
 * HB9 : Dépend de l'angle de rayonnement $\alpha$
@@ -22,7 +22,7 @@
 
 ---
 
-## Fréquence maximale utilisable (MUF)
+## Fréquence utilisable maximale (MUF)
 
 <left>
 * Si l'on rayonne de manière abrupte (par ex. $\qty{60}{\degree}$), la MUF diminue et l'onde radio peut ne plus être réfractée.
@@ -62,7 +62,7 @@ La fréquence critique est aussi indiquée comme $f_k$ ou $f_\mathrm{krit}$
 
 ---
 
-## Exemple Ionosonde Juliusruh
+## Exemple d'ionosonde Juliusruh
 
 [picture:999:e_muf_fof2:MUF 3000 (Rayonnement plat) et $f_\text{c}$ le 08.09.2025]
 
@@ -105,7 +105,7 @@ $\begin{split} f_{\mathrm{opt}} &= \mathrm{MUF}\cdot 0,85\\ &= \qty{4,2}{\mega\h
 </right>
 
 ---
-## Fréquence minimale utilisable (LUF)
+## Fréquence utilisable minimale (LUF)
 
 Fréquence la plus basse avec laquelle une liaison peut être établie par onde spatiale
 

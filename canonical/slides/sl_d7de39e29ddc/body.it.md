@@ -4,12 +4,12 @@
 <left>
 * Le stazioni remote consentono di operare da un'altra ubicazione
 * Ad esempio, quando non è possibile realizzare una propria stazione presso il proprio domicilio
-* L'intera operazione avviene a distanza
+* L'intera gestione avviene a distanza
 * È possibile la condivisione
 </left>
 
 <note>
-* intera operazione: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
+* gestione completa: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
 * Ad esempio, tramite Internet
 </note>
 

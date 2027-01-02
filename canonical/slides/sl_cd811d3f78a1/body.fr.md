@@ -64,7 +64,7 @@ Valeurs typiques :
 <left>
 * Une diode conduit toujours lorsque la tension à l'anode est plus positive d'environ la tension de seuil que celle à la cathode
 * Ceci vaut également pour les tensions négatives
-* À l'examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ sont considérées
+* À l'examen, seules les diodes au silicium avec une tension de seuil de $\qty{0,7}{\volt}$ sont abordées
 </left>
 <right>
 [picture:113:e_leitende_siliziumdiode:Tensions aux bornes d'une diode au silicium conductrice]
@@ -157,7 +157,7 @@ Valeurs typiques :
 [picture:753:e_z_diode_spannungsstabilisierung:Diode Zener pour la stabilisation de tension]
 </left>
 <right>
-* $U_Z$ est la tension à laquelle la diode Zener stabilise
+* $U_Z$ est la tension à laquelle la diode Zener stabilise la tension
 * $\begin{split} U_V &= U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt}\\ &= \qty{8,8}{\volt} \end{split}$
 * $\begin{split} R_V &= \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}}\\ &\approx \qty{293}{\ohm} \end{split}$
 </right>

@@ -1,9 +1,9 @@
-La qualità delle connessioni radio dipende da diversi fattori: la potenza di trasmissione, l'antenna utilizzata, la distanza e, non ultime, le condizioni di propagazione attuali. Pertanto, è spesso interessante sapere quanto bene il proprio segnale arriva alla stazione ricevente. Per valutare la qualità della ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapporto [index:Rapport]. Nel radioamatoriale, per questo si utilizza generalmente il sistema RST [index:RST-System].
+La qualità delle connessioni radio dipende da diversi fattori: la potenza di trasmissione, l'antenna utilizzata, la distanza e, non ultime, le condizioni di propagazione attuali. Pertanto, è spesso interessante sapere quanto bene il proprio segnale arriva alla stazione ricevente. Per valutare la qualità della ricezione, si fornisce un rapporto di ricezione, il cosiddetto rapporto [index:Rapport]. In ambito radioamatoriale, per questo si utilizza generalmente il sistema RST [index:RST-System].
 
 [question:BE201]
 
 <margin>
-[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
+[photo:123:n_rst_s-meter:Display di un trasmettitore-ricevitore IC9700, evidenziato è l'S-metro, che mostra il livello di ricezione corrente][index:S-Meter]
 </margin>
 
 ---
@@ -49,7 +49,7 @@ Alcuni esempi di possibili rapporti si trovano nella tabella [ref:n_rst_beispiel
 
 ---
 <indepth>
-La telegrafia Morse nel radioamatoriale è indicata come CW per «Continuous Wave». Maggiori informazioni sono disponibili nella sezione [sec:morsetelegrafie].
+La telegrafia Morse in ambito radioamatoriale è indicata come CW per «Continuous Wave». Maggiori informazioni sono disponibili nella sezione [sec:morsetelegrafie].
 </indepth>
 %Creare riferimento al capitolo e formulare il testo in modo neutrale rispetto alla posizione
 

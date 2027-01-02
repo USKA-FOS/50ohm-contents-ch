@@ -62,7 +62,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 
 ---
 
-## Esempio Ionosonda Juliusruh
+## Esempio di ionosonda Juliusruh
 
 [picture:999:e_muf_fof2:MUF 3000 (Irradiazione piatta) e $f_\text{c}$ l'08.09.2025]
 
@@ -78,7 +78,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 * Si trova al 15% al di sotto della media mensile della MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
 * Non ha grande importanza per il radioamatoriale, poiché non viene stabilito un collegamento permanente
-* Nel radioamatoriale si lavora fino a vicino alla MUF
+* Nel radioamatoriale si lavora fino alla prossimità della MUF
 
 ---
 [question:AH209]

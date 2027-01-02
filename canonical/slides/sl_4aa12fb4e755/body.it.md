@@ -11,7 +11,7 @@ $f = \dfrac{c_0}{\lambda}$
 ---
 ## Approccio matematico
 
-$\lambda = \dfrac{c_0}{f}$ deve essere trasformato rispetto a $f$.
+$\lambda = \dfrac{c_0}{f}$ deve essere risolta rispetto a $f$.
 
 ---
 #### 1. Passo

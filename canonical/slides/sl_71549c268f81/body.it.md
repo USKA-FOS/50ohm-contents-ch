@@ -13,14 +13,14 @@
 
 ---
 
-## Utilizzo delle beacon
+## Utilizzo dei beacon
 * Ricevibilità dipendente dalle mutevoli condizioni di propagazione
 * Indicatore della fattibilità di un collegamento radio
 * Testare la riflessione sulle aurore polari nella banda VHF tramite «beacon aurorali»
 * Verificare l'orientamento dell'antenna tramite radiogoniometria
 
 <note>
-* Se si sente una beacon in onde corte dal Sud America, allora le condizioni per un collegamento radio verso quella direzione possono essere favorevoli
+* Se si sente un beacon in onde corte dal Sud America, allora le condizioni per un collegamento radio verso quella direzione possono essere favorevoli
 </note>
 
 ---
@@ -28,9 +28,9 @@
 
 --- style="font-size: 0.7em;"
 
-## Progetto internazionale delle beacon (IBP)
+## Progetto internazionale dei beacon (IBP)
 <left>
-* Maggiore numero di beacon distribuite su tutti i continenti
+* Maggior numero di beacon distribuiti su tutti i continenti
 * Trasmettono in una sequenza temporale prestabilita una dopo l'altra
 * Ogni beacon per 10 secondi su cinque bande
 </left>

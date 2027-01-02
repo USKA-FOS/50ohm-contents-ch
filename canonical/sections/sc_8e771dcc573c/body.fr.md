@@ -61,7 +61,7 @@ Voir les exemples dans le tableau [ref:n_besondere_anlaesse]
 <margin>
 **Des exceptions sont (rarement) possibles**
 
-À l'occasion du jubilé *80 ans de l'USKA* en 2009, l'OFCOM a fait une exception pour le préfixe : En cadeau d'anniversaire à l'USKA, l'OFCOM a autorisé que chaque radioamateur suisse avec un indicatif HB9 et chaque station de club puisse utiliser gratuitement et sans demande le préfixe **HE8** (« hotel echo 8 ») combiné à son suffixe régulier cette année-là. Les titulaires d'un indicatif HB3 pouvaient utiliser gratuitement le préfixe HB8.
+À l'occasion du jubilé *80 ans de l'USKA* en 2009, l'OFCOM a fait une exception pour le préfixe : En cadeau d'anniversaire à l'USKA, l'OFCOM a autorisé que chaque radioamateur suisse avec un indicatif HB9 et chaque station de club puisse utiliser sans demande le préfixe **HE8** (« hotel echo 8 ») combiné à son suffixe régulier cette année-là. Les titulaires d'un indicatif HB3 pouvaient utiliser sans demande le préfixe HB8.
 
 Exemples : HB9CEM pouvait aussi utiliser HE8CEM en 2009, HB3YPF pouvait aussi utiliser HB8YPF.
 </margin>
@@ -71,4 +71,4 @@ Les radioamateurs ont la possibilité, nationalement et internationalement, d'ex
 [question:VP002]
 [question:BD114]
 
-D'après le tableau [ref:n_besondere_anlaesse], on peut voir qu'il existe une multitude de possibilités pour mener des activités radio. L'activation d'une station spéciale peut apporter beaucoup de plaisir tant à l'activant qu'aux collectionneurs. L'activant est l'opérateur d'une station spéciale. Le collectionneur essaie d'atteindre le plus possible de telles stations spéciales.
+D'après le tableau [ref:n_besondere_anlaesse], on peut voir qu'il existe une multitude de possibilités pour mener des activités radio. L'activation d'une station spéciale peut apporter beaucoup de plaisir tant à la personne qui l'active qu'aux collectionneurs. La personne qui l'active est l'opérateur d'une station spéciale. Le collectionneur essaie d'atteindre le plus grand nombre possible de telles stations spéciales.

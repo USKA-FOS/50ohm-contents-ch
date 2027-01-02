@@ -16,7 +16,7 @@
 ## Preamplificatore
 
 <left>
-* I segnali elevati (UHF e superiori) vengono attenuati dal cavo d'antenna
+* I segnali ad alta frequenza (UHF e superiori) vengono attenuati dal cavo d'antenna
 * Montare il *preamplificatore* direttamente sull'antenna ricevente
 </left>
 <right>

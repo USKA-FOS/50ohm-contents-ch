@@ -1,4 +1,4 @@
-Une mesure de courant ou de tension doit influencer le circuit le moins possible, car le fonctionnement normal s’effectue généralement sans les appareils de mesure correspondants. Pour cela, les ampèremètres et voltmètres possèdent des *résistances internes* de valeurs différentes. La résistance interne indique dans quelle mesure le flux de courant est limité par l’appareil de mesure et correspond en principe à une résistance normale. La résistance interne est également exprimée en ohm.
+Une mesure de courant ou de tension doit influencer le circuit le moins possible, car le fonctionnement normal s’effectue généralement sans les appareils de mesure correspondants. Pour cela, les ampèremètres et voltmètres possèdent des *résistances internes* de valeurs différentes. La résistance interne indique dans quelle mesure le flux de courant est limité par l’appareil de mesure et correspond en principe à une résistance normale. La résistance interne est également exprimée en ohms.
 
 <margin>
 [picture:238:e_strom_spannung_messung:Mesure simultanée du courant et de la tension]

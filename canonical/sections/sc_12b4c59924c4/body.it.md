@@ -1,5 +1,5 @@
 <law>
-Il testo completo della legge si trova nell'[Ordinanza dell'UFCOM sull'utilizzo dello spettro delle frequenze radio (VVNF) Art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+Il testo completo della legge si trova nell'[ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze (OUUS) Art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
 </law>
 
 
@@ -8,7 +8,7 @@ Quando si opera radioamatoriale non da casa ma da un'altra ubicazione, si può *
 
 | l: Suffisso | l: Pronuncia | X: Significato |
 | am | aeronautical mobil | A bordo di un aeromobile in volo |
-| mm | maritim mobil | A bordo di una nave in mare |
+| mm | mobile marittimo | A bordo di una nave in mare |
 | m | mobil | Da un veicolo terrestre o da una nave in acque interne |
 | p | portabel | In movimento a piedi o temporaneamente in una posizione fissa |
 [table:n_rufzeichenzusaetze:Suffissi possibili per il nominativo]
@@ -44,7 +44,7 @@ Se ci si trova in un veicolo terrestre come un'auto o un treno, si può usare «
 [question:VO033]
 
 Per i mezzi nautici bisogna fare attenzione a dove ci si trova. Se ci si trova *all'interno* della zona delle 12 miglia o su fiumi, laghi o simili acque interne, allora si può usare «/m» (mobil).
-Se ci si trova con una barca a motore, uno yacht a vela o un altro mezzo nautico sull'acqua *al di fuori* della zona delle 12 miglia in acque internazionali, allora si può aggiungere il suffisso «/mm» (maritim mobil).
+Se ci si trova con una barca a motore, uno yacht a vela o un altro mezzo nautico sull'acqua *al di fuori* della zona delle 12 miglia in acque internazionali, allora si può aggiungere il suffisso «/mm» (mobile marittimo).
 L'operatività radio deve essere autorizzata dal comandante della nave (capitano) prima dell'inizio dell'attività, ma non deve essere approvata dall'UFCOM.
 
 [question:VO021]

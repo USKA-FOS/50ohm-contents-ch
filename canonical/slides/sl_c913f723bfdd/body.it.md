@@ -10,7 +10,7 @@
 
 ---
 
-* Il servizio di radioamatore fa parte del più importante trattato internazionale sulle telecomunicazioni, il *regolamento delle radiocomunicazioni (RR)*
+* L'attività radioamatoriale fa parte del più importante trattato internazionale sulle telecomunicazioni, il *regolamento delle radiocomunicazioni (RR)*
 * Le sue regole generali si applicano a tutti i servizi di radiocomunicazione, quindi anche al servizio di radioamatore
 
 ---
@@ -19,8 +19,8 @@
 ---
 
 * La CEPT coordina gli standard in Europa
-* Raccomandazioni sul contenuto dell'esame di radioamatore e sul reciproco riconoscimento delle licenze di radioamatore
-* Regole per i diritti di esercizio del servizio di radioamatore durante soggiorni brevi in altri paesi membri (già trattati nell'ambito dell'attività radiofonica internazionale)
+* Raccomandazioni sul contenuto dell'esame di radioamatore e sul reciproco riconoscimento dei certificati di radioamatore
+* Regole per i diritti di esercizio del servizio di radioamatore durante soggiorni brevi in altri paesi membri (già trattate nell'ambito dell'attività radiofonica internazionale)
 
 ---
 

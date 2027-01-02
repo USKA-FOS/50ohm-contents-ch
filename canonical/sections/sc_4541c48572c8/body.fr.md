@@ -1,6 +1,6 @@
 Dans la modulation d'amplitude (AM), un signal de modulation, par exemple un signal vocal, est modulé sur la porteuse en modifiant son amplitude. La fréquence de la porteuse n'est pas affectée en AM, elle reste inchangée.
 
-Nous avons déjà rencontré le cas le plus simple et en même temps le plus extrême avec la transmission de signaux Morse par ondes entretenues (CW). L'activation et la désactivation de la porteuse au rythme de la manipulation de la clé Morse peut également être décrite comme une alternance entre une amplitude minimale et maximale.
+Nous avons déjà rencontré le cas le plus simple et en même temps le plus extrême avec la transmission de signaux Morse par ondes entretenues (CW). L'activation et la désactivation de la porteuse au rythme de la manipulation de la touche Morse peut également être décrite comme une alternance entre une amplitude minimale et maximale.
 
 Pour moduler un signal vocal à l'aide de l'AM, la plage entre l'amplitude minimale et maximale est également utilisée. Dans le diagramme en cascade de la figure [ref:n_Wasserfall0], nous voyons un signal vocal modulé en amplitude. On peut clairement distinguer au centre la porteuse sous la forme d'une ligne fine à fréquence constante. Cependant, on voit aussi quelque chose à gauche et à droite de la porteuse, bien que la fréquence de la porteuse n'ait pas du tout été influencée !
 

@@ -2,8 +2,8 @@
 
 ## Trafic radio de formation avec autorisation d’émettre de l’OFCOM
 
-Les clubs de radioamateurs peuvent, dans le cadre de cours de formation et d’événements spéciaux, obtenir sur demande de l’OFCOM une « autorisation d’émettre » temporaire.
-Avec celle-ci (et uniquement avec celle-ci), des non-radioamateurs, c’est-à-dire des personnes sans concession de radioamateur propre, peuvent émettre sur les fréquences radioamateurs sous la direction et la surveillance d’un radioamateur CEPT (HB9).
+Les clubs de radioamateurs peuvent, dans le cadre de cours de formation et d’événements spéciaux, obtenir sur demande auprès de l’OFCOM une « autorisation d’émettre » temporaire.
+Avec celle-ci (et uniquement avec celle-ci), des non-radioamateurs, c’est-à-dire des personnes sans leur propre concession de radioamateur, peuvent émettre sur les fréquences radioamateurs sous la direction et la surveillance d’un radioamateur CEPT (HB9).
 
 ---
 

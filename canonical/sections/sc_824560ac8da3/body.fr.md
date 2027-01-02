@@ -1,14 +1,14 @@
 Les fréquences radioélectriques étant une ressource limitée, leur utilisation efficace est indispensable au fonctionnement des sociétés de communication modernes. La loi sur les télécommunications (LTC) contient donc un mandat direct à l'organe chargé de la gestion des fréquences (l'OFCOM) de prendre les mesures appropriées pour garantir une utilisation efficace et sans interférence (art. 25 al. 1 LTC).
 
 ---
-Selon la loi sur les télécommunications [index:Fernmeldegesetz] (art. 22 LTC), le spectre des fréquences radioélectriques [index:Frequenzzuteilung] peut être utilisé *librement* sous réserve du respect des règles d'utilisation. Pour certaines fréquences, le Conseil fédéral peut toutefois exiger une concession, une déclaration à l'OFCOM ou un certificat de compétence. Pour la radioamateurisme, il faut un certificat de compétence et un indicatif d’appel attribué par l'OFCOM (art. 44 OOUS). Les bandes de fréquences attribuées à chaque service de radiocommunication figurent dans le « Plan national d'attribution des fréquences » (PNAF) de l'OFCOM.
+Selon la loi sur les télécommunications [index:Fernmeldegesetz] (art. 22 LTC), le spectre des fréquences radioélectriques [index:Frequenzzuteilung] peut être utilisé *librement* sous réserve du respect des règles d'utilisation. Pour certaines fréquences, le Conseil fédéral peut toutefois exiger une concession, une déclaration à l'OFCOM ou un certificat de compétence. Pour le radioamateurisme, il faut un certificat de compétence et un indicatif d’appel attribué par l'OFCOM (art. 44 OOUS). Les bandes de fréquences attribuées à chaque service de radiocommunication figurent dans le « Plan national d'attribution des fréquences » (PNAF) de l'OFCOM.
 
 
 ---
 <law>
-[Annexe 4 de l'ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) : bandes de fréquences pour le service d'amateur
+[Annexe 4 de l'ordonnance de l'OFCOM sur l'utilisation du spectre des fréquences de radiocommunication](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) : bandes de fréquences pour le service d'amateur
 
-[Exigences techniques d'interface (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101) : fréquences et paramètres d'application
+[Exigences techniques d'interface (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101) : fréquences et paramètres d'application
 
 Toutes les informations sur le [« Plan national d'attribution des fréquences » (PNAF)](https://www.bakom.admin.ch/de/nationaler-frequenzzuweisungsplan) se trouvent sur cette page web de l'OFCOM.
 

@@ -13,7 +13,7 @@ L'NVIS consente collegamenti radio regionali a onde corte senza dipendere da sta
 
 In Svizzera, le Alpi e le numerose valli rappresentano sfide particolari per le comunicazioni radio. Le catene montuose possono rendere difficili o impedire collegamenti radio diretti. L'NVIS può qui essere un utile complemento ad altre procedure di emergenza, poiché permette di raggiungere anche regioni che sono difficilmente accessibili tramite collegamenti VHF e UHF diretti. Soprattutto in caso di guasto dell'infrastruttura di comunicazione abituale, questa possibilità di collegamento indipendente può essere importante.
 
-Allo stesso tempo, le bande VHF e UHF svolgono un ruolo importante nelle comunicazioni di emergenza svizzere. Con apparecchi portatili e mobili è possibile stabilire collegamenti locali e regionali direttamente o tramite stazioni ripetitrici disponibili. Queste bande consentono l'uso di apparecchiature compatte e portatili e sono quindi di grande importanza per le comunicazioni di emergenza.
+Allo stesso tempo, le bande VHF e UHF svolgono un ruolo importante nelle comunicazioni di emergenza svizzere. Con apparecchi radio portatili e mobili è possibile stabilire collegamenti locali e regionali direttamente o tramite stazioni ripetitrici disponibili. Queste bande consentono l'uso di apparecchiature compatte e portatili e sono quindi di grande importanza per le comunicazioni di emergenza.
 
 Sei interessato alle comunicazioni di emergenza e vuoi saperne di più o partecipare attivamente? Ulteriori informazioni le trovi presso [USKA EmComm (Comunicazioni di emergenza)](https://uska.ch/de/funkamateure/notfunk/).
 </attention>

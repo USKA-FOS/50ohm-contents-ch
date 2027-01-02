@@ -1,12 +1,12 @@
 %ARK: Grundhelvetisierung durchgeführt, alte Fragen entfernt, neue Fragen eingefügt
 
-* Les installations d’émission doivent normalement satisfaire à l'OFCOM
+* Les installations d’émission doivent normalement satisfaire à l’ordonnance sur les installations de télécommunication
 * HB9 peut exploiter des *installations d’émission disponibles dans le commerce, fabriquées soi-même ou modifiées*
 * Privilège grâce à un examen technique exigeant
 * HB3 : uniquement des installations disponibles dans le commerce, pas de modifications sur la partie émettrice
 
 <note>
-OFCOM : Ordonnance sur les installations de télécommunication
+Ordonnance sur les installations de télécommunication
 </note>
 
 ---
@@ -39,13 +39,13 @@ Plus de détails dans les sections à venir
 
 ## Exigences pour les équipements radio
 
-* Toutes les *installations radio disponibles dans le commerce, fabriquées en série* doivent respecter les *exigences fondamentales de l'OFCOM*
+* Toutes les *installations radio disponibles dans le commerce, fabriquées en série* doivent respecter les *exigences fondamentales de l’ordonnance sur les installations de télécommunication*
 * Déclaration de conformité à établir avant la mise sur le marché
 * Seules les installations mises sur le marché peuvent alors être mises en service
 
 <note>
-* S'applique également aux équipements de radioamateur fabriqués commercialement
-* Marquage CE : le fabricant déclare la conformité aux exigences de l'UE
+* S’applique également aux équipements de radioamateur fabriqués commercialement
+* Marquage CE : le fabricant déclare la conformité aux exigences de l’UE
 </note>
 
 ---
@@ -53,9 +53,9 @@ Plus de détails dans les sections à venir
 ## Construction personnelle
 
 * Exception : les installations radio *construites et modifiées par des radioamateurs*, y compris les kits
-* Ne doivent pas satisfaire aux exigences de l'OFCOM
-* Ne relèvent pas de l'OEMC
-* Le radioamateur est responsable de l'absence de brouillage
+* Ne doivent pas satisfaire aux exigences de l’ordonnance sur les installations de télécommunication
+* Ne relèvent pas de l’OEMC
+* Le radioamateur est responsable de l’absence de brouillage
 * Transfert uniquement à HB9
 
 <note>
@@ -84,12 +84,12 @@ OEMC : Ordonnance sur la compatibilité électromagnétique
 
 * Ne doit mettre en danger ni les personnes ni les biens
 * Structure selon les *règles techniques reconnues*, définies dans les *normes*
-* S'applique également aux radioamateurs possédant une expertise
-* Plus simple : bloc d'alimentation du commerce avec une faible tension de sortie, par exemple $\qty{13,8}{\volt}$
+* S’applique également aux radioamateurs possédant une expertise
+* Plus simple : bloc d’alimentation du commerce avec une faible tension de sortie, par exemple $\qty{13,8}{\volt}$
 
 <note>
 * Base légale : Ordonnance sur les installations à courant fort, art. 4
-* Avec un bloc d'alimentation du commerce, on n'a pas à travailler avec la tension secteur dangereuse dans l'appareil de construction personnelle
+* Avec un bloc d’alimentation du commerce, on n’a pas à travailler avec la tension secteur dangereuse dans l’appareil de construction personnelle
 </note>
 
 ---

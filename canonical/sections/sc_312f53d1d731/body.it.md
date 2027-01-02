@@ -18,7 +18,7 @@ Nelle unità di base ($\unit{\second}$, $\unit{\meter}$), la relazione tra lungh
 
 $\lambda = \dfrac{c_0}{f}$
 
-Dove $c_0$ è la velocità di propagazione delle onde elettromagnetiche nel vuoto («velocità della luce»), $c_0 \approx \qty{300000000}{\meter\per\second}$
+Qui $c_0$ è la velocità di propagazione delle onde elettromagnetiche nel vuoto («velocità della luce»), $c_0 \approx \qty{300000000}{\meter\per\second}$
 </indepth>
 
 Consideriamo qui la relazione tra frequenza e lunghezza d’onda nella forma più astratta:

@@ -7,7 +7,7 @@ La relazione tra la frequenza e la lunghezza d’onda deriva dalla velocità del
 
 Da ciò derivano le seguenti formule, con le quali è facile convertire tra frequenza $f$ (in $\unit{\mega\hertz}$) e lunghezza d’onda $\lambda$ (in metri):
 
-$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
+$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{ovvero} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 
 % Satz nur stehen lassen, wenn FS angepasst. "Die beiden Formeln finden sich auch in der Formelsammlung, die bei der Prüfung als Hilfsmittel vorliegt."
 

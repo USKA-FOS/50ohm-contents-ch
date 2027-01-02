@@ -1,7 +1,7 @@
 Poiché le radiofrequenze sono una risorsa disponibile in modo limitato, un utilizzo efficiente di questa risorsa è indispensabile per il funzionamento delle società di comunicazione moderne. La legge sulle telecomunicazioni (LTC) contiene pertanto un mandato diretto all'organo incaricato della gestione delle frequenze (UFCOM), di adottare misure adeguate per garantire un utilizzo efficiente e privo di interferenze (art. 25 cpv. 1 LTC)
 
 ---
-Secondo la legge sulle telecomunicazioni [index:Fernmeldegesetz] (art. 22 LTC), lo spettro delle radiofrequenze [index:Frequenzzuteilung] può essere utilizzato *liberamente* nel rispetto delle norme d'uso. Per determinate frequenze, il Consiglio federale può però richiedere una concessione, una notifica all'UFCOM o un certificato di abilitazione. Per il servizio di radioamatore è necessario un certificato di abilitazione e un nominativo assegnato dall'UFCOM (art. 44 VNF). Quali bande di frequenza siano assegnate a quali servizi radio è indicato nel «Piano nazionale di assegnazione delle frequenze» (NaFZ) dell'UFCOM.
+Secondo la legge sulle telecomunicazioni [index:Fernmeldegesetz] (art. 22 LTC), lo spettro delle radiofrequenze [index:Frequenzzuteilung] può essere utilizzato *liberamente* nel rispetto delle norme d'uso. Per determinate frequenze, il Consiglio federale può però richiedere una concessione, una notifica all'UFCOM o un certificato di abilitazione. Per il servizio di radioamatore è necessario un certificato di abilitazione e un nominativo assegnato dall'UFCOM (art. 44 OUS). Quali bande di frequenza siano assegnate a quali servizi radio è indicato nel «Piano nazionale di assegnazione delle frequenze» (NaFZ) dell'UFCOM.
 
 
 ---

@@ -112,7 +112,7 @@ Per la prossima domanda possiamo procedere esattamente come per la domanda prece
 Per molti radioamatori è difficile rispettare la distanza di sicurezza necessaria con una potenza di trasmissione di, ad esempio, $\qty{100}{\watt}$. In questi casi, l'operatività QRP è una soluzione. Anche con un apparecchio non-QRP, si può ridurre la potenza d’uscita a un valore specifico, come mostrato nella figura [ref:e_ausgangsleistung_ic].
 
 <margin>
-[photo:229:e_ausgangsleistung_ic:Su molti transceiver la potenza d’uscita può essere regolata in modo continuo, o come qui sull'IC-705 a piccoli passi.]
+[photo:229:e_ausgangsleistung_ic:Su molti trasmettitori-ricevitori la potenza d’uscita può essere regolata in modo continuo, o come qui sull'IC-705 a piccoli passi.]
 </margin>
 
 [question:EG511]

@@ -6,10 +6,10 @@ Un collegamento di due resistenze *in serie* viene spesso utilizzato come *parti
 
 <indepth>
 Un importante partitore di tensione si trova ad esempio alla *base* di un transistor in un circuito amplificatore.
-Si parla quindi di partitore di tensione di base. Lo esamineremo più in dettaglio nel capitolo *amplificatore*.
+Si parla quindi di partitore di tensione di base. Lo esamineremo più in dettaglio nel capitolo amplificatore.
 </indepth>
 
-Questa relazione può essere espressa con varie formule, che troviamo nella *raccolta di formule*.:
+Questa relazione può essere espressa con varie formule, che troviamo nella *raccolta di formule*:
 
 $\frac{U_{1}}{U_{2}} = \frac{R_{1}}{R_{2}}$
 

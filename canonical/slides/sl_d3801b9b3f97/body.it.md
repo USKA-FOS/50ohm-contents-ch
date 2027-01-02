@@ -40,10 +40,10 @@ Possibili conseguenze
 ## Non è una licenza illimitata
 
 * In caso di interferenze, l'UFCOM può accertare la causa e ordinare provvedimenti
-* I costi dell'indagine vengono addebitati se l'impianto non corrisponde allo stato della tecnica (Art. 15 ONF)
+* I costi dell'indagine vengono addebitati se l'impianto non corrisponde allo stato della tecnica (Art. 15 OUS)
 * L'autocostruzione richiede responsabilità: tecnicamente impeccabile, emissioni indesiderate ridotte
 * L'immunità alle interferenze è nel proprio interesse
-* Responsabile della EMC: il gestore della stazione radioamatoriale fissa
+* Responsabile dell'EMC: il gestore della stazione radioamatoriale fissa
 
 ---
 [question:VS004]
@@ -55,7 +55,7 @@ Per rispettare la compatibilità elettromagnetica (EMC) prescritta
 * Schermare
 * Mettere a terra
 
-tutti i dispositivi e le parti di dispositivo con oscillazioni ad alta frequenza.
+tutti gli apparecchi e le parti degli apparecchi con oscillazioni ad alta frequenza.
 
 <fragment>
 Protezione dalle interferenze in entrambe le direzioni

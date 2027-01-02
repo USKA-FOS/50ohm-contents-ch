@@ -1,9 +1,9 @@
-I radioamatori possono, in caso di emergenza e catastrofe, aiutare a gestire la situazione di crisi trasmettendo messaggi per e a terzi.
+I radioamatori possono, in caso di emergenza e catastrofe, aiutare a gestire la situazione di crisi trasmettendo messaggi per conto e a favore di terzi.
 
 Quando si riceve una chiamata di soccorso, bisogna concentrarsi e annotare tutte le informazioni ricevute. Le seguenti regole di base devono essere sempre rispettate nella gestione delle chiamate di soccorso:
 * Chi sente una chiamata di soccorso rimane in *ricezione* e annota tutto!
 * Passare alla *trasmissione* solo se si può aiutare e non si disturba il traffico radio!
-* Abbandonare la *frequenza* solo quando si è certi che si sta ricevendo aiuto o che l'emergenza è terminata!
+* Abbandonare la *frequenza* solo quando si è certi che si sta prestando soccorso o che l'emergenza è terminata!
 * Seguire le istruzioni della stazione che chiama soccorso o della stazione di controllo (se presente)!
 * Trasmettere i messaggi in modo completo e letterale ai servizi di soccorso, ai vigili del fuoco o alla polizia!
 
@@ -17,7 +17,7 @@ Chi non presta soccorso a una persona che ha ferito o a una persona in immediato
 </law>
 
 <law>
-Le comunicazioni in caso di emergenza sono consentite secondo [ONF Art. 47](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) cpv. 1. I segnali internazionali di soccorso, urgenza e sicurezza non possono essere utilizzati (cpv. 2 lett. c).
+Le comunicazioni in caso di emergenza sono consentite secondo [OUS Art. 47](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47) cpv. 1. I segnali internazionali di soccorso, urgenza e sicurezza non possono essere utilizzati (cpv. 2 lett. c).
 </law>
 
 <tip>
@@ -46,28 +46,28 @@ Per la domanda seguente, ricordiamo ancora una volta la conversione dall'ora leg
 
 ---
 
-Per le comunicazioni radio di una stazione del servizio mobile aeronautico o marittimo, esistono i segnali internazionali di soccorso *«Mayday» e «SOS»*. Inoltre, esistono i cosiddetti *segnali di urgenza e sicurezza*. Tra questi vi sono, ad esempio, «PAN PAN» e «SÉCURITÉ».
+Per le comunicazioni radio di una stazione del servizio mobile aeronautico o marittimo, esistono i *segnali internazionali di soccorso «Mayday» e «SOS»*. Inoltre, esistono i cosiddetti *segnali di urgenza e sicurezza*. Tra questi vi sono, ad esempio, «PAN PAN» e «SÉCURITÉ».
 
 <indepth>
-Con un *segnale di soccorso*, una stazione del servizio mobile marittimo o aeronautico a bordo di una nave o di un aereo comunica di trovarsi in pericolo. Nella *radiotelefonia* si usa «Mayday»; in telegrafia è «SOS». I *segnali di urgenza e sicurezza*, invece, sono utilizzati in situazioni meno minacciose.
+Con un *segnale di soccorso*, una stazione del servizio mobile marittimo o aeronautico a bordo di una nave o di un aereo comunica di trovarsi in pericolo. Nella radiotelefonia si usa «Mayday»; in telegrafia è «SOS». I *segnali di urgenza e sicurezza*, invece, sono utilizzati in situazioni meno minacciose.
 
-Poiché tutti questi segnali non possono essere utilizzati nel servizio di *radioamatoriale*, in caso di emergenza è opportuno utilizzare altri termini pertinenti, come «emergenza» o «emergency», per attirare l'attenzione su di sé.
+Poiché tutti questi segnali non possono essere utilizzati nel servizio radioamatoriale, in caso di emergenza è opportuno utilizzare altri termini pertinenti, come «emergenza» o «emergency», per attirare l'attenzione su di sé.
 </indepth>
 
 %L'Ordinanza sul radioamatoriale è la legge tedesca. Base giuridica per il divieto di SOS/MAYDAY ONF Art 47 cpv.2
-L'uso di questi segnali di soccorso, urgenza o sicurezza è vietato nel servizio di *radioamatoriale*. Ciò non significa però che non si possano effettuare chiamate di soccorso. Bisogna solo fare attenzione a non utilizzare, ad esempio, MAYDAY.
+L'uso di questi segnali di soccorso, urgenza o sicurezza è vietato nel servizio radioamatoriale. Ciò non significa però che non si possano effettuare chiamate di soccorso. Bisogna solo fare attenzione a non utilizzare, ad esempio, MAYDAY.
 
 [question:BF101]
 [question:BF102]
 %[question:VD105]
 [question:BF103]
 
-L'IARU ha stabilito nei piani di *banda* per la Regione ITU 1 le seguenti *frequenze* di emergenza, da mantenere libere per le comunicazioni radio in caso di catastrofe:
-* $\qty{3760}{\kilo\hertz}$ nella *banda* dei $\qty{80}{\metro}$
-* $\qty{7110}{\kilo\hertz}$ nella *banda* dei $\qty{40}{\metro}$
-* $\qty{14300}{\kilo\hertz}$ nella *banda* dei $\qty{20}{\metro}$
-* $\qty{18160}{\kilo\hertz}$ nella *banda* dei $\qty{17}{\metro}$
-* $\qty{21360}{\kilo\hertz}$ nella *banda* dei $\qty{15}{\metro}$
+L'IARU ha stabilito nei piani di banda per la Regione ITU 1 le seguenti frequenze di emergenza, da mantenere libere per le comunicazioni radio in caso di catastrofe:
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
 
 [question:BF109]
 

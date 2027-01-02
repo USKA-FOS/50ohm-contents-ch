@@ -36,7 +36,7 @@
 </left>
 <right>
 * Accoppiamento in ingresso e in uscita tramite condensatori di accoppiamento
-* Tengono lontane le componenti di tensione continua dall'alimentazione dal punto di funzionamento
+* Tengono lontane dal punto di funzionamento le componenti continue della tensione di alimentazione
 </right>
 ---
 [question:AD412]
@@ -45,7 +45,7 @@
 [picture:136:a_emitterschaltung_schaltbild:Transistor bipolare in configurazione a emettitore comune]
 </left>
 <right>
-* Il condensatore di disaccoppiamento scarica a massa i segnali RF e BF indesiderati dalla tensione di servizio
+* Il condensatore di disaccoppiamento scarica a massa, dalla tensione di servizio, i segnali RF e BF indesiderati
 * Sfasamento tra segnale di ingresso e di uscita: $\qty{180}{\degree}$
 </right>
 ---
@@ -59,7 +59,7 @@
 <right>
 * Il partitore di tensione BIAS viene omesso
 * Il pilotaggio avviene solo tramite il segnale applicato
-* Il giunzione base-emettitore conduce solo quando viene superato circa $\qty{0,5}{\volt}$
+* La giunzione base-emettitore conduce solo quando vengono superati circa $\qty{0,5}{\volt}$
 * Al superamento, scorre una corrente di collettore
 * Caduta di tensione all'uscita
 </right>

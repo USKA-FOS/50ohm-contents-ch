@@ -1,9 +1,9 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen mit den Fragen auf der Webseite abgeglichen.
 
-* Le domaine de fréquences des ondes électromagnétiques est très vaste
+* La bande de fréquences des ondes électromagnétiques est très vaste
 * Les ondes radio n'utilisent qu'une partie de ce spectre
 * Habituellement entre $\qty{30}{\kilo\hertz}$ et $\qty{300}{\giga\hertz}$
-* Pour l'examen, toutes les zones avec leurs désignations sont importantes
+* Pour l'examen, toutes les bandes avec leurs désignations sont importantes
 
 --- style="zoom: 1.25; width: 900px; left: -66px; margin-top: -32px; font-size: 0.8em;"
 
@@ -23,7 +23,7 @@
 | | | | Short Wave | SW |
 | | | | (Ondes courtes) | (OC) |
 | $\qty{30}{\mega\hertz}$ | - | $\qty{300}{\mega\hertz}$ | *Very High Frequency* | *VHF* |
-| | | | (Ultracourtes) | (UC) |
+| | | | (Ondes ultracourtes) | (UC) |
 | $\qty{300}{\mega\hertz}$ | - | $\qty{3000}{\mega\hertz}$ | *Ultra High Frequency* | *UHF* |
 | | | | (Ondes décimétriques) | |
 | $\qty{3}{\giga\hertz}$ | - | $\qty{30}{\giga\hertz}$ | Super High Frequency | SHF |

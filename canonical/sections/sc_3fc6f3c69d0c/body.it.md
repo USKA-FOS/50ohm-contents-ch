@@ -1,7 +1,7 @@
-Le tensioni possono essere determinate con uno strumento di misura. È molto importante impostare correttamente lo strumento e misurare nei punti giusti. Altrimenti si ottengono valori errati o lo strumento viene danneggiato. Se è impostato per errore sulla misura della corrente, può verificarsi addirittura un pericoloso cortocircuito. Le tensioni si misurano con un voltmetro. Poiché le tensioni si misurano in *volt* ($\unit{V}$), il simbolo elettrico per un voltmetro è un cerchio con una V, come mostrato nella figura [ref:n_messgeraete_symbol_spannungsmessgerät].
+Le tensioni possono essere determinate con uno strumento di misura. È molto importante impostare correttamente lo strumento e misurare nei punti giusti. Altrimenti si ottengono valori errati o lo strumento viene danneggiato. Se è impostato per errore sulla misura della corrente, può verificarsi addirittura un pericoloso cortocircuito. Le tensioni si misurano con un voltmetro. Poiché le tensioni si misurano in *volt* ($\unit{V}$), il simbolo circuitale per un voltmetro è un cerchio con una V, come mostrato nella figura [ref:n_messgeraete_symbol_spannungsmessgerät].
 
 <margin>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo elettrico voltmetro]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo circuitale del voltmetro]
 </margin>
 
 ---
@@ -32,7 +32,7 @@ Se si confonde la misura della corrente con quella della tensione o si supera l'
 [question:NI101]
 [question:NI103]
 
-Come vedremo più in dettaglio nelle sezioni [sec:batterien_und_akkus] e [sec:akku], è possibile collegare più batterie in serie per ottenere una tensione più elevata. A tale scopo, il polo positivo di una batteria viene collegato al polo negativo dell'altra batteria. Le due tensioni singole delle batterie si sommano. Se invece si collegano due batterie in serie in modo che poli uguali siano collegati tra loro, le tensioni si sottraggono. Se entrambe le batterie hanno la stessa tensione, si misurerà nessuna tensione, cioè $\qty{0}{\volt}$.
+Come vedremo più in dettaglio nelle sezioni [sec:batterien_und_akkus] e [sec:akku], è possibile collegare più batterie in serie per ottenere una tensione più elevata. A tale scopo, il polo positivo di una batteria viene collegato al polo negativo dell'altra batteria. Le due tensioni singole delle batterie si sommano. Se invece si collegano due batterie in serie in modo che poli uguali siano collegati tra loro, le tensioni si sottraggono. Se entrambe le batterie hanno la stessa tensione, non si misurerà alcuna tensione, cioè $\qty{0}{\volt}$.
 
 
 [question:NB205]

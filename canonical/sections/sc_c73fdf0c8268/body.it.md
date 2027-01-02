@@ -10,7 +10,7 @@ Le tensioni alternate sinusoidali cambiano continuamente il loro valore. Per des
 
 ---
 
-Il *valore di picco* di una tensione alternata $\hat{U}$ corrisponde all'ampiezza, che abbiamo già conosciuto nella sezione [sec:sinusschwingung] (cfr. figura [ref:e_wechselspannung_kenngroessen]). È importante, tra l'altro, per la tenuta in tensione dei condensatori. La figura [ref:e_spannungsfestigkeit_elkos] mostra due condensatori elettrolitici assiali, sui quali è stampata la tenuta in tensione ammissibile. Il valore di picco della tensione applicata non deve superare questo limite, altrimenti si rischia la distruzione del condensatore. Spesso si scelgono componenti con una tenuta in tensione superiore a quella necessaria – sia per motivi di sicurezza sia per prolungarne la durata.
+Il *valore di picco* di una tensione alternata $\hat{U}$ corrisponde all'ampiezza, che abbiamo già conosciuto nella sezione [sec:sinusschwingung] (cfr. figura [ref:e_wechselspannung_kenngroessen]). È importante, tra l'altro, per la tenuta in tensione dei condensatori. La figura [ref:e_spannungsfestigkeit_elkos] mostra due condensatori elettrolitici con terminali a filo, sui quali è stampata la tenuta in tensione ammissibile. Il valore di picco della tensione applicata non deve superare questo limite, altrimenti si rischia la distruzione del condensatore. Spesso si scelgono componenti con una tenuta in tensione superiore a quella necessaria – sia per motivi di sicurezza sia per prolungarne la durata.
 
 <margin>
 [photo:198:e_spannungsfestigkeit_elkos:Condensatori elettrolitici con tenuta in tensione di 16 volt e 25 volt]

@@ -6,7 +6,7 @@ En particulier, les champs générés à des puissances d'émission plus élevé
 
 ---
 <law>
-Le texte complet de la loi se trouve dans l'[Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13). Pour nous, les chapitres 3 et l'annexe 2 sont particulièrement importants.
+Le texte complet de la loi se trouve dans l'[Ordonnance sur la protection contre le rayonnement non ionisant](https://www.fedlex.admin.ch/eli/cc/2000/38/de#art_13). Pour nous, le chapitre 3 et l'annexe 2 sont particulièrement importants.
 </law>
 
 Le législateur a fixé des valeurs limites pour le rayonnement des installations d’émission, qui servent principalement à protéger les personnes. Les valeurs limites figurent dans l'*Ordonnance sur la protection contre le rayonnement non ionisant (ORNI), les valeurs limites d’immission dans son annexe 2*. Le respect de ces valeurs incombe à l'exploitant d'une installation d'émission. Cela vaut aussi bien pour les opérateurs de réseaux mobiles que pour chaque radioamateur qui exploite une installation de radioamateur. Les cantons sont responsables de l'exécution de l'ORNI.

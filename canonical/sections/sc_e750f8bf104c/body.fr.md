@@ -68,7 +68,7 @@ $s = \frac{\sqrt{P_\text{d}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{d}} - \sqrt{P_\t
 
 3. Adaptation à la notation utilisée ici
 
-En remplaçant les noms des variables ($s \rightarrow \text{ROS}$ et $P_\text{d} \rightarrow P_\text{v}$ pour la puissance directe), on obtient exactement la formule cible :
+En remplaçant les noms des variables ($s \rightarrow \text{ROS}$ et $P_\text{d} \rightarrow P_\text{v}$ pour la puissance incidente), on obtient exactement la formule cible :
 
 $\text{ROS} = \frac{\sqrt{P_\text{v}} + \sqrt{P_\text{r}}}{\sqrt{P_\text{v}} - \sqrt{P_\text{r}}}$
 </indepth>

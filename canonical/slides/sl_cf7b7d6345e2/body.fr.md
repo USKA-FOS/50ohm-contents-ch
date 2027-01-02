@@ -81,7 +81,7 @@
 
 * Peut aussi être utilisé pour épeler des noms ou des lieux
 * Il existe des variantes (Nancy, Sugar, Ocean, Queen,…) qui peuvent être utilisées en plus
-* Épeler les voyelles accentuées comme Alfa Echo, Oscar Echo, Uniform Echo
+* Épeler les voyelles avec tréma comme Alfa Echo, Oscar Echo, Uniform Echo
 
 ---
 [question:BA103]

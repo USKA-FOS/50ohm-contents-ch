@@ -22,7 +22,7 @@ Calcolo preciso: $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sq
 
 ## Rosmetro
 
-Misura contemporaneamente la potenza di trasmissione verso l'antenna e la potenza riflessa, riflessa
+Misura contemporaneamente la potenza di trasmissione verso l'antenna e la potenza riflessa di ritorno
 
 <left>
 [photo:144:swr_meter:Un semplice rosmetro per determinare il rapporto d’onda stazionaria]
@@ -34,13 +34,13 @@ Misura contemporaneamente la potenza di trasmissione verso l'antenna e la potenz
 Viene inserito tra il trasmettitore-ricevitore e l'antenna o è già integrato nel trasmettitore-ricevitore
 
 <left>
-[picture:670:n_trx_kabel_swr_antenne:Schema rosmetro tra trasmettitore-ricevitore e antenna]
+[picture:670:n_trx_kabel_swr_antenne:Schema di principio di un rosmetro tra trasmettitore-ricevitore e antenna]
 </left>
 <right>
 [photo:1011:n_swr_display:Display di un trasmettitore-ricevitore, scala ROS incorniciata in arancione]
 </right>
 <note>
-Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rapporto d’onda stazionaria durante la trasmissione, l'S-metro l'intensità del segnale durante la ricezione
+Rosmetro e S-metro si assomigliano, ma sono diversi: il rosmetro misura il rapporto d’onda stazionaria durante la trasmissione, l'S-metro l'intensità del segnale durante la ricezione
 </note>
 
 ---
@@ -70,7 +70,7 @@ Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rappor
 ---
 ## Cattivo adattamento
 
-* Con cattivo adattamento viene indicato quasi infinito ($\infty$)
+* Con cattivo adattamento viene indicato un valore prossimo all'infinito ($\infty$)
 * Nessuna antenna collegata, linea di trasmissione interrotta o in cortocircuito
 * Cattivo adattamento dell'antenna o linea di trasmissione danneggiata
 * Nel peggiore dei casi può distruggere il trasmettitore
@@ -92,9 +92,9 @@ Rosmetro e S-metro suonano simili, ma sono diversi: il rosmetro misura il rappor
 ## Elevata attenuazione del cavo
 
 * Riduce il segnale riflesso
-* Porta a una falsificazione della misurazione
+* Porta a una misurazione falsata
 * Ad esempio con cavo lungo
-* Il segnale viene ridotto all'andata e al ritorno
+* Il segnale viene attenuato all'andata e al ritorno
 
 ---
 [question:NG208]

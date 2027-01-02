@@ -8,13 +8,13 @@ Il est bien sûr également réglementé ce qui est précisément désigné comm
 
 [question:VA201]
 
-La définition générale d'une station radio du règlement des radiocommunications (RR) s'applique également aux stations de radioamateur. Le règlement des radiocommunications définit donc simplement la station de radioamateur comme « une station radio du service de radioamateur ».
+La définition générale d'une station radio du règlement des radiocommunications (RR) s'applique également aux stations de radioamateur. Le règlement des radiocommunications définit donc simplement la station de radioamateur comme « une station radio du service d'amateur ».
 
 [question:VA202]
 
 Internationalement, le règlement des radiocommunications (RR) limite le contenu : les communications radio entre stations de radioamateur de différents pays doivent se limiter à des messages liés à l'objet du service de radioamateur et à des remarques de nature personnelle. Ce point est approfondi dans [sec:nur_mit_afu_stellen]. Pour nos correspondants radio dans d'autres États, il peut également exister des réglementations nationales propres. Celles-ci doivent être respectées.
 
-Il doit également être toujours clair que le contenu d'une liaison radio peut et peut être écouté par n'importe qui. Toutes les déclarations sont des paroles prononcées publiquement. Il convient donc de s'exprimer de manière consciente et de rester toujours juste et poli. En revanche, la parole non prononcée publiquement est particulièrement protégée, point sur lequel nous reviendrons.
+Il doit également être toujours clair que le contenu d'une liaison radio peut être écouté par n'importe qui et que chacun est autorisé à le faire. Toutes les déclarations sont des paroles prononcées publiquement. Il convient donc de s'exprimer de manière consciente et de rester toujours juste et poli. En revanche, la parole non prononcée publiquement est particulièrement protégée, point sur lequel nous reviendrons.
 
 [question:VA302]
 

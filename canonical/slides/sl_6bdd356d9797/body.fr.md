@@ -1,4 +1,4 @@
-## Calcul de la puissance rayonnée efficace (ERP)
+## Calcul de la puissance rayonnée effective (ERP)
 
 * Ne prendre en compte que l'énergie qui arrive effectivement à l'antenne – les pertes de câble sont soustraites
 * L'ERP est calculée comme le produit de la puissance fournie et du gain d'antenne (par rapport à un dipôle demi-onde)

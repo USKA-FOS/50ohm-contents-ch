@@ -16,7 +16,7 @@
 [picture:1005:a_impulsbreite:Détermination de la largeur d'impulsion d'un signal rectangulaire non idéal]
 </left>
 <right>
-Définition : La largeur d'impulsion se situe à 50 % de la valeur crête
+Définition : La largeur d'impulsion se situe à 50 % de la valeur de crête
 </right>
 ---
 [question:AI303]
@@ -28,7 +28,7 @@ Définition : La largeur d'impulsion se situe à 50 % de la valeur crête
 </left>
 <right>
 * Le déclencheur évalue le signal présent
-* Par ex. la tension 0 traversée de négatif à positif
+* Par ex. la tension passe par 0 de négatif à positif
 * Ainsi, une image stable peut être affichée pour une onde
 </right>
 ---
@@ -42,7 +42,7 @@ Définition : La largeur d'impulsion se situe à 50 % de la valeur crête
 <right>
 * Pour mesurer la tension
 * Pointe construite en crochet ou en aiguille
-* La masse de référence est généralement via une pince crocodile séparée
+* La masse de référence est généralement reliée par une pince crocodile séparée
 * Les sondes 10:1 divisent la tension par dix
 </right>
 ---

@@ -14,12 +14,12 @@
 
 ## International Amateur Radio Union
 
-* Associazione di federazioni nazionali di radioamatori
+* Raggruppamento di associazioni nazionali di radioamatori
 * *Coesistenza ordinata a livello mondiale delle diverse modalità operative sulle bande radioamatoriali*
-* Pubblica i piani di banda IARU
+* Pubblica i piani di banda dell'IARU
 
 <note>
-* Autoregolamentazione del radioamatoriale
+* Autoregolamentazione dell'attività radioamatoriale
 * L'USKA rappresenta i radioamatori svizzeri nell'IARU
 * È possibile diventare membri dell'USKA: https://uska.ch/de/uska-beitreten/
 </note>

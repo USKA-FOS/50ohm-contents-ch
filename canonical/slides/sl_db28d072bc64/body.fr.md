@@ -2,14 +2,14 @@
 
 ## Documentation de l'installation radio
 
-* Les radioamateurs doivent tenir une documentation de leur installation radio (art. 48 VNF)
+* Les radioamateurs doivent tenir une documentation de leur installation radio (art. 48 OUS)
 * Elle ne doit pas être soumise préventivement
 * La conserver à la station de radioamateur et la mettre à disposition de l'OFCOM sur demande
 
 ---
 ## Contenu de la documentation
 
-* Inventaire des émetteurs et récepteurs : plages de fréquences, types d'émission et puissance
+* Inventaire des émetteurs et récepteurs : bandes de fréquences, types d'émission et puissance
 * Caractéristiques de l'installation d'antenne :
   * Preuve que les exigences sont respectées, p. ex. distances de sécurité et calculs ORNI
   * Diagrammes d'antenne
@@ -46,7 +46,7 @@ p. ex. mât d'antenne supplémentaire, changement d'antenne ou puissance d'émis
 ---
 ## Preuve
 
-* Par calcul ou mesure de champ, documentée de manière traçable
+* Par calcul ou mesure de l'intensité de champ, documentée de manière traçable
 * Méthodes de calcul :
   * Procédure d'évaluation simplifiée
   * Calcul en champ lointain

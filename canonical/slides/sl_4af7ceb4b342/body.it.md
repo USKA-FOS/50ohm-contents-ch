@@ -2,7 +2,7 @@
 [photo:1003:n_linkstrecken_HB9:Posizione Titlis impianto della SWISS-ARTG, Dieter HB9CJD durante l'installazione del collegamento HAMNET verso HB9BA (Weissenstein), uno specchio da 85 cm per 5 GHz]
 </left>
 <right>
-* Collegamento radio permanente tra due stazioni radioamatoriali
+* Collegamento radio fisso tra due stazioni radioamatoriali
 * Stazione non presidiata
 * Solo tramite associazioni di radioamatori
 * Comunicazione all'UFCOM (eGov)

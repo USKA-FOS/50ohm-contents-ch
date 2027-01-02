@@ -19,6 +19,6 @@ Quale status è stato assegnato al servizio di radioamatore in Svizzera nelle si
 Si noti che le assegnazioni primarie e secondarie possono essere regolate diversamente in altri paesi. Pertanto, prima di iniziare l'attività all'estero, è necessario informarsi sulle rispettive disposizioni del paese ospitante.
 
 % Qui verificare bene se questo testo è corretto per HB.
-Ad esempio, una parte della banda radioamatoriale dei $\qty{70}{\centi\metro}$ è utilizzata anche per applicazioni nei settori industriale, scientifico e medico (ISM) e da elettrodomestici. Lì si trovano, ad esempio, segnali di apriporta per garage, stazioni meteorologiche wireless, chiavi per auto, antifurti o sensori di pressione dei pneumatici.
-In Svizzera, la radioamatoriale in questa banda di frequenza è secondaria, in Germania è primaria. Tuttavia, in entrambi i paesi deve accettare interferenze da applicazioni ISM (Regolamento delle radiocomunicazioni, numero 5.280).
+Ad esempio, una parte della banda radioamatoriale dei $\qty{70}{\centi\meter}$ è utilizzata anche per applicazioni nei settori industriale, scientifico e medico (ISM) e da elettrodomestici. Lì si trovano, ad esempio, segnali di apriporta per garage, stazioni meteorologiche wireless, chiavi per auto, immobilizzatori o sensori di pressione dei pneumatici.
+In Svizzera, il servizio di radioamatore in questa banda di frequenza è secondario, in Germania è primario. Tuttavia, in entrambi i paesi deve accettare interferenze da applicazioni ISM (Regolamento delle radiocomunicazioni, numero 5.280).
 </attention>

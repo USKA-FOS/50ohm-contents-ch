@@ -79,7 +79,7 @@ Dans le champ proche rayonnant, le rapport entre l’intensité du champ électr
 
 $Z_0 = \sqrt{\dfrac{\mu_0}{\varepsilon_0}} \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 
-L’impédance d’onde de l’espace libre relie les grandeurs de champ électriques et magnétiques entre elles. C’est une mesure de la force de l’intensité du champ électrique par rapport à l’intensité du champ magnétique.
+L’impédance d’onde de l’espace libre relie les grandeurs de champ électriques et magnétiques entre elles. C’est une mesure de l’intensité du champ électrique par rapport à l’intensité du champ magnétique.
 
 [question:AK102]
 

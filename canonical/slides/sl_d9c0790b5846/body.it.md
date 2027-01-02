@@ -28,12 +28,12 @@
 ## Sezioni USKA (gruppi locali)
 
 * Trova la [sezione](https://uska.ch/de/funkamateure/die-uska/sektionen/) più vicina tramite il sito web USKA
-* I membri locali facilitano l'ingresso nel hobby
+* I membri locali facilitano l'ingresso nell'hobby
 * Le sezioni («gruppi locali») organizzano incontri regolari
 
 ---
 
-## Membri collettivi USKA
+## Membri collettivi dell'USKA
 
 * Sono [associazioni radioamatoriali](https://uska.ch/de/funkamateure/die-uska/kollektivmitglieder/) affiliate all'USKA
 * Associazioni indipendenti, team per contest, stazioni club di università e altre istituzioni legate al radioamatorismo

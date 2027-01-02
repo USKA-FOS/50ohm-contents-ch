@@ -1,7 +1,7 @@
 ## Violazioni e conseguenze
 
 * L'UFCOM vigila sul rispetto della legge sulle telecomunicazioni (art. 58 LTC)
-* In caso di violazioni, minacciano multe e ulteriori misure
+* In caso di violazioni, sono previste multe e ulteriori misure
 
 ---
 
@@ -21,10 +21,10 @@ Fino a 100 000 CHF, in caso di negligenza fino a 50 000 CHF, tra l'altro per:
 * Richiedere la rimozione della carenza
 * Limitare o vietare l'attività
 * Imporre condizioni o *ritirare il certificato di abilitazione* (art. 58 LTC)
-* *Revocare il nominativo* (art. 11 OAR)
+* *Revocare il nominativo* (art. 11 ORAT)
 * Sequestrare impianti radio non conformi (art. 33 LTC)
 
 ---
 
-* Partecipazione al servizio di radioamatore solo con certificato di abilitazione e nominativo (art. 44 OIT)
+* Partecipazione al servizio di radioamatore solo con certificato di abilitazione e nominativo (art. 44 OUS)
 * Se manca uno dei due, non si può più trasmettere

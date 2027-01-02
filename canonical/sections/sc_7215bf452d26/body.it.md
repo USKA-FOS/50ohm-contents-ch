@@ -6,7 +6,7 @@ Nella sezione [sec:dipol] abbiamo trattato il dipolo come forma base di tutte le
 
 <law>
 I valori limite che un impianto trasmittente deve rispettare sono stabiliti nell'Ordinanza sulla protezione dalle radiazioni non ionizzanti
-([ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/de)). L'*ORNI* è piuttosto estesa e riguarda anche i servizi di radiocomunicazione commerciali. Pertanto, qui è riassunto quanto rilevante per gli impianti radioamatoriali:
+([ORNI](https://www.fedlex.admin.ch/eli/cc/2000/38/de)). L'*ORNI* è piuttosto estesa e riguarda anche i servizi di radiocomunicazione commerciali. Pertanto, qui è riassunto ciò che è rilevante per gli impianti radioamatoriali:
 
 *Valori limite per gli impianti di antenne radioamatoriali* 
 
@@ -29,7 +29,7 @@ I valori limite dell'ORNI devono essere rispettati da un impianto trasmittente i
 
 ---
 
-Quanto fortemente un'antenna irradia nella sua direzione del lobo principale è espresso dal *fattore di guadagno* riferito al dipolo a semionda. Questo indica quanto meglio un'antenna irradia nella rispettiva direzione del lobo principale rispetto a un dipolo a semionda. Un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda significa, ad esempio, che un'antenna nella direzione del lobo principale irradia il doppio più forte di un dipolo a semionda nella sua direzione del lobo principale.
+Quanto fortemente un'antenna irradia nella sua direzione del lobo principale è espresso dal *fattore di guadagno* riferito al dipolo a semionda. Questo indica quanto meglio un'antenna irradia nella rispettiva direzione del lobo principale rispetto a un dipolo a semionda. Un fattore di guadagno di $\num{2}$ rispetto al dipolo a semionda significa, ad esempio, che un'antenna nella direzione del lobo principale irradia con un’intensità doppia di un dipolo a semionda nella sua direzione del lobo principale.
 
 <indepth>
 Invece del fattore di guadagno delle antenne, viene spesso indicato il «guadagno in decibel ($\unit{\dB}$)». L'unità decibel è trattata nella sezione [sec:dezibel_1].

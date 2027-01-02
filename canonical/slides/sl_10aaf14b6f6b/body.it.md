@@ -23,7 +23,7 @@
 ## Scarica dei condensatori
 
 * Senza interventi la carica si dissipa lentamente – ma non abbastanza velocemente per la sicurezza
-* Cortocircuitare direttamente i condensatori è pericoloso e può portare a scosse mortali o incendi
+* Cortocircuitare direttamente i condensatori è pericoloso e può portare a scosse elettriche mortali o incendi
 
 ---
 ## Scarica sicura con una resistenza

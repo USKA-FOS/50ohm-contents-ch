@@ -19,7 +19,7 @@ $1\ \mathrm{C} = 1\ \mathrm{A} \cdot 1\ \mathrm{s} = 1\ \mathrm{As}$
 
 Il coulomb viene quindi anche chiamato **amperesecondo (As)**.
 
-Confronta con la **ampereora (Ah)** usuale per indicare la capacità della batteria:
+Confronta con l'**ampereora (Ah)** usuale per indicare la capacità della batteria:
 
 $1\ \mathrm{Ah} = 3600\ \mathrm{As} = 3600\ \mathrm{C}$
 </indepth>

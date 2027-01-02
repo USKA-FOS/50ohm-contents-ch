@@ -1,12 +1,12 @@
-* Le frequenze radio possono essere utilizzate *liberamente* nel rispetto delle condizioni d'uso (art. 22 FMG)
-* Per determinate frequenze è necessario: concessione, notifica o certificato di abilitazione
-* Radioamatoriale: certificato di abilitazione e nominativo (art. 44 VNF)
-* Assegnazione delle gamme di frequenza ai servizi di radiocomunicazione: Piano nazionale di assegnazione delle frequenze (NaFZ) dell'UFCOM
+* Le frequenze radio possono essere utilizzate *liberamente* nel rispetto delle condizioni d'uso (art. 22 LTC)
+* Per determinate frequenze sono necessari una concessione, una notifica o un certificato di abilitazione
+* Attività radioamatoriale: certificato di abilitazione e nominativo (art. 44 OUS)
+* Assegnazione delle bande di frequenza ai servizi di radiocomunicazione: Piano nazionale di assegnazione delle frequenze (NaFZ) dell'UFCOM
 
 ---
 
-* Il radioamatoriale può essere svolto solo sulle frequenze assegnate
-* Le gamme di frequenza sono sì concordate a livello internazionale
+* L'attività radioamatoriale può essere svolta solo sulle frequenze assegnate
+* Le bande di frequenza sono sì concordate a livello internazionale
 * *Ma* le disposizioni nazionali sono determinanti
 
 ---
@@ -14,9 +14,9 @@
 ---
 [question:VO037]
 ---
-## Gamme di frequenza per il servizio di radioamatore
+## Bande di frequenza per il servizio di radioamatore
 
-* Sono regolamentate in Svizzera nell'allegato 4 della *VVNF*, oltre che nel NaFZ e nelle Radio Interface Regulations (RIR)
+* Sono regolamentate in Svizzera nell'allegato 4 della *OUUS*, oltre che nel NaFZ e nelle Radio Interface Regulations (RIR)
 * Due tabelle: Autorizzazione radioamatoriale (HB9) e NOVICE (HB3)
 * Trasmissione solo sulle frequenze assegnate all'autorizzazione
 
@@ -35,11 +35,11 @@
 ## Tabella ausiliaria
 
 <left>
-[photo:1004:hb9_frequenzen:Estrazione della tabella ausiliaria]
+[photo:1004:hb9_frequenzen:Estratto della tabella ausiliaria]
 </left>
 <right>
-* Allegato 4 VVNF = «Tabella ausiliaria»
-* Viene emesso all'esame
+* Allegato 4 OUUS = «Tabella ausiliaria»
+* Viene consegnata durante l'esame
 * Non imparare a memoria, ma saperla leggere correttamente
 </right>
 

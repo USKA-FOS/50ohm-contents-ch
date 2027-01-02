@@ -11,7 +11,7 @@ La corrente elettrica si misura con un amperometro. Poiché le correnti si misur
 Per determinare l'intensità di corrente in un componente, si collega lo strumento di misura *in serie* con quel componente. In questo modo, attraverso lo strumento scorre la stessa corrente che attraversa il componente. Per fare ciò, si interrompe il conduttore in un punto adatto e si inserisce lo strumento di misura nel circuito. Nella figura [ref:n_messgeraete_strommessung] viene mostrato un modo possibile per inserire un amperometro in un circuito.
 
 <danger>
-Gli amperometri hanno una resistenza molto piccola, in modo da non influenzare il circuito durante la misurazione. Se si collegasse un amperometro direttamente ai due poli di una batteria, si creerebbe un pericoloso cortocircuito. Questo deve essere assolutamente evitato, poiché potrebbe anche far scattare il fusibile interno dello strumento, che poi dovrebbe essere sostituito.
+Gli amperometri hanno una resistenza molto piccola, in modo da non influenzare il circuito durante la misurazione. Se si collegasse un amperometro direttamente ai due poli di una batteria, si creerebbe un pericoloso cortocircuito. Questo deve essere assolutamente evitato, poiché potrebbe anche far scattare il fusibile miniatura interno dello strumento, che poi dovrebbe essere sostituito.
 </danger>
 
 <webtip>

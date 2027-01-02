@@ -47,7 +47,7 @@ Per trovare rapidamente un corrispondente
 * Ma può essere utilizzata l'intera area «SSB»
 
 ---
-## Intervalli di frequenza riservati
+## Bande di frequenza riservate
 
 * Relè, uscita («repeater output»): solo ascolto
 * Relè, ingresso («repeater input»): solo trasmissione, per utilizzare un determinato relè

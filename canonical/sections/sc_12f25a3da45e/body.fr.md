@@ -114,7 +114,7 @@ Comme diélectrique, c'est-à-dire couche isolante, différents matériaux peuve
 Selon la construction, on distingue également :
 
 * Les condensateurs fixes sous forme de condensateurs céramiques, condensateurs à film et condensateurs électrolytiques
-* Les condensateurs variables sous forme de condensateurs rotatifs et de condensateurs ajustables (trimmers)
+* Les condensateurs variables sous forme de condensateurs variables et de condensateurs ajustables (trimmers)
 
 ---
 

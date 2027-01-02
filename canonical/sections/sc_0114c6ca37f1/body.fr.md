@@ -14,7 +14,7 @@ La bande de fréquences des ondes électromagnétiques est très étendue. Pour 
 | Extremely High Frequency | EHF | $\qty{30}{\giga\hertz}$ - $\qty{300}{\giga\hertz}$ | Ondes millimétriques | 6mm, 4mm, 2,5mm, 2mm, 1mm |
 [table:n_frequenzspektrum_bereiche_HB:Bandes de fréquences et leurs désignations usuelles]
 
-*exclus la limite inférieure ; inclus la limite supérieure
+*limite inférieure exclue ; limite supérieure incluse
 
 <indepth>
 High Frequency (HF) est aussi appelée Shortwave (SW). D’où le terme SWL pour les auditeurs (Short Wave Listener). Ce sont des personnes qui écoutent seulement, mais n’émettent pas elles-mêmes.

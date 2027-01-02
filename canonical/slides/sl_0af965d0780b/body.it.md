@@ -1,4 +1,4 @@
-## Attenuazione angolare nelle antenne direttive
+## Attenuazione angolare nelle antenne direzionali
 <left>
 [picture:950:a_richtantenne_personenschutz:Con un angolo di $\qty{40}{\degree}$ sotto l'asse del lobo principale di radiazione, la potenza irradiata è inferiore di $\qty{6}{\dB}$ rispetto all'angolo di $\qty{0}{\degree}$.]
 </left>

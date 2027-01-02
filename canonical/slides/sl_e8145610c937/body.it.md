@@ -37,7 +37,7 @@
 [picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* La tensione di emettitore frena il flusso di corrente e previene forti oscillazioni.
+* La tensione di emettitore frena il flusso di corrente e previene forti fluttuazioni.
 * Le variazioni di temperatura influenzano meno il transistor.
 * $\rightarrow$ Il transistor rimane affidabile e funziona in modo uniforme.
 </right>
@@ -46,7 +46,7 @@
 [picture:140:a_kollektorschaltung_schaltbild:Amplificatore in circuito a collettore comune di un transistor bipolare]
 </left>
 <right>
-* Accoppiamento e disaccoppiamento dei segnali alla base e all'emettitore tramite *condensatori di accoppiamento*
+* Accoppiamento di ingresso e di uscita dei segnali alla base e all'emettitore tramite *condensatori di accoppiamento*
 * Tengono lontane le componenti di tensione continua dallo stadio amplificatore
 * Il punto di funzionamento viene stabilizzato
 </right>
@@ -80,7 +80,7 @@
 ### Stadio buffer
 
 * Spesso utilizzato come stadio buffer tra l'oscillatore e altre parti del circuito
-* Carica l'oscillatore in modo ad alta impedenza
+* Carica l'oscillatore con un'impedenza elevata
 * $\rightarrow$ Meno corrente dall'oscillatore
 * $\rightarrow$ Disaccoppiamento
 * $\rightarrow$ Migliore stabilizzazione di frequenza dell'oscillatore

@@ -4,7 +4,7 @@ Chaque réparation commence par la recherche de la panne. Bien sûr, l'appareil 
 
 En particulier avec les alimentations à découpage courantes aujourd'hui pour les étages finaux à transistors, la tension présente sur certaines bornes de condensateur est supérieure à la tension nominale du secteur. Avec les étages finaux à tubes, la tension est encore nettement plus élevée ! C'est mortel !
 
-Sans intervention supplémentaire, la charge ne se dissiperait que progressivement. Pour plus de sécurité, on peut décharger les condensateurs. Les court-circuiter directement n'est pas une bonne idée. Avec cette méthode, un choc électrique mortel est tout à fait possible. Dans le meilleur des cas, les courants de court-circuit élevés peuvent détruire les condensateurs et d'autres composants et déclencher un incendie.
+Sans intervention supplémentaire, la charge ne se dissiperait que progressivement. Pour plus de sécurité, on peut décharger les condensateurs. Les court-circuiter directement n'est pas une bonne idée. Avec cette méthode, un choc électrique mortel est tout à fait possible. Dans le cas le moins grave, les courants de court-circuit élevés peuvent détruire les condensateurs et d'autres composants et déclencher un incendie.
 
 Avec une résistance isolée de haute valeur, la décharge est lente et sûre. La résistance doit être adaptée à la tension du condensateur et suffisamment puissante. La puissance au début de la décharge est déterminante : $P = \frac{U^2}{R}$. Avec $\qty{400}{\volt}$ et $\qty{100}{\kilo\ohm}$, cela fait $\qty{1,6}{\watt}$.
 

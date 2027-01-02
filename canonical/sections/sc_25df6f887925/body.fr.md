@@ -2,7 +2,7 @@
 [picture:735:aufbau_sender:Diagramme en blocs d'un émetteur AM simple]
 </margin>
 
-La figure [ref:aufbau_sender] montre de quels composants on peut construire un émetteur AM. Certains blocs nous sont déjà connus du récepteur, d'autres sont nouveaux :
+La figure [ref:aufbau_sender] montre avec quels composants on peut construire un émetteur AM. Certains blocs nous sont déjà connus du récepteur, d'autres sont nouveaux :
 1. Microphone : Le microphone convertit les ondes sonores de la parole en oscillations électriques basse fréquence. On peut aussi utiliser, par exemple pour des modes de transmission numériques, le signal basse fréquence de la sortie audio d'un ordinateur.
 2. Amplificateur basse fréquence : Le signal du microphone ou de l'ordinateur est d'abord amplifié.
 3. Mélangeur : Le mélangeur combine la porteuse haute fréquence générée par l'oscillateur (4) avec l'oscillation basse fréquence du microphone ou de l'ordinateur. Cela a pour effet que la porteuse haute fréquence est modulée en amplitude par le signal vocal ou de données.
@@ -13,7 +13,7 @@ La figure [ref:aufbau_sender] montre de quels composants on peut construire un �
 8. Antenne : Le signal haute fréquence est maintenant envoyé à l'antenne et rayonné par celle-ci sous forme d'onde radio.
 
 <indepth>
-Lorsqu'un mélangeur combine deux signaux, cela correspond mathématiquement à une multiplication des deux signaux. C'est pourquoi on retrouve aussi la croix de multiplication dans le symbole en bloc du mélangeur. Le fonctionnement précis d'un mélangeur est traité dans la section [sec:mischer].
+Lorsqu'un mélangeur combine deux signaux, cela correspond mathématiquement à une multiplication des deux signaux. C'est pourquoi on retrouve aussi la croix de multiplication dans le symbole de bloc du mélangeur. Le fonctionnement précis d'un mélangeur est traité dans la section [sec:mischer].
 </indepth>
 
 [question:NF401]

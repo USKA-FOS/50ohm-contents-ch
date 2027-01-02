@@ -11,7 +11,7 @@ En revanche, lorsque l’impédance d’alimentation de l’antenne et l’impé
 La qualité de l’adaptation de l’antenne peut être mesurée. En simplifiant, on détermine la quantité de puissance d’émission réfléchie par l’antenne. La valeur mesurée affichée par l’appareil de mesure s’appelle le *rapport d’ondes stationnaires*. L’abréviation SWR, dérivée du terme anglais « standing wave ratio », est généralement utilisée. Pour déterminer le ROS, on utilise un *ROS-mètre*, abrégé en *ROS-mètre*.
 
 <indepth>
-Un ROS-mètre mesure simultanément la puissance d’émission incidente que l’émetteur envoie vers l’antenne et la puissance réfléchie qui a été réfléchie. Cela peut être bien observé sur le ROS-mètre de la figure [ref:swr_meter_kreuzzeiger], qui affiche séparément la puissance incidente et réfléchie. Cependant, le ROS n’indique pas directement le rapport de ces deux valeurs mesurées, mais est calculé de manière un peu plus complexe comme $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$, où $P_\text{V}$ est la puissance incidente et $P_\text{R}$ la puissance réfléchie.
+Un ROS-mètre mesure simultanément la puissance d’émission incidente que l’émetteur envoie vers l’antenne et la puissance réfléchie. Cela peut être bien observé sur le ROS-mètre de la figure [ref:swr_meter_kreuzzeiger], qui affiche séparément la puissance incidente et réfléchie. Cependant, le ROS n’indique pas directement le rapport de ces deux valeurs mesurées, mais est calculé de manière un peu plus complexe comme $\text{SWR} = \frac {\sqrt{P_\text{V}}+\sqrt{P_\text{R}}} { \sqrt{P_\text{V}}-\sqrt{P_\text{R}}}$, où $P_\text{V}$ est la puissance incidente et $P_\text{R}$ la puissance réfléchie.
 </indepth>
 
 <margin>

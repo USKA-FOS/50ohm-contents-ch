@@ -104,7 +104,7 @@ Exemple USB :
 [question:EE207]
 
 ---
-## Amplification du microphone
+## Gain du microphone
 * Avec la puissance BF, la puissance HF est contrôlée
 * Un microphone trop faible entraîne moins de puissance de sortie à l’émetteur
 * Une amplification du microphone trop forte peut causer des perturbations chez les stations sur des fréquences très proches

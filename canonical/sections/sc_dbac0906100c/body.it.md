@@ -35,7 +35,7 @@ Come contrappeso si usa spesso un breve tratto di filo (almeno un ventesimo dell
 
 ---
 
-Invece di un circuito Fuchs o di un trasformatore si può utilizzare anche una linea bifilare di lunghezza $\lambda / 4$. In questo caso si parla di *antenna Zeppelin* (cfr. figura [ref:a_zeppelinantenne]). Come una linea trasforma un'impedanza lo esamineremo più in dettaglio in una sezione successiva.
+Invece di un circuito Fuchs o di un trasformatore si può utilizzare anche una linea bifilare di lunghezza $\lambda / 4$. In questo caso si parla di *antenna Zeppelin* (cfr. figura [ref:a_zeppelinantenne]). Come una linea trasforma un'impedenza lo esamineremo più in dettaglio in una sezione successiva.
 
 La denominazione risale all'impiego di queste antenne sui dirigibili. Grazie alla linea bifilare lunga $\lambda / 4$, l'alta tensione si presenta solo alla sua estremità e quindi lontano dal dirigibile riempito di gas (cfr. figura [ref:a_zeppelinantenne_foto]).
 

@@ -1,9 +1,9 @@
 %ARK: Grundhelvetisierung durchgeführt
 
-* Les radioamateures HB3 et HB9 peuvent enseigner des cours pour la concession respective
-* L'association doit avoir une autorisation d’émettre OFCOM valide
+* Les radioamatrices HB3 et HB9 peuvent donner des cours pour la concession respective
+* L'association doit avoir une autorisation d’émettre valide de l’OFCOM
 * Cela permet aux participants du cours d'émettre sous la surveillance constante d'un radioamateur CEPT (HB9)
-* Indicatif de station de club + opératrice Silvia
+* Indicatif d’appel de station de club + opératrice Silvia
 
 <note>
 * Il n'existe pas d'indicatifs spéciaux pour la formation

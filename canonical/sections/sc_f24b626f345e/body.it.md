@@ -13,5 +13,5 @@ Quanto dura la scarica dipende dalla capacità e dalla resistenza. Con $\qty{470
 [question:AK201]
 
 <tip>
-Per essere veramente al sicuro, si possono indossare guanti isolanti di una classe di protezione sufficiente. Ovviamente, si deve utilizzare solo utensile isolato.
+Per essere veramente al sicuro, si possono indossare guanti isolanti di una classe di protezione sufficiente. Ovviamente, si devono utilizzare solo utensili isolati.
 </tip>

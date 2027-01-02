@@ -1,7 +1,7 @@
 %in Issue #107 hat es diverse Infos zu dem Thema. Vorläufig wird diese Seite aber nicht vertieft.
 % Bezogen auf #107 Letzer Absatz: Den sollte man nicht erwähnen! (Damit nicht noch andere auf diese Spitzfindigkeit kommen)
 
-Una particolarità nel radioamatoriale è l'obbligo di un linguaggio aperto [index:Sprache:Offene]. Ciò significa che non è consentito utilizzare procedure di occultamento come codici segreti, che servono a impedire agli ascoltatori di capire di cosa ci si sta scambiando. Tuttavia, codifiche digitali, segnali Morse e abbreviazioni sono consentiti se non servono a impedire ad altri di comprendere i contenuti.
+Una particolarità nell'ambito radioamatoriale è l'obbligo di un linguaggio aperto [index:Sprache:Offene]. Ciò significa che non è consentito utilizzare procedure di occultamento come codici segreti che servono a impedire agli ascoltatori di capire di che cosa si sta parlando. Tuttavia, codifiche digitali, segnali Morse e abbreviazioni sono consentiti se non servono a impedire ad altri di comprendere i contenuti.
 
 
 [question:VA305]

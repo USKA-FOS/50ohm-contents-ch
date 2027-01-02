@@ -54,9 +54,9 @@ I titolari di un nominativo NOVICE (HB3) devono prima rinunciarvi prima di poter
 [question:VP001]
 
 <margin>
-**Nominativi con suffisso a due cifre**
+**Nominativi con suffisso a due caratteri**
 
-I primi nominativi emessi con il prefisso HB9 avevano un suffisso a una cifra. Successivamente sono stati assegnati nominativi HB9 con suffisso a due cifre. Dal 1951 vengono assegnati nominativi HB9 con suffisso a tre cifre. Oggi, un nominativo restituito con suffisso a una o due cifre viene riassegnato solo a società radioamatoriali.
+I primi nominativi emessi con il prefisso HB9 avevano un suffisso a un carattere. Successivamente sono stati assegnati nominativi HB9 con suffisso a due caratteri. Dal 1951 vengono assegnati nominativi HB9 con suffisso a tre caratteri. Oggi, un nominativo restituito con suffisso a uno o due caratteri viene riassegnato solo a società radioamatoriali.
 
-Quindi, se durante un collegamento senti un nominativo HB9 con suffisso a due cifre, potrebbe essere un nominativo di una società ... o un radioamatore più anziano che lo ha ricevuto come nominativo personale all'epoca e lo utilizza ancora.
+Quindi, se durante un collegamento senti un nominativo HB9 con suffisso a due caratteri, potrebbe essere un nominativo di una società ... o un radioamatore più anziano che lo ha ricevuto come nominativo personale all'epoca e lo utilizza ancora.
 </margin>

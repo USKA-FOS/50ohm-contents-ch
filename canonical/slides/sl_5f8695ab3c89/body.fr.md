@@ -1,7 +1,7 @@
 ## Atténuateur
 
 <left>
-* Les récepteurs ondes courtes peuvent être surmodulés par des signaux forts
+* Les récepteurs d’ondes courtes peuvent être surmodulés par des signaux forts
 * En particulier dans la partie réception et le premier mélangeur
 * Reproduction déformée et incompréhensible des signaux
 </left>
@@ -16,7 +16,7 @@
 ## Préamplificateur
 
 <left>
-* Les signaux élevés (UHF et plus) sont atténués par le câble d’antenne
+* Les signaux de fréquence élevée (UHF et au-delà) sont atténués par le câble d’antenne
 * Monter un *préamplificateur* directement sur l’antenne de réception
 </left>
 <right>

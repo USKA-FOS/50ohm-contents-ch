@@ -1,4 +1,4 @@
-Un'antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzontalmente ([ref:n_hpol_antenne]). Nella maggior parte delle forme costruttive di antenna, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati perpendicolarmente (verticale) o orizzontalmente (orizzontale).
+Un'antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzontalmente ([ref:n_hpol_antenne]). Nella maggior parte delle forme costruttive di antenna, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati verticalmente (verticale) o orizzontalmente (orizzontale).
 
 <margin>
 [picture:51:n_vpol_antenne:antenna polarizzata verticalmente]
@@ -10,7 +10,7 @@ Un'antenna può essere polarizzata verticalmente ([ref:n_vpol_antenne]) o orizzo
 
 Durante le comunicazioni radio su VHF, UHF e frequenze superiori, due stazioni radio dovrebbero sempre utilizzare antenne con la stessa polarizzazione. Se vengono utilizzate polarizzazioni diverse, ad esempio una stazione orizzontale e l'altra verticale, si ottiene una connessione significativamente peggiore.
 
-Con forme costruttive speciali dell'antenna è possibile generare onde radio rotanti. Queste sono chiamate «polarizzate circolarmente». A seconda del senso di rotazione si distinguono onde radio polarizzate «circolarmente sinistra» e «circolarmente destra». Maggiori dettagli su questo argomento sono trattati nella sezione [sec:polarisation_3]. Da notare che un riflettore parabolico inverte il senso di rotazione della polarizzazione circolare (vedi sezione [sec:parbolspiegel_2]).
+Con forme costruttive speciali dell'antenna è possibile generare onde radio rotanti. Queste sono chiamate «polarizzate circolarmente». A seconda del senso di rotazione si distinguono onde radio polarizzate «circolarmente a sinistra» e «circolarmente a destra». Maggiori dettagli su questo argomento sono trattati nella sezione [sec:polarisation_3]. Da notare che un riflettore parabolico inverte il senso di rotazione della polarizzazione circolare (vedi sezione [sec:parbolspiegel_2]).
 
 [question:NB304]
 

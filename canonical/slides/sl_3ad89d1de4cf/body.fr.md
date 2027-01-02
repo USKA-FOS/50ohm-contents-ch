@@ -38,7 +38,7 @@
 </left>
 <right>
 * Le circuit oscillant est remplacé par un quartz
-* Le quartz peut osciller à la fréquence fondamentale ou sur des harmoniques (surnageurs) $\rightarrow$ l'amplificateur doit être sélectif en fréquence, par exemple conçu avec un circuit oscillant pour cela
+* Le quartz peut osciller à la fréquence fondamentale ou sur des harmoniques (harmoniques supérieures) $\rightarrow$ l'amplificateur doit être sélectif en fréquence, par exemple conçu avec un circuit oscillant pour cela
 </right>
 <note>
 Il n'y a pas d'autre circuit oscillant ici, donc le quartz fonctionne à la fréquence fondamentale

@@ -1,7 +1,7 @@
 <law>
 Loi sur les télécommunications (LTC) :
 
-* [Art. 33](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_33) : Contrôle, mesures en cas d'installations non conformes
+* [Art. 33](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_33) : Contrôle, mesures en cas d’installations non conformes
 * [Art. 52](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_52) et [Art. 53](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_53) : Amendes
 * [Art. 58](https://www.fedlex.admin.ch/eli/cc/1997/2187_2187_2187/de#art_58) : Surveillance, retrait du certificat de capacité
 </law>
@@ -19,7 +19,7 @@ Même celui qui agit seulement par négligence est passible de sanctions. L'amen
 ---
 
 <law>
-[Ordonnance sur les ressources d’adressage dans le domaine des télécommunications (ORAT) Art. 11](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_11), al. 1 let. b : Révocation en cas de mépris du droit
+[Ordonnance sur les ressources d’adressage dans le domaine des télécommunications (ORAT) Art. 11](https://www.fedlex.admin.ch/eli/cc/1997/2879_2879_2879/de#art_11), al. 1 let. b : Révocation en cas de non-respect du droit
 
 [Ordonnance sur l'utilisation du spectre des fréquences de radiocommunication (OUS) Art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) : Conditions pour participer au service d'amateur
 </law>

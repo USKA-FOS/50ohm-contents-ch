@@ -2,9 +2,9 @@
 Il testo completo della legge si trova nell'[ordinanza sull'utilizzazione dello spettro delle radiofrequenze (OUS) art. 47, cpv. 3 e 4](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)
 </law>
 
-I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell'ordinanza sugli impianti di telecomunicazione (OIT). Per i radioamatori valgono però delle eccezioni: i titolari di un certificato di competenza per la radioamatoriale (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
+I trasmettitori e gli impianti trasmittenti devono normalmente soddisfare i requisiti dell'ordinanza sugli impianti di telecomunicazione (OIT). Per i radioamatori valgono però delle eccezioni: i titolari di un certificato di capacità di radioamatore (HB9) sono autorizzati a utilizzare *impianti trasmittenti disponibili in commercio, autocostruiti o modificati per le frequenze radioamatoriali*. Questo privilegio è anche il motivo per cui i radioamatori devono dimostrare la loro competenza tecnica in un esame impegnativo.
 
-I titolari di un permesso per principianti (HB3) possono invece utilizzare solo *impianti radio disponibili in commercio*. Sono ammesse modifiche ai loro apparecchi, ma *non alla sezione trasmittente*.
+I titolari di una licenza per principianti (HB3) possono invece utilizzare solo *impianti radio disponibili in commercio*. Sono ammesse modifiche ai loro apparecchi, ma *non alla sezione trasmittente*.
 
 [question:VN018]
 [question:VN019]
@@ -33,7 +33,7 @@ Esiste però un'eccezione per gli impianti radio *autocostruiti, assemblati da k
 <attention>
 *Contatto:* Le tensioni alternate superiori a $\qty{50}{\volt}$ e le tensioni continue superiori a $\qty{120}{\volt}$ possono essere letali. Già una corrente superiore a $\qty{30}{\milli\ampere}$ attraverso il corpo può essere mortale.
 
-*Arco elettrico e incendio:* Con correnti superiori a $\qty{2}{\ampere}$ in un conduttore, possono formarsi archi elettrici durante l'apertura o in caso di cortocircuito. Possono causare ustioni e incendi, anche con tensioni basse. Pertanto, spegnere sempre i circuiti prima di aprirli.
+*Arco elettrico e incendio:* Con correnti superiori a $\qty{2}{\ampere}$ in un conduttore, possono formarsi archi elettrici durante l'apertura del circuito o in caso di cortocircuito. Possono causare ustioni e incendi, anche con tensioni basse. Pertanto, spegnere sempre i circuiti prima di aprirli.
 
 Maggiori informazioni nella sezione [sec:gefahren] e presso la [Commissione federale di coordinamento per la sicurezza sul lavoro EKAS](https://wegleitung.ekas.ch/uebersicht-wegleitung/angaben-zu-weiteren-erlassen/angaben-zum-elektrizitaetsgesetz-eleg/elektrische-schwachstromanlagen)
 </attention>
@@ -53,6 +53,6 @@ Gli impianti trasmittenti modificati e autocostruiti possono essere ceduti o ven
 </law>
 Anche l'alimentazione elettrica degli apparecchi autocostruiti deve essere sicura. Non deve mettere in pericolo persone o cose, nemmeno in caso di un guasto prevedibile. Pertanto deve essere realizzata secondo le *regole riconosciute della tecnica*, come definite nelle relative *norme*. Ciò vale anche per i radioamatori che possiedono le competenze tecniche necessarie.
 
-Il modo più semplice è utilizzare un alimentatore disponibile in commercio con una piccola tensione d’uscita, ad esempio $\qty{13,8}{\volt}$. In questo modo, nell'apparecchio autocostruito non si deve lavorare con la pericolosa tensione di rete.
+Il modo più semplice è utilizzare un alimentatore disponibile in commercio con una bassa tensione d’uscita, ad esempio $\qty{13,8}{\volt}$. In questo modo, nell'apparecchio autocostruito non si deve lavorare con la pericolosa tensione di rete.
 
 [question:VM003]

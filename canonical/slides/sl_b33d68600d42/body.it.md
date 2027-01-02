@@ -41,7 +41,7 @@ Maggiori dettagli nelle sezioni successive
 
 * Tutte le *apparecchiature radio disponibili in commercio, prodotte in serie* devono rispettare i *requisiti fondamentali dell'ordinanza sugli impianti di telecomunicazione*
 * Dichiarazione di conformità da redigere prima dell'immissione sul mercato
-* Solo allora gli impianti forniti sul mercato possono essere messi in funzione
+* Solo allora gli impianti messi a disposizione sul mercato possono essere messi in funzione
 
 <note>
 * Vale anche per le apparecchiature per radioamatori prodotte commercialmente
@@ -80,7 +80,7 @@ VEMV: Ordinanza sulla compatibilità elettromagnetica
 
 ---
 
-## Alimentazione elettrica dei dispositivi autocostruiti
+## Alimentazione elettrica degli apparecchi autocostruiti
 
 * Non deve mettere in pericolo persone o cose
 * Struttura secondo le *regole tecniche riconosciute*, definite nelle *norme*
@@ -89,7 +89,7 @@ VEMV: Ordinanza sulla compatibilità elettromagnetica
 
 <note>
 * Base giuridica: Ordinanza sugli impianti a corrente forte Art. 4
-* Con un alimentatore da commercio non si deve lavorare con la pericolosa tensione di rete nel dispositivo autocostruito
+* Con un alimentatore da commercio non si deve lavorare con la pericolosa tensione di rete nell’apparecchio autocostruito
 </note>
 
 ---

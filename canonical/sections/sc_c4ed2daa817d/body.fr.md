@@ -19,6 +19,6 @@ Le statut attribué au service d'amateur en Suisse dans les différentes bandes 
 Il faut noter que les attributions primaires et secondaires peuvent être réglementées différemment dans d'autres pays. Il faut donc s'informer sur les dispositions respectives du pays d'accueil avant de commencer à opérer à l'étranger.
 
 % Bien vérifier ici si ce texte est correct pour HB.
-Ainsi, une partie de la bande des $\qty{70}{\centi\meter}$ du radioamateurisme est partagée avec des applications des domaines de l'industrie, de la science et de la médecine (ISM) et également avec des appareils ménagers. On y trouve par exemple des signaux d'ouvre-portes de garage, de stations météo sans fil, de clés de voiture, d'antidémarrages ou de capteurs de pression des pneus.
+Ainsi, une partie de la bande des $\qty{70}{\centi\meter}$ radioamateur est partagée avec des applications des domaines de l'industrie, de la science et de la médecine (ISM) et également avec des appareils ménagers. On y trouve par exemple des signaux d'ouvre-portes de garage, de stations météo sans fil, de clés de voiture, d'antidémarrages ou de capteurs de pression des pneus.
 En Suisse, le radioamateurisme est secondaire dans cette bande de fréquences, en Allemagne il est primaire. Cependant, il doit accepter les brouillages causés par les applications ISM dans les deux pays (Règlement des radiocommunications, chiffre 5.280).
 </attention>

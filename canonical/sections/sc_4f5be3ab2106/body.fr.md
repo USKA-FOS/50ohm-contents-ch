@@ -45,12 +45,12 @@ Ces bobines et condensateurs peuvent être agencés dans différentes configurat
 
 ---
 
-La figure [ref:a_fet_verstaerker] montre un amplificateur ondes courtes avec des transistors à effet de champ LDMOS. LDMOS signifie *Laterally Diffused Metal-Oxide-Semiconductor* et désigne un transistor à effet de champ spécial pour les amplificateurs de puissance HF. Le circuit amplificateur proprement dit (partie supérieure) est très simple. C'est à nouveau un amplificateur push-pull avec deux FET qui fonctionnent en configuration push-pull. Les deux transistors sont commandés via un transformateur d'entrée commun. La sortie de l'amplificateur est prélevée via un autre transformateur. La partie inférieure du circuit est également moins complexe qu'on ne le pense : en gros, il s'agit simplement de générer la tension de polarisation (BIAS) pour les transistors via un diviseur de tension.
+La figure [ref:a_fet_verstaerker] montre un amplificateur à ondes courtes avec des transistors à effet de champ LDMOS. LDMOS signifie *Laterally Diffused Metal-Oxide-Semiconductor* et désigne un transistor à effet de champ spécial pour les amplificateurs de puissance HF. Le circuit amplificateur proprement dit (partie supérieure) est très simple. C'est à nouveau un amplificateur push-pull avec deux FET qui fonctionnent en configuration push-pull. Les deux transistors sont commandés via un transformateur d'entrée commun. La sortie de l'amplificateur est prélevée via un autre transformateur. La partie inférieure du circuit est également moins complexe qu'on ne le pense : en gros, il s'agit simplement de générer la tension de polarisation (BIAS) pour les transistors via un diviseur de tension.
 
 Il ne faut pas se laisser tromper par la propriété bien connue d'un transistor à effet de champ : en tension continue, la grille est pratiquement sans courant et possède donc une impédance d'entrée très élevée. Cependant, à haute fréquence, les capacités parasites du transistor jouent un rôle important, en particulier les capacités entre la grille et la source ainsi qu'entre la grille et le drain. Leur réactance capacitive diminue avec l'augmentation de la fréquence, de sorte qu'un courant HF peut circuler dans la grille. Pour les transistors de puissance HF, l'impédance d'entrée peut donc être nettement plus faible que ce à quoi on s'attendrait de l'analyse en courant continu d'un FET. Le transformateur d'entrée $T_1$ sert donc à adapter les $\qty{50}{\ohm}$ à l'impédance d'entrée faible des transistors.
 
 <margin>
-[picture:786:a_fet_verstaerker:Amplificateur ondes courtes avec transistors à effet de champ]
+[picture:786:a_fet_verstaerker:Amplificateur à ondes courtes avec transistors à effet de champ]
 </margin>
 
 [question:AF417]
@@ -72,9 +72,9 @@ Le calcul de la tension de polarisation pour un circuit donné dans la question 
 [question:AF421]
 
 <indepth>
-La résistance $R_5=\qty{51}{\ohm}$ n'influence pratiquement pas la tension continue à la grille, car presque aucun courant continu ne circule dans la grille du transistor LDMOS. Pour le signal HF, $R_5$ est cependant important : il amortit, avec la capacité grille, d'éventuelles oscillations haute fréquence et améliore ainsi la stabilité de l'amplificateur.
+La résistance $R_5=\qty{51}{\ohm}$ n'influence pratiquement pas la tension continue à la grille, car presque aucun courant continu ne circule dans la grille du transistor LDMOS. Pour le signal HF, $R_5$ est cependant important : il amortit, avec la capacité de grille, d'éventuelles oscillations haute fréquence et améliore ainsi la stabilité de l'amplificateur.
 
-La résistance $R_4=\qty{6,8}{\kilo\ohm}$ assure que la grille possède également un potentiel défini par rapport à la masse en cas d'interruption du réglage du point de fonctionnement. Elle décharge également la capacité grille et empêche ainsi que le transistor ne conduise involontairement à cause d'une grille flottante, par exemple si le potentiomètre $R_3$ est défectueux. Comme $R_4$ est en parallèle avec la branche inférieure du diviseur de tension, il doit être pris en compte dans le calcul précis de la tension grille.
+La résistance $R_4=\qty{6,8}{\kilo\ohm}$ assure que la grille possède également un potentiel défini par rapport à la masse en cas d'interruption du réglage du point de fonctionnement. Elle décharge également la capacité de grille et empêche ainsi que le transistor ne conduise involontairement à cause d'une grille flottante, par exemple si le potentiomètre $R_3$ est défectueux. Comme $R_4$ est en parallèle avec la branche inférieure du diviseur de tension, il doit être pris en compte dans le calcul précis de la tension de grille.
 </indepth>
 
 ---
@@ -103,7 +103,7 @@ Un circuit LC derrière un amplificateur de puissance HF a une fonction similair
 
 [question:AF404]
 
-Pour les amplificateurs de puissance, il est important de découpler au mieux les différentes étages HF de la tension de service pour éviter des rétroactions sur d'autres étages (tendance à l'oscillation, effets de modulation, etc.). Pour cela, les alimentations en tension de service des différentes étages sont découplées les unes des autres par des inductances montées en série ainsi que des condensateurs de découplage vers la masse. Cet agencement constitue un passe-bas, car idéalement seule la tension continue de service souhaitée est transmise, tandis que les composantes HF sont bloquées.
+Pour les amplificateurs de puissance, il est important de découpler au mieux les différents étages HF de la tension de service pour éviter des rétroactions sur d'autres étages (tendance à l'oscillation, effets de modulation, etc.). Pour cela, les alimentations en tension de service des différents étages sont découplées les unes des autres par des inductances montées en série ainsi que des condensateurs de découplage vers la masse. Cet agencement constitue un passe-bas, car idéalement seule la tension continue de service souhaitée est transmise, tandis que les composantes HF sont bloquées.
 
 [question:AF411]
 [question:AF419]

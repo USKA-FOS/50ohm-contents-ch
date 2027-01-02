@@ -17,7 +17,7 @@
 * Exigences pour les installations radio sur le marché suisse :
   * Protection des personnes, des animaux et des biens matériels
   * Compatibilité électromagnétique
-  * Utilisation efficace du spectre des fréquences radio
+  * Utilisation efficace du spectre des fréquences radioélectriques
 * Preuve : procédure d’évaluation de la conformité et déclaration de conformité du fabricant
 
 ---
@@ -25,9 +25,9 @@
 
 Aucune procédure d’évaluation de la conformité nécessaire pour (art. 25 OIT) :
 
-* Installations de radioamateurisme construites soi-même, qui ne sont pas mises sur le marché
-* Kits pour installations de radioamateurisme
-* Installations de radioamateurisme modifiées pour usage personnel, dans le cadre de l’autorisation respective
+* Installations de radioamateur construites soi-même, qui ne sont pas mises sur le marché
+* Kits pour installations de radioamateur
+* Installations de radioamateur modifiées pour usage personnel, dans le cadre de l’autorisation respective
 
 ---
 ## Autoconstruction et modifications

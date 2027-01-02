@@ -11,5 +11,5 @@ Le radioamateurisme étant également un service de radiocommunication officiel,
 <law>
 [Règlement des radiocommunications (RR) de l'UIT, article 1, n° 1.56 « amateur service » et n° 1.57 « amateur-satellite service »](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (édition 2024, anglais)
 
-Les applications radio sans licence, déclaration et certificat de compétence sont définies dans la [VNF art. 8, al. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_8).
+Les applications radio sans licence, déclaration et certificat de compétence sont définies dans la [OUS art. 8, al. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_8).
 </law>

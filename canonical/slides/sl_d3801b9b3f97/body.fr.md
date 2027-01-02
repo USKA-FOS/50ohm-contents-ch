@@ -5,7 +5,7 @@
 <left>
 Ondes radio provenant de
 * antennes
-* transceivers
+* émetteurs-récepteurs
 * câbles d'alimentation
 
 Signaux HF perturbateurs également via le réseau électrique
@@ -40,8 +40,8 @@ Conséquences possibles
 ## Pas un blanc-seing
 
 * En cas de perturbations, l'OFCOM peut déterminer la cause et ordonner des mesures
-* Les coûts de l'enquête sont facturés si l'installation n'est pas conforme à l'état de la technique (art. 15 ONF)
-* La construction personnelle exige de la responsabilité : techniquement irréprochable, émissions indésirables faibles
+* Les coûts de l'enquête sont facturés si l'installation n'est pas conforme à l'état de la technique (art. 15 OUS)
+* La construction personnelle exige de la responsabilité : elle doit être techniquement irréprochable et ses émissions indésirables doivent être faibles
 * L'immunité aux perturbations est dans son propre intérêt
 * Responsable de la CEM : l'exploitant de la station de radioamateur fixe
 
@@ -55,7 +55,7 @@ Pour respecter la compatibilité électromagnétique (CEM) prescrite
 * Blindage
 * Mise à la terre
 
-de tous les appareils et parties d'appareil avec des oscillations haute fréquence.
+de tous les appareils et parties d'appareil avec des oscillations à haute fréquence.
 
 <fragment>
 Protection contre les perturbations dans les deux sens

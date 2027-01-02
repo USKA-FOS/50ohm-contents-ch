@@ -1,8 +1,8 @@
-Le apparecchiature radio a volte devono essere risintonizzate, ad esempio dopo riparazioni o quando i componenti sono cambiati a causa dell'invecchiamento. Per i ricevitori, la risintonizzazione include il controllo delle frequenze dell'oscillatore. Per questo si utilizza solitamente un frequenzimetro.
+Gli apparecchi radio a volte devono essere risintonizzati, ad esempio dopo riparazioni o quando i componenti sono cambiati a causa dell'invecchiamento. Per i ricevitori, la risintonizzazione include il controllo delle frequenze dell'oscillatore. Per questo si utilizza solitamente un frequenzimetro.
 
 [question:EI501]
 
-La figura [ref:e_frequenzzaehler1] mostra il display di un frequenzimetro. Il tre staccato a destra rappresenta, come su alcune calcolatrici, $\num{10^3}$. Il contatore misura quindi la frequenza $\qty{455}\cdot \qty{10^3}{\hertz}$ o $\qty{455}{\kilo\hertz}$. I dispositivi di misura più recenti mostrano direttamente il prefisso dell'unità invece della potenza di dieci.
+La figura [ref:e_frequenzzaehler1] mostra il display di un frequenzimetro. Il tre in apice a destra rappresenta, come su alcune calcolatrici, $\num{10^3}$. Il frequenzimetro misura quindi la frequenza $\qty{455}\cdot \qty{10^3}{\hertz}$ o $\qty{455}{\kilo\hertz}$. I dispositivi di misura più recenti mostrano direttamente il prefisso dell'unità invece della potenza di dieci.
 
 <margin>
 [photo:187:e_frequenzzaehler1:Display di un frequenzimetro che mostra $\qty{455}\cdot \qty{10^3}{\hertz}$]
@@ -28,13 +28,13 @@ Nelle istruzioni di risintonizzazione spesso si richiede di impostare una freque
 </margin>
 
 <attention>
-Gli ingressi dei frequenzimetri possono avere un'alta resistenza interna. Lo conosciamo dai voltmetri e dagli oscilloscopi. Esistono però anche connettori con $\qty{50}{\ohm}$. Di solito sono particolarmente sensibili e il valore massimo di tensione o potenza specificato nel manuale d'uso del contatore non deve assolutamente essere superato.
+Gli ingressi dei frequenzimetri possono avere un'alta resistenza interna. Lo conosciamo dai voltmetri e dagli oscilloscopi. Esistono però anche connettori con $\qty{50}{\ohm}$. Di solito sono particolarmente sensibili e il valore massimo di tensione o potenza specificato nel manuale d'uso del frequenzimetro non deve assolutamente essere superato.
 </attention>
 
 [question:EI502]
 [question:EI503]
 
-I frequenzimetri sono costruiti per un determinato intervallo di valori, ad esempio da $\qty{100}{\kilo\hertz}$ a $\qty{2}{\giga\hertz}$. Al di fuori di questo intervallo misurano in modo impreciso o per niente. Per misurare frequenze più alte esistono i divisori di frequenza. Essi dividono la frequenza di un segnale applicato al loro ingresso per un valore fisso e forniscono il risultato come oscillazione elettrica all'uscita. Vengono anche chiamati predivisori perché vengono collegati tra l'oggetto di misura e il contatore.
+I frequenzimetri sono costruiti per un determinato intervallo di valori, ad esempio da $\qty{100}{\kilo\hertz}$ a $\qty{2}{\giga\hertz}$. Al di fuori di questo intervallo misurano in modo impreciso o per niente. Per misurare frequenze più alte esistono i divisori di frequenza. Essi dividono la frequenza di un segnale applicato al loro ingresso per un valore fisso e forniscono il risultato come oscillazione elettrica all'uscita. Vengono anche chiamati predivisori perché vengono collegati tra l'oggetto di misura e il frequenzimetro.
 
 <margin>
 [picture:10108:e_frequenzteiler:Divisore di frequenza tra l'oggetto di misura e il frequenzimetro]

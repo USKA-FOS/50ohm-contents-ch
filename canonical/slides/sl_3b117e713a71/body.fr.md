@@ -4,7 +4,7 @@
 </left>
 <right>
 * Règlements de construction de la commune et du canton (hauteur, distances aux parcelles voisines, charge de vent, etc.)
-* Procédure d'autorisation simplifiée possible, mais pas obligatoire (art. 37a LFo)
+* Procédure d'autorisation simplifiée possible, mais pas obligatoire (art. 37a LTC)
 * L'entretien ou le remplacement par une antenne de taille similaire ne nécessite pas d'autorisation
 * Le propriétaire ou l'exploitant de l'installation d'antennes est responsable
 </right>

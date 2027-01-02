@@ -1,5 +1,5 @@
 <left>
-[photo:58:n_klubstationen_klubstation:La stazione club DL0AO dell'associazione locale DARC di Amberg]
+[photo:58:n_klubstationen_klubstation:La stazione club DL0AO della sezione locale DARC di Amberg]
 </left>
 <right>
 * Stazione di un'associazione di radioamatori = *stazione club*
@@ -11,8 +11,8 @@
 ## Nominativo di associazione
 
 * Solo per associazioni di radioamatori
-* Suffisso a due cifre
-* Nominativo a scelta possibile, se libero da almeno 5 anni
+* Suffisso a due caratteri
+* È possibile richiedere un nominativo a scelta, se è libero da almeno 5 anni
 * Domanda all'UFCOM tramite il portale eGov
 
 ---

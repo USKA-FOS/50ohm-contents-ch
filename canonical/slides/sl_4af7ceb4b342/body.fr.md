@@ -2,7 +2,7 @@
 [photo:1003:n_linkstrecken_HB9:Emplacement Titlis Installation de SWISS-ARTG, Dieter HB9CJD en train de configurer la liaison HAMNET vers HB9BA (Weissenstein), un miroir de 85 cm pour 5 GHz]
 </left>
 <right>
-* Liaison radio permanente entre deux stations d'amateur
+* Liaison radio fixe entre deux stations radioamateurs
 * Station non surveillée
 * Uniquement par des associations de radioamateurisme
 * Déclaration à l'OFCOM (eGov)

@@ -16,7 +16,7 @@ L'accordo CEPT consiste nelle raccomandazioni elencate nella tabella [ref:n_funk
 
 ---
 
-Non tutti gli stati membri della CEPT attuano le normative per il radioamatoriale. Pertanto, l'attività radioamatoriale è consentita solo negli stati che applicano le normative CEPT. Non si deve avere una residenza fissa lì e si può soggiornarvi solo temporaneamente per un massimo di 3 mesi.
+Non tutti gli stati membri della CEPT attuano le normative sul radioamatorismo. Pertanto, l'attività radioamatoriale è consentita solo negli stati che applicano le normative CEPT. Non si deve avere una residenza fissa lì e si può soggiornarvi solo temporaneamente per un massimo di 3 mesi.
 
 
 <tip>
@@ -60,7 +60,7 @@ I radioamatori stranieri possono operare in Svizzera sulla base delle normative 
 [question:VB114]
 [question:VB113]
 
-Come in Svizzera, nei singoli paesi CEPT esistono diverse normative nazionali per il radioamatoriale. Solo perché in Svizzera, ad esempio, la banda dei $\qty{6}{\meter}$ è rilasciata per HB9, non significa automaticamente che si possa utilizzare la banda dei $\qty{6}{\meter}$ anche all'estero. Ci si deve adattare alle disposizioni e alle condizioni del paese ospitante.
+Come in Svizzera, nei singoli paesi CEPT esistono diverse normative nazionali sul radioamatorismo. Solo perché in Svizzera, ad esempio, la banda dei $\qty{6}{\meter}$ è rilasciata per HB9, non significa automaticamente che si possa utilizzare la banda dei $\qty{6}{\meter}$ anche all'estero. Ci si deve adattare alle disposizioni e alle condizioni del paese ospitante.
 
 [question:VB111]
 [question:VB112]
@@ -70,7 +70,7 @@ Come in Svizzera, nei singoli paesi CEPT esistono diverse normative nazionali pe
 Se durante un viaggio si attraversa un paese in cui la licenza radioamatoriale non è riconosciuta, è opportuno informarsi in anticipo se è consentito trasportare apparecchi radio e, se necessario, ottenere un'autorizzazione corrispondente. Il [dipartimento esteri del DARC](https://50ohm.de/ra) può aiutare i membri a chiarire queste domande.
 </tip>
 
-Se si trasferisce la propria residenza all'estero per più di 3 mesi o permanentemente, è possibile richiedere una licenza radioamatoriale semplificata sulla base del certificato d'esame CEPT-Novice-Amateurfunk o dell'Harmonized Amateur Radio Examination Certificate (HAREC), senza dover sostenere nuovamente un esame. La «licenza per principianti per radioamatori e radioamatrici» svizzera (HB3) è contemporaneamente un certificato d'esame CEPT-Novice-Amateurfunk e il «certificato di capacità di radioamatore» svizzero è contemporaneamente un certificato HAREC.
+Se si trasferisce la propria residenza all'estero per più di 3 mesi o permanentemente, è possibile richiedere una licenza radioamatoriale semplificata sulla base del certificato d'esame di radioamatore CEPT-Novice o dell'Harmonized Amateur Radio Examination Certificate (HAREC), senza dover sostenere nuovamente un esame. La «licenza per principianti per radioamatori e radioamatrici» svizzera (HB3) è contemporaneamente un certificato d'esame CEPT-Novice-Amateurfunk e il «certificato di capacità di radioamatore» svizzero è contemporaneamente un certificato HAREC.
 
 [question:VB102]
 [question:VB103]

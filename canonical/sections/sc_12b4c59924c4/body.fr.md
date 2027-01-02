@@ -1,5 +1,5 @@
 <law>
-Le texte complet de la loi se trouve dans l’[Ordonnance de l’OFCOM sur l’utilisation du spectre des fréquences radioélectriques (OUF) art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
+Le texte complet de la loi se trouve dans l’[ordonnance de l’OFCOM sur l’utilisation du spectre des fréquences radioélectriques (OOUS) art. 7](https://www.fedlex.admin.ch/eli/cc/2020/914/de#art_7)
 </law>
 
 
@@ -8,7 +8,7 @@ Lorsqu’on opère non pas depuis son domicile mais depuis un autre emplacement,
 
 | l: Suffixe | l: Prononcé | X: Signification |
 | am | aeronautical mobil | À bord d’un aéronef en vol |
-| mm | maritim mobil | À bord d’un navire en mer |
+| mm | maritime mobile | À bord d’un navire en mer |
 | m | mobil | Depuis un véhicule terrestre ou un navire sur des eaux intérieures |
 | p | portabel | En déplacement à pied ou temporairement fixe |
 [table:n_rufzeichenzusaetze:Suffixes d’indicatif possibles]
@@ -44,7 +44,7 @@ Si on se trouve dans un véhicule terrestre comme une voiture ou un train, on pe
 [question:VO033]
 
 Pour les navires, il faut faire attention à l’emplacement. Si on se trouve *à l’intérieur* de la zone des 12 milles marins ou sur des rivières, lacs ou autres eaux intérieures similaires, alors « /m » (mobil) peut être utilisé.
-Si on se trouve sur l’eau *en dehors* de la zone des 12 milles marins, dans les eaux internationales, avec un bateau à moteur, un voilier ou tout autre navire, alors le suffixe « /mm » (maritim mobil) peut être ajouté.
+Si on se trouve sur l’eau *en dehors* de la zone des 12 milles marins, dans les eaux internationales, avec un bateau à moteur, un voilier ou tout autre navire, alors le suffixe « /mm » (maritime mobile) peut être ajouté.
 L’exploitation radio doit être autorisée par le commandant du navire (capitaine) avant le début de l’opération, mais n’a pas besoin d’être approuvée par l’OFCOM.
 
 [question:VO021]

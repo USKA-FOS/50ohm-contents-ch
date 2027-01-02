@@ -35,7 +35,7 @@ Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3
 Accumulatore di esempio: $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ Caricare per 1 ora con $\qty{4,2}{\ampere}$ o 2 ore con $\qty{2,1}{\ampere}$
+$\rightarrow$ utilizzare per 1 ora con $\qty{4,2}{\ampere}$ o per 2 ore con $\qty{2,1}{\ampere}$
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$
@@ -109,7 +109,7 @@ Con dati diversi le celle si influenzano o danneggiano a vicenda
 [photo:178:a_akku_lifepo4_anschluss:Connessioni LiFePO4]
 </left>
 <right>
-* La connessione del bilanciatore può accedere alla tensione di ogni cella
+* Il connettore di bilanciamento può accedere alla tensione di ogni cella
 * Circuito di bilanciamento per equalizzare le tensioni
 * Protezione delle celle
 * Monitor della batteria

@@ -1,7 +1,7 @@
 %in Issue #107 hat es diverse Infos zu dem Thema. Vorläufig wird diese Seite aber nicht vertieft.
 % Bezogen auf #107 Letzer Absatz: Den sollte man nicht erwähnen! (Damit nicht noch andere auf diese Spitzfindigkeit kommen)
 
-Une particularité du radioamateurisme est l'obligation d'utiliser un langage ouvert [index:Sprache:Offene]. Cela signifie qu'il est interdit d'utiliser des procédés de dissimulation comme des codes secrets destinés à empêcher les auditeurs de comprendre les sujets échangés. Les codages numériques, les signaux morse et les abréviations sont toutefois autorisés, à condition qu'ils ne servent pas à empêcher d'autres personnes de comprendre le contenu.
+Une particularité du radioamateurisme est l'obligation d'utiliser un langage ouvert [index:Sprache:Offene]. Cela signifie qu'il est interdit d'utiliser des procédés de dissimulation comme des codes secrets destinés à empêcher les auditeurs de comprendre ce dont on parle. Les codages numériques, les signaux morse et les abréviations sont toutefois autorisés, à condition qu'ils ne servent pas à empêcher d'autres personnes de comprendre le contenu.
 
 
 [question:VA305]

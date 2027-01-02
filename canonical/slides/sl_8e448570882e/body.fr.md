@@ -7,7 +7,7 @@
 
 <note>
 * UIT : Union internationale des télécommunications, une organisation de l'ONU
-* Par segment, les procédures de transmission et les utilisations privilégiées sont indiquées (« Preferred Mode and Usage »)
+* Par segment, les modes de transmission et les utilisations privilégiées sont indiqués (« Preferred Mode and Usage »)
 </note>
 
 ---

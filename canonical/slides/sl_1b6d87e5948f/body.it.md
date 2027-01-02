@@ -1,7 +1,7 @@
 Alcune bande di frequenza ci sono assegnate come primarie e altre come secondarie
-* *Primario* significa che abbiamo la precedenza rispetto ai servizi di radiocomunicazione secondari e non dobbiamo accettare interferenze da questi
-* *Secondario* significa che, come radioamatori, non dobbiamo disturbare i servizi di radiocomunicazione primari e dobbiamo accettare interferenze da questi
-* Lo stato è indicato nell'appendice 4 della VVNF nella colonna «Status per collegamenti terrestri»
+* *Primario* significa che abbiamo la precedenza rispetto ai servizi di radiocomunicazione secondari e non dobbiamo accettare disturbi da questi
+* *Secondario* significa che, come radioamatori, non dobbiamo disturbare i servizi di radiocomunicazione primari e dobbiamo accettare disturbi da questi
+* Lo stato è indicato nell'appendice 4 della OUUS nella colonna «Status per collegamenti terrestri»
 
 <note>
 Il b in apice rimanda alla legenda: La banda di frequenza è disponibile anche per altri utenti, che hanno la precedenza nell'utilizzo.
@@ -26,18 +26,18 @@ Il b in apice rimanda alla legenda: La banda di frequenza è disponibile anche p
 * «*I*ndustrial, *S*cientific and *M*edical Band»
 * Parte della banda radioamatoriale dei $\qty{70}{\centi\meter}$
 * Molti elettrodomestici la utilizzano
-* In Svizzera il radioamatoriale è secondario lì
+* In Svizzera il servizio radioamatoriale è secondario in questo ambito
 </left>
 
 <right>
-  * Apertura porte del garage
+  * Apriporta da garage
   * Stazioni meteorologiche wireless
   * Chiavi dell'auto
-  * Blocchi di allontanamento
+  * Immobilizzatori
   * Sensori di pressione dei pneumatici
   * …
 </right>
 
 <note>
-In Germania il radioamatoriale è primario lì. Tuttavia, in entrambi i paesi deve accettare interferenze da applicazioni ISM (Regolamento delle radiocomunicazioni, numero 5.280).
+In Germania il servizio radioamatoriale è primario in questo ambito. Tuttavia, in entrambi i paesi deve accettare disturbi da applicazioni ISM (Regolamento delle radiocomunicazioni, numero 5.280).
 </note>

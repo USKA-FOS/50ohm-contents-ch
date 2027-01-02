@@ -1,4 +1,4 @@
-Un relais permet une portée plus grande que ce qui est souvent possible avec une liaison directe entre deux stations de radioamateur. Les relais sont généralement installés sur des sites exposés, par exemple sur des sommets de montagnes, des immeubles de grande hauteur, des clochers d'église et d'autres tours. Il existe également des relais dans des satellites qui tournent autour de la terre.
+Un relais permet une portée plus grande que ce qui est souvent possible avec une liaison directe entre deux stations de radioamateur. Les relais sont généralement installés sur des sites exposés, par exemple sur des sommets de montagnes, des immeubles de grande hauteur, des clochers d'église et d'autres tours. Il existe également des relais dans des satellites qui tournent autour de la terre. 
 
 S'il y a par exemple une montagne entre deux stations radio, il est impossible d'émettre à travers la montagne. Un relais sur le sommet de la montagne permet néanmoins d'établir une liaison, car les deux stations peuvent atteindre directement le relais.
 
@@ -15,7 +15,7 @@ Lien direct vers eGov pour la [page de déclaration](https://www.egov.swiss/de/a
 
 Document d'information sur le radioamateurisme de l'OFCOM ; chapitre 1.3 : [Exploitation de stations non surveillées](https://www.bakom.admin.ch/dam/de/sd-web/o7l5gAQXyfUB/Merkblatt%20Amateurfunk_DE.pdf#page=4) (page 4)
 
-VNF, [art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) al. 2 : Seules les sociétés de radioamateurs peuvent exploiter des installations de radioamateur non surveillées.
+OUS, [art. 44](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_44) al. 2 : Seules les sociétés de radioamateurs peuvent exploiter des installations de radioamateur non surveillées.
 </law>
 
 En Suisse, seules les sociétés de radioamateurs peuvent exploiter des relais, car seules elles sont autorisées à exploiter des stations non surveillées.
@@ -41,7 +41,7 @@ Pour garantir une utilisation sans interférence des fréquences de l’installa
 
 ---
 % ARK : Les décalages ont été vérifiés avec la liste des relais de l’USKA (tableau du 17.12.2026).
-Les relais sont également appelés répéteurs ou relaisfunkstellen. On peut les reconnaître au fait qu’ils émettent régulièrement leur indicatif d’appel, par exemple HB9UF pour le relais de l’Üetliberg.
+Les relais sont également appelés répéteurs ou stations relais. On peut les reconnaître au fait qu’ils émettent régulièrement leur indicatif d’appel, par exemple HB9UF pour le relais de l’Üetliberg.
 
 Un relais reçoit sur sa fréquence d’entrée le signal d’une station de radioamateur et le réémet simultanément sur sa fréquence de sortie. Pour que l’émetteur du relais ne perturbe pas son propre récepteur, les fréquences d’émission et de réception sont généralement différentes. L’écart entre la fréquence d’émission et la fréquence de réception est appelé décalage de fréquence ou simplement décalage. Les décalages couramment utilisés en Suisse sont indiqués dans le tableau [ref:n_relaisfunkstellen_ablage].
 

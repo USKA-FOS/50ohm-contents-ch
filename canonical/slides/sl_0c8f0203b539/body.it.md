@@ -84,7 +84,7 @@
 * Scompare circa 1 ora dopo il tramonto
 * Distanza di salto circa $\qty{2000}{\kilo\meter}$ fino a $\qty{10}{\mega\hertz}$
 * Forte ionizzazione $\rightarrow$ E sporadico
-* Che dà il nome: strato *E*(lettrico)
+* All'origine del nome: strato *E*(lettrico)
 
 <note>
 * Gli strati sopra e sotto sono stati denominati con lettere prima e dopo

@@ -1,6 +1,6 @@
 ## Carica elettrica
 
-Corrente per tempo
+Corrente moltiplicata per il tempo
 
 $Q = I\cdot t$
 in coulomb (C) o ampere-secondi (As)
@@ -9,7 +9,7 @@ in coulomb (C) o ampere-secondi (As)
 ---
 ## Energia elettrica
 
-Potenza per tempo
+Potenza moltiplicata per il tempo
 
 $W = P\cdot t$
 in joule ($\unit{\joule} = \unit{\watt\second}$) o wattora ($\unit{\watt\hour}$)

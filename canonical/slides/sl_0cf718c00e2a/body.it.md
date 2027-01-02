@@ -3,7 +3,7 @@
 ## Sperimentare nel campo radioamatoriale
 
 * All'interno delle disposizioni radioamatoriali è possibile sperimentare liberamente
-* Bande di frequenza e potenza di trasmissione: allegato 4 dell'OUS
+* Bande di frequenza e potenza di trasmissione: allegato 4 dell'OUUS
 * Requisiti tecnici: [RIR1101](https://www.ofcomnet.ch/api/RIR/1101)
 * Comunicazione preliminare all'UFCOM ad esempio per impianti telecomandati o per la banda 1240–1260 MHz
 

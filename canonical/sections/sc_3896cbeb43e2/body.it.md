@@ -9,7 +9,7 @@ Quando si parla di bande radioamatoriali, si utilizza la lunghezza d’onda arro
 <margin>
 Come effettuare la conversione l'abbiamo già visto in altre sezioni.
 
-$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{bzw.} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
+$f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{rispettivamente} \quad \lambda[\unit{\meter}] = \dfrac{300}{f[\unit{\mega\hertz}]}$
 </margin>
 
 
@@ -33,11 +33,11 @@ Nella tabella [ref:n_funkwellen_baender] si trovano ad esempio tre bande radioam
 </margin>
 
 <law>
-Le denominazioni degli intervalli di frequenza (HF, VHF, UHF ecc.) sono stabilite nell'[articolo 2 del Regolamento delle radiocomunicazioni (RR)](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=36) dell'ITU (edizione 2024, inglese).
+Le denominazioni delle bande di frequenza (HF, VHF, UHF ecc.) sono stabilite nell'[articolo 2 del Regolamento delle radiocomunicazioni (RR)](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=36) dell'ITU (edizione 2024, inglese).
 </law>
 
 %preso da 2.11
-Per le seguenti domande bisogna essere in grado di assegnare le bande di uso frequente ai rispettivi intervalli di frequenza. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, i $\qty{2}{\meter}$ si trovano nella gamma VHF e i $\qty{70}{\centi\meter}$ nella gamma UHF.
+Per le seguenti domande bisogna essere in grado di assegnare le bande di uso frequente alle rispettive bande di frequenza. La banda dei $\qty{10}{\meter}$ appartiene ancora alle onde corte, i $\qty{2}{\meter}$ si trovano nella banda VHF e i $\qty{70}{\centi\meter}$ nella banda UHF.
 [question:BC101]
 [question:BC102]
 [question:BC103]

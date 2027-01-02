@@ -19,8 +19,8 @@
 </right>
 <note>
 * Gli amperometri hanno una resistenza molto piccola
-* Collegati direttamente ai poli di una batteria, lo strumento provoca un cortocircuito
-* Può distruggere il fusibile di protezione nello strumento
+* Collegato direttamente ai poli di una batteria, lo strumento provoca un cortocircuito
+* Può distruggere il fusibile miniatura nello strumento
 </note>
 
 ---

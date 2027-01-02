@@ -1,4 +1,4 @@
-Cosa può fare effettivamente un radioamatore che tutti gli altri non possono fare? Chiunque può e può acquistare e possedere un ricevitore per il radioamatoriale, senza alcuna autorizzazione. Anche installare un sistema di antenne e collegarlo al ricevitore non è un problema, purché si rispettino le norme edilizie. Allo stesso modo, l'ascolto delle trasmissioni radioamatoriali - tutti possono farlo, senza bisogno di una licenza per il radioamatoriale!
+Cosa può fare effettivamente un radioamatore che tutti gli altri non possono fare? Chiunque può acquistare e possedere un ricevitore per il radioamatoriale, senza alcuna autorizzazione. Anche installare un sistema di antenne e collegarlo al ricevitore non è un problema, purché si rispettino le norme edilizie. Allo stesso modo, l'ascolto delle trasmissioni radioamatoriali - tutti possono farlo, senza bisogno di una licenza per il radioamatoriale!
 
 Ma solo un radioamatore può *possedere* un trasmettitore per il radioamatoriale e *trasmettere* sulle frequenze radioamatoriali.
 
@@ -41,13 +41,13 @@ Solo con il nominativo si può *trasmettere* da soli. Trasmettere significa prat
 %YPA: In DL müssen Formeln nicht umgestellt werden (siehe DLFS). Der Teil mit Mathegrundkenntnisse, bzw. was muss man in Mathe können, sollte einen eigenen Abschnitt bekommen. Dort könnte man das Formelumstellen auch gleich abhandeln (ich weiss nicht ob das dort wo das inhaltlich vorkommt auch gemacht wird). Der Abschnitt wurde jetzt mal auf die 3 bestehenden Fragen umgeschrieben.
 
 Questo corso fornisce tutte le conoscenze necessarie per superare con successo l'esame. Tuttavia, presupponiamo un po' di matematica scolastica.
-Le operazioni aritmetiche fondamentali e la regola del tre devono essere padroneggiate. Con queste si possono rispondere correttamente alle seguenti domande d'esame.
+Le operazioni aritmetiche fondamentali e la regola del tre devono essere padroneggiate. Con queste si può rispondere correttamente alle seguenti domande d'esame.
 
 [question:NA101]
 [question:NA103]
 [question:NA102]
 
-Più avanti nel corso bisognerà anche trasformare semplici formule. Lì bisognerà saper trasformare frazioni, radici ed esponenti. Ma questo verrà spiegato lì.
+Più avanti nel corso bisognerà anche trasformare semplici formule. Lì bisognerà saper lavorare con frazioni, radici ed esponenti. Ma questo verrà spiegato lì.
 
 <margin>
 *Difficoltà con la matematica?* Su internet si trova materiale di apprendimento, ad esempio [qui](https://50ohm.de/tr). Forse possono aiutare anche persone disponibili tra amici, famiglia, scuola o luogo di formazione.

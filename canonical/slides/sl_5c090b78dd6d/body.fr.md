@@ -1,5 +1,5 @@
-* Les fréquences que les radioamateurs peuvent utiliser sont indiquées dans l’annexe 4 de l’*OUF*
-* L’annexe 4 est émise comme tableau d’aide lors de l’examen
+* Les fréquences que les radioamateurs peuvent utiliser sont indiquées dans l’annexe 4 de l’*OOUS*
+* L’annexe 4 est remise comme tableau d’aide lors de l’examen
 * Les bandes sont nommées d’après la longueur d’onde arrondie, par exemple la bande des $\qty{2}{\meter}$
 
 % Images désactivées : Elles montrent les limites de bande allemandes, pas celles de l’annexe 4 OUF.
@@ -18,12 +18,12 @@ $f[\unit{\mega\hertz}] = \dfrac{300}{\lambda[\unit{\meter}]} \quad \text{respect
 | $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qtyrange{10,7}{10,1}{\meter}$ | Bande des $\qty{10}{\meter}$ |
 | $\qtyrange{144}{146}{\mega\hertz}$ | $\qtyrange{2,08}{2,05}{\meter}$ | Bande des $\qty{2}{\meter}$ |
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{70}{68}{\centi\meter}$ | Bande des $\qty{70}{\centi\meter}$ |
-[table:n_funkwellen_baender:Trois bandes de radioamateurisme, libérées pour les deux classes]
+[table:n_funkwellen_baender:Trois bandes de radioamateurisme, autorisées pour les deux classes]
 
 ---
-## Bandes et domaines de fréquence
+## Bandes et bandes de fréquences
 
-* Bande des $\qty{10}{\meter}$ : encore juste ondes courtes (HF)
+* Bande des $\qty{10}{\meter}$ : encore tout juste des ondes courtes (HF)
 * Bande des $\qty{2}{\meter}$ : VHF
 * Bande des $\qty{70}{\centi\meter}$ : UHF
 

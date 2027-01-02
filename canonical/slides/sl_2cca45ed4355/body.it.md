@@ -4,7 +4,7 @@
 [picture:850:a_parabolspiegel_schnitt:Sezione di un riflettore parabolico con antenna]
 </left>
 <right>
-* Nel fuoco davanti al riflettore parabolico viene posizionata l'antenna di eccitazione
+* Nel punto focale davanti al riflettore parabolico viene posizionata l'antenna di eccitazione
 * Adatte: dipoli, antenne elicoidali (polarizzazione circolare) e antenne a tromba
 </right>
 

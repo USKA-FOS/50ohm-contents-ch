@@ -4,7 +4,7 @@
 
 **Structure d'un plan de bande**
 
-Les plans de bande pour les bandes d'ondes courtes structurent essentiellement la bande en segments avec différentes largeurs de bande. Pour chaque segment de fréquence, la largeur de bande maximale est indiquée. Les segments avec la plus petite largeur de bande se trouvent souvent au début de la bande et les segments avec une grande largeur de bande dans la moitié supérieure de la bande. C'est pourquoi le segment pour la CW (télégraphie Morse) se trouve au début de la bande ou à proximité.
+Les plans de bande pour les bandes d'ondes courtes structurent essentiellement la bande en segments avec différentes bandes passantes. Pour chaque segment de fréquence, la bande passante maximale est indiquée. Les segments avec la plus petite bande passante se trouvent souvent au début de la bande et les segments avec une grande bande passante dans la moitié supérieure de la bande. C'est pourquoi le segment pour la CW (télégraphie Morse) se trouve au début de la bande ou à proximité.
 
 ---
 
@@ -12,7 +12,7 @@ Les plans de bande pour les bandes d'ondes courtes structurent essentiellement l
 **Source de référence :** <br/> Plans de bande de l'IARU Région 1 (en anglais) disponibles sur [IARU-R1, page « Band plans »](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
-Lorsqu'il existe plusieurs segments de fréquence avec une largeur de bande maximale identique, il est également déclaré quels modes sont les bienvenus dans quel segment.
+Lorsqu'il existe plusieurs segments de fréquence avec une bande passante maximale identique, il est également déclaré quels modes sont les bienvenus dans quel segment.
 
 % Tâche BC204 (Segment CW au début de la bande)
 [question:BC204]
@@ -25,7 +25,7 @@ Un centre d'activité désigne généralement un mode d'émission ou une configu
 
 Même si un centre d'activité ne mentionne qu'une seule fréquence, cela ne signifie pas uniquement cette fréquence exacte, mais toujours une bande de fréquences à proximité immédiate de la fréquence mentionnée. Ainsi, si l'on cherche un interlocuteur, il faut également écouter un peu au-dessus et en dessous de la fréquence indiquée. Et celui qui veut lui-même appeler CQ, cherche une fréquence libre légèrement en dessous ou au-dessus de la fréquence mentionnée si celle-ci est déjà occupée ou perturbée.
 
-Les centres d'activité sont de pures recommandations. Celui qui veut pratiquer la télégraphie Morse avec une faible puissance peut le faire dans n'importe quel segment de fréquence qui autorise ce mode d'émission et dont la largeur de bande maximale est suffisamment grande. Par exemple, dans un segment de fréquence désigné « All modes » avec une largeur de bande maximale de 2700 Hz, la radiotéléphonie SSB (nécessitant 2700 Hz de bande passante) et la télégraphie Morse (200 Hz) sont toutes deux autorisées. Il est peut-être peu judicieux de le faire, car tous les autres opérateurs Morse se trouvent dans le segment de fréquence correspondant au début de la bande. En revanche, c'est autorisé, car les conditions mentionnées dans le plan de bande sont remplies.
+Les centres d'activité sont de pures recommandations. Celui qui veut pratiquer la télégraphie Morse avec une faible puissance peut le faire dans n'importe quel segment de fréquence qui autorise ce mode d'émission et dont la bande passante maximale est suffisamment grande. Par exemple, dans un segment de fréquence désigné « All modes » avec une bande passante maximale de 2700 Hz, la radiotéléphonie SSB (nécessitant 2700 Hz de bande passante) et la télégraphie Morse (200 Hz) sont toutes deux autorisées. Il est peut-être peu judicieux de le faire, car tous les autres opérateurs Morse se trouvent dans le segment de fréquence correspondant au début de la bande. En revanche, c'est autorisé, car les conditions mentionnées dans le plan de bande sont remplies.
 
 % Tâche BC223 (Centre d'activité CW QRS)
 [question:BC223]

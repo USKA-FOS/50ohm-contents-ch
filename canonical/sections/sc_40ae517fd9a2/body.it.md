@@ -126,7 +126,7 @@ Le emissioni indesiderate possono anche essere presenti in prossimità immediata
 
 [question:AJ219]
 
-Anche una tensione di alimentazione non sufficientemente stabilizzata degli stadi finali del trasmettitore può generare emissioni indesiderate. In questo caso, ad esempio, un alimentatore scarsamente filtrato o stabilizzato (affetto da tensione di ronzio) sul lato della tensione di alimentazione può portare a emissioni AM dello stadio finale. Anche le accoppiamenti di segnali BF sul lato dell'alimentazione di rete di un trasmettitore possono portare a corrispondenti emissioni AM. Ciò è spesso percepibile nelle emissioni CW come portante/tono «ronzante», specialmente nei trasmettitori più vecchi.
+Anche una tensione di alimentazione non sufficientemente stabilizzata degli stadi finali del trasmettitore può generare emissioni indesiderate. In questo caso, ad esempio, un alimentatore scarsamente filtrato o stabilizzato (affetto da tensione di ronzio) sul lato della tensione di alimentazione può portare a emissioni AM dello stadio finale. Anche gli accoppiamenti di segnali BF sul lato dell'alimentazione di rete di un trasmettitore possono portare a corrispondenti emissioni AM. Ciò è spesso percepibile nelle emissioni CW come portante/tono «ronzante», specialmente nei trasmettitori più vecchi.
 
 [question:AJ222]
 [question:AJ223]

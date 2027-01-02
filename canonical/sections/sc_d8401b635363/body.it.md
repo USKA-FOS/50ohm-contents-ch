@@ -1,6 +1,6 @@
 L'alimentazione di un'antenna avviene sempre con una tensione e una corrente, che stanno tra loro in un rapporto specifico. Questo rapporto è chiamato impedenza di alimentazione.
 
-Affinché possa essere emessa potenza, devono essere sempre presenti sia tensione *sia* corrente, poiché la potenza risulta dalla moltiplicazione di tensione e corrente. Se la tensione o la corrente fossero zero, non ci sarebbe né emissione né assorbimento di potenza.
+Affinché possa essere erogata potenza, devono essere sempre presenti sia tensione *sia* corrente, poiché la potenza risulta dalla moltiplicazione di tensione e corrente. Se la tensione o la corrente fossero zero, non ci sarebbe né erogazione né assorbimento di potenza.
 
 Tuttavia, per alcune antenne parliamo di antenne *alimentate in corrente* e per altre di antenne *alimentate in tensione*. Ciò significa che in alcune antenne, nel punto di alimentazione, è presente un'elevata corrente con una tensione relativamente bassa, oppure un'elevata tensione con una corrente relativamente bassa.
 

@@ -1,4 +1,4 @@
-## Calcolo della potenza irradiata efficace (ERP)
+## Calcolo della potenza irradiata effettiva (ERP)
 
 * Considerare solo l'energia che effettivamente arriva all'antenna – le perdite del cavo vengono sottratte
 * L'ERP viene calcolata come prodotto della potenza fornita e del guadagno d'antenna (riferito a un dipolo a semionda)
@@ -18,8 +18,8 @@
 
 ### ERP nel radioamatoriale – Esempio pratico
 
-* Nella banda dei $\qty{630}{\metro}$ in Svizzera sono consentiti al massimo $\qty{5}{\watt}$ EIRP
-* Un dipolo a semionda avrebbe a $\qty{630}{\metro}$ una lunghezza di $\qty{315}{\metro}$ – solitamente non realizzabile, quindi si utilizzano antenne accorciate
+* Nella banda dei $\qty{630}{\meter}$ in Svizzera sono consentiti al massimo $\qty{5}{\watt}$ EIRP
+* Un dipolo a semionda avrebbe a $\qty{630}{\meter}$ una lunghezza di $\qty{315}{\meter}$ – solitamente non realizzabile, quindi si utilizzano antenne accorciate
 * Le antenne accorciate hanno un rendimento inferiore, ad es. un guadagno d'antenna di $\qty{-20}{\dBd}$
 * Rapporto di potenza: $\qty{-20}{\dB}$ corrisponde a un fattore di $\num{0,01}$; esempio: $\qty{50}{\watt} \cdot 0,01 = \qty{0,5}{\watt}$ ERP
 

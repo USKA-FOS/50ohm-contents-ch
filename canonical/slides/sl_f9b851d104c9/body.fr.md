@@ -10,7 +10,7 @@
 ---
 [question:EG223]
 ---
-## Installation d'une antenne ondes courtes
+## Installation d'une antenne à ondes courtes
 
 * Mieux vaut installer une antenne filaire perpendiculairement à la maison
 * Une seule extrémité de l'antenne est proche de la maison

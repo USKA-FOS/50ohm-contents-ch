@@ -9,7 +9,7 @@
 
 * Amplificatore a banda larga con pochi componenti
 * Tipicamente impedenza di ingresso e di uscita di $\qty{50}{\ohm}$
-* Combina elementi attivi e passivi
+* Combina componenti attivi e passivi
 
 ---
 [question:AC602]

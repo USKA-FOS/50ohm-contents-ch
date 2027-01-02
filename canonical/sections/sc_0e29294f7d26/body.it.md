@@ -119,7 +119,7 @@ Le antenne direzionali (ad esempio l'antenna Yagi-Uda) si caratterizzano per il 
 
 ---
 
-A frequenze più elevate, ad esempio nella gamma UHF o oltre, vengono utilizzati anche antenne a tromba o antenne paraboliche (cfr. [ref:e_parabolantenne]). Allo stesso modo, su circuiti stampati di dispositivi più piccoli si trovano antenne a patch. Tutte queste forme costruttive di antenna sono insolite per la gamma delle onde corte, poiché raggiungerebbero dimensioni ingombranti. Pertanto, per le seguenti domande rimangono solo antenna a filo lungo, antenna Yagi-Uda, antenna a dipolo, antenna Windom, antenna Delta-Loop.
+A frequenze più elevate, ad esempio nella gamma UHF o oltre, vengono utilizzate anche antenne a tromba o antenne paraboliche (cfr. [ref:e_parabolantenne]). Allo stesso modo, su circuiti stampati di dispositivi più piccoli si trovano antenne a patch. Tutte queste forme costruttive di antenna sono insolite per la gamma delle onde corte, poiché raggiungerebbero dimensioni ingombranti. Pertanto, per le seguenti domande rimangono solo antenna a filo lungo, antenna Yagi-Uda, antenna a dipolo, antenna Windom, antenna Delta-Loop.
 
 [question:EG106]
 

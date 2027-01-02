@@ -1,4 +1,4 @@
-Spesso ci troviamo di fronte al problema che un valore di resistenza desiderato non è contenuto nella cosiddetta «serie normativa delle resistenze». Potrebbe anche succedere che una resistenza debba dissipare una grande potenza, cosa non possibile con le resistenze singole disponibili in commercio — per citare solo due esempi. Ora esamineremo come possiamo ottenere altri valori di resistenza collegando le resistenze in serie o in parallelo.
+Spesso ci troviamo di fronte al problema che un valore di resistenza desiderato non è contenuto nella cosiddetta «serie normalizzata delle resistenze». Potrebbe anche succedere che una resistenza debba dissipare una grande potenza, cosa non possibile con le resistenze singole disponibili in commercio — per citare solo due esempi. Ora esamineremo come possiamo ottenere altri valori di resistenza collegando le resistenze in serie o in parallelo.
 
 Dalla legge di Ohm possiamo derivare le regole per i collegamenti in serie e in parallelo delle resistenze:
 

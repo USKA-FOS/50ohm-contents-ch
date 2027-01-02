@@ -1,7 +1,7 @@
 <left>
 * Installation d'émission de radioamateurisme fonctionnant automatiquement
 * Émissions constamment récurrentes
-* Pour des observations de champ ou des essais de réception
+* Pour des observations de l'intensité de champ ou des essais de réception
 * Peut aussi être dans des satellites
 </left>
 <right>
@@ -14,7 +14,7 @@
 ---
 
 ## Utilisation des balises
-* Réceptibilité dépendante des conditions de propagation changeantes
+* Possibilité de réception dépendante des conditions de propagation changeantes
 * Indicateur de la faisabilité d'une liaison radio
 * Tester la réflexion sur les aurores polaires dans la bande VHF via des « balises d'aurore »
 * Vérifier l'orientation de l'antenne par goniométrie
@@ -32,7 +32,7 @@
 <left>
 * Plus grand nombre de balises réparties sur tous les continents
 * Émettent successivement selon un ordre temporel prédéfini
-* Chaque balise pendant 10 secondes sur cinq bandes
+* Chaque balise émet pendant 10 secondes sur cinq bandes
 </left>
 <right>
 | l: Bande | X: Bande de fréquences |

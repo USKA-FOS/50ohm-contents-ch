@@ -56,6 +56,6 @@ Le montage à collecteur commun possède un gain en courant significatif. Son *i
 
 [question:AD403]
 
-Pour cette raison, le montage à collecteur commun est souvent utilisé comme *étage tampon entre un oscillateur et d'autres parties du circuit*, qui autrement chargeraient l'*oscillateur* de manière basse impédance, afin d'obtenir un découplage et une meilleure stabilisation en fréquence de l'*oscillateur*.
+Pour cette raison, le montage à collecteur commun est souvent utilisé comme *étage tampon entre un oscillateur et d'autres parties du circuit*, qui autrement chargeraient l'*oscillateur* avec une faible impédance, afin d'obtenir un découplage et une meilleure stabilisation en fréquence de l'*oscillateur*.
 
 [question:AD404]

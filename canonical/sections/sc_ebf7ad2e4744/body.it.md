@@ -22,12 +22,12 @@ Le domande di esempio forniscono un'idea di come potrebbero essere formulate le 
 | *R* | Ricevuto (conferma di ricezione) |
 | RPRT | Rapporto (dall'inglese «Report») |
 | *RST* | Rapporto RST |
-| *RX* | Ricevitore |
+| *RX* | Receiver (ingl. ricevitore) |
 | SK | Fine della comunicazione (dall'inglese «Silent Key»)* |
 | *TEST* | Contest |
 | TNX | Grazie (dall'inglese «Thanks») |
-| *TRX* | Trasmettitore-ricevitore |
-| *TX* | Trasmettitore |
+| *TRX* | Transceiver (ingl. ricetrasmettitore) |
+| *TX* | Transmitter (ingl. trasmettitore) |
 | *UR* | tu sei (nel senso di «il tuo segnale è», dall'inglese «you are») |
 | VY | molto (dall'inglese «very») |
 | 73 | tanti saluti |
@@ -40,11 +40,11 @@ Nel radioamatoriale, Silent Key viene utilizzato anche come designazione per i c
 </tip>
 
 
-L'origine del radioamatoriale è negli Stati Uniti. Pertanto, molti dei nostri termini tecnici derivano dall'inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il trasmettitore è abbreviato con TX, il ricevitore con RX e il trasmettitore-ricevitore, cioè il ricetrasmettitore, con TRX.
+L'origine dell'attività radioamatoriale è negli Stati Uniti. Pertanto, molti dei nostri termini tecnici derivano dall'inglese americano, ad esempio Transmitter invece di trasmettitore e Receiver invece di ricevitore. Il trasmettitore è abbreviato con TX, il ricevitore con RX e il trasmettitore-ricevitore, cioè il ricetrasmettitore, con TRX.
 
 [question:BB106]
 
-L'abbreviazione CW per Continuous Wave, viene solitamente utilizzata per la telegrafia Morse accendendo e spegnendo una portante ad alta frequenza.
+L'abbreviazione CW per Continuous Wave viene solitamente utilizzata per la telegrafia Morse accendendo e spegnendo una portante ad alta frequenza.
 
 [question:BB107]
 

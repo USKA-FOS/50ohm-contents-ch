@@ -3,7 +3,7 @@ Les antennes sur le toit ou à l'extérieur d'un bâtiment sont exposées aux im
 [question:VU023]
 
 <law>
-[Ordonnance sur les installations à courant fort art. 4](https://www.fedlex.admin.ch/eli/cc/1994/1199_1199_1199/de#art_4) : Règles de l'art reconnues
+[Ordonnance sur les installations électriques à courant fort art. 4](https://www.fedlex.admin.ch/eli/cc/1994/1199_1199_1199/de#art_4) : Règles de l'art reconnues
 
 Norme Electrosuisse SN 414022:2024 : Systèmes de protection contre la foudre
 </law>

@@ -51,7 +51,7 @@ Parfois, les signaux sont déformés involontairement. Cela se produit par exemp
 </margin>
 
 <indepth>
-On ne peut pas estimer suffisamment bien avec un oscilloscope si un signal haute fréquence est exempt de distorsions qui affectent d'autres plages de fréquences. Pour cela, un analyseur de spectre est l'appareil de mesure approprié.
+On ne peut pas estimer suffisamment bien avec un oscilloscope si un signal haute fréquence est exempt de distorsions qui affectent d'autres bandes de fréquences. Pour cela, un analyseur de spectre est l'appareil de mesure approprié.
 </indepth>
 
 % EI304 distorsions BF

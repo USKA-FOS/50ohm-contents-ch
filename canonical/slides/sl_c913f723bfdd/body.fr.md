@@ -1,6 +1,6 @@
 ## Accords internationaux
 
-* Les règlements généraux du règlement des radiocommunications (RR) de l’UIT s’appliquent également au service d’amateur
+* Les règles générales du règlement des radiocommunications (RR) de l’UIT s’appliquent également au service d’amateur
 * S’y ajoutent les recommandations de la Conférence européenne des administrations des postes et des télécommunications (CEPT)
 
 ---
@@ -10,7 +10,7 @@
 
 ---
 
-* Le radioamateurisme fait partie du traité international de télécommunication le plus important, les *Radio Regulations (RR)*
+* Le radioamateurisme fait partie du traité international de télécommunication le plus important, le *règlement des radiocommunications (RR)*
 * Ses règles générales s’appliquent à tous les services de radiocommunication, donc aussi au radioamateurisme
 
 ---

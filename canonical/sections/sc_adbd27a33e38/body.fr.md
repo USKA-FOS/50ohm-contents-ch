@@ -21,19 +21,19 @@ Le point 2 est important pour répondre à la question : *l'absorption d'énergi
 Les valeurs limites n'ont pas besoin d'être apprises par cœur pour l'examen et sont toujours mentionnées dans la question lors de l'examen.
 </tip>
 
-Dans l'[Ordonnance sur la protection contre le rayonnement non ionisant (ORNI)](https://www.fedlex.admin.ch/eli/cc/2000/38/de), les valeurs limites d’immission sont fixées dans l'annexe 2. Il s'applique ce qui suit :
+Dans l'[Ordonnance sur la protection contre le rayonnement non ionisant (ORNI)](https://www.fedlex.admin.ch/eli/cc/2000/38/de), les valeurs limites d’immission sont fixées dans l'annexe 2. Les règles suivantes s'appliquent :
 
-* La valeur efficace de l'intensité de champ est déterminante, moyennée quadratiquement sur la *durée de moyenne* définie (cf. figure [ref:e_grenzwerte_avg]). Elle est de *6 minutes* de $\qty{100}{\kilo\hertz}$ à $\qty{10}{\giga\hertz}$, elle est plus courte pour les fréquences plus élevées.
+* La valeur efficace de l'intensité de champ est déterminante, moyennée quadratiquement sur la *durée de moyennage* définie (cf. figure [ref:e_grenzwerte_avg]). Elle est de *6 minutes* entre $\qty{100}{\kilo\hertz}$ et $\qty{10}{\giga\hertz}$, et elle est plus courte pour les fréquences plus élevées.
 * Pour les signaux pulsés, une valeur limite supplémentaire s'applique pour la valeur efficace moyennée sur la durée de l'impulsion, par exemple $\qty{900}{\volt\per\meter}$ dans la plage $\qtyrange{10}{400}{\mega\hertz}$.
 
 % Source allemande distante : [Verordnung über elektromagnetische Felder (26. BImSchV)](https://50ohm.de/BImSchV) avec les figures 980 (Valeur de crête instantanée) et 981 (Champs pulsés)
 
 <margin>
-[picture:979:e_grenzwerte_avg:Valeurs limites d’immission de l'intensité de champ électrique selon l'ORNI, annexe 2 (Valeur efficace, moyennée sur la durée de moyenne)]
+[picture:979:e_grenzwerte_avg:Valeurs limites d’immission de l'intensité de champ électrique selon l'ORNI, annexe 2 (Valeur efficace, moyennée sur la durée de moyennage)]
 </margin>
 
 
-En radioamateurisme, on n'émet généralement pas en permanence. La moyenne tient compte des pauses d'émission. Une valeur limite importante est $\qty{28}{\volt\per\meter}$, valable pour la plage de $\qtyrange{10}{400}{\mega\hertz}$, donc pour de nombreuses bandes radioamateurs, et qui apparaît dans plusieurs questions d'examen suivantes sur la protection des personnes.
+En radioamateurisme, on n'émet généralement pas en permanence. La moyenne tient compte des pauses d'émission. Une valeur limite importante est $\qty{28}{\volt\per\meter}$, valable pour la plage de $\qtyrange{10}{400}{\mega\hertz}$, donc pour de nombreuses bandes radioamateur, et qui apparaît dans plusieurs questions d'examen suivantes sur la protection des personnes.
 
 
 

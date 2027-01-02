@@ -1,12 +1,12 @@
 %ARK: Grundhelvetisierung durchgeführt
 
-* Le radioamateur HB3 e HB9 possono insegnare corsi per la rispettiva concessione
-* L'associazione deve possedere un'autorizzazione all’emissione UFCOM valida
+* Le radioamatrici HB3 e HB9 possono tenere corsi per la rispettiva concessione
+* L'associazione deve possedere un'autorizzazione all’emissione valida dell'UFCOM
 * Ciò consente ai partecipanti al corso di trasmettere sotto la costante supervisione di un radioamatore CEPT (HB9)
-* Indicativo di stazione di club + operatore Silvia
+* Nominativo di stazione del club + operatrice Silvia
 
 <note>
-* Non esistono indicatori di chiamata specifici per la formazione
+* Non esistono nominativi specifici per la formazione
 </note>
 
 ---
@@ -26,12 +26,12 @@
 ## Istruttore …
 
 * deve trovarsi nelle immediate vicinanze dell'allievo
-* deve guidare nella manipolazione e nella procedura operativa
-* interviene regolando l'attività radio di addestramento
+* deve guidare nell'uso e nella gestione delle operazioni
+* interviene per regolare l'attività radio di addestramento
 * in caso estremo, spegne il trasmettitore
 
 <note>
 * La supervisione non può avvenire a grande distanza
 * nemmeno via radio
-* deve essere garantita una guida e una supervisione immediata
+* deve essere garantita una guida e una supervisione immediate
 </note>

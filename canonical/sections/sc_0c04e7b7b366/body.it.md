@@ -17,7 +17,7 @@ L'orbita di un satellite intorno alla Terra è fondamentalmente un'ellisse. La T
 
 ### 2ª legge di Keplero - Legge delle aree
 
-La linea che collega la Terra e il satellite spazia aree uguali in tempi uguali. Ne consegue: un satellite su un'orbita ellittica si muove più velocemente al punto più vicino alla Terra, il perigeo, e più lentamente al punto più lontano dalla Terra, l'apogeo.
+La linea che collega la Terra e il satellite spazza aree uguali in tempi uguali. Ne consegue: un satellite su un'orbita ellittica si muove più velocemente al punto più vicino alla Terra, il perigeo, e più lentamente al punto più lontano dalla Terra, l'apogeo.
 
 Questo comportamento è interessante anche per la pratica radio, perché la velocità relativa tra satellite e stazione radio cambia durante un sorvolo.
 
@@ -150,4 +150,3 @@ Ciò permette di pianificare i sorvoli e di inseguire automaticamente apparecchi
 <tip>
 Le organizzazioni AMSAT in tutto il mondo si occupano di radioamatoriale via satellite, in Svizzera è [AMSAT-HB](https://amsat-hb.org/).
 </tip>
-

@@ -24,7 +24,7 @@ Definizione: La larghezza dell'impulso è al 50% del valore di picco
 ### Trigger
 
 <left>
-[photo:219:a_oszilloskop_x-ablenkung:Senza tensione d'ingresso, sullo schermo di un oscilloscopio analogo si muove solo un punto da sinistra a destra, qui con una velocità di una divisione per secondo.]
+[photo:219:a_oszilloskop_x-ablenkung:Senza tensione d'ingresso, sullo schermo di un oscilloscopio analogico si muove solo un punto da sinistra a destra, qui con una velocità di una divisione per secondo.]
 </left>
 <right>
 * Il trigger valuta il segnale applicato
@@ -42,8 +42,8 @@ Definizione: La larghezza dell'impulso è al 50% del valore di picco
 <right>
 * Per misurare la tensione
 * La punta è costruita come un gancio o un ago
-* La massa di riferimento di solito tramite una pinza a coccodrillo separata
-* Le sonde 10:1 dividono la tensione a un decimo
+* La massa di riferimento è di solito collegata tramite una pinza a coccodrillo separata
+* Le sonde 10:1 riducono la tensione a un decimo
 </right>
 ---
 ### Misura con un oscilloscopio

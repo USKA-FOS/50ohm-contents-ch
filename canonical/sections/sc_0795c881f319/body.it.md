@@ -1,4 +1,4 @@
-La resistenza elettrica l'abbiamo già conosciuta in relazione alla legge di Ohm. Le resistenze possono essere realizzate con materiali diversi. Per questo motivo si distinguono diversi materiali resistivi, ad esempio:
+Abbiamo già conosciuto la resistenza elettrica in relazione alla legge di Ohm. Le resistenze possono essere realizzate con materiali diversi. Per questo motivo si distinguono diversi materiali resistivi, ad esempio:
 
 - Resistenze a filo
 - Resistenze a strato di carbone
@@ -23,12 +23,12 @@ Le *resistenze a filo* sono tra le forme più antiche di resistenze elettriche. 
 
 Nelle resistenze a strato di carbone, il materiale resistivo è un sottile strato di carbone depositato per evaporazione su un supporto. Le resistenze a strato di carbone sono economiche, ma presentano una tolleranza di produzione relativamente ampia.
 
-Nelle *resistenze a strato di ossido metallico* il materiale resistivo viene applicato sotto forma di un sottile strato su un materiale di supporto. Questo tipo di resistenza è largamente privo di induttanza e presenta una buona stabilità termica, rendendolo particolarmente adatto per l'uso a frequenze più elevate superiori a $\qty{30}{\mega\hertz}$.
+Nelle *resistenze a strato di ossido metallico* il materiale resistivo viene applicato sotto forma di un sottile strato su un materiale di supporto. Questo tipo di resistenza presenta una bassa induttanza e una buona stabilità termica, risultando particolarmente adatto all'uso a frequenze superiori a $\qty{30}{\mega\hertz}$.
 
 %EC103 privo di induttanza 30Mhz -> Ossido metallico
 [question:EC103]
 
-Le resistenze a *strato metallico* possono essere prodotte con alta precisione, cioè con una bassa tolleranza di produzione. Sono adatte come resistenze di precisione. Sono indipendenti dalla temperatura, ma meno prive di induttanza.
+Le resistenze a *strato metallico* possono essere prodotte con alta precisione, cioè con una bassa tolleranza di produzione. Sono adatte come resistenze di precisione. Sono indipendenti dalla temperatura, ma presentano un'induttanza maggiore.
 
 %EC102 Resistenza di precisione > Resistenza a strato metallico
 [question:EC102]

@@ -10,7 +10,7 @@
 ---
 
 * Les champs générés, notamment à des puissances d'émission plus élevées, peuvent endommager le corps humain
-* Peuvent également interférer avec des aides corporelles actives, par exemple des stimulateurs cardiaques ou des pompes à insuline
+* Peuvent également interférer avec des dispositifs médicaux actifs, par exemple des stimulateurs cardiaques ou des pompes à insuline
 * Il ne doit y avoir aucun danger pour les personnes causé par les installations de radioamateur
 * *Chaque radioamateur* doit connaître la *protection des personnes dans les champs électromagnétiques*
 

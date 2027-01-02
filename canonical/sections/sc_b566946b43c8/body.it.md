@@ -7,7 +7,7 @@ I lavori sul lato rete a $\qty{230}{\volt}$ di un apparecchio devono essere eseg
 Dobbiamo prestare particolare attenzione ai condensatori nell'alimentatore. Essi immagazzinano energia sotto forma di cariche elettriche anche dopo essere stati scollegati dalla tensione di alimentazione. Quanto a lungo la carica si mantiene dipende dalla capacità e dal circuito esterno, ad esempio da una resistenza di scarica.
 
 <danger>
-In tutti gli alimentatori a commutazione, su una parte dei condensatori è presente una tensione molto elevata e quindi anche su altri componenti del circuito. *Al contatto sussiste pericolo di morte*. Ciò vale anche per un certo tempo dopo lo scollegamento dalla rete elettrica.
+In tutti gli alimentatori a commutazione, su una parte dei condensatori è presente una tensione molto elevata e quindi anche su altri componenti del circuito. *In caso di contatto sussiste pericolo di morte*. Ciò vale anche per un certo tempo dopo lo scollegamento dalla rete elettrica.
 </danger>
 
 [question:EK203]

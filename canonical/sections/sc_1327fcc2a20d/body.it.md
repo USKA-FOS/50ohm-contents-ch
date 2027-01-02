@@ -77,5 +77,5 @@ Per ricordo: Selezione delle bande permesse e potenza di trasmissione massima am
 | 5650–5850 MHz | 100 W |
 | 10000–10450 MHz | 100 W |
 
-L'elenco completo si trova in [VVNF Allegato 4](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4).
+L'elenco completo si trova in [Allegato 4 dell’OUUS](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4).
 </law>

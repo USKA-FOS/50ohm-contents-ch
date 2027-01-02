@@ -14,7 +14,7 @@
 
 * Per multipli pari: alimentazione in tensione  
 * Il punto di alimentazione si trova al ventre di tensione  
-* Risonanza parallelo, alta impedenza
+* Risonanza parallela, alta impedenza
 
 ---
 

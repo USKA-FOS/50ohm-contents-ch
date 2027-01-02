@@ -1,6 +1,6 @@
 [index:radiatore isotropico] [index:radiatore isotropico]
 
-In [sec:dezibel_1] si accenna che i suffissi $\unit{\dBd}$ e $\unit{\dBi}$, utilizzati per indicare il guadagno d'antenna, denotano il riferimento sottostante. In questo caso, il valore in decibel non si riferisce a una potenza o a una tensione, ma a un particolare radiatore di riferimento. Sono comuni $\unit{\dBi}$, riferito al radiatore sferico isotropico, e $\unit{\dBd}$, riferito al dipolo a semionda.
+In [sec:dezibel_1] si accenna al fatto che i suffissi $\unit{\dBd}$ e $\unit{\dBi}$, utilizzati per indicare il guadagno d'antenna, denotano il riferimento sottostante. In questo caso, il valore in decibel non si riferisce a una potenza o a una tensione, ma a un particolare radiatore di riferimento. Sono comuni $\unit{\dBi}$, riferito al radiatore sferico isotropico, e $\unit{\dBd}$, riferito al dipolo a semionda.
 
 Il *radiatore isotropico* (cfr. figura [ref:e_Kugelstrahler]) è un'antenna ideale, ipotetica, che irradia con la stessa intensità in tutte le direzioni. Se un'antenna reale presenta una direttività, l'irradiazione in certe direzioni è più forte e in altre direzioni è più debole di quanto sarebbe con il radiatore isotropico ipotetico.
 

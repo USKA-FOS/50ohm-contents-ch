@@ -9,7 +9,7 @@
 </right>
 
 <note>
-* Il Dummy Load non può essere distinto dal trasmettitore da un'antenna ben adattata
+* Il Dummy Load non può essere distinto da un'antenna ben adattata sull'apparecchio radio
 </note>
 
 ---
@@ -33,7 +33,7 @@
 
 * Le emissioni per la sintonizzazione non possono essere evitate
 * Ad esempio, con gli adattatori automatici
-* Il più brevi possibile
+* Quanto più brevi possibile
 * Su una frequenza libera
 
 ---

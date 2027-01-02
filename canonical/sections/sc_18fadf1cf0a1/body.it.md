@@ -13,7 +13,7 @@
 
 
 
-Il radioamatoriale è un hobby sperimentale. Le radioamateur e i radioamatori costruiscono antenne, testano modalità operative e studiano come si propagano le onde radio. Con il certificato di capacità di radioamatore è persino possibile produrre e modificare impianti radio da soli. Con la licenza per principianti sono consentiti solo impianti radio disponibili in commercio e le modifiche alla sezione trasmittente non sono ammesse ([Art. 47 OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)).
+Il radioamatoriale è un hobby sperimentale. Le radioamatrici e i radioamatori costruiscono antenne, testano modalità operative e studiano come si propagano le onde radio. Con il certificato di capacità di radioamatore è persino possibile produrre e modificare impianti radio da soli. Con la licenza per principianti sono consentiti solo impianti radio disponibili in commercio e le modifiche alla sezione trasmittente non sono ammesse ([Art. 47 OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)).
 
 **Sperimentare nel radioamatoriale: quando serve una concessione per esperimenti radio?**
 

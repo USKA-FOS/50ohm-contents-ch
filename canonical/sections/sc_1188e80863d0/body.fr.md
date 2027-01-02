@@ -4,7 +4,7 @@ Le texte complet de la loi se trouve dans l’[ordonnance sur l'utilisation du s
 
 Les émetteurs et les installations d’émission doivent normalement satisfaire aux exigences de l’ordonnance sur les installations de télécommunication (OIT). Cependant, des exceptions s’appliquent pour les radioamateurs : les titulaires d’un certificat de capacité pour le radioamateurisme (HB9) sont autorisés à exploiter *des installations d’émission disponibles dans le commerce, fabriquées par soi-même ou modifiées pour les fréquences radioamateurs*. Ce privilège est aussi la raison pour laquelle les radioamateurs doivent prouver leurs connaissances techniques lors d’un examen exigeant.
 
-Les titulaires d’un permis débutant (HB3), en revanche, ne peuvent exploiter que *des installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais *pas à la partie émettrice*.
+Les titulaires d’un licence d’initiation (HB3), en revanche, ne peuvent exploiter que *des installations radio disponibles dans le commerce*. Des adaptations à leurs appareils sont autorisées, mais *pas à la partie émettrice*.
 
 [question:VN018]
 [question:VN019]
@@ -12,7 +12,7 @@ Les titulaires d’un permis débutant (HB3), en revanche, ne peuvent exploiter 
 
 ---
 
-En principe, toutes *les installations radio disponibles dans le commerce, fabriquées en série* – donc aussi tous les appareils de radioamateurisme produits commercialement – doivent respecter *les exigences fondamentales de l’ordonnance sur les installations de télécommunication (OIT)*. Cela signifie concrètement que les fabricants ou importateurs d’appareils de radioamateurisme doivent établir une déclaration de conformité dite avant de les mettre sur le marché. Nous, radioamateurs, ne pouvons mettre en service et utiliser que les installations mises à disposition sur le marché si elles répondent à ces exigences.
+En principe, toutes *les installations radio disponibles dans le commerce, fabriquées en série* – donc aussi tous les appareils radioamateurs produits commercialement – doivent respecter *les exigences fondamentales de l’ordonnance sur les installations de télécommunication (OIT)*. Cela signifie concrètement que les fabricants ou importateurs d’appareils radioamateurs doivent établir une déclaration de conformité avant de les mettre sur le marché. Nous, radioamateurs, ne pouvons mettre en service et utiliser que les installations mises à disposition sur le marché si elles répondent à ces exigences.
 
 <indepth>
 Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare qu’il satisfait aux exigences en vigueur demandées dans l’Union européenne pour de tels appareils.
@@ -21,7 +21,7 @@ Avec le *marquage CE*, le fabricant ou l’importateur d’un produit déclare q
 Il existe cependant une exception pour les installations radio *construites par soi-même, assemblées à partir de kits et modifiées* par des radioamateurs. Celles-ci ne doivent pas satisfaire aux exigences de l’OIT et ne relèvent pas non plus de l’ordonnance sur la compatibilité électromagnétique (OCEM). Le radioamateur est lui-même responsable de ce que son appareil ne cause pas de perturbations. On en apprend plus sur la compatibilité électromagnétique et les règles en cas de perturbations dans la section [sec:elektromagnetische_vertraeglichkeit].
 
 <law>
-[Ordonnance sur les installations de télécommunication (OIT) art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) : Exceptions pour les installations de radioamateurisme
+[Ordonnance sur les installations de télécommunication (OIT) art. 25](https://www.fedlex.admin.ch/eli/cc/2016/24/de#art_25) : Exceptions pour les installations de radioamateur
 
 [Ordonnance sur la compatibilité électromagnétique (OCEM) art. 3](https://www.fedlex.admin.ch/eli/cc/2016/18/de#art_3) : Exceptions pour l’autoconstruction, les kits et les modifications
 </law>

@@ -1,4 +1,4 @@
-Les valeurs limites d’immission de l'ORNI s'appliquent à toute installation de radioamateur fixe, indépendamment de la puissance. Le radioamateur doit prouver par le calcul qu'elles sont respectées (calcul des immissions de rayonnement non ionisant ou *déclaration d'émission*), par exemple pour une demande de permis de construire. Le calcul est basé sur la puissance rayonnée isotrope équivalente (PIRE), et non sur la seule puissance d'émission.
+Les valeurs limites d’immission de l'ORNI s'appliquent à toute installation de radioamateur fixe, indépendamment de la puissance. Le radioamateur doit prouver par le calcul qu'elles sont respectées (calcul des immissions de rayonnement non ionisant ou *déclaration d'émission*), par exemple pour une demande de permis de construire. Le calcul est basé sur la puissance rayonnée effective (ERP), et non sur la seule puissance d'émission.
 
 % Règle allemande supprimée : Déclaration à la BNetzA selon § 9 BEMFV à partir de 10 W PIRE ("autodéclaration")
 

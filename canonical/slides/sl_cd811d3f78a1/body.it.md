@@ -9,7 +9,7 @@
 [picture:689:e_led:Diverse LED in diverse forme costruttive e colori]
 </right>
 <note>
-* Una forma costruttiva speciale l'abbiamo già conosciuta come LED
+* Abbiamo già conosciuto una forma costruttiva speciale sotto forma di LED
 </note>
 
 ---
@@ -29,9 +29,9 @@ Valori tipici:
 
 * Germanio: $\qtyrange{0,2}{0,4}{\volt}$
 * Silicio: $\qtyrange{0,6}{0,8}{\volt}$
-* LED (Rosso): $\qtyrange{1,6}{2,2}{\volt}$
-* LED (Giallo, Verde): $\qtyrange{1,9}{2,5}{\volt}$
-* LED (Blu, Bianco): $\qtyrange{2,7}{3,5}{\volt}$
+* LED (rosso): $\qtyrange{1,6}{2,2}{\volt}$
+* LED (giallo, verde): $\qtyrange{1,9}{2,5}{\volt}$
+* LED (blu, bianco): $\qtyrange{2,7}{3,5}{\volt}$
 </right>
 
 ---
@@ -64,7 +64,7 @@ Valori tipici:
 <left>
 * Un diodo conduce sempre quando la tensione all'anodo è più positiva della tensione al catodo di un valore pari alla tensione di soglia
 * Vale anche per tensioni negative
-* Nell'esame compaiono solo diodi al silicio con una tensione di soglia di $\qty{0,7}{\volt}$
+* All'esame compaiono solo diodi al silicio con una tensione di soglia di $\qty{0,7}{\volt}$
 </left>
 <right>
 [picture:113:e_leitende_siliziumdiode:Tensioni su un diodo al silicio in conduzione]
@@ -120,7 +120,7 @@ Valori tipici:
 
 <left>
 * Normalmente la massima tensione inversa di un diodo è di circa $\qty{1000}{\volt}$
-* Nei diodi Zener si verifica una scarica disruptiva a seconda del tipo costruttivo tra $\qty{3}{\volt}$ e $\qty{100}{\volt}$
+* Nei diodi Zener si verifica una rottura per tensione, a seconda del tipo costruttivo, tra $\qty{3}{\volt}$ e $\qty{100}{\volt}$
 * Servono per la stabilizzazione della tensione
 </left>
 <right>
@@ -157,7 +157,7 @@ Valori tipici:
 [picture:753:e_z_diode_spannungsstabilisierung:Diodo Zener per la stabilizzazione della tensione]
 </left>
 <right>
-* $U_Z$ è la tensione a cui il diodo Zener stabilizza
+* $U_Z$ è la tensione a cui il diodo Zener stabilizza la tensione
 * $\begin{split} U_V &= U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt}\\ &= \qty{8,8}{\volt} \end{split}$
 * $\begin{split} R_V &= \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}}\\ &\approx \qty{293}{\ohm} \end{split}$
 </right>
@@ -167,6 +167,6 @@ Valori tipici:
 [question:EC522]
 
 <note>
-* Le correnti sulla resistenza in serie si sommano
+* Le correnti attraverso la resistenza in serie si sommano
 * Le regole di Kirchhoff non erano ancora state trattate
 </note>

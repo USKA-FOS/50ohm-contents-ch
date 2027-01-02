@@ -2,7 +2,7 @@ Per evitare che si verifichi il titolo *«Radioamatore subisce una pericolosa sc
 
 Qui si affrontano prima i pericoli generali.
 
-Il pericolo principale deriva dal contatto con una tensione elettrica. In ingegneria elettrica si parla di tensione pericolosa quando questa supera i $\qty{50}{\volt}$ per la tensione alternata e i $\qty{120}{\volt}$ per la tensione continua. Questi limiti sono stati fissati in modo da non causare un'alterazione pericolosa per la vita del corpo umano. La tensione alternata è anche abbreviata come «AC» (inglese «alternating current») e la tensione continua come «DC» (inglese «direct current»).
+Il pericolo principale deriva dal contatto con una tensione elettrica. In ingegneria elettrica si parla di tensione pericolosa quando questa supera i $\qty{50}{\volt}$ per la tensione alternata e i $\qty{120}{\volt}$ per la tensione continua. Questi limiti sono stati fissati in modo da evitare qualsiasi compromissione potenzialmente letale del corpo umano. La tensione alternata è anche abbreviata come «AC» (inglese «alternating current») e la tensione continua come «DC» (inglese «direct current»).
 
 <indepth>
 La ragione dei *valori limite diversi per la tensione continua e alternata* è legata ai diversi effetti sul corpo: la tensione alternata può influenzare il ritmo cardiaco, mentre la tensione continua tende a causare ustioni.
@@ -12,7 +12,7 @@ La ragione dei *valori limite diversi per la tensione continua e alternata* è l
 
 ---
 
-Quando la corrente agisce sul corpo, i tessuti possono essere danneggiati. L'entità del danno dipende dall'intensità di corrente e dalla durata del flusso. Anche il percorso che la corrente segue attraverso il corpo gioca un ruolo importante. Un'intensità di corrente superiore a $\qty{30}{\milli\ampere}$ può già portare a danni pericolosi per la vita (vedi figura [ref:n_fehlerstrom]).
+Quando la corrente agisce sul corpo, i tessuti possono essere danneggiati. L'entità del danno dipende dall'intensità di corrente e dalla durata del flusso di corrente. Anche il percorso che la corrente segue attraverso il corpo gioca un ruolo importante. Un'intensità di corrente superiore a $\qty{30}{\milli\ampere}$ può già portare a danni pericolosi per la vita (vedi figura [ref:n_fehlerstrom]).
 
 <margin>
 [picture:681:n_fehlerstrom:Scossa elettrica / Corrente attraverso il corpo]

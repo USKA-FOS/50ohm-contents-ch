@@ -56,7 +56,7 @@ Au lieu de la fréquence, on indique souvent la bande arrondie
 | $\qtyrange{28}{29,7}{\mega\hertz}$ | $\qtyrange{10,7}{10,1}{\meter}$ | Bande des $\qty{10}{\meter}$ |
 | $\qtyrange{144}{146}{\mega\hertz}$ | $\qtyrange{2,08}{2,05}{\meter}$ | Bande des $\qty{2}{\meter}$ |
 | $\qtyrange{430}{440}{\mega\hertz}$ | $\qtyrange{68}{70}{\centi\meter}$ | Bande des $\qty{70}{\centi\meter}$ |
-[table:n_funkwellen_baender:Trois bandes de radioamateurisme, libres pour les deux classes]
+[table:n_funkwellen_baender:Trois bandes de radioamateurisme, autorisées pour les deux classes]
 ---
 [question:NB302]
 ---

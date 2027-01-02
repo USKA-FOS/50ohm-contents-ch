@@ -6,7 +6,7 @@
 * Altrimenti valori errati, danni allo strumento o addirittura un cortocircuito
 </left>
 <right>
-[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo elettrico voltmetro]
+[picture:625:n_messgeraete_symbol_spannungsmessgerät:Simbolo elettrico del voltmetro]
 </right>
 
 ---
@@ -38,7 +38,7 @@
 ---
 
 * Confondere la misurazione di corrente/tensione o un campo di misura errato può danneggiare lo strumento
-* Attenzione: Tensioni alternate superiori a $\qty{50}{\volt}$ e tensioni continue superiori a $\qty{120}{\volt}$ possono essere un pericolo di morte
+* Attenzione: tensioni alternate superiori a $\qty{50}{\volt}$ e tensioni continue superiori a $\qty{120}{\volt}$ possono comportare un pericolo di morte
 
 ---
 

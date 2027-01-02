@@ -13,7 +13,7 @@ Une configuration pour exploitation à distance peut être représentée logique
 * *Ordinateur et partie de commande de l'opérateur (bloc 1)* : Celui-ci sert à commander la station à distance. Localement, les signaux audio ainsi que les signaux de commande sont convertis en paquets de données réseau et transmis à la station à distance. Les signaux de commande et audio reçus de la station à distance (qui sont transmis via le réseau) sont rendus audibles et visibles à nouveau par l'ordinateur/la partie de commande.
 * *Réseau* : Réseau de connexion ou réseaux de connexion entre le site de l'opérateur et la station à distance. Ici, Internet peut également servir de réseau entre les sites.
 * *Ordinateur ou interface distante sur le site distant (bloc 2)* : Celui-ci convertit les paquets réseau reçus de l'opérateur en signaux de commande et signaux audio pour la commande ultérieure de l'émetteur-récepteur sur le site distant et transmet en retour les signaux audio reçus de l'émetteur-récepteur via le réseau vers l'opérateur. Les réglages de l'émetteur-récepteur ainsi que les signaux de commande de retour sont également transmis via le réseau vers l'opérateur.
-* *Émetteur-récepteur/amplificateur/tuner/rotor d’antenne (bloc 3)* : Ces appareils sont commandés/renvoyés en retour par l'interface distante ou un ordinateur sur le site distant via des signaux que l'opérateur transmet via le réseau à l'interface distante.
+* *Émetteur-récepteur/amplificateur/tuner/rotor d’antenne (bloc 3)* : Ces appareils sont commandés et leur état est signalé par l'interface distante ou un ordinateur sur le site distant au moyen de signaux que l'opérateur transmet via le réseau à l'interface distante.
 
 [question:AF701]
 [question:AF702]

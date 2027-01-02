@@ -36,7 +36,7 @@ Pour fonctionner comme amplificateur linéaire de tension, le transistor en mont
 
 La résistance de collecteur convertit le courant qui traverse la jonction collecteur-émetteur en une chute de tension, qui est prélevée au collecteur. Le courant de collecteur du transistor circule (avec la part généralement négligeable du courant de base) via l'émetteur à travers la résistance d'émetteur vers la masse. Le courant traversant la résistance d'émetteur provoque, par la chute de tension qui en résulte à ses bornes, une augmentation du potentiel de l'émetteur (tension d'émetteur) et agit ainsi comme une contre-réaction pour la tension de base. Ceci stabilise en outre le point de fonctionnement du transistor, car les variations thermiques du courant de collecteur sont ainsi compensées.
 
-Le couplage d'entrée et de sortie des signaux à la base et au collecteur se fait via des condensateurs de couplage. Leur tâche est d'empêcher les composantes de courant continu de l'étage amplificateur, qui modifieraient le point de fonctionnement, d'y pénétrer.
+Le couplage d'entrée et de sortie des signaux à la base et au collecteur se fait via des condensateurs de couplage. Leur tâche est d'empêcher les composantes de tension continue de l'étage amplificateur, qui modifieraient le point de fonctionnement, d'y pénétrer.
 
 [question:AD412]
 

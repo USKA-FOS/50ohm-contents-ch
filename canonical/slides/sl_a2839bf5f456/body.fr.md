@@ -2,7 +2,7 @@
 ## Accord
 
 <left>
-* Accord des équipements radio
+* Accord des appareils radio
 * Après réparation ou suite à des dérives dues au vieillissement
 * *Fréquencemètre* pour mesurer les fréquences d’oscillateurs
 </left>
@@ -23,21 +23,21 @@
 [photo:187:e_frequenzzaehler1:Affichage d’un fréquencemètre indiquant $455 \cdot \qty{10^3}{\hertz}$]
 </right>
 <note>
-* $\qty{455}{\kilo\hertz}$ est souvent une fréquence intermédiaire de récepteurs à superhétérodyne
+* $\qty{455}{\kilo\hertz}$ est souvent une fréquence intermédiaire de récepteurs superhétérodynes
 * Elle est mesurée lorsque le récepteur est accordé sur un signal fort
 </note>
 
 ---
-## Valeur des chiffres
+## Valeur de position des chiffres
 
 <left>
 * Le guide d’accord exige souvent un réglage avec une certaine tolérance
 * Par ex. $\pm\qty{10}{\hertz}$
-* Connaître la valeur des chiffres
+* Connaître la valeur de position des chiffres
 * Faire attention à la virgule et au préfixe d’unité ou au multiplicateur
 </left>
 <right>
-[picture:793:e_frequenzzaehler_stellen:Cet affichage représente une fréquence en $\unit{\mega\hertz}$. C’est également la valeur du chiffre avant la virgule.]
+[picture:793:e_frequenzzaehler_stellen:Cet affichage représente une fréquence en $\unit{\mega\hertz}$. C’est également la valeur de position du chiffre avant la virgule.]
 [picture:104:e_frequenzzaehler_weniger_stellen:Certains affichages d’un fréquencemètre ont moins de décimales]
 </right>
 

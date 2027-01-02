@@ -36,7 +36,7 @@ Per funzionare come amplificatore lineare di tensione, il transistor nella confi
 
 La resistenza di collettore converte la corrente che scorre attraverso il percorso collettore-emettitore in una caduta di tensione, che viene prelevata al collettore. La corrente di collettore del transistor scorre (insieme alla componente di corrente di base, normalmente trascurabile) attraverso l'emettitore e la resistenza di emettitore verso massa. La corrente attraverso la resistenza di emettitore, a causa della caduta di tensione che si genera su di essa, provoca un aumento del potenziale dell'emettitore (tensione di emettitore) e agisce quindi come controreazione per la tensione di base. Ciò stabilizza ulteriormente il punto di funzionamento del transistor, perché le variazioni termiche della corrente di collettore vengono così compensate.
 
-L'accoppiamento in ingresso e in uscita dei segnali alla base e al collettore avviene tramite i cosiddetti condensatori di accoppiamento. Il loro compito è tenere lontane dalla fase amplificatrice le componenti di tensione continua, che porterebbero a una modifica del punto di funzionamento.
+L'accoppiamento in ingresso e in uscita dei segnali alla base e al collettore avviene tramite i cosiddetti condensatori di accoppiamento. Il loro compito è tenere lontane dallo stadio amplificatore le componenti di tensione continua, che porterebbero a una modifica del punto di funzionamento.
 
 [question:AD412]
 

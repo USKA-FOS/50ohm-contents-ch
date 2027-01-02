@@ -54,7 +54,7 @@ Dans le rapport, la station réceptrice décrit la qualité de la liaison
 
 À lire sur l’appareil radio
 
-[photo:123:n_rst_s-meter:Écran d’un transceiver IC9700, le S-mètre est mis en évidence, affichant le niveau de réception actuel]
+[photo:123:n_rst_s-meter:Écran d’un émetteur-récepteur IC9700, le S-mètre est mis en évidence, affichant le niveau de réception actuel]
 
 <note>
 * S de 1 à 9

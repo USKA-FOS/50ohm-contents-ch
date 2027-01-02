@@ -9,7 +9,7 @@
 
 * Tension alternative (AC) supérieure à $\qty{50}{\volt}$
 * Tension continue (DC) supérieure à $\qty{120}{\volt}$
-* En dessous, il n’y a pas d’atteintes mortelles pour le corps humain
+* En dessous, il n’y a pas d’atteintes mettant la vie humaine en danger
 
 <note>
 * La raison des valeurs différentes est liée aux effets différents sur le corps
@@ -28,10 +28,10 @@
 <left>
 * Dépendent de l’intensité du courant et de la durée du passage du courant
 * Parcours à travers le corps
-* À partir de $\qty{30}{\milli\ampere}$, dommages mortels
+* À partir de $\qty{30}{\milli\ampere}$, dommages mettant la vie en danger
 </left>
 <right>
-[picture:681:n_fehlerstrom:Choc électrique / Traversée du corps]
+[picture:681:n_fehlerstrom:Choc électrique / Passage du courant dans le corps]
 </right>
 
 ---
@@ -42,7 +42,7 @@
 * *Brûlures*, généralement aux points d’entrée et de sortie du courant électrique
 * *Contracture musculaire*
 * *Accidents secondaires* comme une chute, provoqués par la frayeur ou une contracture musculaire
-* En plus, *(arc de) perturbation* possible avec une lueur vive dans l’air
+* En plus, un *(arc électrique perturbateur)* avec une lueur vive dans l’air est possible
 
 --- style="font-size: smaller;"
 
@@ -52,7 +52,7 @@
 2. *Empêcher toute remise sous tension*, par ex. débrancher la prise
 3. *Vérifier l’absence de tension*, par ex. mesurer avec un multimètre
 4. *Mettre à la terre et court-circuiter*, par ex. mettre à la terre le boîtier et les câbles d’alimentation
-5. *Couvrir ou isoler les parties voisines sous tension* (ne s’applique généralement pas aux appareils individuels)
+5. *Couvrir ou mettre hors d’accès les parties voisines sous tension* (ne s’applique généralement pas aux appareils individuels)
 
 ---
 
