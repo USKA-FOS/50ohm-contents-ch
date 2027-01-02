@@ -17,13 +17,13 @@ Kabelverluste $a$: die Dämpfung zwischen Sender und Antenne in dB (BAKOM-Formel
 
 ERP:
 
-$P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a}{\qty{10}{\dB}}}$
+$P_\mathrm{ERP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_\mathrm{d} - a}{\qty{10}{\dB}}}$
 
 mit dem Gewinn in dBd, also bezogen auf den Halbwellendipol.
 
 EIRP:
 
-$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_i - a}{\qty{10}{\dB}}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_\mathrm{d} - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}} = P_\mathrm{S} \cdot 10^{\textstyle\frac{g_\mathrm{i} - a}{\qty{10}{\dB}}}$
 
 mit dem Gewinn in dBi, also bezogen auf den Kugelstrahler.
 
