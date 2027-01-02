@@ -1,0 +1,183 @@
+{
+  "kind": "canonical_content_semantic_arbitration",
+  "recorded_at": "2027-01-01T18:07:55.699788+01:00",
+  "review_task_id": "content-review-df833f149-20270101-luna-v1",
+  "input_base": "workspace root",
+  "review": {
+    "file": "50ohm-ai-translation-tool/work/ai_output/content_review/content-review-df833f149-20270101-luna-v1/review.json",
+    "sha256": "1fb68ea9552fbe82d2ba7494b04c76a98d54b85604dde8e64986d088375dca2e"
+  },
+  "integrity": {
+    "status": "PASS",
+    "items": 562,
+    "assessed": 562,
+    "failures": 0,
+    "accepted_checkpoints": 562,
+    "orphan_checkpoints": 0
+  },
+  "findings": 506,
+  "decisions": {
+    "Take_Proposal": 412,
+    "Rejected": 94
+  },
+  "unique_retained_field_replacements": 369,
+  "unresolved_findings": 0,
+  "human_approval": "approved",
+  "canonical_modified": false,
+  "provider_calls": 0,
+  "canonical_commit": "ed38845683ecdd129420c45de85e106db565443e",
+  "tool_commit": "24e3f5f77417c95457d2bbab20437f7b51209e7b",
+  "actual_tool_files": [
+    {
+      "file": "50ohm-ai-translation-tool/question_pipeline/run_canonical_content_review.py",
+      "sha256": "b95cbc5c43a513257f2aa0ac385df7ce30268453e96d72a3b48b67b34a95d699"
+    },
+    {
+      "file": "50ohm-ai-translation-tool/question_pipeline/arbitrate_canonical_content_review.py",
+      "sha256": "e2d2b0b5e7e61c72bdcae6677c6f3aaaf0fef38e17db8b1f56ae9fa08ba11872"
+    },
+    {
+      "file": "50ohm-ai-translation-tool/question_pipeline/generic_content_translation.py",
+      "sha256": "3463c3ba82eec7676727aaecb1fbc1abd6c3eeb4ca9d5b55b265989040e13273"
+    },
+    {
+      "file": "50ohm-ai-translation-tool/question_pipeline/source_format_contract.py",
+      "sha256": "39c9debad91cec052f76cf26c54b6dfccaef683f073068fd1450d7918ccc1883"
+    },
+    {
+      "file": "50ohm-ai-translation-tool/prompts/generic_content_translation_system.md",
+      "sha256": "564b65d5489bec7af3682aae0403f463a912bcfa2cfc8944dbd5c4e67081c641"
+    }
+  ],
+  "glossary_sha256": "257635c9b577522b1b5e2db392b5e6f82e0e458d63049c38bc0121b773dcd89a",
+  "translation_runs": {
+    "fr": {
+      "directory": "50ohm-ai-translation-tool/work/ai_output/runs/content-fr-df833f149-20270101-deepseek-v3.2-v1",
+      "inventory_sha256": "13d5eb1c45de1db59da86cf19417ec953a8bacde05b71d4b54d83017282ce1d0",
+      "report_sha256": "ac6da3a35b9cd8234d4904ec5dcec4b022e1bbcdfc64bcad90977516199a3779"
+    },
+    "it": {
+      "directory": "50ohm-ai-translation-tool/work/ai_output/runs/content-it-df833f149-20270101-deepseek-v3.2-v1",
+      "inventory_sha256": "75f70588fd8fc08bcc14e8e8b9f12118d8682025d3e9298edbaa21862e19eedb",
+      "report_sha256": "f37194fcbffc479f7349634c89511d21bac7c3256e83b2813ad1b96ddbc144ad"
+    }
+  },
+  "protected_changes": [
+    {
+      "finding": 212,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "L'abréviation officielle italienne de Verordnung über die Nutzung des Funkfrequenzspektrums (VNF) est OUS selon le glossaire, et non OVF. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 237,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "« Wegfahrsperren » désigne des immobilisateurs, et non des systèmes antivol (« antifurti »). De plus, « la radioamatoriale » est un substantif incorrect ici ; le terme du glossaire pour Amateurfunkdienst est « il servizio di radioamatore ». Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 277,
+      "checks": [
+        "protected_math_changed",
+        "protected_placeholders_changed"
+      ],
+      "reason": "Traduire le mot de liaison uniquement; conserver toutes les commandes d’unité. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 299,
+      "checks": [
+        "protected_urls_changed"
+      ],
+      "reason": "L’URL de la simulation a été modifiée par rapport à la source allemande (`x-i-+N-KKz` est devenu `x/i/+N/KKz`). L’URL doit être conservée à l’identique."
+    },
+    {
+      "finding": 300,
+      "checks": [
+        "protected_urls_changed"
+      ],
+      "reason": "L’URL della simulazione è stato alterato rispetto alla fonte tedesca (`UaGIYwhx` è diventato `UaGIYhhx` e `x-i-+N-KKz` è diventato `x/i/+N/KKz`). L’URL deve essere conservato invariato."
+    },
+    {
+      "finding": 312,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "In italiano portante è un sostantivo femminile: occorrono «sulla portante» e «della portante». Inoltre «o non sufficientemente piccola» è una costruzione ellittica scorretta; «Ciò risulta in» è un calco improprio, e il termine glossarisato Transceiver è trasmettitore-ricevitore, non ricetrasmettitore. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 338,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "Corriger le temps de calcul de la moyenne et les substantivations; mediazione désignerait plutôt une médiation. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 384,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "La traduzione ufficiale del termine ERP « Effective Radiated Power » è « potenza irradiata effettiva », non « potenza irradiata efficace ». Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 428,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "La tournure «la chiamata ... viene risposta» n'est pas grammaticale en italien ; il faut indiquer qu'une organisation répond à l'appel. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 435,
+      "checks": [
+        "protected_math_changed",
+        "protected_placeholders_changed"
+      ],
+      "reason": "Nel testo italiano resta l'abbreviazione tedesca «bzw.» nella formula; va sostituita con l'italiano «rispettivamente». Inoltre Frequenzbereich è reso in modo incoerente con il glossario: il termine corretto è «banda di frequenza», anche davanti a VHF e UHF."
+    },
+    {
+      "finding": 462,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "Formelbuchstabe désigne le symbole L, pas une lettre appartenant à une formule. Employer simbolo sans réécrire les équations. Remplacement complet consolidé; formules et commentaires préservés."
+    },
+    {
+      "finding": 486,
+      "checks": [
+        "protected_math_changed"
+      ],
+      "reason": "La traduction contient plusieurs contresens ou formulations incorrectes : « per e a terzi » est maladroit, « si sta ricevendo aiuto » signifie qu'une aide est reçue au lieu d'être fournie, et « servizio di radioamatoriale » est grammaticalement incorrect. L'abréviation officielle VNF doit aussi être rendue par OUS selon le glossaire. Remplacement complet consolidé; formules et commentaires préservés."
+    }
+  ],
+  "validation": {
+    "source_format_errors": 0,
+    "merge_conflicts": 0,
+    "workbook_integrity": "PASS: maintained importer schema and original finding identity; all 506 rows and 18 fields round-trip exactly; live COUNTIF formulas with expected saved totals; human approval blank; no cached Excel errors.",
+    "spreadsheet_runtime_limit": "Artifact Tool exported and recalculated the workbook successfully. Preview generation was interrupted after stalling; a separate saved-file import was stopped by a 45-second timeout. Independent saved XML/openpyxl checks and the maintained importer verified all content and formulas; no visual preview or in-engine edit/recalculation test is claimed."
+  },
+  "deferred": [
+    "TeX/SVG image correction decisions",
+    "EB203 wording and illustration",
+    "AC516 indepth text",
+    "runtime home-page template translation",
+    "publication and review-branch reset"
+  ],
+  "preserved_review": {
+    "base": "audit directory",
+    "file": "luna-review.json",
+    "sha256": "1fb68ea9552fbe82d2ba7494b04c76a98d54b85604dde8e64986d088375dca2e"
+  },
+  "workbook": {
+    "base": "audit directory",
+    "file": "arbitration.xlsx",
+    "sha256": "065e43c8610550afc0d971de7eb4482a54c92b117cab7b715e561ed1b4a423af"
+  },
+  "human_approval_evidence": {
+    "file": "arbitration.xlsx",
+    "sheet": "Validation",
+    "cell": "C13",
+    "value": "Validé",
+    "sha256": "21a8d24a5c3441414b84108b572c9e8b84d6ae54eec05d0ecf4b22e41a5fbbd8"
+  }
+}

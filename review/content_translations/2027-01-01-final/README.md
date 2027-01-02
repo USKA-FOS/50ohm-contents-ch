@@ -43,3 +43,41 @@ Separate scopes not covered by those canonical text-unit totals:
 Keep question-pool/generated metadata from the same current snapshot when the
 translated sites are built. Publication, review-branch recreation and workflow
 database reset are separate steps; this preparation authorizes none of them.
+
+## Independent Luna review
+
+Offline verification on 1 January confirmed all 854 FR and 851 IT units are
+present exactly once and pass strict source-format validation. Neither run
+applied content to canonical. Reconstructing split fields produces 562 review
+items. Nine fields have only one target-language candidate; the review checks
+the available language, without inventing a missing translation. There are no
+unmatched source fields or incomplete chunk groups.
+
+Use the last successful review settings: `openai/gpt-5.6-luna`, one item per
+batch and 7,000 characters. The character ceiling does not split a single long
+item. Glossary filtering and the static system prompt remain enabled. From
+`50ohm-ai-translation-tool`, run:
+
+```bash
+uv run --locked python -m question_pipeline.run_canonical_content_review \
+  --config config/local.toml \
+  --task-id content-review-df833f149-20270101-luna-v1 \
+  --canonical-root ../50ohm-contents-ch/canonical \
+  --translation-run-fr work/ai_output/runs/content-fr-df833f149-20270101-deepseek-v3.2-v1 \
+  --translation-run-it work/ai_output/runs/content-it-df833f149-20270101-deepseek-v3.2-v1 \
+  --model openai/gpt-5.6-luna \
+  --batch-size 1 --max-batch-chars 7000 \
+  --output work/ai_output/content_review/content-review-df833f149-20270101-luna-v1/review.json
+```
+
+This reviews candidate outputs against current German source without changing
+canonical. Restart the exact command after interruption to reuse accepted
+review checkpoints. Completion requires 562 assessed items and zero failures;
+then perform arbitration and human approval before guarded canonical import.
+No Luna call was made during preparation. Image/TeX decisions and generation
+remain on hold pending the maintainer's feedback on the proposed corrections.
+
+Luna has now completed 562/562 items without failure. The semantic arbitration
+is in `ARBITRATION.md` and `arbitration.xlsx`: 412 retained findings, 94 rejected,
+369 consolidated field replacements, no unresolved findings. Human validation is recorded in `arbitration.xlsx` (`Validation!C13 = Validé`).
+Canonical application is tracked by the subsequent applied import audits.
