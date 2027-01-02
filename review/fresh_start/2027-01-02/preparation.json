@@ -51,8 +51,10 @@
       "worktree": "tmp/review-fresh-start-20270102/branches/fr",
       "publication_branch": "review/fr/main",
       "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
-      "pushed": false,
-      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889"
+      "pushed": true,
+      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889",
+      "activated": true,
+      "baseline_tag": "Start_of_Revision_fr_2027-01-02"
     },
     "it": {
       "candidate_branch": "prepare/review-it-start-20270102",
@@ -60,8 +62,10 @@
       "worktree": "tmp/review-fresh-start-20270102/branches/it",
       "publication_branch": "review/it/main",
       "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
-      "pushed": false,
-      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889"
+      "pushed": true,
+      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889",
+      "activated": true,
+      "baseline_tag": "Start_of_Revision_it_2027-01-02"
     }
   },
   "candidate_validation": {
