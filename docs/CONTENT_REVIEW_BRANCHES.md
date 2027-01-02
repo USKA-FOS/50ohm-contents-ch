@@ -49,6 +49,53 @@ Execution evidence: [fresh-start record](../review/fresh_start/2027-01-02/README
 These are now upstream inputs for real review. Do not reset or overwrite them
 as part of another publication. Earlier test observations below are historical.
 
+## Question comparison baseline for FR/IT
+
+Each review branch compares its own language catalogs, independently from the
+German review and independently from `show_rationale: false`:
+
+```json
+{
+  "questions": "fragenkatalog_4.json",
+  "questions_upstream": "fragenkatalog_4pre.json",
+  "show_rationale": false
+}
+```
+
+Both files are under `contents/questions/`. At the 2 January real-review start
+they contain identical language-specific catalogs from
+`v1.0.0-beta.1-qp1`, so no question differences are highlighted initially.
+The reference is recorded by the immutable `review/initial-export.json` and
+the dated `Start_of_Revision_fr_2027-01-02` /
+`Start_of_Revision_it_2027-01-02` tags.
+
+| Language | SHA-256 of the frozen `fragenkatalog_4pre.json` |
+|---|---|
+| FR | `d23c46a9f1a81ad18b7bbc253bb95f0c076e2c25c105eea1cc32156a588b0c2f` |
+| IT | `b800cb404efc6ee2373c24279e7a1fb7f487cc295de336f5675b47d8e4f6bc6c` |
+
+When loading a later approved question catalog into either review branch:
+
+1. Update **only** `contents/questions/fragenkatalog_4.json` in that language.
+2. Keep `fragenkatalog_4pre.json`, its initial export hash and dated start tag
+   unchanged. Verify the frozen hash before committing. Preserve pedagogical
+   reviewer edits and the per-language build configuration.
+3. Commit/push the current catalog update. The existing Actions workflow rebuilds
+   that review site. Modified question and answer text is compared with the
+   frozen reference; removed text is red and added text is green.
+4. Differences accumulate against this same starting point until an explicit
+   decision establishes a newer reference. Do not roll the reference forward
+   automatically on each catalog update.
+
+The normal canonical publication wrapper intentionally stages both catalog
+filenames from the selected current question pool, producing no comparison.
+Do not copy that entire staged question directory over an active review branch:
+that would silently overwrite its frozen comparison reference.
+
+This existing highlighting covers rendered question/answer text. It is not an
+image-content comparison and does not create pages for unreferenced questions.
+No German source/catalog or workflow database change is required.
+
 ## Eligibility and isolation
 
 A section is eligible only when its German workflow stage is `1F`, `2W`, `2A`
