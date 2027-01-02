@@ -1,0 +1,36 @@
+{
+  "fr": {
+    "commit": "3b05268b875c06c23eba69fc4b7dc7497954f347",
+    "original_review_matching_files": 1201,
+    "sections": 377,
+    "staged": 0,
+    "assigned": 0,
+    "users": 5,
+    "audit_events": 0,
+    "user_records_identical_to_backup": true,
+    "oauth_configuration_unchanged": true,
+    "generator_status": {
+      "status": "completed",
+      "timestamp": 1798902846
+    },
+    "workflow_http_status": 200,
+    "html_files": 1180
+  },
+  "it": {
+    "commit": "2306f691a80b6b8de1698e1fd0f655259b7e939d",
+    "original_review_matching_files": 1201,
+    "sections": 377,
+    "staged": 0,
+    "assigned": 0,
+    "users": 5,
+    "audit_events": 0,
+    "user_records_identical_to_backup": true,
+    "oauth_configuration_unchanged": true,
+    "generator_status": {
+      "status": "completed",
+      "timestamp": 1798902933
+    },
+    "workflow_http_status": 200,
+    "html_files": 1180
+  }
+}

@@ -42,24 +42,26 @@
   "source_gate_snapshot_at": "2027-01-02T13:43:08.644813+00:00",
   "sections": 377,
   "eligible": 377,
-  "reset_executed": false,
-  "branches_replaced": false,
+  "reset_executed": true,
+  "branches_replaced": true,
   "candidates": {
     "fr": {
       "candidate_branch": "prepare/review-fr-start-20270102",
-      "commit": "0ed67b6ccd06d71e6847426c9c087418e4bcd981",
+      "commit": "3b05268b875c06c23eba69fc4b7dc7497954f347",
       "worktree": "tmp/review-fresh-start-20270102/branches/fr",
       "publication_branch": "review/fr/main",
       "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
-      "pushed": false
+      "pushed": false,
+      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889"
     },
     "it": {
       "candidate_branch": "prepare/review-it-start-20270102",
-      "commit": "7ee5a416671b01e4651fe8be8a45e5f3d61ec09d",
+      "commit": "2306f691a80b6b8de1698e1fd0f655259b7e939d",
       "worktree": "tmp/review-fresh-start-20270102/branches/it",
       "publication_branch": "review/it/main",
       "update_policy": "Fast-forward baseline commit; preserve Git history and archived training refs",
-      "pushed": false
+      "pushed": false,
+      "ci_helper_sha256": "c743653d24ce0118234a12aa5498e0c4d3fb6faa03daabbb3bbf0b7c5b705889"
     }
   },
   "candidate_validation": {
@@ -113,5 +115,57 @@
       "fr": "active",
       "it": "active"
     }
-  }
+  },
+  "replacement_method": "Fast-forward commits; Git history retained; no force push",
+  "activated": true,
+  "baseline_tags": {
+    "fr": "Start_of_Revision_fr_2027-01-02",
+    "it": "Start_of_Revision_it_2027-01-02"
+  },
+  "actions": {
+    "fr": {
+      "databaseId": 53315788006,
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "3b05268b875c06c23eba69fc4b7dc7497954f347",
+      "url": "https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/53315788006"
+    },
+    "it": {
+      "databaseId": 53315975466,
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "2306f691a80b6b8de1698e1fd0f655259b7e939d",
+      "url": "https://github.com/USKA-FOS/50ohm-contents-ch/actions/runs/53315975466"
+    }
+  },
+  "final_counts": {
+    "fr": {
+      "sections": 377,
+      "staged": 0,
+      "assigned": 0,
+      "users": 5,
+      "audit_events": 0,
+      "html_files": 1180,
+      "original_review_matching_files": 1201
+    },
+    "it": {
+      "sections": 377,
+      "staged": 0,
+      "assigned": 0,
+      "users": 5,
+      "audit_events": 0,
+      "html_files": 1180,
+      "original_review_matching_files": 1201
+    }
+  },
+  "manual_check_remaining": "Real browser OAuth login and a reservation/release with an authorized user; no real user session impersonated",
+  "german_database_unchanged_during_reset": true,
+  "operation_evidence": [
+    "server-reset-applied.json",
+    "baselines-installed.json",
+    "final-server-verification.json",
+    "access-verification.json",
+    "fr-actions.json",
+    "it-actions.json"
+  ]
 }

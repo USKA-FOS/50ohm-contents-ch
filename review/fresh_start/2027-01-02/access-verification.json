@@ -1,0 +1,32 @@
+{
+  "fr/site": {
+    "status": 401,
+    "expected": 401
+  },
+  "fr/login": {
+    "status": 200,
+    "expected": 200
+  },
+  "fr/protected_items": {
+    "status": 401,
+    "expected": 401
+  },
+  "it/site": {
+    "status": 401,
+    "expected": 401
+  },
+  "it/login": {
+    "status": 200,
+    "expected": 200
+  },
+  "it/protected_items": {
+    "status": 401,
+    "expected": 401
+  },
+  "german_database": {
+    "items": 377,
+    "audit_events": 2296
+  },
+  "review-workflow@fr.service": "active",
+  "review-workflow@it.service": "active"
+}

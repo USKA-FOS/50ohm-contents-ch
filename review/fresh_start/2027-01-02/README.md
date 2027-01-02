@@ -1,6 +1,6 @@
 # FR/IT real-review baseline preparation — 2 January 2027
 
-## Ready, not activated
+## Activated and verified
 
 ISQ confirmed that all French/Italian progression is training data to reset.
 Keep accounts, rights, OAuth configuration and isolated services. German review
@@ -52,9 +52,8 @@ on the actual application schema pass. No production database was reset.
    reservation/release, editing, feedback, empty initial diffs and Morse playback.
 8. Record results before reviewers begin real work.
 
-The server backups and archival Git tags exist. Replacement candidates, reset
-tool and local build reports are prepared; active review branches, original
-worktrees, services and databases have not been changed by preparation.
+Preparation and simulations are retained below. The authorized cutover is now
+complete; the execution evidence and final state are recorded in the next section.
 
 ## UISQ dry-run verified
 
@@ -67,3 +66,34 @@ read-only simulations on the actual existing FR/IT databases. They plan
 38 French and 45 Italian test journal events. No section is added or removed.
 All DE/FR/IT database fingerprints are unchanged across the simulations. Both
 FR/IT user services remain active. No reset or branch update is applied.
+
+## Completed cutover
+
+- French baseline: `3b05268b875c06c23eba69fc4b7dc7497954f347`,
+  tag `Start_of_Revision_fr_2027-01-02`, Actions `53315788006` successful.
+- Italian baseline: `2306f691a80b6b8de1698e1fd0f655259b7e939d`,
+  tag `Start_of_Revision_it_2027-01-02`, Actions `53315975466` successful.
+- The search checker required by each preserved CI workflow is included and
+  tested. Branches advanced normally; no history rewrite or forced push.
+- Both databases have 377 blank, unassigned sections, zero active test journal
+  events and five unchanged user records each, including administrator/whitelist
+  rights. Private per-application backups retain all old training rows.
+- `original` and `review` are clean and match the corresponding baseline.
+  1,201 Markdown/HTML input files match per language, including chapter introductions.
+- The two `HB.json` inventories match the new exports. OAuth configuration is
+  byte-identical to its pre-operation backup. Both FR/IT user services are active.
+- Both deployed sites contain 1,180 HTML files and report completed builds.
+  Their editing/widget/diff language paths and search assets are verified.
+- Public review sites still require Basic Auth (401). The workflow login pages
+  return 200; protected item pages reject unauthenticated access (401).
+- The German database was unchanged during reset. No German branch, worktree,
+  configuration or service was modified. Existing historical start tags remain.
+
+`server-reset-applied.json` records backup paths and database table hashes.
+`final-server-verification.json`, `access-verification.json` and the two Actions
+reports record the final checks. No real OAuth login/reservation was performed
+by the agent; ISQ should test those once in the browser with an authorized account.
+
+From this point these branches are real-review inputs. Never overwrite them
+with a normal site release or repeat the training reset. Future changes must
+preserve reviewer work through the documented synchronization process.

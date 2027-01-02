@@ -32,6 +32,23 @@ test history, not evidence of editorial corrections. These observations must be
 rechecked before replacement. Back up existing databases and use an inspected
 reset procedure; do not blindly initialize an existing database again.
 
+## Current real-review baseline — 2 January 2027
+
+Training has ended. Both branches and original comparison worktrees use the
+validated public-beta canonical exports. Each workflow has 377 eligible sections,
+initially blank/unassigned, with the five existing accounts and rights preserved.
+Both deployments succeeded. The old test branches and private databases are
+archived; historical start tags are unchanged.
+
+| Language | New baseline commit | Dated start tag |
+|---|---|---|
+| FR | `3b05268b875c06c23eba69fc4b7dc7497954f347` | `Start_of_Revision_fr_2027-01-02` |
+| IT | `2306f691a80b6b8de1698e1fd0f655259b7e939d` | `Start_of_Revision_it_2027-01-02` |
+
+Execution evidence: [fresh-start record](../review/fresh_start/2027-01-02/README.md).
+These are now upstream inputs for real review. Do not reset or overwrite them
+as part of another publication. Earlier test observations below are historical.
+
 ## Eligibility and isolation
 
 A section is eligible only when its German workflow stage is `1F`, `2W`, `2A`

@@ -1,0 +1,14 @@
+{
+  "fr": {
+    "original_commit": "3b05268b875c06c23eba69fc4b7dc7497954f347",
+    "original_clean": true,
+    "inventory_sha256": "2857ccbbd2988d603ac93d7a70bdad2307af3431eaa5a4ebf2bfe32a0f3ec3f7",
+    "manifest_sha256": "d5910f845025bf7e3ab3cc671fc28ef01749f3e3e9001b34ce3bdd064b06676a"
+  },
+  "it": {
+    "original_commit": "2306f691a80b6b8de1698e1fd0f655259b7e939d",
+    "original_clean": true,
+    "inventory_sha256": "456d2b5ea4c8ba6c7b9bed20b26658d296845ce46d2ed2f6e825f6dc8d4e196d",
+    "manifest_sha256": "3954e7466c00097f88dcd74e953afcf1ac5ee0c06673dc30cbbea8089a919dff"
+  }
+}
