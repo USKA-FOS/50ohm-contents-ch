@@ -12,7 +12,7 @@
 * Se compose souvent de deux plaques parallèles
 </left>
 <right>
-[photo:206:n_bauelemente_kondensateur:Symboles de circuit et formes de construction de condensateurs]
+[photo:206:n_bauelemente_kondensator:Symboles de circuit et formes de construction de condensateurs]
 </right>
 
 ---

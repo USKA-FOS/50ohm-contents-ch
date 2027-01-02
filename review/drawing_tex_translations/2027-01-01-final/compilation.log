@@ -1,0 +1,39 @@
+=== render_localized_drawing_svgs run start ===
+START canonical/drawings/dr_0ae9a482d585/342.fr.tex -> canonical/drawings/dr_0ae9a482d585/342.fr.svg
+OK    canonical/drawings/dr_0ae9a482d585/342.fr.svg
+START canonical/drawings/dr_0ae9a482d585/342.it.tex -> canonical/drawings/dr_0ae9a482d585/342.it.svg
+OK    canonical/drawings/dr_0ae9a482d585/342.it.svg
+START canonical/drawings/dr_13830c29cac5/1082.fr.tex -> canonical/drawings/dr_13830c29cac5/1082.fr.svg
+OK    canonical/drawings/dr_13830c29cac5/1082.fr.svg
+START canonical/drawings/dr_13830c29cac5/1082.it.tex -> canonical/drawings/dr_13830c29cac5/1082.it.svg
+OK    canonical/drawings/dr_13830c29cac5/1082.it.svg
+START canonical/drawings/dr_2cad4b4dbb02/10109.fr.tex -> canonical/drawings/dr_2cad4b4dbb02/10109.fr.svg
+OK    canonical/drawings/dr_2cad4b4dbb02/10109.fr.svg
+START canonical/drawings/dr_2cad4b4dbb02/10109.it.tex -> canonical/drawings/dr_2cad4b4dbb02/10109.it.svg
+OK    canonical/drawings/dr_2cad4b4dbb02/10109.it.svg
+START canonical/drawings/dr_83722437277b/10107.fr.tex -> canonical/drawings/dr_83722437277b/10107.fr.svg
+OK    canonical/drawings/dr_83722437277b/10107.fr.svg
+START canonical/drawings/dr_83722437277b/10107.it.tex -> canonical/drawings/dr_83722437277b/10107.it.svg
+OK    canonical/drawings/dr_83722437277b/10107.it.svg
+START canonical/drawings/dr_8fa8caf5275a/1130.fr.tex -> canonical/drawings/dr_8fa8caf5275a/1130.fr.svg
+OK    canonical/drawings/dr_8fa8caf5275a/1130.fr.svg
+START canonical/drawings/dr_8fa8caf5275a/1130.it.tex -> canonical/drawings/dr_8fa8caf5275a/1130.it.svg
+OK    canonical/drawings/dr_8fa8caf5275a/1130.it.svg
+START canonical/drawings/dr_a7a7722dfbc9/10102.fr.tex -> canonical/drawings/dr_a7a7722dfbc9/10102.fr.svg
+OK    canonical/drawings/dr_a7a7722dfbc9/10102.fr.svg
+START canonical/drawings/dr_a7a7722dfbc9/10102.it.tex -> canonical/drawings/dr_a7a7722dfbc9/10102.it.svg
+OK    canonical/drawings/dr_a7a7722dfbc9/10102.it.svg
+START canonical/drawings/dr_eca5aaff3c85/10108.fr.tex -> canonical/drawings/dr_eca5aaff3c85/10108.fr.svg
+OK    canonical/drawings/dr_eca5aaff3c85/10108.fr.svg
+START canonical/drawings/dr_eca5aaff3c85/10108.it.tex -> canonical/drawings/dr_eca5aaff3c85/10108.it.svg
+OK    canonical/drawings/dr_eca5aaff3c85/10108.it.svg
+Traceback (most recent call last):
+  File "/home/jjcarron/proj/50-Ohms/ham-translator/50ohm-contents-ch/tools/render_localized_drawing_svgs.py", line 471, in <module>
+    main()
+    ~~~~^^
+  File "/home/jjcarron/proj/50-Ohms/ham-translator/50ohm-contents-ch/tools/render_localized_drawing_svgs.py", line 454, in main
+    "log_file": str(args.log_file.relative_to(REPO_ROOT)),
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 489, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'tmp/release-v1.0.0-beta.1-20270102/drawing-render.log' is not in the subpath of '/home/jjcarron/proj/50-Ohms/ham-translator/50ohm-contents-ch'

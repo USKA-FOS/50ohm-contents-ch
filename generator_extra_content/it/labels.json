@@ -58,8 +58,13 @@
   "feedback_button": "Segnala un errore o un problema",
   "beta_warning_aria": "Mostra l’avvertenza relativa alla versione beta",
   "beta_disclaimer": "Questa versione beta non è ancora stata verificata completamente. Le informazioni devono quindi essere utilizzate con prudenza. Errori e problemi possono essere segnalati tramite il pulsante previsto.",
-  "course_titles": {"A": "Corso di aggiornamento a HB9", "NE": "Corso principianti HB3", "NEA": "Corso completo HB3 e HB9"},
+  "course_titles": {
+    "A": "Corso di aggiornamento a HB9",
+    "NE": "Corso principianti HB3",
+    "NEA": "Corso completo HB3 e HB9"
+  },
   "quiz_mode_show_questions": "Mostra solo le domande",
   "quiz_mode_show_all": "Mostra tutto",
-  "quiz_mode_no_questions": "Nessuna domanda trovata in questa pagina."
+  "quiz_mode_no_questions": "Nessuna domanda trovata in questa pagina.",
+  "morse_play_label": "Ascolta il carattere Morse"
 }

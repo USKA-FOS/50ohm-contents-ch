@@ -1,0 +1,98 @@
+{
+  "rendered_count": 14,
+  "failed_count": 0,
+  "skipped_existing": 14,
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "scoped_drawings": 7,
+  "rendered": [
+    {
+      "tex": "canonical/drawings/dr_0ae9a482d585/342.fr.tex",
+      "svg": "canonical/drawings/dr_0ae9a482d585/342.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_0ae9a482d585/342.it.tex",
+      "svg": "canonical/drawings/dr_0ae9a482d585/342.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_13830c29cac5/1082.fr.tex",
+      "svg": "canonical/drawings/dr_13830c29cac5/1082.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_13830c29cac5/1082.it.tex",
+      "svg": "canonical/drawings/dr_13830c29cac5/1082.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_2cad4b4dbb02/10109.fr.tex",
+      "svg": "canonical/drawings/dr_2cad4b4dbb02/10109.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_2cad4b4dbb02/10109.it.tex",
+      "svg": "canonical/drawings/dr_2cad4b4dbb02/10109.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_83722437277b/10107.fr.tex",
+      "svg": "canonical/drawings/dr_83722437277b/10107.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_83722437277b/10107.it.tex",
+      "svg": "canonical/drawings/dr_83722437277b/10107.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_8fa8caf5275a/1130.fr.tex",
+      "svg": "canonical/drawings/dr_8fa8caf5275a/1130.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_8fa8caf5275a/1130.it.tex",
+      "svg": "canonical/drawings/dr_8fa8caf5275a/1130.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_a7a7722dfbc9/10102.fr.tex",
+      "svg": "canonical/drawings/dr_a7a7722dfbc9/10102.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_a7a7722dfbc9/10102.it.tex",
+      "svg": "canonical/drawings/dr_a7a7722dfbc9/10102.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_eca5aaff3c85/10108.fr.tex",
+      "svg": "canonical/drawings/dr_eca5aaff3c85/10108.fr.svg",
+      "language": "fr",
+      "used_existing_svg": true
+    },
+    {
+      "tex": "canonical/drawings/dr_eca5aaff3c85/10108.it.tex",
+      "svg": "canonical/drawings/dr_eca5aaff3c85/10108.it.svg",
+      "language": "it",
+      "used_existing_svg": true
+    }
+  ],
+  "failed": [],
+  "log_file": "work/drawing_text_audit/final-20270102.log"
+}

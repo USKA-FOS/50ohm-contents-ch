@@ -10,7 +10,7 @@ La figure [ref:zusammenhang_oberwellen_harmonische] et le tableau [ref:a_harmoni
 | $2 \cdot f_0$ | 2 | 1 |
 | $3 \cdot f_0$ | 3 | 2 |
 | $4 \cdot f_0$ | 4 | 3 |
-[table:a_harmonique:Harmoniques et harmoniques supérieures]
+[table:a_harmonische:Harmoniques et harmoniques supérieures]
 </margin>
 
 <indepth>

@@ -1,0 +1,278 @@
+[
+  {
+    "drawing": "342",
+    "language": "fr",
+    "source_sha256": "010a6f19693ec69e2fbeb60b00f03290e973ef03853c7c0d2853d7a386d44103",
+    "target_sha256": "6e798a169e281bdac37691f6815d1fd24574e20ee89ab1253d0ec3386e6fe3e6",
+    "changes": [
+      {
+        "source": "{Dämpfungsglied}",
+        "target": "{Atténuateur}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "342",
+    "language": "it",
+    "source_sha256": "010a6f19693ec69e2fbeb60b00f03290e973ef03853c7c0d2853d7a386d44103",
+    "target_sha256": "1c0df23b6f2973e24e7e4c889407ced2429c3d690290b3dda42b18ff9c87deef",
+    "changes": [
+      {
+        "source": "{Dämpfungsglied}",
+        "target": "{Attenuatore}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "1082",
+    "language": "fr",
+    "source_sha256": "9767793e4dc225c79f8bafa12ee928bf041a444298b7069a20d66638c54f3740",
+    "target_sha256": "0aafe8b417282ddd85cb0a4b1750bc8191900f102e1a3e2502df341220ff8293",
+    "changes": [
+      {
+        "source": "{Taktgenerator}",
+        "target": "{Générateur d’horloge}"
+      },
+      {
+        "source": "{Adresszähler}",
+        "target": "{Compteur d’adresses}"
+      },
+      {
+        "source": "{Sinus-Tabelle}",
+        "target": "{Table sinus}"
+      },
+      {
+        "source": "{Register}",
+        "target": "{Registre}"
+      },
+      {
+        "source": "{D/A-Wandler}",
+        "target": "{Convertisseur N/A}"
+      },
+      {
+        "source": "{Bits}",
+        "target": "{Bits}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "1082",
+    "language": "it",
+    "source_sha256": "9767793e4dc225c79f8bafa12ee928bf041a444298b7069a20d66638c54f3740",
+    "target_sha256": "bfb853fdcb9a6ed516885de142560827a0e6c799677d2420a60101377a509f5c",
+    "changes": [
+      {
+        "source": "{Taktgenerator}",
+        "target": "{Generatore di clock}"
+      },
+      {
+        "source": "{Adresszähler}",
+        "target": "{Contatore di indirizzi}"
+      },
+      {
+        "source": "{Sinus-Tabelle}",
+        "target": "{Tabella sinusoidale}"
+      },
+      {
+        "source": "{Register}",
+        "target": "{Registro}"
+      },
+      {
+        "source": "{D/A-Wandler}",
+        "target": "{Convertitore D/A}"
+      },
+      {
+        "source": "{Bits}",
+        "target": "{Bit}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10109",
+    "language": "fr",
+    "source_sha256": "fc00041c59e7a99affacb750a4feb21c0ae48e697d3123fed9a93fb434be5d5e",
+    "target_sha256": "4887c5ca72a3c7af54cb569e7282e684a9fa7e679ddd57ade3f68191bd68378f",
+    "changes": [
+      {
+        "source": "{Wellenlänge $\\lambda$}",
+        "target": "{Longueur d’onde $\\lambda$}"
+      },
+      {
+        "source": "{Frequenz $f$}",
+        "target": "{Fréquence $f$}"
+      },
+      {
+        "source": "{ITU-\\\\Bezeichnungen}",
+        "target": "{Désignations\\\\UIT}"
+      },
+      {
+        "source": "{Amateur-\\\\funkbänder}",
+        "target": "{Bandes\\\\radioamateurs}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10109",
+    "language": "it",
+    "source_sha256": "fc00041c59e7a99affacb750a4feb21c0ae48e697d3123fed9a93fb434be5d5e",
+    "target_sha256": "073252e30d5cdbaf0200deaad126b508e9467361f1bbf15380ee435d195a596d",
+    "changes": [
+      {
+        "source": "{Wellenlänge $\\lambda$}",
+        "target": "{Lunghezza d’onda $\\lambda$}"
+      },
+      {
+        "source": "{Frequenz $f$}",
+        "target": "{Frequenza $f$}"
+      },
+      {
+        "source": "{ITU-\\\\Bezeichnungen}",
+        "target": "{Denominazioni\\\\ITU}"
+      },
+      {
+        "source": "{Amateur-\\\\funkbänder}",
+        "target": "{Bande\\\\radioamatoriali}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10107",
+    "language": "fr",
+    "source_sha256": "1596b74b232ab4c38ed0e749462aea782fdc607ae34dac22ec29129b41b186b4",
+    "target_sha256": "1596b74b232ab4c38ed0e749462aea782fdc607ae34dac22ec29129b41b186b4",
+    "changes": [],
+    "note": "No visible text; identical geometry"
+  },
+  {
+    "drawing": "10107",
+    "language": "it",
+    "source_sha256": "1596b74b232ab4c38ed0e749462aea782fdc607ae34dac22ec29129b41b186b4",
+    "target_sha256": "1596b74b232ab4c38ed0e749462aea782fdc607ae34dac22ec29129b41b186b4",
+    "changes": [],
+    "note": "No visible text; identical geometry"
+  },
+  {
+    "drawing": "1130",
+    "language": "fr",
+    "source_sha256": "463bb894bd1545789b8b329690dbda75662d30042f711a736bfe3ebc1ff813cb",
+    "target_sha256": "6871dade3a3143dadd243b43e33251a565eede79ee77e80d2a059db58c6fe5b9",
+    "changes": [
+      {
+        "source": "{A/D-Wandler}",
+        "target": "{Convertisseur A/N}"
+      },
+      {
+        "source": "{D/A-Wandler}",
+        "target": "{Convertisseur N/A}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "1130",
+    "language": "it",
+    "source_sha256": "463bb894bd1545789b8b329690dbda75662d30042f711a736bfe3ebc1ff813cb",
+    "target_sha256": "dcc47d483afed829a10995d1b5d910d6b84f2fb2069f17d04f6c01b85353ca23",
+    "changes": [
+      {
+        "source": "{A/D-Wandler}",
+        "target": "{Convertitore A/D}"
+      },
+      {
+        "source": "{D/A-Wandler}",
+        "target": "{Convertitore D/A}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10102",
+    "language": "fr",
+    "source_sha256": "d54eae2f3bbbce5819504ca5c296373b1d4791aeb7473b3140a77df1fb1d2f5c",
+    "target_sha256": "2b071afe6e5b250a585875abb100af22b7824e32c7d94208481723abdb57a373",
+    "changes": [
+      {
+        "source": "{Sperrrichtung: kein Durchfluss}",
+        "target": "{Sens inverse : aucun passage}"
+      },
+      {
+        "source": "{$U < U_{th}$: kein Durchfluss}",
+        "target": "{$U < U_{th}$: aucun passage}"
+      },
+      {
+        "source": "{$U > U_{th}$: Durchfluss}",
+        "target": "{$U > U_{th}$: passage}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10102",
+    "language": "it",
+    "source_sha256": "d54eae2f3bbbce5819504ca5c296373b1d4791aeb7473b3140a77df1fb1d2f5c",
+    "target_sha256": "98091bb6f993c529f234a69a285d46053eb437d10ff54d8b4e16ebfea18f81ca",
+    "changes": [
+      {
+        "source": "{Sperrrichtung: kein Durchfluss}",
+        "target": "{Senso inverso: nessun passaggio}"
+      },
+      {
+        "source": "{$U < U_{th}$: kein Durchfluss}",
+        "target": "{$U < U_{th}$: nessun passaggio}"
+      },
+      {
+        "source": "{$U > U_{th}$: Durchfluss}",
+        "target": "{$U > U_{th}$: passaggio}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10108",
+    "language": "fr",
+    "source_sha256": "2fb531eaa9c04b83ce95f678c06fa5ab10436503acce07e459dbfe735f060090",
+    "target_sha256": "ffa72917ec4e715590c394a977ed81065b64fed0429007728402a1c9bf26a438",
+    "changes": [
+      {
+        "source": "{Messobjekt}",
+        "target": "{Objet mesuré}"
+      },
+      {
+        "source": "{Frequenzteiler\\\\10\\,:\\,1}",
+        "target": "{Diviseur de fréquence\\\\10\\,:\\,1}"
+      },
+      {
+        "source": "{Frequenzzähler}",
+        "target": "{Fréquencemètre}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  },
+  {
+    "drawing": "10108",
+    "language": "it",
+    "source_sha256": "2fb531eaa9c04b83ce95f678c06fa5ab10436503acce07e459dbfe735f060090",
+    "target_sha256": "25c17b05c8976f3818c58c75c302f7c450111b120301146d9d3c241a7950fb74",
+    "changes": [
+      {
+        "source": "{Messobjekt}",
+        "target": "{Oggetto misurato}"
+      },
+      {
+        "source": "{Frequenzteiler\\\\10\\,:\\,1}",
+        "target": "{Divisore di frequenza\\\\10\\,:\\,1}"
+      },
+      {
+        "source": "{Frequenzzähler}",
+        "target": "{Frequenzimetro}"
+      }
+    ],
+    "note": "Exact visible-label replacements; formulas, numbers and geometry preserved"
+  }
+]

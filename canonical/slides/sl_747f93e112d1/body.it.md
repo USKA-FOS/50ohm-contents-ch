@@ -12,7 +12,7 @@
 * Le correnti sulla calza mancano, il che porta a una deformazione del diagramma di radiazione
 </left>
 <right>
-[picture:633:e_mantelwelle_effetto:Corrente sulla calza a $I_3$]
+[picture:633:e_mantelwelle_effekt:Corrente sulla calza a $I_3$]
 </right>
 <note>
 Il cavo coassiale può essere immaginato come tre conduttori:

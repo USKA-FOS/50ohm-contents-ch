@@ -6,7 +6,7 @@ Questa sezione mostra come i segnali analogici vengono convertiti in valori digi
 
 Un convertitore A/D campiona un segnale analogico di ingresso in determinati istanti di tempo e genera da esso valori numerici digitali, che possono poi essere elaborati digitalmente da altre parti di un circuito.
 
-Poiché un convertitore A/D lavora solo con un numero limitato di possibili valori digitali, può catturare l'ampiezza di un segnale analogico di ingresso solo in determinate gradazioni. Ci ricordiamo qui dell'esempio utilizzato in precedenza nella sezione [sec:sampling_quantizzazione] con il dimmer e l'interruttore a gradini. Se il valore effettivo si trova tra due gradazioni possibili, deve essere assegnato a una di esse. Ciò produce un *errore di quantizzazione*.
+Poiché un convertitore A/D lavora solo con un numero limitato di possibili valori digitali, può catturare l'ampiezza di un segnale analogico di ingresso solo in determinate gradazioni. Ci ricordiamo qui dell'esempio utilizzato in precedenza nella sezione [sec:sampling_quantisierung] con il dimmer e l'interruttore a gradini. Se il valore effettivo si trova tra due gradazioni possibili, deve essere assegnato a una di esse. Ciò produce un *errore di quantizzazione*.
 
 [question:AF607]
 

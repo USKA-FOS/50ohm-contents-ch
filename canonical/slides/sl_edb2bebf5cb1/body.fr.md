@@ -31,7 +31,7 @@ Dans la bande VHF/UHF, les antennes Groundplane sont souvent utilisées pour les
 <left>
 [picture:669:n_marconi_antenne:Antenne Marconi]
 
-[picture:544:n_schaltzeichen_terre:symbole de circuit pour terre]
+[picture:544:n_schaltzeichen_erde:symbole de circuit pour terre]
 </left>
 <right>
 * Le radial est remplacé par le sol

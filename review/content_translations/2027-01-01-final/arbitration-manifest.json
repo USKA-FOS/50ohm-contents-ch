@@ -23,7 +23,7 @@
   "unique_retained_field_replacements": 369,
   "unresolved_findings": 0,
   "human_approval": "approved",
-  "canonical_modified": false,
+  "canonical_modified": true,
   "provider_calls": 0,
   "canonical_commit": "ed38845683ecdd129420c45de85e106db565443e",
   "tool_commit": "24e3f5f77417c95457d2bbab20437f7b51209e7b",
@@ -179,5 +179,10 @@
     "cell": "C13",
     "value": "Validé",
     "sha256": "21a8d24a5c3441414b84108b572c9e8b84d6ae54eec05d0ecf4b22e41a5fbbd8"
-  }
+  },
+  "application_audits": [
+    "applied-fr.json",
+    "applied-it.json",
+    "review-applied.json"
+  ]
 }

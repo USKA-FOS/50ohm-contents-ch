@@ -16,7 +16,7 @@
 * Le onde incidenti parallele vengono focalizzate in un punto davanti allo specchio
 </left>
 <right>
-[picture:850:e_parabolspiegel_funzione:Funzionamento di un riflettore parabolico]
+[picture:850:e_parabolspiegel_funktion:Funzionamento di un riflettore parabolico]
 </right>
 ---
 [question:EG113]

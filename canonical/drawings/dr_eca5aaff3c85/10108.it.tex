@@ -1,0 +1,37 @@
+% 10:1-Frequenzteiler (Vorteiler) zwischen Messobjekt und Frequenzzähler
+\begin{tikzpicture}[
+    font=\footnotesize,
+    block/.style={draw, thick, align=center, inner sep=0pt, minimum width=2.1cm, minimum height=1.5cm},
+    pfeil/.style={thick, -latex}
+  ]
+
+  % Kästen und Schrift wachsen mit der Bildbreite (SVG in 16 cm Breite erzeugt)
+  \pgfpointxy{1}{0}\pgfgetlastxy{\breite}{\hoehe}
+  \pgfmathsetmacro{\faktor}{\breite/1cm}
+  \tikzset{every node/.append style={scale=\faktor}}
+
+  % Blöcke
+  \node[block] (quelle) at (0,0) {Oggetto misurato};
+  \node[block] (teiler) at (3.6,0) {Divisore di frequenza\\10\,:\,1};
+  \node[block] (zaehler) at (7.2,0) {};
+
+  % Frequenzzähler mit Anzeige
+  \node[anchor=south, inner sep=3pt] at (zaehler.south) {Frequenzimetro};
+  \node[draw, fill=black!8, inner sep=0pt, minimum width=1.7cm, minimum height=0.6cm]
+    at (7.2,0.25) {\qty{240}{\MHz}};
+
+  % Verbindungen
+  \draw[pfeil] (quelle) -- (teiler);
+  \draw[pfeil] (teiler) -- (zaehler);
+  \node[below] at (1.8,0) {\qty{2,4}{\GHz}};
+  \node[below] at (5.4,0) {\qty{240}{\MHz}};
+
+  % Eingangssignal: 10 Schwingungen
+  \draw[DARCred] plot[domain=0:1.1, samples=300]
+    ({1.25+\x},{0.5+0.22*sin(\x/1.1*3600)});
+
+  % Ausgangssignal: 1 Schwingung in derselben Zeit
+  \draw[thick, DARCblue]
+    (4.85,0.28) -- (4.85,0.72) -- (5.4,0.72) -- (5.4,0.28) -- (5.95,0.28) -- (5.95,0.72);
+
+\end{tikzpicture}

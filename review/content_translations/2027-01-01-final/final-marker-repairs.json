@@ -1,0 +1,56 @@
+[
+  {
+    "file": "canonical/sections/sc_6e0832842e71/body.fr.md",
+    "old_identifier": "a_harmonique",
+    "source_identifier": "a_harmonische",
+    "replacements": 1,
+    "before_sha256": "c756e645ff6a9c7f8c64b6982db0e64b776242a87ebf493854e5c3c06dcff2e4",
+    "after_sha256": "a8d1f79b987104865f44d0407f08fceecd2fb5c0361e98a08518e7e2f5469f2e",
+    "reason": "Restore protected German anchor; retain translated caption"
+  },
+  {
+    "file": "canonical/sections/sc_de1e20d6827a/body.it.md",
+    "old_identifier": "sampling_quantizzazione",
+    "source_identifier": "sampling_quantisierung",
+    "replacements": 1,
+    "before_sha256": "dc05055997cc44a368e5c06420844a4a8bf417dfcec1d515a8d7d8fefe1c35c9",
+    "after_sha256": "83955e920426b5d25e6a36e8afbcd9077798365b283a64408754f1a118621b12",
+    "reason": "Restore protected German anchor; retain translated caption"
+  },
+  {
+    "file": "canonical/slides/sl_548c3dfc92ef/body.fr.md",
+    "old_identifier": "n_bauelemente_kondensateur",
+    "source_identifier": "n_bauelemente_kondensator",
+    "replacements": 1,
+    "before_sha256": "a879ec13ce477440a9a62ff250ed40fbd3aeb845232e9e29292b41ef047a1e05",
+    "after_sha256": "4ccfe25aa6c872604dec59470bf83b0e60e8795916e9e0cbdcc9f0992eedba73",
+    "reason": "Restore protected German anchor; retain translated caption"
+  },
+  {
+    "file": "canonical/slides/sl_747f93e112d1/body.it.md",
+    "old_identifier": "e_mantelwelle_effetto",
+    "source_identifier": "e_mantelwelle_effekt",
+    "replacements": 1,
+    "before_sha256": "fe8a7bbf77f6ef5890893511f9999da761ac33681d7586b54d9fcfa961dd2668",
+    "after_sha256": "4b8c80c139bed358ea5f7965e9194476800491773a00ad529c6f8ce0ec5366c2",
+    "reason": "Restore protected German anchor; retain translated caption"
+  },
+  {
+    "file": "canonical/slides/sl_82118b781c5f/body.it.md",
+    "old_identifier": "e_parabolspiegel_funzione",
+    "source_identifier": "e_parabolspiegel_funktion",
+    "replacements": 1,
+    "before_sha256": "0798a77c3c4754ff798df5446d7edac5deacfb49ca43ff269dfca144ff73b21d",
+    "after_sha256": "e5a94f3a878667c2599241651701ad33a704e6f62cf3f2a019d03e67b72a49fd",
+    "reason": "Restore protected German anchor; retain translated caption"
+  },
+  {
+    "file": "canonical/slides/sl_edb2bebf5cb1/body.fr.md",
+    "old_identifier": "n_schaltzeichen_terre",
+    "source_identifier": "n_schaltzeichen_erde",
+    "replacements": 1,
+    "before_sha256": "3be4cf229be7fcfda40fb03ded104f3676094fd46e3335155f147569793e558e",
+    "after_sha256": "e33616079f5b3d612f0db0bc216af4b721a50ff7a9096a0364471d4017e46c11",
+    "reason": "Restore protected German anchor; retain translated caption"
+  }
+]

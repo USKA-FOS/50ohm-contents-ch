@@ -74,10 +74,20 @@ This reviews candidate outputs against current German source without changing
 canonical. Restart the exact command after interruption to reuse accepted
 review checkpoints. Completion requires 562 assessed items and zero failures;
 then perform arbitration and human approval before guarded canonical import.
-No Luna call was made during preparation. Image/TeX decisions and generation
-remain on hold pending the maintainer's feedback on the proposed corrections.
+No Luna call was made during preparation. Image decisions are settled: EB203 and AC516 indepth remain unchanged.
+Seven scoped drawings are localized separately in the drawing review audit.
 
 Luna has now completed 562/562 items without failure. The semantic arbitration
 is in `ARBITRATION.md` and `arbitration.xlsx`: 412 retained findings, 94 rejected,
 369 consolidated field replacements, no unresolved findings. Human validation is recorded in `arbitration.xlsx` (`Validation!C13 = Validé`).
 Canonical application is tracked by the subsequent applied import audits.
+
+## Applied release preparation — 2 January 2027
+
+Human approval is confirmed (`Validation!C13 = Validé`). The guarded candidate
+imports and 369 consolidated review corrections are applied and audited in
+`applied-fr.json`, `applied-it.json` and `review-applied.json`. Six historical
+translated directive anchors are restored in `final-marker-repairs.json`; the
+final directive audit has zero findings across 2,310 language pairs. Runtime
+home-page text and Morse labels are aligned in
+`runtime-landing-translations.json`. No review branches or databases are reset.
