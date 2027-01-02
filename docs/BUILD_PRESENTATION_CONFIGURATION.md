@@ -95,3 +95,9 @@ review CI. The generator reads only the configured catalog, even if an old web
 metadata file still exists. An explicit empty `layout` means the standard CSS
 arrangement. Missing/invalid question presentation produces diagnostic warnings
 and safe rendering; missing or invalid global catalogs remain build errors.
+
+Public release builds use `https://50ohm.uska.ch/isq/feedback/` by default.
+The release manifest identifies `USKA-FOS/50ohm-site-releases`. The feedback
+service reads the manifest from its existing read-only release checkout;
+updating that checkout updates the recognized release without copying the
+manifest or restarting the service.

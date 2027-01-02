@@ -1,0 +1,38 @@
+{
+  "rendered_count": 4,
+  "failed_count": 0,
+  "skipped_existing": 0,
+  "languages": [
+    "fr",
+    "it"
+  ],
+  "scoped_drawings": 2,
+  "rendered": [
+    {
+      "tex": "canonical/drawings/dr_2cad4b4dbb02/10109.fr.tex",
+      "svg": "canonical/drawings/dr_2cad4b4dbb02/10109.fr.svg",
+      "language": "fr",
+      "width_cm": 23.89255375674554
+    },
+    {
+      "tex": "canonical/drawings/dr_2cad4b4dbb02/10109.it.tex",
+      "svg": "canonical/drawings/dr_2cad4b4dbb02/10109.it.svg",
+      "language": "it",
+      "width_cm": 23.89255375674554
+    },
+    {
+      "tex": "canonical/drawings/dr_eca5aaff3c85/10108.fr.tex",
+      "svg": "canonical/drawings/dr_eca5aaff3c85/10108.fr.svg",
+      "language": "fr",
+      "width_cm": 15.92014501176145
+    },
+    {
+      "tex": "canonical/drawings/dr_eca5aaff3c85/10108.it.tex",
+      "svg": "canonical/drawings/dr_eca5aaff3c85/10108.it.svg",
+      "language": "it",
+      "width_cm": 15.92014501176145
+    }
+  ],
+  "failed": [],
+  "log_file": "work/drawing_text_audit/layout-20270102.log"
+}

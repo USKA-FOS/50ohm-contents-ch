@@ -462,5 +462,5 @@
       "target": "Scarica il catalogo delle domande"
     }
   ],
-  "beta_warning": "Reuses each language’s translated index_content snippet"
+  "beta_warning": "beta_disclaimer generated from the current language’s canonical index_content snippet with the generator renderer; no unavailable snippet context"
 }

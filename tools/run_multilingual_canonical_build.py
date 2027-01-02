@@ -51,9 +51,9 @@ DEFAULT_GENERATOR_SEED = 50
 PRESENTATION_CONFIG_KEYS = {"shuffle_answers", "show_rationale", "review_workflow", "build_profile",
                             "hide_missing_questions", "buttons"}
 PRESENTATION_BUTTON_NAMES = {"video", "slides", "download_tools", "edit", "review_feedback", "diff", "quiz_mode"}
-DEFAULT_FEEDBACK_URL = "https://50ohm.jp2s.ch/feedback"
+DEFAULT_FEEDBACK_URL = "https://50ohm.uska.ch/isq/feedback/"
 RELEASE_MANIFEST_NAME = "release-manifest.json"
-RELEASE_REPOSITORY = "isqsoft/50ohm-site-releases"
+RELEASE_REPOSITORY = "USKA-FOS/50ohm-site-releases"
 RELEASE_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$")
 OBJECT_FAMILY_DIRECTORIES = {
     "section_article": "sections",

@@ -46,19 +46,23 @@
   "generator_status_last_build": "Last build:",
   "generator_status_crashed": "Generator crashed?",
   "generator_status_finalizing": "Finalizing...",
-  "generator_status_running": "Generator running:"
-  ,"slide_index_title_prefix": "Folien:"
-  ,"margin_tip_label": "Tipp"
-  ,"margin_unit_label": "Neue Einheit"
-  ,"margin_indepth_label": "Vertiefung"
-  ,"margin_attention_label": "Achtung"
-  ,"margin_danger_label": "Gefahr"
-  ,"margin_law_label": "Gesetzliche Grundlage"
-  ,"release_label": "Version"
-  ,"feedback_button": "Fehler oder Problem melden"
-  ,"beta_warning_aria": "Hinweis zur Beta-Version anzeigen"
-  ,"beta_disclaimer": "Diese Beta-Version ist noch nicht vollständig überprüft. Die Informationen sind daher mit entsprechender Vorsicht zu verwenden. Fehler und Probleme können über die vorgesehene Schaltfläche gemeldet werden.",
-  "course_titles": {"A": "Upgrade-Kurs auf HB9", "NE": "Einsteigerkurs HB3", "NEA": "Gesamtkurs HB3 und HB9"},
+  "generator_status_running": "Generator running:",
+  "slide_index_title_prefix": "Folien:",
+  "margin_tip_label": "Tipp",
+  "margin_unit_label": "Neue Einheit",
+  "margin_indepth_label": "Vertiefung",
+  "margin_attention_label": "Achtung",
+  "margin_danger_label": "Gefahr",
+  "margin_law_label": "Gesetzliche Grundlage",
+  "release_label": "Version",
+  "feedback_button": "Fehler oder Problem melden",
+  "beta_warning_aria": "Hinweis zur Beta-Version anzeigen",
+  "beta_disclaimer": "Unsere 50Ω-Plattform befindet sich noch im Aufbau und ist zurzeit in einer öffentlichen Beta-Phase. Die Inhalte von <a href=\"https://www.50ohm.de\">50ohm.de</a> wurden von uns an die Schweizer Gegebenheiten angepasst und wir sind aktuell am Feinschliff. Das bedeutet, dass wir noch nicht jede Seite abschliessend auf ihre Korrektheit hin kontrolliert haben, dass wir die Fragen noch mit ihren ursprünglichen Nummern gemäss Vorlage auf <a href=\"https://www.50ohm.de\">50ohm.de</a> führen und dass wir uns noch eine Reihe weiterer Verbesserungen vorgenommen haben.</p><p>Gleichzeitig denken wir, dass unsere Plattform inzwischen als Begleitmaterial für Amateurfunkkurse und auch für Selbstlerner geeignet ist. Wir haben den aktuellen Stand deshalb als Beta-Release freigegeben und aktualisieren diese Releases regelmässig.</p><p>Hast du Lust mitzuarbeiten? Melde dich gerne auf <a href=\"mailto:50ohm@uska.ch\">50ohm@uska.ch</a>. Falls du Fehler gefunden hast oder Feedback zur Seite geben möchtest, sind wir sehr daran interessiert! Du kannst uns dies unter derselben Adresse mitteilen oder den Button nutzen, der auf jeder Seite ganz unten rechts eingeblendet ist.",
+  "course_titles": {
+    "A": "Upgrade-Kurs auf HB9",
+    "NE": "Einsteigerkurs HB3",
+    "NEA": "Gesamtkurs HB3 und HB9"
+  },
   "quiz_mode_show_questions": "Nur Fragen anzeigen",
   "quiz_mode_show_all": "Alles anzeigen",
   "quiz_mode_no_questions": "Keine Fragen auf dieser Seite gefunden.",
