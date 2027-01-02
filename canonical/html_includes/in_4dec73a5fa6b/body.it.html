@@ -1,0 +1,258 @@
+<b>Esempio audio: ricezione CW con diversi filtri</b>
+<p>
+Due stazioni trasmettono in codice Morse, le loro frequenze distano solo 300&nbsp;Hz. Seleziona la larghezza di banda del filtro e regola la frequenza di ricezione.
+</p>
+
+<div class="d-flex gap-2 flex-wrap mb-2">
+  <button type="button" class="btn btn-primary" id="cwf-play">Riproduci</button>
+  <button type="button" class="btn btn-secondary" id="cwf-stop" disabled>Stop</button>
+</div>
+
+<fieldset class="mb-2">
+  <legend class="fs-6 mb-1">Larghezza di banda del filtro</legend>
+  <label class="me-3"><input type="radio" name="cwf-filter" value="0" checked> 2,7 kHz (SSB)</label>
+  <label class="me-3"><input type="radio" name="cwf-filter" value="1"> 500 Hz</label>
+  <label><input type="radio" name="cwf-filter" value="2"> 250 Hz</label>
+</fieldset>
+
+<div class="mb-2">
+  <label for="cwf-rit">Regolare la frequenza di ricezione (RIT): <b id="cwf-rit-text"></b></label>
+  <input type="range" class="form-range" id="cwf-rit" min="-400" max="400" step="50" value="0" style="display: block; width: 100%; max-width: 500px;">
+</div>
+
+<canvas id="cwf-bild" role="img" aria-label="Altezza tonale delle due stazioni e banda passante del filtro" style="display: block; width: 100%; max-width: 500px; height: 210px; background: #fff; border: 1px solid #ccc;"></canvas>
+
+<table class="table table-sm mt-2 mb-2" style="max-width: 500px;">
+  <thead>
+    <tr><th></th><th>Altezza del tono</th><th>Livello dopo il filtro</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>stazione desiderata</td><td id="cwf-t0"></td><td id="cwf-p0"></td></tr>
+    <tr><td>Stazione vicina</td><td id="cwf-t1"></td><td id="cwf-p1"></td></tr>
+  </tbody>
+</table>
+
+<p id="cwf-text" class="mb-3" aria-live="polite"></p>
+
+<script>
+(function () {
+  const TON = 800;         // Tonhöhe der gewünschten Station ohne Verstimmung in Hz
+  const ABSTAND = 300;     // die Nachbarstation sendet um so viel höher, in Hz
+  const FARBE = ["#d9480f", "#0077b6"];
+  const STATIONEN = [      // Morsezeichen und Punktlänge in Sekunden
+    { morse: "-.-. --.-  -.-. --.-", punkt: 0.08 },   // CQ CQ
+    { morse: "- . ... -  - . ... -", punkt: 0.06 }    // TEST TEST
+  ];
+  /* Durchlassbereich von/bis und Breite der Filterflanken in Hz */
+  const FILTER = [
+    { von: 300, bis: 3000, flanke: 300 },
+    { von: TON - 250, bis: TON + 250, flanke: 300 },
+    { von: TON - 125, bis: TON + 125, flanke: 200 }
+  ];
+
+  const el = function (id) { return document.getElementById("cwf-" + id); };
+
+  /* Bandpass als Impulsantwort (gefensterte sinc-Funktion, Hamming-Fenster) */
+  function impulsantwort(f, rate) {
+    const n = Math.round(3.3 * rate / f.flanke) | 1, m = (n - 1) / 2, h = new Float32Array(n);
+    const sinc = function (fg, k) { return k ? Math.sin(2 * Math.PI * fg * k / rate) / (Math.PI * k) : 2 * fg / rate; };
+    for (let i = 0; i < n; i++) {
+      h[i] = (sinc(f.bis, i - m) - sinc(f.von, i - m)) * (0.54 - 0.46 * Math.cos(2 * Math.PI * i / (n - 1)));
+    }
+    return h;
+  }
+
+  /* Verstärkung des Filters bei einer Frequenz */
+  const RATE = 8000;
+  const antworten = FILTER.map(function (f) { return impulsantwort(f, RATE); });
+  function durchlass(nr, freq) {
+    const h = antworten[nr], m = (h.length - 1) / 2;
+    let s = 0;
+    for (let i = 0; i < h.length; i++) s += h[i] * Math.cos(2 * Math.PI * freq * (i - m) / RATE);
+    return Math.abs(s);
+  }
+
+  /* Alle angezeigten Grössen. Der Hilfsträger liegt unterhalb der Stationen:
+     Wird die Empfangsfrequenz erhöht, sinkt die Tonhöhe. */
+  function zustand() {
+    const nr = +document.querySelector('input[name="cwf-filter"]:checked').value;
+    const rit = +el("rit").value;
+    const ton = [TON - rit, TON + ABSTAND - rit];
+    return { nr: nr, rit: rit, ton: ton, db: ton.map(function (t) { return 20 * Math.log10(durchlass(nr, t) + 1e-6); }) };
+  }
+
+  /* ---------- Ton ---------- */
+  let audio = null, spieler = null;
+
+  /* Tastung als Hüllkurve mit weichen Flanken, läuft als Schleife */
+  function huellkurve(ctx, st) {
+    const tast = [];
+    for (const z of st.morse) {
+      if (z === " ") { tast.push(0, 0); continue; }
+      for (let k = 0; k < (z === "-" ? 3 : 1); k++) tast.push(1);
+      tast.push(0);
+    }
+    tast.push(0, 0, 0, 0, 0, 0);
+    const rate = ctx.sampleRate, p = Math.round(st.punkt * rate), schritt = 1 / (0.005 * rate);
+    const b = ctx.createBuffer(1, tast.length * p, rate), d = b.getChannelData(0);
+    let h = 0;
+    for (let i = 0; i < d.length; i++) {
+      h += Math.max(-schritt, Math.min(schritt, tast[Math.floor(i / p)] - h));
+      d[i] = h;
+    }
+    return b;
+  }
+
+  function schleife(ctx, puffer) {
+    const q = ctx.createBufferSource();
+    q.buffer = puffer; q.loop = true;
+    return q;
+  }
+
+  function start() {
+    if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+    audio.resume();
+    stopp();
+    if (kanal) kanal.postMessage("stopp");
+    const z = zustand(), rate = audio.sampleRate, quellen = [];
+    const mischer = audio.createGain(), ausgang = audio.createGain();
+
+    const toene = STATIONEN.map(function (st, i) {
+      const osz = audio.createOscillator(), tastung = audio.createGain(), h = schleife(audio, huellkurve(audio, st));
+      osz.frequency.value = z.ton[i];
+      tastung.gain.value = 0;
+      h.connect(tastung.gain);
+      osz.connect(tastung); tastung.connect(mischer);
+      quellen.push(osz, h);
+      return osz;
+    });
+
+    const b = audio.createBuffer(1, 4 * rate, rate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = 0.5 * (2 * Math.random() - 1);
+    const rauschen = schleife(audio, b);
+    rauschen.connect(mischer);
+    quellen.push(rauschen);
+
+    /* Alle drei Filter laufen gleichzeitig, nur das gewählte ist hörbar */
+    const wahl = FILTER.map(function (f, i) {
+      const h = impulsantwort(f, rate), hb = audio.createBuffer(1, h.length, rate);
+      hb.getChannelData(0).set(h);
+      const c = audio.createConvolver(), g = audio.createGain();
+      c.normalize = false; c.buffer = hb;
+      g.gain.value = i === z.nr ? 1 : 0;
+      mischer.connect(c); c.connect(g); g.connect(ausgang);
+      return g;
+    });
+
+    ausgang.gain.value = 0;
+    ausgang.gain.setTargetAtTime(0.25, audio.currentTime, 0.02);
+    ausgang.connect(audio.destination);
+    quellen.forEach(function (q) { q.start(); });
+    spieler = { quellen: quellen, toene: toene, wahl: wahl, ausgang: ausgang };
+    stoppKnopf(true);
+  }
+
+  function stopp() {
+    if (!spieler) return;
+    const t = audio.currentTime, s = spieler;
+    spieler = null;
+    stoppKnopf(false);
+    s.ausgang.gain.cancelScheduledValues(t);
+    s.ausgang.gain.setTargetAtTime(0, t, 0.01);
+    s.quellen.forEach(function (q) { q.stop(t + 0.08); });
+    setTimeout(function () { s.ausgang.disconnect(); }, 200);
+  }
+
+  /* Stopp-Knopf leuchtet rot, solange der Ton läuft, sonst ist er grau */
+  function stoppKnopf(aktiv) {
+    const b = el("stop");
+    b.disabled = !aktiv;
+    b.classList.toggle("btn-primary", aktiv);
+    b.classList.toggle("btn-secondary", !aktiv);
+    b.style.boxShadow = aktiv ? "0 0 10px 3px rgba(255, 60, 40, 0.75)" : "none";
+  }
+
+  /* Ist die Seite in mehreren Tabs offen, spielt immer nur ein Tab */
+  const kanal = window.BroadcastChannel ? new BroadcastChannel("cwf") : null;
+  if (kanal) kanal.onmessage = stopp;
+
+  /* ---------- Bild ---------- */
+  function zeichnen() {
+    const z = zustand(), c = el("bild"), B = c.clientWidth, H = c.clientHeight, dpr = window.devicePixelRatio || 1;
+    if (!B) return;
+    c.width = Math.round(B * dpr); c.height = Math.round(H * dpr);
+    const g = c.getContext("2d");
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const L = 14, R = B - 14, U = H - 40, HOEHE = 110, FMAX = 3300;
+    const X = function (f) { return L + f / FMAX * (R - L); };
+    g.font = "13px sans-serif"; g.textAlign = "left"; g.lineWidth = 1;
+
+    /* Durchlassbereich */
+    g.fillStyle = "#e3e3e3";
+    g.beginPath(); g.moveTo(L, U);
+    for (let px = L; px <= R; px++) g.lineTo(px, U - HOEHE * durchlass(z.nr, (px - L) / (R - L) * FMAX));
+    g.lineTo(R, U); g.closePath(); g.fill();
+    g.fillStyle = "#222"; g.fillText("grau: Durchlassbereich des Filters", L, 17);
+
+    /* Frequenzachse */
+    g.strokeStyle = "#666";
+    g.beginPath(); g.moveTo(L, U); g.lineTo(R, U); g.stroke();
+    g.textAlign = "center";
+    for (let f = 0; f <= 3000; f += 500) {
+      g.beginPath(); g.moveTo(X(f), U); g.lineTo(X(f), U + 4); g.stroke();
+      if (f % 1000 === 0) g.fillText(f / 1000, X(f), U + 17);
+    }
+    g.fillText("Tonhöhe in kHz", (L + R) / 2, H - 6);
+
+    /* Stationen: dünn vor dem Filter, dick nach dem Filter */
+    z.ton.forEach(function (t, i) {
+      const x = X(t);
+      g.strokeStyle = g.fillStyle = FARBE[i];
+      g.lineWidth = 1; g.setLineDash([3, 3]);
+      g.beginPath(); g.moveTo(x, U); g.lineTo(x, U - HOEHE); g.stroke();
+      g.setLineDash([]); g.lineWidth = 5;
+      g.beginPath(); g.moveTo(x, U); g.lineTo(x, U - HOEHE * durchlass(z.nr, t)); g.stroke();
+      g.textAlign = i ? "left" : "right";
+      g.fillText(i ? "Nachbar" : "gewünscht", x + (i ? 5 : 8), U - HOEHE - 8);
+    });
+  }
+
+  function erklaerung(z) {
+    const a = z.db[0], b = z.db[1];
+    if (a > -6 && b > -6) return "Beide Stationen liegen im Durchlassbereich. Du hörst sie gleichzeitig.";
+    if (a > -6 && b > -30) return "Die Nachbarstation liegt am Rand des Filters und ist deutlich leiser. Auch das Rauschen nimmt ab.";
+    if (a > -6) return "Hohe Trennschärfe: Die Nachbarstation ist nicht mehr hörbar, die gewünschte Station bleibt.";
+    if (b > -6) return "Falsch abgestimmt: Jetzt liegt die Nachbarstation im Filter, die gewünschte Station ist zu schwach.";
+    return "Falsch abgestimmt: Die gewünschte Station liegt nicht mehr im Durchlassbereich.";
+  }
+
+  function anzeigen() {
+    const z = zustand();
+    const rt = (z.rit > 0 ? "+" : z.rit < 0 ? "−" : "") + Math.abs(z.rit) + " Hz";
+    el("rit-text").textContent = rt;
+    el("rit").setAttribute("aria-valuetext", rt);
+    z.ton.forEach(function (t, i) {
+      const p = Math.round(z.db[i]);
+      el("t" + i).textContent = t + " Hz";
+      el("p" + i).textContent = p < -40 ? "unhörbar" : p >= 0 ? "0 dB" : "−" + (-p) + " dB";
+    });
+    el("text").textContent = erklaerung(z);
+    if (spieler) {
+      const t = audio.currentTime;
+      spieler.toene.forEach(function (o, i) { o.frequency.setTargetAtTime(z.ton[i], t, 0.02); });
+      spieler.wahl.forEach(function (g, i) { g.gain.setTargetAtTime(i === z.nr ? 1 : 0, t, 0.02); });
+    }
+    zeichnen();
+  }
+
+  el("play").addEventListener("click", start);
+  el("stop").addEventListener("click", function () {
+    stopp();
+    if (kanal) kanal.postMessage("stopp");
+  });
+  el("rit").addEventListener("input", anzeigen);
+  document.querySelectorAll('input[name="cwf-filter"]').forEach(function (e) { e.addEventListener("change", anzeigen); });
+  window.addEventListener("resize", zeichnen);
+  anzeigen();
+})();
+</script>

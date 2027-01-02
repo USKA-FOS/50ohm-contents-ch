@@ -22,8 +22,8 @@ I tipi di accumulatori più comuni nel radioamatoriale:
 
 Esempi:
 
-* 4S1P: 4 celle in serie, 1 stringa
-* 4S2P: 4 celle in serie, 2 stringhe in parallelo
+* 4S1P: 4 celle in serie, 1 ramo
+* 4S2P: 4 celle in serie, 2 rami in parallelo
 
 <fragment>
 Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3,3}{\volt} \cdot 4 = \qty{13,2}{\volt}$
@@ -35,7 +35,7 @@ Per cella circa $\qty{3,2}{\volt}$ fino a $\qty{3,3}{\volt}$, quindi<br/>$\qty{3
 Accumulatore di esempio: $\qty{4200}{\milli\ampere\hour} = \qty{4,2}{\ampere\hour}$
 
 <fragment>
-$\rightarrow$ sottoporre a un carico di $\qty{4,2}{\ampere}$ per 1 ora o di $\qty{2,1}{\ampere}$ per 2 ore
+$\rightarrow$ Caricare per 1 ora con $\qty{4,2}{\ampere}$ o 2 ore con $\qty{2,1}{\ampere}$
 </fragment>
 <fragment>
 $t = \frac{Q}{I}$
@@ -72,7 +72,7 @@ L'accumulatore sarebbe scaricato in 120 secondi.
 </fragment>
 
 <note>
-È necessario considerare la sezione del cavo
+Occorre considerare la sezione dei cavi
 </note>
 
 ---
@@ -86,7 +86,7 @@ L'accumulatore sarebbe scaricato in 120 secondi.
 * Collegare solo celle con dati identici
 </right>
 <note>
-Con dati diversi, le celle si influenzano o si danneggiano a vicenda
+Con dati diversi le celle si influenzano o danneggiano a vicenda
 </note>
 
 ---
@@ -106,10 +106,10 @@ Con dati diversi, le celle si influenzano o si danneggiano a vicenda
 ### Bilanciatore
 
 <left>
-[photo:178:a_akku_lifepo4_anschluss:Connettori LiFePO4]
+[photo:178:a_akku_lifepo4_anschluss:Connessioni LiFePO4]
 </left>
 <right>
-* Il connettore del bilanciatore può accedere alla tensione di ogni cella
+* La connessione del bilanciatore può accedere alla tensione di ogni cella
 * Circuito di bilanciamento per equalizzare le tensioni
 * Protezione delle celle
 * Monitor della batteria
@@ -145,7 +145,7 @@ $Q_{\mathrm{ges}} = Q \cdot 1 = \qty{10}{\ampere\hour}$
 * richiesto: $t$
 
 <fragment>
-$Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I} = \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour}$
+$\begin{split} Q = I \cdot t \Rightarrow t &= \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{I}\\ &= \frac{\qty{54}{\ampere\hour}}{\qty{0,8}{\ampere}} = \qty{67,5}{\hour} \end{split}$
 </fragment>
 
 ---
@@ -157,5 +157,5 @@ $Q = I \cdot t \Rightarrow t = \frac{Q}{I} = \frac{Q_{\mathrm{max}} - Q_{10\%}}{
 * richiesto: $W$
 
 <fragment>
-$W = P \cdot t = U \cdot I \cdot t = U \cdot Q = \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour}$
+$\begin{split} W &= P \cdot t = U \cdot I \cdot t = U \cdot Q\\ &= \qty{12}{\volt} \cdot \qty{5}{\ampere\hour} = \qty{60,0}{\watt\hour} \end{split}$
 </fragment>

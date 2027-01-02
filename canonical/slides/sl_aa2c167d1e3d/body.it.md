@@ -4,9 +4,9 @@
 [photo:1006:rufzeichen_flugzeug:Aereo con il nominativo HB-PBW]
 </left>
 <right>
-* Le stazioni radio utilizzano nominativi per identificarsi
+* Le stazioni radio utilizzano un nominativo per identificarsi
 * Sequenza di lettere e cifre
-* Ogni aereo e ogni nave dotati di radio hanno un nominativo
+* Ogni aereo e nave dotato di radio ha un nominativo
 </right>
 <note>
 Mostrare il nominativo HB-PBW nell'immagine
@@ -18,11 +18,11 @@ Mostrare il nominativo HB-PBW nell'immagine
 
 * Viene assegnato un nominativo personale
 * Unico a livello mondiale
-* Deve essere comunicato all'inizio di ogni collegamento
-* Ripetere ogni 10 minuti
+* Deve essere annunciato all'inizio di ogni collegamento
+* Successivamente ripetuto almeno ogni 10 minuti
 
 <note>
-OUUS Art. 2, cpv. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
+VVNF Art. 2, comma 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
 </note>
 
 ---

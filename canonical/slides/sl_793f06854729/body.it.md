@@ -1,13 +1,13 @@
 ## Il sistema RST
 
 La qualità del collegamento radio dipende da
-* potenza di trasmissione
+* Potenza di trasmissione
 * antenna utilizzata
 * distanza
 * condizioni di propagazione attuali
 
 <fragment>
-Nel rapporto, la stazione ricevente descrive la qualità del collegamento
+Nel rapporto, la stazione ricevente descrive la qualità della connessione
 </fragment>
 
 <note>
@@ -25,7 +25,7 @@ Nel rapporto, la stazione ricevente descrive la qualità del collegamento
 | R | 1 - 5 | Leggibilità | Readability |
 | S | 1 - 9 | Intensità del segnale | Signal Strength |
 | T | 1 - 9 | Qualità del tono | Tone |
-[table:n_rst:Le componenti del rapporto RST]
+[table:n_rst:I componenti del rapporto RST]
 
 <note>
 * Tutto sarà spiegato più in dettaglio nelle prossime diapositive
@@ -42,11 +42,11 @@ Valutazione soggettiva della leggibilità (comprensibilità)
 
 | l: R | l: Valutazione |
 | 1 | illeggibile |
-| 2 | leggibile occasionalmente |
+| 2 | leggibile a tratti |
 | 3| leggibile con difficoltà |
 | 4 | leggibile senza difficoltà |
 | 5 | perfettamente leggibile |
-[table:n_rst_r:Punti di riferimento per la valutazione soggettiva della leggibilità (comprensibilità)]
+[table:n_rst_r:Indicazioni per la valutazione soggettiva della leggibilità (comprensibilità)]
 
 ---
 
@@ -54,19 +54,19 @@ Valutazione soggettiva della leggibilità (comprensibilità)
 
 Leggere dall'apparecchio radio
 
-[photo:123:n_rst_s-meter:Display di un trasmettitore-ricevitore IC9700, evidenziato l'S-metro che mostra il livello di ricezione attuale]
+[photo:123:n_rst_s-meter:Display di un transceiver IC9700, evidenziato è l'S-metro che mostra il livello di ricezione attuale]
 
 <note>
 * S da 1 a 9
 * più di +x dB
-* es. 9+20dB
+* ad es. 9+20dB
 </note>
 
 ---
 
 #### Tone
 
-* Viene utilizzato solo in telegrafia Morse e nelle procedure di trasmissione digitale
+* Viene utilizzato solo in telegrafia Morse e nelle trasmissioni digitali
 * Valutazione soggettiva del tono
 * Viene omesso nella radiotelefonia
 
@@ -98,7 +98,7 @@ nella radiotelefonia
 [question:NF301]
 ---
 
-Nelle seguenti domande d'esame è importante leggere correttamente l'S-metro. In tutte le domande d'esame si presuppone un segnale perfetto in telefonia (radiotelefonia). Il valore R è quindi sempre 5 e il valore T viene omesso.
+Nelle seguenti domande d'esame è importante leggere correttamente l'S-metro. In tutte le domande d'esame si presuppone un segnale in telefonia (radiotelefonia). Il valore T viene quindi omesso. Il valore R risulta dalla descrizione nella domanda.
 
 ---
 [question:BE204]

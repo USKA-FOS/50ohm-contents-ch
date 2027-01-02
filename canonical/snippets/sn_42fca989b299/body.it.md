@@ -1,8 +1,5 @@
-**50ohm.uska.ch è ancora in fase di sviluppo.**
+La nostra piattaforma 50Ω è ancora in fase di sviluppo e attualmente si trova in una beta pubblica. I contenuti di [50ohm.de](https://www.50ohm.de) sono stati adattati da noi alle condizioni svizzere e stiamo attualmente rifinendo i dettagli. Ciò significa che non abbiamo ancora verificato definitivamente ogni pagina per la sua correttezza, che gestiamo ancora le domande con i loro numeri originali secondo il modello su [50ohm.de](https://www.50ohm.de) e che abbiamo in programma una serie di ulteriori miglioramenti.
 
-La versione in lingua tedesca è attualmente in lavorazione.
-Successivamente seguiranno le versioni francese e italiana.
+Allo stesso tempo, pensiamo che la nostra piattaforma sia ormai adatta come materiale di accompagnamento per i corsi di radioamatore e anche per l'autoapprendimento. Abbiamo quindi rilasciato lo stato attuale come versione beta e aggiorniamo regolarmente queste release.
 
-Hai voglia di collaborare? Contattaci pure su [50ohm@uska.ch](mailto:50ohm@uska.ch)
-
-Segnala errori e feedback a [50ohm@uska.ch](mailto:50ohm@uska.ch).
+Ti piacerebbe collaborare? Sentiti libero di contattarci su [50ohm@uska.ch](mailto:50ohm@uska.ch). Se hai trovato errori o vuoi dare feedback sul sito, siamo molto interessati! Puoi comunicarcelo allo stesso indirizzo o utilizzare il pulsante visualizzato in basso a destra su ogni pagina.

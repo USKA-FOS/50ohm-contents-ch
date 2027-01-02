@@ -1,8 +1,8 @@
-Abbiamo già conosciuto il concetto di potenza come prodotto di corrente e tensione ($P = U \cdot I$). Qui approfondiamo ulteriormente questo argomento, tra l'altro occupandoci della trasformazione di formule.
+Abbiamo già conosciuto il concetto di potenza come prodotto di corrente e tensione ($P = U \cdot I$). Qui approfondiamo ulteriormente questo argomento, tra l'altro occupandoci della manipolazione delle formule.
 
 ---
 
-A tal fine consideriamo il circuito nella figura [ref:e_leistung_r]. Mostra come in una resistenza la potenza elettrica venga convertita in calore. Supponendo che le grandezze $P$ e $R$ siano note, è possibile determinare la tensione $U$ utilizzando la formula della potenza ($P = U \cdot I$) e la legge di Ohm ($U = R \cdot I$).
+A tal fine consideriamo il circuito nella figura [ref:e_leistung_r]. Mostra come su una resistenza la potenza elettrica venga convertita in calore. Supponendo che le grandezze $P$ e $R$ siano note, è possibile determinare la tensione $U$ utilizzando la formula della potenza ($P = U \cdot I$) e la legge di Ohm ($U = R \cdot I$).
 
 <margin>
 [picture:1013:e_leistung_r:La potenza viene convertita in calore sulla resistenza $R$]
@@ -11,10 +11,10 @@ A tal fine consideriamo il circuito nella figura [ref:e_leistung_r]. Mostra come
 ---
 
 <tip>
-Nella [raccolta di formule dell'UFCOM](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) si trovano solo le formule di base. La trasformazione di formule semplici fa parte del materiale d'esame e deve essere padroneggiata. All'esame è disponibile carta per appunti.
+Nella [raccolta di formule dell'UFCOM](https://www.bakom.admin.ch/de/amateurfunk-pruefungen#Zugelassene-Hilfsmittel-f%C3%BCr-die-Amateurfunkpr%C3%BCfungen) si trovano solo le formule di base. La manipolazione di formule semplici fa parte del materiale d'esame e deve essere padroneggiata. All'esame è disponibile carta per appunti.
 </tip>
   
-Innanzitutto trasformiamo l'equazione della legge di Ohm rispetto alla corrente:
+Innanzitutto, manipoliamo l'equazione della legge di Ohm per esplicitare la corrente:
 
 $\begin{align*} U &= R \cdot I &\quad\quad\quad &|~: R\\ \frac{U}{R} &= \frac{\cancel{R} \cdot I}{\cancel{R}}\\[1.5ex] I &= \frac{U}{R} \end{align*}$
 
@@ -22,7 +22,7 @@ Sostituendo questa espressione per $I$ nella nostra formula della potenza, otten
 
 $\begin{split} P &= U \cdot \frac{U}{R}\\P&=\frac{U^2}{R} \end{split}$
 
-Risolviamo questa equazione rispetto a $U^2$ moltiplicando entrambi i membri per R:
+Risolviamo questa equazione per $U^2$ moltiplicando entrambi i membri per R:
 
 $\begin{align*} P &= \frac{U^2}{R} &\quad\quad\quad &|~\cdot R\\ U^2 &= P \cdot R\end{align*}$
 
@@ -30,7 +30,7 @@ Ora vogliamo determinare la tensione $U$. A tal fine applichiamo l'operazione in
 
 $\begin{align*} U^2 &= P \cdot R &\quad\quad\quad &|~\sqrt{~~}\\ U &= \sqrt{P \cdot R}\end{align*}$
 
-In alcune domande d'esame è importante riconoscere le giuste relazioni. Utilizzando la raccolta di formule, la soluzione corretta può essere sempre derivata.
+In alcune domande d'esame è importante riconoscere le giuste relazioni. Utilizzando la raccolta di formule è possibile derivare la soluzione corretta in qualsiasi momento.
 
 [question:EB504]
   
@@ -40,11 +40,11 @@ Partiamo dalle due equazioni $P = U \cdot I$ e $U = R \cdot I$. Sostituendo la s
 
 $\begin{split} P &= R \cdot I \cdot I\\ P &= I^2 \cdot R \end{split}$
 
-Risolviamo rispetto a $I^2$ dividendo entrambi i membri per R: 
+Risolviamo per $I^2$ dividendo entrambi i membri per R: 
 
 $\begin{align*} P &= I^2 \cdot R &\quad\quad\quad &|~:~R\\ I^2 &= \frac{P}{R} \end{align*}$
 
-Nell'ultimo passaggio estraiamo poi la radice:
+Nell'ultimo passaggio estraiamo quindi la radice:
 
 $\begin{align*} I^2 &= \frac{P}{R} &\quad\quad\quad &|~\sqrt{~~}\\ I &= \sqrt{\frac{P}{R}}\end{align*}$
 
@@ -56,29 +56,29 @@ Conosciamo già:
 
 $P=\frac{U^2}{R}$
 
-Risolviamo rispetto a R moltiplicando entrambi i membri dell'equazione per R e poi dividendo per P:
+Risolviamo per R moltiplicando entrambi i membri dell'equazione per R e poi dividendo per P:
 
 $R = \frac{U^2}{P}$
 
-D'altra parte è $P = I^2 \cdot R$. Dividiamo entrambi i membri per $I^2$ e otteniamo l'espressione cercata:
+D'altra parte, $P = I^2 \cdot R$. Dividiamo entrambi i membri per $I^2$ e otteniamo l'espressione cercata:
 
 $R = \frac{P}{I^2}$
 
 [question:EB506]
 
-Tutte le relazioni precedentemente presentate della tecnica della tensione continua tra potenza, corrente e tensione valgono anche per la corrente alternata. Tuttavia, in questo caso devono essere utilizzati i valori efficaci di corrente e tensione. Nel capitolo [sec:spitze_effektiv_wert] viene spiegato come calcolare il valore efficace dal valore di picco: 
+Tutte le relazioni precedentemente presentate della tecnica della tensione continua tra potenza, corrente e tensione valgono anche per la corrente alternata. Tuttavia, devono essere utilizzati i valori efficaci di corrente e tensione. Nel capitolo [sec:spitze_effektiv_wert] viene spiegato come calcolare il valore efficace dal valore di picco: 
 
 $U_\text{eff} = \frac{\hat{U}}{\sqrt{2}}\quad \text{ risp. }\quad \hat{U} = U_\text{eff} \cdot \sqrt{2}$
 
 [question:EB503]
 
-Ciò significa che con tutte le formule precedentemente derivate possiamo ora calcolare anche i seguenti esercizi dal mondo dell'alta frequenza – cioè della tensione alternata.
+Ciò significa che ora possiamo calcolare anche i seguenti esercizi dal mondo dell'alta frequenza – cioè della tensione alternata – con tutte le formule precedentemente derivate.
 
 %%%%%
 
 [question:EB507]
 
-Il valore efficace qui è $U_\text{eff} = \qty{100}{\volt}$. La resistenza di terminazione è $\qty{50}{\ohm}$ (pura resistenza attiva). Cercata è la potenza sul carico.
+Il valore efficace qui è $U_\text{eff} = \qty{100}{\volt}$. La resistenza di terminazione è $\qty{50}{\ohm}$ (resistenza attiva pura). Cercata è la potenza sul carico.
 
 $P = \frac{U^2}{R} =\frac{(\qty{100}{\volt})^2}{\qty{50}{\ohm}} = \qty{200}{\watt}$
 
@@ -102,9 +102,9 @@ $P = \frac{U^2}{R} = \frac{(\qty{10}{\volt})^2}{\qty{100}{\ohm}} = \qty{1}{\watt
 
 [question:EB510]
 
-Rispondere a questa domanda richiede un certo ragionamento. Sono indicate sia una massima tenuta in tensione ($\qty{700}{\volt}$) che una potenza massima ($\qty{1}{\watt}$). Ci si chiede solo quale limite viene raggiunto per primo se aumentiamo la tensione.
+Rispondere a questa domanda richiede un certo ragionamento. Viene indicata sia una massima tenuta in tensione ($\qty{700}{\volt}$) che una potenza massima ($\qty{1}{\watt}$). Ci si chiede solo quale limite viene raggiunto per primo se aumentiamo la tensione.
 
-Calcoliamo innanzitutto la tensione che deve essere presente ai capi della resistenza ($\qty{10}{\kilo\ohm}$) affinché venga raggiunta esattamente la potenza ammissibile. A tal fine calcoliamo (derivazione sopra):
+Calcoliamo innanzitutto la tensione che deve essere presente ai capi della resistenza ($\qty{10}{\kilo\ohm}$) affinché venga raggiunta esattamente la potenza ammissibile. Per questo calcoliamo (derivazione sopra):
 
 $U = \sqrt{P \cdot R} = \sqrt{\qty{1}{\watt} \cdot \qty{10000}{\ohm}} = \qty{100}{\volt}$
 
@@ -132,17 +132,17 @@ In questa domanda viene utilizzato un oscilloscopio per misurare la tensione pic
 
 $U_\text{eff} = \frac{\hat{U}}{\sqrt{2}} = \frac{\qty{12,5}{\volt}}{\sqrt{2}} \approx \qty{8,84}{\volt}$
 
-Allora la corrente efficace (legge di Ohm) è:
+Allora la corrente efficace (legge di Ohm):
 
 $I_\text{eff} = \frac{U_\text{eff}}{R} = \frac{\qty{8,84}{\volt}}{\qty{1000}{\ohm}} \approx \qty{8,8}{\milli\ampere}$
 
-Con questo si potrebbe anche calcolare la potenza efficace, ma la domanda qui non arriva così lontano.
+Con questo si potrebbe anche calcolare la potenza efficace, ma la domanda qui non va così lontano.
 
 ---
 
 [question:EB514]
 
-La risposta a questa domanda infine può essere calcolata molto bene a mente. Qui 11 resistenze uguali, come mostrato nella figura [ref:e_dummyload_11], sono collegate in parallelo. Ciò significa che la corrente attraverso ogni singola resistenza è $1/11$ della corrente totale. Quindi anche la potenza su ogni resistenza è solo $1/11$ della potenza totale.
+La risposta a questa domanda infine si può calcolare molto bene a mente. Qui 11 resistenze identiche, come mostrato nella figura [ref:e_dummyload_11], sono collegate in parallelo. Ciò significa che la corrente attraverso ogni singola resistenza è $1/11$ della corrente totale. Quindi anche la potenza su ogni resistenza è solo $1/11$ della potenza totale.
 
 Quindi la potenza totale ammissibile è $11 \cdot \qty{5}{\watt} =\qty{55}{\watt}$.
 

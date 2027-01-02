@@ -1,6 +1,6 @@
 Breve ripasso:
-* Le cariche elettriche vengono separate nelle sorgenti di tensione, generando così una tensione elettrica. Lettera $U$, unità volt ($\unit{\volt}$).
-* La tensione elettrica determina il flusso di corrente elettrica in un circuito chiuso. Lettera $I$, unità ampere ($\unit{\ampere}$).
+* Le cariche elettriche vengono separate nelle sorgenti di tensione, generando una tensione elettrica. Lettera $U$, unità volt ($\unit{\volt}$).
+* La tensione elettrica provoca il flusso di corrente elettrica in un circuito chiuso. Lettera $I$, unità ampere ($\unit{\ampere}$).
 * I consumatori esercitano una resistenza in un circuito e frenano il flusso di corrente. Lettera $R$, unità ohm ($\unit{\ohm}$).
 
 ---
@@ -12,7 +12,7 @@ Breve ripasso:
 ## Relazione
 
 <left>
-[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Circuito elettrico con batteria]
+[picture:664:n_ohmsches_gesetz_stromkreis_mit_batterie:Circuito con batteria]
 </left>
 <right>
 * Tensione $\qty{10}{\volt}$
@@ -25,13 +25,13 @@ Breve ripasso:
 * Con $\qty{5}{\volt}$ la corrente diminuisce a $\qty{0,5}{\milli\ampere}$
 
 <fragment>
-$\dfrac{U}{I} = \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{\volt}}{\qty{0,002}{\ampere}} = \dfrac{\qty{5}{\volt}}{\qty{0,0005}{\ampere}} = \qty{10000}{\volt\per\ampere}$
+$\begin{split} \dfrac{U}{I} &= \dfrac{\qty{10}{\volt}}{\qty{0,001}{\ampere}} = \dfrac{\qty{20}{\volt}}{\qty{0,002}{\ampere}} = \dfrac{\qty{5}{\volt}}{\qty{0,0005}{\ampere}}\\ &= \qty{10000}{\volt\per\ampere} \end{split}$
 </fragment>
 <fragment>
 Proporzionalità: $U$ è proporzionale a $I$ con *fattore di proporzionalità* $\num{10000}$
 </fragment>
 <note>
-Il *fattore di proporzionalità* è il rapporto numerico tra due grandezze proporzionali tra loro.
+Il *fattore di proporzionalità* è il rapporto numerico tra due grandezze che sono proporzionali tra loro.
 </note>
 
 ---
@@ -40,7 +40,7 @@ Il *fattore di proporzionalità* è il rapporto numerico tra due grandezze propo
 
 * Il fattore di proporzionalità di $\num{10000}$ dell'esempio è la resistenza $R$
 * Unità: $\qty{1}{\ohm} = \qty{1}{\volt\per\ampere}$
-* La resistenza nell'esempio è di $\qty{10000}{\ohm}$ o $\qty{10}{\kilo\ohm}$
+* La resistenza dell'esempio è $\qty{10000}{\ohm}$ o $\qty{10}{\kilo\ohm}$
 
 ---
 
@@ -60,17 +60,17 @@ Il fisico tedesco *Georg Simon Ohm* scoprì nel 1826 la relazione tra tensione e
 
 ---
 
-## Riformulazione della formula
+## Riorganizzazione della formula
 
 <left>
 * Tensione e resistenza note
-* Corrente incognita
+* Corrente sconosciuta
 
 $ I = \dfrac{U}{R} $
 </left>
 <right>
 * Corrente e resistenza note
-* Tensione incognita
+* Tensione sconosciuta
 
 $ U = R\cdot I $
 </right>

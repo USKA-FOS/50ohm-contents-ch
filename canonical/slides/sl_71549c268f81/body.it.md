@@ -1,26 +1,26 @@
 <left>
 * Impianto trasmittente radioamatoriale a funzionamento automatico
-* Trasmissioni ricorrenti in modo continuo
-* Per osservazioni dell'intensità del campo elettrico o tentativi di ricezione
-* Può trovarsi anche nei satelliti
+* Emissioni costantemente ripetute
+* Per osservazioni dell'intensità di campo o tentativi di ricezione
+* Può anche trovarsi su satelliti
 </left>
 <right>
-* Frequenza assegnata in modo permanente
-* Posizione fissa
-* Nominativo trasmesso a intervalli regolari
-* Principalmente in telegrafia Morse
+* Frequenza assegnata in modo fisso
+* Posizione solitamente fissa
+* Nominativo a intervalli regolari
+* Solitamente in telegrafia Morse
 </right>
 
 ---
 
-## Utilizzo dei radiofari
-* Ricevibilità dipendente dalle condizioni di propagazione variabili
+## Utilizzo delle beacon
+* Ricevibilità dipendente dalle mutevoli condizioni di propagazione
 * Indicatore della fattibilità di un collegamento radio
-* Testare la riflessione sulle aurore polari nella banda VHF tramite «radiofari aurorali»
+* Testare la riflessione sulle aurore polari nella banda VHF tramite «beacon aurorali»
 * Verificare l'orientamento dell'antenna tramite radiogoniometria
 
 <note>
-* Se si sente un radiofaro dal Sud America sulle onde corte, allora è possibile anche un collegamento radio verso quella direzione
+* Se si sente una beacon in onde corte dal Sud America, allora le condizioni per un collegamento radio verso quella direzione possono essere favorevoli
 </note>
 
 ---
@@ -28,11 +28,11 @@
 
 --- style="font-size: 0.7em;"
 
-## Progetto internazionale dei radiofari (IBP)
+## Progetto internazionale delle beacon (IBP)
 <left>
-* Un numero maggiore di radiofari distribuiti su tutti i continenti
-* Trasmettono in sequenza secondo una sequenza temporale prestabilita
-* Tutti sulla stessa frequenza
+* Maggiore numero di beacon distribuite su tutti i continenti
+* Trasmettono in una sequenza temporale prestabilita una dopo l'altra
+* Ogni beacon per 10 secondi su cinque bande
 </left>
 <right>
 | l: Banda | X: Banda di frequenza |
@@ -41,10 +41,10 @@
 | $\qty{15}{\meter}$ | $\qtyrange{21149}{21151}{\kilo\hertz}$ |
 | $\qty{17}{\meter}$ | $\qtyrange{18109}{18111}{\kilo\hertz}$ |
 | $\qty{20}{\meter}$ | $\qtyrange{14099}{14101}{\kilo\hertz}$ |
-[table:n_baken_frequenzbereiche:Bande di frequenza per i radiofari secondo il piano delle bande IARU]
+[table:n_baken_frequenzbereiche:Bande di frequenza per le beacon secondo il piano delle bande IARU]
   
 <fragment>
-Non effettuare alcuna attività radio lì!
+Non effettuare alcuna attività di trasmissione lì!
 </fragment>
 </right>
 <note>

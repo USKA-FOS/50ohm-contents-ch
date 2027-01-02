@@ -1,33 +1,45 @@
-I piani di banda suddividono una banda in singoli segmenti di frequenza. Per ogni banda di frequenza (colonna «Frequency Segment») vengono indicati i metodi di trasmissione e gli usi preferiti (colonna «Preferred Mode and Usage»).
+%EVT: Info per la revisione: Dopo consultazione con YPA, il contenuto precedente è stato spostato nella sezione 2.17, mentre i nuovi contenuti qui sono stati sviluppati da zero.
 
-%YPA: Altro piano di banda come immagine? Senza numerazione nel titolo. Più chiaro (rappresentazione più coerente)?
-%ARK: È un'immagine di un piano di banda tedesco, ma già valido per IARU R1 per HB.
+%EVT: Durante la revisione, verificare cosa può essere formulato in modo più conciso o quali frasi possono essere omesse. L'obiettivo è che un principiante possa leggere un piano di banda e comprenderne i contenuti essenziali.
+
+**Struttura di un piano di banda**
+
+I piani di banda per le bande ad onde corte suddividono essenzialmente la banda in segmenti con diverse larghezze di banda. Per ogni segmento di frequenza è indicata la larghezza di banda massima. I segmenti con la larghezza di banda più piccola si trovano spesso all'inizio della banda, mentre i segmenti con larghezza di banda maggiore si trovano nella metà superiore della banda. Per questo motivo, il segmento per il CW (telegrafia Morse) si trova all'inizio o vicino all'inizio della banda.
+
+---
+
 <margin>
-[photo:102:n_iaru_bandplan_2m:Piano di banda IARU $\qty{2}{\meter}$]
-</margin>
-<margin>
-[photo:103:n_iaru_bandplan_70cm:Piano di banda IARU $\qty{70}{\centi\meter}$]
+**Fonte di riferimento:** <br/> Piani di banda della Regione 1 IARU (in inglese) disponibili su [IARU-R1, pagina «Band plans»](https://www.iaru-r1.org/on-the-air/band-plans/)
 </margin>
 
-Per trovare rapidamente un corrispondente radio, si può iniziare una chiamata CQ sulla «frequenza di chiamata» [index:Anruffrequenz] di una banda. Queste sono contrassegnate nel piano di banda IARU come *calling*. Si distingue tra due metodi di trasmissione:
-* Radiotelefonia FM («FM calling»)
-* Telefonia digitale («digital voice calling»)
+Dove ci sono più segmenti di frequenza con la stessa larghezza di banda massima, è inoltre dichiarato quali modi sono benvenuti in quale segmento.
 
-La radiotelefonia FM è un metodo di trasmissione analogico. La telefonia digitale riunisce tutti i metodi di trasmissione digitale per la radiotelefonia. La differenza tecnica tra analogico e digitale e tra i vari metodi di trasmissione sarà trattata più avanti nel corso.
+% Compito BC204 (Segmento CW all'inizio della banda)
+[question:BC204]
 
-Le frequenze di chiamata dovrebbero essere generalmente riservate per le chiamate, cioè non appena viene stabilita una connessione dopo una chiamata, ci si dovrebbe accordare su un'altra frequenza e continuare il traffico radio lì. A questo scopo è adatta una frequenza dell'area per la radiotelefonia FM e la telefonia digitale, che nel piano di banda è contrassegnata come «FM/Digital Voice».
+**Centri di attività**
 
-Le frequenze di chiamata per la classica radiotelefonia FM si trovano sulla banda dei $\qty{2}{\meter}$ a $\qty{145,500}{\mega\hertz}$ e sulla banda dei $\qty{70}{\centi\meter}$ a $\qty{433,500}{\mega\hertz}$.
+Sul margine destro del documento del piano di banda sono inoltre indicate singole frequenze, denominate «centro di attività» (nel piano di banda IARU indicato come *Center of Activity*) o «centro di attività per emergenze» (*Emergency Center of Activity*).
 
-<tip>
-Dopo che un'altra stazione ha risposto a una chiamata CQ, si dovrebbe cambiare frequenza e liberare la «frequenza di chiamata».
-</tip>
+Un centro di attività indica solitamente una modalità operativa o una configurazione speciale di una modalità operativa. Il centro di attività serve a far sì che i radioamatori con gli stessi interessi si trovino più facilmente nella banda di frequenza. Ad esempio, chi è interessato a una comunicazione in telegrafia Morse con potenze ridotte fino a un massimo di 5W, cerca al meglio un corrispondente radio presso il corrispondente centro di attività chiamato «CW QRP Centre of Activity» («QRP» nel gergo radioamatoriale significa «bassa potenza», il suo significato come codice Q è spiegato nella sezione [sec:q_schluessel]).
 
-Per un altro metodo di trasmissione, la telefonia SSB analogica, la regolamentazione è leggermente diversa. Qui non è prevista una frequenza di chiamata, ma un cosiddetto «centro di attività» [index:Aktivitätszentrum]. Ciò indica da un lato che la frequenza non deve essere riservata per le chiamate, e dall'altro che le chiamate dovrebbero avvenire anche nell'area circostante questa frequenza. A questo scopo può essere utilizzata l'intera area contrassegnata come «SSB». I centri di attività sono segnati nel piano di banda come *center of activity*.
+Anche se per ogni centro di attività è indicata una sola frequenza, non si intende solo quella frequenza esatta, ma sempre una banda di frequenza nelle immediate vicinanze della frequenza indicata. Quindi, se si cerca un interlocutore, bisogna ascoltare anche leggermente sopra e sotto la frequenza indicata. E chi vuole chiamare CQ, cerca una frequenza libera poco sotto o sopra la frequenza indicata, se questa fosse già occupata o disturbata.
 
-Per una serie di applicazioni speciali sono riservate proprie bande di frequenza. Queste bande di frequenza dovrebbero essere preferibilmente utilizzate per le rispettive applicazioni previste. Ad esempio, dovrebbe essere evitato di utilizzarle per una connessione diretta di telefonia con un radioamatore nelle vicinanze. Applicazioni frequenti sono:
-* Collegamento in salita e in discesa dei satelliti («satellite uplink», «satellite downlink»)
-* Beacon («beacons»)
-* Relè, ingresso e uscita («repeater input», «repeater output»)
-* Comunicazione spaziale («space communication»)
-* Telegrafia Morse («CW»)
+I centri di attività sono pure raccomandazioni. Chi vuole fare telegrafia Morse con bassa potenza, può farlo in qualsiasi segmento di frequenza che consenta questa modalità operativa e la cui larghezza di banda massima sia sufficientemente ampia. Ad esempio, in un segmento di frequenza con la denominazione «All modes» e una larghezza di banda massima di 2700 Hz, sono consentite sia la radiotelefonia SSB (richiede 2700 Hz di larghezza di banda) che la telegrafia Morse (200 Hz). Potrebbe non essere molto sensato, poiché tutti gli altri operatori Morse si trovano nel relativo segmento di frequenza all'inizio della banda. Tuttavia, è consentito, poiché sono soddisfatte le condizioni indicate nel piano di banda.
+
+% Compito BC223 (Centro di attività CW QRS)
+[question:BC223]
+
+% Compito BC224 (CW nel segmento da 2700?)
+[question:BC224]
+
+% Compito BC226 (Centro di attività CW QRP)
+[question:BC226]
+
+**Concorsi radio solo nei segmenti di frequenza previsti**
+
+La denominazione «contest preferred» nel piano di banda indica dove dovrebbero avvenire i contatti radio nell'ambito di un concorso radio (*contest*). Ma in realtà significa quanto segue: dove in un segmento di frequenza manca la denominazione «contest preferred», lì i contatti radio per concorsi sono indesiderati.
+
+**Mantenere liberi i segmenti per i beacon**
+
+Completamente indesiderati sono i contatti radio di qualsiasi tipo nei segmenti con la denominazione «International Beacon Project» e l'indicazione «beacons exclusively».

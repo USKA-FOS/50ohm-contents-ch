@@ -1,28 +1,45 @@
-% Gibt es das in der Schweiz? Will man die Seite stehen lassen und DL als Beispiel nennen (Text leicht anpassen) oder die Seite ersatzlos streichen, wenn HB %%eine solche Stationen hat.
-%Hinweis auf Rufzeichenpan und Fragen gelöscht, weil eh nicht anwendbar in HB.
+% INFO: Operare applicazioni non conformi al RIR, ad es. banda di frequenza, larghezza di banda, esperimenti. Concessione per esperimenti radio https://www.bakom.admin.ch/de/funkversuche
 
-%Für besondere experimentelle und technisch-wissenschaftliche Studien können von der BNetzA im Bedarfsfall besondere Amateurfunkrufzeichen zugeteilt werden. v
-%Diese sind jedoch zeitlich und im Berechtigungsumfang eingeschränkt. Sie werden gemäß § 16 Absatz 2 Satz 2 AFuV betrieben. Laut Rufzeichenplan können für die %Klasse A Rufzeichen aus dem Bereich DA5AA bis DA5ZZZ zugewiesen werden. Für die Klasse E stehen die Rufzeichen DA4AA bis DA4ZZZ von der BNetzA zur Verfügung.
+<law>
+[Allegato 4 dell’ordinanza dell’UFCOM sull’utilizzazione dello spettro delle radiofrequenze](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4): Bande di frequenza per il radioamatoriale
 
-%ARK: Gemäss Angaben auf der BAKOM Webseite für die Schweiz angepasst.
+[Requisiti tecnici delle interfacce (Radio Interface Regulation (RIR))](https://www.ofcomnet.ch/api/RIR/1101): Frequenze e parametri di applicazione
 
-**Segnalazione di utilizzo speciale delle frequenze**
+[Art. 32 dell’ordinanza sull'utilizzazione dello spettro delle radiofrequenze](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_32): Requisiti per il rilascio di concessioni per esperimenti radio
 
-L'utilizzo specifico di frequenze per le seguenti applicazioni deve essere segnalato all'UFCOM:
+[Art. 47 dell’ordinanza sull'utilizzazione dello spettro delle radiofrequenze](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47): Utilizzo dell'impianto radio
 
-- Impianti non presidiati, ad esempio relè
-
-- Stazioni telecomandate (stazioni remote)
-
-- Collegamenti satellitari (ad esempio QO-100 con più di 20 W di potenza di trasmissione)
-
-- Stazioni da concorso
+</law>
 
 
-**Applicazioni speciali**
 
-Per garantire un utilizzo delle frequenze senza interferenze sull'impianto non presidiato, si consiglia di effettuare preventivamente un coordinamento delle frequenze. A tal fine è possibile rivolgersi all'USKA (contatto: [qrg@uska.ch](mailto:qrg@uska.ch)), che vi supporterà su base volontaria. Successivamente, è possibile effettuare la segnalazione all'UFCOM tramite il [portale eGov](https://www.egov.swiss/de/amateurfunk/spezielle-frequenznutzung-detail).
+Il radioamatoriale è un hobby sperimentale. Le radioamateur e i radioamatori costruiscono antenne, testano modalità operative e studiano come si propagano le onde radio. Con il certificato di capacità di radioamatore è persino possibile produrre e modificare impianti radio da soli. Con la licenza per principianti sono consentiti solo impianti radio disponibili in commercio e le modifiche alla sezione trasmittente non sono ammesse ([Art. 47 OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_47)).
 
-<latexonly>
-\newpage
-</latexonly>
+**Sperimentare nel radioamatoriale: quando serve una concessione per esperimenti radio?**
+
+Anche gli esperimenti devono rispettare le normative. Qui sono particolarmente importanti:
+
+- Bande di frequenza: [Allegato 4 dell’OUUS](https://www.fedlex.admin.ch/eli/cc/2020/914/de#annex_4) elenca quali bande di frequenza possono essere utilizzate con quale licenza. Stabilisce anche la potenza di trasmissione massima e se una banda è assegnata come primaria o secondaria.
+- Requisiti tecnici: Il requisito di interfaccia [RIR1101 «Impianti radioamatoriali»](https://www.ofcomnet.ch/api/RIR/1101) descrive i parametri tecnici per le singole bande radioamatoriali.
+
+Tuttavia, singole utilizzazioni devono essere preventivamente comunicate all’UFCOM, ad esempio impianti telecomandati, l’operazione nella banda 1240–1260 MHz o nella banda 2300–2450 MHz con più di 20 W di potenza di trasmissione.
+
+Chi si muove al di fuori di questo quadro necessita di una concessione per esperimenti radio per un esperimento.
+
+**Se l'esperimento non rientra nel quadro**
+
+Se un esperimento deve svolgersi, ad esempio, al di fuori delle bande radioamatoriali o con più della potenza o larghezza di banda consentita, è necessario richiedere all’UFCOM una [concessione per esperimenti radio](https://www.bakom.admin.ch/de/funkversuche). È consentito trasmettere solo dopo che è stata concessa.
+
+L’UFCOM verifica se l'esperimento è ammissibile e presumibilmente non causa interferenze. Secondo [Art. 32 OUS](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_32) devono essere soddisfatti in particolare i seguenti requisiti:
+
+- Le frequenze desiderate sono disponibili.
+- L'esperimento non compromette alcuna operazione regolare attuale o futura in questa banda di frequenza.
+- Un responsabile tecnico o una responsabile tecnica supervisiona l'esperimento. Sono riconosciuti, ad esempio, ingegneri elettrici diplomati (ETH, FH o HTL). L’UFCOM può riconoscere anche altre persone idonee in casi specifici.
+
+La concessione descrive l'esperimento e la relativa rendicontazione. È valida solo nell'ambito stabilito dall’UFCOM ed è in particolare limitata geograficamente e temporalmente.
+
+**Se comunque si verificano interferenze**
+
+Anche un esperimento autorizzato può disturbare inaspettatamente altri servizi di radiocomunicazione. In tal caso, l'esperimento deve essere spento immediatamente.
+
+**Ricorda:** All'interno delle normative radioamatoriali è possibile sperimentare liberamente. Per tutto il resto è necessaria prima una concessione per esperimenti radio. In caso di interferenze: spegnere immediatamente.

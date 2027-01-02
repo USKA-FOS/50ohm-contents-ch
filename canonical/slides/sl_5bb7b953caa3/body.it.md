@@ -1,18 +1,18 @@
-## Gruppi Q
+## Q-Gruppi
 <left>
-* Definiti nel regolamento delle radiocomunicazioni (RR)
-* Composti da 3 caratteri
-* Utilizzati come domanda, risposta o richiesta
+* Definiti nel regolamento delle radiocomunicazioni (RR), raccomandazione ITU-R M.1172
+* Lunghi 3 caratteri
+* Utilizzo come domanda, risposta o richiesta
 </left>
 <right>
 <fragment>
-Se viene aggiunto un punto interrogativo, una frase diventa una domanda:
-
-QTH Berlino $\rightarrow$ QTH?
+Se si aggiunge un punto interrogativo, un'affermazione diventa una domanda:
+  
+QTH Berna $\rightarrow$ QTH?
 </fragment>
 </right>
 <note>
-* QTH Berlino &rarr; La mia posizione è Berlino
+* QTH Berna &rarr; La mia posizione è Berna
 * QTH? &rarr; Qual è la tua posizione?
 </note>
 
@@ -20,56 +20,53 @@ QTH Berlino $\rightarrow$ QTH?
 [question:VA407]
 
 ---
-* QRV: Sono pronto (*v*orbereitet)
-* QRM: Disturbo, o come domanda: Siete disturbati? &rarr; *M*an-made, ad esempio da un impianto fotovoltaico o da una trasmissione su frequenza adiacente
-* QTH: La mia posizione è ..., ad esempio «QTH Berlino»
+* QRV: Sono pronto (sono **v**eramente preparato)
+* QRM: Disturbo, o come domanda: Siete disturbati? &rarr; disturbo di origine **m**anuale, ad esempio da un impianto fotovoltaico o da una trasmissione su una frequenza vicina
+* QTH: La mia posizione è ..., ad esempio «QTH Berna»
 
 ---
-[question:BB204]
+[question:BB207]
 
 ---
-* QRT: Interrompere la trasmissione (*t*erminate = terminare)
-* QRZ?: Chi mi ha chiamato? (Richiesta: ripetere il nominativo una seconda volta; in tedesco: ein *z*weites Mal)
-* QSL: Conferma di ricezione o come domanda: Richiesta di conferma di ricezione (tutto *l*ogato?)
+[question:BB208]
 
 ---
-[question:BB203]
+* QRT: Interrompete la trasmissione (**t**erminate = terminare)
+* QRZ?: Da chi vengo chiamato? (**Z**uruf)
+* QSL: Conferma di ricezione o come domanda: Richiesta di conferma di ricezione (è nel **l**og)
 
 ---
-* «QRZ?» viene spesso utilizzato nelle bande radioamatoriali al posto di «CQ»
-* In particolare in caso di «Pile Up», quando molte stazioni vogliono contattare una stazione molto richiesta
-* Dopo aver gestito una chiamata, la stazione richiesta trasmette brevemente «QRZ?» per richiamare altre stazioni
+* «QRZ?» viene spesso utilizzato sulle bande radioamatoriali al posto di «CQ»
+* Soprattutto durante un «Pile Up», quando molte stazioni vogliono contattare una stazione ricercata
+* Dopo aver «smaltito» un chiamante, la stazione ricercata trasmette brevemente «QRZ?» per chiamare altre stazioni
 
 ---
 
 [question:BE115]
 
 ---
-* QRO: *o*ttima potenza, o come domanda: Devo aumentare la potenza di trasmissione?
-* QSO: termine colloquiale per collegamento radio, correttamente come domanda: Potete stabilire un collegamento radio diretto con ...?
-* QRX: Vi richiamerò, o come domanda: Quando mi richiamerete al tempo *X*?
+* QRO: potenza **o**ttimale, o come domanda: Devo aumentare la potenza di trasmissione?
+* QSO: colloquialmente per collegamento radio, correttamente come domanda: Potete stabilire direttamente un collegamento radio con ...?
+* QRX: Vi richiamerò, o come domanda: Quando mi richiamerete? (momento **X**)
 
 ---
-
-[question:BB202]
+* QRG: Frequenza esatta (Frequenza **G**iusta)
+* QRL: Sono occupato, per favore non disturbare (**L**ästig)
+* QRU: Non ho nulla per voi, o come domanda: Avete qualcosa per me? (**U**nterlagen)
 
 ---
 * QRP: Richiesta di ridurre la potenza di trasmissione
-* Viene utilizzato anche per dispositivi o collegamenti con bassa potenza di trasmissione (inferiore a $\qty{5}{\watt}$)
-* Particolarmente adatto per CW o procedure di trasmissione digitale
+* Utilizzato anche per apparecchi o collegamenti con bassa potenza di trasmissione (inferiore a $\qty{5}{\watt}$)
+* Particolarmente adatto per CW o modalità di trasmissione digitali
 
 ---
 
 [question:BB205]
 
 ---
-* QRN: Disturbi atmosferici (*n*aturali, per distinguerli da QRM)
-* QSB: Fading, segni incostanti («su e giù»; in tedesco: *b*ergauf e *b*ergab)
-* QSY: Cambio di frequenza («Change Frequenc*y*»)
-
----
-
-[question:BB201]
+* QRN: Disturbi atmosferici (disturbo **n**aturale, per distinguerlo da QRM)
+* QSB: Fading, segnale fluttuante («**b**ald più forte, **b**ald più debole»)
+* QSY: Cambio di frequenza (la **Y** assomiglia a una biforcazione)
 
 ---
 [question:BB206]
@@ -77,25 +74,28 @@ QTH Berlino $\rightarrow$ QTH?
 ---
 [question:BE107]
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
-| l:  | l: Significato | l: Aiuto mnemonico |
-| QRN | Disturbi atmosferici | *N*aturali |
-| QRM | Sono disturbato | *M*an-made |
-| QRO | Aumentare la potenza di trasmissione! | Aggiungere qualche watt *o*ltre |
-| QRP | Ridurre la potenza di trasmissione! | *P*iano (dolce, silenzioso), *P*ssst! |
-| QRT | Interrompere la trasmissione! | *T*erminate (terminare) |
-| QRV | Sono pronto | *v*orbereitet |
-[table:n_q_gruppen_1:Tutte le principali *gruppi Q* rilevanti per l'esame con aiuti mnemonici]
+| l: | l: Significato | l: Aiuto mnemonico |
+| QRG | La vostra frequenza esatta è ... | Frequenza **G**iusta |
+| QRL | Sono occupato | **L**ästig |
+| QRM | Sono disturbato | Disturbo di origine **M**anuale |
+| QRN | Disturbi atmosferici | Disturbo **N**aturale |
+| QRO | Aumentate la potenza di trasmissione! | Potenza verso **o**ttimale |
+| QRP | Riducete la potenza di trasmissione! | **P**iano (dolce, silenzioso), **P**ssst! |
+| QRT | Interrompete la trasmissione! | **T**erminate (Terminare) |
+| QRU | Non ho nulla per voi | **U**nterlagen |
+[table:n_q_gruppen_1:Tutti i Q-Gruppi rilevanti per l'esame in sintesi con aiuti mnemonici, Parte 1]
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
-| l:  | l: Significato | l: Aiuto mnemonico |
-| QRX? | Quando mi richiamerete? | Tempo *X* |
-| QRZ? | Chi mi ha chiamato? | Si prega di ripetere il nominativo una seconda volta! (in tedesco: ein *z*weites Mal) |
-| QSB | Fading, oscillazioni | Su e giù (in tedesco: *B*ergauf, *B*ergab) |
-| QSL | Confermo la ricezione | Ho *l*ogato |
-| QSO? | Raggiungete la stazione ... ? |  |
-| QSY | Cambio di frequenza | Change Frequenc*y* |
-| QTH | La mia posizione | *H*ome, *H*eimat |
-[table:n_q_gruppen_2:Tutte le principali *gruppi Q* rilevanti per l'esame con aiuti mnemonici]
+| l: | l: Significato | l: Aiuto mnemonico |
+| QRV | Sono pronto | **v**eramente preparato |
+| QRX? | Quando mi richiamerete? | Momento **X** |
+| QRZ? | Da chi vengo chiamato? | **Z**uruf |
+| QSB | Fading, fluttuazioni | **b**ald più forte, **b**ald più debole |
+| QSL | Confermo la ricezione | È nel **l**og |
+| QSO? | Raggiungete la stazione ... ? | Da **O**recchio a **O**recchio |
+| QSY | Cambio di frequenza | **Y** come una biforcazione |
+| QTH | La mia posizione | **H**ome, **H**eimat |
+[table:n_q_gruppen_2:Tutti i Q-Gruppi rilevanti per l'esame in sintesi con aiuti mnemonici, Parte 2]

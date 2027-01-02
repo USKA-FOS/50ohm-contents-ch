@@ -1,4 +1,4 @@
-Abbiamo già imparato a conoscere l'antenna direzionale Yagi-Uda. Il principio di funzionamento di questa antenna è il seguente: su un dipolo, che a volte viene realizzato come dipolo ripiegato, viene iniettato un segnale. L'onda che si propaga da questo elemento, chiamato *radiatore*, incontra sia un *riflettore* leggermente più lungo che un *direttore* leggermente più corto (cfr. figura [ref:e_yagi]). Molte antenne Yagi-Uda hanno anche più direttori. Il riflettore e i direttori iniziano quindi a oscillare anch'essi, nonostante non abbiano un collegamento elettrico diretto con il radiatore.
+Abbiamo già conosciuto l'antenna direzionale Yagi-Uda. Il principio di funzionamento di queste antenne è il seguente: un segnale viene alimentato in un dipolo, che occasionalmente è realizzato come dipolo ripiegato. L'onda che si propaga da questo elemento, chiamato *radiatore*, colpisce sia un *riflettore* leggermente più lungo sia un *direttore* leggermente più corto (cfr. figura [ref:e_yagi]). Molte antenne Yagi-Uda hanno anche più direttori. Il riflettore e i direttori iniziano quindi a oscillare essi stessi, nonostante non abbiano una connessione elettrica diretta con il radiatore.
 
 <margin>
 [picture:1048:e_yagi:Antenna Yagi-Uda con riflettore, radiatore e un solo direttore]
@@ -6,7 +6,7 @@ Abbiamo già imparato a conoscere l'antenna direzionale Yagi-Uda. Il principio d
 
 [question:EG111]
 
-Il riflettore e i direttori vengono anche chiamati *elementi parassiti*, poiché su di essi non viene collegato alcun cavo dell'antenna, ma assorbono comunque energia e la reirradiano (similmente a organismi nel regno animale e vegetale che traggono risorse da altri organismi).
+Il riflettore e i direttori sono anche chiamati *elementi parassiti*, poiché non vi è collegato un cavo d'antenna, ma comunque assorbono e rilasciano energia (simile agli organismi nel regno animale e vegetale che sottraggono le loro risorse ad altri organismi).
 
 [question:EG212]
 
@@ -18,10 +18,10 @@ Il riflettore e i direttori vengono anche chiamati *elementi parassiti*, poiché
 [picture:1049:e_yagi_richtung:Direttività di un'antenna Yagi-Uda]
 </margin>
 
-La direttività si ottiene perché il radiatore e gli altri elementi presentano uno sfasamento temporale e spaziale, cioè i picchi e le valli dell'onda non si verificano nello stesso momento o nello stesso luogo. Attraverso la sovrapposizione delle radiazioni (sfasate) di tutti gli elementi, si ottiene una direttività, poiché in alcune direzioni le onde si annullano (interferenza distruttiva, dove il picco dell'onda incontra la valle dell'onda) e in altre si rafforzano (interferenza costruttiva, dove il picco dell'onda incontra il picco dell'onda e la valle incontra la valle).
+La direttività si crea perché il radiatore e gli altri elementi presentano uno sfasamento temporale e spaziale, cioè i picchi e le valli dell'onda non si verificano nello stesso momento o nello stesso punto. Dalla sovrapposizione dell'irradiazione (sfasata) di tutti gli elementi si genera una direttività, poiché in certe direzioni le onde si annullano (interferenza distruttiva, dove un picco incontra una valle) e in altre direzioni le onde si rafforzano (interferenza costruttiva, dove un picco incontra un picco e una valle incontra una valle).
 
-Nel diagramma di radiazione (direttività) si osserva questa direttività sotto forma di un grande *lobo principale*, come mostrato nella figura [ref:e_yagi_richtung]. Il lobo principale si trova nella direzione della principale direzione di irradiazione, in cui il segnale o la sensibilità durante la ricezione vengono concentrati in modo significativo.
+Nel diagramma di radiazione (diagramma di radiazione) questa direttività è visibile sotto forma di un grande *lobo principale*, come mostrato nella figura [ref:e_yagi_richtung]. Il lobo principale si trova nella direzione della radiazione principale, verso la quale il segnale o la sensibilità in ricezione sono essenzialmente concentrati.
 
-Tuttavia, possono esistere anche lobi laterali e in particolare un lobo posteriore. Ciò significa che un'antenna Yagi-Uda irradia anche in una certa misura all'indietro, anche se questo è in realtà indesiderato. I lobi posteriori e, se presenti, i lobi laterali sono tuttavia più piccoli.
+Tuttavia, possono esserci anche lobi laterali e in particolare un lobo posteriore. Ciò significa che un'antenna Yagi-Uda irradia anche in una certa misura all'indietro, anche se ciò è generalmente indesiderato. I lobi posteriori e eventuali lobi laterali sono però più piccoli.
 
 [question:EG218]

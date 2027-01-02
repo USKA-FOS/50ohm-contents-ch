@@ -1,28 +1,30 @@
 --- style="font-size: 0.8em;"
 ## Scelta della posizione
 
-* Evitare interazioni con altre installazioni e apparecchi elettrici
-* In particolare nel proprio appartamento e presso i vicini
+* Evitare interazioni con altre installazioni e dispositivi elettrici
+* Soprattutto nella propria abitazione e presso i vicini
 * Le interazioni possono disturbare anche la propria ricezione radio
-* In funzionamento in trasmissione, altri apparecchi possono essere disturbati
-* $\rightarrow$ Installare l'antenna possibilmente all'esterno
+* In funzionamento in trasmissione, altri dispositivi possono essere disturbati
+* $\rightarrow$ Installare l'antenna preferibilmente all'esterno
 
 ---
 [question:EG223]
 ---
-## Installazione di un'antenna per onde corte
+## Installazione antenna ad onde corte
 
-* Allontanarla dalla casa, idealmente ad angolo retto
-* La direzione del lobo principale non deve puntare verso il proprio edificio e quello dei vicini
-* Meno disturbi dovuti all'accoppiamento nei cavi domestici
+* L'antenna filare è meglio posizionarla ad angolo retto rispetto alla casa
+* Solo un'estremità dell'antenna si trova vicino alla casa
+* Un dipolo a semionda irradia meno nella direzione del filo
+* Meno disturbi dovuti all'accoppiamento nei cavi della casa
 
 ---
 [question:EJ110]
 ---
-## Installazione di un'antenna direzionale
+## Installazione antenna direzionale
 
-* Il più in alto e il più lontano possibile
-* L'intensità di campo nella direzione del lobo principale diminuisce con la distanza
+* Meglio il più in alto e il più lontano possibile
+* L'intensità di campo diminuisce con la distanza, anche nella direzione di massima radiazione
+* Un'antenna alta irradia al di sopra degli edifici vicini
 
 ---
 [question:EG112]

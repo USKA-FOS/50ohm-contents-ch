@@ -1,22 +1,22 @@
 ## Antenne a microonde
 
-* In particolare nella gamma delle microonde vengono utilizzate antenne paraboliche o a elica
+* In particolare nella gamma delle microonde si utilizzano antenne paraboliche o a elica
 * Alto guadagno d'antenna
-* Da poca potenza d’ingresso si ottiene un'alta potenza irradiata
-* $\qty{20}{\dB}$ sono comuni $\rightarrow\qty{1}{\watt}$ di potenza di trasmissione diventa $\qty{100}{\watt}$ di potenza irradiata
+* Da poca potenza d’ingresso si ottiene un'elevata potenza irradiata
+* $\qty{20}{\dB}$ sono comuni $\rightarrow\qty{1}{\watt}$ di potenza di trasmissione diventano $\qty{100}{\watt}$ di potenza irradiata
 
 <note>
-* 20 dB = Fattore 100
+* 20 dB = fattore 100
 </note>
 
 ---
-## Pericolo nel percorso del fascio
+## Pericolo nel fascio di radiazione
 
-* Campi elettromagnetici elevati nel lobo di radiazione
+* Elevati campi elettromagnetici nel lobo di radiazione
 * Pericolo per il corpo, in particolare occhi, cervello e testicoli
-* Può portare a malattie di questi organi
+* Campi intensi riscaldano i tessuti e possono danneggiarli
 * La radiazione non è direttamente percepibile
-* *La permanenza nel percorso diretto del fascio delle antenne trasmittenti va evitata!*
+* *La permanenza nel fascio diretto delle antenne trasmittenti va evitata!*
 
 ---
 [question:EK201]

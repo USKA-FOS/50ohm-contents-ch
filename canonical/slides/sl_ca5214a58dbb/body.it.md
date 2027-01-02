@@ -11,8 +11,8 @@
 ## Nominativo di associazione
 
 * Solo per associazioni di radioamatori
-* Suffisso di due cifre
-* Nominativo desiderato possibile, se libero da almeno 5 anni
+* Suffisso a due cifre
+* Nominativo a scelta possibile, se libero da almeno 5 anni
 * Domanda all'UFCOM tramite il portale eGov
 
 ---
@@ -22,7 +22,7 @@
 * Copia dello statuto dell'associazione
 * Composizione attuale del consiglio direttivo
 * Nome e nominativo del responsabile tecnico
-  * Deve essere titolare di un certificato di abilitazione CEPT (HB9)
+  * Deve essere titolare di un certificato di competenza CEPT (HB9)
 
 ---
 [question:BD103]
@@ -30,7 +30,7 @@
 
 ## Utilizzo
 
-* Da ogni radioamatore con autorizzazione
+* Da ogni radioamatore con certificato di competenza NOVICE (HB3) o CEPT (HB9)
 * Non limitato ai membri dell'associazione
 * NOVICE (HB3): solo nell'ambito della propria autorizzazione (bande e potenza)
 

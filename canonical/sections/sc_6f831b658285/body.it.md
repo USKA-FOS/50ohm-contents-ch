@@ -1,13 +1,15 @@
-I servizi di radiocomunicazione (Funkdienste) sono definiti a livello internazionale nel regolamento delle radiocomunicazioni (RR). Tra questi rientrano, ad esempio, il servizio marittimo (Maritime Service), la radiodiffusione (Broadcasting Service) e il servizio radioamatoriale (Amateur Service). Le applicazioni radio con concessione generale (CB, Wi-Fi, ecc.) possono essere regolamentate a livello internazionale, ma non sono considerate un servizio di radiocomunicazione secondo il regolamento delle radiocomunicazioni (RR) dell'ITU.
+I servizi di radiocomunicazione (Services) sono definiti a livello internazionale nel regolamento delle radiocomunicazioni (RR). Tra questi ci sono, ad esempio, il servizio marittimo (Maritime Service), il servizio di radiodiffusione (Broadcasting Service), ma anche il servizio di radioamatore (Amateur Service). Le applicazioni radio che possono essere utilizzate senza licenza, notifica e certificato di competenza (CB, WLAN, ecc.) possono anche essere regolamentate a livello internazionale, ma non costituiscono un servizio di radiocomunicazione secondo il regolamento delle radiocomunicazioni (RR) dell'ITU.
 
 [question:VA101]
 
-Poiché anche il servizio radioamatoriale è un servizio di radiocomunicazione ufficiale, esso comprende compiti significativi e responsabili. Lo spettro va dalla formazione alla ricerca tecnica, fino alla comunicazione tra radioamatori. Quest'ultimo aspetto non va sottovalutato. Le nostre connessioni radio promuovono la comprensione reciproca tra i popoli. Anche il servizio radioamatoriale via satellite non si differenzia per scopo dal resto del servizio radioamatoriale.
+Poiché anche il radioamatoriale è un servizio di radiocomunicazione ufficiale, comprende compiti significativi e responsabili. Lo spettro va dalla formazione agli studi tecnici fino alla comunicazione tra radioamatori. L'ultimo punto non dovrebbe essere sottovalutato. Le nostre comunicazioni radio promuovono la comprensione tra i popoli. Anche il radioamatoriale via satellite non differisce nello scopo dal resto del radioamatoriale.
 
 [question:VA102]
 [question:VA103]
 
 
 <law>
-Qui inserire il link al RR. Quale pagina?
+[Regolamento delle radiocomunicazioni (RR) dell'ITU, articolo 1, n. 1.56 «amateur service» e n. 1.57 «amateur-satellite service»](https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.49.48.en.101.pdf#page=23) (edizione 2024, inglese)
+
+Le applicazioni radio senza licenza, notifica e certificato di competenza sono definite nella [VNF art. 8, cpv. 2](https://www.fedlex.admin.ch/eli/cc/2020/1024/de#art_8).
 </law>

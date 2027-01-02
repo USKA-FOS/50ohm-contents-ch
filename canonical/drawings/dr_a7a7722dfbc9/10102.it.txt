@@ -1,3 +1,1 @@
-L'immagine mostra un analogo meccanico di un diodo, che può servire a illustrare il funzionamento.
-In una direzione l'acqua non scorre mai.
-Nell'altra direzione l'acqua può scorrere dopo aver superato una soglia.
+Tre canali d'acqua con una valvola a sfera caricata a molla come analogia al diodo. In alto polarizzazione inversa: l'acqua preme la sfera contro l'apertura, nessun flusso. Al centro verso diretto sotto la soglia: la molla tiene la sfera sull'apertura, nessun flusso. In basso verso diretto sopra la soglia: la sfera è sollevata, l'acqua scorre oltre di essa.

@@ -2,20 +2,20 @@
 
 ## Assistenza da parte dei radioamatori
 
-* I radioamatori possono, in casi di emergenza e catastrofe, supportare la gestione di una situazione di pericolo trasmettendo messaggi per e a terzi
-* Chi non aiuta una persona in pericolo di morte imminente, quando sarebbe ragionevole farlo, commette un reato (Art. 128 CP – Omissione di soccorso)
+* I radioamatori possono, in caso di emergenza e catastrofe, sostenere la gestione di una situazione di emergenza trasmettendo messaggi per e a terzi
+* Chi non aiuta una persona in pericolo di morte imminente, quando sarebbe ragionevole farlo, commette un reato (art. 128 CP – Omissione di soccorso)
 
 ---
 
-## Comportamento in caso di messaggio di emergenza
+## Comportamento in caso di chiamata di soccorso
 
-* In caso di un messaggio di emergenza, si dovrebbe prima ascoltare attentamente e annotare tutte le informazioni importanti
-* A tal fine sono utili le *5 domande W*:
+* In caso di chiamata di soccorso, si dovrebbe prima ascoltare attentamente e annotare tutte le informazioni importanti
+* In questo sono utili le *5 domande W*:
   * *Dove* si verifica l'evento?
   * *Chi* lo segnala?
   * *Cosa* è successo?
-  * *Quante* persone sono coinvolte?
-  * *Attendere* ulteriori domande!
+  * *Quante* persone coinvolte?
+  * *Attendere* eventuali domande di chiarimento!
 
 ---
 
@@ -25,8 +25,8 @@
 
 ## Presa in carico da parte di un'organizzazione di soccorso
 
-* Se un'organizzazione di soccorso risponde al messaggio di emergenza, ci si tiene in disparte per non disturbare il traffico radio
-* Seguire le istruzioni della stazione che chiama l'emergenza o di una stazione di controllo
+* Se la chiamata di soccorso viene risposta da un'organizzazione di soccorso, ci si tiene in disparte per non disturbare il traffico radio
+* Seguire le istruzioni della stazione che chiama soccorso o di una stazione di controllo
 
 ---
 
@@ -36,8 +36,8 @@
 
 ## Se inizialmente nessuno risponde
 
-* Se nessun'altra stazione radio reagisce, si risponde alla chiamata e si informa la polizia o la centrale operativa di soccorso
-* Trasmettere il messaggio in modo completo e parola per parola
+* Se nessun'altra stazione radio risponde, si risponde alla chiamata e si informa la polizia o la centrale operativa di soccorso
+* Trasmettere il messaggio in modo completo e letterale
 
 ---
 
@@ -47,7 +47,7 @@
 
 ## Dopo la segnalazione alle autorità competenti
 
-* Idealmente, si rimane raggiungibili e si trasmettono informazioni finché non è arrivato l'aiuto
+* Idealmente, si rimane raggiungibili e si trasmettono informazioni finché non arriva l'aiuto
 
 ---
 [question:BF107]
@@ -70,13 +70,13 @@ USKA EmComm (radio di emergenza) fornisce raccomandazioni per l'organizzazione d
 
 ---
 
-## Segnali di emergenza
+## Segnali di soccorso
 
-* I segnali di emergenza al di fuori del radioamatoriale sono SOS e MAYDAY
-  * Nella radiotelefonia «Mayday», nella telegrafia «SOS»
+* I segnali di soccorso al di fuori del radioamatoriale sono SOS e MAYDAY
+  * In radiotelefonia «Mayday», in telegrafia «SOS»
 * Segnali di urgenza e sicurezza: PAN PAN e SÉCURITÉ
-* Questi segnali sono riservati alle comunicazioni marittime e aeree e non possono essere utilizzati nel radioamatoriale
-* È comunque possibile effettuare chiamate di emergenza, ad esempio con i termini «Notfall» o «Emergency»
+* Questi segnali sono riservati alle comunicazioni marittime e aeronautiche e non possono essere utilizzati nel radioamatoriale
+* È comunque possibile effettuare chiamate di soccorso, ad esempio utilizzando i termini «emergenza» o «emergency»
 
 ---
 
@@ -96,18 +96,17 @@ USKA EmComm (radio di emergenza) fornisce raccomandazioni per l'organizzazione d
 
 ---
 
-## Frequenze per le comunicazioni di emergenza
+## Frequenze di emergenza
 
-L'IARU ha stabilito per la regione ITU 1 le seguenti frequenze per le comunicazioni di emergenza nei piani di banda, che devono essere mantenute libere per il traffico di emergenza:
-% TODO: Eigentlich sind die Bandangaben unnötig. Aber wenn nur die Frequenz da steht, werden die Abstände zwischen den Zeilen riesig
-* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\meter}$
-* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\meter}$
-* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\meter}$
-* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\meter}$
-* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\meter}$
+L'IARU ha stabilito per la regione ITU 1 le seguenti frequenze di emergenza nei piani di banda, da mantenere libere per il traffico di emergenza:
+* $\qty{3760}{\kilo\hertz}$ nella banda dei $\qty{80}{\metro}$
+* $\qty{7110}{\kilo\hertz}$ nella banda dei $\qty{40}{\metro}$
+* $\qty{14300}{\kilo\hertz}$ nella banda dei $\qty{20}{\metro}$
+* $\qty{18160}{\kilo\hertz}$ nella banda dei $\qty{17}{\metro}$
+* $\qty{21360}{\kilo\hertz}$ nella banda dei $\qty{15}{\metro}$
 
 <note>
-Inoltre, ad esempio in caso di terremoti, ulteriori frequenze vengono comunicate dalle organizzazioni locali nei «media radioamatoriali».
+Inoltre, per esempio in caso di terremoti, organizzazioni locali comunicano ulteriori frequenze nei «media radioamatoriali».
   </note>
 
 ---

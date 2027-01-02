@@ -1,27 +1,27 @@
-## Comunicazioni radio solo con radioamatori
+## Traffico radio solo con radioamatori
 
-Una stazione di radioamatore può contattare solo altre stazioni di radioamatore.
+Una stazione radioamatoriale può contattare solo altre stazioni radioamatoriali.
 
-È vietato comunicare con stazioni di altri servizi di radiocomunicazione.
+Non è consentito comunicare via radio con stazioni di altri servizi di radiocomunicazione.
 
 <note>
-* nessuna comunicazione radio con autorità, stazioni di aviazione o di navigazione marittima o con una stazione CB
+* nessun traffico radio con autorità, stazioni aeronautiche o marittime o con una stazione CB
 </note>
 
----
-[question:VC111]
----
-[question:VD703]
 ---
 
 ### Trasmissione di messaggi
 
-* È vietato trasmettere messaggi da o verso non radioamatori.
-* L’unica eccezione sono i **casi di emergenza e calamità**. In tali situazioni è consentito inviare messaggi da e verso non radioamatori.
+* Non è consentito trasmettere messaggi da o verso non radioamatori.
+* L'unica eccezione sono i **casi di emergenza e di calamità**. Allora è consentito inviare messaggi da e verso non radioamatori.
 
 <note>
-* Ad esempio, non è consentito inviare saluti per conto di familiari di un radioamatore se questi ultimi non sono a loro volta radioamatori.
+* Ad esempio, non possono essere inviati saluti per i familiari di un radioamatore, se questi non sono essi stessi radioamatori.
 </note>
 
 ---
-[question:VC112]
+[question:VN014]
+---
+[question:VN017]
+---
+[question:VN015]

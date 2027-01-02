@@ -1,6 +1,6 @@
-Ascoltando i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, si possono creare rapidamente malintesi. Per questo motivo, nel servizio radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Three Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Three Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
+Se si ascoltano i nominativi HB3CGF e HB3EGF pronunciati, è difficile distinguere acusticamente le lettere C ed E. Soprattutto con una ricezione debole o rumorosa, ciò può rapidamente portare a fraintendimenti. Per questo motivo, nel radioamatoriale si utilizza un alfabeto fonetico [index:Buchstabiertafel], in cui a ogni lettera è assegnata esattamente una parola in lingua inglese. Invece delle lettere, si pronuncia la parola corrispondente. HB3CGF diventa *Hotel Bravo Tre Charlie Golf Foxtrot* e HB3EGF diventa *Hotel Bravo Tre Echo Golf Foxtrot*. Ora i due nominativi sono ben distinguibili.
 
-Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'attuale alfabeto fonetico internazionale valido è stabilito nell'Appendice 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riportato nella tabella [ref:n_buchstabiertafel]. Questa viene utilizzata non solo nel servizio radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
+Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero, che utilizzano parole diverse. I radioamatori utilizzano per l'annuncio del nominativo l'alfabeto fonetico internazionale dell'ITU. L'Unione Internazionale delle Telecomunicazioni (International Telecommunication Union, abbreviata ITU) introdusse per la prima volta un alfabeto fonetico internazionale [index:Buchstabiertafel:Internationale] nel 1927 e lo adattò più volte nel corso del tempo. L'alfabeto fonetico internazionale attualmente valido è stabilito nell'Allegato 14 del regolamento delle radiocomunicazioni (RR), pubblicato dall'ITU. È riprodotto nella tabella [ref:n_buchstabiertafel]. Questo viene utilizzato non solo nel radioamatoriale, ma anche, tra l'altro, nell'aviazione e dalla NATO.
 
 <margin>
 | c: Lettera | l: Parola | X: Pronuncia |
@@ -16,11 +16,11 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | J | Juliett | DJU-LI-ETT |
 | K | Kilo | KI-LO |
 | L | Lima | LI-MA |
-| M | Mike | MÄIK |
+| M | Mike | MAIK |
 | N | November | NO-WEM-BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |
@@ -29,6 +29,7 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | W | Whiskey | WISS-KI |
 | X | X-ray | ÄX-RÄI |
 | Y | Yankee | JENG-KI |
+| Z | Zulu | SUH-LUH |
 | 1 | one | UAN |
 | 2 | two | TUU |
 | 3 | three | THRII |
@@ -36,18 +37,16 @@ Esistono vari alfabeti fonetici, ad esempio quello tedesco, austriaco o svizzero
 | 5 | five | FEIV |
 | 6 | six | SIKS |
 | 7 | seven | SÄ-WEN |
-| 8 | eight | E-IT |
+| 8 | eight | ÄIT |
 | 9 | nine | NEIN |
 | 0 | zero | SIR-ROU |
 | / | stroke | STROUK |
-[table:n_buchstabiertafel:La tabella fonetica dell’ITU]
+[table:n_buchstabiertafel:L'alfabeto fonetico ITU]
 </margin>
 
-% TODO später: Phonetisch bessere Tabelle
+Per le cifre [index:Buchstabiertafel:Ziffern] nel radioamatoriale non si utilizzano parole di spelling proprie. Nel traffico radiofonico di lingua tedesca, le cifre si pronunciano in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radiofonico internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
 
-L'alfabeto fonetico, tuttavia, non contiene cifre [index:Buchstabiertafel:Ziffern]. Nel traffico radio di lingua tedesca le cifre si pronunciano in tedesco, ad esempio Hotel Bravo *Tre* Charlie Golf Foxtrot. Nel traffico radio internazionale si utilizza la lingua inglese, ad esempio Hotel Bravo *Three* Charlie Golf Foxtrot.
-
-L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o un'indicazione di luogo. L'alfabeto fonetico internazionale, tuttavia, non contiene le vocali con dieresi tedesche [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä si compita come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
+L'alfabeto fonetico può naturalmente essere utilizzato anche per compitare altre parole, ad esempio un nome o un luogo. Tuttavia, l'alfabeto fonetico internazionale non contiene le vocali con dieresi tedesche [index:Buchstabiertafel:Umlaute]. Pertanto, la Ä viene compitata come «Alfa Echo», la Ö come «Oscar Echo», la Ü come «Uniform Echo».
 
 L'alfabeto fonetico internazionale deve essere memorizzato. All'inizio può essere un po' difficile, ma più lo si utilizza, più diventa fluido.
 
@@ -57,9 +56,6 @@ Nella pratica, nell'annuncio del nominativo si varia anche con altre possibilit�
 Ciò è consentito e viene fatto soprattutto per aumentare la comprensibilità. Ad esempio, quando si chiede più volte conferma e si viene chiaramente fraintesi.
 </tip>
 
-
-
-%TODO stroke erklären
 
 [question:BA103]
 [question:BA104]
@@ -71,4 +67,3 @@ Ciò è consentito e viene fatto soprattutto per aumentare la comprensibilità. 
 [question:BA102]
 [question:BA107]
 [question:BA108]
-

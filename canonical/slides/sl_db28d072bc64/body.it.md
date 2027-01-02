@@ -1,121 +1,64 @@
-Per le stazioni radioamatoriali fisse, la procedura di notifica deve essere effettuata solo se l’impianto trasmittente raggiunge una potenza irradiata pari o superiore a *$\qty{10}{\watt}$ EIRP*.
+%ARK: Diapositive adattate al sito web (obbligo di documentazione CH invece di notifica alla BNetzA).
+
+## Documentazione dell'impianto radio
+
+* I radioamatori devono tenere una documentazione del proprio impianto radio (Art. 48 VNF)
+* Non deve essere inviata preventivamente
+* Tenere pronta presso la stazione radioamatoriale e metterla a disposizione dell'UFCOM su richiesta
 
 ---
+## Contenuto della documentazione
 
-* Consentito nella classe N:
-  * Banda dei $\qty{70}{\centi\meter}$: *$\qty{10}{\watt}$ EIRP*
-  * Banda dei $\qty{2}{\meter}$: *$\qty{10}{\watt}$ EIRP*
-  * Banda dei $\qty{10}{\meter}$: $\qty{10}{\watt}$ ERP
-  * $\qty{10}{\watt}$ ERP $\cdot 1,64 =$ *$\qty{16,4}{\watt}$ EIRP*
-* Anche nella classe N può essere necessario effettuare la procedura di notifica
-
----
-[question:VE508]
+* Elenco dei trasmettitori e ricevitori: gamme di frequenza, tipi di emissione e potenza
+* Caratteristiche dell'impianto d'antenna:
+  * Prova che i requisiti sono rispettati, ad es. distanze di sicurezza e calcoli ORNI
+  * Diagrammi d'antenna
+  * Planimetrie, disegni costruttivi o schizzi con dimensioni
 
 ---
-[question:VE507]
+## Apparecchi autocostruiti
+
+* Schema elettrico richiesto per trasmettitori e ricevitori non prodotti industrialmente
+* Ciò include:
+  * Apparecchi autocostruiti e kit
+  * Apparecchi commerciali modificati
 
 ---
-## Comunicazione alla Bundesnetzagentur (BNetzA)
-
-<left>
-[photo:79:n_Deckblatt_Anleitung:Frontespizio della guida]
-</left>
-<right>
-* prima dell’inizio dell’utilizzo dell’impianto radioamatoriale fisso
-* presso la sede competente della Bundesnetzagentur
-* La sede competente può essere individuata sul sito web dell’autorità
-</right>
+[question:VN021]
 
 ---
-[question:VE509]
+## Modifiche all'impianto
 
----
-### Contenuto della notifica
-
-Rappresentazione grafica comprensibile con:
-* distanza di sicurezza legata alla posizione
-* area controllabile dal gestore
-
----
-### Oltre alla notifica
-
-Da tenere presso la stazione radio e da esibire su richiesta della Bundesnetzagentur:
-* rispetto dei requisiti
-* eventualmente diagrammi di irradiazione
-* planimetria
-* disegno costruttivo o schizzo con misure
-* configurazione dell’impianto radio
+* Verificare regolarmente l'attualità della documentazione
+* In caso di modifiche, adattare la documentazione
 
 <note>
-Parola chiave per la risposta corretta a questa e alla domanda successiva: «comprensibile»
+es. ulteriore albero per antenna, cambio antenna o potenza di trasmissione maggiore con distanza maggiore
 </note>
 
 ---
-[question:VE512]
+## Distanza di sicurezza per la protezione delle persone
+
+* Distanza attorno all'antenna in cui i limiti per la protezione delle persone *non* sono rispettati
+* Durante la trasmissione, lì non devono sostare persone non autorizzate
+* È soddisfatta se si trova interamente nell'area controllabile, ad es. sulla propria proprietà
 
 ---
-[question:VE513]
+## Prova
+
+* Mediante calcolo o misurazione dell'intensità di campo, documentata in modo comprensibile
+* Metodi di calcolo:
+  * Procedura di valutazione semplificata
+  * Calcolo del campo lontano
+  * Calcolo del campo vicino
+* Allegare un disegno comprensibile della distanza di sicurezza e dell'area controllabile
 
 ---
-[question:VD107]
+## Più emissioni contemporaneamente
 
----
-### Modifiche
-
-* Verificare costantemente che l’impianto corrisponda a quanto dichiarato nella notifica
-* In caso di modifiche sostanziali, effettuare una nuova notifica
+* Considerare tutte le emissioni simultanee della stazione
+* Se le distanze di sicurezza di più antenne si sovrappongono, queste devono essere considerate insieme
 
 <note>
-Ad esempio: ulteriore palo per antenna, cambio di antenna o aumento della potenza di trasmissione con distanza maggiore
+es. stazione di club
 </note>
-
----
-[question:VE514]
-
----
-[question:VE510]
-
----
-### Procedura di verifica
-
-<left>
-* Calcolo della distanza di sicurezza per le persone
-* Durante la trasmissione, nessuna persona non autorizzata deve trovarsi in questa area
-* È rispettato se l’area si trova all’interno dell’area controllabile, ad esempio il proprio terreno
-</left>
-<right>
-Strumenti di supporto:
-* Software «[Watt Wächter](https://50ohm.de/ww)»
-* procedura di valutazione semplificata
-* misurazione dell’intensità di campo
-* calcolo del campo lontano
-* calcolo del campo vicino
-</right>
-
----
-
-[photo:80:n_Bewertungsverfahren:In questo documento sono descritti i metodi di valutazione.]
-
----
-[question:VE506]
-
----
-[question:VE515]
-
----
-## Più trasmissioni simultanee
-
-* È possibile trasmettere contemporaneamente più segnali da un impianto su frequenze diverse
-* Di norma tramite antenne diverse
-* Tutte le antenne devono essere considerate ai fini della distanza di sicurezza per le persone
-
-<note>
-Ad esempio: stazione di club
-</note>
-
----
-[question:VE516]
-
----
-[question:VE517]

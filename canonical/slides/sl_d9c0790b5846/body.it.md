@@ -8,43 +8,43 @@
 [photo:1009:hb_team:Immagine simbolica team 50ohm.ch]
 </left>
 <right>
-* Ora preparati all'esame con l'[HamRadioTrainer](http://www.hamradiotrainer.de/)
-* Assicurati di selezionare il catalogo di domande corretto secondo le indicazioni del tuo insegnante
-* Iscriviti tempestivamente all'esame presso l'UFCOM
-* Dopo aver superato l'esame, richiedi il nominativo
+* Ora preparati per l'esame con [HamRadioTrainer](http://www.hamradiotrainer.de/)
+* Assicurati di selezionare il catalogo di domande corretto, come indicato dal tuo istruttore
+* Iscriviti in tempo all'UFCOM per l'esame
+* Dopo aver superato l'esame, richiedi il tuo nominativo
 </right>
 
 ---
 
 ## Affiliazione USKA
 
-* USKA = L'organizzazione svizzera di radioamatori
-* L'associazione di radioamatori per i radioamatori svizzeri
-* Si impegna per le frequenze, la formazione e la nuova generazione
-* Un'adesione sostiene attivamente questo lavoro
+* USKA = L'organizzazione radioamatoriale svizzera
+* L'associazione radioamatoriale dei radioamatori svizzeri
+* Si batte per le frequenze, la formazione e il ricambio generazionale
+* Un'adesione contribuisce attivamente a questo lavoro
 
 ---
 
 ## Sezioni USKA (gruppi locali)
 
-* Trova la [sezione](https://uska.ch/de/funkamateure/die-uska/sektionen/) più vicina sul sito web dell'USKA
-* I membri locali facilitano l'ingresso nell'hobby
+* Trova la [sezione](https://uska.ch/de/funkamateure/die-uska/sektionen/) più vicina tramite il sito web USKA
+* I membri locali facilitano l'ingresso nel hobby
 * Le sezioni («gruppi locali») organizzano incontri regolari
 
 ---
 
-## Membri collettivi dell'USKA
+## Membri collettivi USKA
 
-* Sono [associazioni di radioamatori](https://uska.ch/de/funkamateure/die-uska/kollektivmitglieder/) affiliate all'USKA
-* Associazioni indipendenti, squadre di contest, stazioni club di università e altre istituzioni con un legame con l'attività radioamatoriale
+* Sono [associazioni radioamatoriali](https://uska.ch/de/funkamateure/die-uska/kollektivmitglieder/) affiliate all'USKA
+* Associazioni indipendenti, team per contest, stazioni club di università e altre istituzioni legate al radioamatorismo
 
 ---
 
-## Comunità online dell'USKA
+## Comunità online USKA
 
 * BigBlueButton (BBB) è il sistema di conferenze dell'USKA
 * L'USKA mette a disposizione dei suoi membri il [sistema di conferenze BBB](https://bbb3.myuska.ch/)
-* Le riunioni online possono così essere organizzate e svolte facilmente e gratuitamente
+* Gli incontri online possono così essere organizzati e condotti facilmente e gratuitamente
 
 ---
 
@@ -52,22 +52,21 @@
 
 * Collezionare paesi, fare DX
 * Contest, autocostruzione, radio di emergenza, operazioni portatili e molto altro
-* Partecipare al raduno della sezione
+* Partecipare alle riunioni della sezione
 * Motto: «Dopo l'esame è prima dell'esame»
-* L'HAMFEST dell'USKA, organizzato (quasi) ogni anno, offre una buona occasione per fare contatti
+* L'HAMFEST USKA, svolto (quasi) annualmente, offre una buona occasione per fare contatti
 
 ---
 
-## Eventi & formazione continua
+## Eventi e formazione continua
 
-* HAM RADIO a Friedrichshafen, il più grande incontro di radioamatori in Europa
+* HAM RADIO a Friedrichshafen, il più grande raduno radioamatoriale europeo
 * Surplus Party a Zofingen
 
 ---
 
 ## Buon divertimento con il tuo nuovo hobby!
 
-
 A nome del team di 50ohm.ch:
 
-Sandy, HB3YPA e Matthias, HB9FRV
+Sandy, HB3YPA e Mathias, HB9FRV

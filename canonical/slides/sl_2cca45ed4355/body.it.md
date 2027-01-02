@@ -9,6 +9,21 @@
 </right>
 
 ---
+## Antenna elicoidale
+
+<left>
+[picture:10107:a_helixantenne_folie:Antenna elicoidale]
+</left>
+<right>
+* Spirale di filo davanti a un disco riflettore
+* Genera polarizzazione circolare
+</right>
+<note>
+* Il senso di avvolgimento della spirale determina il senso di rotazione; il disco riflettore non lo inverte
+* Il riflettore parabolico inverte il senso di rotazione: per un'irradiazione circolare destrorsa (ad es. uplink verso QO-100) serve una spirale sinistrorsa
+</note>
+
+---
 ## Antenna a tromba e guida d'onda
 
 <left>

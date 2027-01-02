@@ -1,42 +1,30 @@
-%ARK: Elvetizzazione di base effettuata, domande verificate, vecchie domande rimosse
-%ARK: nuove domande inserite provvisoriamente secondo il commento sul sito web di YPA
-%ARK: Gli aspetti legali dovrebbero essere supportati da fonti.
+## Violazioni e conseguenze
 
-### Violazioni e conseguenze
-
-* Le violazioni delle disposizioni dell'UFCOM possono essere sanzionate.
-* Possibili misure sono ammonizioni, multe, confisca degli apparecchi
-* Restrizioni operative o addirittura un divieto di esercizio
+* L'UFCOM vigila sul rispetto della legge sulle telecomunicazioni (art. 58 LTC)
+* In caso di violazioni, minacciano multe e ulteriori misure
 
 ---
 
-* In caso di violazioni continuate, la concessione di trasmissione può essere persino revocata - l'arma più severa dell'UFCOM
-* Anche dopo la revoca dell'autorizzazione si può continuare a chiamarsi radioamatore, ma si è esclusi dall'esercizio radioamatoriale
-* Non è prevista la revoca del certificato di esame radioamatoriale stesso - chi ha superato l'esame rimane radioamatore
-% ARK: Si prega di verificare queste affermazioni
----
-[question:VQ001]
----
-[question:VQ002]
----
-[question:VQ003]
----
+## Multe (art. 52 LTC)
 
-Le infrazioni amministrative sono:
+Fino a 100 000 CHF, in caso di negligenza fino a 50 000 CHF, tra l'altro per:
 
-* Esercizio senza autorizzazione e quindi senza nominativo («pirata»)
-* Prestazione commerciale di servizi di telecomunicazione
-* Trasmissione di messaggi per e a terzi
-* Utilizzo di frequenze senza assegnazione di frequenza
-* Utilizzo di frequenze al di fuori delle bande radioamatoriali assegnate
-* Superamento della potenza di trasmissione massima consentita
+* Utilizzo di frequenze senza certificato di abilitazione
+* Trasmissione al di fuori delle bande radioamatoriali o con potenza eccessiva
+* Utilizzo di un nominativo senza autorizzazione
+* Importazione o esercizio di impianti radio non conformi
 
 ---
 
-[question:VQ004]
+## Misure dell'UFCOM
+
+* Richiedere la rimozione della carenza
+* Limitare o vietare l'attività
+* Imporre condizioni o *ritirare il certificato di abilitazione* (art. 58 LTC)
+* *Revocare il nominativo* (art. 11 OAR)
+* Sequestrare impianti radio non conformi (art. 33 LTC)
+
 ---
-[question:VQ005]
----
-[question:VQ006]
----
-[question:VQ007]
+
+* Partecipazione al servizio di radioamatore solo con certificato di abilitazione e nominativo (art. 44 OIT)
+* Se manca uno dei due, non si può più trasmettere

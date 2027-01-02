@@ -1,12 +1,12 @@
 ## Applicazione
 
 <left>
-* Un diodo consente il flusso di corrente solo in una direzione
+* Un diodo permette il flusso di corrente solo in una direzione
 * Nell'altra direzione si comporta come una resistenza elevata
-* I diodi sono utilizzati, tra l'altro, per la raddrizzatura della tensione alternata
+* I diodi sono utilizzati, tra l'altro, per la raddrizzazione della tensione alternata
 </left>
 <right>
-[picture:689:e_led:Diverse LED in varie forme costruttive e colori]
+[picture:689:e_led:Diverse LED in diverse forme costruttive e colori]
 </right>
 <note>
 * Una forma costruttiva speciale l'abbiamo già conosciuta come LED
@@ -21,8 +21,8 @@
 ## Tensione di soglia
 
 <left>
-* Il diodo conduce solo a partire da una determinata tensione: tensione di soglia (tensione diretta)
-* Il suo valore dipende dal materiale semiconduttore
+* Un diodo conduce solo a partire da una certa tensione: tensione di soglia (tensione diretta)
+* Il valore dipende dal materiale semiconduttore
 </left>
 <right>
 Valori tipici:
@@ -40,7 +40,7 @@ Valori tipici:
 
 ## Diodo Schottky
 
-* Permette un'elevata frequenza di commutazione
+* Permette un'alta frequenza di commutazione
 * È necessaria solo una tensione di soglia molto bassa, da $\qty{0,4}{\volt}$ a meno di $\qty{0,1}{\volt}$
 
 ---
@@ -64,7 +64,7 @@ Valori tipici:
 <left>
 * Un diodo conduce sempre quando la tensione all'anodo è più positiva della tensione al catodo di un valore pari alla tensione di soglia
 * Vale anche per tensioni negative
-* Nell'esame compaiono solo diodi al silicio con tensione di soglia di $\qty{0,7}{\volt}$
+* Nell'esame compaiono solo diodi al silicio con una tensione di soglia di $\qty{0,7}{\volt}$
 </left>
 <right>
 [picture:113:e_leitende_siliziumdiode:Tensioni su un diodo al silicio in conduzione]
@@ -120,7 +120,7 @@ Valori tipici:
 
 <left>
 * Normalmente la massima tensione inversa di un diodo è di circa $\qty{1000}{\volt}$
-* Nei diodi Zener si verifica una rottura per tensione, a seconda del tipo, tra $\qty{3}{\volt}$ e $\qty{100}{\volt}$
+* Nei diodi Zener si verifica una scarica disruptiva a seconda del tipo costruttivo tra $\qty{3}{\volt}$ e $\qty{100}{\volt}$
 * Servono per la stabilizzazione della tensione
 </left>
 <right>
@@ -138,7 +138,7 @@ Valori tipici:
 * I diodi Zener vengono utilizzati con una resistenza in serie in polarizzazione inversa
 </left>
 <right>
-[picture:549:e_z_diode_polung:Diodo Zener correttamente inserito in polarizzazione inversa]
+[picture:549:e_z_diode_polung:Diodo Zener correttamente utilizzato in polarizzazione inversa]
 </right>
 
 ---
@@ -158,8 +158,8 @@ Valori tipici:
 </left>
 <right>
 * $U_Z$ è la tensione a cui il diodo Zener stabilizza
-* $U_V = U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt} = \qty{8,8}{\volt}$
-* $R_V = \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}} \approx \qty{293}{\ohm}$
+* $\begin{split} U_V &= U_1 - U_Z = \qty{13,8}{\volt} - \qty{5}{\volt}\\ &= \qty{8,8}{\volt} \end{split}$
+* $\begin{split} R_V &= \frac{U_V}{I} = \frac{\qty{8,8}{\volt}}{\qty{30}{\milli\ampere}}\\ &\approx \qty{293}{\ohm} \end{split}$
 </right>
 ---
 [question:EC521]

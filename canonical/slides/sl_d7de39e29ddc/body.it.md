@@ -1,16 +1,16 @@
 <right>
-[picture:668:n_remotestation:stazione remota]
+[picture:668:n_remotestation:Stazione remota]
 </right>
 <left>
-* Le stazioni remote permettono di operare da una località diversa
-* ad esempio, quando non è possibile realizzare una propria stazione presso la propria abitazione
-* Tutto il controllo avviene in remoto
+* Le stazioni remote consentono di operare da un'altra ubicazione
+* Ad esempio, quando non è possibile realizzare una propria stazione presso il proprio domicilio
+* L'intera operazione avviene a distanza
 * È possibile la condivisione
 </left>
 
 <note>
-* controllo completo: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
-* ad esempio, tramite Internet
+* intera operazione: accensione e spegnimento del trasmettitore, regolazione della frequenza, trasmissione dei segnali di trasmissione e ricezione
+* Ad esempio, tramite Internet
 </note>
 
 ---
@@ -19,28 +19,26 @@
 
 ## Obbligo di notifica
 
-* Notificare all'UFCOM prima della messa in servizio (eGov)
+* Prima della messa in servizio, notificare all'UFCOM (eGov)
 * Dati: ubicazione precisa, nome e nominativo del responsabile tecnico
-* Possibile anche per singole persone con l'autorizzazione corrispondente
+* Possibile anche per singole persone con la relativa autorizzazione
 * Il responsabile tecnico deve essere raggiungibile durante il funzionamento
 
 ---
 [question:VN005]
 ---
 [question:VN027]
----
 
-## Sicurezza operativa
-* Controllo continuo, indiretto e completo della stazione
-* Può avvenire tramite ausili o assistenti
-* In caso di disturbi, la stazione deve essere portata in uno stato sicuro
-
-<note>
-* ad esempio, in caso di perdita di connessione dovuta a un'interruzione di rete
-</note>
-
----
-
-## Radioamatori autorizzati
-* È necessaria l'autorizzazione del gestore per l'utilizzo
-* Il gestore può permettere l'uso della stazione remota solo a radioamatori autorizzati
+% Folien «Betriebssicherheit» und «Berechtigte Funkamateure» (DE-Recht, AFuV) deaktiviert wie auf der Webseite, bis geklärt ist, ob es in HB eine Rechtsgrundlage gibt.
+% ---
+% ## Betriebssicherheit
+% * Ununterbrochene, mittelbare und vollständige Kontrolle der Station
+% * Kann über Hilfsmittel oder Helfer erfolgen
+% * Bei Störungen muss die Station in einen sicheren Zustand versetzt werden
+% <note>
+% * z.B. bei Verbindungsverlust durch Netzabschaltung
+% </note>
+% ---
+% ## Berechtigte Funkamateure
+% * Erlaubnis des Betreibers für Nutzung notwendig
+% * Betreiber darf nur berechtigte Funkamateure die Remote-Station nutzen lassen
