@@ -12,7 +12,7 @@ In allgemeiner Form lautet die Näherungsformel:
 
 $d = \frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_{\textrm{EIRP}}}}{E}$
 
-Dabei bezeichnet $Z_0$ den Feldwellenwiderstand des freien Raums. Wie wir im Abschnitt [sec:nahfeld] gesehen haben, nähert sich dieser mit zunehmendem Abstand von der Antenne dem Fernfeldwert
+Dabei bezeichnet $Z_0$ den Wellenwiderstand im Vakuum (oder auch Feldwellenwiderstand im freien Raum). Wie wir im Abschnitt [sec:nahfeld] gesehen haben, nähert sich dieser mit zunehmendem Abstand von der Antenne dem Fernfeldwert
 
 $Z_0 \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 
@@ -20,7 +20,7 @@ an (vgl. Abbildung [ref:a_feldwellenwiderstand]). Setzen wir diesen Wert in den 
 
 $\frac{Z_0}{4\pi} \approx \frac{\qty{120\pi}{\ohm}}{4\pi} = \qty{30}{\ohm}$
 
-Damit ergibt sich die aus dem Abschnitt [sec:naeherungsformel_1] bekannte Näherungsformel. Gleichzeitig wird deutlich, weshalb sie nicht im reaktiven Nahfeld verwendet werden darf: Dort ist der Feldwellenwiderstand nicht konstant, sondern hängt stark vom Abstand, von der Antennenform und von der betrachteten Richtung ab. Für Berechnungen im reaktiven Nahfeld, also für Abstände $d \le \frac{\lambda}{2\pi}$, sind daher in der Regel ausführlichere Rechnungen, numerische Simulationen oder Messungen erforderlich. 
+Damit ergibt sich die aus dem Abschnitt [sec:naeherungsformel_1] bekannte Näherungsformel. Gleichzeitig wird deutlich, weshalb sie nicht im reaktiven Nahfeld verwendet werden darf: Dort ist der Feldwellenwiderstand nicht konstant, sondern hängt stark vom Abstand, von der Antennenform und von der betrachteten Richtung ab. Für Berechnungen im reaktiven Nahfeld, also für Abstände $d \le \frac{\lambda}{2\pi}$, sind daher in der Regel ausführlichere Berechnungen, numerische Simulationen oder Messungen erforderlich. 
 
 <margin>
 [picture:1116:a_feldwellenwiderstand:Verlauf des Feldwellenwiderstands über die Bereiche Nahfeld und Fernfeld (logarithmisch).]
@@ -32,4 +32,4 @@ Für magnetische Antennen und elektrisch sehr kurze Antennen gilt dies jedoch ni
 
 [question:AK103]
 
-Für die Berechnung der Personenschutzabstände kann ausserhalb des reaktiven Nahfelds – ausser bei magnetischen und elektrisch sehr kurzen Antennen – die bekannte Näherungsformel verwendet werden. Dadurch lassen sich aufwendige Messungen oder Simulationen häufig vermeiden. Besonders im Portabelbetrieb ermöglicht sie eine schnelle überschlägliche Abschätzung des erforderlichen Sicherheitsabstands.
+Für die Berechnung der Personenschutzabstände kann ausserhalb des reaktiven Nahfelds – ausser bei magnetischen und elektrisch sehr kurzen Antennen – die bekannte Näherungsformel verwendet werden. Dadurch lassen sich aufwendige Messungen oder Simulationen häufig vermeiden. Besonders im Portabelbetrieb ermöglicht sie eine schnelle  Abschätzung des erforderlichen Sicherheitsabstands.
