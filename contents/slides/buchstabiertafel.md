@@ -1,6 +1,6 @@
-* Alcune lettere sono difficili da distinguere l'una dall'altra
-* Ancora più difficile con una ricezione debole o scadente
-* Può portare a malintesi durante la compitazione
+* Alcune lettere sono difficili da distinguere tra loro
+* Ancora più difficile con ricezione debole o scadente
+* Può portare a malintesi durante l'ortografia
 
 <note>
 * Esempio: HB3CGF e HB3EGF
@@ -11,14 +11,14 @@
 ### Soluzione
 
 * Ad ogni lettera viene assegnata una parola
-* Invece della lettera, viene pronunciata la parola
+* Invece della lettera, si pronuncia la parola
 
 ---
 
 ### Alfabeti fonetici
 
 * Esistono alfabeti fonetici nazionali (ad esempio quello svizzero)
-* I radioamatori utilizzano l'alfabeto fonetico internazionale per il nominativo
+* I radioamatori utilizzano per il nominativo l'alfabeto fonetico internazionale
 * Prima introduzione nel 1927 da parte dell'International Telecommunication Union (ITU)
 * Allegato 14 del regolamento delle radiocomunicazioni (RR)
 * Utilizzato anche in aviazione, radio marittima e dalla NATO
@@ -27,13 +27,13 @@
 * ITU e regolamento delle radiocomunicazioni saranno approfonditi più avanti
 </note>
 
---- style="font-size: 0.7em;"
+--- style="font-size: 0.65em;"
 
 <left>
 | c: Lettera | l: Parola | l: Pronuncia |
 | A | Alfa | AL-FA |
 | B | Bravo | BRA-WO |
-| C | Charlie | TSCHA-LI |
+| C | Charlie | TSCHAR-LI |
 | D | Delta | DELL-TA |
 | E | Echo | ECK-KO |
 | F | Foxtrot | FOX-TROTT |
@@ -51,7 +51,7 @@
 | N | November | NO&#8209;WEM&#8209;BER |
 | O | Oscar | OSS-KAR |
 | P | Papa | PA-PA |
-| Q | Quebec | KWE-BECK |
+| Q | Quebec | KE-BECK |
 | R | Romeo | RO-MI-O |
 | S | Sierra | SIER-RA |
 | T | Tango | TÄNG-GO |
@@ -72,16 +72,16 @@
 
 ### Cifre / Numeri
 
-* Le cifre nel traffico radio nazionale in tedesco
+* Cifre nel traffico radio nazionale in tedesco
 * Nel traffico radio internazionale in inglese
 
 ---
 
 ### Ulteriori utilizzi
 
-* Può essere utilizzato anche per compitare nomi o luoghi
+* Può essere utilizzato anche per l'ortografia di nomi o luoghi
 * Esistono varianti (Nancy, Sugar, Ocean, Queen,...) che possono essere utilizzate in aggiunta
-* Compitare le vocali con dieresi come Alfa Echo, Oscar Echo, Uniform Echo
+* Ortografare le vocali con dieresi come Alfa Echo, Oscar Echo, Uniform Echo
 
 ---
 [question:BA103]

@@ -5,15 +5,15 @@ Per gli amplificatori di potenza HF si possono fondamentalmente distinguere due 
 1. Gli *amplificatori RF a banda larga* presentano un guadagno il più possibile uniforme su un intervallo di frequenza relativamente ampio, ad esempio su gran parte della gamma delle onde corte da $\qtyrange{1}{30}{\mega\hertz}$, cfr. figura [ref:a_breitbandverstärker].
 2. Gli *amplificatori RF selettivi* sono invece sintonizzati su un intervallo di frequenza relativamente stretto, ad esempio su una singola banda radioamatoriale, cfr. figura [ref:a_selektiver_verstaerker].
 
-Gli amplificatori RF a banda larga sono spesso riconoscibili per la presenza di trasformatori di accoppiamento a banda larga tra i singoli stadi amplificatori. Questi, insieme ai condensatori, non formano circuiti oscillanti sintonizzati su una frequenza specifica. Anche il principio già noto dell'amplificatore push-pull si ritrova in molti amplificatori di potenza HF.
+Gli amplificatori RF a banda larga si riconoscono spesso per la presenza di trasformatori di accoppiamento a banda larga tra i singoli stadi amplificatori. Questi, insieme ai condensatori, non formano circuiti oscillanti sintonizzati su una frequenza specifica. Anche il principio già noto dell'amplificatore in controfase si ritrova in molti amplificatori di potenza HF.
 
 <margin>
-[picture:491:a_breitbandverstärker:Amplificatore di potenza HF a banda larga con circuito push-pull]
+[picture:491:a_breitbandverstärker:Amplificatore di potenza HF a banda larga con circuito in controfase]
 </margin>
 
 [question:AF412]
 
-Gli amplificatori RF selettivi, invece, sono tipicamente riconoscibili per la loro progettazione selettiva in frequenza, caratterizzata da circuiti oscillanti in serie o in parallelo nel percorso del segnale RF.
+Gli amplificatori RF selettivi si riconoscono invece tipicamente per la loro progettazione selettiva in frequenza, caratterizzata da circuiti oscillanti in serie o in parallelo nel percorso del segnale RF.
 
 <margin>
 [picture:778:a_selektiver_verstaerker:Amplificatore di potenza HF selettivo con progettazione selettiva in frequenza]
@@ -23,7 +23,7 @@ Gli amplificatori RF selettivi, invece, sono tipicamente riconoscibili per la lo
 
 ---
 
-Gli amplificatori dei tipi sopra menzionati possono essere realizzati anche in più stadi, concatenando singoli stadi.
+Gli amplificatori dei tipi sopra menzionati possono essere realizzati anche a più stadi concatenando singoli stadi.
 
 [question:AF413]
 
@@ -35,7 +35,7 @@ Per l'adattamento selettivo in frequenza esistono due possibilità fondamentali:
 - mediante un partitore di tensione induttivo (bobina con presa intermedia e condensatore in parallelo)
 - mediante un partitore di tensione capacitivo (due condensatori in serie con bobina in parallelo)
 
-Queste bobine e condensatori possono essere disposti in configurazioni diverse (circuito parallelo o serie) per ottenere la trasformazione di impedenza desiderata e, eventualmente, sopprimere contemporaneamente le armoniche (filtro Pi).
+Queste bobine e condensatori possono essere disposti in configurazioni diverse (circuito parallelo o serie) per ottenere la trasformazione di impedenza desiderata ed eventualmente sopprimere contemporaneamente le armoniche (filtro Pi).
 
 [question:AF409]
 [question:AF410]
@@ -45,9 +45,9 @@ Queste bobine e condensatori possono essere disposti in configurazioni diverse (
 
 ---
 
-La figura [ref:a_fet_verstaerker] mostra un amplificatore per onde corte con transistor LDMOS a effetto di campo. LDMOS sta per *Laterally Diffused Metal-Oxide-Semiconductor* e indica un particolare transistor a effetto di campo per amplificatori di potenza RF. Il circuito amplificatore vero e proprio (parte superiore) è costruito in modo molto semplice. È di nuovo un amplificatore push-pull con due FET, che lavorano in configurazione push-pull. I due transistor sono pilotati da un trasformatore di ingresso comune. L'uscita dell'amplificatore viene prelevata tramite un ulteriore trasformatore. La parte inferiore del circuito è anche meno complessa di quanto si possa pensare: in sostanza, qui viene generata solo la tensione di polarizzazione (BIAS) per i transistor tramite un partitore di tensione.
+La figura [ref:a_fet_verstaerker] mostra un amplificatore per onde corte con transistor LDMOS a effetto di campo. LDMOS sta per *Laterally Diffused Metal-Oxide-Semiconductor* e indica un particolare transistor a effetto di campo per amplificatori di potenza RF. Il circuito amplificatore vero e proprio (parte superiore) è molto semplice. È di nuovo un amplificatore in controfase con due FET, che lavorano in configurazione push-pull. I due transistor sono pilotati da un trasformatore di ingresso comune. L'uscita dell'amplificatore viene prelevata tramite un ulteriore trasformatore. La parte inferiore del circuito è anche meno complessa di quanto si possa pensare: in sostanza, qui viene generata tramite un partitore di tensione la tensione di polarizzazione (BIAS) per i transistor.
 
-Non bisogna farsi ingannare dalla nota proprietà di un transistor a effetto di campo: in tensione continua il gate è praticamente senza corrente e quindi ha un'impedenza di ingresso molto alta. Ad alte frequenze, tuttavia, le capacità parassite del transistor giocano un ruolo importante, in particolare le capacità tra gate e source e tra gate e drain. La loro reattanza capacitiva diminuisce con l'aumentare della frequenza, cosicché può scorrere una corrente RF sul gate. Nei transistor di potenza RF, l'impedenza di ingresso può quindi essere significativamente più bassa di quanto ci si aspetterebbe dall'analisi in corrente continua di un FET. Il trasformatore di ingresso $T_1$ serve quindi ad adattare i $\qty{50}{\ohm}$ alla bassa impedenza di ingresso dei transistor.
+Non bisogna farsi ingannare dalla nota proprietà di un transistor a effetto di campo: in corrente continua il gate è praticamente senza corrente e quindi presenta un'impedenza di ingresso molto elevata. Ad alte frequenze, tuttavia, le capacità parassite del transistor giocano un ruolo importante, in particolare le capacità tra gate e source e tra gate e drain. La loro reattanza capacitiva diminuisce con l'aumentare della frequenza, permettendo così il flusso di una corrente RF al gate. Nei transistor di potenza RF, l'impedenza di ingresso può quindi essere significativamente più bassa di quanto ci si aspetterebbe dall'analisi in corrente continua di un FET. Il trasformatore di ingresso $T_1$ serve quindi ad adattare i $\qty{50}{\ohm}$ alla bassa impedenza di ingresso dei transistor.
 
 <margin>
 [picture:786:a_fet_verstaerker:Amplificatore per onde corte con transistor a effetto di campo]
@@ -57,29 +57,29 @@ Non bisogna farsi ingannare dalla nota proprietà di un transistor a effetto di 
 
 ---
 
-Come accennato sopra, gli elementi attivi in un amplificatore di potenza richiedono, oltre alla tensione di servizio necessaria, anche una regolazione in tensione continua del punto di funzionamento (BIAS). Questo punto di funzionamento viene solitamente generato da partitori di tensione che, a partire da una tensione ausiliaria stabilizzata, utilizzando potenziometri di regolazione per un'impostazione ottimale, generano la tensione di polarizzazione desiderata sugli elementi.
+Come già accennato sopra, gli elementi attivi in un amplificatore di potenza necessitano, oltre alla tensione di servizio richiesta, anche di una regolazione in tensione continua del punto di funzionamento (BIAS). Questo punto di funzionamento viene solitamente generato da partitori di tensione che, a partire da una tensione ausiliaria stabilizzata e utilizzando potenziometri di regolazione per un'impostazione ottimale, producono la tensione di polarizzazione desiderata sugli elementi.
 
 <tip>
-Quando si considera la tensione di polarizzazione e i suoi effetti sugli elementi del circuito, il circuito deve essere analizzato solo in termini di tensione continua. In questo caso, i condensatori, come elementi che possono trasmettere solo tensioni alternate, vengono ignorati. Gli avvolgimenti dei trasformatori e le bobine, nell'analisi in tensione continua, sono considerati come cortocircuiti. In linea di principio, per questi compiti è sufficiente applicare le conoscenze di base delle sezioni [sec:ohmsches_gesetz] legge di Ohm, [sec:spannungsteiler_1] e [sec:spannungsteiler_2]!
+Quando si considera la tensione di polarizzazione e i suoi effetti sugli elementi del circuito, il circuito va analizzato solo in corrente continua. In questa analisi, i condensatori, in quanto elementi che possono trasmettere solo tensioni alternate, vengono ignorati. Gli avvolgimenti dei trasformatori e le bobine vengono considerati come cortocircuiti nell'analisi in corrente continua. In linea di principio, per questi esercizi è sufficiente applicare le conoscenze di base delle sezioni [sec:ohmsches_gesetz] legge di Ohm, [sec:spannungsteiler_1] e [sec:spannungsteiler_2]!
 </tip>
 
 [question:AF420]
 
 ---
 
-Il calcolo della tensione di polarizzazione per un dato circuito nella domanda successiva avviene applicando la legge di Ohm, tenendo conto del collegamento in parallelo e in serie delle resistenze. È importante, nell'analisi della domanda, che i terminali di gate dei transistor rappresentino capacità e quindi siano trascurabili nell'analisi in tensione continua.
+Il calcolo della tensione di polarizzazione per un dato circuito nella domanda successiva avviene applicando la legge di Ohm, tenendo conto dei collegamenti in parallelo e in serie delle resistenze. È importante, nell'analisi della domanda, notare che i terminali gate dei transistor rappresentano capacità e sono quindi trascurabili nell'analisi in corrente continua.
 
 [question:AF421]
 
 <indepth>
-La resistenza $R_5=\qty{51}{\ohm}$ non influisce praticamente sulla tensione continua al gate, poiché nel gate del transistor LDMOS scorre quasi nessuna corrente continua. Per il segnale RF, tuttavia, $R_5$ è importante: insieme alla capacità del gate, smorza eventuali oscillazioni ad alta frequenza e migliora così la stabilità dell'amplificatore.
+La resistenza $R_5=\qty{51}{\ohm}$ non influisce praticamente sulla tensione continua al gate, poiché nel gate del transistor LDMOS scorre quasi nessuna corrente continua. Per il segnale RF, tuttavia, $R_5$ è importante: insieme alla capacità del gate, smorza eventuali oscillazioni ad alta frequenza, migliorando così la stabilità dell'amplificatore.
 
-La resistenza $R_4=\qty{6,8}{\kilo\ohm}$ assicura che il gate abbia un potenziale definito rispetto alla massa anche in caso di interruzione della regolazione del punto di funzionamento. Scarica inoltre la capacità del gate e impedisce così che il transistor diventi conduttivo involontariamente a causa di un gate flottante, ad esempio se il potenziometro $R_3$ è difettoso. Poiché $R_4$ è in parallelo al ramo inferiore del partitore di tensione, deve essere considerato nel calcolo preciso della tensione del gate.
+La resistenza $R_4=\qty{6,8}{\kilo\ohm}$ garantisce che il gate abbia un potenziale definito rispetto alla massa anche in caso di interruzione della regolazione del punto di funzionamento. Scarica inoltre la capacità del gate, impedendo così che il transistor diventi conduttore involontariamente a causa di un gate flottante, ad esempio se il potenziometro $R_3$ è difettoso. Poiché $R_4$ è in parallelo al ramo inferiore del partitore di tensione, deve essere considerato nel calcolo preciso della tensione del gate.
 </indepth>
 
 ---
 
-Il circuito in figura [ref:a_fet_verstaerker_vhf] mostra un amplificatore di potenza VHF con transistor a effetto di campo. Anche qui i due transistor lavorano come stadio finale push-pull, che è la parte semplice del circuito. I brevi cavi coassiali servono come parte della rete di adattamento per trasformare la bassa impedenza dei transistor LDMOS in un'impedenza adatta al resto del circuito. Il resto del circuito è nuovamente la generazione della tensione di polarizzazione per i transistor, inclusa una compensazione termica. I potenziometri $R_1$ e $R_2$ formano ciascuno un partitore di tensione che regola la tensione di polarizzazione per il rispettivo transistor.
+Il circuito in figura [ref:a_fet_verstaerker_vhf] mostra un amplificatore di potenza VHF con transistor a effetto di campo. Anche qui i due transistor lavorano come stadio finale in controfase, che è la parte semplice del circuito. I brevi cavi coassiali fungono da parte della rete di adattamento per trasformare la bassa impedenza dei transistor LDMOS in un'impedenza adatta al resto del circuito. Il resto del circuito è nuovamente la generazione della tensione di polarizzazione per i transistor, inclusa una compensazione termica. I potenziometri $R_1$ e $R_2$ formano ciascuno un partitore di tensione che regola la tensione di polarizzazione per il rispettivo transistor.
 
 [question:AF424]
 [question:AF423]
@@ -91,7 +91,7 @@ Il circuito in figura [ref:a_fet_verstaerker_vhf] mostra un amplificatore di pot
 
 ---
 
-Un filtro Pi (cfr. figura [ref:a_pi_filter]) può adattare le impedenze al suo ingresso e uscita attraverso il rapporto delle due capacità. La bobina del filtro Pi definisce, insieme alle due capacità, la frequenza di progetto del filtro. Il filtro Pi sopprime contemporaneamente, grazie al suo carattere di filtro passa-basso, le armoniche indesiderate del segnale di trasmissione.
+Un filtro Pi (cfr. figura [ref:a_pi_filter]) può adattare le impedenze all'ingresso e all'uscita attraverso il rapporto delle due capacità. La bobina del filtro Pi definisce, insieme alle due capacità, la frequenza di progetto del filtro. Il filtro Pi sopprime contemporaneamente, grazie al suo carattere passa-basso, le armoniche indesiderate del segnale di trasmissione.
 
 <margin>
 [picture:1100:a_pi_filter:Filtro Pi]
@@ -99,11 +99,11 @@ Un filtro Pi (cfr. figura [ref:a_pi_filter]) può adattare le impedenze al suo i
 
 [question:AF405]
 
-Una funzione simile ha un circuito LC dietro un amplificatore di potenza RF. Anche questo serve per l'adattamento di impedenza e la soppressione simultanea delle armoniche.
+Una funzione simile ha un circuito LC posto dopo un amplificatore di potenza RF. Anche questo serve per l'adattamento di impedenza e la soppressione simultanea delle armoniche.
 
 [question:AF404]
 
-Negli amplificatori di potenza è importante disaccoppiare al meglio i singoli stadi in termini RF dalla tensione di servizio per evitare retroazioni su altri stadi (tendenza all'oscillazione, effetti di modulazione, ecc.). A questo scopo, le linee di alimentazione della tensione di servizio dei singoli stadi vengono disaccoppiate tra loro mediante induttanze collegate in serie e condensatori di disaccoppiamento verso massa. Questa disposizione costituisce un filtro passa-basso, poiché idealmente lascia passare solo la tensione di servizio CC desiderata, mentre blocca le componenti RF.
+Negli amplificatori di potenza è importante disaccoppiare al meglio i singoli stadi RF dalla tensione di servizio per evitare retroazioni su altri stadi (tendenza all'oscillazione, effetti di modulazione, ecc.). A tal fine, le linee di alimentazione della tensione di servizio dei singoli stadi vengono disaccoppiate tra loro mediante induttanze in serie e condensatori di disaccoppiamento verso massa. Questa disposizione costituisce un filtro passa-basso, poiché idealmente lascia passare solo la tensione di servizio continua desiderata, bloccando invece le componenti RF.
 
 [question:AF411]
 [question:AF419]

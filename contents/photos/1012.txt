@@ -1,0 +1,3 @@
+1) Descrizione breve: Due immagini una sotto l'altra. In alto un tessuto con molte strisce sottili leggermente ondulate, in basso lo stesso tessuto acquisito con troppo pochi pixel, per cui appaiono onde ampie e false.
+
+2) Descrizione dettagliata: L'immagine superiore mostra strisce ravvicinate, quasi verticali, in blu scuro e bianco, leggermente ondulate. Tutte le strisce hanno circa la stessa larghezza. L'immagine inferiore mostra la stessa porzione, composta da pixel quadrati grossolani. Poiché su ogni striscia cadono meno di due pixel, le strisce sottili non sono più riconoscibili. Invece, appaiono bande chiaramente più ampie e fortemente curve in blu scuro e bianco, che non esistono nell'originale.

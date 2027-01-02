@@ -1,9 +1,9 @@
 %ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen
 
 * *Classe A dell'amplificatore*: Può amplificare l'intero segnale
-* *Classe B dell'amplificatore*: La metà del segnale viene amplificata bene
-* *Classe A/B dell'amplificatore*: Combinazione di A e B con guadagno di poco più della metà del segnale
-* *Classe C dell'amplificatore*: Meno della metà del segnale viene amplificata bene
+* *Classe B dell'amplificatore*: La metà del segnale viene ben amplificata
+* *Classe A/B dell'amplificatore*: Combinazione di A e B con amplificazione di poco più della metà del segnale
+* *Classe C dell'amplificatore*: Meno della metà del segnale viene ben amplificata
 
 <fragment>
 Le classi degli amplificatori sono determinate dalla scelta del punto di funzionamento
@@ -18,7 +18,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 </left>
 <right>
 * La caratteristica del transistor mostra la relazione tra segnale di ingresso e segnale di uscita
-* Tensione base-emettitore o tensione gate-source e corrente di collettore o corrente di drain
+* Tensione base-emettitore o gate-source e corrente di collettore o di drain
 * Nelle regioni lineari la variazione è proporzionale
 * Altre regioni sono non lineari
 </right>
@@ -26,7 +26,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 ### Punto di funzionamento
 
 * Funzionamento ottimale con scelta ottimale del punto di funzionamento sulla caratteristica
-* Il punto di funzionamento è determinato dalla tensione di polarizzazione sulla base o sul gate
+* Il punto di funzionamento è fissato dalla polarizzazione di base o di gate
 * Il guadagno agisce quindi attorno al punto di funzionamento desiderato
 
 ---
@@ -35,7 +35,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 * La corrente di riposo risulta dalla scelta del punto di funzionamento
 * Scorre anche senza segnale di ingresso
 * Influenza l'efficienza di un amplificatore
-* Aumenta la potenza termica dissipata
+* Aumenta la potenza dissipata termicamente
 * Riduce il rendimento
 
 --- style="font-size: smaller;"
@@ -45,7 +45,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 </left>
 <right>
 * Funzionamento in classe C dell'amplificatore
-* senza tensione di polarizzazione
+* senza polarizzazione
 * corrente di riposo zero
 * rendimento circa $\qtyrange{80}{87}{\percent}$
 * elevato contenuto di armoniche
@@ -57,7 +57,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 </left>
 <right>
 * Funzionamento in classe B dell'amplificatore
-* Bassa tensione di polarizzazione fino all'insorgere della corrente di collettore
+* Bassa polarizzazione fino all'insorgere della corrente di collettore
 * corrente di riposo quasi zero (bassa)
 * rendimento fino a $\qty{80}{\percent}$
 * basso contenuto di armoniche
@@ -69,7 +69,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 </left>
 <right>
 * Funzionamento in classe A/B dell'amplificatore
-* Tensione di polarizzazione più alta rispetto alla classe B, ma inferiore rispetto alla classe A
+* Polarizzazione più alta rispetto alla classe B, ma inferiore alla classe A
 * corrente di riposo maggiore rispetto alla classe B, ma significativamente inferiore rispetto alla classe A
 * rendimento tra $\qty{50}{\percent}$ e $\qty{80}{\percent}$
 * basso contenuto di armoniche
@@ -81,7 +81,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 </left>
 <right>
 * Funzionamento in classe A dell'amplificatore
-* L'altezza della tensione di polarizzazione è scelta in modo che la corrente di riposo raggiunga circa $\qty{50}{\percent}$ del valore massimo consentito
+* L'ampiezza della polarizzazione è scelta in modo che la corrente di riposo raggiunga circa $\qty{50}{\percent}$ del valore massimo consentito
 * rendimento circa $\qty{40}{\percent}$
 * contenuto di armoniche molto basso
 </right>
@@ -98,7 +98,7 @@ Le designazioni con lettere risalgono a una prima classificazione sistematica de
 
 * Conoscendo il punto di funzionamento, il rendimento è noto
 * Calcolare la potenza in corrente continua
-* La potenza d’uscita è il prodotto della potenza in corrente continua per il rendimento
+* La potenza d’uscita è il prodotto della potenza in corrente continua e del rendimento
 
 ---
 [question:AD424]

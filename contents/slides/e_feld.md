@@ -10,10 +10,12 @@
 [picture:881:e_kondensator_homogenes_feld:Campo omogeneo in un condensatore a piastre]
 </right>
 
----
+--- style="font-size: 0.8em;"
+## Intensità del campo elettrico
+
 <left>
-* Alle due piastre conduttrici vengono collegati rispettivamente il polo positivo e quello negativo
-* Tra le piastre si stabilisce un campo elettrico omogeneo (*campo E*)
+* Alle due piastre conduttrici vengono collegati rispettivamente il polo positivo e negativo
+* Tra le piastre si forma un campo elettrico omogeneo (*campo E*)
 * Intensità del campo elettrico: $E = \dfrac{U}{d}$ in $\unit{\volt\per\meter}$
 * Con $d$ come distanza tra le piastre
 </left>
@@ -21,7 +23,7 @@
 [picture:881:e_kondensator_homogenes_feld:Campo omogeneo in un condensatore a piastre]
 </right>
 <note>
-* campo omogeneo: campo uniformemente orientato, poiché tutte le linee di campo hanno la stessa direzione
+* Campo omogeneo: ovunque della stessa intensità e direzione – le linee di campo sono parallele e a uguale distanza
 * La capacità verrà calcolata solo nel corso per HB9
 </note>
 
@@ -35,18 +37,18 @@
 ## Condensatore ad avvolgimento
 
 <left>
-* In un condensatore ad avvolgimento, tra le due piastre come rivestimenti metallici viene inserito un isolante come *materiale dielettrico/isolante*
-* Vantaggi: risparmio di spazio e possibilità di una superficie delle piastre maggiore
+* Due fogli metallici (armature) con un isolante come *materiale dielettrico/isolante* in mezzo vengono avvolti
+* Vantaggi: risparmio di spazio e possibile area delle piastre maggiore
 </left>
 <right>
-[picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore ad avvolgimento]
+[picture:49:e_wickelkondensator:Rappresentazione schematica di un condensatore a avvolgimento]
 </right>
 ---
 [question:EB103]
 ---
 [question:EB104]
 --- style="font-size: 0.7em;"
-### Procedimento risolutivo
+## Metodo di soluzione
 
 Il trucco qui è che la rigidità dielettrica è l'intensità del campo elettrico $E$.
 

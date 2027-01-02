@@ -1,0 +1,297 @@
+<b>Esempio audio: Noise Reduction e soppressore del rumore impulsivo</b>
+<p>
+Senti un debole segnale Morse disturbato. Scegli il tipo di disturbo e attiva/disattiva NR e NB.
+</p>
+
+<div class="d-flex gap-2 flex-wrap mb-2">
+  <button type="button" class="btn btn-primary" id="nrnb-play">Riproduci</button>
+  <button type="button" class="btn btn-secondary" id="nrnb-stop" disabled>Stop</button>
+</div>
+
+<fieldset class="mb-2">
+  <legend class="fs-6 mb-1">Disturbo</legend>
+  <label class="me-3"><input type="radio" name="nrnb-stoerung" value="rauschen" checked> Rumore</label>
+  <label><input type="radio" name="nrnb-stoerung" value="impulse"> Disturbi impulsivi</label>
+</fieldset>
+
+<fieldset class="mb-2">
+  <legend class="fs-6 mb-1">Funzione al ricevitore</legend>
+  <label class="me-3"><input type="checkbox" id="nrnb-nr"> Riduzione del rumore (NR)</label>
+  <label><input type="checkbox" id="nrnb-nb"> soppressore del rumore impulsivo (NB)</label>
+</fieldset>
+
+<canvas id="nrnb-bild" width="600" height="140" role="img" aria-label="Andamento del segnale udibile durante un secondo" style="display: block; width: 100%; max-width: 520px; background: #fff; border: 1px solid #ccc;"></canvas>
+
+<p id="nrnb-text" class="mt-2 mb-0" aria-live="polite"></p>
+
+<script>
+(function () {
+  const RATE = 8000;            // Abtastrate der Simulation in Hz
+  const DOT = 0.08;             // Punktlänge in Sekunden (15 WPM)
+  const TON = 625;              // Tonhöhe in Hz
+  const MORSE = "-.-. --.-";    // CQ
+
+  /* Zufallszahlen mit festem Startwert, damit das Beispiel immer gleich klingt */
+  function zufall(seed) {
+    return function () {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return (seed + 0.5) / 4294967296;
+    };
+  }
+
+  /* Morsesignal mit weichen Flanken, zweimal CQ */
+  function morsesignal() {
+    const tast = [];
+    for (let n = 0; n < 2; n++) {
+      for (const z of MORSE) {
+        if (z === " ") { tast.push(0, 0); continue; }
+        const laenge = z === "-" ? 3 : 1;
+        for (let k = 0; k < laenge; k++) tast.push(1);
+        tast.push(0);
+      }
+      tast.push(0, 0, 0, 0, 0, 0);
+    }
+    const proPunkt = Math.round(DOT * RATE);
+    const N = tast.length * proPunkt;
+    const huelle = new Float32Array(N);
+    const signal = new Float32Array(N);
+    let h = 0;
+    for (let i = 0; i < N; i++) {
+      const ziel = tast[Math.floor(i / proPunkt)];
+      h += Math.max(-1 / 40, Math.min(1 / 40, ziel - h));   // 5 ms Flanke
+      huelle[i] = h;
+      signal[i] = 0.2 * h * Math.sin(2 * Math.PI * TON * i / RATE);
+    }
+    return { signal: signal, huelle: huelle };
+  }
+
+  /* Gestörtes Empfangssignal */
+  function empfang(signal, stoerung) {
+    const r = zufall(50);
+    const x = new Float32Array(signal);
+    const sigma = stoerung === "rauschen" ? 0.16 : 0.008;
+    for (let i = 0; i < x.length; i++) {
+      x[i] += sigma * Math.sqrt(-2 * Math.log(r())) * Math.cos(2 * Math.PI * r());
+    }
+    if (stoerung === "impulse") {
+      /* kurze, starke Impulse wie von Zündfunken, etwa 25 pro Sekunde */
+      for (let i = 100; i < x.length - 8; i += Math.round(RATE / 25 * (0.7 + 0.6 * r()))) {
+        const vz = r() < 0.5 ? -1 : 1;
+        for (let k = 0; k < 5; k++) x[i + k] += vz * Math.pow(-0.75, k);
+      }
+    }
+    return x;
+  }
+
+  /* Noise Blanker: erkennt kurze Spitzen und tastet das Signal währenddessen aus */
+  function noiseBlanker(x) {
+    const betrag = Array.from(x, Math.abs).sort(function (a, b) { return a - b; });
+    const schwelle = Math.max(0.35, 7 * betrag[Math.floor(betrag.length / 2)]);
+    const y = new Float32Array(x);
+    for (let i = 0; i < x.length; i++) {
+      if (Math.abs(x[i]) > schwelle) {
+        for (let k = Math.max(0, i - 3); k < Math.min(x.length, i + 8); k++) y[k] = 0;
+      }
+    }
+    return y;
+  }
+
+  /* Schnelle Fourier-Transformation, Länge muss eine Zweierpotenz sein */
+  function fft(re, im, invers) {
+    const n = re.length;
+    for (let i = 1, j = 0; i < n; i++) {
+      let bit = n >> 1;
+      for (; j & bit; bit >>= 1) j ^= bit;
+      j ^= bit;
+      if (i < j) {
+        let t = re[i]; re[i] = re[j]; re[j] = t;
+        t = im[i]; im[i] = im[j]; im[j] = t;
+      }
+    }
+    for (let len = 2; len <= n; len <<= 1) {
+      const w = (invers ? 2 : -2) * Math.PI / len;
+      for (let i = 0; i < n; i += len) {
+        for (let k = 0; k < len / 2; k++) {
+          const c = Math.cos(w * k), s = Math.sin(w * k);
+          const a = i + k, b = a + len / 2;
+          const xr = re[b] * c - im[b] * s, xi = re[b] * s + im[b] * c;
+          re[b] = re[a] - xr; im[b] = im[a] - xi;
+          re[a] += xr; im[a] += xi;
+        }
+      }
+    }
+    if (invers) for (let i = 0; i < n; i++) { re[i] /= n; im[i] /= n; }
+  }
+
+  /* Noise Reduction: schätzt das Rauschen je Frequenz und dämpft, was nicht darüber liegt */
+  function noiseReduction(x) {
+    const F = 256, HOP = 64, N = x.length, H = F / 2 + 1;
+    const bloecke = Math.floor(N / HOP);
+    const fenster = new Float32Array(F);
+    for (let i = 0; i < F; i++) fenster[i] = Math.sin(Math.PI * (i + 0.5) / F);
+    const R = [], I = [], P = [];
+    for (let b = 0; b < bloecke; b++) {
+      const re = new Float32Array(F), im = new Float32Array(F), p = new Float32Array(H);
+      for (let i = 0; i < F; i++) re[i] = x[(b * HOP + i) % N] * fenster[i];
+      fft(re, im, false);
+      for (let k = 0; k < H; k++) p[k] = re[k] * re[k] + im[k] * im[k];
+      R.push(re); I.push(im); P.push(p);
+    }
+    /* mittlerer Rauschpegel aus allen Frequenzen: der grösste Teil enthält kein Nutzsignal */
+    const alle = [];
+    for (let b = 0; b < bloecke; b += 4) for (let k = 4; k < H - 4; k++) alle.push(P[b][k]);
+    alle.sort(function (a, b) { return a - b; });
+    const rauschen = alle[Math.floor(alle.length / 2)] / Math.LN2;
+    const y = new Float32Array(N), norm = new Float32Array(N);
+    let vorher = new Float32Array(H);
+    for (let b = 0; b < bloecke; b++) {
+      const g = new Float32Array(H);
+      for (let k = 0; k < H; k++) {
+        let s = 0, n = 0;
+        for (let db = -2; db <= 2; db++) for (let dk = -1; dk <= 1; dk++) {
+          if (k + dk < 0 || k + dk >= H) continue;
+          s += P[(b + db + bloecke) % bloecke][k + dk]; n++;
+        }
+        const snr = s / n / rauschen;
+        const ziel = Math.max(0.06, Math.min(1, (snr - 2.2) / 2));
+        g[k] = 0.5 * vorher[k] + 0.5 * ziel;
+      }
+      vorher = g;
+      const re = R[b], im = I[b];
+      for (let k = 0; k < H; k++) {
+        re[k] *= g[k]; im[k] *= g[k];
+        if (k > 0 && k < F / 2) { re[F - k] *= g[k]; im[F - k] *= g[k]; }
+      }
+      fft(re, im, true);
+      for (let i = 0; i < F; i++) {
+        const j = (b * HOP + i) % N;
+        y[j] += re[i] * fenster[i];
+        norm[j] += fenster[i] * fenster[i];
+      }
+    }
+    for (let i = 0; i < N; i++) y[i] /= norm[i] || 1;
+    return y;
+  }
+
+  const signale = {};   // berechnete Varianten, z. B. "rauschen10" = NR ein, NB aus
+
+  function berechne(stoerung) {
+    if (signale[stoerung + "00"]) return;
+    const x = empfang(morsesignal().signal, stoerung);
+    const nb = noiseBlanker(x);
+    signale[stoerung + "00"] = x;
+    signale[stoerung + "01"] = nb;
+    signale[stoerung + "10"] = noiseReduction(x);
+    signale[stoerung + "11"] = noiseReduction(nb);
+  }
+
+  let audio = null, spieler = null;
+  const el = function (id) { return document.getElementById("nrnb-" + id); };
+
+  function auswahl() {
+    const st = document.querySelector('input[name="nrnb-stoerung"]:checked').value;
+    return { stoerung: st, key: st + (el("nr").checked ? "1" : "0") + (el("nb").checked ? "1" : "0") };
+  }
+
+  /* Stopp-Knopf leuchtet rot, solange der Ton läuft, sonst ist er grau */
+  function stoppKnopf(aktiv) {
+    const b = el("stop");
+    b.disabled = !aktiv;
+    b.classList.toggle("btn-primary", aktiv);
+    b.classList.toggle("btn-secondary", !aktiv);
+    b.style.boxShadow = aktiv ? "0 0 10px 3px rgba(255, 60, 40, 0.75)" : "none";
+  }
+
+  /* Ist die Seite in mehreren Tabs offen, spielt immer nur ein Tab.
+     Abspielen und Stopp beenden den Ton auch in den anderen Tabs. */
+  const kanal = window.BroadcastChannel ? new BroadcastChannel("nrnb") : null;
+  if (kanal) kanal.onmessage = stopp;
+
+  function stopp() {
+    if (!spieler) return;
+    stoppKnopf(false);
+    const t = audio.currentTime;
+    spieler.forEach(function (s) {
+      s.gain.gain.cancelScheduledValues(t);
+      s.gain.gain.setTargetAtTime(0, t, 0.01);
+      s.quelle.stop(t + 0.08);
+    });
+    spieler = null;
+  }
+
+  /* Alle vier Varianten laufen gleichzeitig, nur die gewählte ist hörbar.
+     So lässt sich ohne Unterbruch umschalten. */
+  function start() {
+    if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+    audio.resume();
+    stopp();
+    const st = auswahl().stoerung;
+    if (kanal) kanal.postMessage("stopp");
+    berechne(st);
+    const beginn = audio.currentTime + 0.05;
+    spieler = ["00", "01", "10", "11"].map(function (v) {
+      const daten = signale[st + v];
+      const puffer = audio.createBuffer(1, daten.length, RATE);
+      puffer.getChannelData(0).set(daten);
+      const quelle = audio.createBufferSource(), gain = audio.createGain();
+      quelle.buffer = puffer; quelle.loop = true;
+      gain.gain.value = 0;
+      quelle.connect(gain); gain.connect(audio.destination);
+      quelle.start(beginn);
+      return { key: st + v, stoerung: st, quelle: quelle, gain: gain };
+    });
+    stoppKnopf(true);
+    anzeigen();
+  }
+
+  function zeichnen(daten) {
+    const c = el("bild"), g = c.getContext("2d"), mitte = c.height / 2;
+    g.clearRect(0, 0, c.width, c.height);
+    g.strokeStyle = "#009ee0";
+    g.beginPath();
+    for (let px = 0; px < c.width; px++) {
+      let lo = 1, hi = -1;
+      for (let i = Math.floor(px * RATE / c.width); i < (px + 1) * RATE / c.width; i++) {
+        lo = Math.min(lo, daten[i]); hi = Math.max(hi, daten[i]);
+      }
+      g.moveTo(px + 0.5, mitte - Math.min(1, hi) * mitte * 0.95 - 0.5);
+      g.lineTo(px + 0.5, mitte - Math.max(-1, lo) * mitte * 0.95 + 0.5);
+    }
+    g.stroke();
+  }
+
+  const TEXTE = {
+    rauschen00: "Das Morsesignal ist von Rauschen überlagert.",
+    rauschen10: "NR ein: Das Rauschen wird deutlich leiser, das Morsesignal bleibt.",
+    rauschen01: "NB ein: Kein Unterschied, denn Rauschen besteht nicht aus kurzen, starken Impulsen.",
+    rauschen11: "NR und NB ein: Die Verbesserung kommt allein von der NR.",
+    impulse00: "Das Morsesignal ist von Knackstörungen überlagert.",
+    impulse10: "NR ein: Die Knackstörungen bleiben hörbar, dafür ist die NR nicht gemacht.",
+    impulse01: "NB ein: Die Impulse werden ausgetastet, das Morsesignal ist wieder klar hörbar.",
+    impulse11: "NB und NR ein: Der NB entfernt die Impulse, die NR den Rest des Rauschens."
+  };
+
+  function anzeigen() {
+    const a = auswahl();
+    berechne(a.stoerung);
+    if (spieler && spieler[0].stoerung !== a.stoerung) { start(); return; }
+    if (spieler) {
+      spieler.forEach(function (s) {
+        s.gain.gain.setTargetAtTime(s.key === a.key ? 0.6 : 0, audio.currentTime, 0.01);
+      });
+    }
+    zeichnen(signale[a.key]);
+    el("text").textContent = TEXTE[a.key];
+  }
+
+  el("play").addEventListener("click", start);
+  el("stop").addEventListener("click", function () {
+    stopp();
+    if (kanal) kanal.postMessage("stopp");
+  });
+  document.querySelectorAll('input[name="nrnb-stoerung"], #nrnb-nr, #nrnb-nb').forEach(function (e) {
+    e.addEventListener("change", anzeigen);
+  });
+  anzeigen();
+})();
+</script>

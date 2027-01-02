@@ -14,15 +14,15 @@ Mostrare il nominativo HB-PBW nell'immagine
 
 ---
 
-### Nominativo radioamatoriale
+## Nominativo radioamatoriale
 
 * Viene assegnato un nominativo personale
 * Unico a livello mondiale
 * Deve essere annunciato all'inizio di ogni collegamento
-* E ogni 10 minuti durante collegamenti più lunghi
+* Successivamente ripetuto almeno ogni 10 minuti
 
 <note>
-OUUS Art. 2, par. 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
+OUUS Art. 2, comma 1. In Liechtenstein, Germania e Austria anche alla fine del collegamento.
 </note>
 
 ---

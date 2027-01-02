@@ -1,40 +1,38 @@
 <left>
-* Impianto trasmittente radioamatoriale in funzionamento automatico
-* Trasmissioni ripetitive continue
-* Per osservazioni di intensità di campo o prove di ricezione
-* Può trovarsi anche su satelliti
+* Impianto trasmittente radioamatoriale a funzionamento automatico
+* Emissioni costantemente ripetute
+* Per osservazioni dell'intensità di campo o tentativi di ricezione
+* Può anche trovarsi su satelliti
 </left>
 <right>
 * Frequenza assegnata in modo fisso
-* Posizione fissa
-* Nominativo trasmesso a intervalli regolari
-* Generalmente in telegrafia Morse
+* Posizione solitamente fissa
+* Nominativo a intervalli regolari
+* Solitamente in telegrafia Morse
 </right>
 
 ---
-[question:VD119]
----
 
-## Utilizzo delle Bake
-* Ricevibilità dipendente dalle condizioni mutevoli di propagazione
+## Utilizzo dei beacon
+* Ricevibilità dipendente dalle mutevoli condizioni di propagazione
 * Indicatore della fattibilità di un collegamento radio
-* Testare la riflessione sulle aurore boreali nella banda VHF tramite «bake Aurora»
-* Verificare l’orientamento delle antenne tramite rilevamento direzionale
+* Testare la riflessione sulle aurore polari nella banda VHF tramite «beacon aurorali»
+* Verificare l'orientamento dell'antenna tramite radiogoniometria
 
 <note>
-* Se si sente una bake in onde corte proveniente dall’America del Sud, allora è possibile anche un collegamento radio verso quella direzione
+* Se si sente un beacon in onde corte dal Sud America, allora le condizioni per un collegamento radio verso quella direzione possono essere favorevoli
 </note>
 
 ---
 [question:BE409]
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
-## Progetto Internazionale delle Bake (IBP)
+## Progetto internazionale dei beacon (IBP)
 <left>
-* Numero elevato di bake distribuite su tutti i continenti
-* Trasmettono in sequenza temporale prestabilita una dopo l’altra
-* Tutte sulla stessa frequenza
+* Maggior numero di beacon distribuiti su tutti i continenti
+* Trasmettono in una sequenza temporale prestabilita una dopo l'altra
+* Ogni beacon per 10 secondi su cinque bande
 </left>
 <right>
 | l: Banda | X: Banda di frequenza |
@@ -43,15 +41,12 @@
 | $\qty{15}{\meter}$ | $\qtyrange{21149}{21151}{\kilo\hertz}$ |
 | $\qty{17}{\meter}$ | $\qtyrange{18109}{18111}{\kilo\hertz}$ |
 | $\qty{20}{\meter}$ | $\qtyrange{14099}{14101}{\kilo\hertz}$ |
-[table:n_baken_frequenzbereiche:Bande di frequenza per le bake secondo il piano delle bande IARU]
+[table:n_baken_frequenzbereiche:Bande di frequenza per le beacon secondo il piano delle bande IARU]
   
 <fragment>
-Non effettuare trasmissioni radio in queste bande!
+Non effettuare alcuna attività di trasmissione lì!
 </fragment>
 </right>
 <note>
 * Utile per ottenere rapidamente una panoramica delle condizioni di propagazione
 </note>
-
----
-[question:BE410]

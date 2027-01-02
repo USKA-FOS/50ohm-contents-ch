@@ -1,0 +1,1982 @@
+{
+    "AB109": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "AB108": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB209": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB302": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB303": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB403": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB404": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB405": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB406": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB407": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB503": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AB601": {
+        "type": "QuestionFourCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AC211": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.75,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC303": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC304": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC405": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AC406": {
+        "type": "QuestionFourCol",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AC509": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC510": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC511": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC515": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC516": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC517": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "AC518": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC519": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC520": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC521": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC522": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AC524": {
+        "type": "QuestionFourCol",
+        "qscale": 1.0,
+        "ascale": 0.9,
+        "sscale": 0.2
+    },
+    "AD106": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD107": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD108": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD109": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD110": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD111": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD112": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD113": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD114": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD115": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD201": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD202": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD203": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD204": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD205": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD207": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD208": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD209": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD210": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD211": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD212": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD218": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD219": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD227": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD228": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD301": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD302": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD303": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD304": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD305": {
+        "type": "QuestionFourCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AD306": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD307": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD308": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD309": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD311": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD312": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD314": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD315": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD316": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD317": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD318": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD321": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD323": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD324": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD325": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD401": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD402": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD403": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD404": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD406": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD408": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.2
+    },
+    "AD409": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD410": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD411": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD412": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD413": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD414": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD415": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD416": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD501": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD502": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD503": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD504": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD505": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD506": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD507": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD508": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD509": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD614": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD615": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD616": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD617": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD618": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD619": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD620": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD702": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD703": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD704": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD801": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD802": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD803": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD804": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD805": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AD806": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE101": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE201": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE202": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE203": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE207": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE214": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AE401": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF107": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF108": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF117": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF120": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF118": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF119": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF201": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF202": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF207": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF209": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF210": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF223": {
+        "type": "QuestionFourCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF230": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF231": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF301": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF310": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF305": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF306": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF307": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF308": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF309": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF312": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF402": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF406": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF407": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF408": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF409": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF410": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF411": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF413": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF414": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF415": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF416": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF417": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF418": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF419": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF420": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF421": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF422": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF423": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.9,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF424": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.9,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF425": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF426": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF427": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF428": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF501": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF502": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF601": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF602": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF603": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF604": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF612": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF613": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF614": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF620": {
+        "type": "QuestionPictureLeft",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF623": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF625": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "AF626": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "AF627": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "AF628": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "AF629": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "AF632": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF701": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF702": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF703": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF704": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AF705": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG106": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG107": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG117": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG120": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG121": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG122": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG123": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG124": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG203": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG204": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG205": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG206": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG213": {
+        "type": "Question",
+        "qscale": 0.75,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG214": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG217": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG220": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG221": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG406": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG407": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG408": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG409": {
+        "type": "Question",
+        "qscale": 0.35,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG410": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG413": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG414": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG415": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG419": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG421": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG422": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG423": {
+        "type": "QuestionPictureSmall",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG424": {
+        "type": "QuestionPictureSmall",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AG428": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI207": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI208": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI305": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI306": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI101": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI102": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI402": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI601": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI604": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI605": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI606": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI607": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI608": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI609": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI610": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI611": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI612": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AI613": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "AJ118": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 0.9,
+        "sscale": 0.25
+    },
+    "AJ207": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AJ208": {
+        "type": "QuestionTwoCol",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "AJ221": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EB101": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB105": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB202": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB206": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB306": {
+        "type": "Question",
+        "qscale": 0.75,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB307": {
+        "type": "Question",
+        "qscale": 0.75,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EB310": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EC109": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EC110": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EC111": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EC201": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EC301": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EC302": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EC307": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EC509": {
+        "type": "Question",
+        "qscale": 1.0,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "EC510": {
+        "type": "Question",
+        "qscale": 1.0,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "EC511": {
+        "type": "Question",
+        "qscale": 1.0,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "EC512": {
+        "type": "Question",
+        "qscale": 1.0,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "EC513": {
+        "type": "Question",
+        "qscale": 1.0,
+        "ascale": 0.5,
+        "sscale": 0.5
+    },
+    "EC517": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EC520": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EC605": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EC612": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EC613": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EC614": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EC615": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "ED101": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "ED102": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "ED210": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "ED213": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "ED304": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "ED402": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EE101": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EE406": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EE407": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EF216": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EF302": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EF307": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EF504": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EG214": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EG215": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EG408": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "EI102": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EI303": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EJ117": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EJ206": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "EJ207": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "EJ208": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB102": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NB207": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NB401": {
+        "type": "QuestionTwoCol",
+        "qscale": 1.0,
+        "ascale": 0.75,
+        "sscale": 0.5
+    },
+    "NB402": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB403": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB404": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB405": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB505": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB504": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB702": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NB703": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.25
+    },
+    "NC201": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NC404": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NE205": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NE206": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NE207": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NE208": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NE209": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NG108": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NG105": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NG302": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NG107": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NF101": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NF103": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF104": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF105": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF106": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF201": {
+        "type": "Question",
+        "qscale": 0.5,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF401": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF403": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NF102": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NH303": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NB204": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NB205": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "NI103": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "NI104": {
+        "type": "QuestionPictureTwo",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 0.5
+    },
+    "BE204": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "BE205": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "BE206": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "BE207": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "BE208": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    },
+    "BE209": {
+        "type": "QuestionPictureLeft",
+        "qscale": 1.0,
+        "ascale": 1.0,
+        "sscale": 1.0
+    }
+}

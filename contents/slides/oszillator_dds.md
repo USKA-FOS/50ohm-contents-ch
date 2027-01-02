@@ -1,20 +1,22 @@
-[picture:438:a_oszillator_dds:schema a blocchi per Sintesi Digitale Diretta]
+### DDS
 
-* Generazione di segnali periodici a banda limitata con elevata risoluzione di frequenza
-* Tecnologia all'avanguardia per la generazione di segnali
-* La frequenza è regolabile con precisione elevata
-* È possibile generare direttamente modulazioni FM e PM
+[picture:1082:a_oszillator_dds:Schema a blocchi di una sintesi digitale diretta (DDS)]
 
---- style=«font-size: smaller;»
-[picture:438:a_oszillator_dds:schema a blocchi per Sintesi Digitale Diretta]
+* Generazione di segnali periodici, a banda limitata, con alta risoluzione in frequenza
+* Stato dell'arte per la generazione di segnali
+* La frequenza è regolabile in modo molto fine
+* FM e PM possono essere generate direttamente
 
-* Un generatore di clock con frequenza fissa fa avanzare un contatore di indirizzi
-* Al superamento del valore massimo, il contatore di indirizzi riparte da zero
-* Da una tabella di lookup del seno viene estratto un valore digitale predefinito del seno
-* Questo valore viene convertito in un segnale analogico tramite un registro e un convertitore D/A
+--- style="font-size: smaller;"
+[picture:1082:a_oszillator_dds:Schema a blocchi di una sintesi digitale diretta (DDS)]
+
+* Un generatore di clock a frequenza fissa fa incrementare un contatore di indirizzi
+* In caso di overflow, il contatore di indirizzi riparte dall'inizio
+* Da una tabella di ricerca sinusoidale viene emesso un valore sinusoidale digitale predefinito
+* Questo valore viene convertito in un segnale analogico tramite un registro in un convertitore D/A
 
 <note>
-Il principio di funzionamento non è rilevante per l'esame, è sufficiente riconoscere lo schema a blocchi
+Il principio di funzionamento non è rilevante per l'esame, solo lo schema a blocchi deve essere riconosciuto
 </note>
 
 ---

@@ -1,9 +1,9 @@
-Le alte tensioni alternate sono pericolose, e questo vale ovviamente anche per le alte tensioni alternate ad alta frequenza. Possono causare aritmie cardiache, *ustioni e altre lesioni*. Anche in casi apparentemente innocui, il contatto può provocare spavento o contrazioni muscolari involontarie. La conseguenza potrebbe essere, ad esempio, una caduta dalla scala. Si tratterebbe di un incidente secondario. In linea teorica, tutto ciò potrebbe portare alla morte.
+Le alte tensioni alternate sono pericolose; ciò vale ovviamente anche per le alte tensioni alternate ad alta frequenza. Le tensioni ad alta frequenza causano soprattutto *ustioni*, anche in profondità nei tessuti, *e altre lesioni*. Con la tensione di rete si aggiunge il rischio di aritmie cardiache. Anche nei casi innocui, al contatto ci si può spaventare o irrigidire. La conseguenza può essere, ad esempio, una caduta dalla scala. Sarebbe un incidente secondario. In linea di principio, tutto ciò può portare alla morte.
 
-Pertanto, vale sempre la regola: non si tocca un'antenna in funzione!
+Per questo vale sempre: un'antenna trasmittente in funzione non si tocca!
 
 <danger>
-I *«pericoli derivanti dalla corrente elettrica»* sono già stati trattati nella sezione 6.4.
+I pericoli della corrente elettrica sono trattati separatamente nella sezione [sec:gefahren].
 </danger>
 
 [question:EK202]

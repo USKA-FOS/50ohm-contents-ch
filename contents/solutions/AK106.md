@@ -1,21 +1,21 @@
 ## Formule necessarie
 
-Formule da utilizzare dagli strumenti della Bundesnetzagentur per il calcolo della distanza di sicurezza nel campo lontano:
+Formule da utilizzare dalla raccolta di formule dell'UFCOM per il calcolo della distanza di sicurezza nel campo lontano:
 
 $d = \frac{\sqrt{\qty{30}{\ohm} \cdot P_\mathrm{EIRP}}}{E}$
 
-e per la relazione tra potenza EIRP e ERP:
+e per la relazione tra potenza del trasmettitore $P_\mathrm{S}$ ed EIRP:
 
-$P_\mathrm{EIRP} = P_\mathrm{ERP} \cdot 10^{\frac{g_i - a}{10}}$
+$P_\mathrm{EIRP} = P_\mathrm{S} \cdot 10^{\frac{g_i - a}{10}}$
 
 
-## Dati forniti dal testo del problema
+## Dati dalla traccia del problema
 
-1. Poiché si tratta di un dipolo a semionda, vale: $g_i = \qty{2,15}{\dBi}$
-2. La perdita del cavo è trascurabile: $a = \qty{0,0}{\dB}$
-3. La potenza di trasmissione è di 100 watt: $P_\mathrm{ERP} = \qty{100}{\watt}$
-4. Il limite per la distanza di sicurezza per la protezione delle persone è: $E = \qty{28}{\volt\per\meter}$
-5. Si considera la banda dei $\qty{10}{\meter}$: $\lambda = \qty{10}{\meter}$
+1. Poiché si tratta di un dipolo a semionda, vale: $g_i = \qty{2,15}{\dBi}$ 
+2. L'attenuazione del cavo è trascurabile: $a = \qty{0,0}{\dB}$
+3. La potenza del trasmettitore è di 100 watt: $P_\mathrm{S} = \qty{100}{\watt}$
+4. Il limite per la distanza di protezione delle persone è: $E = \qty{28}{\volt\per\meter}$
+5. Viene considerata la banda dei $\qty{10}{\meter}$: $\lambda = \qty{10}{\meter}$
 
 
 ## Passaggi della soluzione

@@ -1,15 +1,16 @@
-% Qui verrà inserita l’intera spiegazione del certificato di idoneità, del nominativo, della designazione dell’autorizzazione – inclusi i link al portale eGov.
+Qui potrebbe essere inserito tutto il materiale relativo al certificato di abilitazione, al nominativo, alla dichiarazione di autorizzazione - denominazione. Inclusi i link a eGov. Solo spiegazioni senza domande. «Esistono diverse denominazioni per la stessa cosa.»
 
-Una volta completato questo corso e superato l’esame per radioamatore, si riceve un *avviso di superamento esame* nonché un *certificato di idoneità radioamatoriale* e si può essere definiti radioamatore. Si può quindi operare una stazione radioamatoriale? La risposta è inequivocabilmente no! È necessario ottenere anche l’*autorizzazione alla partecipazione al servizio di radioamatore*. Solo con il provvedimento di autorizzazione viene assegnato il nominativo personale.
+%YPA/EXR: 261230. Rinomina in Termini, disattiva fino al riempimento. Le traduzioni sono molto laboriose.
 
-<margin>
-[photo:91:n_zulassung_urkunde:Il provvedimento di autorizzazione alla partecipazione al servizio di radioamatore]
-</margin>
+%Il contenuto qui sul nominativo e VN 011 può essere spostato dopo 4.2. A) ha più senso lì comunque e B) non ha senso presentarlo qui prima.
+%Quando si supera l'esame per diventare radioamatore, si riceve un *certificato d'esame* su eGov, nonché un *certificato di abilitazione* e ci si può chiamare radioamatore. Con questo si può gestire una stazione di radioamatore? Chiaramente no! Serve inoltre un'*autorizzazione a partecipare al servizio di radioamatore*. Solo con il decreto di autorizzazione viene assegnato il nominativo personale.
+%TODO: Chiarire la formulazione precisa dei "documenti"
 
-[question:VC106]
 
-Se si ha avuto l’opportunità di leggere riviste di radioamatoriale, ci si sarà forse imbattuti in annunci come «Simon (14) e Sophie (11) hanno superato con successo l’esame presso l’Agenzia federale delle reti di Dortmund l’8 febbraio». La nostra legge sulla radioamatoriale tedesca, infatti, non prevede un’età minima per i radioamatori. Nel § 4 dell’AFuG si legge a questo proposito: «Ogni persona fisica con residenza in Germania può essere ammessa, su richiesta, all’esame tecnico per radioamatori.»
+%<margin>
+%[photo:91:n_zulassung_urkunde:Il decreto di autorizzazione a partecipare al servizio di radioamatore]
+%</margin>
+%Eventualmente inserire foto di documenti e tessere, ecc.
 
-[question:VC108]
 
-[question:VN011]
+

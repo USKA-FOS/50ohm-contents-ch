@@ -1,24 +1,24 @@
-Il termine «NVIS» introdotto nella sezione [sec:ionosphaere_3] viene qui trattato più in dettaglio. Se una frequenza di trasmissione è inferiore alla frequenza critica, allora anche un'onda spaziale irradiata verticalmente verso l'alto viene ancora riflessa dalla ionosfera. Di conseguenza, la zona morta scompare. Questo effetto può essere sfruttato per collegamenti a corto raggio, in cui l'onda di terra non raggiungerebbe più il bersaglio. Prerequisito è però un'antenna per onde corte che irradi con l'angolo più ripido possibile verso l'alto. Si parla quindi di questa riflessione nella ionosfera come di *«NVIS»*, dall'inglese: Near Vertical Incidence Skywave. O in italiano: onda spaziale con angolo di incidenza quasi verticale.
+Il termine «NVIS» introdotto nella sezione [sec:ionosphaere_3] viene qui trattato più nel dettaglio. Se una frequenza di trasmissione è inferiore alla frequenza critica, anche un'onda spaziale irradiata verticalmente verso l'alto viene riflessa dalla ionosfera. Di conseguenza, la zona morta scompare. Questo effetto può essere sfruttato per collegamenti a corto raggio, dove l'onda di terra non raggiungerebbe più la destinazione. È tuttavia necessario un'antenna a onde corte che irradi con un angolo il più possibile ripido verso l'alto. In caso di una successiva riflessione nella ionosfera, si parla di *«NVIS»* dall'inglese: Near Vertical Incidence Skywave. O in italiano: onda spaziale con angolo di incidenza quasi verticale.
 
 <indepth>
-Se si appendesse un dipolo orizzontale più in alto, allora a causa del ritardo nella riflessione e dello sfasamento che ne consegue, l'onda riflessa porterebbe in parte a un'annullamento in direzione dello zenit e corrispondentemente produrrebbe un guadagno in una direzione di irradiazione più piatta, il che però nella comunicazione NVIS non è affatto desiderato. Allo stesso modo sono inadatte le antenne verticali, poiché queste avrebbero un angolo di irradiazione piatto.
+Se si alza un dipolo orizzontale, a causa del ritardo nella riflessione e dello sfasamento che ne consegue, l'onda riflessa porterebbe parzialmente a un'annullamento verso lo zenit e quindi a un guadagno in una direzione di irradiazione più piatta, il che però non è affatto desiderato nella comunicazione NVIS. Allo stesso modo sono inadatte le antenne verticali, poiché avrebbero un angolo di irradiazione piatto.
 </indepth>
 
 ---
 
-Specialmente nelle comunicazioni di emergenza, i collegamenti NVIS hanno il vantaggio di poter superare ostacoli (ad esempio terreno montuoso). Come antenne sono adatti dipoli orizzontali, che vengono appesi a un'altezza di montaggio massima di un quarto di lunghezza d’onda. In questo modo la superficie terrestre agisce da riflettore e assicura così un guadagno in direzione del cielo, verticalmente verso l'alto (cioè in direzione dello zenit).
+Soprattutto nelle comunicazioni di emergenza, i collegamenti NVIS hanno il vantaggio di poter superare ostacoli (ad esempio terreno montuoso). Come antenne sono adatti dipoli orizzontali, sospesi a un'altezza massima di un quarto di lunghezza d’onda. In questo modo la superficie terrestre funge da riflettore e garantisce un guadagno verso il cielo, verticalmente verso l'alto (cioè verso lo zenit).
 
 <attention>
-NVIS permette collegamenti radio regionali in onde corte, senza dipendere da stazioni ripetitrici o altre infrastrutture di comunicazione.
+L'NVIS consente collegamenti radio regionali a onde corte senza dipendere da stazioni ripetitrici o altre infrastrutture di comunicazione.
 
-In Svizzera, le Alpi e le numerose valli rappresentano sfide particolari per le comunicazioni radio. Le catene montuose possono rendere difficili o impedire collegamenti radio diretti. NVIS può qui essere un utile complemento ad altre procedure di radioemergenza, poiché permette di raggiungere anche regioni che sono difficilmente accessibili tramite collegamenti diretti VHF e UHF. Specialmente in caso di guasto della consueta infrastruttura di comunicazione, questa possibilità di collegamento indipendente può essere di importanza.
+In Svizzera, le Alpi e le numerose valli rappresentano sfide particolari per le comunicazioni radio. Le catene montuose possono rendere difficili o impedire collegamenti radio diretti. L'NVIS può qui essere un utile complemento ad altre procedure di emergenza, poiché permette di raggiungere anche regioni che sono difficilmente accessibili tramite collegamenti VHF e UHF diretti. Soprattutto in caso di guasto dell'infrastruttura di comunicazione abituale, questa possibilità di collegamento indipendente può essere importante.
 
-Allo stesso tempo, le bande VHF e UHF svolgono un ruolo importante nelle comunicazioni di emergenza svizzere. Con apparecchi portatili e mobili si possono stabilire collegamenti locali e regionali direttamente o tramite stazioni ripetitrici disponibili. Queste bande permettono l'uso di attrezzature compatte e portatili e sono quindi di grande importanza per le comunicazioni di emergenza.
-  
-Ti interessa la radioemergenza e vorresti saperne di più o partecipare attivamente? Ulteriori informazioni le trovi presso [USKA EmComm (Radioemergenza)](https://uska.ch/de/funkamateure/notfunk/).
+Allo stesso tempo, le bande VHF e UHF svolgono un ruolo importante nelle comunicazioni di emergenza svizzere. Con apparecchi radio portatili e mobili è possibile stabilire collegamenti locali e regionali direttamente o tramite stazioni ripetitrici disponibili. Queste bande consentono l'uso di apparecchiature compatte e portatili e sono quindi di grande importanza per le comunicazioni di emergenza.
+
+Sei interessato alle comunicazioni di emergenza e vuoi saperne di più o partecipare attivamente? Ulteriori informazioni le trovi presso [USKA EmComm (Comunicazioni di emergenza)](https://uska.ch/de/funkamateure/notfunk/).
 </attention>
 
-Le antenne NVIS sono quindi tipicamente dipoli orizzontali, che vengono appesi relativamente bassi in relazione alla lunghezza d’onda utilizzata.
+Le antenne NVIS sono quindi tipicamente dipoli orizzontali, sospesi relativamente bassi rispetto alla lunghezza d’onda utilizzata.
 
 [question:AG125]
 [question:AG224]

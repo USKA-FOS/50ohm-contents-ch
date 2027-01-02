@@ -5,29 +5,29 @@ I materiali possono essere suddivisi in tre gruppi:
 3. Semiconduttori
 
 <note>
-* Conduttori e isolanti verranno trattati nelle prossime slide
-* I semiconduttori saranno affrontati più avanti nella sezione dedicata alle resistenze
+* Conduttori e isolanti sono trattati nelle prossime diapositive
+* I semiconduttori vengono trattati più avanti nella sezione dopo le resistenze
 </note>
 
 ---
 
 ## Conduttori
 
-* Conducono corrente elettrica
-* Sono generalmente composti da metalli
-* Alcuni conducono meglio di altri
+* Conducono la corrente elettrica
+* Sono generalmente di metallo
+* Alcuni conducono la corrente meglio di altri
 
 <note>
 * Anche l'acqua salata può condurre corrente
-* La conduttività dipende dalla struttura atomica e dalla quantità di elettroni liberi
-* La *resistenza* è l'inverso della conduttività: materiali con buona conduttività hanno una bassa resistenza, quelli con scarsa conduttività hanno un'alta resistenza
+* La conduttività dipende dalla struttura atomica e dalla quantità di elettroni liberamente mobili
+* La *resistenza* è l'opposto della conduttività: i materiali buoni conduttori hanno una bassa resistenza, quelli cattivi conduttori hanno un'alta resistenza
 </note>
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
-### Conduttori, ordinati dal migliore al peggiore
+### Conduttori, ordinati da particolarmente buoni a meno buoni
 
-| c:Ordine | X:Materiale |
+| c:Ordnung | X:Material |
 | 1 | *Argento* |
 | 2 | *Rame* |
 | 3 | Oro |
@@ -38,8 +38,8 @@ I materiali possono essere suddivisi in tre gruppi:
 [table:leiter:Alcuni materiali conduttori]
 
 <note>
-* Lo stagno viene utilizzato per la saldatura grazie al suo basso punto di fusione
-* Per le domande d'esame, ricordare l'ordine: argento, rame, stagno
+* Lo stagno viene usato per la saldatura perché ha un basso punto di fusione
+* Ricordare l'ordine argento, rame, stagno per le domande d'esame
 </note>
 
 ---
@@ -54,24 +54,24 @@ I materiali possono essere suddivisi in tre gruppi:
 
 ## Isolanti
 
-* Non conducono corrente elettrica
-* Detto anche *isolatori*
+* Non conducono la corrente elettrica
+* Chiamati anche *isolatori*
 
---- style=«font-size: 0.7em;»
+--- style="font-size: 0.7em;"
 
 ### Isolatori
 
-| l: Denominazione | l: Abbreviazione |
+| l: Bezeichnung | l: Abkürzung |
 | *Porcellana* | |
 | *Polietilene* | *PE* |
 | *Polistirene* | *PS* |
 | Sughero | |
-| Cloruro di polivinile | PVC |
+| Polivinilcloruro | PVC |
 | Politetrafluoroetilene | PTFE |
 [table:nichtleiter:Alcuni materiali non conduttori]
 
 <note>
-* La porcellana viene utilizzata come isolante nelle linee ad alta tensione
+* La porcellana viene usata come isolatore nelle linee ad alta tensione
 </note>
 
 ---

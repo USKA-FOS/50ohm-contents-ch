@@ -1,20 +1,24 @@
-<left>
-Nel trasferimento delle informazioni si distinguono fondamentalmente metodi analogici e digitali.
+--- style="font-size: 0.8em;"
+## Analogico e digitale
 
-* *Digitale*: a gradini, solo valori specifici, senza valori intermedi
+<left>
+Nella trasmissione delle informazioni si distingue fondamentalmente tra metodi analogici e digitali.
+
+* *Digitale*: a gradini, solo valori specifici, nessun valore intermedio
 * *Analogico*: continuo, qualsiasi valore intermedio
 </left>
 <right>
-[picture:411:n_digital_einleitung_digitales_signal:segnale digitale (a gradini)]
-[picture:408:n_digital_einleitung_analoges_signal:segnale analogico (continuo)]
+[picture:411:n_digital_einleitung_digitales_signal:Segnale digitale (a gradini)]
+[picture:408:n_digital_einleitung_analoges_signal:Segnale analogico (continuo)]
 </right>
 <note>
 Digitus (latino): dito
-analogos (greco antico): corrispondente, simile, proporzionale, adatto, analogo
+analogos (greco antico): corrispondente, dello stesso tipo, proporzionale, adatto, simile
 </note>
 
 ---
+## Trasmissione digitale in radio
 
-* Nel campo delle radio, ad esempio, può essere ottenuto tramite livelli di ampiezza fissi (25 %, 50 %, 75 %, 100 %)
-* Molti metodi di trasmissione quotidiani operano ormai in digitale
-  * Ad esempio, WLAN, LTE o DVB
+* In radio, ad esempio, raggiungibile tramite livelli di ampiezza fissi (25 %, 50 %, 75 %, 100 %)
+* Molti metodi di trasmissione nella vita quotidiana ormai funzionano in digitale
+  * ad es. WLAN, LTE o DVB

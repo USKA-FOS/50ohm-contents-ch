@@ -7,11 +7,11 @@ Il campo elettromagnetico di un'antenna può essere suddiviso, come mostrato nel
 %[photo:80:n_Bewertungsverfahren:In questo documento sono descritte le procedure di valutazione.]
 %</tip>
 
-[picture:1113:a_nahfernfeld:Definizioni delle distanze per il campo vicino e il campo lontano secondo l'Agenzia federale delle reti (BNetzA).]
+[picture:1113:a_nahfernfeld:Definizioni delle distanze per il campo vicino e il campo lontano.]
 
 ---
 
-Secondo la raccolta di formule, il campo vicino reattivo si estende fino all'inizio del campo lontano, cioè a una distanza di
+Secondo la raccolta di formule, il campo vicino reattivo si estende fino all'inizio del campo vicino radiante, cioè a una distanza di
 
 $d \le \dfrac{\lambda}{2 \cdot \pi}$
 
@@ -21,39 +21,41 @@ $d = \frac{\qty{20}{\meter}}{2 \cdot \pi} \approx \qty{3,18}{\meter}$
 
 In questo esempio, il campo vicino reattivo si estende quindi fino a una distanza di circa $\qty{3,18}{\meter}$ dall'antenna.
 
-Nel campo vicino reattivo di un'antenna, l'intensità del campo elettrico e l'intensità del campo magnetico non hanno una relazione di fase costante tra loro. Cosa significhi esattamente ciò viene spiegato più dettagliatamente nell'approfondimento a fianco.
+---
 
-[question:AK101]
-
-Osservando l'andamento del campo elettrico e magnetico per un'antenna dipolo su queste regioni nella figura [ref:a_dipol_feld_e_h], si nota che le due grandezze di campo non hanno la stessa ampiezza. Il campo elettrico è notevolmente più forte del campo magnetico. Per un'antenna loop magnetica nella figura [ref:a_loop_feld_e_h] è esattamente il contrario: il campo magnetico è notevolmente più forte del campo elettrico.
-
-<margin>
-[picture:1114:a_dipol_feld_e_h:Andamento dell'intensità del campo elettrico e magnetico di un'antenna dipolo attraverso le regioni di campo vicino e campo lontano (logaritmico).]
-[picture:1115:a_loop_feld_e_h:Andamento dell'intensità del campo elettrico e magnetico di un'antenna loop attraverso le regioni di campo vicino e campo lontano (logaritmico).]
-</margin>
+Nel campo vicino reattivo di un'antenna, l'intensità del campo elettrico e l'intensità del campo magnetico non hanno una relazione di fase costante tra loro. Cosa significa ciò, lo spiega il seguente approfondimento.
 
 <indepth>
 Per gli interessati alla matematica, già familiari con i numeri complessi, qui viene spiegato in modo semplificato perché l'intensità del campo elettrico e quella del campo magnetico nel campo vicino reattivo non hanno una relazione di fase indipendente dalla posizione.
-Per un dipolo elettricamente corto, i campi sono composti in modo semplificato da diverse componenti:
+Per un dipolo elettricamente corto, i campi sono composti, in modo semplificato, da diverse componenti:
 
-$ \underline{E}(r)~=~\left( \underbrace{\frac{A}{r^3}}_{\text{quasistatico}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induttivo}} + \underbrace{\frac{C}{r}}_{\text{radiazione}} \right) e^{-jkr}$
+$\begin{split} \underline{E}(r)~=~&\left( \underbrace{\frac{A}{r^3}}_{\text{quasistatico}} + \underbrace{j\,\frac{B}{r^2}}_{\text{induttivo}} \right.\\ &\left. {}+ \underbrace{\frac{C}{r}}_{\text{radiazione}} \right) e^{-jkr} \end{split}$
 
 $ \underline{H}(r)~=~\left( \underbrace{j\,\frac{D}{r^2}}_{\text{induttivo}} + \underbrace{\frac{F}{r}}_{\text{radiazione}} \right) e^{-jkr}. $
 
-Le grandezze sottolineate sono complesse e descrivono, oltre all'ampiezza, anche la fase delle rispettive componenti del campo. Fattori come $j$ o $-j$ nelle equazioni complete del campo corrispondono a sfasamenti di $\qty{90}{\degree}$ rispettivamente $\qty{-90}{\degree}$.
+Le grandezze sottolineate sono complesse e descrivono, oltre all'intensità, anche la fase delle rispettive componenti del campo. Fattori come $j$ o $-j$ nelle equazioni complete del campo corrispondono a sfasamenti di $\qty{90}{\degree}$ rispettivamente $\qty{-90}{\degree}$.
 
 Poiché le singole componenti diminuiscono con la distanza $r$ a velocità diverse, il loro rapporto reciproco cambia. Di conseguenza, anche la differenza di fase tra l'intensità del campo elettrico e quella del campo magnetico nel campo vicino dipende dalla distanza, dalla direzione e dalla forma dell'antenna.
 
 Per una comprensione completa, è necessario considerare le singole componenti vettoriali delle equazioni di campo. Queste relazioni vanno ben oltre i contenuti di apprendimento per la concessione HB9 e non sono rilevanti per l'esame.
 </indepth>
 
-Specialmente nel campo vicino reattivo, a causa delle forti componenti di campo elettrico o magnetico, che diminuiscono rapidamente con l'aumentare della distanza, possono verificarsi elevate intensità di campo locali. Questa regione è chiamata *reattiva* perché una grande parte dell'energia del campo non viene irradiata, ma oscilla avanti e indietro tra l'antenna e il campo. Proprio come in un condensatore (campo elettrico) o in una bobina (campo magnetico), l'energia immagazzinata nel campo vicino reattivo non viene consumata, ma restituita all'antenna con uno sfasamento – questa oscillazione tra campo e antenna corrisponde alla componente reattiva dell'impedenza dell'antenna, mentre solo la componente attiva (resistenza di radiazione) descrive la potenza effettivamente irradiata.
+[question:AK101]
+
+Osservando l'andamento del campo elettrico e magnetico per un'antenna dipolo su queste regioni nella figura [ref:a_dipol_feld_e_h], si nota che le due grandezze di campo non hanno le stesse ampiezze. Il campo elettrico è molto più forte di quello magnetico. Per un'antenna loop magnetica nella figura [ref:a_loop_feld_e_h] è esattamente il contrario: il campo magnetico è molto più forte di quello elettrico.
+
+<margin>
+[picture:1114:a_dipol_feld_e_h:Andamento dell'intensità del campo elettrico e magnetico di un'antenna dipolo nelle regioni di campo vicino e campo lontano (logaritmico).]
+[picture:1115:a_loop_feld_e_h:Andamento dell'intensità del campo elettrico e magnetico di un'antenna loop nelle regioni di campo vicino e campo lontano (logaritmico).]
+</margin>
+
+Specialmente nel campo vicino reattivo, a causa delle forti componenti di campo elettrico o magnetico che diminuiscono rapidamente con l'aumentare della distanza, possono verificarsi elevate intensità di campo locali. Questa regione è detta *reattiva* perché gran parte dell'energia del campo non viene irradiata, ma oscilla avanti e indietro tra l'antenna e il campo. Proprio come in un condensatore (campo elettrico) o in una bobina (campo magnetico), l'energia immagazzinata nel campo vicino reattivo non viene consumata, ma restituita all'antenna con uno sfasamento – questa oscillazione tra campo e antenna corrisponde alla componente reattiva dell'impedenza dell'antenna, mentre solo la componente attiva (resistenza di radiazione) descrive la potenza effettivamente irradiata.
 
 Nel *campo vicino radiante*, nella regione
 
 $\frac{\lambda}{2\pi} < d < 4\cdot\lambda$
 
-le componenti di campo irradiate diventano sempre più predominanti. L'intensità del campo elettrico e quella del campo magnetico si avvicinano sempre di più nei loro rapporti a quelli del campo lontano. Tuttavia, l'antenna non inizia a irradiare solo in questa regione, ma in linea di principio già prima; è solo che le componenti di campo reattive perdono importanza con l'aumentare della distanza. Per molte considerazioni semplificate, il campo vicino radiante può già essere trattato in modo simile al campo lontano. Su questo torneremo più avanti in modo più dettagliato.
+le componenti di campo irradiate diventano sempre più predominanti. L'intensità del campo elettrico e quella del campo magnetico si avvicinano sempre di più, nel loro rapporto, a quelle del campo lontano. Tuttavia, l'antenna non inizia a irradiare solo in questa regione, ma in generale già prima; è solo che le componenti di campo reattive perdono importanza con l'aumentare della distanza. Per molte considerazioni semplificate, il campo vicino radiante può già essere trattato in modo simile al campo lontano. Su questo torneremo più avanti in dettaglio.
 
 Il *campo lontano* inizia, secondo la definizione qui utilizzata, a una distanza di
 
@@ -69,7 +71,11 @@ $Z_\mathrm{F}(d)=\left|\frac{E(d)}{H(d)}\right|$
 
 La figura [ref:a_feldwellenwiderstand] mostra come l'impedenza d’onda cambi con l'aumentare della distanza dall'antenna. Nel campo vicino reattivo dipende fortemente dalla forma dell'antenna, dalla direzione considerata e dalla distanza. Lì può essere significativamente maggiore o minore dell'impedenza d’onda dello spazio libero.
 
-Nel campo vicino radiante, il rapporto tra intensità del campo elettrico e magnetica si avvicina sempre più al valore dello spazio libero. Nel campo lontano è infine costante e vale approssimativamente:
+<margin>
+[picture:1116:a_feldwellenwiderstand:Andamento dell'impedenza d’onda nelle regioni di campo vicino e campo lontano (logaritmico).]
+</margin>
+
+Nel campo vicino radiante, il rapporto tra intensità del campo elettrico e magnetica si avvicina sempre più al valore dello spazio libero. Nel campo lontano, l'impedenza d’onda è infine costante e vale approssimativamente:
 
 $Z_0 = \sqrt{\dfrac{\mu_0}{\varepsilon_0}} \approx \qty{120\pi}{\ohm} \approx \qty{377}{\ohm}$
 
@@ -85,23 +91,22 @@ La potenza irradiata si distribuisce nel campo lontano sulla superficie di una s
 
 $S = \frac{P_\text{EIRP}}{4\pi d^2}$
 
-Nel campo lontano vale per i valori efficaci dell'intensità del campo elettrico $E$ e dell'intensità del campo magnetico $H$:
+Nel campo lontano, per i valori efficaci dell'intensità del campo elettrico $E$ e dell'intensità del campo magnetico $H$, vale:
 
 $S=E\cdot H=\frac{E^2}{Z_0}$
 
-Dove $Z_0\approx\qty{377}{\ohm}$ è l'impedenza d’onda dello spazio libero. Uguagliando e riordinando otteniamo:
+Dove $Z_0\approx\qty{377}{\ohm}$ è l'impedenza d’onda dello spazio libero. Uguagliando e riordinando si ottiene:
 
 $E=\frac{\sqrt{\dfrac{Z_0}{4\pi}\cdot P_\text{EIRP}}}{d}\approx\frac{\sqrt{\qty{30}{\ohm}\cdot P_\text{EIRP}}}{d}$
 
 Riassumiamo:
 
 * Il campo lontano di una sorgente di radiazione è la regione in cui i vettori dell'intensità del campo elettrico (E), dell'intensità del campo magnetico (H) e la direzione di propagazione sono perpendicolari tra loro e non presentano differenze di fase. Inoltre, l'impedenza d’onda deve corrispondere a quella dello spazio libero.
-* Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda. Tuttavia, il tipo di antenna utilizzata e il suo ambiente giocano un ruolo importante. Per le antenne a filo prevalentemente utilizzate nell'ambito radioamatoriale (ad esempio dipoli), il campo lontano si forma a una distanza di circa $4\cdot\lambda$.
-
-<margin>
-[picture:1116:a_feldwellenwiderstand:Andamento dell'impedenza d’onda attraverso le regioni di campo vicino e campo lontano (logaritmico).]
-</margin>
+* Il confine tra campo lontano e campo vicino dipende principalmente dalla lunghezza d’onda. Tuttavia, il tipo di antenna utilizzata e il suo ambiente giocano un ruolo importante. Per le antenne a filo prevalentemente utilizzate in radioamatoriale (ad es. dipoli), il campo lontano si forma a una distanza di circa $4\cdot\lambda$.
 
 <tip>
-Il fattore $4\pi$ deriva dalla superficie sferica su cui si distribuisce la potenza irradiata nel campo lontano. La superficie di una sfera di raggio $d$ è $A=4\pi d^2$.
+Il fattore $4\pi$ deriva dalla superficie sferica su cui si distribuisce la potenza irradiata nel campo lontano. La superficie di una sfera di raggio $d$ è:
+
+$A = 4\pi \cdot d^2$
 </tip>
+

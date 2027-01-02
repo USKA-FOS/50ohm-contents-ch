@@ -1,1 +1,1 @@
-Questo capitolo illustra i fondamenti e le applicazioni dell'elaborazione digitale del segnale, essenziale per la moderna elaborazione delle informazioni.
+Questo capitolo illustra i fondamenti e le applicazioni dell'elaborazione digitale del segnale, essenziale per l'elaborazione moderna dell'informazione. Impareremo come i segnali analogici vengono campionati e digitalizzati, cosa afferma il teorema di campionamento e come i filtri digitali, la trasformata di Fourier e l'elaborazione I/Q vengono impiegati nei moderni apparecchi radio.

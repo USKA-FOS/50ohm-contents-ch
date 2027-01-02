@@ -1,14 +1,13 @@
 ## Utilizzo commerciale
 
-* Il radioamatoriale non può essere utilizzato a fini economici.
-* È vietato offrire l'uso del radioamatoriale dietro pagamento.
-* Il radioamatoriale non può essere utilizzato per accordi all'interno di un'azienda.
+* Il servizio radioamatoriale non può essere utilizzato a fini economici.
+* È vietato offrire l'uso del servizio radioamatoriale a pagamento.
+* Il servizio radioamatoriale non può essere utilizzato per accordi all'interno di un'azienda.
+* Le comunicazioni relative a negozi giuridici sono vietate.
 
 <note>
 * Esempio: radio taxi
 </note>
 
 ---
-[question:VC114]
----
-[question:VC115]
+[question:VN016]

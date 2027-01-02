@@ -3,30 +3,33 @@
 <html>
     <script src="https://www.50ohm.de/assets/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://www.50ohm.de/assets/chartjs/4.4.1/chart.min.js"></script>
+    <style>.reveal section:has(> p #lambda-sine) :is(p, table) { font-size: 0.75em; } /* Folie: alles sichtbar */</style>
     <p>Qui puoi provare di nuovo tutto. Con il regolatore puoi impostare la lunghezza d’onda $\lambda$. La frequenza viene calcolata automaticamente.</p>
     <table>
         <tr>
             <td>
-                Periodo:
+                Lunghezza d’onda:
             </td>
             <td>
-                <input type="range" class="slider" value="69" min="50" max="1000" id="period">
+                <input type="range" class="slider" value="69" min="50" max="1000" id="lambda-wl">
             </td>
             <td>
-                $\lambda$=<div id="twl" style="display:inline-block;">1s</div> e $f$=<div id="tfrequency" style="display:inline-block;">1Hz</div>
+                $\lambda$=<div id="lambda-twl" style="display:inline-block;">1 s</div> e $f$=<div id="lambda-tfrequency" style="display:inline-block;">1 Hz</div>
           </td>
         </tr>
     </table>
-  <p><canvas id="Sine" style="max-height:200px;"></canvas></p>
+  <p><canvas id="lambda-sine" style="max-height:200px;"></canvas></p>
     
     <script>
         // Script by DL9MJ, 2024
+        // Eigene Namen und eigener Bereich: beide Applets stehen im selben Foliensatz
+        (function () {
         var a = 75;
         var lambda = 0.69;
         var max = 2*Math.PI*1/lambda*2;
         var steps = Math.PI/128;
 
-        sine = new Chart("Sine", {
+        const sine = new Chart("lambda-sine", {
             type: 'scatter',
             data: {
                 labels: [],
@@ -78,12 +81,7 @@
 
         generateValues(0, max, steps);
 
-        $("#amplitude").on("change", function() {
-            a = $(this).val();
-            generateValues(0, max, steps);
-        });
-
-        $("#period").on("change", function() {
+        $("#lambda-wl").on("change", function() {
             lambda = $(this).val()/100;
             generateValues(0, max, steps);
         });
@@ -104,8 +102,9 @@
             sine.update();
 
             // Set Text:
-            $('#twl').html(lambda+"m");
-            $('#tfrequency').html((299.792458/lambda).toFixed(2)+" MHz"); 
+            $('#lambda-twl').html(lambda+"m");
+            $('#lambda-tfrequency').html((299.792458/lambda).toFixed(2)+" MHz"); 
         }
+        })();
     </script>
 </html>

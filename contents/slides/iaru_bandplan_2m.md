@@ -1,52 +1,60 @@
-* Suddivisione della banda in diversi segmenti di frequenza
-* Procedure di trasmissione e utilizzo preferiti
+## Struttura di un piano di banda
 
----
-
-[photo:102:n_iaru_bandplan_2m:Piano delle bande IARU $\qty{2}{\meter}$]
-
----
-
-## Frequenza di chiamata
-
-Per trovare rapidamente un corrispondente radio
-
-* Radiotelefonia FM («FM calling»)
-* Telefonia digitale («digital voice calling»)
-* FM calling: $\qty{145,500}{\mega\hertz}$ (2 m), $\qty{433,500}{\mega\hertz}$ (70 cm)
+* Le bande delle onde corte sono suddivise in segmenti con diversa larghezza di banda
+* Per ogni segmento è indicata la larghezza di banda massima
+* Le piccole larghezze di banda spesso all'inizio della banda, quelle grandi nella metà superiore
+* La telegrafia Morse (CW) si trova quindi all'inizio della banda o nelle sue vicinanze
 
 <note>
-* La radiotelefonia FM è analogica
-* La telefonia digitale riassume tutte le procedure di radiotelefonia digitale
-* Maggiori informazioni più avanti nel corso
+* In presenza di più segmenti con la stessa larghezza di banda, viene indicato quali modalità operative sono gradite dove
+* Piani di banda della Regione 1 (inglese): https://www.iaru-r1.org/on-the-air/band-plans/
 </note>
 
 ---
-
-## Cambio di frequenza
-
-* Mantenere libere le frequenze di chiamata per le chiamate
-* Dopo l'instaurazione del collegamento, accordarsi per un'altra frequenza
-* Prendere una frequenza utile dal piano delle bande
-* Cambiare frequenza
-
+[question:BC204]
 ---
-## Telefonia SSB analogica
 
-* Non esiste una frequenza di chiamata
-* Invece, un *centro di attività* o *center of activity*
-* Le chiamate dovrebbero avvenire nell'intorno di questa frequenza
-* Tuttavia, può essere utilizzata l'intera area «SSB»
+## Centri di attività
 
----
-## Bande di frequenza riservate
-
-* Uplink e downlink satellitari («satellite uplink», «satellite downlink»)
-* Beacon («beacons»)
-* Stazioni ripetitrici, ingresso e uscita («repeater input», «repeater output»)
-* Comunicazione spaziale («space communication»)
-* Telegrafia Morse («CW»)
+* Nel piano di banda indicati come *Center of Activity*
+* I radioamatori con lo stesso interesse si trovano più facilmente
+* Si intende l'intorno della frequenza, non solo la frequenza stessa
+* Pura raccomandazione
 
 <note>
-* Collegamenti di altro tipo su queste aree dovrebbero essere evitati
+* Esempio: «CW QRP Centre of Activity» per telegrafia Morse con bassa potenza fino a $\qty{5}{\watt}$
+* Esistono anche centri di attività per emergenze («Emergency Center of Activity»)
+* Ascoltare anche leggermente sopra e sotto la frequenza
+* Per un proprio CQ, cercare una frequenza libera nelle vicinanze
+</note>
+
+---
+[question:BC223]
+---
+[question:BC226]
+---
+
+## Cosa è consentito in un segmento?
+
+* La modalità operativa deve essere prevista nel segmento
+* La larghezza di banda massima non deve essere superata
+* Esempio «All modes» con $\qty{2700}{\hertz}$: radiotelefonia SSB *e* telegrafia Morse sono consentite
+
+<note>
+* La radiotelefonia SSB richiede $\qty{2700}{\hertz}$, la telegrafia Morse $\qty{200}{\hertz}$
+* Spesso ha poco senso fare Morse lì, perché le altre stazioni CW sono all'inizio della banda
+</note>
+
+---
+[question:BC224]
+---
+
+## Competizioni radioamatoriali e beacon
+
+* «contest preferred»: qui dovrebbero svolgersi le competizioni radioamatoriali
+* Se manca questa indicazione, i collegamenti in contest sono indesiderati
+* Lasciare liberi i segmenti beacon («beacons exclusively»): nessun collegamento radio
+
+<note>
+* I segmenti beacon sono contrassegnati con «International Beacon Project»
 </note>

@@ -1,20 +1,19 @@
-## Protezione contro i fulmini
+## Protezione dai fulmini
 
-* Le antenne sono esposte a rischi di fulminazione diretta
-* Adottare misure di protezione secondo le *regole tecniche riconosciute*
-* Esiste la norma VDE 0185-305 del VDE
+* Le antenne sono a rischio di fulminazione diretta
+* Adottare misure di protezione secondo le *norme tecniche riconosciute*
+* Rispettare le norme di *Electrosuisse*, per i sistemi di protezione dai fulmini la SN 414022
 
 <note>
-* VDE: Associazione tedesca di ingegneria elettrica, elettronica e tecnologie dell'informazione
-* Organizzazione attiva a livello mondiale
-* Pubblica norme VDE per la prevenzione degli infortuni
-* Le norme VDE sono a pagamento, ma esistono pubblicazioni che ne descrivono i contenuti
+* Electrosuisse: Associazione per l'elettrotecnica, l'energia e la tecnologia dell'informazione
+* in Svizzera emette le norme per la sicurezza elettrica
+* le norme sono a pagamento, ma esistono pubblicazioni che ne descrivono i contenuti
 </note>
 
 ---
 ## Attenzione
 
-I lavori su un sistema di protezione contro i fulmini devono essere eseguiti esclusivamente da tecnici specializzati in protezione contro i fulmini, dotati di una formazione appropriata!
+I lavori su un sistema di protezione dai fulmini dovrebbero essere eseguiti esclusivamente da personale specializzato in protezione dai fulmini, che abbia una formazione adeguata!
 
 ---
-[question:VE603]
+[question:VU023]

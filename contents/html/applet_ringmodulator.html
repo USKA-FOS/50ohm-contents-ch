@@ -1,6 +1,15 @@
-Con la seguente applet è possibile osservare separatamente entrambi gli stati di commutazione del modulatore ad anello. In questo caso si trascurano le tensioni di soglia dei diodi e si suppone che i trasformatori abbiano un rapporto di trasformazione di 1:1. Inoltre, si assume che la tensione $U_2$ sia un’onda rettangolare. Ciò comporta una commutazione brusca. Un filtro d’uscita dovrà poi filtrare le alte frequenze che si generano.<br><br>
+<style>
+    /* Folie: Schaltung links, Knöpfe und Formel rechts, Einleitung steht in den Notizen */
+    .reveal .ringmodulator-intro { display: none; }
+    .reveal .ringmodulator { display: grid; grid-template-columns: 480px 1fr; grid-template-rows: auto auto auto 1fr; column-gap: 40px; row-gap: 12px; text-align: left; }
+    .reveal .ringmodulator button { grid-column: 2; font-size: 26px; padding: 8px 14px; text-align: left; }
+    .reveal .ringmodulator #ringmodulator { grid-column: 1; grid-row: 1 / span 4; width: 480px; max-width: none; max-height: none; margin: 0 !important; }
+    .reveal .ringmodulator .ringmodulator-formula { grid-column: 2; font-size: 24px; }
+</style>
+<div class="ringmodulator-intro">Con la seguente applet è possibile esaminare separatamente i due stati di commutazione del modulatore ad anello. In questo caso si trascurano le tensioni di soglia dei diodi e si assume che i trasformatori abbiano un rapporto di trasformazione 1:1. Inoltre, per $U_2$ si assume una tensione rettangolare. Ciò comporta una commutazione netta. Un filtro di uscita deve successivamente filtrare le alte frequenze che ne derivano.<br><br></div>
 
 <html>
+    <div class="ringmodulator">
     <button id="button0">Nessuna azione</button>
     <button id="button1">Caso 1: U₂ &gt; 0, U₃ = U₁</button>
     <button id="button2">Caso 2: U₂ &lt; 0, U₃ = −U₁</button>
@@ -26,19 +35,20 @@ Con la seguente applet è possibile osservare separatamente entrambi gli stati d
         <br>
         <br>
             
-        $ U_3 = \left(-1\,\mathrm{V}-\frac{U_1}{2}\right) - \left(-1\,\mathrm{V}+\frac{U_1}{2}\right) = -U_1 $        \]
+        $ U_3 = \left(-1\,\mathrm{V}-\frac{U_1}{2}\right) - \left(-1\,\mathrm{V}+\frac{U_1}{2}\right) = -U_1 $
 
         <br>
         <br>
 
         La moltiplicazione di $U_1$ e $U_2$ funziona!
     </div>
+    </div>
 
     <script>
         const images = [
-            "/pictures/1122.svg",
-            "/pictures/1123.svg",
-            "/pictures/1124.svg",
+            "pictures/1122.svg",
+            "pictures/1123.svg",
+            "pictures/1124.svg",
         ];
 
         document.getElementById("button0").addEventListener("click", function() {

@@ -1,23 +1,25 @@
-## Effetti di riflettori e direttori
+--- style="font-size: 0.8em;"
+## Impedenza di alimentazione
 
-* I riflettori e i direttori non influenzano solo la direttività, ma anche l'impedenza di alimentazione di un'antenna Yagi-Uda.
-* Una parte dell'onda irradiata dal radiatore viene riflessa indietro, modificando l'impedenza di alimentazione in funzione della distanza tra gli elementi.
+* Il riflettore e i direttori influenzano non solo la direttività, ma anche l'impedenza di alimentazione
+* Il radiatore induce correnti negli elementi parassiti, i cui campi reagiscono sul radiatore
+* Questo accoppiamento dipende dalle distanze e dalle lunghezze degli elementi
 
 ---
 [question:AG212]
 ---
-### Guadagno e angolo di apertura di un'antenna Yagi-Uda
+## Guadagno e angolo di apertura
 
-* All'aumentare della lunghezza (e quindi del guadagno), l'angolo di apertura dell'antenna diventa più stretto.
-* Questo segue il principio di conservazione dell'energia: non è possibile generare energia «dal nulla».
+* Con più direttori e una lunghezza del boom maggiore, il guadagno aumenta e l'angolo di apertura si riduce.
+* Ciò segue il principio di conservazione dell'energia – non si può creare energia «dal nulla».
 
 ---
 [question:AG222]
----
-### Antenna Yagi incrociata – generazione di polarizzazione circolare
+--- style="font-size: 0.8em;"
+## Yagi incrociata
 
-* In un'antenna Yagi incrociata, due antenne Yagi-Uda vengono ruotate di $\qty{90}{\degree}$ l'una rispetto all'altra (ad esempio, una orizzontale e una verticale).
-* Iniettando un segnale sfasato di $\qty{90}{\degree}$ o spostando un'antenna di un quarto di lunghezza d'onda, si ottiene una polarizzazione circolare.
+* Nella Yagi incrociata, due antenne Yagi‑Uda sono ruotate di $\qty{90}{\degree}$ l'una rispetto all'altra attorno all'asse di radiazione (ad esempio, una orizzontale, una verticale).
+* Alimentando con un segnale sfasato di $\qty{90}{\degree}$ o spostando un'antenna di un quarto d'onda, si genera polarizzazione circolare.
 
 ---
 [question:AG126]

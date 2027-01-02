@@ -1,10 +1,12 @@
+## Definizione
+
 <left>
 * Ricezione del segnale desiderato
-* Con soppressione simultanea di segnali indesiderati vicini
+* Con contemporanea soppressione dei segnali indesiderati sulle frequenze adiacenti
 </left>
 <right>
 * Alta selettività $\rightarrow$ necessaria una larghezza di banda ridotta
-* Idealmente solo quanto basta per il segnale da ricevere
+* Idealmente solo ampia quanto il segnale da ricevere
 </right>
 
 ---

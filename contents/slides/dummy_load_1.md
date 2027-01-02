@@ -1,25 +1,25 @@
 <left>
-* Il *carico fittizio* viene utilizzato per lavori di taratura e misurazioni su trasmettitori
+* Il *Dummy Load* viene utilizzato per lavori di regolazione e misurazioni sui trasmettitori
 * È una resistenza di carico
-* La potenza di trasmissione viene quasi completamente convertita in calore
+* La potenza di trasmissione viene convertita quasi completamente in calore
 * anche: *resistenza di terminazione* o *antenna artificiale*
 </left>
 <right>
-[photo:68:n_antennenanpassung_dummy_load:Carico fittizio]
+[photo:68:n_antennenanpassung_dummy_load:Dummy Load]
 </right>
 
 <note>
-* Il carico fittizio non può essere distinto da un’antenna ben adattata sull’apparecchio radio
+* Il Dummy Load non può essere distinto da un'antenna ben adattata sull'apparecchio radio
 </note>
 
 ---
-## Lavori di taratura e misurazioni
+## Lavori di regolazione e misurazioni
 
-* Sempre su un’antenna ben adattata o su un carico fittizio
-* Altrimenti la riflessione della potenza potrebbe distruggere lo stadio finale
+* Sempre su un'antenna il più possibile adattata o su un Dummy Load
+* Altrimenti la riflessione della potenza può distruggere lo stadio finale
 
 ---
-[question:VD111]
+[question:VU004]
 
 ---
 [question:NJ202]
@@ -31,10 +31,10 @@
 
 ## Sintonizzazione
 
-* Le emissioni durante la sintonizzazione non possono essere evitate
-* Ad esempio con dispositivi di adattamento automatici
-* Il più breve possibile
+* Le emissioni per la sintonizzazione non possono essere evitate
+* Ad esempio, con gli adattatori automatici
+* Quanto più brevi possibile
 * Su una frequenza libera
 
 ---
-[question:VD112]
+[question:VU005]

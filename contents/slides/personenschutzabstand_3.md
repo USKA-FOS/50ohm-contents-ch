@@ -1,42 +1,42 @@
 ## Impedenza d’onda e intensità di campo
 * Impedenza d’onda nel vuoto:
 * $Z_{F0} = \sqrt{\dfrac{\mu_0}{\varepsilon_0}}$
-* $\mu_0$ è la permeabilità del vuoto, $\varepsilon_0$ la costante dielettrica del vuoto
-* L’intensità di campo magnetico si calcola tramite $\mu_0$, la densità di flusso magnetico e la magnetizzazione
+* $\mu_0$ è la permeabilità del vuoto, $\varepsilon_0$ la costante dielettrica del vuoto  
+* Nel campo lontano vale: $E = Z_{F0} \cdot H$ con $Z_{F0} \approx \qty{377}{\ohm}$  
 
 ---
 
-* In un mezzo (ad es. aria) vale:
+* In un mezzo (es. aria) vale:
 * $Z_{F} = \sqrt{\dfrac{\mu}{\varepsilon}}$
-* L’intensità di campo elettrica e magnetica dipendono dall’impedenza caratteristica del mezzo
+* Le intensità dei campi elettrico e magnetico dipendono dall’impedenza caratteristica del mezzo
 
 ---
 [question:AK102]
 
 ---
-### Potenza all’ingresso dell’antenna
+### Potenza al punto di alimentazione dell’antenna
 
-* La potenza all’ingresso dell’antenna si ottiene dalla potenza di trasmissione meno le perdite del cavo
-* Le perdite del cavo vengono considerate come fattore di attenuazione (ad es. $\qty{10}{\dB}$ → $\num{0,1}$)
+* La potenza d’ingresso dell’antenna risulta dalla potenza di trasmissione meno l’attenuazione del cavo  
+* Le perdite del cavo sono considerate come fattore di attenuazione (es. $\qty{10}{\dB}$ → $\num{0,1}$)  
 * Formula: $P_{Ant} = D \cdot P_{Sender}$
 
 ---
 [question:AK104]
 
 ---
-## Potenza massima di trasmissione secondo BEMFV
+## Validità della formula approssimata
 
-* La distanza di sicurezza deve trovarsi nel campo lontano:
+* La formula approssimata vale solo al di fuori del campo vicino reattivo:  
 
 <fragment>
-$d > \dfrac{\lambda}{2\pi}$
+$d > \dfrac{\lambda}{2\pi}$  
 </fragment>
 
 ---
 
 [question:AK107]
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 #### Procedimento di soluzione
 <left>
 * dato: $g_d = \qty{6}{\dBd}$
@@ -44,17 +44,17 @@ $d > \dfrac{\lambda}{2\pi}$
 </left>
 <right>
 * dato: $d = \qty{5}{\meter}$
-* cercato: $P_S$
+* richiesto: $P_S$
 </right>
 
 <fragment>
 <left>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ \Rightarrow P_{EIRP} &= \frac{(E \cdot d)^2}{\qty{30}{\ohm}}\\ &= \frac{(\qty{28}{\volt\per\meter} \cdot \qty{5}{\meter})^2}{\qty{30}{\ohm}}\\ &\approx \qty{653}{\watt}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ \Rightarrow P_\text{EIRP} &= \frac{(E \cdot d)^2}{\qty{30}{\ohm}}\\ &= \frac{(\qty{28}{\volt\per\meter} \cdot \qty{5}{\meter})^2}{\qty{30}{\ohm}}\\ &\approx \qty{653}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}P_{EIRP} &= P_S \cdot 10^{\frac{g_d - a + 2,15dB}{\qty{10}{\dB}}}\\ \Rightarrow P_S &= \frac{P_{EIRP}}{10^{\frac{g_d - a + 2,15dB}{\qty{10}{\dB}}}}\\ &= \frac{\qty{653}{\watt}}{10^{\frac{\qty{6}{\dBd} - \qty{0}{\dB} + 2,15dB}{\qty{10}{\dB}}}}\\ &\approx \frac{\qty{653}{\watt}}{6,53}\\ &= \qty{100}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_S \cdot 10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}\\ \Rightarrow P_S &= \frac{P_\text{EIRP}}{10^{\frac{g_d - a + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &= \frac{\qty{653}{\watt}}{10^{\frac{\qty{6}{\dBd} - \qty{0}{\dB} + \qty{2,15}{\dB}}{\qty{10}{\dB}}}}\\ &\approx \frac{\qty{653}{\watt}}{6,53}\\ &= \qty{100}{\watt}\end{split}$
 </right>
 </fragment>
 
@@ -62,7 +62,7 @@ $\begin{split}P_{EIRP} &= P_S \cdot 10^{\frac{g_d - a + 2,15dB}{\qty{10}{\dB}}}\
 
 [question:AK113]
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 #### Procedimento di soluzione
 <left>
 * dato: $g_i = \qty{12,15}{\dBi}$
@@ -70,7 +70,7 @@ $\begin{split}P_{EIRP} &= P_S \cdot 10^{\frac{g_d - a + 2,15dB}{\qty{10}{\dB}}}\
 </left>
 <right>
 * dato: $d = \qty{30}{\meter}$
-* cercato: $E$
+* richiesto: $E$
 </right>
 
 <fragment>
@@ -88,20 +88,20 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_A \cdot G_i}}{d}\\ &= \fra
 
 [question:AK114]
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 #### Procedimento di soluzione
-* dato: $P_{ERP} = \qty{100}{\watt}$
-* dato: $d = \qty{100}{\meter}$
-* cercato: $E$
+* dato: dipolo, $P_A = \qty{10}{\watt}$
+* dato: $d = \qty{10}{\meter}$
+* richiesto: $E$
 
 <fragment>
 <left>
-$\begin{split}P_{EIRP} &= P_{ERP} \cdot 1,64\\ &= \qty{100}{\watt} \cdot 1,64\\ &= \qty{164}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_A \cdot 1,64\\ &= \qty{10}{\watt} \cdot 1,64\\ &= \qty{16,4}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{164}{\watt}}}{\qty{100}{\meter}}\\ &\approx \qty{0,7}{\volt\per\meter}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{16,4}{\watt}}}{\qty{10}{\meter}}\\ &\approx \frac{\qty{22,2}{\volt}}{\qty{10}{\meter}}\\ &\approx \qty{2,2}{\volt\per\meter}\end{split}$
 </right>
 </fragment>
 
@@ -109,19 +109,19 @@ $\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sq
 
 [question:AK115]
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 #### Procedimento di soluzione
-* dato: $P_{ERP} = \qty{100}{\watt}$
+* dato: $P_\text{ERP} = \qty{100}{\watt}$
 * dato: $d = \qty{100}{\meter}$
-* cercato: $E$
+* richiesto: $E$
 
 <fragment>
 <left>
-$\begin{split}P_{EIRP} &= P_{ERP} \cdot 1,64\\ &= \qty{100}{\watt} \cdot 1,64\\ &= \qty{164}{\watt}\end{split}$
+$\begin{split}P_\text{EIRP} &= P_\text{ERP} \cdot 1,64\\ &= \qty{100}{\watt} \cdot 1,64\\ &= \qty{164}{\watt}\end{split}$
 </left>
 </fragment>
 <fragment>
 <right>
-$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{164}{\watt}}}{\qty{100}{\meter}}\\ &\approx \qty{0,7}{\volt\per\meter}\end{split}$
+$\begin{split}E &= \frac{\sqrt{\qty{30}{\ohm} \cdot P_\text{EIRP}}}{d}\\ &= \frac{\sqrt{\qty{30}{\ohm} \cdot \qty{164}{\watt}}}{\qty{100}{\meter}}\\ &\approx \qty{0,7}{\volt\per\meter}\end{split}$
 </right>
 </fragment>

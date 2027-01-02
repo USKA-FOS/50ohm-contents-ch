@@ -1,1 +1,1 @@
-In questo capitolo viene spiegato come, attraverso la modulazione, sia possibile trasmettere informazioni come la voce umana su un'onda radio. Vengono presentate le principali tecniche di modulazione: AM, FM e SSB.
+In questo capitolo ci occupiamo di come le informazioni – ad esempio il linguaggio umano – possano essere impresse su un'onda radio tramite la cosiddetta modulazione. Conosceremo i tipi fondamentali di modulazione: AM, SSB, FM e PM.

@@ -1,80 +1,69 @@
-* Il corpo umano può [assorbire radiazioni ad alta frequenza](https://50ohm.de/bfs)
+* Il corpo umano può [assorbire radiazioni ad alta frequenza](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte)
 * La radiazione viene convertita in calore
-* La termoregolazione del corpo consente solo un parziale compenso
-
-
+* La termoregolazione del corpo compensa in misura limitata
 
 ---
 
 <left>
 Profondità di penetrazione della radiazione:
-* $\unit{\mega\hertz}$ circa $\qtyrange{10}{30}{\centi\meter}$
+* $\unit{\mega\hertz}$ ca. $\qtyrange{10}{30}{\centi\meter}$
 * $\unit{\giga\hertz}$ pochi $\unit{\centi\meter}$
-* $>\qty{10}{\giga\hertz}$ circa $<\qty{1}{\milli\meter}$
+* $>\qty{10}{\giga\hertz}$ ca. $<\qty{1}{\milli\meter}$
 </left>
 <right>
-* Risonanza quando $\textrm{altezza del corpo} \approx \frac{\lambda}{2}$
-* Elevata assorbimento di energia di radiazione in caso di risonanza
-* Per questo motivo i *valori limite di intensità di campo* per la protezione delle persone nei campi elettromagnetici *dipendono dalla frequenza*
+* Risonanza a $\textrm{Altezza del corpo} \approx \frac{\lambda}{2}$
+* Elevato assorbimento di energia radiante in risonanza
+* Per questo i *valori limite di intensità di campo* per la protezione delle persone nei campi elettromagnetici *dipendono dalla frequenza*
 </right>
-
-
 
 ---
 
 [question:EK101]
 
-
-
 ---
 
 ## Riferimento temporale
 
-* Nella «26ª ordinanza di attuazione della legge federale tedesca sulla protezione dalle immissioni» viene aggiunto un riferimento temporale per il rispetto dei valori limite di intensità di campo
-* È necessario distinguere tre casi per i valori limite
-
-
----
-
-### Valore di picco istantaneo
-* Valore di picco massimo istantaneo
-* Intensità del campo elettrico in $\unit{\kilo\volt\per\meter}$
-* I valori limite dipendono dalla frequenza fino a $\qty{10}{\mega\hertz}$
-* ad es. $\qty{0,083}{\kilo\volt\per\meter}$ a $\qty{3,5}{\mega\hertz}$
-
+* L'ORNI (allegato 2) stabilisce con quale riferimento temporale devono essere rispettati i valori limite di immissione
+* Vale il valore medio sulla durata di media, per i campi impulsivi inoltre il valore durante la durata dell'impulso
 
 ---
-
-### Intervalli di 6 minuti
-* Poiché la trasmissione non è continua, si utilizza il valore quadratico medio dell’intensità di campo ($\unit{\volt\per\meter}$) su 6 minuti
+### Durata di media
+* L'intensità di campo ($\unit{\volt\per\meter}$) è mediata quadraticamente
+* 6 minuti da $\qty{100}{\kilo\hertz}$ a $\qty{10}{\giga\hertz}$, sopra più breve
 * I valori limite dipendono dalla frequenza
 * ad es. $\qty{28}{\volt\per\meter}$ a $\qty{14}{\mega\hertz}$
-* Il calcolo avviene con una formula approssimata (nel paragrafo successivo)
-
+* Il calcolo avviene con una formula di approssimazione (in una delle sezioni successive)
 
 ---
-
 ### Campi impulsivi
 * Accensione e spegnimento rapidi
-* Fattore per il valore di picco istantaneo o l’intervallo di 6 minuti
+* Valore limite aggiuntivo per il valore efficace durante la durata dell'impulso
 * I valori limite dipendono dalla frequenza
-* ad es. 32 volte l’intervallo di 6 minuti a $\qty{14}{\mega\hertz}$
-
-
+* ad es. $\qty{900}{\volt\per\meter}$ a $\qty{14}{\mega\hertz}$ (circa 32 volte $\qty{28}{\volt\per\meter}$)
 
 ---
 
-[question:EK102]
+[question:EK109]
 
-
+---
+## Calcolo delle immissioni di radiazioni non ionizzanti
+* Fa parte della costruzione di ogni antenna: i valori limite di immissione valgono indipendentemente dalla potenza
+* Utile anche per antenne installate temporaneamente
+* Valore limite dell'impianto aggiuntivo solo con più di $\qty{6}{\watt}$ ERP e almeno 800 ore di trasmissione all'anno
 
 ---
 
-## Ausili per il corpo
-* Gli ausili attivi per il corpo (ad es. pacemaker) non devono essere esposti a campi elettrici la cui intensità superi i valori limite degli ausili attivi per il corpo
-* Il valore limite è sempre il valore massimo istantaneo
-
+[question:VT001]
 
 ---
 
-[question:EK103]
+[question:VT002]
+
+---
+
+[question:VT004]
+
+---
+
+[question:VT005]

@@ -249,18 +249,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=363s"
         },
         {
-          "title": "Nominativo di addestramento",
-          "ident": "ausbildungsrufzeichen",
+          "title": "Nominativi speciali",
+          "ident": "besondere_anlaesse",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
-        },
-        {
-          "title": "Stazioni remote",
-          "ident": "remote_stationen",
-          "status": "prod",
-          "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
         },
         {
           "title": "Suffissi di chiamata",
@@ -270,11 +263,11 @@
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=890s"
         },
         {
-          "title": "Occasioni particolari",
-          "ident": "besondere_anlaesse",
+          "title": "Utilizzo del nominativo durante la formazione",
+          "ident": "ausbildungsrufzeichen",
           "status": "prod",
           "class": "N",
-          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1221s"
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=621s"
         },
         {
           "title": "Stazioni telecomandate e automatiche",
@@ -282,6 +275,13 @@
           "status": "prod",
           "class": "N",
           "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=1405s"
+        },
+        {
+          "title": "Stazioni remote",
+          "ident": "remote_stationen",
+          "status": "prod",
+          "class": "N",
+          "video_url": "https://www.youtube.com/watch?v=E5RuFuUv7ag&t=738s"
         },
         {
           "title": "Stazioni radio a ripetizione",

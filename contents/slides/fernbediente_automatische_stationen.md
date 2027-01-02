@@ -1,6 +1,6 @@
 ## Normalmente
-* Il radioamatore gestisce la propria stazione in loco
-* Determina la frequenza, il momento e la durata delle emissioni
+* Il radioamatore gestisce la propria stazione personalmente in loco
+* Determina la frequenza, il momento e la durata delle trasmissioni
 
 <fragment>
 Inoltre: stazioni telecomandate e non presidiate
@@ -10,8 +10,8 @@ Inoltre: stazioni telecomandate e non presidiate
 
 ## Stazione telecomandata
 * Stazione remota in un'altra posizione
-* Gestione a distanza, ad esempio via Internet
-* Il radioamatore continua a determinare autonomamente quando trasmettere
+* Controllo a distanza, ad esempio tramite Internet
+* Il radioamatore continua a decidere autonomamente quando trasmettere
 
 <note>
 Maggiori informazioni nella sezione Stazioni remote
@@ -19,13 +19,13 @@ Maggiori informazioni nella sezione Stazioni remote
 
 ---
 
-## Stazione non presidiata: ripetitore
+## Stazione non presidiata: relè
 * Opera automaticamente
 * Consente collegamenti radio tra radioamatori che non possono raggiungersi direttamente
 * Ritrasmette tutto ciò che riceve su una frequenza, su un'altra frequenza
 
 <note>
-Maggiori informazioni nella prossima sezione
+Maggiori informazioni nella sezione Relè
 </note>
 
 ---
@@ -43,20 +43,20 @@ Maggiori informazioni nella prossima sezione
 * Stazione telecomandata: indicare la posizione nonché il nome e il nominativo del responsabile tecnico
 
 <note>
-Opuscolo UFCOM radioamatoriale 1.3 (stazioni non presidiate) e 1.7 (stazioni telecomandate)
+Opuscolo UFCOM Radioamatoriale 1.3 (stazioni non presidiate) e 1.7 (stazioni telecomandate)
 </note>
 
 ---
 
 ## Chi può gestirle?
 * Stazione telecomandata: anche singole persone
-* Stazione non presidiata (ripetitore, beacon): solo associazioni radioamatoriali
+* Stazione non presidiata (relè, beacon): solo associazioni radioamatoriali
 
 <note>
-Opuscolo UFCOM radioamatoriale 1.3 (stazioni non presidiate) e 1.7 (stazioni telecomandate)
+Opuscolo UFCOM Radioamatoriale 1.3 (stazioni non presidiate) e 1.7 (stazioni telecomandate)
 </note>
 
-% VD501/VD502 (diritto DE: assegnazione nominativo per singolo radioamatore) disattivato, finché non esiste una versione CH.
+% VD501/VD502 (DE-Recht: Rufzeichenzuteilung für einzelnen Funkamateur) disattivato, finché non esiste una versione CH.
 % ---
 % [question:VD501]
 % ---

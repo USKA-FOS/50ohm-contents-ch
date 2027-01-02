@@ -1,8 +1,8 @@
 ## Alimentazione in corrente per multipli dispari
 
 * Dipolo a semionda alimentato al centro  
-* Corrente alla frequenza fondamentale e ai multipli dispari  
-* Frequenze dispari: alimentazione aggiuntiva in corrente
+* Alimentato in corrente alla frequenza fondamentale e ai suoi multipli dispari  
+* Il punto di alimentazione si trova al ventre di corrente: risonanza serie, bassa impedenza
 
 ---
 
@@ -13,8 +13,8 @@
 ## Alimentazione in tensione per multipli pari
 
 * Per multipli pari: alimentazione in tensione  
-* Punto di alimentazione si trova al ventre di tensione  
-* Genera alta tensione invece di corrente
+* Il punto di alimentazione si trova al ventre di tensione  
+* Risonanza parallela, alta impedenza
 
 ---
 

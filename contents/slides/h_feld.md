@@ -1,10 +1,10 @@
 ## Conduttore percorso da corrente
 
 <left>
-* Quando una corrente attraversa un conduttore, si formano campi magnetici concentrici intorno ad esso
+* Quando una corrente scorre attraverso un conduttore, si formano linee di campo magnetico concentriche attorno al conduttore
 </left>
 <right>
-Grafico di un conduttore percorso da corrente con linee di campo magnetico concentriche in arrivo
+[picture:833:e_konzentrisch:Linee di campo magnetico concentriche attorno a un conduttore percorso da corrente]
 </right>
 ---
 [question:EB201]
@@ -12,57 +12,59 @@ Grafico di un conduttore percorso da corrente con linee di campo magnetico conce
 ## Campo magnetico omogeneo
 
 <left>
-* Se un conduttore percorso da corrente viene avvolto a formare una bobina cilindrica, all’interno di essa si genera un campo magnetico omogeneo (*campo H*)
-* Una bobina accumula energia magnetica
+* Se un conduttore percorso da corrente viene avvolto a formare una bobina cilindrica, all'interno si genera un campo magnetico omogeneo (*campo H*)
+* Una bobina immagazzina energia magnetica
 </left>
 <right>
 [picture:50:e_h_feld_spule:Linee di campo magnetico in una bobina cilindrica]
 * Unità: $\unit{\ampere\per\meter}$
 </right>
 <note>
-* Il campo H, ossia l’intensità di campo magnetico H, verrà trattato in alcune diapositive successive
+* Il campo H indica l'intensità di campo magnetico $H$ (formula qualche diapositiva più avanti)
 </note>
 
 ---
-[question:EB202]
----
 [question:EA104]
+---
+[question:EB202]
 ---
 ## Nucleo toroidale
 
 <left>
-* Il conduttore viene avvolto su un nucleo toroidale magnetico conduttivo, ad esempio in ferro
-* Vantaggi: risparmio di spazio e maggiore stabilità
+* Il conduttore viene avvolto su un nucleo toroidale magneticamente conduttivo, ad esempio di ferro
+* Vantaggi: campo disperso minimo, risparmio di spazio
 </left>
 <right>
-[picture:40:e_ringkern:Bobina con nucleo toroidale]
+[picture:40:e_ringkern:Bobina a nucleo toroidale]
 </right>
 
 ---
+## Intensità di campo magnetico
+
 <left>
 * Intensità di campo magnetico $H = \dfrac{I\cdot N}{l_m}$ in $\unit{\ampere\per\meter}$
-* con $N$ come numero di spire e $l_m$ lunghezza media del nucleo
+* con $N$ come numero di spire e $l_m$ come lunghezza media dell'anello
 </left>
 <right>
-[picture:40:e_ringkern:Bobina con nucleo toroidale]
+[picture:40:e_ringkern:Bobina a nucleo toroidale]
 </right>
 
 ---
 [question:EB203]
 <note>
-* Calcolare la lunghezza media del nucleo come circonferenza con diametro dato
+* Calcolare la circonferenza come lunghezza media dell'anello dal diametro
 * $l_m = \pi \cdot d$
 </note>
 ---
 
-## Campo magnetico di un’antenna
+## Campo magnetico di un'antenna
 
 <left>
-* In un’antenna, il campo magnetico agisce intorno al conduttore
-* Qui, in un’antenna verticale, è concentrico intorno all’antenna
+* Su un'antenna agisce il campo magnetico attorno al conduttore
+* Qui, su un'antenna verticale, concentrico attorno all'antenna
 </left>
 <right>
-[picture:192:e_vertikalantenne_magnetfeld:Campo magnetico in un’antenna verticale]
+[picture:192:e_vertikalantenne_magnetfeld:Campo magnetico su un'antenna verticale]
 </right>
 ---
 [question:EB206]

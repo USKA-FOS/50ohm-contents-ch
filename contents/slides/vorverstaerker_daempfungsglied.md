@@ -1,13 +1,13 @@
 ## Attenuatore
 
 <left>
-* I ricevitori per onde corte possono essere sovraccaricati da segnali forti
-* In particolare nella gamma di ricezione e nel primo mixer
+* I ricevitori per onde corte possono sovramodularsi a causa di segnali forti
+* In particolare nella sezione di ricezione e nel primo mixer
 * Riproduzione distorta e incomprensibile dei segnali
 </left>
 <right>
-* Inserimento di un *attenuatore* nel TRX
-* Attenuazione dei segnali di ingresso di un valore predefinito
+* Inserire un attenuatore (*attenuator*) nel TRX
+* Attenuare i segnali di ingresso di un valore predeterminato
 </right>
 
 ---
@@ -16,13 +16,13 @@
 ## Preamplificatore
 
 <left>
-* Segnali elevati (UHF e superiori) vengono attenuati dalla linea d'antenna
-* Montare il *preamplificatore* direttamente sull'antenna di ricezione
+* I segnali ad alta frequenza (UHF e superiori) vengono attenuati dal cavo d'antenna
+* Montare il *preamplificatore* direttamente sull'antenna ricevente
 </left>
 <right>
 * Le perdite del cavo vengono compensate
-* Disattivabile in trasmissione
-* Disattivabile in presenza di segnali locali forti
+* Disinseribile in trasmissione
+* Disattivabile in presenza di forti segnali locali
 </right>
 
 ---

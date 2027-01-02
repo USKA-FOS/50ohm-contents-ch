@@ -1,22 +1,22 @@
 ## Lunghezza dell'antenna e fattore di velocità
 
-* La lunghezza dell'antenna dipende dal fattore di velocità
-* Dipolo a semionda: metà della lunghezza d’onda $\times$ fattore di velocità
-* Radiatore a quarto d’onda: un quarto della lunghezza d’onda $\times$ fattore di velocità
-* Valore tipico: $\num{0,95}$
+* La lunghezza dell'antenna dipende dal fattore di velocità  
+* Dipolo a semionda: metà della lunghezza d’onda $\times$ fattore di velocità  
+* Radiatore a quarto d'onda: un quarto della lunghezza d’onda $\times$ fattore di velocità  
+* Valore tipico: $\num{0,95}$  
 
 ---
 
 [question:AG101]
 
 ---
-#### Procedimento di soluzione
+#### Procedimento risolutivo
 <left>
-* dati: $f = \qty{14,2}{\mega\hertz}$
-* dati: $k_v = 0,95$
+* dato: $f = \qty{14,2}{\mega\hertz}$
+* dato: $k_v = 0,95$
 </left>
 <right>
-* dati: dipolo a semionda $\frac{\lambda}{2}$
+* dato: dipolo $\frac{\lambda}{2}$
 * richiesto: $l_G$
 </right>
 
@@ -36,13 +36,14 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG102]
 
 ---
-#### Procedimento di soluzione
+
+#### Procedimento risolutivo
 <left>
-* dati: $f = \qty{7,1}{\mega\hertz}$
-* dati: $k_v = 0,95$
+* dato: $f = \qty{7,1}{\mega\hertz}$
+* dato: $k_v = 0,95$
 </left>
 <right>
-* dati: dipolo a semionda $\frac{\lambda}{2}$
+* dato: dipolo $\frac{\lambda}{2}$
 * richiesto: $l_G$
 </right>
 
@@ -62,13 +63,13 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG103]
 
 ---
-#### Procedimento di soluzione
+#### Procedimento risolutivo
 <left>
-* dati: $l_G = \qty{20}{\meter}$
-* dati: $k_v = 0,95$
+* dato: $l_G = \qty{20}{\meter}$
+* dato: $k_v = 0,95$
 </left>
 <right>
-* dati: dipolo
+* dato: dipolo
 * richiesto: $f$
 </right>
 
@@ -88,13 +89,14 @@ $\begin{split}l_E &= \frac{\lambda}{2}\\ &= \frac{1}{2} \cdot \frac{c}{f}\\ \Rig
 [question:AG104]
 
 ---
-#### Procedimento di soluzione
+
+#### Procedimento risolutivo
 <left>
-* dati: $f = \qty{7,1}{\mega\hertz}$
-* dati: $k_v = 0,95$
+* dato: $f = \qty{7,1}{\mega\hertz}$
+* dato: $k_v = 0,95$
 </left>
 <right>
-* dati: antenna groundplane a $\frac{\lambda}{4}$
+* dato: Groundplane $\frac{\lambda}{4}$
 * richiesto: $l_G$
 </right>
 
@@ -114,13 +116,14 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 [question:AG105]
 
 ---
-#### Procedimento di soluzione
+
+#### Procedimento risolutivo
 <left>
-* dati: $f = \qty{14,2}{\mega\hertz}$
-* dati: $k_v = 0,97$
+* dato: $f = \qty{14,2}{\mega\hertz}$
+* dato: $k_v = 0,97$
 </left>
 <right>
-* dati: antenna verticale $\frac{5}{8}\lambda$
+* dato: antenna verticale $\frac{5}{8}\lambda$
 * richiesto: $l_G$
 </right>
 
@@ -139,9 +142,9 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ### Causa del fattore di velocità
 
-* I conduttori non sono infinitamente sottili
-* Capacità aggiuntiva tra conduttore e ambiente circostante
-* Influenza la lunghezza elettrica effettiva dell'antenna
+* I conduttori non sono infinitamente sottili  
+* Capacità aggiuntiva tra conduttore e ambiente  
+* Influenza la lunghezza elettrica effettiva dell'antenna  
 
 ---
 
@@ -151,11 +154,11 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 0,9
 
 ### Fattore di allungamento nelle antenne a loop
 
-* Differenza rispetto al fattore di velocità
-* Porta a un apparente allungamento dell'antenna
+* Differenza rispetto al fattore di velocità  
+* Porta a un apparente allungamento dell'antenna  
 
 <note>
-Un fattore di allungamento <u>non</u> significa che l'onda si propaga a una velocità *superiore a quella della luce*. Si tratta della velocità di fase, non della velocità di gruppo.
+Un fattore di allungamento <u>non</u> significa che l'onda si propaga a velocità *superiore a quella della luce*. Si tratta della velocità di fase, non della velocità di gruppo.
 </note>
 
 ---
@@ -164,34 +167,34 @@ Un fattore di allungamento <u>non</u> significa che l'onda si propaga a una velo
 
 ---
 
-#### Procedimento di soluzione
+#### Procedimento risolutivo
 <left>
-* dati: $f = \qty{7,1}{\mega\hertz}$
-* dati: $k_v = 1,02$
+* dato: $f = \qty{7,1}{\mega\hertz}$
+* dato: $k_v = 1,02$
 </left>
 <right>
-* dati: antenna Delta-Loop
+* dato: Delta-Loop
 * richiesto: $l_G$
 </right>
 
 <left>
 <fragment>
-$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \qty{42,23}{\meter}\end{split}$
+$\begin{split}l_E &= \lambda\\ &= \frac{c}{f}\\ &= \frac{\qty{3\cdot 10^8}{\meter\per\second}}{\qty{7,1}{\mega\hertz}}\\ &\approx \qty{42,25}{\meter}\end{split}$
 </fragment>
 </left>
 <right>
 <fragment>
-$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,23}{\meter}\\ &\approx \qty{43,10}{\meter}\end{split}$
+$\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,02 \cdot \qty{42,25}{\meter}\\ &\approx \qty{43,10}{\meter}\end{split}$
 </fragment>
 </right>
 
 ---
 
-### Fattore di velocità nelle linee a due fili paralleli
+### Fattore di velocità nelle linee bifilari
 
-* L'onda si propaga tra i conduttori
-* L'effetto pelle impedisce la penetrazione profonda nel metallo
-* Fattore di velocità prossimo a $1$ (come nella propagazione nello spazio libero)
+* L'onda si trova tra i conduttori  
+* L'effetto pelle impedisce una penetrazione profonda nel metallo  
+* Fattore di velocità approssimativamente $1$ (come nella propagazione nello spazio libero)  
 
 ---
 
@@ -201,11 +204,11 @@ $\begin{split}k_v &= \frac{l_G}{l_E}\\ \Rightarrow l_G &= k_v \cdot l_E\\ &= 1,0
 
 ### Fattore di velocità nei cavi coassiali
 
-* L'onda si propaga nel materiale dielettrico tra i conduttori
-* Esempio per polietilene: $\epsilon_\mathrm{r} = 2,29$
-* L'effetto pelle impedisce la penetrazione profonda nel metallo
-* La geometria del cavo ha scarsa influenza
-* Calcolo del fattore di velocità:
+* L'onda si trova nel materiale dielettrico/isolante tra i conduttori
+* Esempio per il polietilene: $\epsilon_\mathrm{r} = 2,29$  
+* L'effetto pelle impedisce una penetrazione profonda nel metallo  
+* La geometria del cavo ha un'influenza minima  
+* Calcolo del fattore di velocità:  
 
 <fragment>
 $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
@@ -220,9 +223,9 @@ $v_\mathrm{k} = \dfrac{1}{\sqrt{\epsilon_\mathrm{r}}}$
 [question:AG316]
 
 ---
-#### Procedimento di soluzione
-* dati: $f = \qty{145}{\mega\hertz}$
-* dati: $k_v = 0,66$
+#### Procedimento risolutivo
+* dato: $f = \qty{145}{\mega\hertz}$
+* dato: $k_v = 0,66$
 * richiesto: $l_G$
 
 <left>

@@ -21,6 +21,10 @@
   "edit_content_title": "Modifier le contenu",
   "open_issue_title": "Ouvrir une issue GitHub",
   "show_diff_title": "Afficher les modifications",
+  "diff_heading": "Vue des modifications",
+  "diff_loading": "Chargement…",
+  "diff_missing_file": "Aucun fichier indiqué. Ajoutez ?file=<nom du fichier> à l’URL.",
+  "diff_error": "Erreur : ",
   "breadcrumb_home": "Accueil",
   "figure_label": "Figure",
   "table_label": "Tableau",
@@ -53,6 +57,14 @@
   "release_label": "Version",
   "feedback_button": "Signaler une erreur ou un problème",
   "beta_warning_aria": "Afficher l’avertissement relatif à la version bêta",
-  "beta_disclaimer": "Cette version bêta n’a pas encore été entièrement vérifiée. Les informations doivent donc être utilisées avec prudence. Les erreurs et problèmes peuvent être signalés au moyen du bouton prévu à cet effet.",
-  "course_titles": {"A": "Cours de mise à niveau vers HB9", "NE": "Cours débutant HB3", "NEA": "Cours complet HB3 et HB9"}
+  "beta_disclaimer": "Notre plateforme 50 Ω est encore en cours de développement et se trouve actuellement dans une phase bêta publique. Les contenus de <a href=\"https://www.50ohm.de\">50ohm.de</a> ont été adaptés par nous aux conditions suisses et nous sommes actuellement en train de peaufiner les détails. Cela signifie que nous n'avons pas encore vérifié chaque page de manière définitive pour sa justesse, que nous maintenons encore les questions avec leurs numéros d'origine selon le modèle sur <a href=\"https://www.50ohm.de\">50ohm.de</a> et que nous avons prévu une série d'autres améliorations.</p><p>En même temps, nous pensons que notre plateforme est désormais adaptée comme matériel d'accompagnement pour les cours de radioamateurisme et aussi pour les autodidactes. Nous avons donc publié l'état actuel en tant que version bêta et nous mettons à jour ces versions régulièrement.</p><p>Tu as envie de participer ? N'hésite pas à nous contacter à <a href=\"mailto:50ohm@uska.ch\">50ohm@uska.ch</a>. Si tu as trouvé des erreurs ou si tu souhaites donner ton avis sur le site, nous sommes très intéressés ! Tu peux nous le faire savoir à la même adresse ou utiliser le bouton qui s'affiche en bas à droite de chaque page.",
+  "course_titles": {
+    "A": "Cours de mise à niveau vers HB9",
+    "NE": "Cours débutant HB3",
+    "NEA": "Cours complet HB3 et HB9"
+  },
+  "quiz_mode_show_questions": "Afficher uniquement les questions",
+  "quiz_mode_show_all": "Tout afficher",
+  "quiz_mode_no_questions": "Aucune question trouvée sur cette page.",
+  "morse_play_label": "Écouter le caractère Morse"
 }

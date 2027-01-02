@@ -1,10 +1,10 @@
 Alcune bande di frequenza ci sono assegnate come primarie e altre come secondarie
-* *Primario* significa che abbiamo la precedenza rispetto ad altri servizi di radiocomunicazione e non dobbiamo tollerare disturbi da questi
-* *Secondario* significa che noi, come radioamatori, non dobbiamo disturbare altri servizi di radiocomunicazione e dobbiamo tollerare disturbi da questi
-* Lo stato è indicato nell'appendice 4 della OUUS nella colonna «Status für terrestrische Verbindungen»
+* *Primario* significa che abbiamo la precedenza rispetto ai servizi di radiocomunicazione secondari e non dobbiamo accettare disturbi da questi
+* *Secondario* significa che, come radioamatori, non dobbiamo disturbare i servizi di radiocomunicazione primari e dobbiamo accettare disturbi da questi
+* Lo stato è indicato nell'appendice 4 della OUUS nella colonna «Status per collegamenti terrestri»
 
 <note>
-La b in apice rimanda alla legenda: La banda di frequenza è disponibile anche per altri utenti, che hanno la precedenza nell'utilizzo.
+Il b in apice rimanda alla legenda: La banda di frequenza è disponibile anche per altri utenti, che hanno la precedenza nell'utilizzo.
 </note>
 
 ---
@@ -26,18 +26,18 @@ La b in apice rimanda alla legenda: La banda di frequenza è disponibile anche p
 * «*I*ndustrial, *S*cientific and *M*edical Band»
 * Parte della banda radioamatoriale dei $\qty{70}{\centi\meter}$
 * Molti elettrodomestici la utilizzano
-* In Svizzera il servizio radioamatoriale è secondario
+* In Svizzera il servizio radioamatoriale è secondario in questo ambito
 </left>
 
 <right>
-  * Apriporta per garage
+  * Apriporta da garage
   * Stazioni meteorologiche wireless
-  * Chiavi per auto
+  * Chiavi dell'auto
   * Immobilizzatori
   * Sensori di pressione dei pneumatici
   * …
 </right>
 
 <note>
-In Germania il servizio radioamatoriale è in linea di principio primario, ma deve eccezionalmente tollerare disturbi da dispositivi ISM.
+In Germania il servizio radioamatoriale è primario in questo ambito. Tuttavia, in entrambi i paesi deve accettare disturbi da applicazioni ISM (Regolamento delle radiocomunicazioni, numero 5.280).
 </note>

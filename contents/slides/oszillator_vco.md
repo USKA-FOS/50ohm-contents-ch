@@ -1,25 +1,23 @@
+### Controllo della frequenza
+
 * La frequenza dell'oscillatore è modificabile
-* Ad esempio, mediante un diodo a capacità variabile nel circuito oscillante $\rightarrow$ la capacità viene influenzata da una tensione continua
-* L'oscillatore è sintonizzabile tramite una tensione di controllo
-
+* Ad esempio tramite un diodo a capacità variabile nel circuito oscillante $\rightarrow$ la capacità è influenzata dalla tensione continua
+* L'oscillatore diventa sintonizzabile mediante una tensione di controllo
 
 ---
-
 [question:AD601]
-
 ---
-
-### Reazione parassita
+### Reazione
 <left>
-* Reazioni parassite indesiderate, ad esempio dal segnale RF, causano instabilità di frequenza
+* Reazioni indesiderate, ad esempio dal segnale RF, portano a instabilità di frequenza
 * Questo vale per tutti gli oscillatori
 </left>
 <right>
 <fragment>
 Cause:
 * Sfasamento
-* Variazioni di amplificazione
-* Prodotti di mescolamento
+* Variazioni di guadagno
+* Prodotti di miscelazione
 * Variazioni di temperatura
 </fragment>
 </right>
@@ -27,7 +25,5 @@ Cause:
 Le cause non sono rilevanti per l'esame
 </note>
 
-
 ---
-
 [question:AD611]

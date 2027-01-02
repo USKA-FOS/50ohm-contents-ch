@@ -1,11 +1,11 @@
-L'impedenza caratteristica non dipende solo dalla lunghezza di una linea, ma anche da ciò che è collegato alla linea. Essa dipende essenzialmente dalla struttura della sezione trasversale del conduttore (geometria dei conduttori e dell'eventuale materiale dielettrico presente). Per l'alta frequenza, l'impedenza caratteristica è in gran parte costante.
+L'impedenza caratteristica non è solo indipendente dalla lunghezza di una linea, ma anche da ciò che è collegato alla linea. Dipende essenzialmente solo dalla struttura della sezione trasversale della linea (geometria dei conduttori e dell'eventuale materiale dielettrico/isolante). Per l'alta frequenza l'impedenza caratteristica è largamente costante.
 
 [question:EG301]
 
-Le principali linee ad alta frequenza sono il cavo coassiale, cfr. figura [ref:e_uebertragungsleitungen_koaxialkabel], e la linea di alimentazione bifilare (spesso chiamata anche linea bifilare, cfr. figura [ref:e_uebertragungsleitungen_huehnerleiter]). Il cavo coassiale, se utilizzato correttamente, offre il vantaggio di evitare irradiazioni indesiderate del cavo stesso.
+Importanti linee per HF sono il cavo coassiale, cfr. figura [ref:e_uebertragungsleitungen_koaxialkabel], e la linea di alimentazione bifilare (spesso chiamata anche linea bifilare, cfr. figura [ref:e_uebertragungsleitungen_huehnerleiter]). Il cavo coassiale offre, se utilizzato come previsto, il vantaggio di evitare indesiderate irradiazioni del cavo.
 
 <margin>
-[photo:65:e_uebertragungsleitungen_koaxialkabel:Sezione di un cavo coassiale con calza, schermatura, materiale dielettrico e conduttore interno]
+[photo:65:e_uebertragungsleitungen_koaxialkabel:Cavo coassiale aperto con calza, schermatura, dielettrico e conduttore interno]
 </margin>
 
 <margin>
@@ -14,26 +14,26 @@ Le principali linee ad alta frequenza sono il cavo coassiale, cfr. figura [ref:e
 
 [question:EG302]
 
-Anche i cavi coassiali possono irradiare in modo indesiderato se sono presenti le cosiddette *correnti sulla calza*. Questo può compromettere i cavi posizionati accanto e può verificarsi un disaccoppiamento di parte della potenza. Le correnti sulla calza possono essere attenuate, ad esempio, con un'induttanza di modo comune.
+Anche i cavi coassiali possono irradiare indesideratamente se sono presenti le cosiddette *correnti sulla calza*. Ciò può influenzare i cavi posati direttamente accanto ai cavi coassiali e una parte della potenza può essere disaccoppiata. Le correnti sulla calza possono essere soppresse, ad esempio, con un'induttanza di modo comune.
 
 [question:EG306]
 
-Nei cavi coassiali i due conduttori hanno forme diverse e, in condizioni di funzionamento corretto, sono presenti tensioni diverse (la calza non presenta tensione rispetto alla terra).
+Nei cavi coassiali i due conduttori hanno forme diverse e, in condizioni di funzionamento corretto, presentano tensioni diverse (la schermatura non presenta tensione rispetto alla terra).
 
 ---
 
 [question:EG304]
 
-Lo svantaggio dei cavi coassiali è che nel materiale dielettrico si verifica una perdita e, in presenza di tensioni elevate, può verificarsi una scarica disruptiva. La linea di alimentazione bifilare presenta il vantaggio di avere un'attenuazione minore e una tenuta in tensione maggiore.
+Uno svantaggio dei cavi coassiali è che nel materiale dielettrico/isolante si verifica una perdita e, ad alte tensioni, può verificarsi una scarica disruptiva. La linea di alimentazione bifilare ha il vantaggio di avere una minore attenuazione e una maggiore tenuta in tensione.
 
 [question:EG305]
 
 ---
 
 <margin>
-[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Connettore N femmina e connettore N maschio]
+[photo:73:e_uebertragungsleitungen_n_stecker_buchse:Spina N e presa N]
 </margin>
 
-In caso di tensioni e/o potenze elevate, è necessario utilizzare anche connettori idonei. Il connettore N è particolarmente adatto.
-%TODO: Gehört das in Leitungen?
+In caso di alte tensioni e/o potenze devono essere utilizzati anche connettori adatti. Particolarmente adatto è il connettore N: ha fino alla gamma dei gigahertz un'impedenza caratteristica definita di $\qty{50}{\ohm}$ ed è adatto per alte potenze. Maggiori informazioni sono disponibili nelle sezioni [sec:koaxsteckverbinder] e [sec:steckverbinder_n].
+
 [question:EG303]

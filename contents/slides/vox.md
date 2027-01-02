@@ -1,10 +1,12 @@
-* Funzionamento in trasmissione automatico tramite voce invece di PTT
+## Funzione
+
+* Funzionamento automatico in trasmissione tramite la voce invece del PTT
 * *voice-operated exchange* (*VOX*)
-* Parlando, il trasmettitore-ricevitore passa in trasmissione
-* Al silenzio, il funzionamento in trasmissione termina dopo un breve ritardo
+* Quando si parla, il trasmettitore-ricevitore commuta in trasmissione
+* In caso di silenzio, il funzionamento in trasmissione termina dopo un breve ritardo
 
 <note>
-Il livello e il ritardo possono spesso essere regolati
+Livello e ritardo sono spesso regolabili
 </note>
 
 ---

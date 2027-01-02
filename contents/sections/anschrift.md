@@ -1,11 +1,10 @@
-Le modifiche al nome o all'indirizzo devono essere comunicate all'Agenzia federale delle reti (BNetzA) solo dopo che sono state effettuate, ma senza indugio. Affinché l'Agenzia possa sempre raggiungerti per posta, deve conoscere il tuo indirizzo attuale.
+Le modifiche di indirizzo devono essere comunicate all'UFCOM. Se cambiano il nome o l'indirizzo, è possibile aggiornarli autonomamente nel proprio profilo su eGov.
 
-[question:VD113]
 
-Se non si è sicuri di aver capito correttamente il nominativo di un radioamatore tedesco, è possibile cercarlo sul sito web della BNetzA. Qui, oltre al nominativo, viene visualizzato anche il nome. Inoltre, viene mostrato l'indirizzo, a meno che il radioamatore non abbia opposto un rifiuto alla pubblicazione dei propri dati. Le stesse informazioni si trovano anche nell'elenco dei nominativi, scaricabile come documento PDF.
+In Svizzera non esiste un elenco pubblico consultabile dei nominativi. Né presso l'UFCOM né presso l'USKA.
+Se non si è sicuri di aver compreso correttamente il nome di un corrispondente radio, è possibile cercare il nominativo sul sito web [QRZ.COM](https://www.qrz.com). Lì molti radioamatori inseriscono autonomamente nome, località e ulteriori informazioni.
 
-Come piccolo esercizio, si può cercare un nominativo noto in entrambe le fonti:
-* [Ricerca online dei nominativi](https://50ohm.de/rza)
-* [Elenco dei nominativi come documento PDF](https://50ohm.de/rzl)
 
-[question:VD114]
+<law>
+[Pagina iniziale eGov](https://www.egov.swiss/de/Servicekatalog)
+</law>

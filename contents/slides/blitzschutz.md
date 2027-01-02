@@ -1,23 +1,21 @@
 ## Equipotenzializzazione e messa a terra
 
-* Con l'*equipotenzializzazione* si evita una tensione di contatto pericolosa tra i dispositivi
-* Tramite la *messa a terra* si deviano verso la terra correnti elettriche indesiderate (ad esempio in caso di guasto) dal telaio
+* L'*equipotenzializzazione* evita una tensione di contatto pericolosa tra gli apparecchi
+* Mediante la *messa a terra* le correnti elettriche indesiderate (ad esempio in caso di guasto) vengono deviate dal telaio verso terra
 
 ---
+## Collegamento degli apparecchi
 
 <left>
-* Collegare i telai metallici dei dispositivi con conduttori corti
-* Collegare al collettore principale di terra dell'edificio
-* VDE 0855-300 per la messa a terra di impianti radio
+* Collegare i telai metallici degli apparecchi tramite conduttori corti
+* Collegarli alla barra principale di terra dell'edificio
+* Esecuzione secondo le regole tecniche riconosciute
 </left>
 <right>
-[photo:81:n_Schraubanschluss_GND:Morsetto a vite di terra (GND) sul ricetrasmettitore]
+[photo:81:n_Schraubanschluss_GND:Morsetto a vite Ground (GND) sul TRX]
 </right>
 
 ---
 ## Attenzione
 
-Il collegamento di equipotenzializzazione e messa a terra deve essere effettuato solo se si sa esattamente cosa si sta facendo. In caso di dubbio, è opportuno farsi aiutare da un radioamatore più esperto o da un tecnico elettrico.
-
----
-[question:VE604]
+Il collegamento dell'equipotenzializzazione e della messa a terra all'impianto dell'edificio deve essere eseguito da una persona qualificata in elettrotecnica con autorizzazione all'installazione!

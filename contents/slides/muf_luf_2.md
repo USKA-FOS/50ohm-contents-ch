@@ -1,9 +1,9 @@
-%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, tutte le domande presenti, ma in ordine diverso.
+%ARK: Grundhelvetisierung durchgeführt, Fragen abgeglichen, alle Fragen vorhanden, aber in anderer Reihenfolge.
 
 ## Frequenza massima utilizzabile (MUF)
 
 <left>
-* HB3: Frequenza più alta con cui è possibile stabilire un collegamento tramite onda spaziale
+* HB3: Frequenza più alta con cui è possibile stabilire un collegamento radio tramite l'onda spaziale
 </left>
 <right>
 [picture:997:e_muf_luf2:Simulazione delle distanze di salto per diverse frequenze e una MUF di circa $\qty{7,5}{\mega\hertz}$ in una notte d'agosto 2024 con un angolo di irradiazione di $\qty{45}{\degree}$]
@@ -14,7 +14,7 @@
 ## Frequenza massima utilizzabile (MUF)
 
 <left>
-* HB9: Dipendente dall'angolo di irradiazione $\alpha$
+* HB9: Dipende dall'angolo di irradiazione $\alpha$
 </left>
 <right>
 [picture:870:e_muf_winkel:Gli angoli per il calcolo della MUF]
@@ -62,9 +62,9 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 
 ---
 
-## Esempio Ionosonda Juliusruh
+## Esempio di ionosonda Juliusruh
 
-[picture:999:e_muf_fof2:MUF 3000 (irradiazione piatta) e $f_\text{c}$ l'08.09.2025]
+[picture:999:e_muf_fof2:MUF 3000 (Irradiazione piatta) e $f_\text{c}$ l'08.09.2025]
 
 ---
 
@@ -73,12 +73,12 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 --- style="font-size: smaller;"
 ## Frequenza ottimale
 
-* La pianificazione delle frequenze commerciali utilizza una *Frequency of optimal transmition*, frequenza di trasmissione ottimale
-* Frequenza che, su un determinato percorso di segnale, consente statisticamente un collegamento radio il 90% di tutti i giorni
-* Si trova al 15% sotto la media mensile della MUF
+* La pianificazione delle frequenze commerciali utilizza una *Frequency of optimal transmission*, frequenza di trasmissione ottimale
+* Frequenza che su un determinato percorso del segnale consente statisticamente un collegamento radio il 90% di tutti i giorni
+* Si trova al 15% al di sotto della media mensile della MUF
 * $f_{\mathrm{opt}} = \mathrm{MUF}\cdot 0,85$
 * Non ha grande importanza per il radioamatoriale, poiché non viene stabilito un collegamento permanente
-* Nel radioamatoriale si lavora fino a vicino alla MUF
+* Nel radioamatoriale si lavora fino alla prossimità della MUF
 
 ---
 [question:AH209]
@@ -86,7 +86,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 ### Procedimento di soluzione
 <left>
 * dato: $\alpha = \qty{45}{\degree}$
-* dato: $f_c = 3MHz$
+* dato: $f_k = \qty{3}{\mega\hertz}$
 </left>
 <right>
 * cercato: $\mathrm{MUF}$
@@ -95,7 +95,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 
 <left>
 <fragment>
-$\begin{split} \text{MUF} & \approx \frac{f_c}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
+$\begin{split} \text{MUF} & \approx \frac{f_k}{\sin(\alpha)}\\&\approx \frac{\qty{3}{\mega\hertz}}{\num{0,71}}\\&\approx \qty{4,2}{\mega\hertz}\end{split}$
 </fragment>
 </left>
 <right>
@@ -107,7 +107,7 @@ $\begin{split} f_{\mathrm{opt}} &= \mathrm{MUF}\cdot 0,85\\ &= \qty{4,2}{\mega\h
 ---
 ## Frequenza minima utilizzabile (LUF)
 
-Frequenza più bassa con cui è possibile stabilire un collegamento tramite onda spaziale
+Frequenza più bassa con cui è possibile stabilire un collegamento radio tramite l'onda spaziale
 
 ---
 [question:AH210]
@@ -133,7 +133,7 @@ La frequenza critica è indicata anche come $f_k$ o $f_\mathrm{krit}$
 ---
 
 * La frequenza critica varia a seconda della regione ionosferica, della posizione e del tempo
-* Indicazioni separate per ciascuna regione ionosferica sono possibili
+* Possibili indicazioni separate per ciascuna regione della ionosfera
 * Simbolo: fo
 * Integrato dallo strato, ad es. foF2
 

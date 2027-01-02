@@ -86,16 +86,16 @@
   }
 </style>
 
-<section class="iq-pointer-applet" aria-label="Zeiger mit Sinus- und Cosinusprojektion">
+<div class="iq-pointer-applet" aria-label="Vettore con proiezione del seno e del coseno">
   <div class="iq-pointer-controls">
     <label>ampiezza <var>A</var></label>
     <input data-iq-amplitude type="range" min="0" max="1" step="0.01" value="0.75"
-           aria-label="Amplitude A">
+           aria-label="Ampiezza A">
     <output data-iq-amplitude-output>0,75</output>
 
     <label>Fase <var>&phi;</var></label>
     <input data-iq-phase type="range" min="-180" max="180" step="1" value="0"
-           aria-label="Phase Phi">
+           aria-label="Fase Phi">
     <output data-iq-phase-output>0°</output>
 
     <button data-iq-toggle type="button" class="btn btn-outline-primary btn-sm iq-pointer-toggle"
@@ -104,10 +104,11 @@
 
   <figure>
     <figcaption data-iq-caption>Stato iniziale del simbolo a <var>t</var> = 0</figcaption>
-    <canvas data-iq-diagram aria-label="Zeiger sowie daraus entstehende Sinus- und Cosinusschwingung"></canvas>
+    <canvas data-iq-diagram aria-label="Vettore e le oscillazioni sinusoidali e cosinusoidali che ne derivano"></canvas>
   </figure>
 
   <div class="iq-pointer-values" aria-live="polite">
+    <span>Per <var>t</var> = 0:</span>
     <span><var>I</var> = <strong data-iq-i-value>0,75</strong></span>
     <span><var>Q</var> = <strong data-iq-q-value>0,00</strong></span>
     <span><var>A</var> = <strong data-iq-a-value>0,75</strong></span>
@@ -127,6 +128,8 @@
       const caption = applet.querySelector('[data-iq-caption]');
       const note = applet.querySelector('[data-iq-note]');
       const canvas = applet.querySelector('[data-iq-diagram]');
+
+      const onSlide = Boolean(applet.closest('.reveal'));
 
       let running = false;
       let timePhase = 0;
@@ -154,8 +157,10 @@
           canvas.height = pixelHeight;
         }
         const ctx = canvas.getContext('2d');
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        return { ctx, width: rect.width, height: rect.height };
+        // Folien werden skaliert: in Layoutpixeln zeichnen, damit die Schrift mitwächst
+        const scale = onSlide && canvas.offsetWidth ? rect.width / canvas.offsetWidth : 1;
+        ctx.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
+        return { ctx, width: rect.width / scale, height: rect.height / scale };
       }
 
       function line(ctx, x0, y0, x1, y1) {
@@ -183,7 +188,8 @@
 
       function draw(amplitude, phase) {
         const { ctx, width, height } = setupCanvas();
-        const compact = width < 540;
+        const compact = !onSlide && width < 540;
+        const fontSize = onSlide ? 18 : (compact ? 11 : 13);
         const cx = width * (compact ? .27 : .275);
         const cy = height * (compact ? .245 : .29);
         const radius = Math.min(width * .19, height * (compact ? .145 : .205));
@@ -205,7 +211,7 @@
         const vectorColor = color('--iq-vector-color', '#d85a30');
 
         ctx.clearRect(0, 0, width, height);
-        ctx.font = (compact ? '11px' : '13px') + ' system-ui, sans-serif';
+        ctx.font = fontSize + 'px system-ui, sans-serif';
         ctx.fillStyle = textColor;
 
         // I/Q-Ebene und Kreisbahn
@@ -217,7 +223,8 @@
         ctx.strokeStyle = axisColor;
         arrow(ctx, cx - radius - 10, cy, cx + radius + 14, cy, axisColor, 1);
         arrow(ctx, cx, cy + radius + 10, cx, cy - radius - 14, axisColor, 1);
-        ctx.fillText('I', cx + radius + 16, cy - 7);
+        ctx.fillStyle = textColor;
+        ctx.fillText('I', cx + radius + 4, cy + fontSize + 4);
         ctx.fillText('Q', cx + 7, cy - radius - 13);
 
         // Phasenwinkel nur beim Anfangszustand
@@ -229,7 +236,7 @@
           ctx.arc(cx, cy, angleRadius, 0, -phase, phase > 0);
           ctx.stroke();
           ctx.fillStyle = vectorColor;
-          ctx.font = 'italic ' + (compact ? '12px' : '14px') + ' system-ui, sans-serif';
+          ctx.font = 'italic ' + (fontSize + 1) + 'px system-ui, sans-serif';
           ctx.fillText('φ', cx + angleRadius * 1.35 * Math.cos(phase / 2), cy - angleRadius * 1.35 * Math.sin(phase / 2));
         }
 
@@ -243,7 +250,7 @@
         arrow(ctx, rightStart, cy, rightEnd, cy, axisColor, 1);
         line(ctx, rightStart, cy + radius + 8, rightStart, cy - radius - 8);
         ctx.fillStyle = qColor;
-        ctx.font = '600 ' + (compact ? '10px' : '12px') + ' system-ui, sans-serif';
+        ctx.font = '600 ' + (fontSize - 1) + 'px system-ui, sans-serif';
         ctx.fillText('Q: Sinus', rightStart, cy - radius - 13);
         ctx.strokeStyle = qColor;
         ctx.lineWidth = 2.5;
@@ -261,7 +268,7 @@
         arrow(ctx, cx, bottomStart, cx, bottomEnd, axisColor, 1);
         line(ctx, cx - radius - 8, bottomStart, cx + radius + 8, bottomStart);
         ctx.fillStyle = iColor;
-        ctx.font = '600 ' + (compact ? '10px' : '12px') + ' system-ui, sans-serif';
+        ctx.font = '600 ' + (fontSize - 1) + 'px system-ui, sans-serif';
         ctx.fillText('I: Cosinus', cx + radius + 13, bottomStart + 4);
         ctx.strokeStyle = iColor;
         ctx.lineWidth = 2.5;
@@ -336,4 +343,4 @@
       requestAnimationFrame(animate);
     })();
   </script>
-</section>
+</div>

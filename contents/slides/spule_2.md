@@ -1,12 +1,12 @@
 <left>
-[photo:267:a_U_eilt_vor:Sfasamento di fase tra tensione e corrente in una bobina]
+[photo:267:a_U_eilt_vor:Sfasamento tra tensione e corrente in una bobina]
 </left>
 <right>
-* Sfasamento di fase di $\qty{90}{\degree}$
-* La tensione precede la corrente
+* Sfasamento di $\qty{90}{\degree}$
+* La tensione è in anticipo sulla corrente
 </right>
 <note>
-Da ricordare: Nelle induttanze, le correnti si ritardano -oppure- Induttività, la corrente è in ritardo!
+Ricorda: Nelle induttanze, le correnti sono in ritardo -oppure- induttanzaaa, corrente in ritardooo!
 </note>
 
 ---
@@ -16,31 +16,31 @@ Da ricordare: Nelle induttanze, le correnti si ritardano -oppure- Induttività, 
 ### Potenza attiva
 
 <left>
-[picture:944:a_Blindleistung Spule:Il prodotto di $U \cdot I$ genera la curva verde della potenza]
+[picture:944:a_Blindleistung Spule:Il prodotto di $U \cdot I$ dà la curva di potenza verde]
 </left>
 <right>
-* La curva verde della potenza è il prodotto di corrente e tensione
-* La potenza oscilla simmetricamente intorno alla linea dello zero e si bilancia
+* La curva di potenza verde è il prodotto di corrente e tensione
+* La potenza oscilla simmetricamente attorno alla linea zero e si compensa
 * *Potenza reattiva* su una *reattanza*
 </right>
 
 ---
 
-* La reattanza non assorbe energia attiva
+* Una reattanza non assorbe energia attiva
 * Una bobina ideale non si scalda
-* Tuttavia, una bobina è realizzata con un filo e presenta quindi perdite ohmiche
-* Inoltre, agisce l'effetto pelle
+* Tuttavia una bobina è costituita da filo e quindi ha perdite ohmiche
+* Inoltre agisce l'effetto pelle
 
 ---
 [question:AC202]
 
---- style=«font-size: smaller;»
+--- style="font-size: smaller;"
 ### Reattanza induttiva $X_{\textrm{L}}$
 
-La bobina, collegata a tensione alternata, genera continuamente un campo magnetico variabile $\rightarrow$ impedenza / reattanza induttiva
+Una bobina collegata a tensione alternata inverte continuamente il campo magnetico $\rightarrow$ impedenza / reattanza induttiva
 
-1. Se la frequenza della tensione alternata in una bobina aumenta, la corrente diminuisce; ciò significa che la reattanza induttiva è maggiore.
-2. Se l'induttanza della bobina aumenta, la corrente diminuisce ulteriormente, cioè la reattanza aumenta anch'essa.
+1. Se la frequenza della tensione alternata su una bobina viene aumentata, allora scorre meno corrente; ciò significa che la reattanza induttiva è diventata maggiore.
+2. Se l'induttanza della bobina viene aumentata, allora anche la corrente diminuisce, cioè la reattanza diventa maggiore.
 
 <fragment>
 $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
@@ -52,8 +52,8 @@ $|X_{\textrm{L}}| = \omega \cdot L = 2\pi \cdot f \cdot L$
 [question:AC204]
 ---
 #### Procedimento di soluzione
-* dati: $L = \qty{3}{\micro\henry}$
-* dati: $f = \qty{100}{\mega\hertz}$
+* dato: $L = \qty{3}{\micro\henry}$
+* dato: $f = \qty{100}{\mega\hertz}$
 * richiesto: $X_{\textrm{L}}$
 
 <fragment>
@@ -69,23 +69,23 @@ $L = \dfrac{\mu_0 \cdot \mu_r \cdot N^2 \cdot A_S}{l}$
 </fragment>
 
 * Aumentare il numero di spire $N$
-* Ridurre la lunghezza della bobina $l$
-* Ingrandire la sezione trasversale $A_S$ della bobina
+* Accorciare la lunghezza della bobina $l$
+* Aumentare l'area della sezione trasversale $A_S$ della bobina
 
 </left>
 <right>
-Bobina a nucleo toroidale
+Bobina su nucleo toroidale
 <fragment>
 $L = N^2 \cdot A_{\textrm{L}}$
 </fragment>
-
+  
 * Aumentare il numero di spire $N$
-* Utilizzare un materiale con maggiore conducibilità magnetica (con costante di induttanza $A_{\textrm{L}}$ maggiore) come nucleo
+* Utilizzare un materiale magneticamente più conduttivo (con costante di induttanza $A_{\textrm{L}}$ maggiore) come nucleo
 
 </right>
 
 <note>
-Per questo motivo si utilizzano nuclei (toroidali)
+Per questo si utilizzano nuclei (toroidali)
 </note>
 ---
 [question:AC211]
@@ -94,8 +94,8 @@ Per questo motivo si utilizzano nuclei (toroidali)
 [question:AC205]
 ---
 #### Procedimento di soluzione
-* dati: $N = 14$
-* dati: $A_{\textrm{L}} = \qty{1,5}{\nano\henry}$
+* dato: $N = 14$
+* dato: $A_{\textrm{L}} = \qty{1,5}{\nano\henry}$
 * richiesto: $L$
 
 <fragment>
@@ -106,8 +106,8 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 14^2 \cdot \qty{1,5}{\nano\hen
 [question:AC206]
 ---
 #### Procedimento di soluzione
-* dati: $N = 300$
-* dati: $A_{\textrm{L}} = \qty{1250}{\nano\henry}$
+* dato: $N = 300$
+* dato: $A_{\textrm{L}} = \qty{1250}{\nano\henry}$
 * richiesto: $L$
 
 <fragment>
@@ -118,8 +118,8 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ &= 300^2 \cdot \qty{1250}{\nano\h
 [question:AC207]
 ---
 #### Procedimento di soluzione
-* dati: $L = \qty{2}{\milli\henry}$
-* dati: $A_{\textrm{L}} = \qty{250}{\nano\henry}$
+* dato: $L = \qty{2}{\milli\henry}$
+* dato: $A_{\textrm{L}} = \qty{250}{\nano\henry}$
 * richiesto: $N$
 
 <fragment>
@@ -130,8 +130,8 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 [question:AC208]
 ---
 #### Procedimento di soluzione
-* dati: $L = \qty{12}{\micro\henry}$
-* dati: $A_{\textrm{L}} = \qty{30}{\nano\henry}$
+* dato: $L = \qty{12}{\micro\henry}$
+* dato: $A_{\textrm{L}} = \qty{30}{\nano\henry}$
 * richiesto: $N$
 
 <fragment>
@@ -139,7 +139,7 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 </fragment>
 
 ---
-### Perdite della bobina
+### Perdite nelle bobine
 
 * Fattore di perdita $\tan(\delta) = \frac{R}{X_L}$
 * Perdite nel conduttore
@@ -150,38 +150,38 @@ $\begin{split} L &= N^2 \cdot A_{\textrm{L}}\\ N &= \sqrt{\frac{L}{A_{\textrm{L}
 ---
 ### Impedenza
 
-* Circuito in serie di reattanza e resistenza attiva $\rightarrow$ impedenza $Z$
-* Si verifica solo con tensione alternata
-* Non può essere misurata con un ohmetro
+* Collegamento in serie di reattanza e resistenza attiva $\rightarrow$ impedenza $Z$
+* Si manifesta solo con tensione alternata
+* Non può essere misurata con un ohmmetro
 * Bobina nella tecnica radio $\rightarrow$ *impedenza*
-* Impedenza dell'antenna, impedenza di ingresso e di uscita, adattatori di impedenza, …
+* Impedenza dell'antenna, impedenza di ingresso e di uscita, adattatore di impedenza, …
 * Impedenza $Z$ in $\unit{\ohm}$
 
 ---
 <left>
 [picture:1067:a_impedanzdreieck:Impedenza $Z$ come somma geometrica di $R$ e $X$]
-
+  
 $Z = \sqrt{R^2 + X^2}$
 </left>
 <right>
 * Resistenza attiva $R$
 * Reattanza $X_{\textrm{L}}$
-* L'impedenza si calcola con il teorema di Pitagora
+* L'impedenza si calcola tramite il teorema di Pitagora
 </right>
 
 ---
 [question:AA101]
 
 ---
-### Schermatura dei campi magnetici
+### Schermatura di campi magnetici
 
 <left>
-* Per la schermatura: un involucro in materiale altamente conduttivo.
-* Esempio: copertura di schermatura in acciaio o ferro.
-* Nucleo ferritico regolabile per modificare l'induttanza.
+* Per la schermatura: un contenitore di materiale buon conduttore.
+* Esempio: schermo a coppa in acciaio o ferro.
+* Nucleo in ferrite regolabile per modificare l'induttanza.
 </left>
 <right>
-[photo:333:a_abschirmbecher:Esempio di bobine con copertura di schermatura per la schermatura dei campi magnetici]
+[photo:333:a_abschirmbecher:Esempio di bobine con schermo a coppa per la schermatura di campi magnetici]
 </right>
 
 

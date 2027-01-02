@@ -1,21 +1,13 @@
-%ARK: Grundhelvetisierung duchgeführt
+## Indirizzo e cambio di indirizzo
 
-### Indirizzo e cambio di indirizzo
-
-* Le modifiche al nome o all'indirizzo devono essere comunicate all'UFCOM immediatamente *dopo* la modifica
-* In questo modo l'UFCOM può raggiungervi in qualsiasi momento per posta
-
----
-[question:VD113]
+* Comunicare all'UFCOM le modifiche al nome o all'indirizzo (portale eGovernment UVEK)
+* In questo modo l'UFCOM può raggiungerti in qualsiasi momento per posta
 
 ---
 
-* Se si è incerti sul nome di un corrispondente radio, si può cercare il nominativo sul sito internet QRZ.COM
-* Lì vengono visualizzati il nominativo, il nome e, salvo opposizione, l'indirizzo
+* Se non si è sicuri del nome di un corrispondente radio, si può cercare il nominativo sul sito internet QRZ.COM
+* Lì molti radioamatori inseriscono autonomamente nome e località
 
 <note>
 Inclusione del sito web per la ricerca del nominativo
 </note>
-
----
-[question:VD114]

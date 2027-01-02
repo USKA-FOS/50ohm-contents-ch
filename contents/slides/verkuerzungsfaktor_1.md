@@ -1,22 +1,22 @@
-<left>
-Propagazione delle onde in aria e nel vuoto:
-$\lambda = \dfrac{c}{f}$
-</left>
-<right>
-* Le linee e i fili delle antenne richiedono un fattore di correzione
-* Il *fattore di velocità* $k_\mathrm{v}$
-* Circa $\qty{95}{\percent}$ rispetto alla propagazione nel vuoto
-* $\lambda_\mathrm{linea} = k_\mathrm{v} \cdot \dfrac{c}{f}$
-</right>
+## Fattore di velocità
+
+* Nel vuoto e nell'aria: $\lambda = \dfrac{c}{f}$
+* Su linee e fili d'antenna le onde si propagano più lentamente
+* Fattore di correzione: *fattore di velocità* $k_\mathrm{v}$, tipicamente circa $\qty{95}{\percent}$
+* Sulla linea: $\lambda_\mathrm{Leitung} = k_\mathrm{v} \cdot \dfrac{c}{f}$
+
 <note>
-* L’onda si propaga più lentamente nel cavo
-* I cavi coassiali verranno trattati in seguito
+* L'onda si propaga più lentamente nel cavo
+* I cavi coassiali saranno trattati più avanti
 </note>
+
 ---
 [question:EG201]
 ---
-* Il fattore di correzione dipende dal diametro del filo, dall’isolamento e dalle condizioni ambientali
-* Nelle antenne a filo, per la risonanza, queste dimensioni vanno ridotte di circa $\qty{5}{\percent}$
+## Influenze e pratica
+
+* Il fattore di correzione dipende dal diametro del filo, dall'isolamento e dalle influenze ambientali
+* Le antenne a filo devono essere accorciate di circa $\qty{5}{\percent}$ per la risonanza
 
 ---
 [question:EG202]

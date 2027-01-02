@@ -3,11 +3,12 @@
     <script src="https://www.50ohm.de/assets/leaflet/leaflet.js"></script>
     <script src="https://www.50ohm.de/assets/leaflet/L.Maidenhead.js"></script>
 
-    Con questa mappa interattiva puoi visualizzare i locator Maidenhead. Se continui a ingrandire, arriverai alla sede del DARC.
-    <div id="map" style="width:100%; min-width: 600px; height: 400px; position: relative;"></div>
+    Con questa mappa interattiva puoi visualizzare i locator Maidenhead. Mostra Berna nel quadrato JN36. Se zoomi ulteriormente, appaiono i sotto-quadrati, al Palazzo federale JN36RW. Se zoomi indietro, vedi i campi. Cliccando su una posizione, appare il suo locator.
+    <style>#map .leaflet-marker-icon { pointer-events: none; } /* Beschriftung fängt Klicks nicht ab */</style>
+    <div id="map" style="width: 100%; height: 400px; margin-top: 0.8em; position: relative;"></div>
 
     <script>
-        const map = L.map('map').setView([51.266975978176504, 9.426289780347057], 2);
+        const map = L.map('map').setView([46.9466, 7.4440], 8);
 
         const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
             maxZoom: 19,
@@ -17,5 +18,25 @@
         L.maidenhead({
             color : 'rgba(255, 0, 0, 0.4)'
         }).addTo(map);
+
+        // Locator eines Punkts: Feld (20° x 10°), Quadrat (2° x 1°), Unter-Quadrat (5' x 2,5')
+        function locatorParts(latlng) {
+            const lon = latlng.wrap().lng + 180;
+            const lat = Math.min(Math.max(latlng.lat, -90), 89.9999) + 90;
+            const letter = n => String.fromCharCode(65 + n);
+            return [
+                letter(Math.floor(lon / 20)) + letter(Math.floor(lat / 10)),
+                '' + Math.floor(lon % 20 / 2) + Math.floor(lat % 10),
+                letter(Math.floor(lon % 2 * 12)) + letter(Math.floor(lat % 1 * 24))
+            ];
+        }
+
+        map.on('click', event => {
+            const [field, square, subsquare] = locatorParts(event.latlng);
+            L.popup()
+                .setLatLng(event.latlng)
+                .setContent(`<b>${field}${square}${subsquare}</b><br>Feld ${field}, Quadrat ${square}, Unter-Quadrat ${subsquare}`)
+                .openOn(map);
+        });
     </script>
 </html>

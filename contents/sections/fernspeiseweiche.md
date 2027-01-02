@@ -1,7 +1,7 @@
-I preamplificatori o convertitori di ricezione montati sull'antenna e posizionati a distanza richiedono un'alimentazione in corrente continua. Per risparmiare una linea di alimentazione in corrente continua aggiuntiva, la tensione di alimentazione può essere trasmessa anche attraverso il cavo coassiale, parallelamente al segnale ad alta frequenza, senza che i due segnali si disturbino a vicenda. Per immettere la tensione continua nel cavo coassiale viene quindi utilizzato un accoppiatore per alimentazione remota o, in inglese, BIAS-T. La figura [ref:a_qo100_bias_t] mostra una stazione QO-100 con accoppiatore per alimentazione remota per l'alimentazione elettrica del preamplificatore (LNB).
+I preamplificatori o i convertitori di ricezione montati sull'antenna e distanziati richiedono un'alimentazione in corrente continua. Per risparmiare una linea di alimentazione supplementare, la tensione di alimentazione può essere trasmessa anche attraverso il cavo coassiale, in parallelo al segnale ad alta frequenza, senza che i due segnali si disturbino a vicenda. Per immettere la tensione continua nel cavo coassiale viene quindi utilizzato un accoppiatore per alimentazione remota o, in inglese, BIAS-T. La figura [ref:a_qo100_bias_t] mostra una stazione QO-100 con accoppiatore per alimentazione remota per alimentare il preamplificatore (LNB).
 
 <margin>
-[picture:1080:a_qo100_bias_t:Stazione QO-100 con accoppiatore per alimentazione remota per l'alimentazione dell'LNB]
+[picture:1080:a_qo100_bias_t:Stazione QO-100 con accoppiatore per alimentazione remota per alimentare l'LNB]
 </margin>
 
 [question:AD322]
@@ -9,13 +9,13 @@ I preamplificatori o convertitori di ricezione montati sull'antenna e posizionat
 <wordorigin>
 *Terminologia*
 
-- BIAS-T: Circuito a forma di T, con il quale una tensione continua (BIAS) e un segnale ad alta frequenza possono essere condotti insieme su una linea o separati l'uno dall'altro.
+- BIAS-T: circuito a forma di T, con il quale una tensione continua (BIAS) e un segnale ad alta frequenza possono essere condotti insieme su una linea o separati l'uno dall'altro.
 
-- BIAS = Tensione di polarizzazione o tensione continua, che viene sovrapposta a un segnale. In elettronica, bias indica generalmente una tensione continua o una corrente continua per l'impostazione del punto di lavoro.
+- BIAS = tensione di polarizzazione o tensione continua, sovrapposta a un segnale. In elettronica, bias indica generalmente una tensione continua o una corrente continua per impostare il punto di lavoro.
 
 </wordorigin>
 
-Tecnicamente, questa struttura, come mostrato nella figura [ref:a_bias_t], può essere realizzata con un circuito molto semplice. L'accoppiatore per alimentazione remota (BIAS-T) consiste, oltre ai collegamenti, solo di due condensatori e un'induttanza. Abbiamo già conosciuto questo circuito con l'MMIC nella sezione [sec:integrierte_schaltkreise], la cui tensione di alimentazione viene immessa attraverso l'uscita con un BIAS-T.
+Tecnicamente, questa struttura, come mostrato nella figura [ref:a_bias_t], può essere realizzata con un circuito molto semplice. L'accoppiatore per alimentazione remota (BIAS-T) consiste, oltre ai collegamenti, solo di due condensatori e un'induttanza. Questo circuito lo abbiamo già conosciuto con l'MMIC nella sezione [sec:integrierte_schaltkreise], la cui tensione di alimentazione viene immessa sull'uscita con un BIAS-T.
 
 <margin>
 [picture:399:a_bias_t:Accoppiatore per alimentazione remota (BIAS-T)]
@@ -24,16 +24,16 @@ Tecnicamente, questa struttura, come mostrato nella figura [ref:a_bias_t], può 
 <wordorigin>
 *altri termini*
 
-  - LNA = *L*ow *N*oise *A*mplifier, un preamplificatore a basso rumore
+- LNA = *L*ow *N*oise *A*mplifier, un preamplificatore a basso rumore
 
-  - LNB = *L*ow *N*oise *B*lock, un preamplificatore e down-converter a basso rumore
-    L'LNB è trattato in dettaglio nella sezione [sec:low_noise_block].
+- LNB = *L*ow *N*oise *B*lock, un preamplificatore e down-converter a basso rumore
+  L'LNB è trattato in dettaglio nella sezione [sec:low_noise_block].
 
 </wordorigin>
 
 [question:AD323]
 
-Un BIAS-T si riconosce dal fatto che da un lato il segnale ad alta frequenza viene condotto al ricevitore (RX), mentre dall'altro lato è collegato un preamplificatore o un convertitore di ricezione (LNA). Inoltre, attraverso il connettore DC viene immessa una tensione di alimentazione continua. Questa tensione continua arriva attraverso l'induttanza al conduttore interno del cavo coassiale e alimenta così l'LNA collegato. L'induttanza agisce come alta impedenza per l'alta frequenza, in modo che il segnale ad alta frequenza non fluisca nell'alimentazione elettrica.
+Un BIAS-T si riconosce dal fatto che da un lato il segnale ad alta frequenza viene condotto al ricevitore (RX), mentre dall'altro lato è collegato un preamplificatore o un convertitore di ricezione (LNA). Inoltre, attraverso il connettore DC viene immessa una tensione continua di alimentazione. Questa tensione continua raggiunge il conduttore interno del cavo coassiale attraverso l'induttanza e alimenta così l'LNA collegato. L'induttanza agisce come alta impedenza per l'alta frequenza, in modo che il segnale ad alta frequenza non fluisca nell'alimentazione elettrica.
 
 Il condensatore di accoppiamento $C_1$ impedisce che la tensione continua immessa raggiunga l'ingresso del ricevitore. Senza il condensatore $C_1$, la tensione di alimentazione potrebbe quindi essere cortocircuitata a massa.
 
@@ -41,13 +41,13 @@ Il condensatore di accoppiamento $C_1$ impedisce che la tensione continua immess
 
 ---
 
-L'induttanza serve a immettere la tensione di alimentazione continua nella linea, mentre per l'alta frequenza rappresenta un'alta resistenza. In questo modo, la tensione continua può raggiungere l'LNA senza che il segnale ad alta frequenza fluisca nell'alimentazione elettrica. Il condensatore $C_2$ conduce le rimanenti componenti ad alta frequenza verso massa. Ciò impedisce che i segnali ad alta frequenza si accoppino nell'alimentazione elettrica.
+L'induttanza serve a immettere la tensione continua di alimentazione nella linea, mentre rappresenta un'alta resistenza per l'alta frequenza. In questo modo la tensione continua può raggiungere l'LNA, senza che il segnale ad alta frequenza fluisca nell'alimentazione elettrica. Il condensatore $C_2$ scarica a massa le componenti residue ad alta frequenza. Ciò impedisce che i segnali ad alta frequenza si accoppino nell'alimentazione elettrica.
 
 <indepth>
-[photo:288:a_Bias T Platine:Placcato BIAS-T - creato con KiCAD]
-Così potrebbe apparire l'implementazione pratica dello schema circuitale raffigurato in un circuito stampato. $C_2$ e $C_3$ sono condensatori di blocco per diverse bande di frequenza, in modo che la funzione sia garantita su un'ampia banda di frequenza. $L_1$ serve per la linea di alimentazione della tensione continua e deve essere dimensionata specificamente per la corrente di carico. Il condensatore di blocco $C_2$ sul lato della tensione continua deve sopprimere la tensione ad alta frequenza. Deve essere scelto in modo che alla frequenza operativa ad alta frequenza rappresenti una reattanza inferiore a 1 ohm.
+[photo:288:a_Bias T Platine:Circuito stampato BIAS-T - creato con KiCAD]
+Così potrebbe apparire l'implementazione pratica dello schema circuitale illustrato in un circuito stampato. $C_2$ e $C_3$ sono condensatori di disaccoppiamento per diverse bande di frequenza, in modo che la funzione sia garantita su un'ampia gamma di frequenze. $L_1$ serve per condurre la tensione continua e deve essere dimensionata appositamente per la corrente di carico. Il condensatore di disaccoppiamento $C_2$ sul lato della tensione continua deve sopprimere la tensione ad alta frequenza. Deve essere scelto in modo che alla frequenza operativa ad alta frequenza rappresenti una reattanza inferiore a 1 ohm.
 </indepth>
 
-La bobina tra il lato DC (lato della tensione continua, ad esempio $\qty{12}{\volt}$) e il lato HF (ad esempio, segnale ricevuto a $\qty{10}{\giga\hertz}$) non deve far passare le componenti ad alta frequenza verso il lato DC. Si tratta quindi di un'induttanza di blocco, che alla frequenza operativa deve agire come alta impedenza (ad esempio, $X_L = \qty{10}{\kilo\ohm}$). Attraverso questa induttanza di blocco scorre la corrente di alimentazione per il preamplificatore o il convertitore (LNA). Il diametro del filo dell'induttanza di blocco deve essere abbastanza grande da evitare che la corrente continua di alimentazione causi il riscaldamento dell'induttanza di blocco. In altre parole: la bobina deve avere una corrispondente capacità di carico di corrente.
+La bobina tra il lato DC (lato della tensione continua, ad esempio $\qty{12}{\volt}$) e il lato HF (ad esempio segnale ricevuto a $\qty{10}{\giga\hertz}$) non deve far passare le componenti ad alta frequenza verso il lato DC. Si tratta quindi di una bobina d’arresto, che alla frequenza operativa deve agire come alta impedenza (ad esempio $X_L = \qty{10}{\kilo\ohm}$). Attraverso questa bobina d’arresto scorre la corrente di alimentazione per il preamplificatore o il convertitore (LNA). Il diametro del filo della bobina d’arresto deve essere abbastanza grande da non causare il riscaldamento della bobina d’arresto a causa della corrente continua di alimentazione. In altre parole: la bobina deve avere una corrispondente capacità di carico di corrente.
 
 [question:AD325]

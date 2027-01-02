@@ -1,44 +1,57 @@
-Abbiamo già imparato che un'antenna può essere polarizzata verticalmente o orizzontalmente. Nella maggior parte delle tipologie di costruzione delle antenne, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati perpendicolarmente (verticalmente) o parallelamente (orizzontalmente) al suolo. Nelle prove d'esame vengono richieste forme concrete di antenne.
+Abbiamo già imparato che un'antenna può essere polarizzata verticalmente o orizzontalmente. Nella maggior parte delle tipologie costruttive di antenne, questo si riconosce dal fatto che gli elementi dell'antenna sono orientati perpendicolarmente (verticale) o orizzontalmente (orizzontale).
 
+---
+Gli elementi di questa antenna sono paralleli al suolo. Essi corrispondono alla componente del campo elettrico. Si tratta quindi di un'antenna polarizzata orizzontalmente.
 [question:EB309]
 
-Gli elementi dell'antenna di questa antenna sono paralleli alla superficie terrestre. Essi corrispondono alla componente del campo elettrico. Quindi si tratta di un'antenna a polarizzazione orizzontale.
+Gli elementi di questa antenna sono perpendicolari al suolo. Essi corrispondono alla componente del campo elettrico. Si tratta quindi di un'antenna polarizzata verticalmente.
 
 [question:EB310]
 
-Gli elementi dell'antenna di questa antenna sono perpendicolari alla superficie terrestre. Essi corrispondono alla componente del campo elettrico. Quindi si tratta di un'antenna a polarizzazione verticale.
 
 ---
 
-Il fatto che la direzione di polarizzazione spesso coincida con la disposizione geometrica degli elementi dell'antenna dipende dal fatto che generalmente vengono utilizzate antenne in cui la disposizione dei conduttori corrisponde geometricamente alla direzione del campo elettrico. La designazione «orizzontale» o «verticale» si riferisce, per convenzione, all'orientamento del campo elettrico e non a quello della componente del campo magnetico.
+Il fatto che la direzione di polarizzazione spesso coincida con la disposizione geometrica degli elementi dell'antenna è dovuto al fatto che vengono solitamente utilizzate antenne in cui la disposizione dei conduttori coincide geometricamente con la direzione del campo elettrico. L'indicazione «orizzontale» o «verticale» si riferisce infatti, per convenzione, all'orientamento del *campo elettrico* e non all'orientamento della componente del campo magnetico.
 
 <indepth>
-La semplice regola pratica secondo cui le antenne disposte geometricamente in verticale polarizzano verticalmente e quelle disposte orizzontalmente polarizzano orizzontalmente *non è valida in generale*. Ad esempio, un'antenna a loop magnetico posizionata orizzontalmente presenta una polarizzazione verticale, mentre una loop magnetico posizionata verticalmente presenta una polarizzazione orizzontale. Per un'antenna a loop a onda intera (ad esempio una Delta-Loop), invece, la direzione di polarizzazione dipende dalla posizione del punto di alimentazione. Per le antenne a dipolo e Yagi-Uda, invece, si può riconoscere la polarizzazione in base all'orientamento meccanico dei fili, poiché in questa direzione si forma anche il campo elettrico.
+La semplice regola mnemonica, secondo cui le antenne disposte geometricamente in verticale polarizzano verticalmente e quelle disposte orizzontalmente polarizzano orizzontalmente, *non è valida in generale*. Ad esempio, in un'antenna a loop a onda intera montata verticalmente (ad es. Delta-Loop), la direzione di polarizzazione dipende dalla posizione dell'alimentazione. Nelle antenne a dipolo e Yagi-Uda, invece, la polarizzazione può essere riconosciuta dall'orientamento meccanico dei fili, poiché il campo elettrico si sviluppa anche in questa direzione.
 </indepth>
 
+Il piano di riferimento per la polarizzazione nelle stazioni radio terrestri è sempre la superficie terrestre. Per l'indicazione della polarizzazione è determinante l'orientamento del campo elettrico.
 [question:EG222]
-
-Il piano di riferimento della polarizzazione per stazioni radio terrestri è sempre la superficie terrestre. Per la designazione della polarizzazione è determinante l'orientamento della componente del campo elettrico.
 
 [question:EB305]
 
-Il vettore di Poynting presente qui è un vettore perpendicolare sia alla componente del campo elettrico che a quella magnetica, quindi punta nella direzione di propagazione. Tuttavia, per determinare la polarizzazione è determinante l'orientamento della *componente del campo elettrico*.
+Il vettore di Poynting che compare qui è un vettore che è perpendicolare sia alla componente del campo elettrico che a quella magnetica, quindi punta nella direzione di propagazione. Per determinare la polarizzazione, tuttavia, è determinante l'orientamento della *componente del campo elettrico*.
+
+<indepth>
+Un *vettore* è una grandezza che ha un valore assoluto e una direzione, ad esempio la velocità del vento. Si disegna come una freccia: la lunghezza rappresenta il valore assoluto, la punta indica la direzione.
+
+Un'onda elettromagnetica trasporta energia. Il *vettore di Poynting* $\vec{S}$, dal nome del fisico inglese John Henry Poynting, descrive questo flusso di energia:
+
+- La sua direzione indica dove scorre l'energia. Nello spazio libero, questa è la direzione di propagazione dell'onda.
+- La sua lunghezza indica quanta potenza attraversa una superficie di un metro quadrato. L'unità è quindi watt per metro quadrato ($\unit{\watt\per\meter\squared}$).
+
+La direzione si trova con la mano destra: pollice, indice e medio vengono distesi in modo che siano perpendicolari tra loro. Se il pollice punta nella direzione del campo elettrico $\vec{E}$ e l'indice nella direzione del campo magnetico $\vec{H}$, allora il medio punta nella direzione di $\vec{S}$ ([ref:e_dreifingerregel]).
+
+[picture:10106:e_dreifingerregel:Regola della mano destra con tre dita]
+
+Dopo mezzo periodo, sia $\vec{E}$ che $\vec{H}$ si sono invertiti. Il vettore di Poynting punta comunque sempre nella stessa direzione: l'onda quindi si propaga sempre in avanti.
+</indepth>
 
 ---
-
+La componente del campo elettrico è parallela al suolo, quindi si tratta di una polarizzazione orizzontale.
 [question:EB306]
 
 <margin>
 [picture:886:e_funkhorizont:Polarizzazione orizzontale]
 </margin>
 
-La componente del campo elettrico è parallela alla superficie terrestre, quindi si tratta di una polarizzazione orizzontale. A margine: la freccia direzionale «S» indica la direzione di propagazione, si tratta del vettore di Poynting.
+ Tra l'altro: la freccia di direzione «S» indica la direzione di propagazione, si tratta del vettore di Poynting.
 
 ---
-
-[question:EB307]
-
 Qui la componente del campo magnetico è parallela alla superficie terrestre. La componente del campo elettrico è perpendicolare ad essa, quindi si tratta di una polarizzazione verticale.
+[question:EB307]
 
 <margin>
 [picture:936:e_funkhorizont:Polarizzazione verticale]
@@ -46,12 +59,4 @@ Qui la componente del campo magnetico è parallela alla superficie terrestre. La
 
 ---
 
-Negli esempi precedenti, le componenti del campo elettrico e magnetico erano in fase *temporalmente* (le loro oscillazioni sinusoidali hanno i passaggi per lo zero nello stesso momento). Tuttavia, sono perpendicolari tra loro *nello spazio*.
-
-Possiamo però generare la componente del campo elettrico in modo che la sua direzione nello spazio cambi nel tempo, ad esempio utilizzando due dipoli perpendicolari tra loro. Se questi dipoli sono distanziati di un quarto di lunghezza d'onda nella direzione di propagazione e alimentati in fase, la componente elettrica irradiata ruota circolarmente nel tempo nello spazio. Possiamo anche utilizzare due dipoli perpendicolari tra loro che si trovano sullo stesso piano. Se alimentiamo questi dipoli con due segnali sinusoidali sfasati temporalmente di 90°, otteniamo la stessa immagine. La componente del campo magnetico rimane sempre perpendicolare a quella elettrica e si muove anch'essa nello spazio. Queste onde vengono chiamate *polarizzate circolarmente*.
-
-<margin>
-[picture:935:e_funkhorizont:Polarizzazione circolare]
-</margin>
-
-[question:EB308]
+Negli esempi finora, il campo elettrico oscilla sempre nello stesso piano, sia orizzontale che verticale. Questo si chiama *polarizzazione lineare*. La *polarizzazione circolare* è trattata nella sezione [sec:polarisation_3].

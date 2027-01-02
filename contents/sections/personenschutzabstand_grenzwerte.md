@@ -1,54 +1,50 @@
-% Dipendenza in frequenza della distanza di protezione delle persone:
+% Dipendenza dalla frequenza della distanza di sicurezza per le persone:
 
-Il [Bundesamt für Strahlenschutz](https://50ohm.de/bfs) informa sulla sua pagina sugli effetti biologici dei campi elettromagnetici ad alta frequenza sul corpo umano.
-
+L'[Ufficio federale dell'ambiente (UFAM)](https://www.bafu.admin.ch/de/elektrosmog-grenzwerte) informa sul suo sito web sui valori limite per la protezione dalle radiazioni non ionizzanti. Per quanto riguarda l'effetto biologico dei campi ad alta frequenza sul corpo umano, vale quanto segue:
   
 * I campi elettromagnetici ad alta frequenza vengono assorbiti dal corpo.
 * L'intensità dell'assorbimento di energia dipende dall'intensità e dalla frequenza dei campi elettromagnetici.
-* Effetti chiaramente dimostrati sono le azioni meccaniche e gli effetti termici dei campi ad alta frequenza.
-* L'effetto termico è determinante per possibili effetti sulla salute umana.
+* Sono chiaramente dimostrati effetti di forza e un effetto termico dei campi ad alta frequenza.
+* L'effetto termico è determinante per i possibili effetti sulla salute umana.
 
-Per rispondere alla domanda è importante il punto 2: l'assorbimento di energia del corpo umano dipende dalla frequenza.
+% Fonte tedesca remota: [Ufficio federale per la protezione dalle radiazioni](https://50ohm.de/bfs)
+
+Importante per rispondere alla domanda è qui il punto 2, *l'assorbimento di energia del corpo umano dipende dalla frequenza*.
 
 [question:EK101]
 
-% Dipendenza temporale della distanza di protezione delle persone:
-
-Nella [Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI)](https://50ohm.de/BImSchV) nell'allegato 1 (tabelle 1a e 1b) e nell'allegato 3 vengono descritti i valori limite. Qui si distinguono tre casi:
-
-
-* Valore di picco istantaneo (in $\unit{\kilo\volt\per\meter}$ su $\unit{\hertz}$, cfr. figura [ref:e_grenzwerte_max])
-* Intervalli di 6 minuti (in $\unit{\volt\per\meter}$ su $\unit{\mega\hertz}$, cfr. figura [ref:e_grenzwerte_avg])
-* Campi impulsivi (calcolati dai primi due e dai fattori dipendenti dalla frequenza, cfr. figura [ref:e_grenzwerte_pulse])
-
-
-
-<margin>
-[picture:980:e_grenzwerte_max:Visualizzazione dei valori limite della ORNI, tabella 1a, valore di picco istantaneo]
-[picture:979:e_grenzwerte_avg:Visualizzazione dei valori limite della ORNI, tabella 1b, intervalli di 6 minuti]
-[picture:981:e_grenzwerte_pulse:Visualizzazione dei valori limite della ORNI, allegato 3, campi impulsivi]
-</margin>
+% Dipendenza dal tempo della distanza di sicurezza per le persone:
 
 ---
-
-Poiché non si trasmette in modo continuo, di norma utilizziamo il valore quadratico medio dell'intensità di campo ($\unit{\volt\per\meter}$), mediato su un periodo di 6 minuti. Un valore importante in questo contesto è $\qty{28}{\volt\per\meter}$, valido per la gamma da $\qtyrange{10}{400}{\mega\hertz}$, quindi per molte bande di frequenze amatoriali, e che compare in alcune domande d'esame sulla protezione delle persone.
-
 
 <tip>
-I valori limite non devono essere imparati a memoria per l'esame e vengono sempre indicati nella domanda d'esame.
+I valori limite non devono essere memorizzati per l'esame e vengono sempre menzionati nella domanda d'esame.
 </tip>
 
-[question:EK102]
+Nell'[Ordinanza sulla protezione dalle radiazioni non ionizzanti (ORNI)](https://www.fedlex.admin.ch/eli/cc/2000/38/de), nell'allegato 2 sono stabiliti i valori limite di immissione. In questo caso vale:
+
+* È determinante il valore efficace dell'intensità di campo, mediato quadraticamente sulla *tempo di media* stabilita (cfr. figura [ref:e_grenzwerte_avg]). Essa è di *6 minuti* tra $\qty{100}{\kilo\hertz}$ e $\qty{10}{\giga\hertz}$, mentre a frequenze più elevate è più breve.
+* Per i segnali impulsati vale inoltre un valore limite per il valore efficace mediato durante la durata dell'impulso, ad esempio $\qty{900}{\volt\per\meter}$ nell'intervallo $\qtyrange{10}{400}{\mega\hertz}$.
+
+% Fonte tedesca remota: [Ordinanza sui campi elettromagnetici (26. BImSchV)](https://50ohm.de/BImSchV) con le figure 980 (Valore di picco istantaneo) e 981 (Campi impulsati)
+
+<margin>
+[picture:979:e_grenzwerte_avg:Valori limite di immissione dell'intensità di campo elettrico secondo ORNI, allegato 2 (Valore efficace, mediato sulla tempo di media)]
+</margin>
+
+
+Nel servizio radioamatoriale di solito non si trasmette continuamente. Attraverso la media vengono considerate le pause di trasmissione. Un valore limite importante è $\qty{28}{\volt\per\meter}$, valido per l'intervallo da $\qtyrange{10}{400}{\mega\hertz}$, quindi per una moltitudine di bande radioamatoriali, e che compare in alcune successive domande d'esame sulla protezione delle persone.
+
+
+
 [question:EK109]
 
-Un'eccezione sono i dispositivi medici attivi (ad esempio pacemaker, pompe per insulina, impianti cocleari), per i quali in alcuni casi devono essere considerati i valori massimi istantanei.
-
-
-[question:EK103]
-
-
 ---
-Da qui in poi domande ORNI da posizionare e descrivere in modo appropriato.
+
+Quando è necessario un calcolo delle immissioni di radiazioni non ionizzanti? I valori limite di immissione non conoscono una soglia di potenza. Devono essere rispettati ovunque le persone possano sostare (ORNI art. 13). La costruzione di un'antenna include quindi sempre un calcolo delle immissioni, anche per una stazione con $\qty{100}{\watt}$ su un dipolo. È utile anche per un'antenna che viene installata solo per poche ore, poiché anche lì le persone possono trovarsi nelle vicinanze.
+
+La soglia di $\qty{6}{\watt}$ ERP gioca un ruolo solo per il più severo *valore limite dell'impianto*. Esso deve essere rispettato ulteriormente in luoghi con utilizzo sensibile, se un impianto con più di $\qty{6}{\watt}$ ERP trasmette per almeno 800 ore all'anno (ORNI allegato 1, cifra 71). Nel servizio radioamatoriale questo accade raramente (vedi sezione [sec:effektive_strahlungsleistung_erp_1]).
+
 [question:VT001]
 [question:VT002]
 [question:VT004]

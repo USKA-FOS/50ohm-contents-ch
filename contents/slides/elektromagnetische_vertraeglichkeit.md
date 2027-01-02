@@ -1,67 +1,64 @@
-%ARK: Grundhelvetisierung und Fragenabgleich durchgeführt
+%ARK: Elvetizzazione di base e allineamento delle domande effettuati
 
-## Disturbi durante la trasmissione
+## Interferenze durante la trasmissione
 
 <left>
 Onde radio da
-* antenne
-* trasmettitori-ricevitori
-* linee di alimentazione
+* Antenne
+* Transceiver
+* Cavi di alimentazione
 
-Segnali di disturbo HF anche attraverso la rete elettrica
+Segnali di interferenza HF anche attraverso la rete elettrica
 </left>
 <right>
 Possibili conseguenze
 * Rumori dagli altoparlanti
-* Interruzione di Internet (ad es. WLAN)
-* Ricezione radio o televisiva disturbata
-* Errori nel controllo del riscaldamento
+* Interruzione di Internet (es. WLAN)
+* Ricezione disturbata di radio o televisione
+* Malfunzionamento nel controllo del riscaldamento
 </right>
 
 ---
 [question:VS003]
 ---
 
-## Base legale
+## Basi giuridiche
 
 * *Ordinanza sulla compatibilità elettromagnetica* (OCEM)
-* Art. 3 OCEM: kit di costruzione e apparecchi radioamatoriali autocostruiti sono esclusi
+* Art. 3 OCEM: Kit di montaggio, apparecchi radioamatoriali autocostruiti e modificati sono esclusi
 * Apparecchi commerciali: FAV e ETSI EN 301 489-15
 
 ---
-[question:VS001]
----
-[question:VS002]
----
 
-## La licenza per sperimentare
+## La licenza per costruire
 
-* HB9 (CEPT): costruire e modificare autonomamente i propri impianti
+* HB9 (CEPT): costruire e modificare i propri impianti
 * HB3 (NOVICE): solo apparecchi commerciali, non modificare la sezione trasmittente
 
 ---
 
-## Non è un lasciapassare
+## Non è una licenza illimitata
 
 * In caso di interferenze, l'UFCOM può accertare la causa e ordinare provvedimenti
-* I costi dell'indagine possono essere addebitati (Art. 15 OUS)
+* I costi dell'indagine vengono addebitati se l'impianto non corrisponde allo stato della tecnica (Art. 15 OUS)
 * L'autocostruzione richiede responsabilità: tecnicamente impeccabile, emissioni indesiderate ridotte
-* L'immunità ai disturbi è nel proprio interesse
+* L'immunità alle interferenze è nel proprio interesse
+* Responsabile dell'EMC: il gestore della stazione radioamatoriale fissa
 
 ---
 [question:VS004]
 ---
 ## Misure
 
-Per rispettare la prescritta compatibilità elettromagnetica (EMC)
+Per rispettare la compatibilità elettromagnetica (EMC) prescritta
 
 * Schermare
 * Mettere a terra
 
-tutti gli apparecchi e le parti di apparecchi con oscillazioni ad alta frequenza.
+tutti gli apparecchi e le parti degli apparecchi con oscillazioni ad alta frequenza.
 
 <fragment>
-Protezione dai disturbi in entrambe le direzioni
+Protezione dalle interferenze in entrambe le direzioni
 </fragment>
 
 ---

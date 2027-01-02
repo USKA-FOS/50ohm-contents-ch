@@ -1,20 +1,20 @@
-% Der Erklärtext zu den Fragen nimmt dauernd Bezug zu den Afu-Bändern. Erstens geht es hier um de Anwenung von $f = \frac{c_0}{\lambda}$ und nicht um das "Raten" von Frequenzen oder Bänder und zweitens wurden die Bändern noch gar nicht behandelt. Dass kommt er 4 Sectionn später. ENtweder man zieht 2.13 Amateurfunkbänder vor, dann kann man das so lassen, oder man textet hier um.
+% Il testo esplicativo delle domande fa continuamente riferimento alle bande radioamatoriali. In primo luogo, qui si tratta dell'applicazione di $f = \frac{c_0}{\lambda}$ e non dell'"indovinare" frequenze o bande, e in secondo luogo le bande non sono ancora state trattate. Questo arriva solo 4 sezioni dopo. O si anticipa la sezione 2.13 Bande radioamatoriali, e allora si può lasciare così, oppure si riscrive il testo qui.
 
-Nella sezione [sec:formeln_umstellen] abbiamo già visto come possiamo esprimere la relazione tra frequenza $f$, lunghezza d’onda $\lambda$ e velocità della luce nello spazio libero $c_0$ 
+Nella sezione [sec:formeln_umstellen] viene spiegato come manipolare la relazione tra frequenza $f$, lunghezza d’onda $\lambda$ e velocità della luce nello spazio libero $c_0$
 
 $f = \frac{c_0}{\lambda}$
 
-o come equazione dimensionale adattata
+o, come equazione dimensionale adattata
 
 $f[\unit{\mega\hertz}] = \frac{300}{\lambda[\unit{\meter}]}$
 
-e possiamo scegliere di esplicitarla rispetto alla frequenza o alla lunghezza d’onda.
+per ricavare a scelta la frequenza o la lunghezza d’onda.
 
-In questa sezione consideriamo applicazioni pratiche. Cerca sempre prima di trovare la soluzione in modo autonomo. Per questo motivo, contrariamente alla consueta presentazione, l'informazione è posizionata *dopo* la domanda.
+In questa sezione consideriamo applicazioni pratiche. Cerca sempre di trovare la soluzione in modo autonomo. Per questo motivo, contrariamente alla consueta presentazione, l'informazione è posizionata *dopo* la domanda.
 
 [question:EB314]
 
-Nelle prime domande si tratta di determinare la frequenza per una data lunghezza d’onda. La lunghezza d’onda è indicata come $\qty{80}{\meter}$. La banda radioamatoriale degli $\qty{80}{\meter}$ va da $\qtyrange{3,5}{3,8}{\mega\hertz}$. Le opzioni di risposta si trovano tutte in quell'intervallo, quindi dobbiamo ricorrere alla calcolatrice:
+Le prime domande riguardano la determinazione della frequenza per una data lunghezza d’onda. La lunghezza d’onda è indicata come $\qty{80}{\meter}$. La banda radioamatoriale dei $\qty{80}{\meter}$ va da $\qtyrange{3,5}{3,8}{\mega\hertz}$. Le opzioni di risposta si trovano tutte in questo intervallo, quindi dobbiamo ricorrere alla calcolatrice:
 
 $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 
@@ -25,7 +25,7 @@ $f[\unit{\mega\hertz}] = \frac{300}{80} = 3,75$
 In questa domanda la lunghezza d’onda è data in millimetri. Per la formula, però, abbiamo bisogno di metri. $\qty{30}{\milli\meter} = \qty{3}{\centi\meter} = \qty{0,03}{\meter}$. Il risultato può essere calcolato con la calcolatrice – o addirittura a mente.
 
 <attention>
-Quando si inseriscono valori in una formula, prestare sempre attenzione a utilizzare le unità di base. Ciò significa che i valori devono eventualmente essere convertiti – ad esempio da millimetri a metri.
+Quando si inseriscono valori in una formula, prestare sempre attenzione a utilizzare le unità di base. Ciò significa che i valori, se necessario, devono essere convertiti – ad esempio da millimetri a metri.
 Fare sempre molta attenzione a non perdere zeri o a spostare correttamente la virgola.
 </attention>
 
@@ -41,7 +41,7 @@ $f[\unit{\mega\hertz}]=\frac{300}{0,1}=3000$
 
 Poiché $\qty{1}{\giga\hertz} = \qty{1000}{\mega\hertz}$, la risposta è: $\qty{3}{\giga\hertz}$.
 
-Per le prossime domande esplicitiamo l'equazione rispetto a $\lambda$:
+Per le prossime domande manipoliamo l'equazione per $\lambda$:
 
 $\lambda[\unit{\meter}] = \frac{300}{f[\unit{\mega\hertz}]}$
 
@@ -51,12 +51,12 @@ Questa domanda può essere risolta di nuovo senza alcun calcolo, se si conoscono
 
 [question:EB312]
 
-Ora si cerca la lunghezza d’onda corrispondente a una frequenza di $\qty{21}{\mega\hertz}$. La banda dei $\qty{15}{\meter}$ si estende da $\qtyrange{21}{21,45}{\mega\hertz}$ – la risposta «$\qty{14,29}{\meter}$» si impone come quella corretta, riconoscendo che la banda dei $\qty{15}{\meter}$ è in realtà denominata in modo errato. Banda dei $\qty{14}{\meter}$ sarebbe in realtà più corretto...
+Ora si cerca la lunghezza d’onda corrispondente a una frequenza di $\qty{21}{\mega\hertz}$. La banda dei $\qty{15}{\meter}$ si estende da $\qtyrange{21}{21,45}{\mega\hertz}$ – la risposta «$\qty{14,29}{\meter}$» si impone come quella corretta, riconoscendo che la banda dei $\qty{15}{\meter}$ in realtà è mal denominata. Banda dei $\qty{14}{\meter}$ sarebbe in realtà più corretta...
 
-Possiamo calcolare per sicurezza (con l'equazione dimensionale adattata):
+Per sicurezza possiamo fare il calcolo (con l'equazione dimensionale adattata):
 
 $\lambda[\unit{\meter}] = \frac{300}{21}=14,29$
 
 [question:EB313]
 
-Diventa di nuovo molto semplice con l'ultima domanda. Quale lunghezza d’onda corrisponde a una frequenza di $\qty{28,5}{\mega\hertz}$? Ebbene, la banda dei $\qty{10}{\meter}$ si estende da $\qtyrange{28}{29,5}{\mega\hertz}$, di conseguenza la risposta «$\qty{10,5}{\meter}$» è corretta. La risposta (errata) $\qty{9,49}{\meter}$ è anche vicina, ma la frequenza corrispondente dovrebbe essere superiore a $\qty{30}{\mega\hertz}$.
+Diventa di nuovo molto semplice con l'ultima domanda. Quale lunghezza d’onda corrisponde a una frequenza di $\qty{28,5}{\mega\hertz}$? Ebbene, la banda dei $\qty{10}{\meter}$ si estende da $\qtyrange{28}{29,5}{\mega\hertz}$, di conseguenza la risposta «$\qty{10,5}{\meter}$» è corretta. La risposta (errata) $\qty{9,49}{\meter}$ è anche vicina, ma la frequenza corrispondente dovrebbe essere al di sopra di $\qty{30}{\mega\hertz}$.
